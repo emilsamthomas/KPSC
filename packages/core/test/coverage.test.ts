@@ -19,7 +19,9 @@ test("coverage matrix discovers all configured exams and 15 special topics with 
   const ingested = matrix.exams.filter((e) => e.syllabus_source === "official_pdf");
   const pending = matrix.exams.filter((e) => e.syllabus_source === "pending");
   assert.ok(ingested.every((e) => e.summary.total_lines > 0 && e.summary.lines_with_textbooks > 0));
-  assert.ok(pending.every((e) => e.scoring_status === "unconfirmed" && e.summary.total_lines === 0));
+  assert.ok(ingested.every((e) => e.summary.syllabus_mapped_pct === 100 && e.summary.content_ready_pct > 0 && e.summary.content_ready_pct < 100));
+  assert.ok(pending.every((e) => e.scoring_status === "unconfirmed" && e.summary.total_lines === 0 && e.summary.syllabus_mapped_pct === 0 && e.summary.content_ready_pct === 0));
+  assert.equal(matrix.totals.published_verified_lessons, 25);
 });
 
 test("adding a new exam config updates coverage matrix and validation with zero code changes", async () => {

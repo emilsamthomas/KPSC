@@ -16,7 +16,7 @@ const libSummary = catalog.library_summary;
       <span class="badge">Total Exams: {totals.exams_total}</span>
       <span class="badge badge-ok">Ingested: {totals.exams_ingested}</span>
       <span class="badge badge-pending">Pending PDFs: {totals.exams_pending}</span>
-      <span class="badge badge-accent">Total Topics: {totals.topics_total}</span>
+      <span class="badge badge-ok">Published Verified Lessons: {totals.published_verified_lessons} ({totals.topics_with_verified_lessons}/{totals.topics_total} topics)</span>
       <span class="badge">Textbooks Indexed (Gated Search): {libSummary.textbooks_ingested} ({libSummary.textbook_pages_indexed} pages)</span>
       <span class="badge">Open Review Items: {libSummary.review_queue_open}</span>
     </div>
@@ -31,11 +31,10 @@ const libSummary = catalog.library_summary;
           <th>Level</th>
           <th>Syllabus Source</th>
           <th>Scoring</th>
-          <th>Syllabus Lines</th>
-          <th>With Lesson</th>
+          <th>Syllabus Mapped</th>
+          <th>Content Ready</th>
           <th>Textbook Mapped</th>
           <th>Past Qs Tagged</th>
-          <th>Readiness</th>
         </tr>
       </thead>
       <tbody>
@@ -57,11 +56,10 @@ const libSummary = catalog.library_summary;
                 {exam.scoring_status}
               </span>
             </td>
-            <td>{exam.summary.total_lines}</td>
-            <td>{exam.summary.lines_with_lessons}</td>
+            <td>{exam.summary.syllabus_mapped_pct}% ({exam.summary.lines_with_topics}/{exam.summary.total_lines})</td>
+            <td>{exam.summary.content_ready_pct}% ({exam.summary.topics_with_verified_lessons}/{exam.summary.exam_topics_total} topics)</td>
             <td>{exam.summary.lines_with_textbooks}</td>
             <td>{exam.summary.lines_with_questions}</td>
-            <td>{exam.summary.readiness_percent}%</td>
           </tr>
         ))}
       </tbody>

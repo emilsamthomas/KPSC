@@ -7745,14 +7745,16 @@
     }
   ],
   "coverage": {
-    "generated_at": "2026-12-06T20:24:42.368Z",
+    "generated_at": "2026-12-12T06:43:18.999Z",
     "totals": {
       "exams_total": 12,
       "exams_ingested": 4,
       "exams_pending": 8,
       "modules_total": 21,
       "special_topics_count": 15,
-      "topics_total": 56
+      "topics_total": 56,
+      "published_verified_lessons": 25,
+      "topics_with_verified_lessons": 25
     },
     "exams": [
       {
@@ -7774,10 +7776,14 @@
         ],
         "summary": {
           "total_lines": 7,
+          "lines_with_topics": 7,
           "lines_with_lessons": 7,
           "lines_with_textbooks": 7,
           "lines_with_questions": 7,
-          "readiness_percent": 100
+          "exam_topics_total": 42,
+          "topics_with_verified_lessons": 20,
+          "syllabus_mapped_pct": 100,
+          "content_ready_pct": 48
         },
         "lines": [
           {
@@ -8050,10 +8056,14 @@
         ],
         "summary": {
           "total_lines": 7,
+          "lines_with_topics": 7,
           "lines_with_lessons": 7,
           "lines_with_textbooks": 6,
           "lines_with_questions": 7,
-          "readiness_percent": 95
+          "exam_topics_total": 41,
+          "topics_with_verified_lessons": 19,
+          "syllabus_mapped_pct": 100,
+          "content_ready_pct": 46
         },
         "lines": [
           {
@@ -8309,10 +8319,14 @@
         ],
         "summary": {
           "total_lines": 0,
+          "lines_with_topics": 0,
           "lines_with_lessons": 0,
           "lines_with_textbooks": 0,
           "lines_with_questions": 0,
-          "readiness_percent": 0
+          "exam_topics_total": 0,
+          "topics_with_verified_lessons": 0,
+          "syllabus_mapped_pct": 0,
+          "content_ready_pct": 0
         },
         "lines": [],
         "referenced_module_ids": [],
@@ -8336,10 +8350,14 @@
         ],
         "summary": {
           "total_lines": 0,
+          "lines_with_topics": 0,
           "lines_with_lessons": 0,
           "lines_with_textbooks": 0,
           "lines_with_questions": 0,
-          "readiness_percent": 0
+          "exam_topics_total": 0,
+          "topics_with_verified_lessons": 0,
+          "syllabus_mapped_pct": 0,
+          "content_ready_pct": 0
         },
         "lines": [],
         "referenced_module_ids": [],
@@ -8367,10 +8385,14 @@
         ],
         "summary": {
           "total_lines": 5,
+          "lines_with_topics": 5,
           "lines_with_lessons": 5,
           "lines_with_textbooks": 4,
           "lines_with_questions": 5,
-          "readiness_percent": 93
+          "exam_topics_total": 38,
+          "topics_with_verified_lessons": 18,
+          "syllabus_mapped_pct": 100,
+          "content_ready_pct": 47
         },
         "lines": [
           {
@@ -8571,10 +8593,14 @@
         ],
         "summary": {
           "total_lines": 8,
+          "lines_with_topics": 8,
           "lines_with_lessons": 8,
           "lines_with_textbooks": 7,
           "lines_with_questions": 8,
-          "readiness_percent": 96
+          "exam_topics_total": 32,
+          "topics_with_verified_lessons": 16,
+          "syllabus_mapped_pct": 100,
+          "content_ready_pct": 50
         },
         "lines": [
           {
@@ -8877,10 +8903,14 @@
         ],
         "summary": {
           "total_lines": 0,
+          "lines_with_topics": 0,
           "lines_with_lessons": 0,
           "lines_with_textbooks": 0,
           "lines_with_questions": 0,
-          "readiness_percent": 0
+          "exam_topics_total": 0,
+          "topics_with_verified_lessons": 0,
+          "syllabus_mapped_pct": 0,
+          "content_ready_pct": 0
         },
         "lines": [],
         "referenced_module_ids": [],
@@ -8904,10 +8934,14 @@
         ],
         "summary": {
           "total_lines": 0,
+          "lines_with_topics": 0,
           "lines_with_lessons": 0,
           "lines_with_textbooks": 0,
           "lines_with_questions": 0,
-          "readiness_percent": 0
+          "exam_topics_total": 0,
+          "topics_with_verified_lessons": 0,
+          "syllabus_mapped_pct": 0,
+          "content_ready_pct": 0
         },
         "lines": [],
         "referenced_module_ids": [],
@@ -8931,10 +8965,14 @@
         ],
         "summary": {
           "total_lines": 0,
+          "lines_with_topics": 0,
           "lines_with_lessons": 0,
           "lines_with_textbooks": 0,
           "lines_with_questions": 0,
-          "readiness_percent": 0
+          "exam_topics_total": 0,
+          "topics_with_verified_lessons": 0,
+          "syllabus_mapped_pct": 0,
+          "content_ready_pct": 0
         },
         "lines": [],
         "referenced_module_ids": [],
@@ -8958,10 +8996,14 @@
         ],
         "summary": {
           "total_lines": 0,
+          "lines_with_topics": 0,
           "lines_with_lessons": 0,
           "lines_with_textbooks": 0,
           "lines_with_questions": 0,
-          "readiness_percent": 0
+          "exam_topics_total": 0,
+          "topics_with_verified_lessons": 0,
+          "syllabus_mapped_pct": 0,
+          "content_ready_pct": 0
         },
         "lines": [],
         "referenced_module_ids": [],
@@ -8985,10 +9027,14 @@
         ],
         "summary": {
           "total_lines": 0,
+          "lines_with_topics": 0,
           "lines_with_lessons": 0,
           "lines_with_textbooks": 0,
           "lines_with_questions": 0,
-          "readiness_percent": 0
+          "exam_topics_total": 0,
+          "topics_with_verified_lessons": 0,
+          "syllabus_mapped_pct": 0,
+          "content_ready_pct": 0
         },
         "lines": [],
         "referenced_module_ids": [],
@@ -9012,10 +9058,14 @@
         ],
         "summary": {
           "total_lines": 0,
+          "lines_with_topics": 0,
           "lines_with_lessons": 0,
           "lines_with_textbooks": 0,
           "lines_with_questions": 0,
-          "readiness_percent": 0
+          "exam_topics_total": 0,
+          "topics_with_verified_lessons": 0,
+          "syllabus_mapped_pct": 0,
+          "content_ready_pct": 0
         },
         "lines": [],
         "referenced_module_ids": [],
@@ -9033,6 +9083,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 95,
         "search_index": "general-gk-civics core_subject world history, culture and general knowledge ലോകചരിത്രം, സംസ്കാരം, പൊതുവിജ്ഞാനം"
       },
@@ -9046,6 +9097,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 6,
         "search_index": "general-science core_subject general science (physics, chemistry, biology) പൊതുശാസ്ത്രം (ഭൗതികശാസ്ത്രം, രസതന്ത്രം, ജീവശാസ്ത്രം)"
       },
@@ -9059,6 +9111,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 4,
         "search_index": "indian-geography core_subject indian geography ഇന്ത്യൻ ഭൂമിശാസ്ത്രം"
       },
@@ -9072,6 +9125,7 @@
         },
         "topic_count": 4,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 9,
         "search_index": "indian-history core_subject indian history and freedom struggle ഇന്ത്യൻ ചരിത്രവും സ്വാതന്ത്ര്യ സമരവും"
       },
@@ -9085,6 +9139,7 @@
         },
         "topic_count": 4,
         "published_lessons": 3,
+        "verified_lessons": 3,
         "tagged_questions": 18,
         "search_index": "constitution-and-acts constitution_and_acts indian constitution and key acts ഇന്ത്യൻ ഭരണഘടനയും പ്രധാന നിയമങ്ങളും"
       },
@@ -9098,6 +9153,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 11,
         "search_index": "current-affairs current_affairs current affairs (monthly, expiry-tracked) സമകാലിക സംഭവങ്ങൾ (പ്രതിമാസം, കാലാവധി നിരീക്ഷണം)"
       },
@@ -9111,6 +9167,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 3,
         "search_index": "economy-india-kerala economy_india_kerala indian economy and kerala economy ഇന്ത്യൻ സമ്പദ്വ്യവസ്ഥയും കേരള സമ്പദ്വ്യവസ്ഥയും"
       },
@@ -9124,6 +9181,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 5,
         "search_index": "english-language english_language english grammar and comprehension ഇംഗ്ലീഷ് വ്യാകരണവും ഗ്രഹണശേഷിയും"
       },
@@ -9137,6 +9195,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 0,
         "search_index": "environment-disaster environment_disaster environment and disaster management പരിസ്ഥിതിയും ദുരന്തനിവാരണവും"
       },
@@ -9150,6 +9209,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 9,
         "search_index": "kerala-history-geography kerala_history_geography kerala history and geography കേരള ചരിത്രവും ഭൂമിശാസ്ത്രവും"
       },
@@ -9163,6 +9223,7 @@
         },
         "topic_count": 4,
         "published_lessons": 3,
+        "verified_lessons": 3,
         "tagged_questions": 4,
         "search_index": "kerala-renaissance kerala_renaissance kerala renaissance and social reform movements കേരള നവോത്ഥാനവും സാമൂഹിക പരിഷ്കരണ പ്രസ്ഥാനങ്ങളും"
       },
@@ -9176,6 +9237,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 0,
         "search_index": "kerala-schemes-governance kerala_schemes_governance kerala schemes and government departments കേരള സർക്കാർ പദ്ധതികളും വകുപ്പുകളും"
       },
@@ -9189,6 +9251,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 1,
         "search_index": "lsg-panchayati-raj lsg_panchayati_raj local self-government and panchayati raj തദ്ദേശ സ്വയംഭരണവും പഞ്ചായത്തീരാജും"
       },
@@ -9202,6 +9265,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 33,
         "search_index": "malayalam-language malayalam_language malayalam grammar, literature and language മലയാള വ്യാകരണം, സാഹിത്യം, ഭാഷ"
       },
@@ -9215,6 +9279,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 6,
         "search_index": "mental-ability-reasoning mental_ability_reasoning mental ability and reasoning മാനസിക ശേഷിയും യുക്തിചിന്തയും"
       },
@@ -9228,6 +9293,7 @@
         },
         "topic_count": 4,
         "published_lessons": 3,
+        "verified_lessons": 3,
         "tagged_questions": 10,
         "search_index": "quantitative-aptitude quantitative_aptitude quantitative aptitude and shortcuts ലഘുഗണിതവും കുറുക്കുവഴികളും"
       },
@@ -9241,6 +9307,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 5,
         "search_index": "science-and-tech science_and_tech science and technology ശാസ്ത്രവും സാങ്കേതികവിദ്യയും"
       },
@@ -9254,6 +9321,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 0,
         "search_index": "teaching-pedagogy teaching_pedagogy teaching aptitude and pedagogy ബോധനശാസ്ത്രവും അധ്യാപന അഭിരുചിയും"
       },
@@ -9267,6 +9335,7 @@
         },
         "topic_count": 1,
         "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 0,
         "search_index": "technical-optional technical_optional technical and optional subjects index സാങ്കേതിക-ഐച്ഛിക വിഷയങ്ങളുടെ സൂചിക"
       },
@@ -9280,6 +9349,7 @@
         },
         "topic_count": 2,
         "published_lessons": 0,
+        "verified_lessons": 0,
         "tagged_questions": 0,
         "search_index": "departmental-ksr-ktc technical_optional departmental tests (ksr, ktc, kfc & account test) വകുപ്പുതല പരീക്ഷകൾ (ksr, ktc, kfc, അക്കൗണ്ട് ടെസ്റ്റ്)"
       },
@@ -9293,6 +9363,7 @@
         },
         "topic_count": 1,
         "published_lessons": 0,
+        "verified_lessons": 0,
         "tagged_questions": 0,
         "search_index": "technical-civil-engineering technical_optional civil engineering (overseer / technical posts) സിവിൽ എഞ്ചിനീയറിംഗ് (ഓവർസിയർ / സാങ്കേതിക തസ്തികകൾ)"
       }

@@ -18,10 +18,14 @@ export interface ExamEntry {
   pattern_status: "unconfirmed" | "confirmed";
   summary: {
     total_lines: number;
+    lines_with_topics: number;
     lines_with_lessons: number;
     lines_with_textbooks: number;
     lines_with_questions: number;
-    readiness_percent: number;
+    exam_topics_total: number;
+    topics_with_verified_lessons: number;
+    syllabus_mapped_pct: number;
+    content_ready_pct: number;
   };
   search_index?: string;
   referenced_module_ids: string[];
@@ -196,8 +200,12 @@ export default function ExamSelectorIsland({ exams, modules }: Props) {
                 </div>
 
                 <div style={{ fontSize: "0.85rem", color: "var(--muted)", marginTop: "0.5rem" }}>
-                  Lines: {exam.summary.total_lines} | Lessons: {exam.summary.lines_with_lessons} |
-                  Readiness: {exam.summary.readiness_percent}%
+                  <div>
+                    Syllabus mapped: <strong>{exam.summary.syllabus_mapped_pct}%</strong> ({exam.summary.lines_with_topics}/{exam.summary.total_lines} lines)
+                  </div>
+                  <div>
+                    Content ready: <strong>{exam.summary.content_ready_pct}%</strong> ({exam.summary.topics_with_verified_lessons}/{exam.summary.exam_topics_total} topics with verified lessons)
+                  </div>
                   {exam.expected_pdf_filename && exam.syllabus_source === "pending" && (
                     <div>Awaiting PDF: <code>storage/incoming/syllabi/{exam.expected_pdf_filename}</code></div>
                   )}

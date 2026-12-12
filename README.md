@@ -1,0 +1,87 @@
+# KPSC Self-Study
+
+**Live App:** [https://kpsc-self-study.web.app](https://kpsc-self-study.web.app)
+
+A self-paced, bilingual (**Malayalam + English**), source-verified study platform for Kerala Public Service Commission (KPSC) examinations—engineered for low-end Android devices on slow or intermittent 3G connections.
+
+> **Independent & Not Affiliated:** KPSC Self-Study is an independent, open-source study aid. It is **not** affiliated with, endorsed by, or connected to the Kerala Public Service Commission (`keralapsc.gov.in`). Always verify official exam dates, eligibility rules, syllabi, and final answer keys on `keralapsc.gov.in`.
+
+## Current Completeness (Honest Status)
+
+This project is actively under construction. Current coverage in the repository:
+
+- **Exam Syllabi (`4 / 12` ingested, `8 / 12` pending):**
+  - **Ingested (`official_pdf`):** `degree-prelims`, `plus-two-prelims`, `sslc-prelims-ldc`, `sslc-lgs`
+  - **Pending syllabus mapping (`8`):** `secretariat-assistant-mains`, `police-cpo-fire-excise`, `lp-up-school-teacher`, `hsa-social-science`, `university-board-assistant`, `kas-prelims-mains`, `technical-overseer-civil`, `departmental-account-test`
+- **Curriculum:** `25` published lessons (`250` cited MCQs, `125` SM-2 flashcards) across `21` shared modules (`56` syllabus topics total)
+- **Past Question Papers:** `2` official 2026 Malayalam OMR triplets (`91/26-M` University Assistant and `062-2026-M` LGS — `200` questions with provisional-vs-final key diffs; `90` OCR-parsed LGS questions remain flagged in the review queue)
+- **Textbook Index:** `22` SCERT Kerala textbooks (`624` pages indexed in local SQLite FTS5; raw PDFs are kept out of Git and public static bundles)
+- **Remaining Roadmap:** Per-exam confirmed KPSC negative marking, explicit `verified_by`/`verified_at` review gates, the missing high-volume syllabi, exam notification calendar, and invite-only auth/sync.
+
+## Architecture Map
+
+```text
+kpsc-self-study/
+├── apps/
+│   ├── web/              # Astro + Preact static PWA (served via Firebase Hosting CDN)
+│   └── api/              # Node 24 HTTP API (deployed on Google Cloud Run, /api/**)
+├── packages/
+│   ├── core/             # Schemas validator, coverage matrix, SM-2, mock scorer, planner, FTS5 search
+│   └── storage/          # ObjectStorageAdapter + LocalFsStorageAdapter (SHA-256 verified)
+├── content/
+│   ├── exams/            # Layer 2 exam configs (zero-code exam registration)
+│   ├── modules/          # Layer 1 core + 15 special-topic modules, Layer 3 technical/departmental
+│   ├── lessons/          # 6-section fast-learning lessons (<=5 summary lines, cited facts, 10 MCQs)
+│   ├── papers/           # Parsed past papers with provisional & final answer keys
+│   ├── sources/          # 6-tier source registry (A_official_kpsc .. F_secondary)
+│   ├── textbooks/        # SCERT chapter/page metadata (raw PDFs excluded from public builds)
+│   └── queues/           # Human-review and unverified-citation quarantine queues
+├── schemas/              # Strict Draft 2020-12 JSON Schemas for all content entities
+├── pipelines/
+│   ├── py/               # Python 3.13 PDF/OCR ingestion (Poppler + Tesseract mal+eng --psm 3)
+│   └── ts/               # Static catalog builder & Firebase Hosting deploy script
+├── config/               # access-rules.json, source-hierarchy.json, i18n (en/ml)
+└── docs/                 # Architecture & zero-cost invite auth design docs
+```
+
+**Production Hosting Split (Google Free Tier):**
+- **Firebase Hosting (`kpsc-self-study.web.app`)** serves all static pages and JSON shards (`apps/web/dist/`) directly from Google's CDN.
+- **Cloud Run (`asia-south1`, Mumbai)** handles `/api/**` requests with scale-to-zero (`--min-instances=0 --max-instances=1`).
+
+## Local Development
+
+**Prerequisites:** Node.js `>= 24.0.0`, Python `3.13+` (for ingestion/OCR pipelines only).
+
+```bash
+# Install dependencies
+npm install
+
+# Build the static catalog and Astro web app
+npm run build:web
+
+# Start the unified local web + API server (http://127.0.0.1:8787)
+npm start
+
+# Run full verification (typecheck, JSON Schema validation, TS & Python tests)
+npm run check
+
+# Print the per-exam syllabus & content coverage report
+npm run coverage
+```
+
+## Content Pipeline
+
+1. **6-Tier Source Hierarchy (`config/source-hierarchy.json`):** Prioritizes `A_official_kpsc` (`keralapsc.gov.in`), `B_textbook` (SCERT/NCERT), `C_kerala_govt`, `D_statute`, and `E_central_govt`, reserving `F_secondary` for historical archives with explicit provenance badges.
+2. **OCR & Legacy Malayalam Font Handling:** `pipelines/py/` detects legacy non-Unicode Malayalam fonts (`SHREE-MAL`, `KeralaLite`, `ML-TTKarthika`) and CMap corruption, routing affected pages to Tesseract `mal+eng --psm 3` with conjunct-safe ZWJ/chillu NFC normalization and queuing low-confidence (`< 80%`) items to `content/queues/review/`.
+3. **Dual-Key Reconciliation:** Past papers record both provisional and final KPSC answer keys, flagging `changed` and `cancelled` questions and grading practice strictly against `final_answer`.
+
+## Contributing
+
+- **Citations are mandatory:** Every lesson fact and MCQ explanation must cite at least one registered source in `content/sources/`. Uncited facts are quarantined to `content/queues/unverified/` and fail `npm run validate`.
+- **Zero-code exam additions:** Adding a new exam requires only a valid config JSON in `content/exams/` that passes `npm run validate`.
+- **Run checks before opening a PR:** Ensure `npm run validate`, `npm test`, and `npm run build:web` pass with zero errors.
+
+## License
+
+- **Code:** [MIT License](./LICENSE)
+- **Content & Source Attribution:** See [CONTENT-LICENSE.md](./CONTENT-LICENSE.md)

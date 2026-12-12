@@ -40,10 +40,14 @@ export interface ExamCoverageEntry {
   stages: string[];
   summary: {
     total_lines: number;
+    lines_with_topics: number;
     lines_with_lessons: number;
     lines_with_textbooks: number;
     lines_with_questions: number;
-    readiness_percent: number;
+    exam_topics_total: number;
+    topics_with_verified_lessons: number;
+    syllabus_mapped_pct: number;
+    content_ready_pct: number;
   };
   lines: SyllabusLineCoverage[];
   referenced_module_ids: string[];
@@ -56,6 +60,7 @@ export interface ModuleCoverageEntry {
   title: BilingualText;
   topic_count: number;
   published_lessons: number;
+  verified_lessons: number;
   tagged_questions: number;
 }
 
@@ -68,9 +73,21 @@ export interface CoverageMatrixReport {
     modules_total: number;
     special_topics_count: number;
     topics_total: number;
+    published_verified_lessons: number;
+    topics_with_verified_lessons: number;
   };
   exams: ExamCoverageEntry[];
   modules: ModuleCoverageEntry[];
+}
+
+function isPublishedVerifiedLesson(lesson: LessonDocument): boolean {
+  if (lesson.workflow_state !== "published") return false;
+  const extended = lesson as LessonDocument & { verified_by?: string; verified_at?: string };
+  const hasExplicitVerification = Boolean(extended.verified_by && extended.verified_at);
+  const hasReviewerSignoff = Boolean(
+    lesson.reviewer_signoff?.reviewer_id && lesson.reviewer_signoff?.signed_at,
+  );
+  return hasExplicitVerification || hasReviewerSignoff;
 }
 
 async function readJsonDir<T>(dirPath: string): Promise<T[]> {
@@ -116,14 +133,22 @@ export async function computeCoverageMatrix(
   ]);
 
   const topicToModule = new Map<string, string>();
+  const moduleToTopics = new Map<string, string[]>();
   for (const mod of modules) {
+    moduleToTopics.set(
+      mod.module_id,
+      mod.topics.map((t) => t.topic_id),
+    );
     for (const topic of mod.topics) {
       topicToModule.set(topic.topic_id, mod.module_id);
     }
   }
 
   const publishedLessonsByTopic = new Map<string, number>();
+  const verifiedLessonsByTopic = new Map<string, number>();
   const publishedLessonsByModule = new Map<string, number>();
+  const verifiedLessonsByModule = new Map<string, number>();
+  let totalPublishedVerifiedLessons = 0;
   for (const lesson of lessons) {
     if (lesson.workflow_state === "published") {
       publishedLessonsByTopic.set(
@@ -134,6 +159,17 @@ export async function computeCoverageMatrix(
         lesson.module_id,
         (publishedLessonsByModule.get(lesson.module_id) ?? 0) + 1,
       );
+      if (isPublishedVerifiedLesson(lesson)) {
+        totalPublishedVerifiedLessons += 1;
+        verifiedLessonsByTopic.set(
+          lesson.topic_id,
+          (verifiedLessonsByTopic.get(lesson.topic_id) ?? 0) + 1,
+        );
+        verifiedLessonsByModule.set(
+          lesson.module_id,
+          (verifiedLessonsByModule.get(lesson.module_id) ?? 0) + 1,
+        );
+      }
     }
   }
 
@@ -195,16 +231,31 @@ export async function computeCoverageMatrix(
       }
 
       const totalLines = lines.length;
+      const linesWithTopics = lines.filter((l) => l.topic_ids.length > 0).length;
       const linesWithLessons = lines.filter((l) => l.has_lesson).length;
       const linesWithTextbooks = lines.filter((l) => l.textbook_pages_mapped > 0).length;
       const linesWithQuestions = lines.filter((l) => l.past_questions_tagged > 0).length;
-      const readiness =
-        totalLines === 0
+
+      const examTopicIds = new Set<string>();
+      for (const modId of referencedModuleIds) {
+        for (const tid of moduleToTopics.get(modId) ?? []) {
+          examTopicIds.add(tid);
+        }
+      }
+      for (const line of lines) {
+        for (const tid of line.topic_ids) examTopicIds.add(tid);
+      }
+      const examTopicsTotal = examTopicIds.size;
+      const topicsWithVerifiedLessons = [...examTopicIds].filter(
+        (tid) => (verifiedLessonsByTopic.get(tid) ?? 0) > 0,
+      ).length;
+
+      const syllabusMappedPct =
+        totalLines === 0 ? 0 : Math.round((linesWithTopics / totalLines) * 100);
+      const contentReadyPct =
+        examTopicsTotal === 0
           ? 0
-          : Math.round(
-              ((linesWithLessons + linesWithTextbooks + linesWithQuestions) / (totalLines * 3)) *
-                100,
-            );
+          : Math.round((topicsWithVerifiedLessons / examTopicsTotal) * 100);
 
       return {
         exam_id: exam.exam_id,
@@ -219,10 +270,14 @@ export async function computeCoverageMatrix(
         stages: exam.stages,
         summary: {
           total_lines: totalLines,
+          lines_with_topics: linesWithTopics,
           lines_with_lessons: linesWithLessons,
           lines_with_textbooks: linesWithTextbooks,
           lines_with_questions: linesWithQuestions,
-          readiness_percent: readiness,
+          exam_topics_total: examTopicsTotal,
+          topics_with_verified_lessons: topicsWithVerifiedLessons,
+          syllabus_mapped_pct: syllabusMappedPct,
+          content_ready_pct: contentReadyPct,
         },
         lines,
         referenced_module_ids: [...referencedModuleIds].sort(),
@@ -238,6 +293,7 @@ export async function computeCoverageMatrix(
       title: mod.title,
       topic_count: mod.topics.length,
       published_lessons: publishedLessonsByModule.get(mod.module_id) ?? 0,
+      verified_lessons: verifiedLessonsByModule.get(mod.module_id) ?? 0,
       tagged_questions: questionsByModule.get(mod.module_id) ?? 0,
     }));
 
@@ -250,6 +306,8 @@ export async function computeCoverageMatrix(
       modules_total: moduleEntries.length,
       special_topics_count: moduleEntries.filter((m) => m.layer === "layer1_special_topic").length,
       topics_total: modules.reduce((sum, m) => sum + m.topics.length, 0),
+      published_verified_lessons: totalPublishedVerifiedLessons,
+      topics_with_verified_lessons: verifiedLessonsByTopic.size,
     },
     exams: examEntries,
     modules: moduleEntries,

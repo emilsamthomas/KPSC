@@ -13,7 +13,8 @@ const totals = catalog.coverage.totals;
     <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
       <span class="badge badge-accent">Exams Configured: {totals.exams_total}</span>
       <span class="badge badge-ok">Official Syllabi Ingested: {totals.exams_ingested}</span>
-      <span class="badge badge-pending">Pending PDF Skeletons: {totals.exams_pending}</span>
+      <span class="badge badge-pending">Pending PDFs: {totals.exams_pending}</span>
+      <span class="badge badge-ok">Published Verified Lessons: {totals.published_verified_lessons} ({totals.topics_with_verified_lessons}/{totals.topics_total} topics)</span>
       <span class="badge">Shared Modules: {totals.modules_total} ({totals.special_topics_count} Special Topics)</span>
     </div>
   </section>
