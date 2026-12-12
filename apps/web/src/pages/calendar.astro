@@ -1,0 +1,30 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ExamCalendarIsland from "../components/ExamCalendarIsland.tsx";
+import catalog from "../generated/catalog.json";
+import type { ExamCalendarDocument } from "../../../../packages/core/src/calendar-ics.ts";
+
+const cal = catalog.exam_calendar as ExamCalendarDocument;
+---
+
+<BaseLayout title="KPSC Exam Calendar">
+  <section class="card">
+    <h1 style="margin:0 0 0.25rem;font-size:1.35rem">
+      KPSC Exam &amp; Notification Calendar
+      <span lang="ml" style="display:block;font-size:1.05rem;font-weight:600;color:var(--muted)">
+        കേരള പി.എസ്.സി പരീക്ഷാ കലണ്ടറും വിജ്ഞാപനങ്ങളും
+      </span>
+    </h1>
+    <p style="margin:0;color:var(--muted);font-size:0.92rem">
+      Track active KPSC notifications, application &amp; confirmation windows, exam dates, countdowns, and export reminders to your calendar (.ics).
+    </p>
+  </section>
+
+  <ExamCalendarIsland
+    client:load
+    curatedAt={cal.curated_at}
+    officialPortalUrl={cal.official_portal_url}
+    officialNotificationsUrl={cal.official_notifications_url}
+    entries={cal.entries}
+  />
+</BaseLayout>

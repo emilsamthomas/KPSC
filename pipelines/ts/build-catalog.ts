@@ -2,6 +2,7 @@ import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { computeCoverageMatrix } from "../../packages/core/src/coverage.ts";
+import { buildExamCalendarIcs, type ExamCalendarDocument } from "../../packages/core/src/calendar-ics.ts";
 import { computePaperAnalytics } from "../../packages/core/src/paper-analytics.ts";
 import { generateFlashcardsFromLessons } from "../../packages/core/src/sm2.ts";
 import { normalizeForSearchIndex } from "../../packages/core/src/text-norm.ts";
@@ -38,7 +39,7 @@ async function readJsonFiles<T>(dir: string): Promise<T[]> {
   return out;
 }
 
-const [matrix, paperAnalytics, accessRules, enDict, mlDict, textbooks, sources, queues, papers, rawLessons] =
+const [matrix, paperAnalytics, accessRules, enDict, mlDict, textbooks, sources, queues, papers, rawLessons, examCalendar] =
   await Promise.all([
     computeCoverageMatrix(repoRoot),
     computePaperAnalytics(repoRoot),
@@ -52,6 +53,9 @@ const [matrix, paperAnalytics, accessRules, enDict, mlDict, textbooks, sources, 
     readJsonFiles<ReviewItem>(path.join(repoRoot, "content", "queues")),
     readJsonFiles<QuestionPaper>(path.join(repoRoot, "content", "papers")),
     readJsonFiles<LessonDocument>(path.join(repoRoot, "content", "lessons")),
+    readFile(path.join(repoRoot, "content", "calendar", "exam-calendar.json"), "utf8").then(
+      (s) => JSON.parse(s) as ExamCalendarDocument,
+    ),
   ]);
 
 const sourceById = new Map(sources.map((s) => [s.source_id, s]));
@@ -130,6 +134,7 @@ const catalog = {
       ),
     })),
   },
+  exam_calendar: examCalendar,
   lessons: publishedLessons.map((lesson) => ({
     ...lesson,
     citations: lesson.citations.map((cit) => {
@@ -166,9 +171,11 @@ const practiceBank = publishedLessons.flatMap((lesson) =>
 );
 
 const payload = `${JSON.stringify(catalog, null, 2)}\n`;
+const fullIcs = buildExamCalendarIcs(examCalendar.entries, `${examCalendar.curated_at}T00:00:00Z`);
 await Promise.all([
   writeFile(path.join(generatedDir, "catalog.json"), payload, "utf8"),
   writeFile(path.join(publicDataDir, "catalog.json"), payload, "utf8"),
+  writeFile(path.join(publicDataDir, "kpsc-exam-calendar.ics"), fullIcs, "utf8"),
   writeFile(
     path.join(publicDataDir, "flashcards.json"),
     `${JSON.stringify({ total: flashcards.length, cards: flashcards })}\n`,
