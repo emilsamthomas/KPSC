@@ -1,0 +1,327 @@
+{
+  "lesson_id": "lesson-malayalam-vocabulary-proverbs",
+  "module_id": "malayalam-language",
+  "topic_id": "malayalam-vocabulary-proverbs",
+  "title": {
+    "en": "Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs",
+    "ml": "മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-12",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-12T14:50:00Z",
+    "notes": "Source-verified KPSC Malayalam Vocabulary & Proverbs lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+      "Antonyms (വിപരീതപദങ്ങൾ) often rely on prefixes like അ-, അൻ-, വി-, നിസ്-: അനുരാഗം × വിരാഗം, അമൃതം × വിഷം, ഉദയം × അസ്തമയം, കൃതജ്ഞൻ × കൃതഘ്നൻ, പുരാതനം × നൂതനം.",
+      "One-word substitutions (ഒറ്റപ്പദം) condense clauses cleanly: ശത്രുക്കൾ ഇല്ലാത്തവൻ = അജാതശത്രു; ചെയ്ത ഉപകാരം മറക്കുന്നവൻ = കൃതഘ്നൻ; അല്പം മാത്രം സംസാരിക്കുന്നവൻ = മിതഭാഷി.",
+      "Malayalam idioms (ശൈലികൾ) carry figurative meanings tested in LDC/University Assistant exams: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), കല്ലുകടി (അപസ്വരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ നശിപ്പിക്കുക), അജഗജാന്തരം (വലിയ വ്യത്യാസം).",
+      "Malayalam proverbs (പഴഞ്ചൊല്ലുകൾ) test matching meanings and English equivalents: 'വെളുക്കാൻ തേച്ചത് പാണ്ടായി' (a remedy that backfires), 'പൊൻമുട്ടയിടുന്ന താറാവിനെ കൊല്ലുക' (kill the goose that lays golden eggs)."
+    ],
+    "ml": [
+      "പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം).",
+      "വിപരീതപദങ്ങൾ പലപ്പോഴും ഉപസർഗ്ഗങ്ങൾ ഉപയോഗിച്ചാണ് രൂപപ്പെടുന്നത്: അനുരാഗം × വിരാഗം, കൃതജ്ഞൻ × കൃതഘ്നൻ, കൃത്രിമം × സ്വാഭാവികം, പുരാതനം × നൂതനം, അനുകൂലം × പ്രതികൂലം.",
+      "ഒറ്റപ്പദങ്ങൾ: ശത്രുക്കൾ ഇല്ലാത്തവൻ (അജാതശത്രു), ഉപകാരം മറക്കുന്നവൻ (കൃതഘ്നൻ), ഉപകാരം ഓർക്കുന്നവൻ (കൃതജ്ഞൻ), അല്പം സംസാരിക്കുന്നവൻ (മിതഭാഷി).",
+      "പ്രധാന ശൈലികൾ: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), അജഗജാന്തരം (വലിയ വ്യത്യാസം), കല്ലുകടി (അലോസരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ ഇല്ലാതാക്കുക).",
+      "പഴഞ്ചൊല്ലുകൾ: 'വെളുക്കാൻ തേച്ചത് പാണ്ടായി' (നല്ലതിനു ചെയ്തത് ദോഷമായി), 'മിന്നുന്നതെല്ലാം പൊന്നല്ല' (All that glitters is not gold)."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-mlv-1",
+      "label": { "en": "High-Yield Synonyms (പര്യായപദങ്ങൾ)", "ml": "പ്രധാന പര്യായപദങ്ങൾ" },
+      "detail": {
+        "en": "സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, രവി, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, അംബു, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ",
+        "ml": "സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ"
+      },
+      "citation_ids": ["cit-mlv-kpsc"]
+    },
+    {
+      "fact_id": "fact-mlv-2",
+      "label": { "en": "Animals & Nature Synonyms", "ml": "ജീവികളും പ്രകൃതിയും — പര്യായങ്ങൾ" },
+      "detail": {
+        "en": "ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി",
+        "ml": "ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി"
+      },
+      "citation_ids": ["cit-mlv-kpsc"]
+    },
+    {
+      "fact_id": "fact-mlv-3",
+      "label": { "en": "Frequent Antonyms (വിപരീതപദങ്ങൾ)", "ml": "പ്രധാന വിപരീതപദങ്ങൾ" },
+      "detail": {
+        "en": "അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കനൽ × തണൽ | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി",
+        "ml": "അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി"
+      },
+      "citation_ids": ["cit-mlv-kpsc"]
+    },
+    {
+      "fact_id": "fact-mlv-4",
+      "label": { "en": "Key Idioms (ശൈലികൾ)", "ml": "പ്രധാന ശൈലികൾ" },
+      "detail": {
+        "en": "അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ",
+        "ml": "അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ"
+      },
+      "citation_ids": ["cit-mlv-key91"]
+    },
+    {
+      "fact_id": "fact-mlv-5",
+      "label": { "en": "One-Word Substitutions (ഒറ്റപ്പദം)", "ml": "പ്രധാന ഒറ്റപ്പദങ്ങൾ" },
+      "detail": {
+        "en": "അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)",
+        "ml": "അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)"
+      },
+      "citation_ids": ["cit-mlv-key91"]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": { "en": "കൃതജ്ഞൻ vs കൃതഘ്നൻ (Grateful vs Ungrateful)", "ml": "കൃതജ്ഞൻ × കൃതഘ്നൻ വേർതിരിവ്" },
+      "hook": {
+        "en": "'ജ്ഞൻ' (knows/remembers) = കൃതജ്ഞൻ (grateful); 'ഘ്നൻ' (destroys/forgets) = കൃതഘ്നൻ (ungrateful).",
+        "ml": "ജ്ഞൻ = അറിയുന്നവൻ (കൃതജ്ഞൻ = ഉപകാരം ഓർക്കുന്നവൻ); ഘ്നൻ = നശിപ്പിക്കുന്നവൻ (കൃതഘ്നൻ = ഉപകാരം മറക്കുന്നവൻ)."
+      }
+    },
+    {
+      "target_concept": { "en": "അജഗജാന്തരം Meaning", "ml": "അജഗജാന്തരം അർത്ഥം" },
+      "hook": {
+        "en": "അജം (goat) + ഗജം (elephant) + അന്തരം (difference) = vast difference (like between a goat and an elephant).",
+        "ml": "അജം (ആട്) + ഗജം (ആന) + അന്തരം (വ്യത്യാസം) = ആടും ആനയും തമ്മിലുള്ളതുപോലെ വലിയ വ്യത്യാസം."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-mlv-01",
+      "stem": {
+        "en": "Which of the following is NOT a synonym (പര്യായപദം) of 'സൂര്യൻ' (Sun)?",
+        "ml": "താഴെ പറയുന്നവയിൽ 'സൂര്യൻ' എന്ന പദത്തിന്റെ പര്യായമല്ലാത്തത് ഏത്?"
+      },
+      "options": {
+        "A": { "en": "ആദിത്യൻ", "ml": "ആദിത്യൻ" },
+        "B": { "en": "ഭാസ്കരൻ", "ml": "ഭാസ്കരൻ" },
+        "C": { "en": "അർക്കൻ", "ml": "അർക്കൻ" },
+        "D": { "en": "ശശി", "ml": "ശശി" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "ശശി (Shashi) is a synonym for Moon (ചന്ദ്രൻ), whereas ആദിത്യൻ, ഭാസ്കരൻ, and അർക്കൻ mean Sun.",
+        "ml": "ശശി എന്നത് ചന്ദ്രന്റെ പര്യായമാണ്; മറ്റുള്ളവ സൂര്യന്റെ പര്യായങ്ങളാണ്."
+      },
+      "citation_ids": ["cit-mlv-kpsc"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-mlv-02",
+      "stem": {
+        "en": "What is the antonym (വിപരീതപദം) of 'അനുരാഗം'?",
+        "ml": "'അനുരാഗം' എന്ന പദത്തിന്റെ വിപരീതപദം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "വിരാഗം", "ml": "വിരാഗം" },
+        "B": { "en": "പ്രണയം", "ml": "പ്രണയം" },
+        "C": { "en": "സരാഗം", "ml": "സരാഗം" },
+        "D": { "en": "നിരാശ", "ml": "നിരാശ" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "വിരാഗം (detachment/dispassion) is the standard Malayalam antonym of അനുരാഗം (affection/attachment).",
+        "ml": "'അനുരാഗം' എന്നതിന്റെ ശരിയായ വിപരീതപദം 'വിരാഗം' ആണ്."
+      },
+      "citation_ids": ["cit-mlv-kpsc"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-mlv-03",
+      "stem": {
+        "en": "What is the meaning of the Malayalam idiom 'അജഗജാന്തരം'?",
+        "ml": "'അജഗജാന്തരം' എന്ന ശൈലിയുടെ അർത്ഥം എന്ത്?"
+      },
+      "options": {
+        "A": { "en": "Close friendship", "ml": "അടുത്ത സൗഹൃദം" },
+        "B": { "en": "Vast difference", "ml": "വലിയ വ്യത്യാസം" },
+        "C": { "en": "Sudden anger", "ml": "പെട്ടെന്നുള്ള കോപം" },
+        "D": { "en": "Hidden danger", "ml": "ഒളിഞ്ഞിരിക്കുന്ന അപകടം" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Literally 'the difference between a goat (അജം) and an elephant (ഗജം)', it signifies an enormous difference.",
+        "ml": "ആടും ആനയും തമ്മിലുള്ളതുപോലെ വളരെ വലിയ വ്യത്യാസം എന്നാണ് 'അജഗജാന്തരം' അർത്ഥമാക്കുന്നത്."
+      },
+      "citation_ids": ["cit-mlv-key91"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-mlv-04",
+      "stem": {
+        "en": "Choose the correct one-word substitution (ഒറ്റപ്പദം) for 'ചെയ്ത ഉപകാരം മറക്കുന്നവൻ' (one who forgets help received).",
+        "ml": "'ചെയ്ത ഉപകാരം മറക്കുന്നവൻ' എന്നതിന്റെ ഒറ്റപ്പദം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "കൃതജ്ഞൻ", "ml": "കൃതജ്ഞൻ" },
+        "B": { "en": "കൃതാർത്ഥൻ", "ml": "കൃതാർത്ഥൻ" },
+        "C": { "en": "കൃതഘ്നൻ", "ml": "കൃതഘ്നൻ" },
+        "D": { "en": "കൃപാലു", "ml": "കൃപാലു" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "കൃതഘ്നൻ means ungrateful (forgets favours), while കൃതജ്ഞൻ means grateful (remembers favours).",
+        "ml": "ഉപകാരം മറക്കുന്നവൻ = കൃതഘ്നൻ; ഉപകാരം ഓർക്കുന്നവൻ = കൃതജ്ഞൻ."
+      },
+      "citation_ids": ["cit-mlv-key91"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-mlv-05",
+      "stem": {
+        "en": "'തോയം' and 'സലിലം' are Malayalam synonyms for which word?",
+        "ml": "'തോയം', 'സലിലം' എന്നിവ ഏത് പദത്തിന്റെ പര്യായങ്ങളാണ്?"
+      },
+      "options": {
+        "A": { "en": "തീ (Fire)", "ml": "തീ" },
+        "B": { "en": "വെള്ളം (Water)", "ml": "വെള്ളം" },
+        "C": { "en": "കാറ്റ് (Wind)", "ml": "കാറ്റ്" },
+        "D": { "en": "ആകാശം (Sky)", "ml": "ആകാശം" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "തോയം, സലിലം, ഉദകം, അംബു, നീര് are all synonyms of വെള്ളം (water).",
+        "ml": "തോയം, സലിലം, ഉദകം, അംബു എന്നിവ വെള്ളത്തിന്റെ പര്യായപദങ്ങളാണ്."
+      },
+      "citation_ids": ["cit-mlv-kpsc"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-mlv-06",
+      "stem": {
+        "en": "What does the idiom 'മുളയിലേ നുള്ളുക' mean?",
+        "ml": "'മുളയിലേ നുള്ളുക' എന്ന ശൈലിയുടെ അർത്ഥം എന്ത്?"
+      },
+      "options": {
+        "A": { "en": "Nip in the bud (destroy at the very beginning)", "ml": "തുടക്കത്തിലേ നശിപ്പിക്കുക" },
+        "B": { "en": "Harvest early", "ml": "നേരത്തെ വിളവെടുക്കുക" },
+        "C": { "en": "Encourage a beginner", "ml": "തുടക്കക്കാരനെ പ്രോത്സാഹിപ്പിക്കുക" },
+        "D": { "en": "Delay a decision", "ml": "തീരുമാനം വൈകിപ്പിക്കുക" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "'മുളയിലേ നുള്ളുക' corresponds directly to the English idiom 'nip in the bud'—stopping something at its earliest stage.",
+        "ml": "ഒരു കാര്യം വളരുന്നതിനു മുമ്പ് തുടക്കത്തിലേ ഇല്ലാതാക്കുക എന്നതാണ് 'മുളയിലേ നുള്ളുക' എന്നതിന്റെ അർത്ഥം."
+      },
+      "citation_ids": ["cit-mlv-key91"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-mlv-07",
+      "stem": {
+        "en": "Which of the following is the correct synonym pair for 'ആന' (Elephant)?",
+        "ml": "'ആന' എന്ന പദത്തിന്റെ ശരിയായ പര്യായപദ ജോഡി ഏത്?"
+      },
+      "options": {
+        "A": { "en": "തുരഗം, ഹയം", "ml": "തുരഗം, ഹയം" },
+        "B": { "en": "ഭുജംഗം, ഉരഗം", "ml": "ഭുജംഗം, ഉരഗം" },
+        "C": { "en": "കരി, മാതംഗം", "ml": "കരി, മാതംഗം" },
+        "D": { "en": "വായസം, കാകൻ", "ml": "വായസം, കാകൻ" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "കരി, മാതംഗം, ഗജം, കുഞ്ജരം mean elephant (തുരഗം/ഹയം = horse; ഭുജംഗം/ഉരഗം = snake; വായസം/കാകൻ = crow).",
+        "ml": "കരി, മാതംഗം എന്നിവ ആനയുടെ പര്യായങ്ങളാണ് (തുരഗം = കുതിര, ഭുജംഗം = പാമ്പ്, വായസം = കാക്ക)."
+      },
+      "citation_ids": ["cit-mlv-kpsc"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-mlv-08",
+      "stem": {
+        "en": "Which English proverb best matches the Malayalam proverb 'മിന്നുന്നതെല്ലാം പൊന്നല്ല'?",
+        "ml": "'മിന്നുന്നതെല്ലാം പൊന്നല്ല' എന്ന പഴഞ്ചൊല്ലിന് സമാനമായ ഇംഗ്ലീഷ് പഴഞ്ചൊല്ല് ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Make hay while the sun shines", "ml": "Make hay while the sun shines" },
+        "B": { "en": "Slow and steady wins the race", "ml": "Slow and steady wins the race" },
+        "C": { "en": "A stitch in time saves nine", "ml": "A stitch in time saves nine" },
+        "D": { "en": "All that glitters is not gold", "ml": "All that glitters is not gold" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "'മിന്നുന്നതെല്ലാം പൊന്നല്ല' translates directly to 'All that glitters is not gold', warning against judging by outward appearance.",
+        "ml": "'All that glitters is not gold' എന്നതാണ് 'മിന്നുന്നതെല്ലാം പൊന്നല്ല' എന്ന പഴഞ്ചൊല്ലിന്റെ ഇംഗ്ലീഷ് സമാനപദം."
+      },
+      "citation_ids": ["cit-mlv-kpsc"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-mlv-09",
+      "stem": {
+        "en": "What is the antonym (വിപരീതപദം) of 'പുരാതനം' (Ancient)?",
+        "ml": "'പുരാതനം' എന്ന പദത്തിന്റെ വിപരീതപദം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "പ്രാചീനം", "ml": "പ്രാചീനം" },
+        "B": { "en": "നൂതനം", "ml": "നൂതനം" },
+        "C": { "en": "പഴയത്", "ml": "പഴയത്" },
+        "D": { "en": "ശാശ്വതം", "ml": "ശാശ്വതം" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "നൂതനം (modern/new) is the antonym of പുരാതനം (ancient/old).",
+        "ml": "പുരാതനം എന്നതിന്റെ വിപരീതപദമാണ് 'നൂതനം' (പുതിയത്)."
+      },
+      "citation_ids": ["cit-mlv-kpsc"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-mlv-10",
+      "stem": {
+        "en": "What does the one-word term 'അജാതശത്രു' denote?",
+        "ml": "'അജാതശത്രു' എന്ന ഒറ്റപ്പദത്തിന്റെ അർത്ഥം എന്ത്?"
+      },
+      "options": {
+        "A": { "en": "One who has no enemies", "ml": "ശത്രുക്കൾ ഇല്ലാത്തവൻ" },
+        "B": { "en": "One who defeats all enemies", "ml": "എല്ലാ ശത്രുക്കളെയും തോൽപ്പിക്കുന്നവൻ" },
+        "C": { "en": "One who speaks very little", "ml": "അല്പം മാത്രം സംസാരിക്കുന്നവൻ" },
+        "D": { "en": "One who knows everything", "ml": "എല്ലാം അറിയുന്നവൻ" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "അജാതശത്രു literally means 'one for whom no enemy has been born' (one who has no enemies).",
+        "ml": "ശത്രുക്കൾ ജനിച്ചിട്ടില്ലാത്തവൻ (ശത്രുക്കൾ ഇല്ലാത്തവൻ) എന്നാണ് 'അജാതശത്രു' എന്നതിന്റെ അർത്ഥം."
+      },
+      "citation_ids": ["cit-mlv-key91"],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-mlv-kpsc",
+      "source_id": "kpsc-syllabus-sslc-lgs",
+      "source_tier": "A_official_kpsc",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2025-08/Ayah%20LGS%20Duffedar%20etc.%2C.pdf",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "Official KPSC Malayalam Language Syllabus: Synonyms (പര്യായം), Antonyms (വിപരീതം), Idioms (ശൈലികൾ) & Proverbs (പഴഞ്ചൊല്ലുകൾ)",
+      "location": {
+        "document_section": "Malayalam Vocabulary, Idioms & Proverbs Unit"
+      }
+    },
+    {
+      "citation_id": "cit-mlv-key91",
+      "source_id": "kpsc-qp-university-board-assistant-2026-091-2026-m",
+      "source_tier": "A_official_kpsc",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-10/University%20Assistant%20Malayalam.pdf",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "Official KPSC 91/26-M Malayalam Vocabulary, Idioms & One-Word Substitution benchmark questions",
+      "location": {
+        "document_section": "Q91–Q100 Malayalam Section"
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T14:50:00Z"
+}

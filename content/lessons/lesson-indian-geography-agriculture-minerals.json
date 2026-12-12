@@ -1,0 +1,345 @@
+{
+  "lesson_id": "lesson-indian-geography-agriculture-minerals",
+  "module_id": "indian-geography",
+  "topic_id": "indian-geography-agriculture-minerals",
+  "title": {
+    "en": "Indian Agriculture, Minerals & Transport Network",
+    "ml": "ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-12",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-12T14:50:00Z",
+    "notes": "Source-verified SCERT & PIB Indian Geography lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
+      "The Green Revolution (1960s, M. S. Swaminathan in India) boosted wheat and rice yields using HYV seeds; Operation Flood (Verghese Kurien) drove the White Revolution in milk.",
+      "The Chota Nagpur Plateau (Jharkhand–Odisha–West Bengal) is India's mineral heartland, rich in coal, iron ore, and mica; Digboi (Assam) is India's oldest oilfield.",
+      "NH-44 (Srinagar to Kanyakumari) is India's longest National Highway; the Golden Quadrilateral links Delhi, Mumbai, Chennai, and Kolkata.",
+      "India has 12 Major Ports overseen by the Centre (including Kochi, Deendayal/Kandla, and JNPT/Nhava Sheva) and Vizhinjam (Kerala) as India's first deep-water transshipment port."
+    ],
+    "ml": [
+      "ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി).",
+      "ഹരിതവിപ്ലവം (എം. എസ്. സ്വാമിനാഥൻ) ഗോതമ്പ്-നെല്ല് ഉൽപ്പാദനം വർധിപ്പിച്ചു; ധവളവിപ്ലവം (വർഗീസ് കുര്യൻ, ഓപ്പറേഷൻ ഫ്ലഡ്) പാലുൽപ്പാദനത്തിൽ വൻ കുതിപ്പുണ്ടാക്കി.",
+      "ഛോട്ടാനാഗ്പൂർ പീഠഭൂമി ഇന്ത്യയുടെ ധാതുഹൃദയമാണ് (കൽക്കരി, ഇരുമ്പയിര്, അഭ്രം); അസമിലെ ദിഗ്ബോയ് ഇന്ത്യയിലെ ഏറ്റവും പഴയ എണ്ണപ്പാടമാണ്.",
+      "ശ്രീനഗർ മുതൽ കന്യാകുമാരി വരെയുള്ള NH-44 ആണ് ഇന്ത്യയിലെ ഏറ്റവും നീളമുള്ള ദേശീയപാത; സുവർണ്ണ ചതുഷ്കോണം ഡൽഹി, മുംബൈ, ചെന്നൈ, കൊൽക്കത്ത നഗരങ്ങളെ ബന്ധിപ്പിക്കുന്നു.",
+      "ഇന്ത്യയിൽ കേന്ദ്ര നിയന്ത്രണത്തിലുള്ള 12 മേജർ തുറമുഖങ്ങളുണ്ട് (കൊച്ചി, കാണ്ട്‌ല, ജെ.എൻ.പി.ടി ഉൾപ്പെടെ); കേരളത്തിലെ വിഴിഞ്ഞം ഇന്ത്യയിലെ ആദ്യ ആഴക്കടൽ ട്രാൻസ്ഷിപ്പ്മെന്റ് തുറമുഖമാണ്."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-iga-1",
+      "label": { "en": "Cropping Seasons", "ml": "കൃഷിക്കാലങ്ങൾ" },
+      "detail": {
+        "en": "Kharif (June–Oct: Rice, Cotton, Jute) | Rabi (Oct–Mar: Wheat, Barley, Mustard) | Zaid (Mar–June: Melons, Fodder)",
+        "ml": "ഖാരിഫ് (ജൂൺ–ഒക്ടോബർ: നെല്ല്, പരുത്തി) | റാബി (ഒക്ടോബർ–മാർച്ച്: ഗോതമ്പ്, കടുക്) | സൈദ് (മാർച്ച്–ജൂൺ: തണ്ണിമത്തൻ)"
+      },
+      "citation_ids": ["cit-iga-scert1"]
+    },
+    {
+      "fact_id": "fact-iga-2",
+      "label": { "en": "Agricultural Revolutions", "ml": "കാർഷിക വിപ്ലവങ്ങൾ" },
+      "detail": {
+        "en": "Green (Foodgrains — M. S. Swaminathan) | White (Milk — Verghese Kurien) | Blue (Fisheries) | Yellow (Oilseeds)",
+        "ml": "ഹരിത (ഭക്ഷ്യധാന്യങ്ങൾ — സ്വാമിനാഥൻ) | ധവള (പാൽ — വർഗീസ് കുര്യൻ) | നീല (മത്സ്യം) | മഞ്ഞ (എണ്ണക്കുരുക്കൾ)"
+      },
+      "citation_ids": ["cit-iga-scert1"]
+    },
+    {
+      "fact_id": "fact-iga-3",
+      "label": { "en": "Key Mineral Centres", "ml": "പ്രധാന ധാതു കേന്ദ്രങ്ങൾ" },
+      "detail": {
+        "en": "Coal: Jharia/Raniganj | Iron Ore: Bailadila/Kudremukh | Uranium: Jaduguda (Jharkhand) | Gold: Hutti/Kolar (Karnataka) | Lignite: Neyveli (TN)",
+        "ml": "കൽക്കരി: ഝാരിയ/റാണിഗഞ്ച് | ഇരുമ്പയിര്: ബൈലാഡില | യുറേനിയം: ജാദുഗുഡ | സ്വർണ്ണം: ഹട്ടി/കോലാർ | ലിഗ്നൈറ്റ്: നെയ്‌വേലി"
+      },
+      "citation_ids": ["cit-iga-scert2"]
+    },
+    {
+      "fact_id": "fact-iga-4",
+      "label": { "en": "Petroleum & Energy", "ml": "പെട്രോളിയം കേന്ദ്രങ്ങൾ" },
+      "detail": {
+        "en": "Digboi (Assam — oldest, 1901) | Mumbai High (Arabian Sea offshore — largest oilfield) | Ankleshwar (Gujarat)",
+        "ml": "ദിഗ്ബോയ് (അസം — ഏറ്റവും പഴയത്) | മുംബൈ ഹൈ (അറബിക്കടൽ — ഏറ്റവും വലിയത്) | അങ്കലേശ്വർ (ഗുജറാത്ത്)"
+      },
+      "citation_ids": ["cit-iga-scert2"]
+    },
+    {
+      "fact_id": "fact-iga-5",
+      "label": { "en": "Highways, Rail & Ports", "ml": "ദേശീയപാത, റെയിൽവേ, തുറമുഖങ്ങൾ" },
+      "detail": {
+        "en": "NH-44 (Longest NH, Srinagar–Kanyakumari) | First Indian Train: Mumbai–Thane (16 April 1853, 34 km) | NW-1: Prayagraj–Haldia (Ganga)",
+        "ml": "NH-44 (ഏറ്റവും നീളമുള്ള ദേശീയപാത) | ആദ്യ ട്രെയിൻ: മുംബൈ–താനെ (1853 ഏപ്രിൽ 16) | NW-1: പ്രയാഗ്‌രാജ്–ഹാൽദിയ (ഗംഗ)"
+      },
+      "citation_ids": ["cit-iga-pib"]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": { "en": "Kharif vs Rabi Quick Check", "ml": "ഖാരിഫ്–റാബി എളുപ്പവഴി" },
+      "hook": {
+        "en": "Kharif = Monsoon (Rice needs standing water); Rabi = Winter (Wheat needs cool climate & bright harvest sun).",
+        "ml": "ഖാരിഫ് = മഴക്കാലം (നെല്ല്); റാബി = ശൈത്യകാലം (ഗോതമ്പ്)."
+      }
+    },
+    {
+      "target_concept": { "en": "National Waterways 1, 2, 3", "ml": "ദേശീയ ജലപാതകൾ 1, 2, 3" },
+      "hook": {
+        "en": "G-B-K: NW-1 Ganga (Prayagraj–Haldia), NW-2 Brahmaputra (Sadiya–Dhubri), NW-3 Kerala West Coast Canal (Kollam–Kottapuram).",
+        "ml": "NW-1 ഗംഗ, NW-2 ബ്രഹ്മപുത്ര, NW-3 കേരളത്തിലെ കൊല്ലം–കോട്ടപ്പുറം ജലപാത."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-iga-01",
+      "stem": {
+        "en": "Which of the following is a major Rabi (winter) crop in India?",
+        "ml": "താഴെ പറയുന്നവയിൽ ഇന്ത്യയിലെ പ്രധാന റാബി (ശൈത്യകാല) വിള ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Rice", "ml": "നെല്ല്" },
+        "B": { "en": "Cotton", "ml": "പരുത്തി" },
+        "C": { "en": "Wheat", "ml": "ഗോതമ്പ്" },
+        "D": { "en": "Jute", "ml": "ചണം" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Wheat, barley, peas, gram, and mustard are sown in October–December and harvested in spring as Rabi crops.",
+        "ml": "ഒക്ടോബർ–ഡിസംബർ മാസങ്ങളിൽ വിതച്ച് വസന്തകാലത്ത് കൊയ്യുന്ന റാബി വിളയാണ് ഗോതമ്പ്."
+      },
+      "citation_ids": ["cit-iga-scert1"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iga-02",
+      "stem": {
+        "en": "Who is hailed as the Father of the Green Revolution in India?",
+        "ml": "ഇന്ത്യൻ ഹരിതവിപ്ലവത്തിന്റെ പിതാവ് എന്നറിയപ്പെടുന്നത് ആര്?"
+      },
+      "options": {
+        "A": { "en": "M. S. Swaminathan", "ml": "എം. എസ്. സ്വാമിനാഥൻ" },
+        "B": { "en": "Verghese Kurien", "ml": "വർഗീസ് കുര്യൻ" },
+        "C": { "en": "Norman Borlaug", "ml": "നോർമൻ ബോർലോഗ്" },
+        "D": { "en": "Sam Pitroda", "ml": "സാം പിട്രോഡ" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "M. S. Swaminathan led the introduction of high-yielding wheat and rice varieties in India (Norman Borlaug is the global father).",
+        "ml": "എം. എസ്. സ്വാമിനാഥനാണ് ഇന്ത്യൻ ഹരിതവിപ്ലവത്തിന്റെ പിതാവ് (നോർമൻ ബോർലോഗ് ആഗോള പിതാവ്)."
+      },
+      "citation_ids": ["cit-iga-scert1"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iga-03",
+      "stem": {
+        "en": "Which plateau is known as the 'Ruhr of India' or mineral heartland due to its vast coal and iron ore reserves?",
+        "ml": "സമൃദ്ധമായ കൽക്കരി, ഇരുമ്പയിര് നിക്ഷേപം കാരണം 'ഇന്ത്യയുടെ റൂർ' എന്നറിയപ്പെടുന്ന പീഠഭൂമി ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Malwa Plateau", "ml": "മാൾവ പീഠഭൂമി" },
+        "B": { "en": "Chota Nagpur Plateau", "ml": "ഛോട്ടാനാഗ്പൂർ പീഠഭൂമി" },
+        "C": { "en": "Shillong Plateau", "ml": "ഷില്ലോംഗ് പീഠഭൂമി" },
+        "D": { "en": "Deccan Trap", "ml": "ഡെക്കാൻ പീഠഭൂമി" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Chota Nagpur Plateau across Jharkhand, Odisha, and West Bengal holds India's richest concentration of coal, iron ore, and mica.",
+        "ml": "ഝാർഖണ്ഡ്, ഒഡീഷ, പശ്ചിമ ബംഗാൾ എന്നിവിടങ്ങളിലായി വ്യാപിച്ചുകിടക്കുന്ന ഛോട്ടാനാഗ്പൂർ പീഠഭൂമിയാണ് ഇന്ത്യയുടെ ധാതുഹൃദയം."
+      },
+      "citation_ids": ["cit-iga-scert2"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iga-04",
+      "stem": {
+        "en": "Jaduguda mines in Jharkhand are famous for which strategic mineral?",
+        "ml": "ഝാർഖണ്ഡിലെ ജാദുഗുഡ ഖനികൾ ഏത് ധാതുവിന് പ്രശസ്തമാണ്?"
+      },
+      "options": {
+        "A": { "en": "Copper", "ml": "ചെമ്പ്" },
+        "B": { "en": "Bauxite", "ml": "ബോക്സൈറ്റ്" },
+        "C": { "en": "Diamond", "ml": "വജ്രം" },
+        "D": { "en": "Uranium", "ml": "യുറേനിയം" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Jaduguda (operated by UCIL) is India's first and most famous uranium mine.",
+        "ml": "ഇന്ത്യയിലെ ആദ്യത്തേതും പ്രശസ്തവുമായ യുറേനിയം ഖനിയാണ് ജാദുഗുഡ."
+      },
+      "citation_ids": ["cit-iga-scert2"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iga-05",
+      "stem": {
+        "en": "Which is the oldest oilfield and refinery site in India?",
+        "ml": "ഇന്ത്യയിലെ ഏറ്റവും പഴയ എണ്ണപ്പാടവും റിഫൈനറിയും സ്ഥിതി ചെയ്യുന്ന സ്ഥലം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Digboi (Assam)", "ml": "ദിഗ്ബോയ് (അസം)" },
+        "B": { "en": "Ankleshwar (Gujarat)", "ml": "അങ്കലേശ്വർ (ഗുജറാത്ത്)" },
+        "C": { "en": "Mumbai High", "ml": "മുംബൈ ഹൈ" },
+        "D": { "en": "Barmer (Rajasthan)", "ml": "ബാർമർ (രാജസ്ഥാൻ)" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Digboi in Assam began commercial oil refining in 1901, making it India's oldest oilfield.",
+        "ml": "1901-ൽ പ്രവർത്തനം ആരംഭിച്ച അസമിലെ ദിഗ്ബോയ് ആണ് ഇന്ത്യയിലെ ഏറ്റവും പഴയ എണ്ണപ്പാടം."
+      },
+      "citation_ids": ["cit-iga-scert2"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iga-06",
+      "stem": {
+        "en": "Which is the longest National Highway in India, running from Srinagar to Kanyakumari?",
+        "ml": "ശ്രീനഗർ മുതൽ കന്യാകുമാരി വരെ നീളുന്ന ഇന്ത്യയിലെ ഏറ്റവും നീളമുള്ള ദേശീയപാത ഏത്?"
+      },
+      "options": {
+        "A": { "en": "NH-66", "ml": "NH-66" },
+        "B": { "en": "NH-44", "ml": "NH-44" },
+        "C": { "en": "NH-27", "ml": "NH-27" },
+        "D": { "en": "NH-48", "ml": "NH-48" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "NH-44 (~3,745 km) is India's longest north-south National Highway, connecting Srinagar to Kanyakumari.",
+        "ml": "ശ്രീനഗറിനെ കന്യാകുമാരിയുമായി ബന്ധിപ്പിക്കുന്ന NH-44 ആണ് ഇന്ത്യയിലെ ഏറ്റവും നീളമുള്ള ദേശീയപാത."
+      },
+      "citation_ids": ["cit-iga-pib"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iga-07",
+      "stem": {
+        "en": "Between which two stations did India's first passenger train run on 16 April 1853?",
+        "ml": "1853 ഏപ്രിൽ 16-ന് ഇന്ത്യയിലെ ആദ്യ യാത്രാട്രെയിൻ ഓടിയത് ഏതെല്ലാം സ്ഥലങ്ങൾക്കിടയിലാണ്?"
+      },
+      "options": {
+        "A": { "en": "Howrah and Hooghly", "ml": "ഹൗറ – ഹൂഗ്ലി" },
+        "B": { "en": "Madras and Arakkonam", "ml": "മദ്രാസ് – അരക്കോണം" },
+        "C": { "en": "Mumbai (Bori Bunder) and Thane", "ml": "മുംബൈ (ബോറി ബന്ദർ) – താനെ" },
+        "D": { "en": "Beypore and Tirur", "ml": "ബേപ്പൂർ – തിരൂർ" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "India's first passenger train covered 34 km between Bori Bunder (Mumbai) and Thane on 16 April 1853; Beypore–Tirur (1861) was Kerala's first.",
+        "ml": "1853 ഏപ്രിൽ 16-ന് മുംബൈയിലെ ബോറി ബന്ദറിൽ നിന്ന് താനെയിലേക്കാണ് ഇന്ത്യയിലെ ആദ്യ ട്രെയിൻ ഓടിയത് (കേരളത്തിൽ ആദ്യം ബേപ്പൂർ–തിരൂർ, 1861)."
+      },
+      "citation_ids": ["cit-iga-pib"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iga-08",
+      "stem": {
+        "en": "National Waterway 3 (NW-3) in Kerala connects which two terminals along the West Coast Canal?",
+        "ml": "കേരളത്തിലെ ദേശീയ ജലപാത 3 (NW-3) ഏതെല്ലാം സ്ഥലങ്ങളെ ബന്ധിപ്പിക്കുന്നു?"
+      },
+      "options": {
+        "A": { "en": "Kochi and Kozhikode", "ml": "കൊച്ചി – കോഴിക്കോട്" },
+        "B": { "en": "Kollam and Kottapuram", "ml": "കൊല്ലം – കോട്ടപ്പുറം" },
+        "C": { "en": "Alappuzha and Kannur", "ml": "ആലപ്പുഴ – കണ്ണൂർ" },
+        "D": { "en": "Thiruvananthapuram and Thrissur", "ml": "തിരുവനന്തപുരം – തൃശ്ശൂർ" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "NW-3 spans 205 km from Kollam to Kottapuram along the West Coast Canal, including the Champakara and Udyogamandal canals.",
+        "ml": "കൊല്ലം മുതൽ കോട്ടപ്പുറം വരെയുള്ള 205 കി.മീ ജലപാതയാണ് ദേശീയ ജലപാത 3 (NW-3)."
+      },
+      "citation_ids": ["cit-iga-pib"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iga-09",
+      "stem": {
+        "en": "Which revolution in India is associated with increased oilseed production?",
+        "ml": "ഇന്ത്യയിൽ എണ്ണക്കുരുക്കളുടെ (Oilseeds) ഉൽപ്പാദന വർധനവുമായി ബന്ധപ്പെട്ട വിപ്ലവം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Blue Revolution", "ml": "നീല വിപ്ലവം" },
+        "B": { "en": "Silver Revolution", "ml": "രജത വിപ്ലവം" },
+        "C": { "en": "Pink Revolution", "ml": "പിങ്ക് വിപ്ലവം" },
+        "D": { "en": "Yellow Revolution", "ml": "മഞ്ഞ വിപ്ലവം" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Yellow Revolution boosted oilseeds; Blue is fisheries, Silver is eggs/poultry, and Pink is onions/prawns.",
+        "ml": "മഞ്ഞ വിപ്ലവം എണ്ണക്കുരുക്കളുടെ ഉൽപ്പാദനവുമായും നീല വിപ്ലവം മത്സ്യോൽപ്പാദനവുമായും ബന്ധപ്പെട്ടിരിക്കുന്നു."
+      },
+      "citation_ids": ["cit-iga-scert1"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iga-10",
+      "stem": {
+        "en": "Which Indian port in Gujarat was renamed Deendayal Port and is a major tidal port?",
+        "ml": "ദീൻദയാൽ തുറമുഖം എന്ന് പുനർനാമകരണം ചെയ്യപ്പെട്ട ഗുജറാത്തിലെ പ്രധാന വേലിയേറ്റ തുറമുഖം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Kandla", "ml": "കാണ്ട്‌ല" },
+        "B": { "en": "Mormugao", "ml": "മർമ്മഗോവ" },
+        "C": { "en": "Paradip", "ml": "പാരാദീപ്" },
+        "D": { "en": "Tuticorin", "ml": "തൂത്തുക്കുടി" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Kandla Port in the Gulf of Kutch, Gujarat was renamed Deendayal Port in 2017; it is a tidal port built after Partition.",
+        "ml": "ഗുജറാത്തിലെ കാണ്ട്‌ല തുറമുഖമാണ് ദീൻദയാൽ തുറമുഖം എന്ന് പുനർനാമകരണം ചെയ്യപ്പെട്ടത്."
+      },
+      "citation_ids": ["cit-iga-pib"],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-iga-scert1",
+      "source_id": "scert-kl-std10-social2-part2-en",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/10/28/Social%20Science%20-%20Part-2_1760768769595_810435398.pdf",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "SCERT Kerala Std 10 Social Science II (Indian Agriculture, Cropping Seasons & Food Security)",
+      "location": {
+        "textbook_id": "scert-kl-std10-social2-part2-en",
+        "chapter_no": 6,
+        "page_from": 7,
+        "page_to": 54
+      }
+    },
+    {
+      "citation_id": "cit-iga-scert2",
+      "source_id": "scert-kl-std10-social2-part2-en",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/10/28/Social%20Science%20-%20Part-2_1760768769595_810435398.pdf",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "SCERT Kerala Std 10 Social Science II (Minerals, Energy Resources & Sustainable Development)",
+      "location": {
+        "textbook_id": "scert-kl-std10-social2-part2-en",
+        "chapter_no": 8,
+        "page_from": 55,
+        "page_to": 80
+      }
+    },
+    {
+      "citation_id": "cit-iga-pib",
+      "source_id": "pib-official-releases",
+      "source_tier": "E_central_govt",
+      "url": "https://pib.gov.in/",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "Ministry of Road Transport & Highways, Railways, and Ports Shipping & Waterways official facts",
+      "location": {
+        "document_section": "National Highways, Indian Railways & Major Ports Statistics"
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T14:50:00Z"
+}

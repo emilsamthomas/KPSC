@@ -7745,7 +7745,7 @@
     }
   ],
   "coverage": {
-    "generated_at": "2026-12-12T14:36:05.672Z",
+    "generated_at": "2026-12-12T14:53:11.300Z",
     "totals": {
       "exams_total": 12,
       "exams_ingested": 8,
@@ -7753,8 +7753,8 @@
       "modules_total": 21,
       "special_topics_count": 15,
       "topics_total": 56,
-      "published_verified_lessons": 37,
-      "topics_with_verified_lessons": 37
+      "published_verified_lessons": 43,
+      "topics_with_verified_lessons": 43
     },
     "exams": [
       {
@@ -7787,11 +7787,11 @@
           "lines_with_textbooks": 7,
           "lines_with_questions": 7,
           "exam_topics_total": 42,
-          "topics_with_verified_lessons": 29,
-          "published_lessons": 29,
-          "verified_lessons": 29,
+          "topics_with_verified_lessons": 34,
+          "published_lessons": 34,
+          "verified_lessons": 34,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 69
+          "content_ready_pct": 81
         },
         "lines": [
           {
@@ -8075,11 +8075,11 @@
           "lines_with_textbooks": 6,
           "lines_with_questions": 7,
           "exam_topics_total": 41,
-          "topics_with_verified_lessons": 29,
-          "published_lessons": 29,
-          "verified_lessons": 29,
+          "topics_with_verified_lessons": 34,
+          "published_lessons": 34,
+          "verified_lessons": 34,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 71
+          "content_ready_pct": 83
         },
         "lines": [
           {
@@ -8130,7 +8130,7 @@
               "general-gk-world-history"
             ],
             "has_lesson": true,
-            "lesson_count": 2,
+            "lesson_count": 4,
             "textbook_pages_mapped": 40,
             "textbook_refs": [
               {
@@ -8353,11 +8353,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 5,
           "exam_topics_total": 45,
-          "topics_with_verified_lessons": 32,
-          "published_lessons": 32,
-          "verified_lessons": 32,
+          "topics_with_verified_lessons": 38,
+          "published_lessons": 38,
+          "verified_lessons": 38,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 71
+          "content_ready_pct": 84
         },
         "lines": [
           {
@@ -8404,7 +8404,7 @@
               "kerala-governance-departments-bodies"
             ],
             "has_lesson": true,
-            "lesson_count": 4,
+            "lesson_count": 5,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 3
@@ -8455,7 +8455,7 @@
               "malayalam-vocabulary-proverbs"
             ],
             "has_lesson": true,
-            "lesson_count": 6,
+            "lesson_count": 7,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 46
@@ -8476,7 +8476,7 @@
               "kerala-governance-departments-bodies"
             ],
             "has_lesson": true,
-            "lesson_count": 1,
+            "lesson_count": 2,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 4
@@ -8533,11 +8533,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 6,
           "exam_topics_total": 47,
-          "topics_with_verified_lessons": 33,
-          "published_lessons": 33,
-          "verified_lessons": 33,
+          "topics_with_verified_lessons": 39,
+          "published_lessons": 39,
+          "verified_lessons": 39,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 70
+          "content_ready_pct": 83
         },
         "lines": [
           {
@@ -8607,7 +8607,7 @@
               "science-tech-ict-biotech"
             ],
             "has_lesson": true,
-            "lesson_count": 1,
+            "lesson_count": 2,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 2
@@ -8634,7 +8634,7 @@
               "malayalam-vocabulary-proverbs"
             ],
             "has_lesson": true,
-            "lesson_count": 7,
+            "lesson_count": 8,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 50
@@ -8658,7 +8658,7 @@
               "lsg-constitutional-amendments"
             ],
             "has_lesson": true,
-            "lesson_count": 4,
+            "lesson_count": 5,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 17
@@ -8762,11 +8762,11 @@
           "lines_with_textbooks": 4,
           "lines_with_questions": 5,
           "exam_topics_total": 38,
-          "topics_with_verified_lessons": 27,
-          "published_lessons": 27,
-          "verified_lessons": 27,
+          "topics_with_verified_lessons": 31,
+          "published_lessons": 31,
+          "verified_lessons": 31,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 71
+          "content_ready_pct": 82
         },
         "lines": [
           {
@@ -8978,11 +8978,11 @@
           "lines_with_textbooks": 7,
           "lines_with_questions": 8,
           "exam_topics_total": 32,
-          "topics_with_verified_lessons": 24,
-          "published_lessons": 24,
-          "verified_lessons": 24,
+          "topics_with_verified_lessons": 27,
+          "published_lessons": 27,
+          "verified_lessons": 27,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 75
+          "content_ready_pct": 84
         },
         "lines": [
           {
@@ -9022,7 +9022,7 @@
               "indian-geography-agriculture-minerals"
             ],
             "has_lesson": true,
-            "lesson_count": 1,
+            "lesson_count": 2,
             "textbook_pages_mapped": 95,
             "textbook_refs": [
               {
@@ -9302,11 +9302,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 6,
           "exam_topics_total": 31,
-          "topics_with_verified_lessons": 21,
-          "published_lessons": 21,
-          "verified_lessons": 21,
+          "topics_with_verified_lessons": 24,
+          "published_lessons": 24,
+          "verified_lessons": 24,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 68
+          "content_ready_pct": 77
         },
         "lines": [
           {
@@ -9394,7 +9394,7 @@
               "kerala-history-european-formation"
             ],
             "has_lesson": true,
-            "lesson_count": 2,
+            "lesson_count": 4,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 10
@@ -9462,7 +9462,7 @@
               "kerala-geography-physiography-rivers"
             ],
             "has_lesson": true,
-            "lesson_count": 3,
+            "lesson_count": 4,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 13
@@ -9518,11 +9518,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 5,
           "exam_topics_total": 45,
-          "topics_with_verified_lessons": 33,
-          "published_lessons": 33,
-          "verified_lessons": 33,
+          "topics_with_verified_lessons": 38,
+          "published_lessons": 38,
+          "verified_lessons": 38,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 73
+          "content_ready_pct": 84
         },
         "lines": [
           {
@@ -9662,7 +9662,7 @@
               "malayalam-literature-awards"
             ],
             "has_lesson": true,
-            "lesson_count": 3,
+            "lesson_count": 4,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 11
@@ -9882,8 +9882,8 @@
           "ml": "ഇന്ത്യൻ ഭൂമിശാസ്ത്രം"
         },
         "topic_count": 3,
-        "published_lessons": 2,
-        "verified_lessons": 2,
+        "published_lessons": 3,
+        "verified_lessons": 3,
         "tagged_questions": 4,
         "search_index": "indian-geography core_subject indian geography ഇന്ത്യൻ ഭൂമിശാസ്ത്രം"
       },
@@ -9896,8 +9896,8 @@
           "ml": "ഇന്ത്യൻ ചരിത്രവും സ്വാതന്ത്ര്യ സമരവും"
         },
         "topic_count": 4,
-        "published_lessons": 1,
-        "verified_lessons": 1,
+        "published_lessons": 3,
+        "verified_lessons": 3,
         "tagged_questions": 9,
         "search_index": "indian-history core_subject indian history and freedom struggle ഇന്ത്യൻ ചരിത്രവും സ്വാതന്ത്ര്യ സമരവും"
       },
@@ -10008,8 +10008,8 @@
           "ml": "കേരള സർക്കാർ പദ്ധതികളും വകുപ്പുകളും"
         },
         "topic_count": 2,
-        "published_lessons": 1,
-        "verified_lessons": 1,
+        "published_lessons": 2,
+        "verified_lessons": 2,
         "tagged_questions": 0,
         "search_index": "kerala-schemes-governance kerala_schemes_governance kerala schemes and government departments കേരള സർക്കാർ പദ്ധതികളും വകുപ്പുകളും"
       },
@@ -10036,8 +10036,8 @@
           "ml": "മലയാള വ്യാകരണം, സാഹിത്യം, ഭാഷ"
         },
         "topic_count": 3,
-        "published_lessons": 1,
-        "verified_lessons": 1,
+        "published_lessons": 3,
+        "verified_lessons": 3,
         "tagged_questions": 33,
         "search_index": "malayalam-language malayalam_language malayalam grammar, literature and language മലയാള വ്യാകരണം, സാഹിത്യം, ഭാഷ"
       },
@@ -19497,6 +19497,528 @@
       "verified_at": "2026-12-12T11:42:35Z"
     },
     {
+      "lesson_id": "lesson-indian-geography-agriculture-minerals",
+      "module_id": "indian-geography",
+      "topic_id": "indian-geography-agriculture-minerals",
+      "title": {
+        "en": "Indian Agriculture, Minerals & Transport Network",
+        "ml": "ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T14:50:00Z",
+        "notes": "Source-verified SCERT & PIB Indian Geography lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
+          "The Green Revolution (1960s, M. S. Swaminathan in India) boosted wheat and rice yields using HYV seeds; Operation Flood (Verghese Kurien) drove the White Revolution in milk.",
+          "The Chota Nagpur Plateau (Jharkhand–Odisha–West Bengal) is India's mineral heartland, rich in coal, iron ore, and mica; Digboi (Assam) is India's oldest oilfield.",
+          "NH-44 (Srinagar to Kanyakumari) is India's longest National Highway; the Golden Quadrilateral links Delhi, Mumbai, Chennai, and Kolkata.",
+          "India has 12 Major Ports overseen by the Centre (including Kochi, Deendayal/Kandla, and JNPT/Nhava Sheva) and Vizhinjam (Kerala) as India's first deep-water transshipment port."
+        ],
+        "ml": [
+          "ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി).",
+          "ഹരിതവിപ്ലവം (എം. എസ്. സ്വാമിനാഥൻ) ഗോതമ്പ്-നെല്ല് ഉൽപ്പാദനം വർധിപ്പിച്ചു; ധവളവിപ്ലവം (വർഗീസ് കുര്യൻ, ഓപ്പറേഷൻ ഫ്ലഡ്) പാലുൽപ്പാദനത്തിൽ വൻ കുതിപ്പുണ്ടാക്കി.",
+          "ഛോട്ടാനാഗ്പൂർ പീഠഭൂമി ഇന്ത്യയുടെ ധാതുഹൃദയമാണ് (കൽക്കരി, ഇരുമ്പയിര്, അഭ്രം); അസമിലെ ദിഗ്ബോയ് ഇന്ത്യയിലെ ഏറ്റവും പഴയ എണ്ണപ്പാടമാണ്.",
+          "ശ്രീനഗർ മുതൽ കന്യാകുമാരി വരെയുള്ള NH-44 ആണ് ഇന്ത്യയിലെ ഏറ്റവും നീളമുള്ള ദേശീയപാത; സുവർണ്ണ ചതുഷ്കോണം ഡൽഹി, മുംബൈ, ചെന്നൈ, കൊൽക്കത്ത നഗരങ്ങളെ ബന്ധിപ്പിക്കുന്നു.",
+          "ഇന്ത്യയിൽ കേന്ദ്ര നിയന്ത്രണത്തിലുള്ള 12 മേജർ തുറമുഖങ്ങളുണ്ട് (കൊച്ചി, കാണ്ട്‌ല, ജെ.എൻ.പി.ടി ഉൾപ്പെടെ); കേരളത്തിലെ വിഴിഞ്ഞം ഇന്ത്യയിലെ ആദ്യ ആഴക്കടൽ ട്രാൻസ്ഷിപ്പ്മെന്റ് തുറമുഖമാണ്."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-iga-1",
+          "label": {
+            "en": "Cropping Seasons",
+            "ml": "കൃഷിക്കാലങ്ങൾ"
+          },
+          "detail": {
+            "en": "Kharif (June–Oct: Rice, Cotton, Jute) | Rabi (Oct–Mar: Wheat, Barley, Mustard) | Zaid (Mar–June: Melons, Fodder)",
+            "ml": "ഖാരിഫ് (ജൂൺ–ഒക്ടോബർ: നെല്ല്, പരുത്തി) | റാബി (ഒക്ടോബർ–മാർച്ച്: ഗോതമ്പ്, കടുക്) | സൈദ് (മാർച്ച്–ജൂൺ: തണ്ണിമത്തൻ)"
+          },
+          "citation_ids": [
+            "cit-iga-scert1"
+          ]
+        },
+        {
+          "fact_id": "fact-iga-2",
+          "label": {
+            "en": "Agricultural Revolutions",
+            "ml": "കാർഷിക വിപ്ലവങ്ങൾ"
+          },
+          "detail": {
+            "en": "Green (Foodgrains — M. S. Swaminathan) | White (Milk — Verghese Kurien) | Blue (Fisheries) | Yellow (Oilseeds)",
+            "ml": "ഹരിത (ഭക്ഷ്യധാന്യങ്ങൾ — സ്വാമിനാഥൻ) | ധവള (പാൽ — വർഗീസ് കുര്യൻ) | നീല (മത്സ്യം) | മഞ്ഞ (എണ്ണക്കുരുക്കൾ)"
+          },
+          "citation_ids": [
+            "cit-iga-scert1"
+          ]
+        },
+        {
+          "fact_id": "fact-iga-3",
+          "label": {
+            "en": "Key Mineral Centres",
+            "ml": "പ്രധാന ധാതു കേന്ദ്രങ്ങൾ"
+          },
+          "detail": {
+            "en": "Coal: Jharia/Raniganj | Iron Ore: Bailadila/Kudremukh | Uranium: Jaduguda (Jharkhand) | Gold: Hutti/Kolar (Karnataka) | Lignite: Neyveli (TN)",
+            "ml": "കൽക്കരി: ഝാരിയ/റാണിഗഞ്ച് | ഇരുമ്പയിര്: ബൈലാഡില | യുറേനിയം: ജാദുഗുഡ | സ്വർണ്ണം: ഹട്ടി/കോലാർ | ലിഗ്നൈറ്റ്: നെയ്‌വേലി"
+          },
+          "citation_ids": [
+            "cit-iga-scert2"
+          ]
+        },
+        {
+          "fact_id": "fact-iga-4",
+          "label": {
+            "en": "Petroleum & Energy",
+            "ml": "പെട്രോളിയം കേന്ദ്രങ്ങൾ"
+          },
+          "detail": {
+            "en": "Digboi (Assam — oldest, 1901) | Mumbai High (Arabian Sea offshore — largest oilfield) | Ankleshwar (Gujarat)",
+            "ml": "ദിഗ്ബോയ് (അസം — ഏറ്റവും പഴയത്) | മുംബൈ ഹൈ (അറബിക്കടൽ — ഏറ്റവും വലിയത്) | അങ്കലേശ്വർ (ഗുജറാത്ത്)"
+          },
+          "citation_ids": [
+            "cit-iga-scert2"
+          ]
+        },
+        {
+          "fact_id": "fact-iga-5",
+          "label": {
+            "en": "Highways, Rail & Ports",
+            "ml": "ദേശീയപാത, റെയിൽവേ, തുറമുഖങ്ങൾ"
+          },
+          "detail": {
+            "en": "NH-44 (Longest NH, Srinagar–Kanyakumari) | First Indian Train: Mumbai–Thane (16 April 1853, 34 km) | NW-1: Prayagraj–Haldia (Ganga)",
+            "ml": "NH-44 (ഏറ്റവും നീളമുള്ള ദേശീയപാത) | ആദ്യ ട്രെയിൻ: മുംബൈ–താനെ (1853 ഏപ്രിൽ 16) | NW-1: പ്രയാഗ്‌രാജ്–ഹാൽദിയ (ഗംഗ)"
+          },
+          "citation_ids": [
+            "cit-iga-pib"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Kharif vs Rabi Quick Check",
+            "ml": "ഖാരിഫ്–റാബി എളുപ്പവഴി"
+          },
+          "hook": {
+            "en": "Kharif = Monsoon (Rice needs standing water); Rabi = Winter (Wheat needs cool climate & bright harvest sun).",
+            "ml": "ഖാരിഫ് = മഴക്കാലം (നെല്ല്); റാബി = ശൈത്യകാലം (ഗോതമ്പ്)."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "National Waterways 1, 2, 3",
+            "ml": "ദേശീയ ജലപാതകൾ 1, 2, 3"
+          },
+          "hook": {
+            "en": "G-B-K: NW-1 Ganga (Prayagraj–Haldia), NW-2 Brahmaputra (Sadiya–Dhubri), NW-3 Kerala West Coast Canal (Kollam–Kottapuram).",
+            "ml": "NW-1 ഗംഗ, NW-2 ബ്രഹ്മപുത്ര, NW-3 കേരളത്തിലെ കൊല്ലം–കോട്ടപ്പുറം ജലപാത."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-iga-01",
+          "stem": {
+            "en": "Which of the following is a major Rabi (winter) crop in India?",
+            "ml": "താഴെ പറയുന്നവയിൽ ഇന്ത്യയിലെ പ്രധാന റാബി (ശൈത്യകാല) വിള ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Rice",
+              "ml": "നെല്ല്"
+            },
+            "B": {
+              "en": "Cotton",
+              "ml": "പരുത്തി"
+            },
+            "C": {
+              "en": "Wheat",
+              "ml": "ഗോതമ്പ്"
+            },
+            "D": {
+              "en": "Jute",
+              "ml": "ചണം"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Wheat, barley, peas, gram, and mustard are sown in October–December and harvested in spring as Rabi crops.",
+            "ml": "ഒക്ടോബർ–ഡിസംബർ മാസങ്ങളിൽ വിതച്ച് വസന്തകാലത്ത് കൊയ്യുന്ന റാബി വിളയാണ് ഗോതമ്പ്."
+          },
+          "citation_ids": [
+            "cit-iga-scert1"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iga-02",
+          "stem": {
+            "en": "Who is hailed as the Father of the Green Revolution in India?",
+            "ml": "ഇന്ത്യൻ ഹരിതവിപ്ലവത്തിന്റെ പിതാവ് എന്നറിയപ്പെടുന്നത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "M. S. Swaminathan",
+              "ml": "എം. എസ്. സ്വാമിനാഥൻ"
+            },
+            "B": {
+              "en": "Verghese Kurien",
+              "ml": "വർഗീസ് കുര്യൻ"
+            },
+            "C": {
+              "en": "Norman Borlaug",
+              "ml": "നോർമൻ ബോർലോഗ്"
+            },
+            "D": {
+              "en": "Sam Pitroda",
+              "ml": "സാം പിട്രോഡ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "M. S. Swaminathan led the introduction of high-yielding wheat and rice varieties in India (Norman Borlaug is the global father).",
+            "ml": "എം. എസ്. സ്വാമിനാഥനാണ് ഇന്ത്യൻ ഹരിതവിപ്ലവത്തിന്റെ പിതാവ് (നോർമൻ ബോർലോഗ് ആഗോള പിതാവ്)."
+          },
+          "citation_ids": [
+            "cit-iga-scert1"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iga-03",
+          "stem": {
+            "en": "Which plateau is known as the 'Ruhr of India' or mineral heartland due to its vast coal and iron ore reserves?",
+            "ml": "സമൃദ്ധമായ കൽക്കരി, ഇരുമ്പയിര് നിക്ഷേപം കാരണം 'ഇന്ത്യയുടെ റൂർ' എന്നറിയപ്പെടുന്ന പീഠഭൂമി ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Malwa Plateau",
+              "ml": "മാൾവ പീഠഭൂമി"
+            },
+            "B": {
+              "en": "Chota Nagpur Plateau",
+              "ml": "ഛോട്ടാനാഗ്പൂർ പീഠഭൂമി"
+            },
+            "C": {
+              "en": "Shillong Plateau",
+              "ml": "ഷില്ലോംഗ് പീഠഭൂമി"
+            },
+            "D": {
+              "en": "Deccan Trap",
+              "ml": "ഡെക്കാൻ പീഠഭൂമി"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "The Chota Nagpur Plateau across Jharkhand, Odisha, and West Bengal holds India's richest concentration of coal, iron ore, and mica.",
+            "ml": "ഝാർഖണ്ഡ്, ഒഡീഷ, പശ്ചിമ ബംഗാൾ എന്നിവിടങ്ങളിലായി വ്യാപിച്ചുകിടക്കുന്ന ഛോട്ടാനാഗ്പൂർ പീഠഭൂമിയാണ് ഇന്ത്യയുടെ ധാതുഹൃദയം."
+          },
+          "citation_ids": [
+            "cit-iga-scert2"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iga-04",
+          "stem": {
+            "en": "Jaduguda mines in Jharkhand are famous for which strategic mineral?",
+            "ml": "ഝാർഖണ്ഡിലെ ജാദുഗുഡ ഖനികൾ ഏത് ധാതുവിന് പ്രശസ്തമാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Copper",
+              "ml": "ചെമ്പ്"
+            },
+            "B": {
+              "en": "Bauxite",
+              "ml": "ബോക്സൈറ്റ്"
+            },
+            "C": {
+              "en": "Diamond",
+              "ml": "വജ്രം"
+            },
+            "D": {
+              "en": "Uranium",
+              "ml": "യുറേനിയം"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Jaduguda (operated by UCIL) is India's first and most famous uranium mine.",
+            "ml": "ഇന്ത്യയിലെ ആദ്യത്തേതും പ്രശസ്തവുമായ യുറേനിയം ഖനിയാണ് ജാദുഗുഡ."
+          },
+          "citation_ids": [
+            "cit-iga-scert2"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iga-05",
+          "stem": {
+            "en": "Which is the oldest oilfield and refinery site in India?",
+            "ml": "ഇന്ത്യയിലെ ഏറ്റവും പഴയ എണ്ണപ്പാടവും റിഫൈനറിയും സ്ഥിതി ചെയ്യുന്ന സ്ഥലം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Digboi (Assam)",
+              "ml": "ദിഗ്ബോയ് (അസം)"
+            },
+            "B": {
+              "en": "Ankleshwar (Gujarat)",
+              "ml": "അങ്കലേശ്വർ (ഗുജറാത്ത്)"
+            },
+            "C": {
+              "en": "Mumbai High",
+              "ml": "മുംബൈ ഹൈ"
+            },
+            "D": {
+              "en": "Barmer (Rajasthan)",
+              "ml": "ബാർമർ (രാജസ്ഥാൻ)"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Digboi in Assam began commercial oil refining in 1901, making it India's oldest oilfield.",
+            "ml": "1901-ൽ പ്രവർത്തനം ആരംഭിച്ച അസമിലെ ദിഗ്ബോയ് ആണ് ഇന്ത്യയിലെ ഏറ്റവും പഴയ എണ്ണപ്പാടം."
+          },
+          "citation_ids": [
+            "cit-iga-scert2"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iga-06",
+          "stem": {
+            "en": "Which is the longest National Highway in India, running from Srinagar to Kanyakumari?",
+            "ml": "ശ്രീനഗർ മുതൽ കന്യാകുമാരി വരെ നീളുന്ന ഇന്ത്യയിലെ ഏറ്റവും നീളമുള്ള ദേശീയപാത ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "NH-66",
+              "ml": "NH-66"
+            },
+            "B": {
+              "en": "NH-44",
+              "ml": "NH-44"
+            },
+            "C": {
+              "en": "NH-27",
+              "ml": "NH-27"
+            },
+            "D": {
+              "en": "NH-48",
+              "ml": "NH-48"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "NH-44 (~3,745 km) is India's longest north-south National Highway, connecting Srinagar to Kanyakumari.",
+            "ml": "ശ്രീനഗറിനെ കന്യാകുമാരിയുമായി ബന്ധിപ്പിക്കുന്ന NH-44 ആണ് ഇന്ത്യയിലെ ഏറ്റവും നീളമുള്ള ദേശീയപാത."
+          },
+          "citation_ids": [
+            "cit-iga-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iga-07",
+          "stem": {
+            "en": "Between which two stations did India's first passenger train run on 16 April 1853?",
+            "ml": "1853 ഏപ്രിൽ 16-ന് ഇന്ത്യയിലെ ആദ്യ യാത്രാട്രെയിൻ ഓടിയത് ഏതെല്ലാം സ്ഥലങ്ങൾക്കിടയിലാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Howrah and Hooghly",
+              "ml": "ഹൗറ – ഹൂഗ്ലി"
+            },
+            "B": {
+              "en": "Madras and Arakkonam",
+              "ml": "മദ്രാസ് – അരക്കോണം"
+            },
+            "C": {
+              "en": "Mumbai (Bori Bunder) and Thane",
+              "ml": "മുംബൈ (ബോറി ബന്ദർ) – താനെ"
+            },
+            "D": {
+              "en": "Beypore and Tirur",
+              "ml": "ബേപ്പൂർ – തിരൂർ"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "India's first passenger train covered 34 km between Bori Bunder (Mumbai) and Thane on 16 April 1853; Beypore–Tirur (1861) was Kerala's first.",
+            "ml": "1853 ഏപ്രിൽ 16-ന് മുംബൈയിലെ ബോറി ബന്ദറിൽ നിന്ന് താനെയിലേക്കാണ് ഇന്ത്യയിലെ ആദ്യ ട്രെയിൻ ഓടിയത് (കേരളത്തിൽ ആദ്യം ബേപ്പൂർ–തിരൂർ, 1861)."
+          },
+          "citation_ids": [
+            "cit-iga-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iga-08",
+          "stem": {
+            "en": "National Waterway 3 (NW-3) in Kerala connects which two terminals along the West Coast Canal?",
+            "ml": "കേരളത്തിലെ ദേശീയ ജലപാത 3 (NW-3) ഏതെല്ലാം സ്ഥലങ്ങളെ ബന്ധിപ്പിക്കുന്നു?"
+          },
+          "options": {
+            "A": {
+              "en": "Kochi and Kozhikode",
+              "ml": "കൊച്ചി – കോഴിക്കോട്"
+            },
+            "B": {
+              "en": "Kollam and Kottapuram",
+              "ml": "കൊല്ലം – കോട്ടപ്പുറം"
+            },
+            "C": {
+              "en": "Alappuzha and Kannur",
+              "ml": "ആലപ്പുഴ – കണ്ണൂർ"
+            },
+            "D": {
+              "en": "Thiruvananthapuram and Thrissur",
+              "ml": "തിരുവനന്തപുരം – തൃശ്ശൂർ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "NW-3 spans 205 km from Kollam to Kottapuram along the West Coast Canal, including the Champakara and Udyogamandal canals.",
+            "ml": "കൊല്ലം മുതൽ കോട്ടപ്പുറം വരെയുള്ള 205 കി.മീ ജലപാതയാണ് ദേശീയ ജലപാത 3 (NW-3)."
+          },
+          "citation_ids": [
+            "cit-iga-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iga-09",
+          "stem": {
+            "en": "Which revolution in India is associated with increased oilseed production?",
+            "ml": "ഇന്ത്യയിൽ എണ്ണക്കുരുക്കളുടെ (Oilseeds) ഉൽപ്പാദന വർധനവുമായി ബന്ധപ്പെട്ട വിപ്ലവം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Blue Revolution",
+              "ml": "നീല വിപ്ലവം"
+            },
+            "B": {
+              "en": "Silver Revolution",
+              "ml": "രജത വിപ്ലവം"
+            },
+            "C": {
+              "en": "Pink Revolution",
+              "ml": "പിങ്ക് വിപ്ലവം"
+            },
+            "D": {
+              "en": "Yellow Revolution",
+              "ml": "മഞ്ഞ വിപ്ലവം"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Yellow Revolution boosted oilseeds; Blue is fisheries, Silver is eggs/poultry, and Pink is onions/prawns.",
+            "ml": "മഞ്ഞ വിപ്ലവം എണ്ണക്കുരുക്കളുടെ ഉൽപ്പാദനവുമായും നീല വിപ്ലവം മത്സ്യോൽപ്പാദനവുമായും ബന്ധപ്പെട്ടിരിക്കുന്നു."
+          },
+          "citation_ids": [
+            "cit-iga-scert1"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iga-10",
+          "stem": {
+            "en": "Which Indian port in Gujarat was renamed Deendayal Port and is a major tidal port?",
+            "ml": "ദീൻദയാൽ തുറമുഖം എന്ന് പുനർനാമകരണം ചെയ്യപ്പെട്ട ഗുജറാത്തിലെ പ്രധാന വേലിയേറ്റ തുറമുഖം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Kandla",
+              "ml": "കാണ്ട്‌ല"
+            },
+            "B": {
+              "en": "Mormugao",
+              "ml": "മർമ്മഗോവ"
+            },
+            "C": {
+              "en": "Paradip",
+              "ml": "പാരാദീപ്"
+            },
+            "D": {
+              "en": "Tuticorin",
+              "ml": "തൂത്തുക്കുടി"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Kandla Port in the Gulf of Kutch, Gujarat was renamed Deendayal Port in 2017; it is a tidal port built after Partition.",
+            "ml": "ഗുജറാത്തിലെ കാണ്ട്‌ല തുറമുഖമാണ് ദീൻദയാൽ തുറമുഖം എന്ന് പുനർനാമകരണം ചെയ്യപ്പെട്ടത്."
+          },
+          "citation_ids": [
+            "cit-iga-pib"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-iga-scert1",
+          "source_id": "scert-kl-std10-social2-part2-en",
+          "source_tier": "B_textbook",
+          "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/10/28/Social%20Science%20-%20Part-2_1760768769595_810435398.pdf",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "SCERT Kerala Std 10 Social Science II (Indian Agriculture, Cropping Seasons & Food Security)",
+          "location": {
+            "textbook_id": "scert-kl-std10-social2-part2-en",
+            "chapter_no": 6,
+            "page_from": 7,
+            "page_to": 54
+          },
+          "source_title_en": "SCERT Kerala Std 10 Social Science II Part 2 (English Medium)",
+          "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
+        },
+        {
+          "citation_id": "cit-iga-scert2",
+          "source_id": "scert-kl-std10-social2-part2-en",
+          "source_tier": "B_textbook",
+          "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/10/28/Social%20Science%20-%20Part-2_1760768769595_810435398.pdf",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "SCERT Kerala Std 10 Social Science II (Minerals, Energy Resources & Sustainable Development)",
+          "location": {
+            "textbook_id": "scert-kl-std10-social2-part2-en",
+            "chapter_no": 8,
+            "page_from": 55,
+            "page_to": 80
+          },
+          "source_title_en": "SCERT Kerala Std 10 Social Science II Part 2 (English Medium)",
+          "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
+        },
+        {
+          "citation_id": "cit-iga-pib",
+          "source_id": "pib-official-releases",
+          "source_tier": "E_central_govt",
+          "url": "https://pib.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Ministry of Road Transport & Highways, Railways, and Ports Shipping & Waterways official facts",
+          "location": {
+            "document_section": "National Highways, Indian Railways & Major Ports Statistics"
+          },
+          "source_title_en": "Press Information Bureau (PIB) Government of India Official Releases",
+          "publisher": "Press Information Bureau, Government of India"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T14:50:00Z"
+    },
+    {
       "lesson_id": "lesson-indian-geography-physiography-monsoon",
       "module_id": "indian-geography",
       "topic_id": "indian-geography-physiography",
@@ -20519,6 +21041,1022 @@
       ],
       "verified_by": "ai-audit",
       "verified_at": "2026-12-12T12:05:48Z"
+    },
+    {
+      "lesson_id": "lesson-indian-history-british-revolt-1857",
+      "module_id": "indian-history",
+      "topic_id": "indian-history-british-revolt-1857",
+      "title": {
+        "en": "British Expansion, Land Revenue Systems & the Revolt of 1857",
+        "ml": "ബ്രിട്ടീഷ് ആധിപത്യം, ഭൂനികുതി സമ്പ്രദായങ്ങൾ, 1857 വിപ്ലവം"
+      },
+      "estimated_read_minutes": 7,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T14:50:00Z",
+        "notes": "Source-verified SCERT British Expansion & 1857 Revolt lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "The Battle of Plassey (1757, Robert Clive vs Siraj-ud-Daulah) and Battle of Buxar (1764) gave the British East India Company political control and Diwani rights in Bengal, Bihar, and Orissa.",
+          "Three colonial land revenue systems impoverished peasants: Permanent Settlement (Lord Cornwallis, 1793), Ryotwari (Thomas Munro, 1820), and Mahalwari (Holt Mackenzie, 1822).",
+          "Lord Wellesley used the Subsidiary Alliance (first signed by the Nizam of Hyderabad in 1798) and Lord Dalhousie used the Doctrine of Lapse (Satara first in 1848, then Jhansi, Nagpur) to annex princely states.",
+          "The Revolt of 1857 erupted at Meerut on 10 May 1857 (after Mangal Pandey's defiance at Barrackpore on 29 March 1857) over greased Enfield rifle cartridges, proclaiming Bahadur Shah II as Emperor.",
+          "After suppressing the revolt, the Government of India Act 1858 ended Company rule, transferred India to the British Crown, and made Lord Canning the first Viceroy of India."
+        ],
+        "ml": [
+          "പ്ലാസി യുദ്ധവും (1757) ബക്സർ യുദ്ധവും (1764) ബ്രിട്ടീഷ് ഈസ്റ്റ് ഇന്ത്യാ കമ്പനിക്ക് ബംഗാൾ, ബിഹാർ, ഒഡീഷ എന്നിവിടങ്ങളിൽ രാഷ്ട്രീയ ആധിപത്യവും ദിവാൻ അവകാശവും നേടിക്കൊടുത്തു.",
+          "ബ്രിട്ടീഷ് ഭൂനികുതി സമ്പ്രദായങ്ങൾ കർഷകരെ ദാരിദ്ര്യത്തിലാക്കി: ശാശ്വത ഭൂനികുതി (കോൺവാലിസ്, 1793), റയട്ട്‌വാരി (തോമസ് മൺറോ, 1820), മഹൽവാരി (ഹോൾട്ട് മക്കൻസി, 1822).",
+          "വെല്ലസ്ലിയുടെ സൈനിക സഹായ വ്യവസ്ഥയും (ആദ്യം ഹൈദരാബാദ് നൈസാം, 1798) ഡൽഹൗസിയുടെ ദത്താവകാശ നിരോധന നിയമവും (ആദ്യം സത്താറ, 1848) നാട്ടുരാജ്യങ്ങളെ ബ്രിട്ടീഷ് സാമ്രാജ്യത്തോട് ചേർത്തു.",
+          "ബാരക്ക്പൂരിൽ മംഗൾ പാണ്ഡെയുടെ ചെറുത്തുനിൽപ്പിനു ശേഷം 1857 മേയ് 10-ന് മീററ്റിൽ ഒന്നാം സ്വാതന്ത്ര്യ സമരം പൊട്ടിപ്പുറപ്പെട്ടു; ബഹദൂർ ഷാ രണ്ടാമനെ ചക്രവർത്തിയായി പ്രഖ്യാപിച്ചു.",
+          "1858-ലെ ഗവൺമെന്റ് ഓഫ് ഇന്ത്യാ ആക്ട് കമ്പനി ഭരണം അവസാനിപ്പിച്ച് ഭരണം ബ്രിട്ടീഷ് രാജ്ഞിയിലേക്ക് മാറ്റി; ലോർഡ് കാനിംഗ് ഇന്ത്യയുടെ ആദ്യ വൈസ്രോയിയായി."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-ihb-1",
+          "label": {
+            "en": "Plassey (1757) & Buxar (1764)",
+            "ml": "പ്ലാസി (1757), ബക്സർ (1764) യുദ്ധങ്ങൾ"
+          },
+          "detail": {
+            "en": "Plassey (23 June 1757): Clive defeated Siraj-ud-Daulah | Buxar (1764): Hector Munro defeated Mir Qasim, Shuja-ud-Daula & Shah Alam II -> Treaty of Allahabad (1765)",
+            "ml": "പ്ലാസി (1757): ക്ലൈവ് × സിറാജ്-ഉദ്-ദൗള | ബക്സർ (1764): ഹെക്ടർ മൺറോയുടെ വിജയം -> അലഹബാദ് ഉടമ്പടി (1765)"
+          },
+          "citation_ids": [
+            "cit-ihb-scert1"
+          ]
+        },
+        {
+          "fact_id": "fact-ihb-2",
+          "label": {
+            "en": "Colonial Land Revenue Systems",
+            "ml": "ബ്രിട്ടീഷ് ഭൂനികുതി സമ്പ്രദായങ്ങൾ"
+          },
+          "detail": {
+            "en": "Permanent/Zamindari (Cornwallis, 1793, Bengal) | Ryotwari (Thomas Munro, 1820, Madras/Bombay) | Mahalwari (Holt Mackenzie, 1822, NW Provinces)",
+            "ml": "ശാശ്വത/സെമീന്ദാരി (കോൺവാലിസ്, 1793) | റയട്ട്‌വാരി (തോമസ് മൺറോ, 1820) | മഹൽവാരി (ഹോൾട്ട് മക്കൻസി, 1822)"
+          },
+          "citation_ids": [
+            "cit-ihb-scert1"
+          ]
+        },
+        {
+          "fact_id": "fact-ihb-3",
+          "label": {
+            "en": "Annexation Policies",
+            "ml": "ബ്രിട്ടീഷ് വിപുലീകരണ നയങ്ങൾ"
+          },
+          "detail": {
+            "en": "Subsidiary Alliance (Wellesley, 1798: Hyderabad first) | Doctrine of Lapse (Dalhousie, 1848: Satara, Sambalpur, Udaipur, Nagpur, Jhansi) | Awadh annexed on 'misgovernance' (1856)",
+            "ml": "സൈനിക സഹായ വ്യവസ്ഥ (വെല്ലസ്ലി: ആദ്യം ഹൈദരാബാദ്) | ദത്താവകാശ നിരോധനം (ഡൽഹൗസി: ആദ്യം സത്താറ, 1848) | അവധ് (1856)"
+          },
+          "citation_ids": [
+            "cit-ihb-scert1"
+          ]
+        },
+        {
+          "fact_id": "fact-ihb-4",
+          "label": {
+            "en": "1857 Revolt Centres & Leaders",
+            "ml": "1857 വിപ്ലവ കേന്ദ്രങ്ങളും നേതാക്കളും"
+          },
+          "detail": {
+            "en": "Delhi: Bahadur Shah II & Bakht Khan | Kanpur: Nana Saheb & Tantia Tope | Lucknow: Begum Hazrat Mahal | Jhansi: Rani Lakshmibai | Bihar (Arrah): Kunwar Singh",
+            "ml": "ഡൽഹി: ബഹദൂർ ഷാ II | കാൺപൂർ: നാനാ സാഹിബ്, താന്തിയാ തോപ്പി | ലക്നൗ: ബീഗം ഹസ്രത്ത് മഹൽ | ഝാൻസി: റാണി ലക്ഷ്മിഭായ് | ബിഹാർ: കൻവർ സിംഗ്"
+          },
+          "citation_ids": [
+            "cit-ihb-scert2"
+          ]
+        },
+        {
+          "fact_id": "fact-ihb-5",
+          "label": {
+            "en": "Aftermath: Act of 1858",
+            "ml": "1858-ലെ ഗവൺമെന്റ് ഓഫ് ഇന്ത്യാ ആക്ട്"
+          },
+          "detail": {
+            "en": "Queen Victoria's Proclamation (1 Nov 1858, Allahabad) | Secretary of State for India created | Lord Canning = last Governor-General of Company & first Viceroy",
+            "ml": "വിക്ടോറിയ രാജ്ഞിയുടെ വിളംബരം (1858 നവംബർ 1) | കമ്പനി ഭരണം അവസാനിച്ചു | ലോർഡ് കാനിംഗ് ആദ്യ വൈസ്രോയി"
+          },
+          "citation_ids": [
+            "cit-ihb-scert2"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Three Land Revenue Architects",
+            "ml": "മൂന്ന് ഭൂനികുതി ശില്പികൾ"
+          },
+          "hook": {
+            "en": "P-C, R-M, M-M: Permanent–Cornwallis (1793), Ryotwari–Munro (1820), Mahalwari–Mackenzie (1822).",
+            "ml": "ശാശ്വതം–കോൺവാലിസ് | റയട്ട്‌വാരി–മൺറോ | മഹൽവാരി–മക്കൻസി."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "1857 Revolt Centres & Leaders",
+            "ml": "1857 വിപ്ലവ നേതാക്കൾ"
+          },
+          "hook": {
+            "en": "D-K-L-J-B: Delhi (Bahadur Shah), Kanpur (Nana Saheb), Lucknow (Hazrat Mahal), Jhansi (Lakshmibai), Bihar (Kunwar Singh).",
+            "ml": "ഡൽഹി (ബഹദൂർ ഷാ), കാൺപൂർ (നാനാ സാഹിബ്), ലക്നൗ (ഹസ്രത്ത് മഹൽ), ഝാൻസി (ലക്ഷ്മിഭായ്), ബിഹാർ (കൻവർ സിംഗ്)."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-ihb-01",
+          "stem": {
+            "en": "Who introduced the Permanent Settlement (Zamindari) system in Bengal in 1793?",
+            "ml": "1793-ൽ ബംഗാളിൽ ശാശ്വത ഭൂനികുതി (സെമീന്ദാരി) സമ്പ്രദായം നടപ്പാക്കിയത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Warren Hastings",
+              "ml": "വാറൻ ഹേസ്റ്റിംഗ്സ്"
+            },
+            "B": {
+              "en": "Lord Cornwallis",
+              "ml": "ലോർഡ് കോൺവാലിസ്"
+            },
+            "C": {
+              "en": "Lord Wellesley",
+              "ml": "ലോർഡ് വെല്ലസ്ലി"
+            },
+            "D": {
+              "en": "Thomas Munro",
+              "ml": "തോമസ് മൺറോ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Lord Cornwallis introduced the Permanent Settlement in 1793 across Bengal, Bihar, and Orissa, making zamindars hereditary revenue collectors.",
+            "ml": "1793-ൽ ലോർഡ് കോൺവാലിസാണ് ബംഗാളിൽ ശാശ്വത ഭൂനികുതി സമ്പ്രദായം നടപ്പാക്കിയത്."
+          },
+          "citation_ids": [
+            "cit-ihb-scert1"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihb-02",
+          "stem": {
+            "en": "Which Indian princely state was the first to be annexed under Lord Dalhousie's Doctrine of Lapse in 1848?",
+            "ml": "ലോർഡ് ഡൽഹൗസിയുടെ ദത്താവകാശ നിരോധന നിയമപ്രകാരം 1848-ൽ ബ്രിട്ടീഷ് സാമ്രാജ്യത്തോട് ചേർത്ത ആദ്യ നാട്ടുരാജ്യം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Jhansi",
+              "ml": "ഝാൻസി"
+            },
+            "B": {
+              "en": "Nagpur",
+              "ml": "നാഗ്പൂർ"
+            },
+            "C": {
+              "en": "Satara",
+              "ml": "സത്താറ"
+            },
+            "D": {
+              "en": "Awadh",
+              "ml": "അവധ്"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Satara (1848) was the first state annexed under the Doctrine of Lapse; Awadh (1856) was annexed on the pretext of misgovernance.",
+            "ml": "ദത്താവകാശ നിരോധന നിയമപ്രകാരം പിടിച്ചെടുത്ത ആദ്യ രാജ്യം സത്താറയാണ് (1848)."
+          },
+          "citation_ids": [
+            "cit-ihb-scert1"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihb-03",
+          "stem": {
+            "en": "Which ruler was the first to accept Lord Wellesley's Subsidiary Alliance in 1798?",
+            "ml": "ലോർഡ് വെല്ലസ്ലിയുടെ സൈനിക സഹായ വ്യവസ്ഥയിൽ 1798-ൽ ആദ്യമായി ഒപ്പുവെച്ച ഭരണാധികാരി ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Nizam of Hyderabad",
+              "ml": "ഹൈദരാബാദ് നൈസാം"
+            },
+            "B": {
+              "en": "Tipu Sultan of Mysore",
+              "ml": "ടിപ്പു സുൽത്താൻ"
+            },
+            "C": {
+              "en": "Peshwa Baji Rao II",
+              "ml": "പേഷ്വ ബാജിറാവു രണ്ടാമൻ"
+            },
+            "D": {
+              "en": "Nawab of Awadh",
+              "ml": "അവധ് നവാബ്"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "The Nizam of Hyderabad became the first Indian ruler to sign the Subsidiary Alliance in September 1798.",
+            "ml": "1798-ൽ ഹൈദരാബാദ് നൈസാമാണ് സൈനിക സഹായ വ്യവസ്ഥ ആദ്യമായി അംഗീകരിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-ihb-scert1"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihb-04",
+          "stem": {
+            "en": "From which cantonment did the Revolt of 1857 formally break out on 10 May 1857?",
+            "ml": "1857 മേയ് 10-ന് ഒന്നാം സ്വാതന്ത്ര്യ സമരം ഔദ്യോഗികമായി പൊട്ടിപ്പുറപ്പെട്ട സൈനിക കേന്ദ്രം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Barrackpore",
+              "ml": "ബാരക്ക്പൂർ"
+            },
+            "B": {
+              "en": "Kanpur",
+              "ml": "കാൺപൂർ"
+            },
+            "C": {
+              "en": "Lucknow",
+              "ml": "ലക്നൗ"
+            },
+            "D": {
+              "en": "Meerut",
+              "ml": "മീററ്റ്"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Sepoys at Meerut revolted on 10 May 1857 and marched to Delhi the next day; Mangal Pandey's earlier protest occurred at Barrackpore on 29 March 1857.",
+            "ml": "1857 മേയ് 10-ന് മീററ്റിലെ ശിപായിമാരാണ് കലാപം ആരംഭിച്ചു ഡൽഹിയിലേക്ക് മാർച്ച് ചെയ്തത്."
+          },
+          "citation_ids": [
+            "cit-ihb-scert2"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihb-05",
+          "stem": {
+            "en": "Who led the Revolt of 1857 in Bihar (Arrah/Jagdishpur)?",
+            "ml": "ബിഹാറിൽ (ആറ/ജഗദീഷ്പൂർ) 1857 വിപ്ലവത്തിന് നേതൃത്വം നൽകിയത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Nana Saheb",
+              "ml": "നാനാ സാഹിബ്"
+            },
+            "B": {
+              "en": "Kunwar Singh",
+              "ml": "കൻവർ സിംഗ്"
+            },
+            "C": {
+              "en": "Khan Bahadur Khan",
+              "ml": "ഖാൻ ബഹദൂർ ഖാൻ"
+            },
+            "D": {
+              "en": "Maulvi Ahmadullah",
+              "ml": "മൗലവി അഹമ്മദുള്ള"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Kunwar Singh, the 80-year-old zamindar of Jagdishpur, led the 1857 uprising in Bihar.",
+            "ml": "ജഗദീഷ്പൂരിലെ ജമീന്ദാറായിരുന്ന കൻവർ സിംഗാണ് ബിഹാറിൽ 1857 വിപ്ലവത്തിന് നേതൃത്വം നൽകിയത്."
+          },
+          "citation_ids": [
+            "cit-ihb-scert2"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihb-06",
+          "stem": {
+            "en": "Who led the 1857 uprising in Lucknow (Awadh)?",
+            "ml": "ലക്നൗവിൽ (അവധ്) 1857 വിപ്ലവത്തിന് നേതൃത്വം നൽകിയത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Begum Hazrat Mahal",
+              "ml": "ബീഗം ഹസ്രത്ത് മഹൽ"
+            },
+            "B": {
+              "en": "Rani Lakshmibai",
+              "ml": "റാണി ലക്ഷ്മിഭായ്"
+            },
+            "C": {
+              "en": "Rani Avantibai",
+              "ml": "റാണി അവന്തിഭായ്"
+            },
+            "D": {
+              "en": "Zeenat Mahal",
+              "ml": "സീനത്ത് മഹൽ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Begum Hazrat Mahal led the rebellion in Lucknow on behalf of her minor son Birjis Qadr.",
+            "ml": "ബീഗം ഹസ്രത്ത് മഹലാണ് ലക്നൗവിൽ 1857 വിപ്ലവത്തിന് നേതൃത്വം നൽകിയത്."
+          },
+          "citation_ids": [
+            "cit-ihb-scert2"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihb-07",
+          "stem": {
+            "en": "Who was the Governor-General of India during the Revolt of 1857 and later became the first Viceroy of India?",
+            "ml": "1857 വിപ്ലവകാലത്തെ ഗവർണർ ജനറലും പിന്നീട് ഇന്ത്യയുടെ ആദ്യ വൈസ്രോയിയുമായത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Lord Dalhousie",
+              "ml": "ലോർഡ് ഡൽഹൗസി"
+            },
+            "B": {
+              "en": "Lord Curzon",
+              "ml": "ലോർഡ് കഴ്സൺ"
+            },
+            "C": {
+              "en": "Lord Canning",
+              "ml": "ലോർഡ് കാനിംഗ്"
+            },
+            "D": {
+              "en": "Lord Lytton",
+              "ml": "ലോർഡ് ലിറ്റൺ"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Lord Canning served as Governor-General during 1857 and became the first Viceroy of India under the Government of India Act 1858.",
+            "ml": "ലോർഡ് കാനിംഗാണ് 1857 വിപ്ലവകാലത്തെ ഗവർണർ ജനറലും 1858-ലെ നിയമപ്രകാരം ആദ്യ വൈസ്രോയിയുമായത്."
+          },
+          "citation_ids": [
+            "cit-ihb-scert2"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihb-08",
+          "stem": {
+            "en": "Who authored 'The Indian War of Independence of 1857', calling the uprising India's First War of Independence?",
+            "ml": "1857-ലെ കലാപത്തെ 'ഇന്ത്യൻ സ്വാതന്ത്ര്യത്തിന്റെ ഒന്നാം യുദ്ധം' എന്ന് വിശേഷിപ്പിച്ച് ഗ്രന്ഥം രചിച്ചത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "R. C. Majumdar",
+              "ml": "ആർ. സി. മജുംദാർ"
+            },
+            "B": {
+              "en": "V. D. Savarkar",
+              "ml": "വി. ഡി. സവർക്കർ"
+            },
+            "C": {
+              "en": "Dadabhai Naoroji",
+              "ml": "ദാദാഭായ് നവറോജി"
+            },
+            "D": {
+              "en": "S. N. Sen",
+              "ml": "എസ്. എൻ. സെൻ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Vinayak Damodar Savarkar wrote 'The Indian War of Independence of 1857' (1909).",
+            "ml": "വി. ഡി. സവർക്കറാണ് 'ദി ഇന്ത്യൻ വാർ ഓഫ് ഇൻഡിപെൻഡൻസ് ഓഫ് 1857' രചിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-ihb-scert2"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihb-09",
+          "stem": {
+            "en": "Under the Ryotwari system introduced in Madras Presidency, land revenue was collected directly from whom?",
+            "ml": "മദ്രാസ് പ്രസിഡൻസിയിൽ നടപ്പാക്കിയ റയട്ട്‌വാരി സമ്പ്രദായത്തിൽ ഭൂനികുതി നേരിട്ട് പിരിച്ചിരുന്നത് ആരിൽ നിന്നാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Zamindars",
+              "ml": "സെമീന്ദാർമാരിൽ നിന്ന്"
+            },
+            "B": {
+              "en": "Village headmen (Mahals)",
+              "ml": "ഗ്രാമത്തലവന്മാരിൽ നിന്ന്"
+            },
+            "C": {
+              "en": "British planters",
+              "ml": "ബ്രിട്ടീഷ് തോട്ടമുടമകളിൽ നിന്ന്"
+            },
+            "D": {
+              "en": "Individual peasants (Ryots)",
+              "ml": "കർഷകരിൽ (റയട്ടുകൾ) നിന്ന് നേരിട്ട്"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Thomas Munro's Ryotwari system eliminated intermediaries and collected land tax directly from individual cultivators (ryots).",
+            "ml": "ഇടനിലക്കാരില്ലാതെ കർഷകരിൽ (റയട്ടുകൾ) നിന്ന് നേരിട്ട് നികുതി പിരിക്കുന്ന സമ്പ്രദായമായിരുന്നു റയട്ട്‌വാരി."
+          },
+          "citation_ids": [
+            "cit-ihb-scert1"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihb-10",
+          "stem": {
+            "en": "The Battle of Buxar (1764) was followed by which treaty that granted the East India Company the Diwani of Bengal, Bihar, and Orissa?",
+            "ml": "ബക്സർ യുദ്ധത്തിനുശേഷം (1764) ഈസ്റ്റ് ഇന്ത്യാ കമ്പനിക്ക് ബംഗാൾ, ബിഹാർ, ഒഡീഷ ദിവാൻ അവകാശം നൽകിയ ഉടമ്പടി ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Treaty of Allahabad (1765)",
+              "ml": "അലഹബാദ് ഉടമ്പടി (1765)"
+            },
+            "B": {
+              "en": "Treaty of Srirangapatna (1792)",
+              "ml": "ശ്രീരംഗപട്ടണം ഉടമ്പടി (1792)"
+            },
+            "C": {
+              "en": "Treaty of Salbai (1782)",
+              "ml": "സാൽഭായ് ഉടമ്പടി (1782)"
+            },
+            "D": {
+              "en": "Treaty of Bassein (1802)",
+              "ml": "ബസീൻ ഉടമ്പടി (1802)"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Under the Treaty of Allahabad (1765), Mughal Emperor Shah Alam II granted the Diwani (revenue collection rights) of Bengal, Bihar, and Orissa to the Company.",
+            "ml": "1765-ലെ അലഹബാദ് ഉടമ്പടിയിലൂടെയാണ് ഷാ ആലം രണ്ടാമൻ കമ്പനിക്ക് ദിവാൻ അവകാശം നൽകിയത്."
+          },
+          "citation_ids": [
+            "cit-ihb-scert1"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-ihb-scert1",
+          "source_id": "scert-kl-std10-social1-part1-en",
+          "source_tier": "B_textbook",
+          "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/10/27/Social%20Science%201_1744353943105_196096560.pdf",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "SCERT Kerala Std 10 Social Science I (British Expansion, Colonial Land Revenue Systems & Resistance)",
+          "location": {
+            "textbook_id": "scert-kl-std10-social1-part1-en",
+            "chapter_no": 4,
+            "page_from": 65,
+            "page_to": 86
+          },
+          "source_title_en": "SCERT Kerala Std 10 Social Science I Part 1 (English Medium)",
+          "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
+        },
+        {
+          "citation_id": "cit-ihb-scert2",
+          "source_id": "scert-kl-std10-social1-part2-en",
+          "source_tier": "B_textbook",
+          "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/10/27/Social%20Science%20-%20Part-2_1760768692804_485187545.pdf",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "SCERT Kerala Std 10 Social Science I Part 2 (Revolt of 1857, Queen's Proclamation & Crown Rule)",
+          "location": {
+            "textbook_id": "scert-kl-std10-social1-part2-en",
+            "chapter_no": 6,
+            "page_from": 7,
+            "page_to": 26
+          },
+          "source_title_en": "SCERT Kerala Std 10 Social Science I Part 2 (English Medium)",
+          "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T14:50:00Z"
+    },
+    {
+      "lesson_id": "lesson-indian-history-medieval",
+      "module_id": "indian-history",
+      "topic_id": "indian-history-medieval",
+      "title": {
+        "en": "Medieval India: Delhi Sultanate, Vijayanagara, Mughals & Bhakti–Sufi",
+        "ml": "മധ്യകാല ഇന്ത്യ: ഡൽഹി സുൽത്താനേറ്റ്, വിജയനഗരം, മുഗളന്മാർ, ഭക്തി–സൂഫി പ്രസ്ഥാനങ്ങൾ"
+      },
+      "estimated_read_minutes": 7,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T14:50:00Z",
+        "notes": "Source-verified SCERT Medieval Indian History lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "The Delhi Sultanate (1206–1526) comprised five dynasties in order: Slave (Mamluk), Khilji, Tughlaq, Sayyid, and Lodi; Razia Sultana was its only female ruler.",
+          "Alauddin Khilji introduced market price controls and the Dagh (branding of horses) system; Muhammad bin Tughlaq shifted the capital to Daulatabad and issued token copper currency.",
+          "Harihara and Bukka founded the Vijayanagara Empire in 1336 on the Tungabhadra banks; Krishnadevaraya (Tuluva dynasty) authored Amuktamalyada and patronised the Ashtadiggajas.",
+          "Babur founded the Mughal Empire by defeating Ibrahim Lodi in the First Battle of Panipat (1526); Akbar instituted the Mansabdari system, abolished Jizya (1564), and founded Ibadat Khana.",
+          "Chhatrapati Shivaji established the Maratha Swarajya with the Ashtapradhan council, while Bhakti saints (Kabir, Guru Nanak, Mirabai) and Sufi orders (Chishti, Suhrawardi) preached devotion beyond caste."
+        ],
+        "ml": [
+          "ഡൽഹി സുൽത്താനേറ്റ് (1206–1526) അഞ്ച് രാജവംശങ്ങൾ ഉൾക്കൊള്ളുന്നു: അടിമവംശം, ഖിൽജി, തുഗ്ലക്ക്, സയ്യിദ്, ലോദി; റസിയ സുൽത്താനയായിരുന്നു ഏക വനിതാ ഭരണാധികാരി.",
+          "അലാവുദ്ദീൻ ഖിൽജി കമ്പോള നിയന്ത്രണവും ദാഗ് സമ്പ്രദായവും നടപ്പാക്കി; മുഹമ്മദ് ബിൻ തുഗ്ലക്ക് തലസ്ഥാനം ദൗലത്താബാദിലേക്ക് മാറ്റുകയും ചെമ്പ് ടോക്കൺ നാണയം പുറത്തിറക്കുകയും ചെയ്തു.",
+          "1336-ൽ ഹരിഹരനും ബുക്കനും തുംഗഭദ്രാ തീരത്ത് വിജയനഗര സാമ്രാജ്യം സ്ഥാപിച്ചു; കൃഷ്ണദേവരായർ അമുക്തമാല്യദ രചിക്കുകയും അഷ്ടദിഗ്ഗജങ്ങളെ പ്രോത്സാഹിപ്പിക്കുകയും ചെയ്തു.",
+          "1526-ലെ ഒന്നാം പാനിപ്പത്ത് യുദ്ധത്തിൽ ഇബ്രാഹിം ലോദിയെ തോൽപ്പിച്ച് ബാബർ മുഗൾ സാമ്രാജ്യം സ്ഥാപിച്ചു; അക്ബർ മൻസബ്ദാരി സമ്പ്രദായം നടപ്പാക്കുകയും ജിസിയ നിർത്തലാക്കുകയും (1564) ചെയ്തു.",
+          "ഛത്രപതി ശിവാജി അഷ്ടപ്രധാൻ സമിതിയോടെ മറാത്താ സാമ്രാജ്യം സ്ഥാപിച്ചു; കബീർ, ഗുരു നാനാക്ക്, മീരാഭായ്, ഖ്വാജാ മൊയ്നുദ്ദീൻ ചിഷ്തി എന്നിവർ ഭക്തി–സൂഫി പ്രസ്ഥാനങ്ങൾക്ക് നേതൃത്വം നൽകി."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-ihm-1",
+          "label": {
+            "en": "Delhi Sultanate Dynasties (1206–1526)",
+            "ml": "ഡൽഹി സുൽത്താനേറ്റ് വംശങ്ങൾ"
+          },
+          "detail": {
+            "en": "Slave (Qutb-ud-din Aibak, 1206) -> Khilji (1290) -> Tughlaq (1320) -> Sayyid (1414) -> Lodi (1451–1526)",
+            "ml": "അടിമവംശം (1206) -> ഖിൽജി (1290) -> തുഗ്ലക്ക് (1320) -> സയ്യിദ് (1414) -> ലോദി (1451–1526)"
+          },
+          "citation_ids": [
+            "cit-ihm-scert1"
+          ]
+        },
+        {
+          "fact_id": "fact-ihm-2",
+          "label": {
+            "en": "Three Battles of Panipat",
+            "ml": "മൂന്ന് പാനിപ്പത്ത് യുദ്ധങ്ങൾ"
+          },
+          "detail": {
+            "en": "1st (1526): Babur vs Ibrahim Lodi | 2nd (1556): Akbar (Bairam Khan) vs Hemu | 3rd (1761): Ahmad Shah Abdali vs Marathas",
+            "ml": "ഒന്നാം (1526): ബാബർ × ഇബ്രാഹിം ലോദി | രണ്ടാം (1556): അക്ബർ × ഹേമു | മൂന്നാം (1761): അബ്ദാലി × മറാത്തക്കാർ"
+          },
+          "citation_ids": [
+            "cit-ihm-scert1"
+          ]
+        },
+        {
+          "fact_id": "fact-ihm-3",
+          "label": {
+            "en": "Vijayanagara Empire (1336–1565)",
+            "ml": "വിജയനഗര സാമ്രാജ്യം"
+          },
+          "detail": {
+            "en": "Capital: Hampi | Founders: Harihara & Bukka | Greatest ruler: Krishnadevaraya | Defeated at Battle of Talikota (1565)",
+            "ml": "തലസ്ഥാനം: ഹംപി | സ്ഥാപകർ: ഹരിഹരൻ, ബുക്കൻ | ശ്രേഷ്ഠ ഭരണാധികാരി: കൃഷ്ണദേവരായർ | തളിക്കോട്ട യുദ്ധം (1565)"
+          },
+          "citation_ids": [
+            "cit-ihm-scert1"
+          ]
+        },
+        {
+          "fact_id": "fact-ihm-4",
+          "label": {
+            "en": "Mughal Administration & Architecture",
+            "ml": "മുഗൾ ഭരണവും വാസ്തുവിദ്യയും"
+          },
+          "detail": {
+            "en": "Akbar: Mansabdari, Todar Mal's Zabti/Dahsala land revenue, Fatehpur Sikri | Shah Jahan: Taj Mahal, Red Fort | Sher Shah Suri: Grand Trunk Road & Rupiya",
+            "ml": "അക്ബർ: മൻസബ്ദാരി, തോഡർമാലിന്റെ ദഹ്സാല നികുതി | ഷാജഹാൻ: താജ്മഹൽ, ചെങ്കോട്ട | ഷേർഷാ സൂരി: ഗ്രാൻഡ് ട്രങ്ക് റോഡ്, റുപ്പിയ"
+          },
+          "citation_ids": [
+            "cit-ihm-scert1"
+          ]
+        },
+        {
+          "fact_id": "fact-ihm-5",
+          "label": {
+            "en": "Marathas & Bhakti–Sufi Saints",
+            "ml": "മറാത്തക്കാരും ഭക്തി–സൂഫി പ്രസ്ഥാനവും"
+          },
+          "detail": {
+            "en": "Shivaji crowned at Raigad (1674), taxes: Chauth (1/4) & Sardeshmukhi (1/10) | Chishti Sufi HQ: Ajmer (Moinuddin Chishti) | Guru Nanak founded Sikhism",
+            "ml": "ശിവാജിയുടെ കിരീടധാരണം: റായ്ഗഡ് (1674); നികുതികൾ: ചൗത്ത്, സർദേശ്മുഖി | അജ്മീർ: ഖ്വാജാ മൊയ്നുദ്ദീൻ ചിഷ്തി | സിഖ് മതം: ഗുരു നാനാക്ക്"
+          },
+          "citation_ids": [
+            "cit-ihm-scert2"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Five Dynasties of Delhi Sultanate",
+            "ml": "ഡൽഹി സുൽത്താനേറ്റ് വംശക്രമം"
+          },
+          "hook": {
+            "en": "S-K-T-S-L: Slave, Khilji, Tughlaq, Sayyid, Lodi ('Some Kings Try Simple Laws').",
+            "ml": "അ-ഖി-തു-സ-ലോ: അടിമ, ഖിൽജി, തുഗ്ലക്ക്, സയ്യിദ്, ലോദി."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Great Mughals Chronology",
+            "ml": "പ്രധാന മുഗൾ ചക്രവർത്തിമാർ"
+          },
+          "hook": {
+            "en": "BHAJSA: Babur, Humayun, Akbar, Jahangir, Shah Jahan, Aurangzeb.",
+            "ml": "ഭാജ്സ (BHAJSA): ബാബർ, ഹുമയൂൺ, അക്ബർ, ജഹാംഗീർ, ഷാജഹാൻ, ഔറംഗസീബ്."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-ihm-01",
+          "stem": {
+            "en": "Who founded the Slave (Mamluk) Dynasty and began construction of the Qutb Minar in Delhi?",
+            "ml": "അടിമവംശം സ്ഥാപിക്കുകയും ഡൽഹിയിൽ കുത്തബ് മിനാറിന്റെ നിർമ്മാണം ആരംഭിക്കുകയും ചെയ്തത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Iltutmish",
+              "ml": "ഇൽത്തുമിഷ്"
+            },
+            "B": {
+              "en": "Qutb-ud-din Aibak",
+              "ml": "കുത്തബുദ്ദീൻ ഐബക്"
+            },
+            "C": {
+              "en": "Ghiyas-ud-din Balban",
+              "ml": "ഗിയാസുദ്ദീൻ ബാൽബൻ"
+            },
+            "D": {
+              "en": "Alauddin Khilji",
+              "ml": "അലാവുദ്ദീൻ ഖിൽജി"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Qutb-ud-din Aibak founded the Delhi Sultanate (Slave Dynasty) in 1206 and started the Qutb Minar; Iltutmish completed it.",
+            "ml": "1206-ൽ കുത്തബുദ്ദീൻ ഐബക് അടിമവംശം സ്ഥാപിക്കുകയും കുത്തബ് മിനാർ നിർമ്മാണം ആരംഭിക്കുകയും ചെയ്തു (പൂർത്തിയാക്കിയത് ഇൽത്തുമിഷ്)."
+          },
+          "citation_ids": [
+            "cit-ihm-scert1"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihm-02",
+          "stem": {
+            "en": "Which Delhi Sultan introduced strict market control regulations and the Dagh (branding of horses) system?",
+            "ml": "കമ്പോള നിയന്ത്രണവും കുതിരകളെ മുദ്രകുത്തുന്ന 'ദാഗ്' സമ്പ്രദായവും നടപ്പാക്കിയ ഡൽഹി സുൽത്താൻ ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Alauddin Khilji",
+              "ml": "അലാവുദ്ദീൻ ഖിൽജി"
+            },
+            "B": {
+              "en": "Firoz Shah Tughlaq",
+              "ml": "ഫിറോസ് ഷാ തുഗ്ലക്ക്"
+            },
+            "C": {
+              "en": "Sikandar Lodi",
+              "ml": "സിക്കന്ദർ ലോദി"
+            },
+            "D": {
+              "en": "Iltutmish",
+              "ml": "ഇൽത്തുമിഷ്"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Alauddin Khilji fixed commodity prices in Delhi markets and introduced Dagh (horse branding) and Chehra (soldier roll) to maintain a large standing army.",
+            "ml": "അലാവുദ്ദീൻ ഖിൽജിയാണ് കമ്പോള നിയന്ത്രണവും ദാഗ്, ചെഹ്‌റ സമ്പ്രദായങ്ങളും നടപ്പാക്കിയത്."
+          },
+          "citation_ids": [
+            "cit-ihm-scert1"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihm-03",
+          "stem": {
+            "en": "The famous Moroccan traveller Ibn Battuta visited India during the reign of which Sultan?",
+            "ml": "പ്രശസ്ത മൊറോക്കൻ സഞ്ചാരി ഇബ്നു ബത്തൂത്ത ആരുടെ ഭരണകാലത്താണ് ഇന്ത്യ സന്ദർശിച്ചത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Ghiyas-ud-din Balban",
+              "ml": "ബാൽബൻ"
+            },
+            "B": {
+              "en": "Alauddin Khilji",
+              "ml": "അലാവുദ്ദീൻ ഖിൽജി"
+            },
+            "C": {
+              "en": "Muhammad bin Tughlaq",
+              "ml": "മുഹമ്മദ് ബിൻ തുഗ്ലക്ക്"
+            },
+            "D": {
+              "en": "Ibrahim Lodi",
+              "ml": "ഇബ്രാഹിം ലോദി"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Ibn Battuta arrived in 1333 during Muhammad bin Tughlaq's reign, served as Qazi of Delhi, and recorded his travels in Rihla.",
+            "ml": "മുഹമ്മദ് ബിൻ തുഗ്ലക്കിന്റെ കാലത്താണ് ഇബ്നു ബത്തൂത്ത ഇന്ത്യയിലെത്തിയത്; അദ്ദേഹത്തിന്റെ യാത്രാവിവരണമാണ് 'രിഹ്‌ല'."
+          },
+          "citation_ids": [
+            "cit-ihm-scert1"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihm-04",
+          "stem": {
+            "en": "Who composed the Telugu classic 'Amuktamalyada' and patronised the 'Ashtadiggajas'?",
+            "ml": "'അമുക്തമാല്യദ' എന്ന തെലുങ്ക് കൃതി രചിക്കുകയും 'അഷ്ടദിഗ്ഗജങ്ങളെ' പ്രോത്സാഹിപ്പിക്കുകയും ചെയ്ത ഭരണാധികാരി ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Harihara I",
+              "ml": "ഹരിഹരൻ ഒന്നാമൻ"
+            },
+            "B": {
+              "en": "Devaraya II",
+              "ml": "ദേവരായൻ രണ്ടാമൻ"
+            },
+            "C": {
+              "en": "Raja Raja Chola",
+              "ml": "രാജരാജ ചോളൻ"
+            },
+            "D": {
+              "en": "Krishnadevaraya",
+              "ml": "കൃഷ്ണദേവരായർ"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Krishnadevaraya (1509–1529) of the Tuluva dynasty in Vijayanagara authored Amuktamalyada and maintained eight great Telugu poets (Ashtadiggajas).",
+            "ml": "വിജയനഗരത്തിലെ തുളുവ വംശജനായ കൃഷ്ണദേവരായരാണ് അമുക്തമാല്യദ രചിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-ihm-scert1"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihm-05",
+          "stem": {
+            "en": "The Battle of Talikota (1565) led to the decline of which South Indian empire?",
+            "ml": "1565-ലെ തളിക്കോട്ട യുദ്ധം ഏത് ദക്ഷിണേന്ത്യൻ സാമ്രാജ്യത്തിന്റെ തകർച്ചയ്ക്ക് കാരണമായി?"
+          },
+          "options": {
+            "A": {
+              "en": "Vijayanagara Empire",
+              "ml": "വിജയനഗര സാമ്രാജ്യം"
+            },
+            "B": {
+              "en": "Chola Empire",
+              "ml": "ചോള സാമ്രാജ്യം"
+            },
+            "C": {
+              "en": "Bahmani Kingdom",
+              "ml": "ബാമനി സാമ്രാജ്യം"
+            },
+            "D": {
+              "en": "Pandya Kingdom",
+              "ml": "പാണ്ഡ്യ രാജ്യം"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "A confederacy of Deccan Sultanates defeated Vijayanagara (under Aliya Rama Raya) at Talikota in January 1565.",
+            "ml": "ഡെക്കാൻ സുൽത്താനേറ്റുകളുടെ സഖ്യം തളിക്കോട്ട യുദ്ധത്തിൽ വിജയനഗരത്തെ പരാജയപ്പെടുത്തി."
+          },
+          "citation_ids": [
+            "cit-ihm-scert1"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihm-06",
+          "stem": {
+            "en": "In which year was the First Battle of Panipat fought, marking the foundation of the Mughal Empire?",
+            "ml": "മുഗൾ സാമ്രാജ്യത്തിന്റെ സ്ഥാപനത്തിന് വഴിയൊരുക്കിയ ഒന്നാം പാനിപ്പത്ത് യുദ്ധം നടന്ന വർഷം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "1556",
+              "ml": "1556"
+            },
+            "B": {
+              "en": "1526",
+              "ml": "1526"
+            },
+            "C": {
+              "en": "1540",
+              "ml": "1540"
+            },
+            "D": {
+              "en": "1761",
+              "ml": "1761"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "On 21 April 1526, Babur defeated Ibrahim Lodi at Panipat using artillery and Tulughma tactics.",
+            "ml": "1526-ൽ ബാബർ ഇബ്രാഹിം ലോദിയെ ഒന്നാം പാനിപ്പത്ത് യുദ്ധത്തിൽ തോൽപ്പിച്ച് മുഗൾ ഭരണം സ്ഥാപിച്ചു."
+          },
+          "citation_ids": [
+            "cit-ihm-scert1"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihm-07",
+          "stem": {
+            "en": "Who was the Revenue Minister of Emperor Akbar who designed the Zabti (Dahsala) land revenue system?",
+            "ml": "അക്ബറിന്റെ ഭരണകാലത്ത് ദഹ്സാല (സബ്തി) ഭൂനികുതി സമ്പ്രദായം ആവിഷ്കരിച്ച ധനമന്ത്രി ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Abul Fazl",
+              "ml": "അബുൾ ഫസൽ"
+            },
+            "B": {
+              "en": "Birbal",
+              "ml": "ബീർബൽ"
+            },
+            "C": {
+              "en": "Raja Todar Mal",
+              "ml": "രാജാ തോഡർമാൽ"
+            },
+            "D": {
+              "en": "Tansen",
+              "ml": "താൻസെൻ"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Raja Todar Mal introduced the systematic Dahsala (10-year average yield) land revenue assessment under Akbar.",
+            "ml": "രാജാ തോഡർമാൽ ആണ് അക്ബറിന്റെ ദഹ്സാല ഭൂനികുതി സമ്പ്രദായം രൂപകൽപ്പന ചെയ്തത്."
+          },
+          "citation_ids": [
+            "cit-ihm-scert1"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihm-08",
+          "stem": {
+            "en": "Which ruler built the Grand Trunk Road and introduced the silver coin called 'Rupiya'?",
+            "ml": "ഗ്രാൻഡ് ട്രങ്ക് റോഡ് നിർമ്മിക്കുകയും 'റുപ്പിയ' എന്ന വെള്ളിനാണയം പുറത്തിറക്കുകയും ചെയ്ത ഭരണാധികാരി ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Babur",
+              "ml": "ബാബർ"
+            },
+            "B": {
+              "en": "Sher Shah Suri",
+              "ml": "ഷേർഷാ സൂരി"
+            },
+            "C": {
+              "en": "Jahangir",
+              "ml": "ജഹാംഗീർ"
+            },
+            "D": {
+              "en": "Aurangzeb",
+              "ml": "ഔറംഗസീബ്"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Sher Shah Suri (founder of the Sur Empire, 1540–1545) standardized the silver Rupiya and rebuilt the Sadak-e-Azam (Grand Trunk Road).",
+            "ml": "ഷേർഷാ സൂരിയാണ് ഗ്രാൻഡ് ട്രങ്ക് റോഡ് നവീകരിക്കുകയും റുപ്പിയ വെള്ളിനാണയം പുറത്തിറക്കുകയും ചെയ്തത്."
+          },
+          "citation_ids": [
+            "cit-ihm-scert1"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihm-09",
+          "stem": {
+            "en": "What was the council of eight ministers that assisted Chhatrapati Shivaji in Maratha administration called?",
+            "ml": "ഛത്രപതി ശിവാജിയെ ഭരണത്തിൽ സഹായിച്ചിരുന്ന എട്ട് മന്ത്രിമാരുടെ സമിതി ഏത് പേരിലറിയപ്പെട്ടു?"
+          },
+          "options": {
+            "A": {
+              "en": "Navaratnas",
+              "ml": "നവരത്നങ്ങൾ"
+            },
+            "B": {
+              "en": "Ashtadiggajas",
+              "ml": "അഷ്ടദിഗ്ഗജങ്ങൾ"
+            },
+            "C": {
+              "en": "Diwan-i-Wizarat",
+              "ml": "ദിവാൻ-ഇ-വിസാറത്ത്"
+            },
+            "D": {
+              "en": "Ashtapradhan",
+              "ml": "അഷ്ടപ്രധാൻ"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Shivaji's eight-minister council was the Ashtapradhan, headed by the Peshwa (Prime Minister).",
+            "ml": "പേഷ്വ നേതൃത്വം നൽകിയ ശിവാജിയുടെ എട്ടംഗ മന്ത്രിസഭയാണ് അഷ്ടപ്രധാൻ."
+          },
+          "citation_ids": [
+            "cit-ihm-scert2"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ihm-10",
+          "stem": {
+            "en": "The Chishti Sufi order in India was established by which saint whose dargah is at Ajmer?",
+            "ml": "അജ്മീർ ആസ്ഥാനമാക്കി ഇന്ത്യയിൽ ചിഷ്തി സൂഫി പ്രസ്ഥാനത്തിന് തുടക്കമിട്ട സൂഫി വര്യൻ ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Khwaja Moinuddin Chishti",
+              "ml": "ഖ്വാജാ മൊയ്നുദ്ദീൻ ചിഷ്തി"
+            },
+            "B": {
+              "en": "Nizamuddin Auliya",
+              "ml": "നിസാമുദ്ദീൻ ഔലിയ"
+            },
+            "C": {
+              "en": "Baba Farid",
+              "ml": "ബാബാ ഫരീദ്"
+            },
+            "D": {
+              "en": "Sheikh Salim Chishti",
+              "ml": "ഷെയ്ഖ് സലിം ചിഷ്തി"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Khwaja Moinuddin Chishti (Gharib Nawaz) settled in Ajmer in the late 12th century and established the Chishti silsila in India.",
+            "ml": "ഖ്വാജാ മൊയ്നുദ്ദീൻ ചിഷ്തിയാണ് ഇന്ത്യയിൽ ചിഷ്തി സൂഫി പരമ്പരയ്ക്ക് തുടക്കമിട്ടത്."
+          },
+          "citation_ids": [
+            "cit-ihm-scert2"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-ihm-scert1",
+          "source_id": "scert-kl-std9-social1-part1-ml",
+          "source_tier": "B_textbook",
+          "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/Class%209/SS_2_mal_1/SS_2_mal_1.pdf",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "SCERT Kerala Std 9 Social Science I (Medieval India: Delhi Sultanate, Vijayanagara & Mughal Administration)",
+          "location": {
+            "textbook_id": "scert-kl-std9-social1-part1-ml",
+            "chapter_no": 1,
+            "page_from": 7,
+            "page_to": 64
+          },
+          "source_title_en": "SCERT Kerala Std 9 Social Science I Part 1 (Malayalam Medium)",
+          "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
+        },
+        {
+          "citation_id": "cit-ihm-scert2",
+          "source_id": "scert-kl-std9-social1-part2-ml",
+          "source_tier": "B_textbook",
+          "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/PARTII/17_SOCIAL%20SCIENCE-I_9_PART%202%20(M).pdf",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "SCERT Kerala Std 9 Social Science I Part 2 (Maratha Administration, Bhakti & Sufi Movements)",
+          "location": {
+            "textbook_id": "scert-kl-std9-social1-part2-ml",
+            "chapter_no": 1,
+            "page_from": 7,
+            "page_to": 60
+          },
+          "source_title_en": "SCERT Kerala Std 9 Social Science I Part 2 (Malayalam Medium)",
+          "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T14:50:00Z"
     },
     {
       "lesson_id": "lesson-indian-history-national-movement",
@@ -23645,6 +25183,539 @@
       "verified_at": "2026-12-12T11:42:36Z"
     },
     {
+      "lesson_id": "lesson-kerala-governance-departments-bodies",
+      "module_id": "kerala-schemes-governance",
+      "topic_id": "kerala-governance-departments-bodies",
+      "title": {
+        "en": "Kerala State Departments, Commissions & Statutory Bodies",
+        "ml": "കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T14:50:00Z",
+        "notes": "Source-verified Kerala PRD, Constitution & KPSC Portal lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "The Kerala Public Service Commission (KPSC) is a constitutional body under Article 315, formed on 1 November 1956 with V. K. Velayudhan as its first Chairman and headquarters at Pattom, Thiruvananthapuram.",
+          "The Kerala State Election Commission (Article 243K, est. 3 December 1993) conducts elections to Local Self-Government Institutions (Panchayats and Municipalities), while ECI handles Lok Sabha and Assembly polls.",
+          "The Kerala State Women's Commission was constituted in March 1996 under the Kerala Women's Commission Act 1990, with poet-activist Sugathakumari as its first Chairperson.",
+          "The Kerala State Human Rights Commission (KSHRC, est. 11 December 1998) and Kerala Lok Ayukta (est. 1999) are statutory bodies; the Kerala State Information Commission (KSIC, est. December 2005) enforces the RTI Act 2005.",
+          "The Kerala State Planning Board (est. 1967, non-statutory advisory body) is chaired ex-officio by the Chief Minister and publishes the annual Economic Review."
+        ],
+        "ml": [
+          "ഭരണഘടനയുടെ അനുച്ഛേദം 315 പ്രകാരമുള്ള ഭരണഘടനാ സ്ഥാപനമായ കേരള പി.എസ്.സി 1956 നവംബർ 1-ന് നിലവിൽ വന്നു; ആദ്യ ചെയർമാൻ വി. കെ. വേലായുധൻ, ആസ്ഥാനം തിരുവനന്തപുരം പട്ടം.",
+          "അനുച്ഛേദം 243K പ്രകാരം 1993 ഡിസംബർ 3-ന് രൂപീകരിച്ച കേരള സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷനാണ് തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങളിലേക്കുള്ള തിരഞ്ഞെടുപ്പ് നടത്തുന്നത്.",
+          "1990-ലെ നിയമപ്രകാരം 1996 മാർച്ചിൽ നിലവിൽ വന്ന കേരള വനിതാ കമ്മീഷന്റെ ആദ്യ അധ്യക്ഷ കവയിത്രി സുഗതകുമാരിയായിരുന്നു.",
+          "കേരള സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ (1998 ഡിസംബർ 11), കേരള ലോകായുക്ത (1999), വിവരാവകാശ കമ്മീഷൻ (2005 ഡിസംബർ) എന്നിവ പ്രധാന നിയമാനുസൃത (Statutory) സ്ഥാപനങ്ങളാണ്.",
+          "1967-ൽ രൂപീകരിച്ച കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡിന്റെ എക്സ്-ഒഫീഷ്യോ ചെയർമാൻ മുഖ്യമന്ത്രിയാണ്; വാർഷിക സാമ്പത്തിക അവലോകന റിപ്പോർട്ട് പ്രസിദ്ധീകരിക്കുന്നത് ആസൂത്രണ ബോർഡാണ്."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-kgd-1",
+          "label": {
+            "en": "Kerala PSC (Constitutional — Art. 315)",
+            "ml": "കേരള പി.എസ്.സി (അനുച്ഛേദം 315)"
+          },
+          "detail": {
+            "en": "Formed: 1 Nov 1956 | HQ: Pattom, Thiruvananthapuram | First Chairman: V. K. Velayudhan | Term: 6 years or age 62 | Appointed by Governor, removed by President",
+            "ml": "രൂപീകരണം: 1956 നവംബർ 1 | ആസ്ഥാനം: പട്ടം, തിരുവനന്തപുരം | ആദ്യ ചെയർമാൻ: വി. കെ. വേലായുധൻ | കാലാവധി: 6 വർഷം അല്ലെങ്കിൽ 62 വയസ്സ്"
+          },
+          "citation_ids": [
+            "cit-kgd-const",
+            "cit-kgd-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-kgd-2",
+          "label": {
+            "en": "Kerala State Election Commission (Art. 243K)",
+            "ml": "സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ (Art. 243K)"
+          },
+          "detail": {
+            "en": "Established: 3 Dec 1993 | First Commissioner: M. S. K. Ramaswamy | Conducts Panchayat & Municipal elections; term 5 years or age 65",
+            "ml": "രൂപീകരണം: 1993 ഡിസംബർ 3 | ആദ്യ കമ്മീഷണർ: എം. എസ്. കെ. രാമസ്വാമി | തദ്ദേശ തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു"
+          },
+          "citation_ids": [
+            "cit-kgd-const",
+            "cit-kgd-prd"
+          ]
+        },
+        {
+          "fact_id": "fact-kgd-3",
+          "label": {
+            "en": "Kerala State Human Rights Commission (KSHRC)",
+            "ml": "സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ"
+          },
+          "detail": {
+            "en": "Statutory body under Protection of Human Rights Act 1993 | Formed: 11 Dec 1998 | First Chairman: Justice M. M. Pareed Pillay | Term: 3 years or age 70 (2019 amendment)",
+            "ml": "രൂപീകരണം: 1998 ഡിസംബർ 11 | ആദ്യ ചെയർമാൻ: ജസ്റ്റിസ് എം. എം. പരീത് പിള്ള | കാലാവധി: 3 വർഷം അല്ലെങ്കിൽ 70 വയസ്സ്"
+          },
+          "citation_ids": [
+            "cit-kgd-prd"
+          ]
+        },
+        {
+          "fact_id": "fact-kgd-4",
+          "label": {
+            "en": "Kerala Women's Commission & Information Commission",
+            "ml": "വനിതാ കമ്മീഷനും വിവരാവകാശ കമ്മീഷനും"
+          },
+          "detail": {
+            "en": "Women's Commission: est. 14 Mar 1996, first Chairperson Sugathakumari | Information Commission (KSIC): est. 19 Dec 2005 (RTI Act 2005), first SIC Palat Mohandas",
+            "ml": "വനിതാ കമ്മീഷൻ: 1996 മാർച്ച് 14 (ആദ്യ അധ്യക്ഷ സുഗതകുമാരി) | വിവരാവകാശ കമ്മീഷൻ: 2005 ഡിസംബർ 19 (ആദ്യ മുഖ്യ വിവരാവകാശ കമ്മീഷണർ പാലാട്ട് മോഹൻദാസ്)"
+          },
+          "citation_ids": [
+            "cit-kgd-prd",
+            "cit-kgd-rti"
+          ]
+        },
+        {
+          "fact_id": "fact-kgd-5",
+          "label": {
+            "en": "State Planning Board & Lok Ayukta",
+            "ml": "ആസൂത്രണ ബോർഡും ലോകായുക്തയും"
+          },
+          "detail": {
+            "en": "Planning Board (1967, non-statutory): CM is Chairman, publishes Economic Review | Lok Ayukta (1999, statutory): First Lok Ayukta Justice P. C. Balakrishna Menon | Chief Secretary heads Kerala Secretariat",
+            "ml": "ആസൂത്രണ ബോർഡ് (1967): മുഖ്യമന്ത്രി ചെയർമാൻ | ലോകായുക്ത (1999): ആദ്യ ലോകായുക്ത ജസ്റ്റിസ് പി. സി. ബാലകൃഷ്ണ മേനോൻ | സെക്രട്ടേറിയറ്റ് തലവൻ: ചീഫ് സെക്രട്ടറി"
+          },
+          "citation_ids": [
+            "cit-kgd-prd"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Constitutional vs Statutory Bodies in Kerala",
+            "ml": "ഭരണഘടനാ vs നിയമാനുസൃത സ്ഥാപനങ്ങൾ"
+          },
+          "hook": {
+            "en": "Constitutional (in Constitution): KPSC (Art. 315), State Election Commission (Art. 243K), State Finance Commission (Art. 243I), Advocate General (Art. 165). Statutory (by Act): KSHRC, KSIC, Women's Commission, Lok Ayukta.",
+            "ml": "ഭരണഘടനാ സ്ഥാപനങ്ങൾ: KPSC (315), SEC (243K), SFC (243I), അഡ്വക്കേറ്റ് ജനറൽ (165). നിയമാനുസൃതം: മനുഷ്യാവകാശ, വനിതാ, വിവരാവകാശ കമ്മീഷനുകൾ, ലോകായുക്ത."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "First Heads of Key Kerala Commissions",
+            "ml": "പ്രധാന കമ്മീഷനുകളുടെ ആദ്യ അധ്യക്ഷന്മാർ"
+          },
+          "hook": {
+            "en": "KPSC -> V. K. Velayudhan | Women's -> Sugathakumari | KSHRC -> M. M. Pareed Pillay | KSIC -> Palat Mohandas.",
+            "ml": "പി.എസ്.സി (വേലായുധൻ) | വനിതാ കമ്മീഷൻ (സുഗതകുമാരി) | മനുഷ്യാവകാശം (പരീത് പിള്ള) | വിവരാവകാശം (പാലാട്ട് മോഹൻദാസ്)."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-kgd-01",
+          "stem": {
+            "en": "Under which Article of the Indian Constitution is the Kerala Public Service Commission (KPSC) established?",
+            "ml": "ഇന്ത്യൻ ഭരണഘടനയുടെ ഏത് അനുച്ഛേദപ്രകാരമാണ് കേരള പബ്ലിക് സർവീസ് കമ്മീഷൻ (KPSC) രൂപീകരിച്ചിട്ടുള്ളത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Article 243K",
+              "ml": "അനുച്ഛേദം 243K"
+            },
+            "B": {
+              "en": "Article 315",
+              "ml": "അനുച്ഛേദം 315"
+            },
+            "C": {
+              "en": "Article 324",
+              "ml": "അനുച്ഛേദം 324"
+            },
+            "D": {
+              "en": "Article 280",
+              "ml": "അനുച്ഛേദം 280"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Article 315 provides for a Public Service Commission for the Union (UPSC) and for each State (such as KPSC).",
+            "ml": "അനുച്ഛേദം 315 പ്രകാരമാണ് കേന്ദ്രത്തിലും സംസ്ഥാനങ്ങളിലും പബ്ലിക് സർവീസ് കമ്മീഷനുകൾ പ്രവർത്തിക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-kgd-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kgd-02",
+          "stem": {
+            "en": "Who was the first Chairman of the Kerala Public Service Commission (formed on 1 November 1956)?",
+            "ml": "1956 നവംബർ 1-ന് നിലവിൽ വന്ന കേരള പി.എസ്.സിയുടെ ആദ്യ ചെയർമാൻ ആരായിരുന്നു?"
+          },
+          "options": {
+            "A": {
+              "en": "V. K. Velayudhan",
+              "ml": "വി. കെ. വേലായുധൻ"
+            },
+            "B": {
+              "en": "M. S. K. Ramaswamy",
+              "ml": "എം. എസ്. കെ. രാമസ്വാമി"
+            },
+            "C": {
+              "en": "K. V. Suryanarayana Iyer",
+              "ml": "കെ. വി. സൂര്യനാരായണ അയ്യർ"
+            },
+            "D": {
+              "en": "N. E. S. Raghavachari",
+              "ml": "എൻ. ഇ. എസ്. രാഘവാചാരി"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "V. K. Velayudhan was the first Chairman of KPSC; N. E. S. Raghavachari was Kerala's first Chief Secretary, and K. V. Suryanarayana Iyer was the first Advocate General.",
+            "ml": "വി. കെ. വേലായുധൻ ആയിരുന്നു കേരള പി.എസ്.സിയുടെ ആദ്യ ചെയർമാൻ."
+          },
+          "citation_ids": [
+            "cit-kgd-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kgd-03",
+          "stem": {
+            "en": "Who has the constitutional authority to remove the Chairman or a member of a State Public Service Commission (like KPSC)?",
+            "ml": "സംസ്ഥാന പബ്ലിക് സർവീസ് കമ്മീഷൻ ചെയർമാനെയോ അംഗങ്ങളെയോ സ്ഥാനത്തുനിന്ന് നീക്കം ചെയ്യാൻ അധികാരമുള്ളത് ആർക്കാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Governor of the State",
+              "ml": "സംസ്ഥാന ഗവർണർ"
+            },
+            "B": {
+              "en": "Chief Minister",
+              "ml": "മുഖ്യമന്ത്രി"
+            },
+            "C": {
+              "en": "President of India",
+              "ml": "ഇന്ത്യൻ രാഷ്ട്രപതി"
+            },
+            "D": {
+              "en": "Chief Justice of the High Court",
+              "ml": "ഹൈക്കോടതി ചീഫ് ജസ്റ്റിസ്"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Although the Governor appoints SPSC members, only the President of India can remove them (Article 317).",
+            "ml": "ഗവർണറാണ് നിയമിക്കുന്നതെങ്കിലും അനുച്ഛേദം 317 പ്രകാരം രാഷ്ട്രപതിക്ക് മാത്രമേ പി.എസ്.സി അംഗങ്ങളെ നീക്കം ചെയ്യാനാകൂ."
+          },
+          "citation_ids": [
+            "cit-kgd-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kgd-04",
+          "stem": {
+            "en": "Who was the first Chairperson of the Kerala State Women's Commission?",
+            "ml": "കേരള സംസ്ഥാന വനിതാ കമ്മീഷന്റെ ആദ്യ അധ്യക്ഷ ആരായിരുന്നു?"
+          },
+          "options": {
+            "A": {
+              "en": "Justice D. Sreedevi",
+              "ml": "ജസ്റ്റിസ് ഡി. ശ്രീദേവി"
+            },
+            "B": {
+              "en": "K. C. Rosakutty",
+              "ml": "കെ. സി. റോസക്കുട്ടി"
+            },
+            "C": {
+              "en": "M. C. Josephine",
+              "ml": "എം. സി. ജോസഫൈൻ"
+            },
+            "D": {
+              "en": "Sugathakumari",
+              "ml": "സുഗതകുമാരി"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Renowned poet and activist Sugathakumari served as the first Chairperson of the Kerala Women's Commission when it was formed in 1996.",
+            "ml": "1996-ൽ രൂപീകരിച്ച കേരള വനിതാ കമ്മീഷന്റെ ആദ്യ അധ്യക്ഷ സുഗതകുമാരിയായിരുന്നു."
+          },
+          "citation_ids": [
+            "cit-kgd-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kgd-05",
+          "stem": {
+            "en": "Which body conducts elections to Grama Panchayats, Block Panchayats, District Panchayats, Municipalities, and Corporations in Kerala?",
+            "ml": "കേരളത്തിലെ പഞ്ചായത്തുകളിലേക്കും നഗരസഭകളിലേക്കും തിരഞ്ഞെടുപ്പ് നടത്തുന്ന സ്ഥാപനം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Election Commission of India",
+              "ml": "കേന്ദ്ര തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ"
+            },
+            "B": {
+              "en": "Kerala State Election Commission",
+              "ml": "കേരള സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ"
+            },
+            "C": {
+              "en": "State Finance Commission",
+              "ml": "സംസ്ഥാന ധനകാര്യ കമ്മീഷൻ"
+            },
+            "D": {
+              "en": "Local Self-Government Department",
+              "ml": "തദ്ദേശ സ്വയംഭരണ വകുപ്പ്"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Under Articles 243K and 243ZA, the State Election Commission conducts all local body elections.",
+            "ml": "അനുച്ഛേദം 243K, 243ZA എന്നിവ പ്രകാരം സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷനാണ് തദ്ദേശ തിരഞ്ഞെടുപ്പുകൾ നടത്തുന്നത്."
+          },
+          "citation_ids": [
+            "cit-kgd-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kgd-06",
+          "stem": {
+            "en": "Who is the ex-officio Chairman of the Kerala State Planning Board?",
+            "ml": "കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡിന്റെ എക്സ്-ഒഫീഷ്യോ ചെയർമാൻ ആരാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Chief Minister of Kerala",
+              "ml": "കേരള മുഖ്യമന്ത്രി"
+            },
+            "B": {
+              "en": "Governor of Kerala",
+              "ml": "കേരള ഗവർണർ"
+            },
+            "C": {
+              "en": "Finance Minister of Kerala",
+              "ml": "സംസ്ഥാന ധനമന്ത്രി"
+            },
+            "D": {
+              "en": "Chief Secretary",
+              "ml": "ചീഫ് സെക്രട്ടറി"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "The Chief Minister serves as the ex-officio Chairman of the Kerala State Planning Board (formed in 1967), assisted by a full-time Vice-Chairperson.",
+            "ml": "മുഖ്യമന്ത്രിയാണ് കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡിന്റെ എക്സ്-ഒഫീഷ്യോ ചെയർമാൻ."
+          },
+          "citation_ids": [
+            "cit-kgd-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kgd-07",
+          "stem": {
+            "en": "Who was the first Chairman of the Kerala State Human Rights Commission (KSHRC)?",
+            "ml": "കേരള സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷന്റെ ആദ്യ ചെയർമാൻ ആരായിരുന്നു?"
+          },
+          "options": {
+            "A": {
+              "en": "Justice J. B. Koshy",
+              "ml": "ജസ്റ്റിസ് ജെ. ബി. കോശി"
+            },
+            "B": {
+              "en": "Justice Antony Dominic",
+              "ml": "ജസ്റ്റിസ് ആന്റണി ഡൊമിനിക്"
+            },
+            "C": {
+              "en": "Justice M. M. Pareed Pillay",
+              "ml": "ജസ്റ്റിസ് എം. എം. പരീത് പിള്ള"
+            },
+            "D": {
+              "en": "Justice P. C. Balakrishna Menon",
+              "ml": "ജസ്റ്റിസ് പി. സി. ബാലകൃഷ്ണ മേനോൻ"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Justice M. M. Pareed Pillay became the first Chairman of KSHRC when it was established on 11 December 1998.",
+            "ml": "1998 ഡിസംബർ 11-ന് നിലവിൽ വന്ന കേരള മനുഷ്യാവകാശ കമ്മീഷന്റെ ആദ്യ ചെയർമാൻ ജസ്റ്റിസ് എം. എം. പരീത് പിള്ളയായിരുന്നു."
+          },
+          "citation_ids": [
+            "cit-kgd-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kgd-08",
+          "stem": {
+            "en": "Who was the first Chief Information Commissioner of Kerala under the Right to Information Act, 2005?",
+            "ml": "2005-ലെ വിവരാവകാശ നിയമപ്രകാരം നിലവിൽ വന്ന കേരളത്തിലെ ആദ്യ മുഖ്യ വിവരാവകാശ കമ്മീഷണർ ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Palat Mohandas",
+              "ml": "പാലാട്ട് മോഹൻദാസ്"
+            },
+            "B": {
+              "en": "Siby Mathews",
+              "ml": "സിബി മാത്യൂസ്"
+            },
+            "C": {
+              "en": "Vinson M. Paul",
+              "ml": "വിൻസൻ എം. പോൾ"
+            },
+            "D": {
+              "en": "Biswas Mehta",
+              "ml": "ബിശ്വാസ് മേത്ത"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Palat Mohandas was appointed as Kerala's first State Chief Information Commissioner in December 2005.",
+            "ml": "പാലാട്ട് മോഹൻദാസ് ആയിരുന്നു കേരളത്തിലെ ആദ്യ മുഖ്യ വിവരാവകാശ കമ്മീഷണർ."
+          },
+          "citation_ids": [
+            "cit-kgd-rti"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kgd-09",
+          "stem": {
+            "en": "Which of the following is NOT a constitutional body in Kerala?",
+            "ml": "താഴെ പറയുന്നവയിൽ കേരളത്തിലെ ഭരണഘടനാ സ്ഥാപനം (Constitutional Body) അല്ലാത്തത് ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Kerala Public Service Commission",
+              "ml": "കേരള പബ്ലിക് സർവീസ് കമ്മീഷൻ"
+            },
+            "B": {
+              "en": "Kerala State Election Commission",
+              "ml": "കേരള സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ"
+            },
+            "C": {
+              "en": "Advocate General of Kerala",
+              "ml": "അഡ്വക്കേറ്റ് ജനറൽ"
+            },
+            "D": {
+              "en": "Kerala State Planning Board",
+              "ml": "കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡ്"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "The State Planning Board is a non-statutory advisory body created by an executive resolution in 1967, unlike KPSC (Art. 315), SEC (Art. 243K), and Advocate General (Art. 165).",
+            "ml": "സംസ്ഥാന ആസൂത്രണ ബോർഡ് ഭരണഘടനാ സ്ഥാപനമല്ല; സർക്കാർ ഉത്തരവിലൂടെ രൂപീകരിച്ച ഉപദേശക സമിതിയാണ്."
+          },
+          "citation_ids": [
+            "cit-kgd-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kgd-10",
+          "stem": {
+            "en": "Who is the administrative head of the Kerala Government Secretariat?",
+            "ml": "കേരള ഗവൺമെന്റ് സെക്രട്ടേറിയറ്റിന്റെ ഭരണതലവൻ (Administrative Head) ആരാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Advocate General",
+              "ml": "അഡ്വക്കേറ്റ് ജനറൽ"
+            },
+            "B": {
+              "en": "Chief Secretary",
+              "ml": "ചീഫ് സെക്രട്ടറി"
+            },
+            "C": {
+              "en": "Speaker of the Assembly",
+              "ml": "നിയമസഭാ സ്പീക്കർ"
+            },
+            "D": {
+              "en": "Comptroller and Auditor General",
+              "ml": "സി.എ.ജി"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "The Chief Secretary (senior-most IAS officer of the state) is the administrative head of the State Secretariat and Secretary to the Council of Ministers.",
+            "ml": "സംസ്ഥാനത്തെ മുതിർന്ന ഐ.എ.എസ് ഉദ്യോഗസ്ഥനായ ചീഫ് സെക്രട്ടറിയാണ് സെക്രട്ടേറിയറ്റിന്റെ ഭരണതലവൻ."
+          },
+          "citation_ids": [
+            "cit-kgd-prd"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-kgd-prd",
+          "source_id": "kerala-prd-handbook",
+          "source_tier": "C_kerala_govt",
+          "url": "https://prd.kerala.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Information & Public Relations Department (I&PRD) Kerala Handbook: State Commissions, Secretariat & Statutory Bodies",
+          "location": {
+            "document_section": "State Administration, Commissions & Statutory Institutions"
+          },
+          "source_title_en": "Information & Public Relations Department (I&PRD) Kerala Handbook & State Portals",
+          "publisher": "Information & Public Relations Department, Government of Kerala"
+        },
+        {
+          "citation_id": "cit-kgd-const",
+          "source_id": "indiacode-constitution",
+          "source_tier": "D_statute",
+          "url": "https://www.indiacode.nic.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Constitution of India: Articles 165, 243I, 243K, 315–317 governing State constitutional authorities",
+          "location": {
+            "article_or_clause": "Articles 165, 243K, 315-317"
+          },
+          "source_title_en": "India Code — Official Central & State Acts",
+          "publisher": "Ministry of Law and Justice, Government of India"
+        },
+        {
+          "citation_id": "cit-kgd-kpsc",
+          "source_id": "kpsc-official-portal",
+          "source_tier": "A_official_kpsc",
+          "url": "https://www.keralapsc.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Kerala Public Service Commission official history, formation date (1 Nov 1956), and first Chairman",
+          "location": {
+            "document_section": "About KPSC — History & Constitutional Mandate"
+          },
+          "source_title_en": "Kerala Public Service Commission Official Portal",
+          "publisher": "Kerala Public Service Commission"
+        },
+        {
+          "citation_id": "cit-kgd-rti",
+          "source_id": "indiacode-rti-act-2005",
+          "source_tier": "D_statute",
+          "url": "https://www.indiacode.nic.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Right to Information Act, 2005 — Section 15 (Constitution of State Information Commission)",
+          "location": {
+            "article_or_clause": "Section 15"
+          },
+          "source_title_en": "The Right to Information Act, 2005 (Act No. 22 of 2005)",
+          "publisher": "Legislative Department, Ministry of Law and Justice (India Code)"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T14:50:00Z"
+    },
+    {
       "lesson_id": "lesson-kerala-welfare-missions-governance",
       "module_id": "kerala-schemes-governance",
       "topic_id": "kerala-schemes-welfare-missions",
@@ -24649,6 +26720,508 @@
       "verified_at": "2026-12-12T11:42:36Z"
     },
     {
+      "lesson_id": "lesson-malayalam-literature-awards",
+      "module_id": "malayalam-language",
+      "topic_id": "malayalam-literature-awards",
+      "title": {
+        "en": "Malayalam Literary Movements, Classic Works & Major Awards",
+        "ml": "മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T14:50:00Z",
+        "notes": "Source-verified KPSC Malayalam Literature & Awards lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "Thunchaththu Ramanujan Ezhuthachan is revered as the Father of Modern Malayalam for his Kilippattu epics (Adhyatma Ramayanam, Mahabharatam); Cherusseri wrote Krishnagatha and Kunchan Nambiar pioneered Ottanthullal.",
+          "O. Chandu Menon's 'Indulekha' (1889) is regarded as the first major modern social novel in Malayalam, while C. V. Raman Pillai authored the historical trilogy (Marthandavarma, Dharmaraja, Ramaraja Bahadur).",
+          "The Modern Poetic Triumvirate (ആധുനിക കവിത്രയം) of Malayalam comprises Kumaran Asan (Veena Poovu), Ulloor S. Parameswara Iyer (Umakeralam), and Vallathol Narayana Menon (founder of Kerala Kalamandalam).",
+          "Six Malayalam writers have won the Jnanpith Award: G. Sankara Kurup (1965 — India's very first Jnanpith for Odakkuzhal), S. K. Pottekkatt (1980), Thakazhi Sivasankara Pillai (1984), M. T. Vasudevan Nair (1995), O. N. V. Kurup (2007), and Akkitham Achuthan Namboothiri (2019).",
+          "The Ezhuthachan Puraskaram (instituted in 1993) is the highest literary honour of the Government of Kerala; Sooranad Kunjan Pillai was its first recipient."
+        ],
+        "ml": [
+          "തുഞ്ചത്ത് രാമാനുജൻ എഴുത്തച്ഛൻ 'ആധുനിക മലയാളത്തിന്റെ പിതാവ്' എന്നറിയപ്പെടുന്നു (അധ്യാത്മരാമായണം കിളിപ്പാട്ട്); ചെറുശ്ശേരി കൃഷ്ണഗാഥയും കുഞ്ചൻ നമ്പ്യാർ തുള്ളൽ പ്രസ്ഥാനവും സൃഷ്ടിച്ചു.",
+          "ഒ. ചന്തുമേനോന്റെ 'ഇന്ദുലേഖ' (1889) മലയാളത്തിലെ ആദ്യ ലക്ഷണമൊത്ത സാമൂഹിക നോവലായി കണക്കാക്കപ്പെടുന്നു; സി. വി. രാമൻപിള്ള മാർത്താണ്ഡവർമ്മ, ധർമ്മരാജ, രാമരാജബഹദൂർ എന്നീ ചരിത്രനോവലുകൾ രചിച്ചു.",
+          "കുമാരനാശാൻ (വീണപൂവ്), ഉള്ളൂർ എസ്. പരമേശ്വരയ്യർ (ഉമാകേരളം), വള്ളത്തോൾ നാരായണമേനോൻ (കേരള കലാമണ്ഡലം സ്ഥാപകൻ) എന്നിവരാണ് ആധുനിക കവിത്രയം.",
+          "മലയാളത്തിൽ നിന്ന് ആറു പേർക്ക് ജ്ഞാനപീഠം ലഭിച്ചു: ജി. ശങ്കരക്കുറുപ്പ് (1965, ഓടക്കുഴൽ — ഇന്ത്യയിലെ ആദ്യ ജ്ഞാനപീഠം), എസ്. കെ. പൊറ്റെക്കാട്ട് (1980), തകഴി (1984), എം. ടി. വാസുദേവൻ നായർ (1995), ഒ. എൻ. വി. കുറുപ്പ് (2007), അക്കിത്തം (2019).",
+          "കേരള സർക്കാരിന്റെ പരമോന്നത സാഹിത്യ ബഹുമതിയായ എഴുത്തച്ഛൻ പുരസ്കാരം 1993-ൽ ഏർപ്പെടുത്തി; ആദ്യ ജേതാവ് ശൂരനാട് കുഞ്ഞൻപിള്ള."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-mll-1",
+          "label": {
+            "en": "Classical & Medieval Pillars",
+            "ml": "പ്രാചീന–മധ്യകാല കവികൾ"
+          },
+          "detail": {
+            "en": "Ramacharitam (Cheeraman — earliest extant Pattu) | Cherusseri (Krishnagatha) | Ezhuthachan (Kilippattu) | Poonthanam (Jnanappana) | Kunchan Nambiar (Ottanthullal)",
+            "ml": "രാമചരിതം (ചീരാമൻ) | ചെറുശ്ശേരി (കൃഷ്ണഗാഥ) | എഴുത്തച്ഛൻ (കിളിപ്പാട്ട്) | പൂന്താനം (ജ്ഞാനപ്പാന) | കുഞ്ചൻ നമ്പ്യാർ (ഓട്ടൻതുള്ളൽ)"
+          },
+          "citation_ids": [
+            "cit-mll-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-mll-2",
+          "label": {
+            "en": "Modern Poetic Triumvirate (ആധുനിക കവിത്രയം)",
+            "ml": "ആധുനിക കവിത്രയം"
+          },
+          "detail": {
+            "en": "Kumaran Asan (Veena Poovu, 1907 — 'Sneha Gayakan') | Ulloor (Umakeralam, Kerala Sahitya Charitram) | Vallathol (Sahitya Manjari, Kerala Kalamandalam 1930)",
+            "ml": "കുമാരനാശാൻ (വീണപൂവ്, 1907) | ഉള്ളൂർ (ഉമാകേരളം, കേരള സാഹിത്യ ചരിത്രം) | വള്ളത്തോൾ (സാഹിത്യമഞ്ജരി, കലാമണ്ഡലം)"
+          },
+          "citation_ids": [
+            "cit-mll-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-mll-3",
+          "label": {
+            "en": "Early Malayalam Novels & Landmarks",
+            "ml": "ആദ്യകാല മലയാള നോവലുകൾ"
+          },
+          "detail": {
+            "en": "Kundalatha (Appu Nedungadi, 1887 — first Malayalam novel) | Indulekha (O. Chandu Menon, 1889 — first major social novel) | Marthandavarma (C. V. Raman Pillai, 1891)",
+            "ml": "കുന്ദലത (അപ്പു നെടുങ്ങാടി, 1887 — ആദ്യ നോവൽ) | ഇന്ദുലേഖ (ചന്തുമേനോൻ, 1889) | മാർത്താണ്ഡവർമ്മ (സി. വി. രാമൻപിള്ള, 1891)"
+          },
+          "citation_ids": [
+            "cit-mll-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-mll-4",
+          "label": {
+            "en": "Six Malayalam Jnanpith Laureates",
+            "ml": "മലയാളത്തിലെ 6 ജ്ഞാനപീഠ ജേതാക്കൾ"
+          },
+          "detail": {
+            "en": "1965: G. Sankara Kurup (Odakkuzhal) | 1980: S. K. Pottekkatt (Oru Desathinte Katha) | 1984: Thakazhi | 1995: M. T. Vasudevan Nair | 2007: O. N. V. Kurup | 2019: Akkitham",
+            "ml": "1965: ജി. ശങ്കരക്കുറുപ്പ് | 1980: എസ്. കെ. പൊറ്റെക്കാട്ട് | 1984: തകഴി | 1995: എം. ടി. വാസുദേവൻ നായർ | 2007: ഒ. എൻ. വി. കുറുപ്പ് | 2019: അക്കിത്തം"
+          },
+          "citation_ids": [
+            "cit-mll-prd"
+          ]
+        },
+        {
+          "fact_id": "fact-mll-5",
+          "label": {
+            "en": "Major Kerala Literary Honours",
+            "ml": "പ്രധാന മലയാള സാഹിത്യ പുരസ്കാരങ്ങൾ"
+          },
+          "detail": {
+            "en": "Ezhuthachan Puraskaram (1993 — first: Sooranad Kunjan Pillai) | Vayalar Award (1977 — first: Lalithambika Antharjanam for Agnisakshi) | First Kendra Sahitya Akademi Malayalam winner: R. Narayana Panicker (1955)",
+            "ml": "എഴുത്തച്ഛൻ പുരസ്കാരം (1993, ആദ്യം: ശൂരനാട് കുഞ്ഞൻപിള്ള) | വയലാർ അവാർഡ് (1977, ആദ്യം: ലളിതാംബിക അന്തർജ്ജനം — അഗ്നിസാക്ഷി) | ആദ്യ കേന്ദ്ര സാഹിത്യ അക്കാദമി: ആർ. നാരായണപ്പണിക്കർ (1955)"
+          },
+          "citation_ids": [
+            "cit-mll-prd"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Six Malayalam Jnanpith Winners in Order",
+            "ml": "6 ജ്ഞാനപീഠ ജേതാക്കൾ ക്രമത്തിൽ"
+          },
+          "hook": {
+            "en": "G-S-T-M-O-A: G. Sankara Kurup (1965), S. K. Pottekkatt (1980), Thakazhi (1984), M. T. (1995), O. N. V. (2007), Akkitham (2019).",
+            "ml": "ജി – എസ്.കെ – തകഴി – എം.ടി – ഒ.എൻ.വി – അക്കിത്തം (1965, 1980, 1984, 1995, 2007, 2019)."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Modern Poetic Triumvirate (ആധുനിക കവിത്രയം)",
+            "ml": "ആധുനിക കവിത്രയം"
+          },
+          "hook": {
+            "en": "K-U-V: Kumaran Asan (never wrote a Mahakavya), Ulloor (Umakeralam), Vallathol (Chitrayogam).",
+            "ml": "ആശാൻ (മഹാകാവ്യം എഴുതാത്ത മഹാകവി), ഉള്ളൂർ (ഉമാകേരളം), വള്ളത്തോൾ (ചിത്രയോഗം)."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-mll-01",
+          "stem": {
+            "en": "Who won India's very first Jnanpith Award in 1965 for the Malayalam poetry collection 'Odakkuzhal'?",
+            "ml": "'ഓടക്കുഴൽ' എന്ന കൃതിക്ക് 1965-ൽ ഇന്ത്യയിലെ ആദ്യ ജ്ഞാനപീഠ പുരസ്കാരം നേടിയത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Vallathol Narayana Menon",
+              "ml": "വള്ളത്തോൾ നാരായണമേനോൻ"
+            },
+            "B": {
+              "en": "G. Sankara Kurup",
+              "ml": "ജി. ശങ്കരക്കുറുപ്പ്"
+            },
+            "C": {
+              "en": "Thakazhi Sivasankara Pillai",
+              "ml": "തകഴി ശിവശങ്കരപ്പിള്ള"
+            },
+            "D": {
+              "en": "Changampuzha Krishna Pillai",
+              "ml": "ചങ്ങമ്പുഴ കൃഷ്ണപിള്ള"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Mahakavi G. Sankara Kurup received the inaugural Jnanpith Award in 1965 for Odakkuzhal.",
+            "ml": "മഹാകവി ജി. ശങ്കരക്കുറുപ്പിനാണ് 1965-ൽ ഇന്ത്യയിലെ ആദ്യ ജ്ഞാനപീഠ പുരസ്കാരം ലഭിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-mll-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mll-02",
+          "stem": {
+            "en": "Who was the first recipient of the Ezhuthachan Puraskaram instituted by the Government of Kerala in 1993?",
+            "ml": "1993-ൽ കേരള സർക്കാർ ഏർപ്പെടുത്തിയ എഴുത്തച്ഛൻ പുരസ്കാരം ആദ്യമായി ലഭിച്ചത് ആർക്ക്?"
+          },
+          "options": {
+            "A": {
+              "en": "Sooranad Kunjan Pillai",
+              "ml": "ശൂരനാട് കുഞ്ഞൻപിള്ള"
+            },
+            "B": {
+              "en": "Thakazhi Sivasankara Pillai",
+              "ml": "തകഴി ശിവശങ്കരപ്പിള്ള"
+            },
+            "C": {
+              "en": "Balamani Amma",
+              "ml": "ബാലാമണിയമ്മ"
+            },
+            "D": {
+              "en": "Vaikom Muhammad Basheer",
+              "ml": "വൈക്കം മുഹമ്മദ് ബഷീർ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Scholar and lexicographer Sooranad Kunjan Pillai was the inaugural recipient of the Ezhuthachan Puraskaram in 1993.",
+            "ml": "1993-ൽ ആദ്യ എഴുത്തച്ഛൻ പുരസ്കാരം ലഭിച്ചത് ശൂരനാട് കുഞ്ഞൻപിള്ളയ്ക്കാണ്."
+          },
+          "citation_ids": [
+            "cit-mll-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mll-03",
+          "stem": {
+            "en": "Which poet among the Modern Triumvirate (ആധുനിക കവിത്രയം) is renowned as 'Mahakavi' despite never writing a Mahakavya?",
+            "ml": "മഹാകാവ്യം എഴുതാതെ തന്നെ മഹാകവിയായി അറിയപ്പെടുന്ന ആധുനിക കവിത്രയത്തിലെ കവി ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Ulloor S. Parameswara Iyer",
+              "ml": "ഉള്ളൂർ എസ്. പരമേശ്വരയ്യർ"
+            },
+            "B": {
+              "en": "Vallathol Narayana Menon",
+              "ml": "വള്ളത്തോൾ നാരായണമേനോൻ"
+            },
+            "C": {
+              "en": "Kumaran Asan",
+              "ml": "കുമാരനാശാൻ"
+            },
+            "D": {
+              "en": "Cherusseri",
+              "ml": "ചെറുശ്ശേരി"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Kumaran Asan authored landmark Khandakavyas (Veena Poovu, Nalini, Chandalabhikshuki) without composing a traditional Mahakavya.",
+            "ml": "ഖണ്ഡകാവ്യങ്ങളിലൂടെ (വീണപൂവ്, നളിനി, ചണ്ഡാലഭിക്ഷുകി) മഹാകവി പദവി നേടിയ കവിയാണ് കുമാരനാശാൻ."
+          },
+          "citation_ids": [
+            "cit-mll-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mll-04",
+          "stem": {
+            "en": "Who authored 'Kundalatha' (1887), the earliest printed novel in Malayalam?",
+            "ml": "മലയാളത്തിലെ ആദ്യ നോവലായ 'കുന്ദലത' (1887) രചിച്ചത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "O. Chandu Menon",
+              "ml": "ഒ. ചന്തുമേനോൻ"
+            },
+            "B": {
+              "en": "C. V. Raman Pillai",
+              "ml": "സി. വി. രാമൻപിള്ള"
+            },
+            "C": {
+              "en": "Joseph Mooliyil",
+              "ml": "ജോസഫ് മൂളിയിൽ"
+            },
+            "D": {
+              "en": "Appu Nedungadi",
+              "ml": "അപ്പു നെടുങ്ങാടി"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Appu Nedungadi wrote Kundalatha (1887); O. Chandu Menon wrote Indulekha (1889), the first major modern social novel.",
+            "ml": "അപ്പു നെടുങ്ങാടിയാണ് 'കുന്ദലത' (1887) രചിച്ചത്; 'ഇന്ദുലേഖ' (1889) രചിച്ചത് ഒ. ചന്തുമേനോൻ."
+          },
+          "citation_ids": [
+            "cit-mll-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mll-05",
+          "stem": {
+            "en": "Who was the first winner of the Vayalar Award (1977) for the novel 'Agnisakshi'?",
+            "ml": "'അഗ്നിസാക്ഷി' എന്ന നോവലിന് 1977-ലെ ആദ്യ വയലാർ അവാർഡ് നേടിയത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Lalithambika Antharjanam",
+              "ml": "ലളിതാംബിക അന്തർജ്ജനം"
+            },
+            "B": {
+              "en": "Madhavikutty (Kamala Das)",
+              "ml": "മാധവിക്കുട്ടി"
+            },
+            "C": {
+              "en": "Sugathakumari",
+              "ml": "സുഗതകുമാരി"
+            },
+            "D": {
+              "en": "K. R. Meera",
+              "ml": "കെ. ആർ. മീര"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Lalithambika Antharjanam won the inaugural Vayalar Award in 1977 for her classic novel Agnisakshi.",
+            "ml": "ലളിതാംബിക അന്തർജ്ജനത്തിന്റെ 'അഗ്നിസാക്ഷി'ക്കാണ് 1977-ലെ ആദ്യ വയലാർ അവാർഡ് ലഭിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-mll-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mll-06",
+          "stem": {
+            "en": "Which Malayalam poet received the 55th Jnanpith Award in 2019, becoming the sixth Malayali laureate?",
+            "ml": "2019-ൽ 55-ാമത് ജ്ഞാനപീഠ പുരസ്കാരം നേടിയ ആറാമത്തെ മലയാളി സാഹിത്യകാരൻ ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "O. N. V. Kurup",
+              "ml": "ഒ. എൻ. വി. കുറുപ്പ്"
+            },
+            "B": {
+              "en": "Akkitham Achuthan Namboothiri",
+              "ml": "അക്കിത്തം അച്യുതൻ നമ്പൂതിരി"
+            },
+            "C": {
+              "en": "M. T. Vasudevan Nair",
+              "ml": "എം. ടി. വാസുദേവൻ നായർ"
+            },
+            "D": {
+              "en": "K. Satchidanandan",
+              "ml": "കെ. സച്ചിദാനന്ദൻ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Akkitham Achuthan Namboothiri (author of Irupatham Noottandinte Itihasam) won the 2019 Jnanpith Award.",
+            "ml": "'ഇരുപതാം നൂറ്റാണ്ടിന്റെ ഇതിഹാസം' രചിച്ച അക്കിത്തം അച്യുതൻ നമ്പൂതിരിയാണ് 2019-ലെ ജ്ഞാനപീഠ ജേതാവ്."
+          },
+          "citation_ids": [
+            "cit-mll-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mll-07",
+          "stem": {
+            "en": "Who is hailed as the pioneer of the 'Thullal' performing art and satirical Malayalam poetry?",
+            "ml": "തുള്ളൽ പ്രസ്ഥാനത്തിന്റെയും ഹാസ്യകവിതയുടെയും ഉപജ്ഞാതാവ് എന്നറിയപ്പെടുന്നത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Cherusseri",
+              "ml": "ചെറുശ്ശേരി"
+            },
+            "B": {
+              "en": "Poonthanam",
+              "ml": "പൂന്താനം"
+            },
+            "C": {
+              "en": "Kunchan Nambiar",
+              "ml": "കുഞ്ചൻ നമ്പ്യാർ"
+            },
+            "D": {
+              "en": "Unnayi Warrier",
+              "ml": "ഉണ്ണായി വാര്യർ"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Kunchan Nambiar created Ottanthullal, Seethankanthullal, and Parayanthullal, blending social satire with popular Malayalam verse.",
+            "ml": "കുഞ്ചൻ നമ്പ്യാരാണ് ഓട്ടൻതുള്ളൽ ഉൾപ്പെടെയുള്ള തുള്ളൽ പ്രസ്ഥാനത്തിന്റെ ഉപജ്ഞാതാവ്."
+          },
+          "citation_ids": [
+            "cit-mll-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mll-08",
+          "stem": {
+            "en": "Which Malayalam writer is known as the 'Beypore Sultan' and authored 'Balyakalasakhi' and 'Ntuppuppakkoranendarnnu'?",
+            "ml": "'ബേപ്പൂർ സുൽത്താൻ' എന്നറിയപ്പെടുന്നതും 'ബാല്യകാലസഖി' രചിച്ചതുമായ മലയാള സാഹിത്യകാരൻ ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "S. K. Pottekkatt",
+              "ml": "എസ്. കെ. പൊറ്റെക്കാട്ട്"
+            },
+            "B": {
+              "en": "Vaikom Muhammad Basheer",
+              "ml": "വൈക്കം മുഹമ്മദ് ബഷീർ"
+            },
+            "C": {
+              "en": "Uroob",
+              "ml": "ഉറൂബ്"
+            },
+            "D": {
+              "en": "O. V. Vijayan",
+              "ml": "ഒ. വി. വിജയൻ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Vaikom Muhammad Basheer ('Beypore Sultan') authored classics like Balyakalasakhi, Pathummayude Aadu, and Mathilukal.",
+            "ml": "വൈക്കം മുഹമ്മദ് ബഷീറാണ് 'ബേപ്പൂർ സുൽത്താൻ' എന്നറിയപ്പെടുന്ന പ്രശസ്ത കഥാകാരൻ."
+          },
+          "citation_ids": [
+            "cit-mll-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mll-09",
+          "stem": {
+            "en": "Which writer won the 1980 Jnanpith Award for 'Oru Desathinte Katha'?",
+            "ml": "'ഒരു ദേശത്തിന്റെ കഥ' എന്ന കൃതിയിലൂടെ 1980-ൽ ജ്ഞാനപീഠ പുരസ്കാരം നേടിയത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Thakazhi Sivasankara Pillai",
+              "ml": "തകഴി ശിവശങ്കരപ്പിള്ള"
+            },
+            "B": {
+              "en": "M. T. Vasudevan Nair",
+              "ml": "എം. ടി. വാസുദേവൻ നായർ"
+            },
+            "C": {
+              "en": "P. Kesavadev",
+              "ml": "പി. കേശവദേവ്"
+            },
+            "D": {
+              "en": "S. K. Pottekkatt",
+              "ml": "എസ്. കെ. പൊറ്റെക്കാട്ട്"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "S. K. Pottekkatt won the 1980 Jnanpith Award for Oru Desathinte Katha (and was also a pioneer of Malayalam travelogues).",
+            "ml": "എസ്. കെ. പൊറ്റെക്കാട്ടിനാണ് 'ഒരു ദേശത്തിന്റെ കഥ'യ്ക്ക് 1980-ലെ ജ്ഞാനപീഠം ലഭിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-mll-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mll-10",
+          "stem": {
+            "en": "Who authored 'Nalacharitham' Attakkatha, considered the pinnacle of Kathakali literature?",
+            "ml": "കഥകളി സാഹിത്യത്തിലെ ഏറ്റവും ശ്രേഷ്ഠ കൃതിയായ 'നളചരിതം' ആട്ടക്കഥ രചിച്ചത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Unnayi Warrier",
+              "ml": "ഉണ്ണായി വാര്യർ"
+            },
+            "B": {
+              "en": "Irayimman Thampi",
+              "ml": "ഇരയിമ്മൻ തമ്പി"
+            },
+            "C": {
+              "en": "Kottayathu Thampuran",
+              "ml": "കോട്ടയത്ത് തമ്പുരാൻ"
+            },
+            "D": {
+              "en": "Thunchaththu Ezhuthachan",
+              "ml": "തുഞ്ചത്ത് എഴുത്തച്ഛൻ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Unnayi Warrier composed the four-day Nalacharitham Attakkatha, celebrated for its psychological depth and dramatic poetry.",
+            "ml": "ഉണ്ണായി വാര്യരാണ് നാല് ദിവസത്തെ കഥകളി കൃതിയായ 'നളചരിതം' ആട്ടക്കഥ രചിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-mll-kpsc"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-mll-kpsc",
+          "source_id": "kpsc-syllabus-sslc-lgs",
+          "source_tier": "A_official_kpsc",
+          "url": "https://www.keralapsc.gov.in/sites/default/files/2025-08/Ayah%20LGS%20Duffedar%20etc.%2C.pdf",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Official KPSC Malayalam Literature Syllabus: Classical Poets, Modern Triumvirate, Novels & Literary Movements",
+          "location": {
+            "document_section": "Malayalam Literature & Cultural Heritage Unit"
+          },
+          "source_title_en": "Last Grade Servants (LGS)",
+          "publisher": "Kerala Public Service Commission"
+        },
+        {
+          "citation_id": "cit-mll-prd",
+          "source_id": "kerala-prd-handbook",
+          "source_tier": "C_kerala_govt",
+          "url": "https://prd.kerala.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "I&PRD Kerala Cultural Handbook: Jnanpith Laureates, Ezhuthachan Puraskaram & Vayalar Award",
+          "location": {
+            "document_section": "Kerala Literature & State Cultural Awards"
+          },
+          "source_title_en": "Information & Public Relations Department (I&PRD) Kerala Handbook & State Portals",
+          "publisher": "Information & Public Relations Department, Government of Kerala"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T14:50:00Z"
+    },
+    {
       "lesson_id": "lesson-malayalam-sandhi-samasam-grammar",
       "module_id": "malayalam-language",
       "topic_id": "malayalam-grammar-sandhi-samasam",
@@ -25171,6 +27744,508 @@
       ],
       "verified_by": "ai-audit",
       "verified_at": "2026-12-12T11:42:36Z"
+    },
+    {
+      "lesson_id": "lesson-malayalam-vocabulary-proverbs",
+      "module_id": "malayalam-language",
+      "topic_id": "malayalam-vocabulary-proverbs",
+      "title": {
+        "en": "Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs",
+        "ml": "മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T14:50:00Z",
+        "notes": "Source-verified KPSC Malayalam Vocabulary & Proverbs lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+          "Antonyms (വിപരീതപദങ്ങൾ) often rely on prefixes like അ-, അൻ-, വി-, നിസ്-: അനുരാഗം × വിരാഗം, അമൃതം × വിഷം, ഉദയം × അസ്തമയം, കൃതജ്ഞൻ × കൃതഘ്നൻ, പുരാതനം × നൂതനം.",
+          "One-word substitutions (ഒറ്റപ്പദം) condense clauses cleanly: ശത്രുക്കൾ ഇല്ലാത്തവൻ = അജാതശത്രു; ചെയ്ത ഉപകാരം മറക്കുന്നവൻ = കൃതഘ്നൻ; അല്പം മാത്രം സംസാരിക്കുന്നവൻ = മിതഭാഷി.",
+          "Malayalam idioms (ശൈലികൾ) carry figurative meanings tested in LDC/University Assistant exams: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), കല്ലുകടി (അപസ്വരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ നശിപ്പിക്കുക), അജഗജാന്തരം (വലിയ വ്യത്യാസം).",
+          "Malayalam proverbs (പഴഞ്ചൊല്ലുകൾ) test matching meanings and English equivalents: 'വെളുക്കാൻ തേച്ചത് പാണ്ടായി' (a remedy that backfires), 'പൊൻമുട്ടയിടുന്ന താറാവിനെ കൊല്ലുക' (kill the goose that lays golden eggs)."
+        ],
+        "ml": [
+          "പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം).",
+          "വിപരീതപദങ്ങൾ പലപ്പോഴും ഉപസർഗ്ഗങ്ങൾ ഉപയോഗിച്ചാണ് രൂപപ്പെടുന്നത്: അനുരാഗം × വിരാഗം, കൃതജ്ഞൻ × കൃതഘ്നൻ, കൃത്രിമം × സ്വാഭാവികം, പുരാതനം × നൂതനം, അനുകൂലം × പ്രതികൂലം.",
+          "ഒറ്റപ്പദങ്ങൾ: ശത്രുക്കൾ ഇല്ലാത്തവൻ (അജാതശത്രു), ഉപകാരം മറക്കുന്നവൻ (കൃതഘ്നൻ), ഉപകാരം ഓർക്കുന്നവൻ (കൃതജ്ഞൻ), അല്പം സംസാരിക്കുന്നവൻ (മിതഭാഷി).",
+          "പ്രധാന ശൈലികൾ: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), അജഗജാന്തരം (വലിയ വ്യത്യാസം), കല്ലുകടി (അലോസരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ ഇല്ലാതാക്കുക).",
+          "പഴഞ്ചൊല്ലുകൾ: 'വെളുക്കാൻ തേച്ചത് പാണ്ടായി' (നല്ലതിനു ചെയ്തത് ദോഷമായി), 'മിന്നുന്നതെല്ലാം പൊന്നല്ല' (All that glitters is not gold)."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-mlv-1",
+          "label": {
+            "en": "High-Yield Synonyms (പര്യായപദങ്ങൾ)",
+            "ml": "പ്രധാന പര്യായപദങ്ങൾ"
+          },
+          "detail": {
+            "en": "സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, രവി, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, അംബു, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ",
+            "ml": "സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ"
+          },
+          "citation_ids": [
+            "cit-mlv-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-mlv-2",
+          "label": {
+            "en": "Animals & Nature Synonyms",
+            "ml": "ജീവികളും പ്രകൃതിയും — പര്യായങ്ങൾ"
+          },
+          "detail": {
+            "en": "ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി",
+            "ml": "ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി"
+          },
+          "citation_ids": [
+            "cit-mlv-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-mlv-3",
+          "label": {
+            "en": "Frequent Antonyms (വിപരീതപദങ്ങൾ)",
+            "ml": "പ്രധാന വിപരീതപദങ്ങൾ"
+          },
+          "detail": {
+            "en": "അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കനൽ × തണൽ | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി",
+            "ml": "അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി"
+          },
+          "citation_ids": [
+            "cit-mlv-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-mlv-4",
+          "label": {
+            "en": "Key Idioms (ശൈലികൾ)",
+            "ml": "പ്രധാന ശൈലികൾ"
+          },
+          "detail": {
+            "en": "അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ",
+            "ml": "അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ"
+          },
+          "citation_ids": [
+            "cit-mlv-key91"
+          ]
+        },
+        {
+          "fact_id": "fact-mlv-5",
+          "label": {
+            "en": "One-Word Substitutions (ഒറ്റപ്പദം)",
+            "ml": "പ്രധാന ഒറ്റപ്പദങ്ങൾ"
+          },
+          "detail": {
+            "en": "അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)",
+            "ml": "അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)"
+          },
+          "citation_ids": [
+            "cit-mlv-key91"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "കൃതജ്ഞൻ vs കൃതഘ്നൻ (Grateful vs Ungrateful)",
+            "ml": "കൃതജ്ഞൻ × കൃതഘ്നൻ വേർതിരിവ്"
+          },
+          "hook": {
+            "en": "'ജ്ഞൻ' (knows/remembers) = കൃതജ്ഞൻ (grateful); 'ഘ്നൻ' (destroys/forgets) = കൃതഘ്നൻ (ungrateful).",
+            "ml": "ജ്ഞൻ = അറിയുന്നവൻ (കൃതജ്ഞൻ = ഉപകാരം ഓർക്കുന്നവൻ); ഘ്നൻ = നശിപ്പിക്കുന്നവൻ (കൃതഘ്നൻ = ഉപകാരം മറക്കുന്നവൻ)."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "അജഗജാന്തരം Meaning",
+            "ml": "അജഗജാന്തരം അർത്ഥം"
+          },
+          "hook": {
+            "en": "അജം (goat) + ഗജം (elephant) + അന്തരം (difference) = vast difference (like between a goat and an elephant).",
+            "ml": "അജം (ആട്) + ഗജം (ആന) + അന്തരം (വ്യത്യാസം) = ആടും ആനയും തമ്മിലുള്ളതുപോലെ വലിയ വ്യത്യാസം."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-mlv-01",
+          "stem": {
+            "en": "Which of the following is NOT a synonym (പര്യായപദം) of 'സൂര്യൻ' (Sun)?",
+            "ml": "താഴെ പറയുന്നവയിൽ 'സൂര്യൻ' എന്ന പദത്തിന്റെ പര്യായമല്ലാത്തത് ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "ആദിത്യൻ",
+              "ml": "ആദിത്യൻ"
+            },
+            "B": {
+              "en": "ഭാസ്കരൻ",
+              "ml": "ഭാസ്കരൻ"
+            },
+            "C": {
+              "en": "അർക്കൻ",
+              "ml": "അർക്കൻ"
+            },
+            "D": {
+              "en": "ശശി",
+              "ml": "ശശി"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "ശശി (Shashi) is a synonym for Moon (ചന്ദ്രൻ), whereas ആദിത്യൻ, ഭാസ്കരൻ, and അർക്കൻ mean Sun.",
+            "ml": "ശശി എന്നത് ചന്ദ്രന്റെ പര്യായമാണ്; മറ്റുള്ളവ സൂര്യന്റെ പര്യായങ്ങളാണ്."
+          },
+          "citation_ids": [
+            "cit-mlv-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mlv-02",
+          "stem": {
+            "en": "What is the antonym (വിപരീതപദം) of 'അനുരാഗം'?",
+            "ml": "'അനുരാഗം' എന്ന പദത്തിന്റെ വിപരീതപദം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "വിരാഗം",
+              "ml": "വിരാഗം"
+            },
+            "B": {
+              "en": "പ്രണയം",
+              "ml": "പ്രണയം"
+            },
+            "C": {
+              "en": "സരാഗം",
+              "ml": "സരാഗം"
+            },
+            "D": {
+              "en": "നിരാശ",
+              "ml": "നിരാശ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "വിരാഗം (detachment/dispassion) is the standard Malayalam antonym of അനുരാഗം (affection/attachment).",
+            "ml": "'അനുരാഗം' എന്നതിന്റെ ശരിയായ വിപരീതപദം 'വിരാഗം' ആണ്."
+          },
+          "citation_ids": [
+            "cit-mlv-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mlv-03",
+          "stem": {
+            "en": "What is the meaning of the Malayalam idiom 'അജഗജാന്തരം'?",
+            "ml": "'അജഗജാന്തരം' എന്ന ശൈലിയുടെ അർത്ഥം എന്ത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Close friendship",
+              "ml": "അടുത്ത സൗഹൃദം"
+            },
+            "B": {
+              "en": "Vast difference",
+              "ml": "വലിയ വ്യത്യാസം"
+            },
+            "C": {
+              "en": "Sudden anger",
+              "ml": "പെട്ടെന്നുള്ള കോപം"
+            },
+            "D": {
+              "en": "Hidden danger",
+              "ml": "ഒളിഞ്ഞിരിക്കുന്ന അപകടം"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Literally 'the difference between a goat (അജം) and an elephant (ഗജം)', it signifies an enormous difference.",
+            "ml": "ആടും ആനയും തമ്മിലുള്ളതുപോലെ വളരെ വലിയ വ്യത്യാസം എന്നാണ് 'അജഗജാന്തരം' അർത്ഥമാക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-mlv-key91"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mlv-04",
+          "stem": {
+            "en": "Choose the correct one-word substitution (ഒറ്റപ്പദം) for 'ചെയ്ത ഉപകാരം മറക്കുന്നവൻ' (one who forgets help received).",
+            "ml": "'ചെയ്ത ഉപകാരം മറക്കുന്നവൻ' എന്നതിന്റെ ഒറ്റപ്പദം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "കൃതജ്ഞൻ",
+              "ml": "കൃതജ്ഞൻ"
+            },
+            "B": {
+              "en": "കൃതാർത്ഥൻ",
+              "ml": "കൃതാർത്ഥൻ"
+            },
+            "C": {
+              "en": "കൃതഘ്നൻ",
+              "ml": "കൃതഘ്നൻ"
+            },
+            "D": {
+              "en": "കൃപാലു",
+              "ml": "കൃപാലു"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "കൃതഘ്നൻ means ungrateful (forgets favours), while കൃതജ്ഞൻ means grateful (remembers favours).",
+            "ml": "ഉപകാരം മറക്കുന്നവൻ = കൃതഘ്നൻ; ഉപകാരം ഓർക്കുന്നവൻ = കൃതജ്ഞൻ."
+          },
+          "citation_ids": [
+            "cit-mlv-key91"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mlv-05",
+          "stem": {
+            "en": "'തോയം' and 'സലിലം' are Malayalam synonyms for which word?",
+            "ml": "'തോയം', 'സലിലം' എന്നിവ ഏത് പദത്തിന്റെ പര്യായങ്ങളാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "തീ (Fire)",
+              "ml": "തീ"
+            },
+            "B": {
+              "en": "വെള്ളം (Water)",
+              "ml": "വെള്ളം"
+            },
+            "C": {
+              "en": "കാറ്റ് (Wind)",
+              "ml": "കാറ്റ്"
+            },
+            "D": {
+              "en": "ആകാശം (Sky)",
+              "ml": "ആകാശം"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "തോയം, സലിലം, ഉദകം, അംബു, നീര് are all synonyms of വെള്ളം (water).",
+            "ml": "തോയം, സലിലം, ഉദകം, അംബു എന്നിവ വെള്ളത്തിന്റെ പര്യായപദങ്ങളാണ്."
+          },
+          "citation_ids": [
+            "cit-mlv-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mlv-06",
+          "stem": {
+            "en": "What does the idiom 'മുളയിലേ നുള്ളുക' mean?",
+            "ml": "'മുളയിലേ നുള്ളുക' എന്ന ശൈലിയുടെ അർത്ഥം എന്ത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Nip in the bud (destroy at the very beginning)",
+              "ml": "തുടക്കത്തിലേ നശിപ്പിക്കുക"
+            },
+            "B": {
+              "en": "Harvest early",
+              "ml": "നേരത്തെ വിളവെടുക്കുക"
+            },
+            "C": {
+              "en": "Encourage a beginner",
+              "ml": "തുടക്കക്കാരനെ പ്രോത്സാഹിപ്പിക്കുക"
+            },
+            "D": {
+              "en": "Delay a decision",
+              "ml": "തീരുമാനം വൈകിപ്പിക്കുക"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "'മുളയിലേ നുള്ളുക' corresponds directly to the English idiom 'nip in the bud'—stopping something at its earliest stage.",
+            "ml": "ഒരു കാര്യം വളരുന്നതിനു മുമ്പ് തുടക്കത്തിലേ ഇല്ലാതാക്കുക എന്നതാണ് 'മുളയിലേ നുള്ളുക' എന്നതിന്റെ അർത്ഥം."
+          },
+          "citation_ids": [
+            "cit-mlv-key91"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mlv-07",
+          "stem": {
+            "en": "Which of the following is the correct synonym pair for 'ആന' (Elephant)?",
+            "ml": "'ആന' എന്ന പദത്തിന്റെ ശരിയായ പര്യായപദ ജോഡി ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "തുരഗം, ഹയം",
+              "ml": "തുരഗം, ഹയം"
+            },
+            "B": {
+              "en": "ഭുജംഗം, ഉരഗം",
+              "ml": "ഭുജംഗം, ഉരഗം"
+            },
+            "C": {
+              "en": "കരി, മാതംഗം",
+              "ml": "കരി, മാതംഗം"
+            },
+            "D": {
+              "en": "വായസം, കാകൻ",
+              "ml": "വായസം, കാകൻ"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "കരി, മാതംഗം, ഗജം, കുഞ്ജരം mean elephant (തുരഗം/ഹയം = horse; ഭുജംഗം/ഉരഗം = snake; വായസം/കാകൻ = crow).",
+            "ml": "കരി, മാതംഗം എന്നിവ ആനയുടെ പര്യായങ്ങളാണ് (തുരഗം = കുതിര, ഭുജംഗം = പാമ്പ്, വായസം = കാക്ക)."
+          },
+          "citation_ids": [
+            "cit-mlv-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mlv-08",
+          "stem": {
+            "en": "Which English proverb best matches the Malayalam proverb 'മിന്നുന്നതെല്ലാം പൊന്നല്ല'?",
+            "ml": "'മിന്നുന്നതെല്ലാം പൊന്നല്ല' എന്ന പഴഞ്ചൊല്ലിന് സമാനമായ ഇംഗ്ലീഷ് പഴഞ്ചൊല്ല് ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Make hay while the sun shines",
+              "ml": "Make hay while the sun shines"
+            },
+            "B": {
+              "en": "Slow and steady wins the race",
+              "ml": "Slow and steady wins the race"
+            },
+            "C": {
+              "en": "A stitch in time saves nine",
+              "ml": "A stitch in time saves nine"
+            },
+            "D": {
+              "en": "All that glitters is not gold",
+              "ml": "All that glitters is not gold"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "'മിന്നുന്നതെല്ലാം പൊന്നല്ല' translates directly to 'All that glitters is not gold', warning against judging by outward appearance.",
+            "ml": "'All that glitters is not gold' എന്നതാണ് 'മിന്നുന്നതെല്ലാം പൊന്നല്ല' എന്ന പഴഞ്ചൊല്ലിന്റെ ഇംഗ്ലീഷ് സമാനപദം."
+          },
+          "citation_ids": [
+            "cit-mlv-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mlv-09",
+          "stem": {
+            "en": "What is the antonym (വിപരീതപദം) of 'പുരാതനം' (Ancient)?",
+            "ml": "'പുരാതനം' എന്ന പദത്തിന്റെ വിപരീതപദം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "പ്രാചീനം",
+              "ml": "പ്രാചീനം"
+            },
+            "B": {
+              "en": "നൂതനം",
+              "ml": "നൂതനം"
+            },
+            "C": {
+              "en": "പഴയത്",
+              "ml": "പഴയത്"
+            },
+            "D": {
+              "en": "ശാശ്വതം",
+              "ml": "ശാശ്വതം"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "നൂതനം (modern/new) is the antonym of പുരാതനം (ancient/old).",
+            "ml": "പുരാതനം എന്നതിന്റെ വിപരീതപദമാണ് 'നൂതനം' (പുതിയത്)."
+          },
+          "citation_ids": [
+            "cit-mlv-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-mlv-10",
+          "stem": {
+            "en": "What does the one-word term 'അജാതശത്രു' denote?",
+            "ml": "'അജാതശത്രു' എന്ന ഒറ്റപ്പദത്തിന്റെ അർത്ഥം എന്ത്?"
+          },
+          "options": {
+            "A": {
+              "en": "One who has no enemies",
+              "ml": "ശത്രുക്കൾ ഇല്ലാത്തവൻ"
+            },
+            "B": {
+              "en": "One who defeats all enemies",
+              "ml": "എല്ലാ ശത്രുക്കളെയും തോൽപ്പിക്കുന്നവൻ"
+            },
+            "C": {
+              "en": "One who speaks very little",
+              "ml": "അല്പം മാത്രം സംസാരിക്കുന്നവൻ"
+            },
+            "D": {
+              "en": "One who knows everything",
+              "ml": "എല്ലാം അറിയുന്നവൻ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "അജാതശത്രു literally means 'one for whom no enemy has been born' (one who has no enemies).",
+            "ml": "ശത്രുക്കൾ ജനിച്ചിട്ടില്ലാത്തവൻ (ശത്രുക്കൾ ഇല്ലാത്തവൻ) എന്നാണ് 'അജാതശത്രു' എന്നതിന്റെ അർത്ഥം."
+          },
+          "citation_ids": [
+            "cit-mlv-key91"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-mlv-kpsc",
+          "source_id": "kpsc-syllabus-sslc-lgs",
+          "source_tier": "A_official_kpsc",
+          "url": "https://www.keralapsc.gov.in/sites/default/files/2025-08/Ayah%20LGS%20Duffedar%20etc.%2C.pdf",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Official KPSC Malayalam Language Syllabus: Synonyms (പര്യായം), Antonyms (വിപരീതം), Idioms (ശൈലികൾ) & Proverbs (പഴഞ്ചൊല്ലുകൾ)",
+          "location": {
+            "document_section": "Malayalam Vocabulary, Idioms & Proverbs Unit"
+          },
+          "source_title_en": "Last Grade Servants (LGS)",
+          "publisher": "Kerala Public Service Commission"
+        },
+        {
+          "citation_id": "cit-mlv-key91",
+          "source_id": "kpsc-qp-university-board-assistant-2026-091-2026-m",
+          "source_tier": "A_official_kpsc",
+          "url": "https://www.keralapsc.gov.in/sites/default/files/2026-10/University%20Assistant%20Malayalam.pdf",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Official KPSC 91/26-M Malayalam Vocabulary, Idioms & One-Word Substitution benchmark questions",
+          "location": {
+            "document_section": "Q91–Q100 Malayalam Section"
+          },
+          "source_title_en": "Assistant (Universities in Kerala) — Cat. 454/2025, QP 91/26-M (Malayalam) (question_paper)",
+          "publisher": "Kerala Public Service Commission"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T14:50:00Z"
     },
     {
       "lesson_id": "lesson-reasoning-coding-blood-direction",

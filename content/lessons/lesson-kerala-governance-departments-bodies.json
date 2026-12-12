@@ -1,0 +1,351 @@
+{
+  "lesson_id": "lesson-kerala-governance-departments-bodies",
+  "module_id": "kerala-schemes-governance",
+  "topic_id": "kerala-governance-departments-bodies",
+  "title": {
+    "en": "Kerala State Departments, Commissions & Statutory Bodies",
+    "ml": "കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-12",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-12T14:50:00Z",
+    "notes": "Source-verified Kerala PRD, Constitution & KPSC Portal lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "The Kerala Public Service Commission (KPSC) is a constitutional body under Article 315, formed on 1 November 1956 with V. K. Velayudhan as its first Chairman and headquarters at Pattom, Thiruvananthapuram.",
+      "The Kerala State Election Commission (Article 243K, est. 3 December 1993) conducts elections to Local Self-Government Institutions (Panchayats and Municipalities), while ECI handles Lok Sabha and Assembly polls.",
+      "The Kerala State Women's Commission was constituted in March 1996 under the Kerala Women's Commission Act 1990, with poet-activist Sugathakumari as its first Chairperson.",
+      "The Kerala State Human Rights Commission (KSHRC, est. 11 December 1998) and Kerala Lok Ayukta (est. 1999) are statutory bodies; the Kerala State Information Commission (KSIC, est. December 2005) enforces the RTI Act 2005.",
+      "The Kerala State Planning Board (est. 1967, non-statutory advisory body) is chaired ex-officio by the Chief Minister and publishes the annual Economic Review."
+    ],
+    "ml": [
+      "ഭരണഘടനയുടെ അനുച്ഛേദം 315 പ്രകാരമുള്ള ഭരണഘടനാ സ്ഥാപനമായ കേരള പി.എസ്.സി 1956 നവംബർ 1-ന് നിലവിൽ വന്നു; ആദ്യ ചെയർമാൻ വി. കെ. വേലായുധൻ, ആസ്ഥാനം തിരുവനന്തപുരം പട്ടം.",
+      "അനുച്ഛേദം 243K പ്രകാരം 1993 ഡിസംബർ 3-ന് രൂപീകരിച്ച കേരള സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷനാണ് തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങളിലേക്കുള്ള തിരഞ്ഞെടുപ്പ് നടത്തുന്നത്.",
+      "1990-ലെ നിയമപ്രകാരം 1996 മാർച്ചിൽ നിലവിൽ വന്ന കേരള വനിതാ കമ്മീഷന്റെ ആദ്യ അധ്യക്ഷ കവയിത്രി സുഗതകുമാരിയായിരുന്നു.",
+      "കേരള സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ (1998 ഡിസംബർ 11), കേരള ലോകായുക്ത (1999), വിവരാവകാശ കമ്മീഷൻ (2005 ഡിസംബർ) എന്നിവ പ്രധാന നിയമാനുസൃത (Statutory) സ്ഥാപനങ്ങളാണ്.",
+      "1967-ൽ രൂപീകരിച്ച കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡിന്റെ എക്സ്-ഒഫീഷ്യോ ചെയർമാൻ മുഖ്യമന്ത്രിയാണ്; വാർഷിക സാമ്പത്തിക അവലോകന റിപ്പോർട്ട് പ്രസിദ്ധീകരിക്കുന്നത് ആസൂത്രണ ബോർഡാണ്."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-kgd-1",
+      "label": { "en": "Kerala PSC (Constitutional — Art. 315)", "ml": "കേരള പി.എസ്.സി (അനുച്ഛേദം 315)" },
+      "detail": {
+        "en": "Formed: 1 Nov 1956 | HQ: Pattom, Thiruvananthapuram | First Chairman: V. K. Velayudhan | Term: 6 years or age 62 | Appointed by Governor, removed by President",
+        "ml": "രൂപീകരണം: 1956 നവംബർ 1 | ആസ്ഥാനം: പട്ടം, തിരുവനന്തപുരം | ആദ്യ ചെയർമാൻ: വി. കെ. വേലായുധൻ | കാലാവധി: 6 വർഷം അല്ലെങ്കിൽ 62 വയസ്സ്"
+      },
+      "citation_ids": ["cit-kgd-const", "cit-kgd-kpsc"]
+    },
+    {
+      "fact_id": "fact-kgd-2",
+      "label": { "en": "Kerala State Election Commission (Art. 243K)", "ml": "സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ (Art. 243K)" },
+      "detail": {
+        "en": "Established: 3 Dec 1993 | First Commissioner: M. S. K. Ramaswamy | Conducts Panchayat & Municipal elections; term 5 years or age 65",
+        "ml": "രൂപീകരണം: 1993 ഡിസംബർ 3 | ആദ്യ കമ്മീഷണർ: എം. എസ്. കെ. രാമസ്വാമി | തദ്ദേശ തിരഞ്ഞെടുപ്പുകൾ നിയന്ത്രിക്കുന്നു"
+      },
+      "citation_ids": ["cit-kgd-const", "cit-kgd-prd"]
+    },
+    {
+      "fact_id": "fact-kgd-3",
+      "label": { "en": "Kerala State Human Rights Commission (KSHRC)", "ml": "സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ" },
+      "detail": {
+        "en": "Statutory body under Protection of Human Rights Act 1993 | Formed: 11 Dec 1998 | First Chairman: Justice M. M. Pareed Pillay | Term: 3 years or age 70 (2019 amendment)",
+        "ml": "രൂപീകരണം: 1998 ഡിസംബർ 11 | ആദ്യ ചെയർമാൻ: ജസ്റ്റിസ് എം. എം. പരീത് പിള്ള | കാലാവധി: 3 വർഷം അല്ലെങ്കിൽ 70 വയസ്സ്"
+      },
+      "citation_ids": ["cit-kgd-prd"]
+    },
+    {
+      "fact_id": "fact-kgd-4",
+      "label": { "en": "Kerala Women's Commission & Information Commission", "ml": "വനിതാ കമ്മീഷനും വിവരാവകാശ കമ്മീഷനും" },
+      "detail": {
+        "en": "Women's Commission: est. 14 Mar 1996, first Chairperson Sugathakumari | Information Commission (KSIC): est. 19 Dec 2005 (RTI Act 2005), first SIC Palat Mohandas",
+        "ml": "വനിതാ കമ്മീഷൻ: 1996 മാർച്ച് 14 (ആദ്യ അധ്യക്ഷ സുഗതകുമാരി) | വിവരാവകാശ കമ്മീഷൻ: 2005 ഡിസംബർ 19 (ആദ്യ മുഖ്യ വിവരാവകാശ കമ്മീഷണർ പാലാട്ട് മോഹൻദാസ്)"
+      },
+      "citation_ids": ["cit-kgd-prd", "cit-kgd-rti"]
+    },
+    {
+      "fact_id": "fact-kgd-5",
+      "label": { "en": "State Planning Board & Lok Ayukta", "ml": "ആസൂത്രണ ബോർഡും ലോകായുക്തയും" },
+      "detail": {
+        "en": "Planning Board (1967, non-statutory): CM is Chairman, publishes Economic Review | Lok Ayukta (1999, statutory): First Lok Ayukta Justice P. C. Balakrishna Menon | Chief Secretary heads Kerala Secretariat",
+        "ml": "ആസൂത്രണ ബോർഡ് (1967): മുഖ്യമന്ത്രി ചെയർമാൻ | ലോകായുക്ത (1999): ആദ്യ ലോകായുക്ത ജസ്റ്റിസ് പി. സി. ബാലകൃഷ്ണ മേനോൻ | സെക്രട്ടേറിയറ്റ് തലവൻ: ചീഫ് സെക്രട്ടറി"
+      },
+      "citation_ids": ["cit-kgd-prd"]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": { "en": "Constitutional vs Statutory Bodies in Kerala", "ml": "ഭരണഘടനാ vs നിയമാനുസൃത സ്ഥാപനങ്ങൾ" },
+      "hook": {
+        "en": "Constitutional (in Constitution): KPSC (Art. 315), State Election Commission (Art. 243K), State Finance Commission (Art. 243I), Advocate General (Art. 165). Statutory (by Act): KSHRC, KSIC, Women's Commission, Lok Ayukta.",
+        "ml": "ഭരണഘടനാ സ്ഥാപനങ്ങൾ: KPSC (315), SEC (243K), SFC (243I), അഡ്വക്കേറ്റ് ജനറൽ (165). നിയമാനുസൃതം: മനുഷ്യാവകാശ, വനിതാ, വിവരാവകാശ കമ്മീഷനുകൾ, ലോകായുക്ത."
+      }
+    },
+    {
+      "target_concept": { "en": "First Heads of Key Kerala Commissions", "ml": "പ്രധാന കമ്മീഷനുകളുടെ ആദ്യ അധ്യക്ഷന്മാർ" },
+      "hook": {
+        "en": "KPSC -> V. K. Velayudhan | Women's -> Sugathakumari | KSHRC -> M. M. Pareed Pillay | KSIC -> Palat Mohandas.",
+        "ml": "പി.എസ്.സി (വേലായുധൻ) | വനിതാ കമ്മീഷൻ (സുഗതകുമാരി) | മനുഷ്യാവകാശം (പരീത് പിള്ള) | വിവരാവകാശം (പാലാട്ട് മോഹൻദാസ്)."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-kgd-01",
+      "stem": {
+        "en": "Under which Article of the Indian Constitution is the Kerala Public Service Commission (KPSC) established?",
+        "ml": "ഇന്ത്യൻ ഭരണഘടനയുടെ ഏത് അനുച്ഛേദപ്രകാരമാണ് കേരള പബ്ലിക് സർവീസ് കമ്മീഷൻ (KPSC) രൂപീകരിച്ചിട്ടുള്ളത്?"
+      },
+      "options": {
+        "A": { "en": "Article 243K", "ml": "അനുച്ഛേദം 243K" },
+        "B": { "en": "Article 315", "ml": "അനുച്ഛേദം 315" },
+        "C": { "en": "Article 324", "ml": "അനുച്ഛേദം 324" },
+        "D": { "en": "Article 280", "ml": "അനുച്ഛേദം 280" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Article 315 provides for a Public Service Commission for the Union (UPSC) and for each State (such as KPSC).",
+        "ml": "അനുച്ഛേദം 315 പ്രകാരമാണ് കേന്ദ്രത്തിലും സംസ്ഥാനങ്ങളിലും പബ്ലിക് സർവീസ് കമ്മീഷനുകൾ പ്രവർത്തിക്കുന്നത്."
+      },
+      "citation_ids": ["cit-kgd-const"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-kgd-02",
+      "stem": {
+        "en": "Who was the first Chairman of the Kerala Public Service Commission (formed on 1 November 1956)?",
+        "ml": "1956 നവംബർ 1-ന് നിലവിൽ വന്ന കേരള പി.എസ്.സിയുടെ ആദ്യ ചെയർമാൻ ആരായിരുന്നു?"
+      },
+      "options": {
+        "A": { "en": "V. K. Velayudhan", "ml": "വി. കെ. വേലായുധൻ" },
+        "B": { "en": "M. S. K. Ramaswamy", "ml": "എം. എസ്. കെ. രാമസ്വാമി" },
+        "C": { "en": "K. V. Suryanarayana Iyer", "ml": "കെ. വി. സൂര്യനാരായണ അയ്യർ" },
+        "D": { "en": "N. E. S. Raghavachari", "ml": "എൻ. ഇ. എസ്. രാഘവാചാരി" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "V. K. Velayudhan was the first Chairman of KPSC; N. E. S. Raghavachari was Kerala's first Chief Secretary, and K. V. Suryanarayana Iyer was the first Advocate General.",
+        "ml": "വി. കെ. വേലായുധൻ ആയിരുന്നു കേരള പി.എസ്.സിയുടെ ആദ്യ ചെയർമാൻ."
+      },
+      "citation_ids": ["cit-kgd-kpsc"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-kgd-03",
+      "stem": {
+        "en": "Who has the constitutional authority to remove the Chairman or a member of a State Public Service Commission (like KPSC)?",
+        "ml": "സംസ്ഥാന പബ്ലിക് സർവീസ് കമ്മീഷൻ ചെയർമാനെയോ അംഗങ്ങളെയോ സ്ഥാനത്തുനിന്ന് നീക്കം ചെയ്യാൻ അധികാരമുള്ളത് ആർക്കാണ്?"
+      },
+      "options": {
+        "A": { "en": "Governor of the State", "ml": "സംസ്ഥാന ഗവർണർ" },
+        "B": { "en": "Chief Minister", "ml": "മുഖ്യമന്ത്രി" },
+        "C": { "en": "President of India", "ml": "ഇന്ത്യൻ രാഷ്ട്രപതി" },
+        "D": { "en": "Chief Justice of the High Court", "ml": "ഹൈക്കോടതി ചീഫ് ജസ്റ്റിസ്" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Although the Governor appoints SPSC members, only the President of India can remove them (Article 317).",
+        "ml": "ഗവർണറാണ് നിയമിക്കുന്നതെങ്കിലും അനുച്ഛേദം 317 പ്രകാരം രാഷ്ട്രപതിക്ക് മാത്രമേ പി.എസ്.സി അംഗങ്ങളെ നീക്കം ചെയ്യാനാകൂ."
+      },
+      "citation_ids": ["cit-kgd-const"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-kgd-04",
+      "stem": {
+        "en": "Who was the first Chairperson of the Kerala State Women's Commission?",
+        "ml": "കേരള സംസ്ഥാന വനിതാ കമ്മീഷന്റെ ആദ്യ അധ്യക്ഷ ആരായിരുന്നു?"
+      },
+      "options": {
+        "A": { "en": "Justice D. Sreedevi", "ml": "ജസ്റ്റിസ് ഡി. ശ്രീദേവി" },
+        "B": { "en": "K. C. Rosakutty", "ml": "കെ. സി. റോസക്കുട്ടി" },
+        "C": { "en": "M. C. Josephine", "ml": "എം. സി. ജോസഫൈൻ" },
+        "D": { "en": "Sugathakumari", "ml": "സുഗതകുമാരി" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Renowned poet and activist Sugathakumari served as the first Chairperson of the Kerala Women's Commission when it was formed in 1996.",
+        "ml": "1996-ൽ രൂപീകരിച്ച കേരള വനിതാ കമ്മീഷന്റെ ആദ്യ അധ്യക്ഷ സുഗതകുമാരിയായിരുന്നു."
+      },
+      "citation_ids": ["cit-kgd-prd"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-kgd-05",
+      "stem": {
+        "en": "Which body conducts elections to Grama Panchayats, Block Panchayats, District Panchayats, Municipalities, and Corporations in Kerala?",
+        "ml": "കേരളത്തിലെ പഞ്ചായത്തുകളിലേക്കും നഗരസഭകളിലേക്കും തിരഞ്ഞെടുപ്പ് നടത്തുന്ന സ്ഥാപനം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Election Commission of India", "ml": "കേന്ദ്ര തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ" },
+        "B": { "en": "Kerala State Election Commission", "ml": "കേരള സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ" },
+        "C": { "en": "State Finance Commission", "ml": "സംസ്ഥാന ധനകാര്യ കമ്മീഷൻ" },
+        "D": { "en": "Local Self-Government Department", "ml": "തദ്ദേശ സ്വയംഭരണ വകുപ്പ്" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Articles 243K and 243ZA, the State Election Commission conducts all local body elections.",
+        "ml": "അനുച്ഛേദം 243K, 243ZA എന്നിവ പ്രകാരം സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷനാണ് തദ്ദേശ തിരഞ്ഞെടുപ്പുകൾ നടത്തുന്നത്."
+      },
+      "citation_ids": ["cit-kgd-const"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-kgd-06",
+      "stem": {
+        "en": "Who is the ex-officio Chairman of the Kerala State Planning Board?",
+        "ml": "കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡിന്റെ എക്സ്-ഒഫീഷ്യോ ചെയർമാൻ ആരാണ്?"
+      },
+      "options": {
+        "A": { "en": "Chief Minister of Kerala", "ml": "കേരള മുഖ്യമന്ത്രി" },
+        "B": { "en": "Governor of Kerala", "ml": "കേരള ഗവർണർ" },
+        "C": { "en": "Finance Minister of Kerala", "ml": "സംസ്ഥാന ധനമന്ത്രി" },
+        "D": { "en": "Chief Secretary", "ml": "ചീഫ് സെക്രട്ടറി" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "The Chief Minister serves as the ex-officio Chairman of the Kerala State Planning Board (formed in 1967), assisted by a full-time Vice-Chairperson.",
+        "ml": "മുഖ്യമന്ത്രിയാണ് കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡിന്റെ എക്സ്-ഒഫീഷ്യോ ചെയർമാൻ."
+      },
+      "citation_ids": ["cit-kgd-prd"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-kgd-07",
+      "stem": {
+        "en": "Who was the first Chairman of the Kerala State Human Rights Commission (KSHRC)?",
+        "ml": "കേരള സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷന്റെ ആദ്യ ചെയർമാൻ ആരായിരുന്നു?"
+      },
+      "options": {
+        "A": { "en": "Justice J. B. Koshy", "ml": "ജസ്റ്റിസ് ജെ. ബി. കോശി" },
+        "B": { "en": "Justice Antony Dominic", "ml": "ജസ്റ്റിസ് ആന്റണി ഡൊമിനിക്" },
+        "C": { "en": "Justice M. M. Pareed Pillay", "ml": "ജസ്റ്റിസ് എം. എം. പരീത് പിള്ള" },
+        "D": { "en": "Justice P. C. Balakrishna Menon", "ml": "ജസ്റ്റിസ് പി. സി. ബാലകൃഷ്ണ മേനോൻ" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Justice M. M. Pareed Pillay became the first Chairman of KSHRC when it was established on 11 December 1998.",
+        "ml": "1998 ഡിസംബർ 11-ന് നിലവിൽ വന്ന കേരള മനുഷ്യാവകാശ കമ്മീഷന്റെ ആദ്യ ചെയർമാൻ ജസ്റ്റിസ് എം. എം. പരീത് പിള്ളയായിരുന്നു."
+      },
+      "citation_ids": ["cit-kgd-prd"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-kgd-08",
+      "stem": {
+        "en": "Who was the first Chief Information Commissioner of Kerala under the Right to Information Act, 2005?",
+        "ml": "2005-ലെ വിവരാവകാശ നിയമപ്രകാരം നിലവിൽ വന്ന കേരളത്തിലെ ആദ്യ മുഖ്യ വിവരാവകാശ കമ്മീഷണർ ആര്?"
+      },
+      "options": {
+        "A": { "en": "Palat Mohandas", "ml": "പാലാട്ട് മോഹൻദാസ്" },
+        "B": { "en": "Siby Mathews", "ml": "സിബി മാത്യൂസ്" },
+        "C": { "en": "Vinson M. Paul", "ml": "വിൻസൻ എം. പോൾ" },
+        "D": { "en": "Biswas Mehta", "ml": "ബിശ്വാസ് മേത്ത" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Palat Mohandas was appointed as Kerala's first State Chief Information Commissioner in December 2005.",
+        "ml": "പാലാട്ട് മോഹൻദാസ് ആയിരുന്നു കേരളത്തിലെ ആദ്യ മുഖ്യ വിവരാവകാശ കമ്മീഷണർ."
+      },
+      "citation_ids": ["cit-kgd-rti"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-kgd-09",
+      "stem": {
+        "en": "Which of the following is NOT a constitutional body in Kerala?",
+        "ml": "താഴെ പറയുന്നവയിൽ കേരളത്തിലെ ഭരണഘടനാ സ്ഥാപനം (Constitutional Body) അല്ലാത്തത് ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Kerala Public Service Commission", "ml": "കേരള പബ്ലിക് സർവീസ് കമ്മീഷൻ" },
+        "B": { "en": "Kerala State Election Commission", "ml": "കേരള സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ" },
+        "C": { "en": "Advocate General of Kerala", "ml": "അഡ്വക്കേറ്റ് ജനറൽ" },
+        "D": { "en": "Kerala State Planning Board", "ml": "കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡ്" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "The State Planning Board is a non-statutory advisory body created by an executive resolution in 1967, unlike KPSC (Art. 315), SEC (Art. 243K), and Advocate General (Art. 165).",
+        "ml": "സംസ്ഥാന ആസൂത്രണ ബോർഡ് ഭരണഘടനാ സ്ഥാപനമല്ല; സർക്കാർ ഉത്തരവിലൂടെ രൂപീകരിച്ച ഉപദേശക സമിതിയാണ്."
+      },
+      "citation_ids": ["cit-kgd-prd"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-kgd-10",
+      "stem": {
+        "en": "Who is the administrative head of the Kerala Government Secretariat?",
+        "ml": "കേരള ഗവൺമെന്റ് സെക്രട്ടേറിയറ്റിന്റെ ഭരണതലവൻ (Administrative Head) ആരാണ്?"
+      },
+      "options": {
+        "A": { "en": "Advocate General", "ml": "അഡ്വക്കേറ്റ് ജനറൽ" },
+        "B": { "en": "Chief Secretary", "ml": "ചീഫ് സെക്രട്ടറി" },
+        "C": { "en": "Speaker of the Assembly", "ml": "നിയമസഭാ സ്പീക്കർ" },
+        "D": { "en": "Comptroller and Auditor General", "ml": "സി.എ.ജി" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Chief Secretary (senior-most IAS officer of the state) is the administrative head of the State Secretariat and Secretary to the Council of Ministers.",
+        "ml": "സംസ്ഥാനത്തെ മുതിർന്ന ഐ.എ.എസ് ഉദ്യോഗസ്ഥനായ ചീഫ് സെക്രട്ടറിയാണ് സെക്രട്ടേറിയറ്റിന്റെ ഭരണതലവൻ."
+      },
+      "citation_ids": ["cit-kgd-prd"],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-kgd-prd",
+      "source_id": "kerala-prd-handbook",
+      "source_tier": "C_kerala_govt",
+      "url": "https://prd.kerala.gov.in/",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "Information & Public Relations Department (I&PRD) Kerala Handbook: State Commissions, Secretariat & Statutory Bodies",
+      "location": {
+        "document_section": "State Administration, Commissions & Statutory Institutions"
+      }
+    },
+    {
+      "citation_id": "cit-kgd-const",
+      "source_id": "indiacode-constitution",
+      "source_tier": "D_statute",
+      "url": "https://www.indiacode.nic.in/",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "Constitution of India: Articles 165, 243I, 243K, 315–317 governing State constitutional authorities",
+      "location": {
+        "article_or_clause": "Articles 165, 243K, 315-317"
+      }
+    },
+    {
+      "citation_id": "cit-kgd-kpsc",
+      "source_id": "kpsc-official-portal",
+      "source_tier": "A_official_kpsc",
+      "url": "https://www.keralapsc.gov.in/",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "Kerala Public Service Commission official history, formation date (1 Nov 1956), and first Chairman",
+      "location": {
+        "document_section": "About KPSC — History & Constitutional Mandate"
+      }
+    },
+    {
+      "citation_id": "cit-kgd-rti",
+      "source_id": "indiacode-rti-act-2005",
+      "source_tier": "D_statute",
+      "url": "https://www.indiacode.nic.in/",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "Right to Information Act, 2005 — Section 15 (Constitution of State Information Commission)",
+      "location": {
+        "article_or_clause": "Section 15"
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T14:50:00Z"
+}

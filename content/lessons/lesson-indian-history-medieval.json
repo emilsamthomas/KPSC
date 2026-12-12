@@ -1,0 +1,333 @@
+{
+  "lesson_id": "lesson-indian-history-medieval",
+  "module_id": "indian-history",
+  "topic_id": "indian-history-medieval",
+  "title": {
+    "en": "Medieval India: Delhi Sultanate, Vijayanagara, Mughals & Bhakti–Sufi",
+    "ml": "മധ്യകാല ഇന്ത്യ: ഡൽഹി സുൽത്താനേറ്റ്, വിജയനഗരം, മുഗളന്മാർ, ഭക്തി–സൂഫി പ്രസ്ഥാനങ്ങൾ"
+  },
+  "estimated_read_minutes": 7,
+  "workflow_state": "published",
+  "last_verified": "2026-12-12",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-12T14:50:00Z",
+    "notes": "Source-verified SCERT Medieval Indian History lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "The Delhi Sultanate (1206–1526) comprised five dynasties in order: Slave (Mamluk), Khilji, Tughlaq, Sayyid, and Lodi; Razia Sultana was its only female ruler.",
+      "Alauddin Khilji introduced market price controls and the Dagh (branding of horses) system; Muhammad bin Tughlaq shifted the capital to Daulatabad and issued token copper currency.",
+      "Harihara and Bukka founded the Vijayanagara Empire in 1336 on the Tungabhadra banks; Krishnadevaraya (Tuluva dynasty) authored Amuktamalyada and patronised the Ashtadiggajas.",
+      "Babur founded the Mughal Empire by defeating Ibrahim Lodi in the First Battle of Panipat (1526); Akbar instituted the Mansabdari system, abolished Jizya (1564), and founded Ibadat Khana.",
+      "Chhatrapati Shivaji established the Maratha Swarajya with the Ashtapradhan council, while Bhakti saints (Kabir, Guru Nanak, Mirabai) and Sufi orders (Chishti, Suhrawardi) preached devotion beyond caste."
+    ],
+    "ml": [
+      "ഡൽഹി സുൽത്താനേറ്റ് (1206–1526) അഞ്ച് രാജവംശങ്ങൾ ഉൾക്കൊള്ളുന്നു: അടിമവംശം, ഖിൽജി, തുഗ്ലക്ക്, സയ്യിദ്, ലോദി; റസിയ സുൽത്താനയായിരുന്നു ഏക വനിതാ ഭരണാധികാരി.",
+      "അലാവുദ്ദീൻ ഖിൽജി കമ്പോള നിയന്ത്രണവും ദാഗ് സമ്പ്രദായവും നടപ്പാക്കി; മുഹമ്മദ് ബിൻ തുഗ്ലക്ക് തലസ്ഥാനം ദൗലത്താബാദിലേക്ക് മാറ്റുകയും ചെമ്പ് ടോക്കൺ നാണയം പുറത്തിറക്കുകയും ചെയ്തു.",
+      "1336-ൽ ഹരിഹരനും ബുക്കനും തുംഗഭദ്രാ തീരത്ത് വിജയനഗര സാമ്രാജ്യം സ്ഥാപിച്ചു; കൃഷ്ണദേവരായർ അമുക്തമാല്യദ രചിക്കുകയും അഷ്ടദിഗ്ഗജങ്ങളെ പ്രോത്സാഹിപ്പിക്കുകയും ചെയ്തു.",
+      "1526-ലെ ഒന്നാം പാനിപ്പത്ത് യുദ്ധത്തിൽ ഇബ്രാഹിം ലോദിയെ തോൽപ്പിച്ച് ബാബർ മുഗൾ സാമ്രാജ്യം സ്ഥാപിച്ചു; അക്ബർ മൻസബ്ദാരി സമ്പ്രദായം നടപ്പാക്കുകയും ജിസിയ നിർത്തലാക്കുകയും (1564) ചെയ്തു.",
+      "ഛത്രപതി ശിവാജി അഷ്ടപ്രധാൻ സമിതിയോടെ മറാത്താ സാമ്രാജ്യം സ്ഥാപിച്ചു; കബീർ, ഗുരു നാനാക്ക്, മീരാഭായ്, ഖ്വാജാ മൊയ്നുദ്ദീൻ ചിഷ്തി എന്നിവർ ഭക്തി–സൂഫി പ്രസ്ഥാനങ്ങൾക്ക് നേതൃത്വം നൽകി."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-ihm-1",
+      "label": { "en": "Delhi Sultanate Dynasties (1206–1526)", "ml": "ഡൽഹി സുൽത്താനേറ്റ് വംശങ്ങൾ" },
+      "detail": {
+        "en": "Slave (Qutb-ud-din Aibak, 1206) -> Khilji (1290) -> Tughlaq (1320) -> Sayyid (1414) -> Lodi (1451–1526)",
+        "ml": "അടിമവംശം (1206) -> ഖിൽജി (1290) -> തുഗ്ലക്ക് (1320) -> സയ്യിദ് (1414) -> ലോദി (1451–1526)"
+      },
+      "citation_ids": ["cit-ihm-scert1"]
+    },
+    {
+      "fact_id": "fact-ihm-2",
+      "label": { "en": "Three Battles of Panipat", "ml": "മൂന്ന് പാനിപ്പത്ത് യുദ്ധങ്ങൾ" },
+      "detail": {
+        "en": "1st (1526): Babur vs Ibrahim Lodi | 2nd (1556): Akbar (Bairam Khan) vs Hemu | 3rd (1761): Ahmad Shah Abdali vs Marathas",
+        "ml": "ഒന്നാം (1526): ബാബർ × ഇബ്രാഹിം ലോദി | രണ്ടാം (1556): അക്ബർ × ഹേമു | മൂന്നാം (1761): അബ്ദാലി × മറാത്തക്കാർ"
+      },
+      "citation_ids": ["cit-ihm-scert1"]
+    },
+    {
+      "fact_id": "fact-ihm-3",
+      "label": { "en": "Vijayanagara Empire (1336–1565)", "ml": "വിജയനഗര സാമ്രാജ്യം" },
+      "detail": {
+        "en": "Capital: Hampi | Founders: Harihara & Bukka | Greatest ruler: Krishnadevaraya | Defeated at Battle of Talikota (1565)",
+        "ml": "തലസ്ഥാനം: ഹംപി | സ്ഥാപകർ: ഹരിഹരൻ, ബുക്കൻ | ശ്രേഷ്ഠ ഭരണാധികാരി: കൃഷ്ണദേവരായർ | തളിക്കോട്ട യുദ്ധം (1565)"
+      },
+      "citation_ids": ["cit-ihm-scert1"]
+    },
+    {
+      "fact_id": "fact-ihm-4",
+      "label": { "en": "Mughal Administration & Architecture", "ml": "മുഗൾ ഭരണവും വാസ്തുവിദ്യയും" },
+      "detail": {
+        "en": "Akbar: Mansabdari, Todar Mal's Zabti/Dahsala land revenue, Fatehpur Sikri | Shah Jahan: Taj Mahal, Red Fort | Sher Shah Suri: Grand Trunk Road & Rupiya",
+        "ml": "അക്ബർ: മൻസബ്ദാരി, തോഡർമാലിന്റെ ദഹ്സാല നികുതി | ഷാജഹാൻ: താജ്മഹൽ, ചെങ്കോട്ട | ഷേർഷാ സൂരി: ഗ്രാൻഡ് ട്രങ്ക് റോഡ്, റുപ്പിയ"
+      },
+      "citation_ids": ["cit-ihm-scert1"]
+    },
+    {
+      "fact_id": "fact-ihm-5",
+      "label": { "en": "Marathas & Bhakti–Sufi Saints", "ml": "മറാത്തക്കാരും ഭക്തി–സൂഫി പ്രസ്ഥാനവും" },
+      "detail": {
+        "en": "Shivaji crowned at Raigad (1674), taxes: Chauth (1/4) & Sardeshmukhi (1/10) | Chishti Sufi HQ: Ajmer (Moinuddin Chishti) | Guru Nanak founded Sikhism",
+        "ml": "ശിവാജിയുടെ കിരീടധാരണം: റായ്ഗഡ് (1674); നികുതികൾ: ചൗത്ത്, സർദേശ്മുഖി | അജ്മീർ: ഖ്വാജാ മൊയ്നുദ്ദീൻ ചിഷ്തി | സിഖ് മതം: ഗുരു നാനാക്ക്"
+      },
+      "citation_ids": ["cit-ihm-scert2"]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": { "en": "Five Dynasties of Delhi Sultanate", "ml": "ഡൽഹി സുൽത്താനേറ്റ് വംശക്രമം" },
+      "hook": {
+        "en": "S-K-T-S-L: Slave, Khilji, Tughlaq, Sayyid, Lodi ('Some Kings Try Simple Laws').",
+        "ml": "അ-ഖി-തു-സ-ലോ: അടിമ, ഖിൽജി, തുഗ്ലക്ക്, സയ്യിദ്, ലോദി."
+      }
+    },
+    {
+      "target_concept": { "en": "Great Mughals Chronology", "ml": "പ്രധാന മുഗൾ ചക്രവർത്തിമാർ" },
+      "hook": {
+        "en": "BHAJSA: Babur, Humayun, Akbar, Jahangir, Shah Jahan, Aurangzeb.",
+        "ml": "ഭാജ്സ (BHAJSA): ബാബർ, ഹുമയൂൺ, അക്ബർ, ജഹാംഗീർ, ഷാജഹാൻ, ഔറംഗസീബ്."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-ihm-01",
+      "stem": {
+        "en": "Who founded the Slave (Mamluk) Dynasty and began construction of the Qutb Minar in Delhi?",
+        "ml": "അടിമവംശം സ്ഥാപിക്കുകയും ഡൽഹിയിൽ കുത്തബ് മിനാറിന്റെ നിർമ്മാണം ആരംഭിക്കുകയും ചെയ്തത് ആര്?"
+      },
+      "options": {
+        "A": { "en": "Iltutmish", "ml": "ഇൽത്തുമിഷ്" },
+        "B": { "en": "Qutb-ud-din Aibak", "ml": "കുത്തബുദ്ദീൻ ഐബക്" },
+        "C": { "en": "Ghiyas-ud-din Balban", "ml": "ഗിയാസുദ്ദീൻ ബാൽബൻ" },
+        "D": { "en": "Alauddin Khilji", "ml": "അലാവുദ്ദീൻ ഖിൽജി" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Qutb-ud-din Aibak founded the Delhi Sultanate (Slave Dynasty) in 1206 and started the Qutb Minar; Iltutmish completed it.",
+        "ml": "1206-ൽ കുത്തബുദ്ദീൻ ഐബക് അടിമവംശം സ്ഥാപിക്കുകയും കുത്തബ് മിനാർ നിർമ്മാണം ആരംഭിക്കുകയും ചെയ്തു (പൂർത്തിയാക്കിയത് ഇൽത്തുമിഷ്)."
+      },
+      "citation_ids": ["cit-ihm-scert1"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ihm-02",
+      "stem": {
+        "en": "Which Delhi Sultan introduced strict market control regulations and the Dagh (branding of horses) system?",
+        "ml": "കമ്പോള നിയന്ത്രണവും കുതിരകളെ മുദ്രകുത്തുന്ന 'ദാഗ്' സമ്പ്രദായവും നടപ്പാക്കിയ ഡൽഹി സുൽത്താൻ ആര്?"
+      },
+      "options": {
+        "A": { "en": "Alauddin Khilji", "ml": "അലാവുദ്ദീൻ ഖിൽജി" },
+        "B": { "en": "Firoz Shah Tughlaq", "ml": "ഫിറോസ് ഷാ തുഗ്ലക്ക്" },
+        "C": { "en": "Sikandar Lodi", "ml": "സിക്കന്ദർ ലോദി" },
+        "D": { "en": "Iltutmish", "ml": "ഇൽത്തുമിഷ്" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Alauddin Khilji fixed commodity prices in Delhi markets and introduced Dagh (horse branding) and Chehra (soldier roll) to maintain a large standing army.",
+        "ml": "അലാവുദ്ദീൻ ഖിൽജിയാണ് കമ്പോള നിയന്ത്രണവും ദാഗ്, ചെഹ്‌റ സമ്പ്രദായങ്ങളും നടപ്പാക്കിയത്."
+      },
+      "citation_ids": ["cit-ihm-scert1"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ihm-03",
+      "stem": {
+        "en": "The famous Moroccan traveller Ibn Battuta visited India during the reign of which Sultan?",
+        "ml": "പ്രശസ്ത മൊറോക്കൻ സഞ്ചാരി ഇബ്നു ബത്തൂത്ത ആരുടെ ഭരണകാലത്താണ് ഇന്ത്യ സന്ദർശിച്ചത്?"
+      },
+      "options": {
+        "A": { "en": "Ghiyas-ud-din Balban", "ml": "ബാൽബൻ" },
+        "B": { "en": "Alauddin Khilji", "ml": "അലാവുദ്ദീൻ ഖിൽജി" },
+        "C": { "en": "Muhammad bin Tughlaq", "ml": "മുഹമ്മദ് ബിൻ തുഗ്ലക്ക്" },
+        "D": { "en": "Ibrahim Lodi", "ml": "ഇബ്രാഹിം ലോദി" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Ibn Battuta arrived in 1333 during Muhammad bin Tughlaq's reign, served as Qazi of Delhi, and recorded his travels in Rihla.",
+        "ml": "മുഹമ്മദ് ബിൻ തുഗ്ലക്കിന്റെ കാലത്താണ് ഇബ്നു ബത്തൂത്ത ഇന്ത്യയിലെത്തിയത്; അദ്ദേഹത്തിന്റെ യാത്രാവിവരണമാണ് 'രിഹ്‌ല'."
+      },
+      "citation_ids": ["cit-ihm-scert1"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ihm-04",
+      "stem": {
+        "en": "Who composed the Telugu classic 'Amuktamalyada' and patronised the 'Ashtadiggajas'?",
+        "ml": "'അമുക്തമാല്യദ' എന്ന തെലുങ്ക് കൃതി രചിക്കുകയും 'അഷ്ടദിഗ്ഗജങ്ങളെ' പ്രോത്സാഹിപ്പിക്കുകയും ചെയ്ത ഭരണാധികാരി ആര്?"
+      },
+      "options": {
+        "A": { "en": "Harihara I", "ml": "ഹരിഹരൻ ഒന്നാമൻ" },
+        "B": { "en": "Devaraya II", "ml": "ദേവരായൻ രണ്ടാമൻ" },
+        "C": { "en": "Raja Raja Chola", "ml": "രാജരാജ ചോളൻ" },
+        "D": { "en": "Krishnadevaraya", "ml": "കൃഷ്ണദേവരായർ" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Krishnadevaraya (1509–1529) of the Tuluva dynasty in Vijayanagara authored Amuktamalyada and maintained eight great Telugu poets (Ashtadiggajas).",
+        "ml": "വിജയനഗരത്തിലെ തുളുവ വംശജനായ കൃഷ്ണദേവരായരാണ് അമുക്തമാല്യദ രചിച്ചത്."
+      },
+      "citation_ids": ["cit-ihm-scert1"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ihm-05",
+      "stem": {
+        "en": "The Battle of Talikota (1565) led to the decline of which South Indian empire?",
+        "ml": "1565-ലെ തളിക്കോട്ട യുദ്ധം ഏത് ദക്ഷിണേന്ത്യൻ സാമ്രാജ്യത്തിന്റെ തകർച്ചയ്ക്ക് കാരണമായി?"
+      },
+      "options": {
+        "A": { "en": "Vijayanagara Empire", "ml": "വിജയനഗര സാമ്രാജ്യം" },
+        "B": { "en": "Chola Empire", "ml": "ചോള സാമ്രാജ്യം" },
+        "C": { "en": "Bahmani Kingdom", "ml": "ബാമനി സാമ്രാജ്യം" },
+        "D": { "en": "Pandya Kingdom", "ml": "പാണ്ഡ്യ രാജ്യം" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "A confederacy of Deccan Sultanates defeated Vijayanagara (under Aliya Rama Raya) at Talikota in January 1565.",
+        "ml": "ഡെക്കാൻ സുൽത്താനേറ്റുകളുടെ സഖ്യം തളിക്കോട്ട യുദ്ധത്തിൽ വിജയനഗരത്തെ പരാജയപ്പെടുത്തി."
+      },
+      "citation_ids": ["cit-ihm-scert1"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ihm-06",
+      "stem": {
+        "en": "In which year was the First Battle of Panipat fought, marking the foundation of the Mughal Empire?",
+        "ml": "മുഗൾ സാമ്രാജ്യത്തിന്റെ സ്ഥാപനത്തിന് വഴിയൊരുക്കിയ ഒന്നാം പാനിപ്പത്ത് യുദ്ധം നടന്ന വർഷം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "1556", "ml": "1556" },
+        "B": { "en": "1526", "ml": "1526" },
+        "C": { "en": "1540", "ml": "1540" },
+        "D": { "en": "1761", "ml": "1761" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "On 21 April 1526, Babur defeated Ibrahim Lodi at Panipat using artillery and Tulughma tactics.",
+        "ml": "1526-ൽ ബാബർ ഇബ്രാഹിം ലോദിയെ ഒന്നാം പാനിപ്പത്ത് യുദ്ധത്തിൽ തോൽപ്പിച്ച് മുഗൾ ഭരണം സ്ഥാപിച്ചു."
+      },
+      "citation_ids": ["cit-ihm-scert1"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ihm-07",
+      "stem": {
+        "en": "Who was the Revenue Minister of Emperor Akbar who designed the Zabti (Dahsala) land revenue system?",
+        "ml": "അക്ബറിന്റെ ഭരണകാലത്ത് ദഹ്സാല (സബ്തി) ഭൂനികുതി സമ്പ്രദായം ആവിഷ്കരിച്ച ധനമന്ത്രി ആര്?"
+      },
+      "options": {
+        "A": { "en": "Abul Fazl", "ml": "അബുൾ ഫസൽ" },
+        "B": { "en": "Birbal", "ml": "ബീർബൽ" },
+        "C": { "en": "Raja Todar Mal", "ml": "രാജാ തോഡർമാൽ" },
+        "D": { "en": "Tansen", "ml": "താൻസെൻ" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Raja Todar Mal introduced the systematic Dahsala (10-year average yield) land revenue assessment under Akbar.",
+        "ml": "രാജാ തോഡർമാൽ ആണ് അക്ബറിന്റെ ദഹ്സാല ഭൂനികുതി സമ്പ്രദായം രൂപകൽപ്പന ചെയ്തത്."
+      },
+      "citation_ids": ["cit-ihm-scert1"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ihm-08",
+      "stem": {
+        "en": "Which ruler built the Grand Trunk Road and introduced the silver coin called 'Rupiya'?",
+        "ml": "ഗ്രാൻഡ് ട്രങ്ക് റോഡ് നിർമ്മിക്കുകയും 'റുപ്പിയ' എന്ന വെള്ളിനാണയം പുറത്തിറക്കുകയും ചെയ്ത ഭരണാധികാരി ആര്?"
+      },
+      "options": {
+        "A": { "en": "Babur", "ml": "ബാബർ" },
+        "B": { "en": "Sher Shah Suri", "ml": "ഷേർഷാ സൂരി" },
+        "C": { "en": "Jahangir", "ml": "ജഹാംഗീർ" },
+        "D": { "en": "Aurangzeb", "ml": "ഔറംഗസീബ്" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Sher Shah Suri (founder of the Sur Empire, 1540–1545) standardized the silver Rupiya and rebuilt the Sadak-e-Azam (Grand Trunk Road).",
+        "ml": "ഷേർഷാ സൂരിയാണ് ഗ്രാൻഡ് ട്രങ്ക് റോഡ് നവീകരിക്കുകയും റുപ്പിയ വെള്ളിനാണയം പുറത്തിറക്കുകയും ചെയ്തത്."
+      },
+      "citation_ids": ["cit-ihm-scert1"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ihm-09",
+      "stem": {
+        "en": "What was the council of eight ministers that assisted Chhatrapati Shivaji in Maratha administration called?",
+        "ml": "ഛത്രപതി ശിവാജിയെ ഭരണത്തിൽ സഹായിച്ചിരുന്ന എട്ട് മന്ത്രിമാരുടെ സമിതി ഏത് പേരിലറിയപ്പെട്ടു?"
+      },
+      "options": {
+        "A": { "en": "Navaratnas", "ml": "നവരത്നങ്ങൾ" },
+        "B": { "en": "Ashtadiggajas", "ml": "അഷ്ടദിഗ്ഗജങ്ങൾ" },
+        "C": { "en": "Diwan-i-Wizarat", "ml": "ദിവാൻ-ഇ-വിസാറത്ത്" },
+        "D": { "en": "Ashtapradhan", "ml": "അഷ്ടപ്രധാൻ" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Shivaji's eight-minister council was the Ashtapradhan, headed by the Peshwa (Prime Minister).",
+        "ml": "പേഷ്വ നേതൃത്വം നൽകിയ ശിവാജിയുടെ എട്ടംഗ മന്ത്രിസഭയാണ് അഷ്ടപ്രധാൻ."
+      },
+      "citation_ids": ["cit-ihm-scert2"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ihm-10",
+      "stem": {
+        "en": "The Chishti Sufi order in India was established by which saint whose dargah is at Ajmer?",
+        "ml": "അജ്മീർ ആസ്ഥാനമാക്കി ഇന്ത്യയിൽ ചിഷ്തി സൂഫി പ്രസ്ഥാനത്തിന് തുടക്കമിട്ട സൂഫി വര്യൻ ആര്?"
+      },
+      "options": {
+        "A": { "en": "Khwaja Moinuddin Chishti", "ml": "ഖ്വാജാ മൊയ്നുദ്ദീൻ ചിഷ്തി" },
+        "B": { "en": "Nizamuddin Auliya", "ml": "നിസാമുദ്ദീൻ ഔലിയ" },
+        "C": { "en": "Baba Farid", "ml": "ബാബാ ഫരീദ്" },
+        "D": { "en": "Sheikh Salim Chishti", "ml": "ഷെയ്ഖ് സലിം ചിഷ്തി" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Khwaja Moinuddin Chishti (Gharib Nawaz) settled in Ajmer in the late 12th century and established the Chishti silsila in India.",
+        "ml": "ഖ്വാജാ മൊയ്നുദ്ദീൻ ചിഷ്തിയാണ് ഇന്ത്യയിൽ ചിഷ്തി സൂഫി പരമ്പരയ്ക്ക് തുടക്കമിട്ടത്."
+      },
+      "citation_ids": ["cit-ihm-scert2"],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-ihm-scert1",
+      "source_id": "scert-kl-std9-social1-part1-ml",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/Class%209/SS_2_mal_1/SS_2_mal_1.pdf",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "SCERT Kerala Std 9 Social Science I (Medieval India: Delhi Sultanate, Vijayanagara & Mughal Administration)",
+      "location": {
+        "textbook_id": "scert-kl-std9-social1-part1-ml",
+        "chapter_no": 1,
+        "page_from": 7,
+        "page_to": 64
+      }
+    },
+    {
+      "citation_id": "cit-ihm-scert2",
+      "source_id": "scert-kl-std9-social1-part2-ml",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/PARTII/17_SOCIAL%20SCIENCE-I_9_PART%202%20(M).pdf",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "SCERT Kerala Std 9 Social Science I Part 2 (Maratha Administration, Bhakti & Sufi Movements)",
+      "location": {
+        "textbook_id": "scert-kl-std9-social1-part2-ml",
+        "chapter_no": 1,
+        "page_from": 7,
+        "page_to": 60
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T14:50:00Z"
+}
