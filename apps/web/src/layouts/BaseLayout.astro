@@ -1,0 +1,51 @@
+---
+import "../styles/global.css";
+import catalog from "../generated/catalog.json";
+
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} — {catalog.i18n.en.app_name}</title>
+  </head>
+  <body>
+    <div class="disclaimer-bar" role="note">
+      <div class="wrap">
+        <strong>Notice:</strong> {catalog.disclaimer.text_en}
+        <div lang="ml">{catalog.disclaimer.text_ml}</div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="/">
+          {catalog.i18n.en.app_name} <span lang="ml">({catalog.i18n.ml.app_name})</span>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="/">Exam Selector</a>
+          <a href="/coverage">Coverage Matrix</a>
+          <a href="/lessons">Lessons</a>
+          <a href="/practice">Practice</a>
+          <a href="/flashcards">Flashcards</a>
+          <a href="/papers">Past Papers</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <slot />
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>{catalog.disclaimer.text_en}</p>
+      <p lang="ml">{catalog.disclaimer.text_ml}</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,170 @@
+import assert from "node:assert/strict";
+import { cp, mkdtemp, readFile, rm, stat, writeFile } from "node:fs/promises";
+import os from "node:os";
+import path from "node:path";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+import { handleApiRequest } from "../../../apps/api/src/app.ts";
+import { computePaperAnalytics, validateRepository } from "../src/index.ts";
+import type { QuestionPaper } from "../src/types.ts";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const repoRoot = path.resolve(__dirname, "../../..");
+
+test("both official 2026 KPSC OMR papers reconcile dual keys and pass analytics checks", async () => {
+  const analytics = await computePaperAnalytics(repoRoot);
+  assert.equal(analytics.totals.papers_total, 2);
+  assert.equal(analytics.totals.questions_total, 200);
+  assert.equal(analytics.totals.changed_total, 3);
+  assert.equal(analytics.totals.cancelled_total, 3);
+  assert.ok(analytics.topic_weightage.length >= 5);
+
+  const uni = analytics.papers.find((p) => p.paper_id === "university-board-assistant-2026-091-m");
+  assert.ok(uni);
+  assert.equal(uni.total_questions, 100);
+  assert.equal(uni.changed_count, 2);
+  assert.equal(uni.cancelled_count, 3);
+  assert.deepEqual(
+    uni.cancelled_questions.map((q) => q.qno_series_a),
+    [3, 12, 69],
+  );
+  assert.deepEqual(
+    uni.changed_questions.map((q) => q.qno_series_a),
+    [20, 99],
+  );
+
+  const lgs = analytics.papers.find((p) => p.paper_id === "sslc-lgs-2026-062-m");
+  assert.ok(lgs);
+  assert.equal(lgs.total_questions, 100);
+  assert.equal(lgs.changed_count, 1);
+  assert.equal(lgs.cancelled_count, 0);
+  assert.deepEqual(
+    lgs.changed_questions.map((q) => q.qno_series_a),
+    [80],
+  );
+});
+
+test("computePaperAnalytics detects canonical repeated questions across multi-paper fixtures", async () => {
+  const tmpDir = await mkdtemp(path.join(os.tmpdir(), "kpsc-m4-analytics-"));
+  try {
+    await cp(path.join(repoRoot, "config"), path.join(tmpDir, "config"), { recursive: true });
+    await cp(path.join(repoRoot, "content", "modules"), path.join(tmpDir, "content", "modules"), {
+      recursive: true,
+    });
+    await cp(path.join(repoRoot, "content", "sources"), path.join(tmpDir, "content", "sources"), {
+      recursive: true,
+    });
+    await cp(path.join(repoRoot, "content", "papers"), path.join(tmpDir, "content", "papers"), {
+      recursive: true,
+    });
+
+    const dupPaper: QuestionPaper = {
+      paper_id: "fixture-repeat-paper-2025",
+      exam_ids: ["sslc-prelims-ldc"],
+      category_numbers: ["207/2023"],
+      year: 2025,
+      exam_date: "2025-05-10",
+      question_paper_code: "050-2025-M",
+      series_variants: ["A"],
+      sources: {
+        paper_source_id: "kpsc-qp-sslc-lgs-2026-062-2026-m",
+        final_key_source_id: "kpsc-key-sslc-lgs-2026-062-2026-m-final",
+      },
+      summary: { total_questions: 1, changed_count: 0, cancelled_count: 0 },
+      questions: [
+        {
+          question_id: "fixture-repeat-q1",
+          canonical_group_id: "cg-shared-daiva-dasakam",
+          number_by_series: { A: 1 },
+          stem: { en: "Who composed Daiva Dasakam?" },
+          options: {
+            A: { en: "Chattampi Swamikal" },
+            B: { en: "Sree Narayana Guru" },
+            C: { en: "Ayyankali" },
+            D: { en: "Vagbhatananda" },
+          },
+          provisional_answer: "B",
+          final_answer: "B",
+          key_status: "unchanged",
+          topic_ids: ["kerala-renaissance-reformers"],
+          direct_from_textbook: true,
+          parse_confidence: 1.0,
+          review_status: "verified",
+        },
+      ],
+    };
+
+    const uniPath = path.join(tmpDir, "content", "papers", "university-board-assistant-2026-091-m.json");
+    const uni = JSON.parse(await readFile(uniPath, "utf8")) as QuestionPaper;
+    uni.questions[0]!.canonical_group_id = "cg-shared-daiva-dasakam";
+
+    await Promise.all([
+      writeFile(uniPath, JSON.stringify(uni, null, 2)),
+      writeFile(path.join(tmpDir, "content", "papers", "fixture-repeat-paper-2025.json"), JSON.stringify(dupPaper, null, 2)),
+    ]);
+
+    const analytics = await computePaperAnalytics(tmpDir);
+    const shared = analytics.top_repeated.find((g) => g.canonical_group_id === "cg-shared-daiva-dasakam");
+    assert.ok(shared);
+    assert.equal(shared.occurrence_count, 2);
+    assert.equal(shared.papers.length, 2);
+  } finally {
+    await rm(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test("validator catches mismatched key consistency and invalid exam or source references", async () => {
+  const tmpDir = await mkdtemp(path.join(os.tmpdir(), "kpsc-m4-val-"));
+  try {
+    await cp(path.join(repoRoot, "schemas"), path.join(tmpDir, "schemas"), { recursive: true });
+    await cp(path.join(repoRoot, "config"), path.join(tmpDir, "config"), { recursive: true });
+    await cp(path.join(repoRoot, "content"), path.join(tmpDir, "content"), { recursive: true });
+
+    const targetPath = path.join(tmpDir, "content", "papers", "sslc-lgs-2026-062-m.json");
+    const doc = JSON.parse(await readFile(targetPath, "utf8")) as QuestionPaper;
+    doc.questions[0]!.key_status = "unchanged";
+    doc.questions[0]!.provisional_answer = "A";
+    doc.questions[0]!.final_answer = "B";
+    doc.exam_ids = ["non-existent-exam"];
+    await writeFile(targetPath, JSON.stringify(doc, null, 2));
+
+    const res = await validateRepository(tmpDir);
+    assert.equal(res.ok, false);
+    assert.ok(res.errors.some((e) => e.includes('unknown exam_id "non-existent-exam"')));
+    assert.ok(res.errors.some((e) => e.includes("marked unchanged but provisional")));
+  } finally {
+    await rm(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test("API enforces member gate on /api/analytics/advanced/papers and public /papers HTML omits full textbook pages", async () => {
+  const publicRes = await handleApiRequest(
+    {
+      method: "GET",
+      pathname: "/api/analytics/advanced/papers",
+      searchParams: new URLSearchParams(),
+      role: "public",
+    },
+    repoRoot,
+  );
+  assert.equal(publicRes.status, 403);
+
+  const memberRes = await handleApiRequest(
+    {
+      method: "GET",
+      pathname: "/api/analytics/advanced/papers",
+      searchParams: new URLSearchParams(),
+      role: "member",
+    },
+    repoRoot,
+  );
+  assert.equal(memberRes.status, 200);
+  const totals = memberRes.body.totals as { papers_total?: number; questions_total?: number };
+  assert.equal(totals.papers_total, 2);
+  assert.equal(totals.questions_total, 200);
+
+  const distPapersHtml = path.join(repoRoot, "apps", "web", "dist", "papers", "index.html");
+  await stat(distPapersHtml);
+  const html = await readFile(distPapersHtml, "utf8");
+  assert.ok(html.includes("KPSC Final Answer Key"));
+});

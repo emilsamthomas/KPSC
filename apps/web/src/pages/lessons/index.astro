@@ -1,0 +1,57 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import catalog from "../../generated/catalog.json";
+
+const lessons = catalog.lessons;
+const modulesById = new Map(catalog.coverage.modules.map((m) => [m.module_id, m]));
+const coreLessons = lessons.filter((l) => modulesById.get(l.module_id)?.layer === "layer1_core");
+const specialLessons = lessons.filter((l) => modulesById.get(l.module_id)?.layer !== "layer1_core");
+---
+<BaseLayout title="Fast-Learning Lessons">
+  <section class="card">
+    <h1 style="margin-top: 0;">Source-Verified Fast-Learning Lessons</h1>
+    <p>
+      Every lesson follows the 6-section mobile-first template: 5-line must-know summary, cited key facts table,
+      bilingual mnemonics, past KPSC appearances, 10 practice MCQs, and verified Tier A–E citations.
+    </p>
+    <p lang="ml">
+      ഓരോ പാഠത്തിലും 5 പ്രധാന ആശയങ്ങൾ, ഉറവിടം ഉറപ്പാക്കിയ വസ്തുതകൾ, ഓർമ്മസൂത്രങ്ങൾ, മുൻ പി.എസ്.സി ചോദ്യങ്ങൾ, 10 പരിശീലന ചോദ്യങ്ങൾ എന്നിവ ഉൾപ്പെടുത്തിയിരിക്കുന്നു.
+    </p>
+    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+      <span class="badge badge-ok">Published Lessons: {lessons.length}</span>
+      <span class="badge badge-accent">Core Modules: {coreLessons.length}</span>
+      <span class="badge">Special Topics: {specialLessons.length}</span>
+    </div>
+  </section>
+
+  {[
+    { heading: "Core Subjects (Layer 1)", items: coreLessons },
+    { heading: "Special Topics & Technical Modules", items: specialLessons },
+  ].map((group) => (
+    <section class="card">
+      <h2 style="margin-top: 0;">{group.heading} ({group.items.length})</h2>
+      <div class="grid">
+        {group.items.map((lesson) => (
+          <article class="card" style="margin-bottom: 0;">
+            <div style="display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.4rem;">
+              <span class="badge badge-accent">{lesson.module_id}</span>
+              <span class="badge">{lesson.estimated_read_minutes} min</span>
+              {lesson.expiry?.is_time_sensitive && (
+                <span class="badge badge-pending">{catalog.i18n.en.lesson.stale_badge}</span>
+              )}
+            </div>
+            <h3 style="margin: 0.25rem 0;">
+              <a href={`/lessons/${lesson.lesson_id}`}>{lesson.title.en}</a>
+            </h3>
+            <p lang="ml" style="margin: 0.2rem 0 0.5rem; color: var(--muted); font-size: 0.92rem;">
+              {lesson.title.ml}
+            </p>
+            <div style="font-size: 0.85rem; color: var(--muted);">
+              Facts: {lesson.key_facts_table.length} · MCQs: {lesson.practice_mcqs.length} · Citations: {lesson.citations.length}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+</BaseLayout>

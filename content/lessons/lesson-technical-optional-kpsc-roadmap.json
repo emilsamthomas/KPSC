@@ -1,0 +1,486 @@
+{
+  "lesson_id": "lesson-technical-optional-kpsc-roadmap",
+  "module_id": "technical-optional",
+  "topic_id": "technical-optional-index-overview",
+  "title": {
+    "en": "Layer 3 Technical, Civil & Departmental KPSC Syllabus Architecture",
+    "ml": "ലെയർ 3: ടെക്നിക്കൽ, സിവിൽ എഞ്ചിനീയറിംഗ് & ഡിപ്പാർട്ട്‌മെന്റൽ പി.എസ്.സി പരീക്ഷാ ഘടന"
+  },
+  "estimated_read_minutes": 5,
+  "workflow_state": "published",
+  "last_verified": "2026-12-06",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-06T09:40:00Z",
+    "notes": "M5 source-verified curriculum sign-off"
+  },
+  "must_know_summary": {
+    "en": [
+      "KPSC Self-Study isolates exam-specific technical/departmental content in Layer 3 while sharing Layer 1 GK modules.",
+      "Technical posts (e.g., Overseer Grade III / Draftsman Civil) combine trade-specific core modules with standard GK/Renaissance.",
+      "Departmental Tests evaluate service rules (KSR Part I–III), Kerala Treasury Code (KTC), and Kerala Financial Code (KFC).",
+      "Zero-silo reuse prevents rewriting Constitution, Kerala Renaissance, or Maths across technical exams.",
+      "Scoring schemes (negative marking & cancelled-question rule) always come from the active ExamConfig verified against KPSC PDFs."
+    ],
+    "ml": [
+      "ലെയർ 3-ൽ സാങ്കേതിക-വകുപ്പുതല വിഷയങ്ങൾ വേറിട്ടു സൂക്ഷിക്കുമ്പോൾ പൊതുവിഷയങ്ങൾ ലെയർ 1-ൽ നിന്ന് പങ്കിടുന്നു.",
+      "ഓവർസീയർ ഗ്രേഡ് III പോലുള്ള ടെക്നിക്കൽ തസ്തികകളിൽ സാങ്കേതിക വിഷയങ്ങൾക്കൊപ്പം പൊതുവിജ്ഞാനവും ഉൾപ്പെടുന്നു.",
+      "ഡിപ്പാർട്ട്‌മെന്റൽ ടെസ്റ്റുകൾ KSR, കേരള ട്രഷറി കോഡ് (KTC), ഫിനാൻഷ്യൽ കോഡ് (KFC) എന്നിവ പരിശോധിക്കുന്നു.",
+      "ഭരണഘടന, കേരള നവോത്ഥാനം, ഗണിതം എന്നിവ എല്ലാ പരീക്ഷകളിലും പൊതുവായി പുനരുപയോഗിക്കുന്നു.",
+      "നെഗറ്റീവ് മാർക്കും റദ്ദാക്കിയ ചോദ്യങ്ങളുടെ നയവും ഔദ്യോഗിക KPSC വിജ്ഞാപന പ്രകാരം മാത്രമേ നിശ്ചയിക്കൂ."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-tech-1",
+      "label": {
+        "en": "3-Layer Content Rule",
+        "ml": "ത്രിതല ഉള്ളടക്ക ഘടന"
+      },
+      "detail": {
+        "en": "L1 Shared Modules + L2 Exam Configs + L3 Technical/Optional",
+        "ml": "L1 പൊതുവിഷയങ്ങൾ + L2 പരീക്ഷാ കോൺഫിഗ് + L3 സാങ്കേതിക വിഷയങ്ങൾ"
+      },
+      "citation_ids": [
+        "cit-tech-over"
+      ]
+    },
+    {
+      "fact_id": "fact-tech-2",
+      "label": {
+        "en": "Departmental Core Codes",
+        "ml": "പ്രധാന വകുപ്പുതല കോഡുകൾ"
+      },
+      "detail": {
+        "en": "KSR (Service Rules), KFC (Financial Code), KTC (Treasury Code)",
+        "ml": "KSR, KFC, KTC"
+      },
+      "citation_ids": [
+        "cit-tech-port"
+      ]
+    },
+    {
+      "fact_id": "fact-tech-3",
+      "label": {
+        "en": "Civil Trade Units",
+        "ml": "സിവിൽ എഞ്ചിനീയറിംഗ് യൂണിറ്റുകൾ"
+      },
+      "detail": {
+        "en": "Building Materials, Surveying & Levelling, Estimating, Hydraulics",
+        "ml": "ബിൽഡിംഗ് മെറ്റീരിയൽസ്, സർവേയിംഗ്, എസ്റ്റിമേറ്റിംഗ്"
+      },
+      "citation_ids": [
+        "cit-tech-over"
+      ]
+    },
+    {
+      "fact_id": "fact-tech-4",
+      "label": {
+        "en": "Chain Surveying Standard",
+        "ml": "മെട്രിക് ചെയിൻ നീളം"
+      },
+      "detail": {
+        "en": "20 m (100 links) and 30 m (150 links) metric chains (20 cm/link)",
+        "ml": "20 മീ (100 ലിങ്കുകൾ), 30 മീ (150 ലിങ്കുകൾ)"
+      },
+      "citation_ids": [
+        "cit-tech-over"
+      ]
+    },
+    {
+      "fact_id": "fact-tech-5",
+      "label": {
+        "en": "Official Syllabus Dependency",
+        "ml": "ഔദ്യോഗിക സിലബസ് നിർബന്ധം"
+      },
+      "detail": {
+        "en": "Departmental exams stay pending until verified KPSC syllabus PDF is ingested",
+        "ml": "ഔദ്യോഗിക സിലബസ് PDF ലഭിച്ചാലേ പരീക്ഷാ വിവരങ്ങൾ അന്തിമമാക്കൂ"
+      },
+      "citation_ids": [
+        "cit-tech-port"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "Metric Chain Links",
+        "ml": "മെട്രിക് ചെയിൻ ലിങ്കുകൾ"
+      },
+      "hook": {
+        "en": "Each metric link = 20 cm (0.2 m): 20m = 100 links, 30m = 150 links",
+        "ml": "1 ലിങ്ക് = 20 സെ.മീ; 20 മീ = 100 ലിങ്ക്, 30 മീ = 150 ലിങ്ക്"
+      }
+    },
+    {
+      "target_concept": {
+        "en": "Kerala Govt Codes Trio",
+        "ml": "വകുപ്പുതല പരീക്ഷാ കോഡുകൾ"
+      },
+      "hook": {
+        "en": "K-S-R (Service) + K-T-C (Treasury) + K-F-C (Financial)",
+        "ml": "KSR (സർവീസ്) + KTC (ട്രഷറി) + KFC (ഫിനാൻഷ്യൽ)"
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-technical-optional-01",
+      "stem": {
+        "en": "How many links are in a standard 20-metre metric surveying chain?",
+        "ml": "ഒരു 20 മീറ്റർ മെട്രിക് സർവേ ചെയിനിൽ എത്ര ലിങ്കുകളുണ്ട്?"
+      },
+      "options": {
+        "A": {
+          "en": "50",
+          "ml": "50"
+        },
+        "B": {
+          "en": "100",
+          "ml": "100"
+        },
+        "C": {
+          "en": "150",
+          "ml": "150"
+        },
+        "D": {
+          "en": "200",
+          "ml": "200"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Each link is 20 cm -> 20m / 0.2m = 100 links.",
+        "ml": "ഓരോ ലിങ്കും 20 സെ.മീ ആയതിനാൽ 20 മീ ചെയിനിൽ 100 ലിങ്കുകളുണ്ട്."
+      },
+      "citation_ids": [
+        "cit-tech-over"
+      ]
+    },
+    {
+      "mcq_id": "mcq-technical-optional-02",
+      "stem": {
+        "en": "What does KSR stand for in Kerala Departmental Tests?",
+        "ml": "കേരള ഡിപ്പാർട്ട്‌മെന്റൽ ടെസ്റ്റുകളിൽ KSR എന്നതിന്റെ പൂർണ്ണരൂപം?"
+      },
+      "options": {
+        "A": {
+          "en": "Kerala State Revenue",
+          "ml": "Kerala State Revenue"
+        },
+        "B": {
+          "en": "Kerala Service Rules",
+          "ml": "കേരള സർവ്വീസ് റൂൾസ്"
+        },
+        "C": {
+          "en": "Kerala Stamp Regulation",
+          "ml": "Kerala Stamp Regulation"
+        },
+        "D": {
+          "en": "Kerala School Register",
+          "ml": "Kerala School Register"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Kerala Service Rules govern pay, leave, and pension.",
+        "ml": "കേരള സർവ്വീസ് റൂൾസ് (Kerala Service Rules)."
+      },
+      "citation_ids": [
+        "cit-tech-port"
+      ]
+    },
+    {
+      "mcq_id": "mcq-technical-optional-03",
+      "stem": {
+        "en": "What is the length of one link in an Engineer's Chain?",
+        "ml": "എഞ്ചിനീയേഴ്സ് ചെയിനിലെ ഒരു ലിങ്കിന്റെ നീളം എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "1 foot",
+          "ml": "1 അടി"
+        },
+        "B": {
+          "en": "0.66 feet",
+          "ml": "0.66 അടി"
+        },
+        "C": {
+          "en": "20 cm",
+          "ml": "20 സെ.മീ"
+        },
+        "D": {
+          "en": "1 metre",
+          "ml": "1 മീറ്റർ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Engineer's chain is 100 ft divided into 100 1-ft links.",
+        "ml": "100 അടി നീളമുള്ള എഞ്ചിനീയേഴ്സ് ചെയിനിൽ 1 അടി വീതമുള്ള 100 ലിങ്കുകളുണ്ട്."
+      },
+      "citation_ids": [
+        "cit-tech-over"
+      ]
+    },
+    {
+      "mcq_id": "mcq-technical-optional-04",
+      "stem": {
+        "en": "Which Kerala code regulates government receipts, payments, and treasury custody?",
+        "ml": "സർക്കാർ ട്രഷറി ഇടപാടുകൾ നിയന്ത്രിക്കുന്ന കേരള സർക്കാർ കോഡ്?"
+      },
+      "options": {
+        "A": {
+          "en": "KSR",
+          "ml": "KSR"
+        },
+        "B": {
+          "en": "KTC (Kerala Treasury Code)",
+          "ml": "കേരള ട്രഷറി കോഡ് (KTC)"
+        },
+        "C": {
+          "en": "KPR Act",
+          "ml": "KPR ആക്ട്"
+        },
+        "D": {
+          "en": "Motor Vehicles Rules",
+          "ml": "മോട്ടോർ വാഹന നിയമം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Kerala Treasury Code governs treasury operations.",
+        "ml": "കേരള ട്രഷറി കോഡ് (KTC)."
+      },
+      "citation_ids": [
+        "cit-tech-port"
+      ]
+    },
+    {
+      "mcq_id": "mcq-technical-optional-05",
+      "stem": {
+        "en": "In KPSC Self-Study, where are shared GK topics referenced by technical exams stored?",
+        "ml": "KPSC സെൽഫ്-സ്റ്റഡിയിൽ ടെക്നിക്കൽ പരീക്ഷകൾക്കും പൊതുവായ വിഷയങ്ങൾ എവിടെയാണ് ക്രമീകരിച്ചിരിക്കുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Layer 1 shared modules",
+          "ml": "ലെയർ 1 പൊതു മൊഡ്യൂളുകൾ"
+        },
+        "B": {
+          "en": "Duplicated per exam",
+          "ml": "ഓരോ പരീക്ഷയിലും വെവ്വേറെ"
+        },
+        "C": {
+          "en": "Hardcoded in UI",
+          "ml": "UI-യിൽ"
+        },
+        "D": {
+          "en": "Excluded completely",
+          "ml": "ഒഴിവാക്കിയിരിക്കുന്നു"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Zero-silo architecture shares Layer 1 modules across all exams.",
+        "ml": "ലെയർ 1 പൊതു മൊഡ്യൂളുകളിലാണ് പൊതുവിഷയങ്ങൾ ക്രമീകരിച്ചിരിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-tech-over"
+      ]
+    },
+    {
+      "mcq_id": "mcq-technical-optional-06",
+      "stem": {
+        "en": "Which instrument measures horizontal and vertical angles accurately in surveying?",
+        "ml": "സർവേയിംഗിൽ തിരശ്ചീനവും ലംബവുമായ കോണുകൾ അളക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണം?"
+      },
+      "options": {
+        "A": {
+          "en": "Chain",
+          "ml": "ചെയിൻ"
+        },
+        "B": {
+          "en": "Theodolite",
+          "ml": "തിയോഡോലൈറ്റ്"
+        },
+        "C": {
+          "en": "Plumb bob",
+          "ml": "തൂക്കുകട്ട"
+        },
+        "D": {
+          "en": "Ranging rod",
+          "ml": "റേഞ്ചിംഗ് റോഡ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Theodolite measures precision horizontal and vertical angles.",
+        "ml": "തിയോഡോലൈറ്റ് ആണ് കൃത്യതയോടെ കോണുകൾ അളക്കുന്ന ഉപകരണം."
+      },
+      "citation_ids": [
+        "cit-tech-over"
+      ]
+    },
+    {
+      "mcq_id": "mcq-technical-optional-07",
+      "stem": {
+        "en": "What is the initial setting time of Ordinary Portland Cement (OPC) under IS norms?",
+        "ml": "ഓർഡിനറി പോർട്ട്ലാൻഡ് സിമന്റിന്റെ (OPC) കുറഞ്ഞ ഇനീഷ്യൽ സെറ്റിംഗ് സമയം എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "15 min",
+          "ml": "15 മിനിറ്റ്"
+        },
+        "B": {
+          "en": "30 min",
+          "ml": "30 മിനിറ്റ്"
+        },
+        "C": {
+          "en": "60 min",
+          "ml": "60 മിനിറ്റ്"
+        },
+        "D": {
+          "en": "10 hours",
+          "ml": "10 മണിക്കൂർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "OPC initial setting time is >= 30 minutes (final <= 10 hours).",
+        "ml": "കുറഞ്ഞ ഇനീഷ്യൽ സെറ്റിംഗ് സമയം 30 മിനിറ്റാണ്."
+      },
+      "citation_ids": [
+        "cit-tech-over"
+      ]
+    },
+    {
+      "mcq_id": "mcq-technical-optional-08",
+      "stem": {
+        "en": "Which test evaluates civil engineering materials' workability of fresh concrete?",
+        "ml": "കോൺക്രീറ്റിന്റെ വർക്കബിലിറ്റി പരിശോധിക്കുന്ന പ്രധാന ടെസ്റ്റ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Slump test",
+          "ml": "സ്ലമ്പ് ടെസ്റ്റ്"
+        },
+        "B": {
+          "en": "Penetration test",
+          "ml": "പെനട്രേഷൻ ടെസ്റ്റ്"
+        },
+        "C": {
+          "en": "Los Angeles test",
+          "ml": "ലോസ് ഏഞ്ചൽസ് ടെസ്റ്റ്"
+        },
+        "D": {
+          "en": "Soundness only",
+          "ml": "സൗണ്ട്നെസ്സ് ടെസ്റ്റ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Slump cone test gauges fresh concrete workability.",
+        "ml": "സ്ലമ്പ് ടെസ്റ്റാണ് കോൺക്രീറ്റ് വർക്കബിലിറ്റി അളക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-tech-over"
+      ]
+    },
+    {
+      "mcq_id": "mcq-technical-optional-09",
+      "stem": {
+        "en": "How long does a 30 m metric chain contain in total links?",
+        "ml": "ഒരു 30 മീറ്റർ മെട്രിക് ചെയിനിൽ ആകെ എത്ര ലിങ്കുകളുണ്ട്?"
+      },
+      "options": {
+        "A": {
+          "en": "100",
+          "ml": "100"
+        },
+        "B": {
+          "en": "120",
+          "ml": "120"
+        },
+        "C": {
+          "en": "150",
+          "ml": "150"
+        },
+        "D": {
+          "en": "200",
+          "ml": "200"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "30m / 0.2m per link = 150 links.",
+        "ml": "30 മീറ്റർ ചെയിനിൽ 150 ലിങ്കുകളുണ്ടാകും."
+      },
+      "citation_ids": [
+        "cit-tech-over"
+      ]
+    },
+    {
+      "mcq_id": "mcq-technical-optional-10",
+      "stem": {
+        "en": "Which Portal publishes official Kerala PSC Departmental Test notifications & results?",
+        "ml": "കേരള പി.എസ്.സി ഡിപ്പാർട്ട്‌മെന്റൽ ടെസ്റ്റ് വിജ്ഞാപനങ്ങൾ ഔദ്യോഗികമായി പ്രസിദ്ധീകരിക്കുന്നത് എവിടെ?"
+      },
+      "options": {
+        "A": {
+          "en": "keralapsc.gov.in",
+          "ml": "keralapsc.gov.in"
+        },
+        "B": {
+          "en": "ncert.nic.in",
+          "ml": "ncert.nic.in"
+        },
+        "C": {
+          "en": "rbi.org.in",
+          "ml": "rbi.org.in"
+        },
+        "D": {
+          "en": "pib.gov.in",
+          "ml": "pib.gov.in"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "keralapsc.gov.in is Tier A official authority.",
+        "ml": "keralapsc.gov.in ആണ് ഔദ്യോഗിക പി.എസ്.സി വെബ്സൈറ്റ്."
+      },
+      "citation_ids": [
+        "cit-tech-port"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-tech-over",
+      "source_id": "kpsc-syllabus-technical-overseer-civil",
+      "source_tier": "A_official_kpsc",
+      "url": "https://www.keralapsc.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Official KPSC technical engineering syllabus PDF",
+      "location": {
+        "document_section": "Overseer Grade III / Draftsman Civil Official Syllabus"
+      }
+    },
+    {
+      "citation_id": "cit-tech-port",
+      "source_id": "kpsc-official-portal",
+      "source_tier": "A_official_kpsc",
+      "url": "https://www.keralapsc.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Official KPSC portal departmental exam overview",
+      "location": {
+        "document_section": "KPSC Departmental Test Notification Rules"
+      }
+    }
+  ]
+}

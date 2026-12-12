@@ -1,0 +1,508 @@
+{
+  "lesson_id": "lesson-constitution-key-acts-rti-rights",
+  "module_id": "constitution-and-acts",
+  "topic_id": "constitution-key-acts-rti-rights-cyber",
+  "title": {
+    "en": "Key Acts: Right to Information (RTI 2005), Consumer & Human Rights",
+    "ml": "പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-06",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-06T09:40:00Z",
+    "notes": "M5 source-verified curriculum sign-off"
+  },
+  "must_know_summary": {
+    "en": [
+      "The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
+      "Public Information Officer (PIO) must reply within 30 days (48 hours if life or liberty is involved).",
+      "BPL applicants pay zero RTI fee; Central/State Information Commissions adjudicate second appeals.",
+      "National Human Rights Commission (NHRC) was constituted under the Protection of Human Rights Act, 1993.",
+      "Consumer Protection Act, 2019 established CCPA and 3-tier Consumer Commissions across District, State, and National levels."
+    ],
+    "ml": [
+      "വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു.",
+      "പബ്ലിക് ഇൻഫർമേഷൻ ഓഫീസർ (PIO) 30 ദിവസത്തിനുള്ളിലും ജീവനും സ്വാതന്ത്ര്യവും സംബന്ധിച്ചവ 48 മണിക്കൂറിനുള്ളിലും മറുപടി നൽകണം.",
+      "ദാരിദ്ര്യരേഖയ്ക്ക് താഴെയുള്ളവർക്ക് (BPL) വിവരാവകാശ അപേക്ഷാ ഫീസ് സൗജന്യമാണ്.",
+      "1993-ലെ മനുഷ്യാവകാശ സംരക്ഷണ നിയമപ്രകാരമാണ് ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ (NHRC) സ്ഥാപിച്ചത്.",
+      "2019-ലെ ഉപഭോക്തൃ സംരക്ഷണ നിയമം CCPA-യും ത്രിതല ഉപഭോക്തൃ കമ്മീഷനുകളും സ്ഥാപിച്ചു."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-act-1",
+      "label": {
+        "en": "RTI Act 2005 Enforcement",
+        "ml": "RTI നിയമം പ്രാബല്യം"
+      },
+      "detail": {
+        "en": "12 October 2005 (Assent: 15 June 2005)",
+        "ml": "2005 ഒക്ടോബർ 12 (അനുമതി: 2005 ജൂൺ 15)"
+      },
+      "citation_ids": [
+        "cit-act-rti"
+      ]
+    },
+    {
+      "fact_id": "fact-act-2",
+      "label": {
+        "en": "Standard vs Life/Liberty SLA",
+        "ml": "മറുപടി സമയപരിധി"
+      },
+      "detail": {
+        "en": "30 days normal; 48 hours for life or liberty; 35 days if via APIO",
+        "ml": "സാധാരണ 30 ദിവസം; ജീവനും സ്വാതന്ത്ര്യവും 48 മണിക്കൂർ"
+      },
+      "citation_ids": [
+        "cit-act-rti"
+      ]
+    },
+    {
+      "fact_id": "fact-act-3",
+      "label": {
+        "en": "Section 20 Penalty",
+        "ml": "സെക്ഷൻ 20 പിഴ"
+      },
+      "detail": {
+        "en": "Rs. 250 per day up to maximum Rs. 25,000 for unreasonable denial/delay",
+        "ml": "പ്രതിദിനം 250 രൂപ വീതം പരമാവധി 25,000 രൂപ വരെ പിഴ"
+      },
+      "citation_ids": [
+        "cit-act-rti"
+      ]
+    },
+    {
+      "fact_id": "fact-act-4",
+      "label": {
+        "en": "First & Second Appeal",
+        "ml": "ഒന്നാം & രണ്ടാം അപ്പീൽ"
+      },
+      "detail": {
+        "en": "First appeal within 30 days; Second appeal to SIC/CIC within 90 days",
+        "ml": "ഒന്നാം അപ്പീൽ 30 ദിവസം; രണ്ടാം അപ്പീൽ (കമ്മീഷൻ) 90 ദിവസം"
+      },
+      "citation_ids": [
+        "cit-act-rti"
+      ]
+    },
+    {
+      "fact_id": "fact-act-5",
+      "label": {
+        "en": "Exemptions (Section 8)",
+        "ml": "ഒഴിവാക്കപ്പെട്ട വിവരങ്ങൾ (സെക്ഷൻ 8)"
+      },
+      "detail": {
+        "en": "Sovereignty/security, cabinet papers before decision, personal privacy without public interest",
+        "ml": "രാജ്യസുരക്ഷ, പരമാധികാരം, സ്വകാര്യത എന്നിവയുമായി ബന്ധപ്പെട്ടവ"
+      },
+      "citation_ids": [
+        "cit-act-rti"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "RTI Deadlines (30-48-30-90)",
+        "ml": "RTI സമയപരിധികൾ"
+      },
+      "hook": {
+        "en": "48h Life | 30d PIO | 35d APIO | 30d First Appeal | 90d CIC/SIC Appeal",
+        "ml": "48 മണിക്കൂർ (ജീവൻ) | 30 ദിവസം (PIO) | 35 (APIO) | 30 (ഒന്നാം അപ്പീൽ) | 90 (രണ്ടാം അപ്പീൽ)"
+      }
+    },
+    {
+      "target_concept": {
+        "en": "Penalty Cap",
+        "ml": "പിഴ പരിധി"
+      },
+      "hook": {
+        "en": "Rs 250/day -> capped at Rs 25,000 (100 days multiplier) under Sec 20",
+        "ml": "ദിവസം 250 രൂപ -> പരമാവധി 25,000 രൂപ (സെക്ഷൻ 20)"
+      }
+    }
+  ],
+  "asked_before_refs": [
+    {
+      "question_id": "university-board-assistant-2026-091-m-q014",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "university-board-assistant-2026-091-m-q016",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "university-board-assistant-2026-091-m-q025",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    }
+  ],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-constitution-key-a-01",
+      "stem": {
+        "en": "On which date did the Right to Information Act, 2005 come fully into force?",
+        "ml": "വിവരാവകാശ നിയമം 2005 പൂർണ്ണമായി പ്രാബല്യത്തിൽ വന്ന തീയതി?"
+      },
+      "options": {
+        "A": {
+          "en": "15 June 2005",
+          "ml": "2005 ജൂൺ 15"
+        },
+        "B": {
+          "en": "12 October 2005",
+          "ml": "2005 ഒക്ടോബർ 12"
+        },
+        "C": {
+          "en": "26 January 2006",
+          "ml": "2006 ജനുവരി 26"
+        },
+        "D": {
+          "en": "1 April 2005",
+          "ml": "2005 ഏപ്രിൽ 1"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "12 October 2005 marked full enforcement of the RTI Act.",
+        "ml": "2005 ഒക്ടോബർ 12-നാണ് വിവരാവകാശ നിയമം പ്രാബല്യത്തിൽ വന്നത്."
+      },
+      "citation_ids": [
+        "cit-act-rti"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-key-a-02",
+      "stem": {
+        "en": "Within how many hours must RTI information concerning life or liberty be furnished?",
+        "ml": "വ്യക്തിയുടെ ജീവനും സ്വാതന്ത്ര്യവും സംബന്ധിച്ച വിവരം എത്ര മണിക്കൂറിനകം നൽകണം?"
+      },
+      "options": {
+        "A": {
+          "en": "12 hours",
+          "ml": "12 മണിക്കൂർ"
+        },
+        "B": {
+          "en": "24 hours",
+          "ml": "24 മണിക്കൂർ"
+        },
+        "C": {
+          "en": "48 hours",
+          "ml": "48 മണിക്കൂർ"
+        },
+        "D": {
+          "en": "72 hours",
+          "ml": "72 മണിക്കൂർ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Section 7(1) mandates 48-hour disposal for life or liberty.",
+        "ml": "സെക്ഷൻ 7(1) പ്രകാരം 48 മണിക്കൂറിനുള്ളിൽ മറുപടി നൽകണം."
+      },
+      "citation_ids": [
+        "cit-act-rti"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-key-a-03",
+      "stem": {
+        "en": "What is the maximum penalty per day under Section 20 of the RTI Act?",
+        "ml": "RTI നിയമത്തിലെ സെക്ഷൻ 20 പ്രകാരം ഒരു ദിവസത്തെ പരമാവധി പിഴ എത്ര?"
+      },
+      "options": {
+        "A": {
+          "en": "Rs. 100 (max 10,000)",
+          "ml": "100 രൂപ"
+        },
+        "B": {
+          "en": "Rs. 250 (max 25,000)",
+          "ml": "250 രൂപ (പരമാവധി 25,000)"
+        },
+        "C": {
+          "en": "Rs. 500 (max 50,000)",
+          "ml": "500 രൂപ"
+        },
+        "D": {
+          "en": "Rs. 1,000",
+          "ml": "1,000 രൂപ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Penalty is Rs. 250 per day of delay, capped at Rs. 25,000.",
+        "ml": "പ്രതിദിനം 250 രൂപ വീതം പരമാവധി 25,000 രൂപ വരെ പിഴ ചുമത്താം."
+      },
+      "citation_ids": [
+        "cit-act-rti"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-key-a-04",
+      "stem": {
+        "en": "What fee must Below Poverty Line (BPL) applicants pay for an RTI request?",
+        "ml": "ബി.പി.എൽ (BPL) വിഭാഗത്തിൽപ്പെട്ടവർക്ക് വിവരാവകാശ അപേക്ഷാ ഫീസ് എത്ര?"
+      },
+      "options": {
+        "A": {
+          "en": "Rs. 10",
+          "ml": "10 രൂപ"
+        },
+        "B": {
+          "en": "Rs. 5",
+          "ml": "5 രൂപ"
+        },
+        "C": {
+          "en": "No fee (Free)",
+          "ml": "ഫീസ് ഇല്ല (സൗജന്യം)"
+        },
+        "D": {
+          "en": "Rs. 50",
+          "ml": "50 രൂപ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Section 7(5) exempts BPL citizens from paying application/copying fees.",
+        "ml": "ബി.പി.എൽ കാർഡുടമകൾക്ക് അപേക്ഷാ ഫീസിൽ നിന്ന് പൂർണ്ണ ഇളവുണ്ട്."
+      },
+      "citation_ids": [
+        "cit-act-rti"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-key-a-05",
+      "stem": {
+        "en": "Under which Fundamental Right did the Supreme Court recognize the Right to Information?",
+        "ml": "ഏതു മൗലികാവകാശത്തിന്റെ ഭാഗമായാണ് സുപ്രീം കോടതി വിവരാവകാശത്തെ അംഗീകരിച്ചത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Article 19(1)(a)",
+          "ml": "ആർട്ടിക്കിൾ 19(1)(a)"
+        },
+        "B": {
+          "en": "Article 14",
+          "ml": "ആർട്ടിക്കിൾ 14"
+        },
+        "C": {
+          "en": "Article 25",
+          "ml": "ആർട്ടിക്കിൾ 25"
+        },
+        "D": {
+          "en": "Article 300A",
+          "ml": "ആർട്ടിക്കിൾ 300A"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Right to Know flows from Freedom of Speech & Expression (Art 19(1)(a)).",
+        "ml": "അഭിപ്രായ പ്രകടന സ്വാതന്ത്ര്യമായ ആർട്ടിക്കിൾ 19(1)(a)-യുടെ ഭാഗമാണ് വിവരാവകാശം."
+      },
+      "citation_ids": [
+        "cit-act-const"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-key-a-06",
+      "stem": {
+        "en": "What is the time limit to file a Second Appeal before the State Information Commission?",
+        "ml": "സംസ്ഥാന വിവരാവകാശ കമ്മീഷനിൽ രണ്ടാം അപ്പീൽ സമർപ്പിക്കാനുള്ള സമയപരിധി?"
+      },
+      "options": {
+        "A": {
+          "en": "30 days",
+          "ml": "30 ദിവസം"
+        },
+        "B": {
+          "en": "60 days",
+          "ml": "60 ദിവസം"
+        },
+        "C": {
+          "en": "90 days",
+          "ml": "90 ദിവസം"
+        },
+        "D": {
+          "en": "180 days",
+          "ml": "180 ദിവസം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Second appeal lies within 90 days of the first appellate decision.",
+        "ml": "90 ദിവസത്തിനുള്ളിൽ രണ്ടാം അപ്പീൽ നൽകാം."
+      },
+      "citation_ids": [
+        "cit-act-rti"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-key-a-07",
+      "stem": {
+        "en": "Which Section of the RTI Act lists exemptions from disclosure of information?",
+        "ml": "വിവരങ്ങൾ വെളിപ്പെടുത്തുന്നതിൽ നിന്ന് ഒഴിവാക്കിയവ പ്രതിപാദിക്കുന്ന RTI വകുപ്പ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Section 4",
+          "ml": "സെക്ഷൻ 4"
+        },
+        "B": {
+          "en": "Section 6",
+          "ml": "സെക്ഷൻ 6"
+        },
+        "C": {
+          "en": "Section 8",
+          "ml": "സെക്ഷൻ 8"
+        },
+        "D": {
+          "en": "Section 24",
+          "ml": "സെക്ഷൻ 24"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Section 8 enumerates national security, trade secret, and privacy exemptions.",
+        "ml": "സെക്ഷൻ 8-ലാണ് ഒഴിവാക്കപ്പെട്ട വിവരങ്ങളുടെ പട്ടികയുള്ളത്."
+      },
+      "citation_ids": [
+        "cit-act-rti"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-key-a-08",
+      "stem": {
+        "en": "How many extra days are added if an RTI request is routed via an Assistant PIO (APIO)?",
+        "ml": "APIO വഴി അപേക്ഷ നൽകുമ്പോൾ അധികമായി ലഭിക്കുന്ന ദിവസങ്ങൾ?"
+      },
+      "options": {
+        "A": {
+          "en": "2 days",
+          "ml": "2 ദിവസം"
+        },
+        "B": {
+          "en": "5 days",
+          "ml": "5 ദിവസം"
+        },
+        "C": {
+          "en": "10 days",
+          "ml": "10 ദിവസം"
+        },
+        "D": {
+          "en": "15 days",
+          "ml": "15 ദിവസം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Section 5(2) adds 5 days to the normal 30-day limit (total 35 days).",
+        "ml": "സെക്ഷൻ 5(2) പ്രകാരം 5 ദിവസം അധികമായി ചേർത്ത് ആകെ 35 ദിവസം ലഭിക്കും."
+      },
+      "citation_ids": [
+        "cit-act-rti"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-key-a-09",
+      "stem": {
+        "en": "Which section requires public authorities to proactively disclose manuals and records (Suo Motu)?",
+        "ml": "പൊതുസ്ഥാപനങ്ങൾ സ്വമേധയാ വിവരങ്ങൾ പ്രസിദ്ധീകരിക്കാൻ (Suo Motu) അനുശാസിക്കുന്ന വകുപ്പ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Section 4",
+          "ml": "സെക്ഷൻ 4"
+        },
+        "B": {
+          "en": "Section 11",
+          "ml": "സെക്ഷൻ 11"
+        },
+        "C": {
+          "en": "Section 18",
+          "ml": "സെക്ഷൻ 18"
+        },
+        "D": {
+          "en": "Section 22",
+          "ml": "സെക്ഷൻ 22"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Section 4(1)(b) mandates proactive suo motu disclosures.",
+        "ml": "സെക്ഷൻ 4 പ്രകാരം പൊതുസ്ഥാപനങ്ങൾ 17 ഇനം വിവരങ്ങൾ സ്വമേധയാ പ്രസിദ്ധീകരിക്കണം."
+      },
+      "citation_ids": [
+        "cit-act-rti"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-key-a-10",
+      "stem": {
+        "en": "How long must records requested as 'third party information' take when a third party is consulted under Sec 7(7)?",
+        "ml": "തേർഡ് പാർട്ടി വിവരങ്ങളാണെങ്കിൽ (Sec 11) പരമാവധി മറുപടി സമയപരിധി എത്ര?"
+      },
+      "options": {
+        "A": {
+          "en": "30 days",
+          "ml": "30 ദിവസം"
+        },
+        "B": {
+          "en": "40 days",
+          "ml": "40 ദിവസം"
+        },
+        "C": {
+          "en": "45 days",
+          "ml": "45 ദിവസം"
+        },
+        "D": {
+          "en": "60 days",
+          "ml": "60 ദിവസം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Up to 40 days including 10 days for third-party representation.",
+        "ml": "തേർഡ് പാർട്ടിക്ക് 10 ദിവസം കൂടി ഉൾപ്പെടെ 40 ദിവസമാണ് പരമാവധി പരിധി."
+      },
+      "citation_ids": [
+        "cit-act-rti"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-act-rti",
+      "source_id": "indiacode-rti-act-2005",
+      "source_tier": "D_statute",
+      "url": "https://www.indiacode.nic.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Right to Information Act, 2005 — Time limits, exemptions & penalties",
+      "location": {
+        "article_or_clause": "Sections 6, 7, 8, 12, 15, 19 & 20 of RTI Act 2005"
+      }
+    },
+    {
+      "citation_id": "cit-act-const",
+      "source_id": "indiacode-constitution",
+      "source_tier": "D_statute",
+      "url": "https://www.indiacode.nic.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Constitutional foundation under Freedom of Speech",
+      "location": {
+        "article_or_clause": "Article 19(1)(a) & Right to Information Jurisprudence"
+      }
+    }
+  ]
+}

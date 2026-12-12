@@ -1,0 +1,136 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import LessonPracticeIsland from "../../components/LessonPracticeIsland.tsx";
+import catalog from "../../generated/catalog.json";
+
+export function getStaticPaths() {
+  return catalog.lessons.map((lesson) => ({
+    params: { slug: lesson.lesson_id },
+    props: { lesson },
+  }));
+}
+
+const { lesson } = Astro.props;
+const labels = catalog.i18n.en.lesson;
+const labelsMl = catalog.i18n.ml.lesson;
+---
+<BaseLayout title={lesson.title.en}>
+  <section class="card">
+    <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem;">
+      <a class="badge" href="/lessons">&larr; All Lessons</a>
+      <span class="badge badge-accent">{lesson.module_id}</span>
+      <span class="badge badge-ok">{lesson.estimated_read_minutes} min read</span>
+      <span class="badge">Verified {lesson.last_verified}</span>
+      {lesson.expiry?.is_time_sensitive && (
+        <span class="badge badge-pending">{labels.stale_badge}</span>
+      )}
+    </div>
+    <h1 style="margin: 0.25rem 0;">{lesson.title.en}</h1>
+    <p lang="ml" style="margin: 0; color: var(--muted); font-weight: 500;">{lesson.title.ml}</p>
+  </section>
+
+  <!-- Section 1: 5-Line Must Know -->
+  <section class="card">
+    <h2 style="margin-top: 0;">1. {labels.must_know} <span lang="ml">({labelsMl.must_know})</span></h2>
+    <ul>
+      {lesson.must_know_summary.en.map((line, i) => (
+        <li>
+          <div>{line}</div>
+          <div lang="ml" style="color: var(--muted); font-size: 0.94rem;">{lesson.must_know_summary.ml[i]}</div>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- Section 2: Key Facts Table -->
+  <section class="card">
+    <h2 style="margin-top: 0;">2. {labels.key_facts} <span lang="ml">({labelsMl.key_facts})</span></h2>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Concept / ആശയം</th>
+            <th>Verified Fact / വസ്തുത</th>
+            <th>Sources</th>
+          </tr>
+        </thead>
+        <tbody>
+          {lesson.key_facts_table.map((row) => (
+            <tr>
+              <td>
+                <strong>{row.label.en}</strong>
+                <div lang="ml" style="color: var(--muted); font-size: 0.9rem;">{row.label.ml}</div>
+              </td>
+              <td>
+                <div>{row.detail.en}</div>
+                <div lang="ml" style="color: var(--muted); font-size: 0.9rem;">{row.detail.ml}</div>
+              </td>
+              <td><code>{row.citation_ids.join(", ")}</code></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Section 3: Mnemonics & Memory Hooks -->
+  <section class="card">
+    <h2 style="margin-top: 0;">3. {labels.mnemonics} <span lang="ml">({labelsMl.mnemonics})</span></h2>
+    <div class="grid">
+      {lesson.mnemonics.map((m) => (
+        <div class="card" style="margin-bottom: 0; background: #fafaf9;">
+          <strong>{m.target_concept.en}</strong>
+          <div lang="ml" style="font-size: 0.9rem; color: var(--muted);">{m.target_concept.ml}</div>
+          <p style="margin: 0.4rem 0 0.2rem;">{m.hook.en}</p>
+          <p lang="ml" style="margin: 0; color: var(--muted); font-size: 0.92rem;">{m.hook.ml}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Section 4: Asked Before in KPSC -->
+  <section class="card">
+    <h2 style="margin-top: 0;">4. {labels.asked_before} <span lang="ml">({labelsMl.asked_before})</span></h2>
+    {lesson.asked_before_refs.length === 0 ? (
+      <p style="margin: 0; color: var(--muted);">No direct topic matches logged yet in current ingested papers; practice MCQs below follow KPSC pattern.</p>
+    ) : (
+      <ul>
+        {lesson.asked_before_refs.map((ref) => (
+          <li>
+            <code>{ref.question_id}</code> ({ref.exam_id}, {ref.year}) — Final Key: <strong>{ref.final_answer}</strong>
+            {ref.key_status !== "unchanged" && <span class="badge badge-pending" style="margin-left: 0.4rem;">{ref.key_status}</span>}
+          </li>
+        ))}
+      </ul>
+    )}
+  </section>
+
+  <!-- Section 5: 10 Practice MCQs + Report Error -->
+  <LessonPracticeIsland
+    client:load
+    lessonId={lesson.lesson_id}
+    mcqsUrl={`/data/lessons/${lesson.lesson_id}.json`}
+    initialCount={lesson.practice_mcqs.length}
+    labels={{ practice_heading: labels.practice_mcqs, report_error: labels.report_error }}
+  />
+
+  <!-- Section 6: Verified Sources -->
+  <section class="card">
+    <h2 style="margin-top: 0;">6. {labels.sources} <span lang="ml">({labelsMl.sources})</span></h2>
+    <ul>
+      {lesson.citations.map((cit) => (
+        <li>
+          <code>{cit.citation_id}</code> <span class="badge">{cit.source_tier}</span>{" "}
+          <strong>{cit.source_title_en}</strong> ({cit.publisher}) — Verified {cit.last_verified}
+          {cit.location.textbook_id && (
+            <span> · <code>{cit.location.textbook_id}</code> Ch.{cit.location.chapter_no} (p.{cit.location.page_from}–{cit.location.page_to})</span>
+          )}
+          {cit.location.article_or_clause && <span> · {cit.location.article_or_clause}</span>}
+          {cit.location.document_section && <span> · {cit.location.document_section}</span>}
+          {" · "}
+          <a href={cit.url} target="_blank" rel="noopener noreferrer">{cit.url}</a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</BaseLayout>

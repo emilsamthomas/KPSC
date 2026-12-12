@@ -1,0 +1,21 @@
+{
+  "module_id": "general-gk-civics",
+  "layer": "layer1_core",
+  "category": "core_subject",
+  "title": {
+    "en": "World History, Culture and General Knowledge",
+    "ml": "ലോകചരിത്രം, സംസ്കാരം, പൊതുവിജ്ഞാനം"
+  },
+  "topics": [
+    {
+      "topic_id": "general-gk-world-history",
+      "title": { "en": "Major World Revolutions and International Bodies", "ml": "ലോക വിപ്ലവങ്ങളും അന്താരാഷ്ട്ര സംഘടനകളും" },
+      "order": 1
+    },
+    {
+      "topic_id": "general-gk-art-culture-sports",
+      "title": { "en": "Indian Art Forms, Heritage and Sports", "ml": "ഇന്ത്യൻ കലാരൂപങ്ങൾ, പൈതൃകം, കായികം" },
+      "order": 2
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ExamSelectorIsland from "../components/ExamSelectorIsland.tsx";
+import catalog from "../generated/catalog.json";
+
+const totals = catalog.coverage.totals;
+---
+<BaseLayout title="Exam Selector">
+  <section class="card">
+    <h1 style="margin-top: 0;">KPSC Self-Study — All-Exam Framework</h1>
+    <p>{catalog.i18n.en.tagline}</p>
+    <p lang="ml">{catalog.i18n.ml.tagline}</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+      <span class="badge badge-accent">Exams Configured: {totals.exams_total}</span>
+      <span class="badge badge-ok">Official Syllabi Ingested: {totals.exams_ingested}</span>
+      <span class="badge badge-pending">Pending PDF Skeletons: {totals.exams_pending}</span>
+      <span class="badge">Shared Modules: {totals.modules_total} ({totals.special_topics_count} Special Topics)</span>
+    </div>
+  </section>
+
+  <ExamSelectorIsland
+    client:load
+    exams={catalog.coverage.exams}
+    modules={catalog.coverage.modules}
+  />
+</BaseLayout>

@@ -1,0 +1,14 @@
+{
+  "name": "@kpsc/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./text-norm": "./src/text-norm.ts",
+    "./sm2": "./src/sm2.ts",
+    "./mock-engine": "./src/mock-engine.ts",
+    "./planner": "./src/planner.ts",
+    "./progress-sync": "./src/progress-sync.ts"
+  }
+}

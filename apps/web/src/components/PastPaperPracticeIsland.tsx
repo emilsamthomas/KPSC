@@ -1,0 +1,283 @@
+import { useMemo, useState } from "preact/hooks";
+
+interface OptionalBilingual {
+  en?: string;
+  ml?: string;
+}
+
+interface TextbookRef {
+  textbook_id: string;
+  chapter_no: number;
+  page_from: number;
+  page_to: number;
+}
+
+interface PublicQuestion {
+  question_id: string;
+  canonical_group_id?: string;
+  number_by_series: Record<string, number>;
+  stem: OptionalBilingual;
+  options: {
+    A: OptionalBilingual;
+    B: OptionalBilingual;
+    C: OptionalBilingual;
+    D: OptionalBilingual;
+  };
+  provisional_answer: "A" | "B" | "C" | "D" | null;
+  final_answer: "A" | "B" | "C" | "D" | "CANCELLED";
+  key_status: "unchanged" | "changed" | "cancelled";
+  key_change_note?: string;
+  topic_ids: string[];
+  textbook_refs: TextbookRef[];
+  direct_from_textbook: boolean;
+  parse_confidence: number;
+  review_status: "pending" | "verified" | "flagged";
+}
+
+interface PublicPaper {
+  paper_id: string;
+  exam_ids: string[];
+  category_numbers: string[];
+  year: number;
+  exam_date: string;
+  question_paper_code: string;
+  medium: "ml" | "en" | "bilingual";
+  source_tier: string;
+  summary: {
+    total_questions: number;
+    changed_count: number;
+    cancelled_count: number;
+  };
+  questions: PublicQuestion[];
+}
+
+interface Props {
+  papers: PublicPaper[];
+  labels: {
+    key_changed: string;
+    key_cancelled: string;
+    direct_from_textbook: string;
+    secondary_badge: string;
+    final_key: string;
+  };
+}
+
+function renderOptText(val: OptionalBilingual): string {
+  return val.ml ?? val.en ?? "";
+}
+
+export default function PastPaperPracticeIsland({ papers, labels }: Props) {
+  const [selectedPaperId, setSelectedPaperId] = useState<string>(papers[0]?.paper_id ?? "all");
+  const [statusFilter, setStatusFilter] = useState<
+    "all" | "changed" | "cancelled" | "direct_from_textbook"
+  >("all");
+  const [topicFilter, setTopicFilter] = useState<string>("all");
+  const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
+  const [pageSlice, setPageSlice] = useState<number>(25);
+
+  const availableTopics = useMemo(() => {
+    const s = new Set<string>();
+    for (const p of papers) {
+      if (selectedPaperId !== "all" && p.paper_id !== selectedPaperId) continue;
+      for (const q of p.questions) {
+        for (const t of q.topic_ids) s.add(t);
+      }
+    }
+    return Array.from(s).sort();
+  }, [papers, selectedPaperId]);
+
+  const filteredQuestions = useMemo(() => {
+    const out: Array<{ paper: PublicPaper; q: PublicQuestion }> = [];
+    for (const paper of papers) {
+      if (selectedPaperId !== "all" && paper.paper_id !== selectedPaperId) continue;
+      for (const q of paper.questions) {
+        if (statusFilter === "changed" && q.key_status !== "changed") continue;
+        if (statusFilter === "cancelled" && q.key_status !== "cancelled") continue;
+        if (statusFilter === "direct_from_textbook" && !q.direct_from_textbook) continue;
+        if (topicFilter !== "all" && !q.topic_ids.includes(topicFilter)) continue;
+        out.push({ paper, q });
+      }
+    }
+    return out;
+  }, [papers, selectedPaperId, statusFilter, topicFilter]);
+
+  if (papers.length === 0) {
+    return (
+      <section class="card">
+        <p>No past papers have been ingested yet. Run the M4 ingestion pipeline to populate archives.</p>
+      </section>
+    );
+  }
+
+  const visible = filteredQuestions.slice(0, pageSlice);
+
+  return (
+    <section>
+      <div class="card">
+        <div class="controls">
+          <select
+            aria-label="Filter by question paper"
+            value={selectedPaperId}
+            onChange={(e) => {
+              setSelectedPaperId((e.target as HTMLSelectElement).value);
+              setTopicFilter("all");
+              setPageSlice(25);
+            }}
+          >
+            <option value="all">All Papers ({papers.length})</option>
+            {papers.map((p) => (
+              <option key={p.paper_id} value={p.paper_id}>
+                {p.question_paper_code} ({p.exam_date}) — {p.summary.total_questions} Qs
+              </option>
+            ))}
+          </select>
+
+          <select
+            aria-label="Filter by key status or source"
+            value={statusFilter}
+            onChange={(e) => {
+              setStatusFilter((e.target as HTMLSelectElement).value as typeof statusFilter);
+              setPageSlice(25);
+            }}
+          >
+            <option value="all">All Questions</option>
+            <option value="changed">Key Changed (Provisional ≠ Final)</option>
+            <option value="cancelled">Cancelled Questions (Excluded / Deleted)</option>
+            <option value="direct_from_textbook">Direct from SCERT Textbook</option>
+          </select>
+
+          <select
+            aria-label="Filter by syllabus topic"
+            value={topicFilter}
+            onChange={(e) => {
+              setTopicFilter((e.target as HTMLSelectElement).value);
+              setPageSlice(25);
+            }}
+          >
+            <option value="all">All Topics ({availableTopics.length})</option>
+            {availableTopics.map((tid) => (
+              <option key={tid} value={tid}>
+                {tid}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        <p style="margin: 0; color: var(--muted);">
+          Showing <strong>{visible.length}</strong> of <strong>{filteredQuestions.length}</strong> matching question(s).
+          All grading uses <strong>{labels.final_key}</strong> strictly.
+        </p>
+      </div>
+
+      {visible.map(({ paper, q }) => {
+        const picked = answers[q.question_id];
+        const qno = q.number_by_series["A"] ?? 0;
+        const isMl = Boolean(q.stem.ml);
+        return (
+          <article class="card" key={q.question_id}>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem;">
+              <span class="badge">
+                {paper.question_paper_code} · Q{qno}
+              </span>
+              {q.key_status === "changed" && (
+                <span class="badge badge-pending">{labels.key_changed}</span>
+              )}
+              {q.key_status === "cancelled" && (
+                <span class="badge badge-pending">{labels.key_cancelled}</span>
+              )}
+              {q.direct_from_textbook && (
+                <span class="badge badge-ok">{labels.direct_from_textbook}</span>
+              )}
+              {paper.source_tier === "F_secondary" && (
+                <span class="badge badge-pending">{labels.secondary_badge}</span>
+              )}
+              {q.review_status === "flagged" && (
+                <span class="badge">Needs OCR Verification</span>
+              )}
+              {q.topic_ids.map((tid) => (
+                <span class="badge badge-accent" key={tid}>
+                  {tid}
+                </span>
+              ))}
+            </div>
+
+            <p lang={isMl ? "ml" : "en"} style="margin-top: 0.25rem; font-weight: 600;">
+              {qno}. {renderOptText(q.stem)}
+            </p>
+
+            <div class="controls" style="flex-direction: column; align-items: stretch;">
+              {(["A", "B", "C", "D"] as const).map((opt) => {
+                const isSelected = picked === opt;
+                const isFinal = q.final_answer === opt;
+                let borderStyle = "1px solid #d6d3d1";
+                let bgStyle = "var(--surface)";
+                if (picked) {
+                  if (q.final_answer === "CANCELLED") {
+                    bgStyle = "#fef3c7";
+                    borderStyle = "1px solid #fcd34d";
+                  } else if (isFinal) {
+                    bgStyle = "#dcfce7";
+                    borderStyle = "1px solid #16a34a";
+                  } else if (isSelected) {
+                    bgStyle = "#fee2e2";
+                    borderStyle = "1px solid #dc2626";
+                  }
+                }
+                const optVal = q.options[opt];
+                return (
+                  <button
+                    type="button"
+                    class="btn"
+                    key={opt}
+                    style={`text-align: left; border: ${borderStyle}; background: ${bgStyle};`}
+                    onClick={() => setAnswers((prev) => ({ ...prev, [q.question_id]: opt }))}
+                  >
+                    <strong style="margin-right: 0.5rem;">({opt})</strong>
+                    <span lang={optVal.ml ? "ml" : "en"}>{renderOptText(optVal)}</span>
+                  </button>
+                );
+              })}
+            </div>
+
+            {(picked || q.key_status !== "unchanged" || q.textbook_refs.length > 0) && (
+              <div style="font-size: 0.9rem; color: var(--muted); margin-top: 0.5rem;">
+                {q.key_status === "cancelled" ? (
+                  <div>
+                    <strong>{labels.key_cancelled}:</strong> {q.key_change_note ?? "Deleted in KPSC Final Answer Key."}
+                  </div>
+                ) : picked ? (
+                  <div>
+                    <strong>{labels.final_key}:</strong> {q.final_answer}{" "}
+                    {q.provisional_answer && q.provisional_answer !== q.final_answer
+                      ? `(Provisional was ${q.provisional_answer})`
+                      : ""}
+                  </div>
+                ) : null}
+                {q.key_change_note && q.key_status === "changed" && !picked && (
+                  <div>{q.key_change_note}</div>
+                )}
+                {q.textbook_refs.map((ref) => (
+                  <div key={`${ref.textbook_id}-${ref.page_from}`}>
+                    SCERT Ref: <code>{ref.textbook_id}</code> Ch.{ref.chapter_no} (p.{ref.page_from})
+                  </div>
+                ))}
+              </div>
+            )}
+          </article>
+        );
+      })}
+
+      {filteredQuestions.length > visible.length && (
+        <div class="card" style="text-align: center;">
+          <button
+            type="button"
+            class="btn btn-primary"
+            onClick={() => setPageSlice((prev) => prev + 25)}
+          >
+            Load More Questions ({filteredQuestions.length - visible.length} remaining)
+          </button>
+        </div>
+      )}
+    </section>
+  );
+}

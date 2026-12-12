@@ -1,0 +1,514 @@
+{
+  "lesson_id": "lesson-indian-history-national-movement",
+  "module_id": "indian-history",
+  "topic_id": "indian-history-freedom-movement",
+  "title": {
+    "en": "Indian National Movement: Gandhian Era to Independence",
+    "ml": "ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ"
+  },
+  "estimated_read_minutes": 7,
+  "workflow_state": "published",
+  "last_verified": "2026-12-06",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-06T09:40:00Z",
+    "notes": "M5 source-verified curriculum sign-off"
+  },
+  "must_know_summary": {
+    "en": [
+      "Mahatma Gandhi returned to India on 9 January 1915 and led early satyagrahas at Champaran, Ahmedabad, and Kheda.",
+      "Rowlatt Act protests culminated in the Jallianwala Bagh massacre on 13 April 1919.",
+      "Non-Cooperation (1920) united Khilafat and Swaraj demands before suspension after Chauri Chaura (1922).",
+      "Lahore Congress (1929) declared Poorna Swaraj, followed by Dandi Salt March (12 March 1930).",
+      "Quit India (8 August 1942) and INA under Subhas Chandra Bose accelerated India's freedom in 1947."
+    ],
+    "ml": [
+      "1915 ജനുവരി 9-ന് മഹാത്മാഗാന്ധി ഇന്ത്യയിൽ തിരിച്ചെത്തി; ചമ്പാരൻ, അഹമ്മദാബാദ്, ഖേദ സമരങ്ങൾക്ക് നേതൃത്വം നൽകി.",
+      "റൗലറ്റ് നിയമത്തിനെതിരായ പ്രതിഷേധങ്ങൾക്കിടെ 1919 ഏപ്രിൽ 13-ന് ജാലിയൻവാലാബാഗ് കൂട്ടക്കൊല നടന്നു.",
+      "1920-ലെ നിസ്സഹകരണ പ്രസ്ഥാനം 1922-ലെ ചൗരി ചൗരാ സംഭവത്തെത്തുടർന്ന് പിൻവലിച്ചു.",
+      "1929-ലെ ലാഹോർ സമ്മേളനം പൂർണ്ണ സ്വരാജ് പ്രഖ്യാപിക്കുകയും 1930 മാർച്ച് 12-ന് ദണ്ഡിയാത്ര ആരംഭിക്കുകയും ചെയ്തു.",
+      "1942 ആഗസ്റ്റ് 8-ലെ ക്വിറ്റ് ഇന്ത്യാ പ്രക്ഷോഭവും സുഭാഷ് ചന്ദ്രബോസിന്റെ ഐ.എൻ.എ പോരാട്ടവും 1947-ൽ സ്വാതന്ത്ര്യത്തിലേക്ക് നയിച്ചു."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-ih-1",
+      "label": {
+        "en": "First Gandhian Satyagraha in India",
+        "ml": "ഇന്ത്യയിലെ ഗാന്ധിജിയുടെ ആദ്യ സത്യാഗ്രഹം"
+      },
+      "detail": {
+        "en": "Champaran (1917, Bihar) against Indigo planters (Tinkathia)",
+        "ml": "ചമ്പാരൻ സമരം (1917) — നീലം കർഷകർക്കായി"
+      },
+      "citation_ids": [
+        "cit-ih-scert1"
+      ]
+    },
+    {
+      "fact_id": "fact-ih-2",
+      "label": {
+        "en": "Poorna Swaraj Resolution (1929)",
+        "ml": "പൂർണ്ണ സ്വരാജ് പ്രമേയം (1929)"
+      },
+      "detail": {
+        "en": "Passed at Lahore Session presided by Jawaharlal Nehru",
+        "ml": "ജവഹർലാൽ നെഹ്റു അധ്യക്ഷനായ ലാഹോർ സമ്മേളനം"
+      },
+      "citation_ids": [
+        "cit-ih-scert1"
+      ]
+    },
+    {
+      "fact_id": "fact-ih-3",
+      "label": {
+        "en": "Swaraj Party (1923)",
+        "ml": "സ്വരാജ് പാർട്ടി (1923)"
+      },
+      "detail": {
+        "en": "Founded by C.R. Das and Motilal Nehru",
+        "ml": "സി.ആർ. ദാസും മോത്തിലാൽ നെഹ്റുവും ചേർന്ന് രൂപീകരിച്ചു"
+      },
+      "citation_ids": [
+        "cit-ih-scert2"
+      ]
+    },
+    {
+      "fact_id": "fact-ih-4",
+      "label": {
+        "en": "Forward Bloc (1939)",
+        "ml": "ഫോർവേഡ് ബ്ലോക്ക് (1939)"
+      },
+      "detail": {
+        "en": "Founded by Subhas Chandra Bose",
+        "ml": "സുഭാഷ് ചന്ദ്രബോസ് രൂപീകരിച്ചു"
+      },
+      "citation_ids": [
+        "cit-ih-scert2"
+      ]
+    },
+    {
+      "fact_id": "fact-ih-5",
+      "label": {
+        "en": "Payyanur Salt Satyagraha (1930)",
+        "ml": "പയ്യന്നൂർ ഉപ്പുസത്യാഗ്രഹം (1930)"
+      },
+      "detail": {
+        "en": "Led by K. Kelappan ('Kerala Gandhi')",
+        "ml": "കെ. കേളപ്പൻ ('കേരള ഗാന്ധി') നേതൃത്വം നൽകി"
+      },
+      "citation_ids": [
+        "cit-ih-scert2"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "Early Gandhi Trio (1917-18)",
+        "ml": "ഗാന്ധിജിയുടെ ആദ്യകാല സമരങ്ങൾ (CAK)"
+      },
+      "hook": {
+        "en": "CAK: Champaran (1917, Indigo) -> Ahmedabad (1918, Mill strike) -> Kheda (1918, Crop failure)",
+        "ml": "ച-അ-ഖേ: ചമ്പാരൻ (1917) -> അഹമ്മദാബാദ് (1918) -> ഖേദ (1918)"
+      }
+    },
+    {
+      "target_concept": {
+        "en": "1942 Quit India Call",
+        "ml": "1942 ക്വിറ്റ് ഇന്ത്യാ ആഹ്വാനം"
+      },
+      "hook": {
+        "en": "8 August 1942 at Gowalia Tank, Bombay: 'Do or Die'",
+        "ml": "1942 ആഗസ്റ്റ് 8, ബോംബെ ഗോവാലിയ ടാങ്ക് മൈതാനം: 'പ്രവർത്തിക്കുക അല്ലെങ്കിൽ മരിക്കുക'"
+      }
+    }
+  ],
+  "asked_before_refs": [
+    {
+      "question_id": "sslc-lgs-2026-062-m-q001",
+      "exam_id": "sslc-lgs",
+      "year": 2026,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sslc-lgs-2026-062-m-q002",
+      "exam_id": "sslc-lgs",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sslc-lgs-2026-062-m-q004",
+      "exam_id": "sslc-lgs",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    }
+  ],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-indian-history-nat-01",
+      "stem": {
+        "en": "Pravasi Bharatiya Divas (Jan 9) commemorates which 1915 event?",
+        "ml": "പ്രവാസി ഭാരതീയ ദിവസ് (ജനുവരി 9) ഏത് 1915 സംഭവത്തിന്റെ സ്മരണാർത്ഥമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Swadeshi start",
+          "ml": "സ്വദേശി ആരംഭം"
+        },
+        "B": {
+          "en": "Gandhi's return from South Africa",
+          "ml": "ഗാന്ധിജി ദക്ഷിണാഫ്രിക്കയിൽ നിന്ന് മടങ്ങിയത്"
+        },
+        "C": {
+          "en": "Lucknow Pact",
+          "ml": "ലക്നൗ കരാർ"
+        },
+        "D": {
+          "en": "Ghadar foundation",
+          "ml": "ഗദ്ദർ രൂപീകരണം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Gandhi landed at Bombay on 9 January 1915.",
+        "ml": "1915 ജനുവരി 9-നാണ് ഗാന്ധിജി ദക്ഷിണാഫ്രിക്കയിൽ നിന്ന് മടങ്ങിയെത്തിയത്."
+      },
+      "citation_ids": [
+        "cit-ih-scert1"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-history-nat-02",
+      "stem": {
+        "en": "Who founded the All India Forward Bloc in 1939?",
+        "ml": "1939-ൽ ഓൾ ഇന്ത്യ ഫോർവേഡ് ബ്ലോക്ക് സ്ഥാപിച്ചതാര്?"
+      },
+      "options": {
+        "A": {
+          "en": "Bhagat Singh",
+          "ml": "ഭഗത് സിംഗ്"
+        },
+        "B": {
+          "en": "Subhas Chandra Bose",
+          "ml": "സുഭാഷ് ചന്ദ്രബോസ്"
+        },
+        "C": {
+          "en": "Jawaharlal Nehru",
+          "ml": "ജവഹർലാൽ നെഹ്റു"
+        },
+        "D": {
+          "en": "C.R. Das",
+          "ml": "സി.ആർ. ദാസ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Bose formed Forward Bloc after stepping down as Congress President.",
+        "ml": "കോൺഗ്രസ് അധ്യക്ഷസ്ഥാനം രാജിവെച്ച ശേഷം സുഭാഷ് ചന്ദ്രബോസ് രൂപീകരിച്ചു."
+      },
+      "citation_ids": [
+        "cit-ih-scert2"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-history-nat-03",
+      "stem": {
+        "en": "Which play by Dinabandhu Mitra exposed indigo planter oppression?",
+        "ml": "നീലം കർഷകരുടെ ചൂഷണം തുറന്നുകാട്ടിയ ദീനബന്ധു മിത്രയുടെ നാടകം?"
+      },
+      "options": {
+        "A": {
+          "en": "Anandamath",
+          "ml": "ആനന്ദമഠം"
+        },
+        "B": {
+          "en": "Nil Darpan",
+          "ml": "നീൽ ദർപ്പൺ"
+        },
+        "C": {
+          "en": "Gora",
+          "ml": "ഗോര"
+        },
+        "D": {
+          "en": "Pather Panchali",
+          "ml": "പഥേർ പാഞ്ചാലി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Nil Darpan vividly depicted indigo farmers' plight.",
+        "ml": "നീൽ ദർപ്പൺ ബംഗാളിലെ നീലം കർഷകരുടെ ദുരിതം വരച്ചുകാട്ടി."
+      },
+      "citation_ids": [
+        "cit-ih-scert1"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-history-nat-04",
+      "stem": {
+        "en": "Who founded the Home Rule League alongside Annie Besant in 1916?",
+        "ml": "1916-ൽ ആനി ബസന്റിനൊപ്പം ഹോം റൂൾ പ്രസ്ഥാനത്തിന് നേതൃത്വം നൽകിയതാര്?"
+      },
+      "options": {
+        "A": {
+          "en": "Gokhale",
+          "ml": "ഗോഖലെ"
+        },
+        "B": {
+          "en": "Bal Gangadhar Tilak",
+          "ml": "ബാലഗംഗാധര തിലക്"
+        },
+        "C": {
+          "en": "Lala Lajpat Rai",
+          "ml": "ലാലാ ലജ്പത് റായ്"
+        },
+        "D": {
+          "en": "Aurobindo",
+          "ml": "അരബിന്ദോ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Tilak (Pune) and Besant (Madras) led the two leagues.",
+        "ml": "തിലകനും ആനി ബസന്റുമാണ് ഹോം റൂൾ പ്രസ്ഥാനം നയിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-ih-scert1"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-history-nat-05",
+      "stem": {
+        "en": "On which date did Mahatma Gandhi begin the Dandi Salt March?",
+        "ml": "മഹാത്മാഗാന്ധി ദണ്ഡിയാത്ര ആരംഭിച്ച തീയതി ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "26 January 1930",
+          "ml": "1930 ജനുവരി 26"
+        },
+        "B": {
+          "en": "12 March 1930",
+          "ml": "1930 മാർച്ച് 12"
+        },
+        "C": {
+          "en": "6 April 1930",
+          "ml": "1930 ഏപ്രിൽ 6"
+        },
+        "D": {
+          "en": "8 August 1942",
+          "ml": "1942 ആഗസ്റ്റ് 8"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The march began on 12 March 1930 from Sabarmati Ashram.",
+        "ml": "1930 മാർച്ച് 12-ന് സബർമതി ആശ്രമത്തിൽ നിന്ന് ആരംഭിച്ചു."
+      },
+      "citation_ids": [
+        "cit-ih-scert1"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-history-nat-06",
+      "stem": {
+        "en": "Who led the Salt Satyagraha march from Kozhikode to Payyanur?",
+        "ml": "കോഴിക്കോട്ടുനിന്ന് പയ്യന്നൂരിലേക്ക് ഉപ്പുസത്യാഗ്രഹ ജാഥ നയിച്ചതാര്?"
+      },
+      "options": {
+        "A": {
+          "en": "A.K. Gopalan",
+          "ml": "എ.കെ. ഗോപാലൻ"
+        },
+        "B": {
+          "en": "K. Kelappan",
+          "ml": "കെ. കേളപ്പൻ"
+        },
+        "C": {
+          "en": "T.K. Madhavan",
+          "ml": "ടി.കെ. മാധവൻ"
+        },
+        "D": {
+          "en": "Mannathu Padmanabhan",
+          "ml": "മന്നത്ത് പത്മനാഭൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "K. Kelappan led Kerala's Payyanur Salt Satyagraha in April 1930.",
+        "ml": "1930 ഏപ്രിലിൽ കെ. കേളപ്പനാണ് പയ്യന്നൂർ ഉപ്പുസത്യാഗ്രഹം നയിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-ih-scert2"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-history-nat-07",
+      "stem": {
+        "en": "Which incident prompted Gandhi to suspend the Non-Cooperation Movement in 1922?",
+        "ml": "1922-ൽ നിസ്സഹകരണ പ്രസ്ഥാനം പിൻവലിക്കാൻ ഗാന്ധിജിയെ പ്രേരിപ്പിച്ച സംഭവം?"
+      },
+      "options": {
+        "A": {
+          "en": "Kakori Conspiracy",
+          "ml": "കാക്കോരി കേസ്"
+        },
+        "B": {
+          "en": "Chauri Chaura incident",
+          "ml": "ചൗരി ചൗരാ സംഭവം"
+        },
+        "C": {
+          "en": "Lahore Conspiracy",
+          "ml": "ലാഹോർ കേസ്"
+        },
+        "D": {
+          "en": "Wagon Tragedy",
+          "ml": "വാഗൺ ട്രാജഡി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Police station arson at Chauri Chaura led to suspension.",
+        "ml": "ചൗരി ചൗരാ സംഭവത്തെത്തുടർന്ന് അഹിംസ ലംഘിക്കപ്പെട്ടതിനാൽ സമരം നിർത്തിവച്ചു."
+      },
+      "citation_ids": [
+        "cit-ih-scert1"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-history-nat-08",
+      "stem": {
+        "en": "The Swaraj Party was formed in 1923 by Motilal Nehru and:",
+        "ml": "1923-ൽ മോത്തിലാൽ നെഹ്റുവിനൊപ്പം സ്വരാജ് പാർട്ടി സ്ഥാപിച്ചതാര്?"
+      },
+      "options": {
+        "A": {
+          "en": "C.R. Das",
+          "ml": "സി.ആർ. ദാസ്"
+        },
+        "B": {
+          "en": "Sardar Patel",
+          "ml": "സർദാർ പട്ടേൽ"
+        },
+        "C": {
+          "en": "Rajagopalachari",
+          "ml": "രാജഗോപാലാചാരി"
+        },
+        "D": {
+          "en": "B.R. Ambedkar",
+          "ml": "ബി.ആർ. അംബേദ്കർ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "C.R. Das was President and Motilal Nehru Secretary.",
+        "ml": "സി.ആർ. ദാസ് അധ്യക്ഷനും മോത്തിലാൽ നെഹ്റു സെക്രട്ടറിയുമായിരുന്നു."
+      },
+      "citation_ids": [
+        "cit-ih-scert2"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-history-nat-09",
+      "stem": {
+        "en": "Where did Mahatma Gandhi give the slogan 'Do or Die' in 1942?",
+        "ml": "1942-ൽ 'പ്രവർത്തിക്കുക അല്ലെങ്കിൽ മരിക്കുക' എന്ന ആഹ്വാനം ഗാന്ധിജി നൽകിയതെവിടെ?"
+      },
+      "options": {
+        "A": {
+          "en": "Sabarmati",
+          "ml": "സബർമതി"
+        },
+        "B": {
+          "en": "Bombay (Gowalia Tank)",
+          "ml": "ബോംബെ (ഗോവാലിയ ടാങ്ക്)"
+        },
+        "C": {
+          "en": "Calcutta",
+          "ml": "കൽക്കട്ട"
+        },
+        "D": {
+          "en": "Wardha",
+          "ml": "വാർധ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Quit India call was issued in Bombay on 8 August 1942.",
+        "ml": "ബോംബെയിലെ ഗോവാലിയ ടാങ്ക് മൈതാനത്താണ് ഈ ആഹ്വാനം നൽകിയത്."
+      },
+      "citation_ids": [
+        "cit-ih-scert2"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-history-nat-10",
+      "stem": {
+        "en": "Which Indian freedom fighter founded the Ghadar Party in San Francisco (1913)?",
+        "ml": "1913-ൽ സാൻ ഫ്രാൻസിസ്കോയിൽ ഗദ്ദർ പാർട്ടി സ്ഥാപിച്ച നേതാവ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Rash Behari Bose",
+          "ml": "റാഷ് ബിഹാരി ബോസ്"
+        },
+        "B": {
+          "en": "Lala Hardayal",
+          "ml": "ലാലാ ഹർദയാൽ"
+        },
+        "C": {
+          "en": "Madam Cama",
+          "ml": "മാഡം കാമ"
+        },
+        "D": {
+          "en": "Ajit Singh",
+          "ml": "അജിത് സിംഗ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Lala Hardayal and Sohan Singh Bhakna established Ghadar.",
+        "ml": "ലാലാ ഹർദയാലാണ് സാൻ ഫ്രാൻസിസ്കോയിൽ ഗദ്ദർ പാർട്ടിക്ക് നേതൃത്വം നൽകിയത്."
+      },
+      "citation_ids": [
+        "cit-ih-scert2"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-ih-scert1",
+      "source_id": "scert-kl-std10-social1-part1-en",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Gandhian struggles, Salt Satyagraha, and Quit India",
+      "location": {
+        "textbook_id": "scert-kl-std10-social1-part1-en",
+        "chapter_no": 4,
+        "page_from": 65,
+        "page_to": 86
+      }
+    },
+    {
+      "citation_id": "cit-ih-scert2",
+      "source_id": "scert-kl-std10-social1-part2-en",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Mass Movement for Freedom & Subhas Chandra Bose",
+      "location": {
+        "textbook_id": "scert-kl-std10-social1-part2-en",
+        "chapter_no": 6,
+        "page_from": 7,
+        "page_to": 26
+      }
+    }
+  ]
+}

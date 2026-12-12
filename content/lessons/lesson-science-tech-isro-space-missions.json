@@ -1,0 +1,511 @@
+{
+  "lesson_id": "lesson-science-tech-isro-space-missions",
+  "module_id": "science-and-tech",
+  "topic_id": "science-tech-space-atomic-defence",
+  "title": {
+    "en": "ISRO Space Missions, Atomic Energy & Defence Technology",
+    "ml": "ഇന്ത്യൻ ബഹിരാകാശ ദൗത്യങ്ങൾ (ISRO), ആണവോർജ്ജം, പ്രതിരോധ സാങ്കേതികവിദ്യ"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-06",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-06T09:40:00Z",
+    "notes": "M5 source-verified curriculum sign-off"
+  },
+  "must_know_summary": {
+    "en": [
+      "ISRO (formed 15 August 1969, HQ Bengaluru) grew from INCOSPAR (1962) with Thumba (TERLS) launching India's first sounding rocket (1963).",
+      "Vikram Sarabhai is the Father of the Indian Space Programme; Homi J. Bhabha pioneered India's Atomic Energy programme.",
+      "Chandrayaan-3 (LVM3-M4) soft-landed near the lunar south pole (Shiv Shakti Point) on 23 August 2023 (National Space Day).",
+      "Aditya-L1 (PSLV-C57) studies the Sun from the Sun-Earth Lagrange Point L1.",
+      "A.P.J. Abdul Kalam steered IGMDP developing Prithvi, Agni, Trishul, Nag, and Akash missiles."
+    ],
+    "ml": [
+      "1969 ആഗസ്റ്റ് 15-ന് ബംഗളൂരു ആസ്ഥാനമായി ISRO സ്ഥാപിതമായി; 1963-ൽ തുമ്പയിൽ (TERLS) നിന്നാണ് ഇന്ത്യയുടെ ആദ്യ റോക്കറ്റ് വിക്ഷേപിച്ചത്.",
+      "ഇന്ത്യൻ ബഹിരാകാശ പദ്ധതിയുടെ പിതാവ് വിക്രം സാരാഭായിയും ആണവോർജ്ജ പദ്ധതിയുടെ പിതാവ് ഹോമി ജെ. ഭാഭയുമാണ്.",
+      "2023 ആഗസ്റ്റ് 23-ന് ചന്ദ്രയാൻ-3 ചന്ദ്രന്റെ ദക്ഷിണധ്രുവത്തിനടുത്ത് (ശിവശക്തി പോയിന്റ്) വിജയകരമായി ഇറങ്ങി (ദേശീയ ബഹിരാകാശ ദിനം).",
+      "സൂര്യനെക്കുറിച്ച് പഠിക്കാൻ ISRO അയച്ച ആദ്യ ദൗത്യമാണ് ആദിത്യ-L1 (PSLV-C57).",
+      "എ.പി.ജെ. അബ്ദുൾ കലാമിന്റെ നേതൃത്വത്തിലുള്ള IGMDP ആണ് പൃഥ്വി, അഗ്നി, തൃശൂർ, നാഗ്, ആകാശ് മിസൈലുകൾ വികസിപ്പിച്ചത്."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-st-1",
+      "label": {
+        "en": "First Indian Satellite",
+        "ml": "ആദ്യ ഇന്ത്യൻ ഉപഗ്രഹം"
+      },
+      "detail": {
+        "en": "Aryabhata (launched 19 April 1975 via Soviet Kosmos-3M)",
+        "ml": "ആര്യഭട്ട (1975 ഏപ്രിൽ 19)"
+      },
+      "citation_ids": [
+        "cit-st-pib"
+      ]
+    },
+    {
+      "fact_id": "fact-st-2",
+      "label": {
+        "en": "Chandrayaan-3 Touchdown",
+        "ml": "ചന്ദ്രയാൻ-3 സോഫ്റ്റ് ലാൻഡിംഗ്"
+      },
+      "detail": {
+        "en": "23 August 2023 (Vikram lander + Pragyan rover); National Space Day",
+        "ml": "2023 ആഗസ്റ്റ് 23; ദേശീയ ബഹിരാകാശ ദിനമായി ആചരിക്കുന്നു"
+      },
+      "citation_ids": [
+        "cit-st-pib"
+      ]
+    },
+    {
+      "fact_id": "fact-st-3",
+      "label": {
+        "en": "Launchport in Kerala",
+        "ml": "കേരളത്തിലെ ബഹിരാകാശ കേന്ദ്രം"
+      },
+      "detail": {
+        "en": "Vikram Sarabhai Space Centre (VSSC), Thumba, Thiruvananthapuram",
+        "ml": "വി.എസ്.എസ്.സി (VSSC), തുമ്പ, തിരുവനന്തപുരം"
+      },
+      "citation_ids": [
+        "cit-st-pib"
+      ]
+    },
+    {
+      "fact_id": "fact-st-4",
+      "label": {
+        "en": "Kudankulam & Tarapur Reactors",
+        "ml": "ആണവനിലയങ്ങൾ"
+      },
+      "detail": {
+        "en": "Tarapur (1969, first in India); Kudankulam (Tamil Nadu, largest)",
+        "ml": "താരാപ്പൂർ (ആദ്യത്തേത്); കൂടംകുളം (ഏറ്റവും വലുത്)"
+      },
+      "citation_ids": [
+        "cit-st-scert"
+      ]
+    },
+    {
+      "fact_id": "fact-st-5",
+      "label": {
+        "en": "IGMDP 5 Missiles",
+        "ml": "IGMDP മിസൈലുകൾ"
+      },
+      "detail": {
+        "en": "PATNA: Prithvi, Agni, Trishul, Nag, Akash",
+        "ml": "PATNA: പൃഥ്വി, അഗ്നി, തൃശൂർ, നാഗ്, ആകാശ്"
+      },
+      "citation_ids": [
+        "cit-st-pib"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "5 IGMDP Missiles",
+        "ml": "5 പ്രധാന മിസൈലുകൾ"
+      },
+      "hook": {
+        "en": "PATNA: Prithvi, Agni, Trishul, Nag, Akash",
+        "ml": "PATNA: പൃഥ്വി, അഗ്നി, തൃശൂർ, നാഗ്, ആകാശ്"
+      }
+    },
+    {
+      "target_concept": {
+        "en": "Chandrayaan Rockets",
+        "ml": "ചന്ദ്രയാൻ വിക്ഷേപണ വാഹനങ്ങൾ"
+      },
+      "hook": {
+        "en": "C-1 (PSLV-C11, 2008) | C-2 (GSLV MkIII-M1, 2019) | C-3 (LVM3-M4, 2023)",
+        "ml": "C-1: PSLV (2008) | C-2: GSLV MkIII (2019) | C-3: LVM3-M4 (2023)"
+      }
+    }
+  ],
+  "asked_before_refs": [
+    {
+      "question_id": "sslc-lgs-2026-062-m-q010",
+      "exam_id": "sslc-lgs",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sslc-lgs-2026-062-m-q066",
+      "exam_id": "sslc-lgs",
+      "year": 2026,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "university-board-assistant-2026-091-m-q039",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    }
+  ],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-science-tech-isro-01",
+      "stem": {
+        "en": "Which date is celebrated in India as National Space Day commemorating Chandrayaan-3?",
+        "ml": "ചന്ദ്രയാൻ-3 വിജയത്തിന്റെ സ്മരണയ്ക്കായി ദേശീയ ബഹിരാകാശ ദിനമായി ആചരിക്കുന്ന തീയതി?"
+      },
+      "options": {
+        "A": {
+          "en": "15 August",
+          "ml": "ആഗസ്റ്റ് 15"
+        },
+        "B": {
+          "en": "23 August",
+          "ml": "ആഗസ്റ്റ് 23"
+        },
+        "C": {
+          "en": "21 November",
+          "ml": "നവംബർ 21"
+        },
+        "D": {
+          "en": "2 September",
+          "ml": "സെപ്റ്റംബർ 2"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Vikram lander touched down near the lunar south pole on 23 Aug 2023.",
+        "ml": "2023 ആഗസ്റ്റ് 23-നാണ് ചന്ദ്രയാൻ-3 ചന്ദ്രനിൽ ഇറങ്ങിയത്."
+      },
+      "citation_ids": [
+        "cit-st-pib"
+      ]
+    },
+    {
+      "mcq_id": "mcq-science-tech-isro-02",
+      "stem": {
+        "en": "Name the first artificial satellite launched by India in 1975:",
+        "ml": "1975-ൽ ഇന്ത്യ വിക്ഷേപിച്ച ആദ്യ കൃത്രിമോപഗ്രഹം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Rohini",
+          "ml": "രോഹിണി"
+        },
+        "B": {
+          "en": "Bhaskara-I",
+          "ml": "ഭാസ്കര-1"
+        },
+        "C": {
+          "en": "Aryabhata",
+          "ml": "ആര്യഭട്ട"
+        },
+        "D": {
+          "en": "INSAT-1A",
+          "ml": "ഇൻസാറ്റ്-1A"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Aryabhata was launched on 19 April 1975.",
+        "ml": "1975 ഏപ്രിൽ 19-ന് വിക്ഷേപിച്ച 'ആര്യഭട്ട'യാണ് ആദ്യ ഉപഗ്രഹം."
+      },
+      "citation_ids": [
+        "cit-st-pib"
+      ]
+    },
+    {
+      "mcq_id": "mcq-science-tech-isro-03",
+      "stem": {
+        "en": "Which launch vehicle placed Aditya-L1 into orbit?",
+        "ml": "ആദിത്യ-L1 ദൗത്യം വിക്ഷേപിച്ച റോക്കറ്റ് ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "LVM3-M4",
+          "ml": "LVM3-M4"
+        },
+        "B": {
+          "en": "PSLV-C57",
+          "ml": "PSLV-C57"
+        },
+        "C": {
+          "en": "GSLV-F12",
+          "ml": "GSLV-F12"
+        },
+        "D": {
+          "en": "SSLV-D2",
+          "ml": "SSLV-D2"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "PSLV-C57 launched Aditya-L1 on 2 September 2023.",
+        "ml": "PSLV-C57 റോക്കറ്റാണ് ആദിത്യ-L1 വിക്ഷേപിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-st-pib"
+      ]
+    },
+    {
+      "mcq_id": "mcq-science-tech-isro-04",
+      "stem": {
+        "en": "Where in Kerala was India's first sounding rocket (Nike-Apache) launched in 1963?",
+        "ml": "1963-ൽ ഇന്ത്യയുടെ ആദ്യ സൗണ്ടിംഗ് റോക്കറ്റ് (നൈക്ക്-അപ്പാച്ചെ) വിക്ഷേപിച്ച കേരളത്തിലെ സ്ഥലം?"
+      },
+      "options": {
+        "A": {
+          "en": "Valiamala",
+          "ml": "വലിയമല"
+        },
+        "B": {
+          "en": "Thumba",
+          "ml": "തുമ്പ"
+        },
+        "C": {
+          "en": "Aluva",
+          "ml": "ആലുവ"
+        },
+        "D": {
+          "en": "Kochi",
+          "ml": "കൊച്ചി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Thumba Equatorial Rocket Launching Station (TERLS) launched it on 21 Nov 1963.",
+        "ml": "തിരുവനന്തപുരത്തെ തുമ്പയിൽ നിന്നാണ് ആദ്യ റോക്കറ്റ് വിക്ഷേപിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-st-pib"
+      ]
+    },
+    {
+      "mcq_id": "mcq-science-tech-isro-05",
+      "stem": {
+        "en": "Who is hailed as the 'Father of Indian Nuclear Programme'?",
+        "ml": "ഇന്ത്യൻ ആണവോർജ്ജ പദ്ധതിയുടെ പിതാവ് എന്നറിയപ്പെടുന്നതാര്?"
+      },
+      "options": {
+        "A": {
+          "en": "Vikram Sarabhai",
+          "ml": "വിക്രം സാരാഭായ്"
+        },
+        "B": {
+          "en": "Homi Jehangir Bhabha",
+          "ml": "ഹോമി ജെ. ഭാഭ"
+        },
+        "C": {
+          "en": "C.V. Raman",
+          "ml": "സി.വി. രാമൻ"
+        },
+        "D": {
+          "en": "Satish Dhawan",
+          "ml": "സതീഷ് ധവാൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Homi J. Bhabha founded TIFR and AEET (now BARC).",
+        "ml": "ഹോമി ജെ. ഭാഭയാണ് ഇന്ത്യൻ ആണവ പദ്ധതിക്ക് അടിത്തറയിട്ടത്."
+      },
+      "citation_ids": [
+        "cit-st-scert"
+      ]
+    },
+    {
+      "mcq_id": "mcq-science-tech-isro-06",
+      "stem": {
+        "en": "In the IGMDP mnemonic 'PATNA', which missile is an anti-tank guided missile?",
+        "ml": "'PATNA' മിസൈലുകളിൽ ടാങ്ക് വേധ മിസൈൽ ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Prithvi",
+          "ml": "പൃഥ്വി"
+        },
+        "B": {
+          "en": "Agni",
+          "ml": "അഗ്നി"
+        },
+        "C": {
+          "en": "Nag",
+          "ml": "നാഗ്"
+        },
+        "D": {
+          "en": "Akash",
+          "ml": "ആകാശ്"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Nag is India's fire-and-forget anti-tank guided missile.",
+        "ml": "'നാഗ്' ആണ് ഇന്ത്യയുടെ ടാങ്ക് വേധ മിസൈൽ."
+      },
+      "citation_ids": [
+        "cit-st-pib"
+      ]
+    },
+    {
+      "mcq_id": "mcq-science-tech-isro-07",
+      "stem": {
+        "en": "What was named 'Shiv Shakti Point' on the Moon?",
+        "ml": "ചന്ദ്രനിൽ 'ശിവശക്തി പോയിന്റ്' എന്ന് നാമകരണം ചെയ്തത് എന്തിനെയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Chandrayaan-2 crash site",
+          "ml": "ചന്ദ്രയാൻ-2 ഇറങ്ങിയ സ്ഥലം"
+        },
+        "B": {
+          "en": "Chandrayaan-3 landing site",
+          "ml": "ചന്ദ്രയാൻ-3 ഇറങ്ങിയ സ്ഥലം"
+        },
+        "C": {
+          "en": "Luna-25 crater",
+          "ml": "ലൂണ-25 സ്ഥലം"
+        },
+        "D": {
+          "en": "Apollo-11 site",
+          "ml": "അപ്പോളോ-11 സ്ഥലം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Chandrayaan-3's soft-landing site is Shiv Shakti Point.",
+        "ml": "ചന്ദ്രയാൻ-3 വിക്രം ലാൻഡർ ഇറങ്ങിയ സ്ഥാനമാണ് ശിവശക്തി പോയിന്റ്."
+      },
+      "citation_ids": [
+        "cit-st-pib"
+      ]
+    },
+    {
+      "mcq_id": "mcq-science-tech-isro-08",
+      "stem": {
+        "en": "Which Indian atomic power station is the oldest (commissioned 1969)?",
+        "ml": "ഇന്ത്യയിലെ ആദ്യത്തെ ആണവ വൈദ്യുത നിലയം (1969)?"
+      },
+      "options": {
+        "A": {
+          "en": "Kalpakkam",
+          "ml": "കൽപ്പാക്കം"
+        },
+        "B": {
+          "en": "Narora",
+          "ml": "നറോറ"
+        },
+        "C": {
+          "en": "Tarapur",
+          "ml": "താരാപ്പൂർ"
+        },
+        "D": {
+          "en": "Kaiga",
+          "ml": "കൈഗ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Tarapur Atomic Power Station (Maharashtra) started in 1969.",
+        "ml": "മഹാരാഷ്ട്രയിലെ താരാപ്പൂർ ആണ് ഇന്ത്യയിലെ ആദ്യ ആണവ നിലയം."
+      },
+      "citation_ids": [
+        "cit-st-scert"
+      ]
+    },
+    {
+      "mcq_id": "mcq-science-tech-isro-09",
+      "stem": {
+        "en": "Which rocket is nicknamed 'Bahubali' / LVM3 by ISRO?",
+        "ml": "ISRO-യുടെ 'ബാഹുബലി' എന്ന് അറിയപ്പെടുന്ന കരുത്തുറ്റ വിക്ഷേപണ വാഹനം?"
+      },
+      "options": {
+        "A": {
+          "en": "PSLV",
+          "ml": "PSLV"
+        },
+        "B": {
+          "en": "LVM3 (GSLV Mk-III)",
+          "ml": "LVM3 (GSLV Mk-III)"
+        },
+        "C": {
+          "en": "SSLV",
+          "ml": "SSLV"
+        },
+        "D": {
+          "en": "ASLV",
+          "ml": "ASLV"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "LVM3 carries heavy 4-tonne GTO payloads and launched Chandrayaan-3.",
+        "ml": "ചന്ദ്രയാൻ-3 വിക്ഷേപിച്ച LVM3 (GSLV Mk-III) ആണ് 'ബാഹുബലി'."
+      },
+      "citation_ids": [
+        "cit-st-pib"
+      ]
+    },
+    {
+      "mcq_id": "mcq-science-tech-isro-10",
+      "stem": {
+        "en": "Where is ISRO's Satish Dhawan Space Centre (SDSC) main launchpad located?",
+        "ml": "സതീഷ് ധവാൻ ബഹിരാകാശ കേന്ദ്രം (ശ്രീഹരിക്കോട്ട) ഏതു സംസ്ഥാനത്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Tamil Nadu",
+          "ml": "തമിഴ്‌നാട്"
+        },
+        "B": {
+          "en": "Karnataka",
+          "ml": "കർണാടക"
+        },
+        "C": {
+          "en": "Andhra Pradesh",
+          "ml": "ആന്ധ്രാപ്രദേശ്"
+        },
+        "D": {
+          "en": "Odisha",
+          "ml": "ഒഡീഷ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Sriharikota in Tirupati district, Andhra Pradesh.",
+        "ml": "ആന്ധ്രാപ്രദേശിലെ ശ്രീഹരിക്കോട്ടയിലാണ് സതീഷ് ധവാൻ സ്പേസ് സെന്റർ."
+      },
+      "citation_ids": [
+        "cit-st-pib"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-st-pib",
+      "source_id": "pib-official-releases",
+      "source_tier": "E_central_govt",
+      "url": "https://pib.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "PIB official releases on Chandrayaan-3, Aditya-L1, VSSC Thumba",
+      "location": {
+        "document_section": "Department of Space / ISRO Milestones & National Space Day"
+      }
+    },
+    {
+      "citation_id": "cit-st-scert",
+      "source_id": "scert-kl-std10-physics-part2-ml",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "ഊർജ്ജസ്രോതസ്സുകളും ആണവോർജ്ജവും",
+      "location": {
+        "textbook_id": "scert-kl-std10-physics-part2-ml",
+        "chapter_no": 1,
+        "page_from": 27,
+        "page_to": 72
+      }
+    }
+  ]
+}

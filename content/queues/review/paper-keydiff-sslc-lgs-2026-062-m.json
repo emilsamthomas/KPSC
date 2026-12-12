@@ -1,0 +1,22 @@
+{
+  "item_id": "rev-keydiff-sslc-lgs-2026-062-m",
+  "queue_type": "key_mismatch",
+  "entity_type": "question",
+  "entity_id": "sslc-lgs-2026-062-m",
+  "status": "open",
+  "reason": "1 provisional vs. final answer-key difference(s) detected in 062-2026 M (sslc-lgs-2026-062-m).",
+  "details": {
+    "paper_id": "sslc-lgs-2026-062-m",
+    "diffs": [
+      {
+        "question_id": "sslc-lgs-2026-062-m-q080",
+        "qno_series_a": 80,
+        "provisional_answer": "B",
+        "final_answer": "A",
+        "key_status": "changed",
+        "note": "Revised in final KPSC key from provisional B to final A."
+      }
+    ]
+  },
+  "created_at": "2026-12-06T00:00:00Z"
+}

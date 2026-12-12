@@ -1,0 +1,21 @@
+{
+  "module_id": "english-language",
+  "layer": "layer1_special_topic",
+  "category": "english_language",
+  "title": {
+    "en": "English Grammar and Comprehension",
+    "ml": "ഇംഗ്ലീഷ് വ്യാകരണവും ഗ്രഹണശേഷിയും"
+  },
+  "topics": [
+    {
+      "topic_id": "english-grammar-tenses-voice",
+      "title": { "en": "Parts of Speech, Tenses, Active/Passive Voice and Reported Speech", "ml": "വാക്യഭാഗങ്ങൾ, കാലങ്ങൾ, കർത്തരി-കർമ്മണി പ്രയോഗങ്ങൾ" },
+      "order": 1
+    },
+    {
+      "topic_id": "english-vocabulary-idioms-comprehension",
+      "title": { "en": "Vocabulary, Phrasal Verbs, Idioms and Reading Comprehension", "ml": "പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, വായനാ ഗ്രഹണം" },
+      "order": 2
+    }
+  ]
+}

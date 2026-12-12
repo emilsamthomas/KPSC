@@ -1,0 +1,257 @@
+import { readdir, readFile } from "node:fs/promises";
+import path from "node:path";
+import type {
+  BilingualText,
+  ExamConfig,
+  LessonDocument,
+  ModuleDocument,
+  QuestionPaper,
+} from "./types.ts";
+
+export interface SyllabusLineCoverage {
+  unit_id: string;
+  unit_title: BilingualText;
+  syllabus_line_id: string;
+  text: BilingualText;
+  topic_ids: string[];
+  has_lesson: boolean;
+  lesson_count: number;
+  textbook_pages_mapped: number;
+  textbook_refs: Array<{
+    textbook_id: string;
+    chapter_no: number;
+    chapter_title?: string;
+    page_from: number;
+    page_to: number;
+  }>;
+  past_questions_tagged: number;
+}
+
+export interface ExamCoverageEntry {
+  exam_id: string;
+  title: BilingualText;
+  level: string;
+  volume_tier: ExamConfig["volume_tier"];
+  category_numbers: string[];
+  syllabus_source: ExamConfig["syllabus_source"];
+  expected_pdf_filename?: string;
+  scoring_status: ExamConfig["scoring"]["status"];
+  pattern_status: ExamConfig["pattern"]["status"];
+  stages: string[];
+  summary: {
+    total_lines: number;
+    lines_with_lessons: number;
+    lines_with_textbooks: number;
+    lines_with_questions: number;
+    readiness_percent: number;
+  };
+  lines: SyllabusLineCoverage[];
+  referenced_module_ids: string[];
+}
+
+export interface ModuleCoverageEntry {
+  module_id: string;
+  layer: ModuleDocument["layer"];
+  category: string;
+  title: BilingualText;
+  topic_count: number;
+  published_lessons: number;
+  tagged_questions: number;
+}
+
+export interface CoverageMatrixReport {
+  generated_at: string;
+  totals: {
+    exams_total: number;
+    exams_ingested: number;
+    exams_pending: number;
+    modules_total: number;
+    special_topics_count: number;
+    topics_total: number;
+  };
+  exams: ExamCoverageEntry[];
+  modules: ModuleCoverageEntry[];
+}
+
+async function readJsonDir<T>(dirPath: string): Promise<T[]> {
+  const results: T[] = [];
+  async function walk(current: string): Promise<void> {
+    let entries;
+    try {
+      entries = await readdir(current, { withFileTypes: true });
+    } catch (err) {
+      if ((err as NodeJS.ErrnoException).code === "ENOENT") return;
+      throw err;
+    }
+    for (const entry of entries.sort((a, b) => a.name.localeCompare(b.name))) {
+      const full = path.join(current, entry.name);
+      if (entry.isDirectory()) {
+        await walk(full);
+      } else if (entry.isFile() && entry.name.endsWith(".json")) {
+        results.push(JSON.parse(await readFile(full, "utf8")) as T);
+      }
+    }
+  }
+  await walk(dirPath);
+  return results;
+}
+
+/**
+ * Computes the complete cross-exam and per-module Coverage Matrix dynamically from
+ * content/modules, content/exams, content/lessons, and content/papers.
+ */
+export async function computeCoverageMatrix(
+  repoRoot: string,
+  options: { contentDir?: string; generatedAt?: string } = {},
+): Promise<CoverageMatrixReport> {
+  const contentRoot = options.contentDir
+    ? path.resolve(repoRoot, options.contentDir)
+    : path.join(repoRoot, "content");
+
+  const [modules, exams, lessons, papers] = await Promise.all([
+    readJsonDir<ModuleDocument>(path.join(contentRoot, "modules")),
+    readJsonDir<ExamConfig>(path.join(contentRoot, "exams")),
+    readJsonDir<LessonDocument>(path.join(contentRoot, "lessons")),
+    readJsonDir<QuestionPaper>(path.join(contentRoot, "papers")),
+  ]);
+
+  const topicToModule = new Map<string, string>();
+  for (const mod of modules) {
+    for (const topic of mod.topics) {
+      topicToModule.set(topic.topic_id, mod.module_id);
+    }
+  }
+
+  const publishedLessonsByTopic = new Map<string, number>();
+  const publishedLessonsByModule = new Map<string, number>();
+  for (const lesson of lessons) {
+    if (lesson.workflow_state === "published") {
+      publishedLessonsByTopic.set(
+        lesson.topic_id,
+        (publishedLessonsByTopic.get(lesson.topic_id) ?? 0) + 1,
+      );
+      publishedLessonsByModule.set(
+        lesson.module_id,
+        (publishedLessonsByModule.get(lesson.module_id) ?? 0) + 1,
+      );
+    }
+  }
+
+  const questionsByTopic = new Map<string, number>();
+  const questionsByModule = new Map<string, number>();
+  for (const paper of papers) {
+    for (const q of paper.questions) {
+      const seenMods = new Set<string>();
+      for (const tid of q.topic_ids) {
+        questionsByTopic.set(tid, (questionsByTopic.get(tid) ?? 0) + 1);
+        const mid = topicToModule.get(tid);
+        if (mid && !seenMods.has(mid)) {
+          seenMods.add(mid);
+          questionsByModule.set(mid, (questionsByModule.get(mid) ?? 0) + 1);
+        }
+      }
+    }
+  }
+
+  const tierRank: Record<ExamConfig["volume_tier"], number> = {
+    tier1_high: 1,
+    tier2_medium: 2,
+    tier3_specialized: 3,
+  };
+
+  const examEntries: ExamCoverageEntry[] = exams
+    .sort((a, b) => tierRank[a.volume_tier] - tierRank[b.volume_tier] || a.exam_id.localeCompare(b.exam_id))
+    .map((exam) => {
+      const lines: SyllabusLineCoverage[] = [];
+      const referencedModuleIds = new Set<string>();
+
+      for (const unit of exam.syllabus_units) {
+        for (const line of unit.lines) {
+          let lessonCount = 0;
+          let questionCount = 0;
+          for (const tid of line.topic_ids) {
+            lessonCount += publishedLessonsByTopic.get(tid) ?? 0;
+            questionCount += questionsByTopic.get(tid) ?? 0;
+            const modId = topicToModule.get(tid);
+            if (modId) referencedModuleIds.add(modId);
+          }
+          const pagesMapped = (line.textbook_refs ?? []).reduce(
+            (sum, ref) => sum + Math.max(0, ref.page_to - ref.page_from + 1),
+            0,
+          );
+          lines.push({
+            unit_id: unit.unit_id,
+            unit_title: unit.title,
+            syllabus_line_id: line.syllabus_line_id,
+            text: line.text,
+            topic_ids: line.topic_ids,
+            has_lesson: lessonCount > 0,
+            lesson_count: lessonCount,
+            textbook_pages_mapped: pagesMapped,
+            textbook_refs: line.textbook_refs ?? [],
+            past_questions_tagged: questionCount,
+          });
+        }
+      }
+
+      const totalLines = lines.length;
+      const linesWithLessons = lines.filter((l) => l.has_lesson).length;
+      const linesWithTextbooks = lines.filter((l) => l.textbook_pages_mapped > 0).length;
+      const linesWithQuestions = lines.filter((l) => l.past_questions_tagged > 0).length;
+      const readiness =
+        totalLines === 0
+          ? 0
+          : Math.round(
+              ((linesWithLessons + linesWithTextbooks + linesWithQuestions) / (totalLines * 3)) *
+                100,
+            );
+
+      return {
+        exam_id: exam.exam_id,
+        title: exam.title,
+        level: exam.level,
+        volume_tier: exam.volume_tier,
+        category_numbers: exam.category_numbers,
+        syllabus_source: exam.syllabus_source,
+        expected_pdf_filename: exam.expected_pdf_filename,
+        scoring_status: exam.scoring.status,
+        pattern_status: exam.pattern.status,
+        stages: exam.stages,
+        summary: {
+          total_lines: totalLines,
+          lines_with_lessons: linesWithLessons,
+          lines_with_textbooks: linesWithTextbooks,
+          lines_with_questions: linesWithQuestions,
+          readiness_percent: readiness,
+        },
+        lines,
+        referenced_module_ids: [...referencedModuleIds].sort(),
+      };
+    });
+
+  const moduleEntries: ModuleCoverageEntry[] = modules
+    .sort((a, b) => a.layer.localeCompare(b.layer) || a.module_id.localeCompare(b.module_id))
+    .map((mod) => ({
+      module_id: mod.module_id,
+      layer: mod.layer,
+      category: mod.category,
+      title: mod.title,
+      topic_count: mod.topics.length,
+      published_lessons: publishedLessonsByModule.get(mod.module_id) ?? 0,
+      tagged_questions: questionsByModule.get(mod.module_id) ?? 0,
+    }));
+
+  return {
+    generated_at: options.generatedAt ?? new Date().toISOString(),
+    totals: {
+      exams_total: examEntries.length,
+      exams_ingested: examEntries.filter((e) => e.syllabus_source === "official_pdf").length,
+      exams_pending: examEntries.filter((e) => e.syllabus_source === "pending").length,
+      modules_total: moduleEntries.length,
+      special_topics_count: moduleEntries.filter((m) => m.layer === "layer1_special_topic").length,
+      topics_total: modules.reduce((sum, m) => sum + m.topics.length, 0),
+    },
+    exams: examEntries,
+    modules: moduleEntries,
+  };
+}

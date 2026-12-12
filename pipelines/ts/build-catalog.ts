@@ -1,0 +1,193 @@
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { computeCoverageMatrix } from "../../packages/core/src/coverage.ts";
+import { computePaperAnalytics } from "../../packages/core/src/paper-analytics.ts";
+import { generateFlashcardsFromLessons } from "../../packages/core/src/sm2.ts";
+import { normalizeForSearchIndex } from "../../packages/core/src/text-norm.ts";
+import type {
+  AccessRulesConfig,
+  LessonDocument,
+  QuestionPaper,
+  ReviewItem,
+  SourceDocument,
+  TextbookDocument,
+} from "../../packages/core/src/types.ts";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const repoRoot = path.resolve(__dirname, "../..");
+
+async function readJsonFiles<T>(dir: string): Promise<T[]> {
+  const out: T[] = [];
+  async function walk(cur: string): Promise<void> {
+    let entries;
+    try {
+      entries = await readdir(cur, { withFileTypes: true });
+    } catch {
+      return;
+    }
+    for (const e of entries.sort((a, b) => a.name.localeCompare(b.name))) {
+      const full = path.join(cur, e.name);
+      if (e.isDirectory()) await walk(full);
+      else if (e.isFile() && e.name.endsWith(".json")) {
+        out.push(JSON.parse(await readFile(full, "utf8")) as T);
+      }
+    }
+  }
+  await walk(dir);
+  return out;
+}
+
+const [matrix, paperAnalytics, accessRules, enDict, mlDict, textbooks, sources, queues, papers, rawLessons] =
+  await Promise.all([
+    computeCoverageMatrix(repoRoot),
+    computePaperAnalytics(repoRoot),
+    readFile(path.join(repoRoot, "config", "access-rules.json"), "utf8").then(
+      (s) => JSON.parse(s) as AccessRulesConfig,
+    ),
+    readFile(path.join(repoRoot, "config", "i18n", "en.json"), "utf8").then((s) => JSON.parse(s)),
+    readFile(path.join(repoRoot, "config", "i18n", "ml.json"), "utf8").then((s) => JSON.parse(s)),
+    readJsonFiles<TextbookDocument>(path.join(repoRoot, "content", "textbooks")),
+    readJsonFiles<SourceDocument>(path.join(repoRoot, "content", "sources")),
+    readJsonFiles<ReviewItem>(path.join(repoRoot, "content", "queues")),
+    readJsonFiles<QuestionPaper>(path.join(repoRoot, "content", "papers")),
+    readJsonFiles<LessonDocument>(path.join(repoRoot, "content", "lessons")),
+  ]);
+
+const sourceById = new Map(sources.map((s) => [s.source_id, s]));
+const sourceTierById = new Map(sources.map((s) => [s.source_id, s.source_tier]));
+const publishedLessons = rawLessons
+  .filter((l) => l.workflow_state === "published")
+  .sort((a, b) => a.module_id.localeCompare(b.module_id) || a.lesson_id.localeCompare(b.lesson_id));
+
+const indexedTextbookPages = textbooks.reduce(
+  (sum, tb) => sum + (tb.pages ?? []).filter((p) => p.text_nfc.trim().length > 0).length,
+  0,
+);
+const sourcesByTier: Record<string, number> = {};
+for (const src of sources) {
+  sourcesByTier[src.source_tier] = (sourcesByTier[src.source_tier] ?? 0) + 1;
+}
+
+const catalog = {
+  disclaimer: accessRules.disclaimer,
+  i18n: { en: enDict, ml: mlDict },
+  library_summary: {
+    textbooks_ingested: textbooks.length,
+    textbook_pages_indexed: indexedTextbookPages,
+    review_queue_open: queues.filter((q) => q.status === "open" || q.status === "in_review").length,
+    sources_total: sources.length,
+    sources_by_tier: sourcesByTier,
+  },
+  paper_analytics: {
+    totals: paperAnalytics.totals,
+    topic_weightage: paperAnalytics.topic_weightage,
+    exam_weightage: paperAnalytics.exam_weightage,
+    top_repeated: paperAnalytics.top_repeated,
+    direct_textbook_hits: paperAnalytics.direct_textbook_hits,
+  },
+  papers: papers
+    .sort((a, b) => b.year - a.year || a.paper_id.localeCompare(b.paper_id))
+    .map((paper) => ({
+      paper_id: paper.paper_id,
+      exam_ids: paper.exam_ids,
+      category_numbers: paper.category_numbers,
+      year: paper.year,
+      exam_date: paper.exam_date,
+      question_paper_code: paper.question_paper_code,
+      medium: paper.medium ?? "bilingual",
+      source_tier: sourceTierById.get(paper.sources.paper_source_id) ?? "A_official_kpsc",
+      summary: paper.summary,
+      questions: paper.questions.map((q) => ({
+        question_id: q.question_id,
+        canonical_group_id: q.canonical_group_id,
+        number_by_series: q.number_by_series,
+        stem: q.stem,
+        options: q.options,
+        provisional_answer: q.provisional_answer ?? null,
+        final_answer: q.final_answer,
+        key_status: q.key_status,
+        ...(q.key_change_note ? { key_change_note: q.key_change_note } : {}),
+        topic_ids: q.topic_ids,
+        textbook_refs: q.textbook_refs ?? [],
+        direct_from_textbook: q.direct_from_textbook,
+        parse_confidence: q.parse_confidence,
+        review_status: q.review_status,
+      })),
+    })),
+  coverage: {
+    ...matrix,
+    exams: matrix.exams.map((exam) => ({
+      ...exam,
+      search_index: normalizeForSearchIndex(
+        `${exam.exam_id} ${exam.level} ${exam.title.en} ${exam.title.ml}`,
+      ),
+    })),
+    modules: matrix.modules.map((mod) => ({
+      ...mod,
+      search_index: normalizeForSearchIndex(
+        `${mod.module_id} ${mod.category} ${mod.title.en} ${mod.title.ml}`,
+      ),
+    })),
+  },
+  lessons: publishedLessons.map((lesson) => ({
+    ...lesson,
+    citations: lesson.citations.map((cit) => {
+      const src = sourceById.get(cit.source_id);
+      return {
+        ...cit,
+        source_title_en: src?.title.en ?? src?.title.ml ?? cit.source_id,
+        publisher: src?.publisher ?? "Verified Authority",
+      };
+    }),
+  })),
+};
+
+const generatedDir = path.join(repoRoot, "apps", "web", "src", "generated");
+const publicDataDir = path.join(repoRoot, "apps", "web", "public", "data");
+const publicLessonsDir = path.join(publicDataDir, "lessons");
+await mkdir(generatedDir, { recursive: true });
+await mkdir(publicDataDir, { recursive: true });
+await mkdir(publicLessonsDir, { recursive: true });
+
+const flashcards = generateFlashcardsFromLessons(publishedLessons);
+const practiceBank = publishedLessons.flatMap((lesson) =>
+  lesson.practice_mcqs.map((m) => ({
+    question_id: `${lesson.lesson_id}:${m.mcq_id}`,
+    lesson_id: lesson.lesson_id,
+    module_id: lesson.module_id,
+    topic_id: lesson.topic_id,
+    stem: m.stem,
+    options: m.options,
+    correct_option: m.correct_option,
+    explanation: m.explanation,
+    citation_ids: m.citation_ids,
+  })),
+);
+
+const payload = `${JSON.stringify(catalog, null, 2)}\n`;
+await Promise.all([
+  writeFile(path.join(generatedDir, "catalog.json"), payload, "utf8"),
+  writeFile(path.join(publicDataDir, "catalog.json"), payload, "utf8"),
+  writeFile(
+    path.join(publicDataDir, "flashcards.json"),
+    `${JSON.stringify({ total: flashcards.length, cards: flashcards })}\n`,
+    "utf8",
+  ),
+  writeFile(
+    path.join(publicDataDir, "practice-bank.json"),
+    `${JSON.stringify({ total: practiceBank.length, questions: practiceBank })}\n`,
+    "utf8",
+  ),
+  ...publishedLessons.map((lesson) =>
+    writeFile(
+      path.join(publicLessonsDir, `${lesson.lesson_id}.json`),
+      `${JSON.stringify({ lesson_id: lesson.lesson_id, practice_mcqs: lesson.practice_mcqs })}\n`,
+      "utf8",
+    ),
+  ),
+]);
+
+console.log(
+  `Built catalog: ${matrix.totals.exams_total} exams, ${matrix.totals.modules_total} modules, ${textbooks.length} textbooks (${indexedTextbookPages} indexed pages), ${papers.length} papers, ${publishedLessons.length} published lessons -> apps/web/src/generated/catalog.json`,
+);

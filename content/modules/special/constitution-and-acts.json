@@ -1,0 +1,32 @@
+{
+  "module_id": "constitution-and-acts",
+  "layer": "layer1_special_topic",
+  "category": "constitution_and_acts",
+  "title": {
+    "en": "Indian Constitution and Key Acts",
+    "ml": "ഇന്ത്യൻ ഭരണഘടനയും പ്രധാന നിയമങ്ങളും"
+  },
+  "special_reference_source_ids": ["indiacode-constitution", "kpsc-official-portal"],
+  "topics": [
+    {
+      "topic_id": "constitution-preamble-salient-features",
+      "title": { "en": "Preamble, Constituent Assembly and Salient Features", "ml": "ആമുഖം, ഭരണഘടനാ നിർമ്മാണ സഭ, പ്രധാന സവിശേഷതകൾ" },
+      "order": 1
+    },
+    {
+      "topic_id": "constitution-fundamental-rights-dpsp-duties",
+      "title": { "en": "Fundamental Rights, DPSP and Fundamental Duties", "ml": "മൗലികാവകാശങ്ങൾ, നിർദ്ദേശക തത്വങ്ങൾ, മൗലിക കർത്തവ്യങ്ങൾ" },
+      "order": 2
+    },
+    {
+      "topic_id": "constitution-union-state-judiciary",
+      "title": { "en": "Union and State Executive, Legislature, Judiciary and Constitutional Bodies", "ml": "കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, നിയമസഭ, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ" },
+      "order": 3
+    },
+    {
+      "topic_id": "constitution-key-acts-rti-rights-cyber",
+      "title": { "en": "Key Acts: RTI, Consumer Protection, Women/Child Rights and IT/Cyber", "ml": "പ്രധാന നിയമങ്ങൾ: വിവരാവകാശം, ഉപഭോക്തൃ, വനിതാ-ശിശു, സൈബർ നിയമങ്ങൾ" },
+      "order": 4
+    }
+  ]
+}

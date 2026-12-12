@@ -1,0 +1,21 @@
+{
+  "module_id": "science-and-tech",
+  "layer": "layer1_special_topic",
+  "category": "science_and_tech",
+  "title": {
+    "en": "Science and Technology",
+    "ml": "ശാസ്ത്രവും സാങ്കേതികവിദ്യയും"
+  },
+  "topics": [
+    {
+      "topic_id": "science-tech-space-atomic-defence",
+      "title": { "en": "Space (ISRO), Atomic Energy and Defence Technology", "ml": "ബഹിരാകാശം (ഐ.എസ്.ആർ.ഒ), ആണവോർജ്ജം, പ്രതിരോധ സാങ്കേതികവിദ്യ" },
+      "order": 1
+    },
+    {
+      "topic_id": "science-tech-ict-biotech",
+      "title": { "en": "Information Technology, E-Governance and Biotechnology", "ml": "വിവരസാങ്കേതികവിദ്യ, ഇ-ഗവേണൻസ്, ബയോടെക്നോളജി" },
+      "order": 2
+    }
+  ]
+}

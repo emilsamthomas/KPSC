@@ -1,0 +1,26 @@
+{
+  "module_id": "indian-geography",
+  "layer": "layer1_core",
+  "category": "core_subject",
+  "title": {
+    "en": "Indian Geography",
+    "ml": "ഇന്ത്യൻ ഭൂമിശാസ്ത്രം"
+  },
+  "topics": [
+    {
+      "topic_id": "indian-geography-physiography",
+      "title": { "en": "Physiographic Divisions", "ml": "ഭൂപ്രകൃതി വിഭാഗങ്ങൾ" },
+      "order": 1
+    },
+    {
+      "topic_id": "indian-geography-rivers-climate",
+      "title": { "en": "River Systems, Monsoon and Soils", "ml": "നദികൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ" },
+      "order": 2
+    },
+    {
+      "topic_id": "indian-geography-agriculture-minerals",
+      "title": { "en": "Agriculture, Minerals and Transport", "ml": "കൃഷി, ധാതുക്കൾ, ഗതാഗതം" },
+      "order": 3
+    }
+  ]
+}

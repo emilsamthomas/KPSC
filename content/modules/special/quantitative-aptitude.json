@@ -1,0 +1,31 @@
+{
+  "module_id": "quantitative-aptitude",
+  "layer": "layer1_special_topic",
+  "category": "quantitative_aptitude",
+  "title": {
+    "en": "Quantitative Aptitude and Shortcuts",
+    "ml": "ലഘുഗണിതവും കുറുക്കുവഴികളും"
+  },
+  "topics": [
+    {
+      "topic_id": "quant-number-system-simplification",
+      "title": { "en": "Number System, HCF/LCM, Fractions and Simplification", "ml": "സംഖ്യാശ്രേണി, ഉസാഘ/ലസാഘ, ഭിന്നസംഖ്യകൾ, ലഘൂകരണം" },
+      "order": 1
+    },
+    {
+      "topic_id": "quant-percentage-profit-interest",
+      "title": { "en": "Percentage, Profit/Loss, Simple and Compound Interest", "ml": "ശതമാനം, ലാഭം/നഷ്ടം, സാധാരണ പലിശയും കൂട്ടുപലിശയും" },
+      "order": 2
+    },
+    {
+      "topic_id": "quant-ratio-time-work-distance",
+      "title": { "en": "Ratio, Averages, Time & Work and Time & Distance", "ml": "അംശബന്ധം, ശരാശരി, സമയവും ജോലിയും, സമയവും ദൂരവും" },
+      "order": 3
+    },
+    {
+      "topic_id": "quant-mensuration-shortcuts",
+      "title": { "en": "Geometry, Mensuration and Speed-Calculation Shortcuts", "ml": "ജ്യാമിതി, അളവുതൂക്കങ്ങൾ, വേഗഗണിത സൂത്രങ്ങൾ" },
+      "order": 4
+    }
+  ]
+}

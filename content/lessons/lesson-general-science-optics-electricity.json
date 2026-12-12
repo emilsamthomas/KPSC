@@ -1,0 +1,514 @@
+{
+  "lesson_id": "lesson-general-science-optics-electricity",
+  "module_id": "general-science",
+  "topic_id": "general-science-physics",
+  "title": {
+    "en": "Light, Optics & Everyday Electricity",
+    "ml": "പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-06",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-06T09:40:00Z",
+    "notes": "M5 source-verified curriculum sign-off"
+  },
+  "must_know_summary": {
+    "en": [
+      "Concave mirrors form real or magnified erect images and are used in headlights and shaving mirrors.",
+      "Convex mirrors always form diminished, virtual erect images offering a wide field of view for rear-view mirrors.",
+      "Snell's law governs refraction; total internal reflection powers optical fibers and causes mirages.",
+      "Ohm's law states V = I x R at constant temperature; SI unit of resistance is ohm.",
+      "Household AC supply in India is 230 V, 50 Hz connected in parallel so devices draw independent current."
+    ],
+    "ml": [
+      "കോൺകേവ് ദർപ്പണങ്ങൾ വലുതാക്കിയതോ യഥാർത്ഥമായതോ ആയ പ്രതിബിംബം നൽകുന്നതിനാൽ ഹെഡ്‌ലൈറ്റുകളിലും ഷേവിംഗ് കണ്ണാടികളിലും ഉപയോഗിക്കുന്നു.",
+      "കോൺവെക്സ് ദർപ്പണം എപ്പോഴും ചെറുതും നിവർന്നതുമായ മിഥ്യാ പ്രതിബിംബം നൽകുന്നതിനാൽ വാഹനങ്ങളിൽ റിയർ-വ്യൂ മിററായി ഉപയോഗിക്കുന്നു.",
+      "പൂർണ്ണ ആന്തരിക പ്രതിഫലനം ഒപ്റ്റിക്കൽ ഫൈബറുകളിലും മരീചികയിലും പ്രവർത്തിക്കുന്നു.",
+      "സ്ഥിരമായ താപനിലയിൽ V = I x R എന്നതാണ് ഓം നിയമം; പ്രതിരോധത്തിന്റെ SI യൂണിറ്റ് ഓം ആണ്.",
+      "ഇന്ത്യയിലെ ഗാർഹിക എ.സി വൈദ്യുതി 230 V, 50 Hz ആണ്; ഉപകരണങ്ങൾ സമാന്തരമായി (parallel) ഘടിപ്പിക്കുന്നു."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-phy-1",
+      "label": {
+        "en": "Lens Power Formula",
+        "ml": "ലെൻസിന്റെ പവർ"
+      },
+      "detail": {
+        "en": "P = 1 / f (metres), SI unit: Dioptre (D)",
+        "ml": "P = 1 / f (മീറ്ററിൽ), SI യൂണിറ്റ്: ഡയോപ്റ്റർ (D)"
+      },
+      "citation_ids": [
+        "cit-phy-scert1"
+      ]
+    },
+    {
+      "fact_id": "fact-phy-2",
+      "label": {
+        "en": "Myopia Correction",
+        "ml": "ഹ്രസ്വദൃഷ്ടി പരിഹാരം"
+      },
+      "detail": {
+        "en": "Corrected using a concave lens (diverging)",
+        "ml": "കോൺകേവ് ലെൻസ് ഉപയോഗിക്കുന്നു"
+      },
+      "citation_ids": [
+        "cit-phy-scert1"
+      ]
+    },
+    {
+      "fact_id": "fact-phy-3",
+      "label": {
+        "en": "Blue Colour of Sky",
+        "ml": "ആകാശത്തിന്റെ നീലനിറം"
+      },
+      "detail": {
+        "en": "Rayleigh scattering of shorter blue wavelengths",
+        "ml": "തരംഗദൈർഘ്യം കുറഞ്ഞ നീല നിറത്തിന്റെ വിസരണം (Scattering)"
+      },
+      "citation_ids": [
+        "cit-phy-scert1"
+      ]
+    },
+    {
+      "fact_id": "fact-phy-4",
+      "label": {
+        "en": "Joule Heating Law",
+        "ml": "ജൂൾ നിയമം"
+      },
+      "detail": {
+        "en": "H = I^2 R t (heating element: Nichrome)",
+        "ml": "H = I^2 R t (താപന കോയിൽ: നിക്രോം)"
+      },
+      "citation_ids": [
+        "cit-phy-scert2"
+      ]
+    },
+    {
+      "fact_id": "fact-phy-5",
+      "label": {
+        "en": "Indian Household Supply",
+        "ml": "ഇന്ത്യയിലെ ഗാർഹിക വൈദ്യുതി"
+      },
+      "detail": {
+        "en": "230 V, 50 Hz alternating current (AC)",
+        "ml": "230 V, 50 Hz പ്രത്യാവർത്തി ധാരാ വൈദ്യുതി"
+      },
+      "citation_ids": [
+        "cit-phy-scert2"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "Myopia vs Hypermetropia",
+        "ml": "ഹ്രസ്വദൃഷ്ടിയും ദീർഘദൃഷ്ടിയും"
+      },
+      "hook": {
+        "en": "My-CAVE (Myopia -> Concave lens); Hyper-VEX (Hypermetropia -> Convex lens)",
+        "ml": "ഹ്ര-കേവ് (ഹ്രസ്വദൃഷ്ടി -> കോൺകേവ്); ദീ-വെക്സ് (ദീർഘദൃഷ്ടി -> കോൺവെക്സ്)"
+      }
+    },
+    {
+      "target_concept": {
+        "en": "Rainbow Order",
+        "ml": "മഴവില്ലിലെ നിറങ്ങൾ"
+      },
+      "hook": {
+        "en": "VIBGYOR: Violet bends most (short wavelength), Red bends least (long wavelength)",
+        "ml": "VIBGYOR: വയലറ്റ് ഏറ്റവും കൂടുതൽ വ്യതിചലിക്കുന്നു, ചുവപ്പ് ഏറ്റവും കുറവ്"
+      }
+    }
+  ],
+  "asked_before_refs": [
+    {
+      "question_id": "sslc-lgs-2026-062-m-q057",
+      "exam_id": "sslc-lgs",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sslc-lgs-2026-062-m-q061",
+      "exam_id": "sslc-lgs",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sslc-lgs-2026-062-m-q089",
+      "exam_id": "sslc-lgs",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    }
+  ],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-general-science-op-01",
+      "stem": {
+        "en": "Which mirror is used as a rear-view mirror in vehicles?",
+        "ml": "വാഹനങ്ങളിൽ റിയർ-വ്യൂ മിററായി ഉപയോഗിക്കുന്ന ദർപ്പണം?"
+      },
+      "options": {
+        "A": {
+          "en": "Plane mirror",
+          "ml": "സമതല ദർപ്പണം"
+        },
+        "B": {
+          "en": "Convex mirror",
+          "ml": "കോൺവെക്സ് ദർപ്പണം"
+        },
+        "C": {
+          "en": "Concave mirror",
+          "ml": "കോൺകേവ് ദർപ്പണം"
+        },
+        "D": {
+          "en": "Parabolic mirror",
+          "ml": "പരാബോളിക് ദർപ്പണം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Convex mirrors provide a wider field of view and always give erect images.",
+        "ml": "കോൺവെക്സ് ദർപ്പണം കൂടുതൽ വീക്ഷണപരിധിയും നിവർന്ന പ്രതിബിംബവും നൽകുന്നു."
+      },
+      "citation_ids": [
+        "cit-phy-scert1"
+      ]
+    },
+    {
+      "mcq_id": "mcq-general-science-op-02",
+      "stem": {
+        "en": "What is the SI unit of electric power?",
+        "ml": "വൈദ്യുത പവറിന്റെ SI യൂണിറ്റ് എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Joule",
+          "ml": "ജൂൾ"
+        },
+        "B": {
+          "en": "Volt",
+          "ml": "വോൾട്ട്"
+        },
+        "C": {
+          "en": "Watt",
+          "ml": "വാട്ട്"
+        },
+        "D": {
+          "en": "Ampere",
+          "ml": "ആമ്പിയർ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Electric power is measured in Watts (Joule/second).",
+        "ml": "വൈദ്യുത പവറിന്റെ യൂണിറ്റ് വാട്ട് (Watt) ആണ്."
+      },
+      "citation_ids": [
+        "cit-phy-scert2"
+      ]
+    },
+    {
+      "mcq_id": "mcq-general-science-op-03",
+      "stem": {
+        "en": "Optical fibres work on the principle of:",
+        "ml": "ഒപ്റ്റിക്കൽ ഫൈബറുകൾ പ്രവർത്തിക്കുന്ന തത്വം:"
+      },
+      "options": {
+        "A": {
+          "en": "Diffraction",
+          "ml": "വിഭംഗനം"
+        },
+        "B": {
+          "en": "Dispersion",
+          "ml": "പ്രകീർണ്ണനം"
+        },
+        "C": {
+          "en": "Total Internal Reflection",
+          "ml": "പൂർണ്ണ ആന്തരിക പ്രതിഫലനം"
+        },
+        "D": {
+          "en": "Polarization",
+          "ml": "ധ്രുവീകരണം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Signals bounce inside core cladding via total internal reflection.",
+        "ml": "പൂർണ്ണ ആന്തരിക പ്രതിഫലനത്തിലൂടെയാണ് പ്രകാശതരംഗങ്ങൾ സഞ്ചരിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-phy-scert1"
+      ]
+    },
+    {
+      "mcq_id": "mcq-general-science-op-04",
+      "stem": {
+        "en": "What lens corrects short-sightedness (myopia)?",
+        "ml": "ഹ്രസ്വദൃഷ്ടി പരിഹരിക്കാൻ ഉപയോഗിക്കുന്ന ലെൻസ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Convex lens",
+          "ml": "കോൺവെക്സ് ലെൻസ്"
+        },
+        "B": {
+          "en": "Concave lens",
+          "ml": "കോൺകേവ് ലെൻസ്"
+        },
+        "C": {
+          "en": "Bifocal only",
+          "ml": "ബൈഫോക്കൽ മാത്രം"
+        },
+        "D": {
+          "en": "Cylindrical lens",
+          "ml": "സിലിണ്ട്രിക്കൽ ലെൻസ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "A concave lens diverges incoming rays onto the retina.",
+        "ml": "കോൺകേവ് ലെൻസ് ഉപയോഗിച്ച് പ്രതിബിംബം റെറ്റിനയിൽ വീഴ്ത്തുന്നു."
+      },
+      "citation_ids": [
+        "cit-phy-scert1"
+      ]
+    },
+    {
+      "mcq_id": "mcq-general-science-op-05",
+      "stem": {
+        "en": "What is the focal length of a lens of power +2 D?",
+        "ml": "+2 D പവറുള്ള ലെൻസിന്റെ ഫോക്കസ് ദൂരം എത്ര?"
+      },
+      "options": {
+        "A": {
+          "en": "+0.5 m",
+          "ml": "+0.5 മീ"
+        },
+        "B": {
+          "en": "-0.5 m",
+          "ml": "-0.5 മീ"
+        },
+        "C": {
+          "en": "+2 m",
+          "ml": "+2 മീ"
+        },
+        "D": {
+          "en": "+5 m",
+          "ml": "+5 മീ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "f = 1/P = 1/2 = +0.5 m.",
+        "ml": "f = 1/P = 1/2 = +0.5 മീറ്റർ."
+      },
+      "citation_ids": [
+        "cit-phy-scert1"
+      ]
+    },
+    {
+      "mcq_id": "mcq-general-science-op-06",
+      "stem": {
+        "en": "Which alloy is commonly used as the heating element in electric irons?",
+        "ml": "ഇസ്തിരിപ്പെട്ടിയിൽ താപന കോയിലായി ഉപയോഗിക്കുന്ന ലോഹസങ്കരം?"
+      },
+      "options": {
+        "A": {
+          "en": "Solder",
+          "ml": "സോൾഡർ"
+        },
+        "B": {
+          "en": "Nichrome",
+          "ml": "നിക്രോം"
+        },
+        "C": {
+          "en": "Brass",
+          "ml": "പിച്ചള"
+        },
+        "D": {
+          "en": "Invar",
+          "ml": "ഇൻവാർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Nichrome has high resistivity and high melting point.",
+        "ml": "ഉയർന്ന പ്രതിരോധകതയും ദ്രവണാങ്കവുമുള്ള നിക്രോം ആണ് ഉപയോഗിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-phy-scert2"
+      ]
+    },
+    {
+      "mcq_id": "mcq-general-science-op-07",
+      "stem": {
+        "en": "A fuse wire is always connected in which manner to the live wire?",
+        "ml": "ഫ്യൂസ് വയർ ലൈവ് വയറുമായി എങ്ങനെ ഘടിപ്പിക്കുന്നു?"
+      },
+      "options": {
+        "A": {
+          "en": "Series",
+          "ml": "ശ്രേണിയിൽ"
+        },
+        "B": {
+          "en": "Parallel",
+          "ml": "സമാന്തരമായി"
+        },
+        "C": {
+          "en": "To neutral only",
+          "ml": "ന്യൂട്രലിൽ മാത്രം"
+        },
+        "D": {
+          "en": "Earth pin",
+          "ml": "എർത്ത് പിൻ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Connecting fuse in series with live wire breaks overload current.",
+        "ml": "ഓവർലോഡ് ഉണ്ടാകുമ്പോൾ വൈദ്യുതി വിച്ഛേദിക്കാൻ ശ്രേണിയിൽ (Series) ഘടിപ്പിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-phy-scert2"
+      ]
+    },
+    {
+      "mcq_id": "mcq-general-science-op-08",
+      "stem": {
+        "en": "The blue colour of a clear daytime sky is caused by:",
+        "ml": "ആകാശത്തിന്റെ നീലനിറത്തിന് കാരണമായ പ്രതിഭാസം:"
+      },
+      "options": {
+        "A": {
+          "en": "Refraction",
+          "ml": "അപവർത്തനം"
+        },
+        "B": {
+          "en": "Rayleigh scattering",
+          "ml": "വിസരണം"
+        },
+        "C": {
+          "en": "Interference",
+          "ml": "വ്യതികരണം"
+        },
+        "D": {
+          "en": "Reflection",
+          "ml": "പ്രതിഫലനം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Short blue wavelengths scatter more intensely in air.",
+        "ml": "തരംഗദൈർഘ്യം കുറഞ്ഞ നീല നിറത്തിന് വിസരണം കൂടുതൽ നടക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-phy-scert1"
+      ]
+    },
+    {
+      "mcq_id": "mcq-general-science-op-09",
+      "stem": {
+        "en": "Which instrument measures electric current?",
+        "ml": "വൈദ്യുത പ്രവാഹതീവ്രത അളക്കാനുള്ള ഉപകരണം?"
+      },
+      "options": {
+        "A": {
+          "en": "Voltmeter",
+          "ml": "വോൾട്ട്‌മീറ്റർ"
+        },
+        "B": {
+          "en": "Ammeter",
+          "ml": "അമ്മീറ്റർ"
+        },
+        "C": {
+          "en": "Barometer",
+          "ml": "ബാരോമീറ്റർ"
+        },
+        "D": {
+          "en": "Ohmmeter",
+          "ml": "ഓംമീറ്റർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Ammeter connected in series measures amperes.",
+        "ml": "ശ്രേണിയിൽ ഘടിപ്പിക്കുന്ന അമ്മീറ്റർ കറന്റ് അളക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-phy-scert2"
+      ]
+    },
+    {
+      "mcq_id": "mcq-general-science-op-10",
+      "stem": {
+        "en": "What is the frequency of domestic AC electricity in India?",
+        "ml": "ഇന്ത്യയിലെ ഗാർഹിക എ.സി വൈദ്യുതിയുടെ ആവൃത്തി എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "60 Hz",
+          "ml": "60 Hz"
+        },
+        "B": {
+          "en": "100 Hz",
+          "ml": "100 Hz"
+        },
+        "C": {
+          "en": "50 Hz",
+          "ml": "50 Hz"
+        },
+        "D": {
+          "en": "25 Hz",
+          "ml": "25 Hz"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Standard Indian AC frequency is 50 cycles per second.",
+        "ml": "ഇന്ത്യയിലെ സ്റ്റാൻഡേർഡ് എ.സി ആവൃത്തി 50 Hz ആണ്."
+      },
+      "citation_ids": [
+        "cit-phy-scert2"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-phy-scert1",
+      "source_id": "scert-kl-std10-physics-part1-ml",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Refraction, lenses, vision, and domestic circuits",
+      "location": {
+        "textbook_id": "scert-kl-std10-physics-part1-ml",
+        "chapter_no": 1,
+        "page_from": 1,
+        "page_to": 88
+      }
+    },
+    {
+      "citation_id": "cit-phy-scert2",
+      "source_id": "scert-kl-std10-physics-part2-ml",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Electromagnetism and electric power transmission",
+      "location": {
+        "textbook_id": "scert-kl-std10-physics-part2-ml",
+        "chapter_no": 1,
+        "page_from": 27,
+        "page_to": 72
+      }
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "version": "1.0.0",
+  "disclaimer": {
+    "required_on_all_pages": true,
+    "text_en": "Independent study aid, not affiliated with Kerala PSC. Confirm exam dates, eligibility, and rules against official keralapsc.gov.in notifications.",
+    "text_ml": "ഇത് സ്വതന്ത്ര പഠന സഹായിയാണ്; കേരള പി.എസ്.സി-യുമായി ഔദ്യോഗിക ബന്ധമില്ല. പരീക്ഷാ തീയതികളും യോഗ്യതയും ഔദ്യോഗിക keralapsc.gov.in വിജ്ഞാപനങ്ങളിൽ ഉറപ്പുവരുത്തുക."
+  },
+  "roles": {
+    "public": {
+      "inherits": [],
+      "description": "Unauthenticated visitor; full access to open-core learning resources",
+      "permissions": [
+        "syllabi:read",
+        "papers:read",
+        "lessons:read",
+        "topic_practice:run",
+        "flashcards:run",
+        "progress:local",
+        "error_report:create",
+        "waitlist:apply"
+      ]
+    },
+    "member": {
+      "inherits": ["public"],
+      "description": "Invite-only aspirant account with mock series, advanced analytics, personalized plans, and textbook library",
+      "permissions": [
+        "mock_tests:full",
+        "analytics:advanced",
+        "study_plan:personalized",
+        "textbook_library:read_search",
+        "progress:cloud_sync"
+      ]
+    },
+    "contributor": {
+      "inherits": ["member"],
+      "description": "Creates lesson drafts, mappings, and source entries for review",
+      "permissions": [
+        "drafts:create_edit",
+        "review_queue:submit"
+      ]
+    },
+    "reviewer": {
+      "inherits": ["contributor"],
+      "description": "Verifies citations, OCR outputs, answer-key diffs, and signs off publication",
+      "permissions": [
+        "review_queue:resolve",
+        "lessons:approve_publish",
+        "ocr_queue:verify",
+        "error_reports:triage"
+      ]
+    },
+    "admin": {
+      "inherits": ["reviewer"],
+      "description": "Manages invite codes, waitlist approvals, role assignments, and platform config",
+      "permissions": [
+        "invites:issue_revoke",
+        "waitlist:approve",
+        "roles:assign",
+        "config:manage"
+      ]
+    }
+  },
+  "route_gates": [
+    { "pattern": "/api/public/*", "required_permission": "syllabi:read", "surface": "api" },
+    { "pattern": "/api/error-reports", "required_permission": "error_report:create", "surface": "api" },
+    { "pattern": "/api/waitlist", "required_permission": "waitlist:apply", "surface": "api" },
+    { "pattern": "/api/mocks/*", "required_permission": "mock_tests:full", "surface": "api" },
+    { "pattern": "/api/analytics/advanced/*", "required_permission": "analytics:advanced", "surface": "api" },
+    { "pattern": "/api/planner/*", "required_permission": "study_plan:personalized", "surface": "api" },
+    { "pattern": "/api/textbooks/*", "required_permission": "textbook_library:read_search", "surface": "api" },
+    { "pattern": "/api/sync/*", "required_permission": "progress:cloud_sync", "surface": "api" },
+    { "pattern": "/api/contributor/*", "required_permission": "drafts:create_edit", "surface": "api" },
+    { "pattern": "/api/reviewer/*", "required_permission": "review_queue:resolve", "surface": "api" },
+    { "pattern": "/api/admin/*", "required_permission": "invites:issue_revoke", "surface": "api" },
+    { "pattern": "/mocks/*", "required_permission": "mock_tests:full", "surface": "web" },
+    { "pattern": "/analytics/advanced/*", "required_permission": "analytics:advanced", "surface": "web" },
+    { "pattern": "/planner/*", "required_permission": "study_plan:personalized", "surface": "web" },
+    { "pattern": "/library/*", "required_permission": "textbook_library:read_search", "surface": "web" },
+    { "pattern": "/contributor/*", "required_permission": "drafts:create_edit", "surface": "web" },
+    { "pattern": "/reviewer/*", "required_permission": "review_queue:resolve", "surface": "web" },
+    { "pattern": "/admin/*", "required_permission": "invites:issue_revoke", "surface": "web" }
+  ],
+  "default_policy": {
+    "deny_unmatched_api": true,
+    "allow_unmatched_public_web": true
+  },
+  "workflow": {
+    "states": ["draft", "source_check", "reviewer_approval", "published", "unverified"],
+    "transitions": [
+      {
+        "from": "draft",
+        "to": "source_check",
+        "allowed_roles": ["contributor", "reviewer", "admin"],
+        "require_citations": true,
+        "require_reviewer_signoff": false
+      },
+      {
+        "from": "source_check",
+        "to": "unverified",
+        "allowed_roles": ["contributor", "reviewer", "admin"],
+        "require_citations": false,
+        "require_reviewer_signoff": false
+      },
+      {
+        "from": "unverified",
+        "to": "draft",
+        "allowed_roles": ["contributor", "reviewer", "admin"],
+        "require_citations": false,
+        "require_reviewer_signoff": false
+      },
+      {
+        "from": "source_check",
+        "to": "reviewer_approval",
+        "allowed_roles": ["reviewer", "admin"],
+        "require_citations": true,
+        "require_reviewer_signoff": true
+      },
+      {
+        "from": "reviewer_approval",
+        "to": "published",
+        "allowed_roles": ["reviewer", "admin"],
+        "require_citations": true,
+        "require_reviewer_signoff": true
+      },
+      {
+        "from": "reviewer_approval",
+        "to": "draft",
+        "allowed_roles": ["reviewer", "admin"],
+        "require_citations": false,
+        "require_reviewer_signoff": false
+      },
+      {
+        "from": "published",
+        "to": "reviewer_approval",
+        "allowed_roles": ["reviewer", "admin"],
+        "require_citations": true,
+        "require_reviewer_signoff": false
+      }
+    ]
+  },
+  "auth": {
+    "method": "invite_code_scrypt_cookie",
+    "invite_code_pattern": "^KPSC-[A-Z0-9]{4}-[A-Z0-9]{4}$",
+    "session_cookie_name": "kpsc_session",
+    "session_ttl_days": 30,
+    "password_hash_algorithm": "scrypt",
+    "recovery_code_enabled": true,
+    "waitlist_enabled": true,
+    "optional_smtp_magic_link": true
+  }
+}

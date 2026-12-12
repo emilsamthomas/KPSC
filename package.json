@@ -1,0 +1,39 @@
+{
+  "name": "kpsc-self-study",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Self-paced, source-verified bilingual study platform covering Kerala PSC examinations.",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "validate": "node --experimental-strip-types packages/core/src/cli/validate.ts",
+    "coverage": "node --experimental-strip-types packages/core/src/cli/coverage.ts",
+    "ingest:syllabi": "python pipelines/py/ingest_syllabi.py",
+    "ingest:textbooks": "python pipelines/py/ingest_textbooks.py",
+    "ingest:papers": "python pipelines/py/ingest_papers.py",
+    "analytics:papers": "node --experimental-strip-types packages/core/src/cli/paper-analytics.ts",
+    "ocr:spike": "python pipelines/py/ocr_spike.py",
+    "test:py": "python -m unittest discover -s pipelines/py -p \"test_*.py\" -v",
+    "search:textbooks": "node --experimental-strip-types packages/core/src/cli/search-textbooks.ts",
+    "queue:status": "node --experimental-strip-types packages/core/src/cli/review-queue.ts",
+    "gdrive:sync": "python pipelines/py/gdrive_sync.py",
+    "gdrive:verify": "python pipelines/py/gdrive_sync.py --verify-only",
+    "build:catalog": "node --experimental-strip-types pipelines/ts/build-catalog.ts",
+    "build:web": "npm run build:catalog && npm run build --workspace=@kpsc/web",
+    "test": "node --test --experimental-strip-types packages/core/test/*.test.ts",
+    "check": "npm run typecheck && npm run validate && npm test && npm run test:py"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "typescript": "^5.8.2"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}

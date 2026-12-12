@@ -1,0 +1,1356 @@
+{
+  "textbook_id": "scert-kl-std10-maths-part1-ml",
+  "source_id": "scert-kl-std10-maths-part1-ml",
+  "board": "scert_kerala",
+  "class_level": 10,
+  "subject": {
+    "en": "Mathematics",
+    "ml": "ഗണിതം"
+  },
+  "part": "1",
+  "medium": "ml",
+  "edition_year": 2025,
+  "object_storage_key": "textbooks/scert-kl-std10-maths-part1-ml.pdf",
+  "sha256": "b3b898b1094d6496f83a90522886877ded7434869f60f2fd9632603a61a90f6d",
+  "total_pages": 152,
+  "chapters": [
+    {
+      "chapter_no": 1,
+      "title": {
+        "ml": "സമാന്തരശ്രേണിയും ബീജഗണിതവും"
+      },
+      "page_start": 59,
+      "page_end": 72
+    },
+    {
+      "chapter_no": 2,
+      "title": {
+        "ml": "സാധ്യതകളുടെ ഗണിതം"
+      },
+      "page_start": 73,
+      "page_end": 96
+    },
+    {
+      "chapter_no": 3,
+      "title": {
+        "ml": "ത൫ികോണമിതി"
+      },
+      "page_start": 97,
+      "page_end": 152
+    }
+  ],
+  "pages": [
+    {
+      "page_no": 1,
+      "text_nfc": "സ്ത്റാൻഡേർഡ്‌\nxX\n\nകേരളസർക്കാർ\nപൊതുവിദ്യാഭ്യാസവകൂപ്പ്‌\n\nതയ്യാറാക്കിയത്‌\nസംസ്ഥാന വിദ്യാഭ്യാസ ഗവേഷണ പരിശീലന സമിതി (SCERT), കേരളം\n\n2025",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.8585,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 2,
+      "text_nfc": "ദേശീയഗാനം\n\nജനഗണമന അധിനായക ജയഹേ\nഭാരത ഭാഗ്യവിധാതാ,\nപഞ്ചാബസിന്ധു ഗുജറാത്ത മറാഠാ\nദ്രാവിഡ ഉത്ക്കല ബംഗാ,\nവിന്ധ്യഹിമാചല യമുനാഗംഗാ,\nഉച്ഛല ജലധിതരംഗാ,\nതവശുഭനാമേ ജാഗേ,\nതവശുഭ ആശിഷ AGH,\nഗാഹേ തവ ജയ ഗാഥാ\nജനഗണമംഗലദായക ജയഹേ\nഭാരത ഭാഗ്യവിധാതാ\nജയഹേ, ജയഹേ, ജയഹേ,\nജയ ജയ ജയ ജയഹേ\n\nപ്രതിജ്ഞ\n\nഇന്ത്യ എന്റെ രാജ്യമാണ്‌. എല്ലാ ഇന്ത്യക്കാരും എന്റെ\nസഹോദരീ സഹോദരന്മാരാണ്‌.\n\nഞാൻ എന്റെ രാജ്യത്തെ സ്നേഹിക്കുന്നു; സമ്പൂർണ്ണവും\n\nവൈവിധ്യപൂർണ്ണവുമായ അതിന്റെ പാരമ്പര്യത്തിൽ ഞാൻ\nഅഭിമാനം കൊള്ളുന്നു.\nഞാൻ എന്റെ മാതാപിതാക്കളെയും ഗുരുക്കന്മാരെയും\nമുതിർന്നവരെയും ബഹുമാനിക്കും.\nഞാൻ എന്റെ രാജ്യത്തിന്റെയും എന്റെ നാട്ടുകാരുടെയും\nക്ഷേമത്തിനും ഐശ്വര്യത്തിനും വേണ്ടി പ്രയത്നിക്കും.\n\nഗണിതം\n\nState Council of Educational Research and Training (SCERT)\nPoojappura, Thiruvananthapuram 695012, Kerala\nWebsite : www.scertkerala.gov.in\ne-mail : scertkerala@gmail.com, Phone : 0471 - 2341883\nTypesetting and Layout : SCERT\nFirst Edition : 2025\nPrinted at : KBPS, Kakkanad, Kochi-30\n© Department of General Education, Government of Kerala",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.9104,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 3,
+      "text_nfc": "പ്രിയപ്പെട്ട കുട്ടികളേ,\n\nഅളവുകളെ സംഖ്യകളായി മാറ്റുന്നതും, അളവുകളെ സംബന്ധിക്കുന്ന\nപ്രശ്നങ്ങൾ സംഖ്യാപ്രശ്നങ്ങളായും, ബിജഗണിതപ്രശ്നങ്ങളായും\nമാറ്റി പരിഹാരം കണ്ടുപിടിക്കുന്നതുമെല്ലാം മുൻക്ലാസുകളിൽ കണ്ടു.\nകേവലസംഖ്യകളുടെ ക്രിയാബന്ധങ്ങൾ ബീജഗണിതതത്വങ്ങളായി\nവികസിക്കുന്നതും അവ അളവുകളുടെ പ്രശ്നങ്ങളിൽ പ്രയോഗിക്കപ്പെടുന്നതും\nതിരിച്ചറിഞ്ഞു. രൂപങ്ങളുടെ സവിശേഷതകൾ ജ്യാമിതീയ\nതത്വങ്ങളാകുന്നതിന്റെ ഉദാഹരണങ്ങളും പരിചയപ്പെട്ടു.\nഈ വഴികളിലൂടെത്തന്നെ അല്പം കൂടി മുന്നോട്ടുപോകുകയാണ്‌\nഈ പഠപുസ്തകത്തിലും ചെയ്തിരിക്കുന്നത്‌. വൃത്യസ്മത ശാഖകളായി വളരുന്ന\nബീജഗണിതവും ജ്യാമിതിയും ചേർന്ന്‌ പുതിയൊരു ഗണിതശാഖ\nരൂപപ്പെടുന്നത്‌ ഇതിൽ കാണാം. എല്ലാ ശാസ്ത്രങ്ങളിലും ഉപയോഗിക്കുന്നതും,\nഇന്നു വ്യാപകമായി പ്രയോഗിക്കപ്പെടുന്ന നിർമിതബുദ്ധിയുടെ സൃഷ്ടിയിൽ\nഒഴിച്ചുകൂടാനാവാത്തതുമായ സാധ്യതാസിദ്ധാന്തത്തിന്റെ ആദ്യപാഠങ്ങളും\nഇതിൽ ഉൾപ്പെടുത്തിയിട്ടുണ്ട്‌.\nഗണിതം ഇഷ്ടവിഷയമായി തുടർന്നു പഠിക്കുന്നവർക്ക്‌ ആവശ്യമായ\nഅടിസ്ഥാന ഗണിതമെല്ലാം ഈ പാഠപുസ്തകത്തിലൂണ്ട്‌. പ്രാഥമിക\nവിദ്യാഭ്യാസത്തിന്റെ ഒരു ഘട്ടം കഴിയുമ്പോൾ എല്ലാവരുടെയും ചിന്തയിൽ\nഅവശ്യം ഉണ്ടാകേണ്ട ഗണിതസംസ്മാരമാണ്‌ ഈ പുസ്തകങ്ങളുടെ\nആന്തരികമൂല്യം. കാര്യകാരണബോധത്തോടുകൂടിയുള്ള വിശകലനങ്ങൾ\nനടത്താനും, അതിലൂടെ മാത്രം നിഗമനങ്ങൾ രൂപപ്പെടുത്തുവാനുമുള്ള\nമനോഭാവമാണ്‌ ഈ സംസ്കാരത്തിന്റെ സത്ത.\n\nസ്നേഹാശംസകളോടെ;\n\nഡോ. ജയപ്രകാശ്‌ ആർ.കെ.\nഡയറക്ടർ\nഎസ്‌.സി.ഇ.ആർ.ടി., കേരളം",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.8646,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 4,
+      "text_nfc": "പാടപൂുസ്കയകരചനാസദിതി\n\nഡോ. ഈ. കൃഷ്ണൻ, ഡോ. പി. രമേശ്‌ കുമാർ\nഗണിതവിഭാഗം മേധാവി റിട്ട, ഗണിതവിഭാഗം മേധാവി റിട്ട,\n\nയൂണിവേഴ്‌സിറ്റി കോളേജ്‌, തിരുവനന്തപുരം യൂണിവേഴ്‌സിറ്റി ഓഫ്‌ കേരള,\nകാര്യവട്ടം, തിരുവനന്തപൂരം\n\nഡോ. പ്രീനു സി. എസ്‌.\n\nഅസിസ്റ്റന്റ്‌ പ്രൊഫസർ,\nയൂണിവേഴ്‌സിറ്റി കോളേജ്‌,\n\nതിരുവനന്തപുരം\n\nആർ. രാമാനുജം\nഎച്ച്‌.എസ്‌.എസ്‌.ടി. ഗണിതം,\nഎം.എൻ.കെ.എം.\nഗവഃ ഹയർസെക്കന്റി സ്കൂൾ\nപുലാപ്പറ്റ, പാലക്കാട്‌\n\nഉണ്ണികൃഷ്ണൻ എം. വി.\nഎച്ച്‌.എസ്‌.ടി. ഗണിതം,\nജി.എച്ച്‌.എസ്‌.എസ്‌. കടന്നപ്പള്ളി\nപി.ഒ കടന്നപ്പള്ളി കണ്ണൂർ\n\nപത്മപ്രസാദ്‌ കെ.\nഎച്ച്‌.എസ്‌.ടി. ഗണിതം,\nപന്തല്ലൂർ എച്ച്‌.എസ്‌.എസ്‌.\nകടമ്പോട്‌ പോസ്റ്റ്‌, മലപ്പുറം\n\nN പ്രിയ രാജ്‌\nഎച്ച്‌.എസ്‌.ടി. ഗണിതം,\nഎം. ജി. ഡി. ഹൈസ്കൂൾ\nപുതുശ്ശേരി,\nപുതുശ്ശേരി സത്ത്‌ പി.ഒ,\nപത്തനംതിട്ട\n\nഅംഗങ്ങൾ\n\nവിജയകുമാരൻ ടി. കെ.\nഎച്ച്‌ എസ്‌ എസ്ടി റിട്ട,\nജി.എം.ആർ.എച്ച്‌.എസ്‌.എസ്‌.\nഫോർ ഗേൾസ്‌, പരവനടുക്കം,\nകാസറഗോഡ്‌\n\nനന്ദകുമാർ സി.\nഎച്ച്‌.എസ്‌.ടി. ഗണിതം,\nചോതാവുൂർ ഹയർ\nസെക്കൻഡറി സ്കൂൾ\nചമ്പാട്‌, കണ്ണൂർ\n\nഉബൈദുള്ള കെ.സി.\nഎച്ച്‌.എസ്‌.ടി. ഗണിതം\nഎസ്‌.ഒ.എച്ച്‌.എസ്‌., അരീക്കോട്‌,\nമലപ്പുറം\n\nആയിഷകുട്ടി കെ.കെ\nഎച്ച്‌.എസ്‌.ടി. ഗണിതം,\nജി.എച്ച്‌.എസ്‌. ബീനാച്ചി,\nസുൽത്താൻബത്തേരി, വയനാട്‌\n\nഉല്ലാസ്‌ യു.ജി, (ആർട്ടിസ്റ്റ്‌)\n\nഡോ. സുമേഷ്‌\nഅസിസ്റ്റന്റ്‌ പ്രൊഫസർ,\nമാർ ഇവാനിയസ്‌ കോളേജ്‌,\nതിരുവനന്തപൂരം\n\nസി. ടി. ഫിറോസ്‌ ബാബു\nഎച്ച്‌.എസ്‌.ടി. ഗണിതം,\nജി.ജി.വി.എച്ച്‌.എസ്‌.എസ്‌.\nവണ്ടൂർ, മലപ്പുറം\n\nശ്രീജിത്ത്‌ മുറിയമ്പത്ത്‌\nഎച്ച്‌.എസ്‌.ടി. ഗണിതം,\nജി.എച്ച്‌.എസ്‌.എസ്‌. മടപ്പള്ളി\nവടകര, കോഴിക്കോട്‌\n\nഫിറോസ മൊയ്തു\nഎച്ച്‌.എസ്‌.ടി. ഗണിതം,\nകാലിക്കറ്റ്‌ ഗേൾസ്‌ വി.എച്ച്‌.എസ്‌.\nഎസ്‌,, കുണ്ടുങ്ങൽ, കല്ലായി,\nകോഴിക്കോട്‌\n\nരാജേഷ്‌ എം.\nഎച്ച്‌. എസ്‌. ടി. ഗണിതം)\nകല്ലടി എച്ച്‌.എസ്‌.എസ്‌\nകുമരംപുത്തൂർ, മണ്ണാർക്കാട്‌,\nപാലക്കാട്‌\n\nഎച്ച്‌.എസ്‌.ടി. ഫിസിക്കൽ സയൻസ്‌, സി.ബി.എച്ച്‌.എസ്‌.എസ്‌. വള്ളിക്കുന്ന്‌, മലപ്പുറം\n\nഅക്കാദമിക്‌ കോഡിനേറ്റർ\n\nഡോ. അനിൽകുമാർ എ.കെ.\nറിസർച്ച്‌ ഓഫീസർ, എസ്‌.സി.ഇ.ആർ.ടി.\n\nസംസ്ഥാന വിദ്യാഭ്യാസ ഗവേഷണ പരിശീലന സമിതി (SCERT)\nവിദ്യാഭവൻ, പൂജപ്പുര, തിരുവനന്തപുരം 695 012",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.8823,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 5,
+      "text_nfc": "ഉള്ളടക്കം\n\n14 സമാത്ർശ്രേണികൾ\n\nEn വൃത്തങ്ങളും കോണുകളും\n\n31\n\n3) സമാന്തരശ്രേണിയും ബീജഗണിതവും 59\n\n4 സാധ്യതകളുടെ ഗണിതം\n\n73\n>» രണ്ടാകൃതി സമവാക്യങ്ങൾ 85\n6 ത൫ികോണമിതി 97\n127\n\nര്യ സൂചകസംഖ്യകൾ\n\n൫ കണക്കു ചെയ്തുനോക്കാം Kd\nBal ഐ.സി.്റി. സാധ്യത\n\nഈ പുസ്തകത്തിൽ സകര്യത്തിനായി\nചില ചിഹ്നങ്ങൾ ഉപയോഗിച്ചിരിക്കുന്നു\n\nഗവേഷണം",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.7159,
+      "review_status": "flagged"
+    },
+    {
+      "page_no": 6,
+      "text_nfc": "ഭാരതത്തിന്റെ ഭരണഘടന\n\nആമുഖം\n\nഭാരതത്തിലെ ജനങ്ങളായ നാം ഭാരതത്തെ ഒരു\n[പരമാധികാര സ്ഥിതിസമത്വ മതേതര ജനാധിപത്യ\nറിപ്പബ്ലിക്കായി സംവിധാനം ചെയ്യുവാനും അതിലെ\nപനരന്മാർക്കെല്ലാം:\n\nസാമൂഹ്യവും സാമ്പത്തികവും രാഷ്ട്രീയവും ആയ നീതിയും;\n\nചിന്തയ്ക്കും ആശയപ്രകടനത്തിനും വിശ്വാസത്തിനും\nമതനിഷ്ടയ്ക്കും ആരാധനയ്ക്കും ഉള്ള സ്വാതന്ത്രവും;\n\nപദവിയിലും അവസരത്തിലും സമത്വവും;\nസംപ്രാപ്തമാക്കുവാനും;\n\nഅവർക്കെല്ലാമിടയിൽ\n\nവ്യക്തിയുടെ അന്തസ്സും [രാഷ്ട്രത്തിന്റെ ഐക്യവും\nഅഖണ്ഡതയും] ഉറപ്പുവരുത്തിക്കൊണ്ട്‌ സാഹോദര്യം\nപുലർത്തുവാനും;\n\nസഗയരവം തീരുമാനിച്ചിരിക്കയാൽ;ഃ\n\nനമ്മുടെ ഭരണഘടനാ നിർമ്മാണസഭയിൽ ഈ 1949\nനവംബർ ഇരുപത്താറാം ദിവസം ഇതിനാൽ ഈ ഭരണ\nഘടനയെ സ്വീകരിക്കുകയും നിയമമാക്കുകയും നമുക്കു\nതന്നെ പ്രദാനം ചെയ്യുകയും ചെയ്യുന്നു.\n\n1\n\n1976 - ലെ ഭരണഘടന നാല്ലത്തിരണ്ടാം ഭേദഗതി) ആക്സ്‌ 2-00 വകുപ്പു\nപ്രകാരം “പരമാധികാര ജനാധിപത്യ റിപ്പബ്ലിക്‌” എന്നതിന്‌ പകരം ചേർ\nത്തത്‌ ദ.1.1977 മുതൽ പ്രാബല്യം).\n\n, മേല്പറഞ്ഞ GHG} 2-00 വകുപ്പു പ്രകാരം “രാഷ്ട്രത്തിന്റെ ഐക്യം” എന്നതിനു\n\nപകരം ചേർത്തത്‌ 3.1.1977 മുതൽ പ്രാബല്യം).",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.8482,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 7,
+      "text_nfc": "a\n\n(YY) \\INIVC YAN 7O(( an LYVY\nar q 1 1 ൫\nNE കിക്ക്‌ പിച്‌ കകകൾ ൦\n\nസംഖ്യാക്രമങ്ങൾ\nപലതരം സംഖ്യാക്രമങ്ങൾ കണ്ടിട്ടുണ്ടല്ലോ;\nഎണ്ണൽസംഖ്യകൾ 1, 2,3, ...\nഇരട്ടസംഖ്യകൾ 2, 4, 6, ...\n\nഒറ്റസംഖ്യകൾ 1,3,5,...\n\n1 1\nalla.\n\nഎണ്ണൽസംഖ്യകളുടെ വർഗങ്ങൾ 1,4,9,...\n\nഎണ്ണൽസംഖ്യകളുടെ പകുതികൾ\n\nഇതുപോലെ ഏതെങ്കിലും നിയമമനുസരിച്ച്‌ ഒന്നാമത്തേത്‌, രണ്ടാമത്തേത്‌, മൂന്നാമത്തേത്‌ എന്നി\n\nങ്ങനെ ക്രമമായി എഴുതുന്ന ഒരു കൂട്ടം സംഖ്യകളെ, സംഖ്യാശ്രേണി (Number sequence) എന്നാണ്‌\nപറയുന്നത്‌.\n\nപലതരം അളവുകൾ കണക്കാക്കുന്നതിന്റെ ഭാഗമായി ഇത്തരം ശ്രേണികൾ രൂപപ്പെടാം. ഉദാഹ\nരണമായി, ത്രികോണം, ചതുർഭുജം, പഞ്ചഭൂജം എന്നിങ്ങനെ വശങ്ങളുടെ എണ്ണം അനുസരിച്ച്‌\nബഹുഭൂജങ്ങളെ ക്രമീകരിച്ചാൽ, അവയുടെ അകക്കോണുകളുടെ തുകയായി,\n\n180, 360, 540, ...\nഎന്ന ശ്രേണി കിട്ടും.\n\nമറ്റൊരു ഉദാഹരണമായി ഈ ചിത്രങ്ങൾ നോക്കുക:\n\nക »\n\nlake 1 മീറ്റർ larga 1aigad\n\n%\n\nAD\n\nloigg\nlotgg\n\n&\n\n1a\n\n1 മീറ്റർ\n1മീറ്റർ\n1മീറ്റർ\n\nൽ\nലല",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.7188,
+      "review_status": "flagged"
+    },
+    {
+      "page_no": 8,
+      "text_nfc": "eee x | ഗണിതം ഭാഗം - I\n\nട്ട!\n45IN\nca ഓരോ ചിത്രത്തിലെയും ഏറ്റവും വലിയ ത്രികോണ\n[ € ത്തിന്റെ കർണ്ണത്തിന്റെ നീളം മീറ്ററിൽ എഴുതിയാൽ,\nക പി\n\nmeg\n\nox ie\nPork.\n» ൦\n\n<\n\nഎന്നിങ്ങനെ 2 മുതലുള്ള എണ്ണൽസംഖ്യകളുടെ വർഗ\n\nLa\nSee % മൂലങ്ങളുടെ ശ്രേണിയാണ്‌ കിട്ടുന്നത്‌.\nലൂ ക\nക y ഒരു ശ്രേണിയെത്തന്നെ പലതരത്തിൽ വിവരിക്കാം.\nന ഉദാഹരണമായി, 1 ൽ അവസാനിക്കുന്ന എണ്ണൽ\n73 മൂ സംഖ്യകളുടെ ശ്രേണിയാണ്‌\nക\na 1, 11,21, 31,...\n4\n\nഇതിനെത്തന്നെ മറ്റൊരു തരത്തിൽ പറയാം:\n10 കൊണ്ടു ഹരിച്ചാൽ 1 ശിഷ്ടം കിട്ടുന്ന എണ്ണൽ\nസംഖ്യകളുടെ ശ്രേണി.\n\n2s,\n\nfmt\nay °\ne oso\n\nര\n\nes\nO ൭൦\n\nളം പൊട്ടുകളടുക്കി ര്രികോണങ്ങളുണ്ടാക്കാം:\n\n൫\n൫ oe\nൽ ൽ ൽ ൽ ൽ e\nee eo ൫ ൫ oe ൫ ൫\nഓരോ ത്രികോണത്തിലുമുള്ള പൊട്ടു\n\nകളുടെ എണ്ണം എഴുതുക. തുടർന്നുള്ള\nമൂന്നു ത്രികോണങ്ങൾ ഉണ്ടാക്കാൻ വേണ്ട\nപൊട്ടുകളുടെ എണ്ണം കണക്കാക്കുക.\n\n(2)\n\nസമടഭുജ്ത്രികോണം,സമചതുരം,സമപഞ്ച\nഭൂജം എന്നിങ്ങനെ തുടരുന്ന ജ്യാമിതീയ\nരൂപങ്ങളുടെ ശ്രേണിയിൽ നിന്ന്‌ ചുവടെ\nപ്പറയുന്ന സംഖ്യാശ്രേണികൾ ഉണ്ടാ\nക്കുകഃ\n\nപലതരം ശ്രേണികൾ\n\nകൂട്ടം, നിര എന്നെല്ലാം അർഥം വരുന്ന സംസ്കമതപദ\nമാണ്‌ ശ്രേണി. ഗണിതത്തിൽ ഈ വാക്കുപയോ\nഗിക്കുന്നത്‌, ഒന്നാമത്തേത്‌, രണ്ടാമത്തേത്‌ എന്നി\nങ്ങനെ കൃത്യമായ സ്ഥാനങ്ങളിൽ ക്രമീകരിച്ചിരിക്കു\nന്നവയെ സൂചിപ്പിക്കാനാണ്‌. ഇങ്ങനെ ക്രമീകരിക്കൂ\nന്നത്‌ സംഖ്യകൾ തന്നെ ആകണമെന്നില്ല. ഉദാഹര\nണമായി, സമബഹുഭൂജങ്ങളുടെ ഒരു ശ്രേണിയാണ്‌\nചുവടെക്കാണിച്ചിരിക്കുന്നത്‌.\n\nബഹുപദങ്ങളുടെ ഒരു ശ്രേണിയാകാംഃ\n\nl+x,1tx,14+x,...\n\nഒരു ഭാഷയിലെ പദങ്ങളെ അക്ഷരമാലാക്രമത്തിൽ\nഅടുക്കുന്നതും ശ്രേണി തന്നെ.\n\nളു\nA, B എന്നീ രണ്ടു ബിന്ദുക്കൾ അടയാളപ്പെടുത്തിയ\nതിനുശേഷം, Input Bar ൽ\n\nജിയോജിബ്ര ഉപയോഗിച്ച്‌, ഒരു cua\nവര വശമായ സമബഹുഭൂജങ്ങളുടെ\nശ്രേണി വരയ്ക്കാം.\n\nSequence[Polygon[4,B,n],n,3,10]\nഎന്ന നിർദേശം കൊടുത്താൽ മതി. n എന്ന\nസംഖ്യ, 3 മുതൽ 10 വരെ മാറ്റുക, അതിനൊപ്പം\nAB ഒരു വശമായി 1 വശങ്ങളുള്ള സമബഹുഭൂജം\nവരയ്ക്കുക എന്നാണ്‌ ഈ നിർദേശത്തിന്റെ അർഥം.\n\nബഹുഭുജങ്ങൾ ഓരോന്നായി വരയ്ക്കാൻ m എന്ന\nപേരിലൊരു Integer Slider ഉണ്ടാക്കി, വരയ്ക്കാനുള്ള\nനിർദേശം ഇങ്ങനെ മാറ്റുക.\n\nSequence[Polygon[4,B,n + 2],n,1,m]\nSlider നീക്കി m എന്ന സംഖ്യ 1, 2, 3, ... എന്നിങ്ങ\nനെ മാറ്റുന്നതിനനുസരിച്ച്‌, 3, 4, 5, ... വശങ്ങളുള്ള\nസമബഹുഭൂജങ്ങൾ വരയ്ക്കുക എന്നാണ്‌ ഇതിന്റെ\nയർഥം.\nഇതിൽ 712 നു പകരം 2/7 എന്നെഴുതിയാൽ,\nഏതുതരം ബഹുഭൂജങ്ങളാണ്‌ കിട്ടുക ?\n\n2n+1 ആക്കിയാലോ ?",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.7848,
+      "review_status": "flagged"
+    },
+    {
+      "page_no": 9,
+      "text_nfc": "(3)\n\n(4)\n\n(5)\n\ni yee TOO\nas a 8 4p\n\nസമാന്തരശ്രേണികൾ\n\n3, 4,5, 6, ...\n\nവശങ്ങളുടെ എണ്ണം\nഅകക്കോണുകളുടെ തുക\n\nപുറംകോണുകളുടെ തുക\nഒരു അകക്കോണിന്റെ അളവ്‌\n\nഒരു പുറംകോണിന്റെ അളവ്‌\n\n3 കൊണ്ടു ഹരിച്ചാൽ 1 ശിഷ്ടം വരുന്ന എണ്ണൽ\nസംഖ്യകളുടെയും, 2 ശിഷ്ടം വരുന്ന എണ്ണൽസംഖ്യ\nകളുടെയും ശ്രേണികൾ എഴുതുക.\n\n1ലോ6ലോ അവസാനിക്കുന്ന എണ്ണൽസംഖ്യകൾ\nവലുപ്പക്രമത്തിൽ എഴുതുക. ഈ ശ്രേണിയെ മറ്റു\nരണ്ടുതരത്തിൽ വിവരിക്കുക.\n\nഈ ചിത്രങ്ങൾ നോക്കൂ;\n\nഒരു സമഭൂജതര്രികോണത്തിൽ നിന്ന്‌ വശങ്ങ\nളുടെ മധ്യബിന്ദുക്കൾ യോജിപ്പിച്ചു കിട്ടുന്ന\nചെറിയ ത്രികോണം വെട്ടി മാറ്റിയതാണ്‌ ആദ്യ\nചിത്രം. ഇതിലെ മൂന്നു ത്രികോണങ്ങളിൽ\nനിന്നും ഇതുപോലെ നടുവിലെ ത്രികോണം വെട്ടി\nമാറ്റിയതാണ്‌ രണ്ടാമത്തെ ചിത്രം. ഈ ക്രിയ ഒരി\nക്കൽക്കൂടി ചെയ്തതാണ്‌ മൂന്നാമത്തെ ചിത്രം.\n(i) ഓരോ ചിത്രത്തിലും എത്ര ചുവന്ന ത്രികോ\nണങ്ങളുണ്ട്‌ ?\n(ii) ഒന്നും വെട്ടിമാറ്റാത്ത മുഴുവൻ തര്രികോണത്തി\nന്റെ പരപ്പളവ്‌ 1 എന്നെടുത്ത്‌, ഓരോ ചിത്ര\nത്തിലെയും ഒരു ചെറിയ ത്രികോണത്തിന്റെ\nപരപ്പളവ്‌ കണക്കാക്കുക.\n(iii) ഓരോ ചിത്രത്തിലെയും ചുവന്ന ത്രികോണ\nങ്ങളുടെ ആകെ പരപ്പളവ്‌ എത്രയാണ്‌ ?\n(iv) ഇങ്ങനെ തുടർന്നാൽ കിട്ടുന്ന ഈ മൂന്നു\nശ്രേണികളിലെയും ആദ്യത്തെ അഞ്ചു സംഖ്യ\nകൾ എഴുതുക.\n\nതയാ\n\nട്ടു ഒരു ശ്രേണിയിലെ സംഖ്യകൾ,\n\nജിയോജിബ്ര ഉപയോഗിച്ചും\n\nകണ്ടുപിടിക്കാം. 1, 4, 9, ... എന്നി\nങ്ങനെ വർഗസംഖ്യകളുടെ ശ്രേണിയി\nലെ ആദ്യത്തെ പത്ത്‌ സംഖ്യകൾ കിട്ടാൻ\nSequence(n2,n,1,10) എന്ന്‌ Input Bar ൽ\nകൊടുത്താൽ മതി. m എന്ന പേരിൽ ഒരു\nInteger സ്ലൈഡർ ഉണ്ടാക്കി 99090772,\nnlm) എന്നു കൊടുത്താൽ m മാറുന്ന\nതിനനുസരിച്ച്‌ ശ്രേണിയിലെ സം്യ\nകളുടെ എണ്ണം മാറും.\n\n2, 4, 8,... എന്ന ശ്രേണിയുടെ ബീജഗണിത\nരൂപം 2” ആണല്ലോ. ഈ ശ്രേണി കിട്ടാൻ\n9സ്പേണഃ(27/,7,1.77) എന്നു നൽകിയാൽ\n\nമതി. ഗ്‌\n\nവൃത്തവിഭജനം\n\nഒരു വൃത്തത്തിൽ രണ്ടു ബിന്ദുക്കളെടുത്ത്‌ ഒരു\nവരകൊണ്ട്‌ യോജിപ്പിച്ചാൽ, അത്‌ വൃത്തത്തെ\nരണ്ടു ഭാഗങ്ങളാക്കുമല്ലോഃ\n\nവൃത്തത്തിലെ മൂന്നു ബിന്ദു\nക്കളെടുത്തു യോജിപ്പിച്ചാൽ,\nനാലു ഭാഗങ്ങളാകും:\n\nനാലു ബിന്ദുക്കളെടുത്ത്‌ എല്ലാ\nജോടികളെയും യോജിപ്പിച്ചാലോ ?\n\nബിന്ദുക്കൾ അഞ്ചായാൽ ?\n\nആറു ബിന്ദുക്കൾ യോജിപ്പിച്ചാൽ എത്ര ഭാഗ\n\nങ്ങളാകുമെന്നാണ്‌ പ്രതീക്ഷിക്കുന്നത്‌ ? ഇതു\nശരിയാണോ എന്നു വരച്ചു നോക്കൂ.\n\nSa\n»\n\no 2\nO74\n\nvA\n\nടം 8\n\nQ\nPACS A\n\nJY\n4\n\nOA,",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.8231,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 10,
+      "text_nfc": "to\nസി\n\nC\n\n4\n\nനട\n\n&\ne\n\nWwe\n4\n\nUr\n=\n\ns\nos\nae\n\nറ്‌\nog\n\nRe\n\na2\nBop?\"\nBB\n\naoe)\nRa\n6 ൦ ഒ\n\n> oo\nLe\ns\n\na5\n\not\n\noR\n\nLO\n\nars\n\nWe\nao ൧\n\nൽ ബി ര\n2\n\noy,\n\nടു\n9\n\nട്‌\n\nwo? ©\n\n9\n\neee x | ഗണിതം ഭാഗം - I\n\nസമാന്തരശ്രേണികൾ\nഇരട്ടസംഖ്യകളുടെ ശ്രേണി\n2,4, 6, ...\nഎന്നാണല്ലോ തുടരുന്നത്‌.\n\nഇതിലെ അടുത്ത സംഖ്യ എന്താണ്‌ ?\nഅതിനടുത്ത സംഖ്യയോ ?\n\nപൊതുവേ പറഞ്ഞാൽ ഈ ശ്രേണിയിലെ ഒരു സംഖ്യയിൽ\nനിന്ന്‌ തൊട്ടടുത്ത സംഖ്യ കിട്ടാൻ 2 കൂട്ടിയാൽ മതി.\n\nഇനി ഒറ്റസംഖ്യകളുടെ ശ്രേണി നോക്കാം:\n1,3,5,...\n\nഇതിലും ഒരു സംഖ്യയിൽനിന്ന്‌ തൊട്ടടുത്ത സംഖ്യ കിട്ടാൻ\n2 കൂട്ടിയാൽ മതി.\n\nതുടങ്ങുന്ന സംഖ്യയിലാണ്‌ ഇവ തമ്മിലുള്ള വ്യത്യാസം:\nആദ്യത്തെ ശ്രേണി 2 നിന്നു തുടങ്ങി, 2 വീതം കൂട്ടി\nതുടരുന്നു; രണ്ടാമത്തെ ശ്രേണി 1ൽ നിന്നു തുടങ്ങി, 2\nവീതം കൂട്ടി തുടരുന്നു.\n\nഇനി എണ്ണൽസംഖ്യകളുടെയെല്ലാം പകുതി എടുത്താലോ ?\n\n1 1\nalla,\n\nതുടങ്ങുന്നത്‌ ഏതു സംഖ്യയിൽ നിന്നാണ്‌ ? ഏതു സംഖ്യ\nയാണ്‌ തുടരെ കൂട്ടുന്നത്‌ ?\n\nമറ്റു ചില ശ്രേണികൾ നോക്കാം:\n\nനിഗമനങ്ങളിലെ അപകടം\n\nവൃത്തത്തിലെ ബിന്ദുക്കൾ യോജിപ്പിച്ചു കിട്ടു\n൬ ഭാഗങ്ങളെക്കുറിച്ച്‌, വൃത്തവിഭജനം എന്ന\n\nഭാഗത്തു കണ്ടല്ലോ. ബിന്ദുക്കളുടെ എണ്ണം 2,\n3,4,5 എന്നിങ്ങനെയാകുമ്പോൾ, ഭാഗങ്ങളുടെ\nഎണ്ണം 2, 4, 8, 16 എന്നു കിട്ടും. ബിന്ദുക്കൾ 6\nഎണ്ണമാകുമ്പോഴോ ? 32 എന്നാകും ഈഹം.\nവരച്ചു നോക്കിയാലോ ?\nബിന്ദുക്കൾ ഒരേ അകല\nത്തിലാണെങ്കിൽ 30 ഭാഗം\nഅല്ലെങ്കിൽ 31 ഭാഗം.\n\nഏതായാലും, പരമാവധി\n\n31 ഭാഗം. പൊതുവേ പറ\nഞ്ഞാൽ, വൃത്തത്തിലെ n\nബിന്ദുക്കൾ പരസ്പരം യോ\nജിപ്ലിച്ചാൽ കിട്ടുന്ന പരമാവധി ഭാഗങ്ങളുടെ\nഎണ്ണം\nഭഗ ശ൦മമ രമ]\n\nആണെന്നു തെളിയിക്കാൻ കഴിയും.\n\nഈ ബീജഗണിതവാചകത്തിലും 2\"-! എന്ന\nവാചകത്തിലും n = 2, 3, 4, 5 എന്നീ സംഖ്യ\nAD ഉപയോഗിക്കുമ്പോൾ കിട്ടുന്നത്‌ 2, 4,\n8, 16 എന്നീ സംഖ്യകൾ തന്നെയാണെന്ന\n\nതാണ്‌ രസകരം. 7 - 6 മുതൽ, രണ്ടു വാചക\nത്തിൽ നിന്നും കിട്ടുന്ന സംഖ്യകൾ വ്യത്യസ്ത\nമാകും.\n\n൫) ബഹുഭൂജങ്ങളെ വശങ്ങളുടെ എണ്ണത്തിന്റെ ക്രമത്തിൽ എടുത്താൽ, പുറംകോണുകളുടെ തുക\n\nയായി കിട്ടുന്ന ശ്രേണി\n\n360, 360, 360, ...\n\nഇവിടെ 360 ൽ നിന്നു തുടങ്ങുന്നു; വീണ്ടും വീണ്ടും 0 കൂട്ടുന്നു എന്നു പറയാം.\n\n(ii)\n\n100 ലിറ്റർ വെള്ളമുള്ള ഒരു ടാങ്കിൽ നിന്ന്‌, ഓരോ മണിക്കൂറിലും 5 ലിറ്റർ വെള്ളം പുറത്തേ\n\nക്കൊഴുകുന്നു. ഓരോ മണിക്കൂർ കഴിയുമ്പോഴും ടാങ്കിൽ മിച്ചമുള്ള വെള്ളം ലിറ്ററിൽ കണക്കാ\n\nക്കിയാൽ\n95, 90, 85, ...\nഎന്ന ശ്രേണി കിട്ടും.\n\npopes\n\n1\n\n]\n\nഗഗ ഗയ ക\nശ്ശ റ്‌\nmT /\nnl}",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.7959,
+      "review_status": "flagged"
+    },
+    {
+      "page_no": 11,
+      "text_nfc": "സമാന്തരശ്രേണികൾ\n\nഇവിടെ 95 ൽ തുടങ്ങി 5 വീതം കുറച്ചാണ്‌ ശ്രേണിയിലെ സംഖ്യകൾ കിട്ടുന്നത്‌.\n5 കുറയ്ക്കുക എന്നതിനു പകരം -5 കൂട്ടുക എന്നും പറയാമല്ലോ.\n\nഇവിടെ കണ്ട ശ്രേണികൾ രൂപീകരിച്ച രീതികൾ നോക്കാം:\n\nനിയമം ശ്രേണി\n2ൽ തുടങ്ങി, വിണ്ടും വീണ്ടും 2 കൂട്ടുക 2,4, 6, ...\n108 തുടങ്ങി, വിണ്ടും വീണ്ടും 2 കൂട്ടുക 1, 3,5,...\nൽ തുടങ്ങി, വീണ്ടും വീണ്ടും കൂട്ടുക 31, 1, 1, ഇ\n360ൽ തുടങ്ങി, വീണ്ടും വീണ്ടും 0 കൂട്ടുക 360, 360, 360, ...\n958 തുടങ്ങി, വീണ്ടും വീണ്ടും —5 കൂട്ടുക 95, 90, 85, ...\n\nഇത്തരം ശ്രേണികൾക്കെല്ലാം പൊതുവായ ഒരു പേരുണ്ട്‌.\n\nഒരു സംഖ്യയിൽ നിന്നു തുടങ്ങി, ഒരേ സംഖ്യ തന്നെ വീണ്ടും വീണ്ടും കൂട്ടി കിട്ടുന്ന ശ്രേണിയെ,\nസമാന്തരശ്രേണി (Arithmetic sequence) എന്നു പറയുന്നു\n\nഒരു ശ്രേണിയിലെ സംഖ്യകളെ പൊതുവേ ശ്രേണിയിലെ പദങ്ങൾ (Terms) എന്നാണ്‌ പറയുന്നത്‌.\n\nഉദാഹരണമായി, എണ്ണൽസംഖ്യകളുടെ പകുതി ക്രമമായെടുത്താൽ കിട്ടുന്ന ശ്രേണിയിലെ പദ\n\nങ്ങൾ 31, 1, 15, .. എന്നിങ്ങനെയാണ്‌; കുറേക്കൂടി വ്യക്തമായി പറഞ്ഞാൽ, ഒന്നാം പദം 31, രണ്ടാം\n\nപദം 1, മൂന്നാം പദം 1, we\n\nഅപ്പോൾ സമാന്തരശ്രേണികളെക്കുറിച്ച്‌ ഇങ്ങനെ പറയാം:\n\n൭൧;\nപ\n\nസമാന്തരശ്രേണിയിൽ ഏതു പദത്തിൽ നിന്നും തൊട്ടടുത്ത പദത്തിലെത്താൻ കൂട്ടേണ്ടത്‌ ഒരേ\nസംഖ്യയാണ്‌.\n\nom\nt,\nLg\n\nvA\n\n<\n€\nഹ്യ\nrenee\n\nഇതുതന്നെ മറ്റൊരു വിധത്തിലും പറയാം:\n\nഗ്‌\nടം 8\n\noF\n\nസമാന്തരശ്രേണിയിൽ ഏതു പദത്തിൽ നിന്നും തൊട്ടു പിന്നിലൂള്ള പദം കിട്ടാൻ\nകുറയ്ക്കേണ്ടത്‌ ഒരേ സംഖ്യയാണ്‌.\n\n൭ Y ൭\n‘ ty g'\nAE\n\n©\nto\n&\nന\n4\n\nഏതു പദത്തിൽ നിന്നും തൊട്ടു പിന്നിലുള്ള പദം കുറച്ചു കിട്ടുന്ന ഈ സംഖ്യയെ സമാന്തരശ്രേണി\nയൂടെ പൊതുവ്യത്യാസം (Common difference) എന്നാണ്‌ പറയുന്നത്‌.\n\n൫\n=\noT\noo\naA,\n\nകൂ\n\n൩൮\n\nഉദാഹരണമായി, 10 ൽ നിന്നു തുടങ്ങി, 3 വീതം കൂട്ടി ഉണ്ടാക്കുന്ന സമാന്തരശ്രേണിയാണ്‌\n\nജേ &\nടിപ്‌\n\n10, 13, 16, 19, 22, ...\n\n=)\n\n>\n₹ ര\n\nഈ ശ്രേണിയുടെ പൊതുവ്യത്യാസം 3.\n\nes\n#\n\n3a yaw\nമ\n\nOy\nPS,\n\n[8\ni 8",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.7951,
+      "review_status": "flagged"
+    },
+    {
+      "page_no": 12,
+      "text_nfc": "eee x | ഗണിതം ഭാഗം - I\n\ngt\nറ ഇനി 10 ൽ നിന്നു തുടങ്ങി, 3 വീതം കുറച്ചാലോ ?\nca ശ്രേണീ നിയമം\nളം വ\niss ൾ 10, 7,4, 1, -2,.. 3,5, 7, a എന്ന ശ്രേണിയിലെ അടുത്ത പദം\nഹ്‌\nse 8 എന്ന സമാന്തരശ്രേണി കിട്ടും. എന്താണ്‌?\noe a ഇവിടെ സമാന്തരശ്രേണി എന്നു പറഞ്ഞി\nTin) പൊതുവ്യത്യാസം\nളു re ട്ടില്ലല്ലോ. അപ്പോൾ അടുത്ത പദം 9 തന്നെ\nച ക 7-10=4-7=1-4=-2-l=::: =-3 ആകണമെന്നില്ല. ഉദാഹരണമായി, ഉദ്ദേശി\n൨൦൦ ₹ ച്ചത്‌ ഒറ്റസംഖ്യകളായ അഭാജ്യസംഖ്യകളുടെ\n1 1 പലപ്പോഴും സമാന്തരശ്രേണിയാണോ എന്നു പരിശോ ശ്രേണിയാണെങ്കിൽ, അടുത്ത പദം 11 ആണ്‌.\n\nറ\n\nളീ കാ 4 ധിക്കുന്നത്‌, ഏതു പദത്തിൽ നിന്നും തൊട്ടുപിന്നിലുള്ള എന്താണിതിന്റെ ഗുണപാഠം ?\ntn) ർ പദം കുറച്ചാൽ കിട്ടുന്നത്‌ ഒരേ സംഖ്യയാണോ എന്നു\nfag No 1 v കുറേ സംഖ്യകൾ ക്രമമായി എഴുതിയതിൽ\nചു നോക്കിയാണ്‌. നിന്ന്‌, ശ്രേണിയിലെ തുടർന്നുള്ള പദങ്ങൾ\n\nകൃത്യമായി പറയാൻ കഴിയില്ല. ശ്രേണി ഉണ്ടാ\n\nഉദാഹരണമായി, 3 കൊണ്ടു ഹരിച്ചാൽ 1 മിച്ചം വരുന്ന Fo, ഉപയോഗിച്ച നിയമം, അല്ലെങ്കിൽ\n\nന. യസ്‌\n7N\nTmt\n9\n€ o\n\nക സംഖ്യകളുടെ ശ്രേണി നോക്കാം; ശ്രേണി ഉണ്ടാകുന്ന സന്ദർഭം വ്യക്തമാക്കി\nയാലേ, തുടർന്നുള്ള പദങ്ങളെന്തെന്ന്‌ പറയാൻ\nര 1,4, 7, ... സാധിക്കൂ.\nരു\n\nത\n\nഈ സംഖ്യകളെ ഇങ്ങനെ വിസ്തരിച്ച്‌ എഴുതാമല്ലോ\n(3x0)+1, Bx 1I+1, 651...\n\nഅപ്പോൾ ഈ ശ്രേണിയിലെ ഒരു പദവും അടുത്ത പദവും എടുത്താൽ, ആദ്യത്തേത്‌ 3 ന്റെ ഒരു\nഗുണിതത്തോട്‌ 1 കൂട്ടിയതും, അടുത്തത്‌ 3 ന്റെ അടുത്ത ഗുണിതത്തോട്‌ | കൂട്ടിയതും ആയിരി\nക്കും; രണ്ടാമത്തേതിൽ നിന്ന്‌ ആദ്യത്തേത്‌ കുറച്ചാൽ 3 തന്നെ കിട്ടുമല്ലോ.\n\nഅതിനാൽ, ഇതൊരു സമാന്തരശ്രേണിയാണ്‌; പൊതുവ്യത്യാസം 3\n\nഇനി 3 കൊണ്ടു ഹരിച്ചാൽ ശിഷ്ടം 1 അല്ലാത്ത സംഖ്യകളുടെ ശ്രേണി എടുത്താലോ ?\n\n2, 3,5, 6, ...\nഇതിൽ\n3-2=1\n5-3=2\n\nഇവ ഒരേ സംഖ്യ GLE} ഇതൊരു സമാന്തരശ്രേണിയുമല്ല.\n\nഒരു സംഖ്യയെ 3 കൊണ്ട്‌ ഹരിക്കുമ്പോൾ ശിഷ്ടം 1 അല്ല എന്നു പറഞ്ഞാൽ ശിഷ്ടം 0 ആകാം\n(സംഖ്യ 3 ന്റെ ഗുണിതമാകാം), അല്ലെങ്കിൽ ശിഷ്ടം 2 ആകാം. ശിഷ്ടം 0 വരുന്ന സംഖ്യക\nളുടെ ശ്രേണിയും ശിഷ്ടം 2 വരുന്ന സം്യകളുടെ ശ്രേണിയും വെവ്വേറെ എഴുതിനോക്കൂ.\nഇവ സമാന്തരശ്രേണികളാണോ ?\n\n[1\nf°)\n\n7 My\nfin\nhava} മ.\n7",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.765,
+      "review_status": "flagged"
+    },
+    {
+      "page_no": 13,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 14,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 15,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 16,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 17,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 18,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 19,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 20,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 21,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 22,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 23,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 24,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 25,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 26,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 27,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 28,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 29,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 30,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 31,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 32,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 33,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 34,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 35,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 36,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 37,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 38,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 39,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 40,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 41,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 42,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 43,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 44,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 45,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 46,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 47,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 48,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 49,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 50,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 51,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 52,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 53,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 54,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 55,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 56,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 57,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 58,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 59,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 60,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 61,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 62,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 63,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 64,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 65,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 66,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 67,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 68,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 69,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 70,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 71,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 72,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 73,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 74,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 75,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 76,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 77,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 78,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 79,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 80,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 81,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 82,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 83,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 84,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 85,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 86,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 87,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 88,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 89,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 90,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 91,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 92,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 93,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 94,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 95,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 96,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 97,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 98,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 99,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 100,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 101,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 102,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 103,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 104,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 105,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 106,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 107,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 108,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 109,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 110,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 111,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 112,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 113,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 114,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 115,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 116,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 117,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 118,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 119,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 120,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 121,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 122,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 123,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 124,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 125,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 126,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 127,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 128,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 129,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 130,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 131,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 132,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 133,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 134,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 135,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 136,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 137,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 138,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 139,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 140,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 141,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 142,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 143,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 144,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 145,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 146,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 147,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 148,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 149,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 150,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 151,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 152,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    }
+  ],
+  "gdrive_file_id": "1q9_sk3gNUkwUOZ8aMjqOFncoxyS8e4eK",
+  "gdrive_url": "https://drive.google.com/file/d/1q9_sk3gNUkwUOZ8aMjqOFncoxyS8e4eK/view?usp=drivesdk"
+}

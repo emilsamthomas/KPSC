@@ -1,0 +1,25 @@
+{
+  "exam_id": "lp-up-school-teacher",
+  "title": {
+    "en": "LP / UP School Teacher",
+    "ml": "എൽ.പി / യു.പി സ്കൂൾ ടീച്ചർ"
+  },
+  "syllabus_source": "pending",
+  "expected_pdf_filename": "lp-up-teacher-syllabus.pdf",
+  "category_numbers": [],
+  "level": "teaching",
+  "volume_tier": "tier2_medium",
+  "stages": [
+    "unconfirmed"
+  ],
+  "pattern": {
+    "status": "unconfirmed",
+    "notes": "Official syllabus PDF downloaded and extracted to content/queues/review/syllabus-lp-up-school-teacher.json; awaiting reviewer unit-mapping & confirmation."
+  },
+  "scoring": {
+    "status": "unconfirmed",
+    "notes": "Negative marking & cancelled-question policy awaiting explicit official notification/key confirmation."
+  },
+  "syllabus_source_ids": [],
+  "syllabus_units": []
+}

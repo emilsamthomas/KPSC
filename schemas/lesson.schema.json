@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kpsc-self-study.local/schemas/lesson.schema.json",
+  "title": "Fast-Learning Bilingual Lesson Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "lesson_id",
+    "module_id",
+    "topic_id",
+    "title",
+    "estimated_read_minutes",
+    "workflow_state",
+    "last_verified",
+    "must_know_summary",
+    "key_facts_table",
+    "mnemonics",
+    "asked_before_refs",
+    "practice_mcqs",
+    "citations"
+  ],
+  "properties": {
+    "lesson_id": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" },
+    "module_id": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" },
+    "topic_id": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" },
+    "title": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" },
+    "estimated_read_minutes": { "type": "integer", "minimum": 3, "maximum": 12 },
+    "workflow_state": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/WorkflowState" },
+    "last_verified": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/IsoDate" },
+    "expiry": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/ExpiryInfo" },
+    "reviewer_signoff": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/ReviewerSignoff" },
+    "must_know_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["en", "ml"],
+      "properties": {
+        "en": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 5,
+          "items": { "type": "string", "minLength": 5 }
+        },
+        "ml": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 5,
+          "items": { "type": "string", "minLength": 5 }
+        }
+      }
+    },
+    "key_facts_table": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["fact_id", "label", "detail", "citation_ids"],
+        "properties": {
+          "fact_id": { "type": "string", "pattern": "^fact-[a-z0-9-]+$" },
+          "label": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" },
+          "detail": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" },
+          "citation_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "pattern": "^cit-[a-z0-9-]+$" }
+          },
+          "is_time_sensitive": { "type": "boolean" }
+        }
+      }
+    },
+    "mnemonics": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["target_concept", "hook"],
+        "properties": {
+          "target_concept": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" },
+          "hook": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" }
+        }
+      }
+    },
+    "asked_before_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["question_id", "exam_id", "year", "final_answer", "key_status"],
+        "properties": {
+          "question_id": { "type": "string", "minLength": 3 },
+          "exam_id": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" },
+          "year": { "type": "integer", "minimum": 1990, "maximum": 2100 },
+          "final_answer": { "type": "string", "enum": ["A", "B", "C", "D", "CANCELLED"] },
+          "key_status": { "type": "string", "enum": ["unchanged", "changed", "cancelled"] }
+        }
+      }
+    },
+    "practice_mcqs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "mcq_id",
+          "stem",
+          "options",
+          "correct_option",
+          "explanation",
+          "citation_ids"
+        ],
+        "properties": {
+          "mcq_id": { "type": "string", "pattern": "^mcq-[a-z0-9-]+$" },
+          "stem": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" },
+          "options": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["A", "B", "C", "D"],
+            "properties": {
+              "A": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" },
+              "B": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" },
+              "C": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" },
+              "D": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" }
+            }
+          },
+          "correct_option": { "type": "string", "enum": ["A", "B", "C", "D"] },
+          "explanation": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" },
+          "citation_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "pattern": "^cit-[a-z0-9-]+$" }
+          }
+        }
+      }
+    },
+    "citations": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/Citation" }
+    }
+  },
+  "if": {
+    "properties": { "workflow_state": { "type": "string", "const": "published" } }
+  },
+  "then": {
+    "required": ["reviewer_signoff"],
+    "properties": {
+      "reviewer_signoff": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/ReviewerSignoff" },
+      "practice_mcqs": {
+        "type": "array",
+        "minItems": 10,
+        "maxItems": 10
+      }
+    }
+  }
+}

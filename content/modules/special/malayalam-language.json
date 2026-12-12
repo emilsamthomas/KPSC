@@ -1,0 +1,26 @@
+{
+  "module_id": "malayalam-language",
+  "layer": "layer1_special_topic",
+  "category": "malayalam_language",
+  "title": {
+    "en": "Malayalam Grammar, Literature and Language",
+    "ml": "മലയാള വ്യാകരണം, സാഹിത്യം, ഭാഷ"
+  },
+  "topics": [
+    {
+      "topic_id": "malayalam-grammar-sandhi-samasam",
+      "title": { "en": "Malayalam Grammar: Sandhi, Samasam, Vakya Shuddhi", "ml": "മലയാള വ്യാകരണം: സന്ധി, സമാസം, വാക്യശുദ്ധി" },
+      "order": 1
+    },
+    {
+      "topic_id": "malayalam-vocabulary-proverbs",
+      "title": { "en": "Synonyms, Antonyms, Idioms and Proverbs", "ml": "പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ" },
+      "order": 2
+    },
+    {
+      "topic_id": "malayalam-literature-awards",
+      "title": { "en": "Malayalam Literary Movements, Works and Awards", "ml": "മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, കൃതികൾ, പുരസ്കാരങ്ങൾ" },
+      "order": 3
+    }
+  ]
+}

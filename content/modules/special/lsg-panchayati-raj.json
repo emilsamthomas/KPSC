@@ -1,0 +1,27 @@
+{
+  "module_id": "lsg-panchayati-raj",
+  "layer": "layer1_special_topic",
+  "category": "lsg_panchayati_raj",
+  "title": {
+    "en": "Local Self-Government and Panchayati Raj",
+    "ml": "തദ്ദേശ സ്വയംഭരണവും പഞ്ചായത്തീരാജും"
+  },
+  "special_reference_source_ids": ["indiacode-constitution"],
+  "topics": [
+    {
+      "topic_id": "lsg-constitutional-amendments",
+      "title": { "en": "73rd and 74th Constitutional Amendments", "ml": "73, 74 ഭരണഘടനാ ഭേദഗതികൾ" },
+      "order": 1
+    },
+    {
+      "topic_id": "lsg-kerala-panchayati-raj-act",
+      "title": { "en": "Kerala Panchayat Raj and Municipality Structure", "ml": "കേരള പഞ്ചായത്ത് രാജ്, മുനിസിപ്പാലിറ്റി സംവിധാനം" },
+      "order": 2
+    },
+    {
+      "topic_id": "lsg-grama-sabha-decentralization",
+      "title": { "en": "Grama Sabha, People's Plan and Institutions", "ml": "ഗ്രാമസഭ, ജനകീയാസൂത്രണം, സ്ഥാപനങ്ങൾ" },
+      "order": 3
+    }
+  ]
+}

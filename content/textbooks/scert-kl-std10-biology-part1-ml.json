@@ -1,0 +1,976 @@
+{
+  "textbook_id": "scert-kl-std10-biology-part1-ml",
+  "source_id": "scert-kl-std10-biology-part1-ml",
+  "board": "scert_kerala",
+  "class_level": 10,
+  "subject": {
+    "en": "Biology",
+    "ml": "ജീവശാസ്ത്രം"
+  },
+  "part": "1",
+  "medium": "ml",
+  "edition_year": 2025,
+  "object_storage_key": "textbooks/scert-kl-std10-biology-part1-ml.pdf",
+  "sha256": "696bbe5ffe926c17bc64e7afe548f0706cb9eb9c01a38fe4d84e4fbb1ce1fcc3",
+  "total_pages": 104,
+  "chapters": [
+    {
+      "chapter_no": 1,
+      "title": {
+        "ml": "ജീവന്റെ ജനിതകം"
+      },
+      "page_start": 7,
+      "page_end": 34
+    },
+    {
+      "chapter_no": 2,
+      "title": {
+        "ml": "പരിണാമത്തിന്റെ വഴികൾ"
+      },
+      "page_start": 35,
+      "page_end": 70
+    },
+    {
+      "chapter_no": 3,
+      "title": {
+        "ml": "സംവേദനങ്ങൾക്കുപിന്നിൽ"
+      },
+      "page_start": 71,
+      "page_end": 104
+    }
+  ],
+  "pages": [
+    {
+      "page_no": 1,
+      "text_nfc": "ജീവശാസ്ത്രം\n\nകേരളസർക്കാർ\nപൊതുവിദ്യാഭ്യാസവകുപ്പ്‌\n\nതയ്യാറാക്കിയത്‌\n\nസംസ്ഥാന വിദ്യാഭ്യാസ ഗവേഷണ\nപരിശീലന സമിതി (SCERT)\n2025",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.899,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 2,
+      "text_nfc": "ദേശീയഗാനം \\\n\nജനഗണമന അധിനായക ജയഹേ\nഭാരത ഭാഗ്യവിധാതാ,\nപഞ്ചാബസിന്ധു ഗുജറാത്ത മറാഠാ\nദ്രാവിഡ ഉത്ക്കല ബംഗാ,\nവിന്ധ്യഹിമാചല യമുനാഗംഗാ,\nഉച്ഛല ജലധിതരംഗാ,\nതവശുഭനാമേ ജാഗേ,\nതവശുഭ ആശിഷ മാഗേ,\nഗാഹേ തവ ജയ ഗാഥാ\nജനഗണമംഗലദായക ജയഹേ\nഭാരത ഭാഗ്യവിധാതാ,\nജയഹേ, ജയഹേ, ജയഹേ,\n\nടു ജയ ജയ ജയ ജയഹേ Va\na പ്രതിജ്ഞ ദ\nഇന്ത്യ എന്റെ രാജ്യമാണ്‌. എല്ലാ ഇന്ത്യാക്കാരും എന്റെ സഹോദരീ\nസഹോദരന്മാരാണ്‌. കു YZ\n\nഞാൻ എന്റെ രാജ്യത്തെ സ്നേഹിക്കുന്നു; സമ്പൂർണ്ണവും വൈവിധ്യ\nപൂർണ്ണവുമായ അതിന്റെ പാരമ്പര്യത്തിൽ ഞാൻ അഭിമാനം\nകൊള്ളുന്നു.\nഞാൻ എന്റെ മാതാപിതാക്കളെയും ഗുരുക്കന്മാരെയും\nമുതിർന്നവരെയും ബഹുമാനിക്കും.\nഞാൻ എന്റെ രാജ്യത്തിന്റെയും എന്റെ നാട്ടുകാരുടെയും\nടു ക്ഷേമത്തിനും ഐശ്വര്യത്തിനും വേണ്ടി പ്രയത്നിക്കും.\nആ\nState Council of Educational Research and Training (SCER’\n\nPoojappura, Thiruvananthapuram 695012, Kerala\nWebsite : www.scert.kerala.gov.in\ne-mail : scertkerala@gmail.com\nPhone : 0471 - 2341883, Fax : 0471 - 2341869\nTypesetting and Layout : SCERT\nFirst Edition : 2025\nPrinted at : KBPS, Kakkanad, Kochi-30\n© Department of General Education, Government of Kerala",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.8862,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 3,
+      "text_nfc": "പ്രിയപ്പെട്ട കൂട്ടുകാരേ,\n\nതന്റെ ചുറ്റുമുള്ള ലോകത്തെക്കുറിച്ച്‌ അന്വേഷിക്കാനും സ്വാനുഭവ\nങ്ങളിലൂടെ അറിവുനിർമ്മാണ പ്രക്രിയയിലേർപ്പെടാനും ശാസ്ത്രചഠനം\nസഹായിക്കുന്നു. നിരന്തരം പുതുക്കപ്പെടുന്ന ശാസ്ത്രവിജ്ഞാനം നാളിതു\nവരെ നേടിയ അറിവിന്റെ ആകെത്തുക കൂടിയാണ്‌. ചുറ്റുപാടിനെ\nമനസ്സിലാക്കാനും തനിക്കനുകുലമായി മാറ്റിത്തീർക്കാനും വികസിപ്പിച്ചെടുത്ത\nസവിശേഷരീതികൂടിയാണ്‌ ശാസ്ത്രം.\n\nശാസ്ത്രീയമായ അറിവുകളുടെ നിർമ്മാണം നടക്കുന്നത്‌ വിവിധങ്ങളായ\nപ്രവർത്തനങ്ങളിലൂടെയാണ്‌. അത്തരത്തിൽ അറിവുനിർമ്മിക്കാനുള്ള അവസരം\nപഠിതാക്കൾക്ക്‌ ലഭിക്കുന്നത്‌ പഠനപ്രവർത്തനങ്ങളിലൂടെയാണ്‌. അറിവിന്റെ\nഉൽപാദനവും പ്രയോഗവും ഒരു സാമൂഹികപ്രക്രിയ കൂടിയാണല്ലോ.\nഇതെല്ലാം മുന്നിൽ കണ്ടുകൊണ്ടുള്ള പഠനാനുഭവങ്ങളാണ്‌ പാഠപുസ്തകത്തിൽ\nഒരുക്കിയിരിക്കുന്നത്‌.\n\nജീവന്റെ രഹസ്യങ്ങൾ അനാവരണം ചെയ്യുന്ന ജനിതകശാസ്ത്രം\nഎന്ന മേഖലയിലെ നൂതനാശയങ്ങളും കണ്ടെത്തലുകളും ഒപ്പം ജനിതക\nസാങ്കേതികവിദ്യ തുറന്നിടുന്ന നിരവധി സാധ്യതകളും പാഠഭാഗങ്ങളിൽ\nനിങ്ങൾക്ക്‌ കണ്ടെത്താനാകും. ഈ കണ്ടെത്തലുകൾ ജീവിവർഗങ്ങളുടെ\nഉൽപത്തിയും ബന്ധവും വിശദമാക്കുന്ന പരിണാമപ്രക്രിയയിലേക്കും\nപരിണാമശാസ്ത്രത്തിന്റെ വിവിധതലങ്ങളിലേക്കും നിങ്ങളെ നയിക്കും.\n\nജനിതകശാസ്ത്രത്തിലെ വിവിധമേഖലകളിൽ മനുഷ്യർ\nനേടിയ പരിജ്ഞാനമാണ്‌ ജീൻ എഡിറ്റിങ്‌ പോലുള്ള സാങ്കേ\nതികവിദ്യക്ക്‌ കരുത്തുപകരുന്നത്‌. അതിന്‌ സഹായിക്കുന്നതാകട്ടെ\nഅവരുടെ വികസിത മസ്തിഷ്കവും. ജ്ഞാനേന്ദ്രിയങ്ങളെക്കുറിച്ചും\nനാഡീവ്യവസ്ഥയെക്കുറിച്ചും കൂടുതൽ മനസ്സിലാക്കാനും\nപഠിക്കാനും അവസരം ഈ പാഠപുസ്തകത്തിലൂടെ ലഭിക്കും.\n\nഇത്തരത്തിൽ നേടുന്ന അറിവ്‌ യുക്തിപരമായി\nവിശകലനം ചെയ്യാനും അപഗ്രഥിക്കാനും നിഗമനങ്ങൾ\n! രൂപീകരിക്കാനും നിങ്ങൾക്ക്‌ കഴിയണം. ശാസ്ത്രവിജ്ഞാനം\nപുതുക്കപ്പെടാനുള്ളതാണെന്ന്‌ വീണ്ടുമോർമ്മിപ്പിക്കട്ടെ.\n\nസ്നേഹാശംസകൾ...\n\nഡോ. ജയപ്രകാശ്‌ ആർ.കെ.\nഡയറക്ടർ\nഎസ്‌.സി.ഇ.ആർ.ടി. കേരളം",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.8731,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 4,
+      "text_nfc": "പാഠപുസ്തക രചനയിൽ പങ്കെടുത്തവർ\n\nഅഡ്വൈസർ\n\nഡോ. സലാഹുദ്ദീൻ കുഞ്ഞ്‌ എ.\nപ്രിൻസിപ്പാൾ റിട്ട, യൂണിവേഴ്‌സിറ്റി കോളേജ്‌, തിരുവനന്തപുരം\n\nചെയർപേഴ്‌സൺ\n\nഡോ. സുരേഷ്‌ ചന്ദ്രകുറുപ്പ്‌ ആർ.\nഅസോ. പ്രൊഫ. ഡിപ്പാർട്ട്‌മെന്റ്‌ ഓഫ്‌ സുവോളജി, എം.ജി. കോളേജ്‌, തിരുവനന്തപുരം\n\nവിദഗ്ധർ\n\nശ്രീ. പ്രതീപ്‌ കണ്ണംകോട്‌\nഎച്ച്‌.എസ്‌.ടി. റിട്ട, ഇടമൺ എച്ച്‌.എസ്‌. അഞ്ചൽ\n\nഅംഗങ്ങൾ\n\nശ്രീ. മനേഷ്‌ പി.\nഎച്ച്‌.എസ്‌.ടി, ജി.ബി.എച്ച്‌.എസ്‌.എസ്‌,\nമഞ്ചേരി, മലപ്പുറം\nശ്രീ. സതീഷ്‌ ആർ.\nഎച്ച്‌.എസ്‌.ടി, ജി.എച്ച്‌.എസ്‌,\nപൂയപ്പള്ളി, കൊല്ലം\nശ്രീ. രതീഷ്‌ കുമാർ ബി.\nഎച്ച്‌.എസ്‌.ടി, ജി.എച്ച്‌.എസ്‌, കല്ലൂർ, വയനാട്‌\nശ്രീ. വിശ്വാനന്ദകുമാർ ടി.കെ.\nഎച്ച്‌.എസ്‌.ടി, ജി.എച്ച്‌.എസ്‌.എസ്‌,\nപുലമന്തോൾ, മലപ്പുറം\nശ്രീ. വേണു ഗോപാൽ ബി.\nഎച്ച്‌.എസ്‌.എസ്‌.ടി. ജൂനിയർ) സുവോളജി,\nജി.എച്ച്‌.എസ്‌.എസ്‌, പടിയൂർ, കണ്ണൂർ\n\nശ്രീമതി ഹരിജ കെ.എസ്‌.\nഎച്ച്‌.എസ്‌.ടി, ഗവ. വി. & എച്ച്‌.എസ്‌.എസ്‌.\nകരകുളം, തിരുവനന്തപുരം\nഡോ. ശ്രീകലാദേവി ആർ.\nഎച്ച്‌.എസ്‌.ടി, ജി.എച്ച്‌.എസ്‌.എസ്‌,\nവിളവൂർക്കൽ, തിരുവനന്തപുരം\nഡോ. സതീഷ്‌ ചന്ദ്രൻ ജെ.ജി.\nലക്ചറർ, ഡയറ്റ്‌, ആറ്റിങ്ങൽ\nശ്രീ. മാനുവൽ ജോസ്‌\nഹെഡ്മാസ്റ്റർ, സെന്റ്‌ സെബാസ്റ്യൻസ്‌\nഹൈസ്കൂൾ, പള്ളിത്തോട്‌, ആലപ്പുഴ\nഡോ. ഇ.കെ. MING റഹ്മാൻ (ആർട്ടിസ്റ്റ്‌)\nഎച്ച്‌.എസ്‌.ടി, കെ.എം.എച്ച്‌.എസ്‌.എസ്‌.\nSJB നോർത്ത്‌, വേങ്ങര, മലപ്പുറം\n\nഅക്കാദമിക്‌ കോഡിനേറ്റർ\n\nശ്രീമതി സുജിത വി.\nറിസർച്ച്‌ ഓഫീസർ, എസ്‌.സി.ഇ.ആർ.ടി.\n\nസംസ്ഥാന വിദ്യാഭ്യാസ ഗവേഷണ പരിശീലന സമിതി (SCERT)\nവിദ്യാഭവൻ, പൂജപ്പുര, തിരുവനന്തപുരം 695 012",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.8764,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 5,
+      "text_nfc": "ഉള്ളടക്കം\n\n൫ ജീവന്റെ ജനിതകം 07\n൫ പരിണാമത്തിന്റെ വഴികൾ 35\n\n3 സംവേദനങ്ങൾക്കുപിന്നിൽ 71\n\nപഠനസ൯കര്യത്തിനായി ഉപയോഗിച്ചിരിക്കുന്ന ചിഹ്നങ്ങൾ\n\nep. പ്രവർത്തനങ്ങൾ\nas\n2 വിലയിരുത്താം\n\nതുടർപ്രവർത്തനങ്ങൾ\n\na അന്വേഷിക്കാം\n\nതുടർവായനയ്ക്ക്‌\n\nവിലയിരുത്തലിന്‌\nവിധേയമാക്കേണ്ടതില്ല",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.7991,
+      "review_status": "flagged"
+    },
+    {
+      "page_no": 6,
+      "text_nfc": "ഭാരതത്തിന്റെ ഭരണഘടന\n\nആമുഖം\n\nഭാരതത്തിലെ ജനങ്ങളായ നാം ഭാരതത്തെ ഒരു\n[പരമാധികാര സ്ഥിതിസമത്വ മതേതര ജനാധിപത്യ\nറിപ്പബ്ലിക്കായി സംവിധാനം ചെയ്യുവാനും അതിലെ\nപനരന്മാർക്കെല്ലാം:\n\nസാമൂഹ്യവും സാമ്പത്തികവും രാഷ്ട്രീയവും ആയ നീതിയും;\n\nചിന്തയ്ക്കും ആശയപ്രകടനത്തിനും വിശ്വാസത്തിനും\nമതനിഷ്ടയ്ക്കും ആരാധനയ്ക്കും ഉള്ള സ്വാതന്ത്രവും;\n\nപദവിയിലും അവസരത്തിലും സമത്വവും;\nസംപ്രാപ്തമാക്കുവാനും;\n\nഅവർക്കെല്ലാമിടയിൽ\n\nവ്യക്തിയുടെ അന്തസ്സും [രാഷ്ട്രത്തിന്റെ ഐക്യവും\nഅഖണ്ഡതയും] ഉറപ്പുവരുത്തിക്കൊണ്ട്‌ സാഹോദര്യം\nപുലർത്തുവാനും;\n\nസഗ്യരവം തീരുമാനിച്ചിരിക്കയാൽ;ഃ\n\nനമ്മുടെ ഭരണഘടനാനിർമ്മാണസഭയിൽ ഈ 1949\nനവംബർ ഇരുപത്താറാം ദിവസം ഇതിനാൽ ഈ ഭരണ\nഘടനയെ സ്വീകരിക്കുകയും നിയമമാക്കുകയും നമുക്കു\nതന്നെ പ്രദാനം ചെയ്യുകയും ചെയ്യുന്നു.\n\n1.\n\n1976 - ലെ ഭരണഘടന നാല്ലത്തിരണ്ടാം ഭേദഗതി) ആക്സ്‌ 25% വകുപ്പു\nപ്രകാരം “പരമാധികാര ജനാധിപത്യ റിപ്പബ്ലിക്‌” എന്നതിന്‌ പകരം ചേർ\nത്തത്‌ ദ.1.1977 മുതൽ പ്രാബല്യം).\n\n, മേല്പറഞ്ഞ GHG} 2-00 വകുപ്പു പ്രകാരം രാഷ്ട്രത്തിന്റെ ഐക്യം” എന്നതിനു\n\nപകരം ചേർത്തത്‌ ദ.1.1977 മുതൽ പ്രാബല്യം).",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.8355,
+      "review_status": "pending"
+    },
+    {
+      "page_no": 7,
+      "text_nfc": "ജീവന്റെ ജനിതകം",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.9444,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 8,
+      "text_nfc": "ജീവശാസ്ത്രം -X\n\nജീൻ എഡിറ്റിങ്ങിന്റെ രീതിശാസ്ത്രം\nവികസിപ്പിച്ചതിന്‌ രസതന്ത്ര നോബൽ\n\nജീൻ എഡിറ്റിങ്‌ മേഖലയിലെ\nസംഭാവനകൾക്ക്‌ 2020-ലെ രസ\nതന്ത്ര നോബൽ എമ്മാനുവേൽ\nകാർപെന്റിയർ, ജെന്നിഫർ എ\nഡയഡ്ന എന്നിവർ പങ്കിട്ടു.\nDNAMIoe! ജീനുകളിൽ അഭി\nളു ഷ്‌ ലക്ഷണീയമായ മാറ്റം വരുത്തു\nജെന്നിഫർ എമ്മാനുവേൽ ൬ ജീൻ എഡിറ്റിങ്‌ പ്രക്രിയയ്ക്ക്‌\nഎ ഡയഡ്‌ന കാർപെന്റിയർ ക്രിസ്പർ കാസ്‌ (CRISPR-Cas9)\nഎന്ന സാങ്കേതികവിദ്യ കണ്ടെ\nത്തിയതിനാണ്‌ പുരസ്കാരം. ഇത്‌ ജനിതക രോഗചികിത്സയിലും\nകാൻസർ ചികിത്സയിലും വിപ്ലവകരമായ പുരോഗതി ഉണ്ടാക്കുമെന്ന്‌\nപ്രതീക്ഷിക്കുന്നു. കീടങ്ങളെയും രോഗങ്ങളെയും പ്രതിരോധിക്കുന്ന\nവിളകൾ വികസിപ്പിക്കാനും ഇതുപകരിക്കും.\n\na)\n\nരോഗചികിത്സയിലും മറ്റും വിപ്ലവകരമായ മാറ്റങ്ങൾക്കിടയാക്കുന്ന\nസാങ്കേതികവിദ്യയുമായി ബന്ധപ്പെട്ട ലേഖനഭാഗം വായിച്ചുവല്ലോ.\n\nണാൻ കൂടി\n\nജീനി യി ne\n\nനയാണ്‌\n\nനിങ്ങൾക്കും ഈ സംശയം ഉണ്ടായില്ലേ?\n\nDNA (Deoxyribo nucleic acid), ജീൻ (Gene) എന്നിവയെക്കുറിച്ചുള്ള\nആഴത്തിലുള്ള ധാരണയാണ്‌ ജീൻ എഡിറ്റിങ്ങിലേക്ക്‌ നയിച്ചത്‌.",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.8202,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 9,
+      "text_nfc": "OS കി. BION {Ne\n\nജീവശാസ്ത്രം -X\n\nDNA, ജീൻ എന്നിവയുടെ സ്ഥാനം, സൂക്ഷ്മഘടന എന്നിവ\nമനസ്സിലാക്കിയാലോ.\n\nചിത്രീകരണം 1.1 നിരീക്ഷിച്ച്‌ കയുടെ സ്ഥാനം സംബന്ധിച്ച്‌ കുറിപ്പ്‌\nതയ്യാറാക്കൂ.\n\nക്രോമസോം\n\nകോശം ന്യൂക്സിയസ്‌ £\nwon\n\nചിതിമരണം 11 DNA@9s സ്ഥാനം\n\nDNA®}9S സ്ഥാനം മനസ്സിലാക്കിയല്ലോ. DNA എന്ന\nന്യൂക്സിക്കാസിഡിന്റെ ഘടന അനാവരണം ചെയ്തത്‌ ജീവശാസ്ത്ര\nപഠനങ്ങളിലെ ഏറ്റവും വലിയ കുതിച്ചുചാട്ടങ്ങളിലൊന്നായിരുന്നു.\n\nമുഴയുടെ ഘടന (Structure of DNA)\n\n1953-ൽ ജെയിംസ്‌ വാട്സണും ഫ്രാൻസിസ്‌ ക്രിക്കും DNAW 0S\nചുറ്റുഗോവണി മാതൃക (Double helix model) അവതരിപ്പിച്ചു.\nറോസലിൻഡ്‌ ഫ്രാങ്ലിൻ, മോറീസ്‌ വിൽക്കിൻസ്‌, എന്നിവരുടെ എക്സ്റേ\nപഠനങ്ങളെ ആസ്പദമാക്കിയാണ്‌ 101്‌കയുടെ ഘടന ജെയിംസ്‌\nവാട്സണും ഫ്രാൻസിസ്‌ കരിക്കും നിർദേശിച്ചത്‌. റോസലിൻഡ്‌ ഫ്രാങ്കിൻ\nഎടുത്ത 11കയുടെ എക്സ്‌-റേ ഡിഫ്രാക്ഷൻ ചിത്രങ്ങളിൽ പ്രശസ്തമായ\n“ഫോട്ടോ 51'എന്ന ചിത്രത്തിൽ നിന്നാണ്‌ ഈ കണ്ടെത്തലിനിടയാക്കിയ\nനിർണ്ണായക വിവരങ്ങൾ ലഭിച്ചത്‌. 1958 ൽ റോസലിൻഡ്‌ ഫ്രാങ്ലിൻ\n37-ആം വയസ്സിൽ അന്തരിച്ചു. DNAS ചുറ്റുഗോവണി മാതൃക\nകണ്ടെത്തിയതിന്‌ ജെയിംസ്‌ വാട്സൺ, ഫ്രാൻസിസ്‌ ക്രിക്ക്‌, മോറിസ്‌\nവിൽക്കിൻസ്‌ എന്നിവർക്ക്‌ 1962 ൽ മെഡിസിനുള്ള നോബൽസമ്മാനം\n\nഫോട്ടോ 51\n\nലഭിച്ചു.\nറോസാലിൻഡ്‌ മോറിസ്‌ ഫ്രാൻസിസ്‌ ജെയിംസ്‌\nഫ്രാങ്കിൻ വിൽക്കിൻസ്‌ ക്രിക്ക്‌ വാട്സൺ\n1920-1958 1916-2004 1916-2004 1928\n\n9 7",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.782,
+      "review_status": "flagged",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 10,
+      "text_nfc": "ജീവശാസ്ത്രം - X\nചിത്രീകരണം 1.2 വിശകലനം ചെയ്ത്‌ DNAM OS ഘടന സംബന്ധിച്ച്‌\nധാരണ കൈവരിച്ച്‌ വർക്ക്ഷീറ്റ്‌ 1.1 പൂർത്തിയാക്കു.\n\nപഞ്ചസാര, ഫോസ്റ്റേറ്റ്‌ എന്നിവ\nചേർന്നുണ്ടാകുന്നു.\n\nഇഴകൾ\n\nവ |\n|\nനൈട്രജൻ ബേസുകൾ\n\nട്‌\n\nfor സൈറ്റോസിൻ\n\nപഞ്ചസാര തന്മാത്ര\n\nഫോസ്റ്റേറ്റ്‌ തന്മാത്ര\n\nനൈട്രജൻ ബേസുകൾ ജോടി\nചേർന്നുണ്ടാകുന്നു.\n\nDNA യൂടെ\nചുറ്റുഗോവണി\nമാതൃക\n\n101കയുടെ അടിസ്ഥാന നിർമ്മാണ ഘടകം.\n; ഓരോ ന്യൂക്സിയോടൈഡും ഒരു ഡിഓക്സി\nറൈബോസ്‌ പഞ്ചസാര, ഒരു ഫോസ്റ്റേറ്റ്‌ ഗ്രൂപ്പ്‌,\nഒരു നൈട്രജൻ ബേസ്‌ എന്നീ ഘടകങ്ങളാൽ\n\n=\n=\n=\n=\n© നിർമ്മിതമാണ്‌\n.\na\n\n+ ന്യൂക്ിയോടൈഡ്‌ (Nucleotide)\n\nഫോസ്ററേററ്‌\n\nനം\n\nന്യൂക്ിയോടൈഡുകളെ\nപരസ്പരം ബന്ധിപ്പിക്കുന്ന\nബോണ്ടുകളുടെ [ആ നൈട്രജൻ ബേസ്‌\nരൂപീകരണത്തിൽ\nനൈട്രജൻ അടങ്ങിയ\n\nആൽക്കലി സ്വഭാവമുള്ള\nസംയുക്തം\n\nപങ്കെടുക്കുന്നു\n\n5 കാർബൺ പഞ്ചസാര\n\nചിത്രീകരണം 1.2. 101ടകയുടെ ഘടന\n\n10",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.7825,
+      "review_status": "flagged",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 11,
+      "text_nfc": "ജീവശാസ്ത്രം -X\n\nവർക്ക്ഷീറ്റ്‌\n\nDNA യിലെ ഇഴകളുടെ എണ്ണം\n\nഇഴകൾ നിർമ്മിച്ചിരിക്കുന്ന തന്മാത്രകൾ\n\nപടികൾ നിർമ്മിച്ചിരിക്കുന്ന തന്മാത്രകൾ\n\nവിവിധ തരം നൈട്രജൻ ബേസുകൾ\n\nപടികൾ രൂപപ്പെടുന്ന വിധം\n\nനൈട്രജൻ ബേസുകൾ ജോടി ചേരുന്ന വിധം\n\nNPR] Sp RP] el ടി]\n\nന്യൂക്സിയോടൈഡിലെ തന്മാത്രകൾ\n\nവർക്ക്ഷീറ്റ്‌ 11 DNA®)os ഘടന\n\nചുറ്റുഗോവണി മാതൃക തയ്യാറാക്കി ക്ലാസിൽ പ്രദർശിപ്പിക്കൂ.\n\n~\n\nൽ ലഭ്യമായ പാഴ്വസ്തുക്കൾ ഉപയോഗിച്ച്‌ 101/കയുടെ\n7”\n\nDNA യുടെ വലുപ്പം\n\nഓരോ ക്രോമസോമിലെയും 101[&ക്ക്‌ ഏകദേശം 2 ഇഞ്ച്‌ (5 cm)\nനീളമുണ്ടാകും. ഒരു മനുഷ്യകോശത്തിലെ, 46 ക്രോമസോമുകളി\nലെയും DNAAB ചേർന്നാൽ ഏകദേശം 6 അടി നീളം വരും (2m).\nമനുഷ്യശരീരം ട്രില്യൺ (ഒരു ലക്ഷം കോടി) കണക്കിന്‌ കോശങ്ങ\nളാൽ നിർമ്മിതമാണ്‌. എല്ലാ കോശത്തിലെയും ഡിഎൻഎകളെ\nകൂട്ടിയോജിപ്പിച്ചാൽ അത്‌ ഏകദേശം 67 ബില്യൺ (1 ബില്യൺ\n= 100 കോടി) മൈൽ വരും. ഇത്‌ ഭൂമിയെ രണ്ട്‌ ദശലക്ഷത്തിലധി\nകം തവണ ചുറ്റാൻ പര്യാപ്തമാണ്‌!\n\nകൂട്ടിയുടെ സംശയം ശ്രദ്ധിച്ചല്ലോ.\n\nചിത്രീകരണം 1.3, വിവരണം എന്നിവ സൂചകങ്ങളുടെ അടിസ്ഥാനത്തിൽ\nവിശകലനം ചെയ്ത്‌ കുട്ടിയുടെ സംശയത്തിന്‌ ഉത്തരം കണ്ടെത്തു.\n\n| 1] 7",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.8119,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 12,
+      "text_nfc": "ക്രോമസോം\n\nചിത്രീകരണം 1.3 ക്രോമസോം - ഘടന\n\n12\n\nക്രോമസോം (Chromosome)\n\nDNA®}o ഹിസ്റ്റോണുകൾ\nഎന്ന പ്രോട്ടീനുകളുമാണ്‌ മുഖ്യ\nമായും ക്രോമസോമിലുള്ളത്‌.\nഎട്ട്‌ ഹിസ്റ്റോണുകൾ ഒന്നിച്ചു\nചേർന്ന്‌ ഒരു ഹിസ്റ്റോൺ\nഒക്റ്റാമർ രൂപപ്പെടുന്നു. ഈ\nഒക്റ്റാമറിനെ DNA ഇഴകൾ\nവലയം ചെയ്ത്‌ ന്യൂക്ിയോസോം\nഎന്ന ഘടന ഉണ്ടാകുന്നു.\nനിരവധി ന്യൂക്ിയോസോമു\nകളെ അടുക്കിച്ചേർത്ത്‌ ചുരുളൂ\nകളാക്കിയും ന്യൂക്സിയോസോ\nമുകളുടെ ശൃംഖലയെ വീണ്ടും\nചുരുളുകളാക്കിയുമാണ്‌\nക്രോമസോമുകൾ ഉണ്ടാകു\nന്നത്‌. ഒരു ക്രോമസോമിനെ\nസെൻട്രോമിയർ വഴി ബന്ധി\nപ്ലിച്ചിരിക്കുന്ന ഭാഗങ്ങളാണ്‌\nക്രൊമാറ്റിഡുകൾ.\n\n| സൂചകങ്ങൾ\n€ ക്രോമസോമിന്റെ നിർമ്മാണ\nഘടകങ്ങൾ\n€ ഹിസ്റ്റോണും\nന്യൂക്സിയോസോമും\n€ ക്രോമസോമിന്റെ\nരൂപപ്പെടൽ\n€ ക്രൊമാറ്റിഡ്‌,\nസെൻട്രോമിയർ",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.7839,
+      "review_status": "flagged",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 13,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 14,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 15,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 16,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 17,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 18,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 19,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 20,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 21,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 22,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 23,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 24,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 25,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 26,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 27,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 28,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 29,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 30,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 31,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 32,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 33,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 34,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 1
+    },
+    {
+      "page_no": 35,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 36,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 37,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 38,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 39,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 40,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 41,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 42,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 43,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 44,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 45,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 46,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 47,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 48,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 49,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 50,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 51,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 52,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 53,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 54,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 55,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 56,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 57,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 58,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 59,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 60,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 61,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 62,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 63,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 64,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 65,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 66,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 67,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 68,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 69,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 70,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 2
+    },
+    {
+      "page_no": 71,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 72,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 73,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 74,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 75,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 76,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 77,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 78,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 79,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 80,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 81,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 82,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 83,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 84,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 85,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 86,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 87,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 88,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 89,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 90,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 91,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 92,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 93,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 94,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 95,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 96,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 97,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 98,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 99,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 100,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 101,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 102,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 103,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    },
+    {
+      "page_no": 104,
+      "text_nfc": "",
+      "extraction_method": "ocr_tesseract",
+      "legacy_font_detected": true,
+      "ocr_confidence": 0.0,
+      "review_status": "pending",
+      "chapter_no": 3
+    }
+  ],
+  "gdrive_file_id": "1_tVGvlA06-4latuPuUoeydmZDc7mhjXp",
+  "gdrive_url": "https://drive.google.com/file/d/1_tVGvlA06-4latuPuUoeydmZDc7mhjXp/view?usp=drivesdk"
+}

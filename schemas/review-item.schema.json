@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kpsc-self-study.local/schemas/review-item.schema.json",
+  "title": "Human Review Queue, Unverified Queue & Error Report Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "item_id",
+    "queue_type",
+    "entity_type",
+    "entity_id",
+    "status",
+    "reason",
+    "created_at"
+  ],
+  "properties": {
+    "item_id": { "type": "string", "pattern": "^(rev|unv|err)-[a-z0-9-]+$" },
+    "queue_type": {
+      "type": "string",
+      "enum": [
+        "unverified_citation",
+        "ocr_error",
+        "low_confidence_parse",
+        "key_mismatch",
+        "draft_submission",
+        "stale_fact",
+        "user_error_report"
+      ]
+    },
+    "entity_type": {
+      "type": "string",
+      "enum": ["lesson", "question", "textbook_page", "source", "exam_config"]
+    },
+    "entity_id": { "type": "string", "minLength": 2 },
+    "status": {
+      "type": "string",
+      "enum": ["open", "in_review", "resolved", "rejected"]
+    },
+    "reason": { "type": "string", "minLength": 3 },
+    "details": { "type": "object" },
+    "reported_by": { "type": "string" },
+    "assigned_reviewer_id": { "type": "string" },
+    "created_at": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/IsoDateTime" },
+    "resolved_at": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/IsoDateTime" },
+    "resolution_note": { "type": "string" }
+  }
+}

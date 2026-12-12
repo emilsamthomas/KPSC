@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.astro/
+*.sqlite
+*.db
+storage/objects/
+storage/ocr_cache/
+storage/fts/
+storage/sync/
+storage/incoming/**/*.pdf
+storage/incoming/ground_truth/_drafts/
+!storage/incoming/**/README.md
+!storage/incoming/**/DOWNLOAD_MANIFEST.md
+!storage/incoming/**/.gitkeep
+.env
+.env.*
+!.env.example

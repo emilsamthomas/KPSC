@@ -1,0 +1,20 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+<BaseLayout title="Adaptive Study Planner (Invite-Only)">
+  <section class="card">
+    <span class="badge badge-pending">Invite-Only Feature · Member Gate</span>
+    <h1 style="margin-top: 0.4rem;">Adaptive Daily &amp; Weekly Study Planner</h1>
+    <p>
+      Personalised weekly schedules combine your target KPSC exam dates, hours per day, SM-2 flashcard due queue,
+      weak-topic remediation drills, and unfinished syllabus lines via <code>POST /api/planner/generate</code>.
+    </p>
+    <p lang="ml">
+      നിങ്ങളുടെ ലക്ഷ്യപരീക്ഷാ തീയതിയും പ്രതിദിന പഠനസമയവും അനുസരിച്ച് SM-2 കാർഡുകളും ദുർബല വിഷയങ്ങളും ക്രമീകരിക്കുന്ന പഠന പ്ലാനർ.
+    </p>
+    <p style="color: var(--muted); font-size: 0.92rem;">
+      Your offline study state in IndexedDB synchronizes safely via <code>POST /api/sync/progress</code> once
+      invite authentication is active in Milestone 7.
+    </p>
+  </section>
+</BaseLayout>

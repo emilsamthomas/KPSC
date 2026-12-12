@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kpsc-self-study.local/schemas/textbook.schema.json",
+  "title": "Textbook Source Library Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "textbook_id",
+    "source_id",
+    "board",
+    "class_level",
+    "subject",
+    "medium",
+    "edition_year",
+    "chapters"
+  ],
+  "properties": {
+    "textbook_id": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" },
+    "source_id": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" },
+    "board": {
+      "type": "string",
+      "enum": ["scert_kerala", "ncert", "prescribed_syllabus_text"]
+    },
+    "class_level": {
+      "oneOf": [
+        { "type": "integer", "minimum": 1, "maximum": 12 },
+        { "type": "string", "const": "higher" }
+      ]
+    },
+    "subject": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" },
+    "part": { "type": "string" },
+    "medium": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/LocaleCode" },
+    "edition_year": { "type": "integer", "minimum": 1990, "maximum": 2100 },
+    "object_storage_key": { "type": "string", "minLength": 1 },
+    "gdrive_file_id": { "type": "string", "minLength": 5 },
+    "gdrive_url": { "type": "string", "format": "uri" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "total_pages": { "type": "integer", "minimum": 1 },
+    "chapters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["chapter_no", "title", "page_start", "page_end"],
+        "properties": {
+          "chapter_no": { "type": "integer", "minimum": 1 },
+          "title": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/OptionalBilingualText" },
+          "page_start": { "type": "integer", "minimum": 1 },
+          "page_end": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "page_no",
+          "text_nfc",
+          "extraction_method",
+          "legacy_font_detected",
+          "ocr_confidence",
+          "review_status"
+        ],
+        "properties": {
+          "page_no": { "type": "integer", "minimum": 1 },
+          "chapter_no": { "type": "integer", "minimum": 1 },
+          "text_nfc": { "type": "string" },
+          "extraction_method": {
+            "type": "string",
+            "enum": ["pdf_text", "ocr_tesseract", "manual_corrected"]
+          },
+          "legacy_font_detected": { "type": "boolean" },
+          "ocr_confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+          "review_status": {
+            "type": "string",
+            "enum": ["pending", "verified", "flagged"]
+          }
+        }
+      }
+    }
+  }
+}

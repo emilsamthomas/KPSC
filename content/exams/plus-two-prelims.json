@@ -1,0 +1,208 @@
+{
+  "exam_id": "plus-two-prelims",
+  "title": {
+    "en": "Plus Two (12th) Level Preliminary",
+    "ml": "പ്ലസ് ടു തല പ്രിലിമിനറി പരീക്ഷ"
+  },
+  "syllabus_source": "official_pdf",
+  "expected_pdf_filename": "plus-two-prelims-syllabus.pdf",
+  "category_numbers": [],
+  "level": "plus_two",
+  "volume_tier": "tier1_high",
+  "stages": ["prelims", "mains"],
+  "pattern": {
+    "status": "unconfirmed",
+    "notes": "Plus Two Common Preliminary official PDF specifies subject modules; exact per-section mark allocation confirmed per notification."
+  },
+  "scoring": {
+    "status": "unconfirmed",
+    "notes": "Negative marking & cancelled-question policy awaiting explicit official notification/key confirmation."
+  },
+  "syllabus_source_ids": ["kpsc-syllabus-plus-two-prelims"],
+  "syllabus_units": [
+    {
+      "unit_id": "p2-history",
+      "title": { "en": "History (Kerala, India & World)", "ml": "ചരിത്രം (കേരളം, ഇന്ത്യ, ലോകം)" },
+      "marks_weight": 15,
+      "lines": [
+        {
+          "syllabus_line_id": "p2-hist-kerala",
+          "text": {
+            "en": "Kerala: Arrival & contributions of Europeans, Travancore from Marthanda Varma to Sree Chithira Thirunal, Renaissance, Aikya Kerala & post-1956",
+            "ml": "കേരളം: യൂറോപ്യൻമാരുടെ വരവ്, മാർത്താണ്ഡവർമ്മ മുതൽ ശ്രീചിത്തിരതിരുനാൾ വരെ, നവോത്ഥാന പ്രസ്ഥാനങ്ങൾ, ഐക്യകേരള പ്രസ്ഥാനം, 1956-ന് ശേഷമുള്ള കേരളം"
+          },
+          "topic_ids": [
+            "kerala-history-european-formation",
+            "kerala-renaissance-overview",
+            "kerala-renaissance-organizations-agitations"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std8-social-part2-ml",
+              "chapter_no": 1,
+              "chapter_title": "കേരളവും വിജ്ഞാനസമൂഹവും",
+              "page_from": 27,
+              "page_to": 70
+            }
+          ]
+        },
+        {
+          "syllabus_line_id": "p2-hist-india-world",
+          "text": {
+            "en": "India (Medieval reforms, British supremacy, 1857 revolt, INC, Swadeshi, Gandhi, 1951+); World (Glorious, American, French, Russian, Chinese Revolutions, WWII, UNO)",
+            "ml": "ഇന്ത്യ (മധ്യകാല ഭാരതം, ഒന്നാം സ്വാതന്ത്ര്യസമരം, ഗാന്ധിജി, സ്വാതന്ത്ര്യാനന്തരം); ലോകം (ഇംഗ്ലണ്ട്, അമേരിക്കൻ, ഫ്രഞ്ച്, റഷ്യൻ, ചൈനീസ് വിപ്ലവങ്ങൾ, യു.എൻ.ഒ)"
+          },
+          "topic_ids": [
+            "indian-history-medieval",
+            "indian-history-british-revolt-1857",
+            "indian-history-freedom-movement",
+            "general-gk-world-history"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-social1-part1-en",
+              "chapter_no": 1,
+              "chapter_title": "Humanism",
+              "page_from": 7,
+              "page_to": 26
+            },
+            {
+              "textbook_id": "scert-kl-std10-social1-part1-en",
+              "chapter_no": 2,
+              "chapter_title": "Liberty Equality Fraternity",
+              "page_from": 27,
+              "page_to": 46
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "p2-geography",
+      "title": { "en": "Geography (Basics, India & Kerala)", "ml": "ഭൂമിശാസ്ത്രം (അടിസ്ഥാന തത്വങ്ങൾ, ഇന്ത്യ, കേരളം)" },
+      "marks_weight": 15,
+      "lines": [
+        {
+          "syllabus_line_id": "p2-geog-earth-india-kerala",
+          "text": {
+            "en": "Earth structure, atmosphere, winds, global warming, maps & GIS; Physiography, rivers, climate, agriculture, minerals, energy & transport of India and Kerala",
+            "ml": "ഭൂമിയുടെ ഘടന, അന്തരീക്ഷം, ആഗോളതാപനം, ടോപ്പോഗ്രാഫിക് മാപ്പുകൾ, ജി.ഐ.എസ്; ഇന്ത്യയുടെയും കേരളത്തിന്റെയും ഭൂപ്രകൃതി, നദികൾ, കാലാവസ്ഥ, ധാതുക്കൾ, ഗതാഗതം"
+          },
+          "topic_ids": [
+            "indian-geography-physiography",
+            "indian-geography-rivers-climate",
+            "kerala-geography-physiography-rivers"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-social2-part1-en",
+              "chapter_no": 1,
+              "chapter_title": "Weather and Climate",
+              "page_from": 7,
+              "page_to": 50
+            },
+            {
+              "textbook_id": "scert-kl-std10-social2-part2-en",
+              "chapter_no": 6,
+              "chapter_title": "The Changing Earth",
+              "page_from": 7,
+              "page_to": 54
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "p2-economy-civics-constitution",
+      "title": {
+        "en": "Economics, Civics & Indian Constitution",
+        "ml": "ധനതത്വശാസ്ത്രം, പൗരധർമ്മം, ഇന്ത്യൻ ഭരണഘടന"
+      },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "p2-economy-rbi-planning",
+          "text": {
+            "en": "National & per-capita income, Indian economic planning, Five Year Plans, NITI Aayog, Reserve Bank of India, taxes, public expenditure, budget & fiscal policy",
+            "ml": "ദേശീയ വരുമാനം, പ്രതിശീർഷ വരുമാനം, പഞ്ചവത്സര പദ്ധതികൾ, നീതി ആയോഗ്, റിസർവ് ബാങ്ക്, നികുതി, ബജറ്റ്, സാമ്പത്തിക നയം"
+          },
+          "topic_ids": ["economy-planning-niti-banking", "economy-public-finance-gst"],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-social1-part1-en",
+              "chapter_no": 4,
+              "chapter_title": "Wealth and the World",
+              "page_from": 65,
+              "page_to": 86
+            }
+          ]
+        },
+        {
+          "syllabus_line_id": "p2-constitution-lists-emergency",
+          "text": {
+            "en": "Constituent Assembly, Preamble, Fundamental Rights, Directive Principles, Fundamental Duties, Citizenship, Amendments, Panchayati Raj, Emergency, Union/State/Concurrent Lists",
+            "ml": "ഭരണഘടനാ നിർമ്മാണ സഭ, ആമുഖം, മൗലികാവകാശങ്ങൾ, മാർഗ്ഗനിർദ്ദേശക തത്വങ്ങൾ, മൗലിക കടമകൾ, പൗരത്വം, ഭേദഗതികൾ, പഞ്ചായത്തീരാജ്, അടിയന്തിരാവസ്ഥ, ലിസ്റ്റുകൾ"
+          },
+          "topic_ids": [
+            "constitution-preamble-salient-features",
+            "constitution-fundamental-rights-dpsp-duties",
+            "lsg-constitutional-amendments"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std9-social1-part1-ml",
+              "chapter_no": 1,
+              "chapter_title": "സാമൂഹ്യശാസ്ത്രം I (ഭരണഘടന)",
+              "page_from": 1,
+              "page_to": 55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "p2-science-quant-lang",
+      "title": {
+        "en": "Science, Arithmetic, Reasoning, English & Malayalam",
+        "ml": "സയൻസ്, ലഘുഗണിതം, റീസണിംഗ്, ഇംഗ്ലീഷ്, മലയാളം"
+      },
+      "marks_weight": 50,
+      "lines": [
+        {
+          "syllabus_line_id": "p2-bio-phys-chem",
+          "text": {
+            "en": "Biology (Human body, diseases, Kerala crops & health); Physics & Chemistry (Matter, work, energy, heat, motion, sound, light, atom structure)",
+            "ml": "ജീവശാസ്ത്രം (മനുഷ്യശരീരം, രോഗങ്ങൾ, കൃഷി); ഭൗതികശാസ്ത്രവും രസതന്ത്രവും (ദ്രവ്യം, പ്രവൃത്തി, ഊർജ്ജം, താപം, ആറ്റം)"
+          },
+          "topic_ids": [
+            "general-science-biology",
+            "general-science-physics",
+            "general-science-chemistry"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-physics-part2-ml",
+              "chapter_no": 1,
+              "chapter_title": "വൈദ്യുതകാന്തികപ്രേരണം നിത്യജീവിതത്തിൽ",
+              "page_from": 27,
+              "page_to": 72
+            }
+          ]
+        },
+        {
+          "syllabus_line_id": "p2-quant-lang-core",
+          "text": {
+            "en": "Arithmetic & Mental Ability, General English Grammar & Comprehension, Malayalam Grammar & Usage",
+            "ml": "ലഘുഗണിതവും മാനസികശേഷിയും, ജനറൽ ഇംഗ്ലീഷ്, മലയാള ഭാഷാ വ്യാകരണവും പ്രയോഗവും"
+          },
+          "topic_ids": [
+            "quant-number-system-simplification",
+            "reasoning-coding-blood-direction",
+            "english-grammar-tenses-voice",
+            "malayalam-grammar-sandhi-samasam"
+          ]
+        }
+      ]
+    }
+  ]
+}

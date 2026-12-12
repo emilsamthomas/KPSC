@@ -1,0 +1,31 @@
+{
+  "module_id": "indian-history",
+  "layer": "layer1_core",
+  "category": "core_subject",
+  "title": {
+    "en": "Indian History and Freedom Struggle",
+    "ml": "ഇന്ത്യൻ ചരിത്രവും സ്വാതന്ത്ര്യ സമരവും"
+  },
+  "topics": [
+    {
+      "topic_id": "indian-history-ancient",
+      "title": { "en": "Ancient India", "ml": "പ്രാചീന ഇന്ത്യ" },
+      "order": 1
+    },
+    {
+      "topic_id": "indian-history-medieval",
+      "title": { "en": "Medieval India", "ml": "മധ്യകാല ഇന്ത്യ" },
+      "order": 2
+    },
+    {
+      "topic_id": "indian-history-british-revolt-1857",
+      "title": { "en": "British Expansion and 1857 Revolt", "ml": "ബ്രിട്ടീഷ് ആധിപത്യവും 1857 വിപ്ലവവും" },
+      "order": 3
+    },
+    {
+      "topic_id": "indian-history-freedom-movement",
+      "title": { "en": "Indian National Movement", "ml": "ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമര പ്രസ്ഥാനം" },
+      "order": 4
+    }
+  ]
+}

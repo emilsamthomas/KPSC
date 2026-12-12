@@ -1,0 +1,276 @@
+{
+  "exam_id": "sslc-prelims-ldc",
+  "title": {
+    "en": "10th Level Preliminary & Lower Division Clerk (LDC)",
+    "ml": "പത്താം തരം പ്രിലിമിനറി & ലോവർ ഡിവിഷൻ ക്ലാർക്ക് (LDC)"
+  },
+  "syllabus_source": "official_pdf",
+  "expected_pdf_filename": "sslc-prelims-ldc-syllabus.pdf",
+  "category_numbers": [],
+  "level": "sslc",
+  "volume_tier": "tier1_high",
+  "stages": ["prelims", "mains"],
+  "pattern": {
+    "status": "confirmed",
+    "total_questions": 100,
+    "total_marks": 100,
+    "duration_minutes": 75,
+    "medium_options": ["ml", "ta", "kn"],
+    "sections": [
+      {
+        "section_id": "gk-ca-renaissance",
+        "title": {
+          "en": "General Knowledge, Current Affairs & Renaissance in Kerala",
+          "ml": "പൊതുവിജ്ഞാനം, ആനുകാലിക സംഭവങ്ങൾ, കേരള നവോത്ഥാനം"
+        },
+        "question_count": 60,
+        "marks": 60,
+        "module_ids": [
+          "current-affairs",
+          "indian-geography",
+          "indian-history",
+          "constitution-and-acts",
+          "kerala-history-geography",
+          "kerala-renaissance"
+        ]
+      },
+      {
+        "section_id": "general-science",
+        "title": {
+          "en": "General Science (Natural Science & Physical Science)",
+          "ml": "ജനറൽ സയൻസ് (ജീവശാസ്ത്രവും ഭൗതികശാസ്ത്രവും)"
+        },
+        "question_count": 20,
+        "marks": 20,
+        "module_ids": ["general-science", "environment-disaster"]
+      },
+      {
+        "section_id": "arithmetic-mental-ability",
+        "title": {
+          "en": "Simple Arithmetic & Mental Ability",
+          "ml": "ലഘുഗണിതവും മാനസികശേഷിയും"
+        },
+        "question_count": 20,
+        "marks": 20,
+        "module_ids": ["quantitative-aptitude", "mental-ability-reasoning"]
+      }
+    ]
+  },
+  "scoring": {
+    "status": "unconfirmed",
+    "notes": "Marks breakdown from official 10th Preliminary 2024 PDF; cancelled-question policy awaiting official notification/final key confirmation."
+  },
+  "syllabus_source_ids": ["kpsc-syllabus-sslc-prelims-ldc"],
+  "syllabus_units": [
+    {
+      "unit_id": "gk-current-affairs",
+      "title": {
+        "en": "General Knowledge, Current Affairs & Renaissance in Kerala",
+        "ml": "പൊതുവിജ്ഞാനം, ആനുകാലിക വിഷയങ്ങൾ, കേരള നവോത്ഥാനം"
+      },
+      "marks_weight": 60,
+      "lines": [
+        {
+          "syllabus_line_id": "ldc-current-affairs",
+          "text": {
+            "en": "Current events in Science & Technology, Arts & Culture, Politics, Economics, Literature, and Sports (India and Kerala)",
+            "ml": "ശാസ്ത്ര സാങ്കേതിക മേഖല, കലാ സാംസ്കാരിക മേഖല, രാഷ്ട്രീയ, സാമ്പത്തിക സാഹിത്യ മേഖല, കായിക മേഖല - ഇന്ത്യയിലേയും കേരളത്തിലെയും സമകാലീന സംഭവങ്ങൾ"
+          },
+          "topic_ids": ["current-affairs-kerala-monthly", "current-affairs-india-world-monthly"]
+        },
+        {
+          "syllabus_line_id": "ldc-india-geography-infra",
+          "text": {
+            "en": "Geographical features of India, borders, energy sector, transport & communication progress, major industries",
+            "ml": "ഇന്ത്യയുടെ ഭൂമിശാസ്ത്രപരമായ സവിശേഷതകൾ, അതിർത്തികളും അതിരുകളും, ഊർജ്ജം, ഗതാഗത വാർത്താവിനിമയം, പ്രധാന വ്യവസായങ്ങൾ"
+          },
+          "topic_ids": ["indian-geography-physiography", "indian-geography-agriculture-minerals"],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-social2-part1-ml",
+              "chapter_no": 1,
+              "chapter_title": "സാമൂഹ്യശാസ്ത്രം II (ഭൂപ്രകൃതിയും കാലാവസ്ഥയും)",
+              "page_from": 7,
+              "page_to": 60
+            },
+            {
+              "textbook_id": "scert-kl-std9-social2-part1-ml",
+              "chapter_no": 1,
+              "chapter_title": "ഹിമാദ്രി മുതൽ ഹിന്ദുസ്ഥാൻ വരെ",
+              "page_from": 5,
+              "page_to": 45
+            }
+          ]
+        },
+        {
+          "syllabus_line_id": "ldc-freedom-post-independence",
+          "text": {
+            "en": "Political, social and cultural movements related to India's freedom struggle, national movements, and post-independence challenges",
+            "ml": "ഇന്ത്യയുടെ സ്വാതന്ത്ര്യവുമായി ബന്ധപ്പെട്ട രാഷ്ട്രീയ സാമൂഹിക സാംസ്കാരിക മുന്നേറ്റങ്ങൾ, ദേശീയ പ്രസ്ഥാനങ്ങൾ, സ്വാതന്ത്ര്യാനന്തര ഇന്ത്യ നേരിട്ട വെല്ലുവിളികൾ"
+          },
+          "topic_ids": ["indian-history-freedom-movement"],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-social1-part2-en",
+              "chapter_no": 6,
+              "chapter_title": "Mass Movement for Freedom",
+              "page_from": 7,
+              "page_to": 26
+            },
+            {
+              "textbook_id": "scert-kl-std10-social1-part2-en",
+              "chapter_no": 7,
+              "chapter_title": "The Glimpses of Free India",
+              "page_from": 27,
+              "page_to": 50
+            },
+            {
+              "textbook_id": "scert-kl-std10-social1-part2-ml",
+              "chapter_no": 1,
+              "chapter_title": "സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2",
+              "page_from": 7,
+              "page_to": 50
+            }
+          ]
+        },
+        {
+          "syllabus_line_id": "ldc-rights-constitution-commissions",
+          "text": {
+            "en": "Rights and duties of a citizen, National Symbols, National Flag, National Anthem, Human Rights & Right to Information Commissions",
+            "ml": "പൗരന്റെ അവകാശങ്ങളും കടമകളും, ദേശീയ ചിഹ്നങ്ങൾ, ദേശീയ പതാക, ദേശീയ ഗാനം, മനുഷ്യാവകാശ കമ്മീഷൻ, വിവരാവകാശ കമ്മീഷൻ"
+          },
+          "topic_ids": [
+            "constitution-fundamental-rights-dpsp-duties",
+            "constitution-key-acts-rti-rights-cyber"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-social1-part2-en",
+              "chapter_no": 8,
+              "chapter_title": "Democracy An Indian Experience",
+              "page_from": 51,
+              "page_to": 76
+            },
+            {
+              "textbook_id": "scert-kl-std8-social-part1-ml",
+              "chapter_no": 1,
+              "chapter_title": "സാമൂഹ്യശാസ്ത്രം (ഭരണഘടനയും അവകാശങ്ങളും)",
+              "page_from": 1,
+              "page_to": 60
+            }
+          ]
+        },
+        {
+          "syllabus_line_id": "ldc-kerala-facts-renaissance",
+          "text": {
+            "en": "Kerala basics (rivers, backwaters, hydro-electric projects, wildlife & national parks), Kerala social reform & Renaissance leaders",
+            "ml": "കേരളം അടിസ്ഥാന വിവരങ്ങൾ, നദികളും കായലുകളും, വൈദ്യുത പദ്ധതികൾ, കേരളത്തിലെ സാമൂഹ്യ പരിഷ്കരണവും നവോത്ഥാന നായകന്മാരും"
+          },
+          "topic_ids": [
+            "kerala-geography-physiography-rivers",
+            "kerala-renaissance-reformers",
+            "environment-biodiversity-kerala-parks"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-social1-part1-ml",
+              "chapter_no": 1,
+              "chapter_title": "സാമൂഹ്യശാസ്ത്രം I (നവോത്ഥാന ആശയങ്ങൾ)",
+              "page_from": 7,
+              "page_to": 46
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "general-science",
+      "title": {
+        "en": "General Science (Natural & Physical Science)",
+        "ml": "ജനറൽ സയൻസ് (ജീവശാസ്ത്രം, ഭൗതികശാസ്ത്രം, രസതന്ത്രം)"
+      },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "ldc-natural-science",
+          "text": {
+            "en": "Human body, vitamins & deficiency diseases, diseases & pathogens, public health in Kerala, crops, forests & environmental issues",
+            "ml": "മനുഷ്യശരീരം, ജീവകങ്ങളും അപര്യാപ്തതാ രോഗങ്ങളും, രോഗങ്ങളും രോഗകാരികളും, കേരളത്തിലെ ആരോഗ്യക്ഷേമ പ്രവർത്തനങ്ങൾ, കാർഷിക വിളകൾ, വനവിഭവങ്ങൾ, പരിസ്ഥിതി"
+          },
+          "topic_ids": ["general-science-biology", "environment-biodiversity-kerala-parks"],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-biology-part1-ml",
+              "chapter_no": 1,
+              "chapter_title": "ജീവന്റെ ജനിതകം",
+              "page_from": 7,
+              "page_to": 34
+            },
+            {
+              "textbook_id": "scert-kl-std10-biology-part2-ml",
+              "chapter_no": 1,
+              "chapter_title": "ജീവികളിലെ രാസസംവേദനം",
+              "page_from": 7,
+              "page_to": 60
+            }
+          ]
+        },
+        {
+          "syllabus_line_id": "ldc-physical-science",
+          "text": {
+            "en": "Atom structure, ores & minerals, elements classification, hydrogen & oxygen, matter & mass, work, energy, heat, motion & force, sound & light, solar system",
+            "ml": "ആറ്റത്തിന്റെ ഘടന, അയിരുകളും ധാതുക്കളും, മൂലകങ്ങൾ, ദ്രവ്യം, പ്രവൃത്തിയും ഊർജ്ജവും, താപം, ചലനം, ശബ്ദവും പ്രകാശവും, സൗരയൂഥം"
+          },
+          "topic_ids": ["general-science-physics", "general-science-chemistry"],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-physics-part1-ml",
+              "chapter_no": 1,
+              "chapter_title": "ഭൗതികശാസ്ത്രം ഭാഗം 1",
+              "page_from": 7,
+              "page_to": 60
+            },
+            {
+              "textbook_id": "scert-kl-std10-chemistry-part2-ml",
+              "chapter_no": 1,
+              "chapter_title": "രസതന്ത്രം ഭാഗം 2 (ലോഹങ്ങൾ)",
+              "page_from": 25,
+              "page_to": 44
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "arithmetic-reasoning",
+      "title": {
+        "en": "Simple Arithmetic & Mental Ability",
+        "ml": "ലഘുഗണിതവും മാനസികശേഷിയും"
+      },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "ldc-arithmetic-mental",
+          "text": {
+            "en": "Numbers, LCM & HCF, fractions, decimals, square roots, average, profit & loss, time & distance; series, coding, analogy & classification",
+            "ml": "സംഖ്യകളും അടിസ്ഥാന ക്രിയകളും, ലസാഗു ഉസാഘ, ഭിന്നസംഖ്യകൾ, ശരാശരി, ലാഭവും നഷ്ടവും, സമയവും ദൂരവും, ശ്രേണികൾ, സമാനബന്ധങ്ങൾ"
+          },
+          "topic_ids": [
+            "quant-number-system-simplification",
+            "quant-ratio-time-work-distance",
+            "reasoning-series-analogy-odd-one"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-maths-part1-ml",
+              "chapter_no": 1,
+              "chapter_title": "സമാന്തരശ്രേണിയും ബീജഗണിതവും",
+              "page_from": 59,
+              "page_to": 72
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

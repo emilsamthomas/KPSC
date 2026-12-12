@@ -1,0 +1,18 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import FlashcardsSm2Island from "../components/FlashcardsSm2Island.tsx";
+---
+<BaseLayout title="SM-2 Flashcards">
+  <section class="card">
+    <h1 style="margin-top: 0;">Spaced Repetition Flashcards (SM-2)</h1>
+    <p>
+      Every verified Key-Facts table row turns into a bilingual recall card scheduled via the SuperMemo-2 algorithm
+      in local IndexedDB storage — zero login required.
+    </p>
+    <p lang="ml">
+      പ്രധാന വസ്തുതകൾ ഓർത്തുവയ്ക്കാൻ SM-2 സ്പേസ്ഡ് റിപ്പറ്റീഷൻ ഫ്ലാഷ്കാർഡുകൾ ഉപയോഗിക്കാം.
+    </p>
+  </section>
+
+  <FlashcardsSm2Island client:load />
+</BaseLayout>

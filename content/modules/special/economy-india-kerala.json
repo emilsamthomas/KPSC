@@ -1,0 +1,27 @@
+{
+  "module_id": "economy-india-kerala",
+  "layer": "layer1_special_topic",
+  "category": "economy_india_kerala",
+  "title": {
+    "en": "Indian Economy and Kerala Economy",
+    "ml": "ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥയും കേരള സമ്പദ്‌വ്യവസ്ഥയും"
+  },
+  "special_reference_source_ids": ["scert-kerala-portal"],
+  "topics": [
+    {
+      "topic_id": "economy-planning-niti-banking",
+      "title": { "en": "Economic Planning, NITI Aayog, RBI and Banking", "ml": "ആസൂത്രണം, നീതി ആയോഗ്, റിസർവ് ബാങ്ക്, ബാങ്കിംഗ്" },
+      "order": 1
+    },
+    {
+      "topic_id": "economy-public-finance-gst",
+      "title": { "en": "Public Finance, Budget, GST and Finance Commissions", "ml": "പൊതുധനകാര്യം, ബജറ്റ്, ജി.എസ്.ടി, ധനകാര്യ കമ്മീഷനുകൾ" },
+      "order": 2
+    },
+    {
+      "topic_id": "economy-kerala-model-sectors",
+      "title": { "en": "Kerala Economy: Agriculture, Industry, Remittances and Human Development", "ml": "കേരള സമ്പദ്‌വ്യവസ്ഥ: കൃഷി, വ്യവസായം, പ്രവാസ വരുമാനം, മാനവ വികസനം" },
+      "order": 3
+    }
+  ]
+}

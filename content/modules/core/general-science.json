@@ -1,0 +1,26 @@
+{
+  "module_id": "general-science",
+  "layer": "layer1_core",
+  "category": "core_subject",
+  "title": {
+    "en": "General Science (Physics, Chemistry, Biology)",
+    "ml": "പൊതുശാസ്ത്രം (ഭൗതികശാസ്ത്രം, രസതന്ത്രം, ജീവശാസ്ത്രം)"
+  },
+  "topics": [
+    {
+      "topic_id": "general-science-physics",
+      "title": { "en": "Everyday Physics, Light, Sound and Electricity", "ml": "ഭൗതികശാസ്ത്രം: പ്രകാശം, ശബ്ദം, വൈദ്യുതി" },
+      "order": 1
+    },
+    {
+      "topic_id": "general-science-chemistry",
+      "title": { "en": "Matter, Periodic Table, Acids and Alloys", "ml": "രസതന്ത്രം: മൂലകങ്ങൾ, ആസിഡുകൾ, ലോഹസങ്കരങ്ങൾ" },
+      "order": 2
+    },
+    {
+      "topic_id": "general-science-biology",
+      "title": { "en": "Human Physiology, Vitamins and Diseases", "ml": "ജീവശാസ്ത്രം: മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, രോഗങ്ങൾ" },
+      "order": 3
+    }
+  ]
+}

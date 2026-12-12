@@ -1,0 +1,46 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import catalog from "../generated/catalog.json";
+---
+<BaseLayout title="Full Pattern Mock Tests (Invite-Only)">
+  <section class="card">
+    <span class="badge badge-pending">Invite-Only Feature · Member Gate</span>
+    <h1 style="margin-top: 0.4rem;">Full Exam-Pattern Timed Mock Tests</h1>
+    <p>
+      Timed full-length KPSC mocks enforce exact per-exam section counts, negative marking rules, and
+      cancelled-question policies strictly from verified <code>ExamConfig.scoring</code> configurations.
+    </p>
+    <p lang="ml">
+      ഔദ്യോഗിക പരീക്ഷാ മാതൃകയിലുള്ള സമ്പൂർണ്ണ മോക്ക് ടെസ്റ്റുകൾ (നെഗറ്റീവ് മാർക്കും റദ്ദാക്കിയ ചോദ്യങ്ങളുടെ നയവും ഉൾപ്പെടെ) ഇൻവൈറ്റ് അംഗത്വം വഴി ലഭ്യമാണ്.
+    </p>
+    <p style="color: var(--muted); font-size: 0.92rem;">
+      To keep public static bundles compact and open-core gates enforceable, full mock test assembly runs via
+      <code>POST /api/mocks/score</code> for authenticated members. Public topic practice remains unrestricted on{" "}
+      <a href="/practice">/practice</a> and <a href="/papers">/papers</a>.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top: 0;">Configured Exam Pattern &amp; Scoring Status</h2>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Exam</th>
+            <th>Pattern</th>
+            <th>Scoring Policy</th>
+          </tr>
+        </thead>
+        <tbody>
+          {catalog.coverage.exams.slice(0, 6).map((ex) => (
+            <tr>
+              <td>{ex.title.en}</td>
+              <td><span class="badge">{ex.pattern_status}</span></td>
+              <td><span class="badge badge-pending">{ex.scoring_status}</span></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</BaseLayout>

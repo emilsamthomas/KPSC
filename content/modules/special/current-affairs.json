@@ -1,0 +1,21 @@
+{
+  "module_id": "current-affairs",
+  "layer": "layer1_special_topic",
+  "category": "current_affairs",
+  "title": {
+    "en": "Current Affairs (Monthly, Expiry-Tracked)",
+    "ml": "സമകാലിക സംഭവങ്ങൾ (പ്രതിമാസം, കാലാവധി നിരീക്ഷണം)"
+  },
+  "topics": [
+    {
+      "topic_id": "current-affairs-kerala-monthly",
+      "title": { "en": "Kerala Current Affairs and State Initiatives", "ml": "കേരള സമകാലിക സംഭവങ്ങളും സംസ്ഥാന പദ്ധതികളും" },
+      "order": 1
+    },
+    {
+      "topic_id": "current-affairs-india-world-monthly",
+      "title": { "en": "National, International, Awards and Appointments", "ml": "ദേശീയ-അന്തർദേശീയ വാർത്തകൾ, പുരസ്കാരങ്ങൾ, നിയമനങ്ങൾ" },
+      "order": 2
+    }
+  ]
+}

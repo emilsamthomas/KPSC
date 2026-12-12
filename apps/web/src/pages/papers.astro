@@ -1,0 +1,70 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PastPaperPracticeIsland from "../components/PastPaperPracticeIsland.tsx";
+import catalog from "../generated/catalog.json";
+
+const analytics = catalog.paper_analytics;
+const totals = analytics.totals;
+---
+<BaseLayout title="Past Papers & Key Reconciliation">
+  <section class="card">
+    <h1 style="margin-top: 0;">Past Question Papers &amp; Dual-Key Analytics</h1>
+    <p>
+      All practice grading uses the verified <strong>KPSC Final Answer Key</strong>. Questions whose answers were
+      revised or deleted between provisional and final keys carry explicit diff badges.
+    </p>
+    <p lang="ml">
+      എല്ലാ പരിശീലന ചോദ്യങ്ങളും ഔദ്യോഗിക അന്തിമ ഉത്തരസൂചിക പ്രകാരമാണ് പരിശോധിക്കുന്നത്. ഉത്തരത്തിൽ മാറ്റം വന്നതോ റദ്ദാക്കിയതോ ആയ ചോദ്യങ്ങൾക്ക് പ്രത്യേക അടയാളങ്ങൾ നൽകിയിട്ടുണ്ട്.
+    </p>
+    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+      <span class="badge badge-accent">Papers Ingested: {totals.papers_total}</span>
+      <span class="badge">Questions: {totals.questions_total}</span>
+      <span class="badge badge-pending">Key Changed: {totals.changed_total}</span>
+      <span class="badge badge-pending">Cancelled: {totals.cancelled_total}</span>
+      <span class="badge badge-ok">Direct Textbook Hits: {totals.direct_from_textbook_total}</span>
+      <span class="badge">Repeated Groups: {totals.repeated_groups_total}</span>
+    </div>
+  </section>
+
+  {analytics.topic_weightage.length > 0 && (
+    <section class="card">
+      <h2 style="margin-top: 0;">Topic Weightage (Top Syllabus Areas)</h2>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Topic ID</th>
+              <th>Module</th>
+              <th>Questions</th>
+              <th>Share</th>
+              <th>Textbook Hits</th>
+            </tr>
+          </thead>
+          <tbody>
+            {analytics.topic_weightage.slice(0, 10).map((t) => (
+              <tr>
+                <td><code>{t.topic_id}</code></td>
+                <td>{t.module_id}</td>
+                <td>{t.question_count}</td>
+                <td>{t.share_percent}%</td>
+                <td>{t.direct_textbook_hits}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )}
+
+  <PastPaperPracticeIsland
+    client:load
+    papers={catalog.papers}
+    labels={{
+      key_changed: `${catalog.i18n.en.paper.key_changed} / ${catalog.i18n.ml.paper.key_changed}`,
+      key_cancelled: `${catalog.i18n.en.paper.key_cancelled} / ${catalog.i18n.ml.paper.key_cancelled}`,
+      direct_from_textbook: `${catalog.i18n.en.paper.direct_from_textbook} / ${catalog.i18n.ml.paper.direct_from_textbook}`,
+      secondary_badge: catalog.i18n.en.lesson.secondary_badge,
+      final_key: catalog.i18n.en.paper.final_key,
+    }}
+  />
+</BaseLayout>

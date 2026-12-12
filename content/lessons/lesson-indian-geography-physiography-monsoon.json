@@ -1,0 +1,500 @@
+{
+  "lesson_id": "lesson-indian-geography-physiography-monsoon",
+  "module_id": "indian-geography",
+  "topic_id": "indian-geography-physiography",
+  "title": {
+    "en": "Physiography of India, Himalayas & Monsoon Dynamics",
+    "ml": "ഇന്ത്യയുടെ ഭൂപ്രകൃതി, ഹിമാലയം, മൺസൂൺ"
+  },
+  "estimated_read_minutes": 7,
+  "workflow_state": "published",
+  "last_verified": "2026-12-06",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-06T09:40:00Z",
+    "notes": "M5 source-verified curriculum sign-off"
+  },
+  "must_know_summary": {
+    "en": [
+      "India spans five physiographic divisions: Northern Mountains, Great Plains, Peninsular Plateau, Coastal Plains, and Islands.",
+      "The Himalayas comprise three parallel ranges: Himadri (Greater), Himachal (Lesser), and Siwaliks (Outer).",
+      "Peninsular Plateau is the oldest landmass, bordered by the Western Ghats (Sahyadri) and Eastern Ghats.",
+      "Southwest Monsoon hits the Kerala coast around June 1 as the Arabian Sea and Bay of Bengal branches.",
+      "Northeast Monsoon (Retreating Monsoon) brings primary winter rainfall to Tamil Nadu and Coromandel Coast."
+    ],
+    "ml": [
+      "ഇന്ത്യയെ അഞ്ച് ഭൂപ്രകൃതി വിഭാഗങ്ങളായി തിരിക്കുന്നു: ഉത്തരപർവ്വത മേഖല, ഉത്തരമഹാസമതലം, ഉപദ്വീപീയ പീഠഭൂമി, തീരസമതലങ്ങൾ, ദ്വീപുകൾ.",
+      "ഹിമാലയത്തിന് ഹിമാദ്രി, ഹിമാചൽ, സിവാലിക് എന്നിങ്ങനെ മൂന്ന് സമാന്തര നിരകളുണ്ട്.",
+      "ഇന്ത്യയിലെ ഏറ്റവും പഴക്കമേറിയ ഭൂഭാഗമാണ് ഉപദ്വീപീയ പീഠഭൂമി; ഇതിനെ പശ്ചിമഘട്ടവും പൂർവ്വഘട്ടവും അതിർത്തി തിരിക്കുന്നു.",
+      "തെക്കുപടിഞ്ഞാറൻ മൺസൂൺ ജൂൺ ആദ്യവാരം കേരളത്തിൽ പ്രവേശിച്ച് അറബിക്കടൽ, ബംഗാൾ ഉൾക്കടൽ ശാഖകളായി തിരിയുന്നു.",
+      "വടക്കുകിഴക്കൻ മൺസൂൺ തമിഴ്‌നാട്ടിലും കോറമണ്ഡൽ തീരത്തും പ്രധാന ശൈത്യകാല മഴ നൽകുന്നു."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-ig-1",
+      "label": {
+        "en": "Highest Peak in Peninsular India",
+        "ml": "ഉപദ്വീപീയ ഇന്ത്യയിലെ ഏറ്റവും ഉയർന്ന കൊടുമുടി"
+      },
+      "detail": {
+        "en": "Anamudi (2,695 m) in Idukki district, Kerala",
+        "ml": "ആനമുടി (2,695 മീ), ഇടുക്കി ജില്ല"
+      },
+      "citation_ids": [
+        "cit-ig-scert"
+      ]
+    },
+    {
+      "fact_id": "fact-ig-2",
+      "label": {
+        "en": "Longest River of Peninsular India",
+        "ml": "ദക്ഷിണേന്ത്യയിലെ ഏറ്റവും നീളം കൂടിയ നദി"
+      },
+      "detail": {
+        "en": "Godavari (Dakshin Ganga / Vridha Ganga)",
+        "ml": "ഗോദാവരി (ദക്ഷിണ ഗംഗ)"
+      },
+      "citation_ids": [
+        "cit-ig-scert"
+      ]
+    },
+    {
+      "fact_id": "fact-ig-3",
+      "label": {
+        "en": "Western & Eastern Ghats Junction",
+        "ml": "പശ്ചിമ-പൂർവ്വ ഘട്ടങ്ങൾ സംഗമിക്കുന്നത്"
+      },
+      "detail": {
+        "en": "Nilgiri Hills",
+        "ml": "നീലഗിരി കുന്നുകൾ"
+      },
+      "citation_ids": [
+        "cit-ig-scert"
+      ]
+    },
+    {
+      "fact_id": "fact-ig-4",
+      "label": {
+        "en": "Black Cotton Soil (Regur)",
+        "ml": "കറുത്ത മണ്ണ് (റിഗൂർ)"
+      },
+      "detail": {
+        "en": "Formed from basaltic lava rocks in the Deccan Trap",
+        "ml": "ഡെക്കാൻ പീഠഭൂമിയിലെ ബസാൾട്ട് ശിലകളിൽ നിന്ന് രൂപപ്പെട്ടത്"
+      },
+      "citation_ids": [
+        "cit-ig-scert"
+      ]
+    },
+    {
+      "fact_id": "fact-ig-5",
+      "label": {
+        "en": "Active Volcano in India",
+        "ml": "ഇന്ത്യയിലെ സജീവ അഗ്നിപർവ്വതം"
+      },
+      "detail": {
+        "en": "Barren Island (Andaman Sea)",
+        "ml": "ബാരൻ ദ്വീപ് (ആൻഡമാൻ കടൽ)"
+      },
+      "citation_ids": [
+        "cit-ig-ncert"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "Himalayas North to South",
+        "ml": "ഹിമാലയ നിരകൾ വടക്ക് നിന്ന് തെക്കോട്ട്"
+      },
+      "hook": {
+        "en": "Hi-Hi-Si: Himadri (highest snow) -> Himachal (valleys) -> Siwalik (outer foothills)",
+        "ml": "ഹി-ഹി-സി: ഹിമാദ്രി (ഏറ്റവും ഉയർന്നത്) -> ഹിമാചൽ (മധ്യം) -> സിവാലിക് (അടിവാരം)"
+      }
+    },
+    {
+      "target_concept": {
+        "en": "West-Flowing Peninsular Rivers",
+        "ml": "പടിഞ്ഞാറോട്ടൊഴുകുന്ന നദികൾ"
+      },
+      "hook": {
+        "en": "Na-Ta-Ma-Sa: Narmada, Tapi, Mahi, Sabarmati drain into Arabian Sea via estuaries",
+        "ml": "ന-ത-മ-സ: നർമ്മദ, താപ്തി, മാഹി, സബർമതി എന്നിവ അറബിക്കടലിൽ പതിക്കുന്നു"
+      }
+    }
+  ],
+  "asked_before_refs": [
+    {
+      "question_id": "university-board-assistant-2026-091-m-q011",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    }
+  ],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-indian-geography-p-01",
+      "stem": {
+        "en": "Which is the highest peak in South / Peninsular India?",
+        "ml": "ദക്ഷിണേന്ത്യയിലെ ഏറ്റവും ഉയർന്ന കൊടുമുടി ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Doddabetta",
+          "ml": "ദൊഡ്ഡബെട്ട"
+        },
+        "B": {
+          "en": "Anamudi",
+          "ml": "ആനമുടി"
+        },
+        "C": {
+          "en": "Mahendragiri",
+          "ml": "മഹേന്ദ്രഗിരി"
+        },
+        "D": {
+          "en": "Guru Shikhar",
+          "ml": "ഗുരുശിഖർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Anamudi in Idukki rises to 2,695 metres.",
+        "ml": "ഇടുക്കി ജില്ലയിലെ ആനമുടിക്ക് 2,695 മീറ്റർ ഉയരമുണ്ട്."
+      },
+      "citation_ids": [
+        "cit-ig-scert"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-geography-p-02",
+      "stem": {
+        "en": "Where do the Western Ghats and Eastern Ghats meet?",
+        "ml": "പശ്ചിമഘട്ടവും പൂർവ്വഘട്ടവും സന്ധിക്കുന്ന മേഖല?"
+      },
+      "options": {
+        "A": {
+          "en": "Cardamom Hills",
+          "ml": "ഏലമല"
+        },
+        "B": {
+          "en": "Nilgiri Hills",
+          "ml": "നീലഗിരി കുന്നുകൾ"
+        },
+        "C": {
+          "en": "Vindhya Range",
+          "ml": "വിന്ധ്യാപർവ്വതം"
+        },
+        "D": {
+          "en": "Satpura Range",
+          "ml": "സത്പുര നിരകൾ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Nilgiris form the tri-junction plateau.",
+        "ml": "നീലഗിരി കുന്നുകളിലാണ് ഇവ സംഗമിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-ig-scert"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-geography-p-03",
+      "stem": {
+        "en": "Which outermost Himalayan range is famous for longitudinal valleys called 'Duns'?",
+        "ml": "'ഡൂണുകൾ' കാണപ്പെടുന്ന ഹിമാലയത്തിന്റെ ഏറ്റവും തെക്കേ നിര?"
+      },
+      "options": {
+        "A": {
+          "en": "Himadri",
+          "ml": "ഹിമാദ്രി"
+        },
+        "B": {
+          "en": "Himachal",
+          "ml": "ഹിമാചൽ"
+        },
+        "C": {
+          "en": "Siwaliks",
+          "ml": "സിവാലിക്"
+        },
+        "D": {
+          "en": "Karakoram",
+          "ml": "കാരക്കോറം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Siwaliks border the northern plains with duns like Dehradun.",
+        "ml": "സിവാലിക് നിരകളിലാണ് ഡെറാഡൂൺ പോലെയുള്ള ഡൂണുകൾ കാണപ്പെടുന്നത്."
+      },
+      "citation_ids": [
+        "cit-ig-scert"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-geography-p-04",
+      "stem": {
+        "en": "Which two major Peninsular rivers flow westward into the Arabian Sea through rift valleys?",
+        "ml": "ഭ്രംശതാഴ്വരയിലൂടെ പടിഞ്ഞാറോട്ടൊഴുകി അറബിക്കടലിൽ പതിക്കുന്ന പ്രധാന നദികൾ?"
+      },
+      "options": {
+        "A": {
+          "en": "Krishna & Kaveri",
+          "ml": "കൃഷ്ണയും കാവേരിയും"
+        },
+        "B": {
+          "en": "Narmada & Tapi",
+          "ml": "നർമ്മദയും താപ്തിയും"
+        },
+        "C": {
+          "en": "Mahanadi & Godavari",
+          "ml": "മഹാനദിയും ഗോദാവരിയും"
+        },
+        "D": {
+          "en": "Chambal & Betwa",
+          "ml": "ചമ്പലും ബേത്‌വയും"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Narmada and Tapi form estuaries rather than deltas.",
+        "ml": "നർമ്മദയും താപ്തിയും ഭ്രംശതാഴ്വരകളിലൂടെ പടിഞ്ഞാറോട്ടൊഴുകുന്നു."
+      },
+      "citation_ids": [
+        "cit-ig-scert"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-geography-p-05",
+      "stem": {
+        "en": "Which soil type is known as 'Regur' and is ideal for cotton cultivation?",
+        "ml": "പരുത്തി കൃഷിക്ക് ഏറ്റവും അനുയോജ്യമായ 'റിഗൂർ' എന്നറിയപ്പെടുന്ന മണ്ണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Alluvial soil",
+          "ml": "എക്കൽ മണ്ണ്"
+        },
+        "B": {
+          "en": "Laterite soil",
+          "ml": "ലാറ്ററൈറ്റ് മണ്ണ്"
+        },
+        "C": {
+          "en": "Black soil",
+          "ml": "കറുത്ത മണ്ണ്"
+        },
+        "D": {
+          "en": "Red soil",
+          "ml": "ചെമ്മണ്ണ്"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Deccan black soil retains moisture cleanly for cotton.",
+        "ml": "കറുത്ത മണ്ണ് അഥവാ റിഗൂർ മണ്ണാണ് പരുത്തി കൃഷിക്ക് ഉത്തമം."
+      },
+      "citation_ids": [
+        "cit-ig-scert"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-geography-p-06",
+      "stem": {
+        "en": "Which state receives major rainfall from the Northeast (Retreating) Monsoon?",
+        "ml": "വടക്കുകിഴക്കൻ മൺസൂണിൽ നിന്ന് ഏറ്റവുമധികം മഴ ലഭിക്കുന്ന സംസ്ഥാനം?"
+      },
+      "options": {
+        "A": {
+          "en": "Gujarat",
+          "ml": "ഗുജറാത്ത്"
+        },
+        "B": {
+          "en": "Tamil Nadu",
+          "ml": "തമിഴ്‌നാട്"
+        },
+        "C": {
+          "en": "Punjab",
+          "ml": "പഞ്ചാബ്"
+        },
+        "D": {
+          "en": "Rajasthan",
+          "ml": "രാജസ്ഥാൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Tamil Nadu's Coromandel coast receives Oct-Dec rain.",
+        "ml": "ഒക്ടോബർ-ഡിസംബർ മാസങ്ങളിൽ തമിഴ്‌നാടിന് വടക്കുകിഴക്കൻ മൺസൂൺ മഴ നൽകുന്നു."
+      },
+      "citation_ids": [
+        "cit-ig-scert"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-geography-p-07",
+      "stem": {
+        "en": "India's only active volcano is situated on:",
+        "ml": "ഇന്ത്യയിലെ ഏക സജീവ അഗ്നിപർവ്വതം സ്ഥിതി ചെയ്യുന്നതെവിടെ?"
+      },
+      "options": {
+        "A": {
+          "en": "Lakshadweep",
+          "ml": "ലക്ഷദ്വീപ്"
+        },
+        "B": {
+          "en": "Barren Island",
+          "ml": "ബാരൻ ദ്വീപ്"
+        },
+        "C": {
+          "en": "Minicoy",
+          "ml": "മിനിക്കോയ്"
+        },
+        "D": {
+          "en": "Majuli",
+          "ml": "മജുലി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Barren Island lies in the Andaman archipelago.",
+        "ml": "ആൻഡമാൻ കടലിലെ ബാരൻ ദ്വീപിലാണ് സ്ഥിതി ചെയ്യുന്നത്."
+      },
+      "citation_ids": [
+        "cit-ig-ncert"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-geography-p-08",
+      "stem": {
+        "en": "Pre-monsoon thunder showers helping mango ripening in Kerala/Karnataka are called:",
+        "ml": "കേരളത്തിലും കർണാടകയിലും വേനൽമഴയായി ലഭിക്കുന്ന കാറ്റും മഴയും:"
+      },
+      "options": {
+        "A": {
+          "en": "Loo",
+          "ml": "ലൂ"
+        },
+        "B": {
+          "en": "Kalbaisakhi",
+          "ml": "കൽബൈശാഖി"
+        },
+        "C": {
+          "en": "Mango Showers",
+          "ml": "മാങ്ങാ മഴ"
+        },
+        "D": {
+          "en": "Blossom Showers only",
+          "ml": "ബ്ലോസം മാത്രം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Mango showers aid pre-monsoon ripening across Kerala coastal belt.",
+        "ml": "മാമ്പഴം പഴുക്കാൻ സഹായിക്കുന്നതിനാൽ ഇവയെ മാങ്ങാ മഴ (Mango Showers) എന്ന് വിളിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-ig-scert"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-geography-p-09",
+      "stem": {
+        "en": "Alluvial soil deposited along river plains comprises newer fertile alluvium named:",
+        "ml": "നദീതടങ്ങളിൽ പുതിയതായി നിക്ഷേപിക്കപ്പെടുന്ന ഫലഭൂയിഷ്ഠമായ എക്കൽ മണ്ണ്:"
+      },
+      "options": {
+        "A": {
+          "en": "Bhangar",
+          "ml": "ഭംഗർ"
+        },
+        "B": {
+          "en": "Khadar",
+          "ml": "ഖാദർ"
+        },
+        "C": {
+          "en": "Kankar",
+          "ml": "കങ്കർ"
+        },
+        "D": {
+          "en": "Bhabar",
+          "ml": "ഭാബർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Khadar is renewed annually by floods; Bhangar is older.",
+        "ml": "എല്ലാ വർഷവും പുതുക്കപ്പെടുന്ന പുതിയ എക്കൽ മണ്ണാണ് ഖാദർ."
+      },
+      "citation_ids": [
+        "cit-ig-scert"
+      ]
+    },
+    {
+      "mcq_id": "mcq-indian-geography-p-10",
+      "stem": {
+        "en": "Which pass connects Sikkim with the Chumbi Valley in Tibet?",
+        "ml": "സിക്കിമിനെ ടിബറ്റുമായി ബന്ധിപ്പിക്കുന്ന ചുരം?"
+      },
+      "options": {
+        "A": {
+          "en": "Zoji La",
+          "ml": "സോജി ലാ"
+        },
+        "B": {
+          "en": "Shipki La",
+          "ml": "ഷിപ്കി ലാ"
+        },
+        "C": {
+          "en": "Nathu La",
+          "ml": "നാഥു ലാ"
+        },
+        "D": {
+          "en": "Banihal",
+          "ml": "ബനിഹാൽ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Nathu La and Jelep La lie in Sikkim.",
+        "ml": "നാഥു ലാ ചുരം സിക്കിമിലാണ് സ്ഥിതി ചെയ്യുന്നത്."
+      },
+      "citation_ids": [
+        "cit-ig-scert"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-ig-scert",
+      "source_id": "scert-kl-std10-social2-part1-en",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Himalayan ranges, peninsular rivers, and monsoon winds",
+      "location": {
+        "textbook_id": "scert-kl-std10-social2-part1-en",
+        "chapter_no": 1,
+        "page_from": 7,
+        "page_to": 128
+      }
+    },
+    {
+      "citation_id": "cit-ig-ncert",
+      "source_id": "ncert-official-textbooks",
+      "source_tier": "B_textbook",
+      "url": "https://ncert.nic.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "NCERT Class XI India Physical Environment — Physiography",
+      "location": {
+        "textbook_id": "ncert-official-textbooks",
+        "chapter_no": 2,
+        "page_from": 7,
+        "page_to": 25
+      }
+    }
+  ]
+}

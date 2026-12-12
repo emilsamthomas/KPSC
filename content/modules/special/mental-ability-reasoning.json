@@ -1,0 +1,26 @@
+{
+  "module_id": "mental-ability-reasoning",
+  "layer": "layer1_special_topic",
+  "category": "mental_ability_reasoning",
+  "title": {
+    "en": "Mental Ability and Reasoning",
+    "ml": "മാനസിക ശേഷിയും യുക്തിചിന്തയും"
+  },
+  "topics": [
+    {
+      "topic_id": "reasoning-series-analogy-odd-one",
+      "title": { "en": "Number/Letter Series, Analogy and Odd One Out", "ml": "സംഖ്യാ/അക്ഷര ശ്രേണികൾ, സാദൃശ്യം, ഒറ്റയാനെ കണ്ടെത്തൽ" },
+      "order": 1
+    },
+    {
+      "topic_id": "reasoning-coding-blood-direction",
+      "title": { "en": "Coding-Decoding, Blood Relations and Direction Sense", "ml": "കോഡിംഗ്-ഡീകോഡിംഗ്, രക്തബന്ധങ്ങൾ, ദിശാബോധം" },
+      "order": 2
+    },
+    {
+      "topic_id": "reasoning-clock-calendar-syllogism",
+      "title": { "en": "Clock, Calendar, Syllogism and Ranking", "ml": "ക്ലോക്ക്, കലണ്ടർ, സില്ലോജിസം, റാങ്കിംഗ്" },
+      "order": 3
+    }
+  ]
+}

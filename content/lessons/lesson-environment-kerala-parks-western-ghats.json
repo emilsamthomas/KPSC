@@ -1,0 +1,486 @@
+{
+  "lesson_id": "lesson-environment-kerala-parks-western-ghats",
+  "module_id": "environment-disaster",
+  "topic_id": "environment-biodiversity-kerala-parks",
+  "title": {
+    "en": "Biodiversity, Western Ghats, Kerala National Parks & Ramsar Wetlands",
+    "ml": "ജൈവവൈവിധ്യം, പശ്ചിമഘട്ടം, കേരളത്തിലെ ദേശീയോദ്യാനങ്ങളും റാംസർ തണ്ണീർത്തടങ്ങളും"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-06",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-06T09:40:00Z",
+    "notes": "M5 source-verified curriculum sign-off"
+  },
+  "must_know_summary": {
+    "en": [
+      "The Western Ghats (UNESCO World Heritage Site, 2012) form a global biodiversity hotspot harboring endemic Nilgiri Tahr and Lion-tailed Macaque.",
+      "Kerala has 6 National Parks: Eravikulam, Silent Valley, Pampadum Shola, Mathikettan Shola, Anamudi Shola, and Periyar (largest).",
+      "Kerala hosts 3 Ramsar wetlands: Vembanad-Kol, Ashtamudi Lake, and Sasthamcotta Lake.",
+      "India launched Project Tiger (1973); Kerala has two Tiger Reserves: Periyar and Parambikulam.",
+      "Nilgiri Biosphere Reserve (1986) was India's first Biosphere Reserve; Agasthyamala is Kerala's second."
+    ],
+    "ml": [
+      "2012-ൽ യുനെസ്കോ ലോകപൈതൃക പട്ടികയിൽ ഇടംനേടിയ പശ്ചിമഘട്ടം ആഗോള ജൈവവൈവിധ്യ ഹോട്ട്‌സ്‌പോട്ടാണ്.",
+      "കേരളത്തിൽ 6 ദേശീയോദ്യാനങ്ങളുണ്ട്: ഇരവികുളം, സൈലന്റ് വാലി, പാമ്പാടുംചോല, മതികെട്ടാൻ ചോല, ആനമുടി ചോല, പെരിയാർ.",
+      "വേമ്പനാട്ട്-കോൾ, അഷ്ടമുടി, ശാസ്താംകോട്ട എന്നിവയാണ് കേരളത്തിലെ മൂന്ന് റാംസർ തണ്ണീർത്തടങ്ങൾ.",
+      "1973-ൽ ആരംഭിച്ച പ്രോജക്റ്റ് ടൈഗറിന് കീഴിൽ കേരളത്തിൽ പെരിയാർ, പറമ്പിക്കുളം കടുവാ സങ്കേതങ്ങളുണ്ട്.",
+      "ഇന്ത്യയിലെ ആദ്യ ബയോസ്ഫിയർ റിസർവായ നീലഗിരി (1986), അഗസ്ത്യമല എന്നിവ കേരളത്തിൽ വ്യാപിച്ചുകിടക്കുന്നു."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-env-1",
+      "label": {
+        "en": "First National Park in Kerala",
+        "ml": "കേരളത്തിലെ ആദ്യ ദേശീയോദ്യാനം"
+      },
+      "detail": {
+        "en": "Eravikulam National Park (1978, Idukki) — home to Nilgiri Tahr & Neelakurinji",
+        "ml": "ഇരവികുളം (1978, ഇടുക്കി) — വരയാടുകളുടെയും നീലക്കുറിഞ്ഞിയുടെയും ആവാസകേന്ദ്രം"
+      },
+      "citation_ids": [
+        "cit-env-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-env-2",
+      "label": {
+        "en": "Smallest National Park in Kerala",
+        "ml": "കേരളത്തിലെ ഏറ്റവും ചെറിയ ദേശീയോദ്യാനം"
+      },
+      "detail": {
+        "en": "Pampadum Shola National Park (1.32 sq km, Idukki)",
+        "ml": "പാമ്പാടുംചോല (1.32 ച.കി.മീ, ഇടുക്കി)"
+      },
+      "citation_ids": [
+        "cit-env-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-env-3",
+      "label": {
+        "en": "Largest National Park in Kerala",
+        "ml": "ഏറ്റവും വലിയ ദേശീയോദ്യാനം"
+      },
+      "detail": {
+        "en": "Periyar National Park (350 sq km, Idukki/Pathanamthitta)",
+        "ml": "പെരിയാർ ദേശീയോദ്യാനം (350 ച.കി.മീ)"
+      },
+      "citation_ids": [
+        "cit-env-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-env-4",
+      "label": {
+        "en": "Silent Valley Protection",
+        "ml": "സൈലന്റ് വാലി ദേശീയോദ്യാനം"
+      },
+      "detail": {
+        "en": "Declared National Park in 1984 (Palakkad) famous for Lion-tailed Macaque",
+        "ml": "1984-ൽ ദേശീയോദ്യാനമായി (പാലക്കാട്); സിംഹവാലൻ കുരങ്ങ്"
+      },
+      "citation_ids": [
+        "cit-env-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-env-5",
+      "label": {
+        "en": "Ramsar Convention Date",
+        "ml": "റാംസർ ഉടമ്പടി"
+      },
+      "detail": {
+        "en": "Signed 2 Feb 1971 in Iran (World Wetlands Day); 3 sites in Kerala",
+        "ml": "1971 ഫെബ്രുവരി 2 (ലോക തണ്ണീർത്തട ദിനം)"
+      },
+      "citation_ids": [
+        "cit-env-pib"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "6 National Parks of Kerala",
+        "ml": "കേരളത്തിലെ 6 ദേശീയോദ്യാനങ്ങൾ"
+      },
+      "hook": {
+        "en": "4 in Idukki (Eravikulam, Anamudi, Mathikettan, Pampadum) + Periyar (Idukki/PTA) + Silent Valley (Palakkad)",
+        "ml": "ഇടുക്കിയിലെ 3 ചോലകൾ + ഇരവികുളം + പെരിയാർ + സൈലന്റ് വാലി (പാലക്കാട്)"
+      }
+    },
+    {
+      "target_concept": {
+        "en": "3 Kerala Ramsar Sites",
+        "ml": "കേരളത്തിലെ 3 റാംസർ സൈറ്റുകൾ"
+      },
+      "hook": {
+        "en": "VAS: Vembanad-Kol, Ashtamudi, Sasthamcotta (all designated Nov 2002)",
+        "ml": "VAS: വേമ്പനാട്, അഷ്ടമുടി, ശാസ്താംകോട്ട (2002)"
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-environment-kerala-01",
+      "stem": {
+        "en": "How many National Parks exist in Kerala?",
+        "ml": "കേരളത്തിൽ ആകെ എത്ര ദേശീയോദ്യാനങ്ങളുണ്ട്?"
+      },
+      "options": {
+        "A": {
+          "en": "4",
+          "ml": "4"
+        },
+        "B": {
+          "en": "5",
+          "ml": "5"
+        },
+        "C": {
+          "en": "6",
+          "ml": "6"
+        },
+        "D": {
+          "en": "7",
+          "ml": "7"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Kerala has 6 National Parks (4 in Idukki + Periyar + Silent Valley).",
+        "ml": "കേരളത്തിൽ ആകെ 6 ദേശീയോദ്യാനങ്ങളാണുള്ളത്."
+      },
+      "citation_ids": [
+        "cit-env-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-environment-kerala-02",
+      "stem": {
+        "en": "Which is Kerala's smallest National Park by area?",
+        "ml": "കേരളത്തിലെ ഏറ്റവും ചെറിയ ദേശീയോദ്യാനം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Silent Valley",
+          "ml": "സൈലന്റ് വാലി"
+        },
+        "B": {
+          "en": "Pampadum Shola",
+          "ml": "പാമ്പാടുംചോല"
+        },
+        "C": {
+          "en": "Eravikulam",
+          "ml": "ഇരവികുളം"
+        },
+        "D": {
+          "en": "Anamudi Shola",
+          "ml": "ആനമുടി ചോല"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Pampadum Shola spans just 1.32 sq km.",
+        "ml": "പാമ്പാടുംചോലയാണ് ഏറ്റവും ചെറിയ ദേശീയോദ്യാനം (1.32 ച.കി.മീ)."
+      },
+      "citation_ids": [
+        "cit-env-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-environment-kerala-03",
+      "stem": {
+        "en": "Which National Park protects the largest wild population of Nilgiri Tahr (Varayadu)?",
+        "ml": "വരയാടുകളുടെ സംരക്ഷണത്തിനായി അറിയപ്പെടുന്ന കേരളത്തിലെ ആദ്യ ദേശീയോദ്യാനം?"
+      },
+      "options": {
+        "A": {
+          "en": "Periyar",
+          "ml": "പെരിയാർ"
+        },
+        "B": {
+          "en": "Eravikulam",
+          "ml": "ഇരവികുളം"
+        },
+        "C": {
+          "en": "Silent Valley",
+          "ml": "സൈലന്റ് വാലി"
+        },
+        "D": {
+          "en": "Mathikettan Shola",
+          "ml": "മതികെട്ടാൻ ചോല"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Eravikulam (Rajamalai) is prime Nilgiri Tahr habitat.",
+        "ml": "ഇരവികുളം ദേശീയോദ്യാനമാണ് വരയാടുകളുടെ പ്രധാന ആവാസകേന്ദ്രം."
+      },
+      "citation_ids": [
+        "cit-env-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-environment-kerala-04",
+      "stem": {
+        "en": "Which endangered primate is the flagship species of Silent Valley National Park?",
+        "ml": "സൈലന്റ് വാലി ദേശീയോദ്യാനത്തിലെ പ്രധാന സംരക്ഷിത ജീവി ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Nilgiri Tahr",
+          "ml": "വരയാട്"
+        },
+        "B": {
+          "en": "Lion-tailed Macaque",
+          "ml": "സിംഹവാലൻ കുരങ്ങ്"
+        },
+        "C": {
+          "en": "Slender Loris",
+          "ml": "കുട്ടിത്തേവാങ്ക്"
+        },
+        "D": {
+          "en": "Bengal Tiger",
+          "ml": "കടുവ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Lion-tailed Macaque inhabits Silent Valley evergreen canopy.",
+        "ml": "സിംഹവാലൻ കുരങ്ങാണ് സൈലന്റ് വാലിയിലെ പ്രധാന സവിശേഷ ജീവി."
+      },
+      "citation_ids": [
+        "cit-env-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-environment-kerala-05",
+      "stem": {
+        "en": "How many wetlands in Kerala hold Ramsar Convention designation?",
+        "ml": "കേരളത്തിൽ എത്ര റാംസർ തണ്ണീർത്തടങ്ങളുണ്ട്?"
+      },
+      "options": {
+        "A": {
+          "en": "2",
+          "ml": "2"
+        },
+        "B": {
+          "en": "3",
+          "ml": "3"
+        },
+        "C": {
+          "en": "4",
+          "ml": "4"
+        },
+        "D": {
+          "en": "5",
+          "ml": "5"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Vembanad-Kol, Ashtamudi, and Sasthamcotta.",
+        "ml": "വേമ്പനാട്, അഷ്ടമുടി, ശാസ്താംകോട്ട എന്നീ 3 റാംസർ തണ്ണീർത്തടങ്ങളാണുള്ളത്."
+      },
+      "citation_ids": [
+        "cit-env-pib"
+      ]
+    },
+    {
+      "mcq_id": "mcq-environment-kerala-06",
+      "stem": {
+        "en": "In which year was the Nilgiri Biosphere Reserve, India's first, established?",
+        "ml": "ഇന്ത്യയിലെ ആദ്യത്തെ ബയോസ്ഫിയർ റിസർവായ നീലഗിരി സ്ഥാപിതമായ വർഷം?"
+      },
+      "options": {
+        "A": {
+          "en": "1973",
+          "ml": "1973"
+        },
+        "B": {
+          "en": "1984",
+          "ml": "1984"
+        },
+        "C": {
+          "en": "1986",
+          "ml": "1986"
+        },
+        "D": {
+          "en": "2001",
+          "ml": "2001"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Established in 1986 across Kerala, Tamil Nadu, and Karnataka.",
+        "ml": "1986-ലാണ് നീലഗിരി ബയോസ്ഫിയർ റിസർവ് സ്ഥാപിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-env-pib"
+      ]
+    },
+    {
+      "mcq_id": "mcq-environment-kerala-07",
+      "stem": {
+        "en": "Which Kerala district is the ONLY one hosting India's first Peafowl Sanctuary (Choolannur)?",
+        "ml": "കേരളത്തിലെ ഏക മയിൽ സംരക്ഷണ കേന്ദ്രമായ ചൂലന്നൂർ ഏതു ജില്ലയിലാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Thrissur",
+          "ml": "തൃശ്ശൂർ"
+        },
+        "B": {
+          "en": "Palakkad",
+          "ml": "പാലക്കാട്"
+        },
+        "C": {
+          "en": "Wayanad",
+          "ml": "വയനാട്"
+        },
+        "D": {
+          "en": "Kollam",
+          "ml": "കൊല്ലം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Choolannur Peafowl Sanctuary lies in Palakkad district.",
+        "ml": "പാലക്കാട് ജില്ലയിലെ ചൂലന്നൂരാണ് കേരളത്തിലെ ഏക മയിൽ സങ്കേതം."
+      },
+      "citation_ids": [
+        "cit-env-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-environment-kerala-08",
+      "stem": {
+        "en": "When is World Wetlands Day observed?",
+        "ml": "ലോക തണ്ണീർത്തട ദിനം എന്ന്?"
+      },
+      "options": {
+        "A": {
+          "en": "2 February",
+          "ml": "ഫെബ്രുവരി 2"
+        },
+        "B": {
+          "en": "22 March",
+          "ml": "മാർച്ച് 22"
+        },
+        "C": {
+          "en": "5 June",
+          "ml": "ജൂൺ 5"
+        },
+        "D": {
+          "en": "16 September",
+          "ml": "സെപ്റ്റംബർ 16"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Marks the 2 February 1971 signing of the Ramsar Convention.",
+        "ml": "1971 ഫെബ്രുവരി 2-ലെ റാംസർ ഉടമ്പടിയുടെ ഓർമ്മയ്ക്കായി ഫെബ്രുവരി 2."
+      },
+      "citation_ids": [
+        "cit-env-pib"
+      ]
+    },
+    {
+      "mcq_id": "mcq-environment-kerala-09",
+      "stem": {
+        "en": "Which two Tiger Reserves are located in Kerala?",
+        "ml": "കേരളത്തിലെ രണ്ട് കടുവാ സങ്കേതങ്ങൾ ഏവ?"
+      },
+      "options": {
+        "A": {
+          "en": "Periyar & Silent Valley",
+          "ml": "പെരിയാർ & സൈലന്റ് വാലി"
+        },
+        "B": {
+          "en": "Periyar & Parambikulam",
+          "ml": "പെരിയാർ & പറമ്പിക്കുളം"
+        },
+        "C": {
+          "en": "Wayanad & Aralam",
+          "ml": "വയനാട് & ആറളം"
+        },
+        "D": {
+          "en": "Chimmony & Neyyar",
+          "ml": "ചിമ്മിനി & നെയ്യാർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Periyar (1978) and Parambikulam (2009/10).",
+        "ml": "പെരിയാറും പറമ്പിക്കുളവുമാണ് കേരളത്തിലെ കടുവാ സങ്കേതങ്ങൾ."
+      },
+      "citation_ids": [
+        "cit-env-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-environment-kerala-10",
+      "stem": {
+        "en": "Who authored the Gadgil Committee Report on Western Ghats Ecology?",
+        "ml": "പശ്ചിമഘട്ട സംരക്ഷണവുമായി ബന്ധപ്പെട്ട ഗാഡ്ഗിൽ കമ്മിറ്റി റിപ്പോർട്ട് തയ്യാറാക്കിയതാര്?"
+      },
+      "options": {
+        "A": {
+          "en": "K. Kasturirangan",
+          "ml": "കെ. കസ്തൂരിരംഗൻ"
+        },
+        "B": {
+          "en": "Madhav Gadgil",
+          "ml": "മാധവ് ഗാഡ്ഗിൽ"
+        },
+        "C": {
+          "en": "M.S. Swaminathan",
+          "ml": "എം.എസ്. സ്വാമിനാഥൻ"
+        },
+        "D": {
+          "en": "Salim Ali",
+          "ml": "സാലിം അലി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Madhav Gadgil chaired the WGEEP (2011).",
+        "ml": "പ്രൊഫ. മാധവ് ഗാഡ്ഗിൽ അധ്യക്ഷനായ സമിതിയാണ് 2011-ൽ റിപ്പോർട്ട് നൽകിയത്."
+      },
+      "citation_ids": [
+        "cit-env-pib"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-env-prd",
+      "source_id": "kerala-prd-handbook",
+      "source_tier": "C_kerala_govt",
+      "url": "https://prd.kerala.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Official Kerala I&PRD Protected Areas directory",
+      "location": {
+        "document_section": "Forests, 6 National Parks & Wildlife Sanctuaries"
+      }
+    },
+    {
+      "citation_id": "cit-env-pib",
+      "source_id": "pib-official-releases",
+      "source_tier": "E_central_govt",
+      "url": "https://pib.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "MoEFCC / PIB protected area notifications",
+      "location": {
+        "document_section": "UNESCO Western Ghats, Biosphere Reserves & Ramsar Sites"
+      }
+    }
+  ]
+}

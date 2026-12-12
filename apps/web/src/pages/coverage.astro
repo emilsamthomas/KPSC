@@ -1,0 +1,148 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import catalog from "../generated/catalog.json";
+
+const { exams, modules, totals } = catalog.coverage;
+const libSummary = catalog.library_summary;
+---
+<BaseLayout title="Coverage Matrix">
+  <section class="card">
+    <h1 style="margin-top: 0;">Per-Exam Syllabus Coverage Matrix</h1>
+    <p>
+      Tracks syllabus lines mapped per exam against published lessons, textbook pages, and tagged past KPSC questions.
+      Exams without an official syllabus PDF remain marked <code>syllabus_source: "pending"</code> and <code>scoring: "unconfirmed"</code>.
+    </p>
+    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+      <span class="badge">Total Exams: {totals.exams_total}</span>
+      <span class="badge badge-ok">Ingested: {totals.exams_ingested}</span>
+      <span class="badge badge-pending">Pending PDFs: {totals.exams_pending}</span>
+      <span class="badge badge-accent">Total Topics: {totals.topics_total}</span>
+      <span class="badge">Textbooks Indexed (Gated Search): {libSummary.textbooks_ingested} ({libSummary.textbook_pages_indexed} pages)</span>
+      <span class="badge">Open Review Items: {libSummary.review_queue_open}</span>
+    </div>
+  </section>
+
+  <section class="card table-scroll">
+    <h2 style="margin-top: 0;">Exam Registry Summary</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Exam</th>
+          <th>Level</th>
+          <th>Syllabus Source</th>
+          <th>Scoring</th>
+          <th>Syllabus Lines</th>
+          <th>With Lesson</th>
+          <th>Textbook Mapped</th>
+          <th>Past Qs Tagged</th>
+          <th>Readiness</th>
+        </tr>
+      </thead>
+      <tbody>
+        {exams.map((exam) => (
+          <tr data-exam-id={exam.exam_id}>
+            <td>
+              <strong>{exam.title.en}</strong>
+              <div lang="ml">{exam.title.ml}</div>
+              <code>{exam.exam_id}</code>
+            </td>
+            <td>{exam.level}</td>
+            <td>
+              <span class={`badge ${exam.syllabus_source === "official_pdf" ? "badge-ok" : "badge-pending"}`}>
+                {exam.syllabus_source}
+              </span>
+            </td>
+            <td>
+              <span class={`badge ${exam.scoring_status === "confirmed" ? "badge-ok" : "badge-pending"}`}>
+                {exam.scoring_status}
+              </span>
+            </td>
+            <td>{exam.summary.total_lines}</td>
+            <td>{exam.summary.lines_with_lessons}</td>
+            <td>{exam.summary.lines_with_textbooks}</td>
+            <td>{exam.summary.lines_with_questions}</td>
+            <td>{exam.summary.readiness_percent}%</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </section>
+
+  {exams.filter((e) => e.lines.length > 0).map((exam) => (
+    <section class="card table-scroll" id={`matrix-${exam.exam_id}`}>
+      <h3 style="margin-top: 0;">{exam.title.en} — Line-by-Line Matrix</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Unit</th>
+            <th>Syllabus Line</th>
+            <th>Topics</th>
+            <th>Lesson?</th>
+            <th>Textbook Pages?</th>
+            <th>Past Qs?</th>
+          </tr>
+        </thead>
+        <tbody>
+          {exam.lines.map((line) => (
+            <tr>
+              <td>{line.unit_title.en}</td>
+              <td>
+                <div>{line.text.en}</div>
+                <div lang="ml">{line.text.ml}</div>
+              </td>
+              <td><code>{line.topic_ids.join(", ")}</code></td>
+              <td>{line.has_lesson ? `Yes (${line.lesson_count})` : "No"}</td>
+              <td>
+                {line.textbook_pages_mapped > 0 ? (
+                  <div>
+                    <strong>{line.textbook_pages_mapped} pages</strong>
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.25rem; margin-top: 0.25rem;">
+                      {(line.textbook_refs ?? []).map((ref) => (
+                        <span class="badge">
+                          {ref.textbook_id} Ch.{ref.chapter_no} (pp.{ref.page_from}–{ref.page_to})
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                ) : (
+                  "0"
+                )}
+              </td>
+              <td>{line.past_questions_tagged}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+  ))}
+
+  <section class="card table-scroll">
+    <h2 style="margin-top: 0;">Shared Module Library ({modules.length})</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Module</th>
+          <th>Layer</th>
+          <th>Topics</th>
+          <th>Published Lessons</th>
+          <th>Tagged Past Questions</th>
+        </tr>
+      </thead>
+      <tbody>
+        {modules.map((mod) => (
+          <tr>
+            <td>
+              <strong>{mod.title.en}</strong>
+              <div lang="ml">{mod.title.ml}</div>
+              <code>{mod.module_id}</code>
+            </td>
+            <td><code>{mod.layer}</code></td>
+            <td>{mod.topic_count}</td>
+            <td>{mod.published_lessons}</td>
+            <td>{mod.tagged_questions}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </section>
+</BaseLayout>

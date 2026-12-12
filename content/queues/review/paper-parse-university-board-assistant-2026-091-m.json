@@ -1,0 +1,99 @@
+{
+  "item_id": "rev-parse-university-board-assistant-2026-091-m",
+  "queue_type": "low_confidence_parse",
+  "entity_type": "question",
+  "entity_id": "university-board-assistant-2026-091-m",
+  "status": "open",
+  "reason": "14 parsed question(s) in university-board-assistant-2026-091-m have parse_confidence < 0.80 or incomplete option boundaries requiring reviewer verification.",
+  "details": {
+    "paper_id": "university-board-assistant-2026-091-m",
+    "flagged_count": 14,
+    "flagged_sample": [
+      {
+        "question_id": "university-board-assistant-2026-091-m-q005",
+        "qno_series_a": 5,
+        "parse_confidence": 0.0,
+        "stem_preview": "[OCR pending human review: Question 5 of 91/26 - M]"
+      },
+      {
+        "question_id": "university-board-assistant-2026-091-m-q006",
+        "qno_series_a": 6,
+        "parse_confidence": 0.0,
+        "stem_preview": "[OCR pending human review: Question 6 of 91/26 - M]"
+      },
+      {
+        "question_id": "university-board-assistant-2026-091-m-q007",
+        "qno_series_a": 7,
+        "parse_confidence": 0.0,
+        "stem_preview": "[OCR pending human review: Question 7 of 91/26 - M]"
+      },
+      {
+        "question_id": "university-board-assistant-2026-091-m-q022",
+        "qno_series_a": 22,
+        "parse_confidence": 0.76,
+        "stem_preview": "match the following : i. Right to life ii. Positive discrimination iii. Abolition of Untou"
+      },
+      {
+        "question_id": "university-board-assistant-2026-091-m-q079",
+        "qno_series_a": 79,
+        "parse_confidence": 0.64,
+        "stem_preview": "In a 12-hour analogue clock what is the angle (in degree) between minute hand and hour han"
+      },
+      {
+        "question_id": "university-board-assistant-2026-091-m-q091",
+        "qno_series_a": 91,
+        "parse_confidence": 0.7071,
+        "stem_preview": "92. 93. 94. താഴെ കൊടുത്തവയിൽ ശരിയായ ജോഡിയുടെ അടിസ്ഥാനത്തിൽ ഉചിതമായ പ്രസ്താവന കണ്ടെത്തുക. ?"
+      },
+      {
+        "question_id": "university-board-assistant-2026-091-m-q092",
+        "qno_series_a": 92,
+        "parse_confidence": 0.0,
+        "stem_preview": "[OCR pending human review: Question 92 of 91/26 - M]"
+      },
+      {
+        "question_id": "university-board-assistant-2026-091-m-q093",
+        "qno_series_a": 93,
+        "parse_confidence": 0.0,
+        "stem_preview": "[OCR pending human review: Question 93 of 91/26 - M]"
+      },
+      {
+        "question_id": "university-board-assistant-2026-091-m-q094",
+        "qno_series_a": 94,
+        "parse_confidence": 0.0,
+        "stem_preview": "[OCR pending human review: Question 94 of 91/26 - M]"
+      },
+      {
+        "question_id": "university-board-assistant-2026-091-m-q095",
+        "qno_series_a": 95,
+        "parse_confidence": 0.7071,
+        "stem_preview": "താഴെ കൊടുത്ത വാക്യങ്ങളിൽ പുനരുക്തിദോഷം ഇല്ലാത്തത്‌ തെരഞ്ഞെടുക്കുക."
+      },
+      {
+        "question_id": "university-board-assistant-2026-091-m-q096",
+        "qno_series_a": 96,
+        "parse_confidence": 0.6985,
+        "stem_preview": "താഴെകൊടുത്ത വിപരീതപദജോഡികളിൽ ശരിയല്ലാത്തത്‌ തെരഞ്ഞെടുക്കുക."
+      },
+      {
+        "question_id": "university-board-assistant-2026-091-m-q097",
+        "qno_series_a": 97,
+        "parse_confidence": 0.6985,
+        "stem_preview": "താഴെ പറയുന്ന ശൈലികളെ അർത്ഥത്തിനനുസരിച്ച്‌ ചേരുംപടി ചേർക്കുക. [0. തലയിൽ കേറ്റുക 1. ന്യൂനത മ"
+      },
+      {
+        "question_id": "university-board-assistant-2026-091-m-q098",
+        "qno_series_a": 98,
+        "parse_confidence": 0.6985,
+        "stem_preview": "അ എന്ന ശബ്ദത്തോട്‌ ഏത്‌ പ്രത്യയം ചേർന്നാണ്‌ അവ എന്ന രൂപം ഉണ്ടാകുന്നത്‌ ?"
+      },
+      {
+        "question_id": "university-board-assistant-2026-091-m-q099",
+        "qno_series_a": 99,
+        "parse_confidence": 0.5785,
+        "stem_preview": "തുവരൻ, ഈക്കൻ എന്നീ ശബ്ദങ്ങളിലെ അൻ എന്നത്‌"
+      }
+    ]
+  },
+  "created_at": "2026-12-06T00:00:00Z"
+}

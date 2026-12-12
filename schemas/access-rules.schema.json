@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kpsc-self-study.local/schemas/access-rules.schema.json",
+  "title": "Single-Config Access Rules Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "disclaimer", "roles", "route_gates", "default_policy", "workflow", "auth"],
+  "properties": {
+    "version": { "type": "string", "minLength": 1 },
+    "disclaimer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["required_on_all_pages", "text_en", "text_ml"],
+      "properties": {
+        "required_on_all_pages": { "const": true },
+        "text_en": { "type": "string", "minLength": 10 },
+        "text_ml": { "type": "string", "minLength": 10 }
+      }
+    },
+    "roles": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["public", "member", "contributor", "reviewer", "admin"],
+      "properties": {
+        "public": { "$ref": "#/$defs/RoleDef" },
+        "member": { "$ref": "#/$defs/RoleDef" },
+        "contributor": { "$ref": "#/$defs/RoleDef" },
+        "reviewer": { "$ref": "#/$defs/RoleDef" },
+        "admin": { "$ref": "#/$defs/RoleDef" }
+      }
+    },
+    "route_gates": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["pattern", "required_permission", "surface"],
+        "properties": {
+          "pattern": { "type": "string", "minLength": 1 },
+          "required_permission": { "type": "string", "minLength": 3 },
+          "surface": { "type": "string", "enum": ["api", "web"] }
+        }
+      }
+    },
+    "default_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["deny_unmatched_api", "allow_unmatched_public_web"],
+      "properties": {
+        "deny_unmatched_api": { "const": true },
+        "allow_unmatched_public_web": { "type": "boolean" }
+      }
+    },
+    "workflow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["states", "transitions"],
+      "properties": {
+        "states": {
+          "type": "array",
+          "items": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/WorkflowState" }
+        },
+        "transitions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["from", "to", "allowed_roles", "require_citations", "require_reviewer_signoff"],
+            "properties": {
+              "from": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/WorkflowState" },
+              "to": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/WorkflowState" },
+              "allowed_roles": {
+                "type": "array",
+                "minItems": 1,
+                "items": { "type": "string", "enum": ["public", "member", "contributor", "reviewer", "admin"] }
+              },
+              "require_citations": { "type": "boolean" },
+              "require_reviewer_signoff": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
+    "auth": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "method",
+        "invite_code_pattern",
+        "session_cookie_name",
+        "session_ttl_days",
+        "password_hash_algorithm",
+        "recovery_code_enabled",
+        "waitlist_enabled",
+        "optional_smtp_magic_link"
+      ],
+      "properties": {
+        "method": { "type": "string", "enum": ["invite_code_scrypt_cookie"] },
+        "invite_code_pattern": { "type": "string", "minLength": 3 },
+        "session_cookie_name": { "type": "string", "minLength": 3 },
+        "session_ttl_days": { "type": "integer", "minimum": 1, "maximum": 365 },
+        "password_hash_algorithm": { "type": "string", "enum": ["scrypt"] },
+        "recovery_code_enabled": { "type": "boolean" },
+        "waitlist_enabled": { "type": "boolean" },
+        "optional_smtp_magic_link": { "type": "boolean" }
+      }
+    }
+  },
+  "$defs": {
+    "RoleDef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["inherits", "description", "permissions"],
+      "properties": {
+        "inherits": {
+          "type": "array",
+          "items": { "type": "string", "enum": ["public", "member", "contributor", "reviewer", "admin"] }
+        },
+        "description": { "type": "string", "minLength": 3 },
+        "permissions": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 3 }
+        }
+      }
+    }
+  }
+}

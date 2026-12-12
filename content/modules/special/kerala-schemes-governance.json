@@ -1,0 +1,22 @@
+{
+  "module_id": "kerala-schemes-governance",
+  "layer": "layer1_special_topic",
+  "category": "kerala_schemes_governance",
+  "title": {
+    "en": "Kerala Schemes and Government Departments",
+    "ml": "കേരള സർക്കാർ പദ്ധതികളും വകുപ്പുകളും"
+  },
+  "special_reference_source_ids": ["kpsc-official-portal"],
+  "topics": [
+    {
+      "topic_id": "kerala-schemes-welfare-missions",
+      "title": { "en": "State Welfare Schemes and Navakeralam Missions", "ml": "ക്ഷേമപദ്ധതികളും നവകേരളം മിഷനുകളും" },
+      "order": 1
+    },
+    {
+      "topic_id": "kerala-governance-departments-bodies",
+      "title": { "en": "State Departments, Commissions and Statutory Bodies", "ml": "സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ" },
+      "order": 2
+    }
+  ]
+}

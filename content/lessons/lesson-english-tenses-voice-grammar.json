@@ -1,0 +1,508 @@
+{
+  "lesson_id": "lesson-english-tenses-voice-grammar",
+  "module_id": "english-language",
+  "topic_id": "english-grammar-tenses-voice",
+  "title": {
+    "en": "English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags",
+    "ml": "ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-06",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-06T09:40:00Z",
+    "notes": "M5 source-verified curriculum sign-off"
+  },
+  "must_know_summary": {
+    "en": [
+      "'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+      "'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
+      "Past Perfect ('By the time we reached, the train had left') shows an action completed before another past action.",
+      "Question tags reverse polarity: positive statement -> negative tag; 'Nobody/Everyone' takes 'they', 'Let us' takes 'shall we'.",
+      "Passive voice shifts object to subject with auxiliary 'be' + past participle (V3) preserving original tense."
+    ],
+    "ml": [
+      "'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു.",
+      "'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്.",
+      "ഭൂതകാലത്തിലെ രണ്ട് പ്രവൃത്തികളിൽ ആദ്യം നടന്നതിന് Past Perfect (had + V3) ഉപയോഗിക്കണം.",
+      "പോസിറ്റീവ് വാക്യത്തിന് നെഗറ്റീവ് ക്വസ്റ്റ്യൻ ടാഗും, 'Let us' വന്നാൽ 'shall we?' എന്നും ഉപയോഗിക്കുന്നു.",
+      "പാസ്സീവ് വോയ്സിൽ കാലം മാറാതെ തന്നെ 'be + V3' രൂപം ഉപയോഗിക്കുന്നു."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-eng-1",
+      "label": {
+        "en": "Correlative Pairs",
+        "ml": "ജോഡി പദങ്ങൾ"
+      },
+      "detail": {
+        "en": "Hardly/Scarcely -> when | No sooner -> than | Lest -> should",
+        "ml": "Hardly/Scarcely -> when | No sooner -> than"
+      },
+      "citation_ids": [
+        "cit-eng-key"
+      ]
+    },
+    {
+      "fact_id": "fact-eng-2",
+      "label": {
+        "en": "Distributive Pronoun Concord",
+        "ml": "ഏകവചന ക്രിയാ നിയമം"
+      },
+      "detail": {
+        "en": "Neither of / Each of / Everyone + plural noun + SINGULAR verb",
+        "ml": "Neither of + ബഹുവചന നാമം -> ഏകവചന ക്രിയ (was/is)"
+      },
+      "citation_ids": [
+        "cit-eng-key"
+      ]
+    },
+    {
+      "fact_id": "fact-eng-3",
+      "label": {
+        "en": "If-Clause Type 3",
+        "ml": "കണ്ടീഷണൽ ക്ലോസ് (Type 3)"
+      },
+      "detail": {
+        "en": "If + Subject + had + V3, ... would have + V3",
+        "ml": "If + had + V3 ... would have + V3"
+      },
+      "citation_ids": [
+        "cit-eng-syl"
+      ]
+    },
+    {
+      "fact_id": "fact-eng-4",
+      "label": {
+        "en": "Question Tag Special Cases",
+        "ml": "പ്രത്യേക ക്വസ്റ്റ്യൻ ടാഗുകൾ"
+      },
+      "detail": {
+        "en": "I am -> aren't I? | Little/Few/Seldom -> positive tag | Let's -> shall we?",
+        "ml": "I am -> aren't I? | Let's -> shall we?"
+      },
+      "citation_ids": [
+        "cit-eng-syl"
+      ]
+    },
+    {
+      "fact_id": "fact-eng-5",
+      "label": {
+        "en": "Past Before Past",
+        "ml": "രണ്ട് ഭൂതകാല ക്രിയകൾ"
+      },
+      "detail": {
+        "en": "Earlier event uses Past Perfect (had + V3); later event Simple Past",
+        "ml": "ആദ്യം നടന്ന പ്രവൃത്തിക്ക് had + V3 ഉപയോഗിക്കുന്നു"
+      },
+      "citation_ids": [
+        "cit-eng-key"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "Scarcely vs No Sooner",
+        "ml": "Scarcely / No sooner"
+      },
+      "hook": {
+        "en": "No SOONER ends in -er (comparative) -> takes THAN! Hardly/Scarcely -> WHEN!",
+        "ml": "Sooner (-er) -> THAN | Hardly / Scarcely -> WHEN"
+      }
+    },
+    {
+      "target_concept": {
+        "en": "Negative Words Tag",
+        "ml": "നെഗറ്റീവ് പദങ്ങളുടെ ടാഗ്"
+      },
+      "hook": {
+        "en": "Seldom, Rarely, Hardly, Little, Few look positive but ARE NEGATIVE -> give POSITIVE tag",
+        "ml": "Seldom, Hardly, Little, Few വന്നാൽ പോസിറ്റീവ് ടാഗ് നൽകുക"
+      }
+    }
+  ],
+  "asked_before_refs": [
+    {
+      "question_id": "university-board-assistant-2026-091-m-q081",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "university-board-assistant-2026-091-m-q085",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "university-board-assistant-2026-091-m-q086",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    }
+  ],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-english-tenses-voi-01",
+      "stem": {
+        "en": "Choose the grammatically correct sentence:",
+        "ml": "വ്യാകരണപരമായി ശരിയായ വാക്യം തിരഞ്ഞെടുക്കുക:"
+      },
+      "options": {
+        "A": {
+          "en": "Scarcely had I entered than the meeting began.",
+          "ml": "Scarcely had I entered than the meeting began."
+        },
+        "B": {
+          "en": "Scarcely had I entered when the meeting began.",
+          "ml": "Scarcely had I entered when the meeting began."
+        },
+        "C": {
+          "en": "Scarcely I had entered when the meeting began.",
+          "ml": "Scarcely I had entered when the meeting began."
+        },
+        "D": {
+          "en": "Scarcely had entered I when the meeting began.",
+          "ml": "Scarcely had entered I when the meeting began."
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Scarcely takes inversion ('had I') paired with 'when'.",
+        "ml": "Scarcely-ക്ക് ശേഷം inversion ('had I')-ഉം 'when'-ഉം വരുന്നു."
+      },
+      "citation_ids": [
+        "cit-eng-key"
+      ]
+    },
+    {
+      "mcq_id": "mcq-english-tenses-voi-02",
+      "stem": {
+        "en": "Choose the grammatically correct sentence:",
+        "ml": "ശരിയായ വാക്യം കണ്ടെത്തുക:"
+      },
+      "options": {
+        "A": {
+          "en": "Neither of the two candidates were suitable.",
+          "ml": "Neither of the two candidates were suitable."
+        },
+        "B": {
+          "en": "Neither of the two candidates was suitable.",
+          "ml": "Neither of the two candidates was suitable."
+        },
+        "C": {
+          "en": "Neither of the two candidate was suitable.",
+          "ml": "Neither of the two candidate was suitable."
+        },
+        "D": {
+          "en": "Neither of the two candidates have been suitable.",
+          "ml": "Neither of the two candidates have been suitable."
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "'Neither of + plural noun' always requires singular 'was'.",
+        "ml": "'Neither of + plural noun' വരുമ്പോൾ ഏകവചന ക്രിയ 'was' ഉപയോഗിക്കണം."
+      },
+      "citation_ids": [
+        "cit-eng-key"
+      ]
+    },
+    {
+      "mcq_id": "mcq-english-tenses-voi-03",
+      "stem": {
+        "en": "Complete the sentence: By the time we reached the station, the train ____.",
+        "ml": "ശരിയായ ടെൻസ് ഉപയോഗിച്ച് പൂരിപ്പിക്കുക: By the time we reached the station, the train ____."
+      },
+      "options": {
+        "A": {
+          "en": "left",
+          "ml": "left"
+        },
+        "B": {
+          "en": "has left",
+          "ml": "has left"
+        },
+        "C": {
+          "en": "had left",
+          "ml": "had left"
+        },
+        "D": {
+          "en": "was leaving",
+          "ml": "was leaving"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Earlier past event uses Past Perfect ('had left').",
+        "ml": "ആദ്യം നടന്ന പ്രവൃത്തിക്ക് Past Perfect (had left) ഉപയോഗിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-eng-key"
+      ]
+    },
+    {
+      "mcq_id": "mcq-english-tenses-voi-04",
+      "stem": {
+        "en": "Add the correct question tag: 'Let us go for a walk, ____?'",
+        "ml": "ശരിയായ ക്വസ്റ്റ്യൻ ടാഗ് ചേർക്കുക: 'Let us go for a walk, ____?'"
+      },
+      "options": {
+        "A": {
+          "en": "won't we",
+          "ml": "won't we"
+        },
+        "B": {
+          "en": "shall we",
+          "ml": "shall we"
+        },
+        "C": {
+          "en": "aren't we",
+          "ml": "aren't we"
+        },
+        "D": {
+          "en": "do we",
+          "ml": "do we"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Proposals starting with 'Let us / Let's' take 'shall we?'.",
+        "ml": "'Let us' വന്നാൽ 'shall we' ആണ് ടാഗ്."
+      },
+      "citation_ids": [
+        "cit-eng-syl"
+      ]
+    },
+    {
+      "mcq_id": "mcq-english-tenses-voi-05",
+      "stem": {
+        "en": "Identify the correct passive voice: 'She wrote a letter.'",
+        "ml": "'She wrote a letter' എന്നതിന്റെ ശരിയായ പാസ്സീവ് വോയ്സ്:"
+      },
+      "options": {
+        "A": {
+          "en": "A letter is written by her.",
+          "ml": "A letter is written by her."
+        },
+        "B": {
+          "en": "A letter was written by her.",
+          "ml": "A letter was written by her."
+        },
+        "C": {
+          "en": "A letter has been written by her.",
+          "ml": "A letter has been written by her."
+        },
+        "D": {
+          "en": "A letter had written by her.",
+          "ml": "A letter had written by her."
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Simple past active converts to 'was/were + V3'.",
+        "ml": "Simple past ആക്ടീവ് 'was + V3' ആകുന്നു."
+      },
+      "citation_ids": [
+        "cit-eng-syl"
+      ]
+    },
+    {
+      "mcq_id": "mcq-english-tenses-voi-06",
+      "stem": {
+        "en": "Choose the right tag: 'Few students attended the seminar, ____?'",
+        "ml": "'Few students attended the seminar, ____?' ശരിയായ ടാഗ്:"
+      },
+      "options": {
+        "A": {
+          "en": "didn't they",
+          "ml": "didn't they"
+        },
+        "B": {
+          "en": "did they",
+          "ml": "did they"
+        },
+        "C": {
+          "en": "don't they",
+          "ml": "don't they"
+        },
+        "D": {
+          "en": "were they",
+          "ml": "were they"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "'Few' (without 'a') is negative, so the tag is positive ('did they').",
+        "ml": "'Few' നെഗറ്റീവ് അർത്ഥം നൽകുന്നതിനാൽ പോസിറ്റീവ് ടാഗ് ('did they') വരുന്നു."
+      },
+      "citation_ids": [
+        "cit-eng-syl"
+      ]
+    },
+    {
+      "mcq_id": "mcq-english-tenses-voi-07",
+      "stem": {
+        "en": "No sooner did the bell ring ____ the students rushed out.",
+        "ml": "'No sooner did the bell ring ____ the students rushed out.' പൂരിപ്പിക്കുക:"
+      },
+      "options": {
+        "A": {
+          "en": "when",
+          "ml": "when"
+        },
+        "B": {
+          "en": "than",
+          "ml": "than"
+        },
+        "C": {
+          "en": "then",
+          "ml": "then"
+        },
+        "D": {
+          "en": "while",
+          "ml": "while"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "No sooner always pairs with 'than'.",
+        "ml": "No sooner-നൊപ്പം എപ്പോഴും 'than' ഉപയോഗിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-eng-key"
+      ]
+    },
+    {
+      "mcq_id": "mcq-english-tenses-voi-08",
+      "stem": {
+        "en": "Walk carefully lest you ____ fall.",
+        "ml": "'Walk carefully lest you ____ fall.' ശരിയായ പദം:"
+      },
+      "options": {
+        "A": {
+          "en": "will",
+          "ml": "will"
+        },
+        "B": {
+          "en": "should",
+          "ml": "should"
+        },
+        "C": {
+          "en": "may",
+          "ml": "may"
+        },
+        "D": {
+          "en": "would not",
+          "ml": "would not"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "'Lest' pairs with 'should' (never use 'not' inside lest clause).",
+        "ml": "'Lest'-ന് ശേഷം 'should' ഉപയോഗിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-eng-syl"
+      ]
+    },
+    {
+      "mcq_id": "mcq-english-tenses-voi-09",
+      "stem": {
+        "en": "If he had studied hard, he ____ passed the exam.",
+        "ml": "'If he had studied hard, he ____ passed the exam.'"
+      },
+      "options": {
+        "A": {
+          "en": "will have",
+          "ml": "will have"
+        },
+        "B": {
+          "en": "would",
+          "ml": "would"
+        },
+        "C": {
+          "en": "would have",
+          "ml": "would have"
+        },
+        "D": {
+          "en": "had",
+          "ml": "had"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Third conditional: had + V3 ... would have + V3.",
+        "ml": "Type 3 conditional: would have + V3."
+      },
+      "citation_ids": [
+        "cit-eng-syl"
+      ]
+    },
+    {
+      "mcq_id": "mcq-english-tenses-voi-10",
+      "stem": {
+        "en": "What does the word 'UBIQUITOUS' most nearly mean?",
+        "ml": "'UBIQUITOUS' എന്ന വാക്കിന് ഏറ്റവും അടുത്ത അർത്ഥം?"
+      },
+      "options": {
+        "A": {
+          "en": "Rare",
+          "ml": "Rare"
+        },
+        "B": {
+          "en": "Omnipresent",
+          "ml": "Omnipresent"
+        },
+        "C": {
+          "en": "Temporary",
+          "ml": "Temporary"
+        },
+        "D": {
+          "en": "Invisible",
+          "ml": "Invisible"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Ubiquitous means present everywhere at once (omnipresent).",
+        "ml": "എല്ലായിടത്തും കാണപ്പെടുന്ന (Omnipresent) എന്നാണ് അർത്ഥം."
+      },
+      "citation_ids": [
+        "cit-eng-key"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-eng-key",
+      "source_id": "kpsc-qp-university-board-assistant-2026-091-2026-m",
+      "source_tier": "A_official_kpsc",
+      "url": "https://www.keralapsc.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "KPSC 91/26-M official grammar test items (Scarcely/when, Neither of, Past Perfect)",
+      "location": {
+        "document_section": "Q81–Q90 English Grammar Section"
+      }
+    },
+    {
+      "citation_id": "cit-eng-syl",
+      "source_id": "kpsc-syllabus-degree-prelims",
+      "source_tier": "A_official_kpsc",
+      "url": "https://www.keralapsc.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "KPSC Official Syllabus — Types of Sentences, Tenses, Concord, Voice",
+      "location": {
+        "document_section": "English Grammar Syllabus Unit"
+      }
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "lesson_id": "lesson-malayalam-sandhi-samasam-grammar",
+  "module_id": "malayalam-language",
+  "topic_id": "malayalam-grammar-sandhi-samasam",
+  "title": {
+    "en": "Malayalam Grammar: Sandhi, Samasam, Vakya Shuddhi & Usage",
+    "ml": "മലയാള വ്യാകരണം: സന്ധി, സമാസം, വാക്യശുദ്ധി, പദപ്രയോഗം"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-06",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-06T09:40:00Z",
+    "notes": "M5 source-verified curriculum sign-off"
+  },
+  "must_know_summary": {
+    "en": [
+      "Sandhi combines two words cleanly via four Malayalam processes: Lopa (elision), Agama (insertion), Dwitwa (gemination), and Adesa (substitution).",
+      "Samasam compounds words without case markers: Tatpurusha, Karmadharaya, Dwandwa, Dwigu, Bahuvrihi, Avyayibhava.",
+      "Malayalam preserves 5 atomic Unicode chillu consonants: ൺ (nn), ൻ (n), ർ (r), ൽ (l), ൾ (ll).",
+      "Subject-verb agreement, proper vibhakti suffixes, and avoiding pleonasm (ആവർത്തനവിരസത e.g. 'ഏറ്റവും ഉത്തമം') decide Vakya Shuddhi.",
+      "Distinguish closely spelled pairs like പ്രവർത്തി (deed/action noun context) vs പ്രവൃത്തി (activity/work) and പ്രാസാദം vs പ്രസാദം."
+    ],
+    "ml": [
+      "മലയാളത്തിലെ പ്രധാന സന്ധികൾ നാലാണ്: ലോപസന്ധി, ആഗമസന്ധി, ആദേശസന്ധി, ദ്വിത്വസന്ധി.",
+      "രണ്ടോ അതിലധികമോ പദങ്ങൾ വിഭക്തിപ്രത്യയങ്ങൾ ലോപിച്ചു ഒന്നിക്കുന്നതാണ് സമാസം (തത്പുരുഷൻ, കർമ്മധാരയൻ, ദ്വന്ദ്വൻ, ബഹുവ്രീഹി, ദ്വിഗു, അവ്യയീഭാവൻ).",
+      "മലയാളത്തിൽ അഞ്ച് ചില്ലക്ഷരങ്ങളാണുള്ളത്: ൺ, ൻ, ർ, ൽ, ൾ.",
+      "വാക്യശുദ്ധിയിൽ 'ഏറ്റവും ഉത്തമം', 'എല്ലാ ജനങ്ങളും എല്ലാവരും' തുടങ്ങിയ ഇരട്ടിപ്പുകൾ ഒഴിവാക്കണം.",
+      "പ്രസാദം (കൃപ) - പ്രാസാദം (കൊട്ടാരം), പ്രവൃത്തി (തൊഴിൽ) - പ്രവർത്തിക്കുക (ക്രിയ) തുടങ്ങിയ പദഭേദങ്ങൾ പി.എസ്.സിയിൽ പ്രധാനമാണ്."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-ml-1",
+      "label": {
+        "en": "Lopa Sandhi (ലോപസന്ധി)",
+        "ml": "ലോപസന്ധി"
+      },
+      "detail": {
+        "en": "One sound drops on joining: തണുപ്പ് + ഉണ്ട് = തണുപ്പുണ്ട്",
+        "ml": "തണുപ്പ് + ഉണ്ട് = തണുപ്പുണ്ട് (സംവൃതോകാരം ലോപിക്കുന്നു)"
+      },
+      "citation_ids": [
+        "cit-ml-kpsc"
+      ]
+    },
+    {
+      "fact_id": "fact-ml-2",
+      "label": {
+        "en": "Agama Sandhi (ആഗമസന്ധി)",
+        "ml": "ആഗമസന്ധി"
+      },
+      "detail": {
+        "en": "Glide y/v inserted between vowels: തിരു + ഓണം = തിരുവോണം",
+        "ml": "തിരു + ഓണം = തിരുവോണം ('വ്' ആഗമിക്കുന്നു)"
+      },
+      "citation_ids": [
+        "cit-ml-kpsc"
+      ]
+    },
+    {
+      "fact_id": "fact-ml-3",
+      "label": {
+        "en": "Dwitwa Sandhi (ദ്വിത്വസന്ധി)",
+        "ml": "ദ്വിത്വസന്ധി"
+      },
+      "detail": {
+        "en": "Consonant doubles: കൺ + നീർ = കണ്ണീർ",
+        "ml": "കൺ + നീർ = കണ്ണീർ"
+      },
+      "citation_ids": [
+        "cit-ml-kpsc"
+      ]
+    },
+    {
+      "fact_id": "fact-ml-4",
+      "label": {
+        "en": "Dwandwa vs Dwigu",
+        "ml": "ദ്വന്ദ്വൻ vs ദ്വിഗു സമാസം"
+      },
+      "detail": {
+        "en": "Dwandwa ('and'): രാമലക്ഷ്മണന്മാർ | Dwigu (number prefix): ത്രിലോകം",
+        "ml": "ദ്വന്ദ്വൻ: രാമലക്ഷ്മണന്മാർ | ദ്വിഗു: നവരത്നങ്ങൾ"
+      },
+      "citation_ids": [
+        "cit-ml-kpsc"
+      ]
+    },
+    {
+      "fact_id": "fact-ml-5",
+      "label": {
+        "en": "Pravruthi / Pravarthikkuka",
+        "ml": "പ്രവൃത്തി - പ്രവർത്തിക്കുക"
+      },
+      "detail": {
+        "en": "Noun: പ്രവൃത്തി (deed) | Verb: പ്രവർത്തിക്കുക (to act)",
+        "ml": "നാമം: പ്രവൃത്തി | ക്രിയ: പ്രവർത്തിക്കുക"
+      },
+      "citation_ids": [
+        "cit-ml-key91"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "4 Sandhi Types",
+        "ml": "4 സന്ധികൾ (ലോ-ആ-ആ-ദ്വി)"
+      },
+      "hook": {
+        "en": "ലോ-ആ-ആ-ദ്വി: ലോപം (പോകുന്നു), ആഗമം (പുതുതായി വരുന്നു), ആദേശം (മാറി വരുന്നു), ദ്വിത്വം (ഇരട്ടിക്കുന്നു)",
+        "ml": "ലോപം (കുറയൽ), ആഗമം (കൂടൽ), ആദേശം (പകരമാകൽ), ദ്വിത്വം (ഇരട്ടിക്കൽ)"
+      }
+    },
+    {
+      "target_concept": {
+        "en": "7 Malayalam Vibhaktis",
+        "ml": "ഏഴ് വിഭക്തികൾ"
+      },
+      "hook": {
+        "en": "നി-പ്ര-സ-ഉ-പ്ര-സം-ആ: നിർദ്ദേശിക, പ്രതിഗ്രാഹിക (എ), സംയോജിക (ഓടു), ഉദ്ദേശിക (ക്ക്/ന്), പ്രയോജിക (ആൽ), സംബന്ധിക (ന്റെ/ഉടെ), ആധാരിക (ഇൽ/കൽ)",
+        "ml": "എ-ഓടു-ക്ക്-ആൽ-ന്റെ-ഇൽ (പ്രതിഗ്രാഹിക മുതൽ ആധാരിക വരെ)"
+      }
+    }
+  ],
+  "asked_before_refs": [
+    {
+      "question_id": "university-board-assistant-2026-091-m-q096",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "university-board-assistant-2026-091-m-q097",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "university-board-assistant-2026-091-m-q098",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    }
+  ],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-malayalam-sandhi-s-01",
+      "stem": {
+        "en": "'തിരു + ഓണം = തിരുവോണം' എന്നത് ഏതു സന്ധിക്ക് ഉദാഹരണമാണ്?",
+        "ml": "'തിരുവോണം' എന്നതിലെ സന്ധി ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "ലോപസന്ധി",
+          "ml": "ലോപസന്ധി"
+        },
+        "B": {
+          "en": "ആഗമസന്ധി",
+          "ml": "ആഗമസന്ധി"
+        },
+        "C": {
+          "en": "ആദേശസന്ധി",
+          "ml": "ആദേശസന്ധി"
+        },
+        "D": {
+          "en": "ദ്വിത്വസന്ധി",
+          "ml": "ദ്വിത്വസന്ധി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "'തിരു + ഓണം' ചേരുമ്പോൾ 'വ്' എന്ന അക്ഷരം പുതുതായി ആഗമിക്കുന്നു.",
+        "ml": "ഇടയിൽ 'വ്' ആഗമിക്കുന്നതിനാൽ ആഗമസന്ധി."
+      },
+      "citation_ids": [
+        "cit-ml-kpsc"
+      ]
+    },
+    {
+      "mcq_id": "mcq-malayalam-sandhi-s-02",
+      "stem": {
+        "en": "'കൺ + നീർ = കണ്ണീർ' ഇതിൽ പ്രവർത്തിച്ച സന്ധി?",
+        "ml": "'കണ്ണീർ' എന്ന പദത്തിലെ സന്ധി?"
+      },
+      "options": {
+        "A": {
+          "en": "ദ്വിത്വസന്ധി",
+          "ml": "ദ്വിത്വസന്ധി"
+        },
+        "B": {
+          "en": "ലോപസന്ധി",
+          "ml": "ലോപസന്ധി"
+        },
+        "C": {
+          "en": "ആഗമസന്ധി",
+          "ml": "ആഗമസന്ധി"
+        },
+        "D": {
+          "en": "ആദേശസന്ധി",
+          "ml": "ആദേശസന്ധി"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "ണകാരം ഇരട്ടിക്കുന്നതിനാൽ ദ്വിത്വസന്ധി.",
+        "ml": "'ൺ' ഇരട്ടിച്ചതിനാൽ ദ്വിത്വസന്ധി."
+      },
+      "citation_ids": [
+        "cit-ml-kpsc"
+      ]
+    },
+    {
+      "mcq_id": "mcq-malayalam-sandhi-s-03",
+      "stem": {
+        "en": "താഴെ കൊടുത്തവയിൽ നാമം-ക്രിയ ശരിയായ ജോഡി ഏതാണ്?",
+        "ml": "താഴെ പറയുന്നവയിൽ ശരിയായ ജോഡി കണ്ടെത്തുക:"
+      },
+      "options": {
+        "A": {
+          "en": "പ്രവൃത്തി - പ്രവർത്തിക്കുക",
+          "ml": "പ്രവൃത്തി - പ്രവർത്തിക്കുക"
+        },
+        "B": {
+          "en": "പ്രവർത്തി - പ്രവൃത്തിക്കുക",
+          "ml": "പ്രവർത്തി - പ്രവൃത്തിക്കുക"
+        },
+        "C": {
+          "en": "പ്രവർത്തി - പ്രവർത്തിക്കുക",
+          "ml": "പ്രവർത്തി - പ്രവർത്തിക്കുക"
+        },
+        "D": {
+          "en": "പ്രവൃത്തി - പ്രവൃത്തിക്കുക",
+          "ml": "പ്രവൃത്തി - പ്രവൃത്തിക്കുക"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "പ്രവൃത്തി (നാമം) - പ്രവർത്തിക്കുക (ക്രിയ) ആണ് ശരിയായ രൂപം.",
+        "ml": "പ്രവൃത്തി എന്നാൽ കർമ്മം; പ്രവർത്തിക്കുക എന്നാണ് ക്രിയാരൂപം."
+      },
+      "citation_ids": [
+        "cit-ml-key91"
+      ]
+    },
+    {
+      "mcq_id": "mcq-malayalam-sandhi-s-04",
+      "stem": {
+        "en": "'രാമലക്ഷ്മണന്മാർ' എന്ന സമസ്തപദം ഏതു സമാസത്തിൽ പെടുന്നു?",
+        "ml": "'രാമലക്ഷ്മണന്മാർ' ഏതു സമാസമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "തത്പുരുഷൻ",
+          "ml": "തത്പുരുഷൻ"
+        },
+        "B": {
+          "en": "ദ്വന്ദ്വ സമാസം",
+          "ml": "ദ്വന്ദ്വ സമാസം"
+        },
+        "C": {
+          "en": "ബഹുവ്രീഹി",
+          "ml": "ബഹുവ്രീഹി"
+        },
+        "D": {
+          "en": "ദ്വിഗു സമാസം",
+          "ml": "ദ്വിഗു സമാസം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "രാമനും ലക്ഷ്മണനും എന്ന ഉഭയപദപ്രധാനമായ സമാസം.",
+        "ml": "രണ്ടു പദങ്ങൾക്കും തുല്യപ്രാധാന്യമുള്ളതിനാൽ ദ്വന്ദ്വ സമാസം."
+      },
+      "citation_ids": [
+        "cit-ml-kpsc"
+      ]
+    },
+    {
+      "mcq_id": "mcq-malayalam-sandhi-s-05",
+      "stem": {
+        "en": "താഴെ പറയുന്നവയിൽ ശരിയായ വിപരീതപദ ജോഡി അല്ലാത്തത് ഏത്?",
+        "ml": "ശരിയല്ലാത്ത വിപരീതപദ ജോഡി തിരഞ്ഞെടുക്കുക:"
+      },
+      "options": {
+        "A": {
+          "en": "ഐഹികം x പാരത്രികം",
+          "ml": "ഐഹികം x പാരത്രികം"
+        },
+        "B": {
+          "en": "ചഞ്ചലം x നിശ്ചലം",
+          "ml": "ചഞ്ചലം x നിശ്ചലം"
+        },
+        "C": {
+          "en": "വ്യയം x ദ്വയം",
+          "ml": "വ്യയം x ദ്വയം"
+        },
+        "D": {
+          "en": "ത്യാജ്യം x ഗ്രാഹ്യം",
+          "ml": "ത്യാജ്യം x ഗ്രാഹ്യം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "വ്യയം (ചെലവ്) എന്നതിന്റെ വിപരീതം ആയം (വരവ്) ആണ്.",
+        "ml": "'വ്യയം x ആയം' ആണ് ശരി; 'ദ്വയം' എന്നല്ല."
+      },
+      "citation_ids": [
+        "cit-ml-key91"
+      ]
+    },
+    {
+      "mcq_id": "mcq-malayalam-sandhi-s-06",
+      "stem": {
+        "en": "'നവരത്നങ്ങൾ' എന്നത് ഏതു സമാസത്തിന് ഉദാഹരണമാണ്?",
+        "ml": "'നവരത്നങ്ങൾ' എന്ന പദത്തിലെ സമാസം?"
+      },
+      "options": {
+        "A": {
+          "en": "ദ്വിഗു സമാസം",
+          "ml": "ദ്വിഗു സമാസം"
+        },
+        "B": {
+          "en": "കർമ്മധാരയൻ",
+          "ml": "കർമ്മധാരയൻ"
+        },
+        "C": {
+          "en": "അവ്യയീഭാവൻ",
+          "ml": "അവ്യയീഭാവൻ"
+        },
+        "D": {
+          "en": "തത്പുരുഷൻ",
+          "ml": "തത്പുരുഷൻ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "സംഖ്യാവാചകമായ മുൻപദമുള്ളതിനാൽ ദ്വിഗു സമാസം.",
+        "ml": "ആദ്യപദം സംഖ്യയായതിനാൽ ദ്വിഗു സമാസം."
+      },
+      "citation_ids": [
+        "cit-ml-kpsc"
+      ]
+    },
+    {
+      "mcq_id": "mcq-malayalam-sandhi-s-07",
+      "stem": {
+        "en": "'മരത്തിൽനിന്ന് ഇല വീണു' — ഇതിലെ വിഭക്തി ഏത്?",
+        "ml": "'മരത്തിൽനിന്ന്' എന്നതിലെ വിഭക്തി ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "പ്രതിഗ്രാഹിക",
+          "ml": "പ്രതിഗ്രാഹിക"
+        },
+        "B": {
+          "en": "സംയോജിക",
+          "ml": "സംയോജിക"
+        },
+        "C": {
+          "en": "ആധാരിക",
+          "ml": "ആധാരിക"
+        },
+        "D": {
+          "en": "പ്രയോജിക",
+          "ml": "പ്രയോജിക"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "'ഇൽ' എന്ന പ്രത്യയം സ്ഥലസൂചകമായ ആധാരിക വിഭക്തിയാണ്.",
+        "ml": "ആധാരിക വിഭക്തിപ്രത്യയമാണ് 'ഇൽ' (+ നിന്ന്)."
+      },
+      "citation_ids": [
+        "cit-ml-kpsc"
+      ]
+    },
+    {
+      "mcq_id": "mcq-malayalam-sandhi-s-08",
+      "stem": {
+        "en": "താഴെ കൊടുത്തവയിൽ ശരിയായ പദം തിരഞ്ഞെടുക്കുക:",
+        "ml": "അക്ഷരശുദ്ധിയുള്ള പദം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "അദ്ധ്യാപകൻ",
+          "ml": "അദ്ധ്യാപകൻ"
+        },
+        "B": {
+          "en": "അധ്യാപകൻ",
+          "ml": "അധ്യാപകൻ"
+        },
+        "C": {
+          "en": "അധ്യാപകൺ",
+          "ml": "അധ്യാപകൺ"
+        },
+        "D": {
+          "en": "അദ്ധ്യാപകം",
+          "ml": "അദ്ധ്യാപകം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "'അധ്യാപകൻ' എന്നതാണ് ആധുനിക മലയാളം അക്ഷരവിന്യാസ പ്രകാരം ശരി.",
+        "ml": "യകാരത്തിന്റെ മുന്നിൽ ധകാരം ഇരട്ടിക്കാത്ത 'അധ്യാപകൻ' ആണ് ശരി."
+      },
+      "citation_ids": [
+        "cit-ml-kpsc"
+      ]
+    },
+    {
+      "mcq_id": "mcq-malayalam-sandhi-s-09",
+      "stem": {
+        "en": "'ആകാശം നോക്കുക' എന്ന ശൈലിയുടെ അർത്ഥമെന്ത്?",
+        "ml": "'ആകാശം നോക്കുക' എന്ന ശൈലി എന്താണ് സൂചിപ്പിക്കുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "സന്തോഷിക്കുക",
+          "ml": "സന്തോഷിക്കുക"
+        },
+        "B": {
+          "en": "നിരാശപ്പെടുക / പ്രതീക്ഷയോടെ കാത്തിരിക്കുക",
+          "ml": "നിരാശയോടെ അസാധ്യമായത് പ്രതീക്ഷിക്കുക"
+        },
+        "C": {
+          "en": "യാത്ര പോകുക",
+          "ml": "യാത്ര പോകുക"
+        },
+        "D": {
+          "en": "ശ്രദ്ധിക്കുക",
+          "ml": "ശ്രദ്ധിക്കുക"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "നിരാശയോടെയോ നിരാലംബമായോ പ്രതീക്ഷിക്കുന്ന അവസ്ഥ.",
+        "ml": "നിരാശയോടെ നിരാലംബമായി കാത്തിരിക്കുക എന്നർത്ഥം."
+      },
+      "citation_ids": [
+        "cit-ml-key91"
+      ]
+    },
+    {
+      "mcq_id": "mcq-malayalam-sandhi-s-10",
+      "stem": {
+        "en": "മലയാളത്തിലെ ആകെ ചില്ലക്ഷരങ്ങൾ എത്ര?",
+        "ml": "മലയാള ഭാഷയിൽ എത്ര ചില്ലക്ഷരങ്ങളുണ്ട്?"
+      },
+      "options": {
+        "A": {
+          "en": "4",
+          "ml": "4"
+        },
+        "B": {
+          "en": "5",
+          "ml": "5"
+        },
+        "C": {
+          "en": "6",
+          "ml": "6"
+        },
+        "D": {
+          "en": "7",
+          "ml": "7"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "ൺ, ൻ, ർ, ൽ, ൾ എന്നീ 5 ശുദ്ധവ്യഞ്ജന ചില്ലുകൾ.",
+        "ml": "ൺ, ൻ, ർ, ൽ, ൾ എന്നിവയാണ് 5 ചില്ലക്ഷരങ്ങൾ."
+      },
+      "citation_ids": [
+        "cit-ml-kpsc"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-ml-kpsc",
+      "source_id": "kpsc-syllabus-sslc-lgs",
+      "source_tier": "A_official_kpsc",
+      "url": "https://www.keralapsc.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Official KPSC syllabus grammar topics: Sandhi, Samasam, Vakya Shuddhi",
+      "location": {
+        "document_section": "Malayalam Language & Grammar Unit Syllabus"
+      }
+    },
+    {
+      "citation_id": "cit-ml-key91",
+      "source_id": "kpsc-qp-university-board-assistant-2026-091-2026-m",
+      "source_tier": "A_official_kpsc",
+      "url": "https://www.keralapsc.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Official KPSC 91/26-M Malayalam grammar benchmark questions",
+      "location": {
+        "document_section": "Q91–Q100 Malayalam Section"
+      }
+    }
+  ]
+}

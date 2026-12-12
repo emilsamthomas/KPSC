@@ -1,0 +1,207 @@
+{
+  "exam_id": "sslc-lgs",
+  "title": {
+    "en": "Last Grade Servants (LGS)",
+    "ml": "ലാസ്റ്റ് ഗ്രേഡ് സെർവന്റ്സ് (LGS)"
+  },
+  "syllabus_source": "official_pdf",
+  "expected_pdf_filename": "sslc-lgs-syllabus.pdf",
+  "category_numbers": ["85/2024", "86/2025", "262/2024"],
+  "level": "secretariat_ldc_lgs",
+  "volume_tier": "tier1_high",
+  "stages": ["single_omr"],
+  "pattern": {
+    "status": "confirmed",
+    "total_questions": 100,
+    "total_marks": 100,
+    "duration_minutes": 75,
+    "medium_options": ["ml", "ta", "kn"],
+    "sections": [
+      {
+        "section_id": "lgs-gk",
+        "title": { "en": "General Knowledge", "ml": "പൊതുവിജ്ഞാനം" },
+        "question_count": 40,
+        "marks": 40,
+        "module_ids": [
+          "indian-history",
+          "constitution-and-acts",
+          "indian-geography",
+          "kerala-history-geography",
+          "kerala-renaissance"
+        ]
+      },
+      {
+        "section_id": "lgs-ca",
+        "title": { "en": "Current Affairs", "ml": "ആനുകാലിക വിഷയങ്ങൾ" },
+        "question_count": 20,
+        "marks": 20,
+        "module_ids": ["current-affairs"]
+      },
+      {
+        "section_id": "lgs-science",
+        "title": { "en": "Science & Public Health", "ml": "സയൻസും പൊതുജനാരോഗ്യവും" },
+        "question_count": 20,
+        "marks": 20,
+        "module_ids": ["general-science", "environment-disaster"]
+      },
+      {
+        "section_id": "lgs-arithmetic-reasoning",
+        "title": {
+          "en": "Simple Arithmetic, Mental Ability & Observation",
+          "ml": "ലഘുഗണിതവും മാനസിക ശേഷിയും നിരീക്ഷണപാടവ പരിശോധനയും"
+        },
+        "question_count": 20,
+        "marks": 20,
+        "module_ids": ["quantitative-aptitude", "mental-ability-reasoning"]
+      }
+    ]
+  },
+  "scoring": {
+    "status": "unconfirmed",
+    "notes": "Category numbers & marks breakdown from official LGS syllabus PDF (Ayah/Caulker/Duffedars); cancelled-question policy awaiting explicit notification confirmation."
+  },
+  "syllabus_source_ids": ["kpsc-syllabus-sslc-lgs"],
+  "syllabus_units": [
+    {
+      "unit_id": "lgs-gk-unit",
+      "title": { "en": "I. General Knowledge", "ml": "I. പൊതുവിജ്ഞാനം" },
+      "marks_weight": 40,
+      "lines": [
+        {
+          "syllabus_line_id": "lgs-freedom-five-year",
+          "text": {
+            "en": "Indian freedom struggle, post-independence challenges, wars, Five Year Plans, citizenship rights & Constitution basics",
+            "ml": "ഇന്ത്യൻ സ്വാതന്ത്ര്യസമരം, സ്വാതന്ത്ര്യാനന്തര വെല്ലുവിളികൾ, പഞ്ചവത്സര പദ്ധതികൾ, പൗരന്റെ അവകാശങ്ങളും കടമകളും, ഇന്ത്യൻ ഭരണഘടന"
+          },
+          "topic_ids": [
+            "indian-history-freedom-movement",
+            "economy-planning-niti-banking",
+            "constitution-fundamental-rights-dpsp-duties"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-social1-part2-en",
+              "chapter_no": 6,
+              "chapter_title": "Mass Movement for Freedom",
+              "page_from": 7,
+              "page_to": 26
+            },
+            {
+              "textbook_id": "scert-kl-std10-social1-part2-en",
+              "chapter_no": 8,
+              "chapter_title": "Democracy An Indian Experience",
+              "page_from": 51,
+              "page_to": 76
+            }
+          ]
+        },
+        {
+          "syllabus_line_id": "lgs-india-kerala-lsg",
+          "text": {
+            "en": "Geography of India and Kerala (rivers, backwaters, dams, parks), Local Self-Government institutions, Kerala Renaissance leaders",
+            "ml": "ഇന്ത്യ-കേരള ഭൂമിശാസ്ത്രം, നദികളും കായലുകളും, തദ്ദേശസ്വയംഭരണ സ്ഥാപനങ്ങൾ, കേരള നവോത്ഥാന നായകന്മാർ"
+          },
+          "topic_ids": [
+            "indian-geography-physiography",
+            "kerala-geography-physiography-rivers",
+            "lsg-kerala-panchayati-raj-act",
+            "kerala-renaissance-reformers"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std9-social1-part2-ml",
+              "chapter_no": 1,
+              "chapter_title": "സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2",
+              "page_from": 7,
+              "page_to": 50
+            },
+            {
+              "textbook_id": "scert-kl-std10-social1-part1-ml",
+              "chapter_no": 1,
+              "chapter_title": "സാമൂഹ്യശാസ്ത്രം I",
+              "page_from": 7,
+              "page_to": 46
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "lgs-ca-unit",
+      "title": { "en": "II. Current Affairs", "ml": "II. ആനുകാലിക വിഷയങ്ങൾ" },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "lgs-current-events",
+          "text": {
+            "en": "Important Kerala, national and international current affairs",
+            "ml": "കേരളം, ഇന്ത്യ, ലോകം ആനുകാലിക സംഭവങ്ങൾ"
+          },
+          "topic_ids": ["current-affairs-kerala-monthly", "current-affairs-india-world-monthly"]
+        }
+      ]
+    },
+    {
+      "unit_id": "lgs-science-health-unit",
+      "title": { "en": "III & IV. Science & Public Health", "ml": "III & IV. സയൻസും പൊതുജനാരോഗ്യവും" },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "lgs-bio-public-health",
+          "text": {
+            "en": "Human body, vitamins & deficiency, communicable & lifestyle diseases, Kerala public health welfare, physics & chemistry basics",
+            "ml": "മനുഷ്യ ശരീരം, ജീവകങ്ങൾ, സാംക്രമിക രോഗങ്ങളും ജീവിതശൈലി രോഗങ്ങളും, കേരളത്തിലെ ആരോഗ്യക്ഷേമ പ്രവർത്തനങ്ങൾ, ആറ്റം, ഊർജ്ജം"
+          },
+          "topic_ids": [
+            "general-science-biology",
+            "general-science-physics",
+            "kerala-schemes-welfare-missions"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-biology-part1-ml",
+              "chapter_no": 3,
+              "chapter_title": "സംവേദനങ്ങൾക്കുപിന്നിൽ",
+              "page_from": 71,
+              "page_to": 100
+            },
+            {
+              "textbook_id": "scert-kl-std10-chemistry-part1-ml",
+              "chapter_no": 1,
+              "chapter_title": "രസതന്ത്രം ഭാഗം 1",
+              "page_from": 1,
+              "page_to": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "lgs-maths-reasoning-unit",
+      "title": {
+        "en": "V. Simple Arithmetic, Mental Ability & Observation",
+        "ml": "V. ലഘുഗണിതം, മാനസിക ശേഷി, നിരീക്ഷണപാടവം"
+      },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "lgs-arithmetic-obs",
+          "text": {
+            "en": "Basic arithmetic operations, percentages, ratio, interest, reasoning & observation skills",
+            "ml": "അടിസ്ഥാന ഗണിതക്രിയകൾ, ശതമാനം, അനുപാതം, പലിശ, മാനസിക ശേഷി"
+          },
+          "topic_ids": ["quant-percentage-profit-interest", "reasoning-series-analogy-odd-one"],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-maths-part2-ml",
+              "chapter_no": 1,
+              "chapter_title": "തൊടുവരകൾ",
+              "page_from": 7,
+              "page_to": 45
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

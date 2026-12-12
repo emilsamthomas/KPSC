@@ -1,0 +1,21 @@
+{
+  "module_id": "departmental-ksr-ktc",
+  "layer": "layer3_technical_optional",
+  "category": "technical_optional",
+  "title": {
+    "en": "Departmental Tests (KSR, KTC, KFC & Account Test)",
+    "ml": "വകുപ്പുതല പരീക്ഷകൾ (KSR, KTC, KFC, അക്കൗണ്ട് ടെസ്റ്റ്)"
+  },
+  "topics": [
+    {
+      "topic_id": "dept-kerala-service-rules",
+      "title": { "en": "Kerala Service Rules (KSR)", "ml": "കേരള സർവീസ് റൂൾസ് (KSR)" },
+      "order": 1
+    },
+    {
+      "topic_id": "dept-kerala-treasury-financial-code",
+      "title": { "en": "Kerala Treasury Code and Financial Code", "ml": "കേരള ട്രഷറി കോഡും ഫിനാൻഷ്യൽ കോഡും" },
+      "order": 2
+    }
+  ]
+}

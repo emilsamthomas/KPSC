@@ -1,0 +1,27 @@
+{
+  "module_id": "kerala-history-geography",
+  "layer": "layer1_special_topic",
+  "category": "kerala_history_geography",
+  "title": {
+    "en": "Kerala History and Geography",
+    "ml": "കേരള ചരിത്രവും ഭൂമിശാസ്ത്രവും"
+  },
+  "special_reference_source_ids": ["scert-kerala-portal"],
+  "topics": [
+    {
+      "topic_id": "kerala-history-early-medieval",
+      "title": { "en": "Sangam Age, Perumals and Early Kingdoms", "ml": "സംഘകാലം, പെരുമാൾ ഭരണം, നാട്ടുരാജ്യങ്ങൾ" },
+      "order": 1
+    },
+    {
+      "topic_id": "kerala-history-european-formation",
+      "title": { "en": "European Advent, Resistance and Kerala Formation", "ml": "യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരളം" },
+      "order": 2
+    },
+    {
+      "topic_id": "kerala-geography-physiography-rivers",
+      "title": { "en": "Physiography, Rivers, Backwaters and Districts", "ml": "കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ" },
+      "order": 3
+    }
+  ]
+}

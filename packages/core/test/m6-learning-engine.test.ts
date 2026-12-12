@@ -1,0 +1,339 @@
+import assert from "node:assert/strict";
+import { cp, mkdtemp, readFile, rm, stat } from "node:fs/promises";
+import os from "node:os";
+import path from "node:path";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+import { handleApiRequest } from "../../../apps/api/src/app.ts";
+import {
+  assembleExamMock,
+  createEmptyProgressSnapshot,
+  createInitialSm2State,
+  detectWeakTopics,
+  generateFlashcardsFromLessons,
+  generateStudyPlan,
+  getDueFlashcards,
+  reconcileProgressSnapshots,
+  scheduleSm2Review,
+  scoreMockAttempt,
+  type MockQuestionItem,
+} from "../src/index.ts";
+import type { ExamConfig, LessonDocument } from "../src/types.ts";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const repoRoot = path.resolve(__dirname, "../../..");
+
+test("SM-2 scheduler computes intervals, respects EF >= 1.3 floor, resets lapses, and generates 125 flashcards", async () => {
+  const s0 = createInitialSm2State("card-1", "2026-12-06T00:00:00.000Z");
+  const s1 = scheduleSm2Review(s0, 4, "2026-12-06T00:00:00.000Z");
+  assert.equal(s1.repetitions, 1);
+  assert.equal(s1.interval_days, 1);
+  assert.equal(s1.due_at.slice(0, 10), "2026-12-07");
+
+  const s2 = scheduleSm2Review(s1, 4, "2026-12-07T00:00:00.000Z");
+  assert.equal(s2.repetitions, 2);
+  assert.equal(s2.interval_days, 6);
+
+  const s3 = scheduleSm2Review(s2, 5, "2026-12-13T00:00:00.000Z");
+  assert.equal(s3.repetitions, 3);
+  assert.ok(s3.interval_days >= 14);
+  assert.ok(s3.ease_factor >= 1.3);
+
+  // Repeated blackout quality=0 clamps ease >= 1.3 and resets interval=1
+  let lapsed = s3;
+  for (let i = 0; i < 6; i++) {
+    lapsed = scheduleSm2Review(lapsed, 0, "2026-12-20T00:00:00.000Z");
+  }
+  assert.equal(lapsed.repetitions, 0);
+  assert.equal(lapsed.interval_days, 1);
+  assert.equal(lapsed.ease_factor, 1.3);
+
+  const lessonsDir = path.join(repoRoot, "content", "lessons");
+  const { readdir } = await import("node:fs/promises");
+  const files = (await readdir(lessonsDir)).filter((f) => f.endsWith(".json"));
+  const lessons: LessonDocument[] = await Promise.all(
+    files.map((f) => readFile(path.join(lessonsDir, f), "utf8").then((s) => JSON.parse(s) as LessonDocument)),
+  );
+  const cards = generateFlashcardsFromLessons(lessons);
+  assert.equal(cards.length, 125);
+
+  const dueBefore = getDueFlashcards(cards.slice(0, 2), { [cards[0]!.card_id]: s1 }, "2026-12-06T12:00:00.000Z");
+  assert.equal(dueBefore.length, 1);
+  assert.equal(dueBefore[0]!.card_id, cards[1]!.card_id);
+});
+
+test("scoreMockAttempt enforces confirmed per-exam policies and keeps unconfirmed scoring null", () => {
+  const baseQuestions: MockQuestionItem[] = [
+    {
+      question_id: "q1",
+      topic_ids: ["t1"],
+      stem: { en: "Q1" },
+      options: { A: { en: "A" }, B: { en: "B" }, C: { en: "C" }, D: { en: "D" } },
+      correct_option: "A",
+    },
+    {
+      question_id: "q2",
+      topic_ids: ["t1"],
+      stem: { en: "Q2" },
+      options: { A: { en: "A" }, B: { en: "B" }, C: { en: "C" }, D: { en: "D" } },
+      correct_option: "B",
+    },
+    {
+      question_id: "q3",
+      topic_ids: ["t2"],
+      stem: { en: "Q3" },
+      options: { A: { en: "A" }, B: { en: "B" }, C: { en: "C" }, D: { en: "D" } },
+      correct_option: "C",
+    },
+    {
+      question_id: "q4",
+      topic_ids: ["t2"],
+      stem: { en: "Q4" },
+      options: { A: { en: "A" }, B: { en: "B" }, C: { en: "C" }, D: { en: "D" } },
+      correct_option: "CANCELLED",
+      key_status: "cancelled",
+    },
+  ];
+  const responses = [
+    { question_id: "q1", selected_option: "A" as const }, // correct
+    { question_id: "q2", selected_option: "A" as const }, // wrong
+    { question_id: "q3", selected_option: null }, // unanswered
+    { question_id: "q4", selected_option: "D" as const }, // cancelled
+  ];
+
+  const makeExam = (scoring: ExamConfig["scoring"]): ExamConfig => ({
+    exam_id: "test-exam",
+    title: { en: "Test Exam", ml: "ടെസ്റ്റ്" },
+    syllabus_source: "official_pdf",
+    category_numbers: ["001/2026"],
+    level: "sslc",
+    volume_tier: "tier1_high",
+    stages: ["prelims"],
+    pattern: { status: "unconfirmed" },
+    scoring,
+    syllabus_source_ids: [],
+    syllabus_units: [],
+  });
+
+  // 1) Unconfirmed scoring returns raw counts + net_score: null
+  const resUnconfirmed = scoreMockAttempt(makeExam({ status: "unconfirmed" }), baseQuestions, responses);
+  assert.equal(resUnconfirmed.scoring_status, "unconfirmed");
+  assert.equal(resUnconfirmed.correct_count, 1);
+  assert.equal(resUnconfirmed.wrong_count, 1);
+  assert.equal(resUnconfirmed.unanswered_count, 1);
+  assert.equal(resUnconfirmed.cancelled_count, 1);
+  assert.equal(resUnconfirmed.net_score, null);
+  assert.ok(resUnconfirmed.warning?.includes("unconfirmed"));
+
+  // 2) Confirmed: exclude_reduce_max_marks with -1/3 negative marking
+  const resReduce = scoreMockAttempt(
+    makeExam({
+      status: "confirmed",
+      marks_per_question: 1,
+      negative_marking: { enabled: true, penalty_per_wrong: 1 / 3, penalty_fraction_label: "1/3" },
+      cancelled_question_policy: "exclude_reduce_max_marks",
+      rounding_precision: 2,
+    }),
+    baseQuestions,
+    responses,
+  );
+  assert.equal(resReduce.net_score, 0.67);
+  assert.equal(resReduce.max_marks, 3);
+
+  // 3) Confirmed: exclude_and_rescale with -0.25 negative marking -> (1 - 0.25) * (4/3) = 1.0
+  const resRescale = scoreMockAttempt(
+    makeExam({
+      status: "confirmed",
+      marks_per_question: 1,
+      negative_marking: { enabled: true, penalty_per_wrong: 0.25, penalty_fraction_label: "1/4" },
+      cancelled_question_policy: "exclude_and_rescale",
+      rounding_precision: 2,
+    }),
+    baseQuestions,
+    responses,
+  );
+  assert.equal(resRescale.net_score, 1);
+  assert.equal(resRescale.max_marks, 4);
+
+  // 4) Confirmed: award_full_marks without negative marking -> 1 + 1 = 2 / 4
+  const resAward = scoreMockAttempt(
+    makeExam({
+      status: "confirmed",
+      marks_per_question: 1,
+      negative_marking: { enabled: false, penalty_per_wrong: 0, penalty_fraction_label: "0" },
+      cancelled_question_policy: "award_full_marks",
+      rounding_precision: 2,
+    }),
+    baseQuestions,
+    responses,
+  );
+  assert.equal(resAward.net_score, 2);
+  assert.equal(resAward.max_marks, 4);
+});
+
+test("detectWeakTopics, assembleExamMock, generateStudyPlan, and reconcileProgressSnapshots compose cleanly", async () => {
+  const lgsExam = JSON.parse(
+    await readFile(path.join(repoRoot, "content", "exams", "sslc-lgs.json"), "utf8"),
+  ) as ExamConfig;
+  const lessonsDir = path.join(repoRoot, "content", "lessons");
+  const { readdir } = await import("node:fs/promises");
+  const files = (await readdir(lessonsDir)).filter((f) => f.endsWith(".json"));
+  const lessons: LessonDocument[] = await Promise.all(
+    files.map((f) => readFile(path.join(lessonsDir, f), "utf8").then((s) => JSON.parse(s) as LessonDocument)),
+  );
+
+  const weak = detectWeakTopics(
+    [
+      { topic_id: "kerala-renaissance-reformers", attempted: 10, correct: 3 },
+      { topic_id: "constitution-preamble-salient-features", attempted: 10, correct: 9 },
+    ],
+    lessons,
+  );
+  assert.equal(weak[0]!.topic_id, "kerala-renaissance-reformers");
+  assert.equal(weak[0]!.status, "weak");
+  assert.ok(weak[0]!.recommended_lesson_ids.includes("lesson-kerala-renaissance-major-reformers"));
+  assert.equal(weak[1]!.status, "strong");
+
+  const pool: MockQuestionItem[] = lessons.flatMap((l) =>
+    l.practice_mcqs.map((m) => ({
+      question_id: `${l.lesson_id}:${m.mcq_id}`,
+      module_id: l.module_id,
+      topic_ids: [l.topic_id],
+      stem: m.stem,
+      options: m.options,
+      correct_option: m.correct_option,
+    })),
+  );
+  const assembled = assembleExamMock(lgsExam, pool);
+  assert.equal(assembled.assembled_count, 100);
+
+  const plan = generateStudyPlan({
+    targetExams: [lgsExam],
+    lessons,
+    completedLessonIds: ["lesson-kerala-renaissance-foundations"],
+    weakTopics: weak,
+    dueFlashcardsCount: 15,
+    hoursPerDay: 2,
+    startDateIso: "2026-12-07",
+    examDateIso: "2027-01-15",
+  });
+  assert.equal(plan.total_days, 7);
+  assert.equal(plan.days[0]!.total_minutes, 120);
+  assert.ok(plan.days[0]!.blocks.some((b) => b.block_type === "sm2_review"));
+  assert.ok(plan.days[0]!.blocks.some((b) => b.block_type === "weak_topic_remediation"));
+  assert.ok(plan.days[2]!.blocks.some((b) => b.block_type === "mock_revision"));
+
+  const localSnap = createEmptyProgressSnapshot("usr-1", "2026-12-06T12:00:00.000Z");
+  localSnap.completed_lesson_ids = ["lesson-a"];
+  localSnap.sm2_states["card-1"] = createInitialSm2State("card-1", "2026-12-06T12:00:00.000Z");
+
+  const remoteSnap = createEmptyProgressSnapshot("usr-1", "2026-12-06T10:00:00.000Z");
+  remoteSnap.completed_lesson_ids = ["lesson-b"];
+  remoteSnap.mock_attempts.push({
+    attempt_id: "att-1",
+    exam_id: "sslc-lgs",
+    submitted_at: "2026-12-06T10:00:00.000Z",
+    scoring_status: "unconfirmed",
+    correct_count: 5,
+    wrong_count: 2,
+    net_score: null,
+  });
+
+  const merged = reconcileProgressSnapshots(localSnap, remoteSnap);
+  assert.deepEqual(merged.completed_lesson_ids, ["lesson-a", "lesson-b"]);
+  assert.ok(merged.sm2_states["card-1"]);
+  assert.equal(merged.mock_attempts.length, 1);
+});
+
+test("API gates mocks, planner, and progress sync to members while public gets 403 and static learning pages build", async () => {
+  for (const [method, pathname] of [
+    ["GET", "/api/mocks/list"],
+    ["POST", "/api/mocks/score"],
+    ["POST", "/api/planner/generate"],
+    ["POST", "/api/sync/progress"],
+  ] as const) {
+    const pub = await handleApiRequest(
+      { method, pathname, searchParams: new URLSearchParams(), role: "public", body: {} },
+      repoRoot,
+    );
+    assert.equal(pub.status, 403, `Expected 403 for public ${method} ${pathname}`);
+  }
+
+  const mocksList = await handleApiRequest(
+    { method: "GET", pathname: "/api/mocks/list", searchParams: new URLSearchParams(), role: "member" },
+    repoRoot,
+  );
+  assert.equal(mocksList.status, 200);
+  assert.ok((mocksList.body.available_pool_size as number) >= 250);
+
+  const mockScore = await handleApiRequest(
+    {
+      method: "POST",
+      pathname: "/api/mocks/score",
+      searchParams: new URLSearchParams(),
+      role: "member",
+      body: { exam_id: "sslc-lgs", max_questions: 10, responses: [] },
+    },
+    repoRoot,
+  );
+  assert.equal(mockScore.status, 200);
+
+  const plannerRes = await handleApiRequest(
+    {
+      method: "POST",
+      pathname: "/api/planner/generate",
+      searchParams: new URLSearchParams(),
+      role: "member",
+      body: { target_exam_ids: ["sslc-lgs"], hours_per_day: 2 },
+    },
+    repoRoot,
+  );
+  assert.equal(plannerRes.status, 200);
+  assert.equal((plannerRes.body as { total_days?: number }).total_days, 7);
+
+  // Sync round-trip in isolated repo copy
+  const tmpDir = await mkdtemp(path.join(os.tmpdir(), "kpsc-m6-sync-"));
+  try {
+    await cp(path.join(repoRoot, "config"), path.join(tmpDir, "config"), { recursive: true });
+    const snap = createEmptyProgressSnapshot("member-42", "2026-12-06T15:00:00.000Z");
+    snap.completed_lesson_ids = ["lesson-world-history-humanism-revolutions"];
+    const syncPost = await handleApiRequest(
+      {
+        method: "POST",
+        pathname: "/api/sync/progress",
+        searchParams: new URLSearchParams(),
+        role: "member",
+        body: { user_id: "member-42", snapshot: snap },
+      },
+      tmpDir,
+    );
+    assert.equal(syncPost.status, 200);
+    const syncGet = await handleApiRequest(
+      {
+        method: "GET",
+        pathname: "/api/sync/progress",
+        searchParams: new URLSearchParams({ user_id: "member-42" }),
+        role: "member",
+      },
+      tmpDir,
+    );
+    assert.equal(syncGet.status, 200);
+    assert.deepEqual((syncGet.body as { completed_lesson_ids?: string[] }).completed_lesson_ids, [
+      "lesson-world-history-humanism-revolutions",
+    ]);
+  } finally {
+    await rm(tmpDir, { recursive: true, force: true });
+  }
+
+  // Static Astro routes + shards
+  for (const rel of [
+    "practice/index.html",
+    "flashcards/index.html",
+    "mocks/index.html",
+    "planner/index.html",
+    "data/flashcards.json",
+    "data/practice-bank.json",
+  ]) {
+    await stat(path.join(repoRoot, "apps", "web", "dist", rel));
+  }
+});

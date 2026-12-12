@@ -1,0 +1,481 @@
+import { readdir, readFile } from "node:fs/promises";
+import path from "node:path";
+import { Ajv2020 } from "ajv/dist/2020.js";
+import type { ValidateFunction } from "ajv";
+import addFormatsModule from "ajv-formats";
+import { authorizeRoute, canTransitionWorkflow, getEffectivePermissions } from "./access.ts";
+import { evaluateCitationAudit } from "./citations.ts";
+import { verifyI18nParity } from "./i18n.ts";
+import type {
+  AccessRulesConfig,
+  ExamConfig,
+  LessonDocument,
+  ModuleDocument,
+  QuestionPaper,
+  ReviewItem,
+  RoleName,
+  SourceDocument,
+  SourceHierarchyConfig,
+  TextbookDocument,
+} from "./types.ts";
+
+const applyFormats =
+  (addFormatsModule as unknown as { default?: (ajv: Ajv2020) => unknown }).default ??
+  (addFormatsModule as unknown as (ajv: Ajv2020) => unknown);
+
+export interface ValidationReport {
+  ok: boolean;
+  checkedFiles: number;
+  errors: string[];
+  warnings: string[];
+  quarantinedItems: ReviewItem[];
+  stats: {
+    sources: number;
+    textbooks: number;
+    modules: number;
+    lessons: number;
+    exams: number;
+    papers: number;
+    reviewItems: number;
+  };
+}
+
+async function readJson<T>(filePath: string): Promise<T> {
+  const raw = await readFile(filePath, "utf8");
+  return JSON.parse(raw) as T;
+}
+
+async function collectJsonFiles(dirPath: string): Promise<string[]> {
+  try {
+    const entries = await readdir(dirPath, { withFileTypes: true });
+    const files: string[] = [];
+    for (const entry of entries) {
+      const fullPath = path.join(dirPath, entry.name);
+      if (entry.isDirectory()) {
+        files.push(...(await collectJsonFiles(fullPath)));
+      } else if (entry.isFile() && entry.name.endsWith(".json")) {
+        files.push(fullPath);
+      }
+    }
+    return files.sort();
+  } catch (err) {
+    if ((err as NodeJS.ErrnoException).code === "ENOENT") {
+      return [];
+    }
+    throw err;
+  }
+}
+
+function formatAjvErrors(validateFn: ValidateFunction, label: string): string[] {
+  return (validateFn.errors ?? []).map(
+    (err) => `${label}: ${err.instancePath || "/"} ${err.message ?? "schema error"}`,
+  );
+}
+
+/**
+ * Loads all JSON schemas in `schemas/` and constructs an Ajv Draft 2020-12 validator instance.
+ */
+export async function createSchemaRegistry(repoRoot: string): Promise<{
+  validateById: (schemaId: string, data: unknown, label: string) => string[];
+}> {
+  const ajv = new Ajv2020({ allErrors: true, strict: true });
+  applyFormats(ajv);
+
+  const schemaDir = path.join(repoRoot, "schemas");
+  const schemaFiles = await collectJsonFiles(schemaDir);
+  for (const file of schemaFiles) {
+    const schemaObj = await readJson<Record<string, unknown>>(file);
+    ajv.addSchema(schemaObj);
+  }
+
+  return {
+    validateById(schemaId: string, data: unknown, label: string): string[] {
+      const validateFn = ajv.getSchema(schemaId);
+      if (!validateFn) {
+        return [`Missing schema "${schemaId}" while validating ${label}`];
+      }
+      const valid = validateFn(data);
+      return valid ? [] : formatAjvErrors(validateFn, label);
+    },
+  };
+}
+
+const SCHEMA_IDS = {
+  accessRules: "https://kpsc-self-study.local/schemas/access-rules.schema.json",
+  source: "https://kpsc-self-study.local/schemas/source.schema.json",
+  textbook: "https://kpsc-self-study.local/schemas/textbook.schema.json",
+  module: "https://kpsc-self-study.local/schemas/module.schema.json",
+  lesson: "https://kpsc-self-study.local/schemas/lesson.schema.json",
+  examConfig: "https://kpsc-self-study.local/schemas/exam-config.schema.json",
+  questionPaper: "https://kpsc-self-study.local/schemas/question-paper.schema.json",
+  reviewItem: "https://kpsc-self-study.local/schemas/review-item.schema.json",
+};
+
+/**
+ * Validates repository configuration, schemas, i18n parity, citations,
+ * exam topic references, and answer-key consistency across `content/`.
+ */
+export async function validateRepository(
+  repoRoot: string,
+  options: { referenceDateIso?: string; contentDir?: string } = {},
+): Promise<ValidationReport> {
+  const referenceDateIso = options.referenceDateIso ?? new Date().toISOString().slice(0, 10);
+  const contentRoot = options.contentDir
+    ? path.resolve(repoRoot, options.contentDir)
+    : path.join(repoRoot, "content");
+
+  const registry = await createSchemaRegistry(repoRoot);
+  const errors: string[] = [];
+  const warnings: string[] = [];
+  const quarantinedItems: ReviewItem[] = [];
+  let checkedFiles = 0;
+
+  // 0. Ensure every registered domain schema compiles cleanly in strict Draft 2020-12 mode
+  for (const schemaId of Object.values(SCHEMA_IDS)) {
+    const compileErrors = registry.validateById(schemaId, {}, `schema-compile-check:${schemaId}`);
+    if (compileErrors.some((msg) => msg.startsWith("Missing schema"))) {
+      errors.push(...compileErrors);
+    }
+  }
+
+  // 1. Validate single-config access rules and role graph
+  const accessRulesPath = path.join(repoRoot, "config", "access-rules.json");
+  const accessRules = await readJson<AccessRulesConfig>(accessRulesPath);
+  checkedFiles++;
+  errors.push(...registry.validateById(SCHEMA_IDS.accessRules, accessRules, "config/access-rules.json"));
+  for (const role of Object.keys(accessRules.roles) as RoleName[]) {
+    try {
+      getEffectivePermissions(accessRules, role);
+    } catch (err) {
+      errors.push(`config/access-rules.json: ${(err as Error).message}`);
+    }
+  }
+  // Sanity check that fail-closed API default works as configured
+  const publicApiCheck = authorizeRoute(accessRules, "public", "api", "/api/mocks/test");
+  if (publicApiCheck.allowed) {
+    errors.push("config/access-rules.json: public role unexpectedly allowed on /api/mocks/test");
+  }
+  const pubTransitionCheck = canTransitionWorkflow(
+    accessRules,
+    "contributor",
+    "reviewer_approval",
+    "published",
+    { hasAllCitations: true, hasReviewerSignoff: true },
+  );
+  if (pubTransitionCheck.allowed) {
+    errors.push("config/access-rules.json: contributor must not be allowed to publish directly");
+  }
+
+  // 2. Validate i18n parity (en <-> ml)
+  const enI18n = await readJson<Record<string, unknown>>(path.join(repoRoot, "config", "i18n", "en.json"));
+  const mlI18n = await readJson<Record<string, unknown>>(path.join(repoRoot, "config", "i18n", "ml.json"));
+  checkedFiles += 2;
+  const i18nParity = verifyI18nParity(enI18n, mlI18n);
+  if (!i18nParity.ok) {
+    if (i18nParity.missingInMl.length > 0) {
+      errors.push(`i18n missing in ml.json: ${i18nParity.missingInMl.join(", ")}`);
+    }
+    if (i18nParity.missingInEn.length > 0) {
+      errors.push(`i18n missing in en.json: ${i18nParity.missingInEn.join(", ")}`);
+    }
+    if (i18nParity.nonNfcMlKeys.length > 0) {
+      errors.push(`i18n ml.json keys not in Unicode NFC: ${i18nParity.nonNfcMlKeys.join(", ")}`);
+    }
+    if (i18nParity.emptyKeys.length > 0) {
+      errors.push(`i18n empty values: ${i18nParity.emptyKeys.join(", ")}`);
+    }
+  }
+
+  const hierarchy = await readJson<SourceHierarchyConfig>(
+    path.join(repoRoot, "config", "source-hierarchy.json"),
+  );
+  checkedFiles++;
+
+  // 3. Sources registry
+  const sourceRegistry = new Map<string, SourceDocument>();
+  const sourceFiles = await collectJsonFiles(path.join(contentRoot, "sources"));
+  for (const file of sourceFiles) {
+    const rel = path.relative(repoRoot, file);
+    const doc = await readJson<SourceDocument>(file);
+    checkedFiles++;
+    errors.push(...registry.validateById(SCHEMA_IDS.source, doc, rel));
+    if (sourceRegistry.has(doc.source_id)) {
+      errors.push(`${rel}: duplicate source_id "${doc.source_id}"`);
+    }
+    sourceRegistry.set(doc.source_id, doc);
+  }
+
+  // 4. Textbooks
+  const textbookMap = new Map<string, TextbookDocument>();
+  const textbookFiles = await collectJsonFiles(path.join(contentRoot, "textbooks"));
+  for (const file of textbookFiles) {
+    const rel = path.relative(repoRoot, file);
+    const book = await readJson<TextbookDocument>(file);
+    checkedFiles++;
+    errors.push(...registry.validateById(SCHEMA_IDS.textbook, book, rel));
+    if (book.source_id && !sourceRegistry.has(book.source_id)) {
+      errors.push(`${rel}: textbook references unknown source_id "${book.source_id}"`);
+    }
+    textbookMap.set(book.textbook_id, book);
+  }
+
+  // 5. Modules (Layer 1 & Layer 3)
+  const moduleFiles = await collectJsonFiles(path.join(contentRoot, "modules"));
+  const topicRegistry = new Set<string>();
+  const moduleRegistry = new Map<string, ModuleDocument>();
+  for (const file of moduleFiles) {
+    const rel = path.relative(repoRoot, file);
+    const mod = await readJson<ModuleDocument>(file);
+    checkedFiles++;
+    errors.push(...registry.validateById(SCHEMA_IDS.module, mod, rel));
+    moduleRegistry.set(mod.module_id, mod);
+    for (const topic of mod.topics) {
+      if (topicRegistry.has(topic.topic_id)) {
+        errors.push(`${rel}: duplicate topic_id "${topic.topic_id}"`);
+      }
+      topicRegistry.add(topic.topic_id);
+    }
+  }
+
+  // 6. Lessons + citation audit
+  const lessonFiles = await collectJsonFiles(path.join(contentRoot, "lessons"));
+  const lessonIdsSeen = new Set<string>();
+  for (const file of lessonFiles) {
+    const rel = path.relative(repoRoot, file);
+    const lesson = await readJson<LessonDocument>(file);
+    checkedFiles++;
+    errors.push(...registry.validateById(SCHEMA_IDS.lesson, lesson, rel));
+    if (lessonIdsSeen.has(lesson.lesson_id)) {
+      errors.push(`${rel}: duplicate lesson_id "${lesson.lesson_id}"`);
+    }
+    lessonIdsSeen.add(lesson.lesson_id);
+    if (!moduleRegistry.has(lesson.module_id)) {
+      errors.push(`${rel}: unknown module_id "${lesson.module_id}"`);
+    }
+    if (!topicRegistry.has(lesson.topic_id)) {
+      errors.push(`${rel}: unknown topic_id "${lesson.topic_id}"`);
+    }
+    if (lesson.must_know_summary.en.length !== lesson.must_know_summary.ml.length) {
+      errors.push(
+        `${rel}: must_know_summary bilingual line count mismatch (en=${lesson.must_know_summary.en.length}, ml=${lesson.must_know_summary.ml.length})`,
+      );
+    }
+    for (const [idx, mlLine] of lesson.must_know_summary.ml.entries()) {
+      if (mlLine !== mlLine.normalize("NFC")) {
+        errors.push(`${rel}: must_know_summary.ml[${idx}] is not Unicode NFC normalized`);
+      }
+    }
+    for (const cit of lesson.citations) {
+      const tbId = cit.location?.textbook_id;
+      if (!tbId) continue;
+      const tb = textbookMap.get(tbId);
+      if (!tb) {
+        warnings.push(`${rel}: citation "${cit.citation_id}" references non-ingested textbook "${tbId}"`);
+        continue;
+      }
+      const pFrom = cit.location.page_from ?? 1;
+      const pTo = cit.location.page_to ?? pFrom;
+      if (pFrom > pTo) {
+        errors.push(`${rel}: citation "${cit.citation_id}" has page_from (${pFrom}) > page_to (${pTo})`);
+      }
+      if (tb.total_pages && pTo > tb.total_pages) {
+        errors.push(`${rel}: citation "${cit.citation_id}" has page_to=${pTo} > total_pages=${tb.total_pages} of "${tbId}"`);
+      }
+      if (
+        typeof cit.location.chapter_no === "number" &&
+        !tb.chapters.some((ch) => ch.chapter_no === cit.location.chapter_no)
+      ) {
+        errors.push(
+          `${rel}: citation "${cit.citation_id}" references missing chapter_no=${cit.location.chapter_no} in "${tbId}"`,
+        );
+      }
+    }
+    const audit = evaluateCitationAudit(lesson, sourceRegistry, hierarchy, referenceDateIso);
+    for (const err of audit.errors) {
+      errors.push(`${rel}: ${err}`);
+    }
+    for (const warn of audit.warnings) {
+      warnings.push(`${rel}: ${warn}`);
+    }
+    for (const stale of audit.staleness_flags) {
+      warnings.push(`${rel}: [${stale.status}] ${stale.reason}`);
+    }
+    if (audit.quarantine_item) {
+      quarantinedItems.push(audit.quarantine_item);
+    }
+  }
+
+  // 7. Exams (Layer 2)
+  const examRegistry = new Set<string>();
+  const examFiles = await collectJsonFiles(path.join(contentRoot, "exams"));
+  for (const file of examFiles) {
+    const rel = path.relative(repoRoot, file);
+    const exam = await readJson<ExamConfig>(file);
+    checkedFiles++;
+    errors.push(...registry.validateById(SCHEMA_IDS.examConfig, exam, rel));
+    examRegistry.add(exam.exam_id);
+    for (const srcId of exam.syllabus_source_ids) {
+      if (!sourceRegistry.has(srcId)) {
+        errors.push(`${rel}: syllabus_source_ids contains unknown source_id "${srcId}"`);
+      }
+    }
+    for (const unit of exam.syllabus_units) {
+      for (const line of unit.lines) {
+        for (const tid of line.topic_ids) {
+          if (!topicRegistry.has(tid)) {
+            errors.push(`${rel}: syllabus line "${line.syllabus_line_id}" references unknown topic_id "${tid}"`);
+          }
+        }
+        for (const tref of line.textbook_refs ?? []) {
+          if (tref.page_from > tref.page_to) {
+            errors.push(
+              `${rel}: syllabus line "${line.syllabus_line_id}" has page_from (${tref.page_from}) > page_to (${tref.page_to})`,
+            );
+          }
+          const tb = textbookMap.get(tref.textbook_id);
+          if (!tb) {
+            warnings.push(
+              `${rel}: syllabus line "${line.syllabus_line_id}" references non-ingested textbook "${tref.textbook_id}"`,
+            );
+            continue;
+          }
+          if (tb.total_pages && tref.page_to > tb.total_pages) {
+            errors.push(
+              `${rel}: syllabus line "${line.syllabus_line_id}" references page_to=${tref.page_to} > total_pages=${tb.total_pages} of "${tref.textbook_id}"`,
+            );
+          }
+          if (!tb.chapters.some((ch) => ch.chapter_no === tref.chapter_no)) {
+            errors.push(
+              `${rel}: syllabus line "${line.syllabus_line_id}" references missing chapter_no=${tref.chapter_no} in "${tref.textbook_id}"`,
+            );
+          }
+        }
+      }
+    }
+    if (exam.pattern.status === "confirmed") {
+      const sectionTotal = exam.pattern.sections.reduce((acc, s) => acc + s.question_count, 0);
+      if (sectionTotal !== exam.pattern.total_questions) {
+        errors.push(
+          `${rel}: section question_count sum (${sectionTotal}) !== pattern.total_questions (${exam.pattern.total_questions})`,
+        );
+      }
+    }
+  }
+
+  // 8. Question Papers + Key Consistency
+  const paperFiles = await collectJsonFiles(path.join(contentRoot, "papers"));
+  for (const file of paperFiles) {
+    const rel = path.relative(repoRoot, file);
+    const paper = await readJson<QuestionPaper>(file);
+    checkedFiles++;
+    errors.push(...registry.validateById(SCHEMA_IDS.questionPaper, paper, rel));
+
+    for (const examId of paper.exam_ids) {
+      if (!examRegistry.has(examId)) {
+        errors.push(`${rel}: exam_ids contains unknown exam_id "${examId}"`);
+      }
+    }
+    if (paper.sources) {
+      if (!sourceRegistry.has(paper.sources.paper_source_id)) {
+        errors.push(`${rel}: unknown sources.paper_source_id "${paper.sources.paper_source_id}"`);
+      }
+      if (!sourceRegistry.has(paper.sources.final_key_source_id)) {
+        errors.push(`${rel}: unknown sources.final_key_source_id "${paper.sources.final_key_source_id}"`);
+      }
+      if (
+        paper.sources.provisional_key_source_id &&
+        !sourceRegistry.has(paper.sources.provisional_key_source_id)
+      ) {
+        errors.push(
+          `${rel}: unknown sources.provisional_key_source_id "${paper.sources.provisional_key_source_id}"`,
+        );
+      }
+    }
+
+    if (paper.questions.length !== paper.summary.total_questions) {
+      errors.push(
+        `${rel}: summary.total_questions (${paper.summary.total_questions}) !== actual questions length (${paper.questions.length})`,
+      );
+    }
+
+    const actualChanged = paper.questions.filter((q) => q.key_status === "changed").length;
+    const actualCancelled = paper.questions.filter((q) => q.key_status === "cancelled").length;
+    if (actualChanged !== paper.summary.changed_count) {
+      errors.push(`${rel}: summary.changed_count (${paper.summary.changed_count}) !== actual (${actualChanged})`);
+    }
+    if (actualCancelled !== paper.summary.cancelled_count) {
+      errors.push(`${rel}: summary.cancelled_count (${paper.summary.cancelled_count}) !== actual (${actualCancelled})`);
+    }
+    for (const q of paper.questions) {
+      if (q.key_status === "cancelled" && q.final_answer !== "CANCELLED") {
+        errors.push(`${rel}: question "${q.question_id}" is cancelled but final_answer is "${q.final_answer}"`);
+      }
+      if (q.key_status === "unchanged" && q.final_answer === "CANCELLED") {
+        errors.push(`${rel}: question "${q.question_id}" is unchanged but final_answer is CANCELLED`);
+      }
+      if (q.key_status === "unchanged" && q.provisional_answer && q.provisional_answer !== q.final_answer) {
+        errors.push(
+          `${rel}: question "${q.question_id}" marked unchanged but provisional (${q.provisional_answer}) !== final (${q.final_answer})`,
+        );
+      }
+      if (q.key_status === "changed" && q.provisional_answer && q.provisional_answer === q.final_answer) {
+        errors.push(`${rel}: question "${q.question_id}" marked changed but provisional == final (${q.final_answer})`);
+      }
+      for (const tid of q.topic_ids) {
+        if (!topicRegistry.has(tid)) {
+          errors.push(`${rel}: question "${q.question_id}" references unknown topic_id "${tid}"`);
+        }
+      }
+      for (const tref of q.textbook_refs ?? []) {
+        if (tref.page_from > tref.page_to) {
+          errors.push(
+            `${rel}: question "${q.question_id}" has page_from (${tref.page_from}) > page_to (${tref.page_to})`,
+          );
+        }
+        const tb = textbookMap.get(tref.textbook_id);
+        if (!tb) {
+          warnings.push(
+            `${rel}: question "${q.question_id}" references non-ingested textbook "${tref.textbook_id}"`,
+          );
+          continue;
+        }
+        if (tb.total_pages && tref.page_to > tb.total_pages) {
+          errors.push(
+            `${rel}: question "${q.question_id}" references page_to=${tref.page_to} > total_pages=${tb.total_pages} of "${tref.textbook_id}"`,
+          );
+        }
+        if (!tb.chapters.some((ch) => ch.chapter_no === tref.chapter_no)) {
+          errors.push(
+            `${rel}: question "${q.question_id}" references missing chapter_no=${tref.chapter_no} in "${tref.textbook_id}"`,
+          );
+        }
+      }
+    }
+  }
+
+  // 9. Review & Unverified Queue Items
+  const queueFiles = await collectJsonFiles(path.join(contentRoot, "queues"));
+  for (const file of queueFiles) {
+    const rel = path.relative(repoRoot, file);
+    const item = await readJson<ReviewItem>(file);
+    checkedFiles++;
+    errors.push(...registry.validateById(SCHEMA_IDS.reviewItem, item, rel));
+  }
+
+  return {
+    ok: errors.length === 0,
+    checkedFiles,
+    errors,
+    warnings,
+    quarantinedItems,
+    stats: {
+      sources: sourceFiles.length,
+      textbooks: textbookFiles.length,
+      modules: moduleFiles.length,
+      lessons: lessonFiles.length,
+      exams: examFiles.length,
+      papers: paperFiles.length,
+      reviewItems: queueFiles.length,
+    },
+  };
+}

@@ -1,0 +1,165 @@
+{
+  "item_id": "rev-parse-sslc-lgs-2026-062-m",
+  "queue_type": "low_confidence_parse",
+  "entity_type": "question",
+  "entity_id": "sslc-lgs-2026-062-m",
+  "status": "open",
+  "reason": "90 parsed question(s) in sslc-lgs-2026-062-m have parse_confidence < 0.80 or incomplete option boundaries requiring reviewer verification.",
+  "details": {
+    "paper_id": "sslc-lgs-2026-062-m",
+    "flagged_count": 90,
+    "flagged_sample": [
+      {
+        "question_id": "sslc-lgs-2026-062-m-q001",
+        "qno_series_a": 1,
+        "parse_confidence": 0.5708,
+        "stem_preview": "താഴെ കാണിച്ച സംഭവങ്ങളെ കാലഗണന അനുസരിച്ചു ക്രമീകരിക്കുക. (a) ബ്രിട്ടിഷ്‌ ഗവൺമെന്റ്‌ ഇന്ത്യയ"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q002",
+        "qno_series_a": 2,
+        "parse_confidence": 0.5708,
+        "stem_preview": "ചുവടെ കൊടുത്തിരിക്കുന്നവയിൽ ശരിയായ ജോഡി കണ്ടെത്തുക. (a) ഗദ്ദർ പാർട്ടി - ലാലാ ഹർദയാൽ (b) ഓൾ"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q003",
+        "qno_series_a": 3,
+        "parse_confidence": 0.5708,
+        "stem_preview": "ശരിയായ രണ്ടു പ്രസ്താവനകൾ അടങ്ങുന്ന ഓപ്ഷൻ കണ്ടെത്തുക. (8) നാഷണൽ ഹെറാൾഡ്‌ ജവഹർലാൽ നെഹ്റുവിന്"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q004",
+        "qno_series_a": 4,
+        "parse_confidence": 0.6968,
+        "stem_preview": "താഴെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ നിന്നും തെറ്റായ പ്രസ്താവനകൾ കണ്ടെത്തുക. (a) മക്കയിൽ ജനിച"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q005",
+        "qno_series_a": 5,
+        "parse_confidence": 0.0,
+        "stem_preview": "[OCR pending human review: Question 5 of 062-2026 M]"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q006",
+        "qno_series_a": 6,
+        "parse_confidence": 0.0,
+        "stem_preview": "[OCR pending human review: Question 6 of 062-2026 M]"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q007",
+        "qno_series_a": 7,
+        "parse_confidence": 0.5801,
+        "stem_preview": "സ്വതന്ത്ര ഇന്ത്യ നേരിട്ട പ്രധാന വെല്ലുവിളികളാണ്‌ (a) ഇന്ത്യൻ സമ്പദ്വ്യവസ്ഥയെ ശക്തിപ്പെടുത്"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q008",
+        "qno_series_a": 8,
+        "parse_confidence": 0.4601,
+        "stem_preview": "ഒമ്പതാം പഞ്ചവത്സര പദ്ധതിയുടെ ലക്ഷ്യങ്ങൾ താഴെ പറയുന്നവയിൽ നിന്നും കണ്ടെത്തുക. (8) ആധുനികവൽക"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q009",
+        "qno_series_a": 9,
+        "parse_confidence": 0.5801,
+        "stem_preview": "താഴെ കൊടുത്തിരിക്കുന്ന പ്രസ്താവനകളിൽ നിന്നും ശരിയായ പ്രസ്താവന കണ്ടെത്തുക. (8) ദൂർഗാപൂർ ഇരു"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q010",
+        "qno_series_a": 10,
+        "parse_confidence": 0.5819,
+        "stem_preview": "11. 12. 13. തന്നിരിക്കുന്നതിൽ നിന്നും തെറ്റായ പ്രസ്താവന കണ്ടെത്തുക. (a) ദേശീയ ബഹിരാകാശ ദിന"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q011",
+        "qno_series_a": 11,
+        "parse_confidence": 0.0,
+        "stem_preview": "[OCR pending human review: Question 11 of 062-2026 M]"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q012",
+        "qno_series_a": 12,
+        "parse_confidence": 0.0,
+        "stem_preview": "[OCR pending human review: Question 12 of 062-2026 M]"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q013",
+        "qno_series_a": 13,
+        "parse_confidence": 0.0,
+        "stem_preview": "[OCR pending human review: Question 13 of 062-2026 M]"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q014",
+        "qno_series_a": 14,
+        "parse_confidence": 0.3945,
+        "stem_preview": "15. 16. 17."
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q015",
+        "qno_series_a": 15,
+        "parse_confidence": 0.0,
+        "stem_preview": "[OCR pending human review: Question 15 of 062-2026 M]"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q016",
+        "qno_series_a": 16,
+        "parse_confidence": 0.0,
+        "stem_preview": "[OCR pending human review: Question 16 of 062-2026 M]"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q017",
+        "qno_series_a": 17,
+        "parse_confidence": 0.0,
+        "stem_preview": "[OCR pending human review: Question 17 of 062-2026 M]"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q018",
+        "qno_series_a": 18,
+        "parse_confidence": 0.7545,
+        "stem_preview": "19. ഇന്ത്യൻ ഭരണഘടന സമത്വാവകാശം ഉറപ്പുവരുത്തുന്നതിന്‌ 18-00 വകുപ്പ്‌ പ്രകാരം നിർത്തലാക്കിയത"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q019",
+        "qno_series_a": 19,
+        "parse_confidence": 0.0,
+        "stem_preview": "[OCR pending human review: Question 19 of 062-2026 M]"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q020",
+        "qno_series_a": 20,
+        "parse_confidence": 0.7074,
+        "stem_preview": "ചുവടെ തന്നിരിക്കുന്ന പ്ര്താവനയിൽ ശരിയായവ ഏതൊക്കെ? (i) ഏഷ്യാ ഭൂഖണ്ഡത്തിന്റെ തെക്ക്‌ - മധ്യ "
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q021",
+        "qno_series_a": 21,
+        "parse_confidence": 0.7074,
+        "stem_preview": "ചുവടെ തന്നിരിക്കുന്ന നദികളിൽ അറബിക്കടലിൽ പതിക്കുന്നവ ഏതാണ്‌?"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q023",
+        "qno_series_a": 23,
+        "parse_confidence": 0.5874,
+        "stem_preview": "1911-ൽ ഇന്ത്യയുടെ വ്യോമഗതാഗതം ആരംഭിച്ചത്‌ എവിടെയായിരുന്നു?"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q024",
+        "qno_series_a": 24,
+        "parse_confidence": 0.5874,
+        "stem_preview": "ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ വ്യാപിച്ചുകിടക്കുന്ന മണ്ണിനം ഏത്‌?"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q025",
+        "qno_series_a": 25,
+        "parse_confidence": 0.5874,
+        "stem_preview": "ഇപ്പോഴത്തെ കേരള മുഖ്യമന്ത്രി ശ്രി.വി.ഡി. സതീശൻ മത്സരിച്ച നിയമസഭാമണ്ഡലം ഏതാണ്‌?"
+      },
+      {
+        "question_id": "sslc-lgs-2026-062-m-q026",
+        "qno_series_a": 26,
+        "parse_confidence": 0.7074,
+        "stem_preview": "കേരളത്തിന്റെ ഇപ്പോഴത്തെ ആരോഗ്യ & കുടുംബക്ഷേമവകുപ്പ്‌ മന്ത്രി ആര്‌?"
+      }
+    ]
+  },
+  "created_at": "2026-12-06T00:00:00Z"
+}

@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kpsc-self-study.local/schemas/exam-config.schema.json",
+  "title": "Layer 2 Exam Configuration Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "exam_id",
+    "title",
+    "syllabus_source",
+    "category_numbers",
+    "level",
+    "volume_tier",
+    "stages",
+    "pattern",
+    "scoring",
+    "syllabus_source_ids",
+    "syllabus_units"
+  ],
+  "properties": {
+    "exam_id": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" },
+    "title": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" },
+    "syllabus_source": {
+      "type": "string",
+      "enum": ["pending", "official_pdf"]
+    },
+    "expected_pdf_filename": { "type": "string", "minLength": 3 },
+    "category_numbers": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[0-9]{1,4}/[0-9]{4}$" }
+    },
+    "level": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/KpscExamLevel" },
+    "volume_tier": {
+      "type": "string",
+      "enum": ["tier1_high", "tier2_medium", "tier3_specialized"]
+    },
+    "stages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "enum": [
+          "prelims",
+          "mains",
+          "single_omr",
+          "descriptive",
+          "physical_endurance",
+          "skill_test",
+          "interview",
+          "unconfirmed"
+        ]
+      }
+    },
+    "pattern": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status"],
+          "properties": {
+            "status": { "type": "string", "const": "unconfirmed" },
+            "notes": { "type": "string" }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "total_questions", "total_marks", "duration_minutes", "medium_options", "sections"],
+          "properties": {
+            "status": { "type": "string", "const": "confirmed" },
+            "total_questions": { "type": "integer", "minimum": 1 },
+            "total_marks": { "type": "number", "minimum": 1 },
+            "duration_minutes": { "type": "integer", "minimum": 10 },
+            "medium_options": {
+              "type": "array",
+              "minItems": 1,
+              "items": { "type": "string", "enum": ["ml", "en", "ta", "kn"] }
+            },
+            "sections": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["section_id", "title", "question_count", "marks"],
+                "properties": {
+                  "section_id": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" },
+                  "title": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" },
+                  "question_count": { "type": "integer", "minimum": 1 },
+                  "marks": { "type": "number", "minimum": 1 },
+                  "module_ids": {
+                    "type": "array",
+                    "items": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "scoring": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/ScoringConfig" },
+    "syllabus_source_ids": {
+      "type": "array",
+      "items": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" }
+    },
+    "syllabus_units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["unit_id", "title", "marks_weight", "lines"],
+        "properties": {
+          "unit_id": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" },
+          "title": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" },
+          "marks_weight": { "type": "number", "minimum": 0 },
+          "lines": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["syllabus_line_id", "text", "topic_ids"],
+              "properties": {
+                "syllabus_line_id": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" },
+                "text": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/BilingualText" },
+                "topic_ids": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" }
+                },
+                "lesson_ids": {
+                  "type": "array",
+                  "items": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" }
+                },
+                "textbook_refs": {
+                  "type": "array",
+                  "items": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/TextbookRef" }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "if": {
+    "properties": { "syllabus_source": { "type": "string", "const": "pending" } }
+  },
+  "then": {
+    "properties": {
+      "syllabus_units": { "type": "array", "maxItems": 0 },
+      "pattern": {
+        "type": "object",
+        "properties": { "status": { "type": "string", "const": "unconfirmed" } }
+      },
+      "scoring": {
+        "type": "object",
+        "properties": { "status": { "type": "string", "const": "unconfirmed" } }
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "syllabus_source_ids": { "type": "array", "minItems": 1 },
+      "syllabus_units": { "type": "array", "minItems": 1 }
+    }
+  }
+}

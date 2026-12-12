@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import TopicPracticeIsland from "../components/TopicPracticeIsland.tsx";
+import catalog from "../generated/catalog.json";
+---
+<BaseLayout title="Topic Practice">
+  <section class="card">
+    <h1 style="margin-top: 0;">Topic-Wise Bilingual Practice</h1>
+    <p>
+      Practice <strong>{catalog.lessons.length * 10}</strong> source-cited MCQs filtered by module or syllabus topic,
+      with instant bilingual explanations and local weak-area tracking stored in IndexedDB without requiring sign-in.
+    </p>
+    <p lang="ml">
+      ലോഗിൻ ഇല്ലാതെ തന്നെ വിഷയാടിസ്ഥാനത്തിലുള്ള ചോദ്യങ്ങൾ പരിശീലിക്കാനും നിങ്ങളുടെ പഠനപുരോഗതി ഫോണിൽ സൂക്ഷിക്കാനും സാധിക്കും.
+    </p>
+  </section>
+
+  <TopicPracticeIsland client:load />
+</BaseLayout>

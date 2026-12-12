@@ -1,0 +1,32 @@
+{
+  "module_id": "kerala-renaissance",
+  "layer": "layer1_special_topic",
+  "category": "kerala_renaissance",
+  "title": {
+    "en": "Kerala Renaissance and Social Reform Movements",
+    "ml": "കേരള നവോത്ഥാനവും സാമൂഹിക പരിഷ്കരണ പ്രസ്ഥാനങ്ങളും"
+  },
+  "special_reference_source_ids": ["scert-kerala-portal", "kpsc-official-portal"],
+  "topics": [
+    {
+      "topic_id": "kerala-renaissance-overview",
+      "title": { "en": "Foundations of Kerala Renaissance", "ml": "കേരള നവോത്ഥാനത്തിന്റെ അടിത്തറ" },
+      "order": 1
+    },
+    {
+      "topic_id": "kerala-renaissance-reformers",
+      "title": { "en": "Major Social Reformers of Kerala", "ml": "കേരളത്തിലെ പ്രമുഖ സാമൂഹിക പരിഷ്കർത്താക്കൾ" },
+      "order": 2
+    },
+    {
+      "topic_id": "kerala-renaissance-organizations-agitations",
+      "title": { "en": "Reform Organizations and Temple-Entry Agitations", "ml": "നവോത്ഥാന സംഘടനകളും ക്ഷേത്രപ്രവേശന സമരങ്ങളും" },
+      "order": 3
+    },
+    {
+      "topic_id": "kerala-renaissance-press-literature",
+      "title": { "en": "Renaissance Journalism and Reform Literature", "ml": "നവോത്ഥാന പത്രപ്രവർത്തനവും സാഹിത്യവും" },
+      "order": 4
+    }
+  ]
+}

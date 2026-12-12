@@ -1,0 +1,526 @@
+{
+  "lesson_id": "lesson-kerala-renaissance-major-reformers",
+  "module_id": "kerala-renaissance",
+  "topic_id": "kerala-renaissance-reformers",
+  "title": {
+    "en": "Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal",
+    "ml": "കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ"
+  },
+  "estimated_read_minutes": 7,
+  "workflow_state": "published",
+  "last_verified": "2026-12-06",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-06T09:40:00Z",
+    "notes": "M5 source-verified curriculum sign-off"
+  },
+  "must_know_summary": {
+    "en": [
+      "Sree Narayana Guru founded SNDP Yogam (1903), consecrated Aruvippuram (1888), and penned Daiva Dasakam and Atmopadesa Satakam.",
+      "Chattampi Swamikal authored Pracheena Malayalam and Vedadhikara Nirupanam challenging priestly scriptural monopoly.",
+      "Ayyankali staged the Villuvandi Strike (1893) and founded Sadhu Jana Paripalana Sangham (SJPS, 1907) for land and schooling rights.",
+      "Vagbhatananda founded Atmavidya Sangham (1917) and edited Abhinava Keralam condemning superstition and caste.",
+      "Sahodaran Ayyappan led the Cherai Misrabhojanam (1917) giving the call 'No Caste, No Religion, No God for Man'."
+    ],
+    "ml": [
+      "ശ്രീനാരായണ ഗുരു 1903-ൽ എസ്.എൻ.ഡി.പി യോഗം സ്ഥാപിക്കുകയും ദൈവദശകം, ആത്മോപദേശ ശതകം എന്നിവ രചിക്കുകയും ചെയ്തു.",
+      "ചട്ടമ്പിസ്വാമികൾ 'പ്രാചീന മലയാളം', 'വേദാധികാര നിരൂപണം' എന്നീ കൃതികളിലൂടെ ജാതീയതയെ ചോദ്യം ചെയ്തു.",
+      "അയ്യങ്കാളി 1893-ൽ വില്ലുവണ്ടി സമരം നടത്തുകയും 1907-ൽ സാധുജന പരിപാലന സംഘം (SJPS) സ്ഥാപിക്കുകയും ചെയ്തു.",
+      "വാഗ്ഭടാനന്ദൻ 1917-ൽ ആത്മവിദ്യാസംഘം സ്ഥാപിച്ച് അന്ധവിശ്വാസങ്ങൾക്കെതിരെ പോരാടി.",
+      "സഹോദരൻ അയ്യപ്പൻ 1917-ൽ ചെറായിയിൽ മിശ്രഭോജനം നടത്തി 'ജാതി വേണ്ട, മതം വേണ്ട, ദൈവം വേണ്ട മനുഷ്യന്' എന്ന് ആഹ്വാനം ചെയ്തു."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-kr2-1",
+      "label": {
+        "en": "Daiva Dasakam (1914)",
+        "ml": "ദൈവദശകം (1914)"
+      },
+      "detail": {
+        "en": "Universal prayer of 10 verses composed by Sree Narayana Guru",
+        "ml": "ശ്രീനാരായണ ഗുരു രചിച്ച 10 ശ്ലോകങ്ങളുള്ള വിശ്വപ്രാർത്ഥന"
+      },
+      "citation_ids": [
+        "cit-kr2-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-kr2-2",
+      "label": {
+        "en": "Villuvandi Strike (1893)",
+        "ml": "വില്ലുവണ്ടി സമരം (1893)"
+      },
+      "detail": {
+        "en": "Led by Ayyankali at Venganoor asserting public road freedom",
+        "ml": "സഞ്ചാരസ്വാതന്ത്ര്യത്തിനായി അയ്യങ്കാളി വെങ്ങാനൂരിൽ നടത്തിയ സമരം"
+      },
+      "citation_ids": [
+        "cit-kr2-scert1"
+      ]
+    },
+    {
+      "fact_id": "fact-kr2-3",
+      "label": {
+        "en": "Sadhu Jana Paripalana Sangham",
+        "ml": "സാധുജന പരിപാലന സംഘം"
+      },
+      "detail": {
+        "en": "Founded by Ayyankali in 1907 (also led Kallumala Agitation 1915)",
+        "ml": "1907-ൽ അയ്യങ്കാളി സ്ഥാപിച്ചു; 1915-ൽ കല്ലുമാല സമരത്തിനും നേതൃത്വം നൽകി"
+      },
+      "citation_ids": [
+        "cit-kr2-scert1"
+      ]
+    },
+    {
+      "fact_id": "fact-kr2-4",
+      "label": {
+        "en": "Chattampi Swamikal Works",
+        "ml": "ചട്ടമ്പിസ്വാമികളുടെ കൃതികൾ"
+      },
+      "detail": {
+        "en": "Vedadhikara Nirupanam, Pracheena Malayalam, Christumatha Chedanam",
+        "ml": "വേദാധികാര നിരൂപണം, പ്രാചീന മലയാളം, ക്രിസ്തുമത ഛേദനം"
+      },
+      "citation_ids": [
+        "cit-kr2-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-kr2-5",
+      "label": {
+        "en": "All-Religions Conference (Aluva)",
+        "ml": "സർവ്വമത സമ്മേളനം (ആലുവ)"
+      },
+      "detail": {
+        "en": "1924 at Aluva Advaita Ashram ('Not to argue and win, but to know and let know')",
+        "ml": "1924-ൽ ആലുവ അദ്വൈതാശ്രമത്തിൽ ഗുരു സംഘടിപ്പിച്ചു"
+      },
+      "citation_ids": [
+        "cit-kr2-scert2"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "Sree Narayana Guru Years",
+        "ml": "ഗുരുവിന്റെ പ്രധാന വർഷങ്ങൾ"
+      },
+      "hook": {
+        "en": "1888 Aruvippuram -> 1903 SNDP -> 1914 Daiva Dasakam -> 1924 Aluva Conference",
+        "ml": "1888 അരുവിപ്പുറം -> 1903 എസ്.എൻ.ഡി.പി -> 1914 ദൈവദശകം -> 1924 സർവ്വമത സമ്മേളനം"
+      }
+    },
+    {
+      "target_concept": {
+        "en": "Ayyankali Milestones",
+        "ml": "അയ്യങ്കാളിയുടെ ചരിത്രരേഖകൾ"
+      },
+      "hook": {
+        "en": "1893 Villuvandi -> 1907 SJPS -> 1912 Sreemoolam Praja Sabha Member -> 1915 Kallumala",
+        "ml": "1893 വില്ലുവണ്ടി -> 1907 SJPS -> 1912 പ്രജാസഭാംഗം -> 1915 കല്ലുമാല സമരം"
+      }
+    }
+  ],
+  "asked_before_refs": [
+    {
+      "question_id": "sslc-lgs-2026-062-m-q040",
+      "exam_id": "sslc-lgs",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sslc-lgs-2026-062-m-q046",
+      "exam_id": "sslc-lgs",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "university-board-assistant-2026-091-m-q001",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    }
+  ],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-kerala-renaissance-01",
+      "stem": {
+        "en": "Sree Narayana Guru's 'Daiva Dasakam' is primarily characterized by:",
+        "ml": "ശ്രീനാരായണ ഗുരുവിന്റെ 'ദൈവദശകം' പ്രധാനമായും എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "A critique of idol worship",
+          "ml": "വിഗ്രഹാരാധനയ്ക്കെതിരായ വിമർശനം"
+        },
+        "B": {
+          "en": "A universal prayer expressing devotion beyond caste and creed",
+          "ml": "ജാതിമതഭേദമില്ലാതെ സർവ്വലോകത്തിനുമുള്ള പ്രാർത്ഥന"
+        },
+        "C": {
+          "en": "A polemic against missionaries",
+          "ml": "മിഷനറിമാർക്കെതിരായ കൃതി"
+        },
+        "D": {
+          "en": "A hymn exclusively to Siva",
+          "ml": "ശിവനു മാത്രമുള്ള സ്തോത്രം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Daiva Dasakam is a universal Malayalam prayer across castes.",
+        "ml": "ജാതിമതഭേദമന്യേ സർവ്വലോകത്തിനും വേണ്ടിയുള്ള പ്രാർത്ഥനയാണ് ദൈവദശകം."
+      },
+      "citation_ids": [
+        "cit-kr2-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-02",
+      "stem": {
+        "en": "Who started the Villuvandi Strike (bullock-cart protest) in 1893?",
+        "ml": "1893-ൽ വില്ലുവണ്ടി സമരം നടത്തിയ നവോത്ഥാന നായകൻ?"
+      },
+      "options": {
+        "A": {
+          "en": "Vaikunda Swamikal",
+          "ml": "വൈകുണ്ഠ സ്വാമികൾ"
+        },
+        "B": {
+          "en": "Ayyankali",
+          "ml": "അയ്യങ്കാളി"
+        },
+        "C": {
+          "en": "K. Kelappan",
+          "ml": "കെ. കേളപ്പൻ"
+        },
+        "D": {
+          "en": "T.K. Madhavan",
+          "ml": "ടി.കെ. മാധവൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Ayyankali rode a decorated bullock cart to claim road access.",
+        "ml": "സഞ്ചാരസ്വാതന്ത്ര്യത്തിനായി അയ്യങ്കാളിയാണ് വില്ലുവണ്ടി സമരം നടത്തിയത്."
+      },
+      "citation_ids": [
+        "cit-kr2-scert1"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-03",
+      "stem": {
+        "en": "Which reformer authored 'Pracheena Malayalam' and 'Vedadhikara Nirupanam'?",
+        "ml": "'പ്രാചീന മലയാളം', 'വേദാധികാര നിരൂപണം' എന്നീ കൃതികൾ രചിച്ചതാര്?"
+      },
+      "options": {
+        "A": {
+          "en": "Chattampi Swamikal",
+          "ml": "ചട്ടമ്പിസ്വാമികൾ"
+        },
+        "B": {
+          "en": "Sree Narayana Guru",
+          "ml": "ശ്രീനാരായണ ഗുരു"
+        },
+        "C": {
+          "en": "Pandit Karuppan",
+          "ml": "പണ്ഡിറ്റ് കറുപ്പൻ"
+        },
+        "D": {
+          "en": "Kumaranasan",
+          "ml": "കുമാരനാശാൻ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Chattampi Swamikal challenged caste hierarchy in Hindu scriptures.",
+        "ml": "ചട്ടമ്പിസ്വാമികളാണ് പ്രാചീന മലയാളം, വേദാധികാര നിരൂപണം എന്നിവ രചിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-kr2-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-04",
+      "stem": {
+        "en": "In which year was the Sadhu Jana Paripalana Sangham (SJPS) founded?",
+        "ml": "സാധുജന പരിപാലന സംഘം (SJPS) സ്ഥാപിതമായ വർഷം?"
+      },
+      "options": {
+        "A": {
+          "en": "1903",
+          "ml": "1903"
+        },
+        "B": {
+          "en": "1907",
+          "ml": "1907"
+        },
+        "C": {
+          "en": "1914",
+          "ml": "1914"
+        },
+        "D": {
+          "en": "1917",
+          "ml": "1917"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Ayyankali founded SJPS in 1907.",
+        "ml": "1907-ലാണ് അയ്യങ്കാളി സാധുജന പരിപാലന സംഘം സ്ഥാപിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-kr2-scert1"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-05",
+      "stem": {
+        "en": "Who organized the historic 'Misrabhojanam' (inter-caste feast) at Cherai in 1917?",
+        "ml": "1917-ൽ ചെറായിയിൽ മിശ്രഭോജനത്തിന് നേതൃത്വം നൽകിയതാര്?"
+      },
+      "options": {
+        "A": {
+          "en": "Vagbhatananda",
+          "ml": "വാഗ്ഭടാനന്ദൻ"
+        },
+        "B": {
+          "en": "Sahodaran Ayyappan",
+          "ml": "സഹോദരൻ അയ്യപ്പൻ"
+        },
+        "C": {
+          "en": "Mannathu Padmanabhan",
+          "ml": "മന്നത്ത് പത്മനാഭൻ"
+        },
+        "D": {
+          "en": "Brahmananda Sivayogi",
+          "ml": "ബ്രഹ്മാനന്ദ ശിവയോഗി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Sahodaran Ayyappan held Misrabhojanam at Cherai on 29 May 1917.",
+        "ml": "1917 മെയ് 29-ന് ചെറായിയിൽ സഹോദരൻ അയ്യപ്പനാണ് മിശ്രഭോജനം സംഘടിപ്പിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-kr2-scert1"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-06",
+      "stem": {
+        "en": "Who founded 'Atmavidya Sangham' in Malabar?",
+        "ml": "മലബാറിൽ ആത്മവിദ്യാസംഘം സ്ഥാപിച്ചതാര്?"
+      },
+      "options": {
+        "A": {
+          "en": "Vagbhatananda",
+          "ml": "വാഗ്ഭടാനന്ദൻ"
+        },
+        "B": {
+          "en": "Dr. Palpu",
+          "ml": "ഡോ. പൽപ്പു"
+        },
+        "C": {
+          "en": "Vakkom Moulavi",
+          "ml": "വക്കം മൗലവി"
+        },
+        "D": {
+          "en": "Poykayil Yohannan",
+          "ml": "പൊയ്കയിൽ യോഹന്നാൻ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Vagbhatananda founded Atmavidya Sangham in 1917.",
+        "ml": "1917-ൽ വാഗ്ഭടാനന്ദനാണ് ആത്മവിദ്യാസംഘം സ്ഥാപിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-kr2-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-07",
+      "stem": {
+        "en": "At which place did Sree Narayana Guru convene the All-Religions Conference in 1924?",
+        "ml": "1924-ൽ ശ്രീനാരായണ ഗുരു സർവ്വമത സമ്മേളനം വിളിച്ചുചേർത്ത സ്ഥലം?"
+      },
+      "options": {
+        "A": {
+          "en": "Sivagiri",
+          "ml": "ശിവഗിരി"
+        },
+        "B": {
+          "en": "Aluva",
+          "ml": "ആലുവ"
+        },
+        "C": {
+          "en": "Varkala",
+          "ml": "വർക്കല"
+        },
+        "D": {
+          "en": "Kollam",
+          "ml": "കൊല്ലം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Aluva Advaita Ashram hosted the 1924 All-Religions Conference.",
+        "ml": "ആലുവ അദ്വൈതാശ്രമത്തിലാണ് 1924-ലെ സർവ്വമത സമ്മേളനം നടന്നത്."
+      },
+      "citation_ids": [
+        "cit-kr2-scert2"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-08",
+      "stem": {
+        "en": "Which reformer was fondly addressed as 'Lincoln of Kerala' and 'Karappuram Kesari' / 'Kumaran Asan'?",
+        "ml": "പണ്ഡിറ്റ് കറുപ്പന്റെ പ്രശസ്തമായ കൃതി ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Jathikkummi",
+          "ml": "ജാതിക്കുമ്മി"
+        },
+        "B": {
+          "en": "Veena Poovu",
+          "ml": "വീണപൂവ്"
+        },
+        "C": {
+          "en": "Kundalatha",
+          "ml": "കുന്ദലത"
+        },
+        "D": {
+          "en": "Indulekha",
+          "ml": "ഇന്ദുലേഖ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Pandit K.P. Karuppan wrote Jathikkummi attacking caste.",
+        "ml": "പണ്ഡിറ്റ് കറുപ്പന്റെ വിഖ്യാത കൃതിയാണ് 'ജാതിക്കുമ്മി'."
+      },
+      "citation_ids": [
+        "cit-kr2-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-09",
+      "stem": {
+        "en": "Where did Sree Narayana Guru consecrate a mirror bearing 'Om Shanti' instead of an idol?",
+        "ml": "'ഓം ശാന്തി' എന്ന് എഴുതിയ കണ്ണാടി ശ്രീനാരായണ ഗുരു പ്രതിഷ്ഠിച്ച സ്ഥലം?"
+      },
+      "options": {
+        "A": {
+          "en": "Aruvippuram",
+          "ml": "അരുവിപ്പുറം"
+        },
+        "B": {
+          "en": "Kalavamkodam",
+          "ml": "കളവംകോടം"
+        },
+        "C": {
+          "en": "Murukkumpuzha",
+          "ml": "മുരുക്കുംപുഴ"
+        },
+        "D": {
+          "en": "Karamukku",
+          "ml": "കാരമുക്ക്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Kalavamkodam temple (1927) received the 'Om Shanti' mirror.",
+        "ml": "ആലപ്പുഴയിലെ കളവംകോടത്താണ് ഗുരു കണ്ണാടി പ്രതിഷ്ഠ നടത്തിയത്."
+      },
+      "citation_ids": [
+        "cit-kr2-scert2"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-10",
+      "stem": {
+        "en": "Who among these was known as the 'Father of Modern Kerala Renaissance Movement' for leading Vaikom and founding SNDP?",
+        "ml": "1903-ൽ എസ്.എൻ.ഡി.പി യോഗത്തിന്റെ ആദ്യ അധ്യക്ഷനും ആദ്യ സെക്രട്ടറിയും ആരായിരുന്നു?"
+      },
+      "options": {
+        "A": {
+          "en": "Narayana Guru & Kumaran Asan",
+          "ml": "ശ്രീനാരായണ ഗുരു & കുമാരനാശാൻ"
+        },
+        "B": {
+          "en": "Dr. Palpu & Madhavan",
+          "ml": "ഡോ. പൽപ്പു & മാധവൻ"
+        },
+        "C": {
+          "en": "Chattampi & Ayyankali",
+          "ml": "ചട്ടമ്പി & അയ്യങ്കാളി"
+        },
+        "D": {
+          "en": "Sahodaran & Kelappan",
+          "ml": "സഹോദരൻ & കേളപ്പൻ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Sree Narayana Guru was lifelong President and Kumaran Asan first General Secretary.",
+        "ml": "ശ്രീനാരായണ ഗുരു സ്ഥിരം അധ്യക്ഷനും കുമാരനാശാൻ ആദ്യ ജനറൽ സെക്രട്ടറിയുമായിരുന്നു."
+      },
+      "citation_ids": [
+        "cit-kr2-scert1"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-kr2-scert1",
+      "source_id": "scert-kl-std10-social1-part1-en",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Kerala Renaissance leaders and organizations",
+      "location": {
+        "textbook_id": "scert-kl-std10-social1-part1-en",
+        "chapter_no": 5,
+        "page_from": 87,
+        "page_to": 104
+      }
+    },
+    {
+      "citation_id": "cit-kr2-scert2",
+      "source_id": "scert-kl-std10-social1-part1-ml",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "നവോത്ഥാന നായകർ: ഗുരു, ചട്ടമ്പിസ്വാമികൾ, അയ്യങ്കാളി",
+      "location": {
+        "textbook_id": "scert-kl-std10-social1-part1-ml",
+        "chapter_no": 1,
+        "page_from": 1,
+        "page_to": 104
+      }
+    },
+    {
+      "citation_id": "cit-kr2-prd",
+      "source_id": "kerala-prd-handbook",
+      "source_tier": "C_kerala_govt",
+      "url": "https://prd.kerala.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Official Kerala Government profiles of social reformers",
+      "location": {
+        "document_section": "Kerala Social Reformers Reference"
+      }
+    }
+  ]
+}

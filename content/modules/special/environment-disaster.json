@@ -1,0 +1,21 @@
+{
+  "module_id": "environment-disaster",
+  "layer": "layer1_special_topic",
+  "category": "environment_disaster",
+  "title": {
+    "en": "Environment and Disaster Management",
+    "ml": "പരിസ്ഥിതിയും ദുരന്തനിവാരണവും"
+  },
+  "topics": [
+    {
+      "topic_id": "environment-biodiversity-kerala-parks",
+      "title": { "en": "Biodiversity, Western Ghats and Protected Areas of Kerala", "ml": "ജൈവവൈവിധ്യം, പശ്ചിമഘട്ടം, കേരളത്തിലെ സംരക്ഷിത പ്രദേശങ്ങൾ" },
+      "order": 1
+    },
+    {
+      "topic_id": "environment-climate-disaster-management",
+      "title": { "en": "Climate Conventions, Pollution Laws and Disaster Management", "ml": "കാലാവസ്ഥാ ഉടമ്പടികൾ, പരിസ്ഥിതി നിയമങ്ങൾ, ദുരന്തനിവാരണം" },
+      "order": 2
+    }
+  ]
+}

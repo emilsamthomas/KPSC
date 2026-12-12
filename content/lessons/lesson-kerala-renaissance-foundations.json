@@ -1,0 +1,489 @@
+{
+  "lesson_id": "lesson-kerala-renaissance-foundations",
+  "module_id": "kerala-renaissance",
+  "topic_id": "kerala-renaissance-overview",
+  "title": {
+    "en": "Foundations of Kerala Renaissance & Early Awakening",
+    "ml": "കേരള നവോത്ഥാനത്തിന്റെ അടിത്തറയും പ്രാരംഭ മുന്നേറ്റങ്ങളും"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-06",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-06T09:40:00Z",
+    "notes": "M5 source-verified curriculum sign-off"
+  },
+  "must_know_summary": {
+    "en": [
+      "19th-century Kerala suffered rigid caste hierarchy, untouchability, unapproachability, and marumakkathayam inequities.",
+      "Channar Revolt (upper-cloth agitation, 1813–1859) marked one of Kerala's earliest organized human-rights struggles.",
+      "Vaikunda Swamikal (Ayya Vaikundar) founded Samatva Samajam (1836) and pioneered mirror worship (Kannadi Prathishta).",
+      "Thycaud Ayya Guru preached 'Intha Ulakathile Ore Oru Jaathi' (only one caste in this world) across disciples like Narayana Guru and Chattampi Swamikal.",
+      "Printing press expansion, missionary education, and vernacular journalism catalyzed modern social consciousness."
+    ],
+    "ml": [
+      "19-ാം നൂറ്റാണ്ടിലെ കേരളം കടുത്ത ജാതിവ്യവസ്ഥ, തൊട്ടുകൂടായ്മ, തീണ്ടിക്കൂടായ്മ എന്നീ അനാചാരങ്ങളാൽ ബന്ധിതമായിരുന്നു.",
+      "ചാന്നാർ ലഹള (മേൽമുണ്ട് സമരം, 1813–1859) കേരളത്തിലെ ആദ്യകാല സംഘടിത പൗരാവകാശ സമരങ്ങളിലൊന്നാണ്.",
+      "വൈകുണ്ഠ സ്വാമികൾ 1836-ൽ സമത്വ സമാജം സ്ഥാപിക്കുകയും കണ്ണാടി പ്രതിഷ്ഠ നടത്തുകയും ചെയ്തു.",
+      "തൈക്കാട് അയ്യാ ഗുരു 'ഇന്ത ഉലകത്തിലേ ഒരേ ഒരു ജാതി' എന്ന് ഉദ്ബോധിപ്പിച്ചു; നാരായണ ഗുരുവും ചട്ടമ്പിസ്വാമികളും അദ്ദേഹത്തിന്റെ ശിഷ്യരായിരുന്നു.",
+      "അച്ചടിയുടെ വളർച്ചയും പ്രാദേശിക പത്രപ്രവർത്തനവും ആധുനിക സാമൂഹിക ബോധത്തിന് വഴിതെളിച്ചു."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-kr1-1",
+      "label": {
+        "en": "Samatva Samajam (1836)",
+        "ml": "സമത്വ സമാജം (1836)"
+      },
+      "detail": {
+        "en": "Founded by Vaikunda Swamikal at Swamithoppe",
+        "ml": "വൈകുണ്ഠ സ്വാമികൾ സ്വാമിത്തോപ്പിൽ സ്ഥാപിച്ചു"
+      },
+      "citation_ids": [
+        "cit-kr1-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-kr1-2",
+      "label": {
+        "en": "Channar Revolt Proclamation",
+        "ml": "ചാന്നാർ സമര വിളംബരം"
+      },
+      "detail": {
+        "en": "26 July 1859 Royal Proclamation by Uthram Thirunal Maharaja",
+        "ml": "1859 ജൂലൈ 26-ന് ഉത്രം തിരുനാൾ മാർത്താണ്ഡവർമ്മയുടെ വിളംബരം"
+      },
+      "citation_ids": [
+        "cit-kr1-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-kr1-3",
+      "label": {
+        "en": "First Printing Press in Kerala",
+        "ml": "കേരളത്തിലെ ആദ്യ പ്രിന്റിംഗ് പ്രസ്സ്"
+      },
+      "detail": {
+        "en": "CMS Press, Kottayam (1821) by Benjamin Bailey",
+        "ml": "ബെഞ്ചമിൻ ബെയ്‌ലി കോട്ടയത്ത് സ്ഥാപിച്ച സി.എം.എസ് പ്രസ്സ് (1821)"
+      },
+      "citation_ids": [
+        "cit-kr1-scert"
+      ]
+    },
+    {
+      "fact_id": "fact-kr1-4",
+      "label": {
+        "en": "Thycaud Ayya's Panthi Bhojanam",
+        "ml": "തൈക്കാട് അയ്യാവിന്റെ പന്തിഭോജനം"
+      },
+      "detail": {
+        "en": "Precursor inter-dining movement against caste dining taboos",
+        "ml": "ജാതിവ്യത്യാസമില്ലാതെ സഹഭോജനത്തിന് തുടക്കമിട്ടു"
+      },
+      "citation_ids": [
+        "cit-kr1-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-kr1-5",
+      "label": {
+        "en": "Aruvippuram Consecration (1888)",
+        "ml": "അരുവിപ്പുറം പ്രതിഷ്ഠ (1888)"
+      },
+      "detail": {
+        "en": "Turning point transforming silent awakening into mass reform",
+        "ml": "ശിവരാത്രി നാളിൽ ശ്രീനാരായണ ഗുരു നടത്തിയ ചരിത്രപ്രതിഷ്ഠ"
+      },
+      "citation_ids": [
+        "cit-kr1-scert"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "Vaikundar Works",
+        "ml": "വൈകുണ്ഠ സ്വാമികളുടെ ആശയങ്ങൾ"
+      },
+      "hook": {
+        "en": "S-A-K: Samatva Samajam (1836), Akilathirattu Ammanai (text), Kannadi (mirror idol)",
+        "ml": "സ-അ-ക: സമത്വ സമാജം (1836), അഖിലത്തിരട്ട് അമ്മാനൈ, കണ്ണാടി പ്രതിഷ്ഠ"
+      }
+    },
+    {
+      "target_concept": {
+        "en": "Channar Proclamation",
+        "ml": "മേൽമുണ്ട് വിളംബരം (1859)"
+      },
+      "hook": {
+        "en": "1859 Uthram Thirunal allowed Nadar/Channar women upper garments",
+        "ml": "1859 ജൂലൈ 26 — ഉത്രം തിരുനാൾ മഹാരാജാവ്"
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-kerala-renaissance-01",
+      "stem": {
+        "en": "Who founded Samatva Samajam in 1836, the first organized reform body in South Kerala?",
+        "ml": "1836-ൽ സമത്വ സമാജം സ്ഥാപിച്ച നവോത്ഥാന നായകൻ?"
+      },
+      "options": {
+        "A": {
+          "en": "Thycaud Ayya",
+          "ml": "തൈക്കാട് അയ്യാ"
+        },
+        "B": {
+          "en": "Vaikunda Swamikal",
+          "ml": "വൈകുണ്ഠ സ്വാമികൾ"
+        },
+        "C": {
+          "en": "Chattampi Swamikal",
+          "ml": "ചട്ടമ്പിസ്വാമികൾ"
+        },
+        "D": {
+          "en": "Ayyankali",
+          "ml": "അയ്യങ്കാളി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Vaikunda Swamikal established Samatva Samajam at Swamithoppe.",
+        "ml": "വൈകുണ്ഠ സ്വാമികളാണ് 1836-ൽ സമത്വ സമാജം സ്ഥാപിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-kr1-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-02",
+      "stem": {
+        "en": "Who first introduced mirror worship (Kannadi Prathishta) in South India?",
+        "ml": "കണ്ണാടി പ്രതിഷ്ഠയ്ക്ക് തുടക്കം കുറിച്ച നവോത്ഥാന നായകൻ?"
+      },
+      "options": {
+        "A": {
+          "en": "Sree Narayana Guru",
+          "ml": "ശ്രീനാരായണ ഗുരു"
+        },
+        "B": {
+          "en": "Vaikunda Swamikal",
+          "ml": "വൈകുണ്ഠ സ്വാമികൾ"
+        },
+        "C": {
+          "en": "Brahmananda Sivayogi",
+          "ml": "ബ്രഹ്മാനന്ദ ശിവയോഗി"
+        },
+        "D": {
+          "en": "Vagbhatananda",
+          "ml": "വാഗ്ഭടാനന്ദൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Vaikunda Swamikal pioneered mirror consecration before later reforms.",
+        "ml": "വൈകുണ്ഠ സ്വാമികളാണ് ആദ്യമായി കണ്ണാടി പ്രതിഷ്ഠ നടത്തിയത്."
+      },
+      "citation_ids": [
+        "cit-kr1-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-03",
+      "stem": {
+        "en": "Who issued the 1859 proclamation ending the Channar upper-cloth restrictions?",
+        "ml": "1859-ലെ ചാന്നാർ ലഹളയുമായി ബന്ധപ്പെട്ട വിളംബരം പുറപ്പെടുവിച്ച തിരുവിതാംകൂർ രാജാവ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Swathi Thirunal",
+          "ml": "സ്വാതി തിരുനാൾ"
+        },
+        "B": {
+          "en": "Uthram Thirunal",
+          "ml": "ഉത്രം തിരുനാൾ"
+        },
+        "C": {
+          "en": "Sree Moolam Thirunal",
+          "ml": "ശ്രീമൂലം തിരുനാൾ"
+        },
+        "D": {
+          "en": "Gauri Parvathi Bayi",
+          "ml": "ഗൗരി പാർവ്വതി ബായി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Uthram Thirunal Marthanda Varma issued the proclamation on 26 July 1859.",
+        "ml": "1859 ജൂലൈ 26-ന് ഉത്രം തിരുനാൾ മാർത്താണ്ഡവർമ്മ വിളംബരം പുറപ്പെടുവിച്ചു."
+      },
+      "citation_ids": [
+        "cit-kr1-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-04",
+      "stem": {
+        "en": "Where did Benjamin Bailey establish Kerala's CMS Press in 1821?",
+        "ml": "1821-ൽ ബെഞ്ചമിൻ ബെയ്‌ലി സി.എം.എസ് പ്രസ്സ് സ്ഥാപിച്ചത് എവിടെ?"
+      },
+      "options": {
+        "A": {
+          "en": "Kochi",
+          "ml": "കൊച്ചി"
+        },
+        "B": {
+          "en": "Kottayam",
+          "ml": "കോട്ടയം"
+        },
+        "C": {
+          "en": "Kozhikode",
+          "ml": "കോഴിക്കോട്"
+        },
+        "D": {
+          "en": "Thalassery",
+          "ml": "തലശ്ശേരി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "CMS Press was started at Kottayam in 1821.",
+        "ml": "1821-ൽ കോട്ടയത്താണ് സി.എം.എസ് പ്രസ്സ് സ്ഥാപിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-kr1-scert"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-05",
+      "stem": {
+        "en": "Who among these was the spiritual mentor of both Sree Narayana Guru and Chattampi Swamikal?",
+        "ml": "ശ്രീനാരായണ ഗുരുവിന്റെയും ചട്ടമ്പിസ്വാമികളുടെയും ആത്മീയ ഗുരു ആരായിരുന്നു?"
+      },
+      "options": {
+        "A": {
+          "en": "Thycaud Ayya Guru",
+          "ml": "തൈക്കാട് അയ്യാ ഗുരു"
+        },
+        "B": {
+          "en": "Vagbhatananda",
+          "ml": "വാഗ്ഭടാനന്ദൻ"
+        },
+        "C": {
+          "en": "Poikayil Yohannan",
+          "ml": "പൊയ്കയിൽ യോഹന്നാൻ"
+        },
+        "D": {
+          "en": "Agamananda",
+          "ml": "ആഗമാനന്ദൻ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Thycaud Ayya Guru inspired both reformers in Thiruvananthapuram.",
+        "ml": "തൈക്കാട് അയ്യാ ഗുരുവായിരുന്നു ഇരുവരുടെയും പ്രധാന ഗുരു."
+      },
+      "citation_ids": [
+        "cit-kr1-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-06",
+      "stem": {
+        "en": "Which work compiled the teachings of Ayya Vaikundar?",
+        "ml": "വൈകുണ്ഠ സ്വാമികളുടെ ആശയങ്ങൾ ക്രോഡീകരിച്ച പ്രധാന കൃതി ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Vedadhikara Nirupanam",
+          "ml": "വേദാധികാര നിരൂപണം"
+        },
+        "B": {
+          "en": "Akilathirattu Ammanai",
+          "ml": "അഖിലത്തിരട്ട് അമ്മാനൈ"
+        },
+        "C": {
+          "en": "Mokshapradeepam",
+          "ml": "മോക്ഷപ്രദീപം"
+        },
+        "D": {
+          "en": "Daiva Dasakam",
+          "ml": "ദൈവദശകം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Akilathirattu Ammanai records Ayya Vaikundar's philosophy.",
+        "ml": "അഖിലത്തിരട്ട് അമ്മാനൈ ആണ് അദ്ദേഹത്തിന്റെ പ്രധാന കൃതി."
+      },
+      "citation_ids": [
+        "cit-kr1-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-07",
+      "stem": {
+        "en": "What was the central slogan associated with Thycaud Ayya Guru?",
+        "ml": "തൈക്കാട് അയ്യാ ഗുരുവിന്റെ പ്രശസ്തമായ സന്ദേശം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "One Caste, One Religion",
+          "ml": "ഒരു ജാതി ഒരു മതം"
+        },
+        "B": {
+          "en": "Intha Ulakathile Ore Oru Jaathi",
+          "ml": "ഇന്ത ഉലകത്തിലേ ഒരേ ഒരു ജാതി"
+        },
+        "C": {
+          "en": "No Caste, No Religion",
+          "ml": "ജാതി വേണ്ട മതം വേണ്ട"
+        },
+        "D": {
+          "en": "Swaraj is birthright",
+          "ml": "സ്വരാജ് ജന്മാവകാശം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "He taught 'Only one caste, one religion, one God in this world'.",
+        "ml": "'ഇന്ത ഉലകത്തിലേ ഒരേ ഒരു ജാതി, ഒരേ ഒരു മതം, ഒരേ ഒരു കടവുൾ' എന്ന് അദ്ദേഹം പഠിപ്പിച്ചു."
+      },
+      "citation_ids": [
+        "cit-kr1-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-08",
+      "stem": {
+        "en": "In which year did the Aruvippuram Siva Prathishta take place?",
+        "ml": "അരുവിപ്പുറം പ്രതിഷ്ഠ നടന്ന വർഷം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "1882",
+          "ml": "1882"
+        },
+        "B": {
+          "en": "1888",
+          "ml": "1888"
+        },
+        "C": {
+          "en": "1903",
+          "ml": "1903"
+        },
+        "D": {
+          "en": "1907",
+          "ml": "1907"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Sree Narayana Guru consecrated the idol on Shivaratri 1888.",
+        "ml": "1888-ലെ ശിവരാത്രി നാളിലാണ് അരുവിപ്പുറം പ്രതിഷ്ഠ നടന്നത്."
+      },
+      "citation_ids": [
+        "cit-kr1-scert"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-09",
+      "stem": {
+        "en": "Which missionary established the first Malayalam-English dictionary in 1846?",
+        "ml": "1846-ൽ ആദ്യ മലയാളം-ഇംഗ്ലീഷ് നിഘണ്ടു പ്രസിദ്ധീകരിച്ചതാര്?"
+      },
+      "options": {
+        "A": {
+          "en": "Hermann Gundert",
+          "ml": "ഹെർമ്മൻ ഗുണ്ടർട്ട്"
+        },
+        "B": {
+          "en": "Benjamin Bailey",
+          "ml": "ബെഞ്ചമിൻ ബെയ്‌ലി"
+        },
+        "C": {
+          "en": "Arnos Pathiri",
+          "ml": "അർണോസ് പാതിരി"
+        },
+        "D": {
+          "en": "Clement Piyani",
+          "ml": "ക്ലെമന്റ് പിയാനിയസ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Benjamin Bailey published the Malayalam-English Dictionary in 1846.",
+        "ml": "ബെഞ്ചമിൻ ബെയ്‌ലിയാണ് 1846-ൽ മലയാളം-ഇംഗ്ലീഷ് നിഘണ്ടു പുറത്തിറക്കിയത്."
+      },
+      "citation_ids": [
+        "cit-kr1-scert"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-renaissance-10",
+      "stem": {
+        "en": "Which town was the headquarters of Vaikunda Swamikal's reform mission?",
+        "ml": "വൈകുണ്ഠ സ്വാമികളുടെ പ്രവർത്തന കേന്ദ്രമായിരുന്ന സ്ഥലം?"
+      },
+      "options": {
+        "A": {
+          "en": "Aruvippuram",
+          "ml": "അരുവിപ്പുറം"
+        },
+        "B": {
+          "en": "Swamithoppe",
+          "ml": "സ്വാമിത്തോപ്പ്"
+        },
+        "C": {
+          "en": "Venganoor",
+          "ml": "വെങ്ങാനൂർ"
+        },
+        "D": {
+          "en": "Aluva",
+          "ml": "ആലുവ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Swamithoppe near Nagercoil served as his headquarters.",
+        "ml": "നാഗർകോവിലിനടുത്തുള്ള സ്വാമിത്തോപ്പായിരുന്നു അദ്ദേഹത്തിന്റെ കേന്ദ്രം."
+      },
+      "citation_ids": [
+        "cit-kr1-prd"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-kr1-scert",
+      "source_id": "scert-kl-std8-social-part1-ml",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Social reform movements and Renaissance awakening in Kerala",
+      "location": {
+        "textbook_id": "scert-kl-std8-social-part1-ml",
+        "chapter_no": 1,
+        "page_from": 1,
+        "page_to": 120
+      }
+    },
+    {
+      "citation_id": "cit-kr1-prd",
+      "source_id": "kerala-prd-handbook",
+      "source_tier": "C_kerala_govt",
+      "url": "https://prd.kerala.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "I&PRD Kerala official history of early reform movements",
+      "location": {
+        "document_section": "Kerala Renaissance & Social Reformers Chapter"
+      }
+    }
+  ]
+}

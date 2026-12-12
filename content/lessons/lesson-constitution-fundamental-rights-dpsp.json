@@ -1,0 +1,508 @@
+{
+  "lesson_id": "lesson-constitution-fundamental-rights-dpsp",
+  "module_id": "constitution-and-acts",
+  "topic_id": "constitution-fundamental-rights-dpsp-duties",
+  "title": {
+    "en": "Fundamental Rights, Writs, DPSP & Fundamental Duties",
+    "ml": "മൗലികാവകാശങ്ങൾ, റിട്ടുകൾ, നിർദ്ദേശക തത്വങ്ങൾ, മൗലിക കടമകൾ"
+  },
+  "estimated_read_minutes": 7,
+  "workflow_state": "published",
+  "last_verified": "2026-12-06",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-06T09:40:00Z",
+    "notes": "M5 source-verified curriculum sign-off"
+  },
+  "must_know_summary": {
+    "en": [
+      "Part III (Articles 12–35) guarantees six Fundamental Rights; Right to Property was moved to Article 300A by the 44th Amendment (1978).",
+      "Article 32 grants Supreme Court writ jurisdiction (Article 226 for High Courts), called 'Heart and Soul' by Dr. Ambedkar.",
+      "Five writs exist: Habeas Corpus, Mandamus, Prohibition, Certiorari, and Quo-Warranto.",
+      "Part IV (Articles 36–51) houses non-justiciable Directive Principles guiding welfare governance (e.g., Art 40 Panchayats, Art 44 UCC).",
+      "Part IVA (Article 51A) added 10 Fundamental Duties via 42nd Amendment (1976, Swaran Singh Committee) + 11th duty by 86th Amendment (2002)."
+    ],
+    "ml": [
+      "ഭാഗം 3 (ആർട്ടിക്കിൾ 12–35) ആറ് മൗലികാവകാശങ്ങൾ ഉറപ്പാക്കുന്നു; സ്വത്തവകാശം 1978-ലെ 44-ാം ഭേദഗതിയിലൂടെ 300A-യിലേക്ക് മാറ്റി.",
+      "ആർട്ടിക്കിൾ 32 (ഹൈക്കോടതികൾക്ക് 226) പ്രകാരം റിട്ടുകൾ പുറപ്പെടുവിക്കാം; ഇതിനെ അംബേദ്കർ ഭരണഘടനയുടെ 'ഹൃദയവും ആത്മാവും' എന്ന് വിശേഷിപ്പിച്ചു.",
+      "ഹേബിയസ് കോർപ്പസ്, മാൻഡമസ്, പ്രൊഹിബിഷൻ, സെർഷ്യോററി, ക്വോ-വാറന്റോ എന്നിവയാണ് അഞ്ച് റിട്ടുകൾ.",
+      "ഭാഗം 4 (ആർട്ടിക്കിൾ 36–51) ക്ഷേമരാഷ്ട്ര നിർദ്ദേശക തത്വങ്ങൾ ഉൾക്കൊള്ളുന്നു; ഇവ കോടതിയിലൂടെ നിർബന്ധമാക്കാനാവില്ല.",
+      "42-ാം ഭേദഗതിയിലൂടെ (1976, സ്വരൺ സിംഗ് കമ്മിറ്റി) ഭാഗം 4A (ആർട്ടിക്കിൾ 51A) മൗലിക കടമകൾ കൂട്ടിച്ചേർത്തു."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-con2-1",
+      "label": {
+        "en": "Abolition of Untouchability",
+        "ml": "അയിത്ത നിർമ്മാർജ്ജനം"
+      },
+      "detail": {
+        "en": "Article 17 (absolute fundamental right)",
+        "ml": "ആർട്ടിക്കിൾ 17"
+      },
+      "citation_ids": [
+        "cit-con2-ic"
+      ]
+    },
+    {
+      "fact_id": "fact-con2-2",
+      "label": {
+        "en": "Right to Education (Art 21A)",
+        "ml": "വിദ്യാഭ്യാസ അവകാശം (Art 21A)"
+      },
+      "detail": {
+        "en": "Added by 86th Amendment Act 2002 (ages 6–14 free & compulsory)",
+        "ml": "2002-ലെ 86-ാം ഭേദഗതി (6 മുതൽ 14 വയസ്സ് വരെ സൗജന്യ വിദ്യാഭ്യാസം)"
+      },
+      "citation_ids": [
+        "cit-con2-rte"
+      ]
+    },
+    {
+      "fact_id": "fact-con2-3",
+      "label": {
+        "en": "Habeas Corpus Writ",
+        "ml": "ഹേബിയസ് കോർപ്പസ് റിട്ട്"
+      },
+      "detail": {
+        "en": "Literal meaning: 'To have the body of' (against illegal detention)",
+        "ml": "അനധികൃത തടങ്കലിനെതിരെ ('ശരീരം ഹാജരാക്കുക')"
+      },
+      "citation_ids": [
+        "cit-con2-ic"
+      ]
+    },
+    {
+      "fact_id": "fact-con2-4",
+      "label": {
+        "en": "Article 40 & Article 44",
+        "ml": "ആർട്ടിക്കിൾ 40-ഉം 44-ഉം"
+      },
+      "detail": {
+        "en": "Art 40: Village Panchayats | Art 44: Uniform Civil Code",
+        "ml": "Art 40: ഗ്രാമപഞ്ചായത്തുകൾ | Art 44: ഏകീകൃത സിവിൽ കോഡ്"
+      },
+      "citation_ids": [
+        "cit-con2-ic"
+      ]
+    },
+    {
+      "fact_id": "fact-con2-5",
+      "label": {
+        "en": "44th Amendment (1978)",
+        "ml": "44-ാം ഭേദഗതി (1978)"
+      },
+      "detail": {
+        "en": "Moved Right to Property from Art 31 to legal right Art 300A",
+        "ml": "സ്വത്തവകാശം മൗലികാവകാശത്തിൽ നിന്ന് ആർട്ടിക്കിൾ 300A നിയമപരമായ അവകാശമാക്കി"
+      },
+      "citation_ids": [
+        "cit-con2-ic"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "5 Writs",
+        "ml": "അഞ്ച് റിട്ടുകൾ (Ha-Ma-Pro-Cer-Quo)"
+      },
+      "hook": {
+        "en": "Ha-Ma-Pro-Cer-Quo: Habeas (freedom), Mandamus (command duty), Prohibition (stop lower court), Certiorari (quash order), Quo-Warranto (by what authority)",
+        "ml": "ഹ-മാ-പ്രൊ-സെ-ക്വോ: ഹേബിയസ് (തടങ്കൽ മോചനം), മാൻഡമസ് (കർത്തവ്യ നിർവഹണം), പ്രൊഹിബിഷൻ (തടയൽ), സെർഷ്യോററി (റദ്ദാക്കൽ), ക്വോ-വാറന്റോ (അധികാര ചോദ്യം)"
+      }
+    },
+    {
+      "target_concept": {
+        "en": "Arts 14–18 Equality",
+        "ml": "സമത്വത്തിനുള്ള അവകാശം (14–18)"
+      },
+      "hook": {
+        "en": "14 Law -> 15 No Discrimination -> 16 Jobs -> 17 Untouchability -> 18 Titles gone",
+        "ml": "14 നിയമം -> 15 വിവേചനമില്ല -> 16 തൊഴിൽ -> 17 അയിത്തമില്ല -> 18 പദവികളില്ല"
+      }
+    }
+  ],
+  "asked_before_refs": [
+    {
+      "question_id": "university-board-assistant-2026-091-m-q028",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "university-board-assistant-2026-091-m-q029",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "university-board-assistant-2026-091-m-q066",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    }
+  ],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-constitution-funda-01",
+      "stem": {
+        "en": "Which Article did Dr. B.R. Ambedkar describe as the 'Heart and Soul of the Constitution'?",
+        "ml": "ഡോ. ബി.ആർ. അംബേദ്കർ ഭരണഘടനയുടെ 'ഹൃദയവും ആത്മാവും' എന്ന് വിശേഷിപ്പിച്ച ആർട്ടിക്കിൾ?"
+      },
+      "options": {
+        "A": {
+          "en": "Article 14",
+          "ml": "ആർട്ടിക്കിൾ 14"
+        },
+        "B": {
+          "en": "Article 19",
+          "ml": "ആർട്ടിക്കിൾ 19"
+        },
+        "C": {
+          "en": "Article 21",
+          "ml": "ആർട്ടിക്കിൾ 21"
+        },
+        "D": {
+          "en": "Article 32",
+          "ml": "ആർട്ടിക്കിൾ 32"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Article 32 guarantees direct constitutional remedies before the Supreme Court.",
+        "ml": "ഭരണഘടനാപരമായ പരിഹാരങ്ങൾക്കുള്ള അവകാശമായ ആർട്ടിക്കിൾ 32-നെയാണ് അദ്ദേഹം ഇങ്ങനെ വിശേഷിപ്പിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-con2-ic"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-funda-02",
+      "stem": {
+        "en": "Which writ translates literally to 'By what authority or warrant'?",
+        "ml": "'ഏത് അധികാരത്താൽ' എന്നർത്ഥം വരുന്ന റിട്ട് ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Mandamus",
+          "ml": "മാൻഡമസ്"
+        },
+        "B": {
+          "en": "Certiorari",
+          "ml": "സെർഷ്യോററി"
+        },
+        "C": {
+          "en": "Quo-Warranto",
+          "ml": "ക്വോ-വാറന്റോ"
+        },
+        "D": {
+          "en": "Prohibition",
+          "ml": "പ്രൊഹിബിഷൻ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Quo-Warranto checks the legality of holding a public office.",
+        "ml": "പൊതുപദവിയിലിരിക്കുന്ന വ്യക്തിയുടെ യോഗ്യത പരിശോധിക്കാൻ ക്വോ-വാറന്റോ ഉപയോഗിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-con2-ic"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-funda-03",
+      "stem": {
+        "en": "Which Amendment removed Right to Property from Fundamental Rights?",
+        "ml": "സ്വത്തവകാശത്തെ മൗലികാവകാശ പട്ടികയിൽ നിന്ന് ഒഴിവാക്കിയ ഭേദഗതി?"
+      },
+      "options": {
+        "A": {
+          "en": "42nd (1976)",
+          "ml": "42-ാം ഭേദഗതി"
+        },
+        "B": {
+          "en": "44th (1978)",
+          "ml": "44-ാം ഭേദഗതി"
+        },
+        "C": {
+          "en": "73rd (1992)",
+          "ml": "73-ാം ഭേദഗതി"
+        },
+        "D": {
+          "en": "86th (2002)",
+          "ml": "86-ാം ഭേദഗതി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The 44th Amendment made property a legal right under Article 300A.",
+        "ml": "1978-ലെ 44-ാം ഭേദഗതിയിലൂടെ സ്വത്തവകാശം ആർട്ടിക്കിൾ 300A-യിലേക്ക് മാറ്റി."
+      },
+      "citation_ids": [
+        "cit-con2-ic"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-funda-04",
+      "stem": {
+        "en": "Which Article abolishes untouchability in any form?",
+        "ml": "അയിത്താചരണം പൂർണ്ണമായും നിരോധിക്കുന്ന ഭരണഘടനാ അനുച്ഛേദം?"
+      },
+      "options": {
+        "A": {
+          "en": "Article 15",
+          "ml": "ആർട്ടിക്കിൾ 15"
+        },
+        "B": {
+          "en": "Article 16",
+          "ml": "ആർട്ടിക്കിൾ 16"
+        },
+        "C": {
+          "en": "Article 17",
+          "ml": "ആർട്ടിക്കിൾ 17"
+        },
+        "D": {
+          "en": "Article 18",
+          "ml": "ആർട്ടിക്കിൾ 18"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Article 17 forbids untouchability and punishes its practice.",
+        "ml": "ആർട്ടിക്കിൾ 17 അയിത്തം നിരോധിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-con2-ic"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-funda-05",
+      "stem": {
+        "en": "Which committee recommended adding Fundamental Duties in 1976?",
+        "ml": "മൗലിക കടമകൾ കൂട്ടിച്ചേർക്കാൻ ശുപാർശ ചെയ്ത കമ്മിറ്റി ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Sarkaria Commission",
+          "ml": "സർക്കാരിയ കമ്മീഷൻ"
+        },
+        "B": {
+          "en": "Swaran Singh Committee",
+          "ml": "സ്വരൺ സിംഗ് കമ്മിറ്റി"
+        },
+        "C": {
+          "en": "Verma Committee",
+          "ml": "വർമ്മ കമ്മിറ്റി"
+        },
+        "D": {
+          "en": "Balwant Rai Mehta",
+          "ml": "ബൽവന്ത് റായ് മേത്ത"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Swaran Singh Committee recommendations led to Part IVA (Art 51A).",
+        "ml": "സ്വരൺ സിംഗ് കമ്മിറ്റി ശുപാർശ പ്രകാരം 1976-ൽ മൗലിക കടമകൾ ചേർത്തു."
+      },
+      "citation_ids": [
+        "cit-con2-ic"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-funda-06",
+      "stem": {
+        "en": "Which DPSP article directs the State to organize Village Panchayats?",
+        "ml": "ഗ്രാമപഞ്ചായത്തുകൾ രൂപീകരിക്കാൻ നിർദ്ദേശിക്കുന്ന അനുച്ഛേദം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Article 39A",
+          "ml": "ആർട്ടിക്കിൾ 39A"
+        },
+        "B": {
+          "en": "Article 40",
+          "ml": "ആർട്ടിക്കിൾ 40"
+        },
+        "C": {
+          "en": "Article 43",
+          "ml": "ആർട്ടിക്കിൾ 43"
+        },
+        "D": {
+          "en": "Article 50",
+          "ml": "ആർട്ടിക്കിൾ 50"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Article 40 is a Gandhian Directive Principle.",
+        "ml": "ആർട്ടിക്കിൾ 40 ഗ്രാമപഞ്ചായത്തുകളുടെ രൂപീകരണം നിർദ്ദേശിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-con2-ic"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-funda-07",
+      "stem": {
+        "en": "How many Fundamental Duties are currently enumerated under Article 51A?",
+        "ml": "നിലവിൽ ആർട്ടിക്കിൾ 51A പ്രകാരം എത്ര മൗലിക കടമകളുണ്ട്?"
+      },
+      "options": {
+        "A": {
+          "en": "9",
+          "ml": "9"
+        },
+        "B": {
+          "en": "10",
+          "ml": "10"
+        },
+        "C": {
+          "en": "11",
+          "ml": "11"
+        },
+        "D": {
+          "en": "12",
+          "ml": "12"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Original 10 duties + 11th parent/guardian education duty (2002).",
+        "ml": "ആദ്യം 10 കടമകളും 2002-ൽ 86-ാം ഭേദഗതിയിലൂടെ 11-ാം കടമയും ചേർത്തു."
+      },
+      "citation_ids": [
+        "cit-con2-rte"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-funda-08",
+      "stem": {
+        "en": "Which Fundamental Rights can NEVER be suspended even during a National Emergency (Article 359)?",
+        "ml": "ദേശീയ അടിയന്തരാവസ്ഥക്കാലത്തും സസ്പെൻഡ് ചെയ്യാൻ കഴിയാത്ത മൗലികാവകാശങ്ങൾ?"
+      },
+      "options": {
+        "A": {
+          "en": "Articles 14 & 15",
+          "ml": "ആർട്ടിക്കിൾ 14, 15"
+        },
+        "B": {
+          "en": "Articles 19 & 22",
+          "ml": "ആർട്ടിക്കിൾ 19, 22"
+        },
+        "C": {
+          "en": "Articles 20 & 21",
+          "ml": "ആർട്ടിക്കിൾ 20, 21"
+        },
+        "D": {
+          "en": "Articles 25 & 29",
+          "ml": "ആർട്ടിക്കിൾ 25, 29"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "44th Amendment protected Articles 20 and 21 from suspension.",
+        "ml": "ആർട്ടിക്കിൾ 20, 21 എന്നിവ അടിയന്തരാവസ്ഥയിലും റദ്ദാക്കാനാവില്ല."
+      },
+      "citation_ids": [
+        "cit-con2-ic"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-funda-09",
+      "stem": {
+        "en": "Article 21A guarantees free and compulsory education for children aged:",
+        "ml": "ആർട്ടിക്കിൾ 21A പ്രകാരം ഏതു പ്രായപരിധിയിലുള്ള കുട്ടികൾക്കാണ് സൗജന്യ വിദ്യാഭ്യാസം ഉറപ്പാക്കുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "3–10 years",
+          "ml": "3–10 വയസ്സ്"
+        },
+        "B": {
+          "en": "6–14 years",
+          "ml": "6–14 വയസ്സ്"
+        },
+        "C": {
+          "en": "6–18 years",
+          "ml": "6–18 വയസ്സ്"
+        },
+        "D": {
+          "en": "5–16 years",
+          "ml": "5–16 വയസ്സ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "6 to 14 years via 86th Amendment.",
+        "ml": "6 മുതൽ 14 വയസ്സുവരെയുള്ള കുട്ടികൾക്കാണ് സൗജന്യ വിദ്യാഭ്യാസം."
+      },
+      "citation_ids": [
+        "cit-con2-rte"
+      ]
+    },
+    {
+      "mcq_id": "mcq-constitution-funda-10",
+      "stem": {
+        "en": "Which writ literally means 'We Command' to compel a public official to perform legal duty?",
+        "ml": "പൊതു ഉദ്യോഗസ്ഥനോട് കർത്തവ്യം നിർവഹിക്കാൻ ആവശ്യപ്പെടുന്ന റിട്ട്?"
+      },
+      "options": {
+        "A": {
+          "en": "Habeas Corpus",
+          "ml": "ഹേബിയസ് കോർപ്പസ്"
+        },
+        "B": {
+          "en": "Mandamus",
+          "ml": "മാൻഡമസ്"
+        },
+        "C": {
+          "en": "Prohibition",
+          "ml": "പ്രൊഹിബിഷൻ"
+        },
+        "D": {
+          "en": "Certiorari",
+          "ml": "സെർഷ്യോററി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Mandamus enforces public duty upon officials or bodies.",
+        "ml": "മാൻഡമസ് എന്നാൽ 'ഞങ്ങൾ ആജ്ഞാപിക്കുന്നു' എന്നാണ്."
+      },
+      "citation_ids": [
+        "cit-con2-ic"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-con2-ic",
+      "source_id": "indiacode-constitution",
+      "source_tier": "D_statute",
+      "url": "https://www.indiacode.nic.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Constitution of India — Fundamental Rights, Writs, DPSP, Fundamental Duties",
+      "location": {
+        "article_or_clause": "Part III (Art 12–35), Part IV (Art 36–51), Part IVA (Art 51A)"
+      }
+    },
+    {
+      "citation_id": "cit-con2-rte",
+      "source_id": "indiacode-rte-act-2009",
+      "source_tier": "D_statute",
+      "url": "https://www.indiacode.nic.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "86th Amendment inserting Article 21A Right to Education",
+      "location": {
+        "article_or_clause": "Article 21A & 86th Amendment Context"
+      }
+    }
+  ]
+}

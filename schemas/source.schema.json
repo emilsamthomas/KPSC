@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kpsc-self-study.local/schemas/source.schema.json",
+  "title": "Source Registry Document Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_id",
+    "source_tier",
+    "kind",
+    "title",
+    "publisher",
+    "url",
+    "accessed_at",
+    "last_verified",
+    "verified_status"
+  ],
+  "properties": {
+    "source_id": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" },
+    "source_tier": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SourceTier" },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "kpsc_syllabus",
+        "kpsc_notification",
+        "kpsc_question_paper",
+        "kpsc_answer_key",
+        "kpsc_bulletin",
+        "textbook",
+        "gazette",
+        "economic_review",
+        "prd_yearbook",
+        "statute_act",
+        "central_report",
+        "special_reference_set",
+        "secondary_reference"
+      ]
+    },
+    "title": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/OptionalBilingualText" },
+    "publisher": { "type": "string", "minLength": 2 },
+    "url": { "type": "string", "format": "uri" },
+    "publication_year": { "type": "integer", "minimum": 1950, "maximum": 2100 },
+    "accessed_at": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/IsoDate" },
+    "last_verified": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/IsoDate" },
+    "expiry": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/ExpiryInfo" },
+    "object_storage_key": { "type": "string", "minLength": 1 },
+    "gdrive_file_id": { "type": "string", "minLength": 5 },
+    "gdrive_url": { "type": "string", "format": "uri" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "special_topic_tags": {
+      "type": "array",
+      "items": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/SlugId" }
+    },
+    "verified_status": {
+      "type": "string",
+      "enum": ["verified", "pending_review", "unverified", "deprecated"]
+    },
+    "notes": { "type": "string" }
+  },
+  "if": {
+    "properties": { "source_tier": { "type": "string", "const": "F_secondary" } }
+  },
+  "then": {
+    "required": ["notes"],
+    "properties": {
+      "notes": { "type": "string", "minLength": 1 }
+    }
+  }
+}

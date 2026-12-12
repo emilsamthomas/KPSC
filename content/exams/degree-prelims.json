@@ -1,0 +1,265 @@
+{
+  "exam_id": "degree-prelims",
+  "title": {
+    "en": "Degree Level Common Preliminary Examination",
+    "ml": "ബിരുദ തല പൊതു പ്രിലിമിനറി പരീക്ഷ"
+  },
+  "syllabus_source": "official_pdf",
+  "expected_pdf_filename": "degree-prelims-syllabus.pdf",
+  "category_numbers": [],
+  "level": "degree_prelims",
+  "volume_tier": "tier1_high",
+  "stages": ["prelims", "mains"],
+  "pattern": {
+    "status": "confirmed",
+    "total_questions": 100,
+    "total_marks": 100,
+    "duration_minutes": 75,
+    "medium_options": ["ml", "en", "ta", "kn"],
+    "sections": [
+      {
+        "section_id": "deg-general-knowledge",
+        "title": { "en": "I. General Knowledge (History, Geography, Economics, Civics, Constitution, Arts/Sports, Computer, Sci/Tech)", "ml": "I. പൊതുവിജ്ഞാനം" },
+        "question_count": 50,
+        "marks": 50,
+        "module_ids": [
+          "kerala-history-geography",
+          "kerala-renaissance",
+          "indian-history",
+          "indian-geography",
+          "economy-india-kerala",
+          "constitution-and-acts",
+          "science-and-tech",
+          "environment-disaster",
+          "general-gk-civics"
+        ]
+      },
+      {
+        "section_id": "deg-quant-reasoning",
+        "title": { "en": "II. Simple Arithmetic, Mental Ability and Reasoning", "ml": "II. ലഘുഗണിതം, മാനസിക ശേഷി, റീസണിംഗ്" },
+        "question_count": 20,
+        "marks": 20,
+        "module_ids": ["quantitative-aptitude", "mental-ability-reasoning"]
+      },
+      {
+        "section_id": "deg-general-english",
+        "title": { "en": "III. General English", "ml": "III. ജനറൽ ഇംഗ്ലീഷ്" },
+        "question_count": 20,
+        "marks": 20,
+        "module_ids": ["english-language"]
+      },
+      {
+        "section_id": "deg-regional-lang",
+        "title": { "en": "IV. Regional Language (Malayalam / Kannada / Tamil)", "ml": "IV. പ്രാദേശിക ഭാഷ (മലയാളം / കന്നഡ / തമിഴ്)" },
+        "question_count": 10,
+        "marks": 10,
+        "module_ids": ["malayalam-language"]
+      }
+    ]
+  },
+  "scoring": {
+    "status": "unconfirmed",
+    "notes": "Mark distribution confirmed from Degree Prelims 2025 syllabus PDF; cancelled-question policy awaiting official notification confirmation."
+  },
+  "syllabus_source_ids": ["kpsc-syllabus-degree-prelims"],
+  "syllabus_units": [
+    {
+      "unit_id": "deg-history",
+      "title": { "en": "History (Kerala, India, World)", "ml": "ചരിത്രം (കേരളം, ഇന്ത്യ, ലോകം)" },
+      "marks_weight": 10,
+      "lines": [
+        {
+          "syllabus_line_id": "deg-hist-kerala-india",
+          "text": {
+            "en": "Kerala (Europeans, Travancore, Reform & National Movement, Aikya Kerala, post-1956); India (Medieval, British, 1857, INC, Swadeshi, Gandhi, State Reorganization, Foreign Policy)",
+            "ml": "കേരള ചരിത്രവും നവോത്ഥാന പ്രസ്ഥാനങ്ങളും, ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരവും സ്വാതന്ത്ര്യാനന്തര ചരിത്രവും"
+          },
+          "topic_ids": [
+            "kerala-history-european-formation",
+            "kerala-renaissance-reformers",
+            "indian-history-freedom-movement"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-social1-part2-en",
+              "chapter_no": 6,
+              "chapter_title": "Mass Movement for Freedom",
+              "page_from": 7,
+              "page_to": 26
+            },
+            {
+              "textbook_id": "scert-kl-std10-social1-part2-en",
+              "chapter_no": 7,
+              "chapter_title": "The Glimpses of Free India",
+              "page_from": 27,
+              "page_to": 50
+            }
+          ]
+        },
+        {
+          "syllabus_line_id": "deg-hist-world",
+          "text": {
+            "en": "Great Revolution in England, American War of Independence, French, Russian & Chinese Revolutions, Post-WWII History, UNO",
+            "ml": "ഇംഗ്ലണ്ട്, അമേരിക്കൻ, ഫ്രഞ്ച്, റഷ്യൻ, ചൈനീസ് വിപ്ലവങ്ങൾ, രണ്ടാം ലോകമഹായുദ്ധാനന്തര ചരിത്രം, ഐക്യരാഷ്ട്രസഭ"
+          },
+          "topic_ids": ["general-gk-world-history"],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-social1-part1-en",
+              "chapter_no": 2,
+              "chapter_title": "Liberty Equality Fraternity",
+              "page_from": 27,
+              "page_to": 46
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "deg-geography",
+      "title": { "en": "Geography", "ml": "ഭൂമിശാസ്ത്രം" },
+      "marks_weight": 5,
+      "lines": [
+        {
+          "syllabus_line_id": "deg-geog-core",
+          "text": {
+            "en": "Earth Structure, Atmosphere, Rocks, Pressure Belts, Winds, Topographic Maps, GIS, India & Kerala Physiography, Rivers, Climate & Wildlife",
+            "ml": "ഭൂമിയുടെ ഘടന, അന്തരീക്ഷം, കാറ്റ്, ജി.ഐ.എസ്, ഇന്ത്യയുടെയും കേരളത്തിന്റെയും ഭൂപ്രകൃതി, നദികൾ, വന്യജീവികൾ"
+          },
+          "topic_ids": [
+            "indian-geography-physiography",
+            "indian-geography-rivers-climate",
+            "kerala-geography-physiography-rivers"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-social2-part1-en",
+              "chapter_no": 1,
+              "chapter_title": "Weather and Climate",
+              "page_from": 7,
+              "page_to": 50
+            },
+            {
+              "textbook_id": "scert-kl-std10-social2-part2-en",
+              "chapter_no": 8,
+              "chapter_title": "Towards Sustainability",
+              "page_from": 55,
+              "page_to": 80
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "deg-econ-civics-const",
+      "title": {
+        "en": "Economics, Civics & Indian Constitution",
+        "ml": "സാമ്പത്തികശാസ്ത്രം, പൗരധർമ്മം, ഇന്ത്യൻ ഭരണഘടന"
+      },
+      "marks_weight": 15,
+      "lines": [
+        {
+          "syllabus_line_id": "deg-econ-fiscal",
+          "text": {
+            "en": "National Income, NITI Aayog, RBI functions, Tax & Non-Tax Revenue, Public Expenditure, Budget, Fiscal Policy & Consumer Protection",
+            "ml": "ദേശീയ വരുമാനം, നീതി ആയോഗ്, റിസർവ് ബാങ്ക്, നികുതി, ബജറ്റ്, ഉപഭോക്തൃ സംരക്ഷണം"
+          },
+          "topic_ids": ["economy-planning-niti-banking", "economy-public-finance-gst"],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-social1-part1-en",
+              "chapter_no": 4,
+              "chapter_title": "Wealth and the World",
+              "page_from": 65,
+              "page_to": 86
+            }
+          ]
+        },
+        {
+          "syllabus_line_id": "deg-civics-constitution",
+          "text": {
+            "en": "Bureaucracy, RTI Act, Lokpal & Lokayuktha, Constituent Assembly, Preamble, Fundamental Rights, DPSP, Fundamental Duties, Panchayati Raj, Lists & Emergency",
+            "ml": "പൊതുഭരണം, വിവരാവകാശ നിയമം, ലോക്പാൽ, ഭരണഘടനാ നിർമ്മാണ സഭ, ആമുഖം, മൗലികാവകാശങ്ങൾ, പഞ്ചായത്തീരാജ്, ലിസ്റ്റുകൾ"
+          },
+          "topic_ids": [
+            "constitution-preamble-salient-features",
+            "constitution-fundamental-rights-dpsp-duties",
+            "constitution-key-acts-rti-rights-cyber",
+            "lsg-constitutional-amendments"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-social1-part2-en",
+              "chapter_no": 8,
+              "chapter_title": "Democracy An Indian Experience",
+              "page_from": 51,
+              "page_to": 76
+            },
+            {
+              "textbook_id": "scert-kl-std10-social1-part2-en",
+              "chapter_no": 9,
+              "chapter_title": "Know the Indian Social System",
+              "page_from": 77,
+              "page_to": 104
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "deg-arts-tech-quant-lang",
+      "title": {
+        "en": "Arts/Sports/Literature, Computer, Sci/Tech, Arithmetic, English & Regional Language",
+        "ml": "കല/കായികം/സാഹിത്യം, കമ്പ്യൂട്ടർ, ശാസ്ത്ര-സാങ്കേതികം, ഗണിതം, ഇംഗ്ലീഷ്, മലയാളം"
+      },
+      "marks_weight": 70,
+      "lines": [
+        {
+          "syllabus_line_id": "deg-arts-computer-scitech",
+          "text": {
+            "en": "Kerala arts, sports, Malayalam literature; Computer basics, networks & cyber laws; Science & Tech (ISRO, DRDO, Energy, Biodiversity, Biotechnology)",
+            "ml": "കേരള കലകളും കായികവും സാഹിത്യവും, കമ്പ്യൂട്ടർ അടിസ്ഥാന വിവരങ്ങൾ, സൈബർ നിയമം, ഐ.എസ്.ആർ.ഒ, പരിസ്ഥിതി, ബയോടെക്നോളജി"
+          },
+          "topic_ids": [
+            "general-gk-art-culture-sports",
+            "science-tech-space-atomic-defence",
+            "science-tech-ict-biotech",
+            "environment-climate-disaster-management"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-biology-part2-ml",
+              "chapter_no": 1,
+              "chapter_title": "ജീവികളിലെ രാസസംവേദനം (ബയോടെക്നോളജി ഭാഗം)",
+              "page_from": 63,
+              "page_to": 80
+            }
+          ]
+        },
+        {
+          "syllabus_line_id": "deg-quant-english-malayalam",
+          "text": {
+            "en": "Simple Arithmetic & Reasoning (Numbers, % , SI/CI, Time & Work/Distance, Mensuration, Progressions); General English & Malayalam Grammar",
+            "ml": "ലഘുഗണിതവും മാനസിക ശേഷിയും (ശ്രേണികൾ, ശതമാനം, സമയവും ദൂരവും), ജനറൽ ഇംഗ്ലീഷ്, മലയാള വ്യാകരണം"
+          },
+          "topic_ids": [
+            "quant-number-system-simplification",
+            "quant-mensuration-shortcuts",
+            "reasoning-clock-calendar-syllogism",
+            "english-grammar-tenses-voice",
+            "malayalam-grammar-sandhi-samasam"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-maths-part1-ml",
+              "chapter_no": 1,
+              "chapter_title": "സമാന്തരശ്രേണിയും ബീജഗണിതവും",
+              "page_from": 59,
+              "page_to": 72
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

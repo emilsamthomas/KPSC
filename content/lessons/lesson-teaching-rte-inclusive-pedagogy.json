@@ -1,0 +1,486 @@
+{
+  "lesson_id": "lesson-teaching-rte-inclusive-pedagogy",
+  "module_id": "teaching-pedagogy",
+  "topic_id": "teaching-inclusive-education-policies",
+  "title": {
+    "en": "Inclusive Education, RTE Act 2009 & Child-Centred Pedagogy",
+    "ml": "ഉൾച്ചേർന്ന വിദ്യാഭ്യാസം, വിദ്യാഭ്യാസ അവകാശ നിയമം (RTE 2009), ശിശുകേന്ദ്രീകൃത ബോധനശാസ്ത്രം"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-06",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-06T09:40:00Z",
+    "notes": "M5 source-verified curriculum sign-off"
+  },
+  "must_know_summary": {
+    "en": [
+      "RTE Act 2009 (effective 1 April 2010) enforces Article 21A granting free and compulsory elementary education for ages 6–14.",
+      "Teacher-Pupil Ratios under RTE: 1:30 for Primary (Classes I–V) and 1:35 for Upper Primary (Classes VI–VIII).",
+      "NCF 2005 advocates Constructivist learning, reducing rote memorization and connecting knowledge to life outside school.",
+      "Jean Piaget formulated 4 stages of cognitive development: Sensorimotor, Pre-operational, Concrete Operational, Formal Operational.",
+      "Lev Vygotsky emphasized Zone of Proximal Development (ZPD) and Scaffolding through social interaction."
+    ],
+    "ml": [
+      "ആർട്ടിക്കിൾ 21A നടപ്പാക്കുന്ന വിദ്യാഭ്യാസ അവകാശ നിയമം (RTE Act 2009) 2010 ഏപ്രിൽ 1-ന് പ്രാബല്യത്തിൽ വന്നു (6–14 വയസ്സ്).",
+      "RTE പ്രകാരമുള്ള അധ്യാപക-വിദ്യാർത്ഥി അനുപാതം: എൽ.പി (I–V) 1:30, യു.പി (VI–VIII) 1:35.",
+      "2005-ലെ ദേശീയ പാഠ്യപദ്ധതി ചട്ടക്കൂട് (NCF 2005) ജ്ഞാനനിർമ്മിതിവാദം (Constructivism) ഉയർത്തിപ്പിടിക്കുന്നു.",
+      "ജീൻ പിയാഷെയുടെ 4 ബുദ്ധിവികാസ ഘട്ടങ്ങൾ: ഇന്ദ്രിയചാലക, പ്രാഗ്-മനോവ്യാപാര, മൂർത്ത, അമൂർത്ത ഘട്ടങ്ങൾ.",
+      "സോൺ ഓഫ് പ്രോക്സിമൽ ഡെവലപ്മെന്റ് (ZPD), സ്കാഫോൾഡിംഗ് എന്നിവ ലെവ് വൈഗോട്സ്കിയുടെ സംഭാവനകളാണ്."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-ped-1",
+      "label": {
+        "en": "RTE Act Enforcement",
+        "ml": "RTE നിയമം പ്രാബല്യത്തിൽ വന്നത്"
+      },
+      "detail": {
+        "en": "1 April 2010 across India",
+        "ml": "2010 ഏപ്രിൽ 1"
+      },
+      "citation_ids": [
+        "cit-ped-rte"
+      ]
+    },
+    {
+      "fact_id": "fact-ped-2",
+      "label": {
+        "en": "Primary / UP Working Days",
+        "ml": "അധ്യയന ദിവസങ്ങൾ (RTE)"
+      },
+      "detail": {
+        "en": "Minimum 200 working days (800 hrs) LP; 220 days (1000 hrs) UP",
+        "ml": "എൽ.പി: 200 ദിവസം (800 മണിക്കൂർ); യു.പി: 220 ദിവസം (1000 മണിക്കൂർ)"
+      },
+      "citation_ids": [
+        "cit-ped-rte"
+      ]
+    },
+    {
+      "fact_id": "fact-ped-3",
+      "label": {
+        "en": "25% Disadvantaged Quota",
+        "ml": "25% സൗജന്യ പ്രവേശന സംവരണം"
+      },
+      "detail": {
+        "en": "Section 12(1)(c) reserves 25% seats in unaided private schools at entry level",
+        "ml": "സെക്ഷൻ 12(1)(c) പ്രകാരം സ്വകാര്യ സ്കൂളുകളിൽ 25% സീറ്റുകൾ"
+      },
+      "citation_ids": [
+        "cit-ped-rte"
+      ]
+    },
+    {
+      "fact_id": "fact-ped-4",
+      "label": {
+        "en": "Piaget & Vygotsky Core",
+        "ml": "പിയാഷെയും വൈഗോട്സ്കിയും"
+      },
+      "detail": {
+        "en": "Piaget: Cognitive stages | Vygotsky: Socio-cultural ZPD & Scaffolding",
+        "ml": "പിയാഷെ: വൈജ്ഞാനിക വികാസ ഘട്ടങ്ങൾ | വൈഗോട്സ്കി: ZPD"
+      },
+      "citation_ids": [
+        "cit-ped-syl"
+      ]
+    },
+    {
+      "fact_id": "fact-ped-5",
+      "label": {
+        "en": "NEP 2020 Curricular Structure",
+        "ml": "ദേശീയ വിദ്യാഭ്യാസ നയം 2020 ഘടന"
+      },
+      "detail": {
+        "en": "5+3+3+4 framework (Foundational, Preparatory, Middle, Secondary)",
+        "ml": "5+3+3+4 ഘടന"
+      },
+      "citation_ids": [
+        "cit-ped-syl"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "Piaget's 4 Stages",
+        "ml": "പിയാഷെയുടെ 4 ഘട്ടങ്ങൾ"
+      },
+      "hook": {
+        "en": "Some People Can Fly: Sensorimotor (0-2) -> Pre-operational (2-7) -> Concrete (7-11) -> Formal (11+)",
+        "ml": "ഇ-പ്രാ-മൂ-അ: ഇന്ദ്രിയചാലക -> പ്രാഗ്-മനോവ്യാപാര -> മൂർത്ത -> അമൂർത്ത"
+      }
+    },
+    {
+      "target_concept": {
+        "en": "RTE Days & Ratios",
+        "ml": "RTE ദിനങ്ങളും അനുപാതവും"
+      },
+      "hook": {
+        "en": "Primary: 200 days / 800h / 1:30 | UP: 220 days / 1000h / 1:35",
+        "ml": "എൽ.പി (200/800/1:30) | യു.പി (220/1000/1:35)"
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-teaching-rte-inclu-01",
+      "stem": {
+        "en": "On which date did the Right to Education (RTE) Act 2009 come into force?",
+        "ml": "വിദ്യാഭ്യാസ അവകാശ നിയമം (RTE 2009) പ്രാബല്യത്തിൽ വന്ന തീയതി?"
+      },
+      "options": {
+        "A": {
+          "en": "1 April 2009",
+          "ml": "2009 ഏപ്രിൽ 1"
+        },
+        "B": {
+          "en": "1 April 2010",
+          "ml": "2010 ഏപ്രിൽ 1"
+        },
+        "C": {
+          "en": "26 August 2009",
+          "ml": "2009 ആഗസ്റ്റ് 26"
+        },
+        "D": {
+          "en": "1 June 2010",
+          "ml": "2010 ജൂൺ 1"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Enforced across India on 1 April 2010.",
+        "ml": "2010 ഏപ്രിൽ 1-നാണ് RTE നിയമം പ്രാബല്യത്തിൽ വന്നത്."
+      },
+      "citation_ids": [
+        "cit-ped-rte"
+      ]
+    },
+    {
+      "mcq_id": "mcq-teaching-rte-inclu-02",
+      "stem": {
+        "en": "What is the prescribed Pupil-Teacher Ratio for Lower Primary (Classes I–V) under RTE?",
+        "ml": "RTE നിയമപ്രകാരം എൽ.പി (I–V) തലത്തിലെ അധ്യാപക-വിദ്യാർത്ഥി അനുപാതം എത്ര?"
+      },
+      "options": {
+        "A": {
+          "en": "1:25",
+          "ml": "1:25"
+        },
+        "B": {
+          "en": "1:30",
+          "ml": "1:30"
+        },
+        "C": {
+          "en": "1:35",
+          "ml": "1:35"
+        },
+        "D": {
+          "en": "1:40",
+          "ml": "1:40"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "1:30 for Classes I–V and 1:35 for Classes VI–VIII.",
+        "ml": "എൽ.പി തലത്തിൽ 1:30-ഉം യു.പി തലത്തിൽ 1:35-ഉം ആണ് അനുപാതം."
+      },
+      "citation_ids": [
+        "cit-ped-rte"
+      ]
+    },
+    {
+      "mcq_id": "mcq-teaching-rte-inclu-03",
+      "stem": {
+        "en": "Who introduced the concepts 'Zone of Proximal Development (ZPD)' and Scaffolding?",
+        "ml": "ZPD, സ്കാഫോൾഡിംഗ് എന്നീ ആശയങ്ങൾ അവതരിപ്പിച്ച മനഃശാസ്ത്രജ്ഞൻ?"
+      },
+      "options": {
+        "A": {
+          "en": "Jean Piaget",
+          "ml": "ജീൻ പിയാഷെ"
+        },
+        "B": {
+          "en": "Lev Vygotsky",
+          "ml": "ലെവ് വൈഗോട്സ്കി"
+        },
+        "C": {
+          "en": "B.F. Skinner",
+          "ml": "ബി.എഫ്. സ്കിന്നർ"
+        },
+        "D": {
+          "en": "Jerome Bruner",
+          "ml": "ജെറോം ബ്രൂണർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Lev Vygotsky developed socio-cultural learning and ZPD.",
+        "ml": "ലെവ് വൈഗോട്സ്കിയാണ് ZPD ആശയം മുന്നോട്ടുവച്ചത്."
+      },
+      "citation_ids": [
+        "cit-ped-syl"
+      ]
+    },
+    {
+      "mcq_id": "mcq-teaching-rte-inclu-04",
+      "stem": {
+        "en": "Under RTE Act, minimum working days for Upper Primary classes (VI–VIII) per year is:",
+        "ml": "യു.പി വിഭാഗത്തിന് (VI–VIII) ഒരു അധ്യയന വർഷത്തിൽ വേണ്ട കുറഞ്ഞ പ്രവൃത്തിദിനങ്ങൾ?"
+      },
+      "options": {
+        "A": {
+          "en": "180",
+          "ml": "180"
+        },
+        "B": {
+          "en": "200",
+          "ml": "200"
+        },
+        "C": {
+          "en": "220",
+          "ml": "220"
+        },
+        "D": {
+          "en": "240",
+          "ml": "240"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "220 working days (1,000 instructional hours) for UP.",
+        "ml": "യു.പി ക്ലാസ്സുകൾക്ക് കുറഞ്ഞത് 220 പ്രവൃത്തിദിനങ്ങൾ വേണം."
+      },
+      "citation_ids": [
+        "cit-ped-rte"
+      ]
+    },
+    {
+      "mcq_id": "mcq-teaching-rte-inclu-05",
+      "stem": {
+        "en": "Which National Policy introduced the 5+3+3+4 curricular structure?",
+        "ml": "5+3+3+4 പാഠ്യപദ്ധതി ഘടന അവതരിപ്പിച്ച വിദ്യാഭ്യാസ നയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "NPE 1986",
+          "ml": "NPE 1986"
+        },
+        "B": {
+          "en": "NCF 2005",
+          "ml": "NCF 2005"
+        },
+        "C": {
+          "en": "NEP 2020",
+          "ml": "ദേശീയ വിദ്യാഭ്യാസ നയം 2020"
+        },
+        "D": {
+          "en": "Kothari Commission",
+          "ml": "കോത്താരി കമ്മീഷൻ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "NEP 2020 replaced the 10+2 model with 5+3+3+4.",
+        "ml": "NEP 2020 ആണ് 5+3+3+4 ഘടന കൊണ്ടുവന്നത്."
+      },
+      "citation_ids": [
+        "cit-ped-syl"
+      ]
+    },
+    {
+      "mcq_id": "mcq-teaching-rte-inclu-06",
+      "stem": {
+        "en": "According to Piaget, object permanence develops during which stage?",
+        "ml": "പിയാഷെയുടെ ഏതു ഘട്ടത്തിലാണ് 'വസ്തുസ്ഥിരത' (Object permanence) വികസിക്കുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Sensorimotor stage",
+          "ml": "ഇന്ദ്രിയചാലക ഘട്ടം"
+        },
+        "B": {
+          "en": "Pre-operational stage",
+          "ml": "പ്രാഗ്-മനോവ്യാപാര ഘട്ടം"
+        },
+        "C": {
+          "en": "Concrete operational",
+          "ml": "മൂർത്ത ഘട്ടം"
+        },
+        "D": {
+          "en": "Formal operational",
+          "ml": "അമൂർത്ത ഘട്ടം"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Object permanence emerges during the Sensorimotor stage (0–2 years).",
+        "ml": "ഇന്ദ്രിയചാലക ഘട്ടത്തിൽ (0–2 വയസ്സ്) വസ്തുസ്ഥിരത രൂപപ്പെടുന്നു."
+      },
+      "citation_ids": [
+        "cit-ped-syl"
+      ]
+    },
+    {
+      "mcq_id": "mcq-teaching-rte-inclu-07",
+      "stem": {
+        "en": "What percentage of entry-level seats must private unaided schools reserve under Section 12(1)(c) RTE?",
+        "ml": "സ്വകാര്യ അൺഎയ്ഡഡ് സ്കൂളുകളിൽ RTE സെക്ഷൻ 12(1)(c) പ്രകാരം സംവരണം ചെയ്യേണ്ട സീറ്റുകൾ?"
+      },
+      "options": {
+        "A": {
+          "en": "15%",
+          "ml": "15%"
+        },
+        "B": {
+          "en": "20%",
+          "ml": "20%"
+        },
+        "C": {
+          "en": "25%",
+          "ml": "25%"
+        },
+        "D": {
+          "en": "50%",
+          "ml": "50%"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "25% seats are reserved for disadvantaged and weaker sections.",
+        "ml": "25% സീറ്റുകൾ സാമ്പത്തികമായി പിന്നാക്കം നിൽക്കുന്നവർക്കായി മാറ്റിവയ്ക്കണം."
+      },
+      "citation_ids": [
+        "cit-ped-rte"
+      ]
+    },
+    {
+      "mcq_id": "mcq-teaching-rte-inclu-08",
+      "stem": {
+        "en": "Inclusive Education principally stands for:",
+        "ml": "ഉൾച്ചേർന്ന വിദ്യാഭ്യാസം (Inclusive Education) എന്നതുകൊണ്ട് അർത്ഥമാക്കുന്നത്:"
+      },
+      "options": {
+        "A": {
+          "en": "Separate schools for differently-abled",
+          "ml": "ഭിന്നശേഷിക്കാർക്ക് പ്രത്യേക സ്കൂളുകൾ"
+        },
+        "B": {
+          "en": "Integrating all learners regardless of ability in the same classroom",
+          "ml": "എല്ലാ കുട്ടികളെയും ഒരേ ക്ലാസ്സ്മുറിയിൽ ഒരുമിച്ച് പഠിപ്പിക്കൽ"
+        },
+        "C": {
+          "en": "Only gifted learners",
+          "ml": "പ്രതിഭകൾക്ക് മാത്രം"
+        },
+        "D": {
+          "en": "Home schooling only",
+          "ml": "ഗൃഹപഠനം മാത്രം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Educating all children together with tailored support.",
+        "ml": "ഭിന്നശേഷിക്കാരായ കുട്ടികളെ ഉൾപ്പെടെ പൊതുക്ലാസ്സുകളിൽ ഒരുമിച്ച് പഠിപ്പിക്കുന്ന രീതിയാണിത്."
+      },
+      "citation_ids": [
+        "cit-ped-syl"
+      ]
+    },
+    {
+      "mcq_id": "mcq-teaching-rte-inclu-09",
+      "stem": {
+        "en": "Who is regarded as the pioneer of Multiple Intelligences theory (1983)?",
+        "ml": "ബഹുമുഖ ബുദ്ധി സിദ്ധാന്തം (Multiple Intelligences) ആവിഷ്കരിച്ചതാര്?"
+      },
+      "options": {
+        "A": {
+          "en": "Charles Spearman",
+          "ml": "ചാൾസ് സ്പിയർമാൻ"
+        },
+        "B": {
+          "en": "Howard Gardner",
+          "ml": "ഹോവാർഡ് ഗാർഡ്നർ"
+        },
+        "C": {
+          "en": "Alfred Binet",
+          "ml": "ആൽഫ്രഡ് ബിനെ"
+        },
+        "D": {
+          "en": "B.S. Bloom",
+          "ml": "ബി.എസ്. ബ്ലൂം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Howard Gardner proposed multiple distinct intelligences.",
+        "ml": "ഹോവാർഡ് ഗാർഡ്നറാണ് ബഹുമുഖ ബുദ്ധി സിദ്ധാന്തത്തിന്റെ ഉപജ്ഞാതാവ്."
+      },
+      "citation_ids": [
+        "cit-ped-syl"
+      ]
+    },
+    {
+      "mcq_id": "mcq-teaching-rte-inclu-10",
+      "stem": {
+        "en": "What does CCE stand for in student assessment?",
+        "ml": "വിലയിരുത്തൽ പ്രക്രിയയിലെ CCE എന്നതിന്റെ പൂർണ്ണരൂപം?"
+      },
+      "options": {
+        "A": {
+          "en": "Central Curriculum Evaluation",
+          "ml": "Central Curriculum Evaluation"
+        },
+        "B": {
+          "en": "Continuous and Comprehensive Evaluation",
+          "ml": "നിരന്തരവും സമഗ്രവുമായ മൂല്യനിർണ്ണയം"
+        },
+        "C": {
+          "en": "Child Centred Exam",
+          "ml": "Child Centred Exam"
+        },
+        "D": {
+          "en": "Cumulative Class Exam",
+          "ml": "Cumulative Class Exam"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Continuous and Comprehensive Evaluation under RTE & NCF.",
+        "ml": "Continuous and Comprehensive Evaluation (നിരന്തരവും സമഗ്രവുമായ മൂല്യനിർണ്ണയം)."
+      },
+      "citation_ids": [
+        "cit-ped-rte"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-ped-rte",
+      "source_id": "indiacode-rte-act-2009",
+      "source_tier": "D_statute",
+      "url": "https://www.indiacode.nic.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "Right of Children to Free and Compulsory Education Act 2009 norms",
+      "location": {
+        "article_or_clause": "Sections 3, 12, 19, 25 & Schedule Norms of RTE Act 2009"
+      }
+    },
+    {
+      "citation_id": "cit-ped-syl",
+      "source_id": "kpsc-syllabus-lp-up-school-teacher",
+      "source_tier": "A_official_kpsc",
+      "url": "https://www.keralapsc.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "KPSC LP/UP Teacher Educational Psychology & NCF Syllabus",
+      "location": {
+        "document_section": "LPSA / UPSA Official Pedagogy Syllabus"
+      }
+    }
+  ]
+}

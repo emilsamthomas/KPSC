@@ -1,0 +1,218 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kpsc-self-study.local/schemas/common.schema.json",
+  "title": "Common KPSC Self-Study Definitions",
+  "$defs": {
+    "SlugId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 2,
+      "maxLength": 120
+    },
+    "IsoDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "IsoDateTime": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "LocaleCode": {
+      "type": "string",
+      "enum": ["en", "ml"]
+    },
+    "BilingualText": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["en", "ml"],
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "ml": { "type": "string", "minLength": 1 }
+      }
+    },
+    "OptionalBilingualText": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "ml": { "type": "string", "minLength": 1 }
+      }
+    },
+    "SourceTier": {
+      "type": "string",
+      "enum": [
+        "A_official_kpsc",
+        "B_textbook",
+        "C_kerala_govt",
+        "D_statute",
+        "E_central_govt",
+        "F_secondary"
+      ]
+    },
+    "TextbookRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["textbook_id", "chapter_no", "page_from", "page_to"],
+      "properties": {
+        "textbook_id": { "$ref": "#/$defs/SlugId" },
+        "chapter_no": { "type": "integer", "minimum": 1 },
+        "chapter_title": { "type": "string", "minLength": 1 },
+        "page_from": { "type": "integer", "minimum": 1 },
+        "page_to": { "type": "integer", "minimum": 1 },
+        "line_anchor": { "type": "string" }
+      }
+    },
+    "ExpiryInfo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["is_time_sensitive", "status"],
+      "properties": {
+        "is_time_sensitive": { "type": "boolean" },
+        "review_after": { "$ref": "#/$defs/IsoDate" },
+        "expires_at": { "$ref": "#/$defs/IsoDate" },
+        "status": {
+          "type": "string",
+          "enum": ["fresh", "due_for_review", "expired"]
+        }
+      }
+    },
+    "Citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "citation_id",
+        "source_id",
+        "source_tier",
+        "url",
+        "accessed_at",
+        "last_verified",
+        "location"
+      ],
+      "properties": {
+        "citation_id": { "type": "string", "pattern": "^cit-[a-z0-9-]+$" },
+        "source_id": { "$ref": "#/$defs/SlugId" },
+        "source_tier": { "$ref": "#/$defs/SourceTier" },
+        "is_secondary": { "type": "boolean" },
+        "url": { "type": "string", "format": "uri" },
+        "accessed_at": { "$ref": "#/$defs/IsoDate" },
+        "last_verified": { "$ref": "#/$defs/IsoDate" },
+        "expiry": { "$ref": "#/$defs/ExpiryInfo" },
+        "quote_snippet": { "type": "string", "minLength": 1 },
+        "location": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "textbook_id": { "$ref": "#/$defs/SlugId" },
+            "chapter_no": { "type": "integer", "minimum": 1 },
+            "chapter_title": { "type": "string", "minLength": 1 },
+            "page_from": { "type": "integer", "minimum": 1 },
+            "page_to": { "type": "integer", "minimum": 1 },
+            "document_section": { "type": "string", "minLength": 1 },
+            "article_or_clause": { "type": "string", "minLength": 1 },
+            "page_number": { "type": "integer", "minimum": 1 }
+          },
+          "anyOf": [
+            {
+              "properties": {
+                "textbook_id": { "$ref": "#/$defs/SlugId" },
+                "chapter_no": { "type": "integer", "minimum": 1 },
+                "page_from": { "type": "integer", "minimum": 1 }
+              },
+              "required": ["textbook_id", "chapter_no", "page_from"]
+            },
+            {
+              "properties": {
+                "document_section": { "type": "string", "minLength": 1 }
+              },
+              "required": ["document_section"]
+            },
+            {
+              "properties": {
+                "article_or_clause": { "type": "string", "minLength": 1 }
+              },
+              "required": ["article_or_clause"]
+            }
+          ]
+        }
+      }
+    },
+    "WorkflowState": {
+      "type": "string",
+      "enum": ["draft", "source_check", "reviewer_approval", "published", "unverified"]
+    },
+    "ReviewerSignoff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reviewer_id", "signed_at"],
+      "properties": {
+        "reviewer_id": { "type": "string", "minLength": 2 },
+        "signed_at": { "$ref": "#/$defs/IsoDateTime" },
+        "notes": { "type": "string" }
+      }
+    },
+    "KpscExamLevel": {
+      "type": "string",
+      "enum": [
+        "sslc",
+        "plus_two",
+        "degree_prelims",
+        "degree_mains",
+        "technical",
+        "teaching",
+        "police_excise_fire",
+        "secretariat_ldc_lgs",
+        "university_board",
+        "kas",
+        "departmental"
+      ]
+    },
+    "ScoringConfig": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status"],
+          "properties": {
+            "status": { "type": "string", "const": "unconfirmed" },
+            "notes": { "type": "string" }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "marks_per_question",
+            "negative_marking",
+            "cancelled_question_policy",
+            "rounding_precision"
+          ],
+          "properties": {
+            "status": { "type": "string", "const": "confirmed" },
+            "marks_per_question": { "type": "number", "exclusiveMinimum": 0 },
+            "negative_marking": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["enabled", "penalty_per_wrong", "penalty_fraction_label"],
+              "properties": {
+                "enabled": { "type": "boolean" },
+                "penalty_per_wrong": { "type": "number", "minimum": 0 },
+                "penalty_fraction_label": { "type": "string", "minLength": 1 }
+              }
+            },
+            "cancelled_question_policy": {
+              "type": "string",
+              "enum": [
+                "exclude_and_rescale",
+                "exclude_reduce_max_marks",
+                "award_full_marks"
+              ]
+            },
+            "rounding_precision": { "type": "integer", "minimum": 0, "maximum": 4 }
+          }
+        }
+      ]
+    }
+  }
+}

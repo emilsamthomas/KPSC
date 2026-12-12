@@ -1,0 +1,26 @@
+{
+  "module_id": "teaching-pedagogy",
+  "layer": "layer1_special_topic",
+  "category": "teaching_pedagogy",
+  "title": {
+    "en": "Teaching Aptitude and Pedagogy",
+    "ml": "ബോധനശാസ്ത്രവും അധ്യാപന അഭിരുചിയും"
+  },
+  "topics": [
+    {
+      "topic_id": "teaching-educational-psychology",
+      "title": { "en": "Educational Psychology and Child Development", "ml": "വിദ്യാഭ്യാസ മനഃശാസ്ത്രവും ശിശുവികസനവും" },
+      "order": 1
+    },
+    {
+      "topic_id": "teaching-methods-evaluation",
+      "title": { "en": "Teaching Methods, Curriculum and Assessment", "ml": "അധ്യാപന രീതികൾ, പാഠ്യപദ്ധതി, മൂല്യനിർണ്ണയം" },
+      "order": 2
+    },
+    {
+      "topic_id": "teaching-inclusive-education-policies",
+      "title": { "en": "Inclusive Education, RTE and Educational Commissions", "ml": "ഉൾക്കൊള്ളുന്ന വിദ്യാഭ്യാസം, ആർ.ടി.ഇ, വിദ്യാഭ്യാസ കമ്മീഷനുകൾ" },
+      "order": 3
+    }
+  ]
+}

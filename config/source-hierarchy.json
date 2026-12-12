@@ -1,0 +1,71 @@
+{
+  "version": "1.0.0",
+  "tiers": [
+    {
+      "id": "A_official_kpsc",
+      "rank": 1,
+      "label_en": "Official Kerala PSC",
+      "label_ml": "ഔദ്യോഗിക കേരള പി.എസ്.സി",
+      "description": "keralapsc.gov.in notifications, syllabi, question papers, provisional/final keys, PSC Bulletin",
+      "trusted_domains": ["keralapsc.gov.in", "thulasi.psc.kerala.gov.in"],
+      "flag_secondary": false
+    },
+    {
+      "id": "B_textbook",
+      "rank": 2,
+      "label_en": "SCERT / NCERT / Prescribed Textbook",
+      "label_ml": "എസ്.സി.ഇ.ആർ.ടി / എൻ.സി.ഇ.ആർ.ടി പാഠപുസ്തകം",
+      "description": "SCERT Kerala (Std 1-12), NCERT textbooks, and standard books named in the syllabus",
+      "trusted_domains": ["scert.kerala.gov.in", "samagra.kite.kerala.gov.in", "ncert.nic.in"],
+      "flag_secondary": false
+    },
+    {
+      "id": "C_kerala_govt",
+      "rank": 3,
+      "label_en": "Kerala Government Publication",
+      "label_ml": "കേരള സർക്കാർ പ്രസിദ്ധീകരണം",
+      "description": "Kerala Gazette, Economic Review, PRD / Kerala Year Book, Kerala State department sites",
+      "trusted_domains": ["kerala.gov.in", "prd.kerala.gov.in", "spb.kerala.gov.in", "ecostat.kerala.gov.in", "egazette.kerala.gov.in"],
+      "flag_secondary": false
+    },
+    {
+      "id": "D_statute",
+      "rank": 4,
+      "label_en": "Constitution & Official Statutes",
+      "label_ml": "ഭരണഘടനയും ഔദ്യോഗിക നിയമങ്ങളും",
+      "description": "Constitution of India and Central/State Acts from India Code or legislative portals",
+      "trusted_domains": ["indiacode.nic.in", "legislative.gov.in", "niyamasabha.org"],
+      "flag_secondary": false
+    },
+    {
+      "id": "E_central_govt",
+      "rank": 5,
+      "label_en": "Central Government Source",
+      "label_ml": "കേന്ദ്ര സർക്കാർ രേഖ",
+      "description": "PIB, Census of India, RBI, NITI Aayog, Central Ministry releases",
+      "trusted_domains": ["pib.gov.in", "censusindia.gov.in", "rbi.org.in", "niti.gov.in"],
+      "flag_secondary": false
+    },
+    {
+      "id": "F_secondary",
+      "rank": 6,
+      "label_en": "Secondary Reference (Fallback Only)",
+      "label_ml": "ദ്വിതീയ റഫറൻസ് (ഔദ്യോഗിക രേഖ ലഭ്യമല്ലാത്തപ്പോൾ മാത്രം)",
+      "description": "Reputed secondary source used strictly when Tiers A-E have no coverage; must carry secondary flag",
+      "trusted_domains": [],
+      "flag_secondary": true
+    }
+  ],
+  "staleness_policy": {
+    "current_affairs_review_days": 90,
+    "current_affairs_expiry_days": 180,
+    "statistics_review_days": 365,
+    "statistics_expiry_days": 540,
+    "static_fact_review_days": 1095
+  },
+  "publication_rules": {
+    "require_citation_for_every_fact": true,
+    "require_citation_for_every_mcq": true,
+    "quarantine_queue_path": "content/queues/unverified"
+  }
+}

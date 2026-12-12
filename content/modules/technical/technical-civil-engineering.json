@@ -1,0 +1,16 @@
+{
+  "module_id": "technical-civil-engineering",
+  "layer": "layer3_technical_optional",
+  "category": "technical_optional",
+  "title": {
+    "en": "Civil Engineering (Overseer / Technical Posts)",
+    "ml": "സിവിൽ എഞ്ചിനീയറിംഗ് (ഓവർസിയർ / സാങ്കേതിക തസ്തികകൾ)"
+  },
+  "topics": [
+    {
+      "topic_id": "tech-civil-surveying-materials",
+      "title": { "en": "Building Materials, Construction and Surveying", "ml": "നിർമ്മാണ വസ്തുക്കൾ, നിർമ്മാണവും സർവേയിംഗും" },
+      "order": 1
+    }
+  ]
+}

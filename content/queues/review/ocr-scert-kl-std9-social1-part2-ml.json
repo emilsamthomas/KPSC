@@ -1,0 +1,23 @@
+{
+  "item_id": "rev-ocr-scert-kl-std9-social1-part2-ml",
+  "queue_type": "ocr_error",
+  "entity_type": "textbook_page",
+  "entity_id": "scert-kl-std9-social1-part2-ml",
+  "status": "open",
+  "reason": "2 OCR page(s) fell below 80% confidence (lowest: p.7 at 57.7%).",
+  "details": {
+    "flagged_pages": [
+      {
+        "page_no": 5,
+        "ocr_confidence": 0.6028
+      },
+      {
+        "page_no": 7,
+        "ocr_confidence": 0.5773
+      }
+    ],
+    "lowest_confidence_page": 7,
+    "ocr_pages_processed": 12
+  },
+  "created_at": "2026-12-06T00:00:00Z"
+}

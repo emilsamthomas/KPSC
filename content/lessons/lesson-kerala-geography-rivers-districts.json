@@ -1,0 +1,511 @@
+{
+  "lesson_id": "lesson-kerala-geography-rivers-districts",
+  "module_id": "kerala-history-geography",
+  "topic_id": "kerala-geography-physiography-rivers",
+  "title": {
+    "en": "Physiography, Rivers, Backwaters & Districts of Kerala",
+    "ml": "കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ"
+  },
+  "estimated_read_minutes": 7,
+  "workflow_state": "published",
+  "last_verified": "2026-12-06",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-06T09:40:00Z",
+    "notes": "M5 source-verified curriculum sign-off"
+  },
+  "must_know_summary": {
+    "en": [
+      "Kerala divides east-to-west into Highland (>75 m), Midland (7.5–75 m), and Lowland (<7.5 m coastal belt).",
+      "Kerala has 44 rivers (>15 km): 41 west-flowing into the Arabian Sea/backwaters and 3 east-flowing (Kabini, Bhavani, Pambar).",
+      "Periyar (244 km) is Kerala's longest river, followed by Bharathapuzha (209 km) and Pamba (176 km).",
+      "Vembanad Lake is Kerala's largest brackish backwater and Ashtamudi Lake has an 8-armed Ramsar estuary.",
+      "Palakkad Gap (32 km wide) is the largest pass through the Western Ghats, moderating central Kerala climate."
+    ],
+    "ml": [
+      "ഭൂപ്രകൃതി അനുസരിച്ച് കേരളത്തെ മലനാട് (>75 മീ), ഇടനാട് (7.5–75 മീ), തീരപ്രദേശം (<7.5 മീ) എന്നിങ്ങനെ മൂന്നായി തിരിക്കുന്നു.",
+      "കേരളത്തിൽ 44 നദികളുണ്ട്: 41 എണ്ണം പടിഞ്ഞാറോട്ടും 3 എണ്ണം (കബനി, ഭവാനി, പാമ്പാർ) കിഴക്കോട്ടും ഒഴുകുന്നു.",
+      "പെരിയാർ (244 കി.മീ) ആണ് ഏറ്റവും നീളം കൂടിയ നദി; ഭാരതപ്പുഴ (209 കി.മീ), പമ്പ (176 കി.മീ) എന്നിവ തൊട്ടുപിന്നിൽ.",
+      "കേരളത്തിലെ ഏറ്റവും വലിയ കായലാണ് വേമ്പനാട്ട് കായൽ; അഷ്ടമുടി, ശാസ്താംകോട്ട എന്നിവ പ്രധാന റാംസർ തണ്ണീർത്തടങ്ങളാണ്.",
+      "പശ്ചിമഘട്ടത്തിലെ ഏറ്റവും വലിയ ചുരമാണ് പാലക്കാട് ചുരം (32 കി.മീ വീതി)."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-kg-1",
+      "label": {
+        "en": "East-Flowing Rivers (3)",
+        "ml": "കിഴക്കോട്ടൊഴുകുന്ന നദികൾ (3)"
+      },
+      "detail": {
+        "en": "Kabini (Wayanad), Bhavani (Palakkad), Pambar (Idukki) — Kaveri tributaries",
+        "ml": "കബനി, ഭവാനി, പാമ്പാർ (കാവേരിയുടെ പോഷകനദികൾ)"
+      },
+      "citation_ids": [
+        "cit-kg-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-kg-2",
+      "label": {
+        "en": "Largest Freshwater Lake",
+        "ml": "ഏറ്റവും വലിയ ശുദ്ധജല തടാകം"
+      },
+      "detail": {
+        "en": "Sasthamcotta Lake (Kollam district, Ramsar wetland)",
+        "ml": "ശാസ്താംകോട്ട കായൽ (കൊല്ലം ജില്ല)"
+      },
+      "citation_ids": [
+        "cit-kg-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-kg-3",
+      "label": {
+        "en": "Manjeswaram to Puzha Check",
+        "ml": "വടക്കേയറ്റവും തെക്കേയറ്റവും നദികൾ"
+      },
+      "detail": {
+        "en": "Northernmost: Manjeswaram River | Southernmost: Neyyar River",
+        "ml": "വടക്ക്: മഞ്ചേശ്വരം പുഴ | തെക്ക്: നെയ്യാർ"
+      },
+      "citation_ids": [
+        "cit-kg-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-kg-4",
+      "label": {
+        "en": "Most & Least Rivers by District",
+        "ml": "ഏറ്റവും കൂടുതൽ/കുറവ് നദികളുള്ള ജില്ല"
+      },
+      "detail": {
+        "en": "Kasaragod: 12 rivers | District with longest coastline: Kannur",
+        "ml": "കാസർഗോഡ്: 12 നദികൾ | കൂടുതൽ കടൽത്തീരം: കണ്ണൂർ"
+      },
+      "citation_ids": [
+        "cit-kg-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-kg-5",
+      "label": {
+        "en": "Youngest District (14th)",
+        "ml": "ഏറ്റവും ഒടുവിൽ രൂപീകരിച്ച ജില്ല"
+      },
+      "detail": {
+        "en": "Kasaragod (formed 24 May 1984)",
+        "ml": "കാസർഗോഡ് (1984 മെയ് 24)"
+      },
+      "citation_ids": [
+        "cit-kg-prd"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "3 East-Flowing Rivers",
+        "ml": "കിഴക്കോട്ടൊഴുകുന്ന 3 നദികൾ"
+      },
+      "hook": {
+        "en": "Ka-Bha-Pa: Kabini, Bhavani, Pambar flow east into Karnataka/Tamil Nadu",
+        "ml": "ക-ഭ-പാ: കബനി, ഭവാനി, പാമ്പാർ"
+      }
+    },
+    {
+      "target_concept": {
+        "en": "Top 4 Longest Rivers",
+        "ml": "നീളം കൂടിയ 4 നദികൾ"
+      },
+      "hook": {
+        "en": "Pe-Bha-Pa-Cha: Periyar (244), Bharathapuzha (209), Pamba (176), Chaliyar (169)",
+        "ml": "പെ-ഭാ-പ-ചാ: പെരിയാർ, ഭാരതപ്പുഴ, പമ്പ, ചാലിയാർ"
+      }
+    }
+  ],
+  "asked_before_refs": [
+    {
+      "question_id": "sslc-lgs-2026-062-m-q028",
+      "exam_id": "sslc-lgs",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sslc-lgs-2026-062-m-q029",
+      "exam_id": "sslc-lgs",
+      "year": 2026,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sslc-lgs-2026-062-m-q035",
+      "exam_id": "sslc-lgs",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    }
+  ],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-kerala-geography-r-01",
+      "stem": {
+        "en": "How many rivers in Kerala are officially listed as east-flowing?",
+        "ml": "കേരളത്തിൽ കിഴക്കോട്ടൊഴുകുന്ന എത്ര നദികളുണ്ട്?"
+      },
+      "options": {
+        "A": {
+          "en": "2",
+          "ml": "2"
+        },
+        "B": {
+          "en": "3",
+          "ml": "3"
+        },
+        "C": {
+          "en": "4",
+          "ml": "4"
+        },
+        "D": {
+          "en": "5",
+          "ml": "5"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Kabini, Bhavani, and Pambar flow eastwards.",
+        "ml": "കബനി, ഭവാനി, പാമ്പാർ എന്നീ 3 നദികൾ കിഴക്കോട്ടൊഴുകുന്നു."
+      },
+      "citation_ids": [
+        "cit-kg-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-geography-r-02",
+      "stem": {
+        "en": "Which is Kerala's longest river at 244 km?",
+        "ml": "കേരളത്തിലെ ഏറ്റവും നീളം കൂടിയ നദി (244 കി.മീ)?"
+      },
+      "options": {
+        "A": {
+          "en": "Bharathapuzha",
+          "ml": "ഭാരതപ്പുഴ"
+        },
+        "B": {
+          "en": "Periyar",
+          "ml": "പെരിയാർ"
+        },
+        "C": {
+          "en": "Pamba",
+          "ml": "പമ്പ"
+        },
+        "D": {
+          "en": "Chaliyar",
+          "ml": "ചാലിയാർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Periyar is Kerala's longest and lifeblood river.",
+        "ml": "പെരിയാറാണ് കേരളത്തിലെ ഏറ്റവും നീളം കൂടിയ നദി."
+      },
+      "citation_ids": [
+        "cit-kg-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-geography-r-03",
+      "stem": {
+        "en": "Which district in Kerala has the maximum number of rivers (12)?",
+        "ml": "കേരളത്തിൽ ഏറ്റവും കൂടുതൽ നദികൾ (12) ഒഴുകുന്ന ജില്ല?"
+      },
+      "options": {
+        "A": {
+          "en": "Idukki",
+          "ml": "ഇടുക്കി"
+        },
+        "B": {
+          "en": "Kasaragod",
+          "ml": "കാസർഗോഡ്"
+        },
+        "C": {
+          "en": "Palakkad",
+          "ml": "പാലക്കാട്"
+        },
+        "D": {
+          "en": "Thrissur",
+          "ml": "തൃശ്ശൂർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "12 rivers drain through Kasaragod district.",
+        "ml": "കാസർഗോഡ് ജില്ലയിലാണ് ഏറ്റവും കൂടുതൽ നദികളുള്ളത്."
+      },
+      "citation_ids": [
+        "cit-kg-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-geography-r-04",
+      "stem": {
+        "en": "Which is the largest freshwater lake in Kerala?",
+        "ml": "കേരളത്തിലെ ഏറ്റവും വലിയ ശുദ്ധജല തടാകം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Vembanad",
+          "ml": "വേമ്പനാട്ട് കായൽ"
+        },
+        "B": {
+          "en": "Ashtamudi",
+          "ml": "അഷ്ടമുടി കായൽ"
+        },
+        "C": {
+          "en": "Sasthamcotta",
+          "ml": "ശാസ്താംകോട്ട കായൽ"
+        },
+        "D": {
+          "en": "Veli",
+          "ml": "വേളി"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Sasthamcotta in Kollam is Kerala's largest freshwater lake.",
+        "ml": "കൊല്ലം ജില്ലയിലെ ശാസ്താംകോട്ട തടാകമാണ് ഏറ്റവും വലിയ ശുദ്ധജല തടാകം."
+      },
+      "citation_ids": [
+        "cit-kg-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-geography-r-05",
+      "stem": {
+        "en": "Which mountain pass in Kerala connects Palakkad with Coimbatore?",
+        "ml": "പാലക്കാടിനെ കോയമ്പത്തൂരുമായി ബന്ധിപ്പിക്കുന്ന പ്രമുഖ ചുരം?"
+      },
+      "options": {
+        "A": {
+          "en": "Thamarassery Pass",
+          "ml": "താമരശ്ശേരി ചുരം"
+        },
+        "B": {
+          "en": "Palakkad Gap",
+          "ml": "പാലക്കാട് ചുരം"
+        },
+        "C": {
+          "en": "Aryankavu Pass",
+          "ml": "ആര്യങ്കാവ് ചുരം"
+        },
+        "D": {
+          "en": "Periya Pass",
+          "ml": "പേരിയ ചുരം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Palakkad Gap is ~32 km wide through the Western Ghats.",
+        "ml": "പാലക്കാട് ചുരമാണ് ഏറ്റവും വീതി കൂടിയ ചുരം."
+      },
+      "citation_ids": [
+        "cit-kg-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-geography-r-06",
+      "stem": {
+        "en": "On which river is the Idukki Arch Dam constructed?",
+        "ml": "ഇടുക്കി ആർച്ച് ഡാം ഏത് നദിയിലാണ് നിർമ്മിച്ചിരിക്കുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Pamba",
+          "ml": "പമ്പ"
+        },
+        "B": {
+          "en": "Periyar",
+          "ml": "പെരിയാർ"
+        },
+        "C": {
+          "en": "Chalakudy",
+          "ml": "ചാലക്കുടിപ്പുഴ"
+        },
+        "D": {
+          "en": "Kallada",
+          "ml": "കല്ലടയാർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Idukki Arch Dam stands across Periyar between Kuravan and Kurathi hills.",
+        "ml": "പെരിയാറിലാണ് ഇടുക്കി ആർച്ച് ഡാം സ്ഥിതി ചെയ്യുന്നത്."
+      },
+      "citation_ids": [
+        "cit-kg-scert"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-geography-r-07",
+      "stem": {
+        "en": "Which is the southernmost river of Kerala?",
+        "ml": "കേരളത്തിലെ ഏറ്റവും തെക്കേയറ്റത്തുള്ള നദി ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Karamana",
+          "ml": "കരമനയാർ"
+        },
+        "B": {
+          "en": "Neyyar",
+          "ml": "നെയ്യാർ"
+        },
+        "C": {
+          "en": "Vamanapuram",
+          "ml": "വാമനപുരം"
+        },
+        "D": {
+          "en": "Ithikkara",
+          "ml": "ഇത്തിക്കര"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Neyyar originating from Agasthyarkoodam is southernmost.",
+        "ml": "നെയ്യാറാണ് കേരളത്തിലെ ഏറ്റവും തെക്കേയറ്റത്തുള്ള നദി."
+      },
+      "citation_ids": [
+        "cit-kg-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-geography-r-08",
+      "stem": {
+        "en": "Which district in Kerala was formed most recently on 24 May 1984?",
+        "ml": "1984 മെയ് 24-ന് രൂപീകൃതമായ കേരളത്തിലെ 14-ാമത് ജില്ല?"
+      },
+      "options": {
+        "A": {
+          "en": "Pathanamthitta",
+          "ml": "പത്തനംതിട്ട"
+        },
+        "B": {
+          "en": "Kasaragod",
+          "ml": "കാസർഗോഡ്"
+        },
+        "C": {
+          "en": "Wayanad",
+          "ml": "വയനാട്"
+        },
+        "D": {
+          "en": "Malappuram",
+          "ml": "മലപ്പുറം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Kasaragod became the 14th district on 24 May 1984.",
+        "ml": "കാസർഗോഡാണ് കേരളത്തിലെ 14-ാമത്തെ ജില്ല."
+      },
+      "citation_ids": [
+        "cit-kg-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-geography-r-09",
+      "stem": {
+        "en": "Silent Valley National Park is drained primarily by which tributary of Bharathapuzha?",
+        "ml": "സൈലന്റ് വാലി ദേശീയോദ്യാനത്തിലൂടെ ഒഴുകുന്ന നദി?"
+      },
+      "options": {
+        "A": {
+          "en": "Kunthipuzha",
+          "ml": "കുന്തിപ്പുഴ"
+        },
+        "B": {
+          "en": "Kalpathipuzha",
+          "ml": "കല്പാത്തിപ്പുഴ"
+        },
+        "C": {
+          "en": "Gayathripuzha",
+          "ml": "ഗായത്രിപ്പുഴ"
+        },
+        "D": {
+          "en": "Thoothapuzha",
+          "ml": "തൂതപ്പുഴ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Kunthipuzha flows cleanly through Silent Valley.",
+        "ml": "കുന്തിപ്പുഴയാണ് സൈലന്റ് വാലിയിലൂടെ ഒഴുകുന്നത്."
+      },
+      "citation_ids": [
+        "cit-kg-prd"
+      ]
+    },
+    {
+      "mcq_id": "mcq-kerala-geography-r-10",
+      "stem": {
+        "en": "Which district has the longest coastline in Kerala?",
+        "ml": "കേരളത്തിൽ ഏറ്റവും കൂടുതൽ കടൽത്തീരമുള്ള ജില്ല?"
+      },
+      "options": {
+        "A": {
+          "en": "Alappuzha",
+          "ml": "ആലപ്പുഴ"
+        },
+        "B": {
+          "en": "Kannur",
+          "ml": "കണ്ണൂർ"
+        },
+        "C": {
+          "en": "Thiruvananthapuram",
+          "ml": "തിരുവനന്തപുരം"
+        },
+        "D": {
+          "en": "Kozhikode",
+          "ml": "കോഴിക്കോട്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Kannur leads districts in coastline length (Kasaragod smallest/Idukki none).",
+        "ml": "കണ്ണൂർ ജില്ലയ്ക്കാണ് ഏറ്റവും കൂടുതൽ കടൽത്തീരമുള്ളത്."
+      },
+      "citation_ids": [
+        "cit-kg-prd"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-kg-prd",
+      "source_id": "kerala-prd-handbook",
+      "source_tier": "C_kerala_govt",
+      "url": "https://prd.kerala.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "I&PRD official figures on rivers, passes, backwaters, and districts",
+      "location": {
+        "document_section": "Kerala Geography, 44 Rivers & 14 Districts"
+      }
+    },
+    {
+      "citation_id": "cit-kg-scert",
+      "source_id": "scert-kl-std10-social2-part1-ml",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/",
+      "accessed_at": "2026-12-06",
+      "last_verified": "2026-12-06",
+      "quote_snippet": "കേരളത്തിന്റെ ഭൂപ്രകൃതിയും നദീവ്യവസ്ഥയും",
+      "location": {
+        "textbook_id": "scert-kl-std10-social2-part1-ml",
+        "chapter_no": 1,
+        "page_from": 1,
+        "page_to": 128
+      }
+    }
+  ]
+}
