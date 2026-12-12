@@ -4,17 +4,116 @@
     "en": "LP / UP School Teacher",
     "ml": "എൽ.പി / യു.പി സ്കൂൾ ടീച്ചർ"
   },
-  "syllabus_source": "pending",
+  "syllabus_source": "official_pdf",
   "expected_pdf_filename": "lp-up-teacher-syllabus.pdf",
-  "category_numbers": [],
+  "category_numbers": [
+    "212/2023",
+    "214/2023",
+    "215/2023",
+    "491/2023",
+    "513/2023"
+  ],
   "level": "teaching",
   "volume_tier": "tier2_medium",
   "stages": [
-    "unconfirmed"
+    "single_omr",
+    "interview"
   ],
   "pattern": {
-    "status": "unconfirmed",
-    "notes": "Official syllabus PDF downloaded and extracted to content/queues/review/syllabus-lp-up-school-teacher.json; awaiting reviewer unit-mapping & confirmation."
+    "status": "confirmed",
+    "total_questions": 100,
+    "total_marks": 100,
+    "duration_minutes": 75,
+    "medium_options": [
+      "ml",
+      "ta",
+      "kn"
+    ],
+    "sections": [
+      {
+        "section_id": "lpup-part1-social-ca",
+        "title": {
+          "en": "Part I — History, Geography, Economics, Polity, Sociology & Current Affairs",
+          "ml": "ഭാഗം I — ചരിത്രം, ഭൂമിശാസ്ത്രം, സാമ്പത്തികശാസ്ത്രം, രാഷ്ട്രതന്ത്രം, ആനുകാലികം"
+        },
+        "question_count": 19,
+        "marks": 19,
+        "module_ids": [
+          "kerala-history-geography",
+          "kerala-renaissance",
+          "indian-history",
+          "indian-geography",
+          "economy-india-kerala",
+          "constitution-and-acts",
+          "current-affairs"
+        ]
+      },
+      {
+        "section_id": "lpup-part2-science-ca",
+        "title": {
+          "en": "Part II — Physics, Chemistry, Biology & Current Affairs",
+          "ml": "ഭാഗം II — ഭൗതികശാസ്ത്രം, രസതന്ത്രം, ജീവശാസ്ത്രം, ആനുകാലികം"
+        },
+        "question_count": 26,
+        "marks": 26,
+        "module_ids": [
+          "general-science",
+          "environment-disaster",
+          "current-affairs"
+        ]
+      },
+      {
+        "section_id": "lpup-part3-arithmetic",
+        "title": {
+          "en": "Part III — Simple Arithmetic & Mental Ability",
+          "ml": "ഭാഗം III — ലഘുഗണിതവും മാനസികശേഷിയും"
+        },
+        "question_count": 15,
+        "marks": 15,
+        "module_ids": [
+          "quantitative-aptitude",
+          "mental-ability-reasoning"
+        ]
+      },
+      {
+        "section_id": "lpup-part4-psychology",
+        "title": {
+          "en": "Part IV — Education & Child Psychology",
+          "ml": "ഭാഗം IV — വിദ്യാഭ്യാസ മനശ്ശാസ്ത്രവും ബോധനശാസ്ത്രവും"
+        },
+        "question_count": 20,
+        "marks": 20,
+        "module_ids": [
+          "teaching-pedagogy"
+        ]
+      },
+      {
+        "section_id": "lpup-part5-english",
+        "title": {
+          "en": "Part V — General English & ELT Pedagogy",
+          "ml": "ഭാഗം V — ജനറൽ ഇംഗ്ലീഷും ബോധനശാസ്ത്രവും"
+        },
+        "question_count": 10,
+        "marks": 10,
+        "module_ids": [
+          "english-language",
+          "teaching-pedagogy"
+        ]
+      },
+      {
+        "section_id": "lpup-part6-malayalam",
+        "title": {
+          "en": "Part VI — Malayalam Literature, Grammar & Pedagogy",
+          "ml": "ഭാഗം VI — മലയാളം സാഹിത്യം, വ്യാകരണം, ബോധനശാസ്ത്രം"
+        },
+        "question_count": 10,
+        "marks": 10,
+        "module_ids": [
+          "malayalam-language",
+          "teaching-pedagogy"
+        ]
+      }
+    ]
   },
   "scoring": {
     "status": "confirmed",
@@ -28,6 +127,141 @@
     "cancelled_question_policy": "exclude_and_rescale",
     "rounding_precision": 2
   },
-  "syllabus_source_ids": [],
-  "syllabus_units": []
+  "syllabus_source_ids": [
+    "kpsc-syllabus-lp-up-school-teacher"
+  ],
+  "syllabus_units": [
+    {
+      "unit_id": "lpup-social-science",
+      "title": {
+        "en": "Part I — History, Geography, Economics, Polity & Current Affairs",
+        "ml": "ഭാഗം I — ചരിത്രം, ഭൂമിശാസ്ത്രം, സാമ്പത്തികശാസ്ത്രം, രാഷ്ട്രതന്ത്രം"
+      },
+      "marks_weight": 19,
+      "lines": [
+        {
+          "syllabus_line_id": "lpup-history-ca",
+          "text": {
+            "en": "Kerala Resistance (Pazhassi, Velu Thambi, Kurichiyar), Renaissance Reformers, National Movement in Kerala; Indian Freedom Struggle (INC, Gandhi, Bhagat Singh, Subhas Bose), Space Tech; River Valley Civilizations + Current Affairs",
+            "ml": "കേരള ചരിത്രം (പഴശ്ശി, വേലുത്തമ്പി, നവോത്ഥാനം, ദേശീയ പ്രസ്ഥാനം), ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം, നദീതട സംസ്കാരങ്ങൾ, ആനുകാലികം"
+          },
+          "topic_ids": [
+            "kerala-history-european-formation",
+            "kerala-renaissance-reformers",
+            "indian-history-freedom-movement",
+            "general-gk-world-history",
+            "current-affairs-kerala-monthly"
+          ]
+        },
+        {
+          "syllabus_line_id": "lpup-geog-econ-polity",
+          "text": {
+            "en": "Indian Physiography, Climate, Rivers, Soils, Transport, Atmosphere; Banks (RBI, Commercial, Nationalization); Indian Constitution (Preamble, FR, Duties, DPSP, Parliament, President, Judiciary) + Current Affairs",
+            "ml": "ഇന്ത്യയുടെ ഭൂപ്രകൃതി, നദികൾ, കാലാവസ്ഥ; ബാങ്കുകൾ (RBI, ദേശസാൽക്കരണം); ഇന്ത്യൻ ഭരണഘടന, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ"
+          },
+          "topic_ids": [
+            "indian-geography-physiography",
+            "indian-geography-rivers-climate",
+            "economy-planning-niti-banking",
+            "constitution-preamble-salient-features",
+            "constitution-fundamental-rights-dpsp-duties",
+            "constitution-union-state-judiciary"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "lpup-science",
+      "title": {
+        "en": "Part II — Physics, Chemistry, Biology & Science Current Affairs",
+        "ml": "ഭാഗം II — ഭൗതികശാസ്ത്രം, രസതന്ത്രം, ജീവശാസ്ത്രം"
+      },
+      "marks_weight": 26,
+      "lines": [
+        {
+          "syllabus_line_id": "lpup-phys-chem-bio",
+          "text": {
+            "en": "Physics (Units, Motion, Sound, Force/Work/Energy, Gravitation, Electricity, Magnetism, Light); Chemistry (Atomic Structure, Periodic Table, Solutions, Gas Laws, Acids/Bases, Metals, Organic); Biology (Cells, Genetics, Photosynthesis, Human Systems, Diseases, Vitamins/Hormones)",
+            "ml": "ഭൗതികശാസ്ത്രം (ചലനം, ശബ്ദം, ബലം, വൈദ്യുതി, പ്രകാശം), രസതന്ത്രം (ആറ്റം, ആവർത്തനപ്പട്ടിക, ആസിഡുകൾ, ലോഹങ്ങൾ), ജീവശാസ്ത്രം (കോശം, മനുഷ്യശരീരം, രോഗങ്ങൾ, വിറ്റാമിനുകൾ)"
+          },
+          "topic_ids": [
+            "general-science-physics",
+            "general-science-chemistry",
+            "general-science-biology",
+            "environment-biodiversity-kerala-parks"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "lpup-arithmetic",
+      "title": {
+        "en": "Part III — Simple Arithmetic & Mental Ability",
+        "ml": "ഭാഗം III — ലഘുഗണിതവും മാനസികശേഷിയും"
+      },
+      "marks_weight": 15,
+      "lines": [
+        {
+          "syllabus_line_id": "lpup-arith-core",
+          "text": {
+            "en": "Fractions, Decimals, Squares/Roots, Average, Number Patterns/Series, Ratio, Percentage, Time & Work/Distance, Clocks, SI/CI, Geometry/Mensuration, LCM/HCF, Profit/Loss, Algebra & Statistics",
+            "ml": "ഭിന്നസംഖ്യകൾ, ദശാംശം, ശരാശരി, ശ്രേണികൾ, അംശബന്ധം, ശതമാനം, സമയവും ദൂരവും/ജോലിയും, പലിശ, ജ്യാമിതി, ലാഭനഷ്ടം"
+          },
+          "topic_ids": [
+            "quant-number-system-simplification",
+            "quant-percentage-profit-interest",
+            "quant-ratio-time-work-distance",
+            "quant-mensuration-shortcuts",
+            "reasoning-series-analogy-odd-one",
+            "reasoning-clock-calendar-syllogism"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "lpup-psychology",
+      "title": {
+        "en": "Part IV — Education & Child Psychology",
+        "ml": "ഭാഗം IV — വിദ്യാഭ്യാസ മനശ്ശാസ്ത്രം"
+      },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "lpup-psych-pedagogy",
+          "text": {
+            "en": "Learning Theories & Psychologists (Structuralism to Social Constructivism), Intelligence, Personality, Cognitive/Social/Moral Development, Motivation, Adjustment Mechanisms, Kerala Curriculum Framework (KCF), Learning Disabilities, Inclusive Education, Educational Agencies & Commissions",
+            "ml": "പഠനസിദ്ധാന്തങ്ങൾ, മനശ്ശാസ്ത്രജ്ഞർ, ബുദ്ധി, വ്യക്തിത്വം, വികാസതലങ്ങൾ, അഭിപ്രേരണ, കേരള പാഠ്യപദ്ധതി ചട്ടക്കൂട് (KCF), പഠനവൈകല്യം, ഉൾച്ചേർന്ന വിദ്യാഭ്യാസം"
+          },
+          "topic_ids": [
+            "teaching-educational-psychology",
+            "teaching-methods-evaluation",
+            "teaching-inclusive-education-policies"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "lpup-languages",
+      "title": {
+        "en": "Parts V & VI — General English & Malayalam (Grammar, Literature & Pedagogy)",
+        "ml": "ഭാഗം V & VI — ഇംഗ്ലീഷ്, മലയാളം (വ്യാകരണം, സാഹിത്യം, ബോധനശാസ്ത്രം)"
+      },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "lpup-eng-mal",
+          "text": {
+            "en": "English Comprehension, Grammar (Articles, Concord, Tenses, Prepositions, Phrasal Verbs, Auxiliaries), ELT Pedagogy; Malayalam Literature, Grammar (Sandhi, Samasam, Sentence Correction), and Language Pedagogy",
+            "ml": "ഇംഗ്ലീഷ് വ്യാകരണവും ബോധനശാസ്ത്രവും; മലയാള സാഹിത്യം, പ്രായോഗിക വ്യാകരണം (സന്ധി, സമാസം, പദശുദ്ധി), ഭാഷാ ബോധനശാസ്ത്രം"
+          },
+          "topic_ids": [
+            "english-grammar-tenses-voice",
+            "english-vocabulary-idioms-comprehension",
+            "malayalam-grammar-sandhi-samasam",
+            "malayalam-literature-awards"
+          ]
+        }
+      ]
+    }
+  ]
 }

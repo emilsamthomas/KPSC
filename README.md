@@ -10,13 +10,13 @@ A self-paced, bilingual (**Malayalam + English**), source-verified study platfor
 
 This project is actively under construction. Current coverage in the repository:
 
-- **Exam Syllabi (`4 / 12` ingested, `8 / 12` pending):**
-  - **Ingested (`official_pdf`):** `degree-prelims`, `plus-two-prelims`, `sslc-prelims-ldc`, `sslc-lgs`
-  - **Pending syllabus mapping (`8`):** `secretariat-assistant-mains`, `police-cpo-fire-excise`, `lp-up-school-teacher`, `hsa-social-science`, `university-board-assistant`, `kas-prelims-mains`, `technical-overseer-civil`, `departmental-account-test`
-- **Curriculum:** `25` published lessons (`250` cited MCQs, `125` SM-2 flashcards) across `21` shared modules (`56` syllabus topics total)
+- **Exam Syllabi (`8 / 12` ingested, `4 / 12` pending):**
+  - **Ingested (`official_pdf`):** `degree-prelims`, `plus-two-prelims`, `sslc-prelims-ldc`, `sslc-lgs`, `secretariat-assistant-mains`, `police-cpo-fire-excise`, `lp-up-school-teacher`, `hsa-social-science`
+  - **Pending syllabus mapping (`4`):** `university-board-assistant`, `kas-prelims-mains`, `technical-overseer-civil`, `departmental-account-test`
+- **Curriculum:** `25` published lessons (`0` human-verified via `npm run verify`, `250` cited MCQs, `125` SM-2 flashcards) across `21` shared modules (`56` syllabus topics total)
 - **Past Question Papers:** `2` official 2026 Malayalam OMR triplets (`91/26-M` University Assistant and `062-2026-M` LGS — `200` questions with provisional-vs-final key diffs; `90` OCR-parsed LGS questions remain flagged in the review queue)
 - **Textbook Index:** `22` SCERT Kerala textbooks (`624` pages indexed in local SQLite FTS5; raw PDFs are kept out of Git and public static bundles)
-- **Remaining Roadmap:** Per-exam confirmed KPSC negative marking, explicit `verified_by`/`verified_at` review gates, the missing high-volume syllabi, exam notification calendar, and invite-only auth/sync.
+- **Remaining Roadmap:** Malayalam webfont subsetting & Slow 3G LCP optimization, exam notification calendar with ICS export, remaining 4 pending syllabi, human verification passes (`npm run verify`), and invite-only auth/sync.
 
 ## Architecture Map
 

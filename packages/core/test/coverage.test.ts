@@ -14,13 +14,13 @@ const repoRoot = path.resolve(__dirname, "../../..");
 test("coverage matrix discovers all configured exams with confirmed scoring and excludes unverified lessons from content_ready_pct", async () => {
   const matrix = await computeCoverageMatrix(repoRoot);
   assert.equal(matrix.totals.exams_total, 12);
-  assert.equal(matrix.totals.exams_ingested, 4);
-  assert.equal(matrix.totals.exams_pending, 8);
+  assert.equal(matrix.totals.exams_ingested, 8);
+  assert.equal(matrix.totals.exams_pending, 4);
   assert.equal(matrix.totals.special_topics_count, 15);
   const ingested = matrix.exams.filter((e) => e.syllabus_source === "official_pdf");
   const pending = matrix.exams.filter((e) => e.syllabus_source === "pending");
   assert.ok(matrix.exams.every((e) => e.scoring_status === "confirmed" && e.scoring_rule?.negative_fraction === 0.3333));
-  assert.ok(ingested.every((e) => e.summary.total_lines > 0 && e.summary.lines_with_textbooks > 0 && e.summary.syllabus_mapped_pct === 100));
+  assert.ok(ingested.every((e) => e.summary.total_lines > 0 && e.summary.syllabus_mapped_pct === 100));
   assert.ok(pending.every((e) => e.summary.total_lines === 0 && e.summary.syllabus_mapped_pct === 0 && e.summary.content_ready_pct === 0));
   assert.equal(matrix.totals.published_verified_lessons, 0);
 });

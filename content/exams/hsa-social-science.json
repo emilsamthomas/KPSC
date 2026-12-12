@@ -4,22 +4,82 @@
     "en": "High School Teacher (HSA) — Social Science",
     "ml": "ഹൈസ്കൂൾ ടീച്ചർ (HSA) — സോഷ്യൽ സയൻസ്"
   },
-  "syllabus_source": "pending",
+  "syllabus_source": "official_pdf",
   "expected_pdf_filename": "hsa-social-science-syllabus.pdf",
-  "category_numbers": [],
+  "category_numbers": [
+    "343/2022",
+    "344/2022",
+    "412/2022",
+    "024/2025"
+  ],
   "level": "teaching",
   "volume_tier": "tier2_medium",
   "stages": [
-    "unconfirmed"
+    "single_omr",
+    "interview"
   ],
   "pattern": {
-    "status": "unconfirmed",
-    "notes": "Awaiting official KPSC syllabus/notification PDF in storage/incoming/syllabi/"
+    "status": "confirmed",
+    "total_questions": 100,
+    "total_marks": 100,
+    "duration_minutes": 90,
+    "medium_options": [
+      "ml",
+      "en",
+      "ta",
+      "kn"
+    ],
+    "sections": [
+      {
+        "section_id": "hsa-part1-gk-renaissance",
+        "title": {
+          "en": "Part I — Renaissance, Freedom Movement, GK & Current Affairs",
+          "ml": "ഭാഗം I — കേരള നവോത്ഥാനം, സ്വാതന്ത്ര്യ സമരം, പൊതുവിജ്ഞാനം, ആനുകാലികം"
+        },
+        "question_count": 15,
+        "marks": 15,
+        "module_ids": [
+          "kerala-renaissance",
+          "indian-history",
+          "current-affairs"
+        ]
+      },
+      {
+        "section_id": "hsa-part2-methodology",
+        "title": {
+          "en": "Part II — Methodology of Teaching Social Science",
+          "ml": "ഭാഗം II — സോഷ്യൽ സയൻസ് ബോധനശാസ്ത്രം"
+        },
+        "question_count": 5,
+        "marks": 5,
+        "module_ids": [
+          "teaching-pedagogy"
+        ]
+      },
+      {
+        "section_id": "hsa-part3-social-science",
+        "title": {
+          "en": "Part III — Social Science (History, Economics, Political Science, Geography)",
+          "ml": "ഭാഗം III — സോഷ്യൽ സയൻസ് (ചരിത്രം, സാമ്പത്തികശാസ്ത്രം, രാഷ്ട്രതന്ത്രം, ഭൂമിശാസ്ത്രം)"
+        },
+        "question_count": 80,
+        "marks": 80,
+        "module_ids": [
+          "general-gk-civics",
+          "indian-history",
+          "kerala-history-geography",
+          "economy-india-kerala",
+          "constitution-and-acts",
+          "lsg-panchayati-raj",
+          "indian-geography"
+        ]
+      }
+    ]
   },
   "scoring": {
     "status": "confirmed",
     "marks_per_question": 1,
-    "duration_minutes": 75,
+    "duration_minutes": 90,
     "negative_marking": {
       "enabled": true,
       "penalty_per_wrong": 0.3333,
@@ -28,6 +88,157 @@
     "cancelled_question_policy": "exclude_and_rescale",
     "rounding_precision": 2
   },
-  "syllabus_source_ids": [],
-  "syllabus_units": []
+  "syllabus_source_ids": [
+    "kpsc-syllabus-hsa-social-science"
+  ],
+  "syllabus_units": [
+    {
+      "unit_id": "hsa-part1",
+      "title": {
+        "en": "Part I — Renaissance, Freedom Movement, GK & Current Affairs",
+        "ml": "ഭാഗം I — നവോത്ഥാനം, സ്വാതന്ത്ര്യ സമരം, പൊതുവിജ്ഞാനം, ആനുകാലികം"
+      },
+      "marks_weight": 15,
+      "lines": [
+        {
+          "syllabus_line_id": "hsa-p1-renaissance-ca",
+          "text": {
+            "en": "Kerala Renaissance and Freedom Movement, General Knowledge, and Current Affairs",
+            "ml": "കേരള നവോത്ഥാനവും സ്വാതന്ത്ര്യ സമരവും, പൊതുവിജ്ഞാനം, ആനുകാലിക വിഷയങ്ങൾ"
+          },
+          "topic_ids": [
+            "kerala-renaissance-reformers",
+            "kerala-renaissance-organizations-agitations",
+            "current-affairs-kerala-monthly",
+            "current-affairs-india-world-monthly"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "hsa-part2",
+      "title": {
+        "en": "Part II — Methodology of Teaching Social Science",
+        "ml": "ഭാഗം II — ബോധനശാസ്ത്രം (മെത്തഡോളജി)"
+      },
+      "marks_weight": 5,
+      "lines": [
+        {
+          "syllabus_line_id": "hsa-p2-pedagogy",
+          "text": {
+            "en": "Taxonomy of Objectives, Pedagogic Analysis, Psychological Bases (Piaget, Bruner, Vygotsky, Ausubel, Gardner), NCF/KCF, CCE, Diagnostic & Achievement Tests, Action Research",
+            "ml": "വിദ്യാഭ്യാസ ലക്ഷ്യങ്ങൾ, മനശ്ശാസ്ത്ര അടിത്തറകൾ (പിയാഷെ, വൈഗോട്ട്സ്കി, ബ്രൂണർ), NCF/KCF, CCE മൂല്യനിർണ്ണയം, ആക്ഷൻ റിസർച്ച്"
+          },
+          "topic_ids": [
+            "teaching-educational-psychology",
+            "teaching-methods-evaluation",
+            "teaching-inclusive-education-policies"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "hsa-mod1-2-history",
+      "title": {
+        "en": "Part III Modules I & II — World, Indian & Kerala History",
+        "ml": "ഭാഗം III മൊഡ്യൂൾ I & II — ലോക, ഇന്ത്യൻ, കേരള ചരിത്രം"
+      },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "hsa-mod1-world-history",
+          "text": {
+            "en": "Bronze Age & Graeco-Roman Civilizations, Renaissance, Reformation, English/French/Russian & Industrial Revolutions, World Wars, League of Nations & UNO",
+            "ml": "വെങ്കലയുഗ, ഗ്രീക്കോ-റോമൻ സംസ്കാരങ്ങൾ, നവോത്ഥാനം, ഇംഗ്ലീഷ്/ഫ്രഞ്ച്/റഷ്യൻ/വ്യാവസായിക വിപ്ലവങ്ങൾ, ലോകമഹായുദ്ധങ്ങൾ, ഐക്യരാഷ്ട്രസഭ"
+          },
+          "topic_ids": [
+            "general-gk-world-history"
+          ]
+        },
+        {
+          "syllabus_line_id": "hsa-mod2-india-kerala-history",
+          "text": {
+            "en": "Vedic Age, Jainism/Buddhism, Mauryas/Guptas, Sultanate/Mughal/Vijayanagar, British Colonialism & Freedom Struggle; Kerala Sangam Age, Perumals, Travancore, Pazhassi/Velu Thambi, Renaissance & Aikya Kerala",
+            "ml": "വേദകാലം, മൗര്യ-ഗുപ്ത-മുഗൾ കാലഘട്ടം, സ്വാതന്ത്ര്യ സമരം; കേരള സംഘകാലം, പെരുമാക്കന്മാർ, തിരുവിതാംകൂർ, പഴശ്ശി/വേലുത്തമ്പി, നവോത്ഥാനം, ഐക്യകേരളം"
+          },
+          "topic_ids": [
+            "indian-history-ancient",
+            "indian-history-medieval",
+            "indian-history-british-revolt-1857",
+            "indian-history-freedom-movement",
+            "kerala-history-early-medieval",
+            "kerala-history-european-formation"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "hsa-mod3-4-economics",
+      "title": {
+        "en": "Part III Modules III & IV — Economic Theory, Indian & Kerala Economy",
+        "ml": "ഭാഗം III മൊഡ്യൂൾ III & IV — സാമ്പത്തിക സിദ്ധാന്തം, ഇന്ത്യൻ & കേരള സമ്പദ്‌വ്യവസ്ഥ"
+      },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "hsa-mod3-4-econ",
+          "text": {
+            "en": "Consumer Behaviour, Elasticity, National Income, International Trade, Commercial & Central Banking; Five Year Plans, Poverty/Unemployment, HDI/PQLI, Public Finance, Federal Finance & Kerala Development Experience",
+            "ml": "ദേശീയ വരുമാനം, അന്താരാഷ്ട്ര വ്യാപാരം, ബാങ്കിംഗ്; പഞ്ചവത്സര പദ്ധതികൾ, ദാരിദ്ര്യം/തൊഴിലില്ലായ്മ, HDI, പൊതുധനകാര്യം, കേരള വികസന മാതൃക"
+          },
+          "topic_ids": [
+            "economy-planning-niti-banking",
+            "economy-public-finance-gst",
+            "economy-kerala-model-sectors"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "hsa-mod5-6-polity",
+      "title": {
+        "en": "Part III Modules V & VI — Political Science, Constitution & Public Administration",
+        "ml": "ഭാഗം III മൊഡ്യൂൾ V & VI — രാഷ്ട്രതന്ത്രം, ഭരണഘടന, പൊതുഭരണം"
+      },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "hsa-mod5-6-polity",
+          "text": {
+            "en": "State, Sovereignty, Federalism, Judicial Review, Indian Constitution (FR, DPSP, Union & State Governments), Human Rights, UNO/WTO, Public Administration, LSGIs & Political Thinkers",
+            "ml": "രാഷ്ട്രതന്ത്ര ആശയങ്ങൾ, ഫെഡറലിസം, ഇന്ത്യൻ ഭരണഘടന (മൗലികാവകാശങ്ങൾ, DPSP), മനുഷ്യാവകാശങ്ങൾ, പൊതുഭരണം, തദ്ദേശസ്വയംഭരണം"
+          },
+          "topic_ids": [
+            "constitution-preamble-salient-features",
+            "constitution-fundamental-rights-dpsp-duties",
+            "constitution-union-state-judiciary",
+            "lsg-constitutional-amendments"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "hsa-mod7-8-geography",
+      "title": {
+        "en": "Part III Modules VII & VIII — Physical, Human & Regional Geography",
+        "ml": "ഭാഗം III മൊഡ്യൂൾ VII & VIII — ഭൗതിക, മാനുഷിക, പ്രാദേശിക ഭൂമിശാസ്ത്രം"
+      },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "hsa-mod7-8-geog",
+          "text": {
+            "en": "Solar System, Plate Tectonics, Landforms, Atmosphere, Pressure Belts, Winds, Oceans; World & Indian Population, Physiography, Drainage, Climate, Agriculture, Minerals, Industries & Geography of Kerala",
+            "ml": "സൗരയൂഥം, ഫലകചലനം, അന്തരീക്ഷം, സമുദ്രങ്ങൾ; ഇന്ത്യയുടെയും കേരളത്തിന്റെയും ഭൂപ്രകൃതി, നദികൾ, കാലാവസ്ഥ, കൃഷി, ധാതുക്കൾ, വ്യവസായങ്ങൾ"
+          },
+          "topic_ids": [
+            "indian-geography-physiography",
+            "indian-geography-rivers-climate",
+            "indian-geography-agriculture-minerals",
+            "kerala-geography-physiography-rivers"
+          ]
+        }
+      ]
+    }
+  ]
 }

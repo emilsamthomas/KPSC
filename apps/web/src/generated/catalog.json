@@ -7745,11 +7745,11 @@
     }
   ],
   "coverage": {
-    "generated_at": "2026-12-12T06:53:20.416Z",
+    "generated_at": "2026-12-12T07:35:11.113Z",
     "totals": {
       "exams_total": 12,
-      "exams_ingested": 4,
-      "exams_pending": 8,
+      "exams_ingested": 8,
+      "exams_pending": 4,
       "modules_total": 21,
       "special_topics_count": 15,
       "topics_total": 56,
@@ -8321,8 +8321,13 @@
         },
         "level": "police_excise_fire",
         "volume_tier": "tier1_high",
-        "category_numbers": [],
-        "syllabus_source": "pending",
+        "category_numbers": [
+          "530/2019",
+          "251/2020",
+          "340/2020",
+          "617/2021"
+        ],
+        "syllabus_source": "official_pdf",
         "expected_pdf_filename": "cpo-fire-excise-syllabus.pdf",
         "scoring_status": "confirmed",
         "scoring_rule": {
@@ -8331,23 +8336,163 @@
           "penalty_label": "1/3",
           "duration_minutes": 75
         },
-        "pattern_status": "unconfirmed",
+        "pattern_status": "confirmed",
         "stages": [
-          "unconfirmed"
+          "prelims",
+          "mains",
+          "physical_endurance"
         ],
         "summary": {
-          "total_lines": 0,
-          "lines_with_topics": 0,
-          "lines_with_lessons": 0,
+          "total_lines": 5,
+          "lines_with_topics": 5,
+          "lines_with_lessons": 5,
           "lines_with_textbooks": 0,
-          "lines_with_questions": 0,
-          "exam_topics_total": 0,
+          "lines_with_questions": 5,
+          "exam_topics_total": 45,
           "topics_with_verified_lessons": 0,
-          "syllabus_mapped_pct": 0,
+          "syllabus_mapped_pct": 100,
           "content_ready_pct": 0
         },
-        "lines": [],
-        "referenced_module_ids": [],
+        "lines": [
+          {
+            "unit_id": "cpo-gk-social-polity",
+            "unit_title": {
+              "en": "Part I — History, Geography, Economics, Constitution & Kerala Governance (26 Marks)",
+              "ml": "ഭാഗം I — ചരിത്രം, ഭൂമിശാസ്ത്രം, സാമ്പത്തികശാസ്ത്രം, ഭരണഘടന, കേരള ഭരണം (26 മാർക്ക്)"
+            },
+            "syllabus_line_id": "cpo-hist-geog-econ",
+            "text": {
+              "en": "Kerala, Indian & World History (5); Earth, Indian & Kerala Geography (5); Indian Economy, Five Year Plans, NITI Aayog & Green Revolution (5)",
+              "ml": "കേരള/ഇന്ത്യ/ലോക ചരിത്രം (5); ഭൂമിശാസ്ത്രം (5); ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ, നീതി ആയോഗ്, ഹരിതവിപ്ലവം (5)"
+            },
+            "topic_ids": [
+              "kerala-history-european-formation",
+              "kerala-renaissance-reformers",
+              "indian-history-freedom-movement",
+              "indian-geography-physiography",
+              "kerala-geography-physiography-rivers",
+              "economy-planning-niti-banking"
+            ],
+            "has_lesson": true,
+            "lesson_count": 5,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 24
+          },
+          {
+            "unit_id": "cpo-gk-social-polity",
+            "unit_title": {
+              "en": "Part I — History, Geography, Economics, Constitution & Kerala Governance (26 Marks)",
+              "ml": "ഭാഗം I — ചരിത്രം, ഭൂമിശാസ്ത്രം, സാമ്പത്തികശാസ്ത്രം, ഭരണഘടന, കേരള ഭരണം (26 മാർക്ക്)"
+            },
+            "syllabus_line_id": "cpo-constitution-kerala-gov",
+            "text": {
+              "en": "Indian Constitution — Preamble, FR, DPSP, Fundamental Duties, Amendments (42, 44, 52, 73, 74, 86, 91), Panchayati Raj, Union/State/Concurrent Lists (8); Kerala State Civil Service, Commissions, Disaster Management & Welfare (3)",
+              "ml": "ഇന്ത്യൻ ഭരണഘടന, ഭേദഗതികൾ (42, 44, 52, 73, 74, 86, 91), പഞ്ചായത്തീരാജ് (8); കേരള ഭരണസംവിധാനങ്ങളും ക്ഷേമപദ്ധതികളും (3)"
+            },
+            "topic_ids": [
+              "constitution-preamble-salient-features",
+              "constitution-fundamental-rights-dpsp-duties",
+              "lsg-constitutional-amendments",
+              "kerala-schemes-welfare-missions",
+              "kerala-governance-departments-bodies"
+            ],
+            "has_lesson": true,
+            "lesson_count": 4,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 3
+          },
+          {
+            "unit_id": "cpo-science-culture-ca",
+            "unit_title": {
+              "en": "Parts I & II — General Science, Arts/Sports/Culture & Current Affairs (24 Marks)",
+              "ml": "ഭാഗം I & II — ശാസ്ത്രം, കല/കായികം/സംസ്കാരം, ആനുകാലികം (24 മാർക്ക്)"
+            },
+            "syllabus_line_id": "cpo-sci-culture-ca",
+            "text": {
+              "en": "Life Science & Public Health (4), Physics & ISRO (3), Chemistry (3), Kerala Arts, Sports, Literature & Culture (4), Current Affairs (10)",
+              "ml": "ജീവശാസ്ത്രവും പൊതുജനാരോഗ്യവും (4), ഭൗതികശാസ്ത്രം (3), രസതന്ത്രം (3), കല/കായികം/സാഹിത്യം (4), ആനുകാലികം (10)"
+            },
+            "topic_ids": [
+              "general-science-biology",
+              "general-science-physics",
+              "general-science-chemistry",
+              "general-gk-art-culture-sports",
+              "current-affairs-kerala-monthly",
+              "current-affairs-india-world-monthly"
+            ],
+            "has_lesson": true,
+            "lesson_count": 2,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 18
+          },
+          {
+            "unit_id": "cpo-quant-languages",
+            "unit_title": {
+              "en": "Parts III, IV & V — Arithmetic/Reasoning, English & Malayalam (30 Marks)",
+              "ml": "ഭാഗം III, IV & V — ഗണിതം/റീസണിംഗ്, ഇംഗ്ലീഷ്, മലയാളം (30 മാർക്ക്)"
+            },
+            "syllabus_line_id": "cpo-quant-eng-mal",
+            "text": {
+              "en": "Simple Arithmetic (5) & Mental Ability/Reasoning (5); English Grammar (5) & Vocabulary (5); Malayalam Grammar & Vocabulary (10)",
+              "ml": "ലഘുഗണിതവും മാനസികശേഷിയും (10); ജനറൽ ഇംഗ്ലീഷ് (10); മലയാളം വ്യാകരണവും പദസമ്പത്തും (10)"
+            },
+            "topic_ids": [
+              "quant-number-system-simplification",
+              "quant-percentage-profit-interest",
+              "reasoning-coding-blood-direction",
+              "english-grammar-tenses-voice",
+              "english-vocabulary-idioms-comprehension",
+              "malayalam-grammar-sandhi-samasam",
+              "malayalam-vocabulary-proverbs"
+            ],
+            "has_lesson": true,
+            "lesson_count": 5,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 46
+          },
+          {
+            "unit_id": "cpo-special-topics",
+            "unit_title": {
+              "en": "Part VI — Special Topics: Criminal Laws, Kerala Police Act, NDPS, POCSO, IT & RTI (20 Marks)",
+              "ml": "ഭാഗം VI — സ്പെഷ്യൽ ടോപ്പിക്സ്: ക്രിമിനൽ നിയമങ്ങൾ, കേരള പോലീസ് ആക്ട്, NDPS, POCSO, IT & RTI (20 മാർക്ക്)"
+            },
+            "syllabus_line_id": "cpo-special-acts",
+            "text": {
+              "en": "IPC 1860 (4), CrPC 1973 (3), Indian Evidence Act 1872 (2), Kerala Police Act 2011 (3), NDPS Act 1985 (2), POCSO Act 2012 (2), Information Technology Act 2000 (2), Right to Information Act 2005 (2)",
+              "ml": "ഇന്ത്യൻ ശിക്ഷാനിയമം (4), CrPC (3), തെളിവുനിയമം (2), കേരള പോലീസ് ആക്ട് 2011 (3), NDPS ആക്ട് (2), POCSO ആക്ട് (2), ഐ.ടി ആക്ട് 2000 (2), വിവരാവകാശ നിയമം 2005 (2)"
+            },
+            "topic_ids": [
+              "constitution-key-acts-rti-rights-cyber",
+              "kerala-governance-departments-bodies"
+            ],
+            "has_lesson": true,
+            "lesson_count": 1,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 4
+          }
+        ],
+        "referenced_module_ids": [
+          "constitution-and-acts",
+          "current-affairs",
+          "economy-india-kerala",
+          "english-language",
+          "general-gk-civics",
+          "general-science",
+          "indian-geography",
+          "indian-history",
+          "kerala-history-geography",
+          "kerala-renaissance",
+          "kerala-schemes-governance",
+          "lsg-panchayati-raj",
+          "malayalam-language",
+          "mental-ability-reasoning",
+          "quantitative-aptitude"
+        ],
         "search_index": "police-cpo-fire-excise police_excise_fire civil police officer, fire & rescue officer and civil excise officer സിവിൽ പോലീസ് ഓഫീസർ, ഫയർ & റെസ്ക്യൂ, സിവിൽ എക്സൈസ് ഓഫീസർ"
       },
       {
@@ -8358,8 +8503,10 @@
         },
         "level": "degree_mains",
         "volume_tier": "tier1_high",
-        "category_numbers": [],
-        "syllabus_source": "pending",
+        "category_numbers": [
+          "058/2026"
+        ],
+        "syllabus_source": "official_pdf",
         "expected_pdf_filename": "secretariat-assistant-mains-syllabus.pdf",
         "scoring_status": "confirmed",
         "scoring_rule": {
@@ -8368,23 +8515,210 @@
           "penalty_label": "1/3",
           "duration_minutes": 90
         },
-        "pattern_status": "unconfirmed",
+        "pattern_status": "confirmed",
         "stages": [
-          "unconfirmed"
+          "prelims",
+          "mains"
         ],
         "summary": {
-          "total_lines": 0,
-          "lines_with_topics": 0,
-          "lines_with_lessons": 0,
+          "total_lines": 7,
+          "lines_with_topics": 7,
+          "lines_with_lessons": 6,
           "lines_with_textbooks": 0,
-          "lines_with_questions": 0,
-          "exam_topics_total": 0,
+          "lines_with_questions": 6,
+          "exam_topics_total": 47,
           "topics_with_verified_lessons": 0,
-          "syllabus_mapped_pct": 0,
+          "syllabus_mapped_pct": 100,
           "content_ready_pct": 0
         },
-        "lines": [],
-        "referenced_module_ids": [],
+        "lines": [
+          {
+            "unit_id": "sec-p1-gs",
+            "unit_title": {
+              "en": "Paper I — History, Geography, Economics & Science (42 Marks)",
+              "ml": "പേപ്പർ I — ചരിത്രം, ഭൂമിശാസ്ത്രം, സാമ്പത്തികശാസ്ത്രം, ശാസ്ത്രം (42 മാർക്ക്)"
+            },
+            "syllabus_line_id": "sec-p1-hist-geog-econ",
+            "text": {
+              "en": "Kerala/India/World History (7), Earth/India/Kerala Geography & GIS (7), Five Year Plans, NITI Aayog, Taxes & GST (7)",
+              "ml": "കേരള/ഇന്ത്യ/ലോക ചരിത്രം (7), ഭൂമിശാസ്ത്രം & GIS (7), പഞ്ചവത്സര പദ്ധതികൾ, നികുതി, GST (7)"
+            },
+            "topic_ids": [
+              "kerala-history-european-formation",
+              "kerala-renaissance-reformers",
+              "indian-history-freedom-movement",
+              "general-gk-world-history",
+              "indian-geography-physiography",
+              "kerala-geography-physiography-rivers",
+              "economy-planning-niti-banking",
+              "economy-public-finance-gst"
+            ],
+            "has_lesson": true,
+            "lesson_count": 6,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 121
+          },
+          {
+            "unit_id": "sec-p1-gs",
+            "unit_title": {
+              "en": "Paper I — History, Geography, Economics & Science (42 Marks)",
+              "ml": "പേപ്പർ I — ചരിത്രം, ഭൂമിശാസ്ത്രം, സാമ്പത്തികശാസ്ത്രം, ശാസ്ത്രം (42 മാർക്ക്)"
+            },
+            "syllabus_line_id": "sec-p1-sciences",
+            "text": {
+              "en": "Life Science & Public Health (7), Physics & ISRO Space Missions (7), Chemistry — Periodic Table, Acids/Bases, Alloys (7)",
+              "ml": "ജീവശാസ്ത്രവും പൊതുജനാരോഗ്യവും (7), ഭൗതികശാസ്ത്രവും ISRO-യും (7), രസതന്ത്രം (7)"
+            },
+            "topic_ids": [
+              "general-science-biology",
+              "general-science-physics",
+              "general-science-chemistry",
+              "science-tech-space-atomic-defence"
+            ],
+            "has_lesson": true,
+            "lesson_count": 2,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 12
+          },
+          {
+            "unit_id": "sec-p1-culture-it-quant-lang",
+            "unit_title": {
+              "en": "Paper I — Arts/Sports, Computer, Arithmetic, English & Malayalam (58 Marks)",
+              "ml": "പേപ്പർ I — കല/കായികം, കമ്പ്യൂട്ടർ, ഗണിതം, ഇംഗ്ലീഷ്, മലയാളം (58 മാർക്ക്)"
+            },
+            "syllabus_line_id": "sec-p1-arts-sports-computer",
+            "text": {
+              "en": "Kerala Arts, Malayalam Literature & Culture (8), Sports & Olympics (3), Basics of Computer Hardware, Software, Networks & Internet (6)",
+              "ml": "കേരള കല/സാഹിത്യം/സംസ്കാരം (8), കായികം (3), കമ്പ്യൂട്ടർ അടിസ്ഥാന വിവരങ്ങൾ, നെറ്റ്‌വർക്ക്, ഇന്റർനെറ്റ് (6)"
+            },
+            "topic_ids": [
+              "general-gk-art-culture-sports",
+              "malayalam-literature-awards",
+              "science-tech-ict-biotech"
+            ],
+            "has_lesson": false,
+            "lesson_count": 0,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 2
+          },
+          {
+            "unit_id": "sec-p1-culture-it-quant-lang",
+            "unit_title": {
+              "en": "Paper I — Arts/Sports, Computer, Arithmetic, English & Malayalam (58 Marks)",
+              "ml": "പേപ്പർ I — കല/കായികം, കമ്പ്യൂട്ടർ, ഗണിതം, ഇംഗ്ലീഷ്, മലയാളം (58 മാർക്ക്)"
+            },
+            "syllabus_line_id": "sec-p1-quant-eng-mal",
+            "text": {
+              "en": "Simple Arithmetic & Mental Ability (15), General English Grammar & Vocabulary (13), Malayalam Grammar & Vocabulary (13)",
+              "ml": "ലഘുഗണിതവും മാനസികശേഷിയും (15), ജനറൽ ഇംഗ്ലീഷ് (13), മലയാളം (13)"
+            },
+            "topic_ids": [
+              "quant-number-system-simplification",
+              "quant-percentage-profit-interest",
+              "quant-ratio-time-work-distance",
+              "reasoning-coding-blood-direction",
+              "english-grammar-tenses-voice",
+              "english-vocabulary-idioms-comprehension",
+              "malayalam-grammar-sandhi-samasam",
+              "malayalam-vocabulary-proverbs"
+            ],
+            "has_lesson": true,
+            "lesson_count": 6,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 50
+          },
+          {
+            "unit_id": "sec-p2-admin-polity",
+            "unit_title": {
+              "en": "Paper II — Administration, Management & Indian Constitution (40 Marks)",
+              "ml": "പേപ്പർ II — ഭരണ-മാനേജ്മെന്റ് തത്ത്വങ്ങൾ, ഇന്ത്യൻ ഭരണഘടന (40 മാർക്ക്)"
+            },
+            "syllabus_line_id": "sec-p2-admin-const",
+            "text": {
+              "en": "Principles of Administration & Management (20); Constitutional Structure (FR, DPSP, Union & State Executive/Legislature/Judiciary) & Centre-State Relations, 73rd/74th Amendments, Election Commission & Emergency (20)",
+              "ml": "ഭരണ-മാനേജ്മെന്റ് തത്ത്വങ്ങൾ (20); ഭരണഘടനാ ഘടന, കേന്ദ്ര-സംസ്ഥാന ബന്ധങ്ങൾ, 73/74 ഭേദഗതികൾ, തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ, അടിയന്തരാവസ്ഥ (20)"
+            },
+            "topic_ids": [
+              "kerala-governance-departments-bodies",
+              "constitution-preamble-salient-features",
+              "constitution-fundamental-rights-dpsp-duties",
+              "constitution-union-state-judiciary",
+              "lsg-constitutional-amendments"
+            ],
+            "has_lesson": true,
+            "lesson_count": 3,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 17
+          },
+          {
+            "unit_id": "sec-p2-kerala-env-egov",
+            "unit_title": {
+              "en": "Paper II — Kerala Economy & Model, Environment/Disaster & e-Governance (60 Marks)",
+              "ml": "പേപ്പർ II — കേരള സമ്പദ്‌വ്യവസ്ഥ, പരിസ്ഥിതി/ദുരന്തനിവാരണം, ഇ-ഗവേണൻസ് (60 മാർക്ക്)"
+            },
+            "syllabus_line_id": "sec-p2-kerala-econ-model",
+            "text": {
+              "en": "Kerala Economy (SGDP, Decentralised Planning, Land Reforms, MSMEs, Migration) & Kerala Model of Development (Literacy, Health, Ageing, Knowledge Economy, Startups) (30)",
+              "ml": "കേരള സമ്പദ്‌വ്യവസ്ഥ, വികേന്ദ്രീകൃത ആസൂത്രണം, ഭൂപരിഷ്കരണം, കേരള വികസന മാതൃക, വിജ്ഞാന സമ്പദ്‌വ്യവസ്ഥ (30)"
+            },
+            "topic_ids": [
+              "economy-kerala-model-sectors",
+              "kerala-schemes-welfare-missions",
+              "lsg-grama-sabha-decentralization"
+            ],
+            "has_lesson": true,
+            "lesson_count": 1,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 0
+          },
+          {
+            "unit_id": "sec-p2-kerala-env-egov",
+            "unit_title": {
+              "en": "Paper II — Kerala Economy & Model, Environment/Disaster & e-Governance (60 Marks)",
+              "ml": "പേപ്പർ II — കേരള സമ്പദ്‌വ്യവസ്ഥ, പരിസ്ഥിതി/ദുരന്തനിവാരണം, ഇ-ഗവേണൻസ് (60 മാർക്ക്)"
+            },
+            "syllabus_line_id": "sec-p2-env-disaster-egov",
+            "text": {
+              "en": "Ecosystems, Biodiversity, Kerala Wildlife Sanctuaries/National Parks, EIA & Environmental Laws (10); Disaster Management Cycle, NDMA/SDMA/DDMA & DM Act (10); e-Governance, MIS/DSS, Data Privacy & IT Act 2000 (10)",
+              "ml": "ജൈവവൈവിധ്യം, കേരളത്തിലെ വന്യജീവി സങ്കേതങ്ങൾ, പരിസ്ഥിതി നിയമങ്ങൾ (10); ദുരന്തനിവാരണ ചക്രം, NDMA/SDMA (10); ഇ-ഗവേണൻസ്, ഐ.ടി ആക്ട് 2000 (10)"
+            },
+            "topic_ids": [
+              "environment-biodiversity-kerala-parks",
+              "environment-climate-disaster-management",
+              "constitution-key-acts-rti-rights-cyber",
+              "science-tech-ict-biotech"
+            ],
+            "has_lesson": true,
+            "lesson_count": 2,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 4
+          }
+        ],
+        "referenced_module_ids": [
+          "constitution-and-acts",
+          "economy-india-kerala",
+          "english-language",
+          "environment-disaster",
+          "general-gk-civics",
+          "general-science",
+          "indian-geography",
+          "indian-history",
+          "kerala-history-geography",
+          "kerala-renaissance",
+          "kerala-schemes-governance",
+          "lsg-panchayati-raj",
+          "malayalam-language",
+          "mental-ability-reasoning",
+          "quantitative-aptitude",
+          "science-and-tech"
+        ],
         "search_index": "secretariat-assistant-mains degree_mains secretariat assistant / degree level mains സെക്രട്ടേറിയറ്റ് അസിസ്റ്റന്റ് / ബിരുദ തല മെയിൻസ്"
       },
       {
@@ -8929,33 +9263,209 @@
         },
         "level": "teaching",
         "volume_tier": "tier2_medium",
-        "category_numbers": [],
-        "syllabus_source": "pending",
+        "category_numbers": [
+          "343/2022",
+          "344/2022",
+          "412/2022",
+          "024/2025"
+        ],
+        "syllabus_source": "official_pdf",
         "expected_pdf_filename": "hsa-social-science-syllabus.pdf",
         "scoring_status": "confirmed",
         "scoring_rule": {
           "marks_per_question": 1,
           "negative_fraction": 0.3333,
           "penalty_label": "1/3",
-          "duration_minutes": 75
+          "duration_minutes": 90
         },
-        "pattern_status": "unconfirmed",
+        "pattern_status": "confirmed",
         "stages": [
-          "unconfirmed"
+          "single_omr",
+          "interview"
         ],
         "summary": {
-          "total_lines": 0,
-          "lines_with_topics": 0,
-          "lines_with_lessons": 0,
+          "total_lines": 7,
+          "lines_with_topics": 7,
+          "lines_with_lessons": 7,
           "lines_with_textbooks": 0,
-          "lines_with_questions": 0,
-          "exam_topics_total": 0,
+          "lines_with_questions": 6,
+          "exam_topics_total": 31,
           "topics_with_verified_lessons": 0,
-          "syllabus_mapped_pct": 0,
+          "syllabus_mapped_pct": 100,
           "content_ready_pct": 0
         },
-        "lines": [],
-        "referenced_module_ids": [],
+        "lines": [
+          {
+            "unit_id": "hsa-part1",
+            "unit_title": {
+              "en": "Part I — Renaissance, Freedom Movement, GK & Current Affairs",
+              "ml": "ഭാഗം I — നവോത്ഥാനം, സ്വാതന്ത്ര്യ സമരം, പൊതുവിജ്ഞാനം, ആനുകാലികം"
+            },
+            "syllabus_line_id": "hsa-p1-renaissance-ca",
+            "text": {
+              "en": "Kerala Renaissance and Freedom Movement, General Knowledge, and Current Affairs",
+              "ml": "കേരള നവോത്ഥാനവും സ്വാതന്ത്ര്യ സമരവും, പൊതുവിജ്ഞാനം, ആനുകാലിക വിഷയങ്ങൾ"
+            },
+            "topic_ids": [
+              "kerala-renaissance-reformers",
+              "kerala-renaissance-organizations-agitations",
+              "current-affairs-kerala-monthly",
+              "current-affairs-india-world-monthly"
+            ],
+            "has_lesson": true,
+            "lesson_count": 3,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 16
+          },
+          {
+            "unit_id": "hsa-part2",
+            "unit_title": {
+              "en": "Part II — Methodology of Teaching Social Science",
+              "ml": "ഭാഗം II — ബോധനശാസ്ത്രം (മെത്തഡോളജി)"
+            },
+            "syllabus_line_id": "hsa-p2-pedagogy",
+            "text": {
+              "en": "Taxonomy of Objectives, Pedagogic Analysis, Psychological Bases (Piaget, Bruner, Vygotsky, Ausubel, Gardner), NCF/KCF, CCE, Diagnostic & Achievement Tests, Action Research",
+              "ml": "വിദ്യാഭ്യാസ ലക്ഷ്യങ്ങൾ, മനശ്ശാസ്ത്ര അടിത്തറകൾ (പിയാഷെ, വൈഗോട്ട്സ്കി, ബ്രൂണർ), NCF/KCF, CCE മൂല്യനിർണ്ണയം, ആക്ഷൻ റിസർച്ച്"
+            },
+            "topic_ids": [
+              "teaching-educational-psychology",
+              "teaching-methods-evaluation",
+              "teaching-inclusive-education-policies"
+            ],
+            "has_lesson": true,
+            "lesson_count": 1,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 0
+          },
+          {
+            "unit_id": "hsa-mod1-2-history",
+            "unit_title": {
+              "en": "Part III Modules I & II — World, Indian & Kerala History",
+              "ml": "ഭാഗം III മൊഡ്യൂൾ I & II — ലോക, ഇന്ത്യൻ, കേരള ചരിത്രം"
+            },
+            "syllabus_line_id": "hsa-mod1-world-history",
+            "text": {
+              "en": "Bronze Age & Graeco-Roman Civilizations, Renaissance, Reformation, English/French/Russian & Industrial Revolutions, World Wars, League of Nations & UNO",
+              "ml": "വെങ്കലയുഗ, ഗ്രീക്കോ-റോമൻ സംസ്കാരങ്ങൾ, നവോത്ഥാനം, ഇംഗ്ലീഷ്/ഫ്രഞ്ച്/റഷ്യൻ/വ്യാവസായിക വിപ്ലവങ്ങൾ, ലോകമഹായുദ്ധങ്ങൾ, ഐക്യരാഷ്ട്രസഭ"
+            },
+            "topic_ids": [
+              "general-gk-world-history"
+            ],
+            "has_lesson": true,
+            "lesson_count": 1,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 95
+          },
+          {
+            "unit_id": "hsa-mod1-2-history",
+            "unit_title": {
+              "en": "Part III Modules I & II — World, Indian & Kerala History",
+              "ml": "ഭാഗം III മൊഡ്യൂൾ I & II — ലോക, ഇന്ത്യൻ, കേരള ചരിത്രം"
+            },
+            "syllabus_line_id": "hsa-mod2-india-kerala-history",
+            "text": {
+              "en": "Vedic Age, Jainism/Buddhism, Mauryas/Guptas, Sultanate/Mughal/Vijayanagar, British Colonialism & Freedom Struggle; Kerala Sangam Age, Perumals, Travancore, Pazhassi/Velu Thambi, Renaissance & Aikya Kerala",
+              "ml": "വേദകാലം, മൗര്യ-ഗുപ്ത-മുഗൾ കാലഘട്ടം, സ്വാതന്ത്ര്യ സമരം; കേരള സംഘകാലം, പെരുമാക്കന്മാർ, തിരുവിതാംകൂർ, പഴശ്ശി/വേലുത്തമ്പി, നവോത്ഥാനം, ഐക്യകേരളം"
+            },
+            "topic_ids": [
+              "indian-history-ancient",
+              "indian-history-medieval",
+              "indian-history-british-revolt-1857",
+              "indian-history-freedom-movement",
+              "kerala-history-early-medieval",
+              "kerala-history-european-formation"
+            ],
+            "has_lesson": true,
+            "lesson_count": 1,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 10
+          },
+          {
+            "unit_id": "hsa-mod3-4-economics",
+            "unit_title": {
+              "en": "Part III Modules III & IV — Economic Theory, Indian & Kerala Economy",
+              "ml": "ഭാഗം III മൊഡ്യൂൾ III & IV — സാമ്പത്തിക സിദ്ധാന്തം, ഇന്ത്യൻ & കേരള സമ്പദ്‌വ്യവസ്ഥ"
+            },
+            "syllabus_line_id": "hsa-mod3-4-econ",
+            "text": {
+              "en": "Consumer Behaviour, Elasticity, National Income, International Trade, Commercial & Central Banking; Five Year Plans, Poverty/Unemployment, HDI/PQLI, Public Finance, Federal Finance & Kerala Development Experience",
+              "ml": "ദേശീയ വരുമാനം, അന്താരാഷ്ട്ര വ്യാപാരം, ബാങ്കിംഗ്; പഞ്ചവത്സര പദ്ധതികൾ, ദാരിദ്ര്യം/തൊഴിലില്ലായ്മ, HDI, പൊതുധനകാര്യം, കേരള വികസന മാതൃക"
+            },
+            "topic_ids": [
+              "economy-planning-niti-banking",
+              "economy-public-finance-gst",
+              "economy-kerala-model-sectors"
+            ],
+            "has_lesson": true,
+            "lesson_count": 1,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 3
+          },
+          {
+            "unit_id": "hsa-mod5-6-polity",
+            "unit_title": {
+              "en": "Part III Modules V & VI — Political Science, Constitution & Public Administration",
+              "ml": "ഭാഗം III മൊഡ്യൂൾ V & VI — രാഷ്ട്രതന്ത്രം, ഭരണഘടന, പൊതുഭരണം"
+            },
+            "syllabus_line_id": "hsa-mod5-6-polity",
+            "text": {
+              "en": "State, Sovereignty, Federalism, Judicial Review, Indian Constitution (FR, DPSP, Union & State Governments), Human Rights, UNO/WTO, Public Administration, LSGIs & Political Thinkers",
+              "ml": "രാഷ്ട്രതന്ത്ര ആശയങ്ങൾ, ഫെഡറലിസം, ഇന്ത്യൻ ഭരണഘടന (മൗലികാവകാശങ്ങൾ, DPSP), മനുഷ്യാവകാശങ്ങൾ, പൊതുഭരണം, തദ്ദേശസ്വയംഭരണം"
+            },
+            "topic_ids": [
+              "constitution-preamble-salient-features",
+              "constitution-fundamental-rights-dpsp-duties",
+              "constitution-union-state-judiciary",
+              "lsg-constitutional-amendments"
+            ],
+            "has_lesson": true,
+            "lesson_count": 3,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 17
+          },
+          {
+            "unit_id": "hsa-mod7-8-geography",
+            "unit_title": {
+              "en": "Part III Modules VII & VIII — Physical, Human & Regional Geography",
+              "ml": "ഭാഗം III മൊഡ്യൂൾ VII & VIII — ഭൗതിക, മാനുഷിക, പ്രാദേശിക ഭൂമിശാസ്ത്രം"
+            },
+            "syllabus_line_id": "hsa-mod7-8-geog",
+            "text": {
+              "en": "Solar System, Plate Tectonics, Landforms, Atmosphere, Pressure Belts, Winds, Oceans; World & Indian Population, Physiography, Drainage, Climate, Agriculture, Minerals, Industries & Geography of Kerala",
+              "ml": "സൗരയൂഥം, ഫലകചലനം, അന്തരീക്ഷം, സമുദ്രങ്ങൾ; ഇന്ത്യയുടെയും കേരളത്തിന്റെയും ഭൂപ്രകൃതി, നദികൾ, കാലാവസ്ഥ, കൃഷി, ധാതുക്കൾ, വ്യവസായങ്ങൾ"
+            },
+            "topic_ids": [
+              "indian-geography-physiography",
+              "indian-geography-rivers-climate",
+              "indian-geography-agriculture-minerals",
+              "kerala-geography-physiography-rivers"
+            ],
+            "has_lesson": true,
+            "lesson_count": 2,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 13
+          }
+        ],
+        "referenced_module_ids": [
+          "constitution-and-acts",
+          "current-affairs",
+          "economy-india-kerala",
+          "general-gk-civics",
+          "indian-geography",
+          "indian-history",
+          "kerala-history-geography",
+          "kerala-renaissance",
+          "lsg-panchayati-raj",
+          "teaching-pedagogy"
+        ],
         "search_index": "hsa-social-science teaching high school teacher (hsa) — social science ഹൈസ്കൂൾ ടീച്ചർ (hsa) — സോഷ്യൽ സയൻസ്"
       },
       {
@@ -8966,8 +9476,14 @@
         },
         "level": "teaching",
         "volume_tier": "tier2_medium",
-        "category_numbers": [],
-        "syllabus_source": "pending",
+        "category_numbers": [
+          "212/2023",
+          "214/2023",
+          "215/2023",
+          "491/2023",
+          "513/2023"
+        ],
+        "syllabus_source": "official_pdf",
         "expected_pdf_filename": "lp-up-teacher-syllabus.pdf",
         "scoring_status": "confirmed",
         "scoring_rule": {
@@ -8976,23 +9492,183 @@
           "penalty_label": "1/3",
           "duration_minutes": 75
         },
-        "pattern_status": "unconfirmed",
+        "pattern_status": "confirmed",
         "stages": [
-          "unconfirmed"
+          "single_omr",
+          "interview"
         ],
         "summary": {
-          "total_lines": 0,
-          "lines_with_topics": 0,
-          "lines_with_lessons": 0,
+          "total_lines": 6,
+          "lines_with_topics": 6,
+          "lines_with_lessons": 6,
           "lines_with_textbooks": 0,
-          "lines_with_questions": 0,
-          "exam_topics_total": 0,
+          "lines_with_questions": 5,
+          "exam_topics_total": 45,
           "topics_with_verified_lessons": 0,
-          "syllabus_mapped_pct": 0,
+          "syllabus_mapped_pct": 100,
           "content_ready_pct": 0
         },
-        "lines": [],
-        "referenced_module_ids": [],
+        "lines": [
+          {
+            "unit_id": "lpup-social-science",
+            "unit_title": {
+              "en": "Part I — History, Geography, Economics, Polity & Current Affairs",
+              "ml": "ഭാഗം I — ചരിത്രം, ഭൂമിശാസ്ത്രം, സാമ്പത്തികശാസ്ത്രം, രാഷ്ട്രതന്ത്രം"
+            },
+            "syllabus_line_id": "lpup-history-ca",
+            "text": {
+              "en": "Kerala Resistance (Pazhassi, Velu Thambi, Kurichiyar), Renaissance Reformers, National Movement in Kerala; Indian Freedom Struggle (INC, Gandhi, Bhagat Singh, Subhas Bose), Space Tech; River Valley Civilizations + Current Affairs",
+              "ml": "കേരള ചരിത്രം (പഴശ്ശി, വേലുത്തമ്പി, നവോത്ഥാനം, ദേശീയ പ്രസ്ഥാനം), ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം, നദീതട സംസ്കാരങ്ങൾ, ആനുകാലികം"
+            },
+            "topic_ids": [
+              "kerala-history-european-formation",
+              "kerala-renaissance-reformers",
+              "indian-history-freedom-movement",
+              "general-gk-world-history",
+              "current-affairs-kerala-monthly"
+            ],
+            "has_lesson": true,
+            "lesson_count": 3,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 108
+          },
+          {
+            "unit_id": "lpup-social-science",
+            "unit_title": {
+              "en": "Part I — History, Geography, Economics, Polity & Current Affairs",
+              "ml": "ഭാഗം I — ചരിത്രം, ഭൂമിശാസ്ത്രം, സാമ്പത്തികശാസ്ത്രം, രാഷ്ട്രതന്ത്രം"
+            },
+            "syllabus_line_id": "lpup-geog-econ-polity",
+            "text": {
+              "en": "Indian Physiography, Climate, Rivers, Soils, Transport, Atmosphere; Banks (RBI, Commercial, Nationalization); Indian Constitution (Preamble, FR, Duties, DPSP, Parliament, President, Judiciary) + Current Affairs",
+              "ml": "ഇന്ത്യയുടെ ഭൂപ്രകൃതി, നദികൾ, കാലാവസ്ഥ; ബാങ്കുകൾ (RBI, ദേശസാൽക്കരണം); ഇന്ത്യൻ ഭരണഘടന, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ"
+            },
+            "topic_ids": [
+              "indian-geography-physiography",
+              "indian-geography-rivers-climate",
+              "economy-planning-niti-banking",
+              "constitution-preamble-salient-features",
+              "constitution-fundamental-rights-dpsp-duties",
+              "constitution-union-state-judiciary"
+            ],
+            "has_lesson": true,
+            "lesson_count": 4,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 22
+          },
+          {
+            "unit_id": "lpup-science",
+            "unit_title": {
+              "en": "Part II — Physics, Chemistry, Biology & Science Current Affairs",
+              "ml": "ഭാഗം II — ഭൗതികശാസ്ത്രം, രസതന്ത്രം, ജീവശാസ്ത്രം"
+            },
+            "syllabus_line_id": "lpup-phys-chem-bio",
+            "text": {
+              "en": "Physics (Units, Motion, Sound, Force/Work/Energy, Gravitation, Electricity, Magnetism, Light); Chemistry (Atomic Structure, Periodic Table, Solutions, Gas Laws, Acids/Bases, Metals, Organic); Biology (Cells, Genetics, Photosynthesis, Human Systems, Diseases, Vitamins/Hormones)",
+              "ml": "ഭൗതികശാസ്ത്രം (ചലനം, ശബ്ദം, ബലം, വൈദ്യുതി, പ്രകാശം), രസതന്ത്രം (ആറ്റം, ആവർത്തനപ്പട്ടിക, ആസിഡുകൾ, ലോഹങ്ങൾ), ജീവശാസ്ത്രം (കോശം, മനുഷ്യശരീരം, രോഗങ്ങൾ, വിറ്റാമിനുകൾ)"
+            },
+            "topic_ids": [
+              "general-science-physics",
+              "general-science-chemistry",
+              "general-science-biology",
+              "environment-biodiversity-kerala-parks"
+            ],
+            "has_lesson": true,
+            "lesson_count": 2,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 7
+          },
+          {
+            "unit_id": "lpup-arithmetic",
+            "unit_title": {
+              "en": "Part III — Simple Arithmetic & Mental Ability",
+              "ml": "ഭാഗം III — ലഘുഗണിതവും മാനസികശേഷിയും"
+            },
+            "syllabus_line_id": "lpup-arith-core",
+            "text": {
+              "en": "Fractions, Decimals, Squares/Roots, Average, Number Patterns/Series, Ratio, Percentage, Time & Work/Distance, Clocks, SI/CI, Geometry/Mensuration, LCM/HCF, Profit/Loss, Algebra & Statistics",
+              "ml": "ഭിന്നസംഖ്യകൾ, ദശാംശം, ശരാശരി, ശ്രേണികൾ, അംശബന്ധം, ശതമാനം, സമയവും ദൂരവും/ജോലിയും, പലിശ, ജ്യാമിതി, ലാഭനഷ്ടം"
+            },
+            "topic_ids": [
+              "quant-number-system-simplification",
+              "quant-percentage-profit-interest",
+              "quant-ratio-time-work-distance",
+              "quant-mensuration-shortcuts",
+              "reasoning-series-analogy-odd-one",
+              "reasoning-clock-calendar-syllogism"
+            ],
+            "has_lesson": true,
+            "lesson_count": 3,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 12
+          },
+          {
+            "unit_id": "lpup-psychology",
+            "unit_title": {
+              "en": "Part IV — Education & Child Psychology",
+              "ml": "ഭാഗം IV — വിദ്യാഭ്യാസ മനശ്ശാസ്ത്രം"
+            },
+            "syllabus_line_id": "lpup-psych-pedagogy",
+            "text": {
+              "en": "Learning Theories & Psychologists (Structuralism to Social Constructivism), Intelligence, Personality, Cognitive/Social/Moral Development, Motivation, Adjustment Mechanisms, Kerala Curriculum Framework (KCF), Learning Disabilities, Inclusive Education, Educational Agencies & Commissions",
+              "ml": "പഠനസിദ്ധാന്തങ്ങൾ, മനശ്ശാസ്ത്രജ്ഞർ, ബുദ്ധി, വ്യക്തിത്വം, വികാസതലങ്ങൾ, അഭിപ്രേരണ, കേരള പാഠ്യപദ്ധതി ചട്ടക്കൂട് (KCF), പഠനവൈകല്യം, ഉൾച്ചേർന്ന വിദ്യാഭ്യാസം"
+            },
+            "topic_ids": [
+              "teaching-educational-psychology",
+              "teaching-methods-evaluation",
+              "teaching-inclusive-education-policies"
+            ],
+            "has_lesson": true,
+            "lesson_count": 1,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 0
+          },
+          {
+            "unit_id": "lpup-languages",
+            "unit_title": {
+              "en": "Parts V & VI — General English & Malayalam (Grammar, Literature & Pedagogy)",
+              "ml": "ഭാഗം V & VI — ഇംഗ്ലീഷ്, മലയാളം (വ്യാകരണം, സാഹിത്യം, ബോധനശാസ്ത്രം)"
+            },
+            "syllabus_line_id": "lpup-eng-mal",
+            "text": {
+              "en": "English Comprehension, Grammar (Articles, Concord, Tenses, Prepositions, Phrasal Verbs, Auxiliaries), ELT Pedagogy; Malayalam Literature, Grammar (Sandhi, Samasam, Sentence Correction), and Language Pedagogy",
+              "ml": "ഇംഗ്ലീഷ് വ്യാകരണവും ബോധനശാസ്ത്രവും; മലയാള സാഹിത്യം, പ്രായോഗിക വ്യാകരണം (സന്ധി, സമാസം, പദശുദ്ധി), ഭാഷാ ബോധനശാസ്ത്രം"
+            },
+            "topic_ids": [
+              "english-grammar-tenses-voice",
+              "english-vocabulary-idioms-comprehension",
+              "malayalam-grammar-sandhi-samasam",
+              "malayalam-literature-awards"
+            ],
+            "has_lesson": true,
+            "lesson_count": 2,
+            "textbook_pages_mapped": 0,
+            "textbook_refs": [],
+            "past_questions_tagged": 11
+          }
+        ],
+        "referenced_module_ids": [
+          "constitution-and-acts",
+          "current-affairs",
+          "economy-india-kerala",
+          "english-language",
+          "environment-disaster",
+          "general-gk-civics",
+          "general-science",
+          "indian-geography",
+          "indian-history",
+          "kerala-history-geography",
+          "kerala-renaissance",
+          "malayalam-language",
+          "mental-ability-reasoning",
+          "quantitative-aptitude",
+          "teaching-pedagogy"
+        ],
         "search_index": "lp-up-school-teacher teaching lp / up school teacher എൽ.പി / യു.പി സ്കൂൾ ടീച്ചർ"
       },
       {
@@ -21651,7 +22327,7 @@
           "location": {
             "document_section": "LPSA / UPSA Official Pedagogy Syllabus"
           },
-          "source_title_en": "LP / UP School Teacher",
+          "source_title_en": "Detailed Syllabus — LP School Teacher Malayalam Medium (Cat. No. 212/2023–709/2023) & UP School Teacher",
           "publisher": "Kerala Public Service Commission"
         }
       ]
