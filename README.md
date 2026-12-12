@@ -13,10 +13,11 @@ This project is actively under construction. Current coverage in the repository:
 - **Exam Syllabi (`8 / 12` ingested, `4 / 12` pending):**
   - **Ingested (`official_pdf`):** `degree-prelims`, `plus-two-prelims`, `sslc-prelims-ldc`, `sslc-lgs`, `secretariat-assistant-mains`, `police-cpo-fire-excise`, `lp-up-school-teacher`, `hsa-social-science`
   - **Pending syllabus mapping (`4`):** `university-board-assistant`, `kas-prelims-mains`, `technical-overseer-civil`, `departmental-account-test`
-- **Curriculum:** `25` published lessons (`0` human-verified via `npm run verify`, `250` cited MCQs, `125` SM-2 flashcards) across `21` shared modules (`56` syllabus topics total)
+- **Curriculum:** `25` published lessons (`0` human-verified via `npm run verify`, `250` cited MCQs gated behind verified-only practice mode, `125` SM-2 flashcards) across `21` shared modules (`56` syllabus topics total)
 - **Past Question Papers:** `2` official 2026 Malayalam OMR triplets (`91/26-M` University Assistant and `062-2026-M` LGS — `200` questions with provisional-vs-final key diffs; `90` OCR-parsed LGS questions remain flagged in the review queue)
-- **Textbook Index:** `22` SCERT Kerala textbooks (`624` pages indexed in local SQLite FTS5; raw PDFs are kept out of Git and public static bundles)
-- **Remaining Roadmap:** Malayalam webfont subsetting & Slow 3G LCP optimization, exam notification calendar with ICS export, remaining 4 pending syllabi, human verification passes (`npm run verify`), and invite-only auth/sync.
+- **Textbook Index:** `22` SCERT Kerala textbooks (`624` pages indexed in local SQLite FTS5; raw PDFs and body prose are kept out of Git and public static bundles)
+- **Shipped Infrastructure:** Confirmed KPSC `+1 / −1/3` scoring on all 12 exams, human-verification gate (`npm run verify`) with MCQ confidence gating, curated exam calendar with RFC 5545 `.ics` export (`/calendar`), 84%-smaller subsetted Noto Sans Malayalam WOFF2 fonts, static CDN + Cloud Run `/api/**` split, and `sitemap.xml` / `robots.txt`.
+- **Remaining Roadmap:** Human verification passes (`npm run verify`) starting with Constitution, Kerala Renaissance, and Indian History; expanding lessons across remaining unauthored topics; remaining `4` pending syllabi (`university-board-assistant`, `kas-prelims-mains`, `technical-overseer-civil`, `departmental-account-test`); and optional zero-cost invite-only auth/sync.
 
 ## Architecture Map
 

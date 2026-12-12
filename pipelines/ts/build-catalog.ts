@@ -167,8 +167,38 @@ const practiceBank = publishedLessons.flatMap((lesson) =>
     correct_option: m.correct_option,
     explanation: m.explanation,
     citation_ids: m.citation_ids,
+    confidence: m.confidence ?? "unverified",
   })),
 );
+
+const verifiedPracticeTotal = practiceBank.filter((q) => q.confidence === "verified").length;
+
+const siteBaseUrl = "https://kpsc-self-study.web.app";
+const staticRoutes = [
+  "/",
+  "/calendar",
+  "/coverage",
+  "/lessons",
+  "/practice",
+  "/flashcards",
+  "/papers",
+  "/mocks",
+  "/planner",
+  ...publishedLessons.map((l) => `/lessons/${l.lesson_id}`),
+];
+const lastmod = matrix.generated_at.slice(0, 10);
+const sitemapXml =
+  `<?xml version="1.0" encoding="UTF-8"?>\n` +
+  `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+  staticRoutes
+    .map(
+      (route) =>
+        `  <url>\n    <loc>${siteBaseUrl}${route}</loc>\n    <lastmod>${lastmod}</lastmod>\n  </url>`,
+    )
+    .join("\n") +
+  `\n</urlset>\n`;
+const robotsTxt = `User-agent: *\nAllow: /\n\nSitemap: ${siteBaseUrl}/sitemap.xml\n`;
+const publicDir = path.join(repoRoot, "apps", "web", "public");
 
 const payload = `${JSON.stringify(catalog, null, 2)}\n`;
 const fullIcs = buildExamCalendarIcs(examCalendar.entries, `${examCalendar.curated_at}T00:00:00Z`);
@@ -176,6 +206,8 @@ await Promise.all([
   writeFile(path.join(generatedDir, "catalog.json"), payload, "utf8"),
   writeFile(path.join(publicDataDir, "catalog.json"), payload, "utf8"),
   writeFile(path.join(publicDataDir, "kpsc-exam-calendar.ics"), fullIcs, "utf8"),
+  writeFile(path.join(publicDir, "sitemap.xml"), sitemapXml, "utf8"),
+  writeFile(path.join(publicDir, "robots.txt"), robotsTxt, "utf8"),
   writeFile(
     path.join(publicDataDir, "flashcards.json"),
     `${JSON.stringify({ total: flashcards.length, cards: flashcards })}\n`,
@@ -183,7 +215,7 @@ await Promise.all([
   ),
   writeFile(
     path.join(publicDataDir, "practice-bank.json"),
-    `${JSON.stringify({ total: practiceBank.length, questions: practiceBank })}\n`,
+    `${JSON.stringify({ total: practiceBank.length, verified_total: verifiedPracticeTotal, questions: practiceBank })}\n`,
     "utf8",
   ),
   ...publishedLessons.map((lesson) =>

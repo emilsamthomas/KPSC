@@ -15,7 +15,10 @@ Original study summaries, mnemonics, practice MCQ explanations, and schema metad
 ## 3. SCERT Kerala & NCERT Textbooks (`B_textbook`)
 
 - **Sources**: SCERT Kerala (`samagra.kite.kerala.gov.in`) and NCERT (`ncert.nic.in`) textbooks.
-- **No Bulk Redistribution in Public Static Builds**: Full textbook PDFs and raw extracted textbook prose are **not** bundled into the public static web build (`apps/web/dist/`) or committed to this Git repository. Public pages store only structured citations (`textbook_id`, `chapter_no`, `page_from`, `page_to`) and short factual anchors for study verification.
+- **Local Indexing vs. Public Serving (No Full-Text Reproduction)**:
+  - **Local author/verification index only:** The 22 SCERT Kerala textbooks (`624` pages) are indexed in a local SQLite FTS5 database solely for offline author search, syllabus-to-chapter mapping, and citation verification. Raw textbook PDFs and extracted page text (`pages[]`) are **excluded** from Git and **never** bundled into the public static build (`apps/web/dist/`), enforced by automated build tests (`packages/core/test/m3-library.test.ts`).
+  - **What is served publicly:** Public pages serve **only original study summaries, structured fact tables, and short factual anchors** — never verbatim chapters, full textbook prose, or downloadable textbook copies.
+- **Per-Chapter Attribution**: Every textbook reference in exam syllabus mappings (`content/exams/`) and lesson citations (`content/lessons/`) attributes the specific source at chapter/page granularity using `textbook_id`, `chapter_no`, `chapter_title` (when mapped), and `page_from`–`page_to`, linking back to the official portal metadata in `content/sources/`.
 
 ## 4. Statutes, Government Portals & Secondary Sources (`C`–`F`)
 

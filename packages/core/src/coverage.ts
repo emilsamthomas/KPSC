@@ -52,6 +52,8 @@ export interface ExamCoverageEntry {
     lines_with_questions: number;
     exam_topics_total: number;
     topics_with_verified_lessons: number;
+    published_lessons: number;
+    verified_lessons: number;
     syllabus_mapped_pct: number;
     content_ready_pct: number;
   };
@@ -249,6 +251,12 @@ export async function computeCoverageMatrix(
       const topicsWithVerifiedLessons = [...examTopicIds].filter(
         (tid) => (verifiedLessonsByTopic.get(tid) ?? 0) > 0,
       ).length;
+      let examPublishedLessons = 0;
+      let examVerifiedLessons = 0;
+      for (const tid of examTopicIds) {
+        examPublishedLessons += publishedLessonsByTopic.get(tid) ?? 0;
+        examVerifiedLessons += verifiedLessonsByTopic.get(tid) ?? 0;
+      }
 
       const syllabusMappedPct =
         totalLines === 0 ? 0 : Math.round((linesWithTopics / totalLines) * 100);
@@ -292,6 +300,8 @@ export async function computeCoverageMatrix(
           lines_with_questions: linesWithQuestions,
           exam_topics_total: examTopicsTotal,
           topics_with_verified_lessons: topicsWithVerifiedLessons,
+          published_lessons: examPublishedLessons,
+          verified_lessons: examVerifiedLessons,
           syllabus_mapped_pct: syllabusMappedPct,
           content_ready_pct: contentReadyPct,
         },

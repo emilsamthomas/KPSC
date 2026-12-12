@@ -39,7 +39,13 @@ export async function verifyLessonFile(
   target: string,
   reviewerName?: string,
   nowIso?: string,
-): Promise<{ filePath: string; lesson_id: string; verified_by: string; verified_at: string }> {
+): Promise<{
+  filePath: string;
+  lesson_id: string;
+  verified_by: string;
+  verified_at: string;
+  verified_mcqs: number;
+}> {
   const lessonsDir = path.join(repoRoot, "content", "lessons");
   const candidatePath = target.endsWith(".json")
     ? path.isAbsolute(target)
@@ -75,12 +81,21 @@ export async function verifyLessonFile(
   lesson.verified_at = verifiedAt;
   lesson.last_verified = verifiedAt.slice(0, 10);
 
+  let verifiedMcqs = 0;
+  for (const mcq of lesson.practice_mcqs) {
+    if (mcq.confidence !== "quarantined") {
+      mcq.confidence = "verified";
+      verifiedMcqs += 1;
+    }
+  }
+
   await writeFile(candidatePath, `${JSON.stringify(lesson, null, 2)}\n`, "utf8");
   return {
     filePath: candidatePath,
     lesson_id: lesson.lesson_id,
     verified_by: verifiedBy,
     verified_at: verifiedAt,
+    verified_mcqs: verifiedMcqs,
   };
 }
 
@@ -92,6 +107,6 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   }
   const result = await verifyLessonFile(defaultRepoRoot, target, reviewer);
   console.log(
-    `Verified ${result.lesson_id} — verified_by="${result.verified_by}", verified_at="${result.verified_at}"`,
+    `Verified ${result.lesson_id} — verified_by="${result.verified_by}", verified_at="${result.verified_at}", verified_mcqs=${result.verified_mcqs}`,
   );
 }

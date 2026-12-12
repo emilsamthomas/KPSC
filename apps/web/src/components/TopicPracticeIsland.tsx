@@ -23,6 +23,7 @@ interface PracticeQuestion {
   correct_option: "A" | "B" | "C" | "D";
   explanation: BilingualText;
   citation_ids: string[];
+  confidence?: "verified" | "unverified" | "quarantined";
 }
 
 const MARKS_PER_QUESTION = 1;
@@ -33,6 +34,7 @@ export default function TopicPracticeIsland() {
   const [loading, setLoading] = useState(true);
   const [moduleFilter, setModuleFilter] = useState("all");
   const [topicFilter, setTopicFilter] = useState("all");
+  const [includeUnverifiedPreview, setIncludeUnverifiedPreview] = useState(false);
   const [draftPicks, setDraftPicks] = useState<Record<string, "A" | "B" | "C" | "D">>({});
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
   const [snapshot, setSnapshot] = useState<UserProgressSnapshot>(() => createEmptyProgressSnapshot());
@@ -63,14 +65,34 @@ export default function TopicPracticeIsland() {
     return Array.from(s).sort();
   }, [questions, moduleFilter]);
 
-  const filtered = useMemo(
+  const verifiedCount = useMemo(
+    () => questions.filter((q) => q.confidence === "verified").length,
+    [questions],
+  );
+  const unverifiedCount = useMemo(
+    () => questions.filter((q) => (q.confidence ?? "unverified") === "unverified").length,
+    [questions],
+  );
+
+  const eligibleQuestions = useMemo(
     () =>
       questions.filter((q) => {
+        const conf = q.confidence ?? "unverified";
+        if (conf === "quarantined") return false;
+        if (conf === "verified") return true;
+        return includeUnverifiedPreview;
+      }),
+    [questions, includeUnverifiedPreview],
+  );
+
+  const filtered = useMemo(
+    () =>
+      eligibleQuestions.filter((q) => {
         if (moduleFilter !== "all" && q.module_id !== moduleFilter) return false;
         if (topicFilter !== "all" && q.topic_id !== topicFilter) return false;
         return true;
       }),
-    [questions, moduleFilter, topicFilter],
+    [eligibleQuestions, moduleFilter, topicFilter],
   );
 
   const weakInsights = useMemo(
@@ -179,8 +201,32 @@ export default function TopicPracticeIsland() {
         <p style="margin: 0; color: var(--muted);">
           {loading
             ? "Loading citation-backed practice bank..."
-            : `Showing ${visible.length} of ${filtered.length} question(s). Progress saves offline in IndexedDB automatically.`}
+            : `Showing ${visible.length} of ${filtered.length} eligible MCQ(s) (${verifiedCount} human-verified · ${unverifiedCount} unverified). Progress saves offline in IndexedDB automatically.`}
         </p>
+
+        {!loading && unverifiedCount > 0 && (
+          <div
+            style="margin-top: 0.75rem; padding: 0.65rem 0.8rem; border-radius: 6px; background: var(--warn-bg); color: var(--warn-text); font-size: 0.88rem;"
+            role="status"
+          >
+            <div>
+              <strong>Practice mode is capped at human-verified MCQs ({verifiedCount} verified).</strong>{" "}
+              Unreviewed MCQs ({unverifiedCount}) are held back by default because a wrong answer costs −1/3 mark and teaches the wrong fact.
+              Run <code>npm run verify -- &lt;lesson-id&gt;</code> after reviewing a lesson to unlock its 10 MCQs.
+            </div>
+            <label style="display: inline-flex; align-items: center; gap: 0.45rem; margin-top: 0.45rem; cursor: pointer; font-weight: 600;">
+              <input
+                type="checkbox"
+                checked={includeUnverifiedPreview}
+                onChange={(e) => {
+                  setIncludeUnverifiedPreview((e.target as HTMLInputElement).checked);
+                  setVisibleCap(20);
+                }}
+              />
+              Preview unverified MCQs (review mode only)
+            </label>
+          </div>
+        )}
       </div>
 
       {weakInsights.length > 0 && (
@@ -207,6 +253,9 @@ export default function TopicPracticeIsland() {
             <div style="display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.45rem;">
               <span class="badge badge-accent">{q.module_id}</span>
               <span class="badge">{q.topic_id}</span>
+              <span class={`badge ${q.confidence === "verified" ? "badge-ok" : "badge-pending"}`}>
+                {q.confidence === "verified" ? "verified MCQ" : "unverified preview"}
+              </span>
               <a class="badge" href={`/lessons/${q.lesson_id}`}>
                 Lesson &rarr;
               </a>

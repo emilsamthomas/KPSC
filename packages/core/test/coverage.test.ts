@@ -40,6 +40,7 @@ test("verifyLessonFile stamps verified_by and verified_at and increments publish
     );
     assert.equal(stamped.verified_by, "emilsamthomas");
     assert.equal(stamped.verified_at, "2026-12-12T12:00:00Z");
+    assert.equal(stamped.verified_mcqs, 10);
 
     const validation = await validateRepository(tmpDir, { referenceDateIso: "2026-12-12" });
     assert.equal(validation.ok, true, validation.errors.join("; "));
@@ -47,7 +48,13 @@ test("verifyLessonFile stamps verified_by and verified_at and increments publish
     const matrix = await computeCoverageMatrix(tmpDir);
     assert.equal(matrix.totals.published_verified_lessons, 1);
     const deg = matrix.exams.find((e) => e.exam_id === "degree-prelims");
-    assert.ok(deg && deg.summary.topics_with_verified_lessons >= 1 && deg.summary.content_ready_pct > 0);
+    assert.ok(
+      deg &&
+        deg.summary.published_lessons > 0 &&
+        deg.summary.verified_lessons === 1 &&
+        deg.summary.topics_with_verified_lessons >= 1 &&
+        deg.summary.content_ready_pct > 0,
+    );
   } finally {
     await rm(tmpDir, { recursive: true, force: true });
   }

@@ -131,6 +131,10 @@
             "type": "array",
             "minItems": 1,
             "items": { "type": "string", "pattern": "^cit-[a-z0-9-]+$" }
+          },
+          "confidence": {
+            "type": "string",
+            "enum": ["verified", "unverified", "quarantined"]
           }
         }
       }

@@ -30,6 +30,8 @@ export interface ExamEntry {
     lines_with_questions: number;
     exam_topics_total: number;
     topics_with_verified_lessons: number;
+    published_lessons: number;
+    verified_lessons: number;
     syllabus_mapped_pct: number;
     content_ready_pct: number;
   };
@@ -208,6 +210,9 @@ export default function ExamSelectorIsland({ exams, modules }: Props) {
                 </div>
 
                 <div style={{ fontSize: "0.85rem", color: "var(--muted)", marginTop: "0.5rem" }}>
+                  <div style={{ color: "var(--text)", fontWeight: 600, marginBottom: "0.15rem" }}>
+                    {exam.summary.published_lessons} lessons · {exam.summary.verified_lessons} verified
+                  </div>
                   <div>
                     Syllabus mapped: <strong>{exam.summary.syllabus_mapped_pct}%</strong> ({exam.summary.lines_with_topics}/{exam.summary.total_lines} lines)
                   </div>

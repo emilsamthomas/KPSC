@@ -121,6 +121,7 @@ export interface PracticeMcq {
   correct_option: "A" | "B" | "C" | "D";
   explanation: BilingualText;
   citation_ids: string[];
+  confidence?: "verified" | "unverified" | "quarantined";
 }
 
 export interface LessonDocument {

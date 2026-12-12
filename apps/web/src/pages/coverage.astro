@@ -5,12 +5,15 @@ import catalog from "../generated/catalog.json";
 const { exams, modules, totals } = catalog.coverage;
 const libSummary = catalog.library_summary;
 ---
-<BaseLayout title="Coverage Matrix">
+<BaseLayout
+  title="Coverage Matrix"
+  description="Per-exam Kerala PSC syllabus coverage matrix tracking mapped topics, published and human-verified lessons, SCERT textbook references, and past questions."
+>
   <section class="card">
     <h1 style="margin-top: 0;">Per-Exam Syllabus Coverage Matrix</h1>
     <p>
-      Tracks syllabus lines mapped per exam against published lessons, textbook pages, and tagged past KPSC questions.
-      Exams without an official syllabus PDF remain marked <code>syllabus_source: "pending"</code> and <code>scoring: "unconfirmed"</code>.
+      Tracks syllabus lines mapped per exam against published lessons, human-verified lessons, textbook pages, and tagged past KPSC questions.
+      Exams without an official syllabus PDF remain marked <code>syllabus_source: "pending"</code>.
     </p>
     <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
       <span class="badge">Total Exams: {totals.exams_total}</span>
@@ -61,7 +64,10 @@ const libSummary = catalog.library_summary;
               )}
             </td>
             <td>{exam.summary.syllabus_mapped_pct}% ({exam.summary.lines_with_topics}/{exam.summary.total_lines})</td>
-            <td>{exam.summary.content_ready_pct}% ({exam.summary.topics_with_verified_lessons}/{exam.summary.exam_topics_total} topics)</td>
+            <td>
+              <div><strong>{exam.summary.published_lessons} lessons · {exam.summary.verified_lessons} verified</strong></div>
+              <div>{exam.summary.content_ready_pct}% ({exam.summary.topics_with_verified_lessons}/{exam.summary.exam_topics_total} topics)</div>
+            </td>
             <td>{exam.summary.lines_with_textbooks}</td>
             <td>{exam.summary.lines_with_questions}</td>
           </tr>
