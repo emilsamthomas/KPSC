@@ -23,6 +23,7 @@
     "queue:status": "node --experimental-strip-types packages/core/src/cli/review-queue.ts",
     "gdrive:sync": "python pipelines/py/gdrive_sync.py",
     "gdrive:verify": "python pipelines/py/gdrive_sync.py --verify-only",
+    "build:fonts": "python pipelines/py/subset_malayalam_font.py",
     "build:catalog": "node --experimental-strip-types pipelines/ts/build-catalog.ts",
     "build:web": "npm run build:catalog && npm run build --workspace=@kpsc/web",
     "start": "node --experimental-strip-types apps/api/src/server.ts",
