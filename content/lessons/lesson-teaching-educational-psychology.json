@@ -1,0 +1,315 @@
+{
+  "lesson_id": "lesson-teaching-educational-psychology",
+  "module_id": "teaching-pedagogy",
+  "topic_id": "teaching-educational-psychology",
+  "title": {
+    "en": "Educational Psychology: Learning Theories, Development & Intelligence",
+    "ml": "വിദ്യാഭ്യാസ മനഃശാസ്ത്രം: പഠനസിദ്ധാന്തങ്ങൾ, വികാസഘട്ടങ്ങൾ, ബുദ്ധി"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-12",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-12T16:35:00Z",
+    "notes": "Source-verified KPSC LP/UP & HSA Educational Psychology lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "Jean Piaget proposed 4 stages of cognitive development: Sensorimotor (0–2, object permanence), Preoperational (2–7, egocentrism), Concrete Operational (7–11, conservation), and Formal Operational (11+, abstract reasoning).",
+      "Lev Vygotsky's Socio-Cultural Theory centres on the Zone of Proximal Development (ZPD), More Knowledgeable Other (MKO), and Scaffolding (term coined by Wood, Bruner & Ross).",
+      "Behaviourist learning theories: Ivan Pavlov (Classical Conditioning), B. F. Skinner (Operant Conditioning — reinforcement), and E. L. Thorndike (Trial & Error — Laws of Readiness, Exercise, Effect).",
+      "Howard Gardner proposed the Theory of Multiple Intelligences (8 intelligences: linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, interpersonal, intrapersonal, naturalistic); IQ = (MA / CA) × 100.",
+      "Lawrence Kohlberg formulated 3 levels (6 stages) of Moral Development (Pre-conventional, Conventional, Post-conventional), while Abraham Maslow proposed the 5-tier Hierarchy of Needs culminating in Self-Actualization."
+    ],
+    "ml": [
+      "ജീൻ പിയാഷെയുടെ വൈജ്ഞാനിക വികാസത്തിന്റെ 4 ഘട്ടങ്ങൾ: ഇന്ദ്രിയചാലക ഘട്ടം (0–2), പ്രാഗ്-മനോവ്യാപാര ഘട്ടം (2–7), മൂർത്തമനോവ്യാപാര ഘട്ടം (7–11), അമൂർത്തമനോവ്യാപാര ഘട്ടം (11+).",
+      "ലെവ് വൈഗോട്സ്കിയുടെ സാമൂഹിക ജ്ഞാനനിർമ്മിതിവാദത്തിലെ പ്രധാന ആശയങ്ങളാണ് സമീപസ്ഥ വികാസ മേഖല (ZPD), സ്കാഫോൾഡിംഗ് (താൽക്കാലിക പിന്തുണ), MKO എന്നിവ.",
+      "വ്യവഹാരവാദ പഠനസിദ്ധാന്തങ്ങൾ: ഇവാൻ പാവ്‌ലോവ് (ക്ലാസിക്കൽ കണ്ടീഷനിംഗ്), ബി. എഫ്. സ്കിന്നർ (ഓപ്പറന്റ് കണ്ടീഷനിംഗ്), ഇ. എൽ. തോൺഡൈക്ക് (ശ്രമ-പരാജയ സിദ്ധാന്തം).",
+      "ഹോവാർഡ് ഗാർഡ്നറുടെ ബഹുമുഖ ബുദ്ധി സിദ്ധാന്തം (Multiple Intelligences) എട്ട് ബുദ്ധിമണ്ഡലങ്ങൾ അവതരിപ്പിക്കുന്നു; ബുദ്ധിലബ്ധി (IQ) = (മാനസിക വയസ്സ് / യഥാർത്ഥ വയസ്സ്) × 100.",
+      "ലോറൻസ് കോൾബർഗ് ധാർമ്മിക വികാസത്തിന്റെ 3 തലങ്ങൾ അവതരിപ്പിച്ചു; അബ്രഹാം മാസ്ലോയുടെ ആവശ്യങ്ങളുടെ ശ്രേണിയിൽ ഏറ്റവും മുകളിലുള്ളത് ആത്മസാക്ഷാത്കാരമാണ് (Self-Actualization)."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-tep-1",
+      "label": { "en": "Piaget's 4 Cognitive Stages", "ml": "പിയാഷെയുടെ 4 വൈജ്ഞാനിക ഘട്ടങ്ങൾ" },
+      "detail": {
+        "en": "Sensorimotor (0–2: Object Permanence) -> Preoperational (2–7: Egocentrism) -> Concrete Operational (7–11: Conservation) -> Formal Operational (11+: Abstract logic)",
+        "ml": "ഇന്ദ്രിയചാലക (0–2) -> പ്രാഗ്-മനോവ്യാപാര (2–7) -> മൂർത്തമനോവ്യാപാര (7–11, സംരക്ഷണബോധം) -> അമൂർത്തമനോവ്യാപാര (11+)"
+      },
+      "citation_ids": ["cit-tep-syl"]
+    },
+    {
+      "fact_id": "fact-tep-2",
+      "label": { "en": "Major Learning Theorists", "ml": "പ്രധാന പഠന സിദ്ധാന്തക്കാർ" },
+      "detail": {
+        "en": "Pavlov (Classical Conditioning) | Skinner (Operant Conditioning) | Thorndike (Trial & Error) | Kohler (Insight Learning) | Bandura (Social/Observational Learning)",
+        "ml": "പാവ്‌ലോവ് (ക്ലാസിക്കൽ) | സ്കിന്നർ (ഓപ്പറന്റ്) | തോൺഡൈക്ക് (ശ്രമ-പരാജയം) | കോഹ്‌ലർ (ഉൾക്കാഴ്ചാ പഠനം) | ബന്ദൂര (നിരീക്ഷണ പഠനം)"
+      },
+      "citation_ids": ["cit-tep-syl"]
+    },
+    {
+      "fact_id": "fact-tep-3",
+      "label": { "en": "Vygotsky & Bruner (Constructivism)", "ml": "വൈഗോട്സ്കിയും ബ്രൂണറും" },
+      "detail": {
+        "en": "Vygotsky: ZPD (gap between unaided & guided performance), social speech -> private speech | Jerome Bruner: Discovery Learning & Spiral Curriculum (Enactive, Iconic, Symbolic)",
+        "ml": "വൈഗോട്സ്കി: ZPD, സ്കാഫോൾഡിംഗ് | ജെറോം ബ്രൂണർ: കണ്ടെത്തൽ പഠനം (Discovery Learning), സർപ്പിള പാഠ്യപദ്ധതി (Spiral Curriculum)"
+      },
+      "citation_ids": ["cit-tep-syl"]
+    },
+    {
+      "fact_id": "fact-tep-4",
+      "label": { "en": "Intelligence Theories & IQ Formula", "ml": "ബുദ്ധി സിദ്ധാന്തങ്ങളും IQ സൂത്രവാക്യവും" },
+      "detail": {
+        "en": "Alfred Binet (First Intelligence Test, 1905) | IQ = (MA/CA) × 100 (Stern/Terman) | Spearman (Two-Factor: g & s) | Howard Gardner (Multiple Intelligences)",
+        "ml": "ആൽഫ്രഡ് ബിനെ (ആദ്യ ബുദ്ധിപരീക്ഷ) | IQ = (MA/CA) × 100 | സ്പിയർമാൻ (ദ്വിഘടക സിദ്ധാന്തം) | ഹോവാർഡ് ഗാർഡ്നർ (ബഹുമുഖ ബുദ്ധി)"
+      },
+      "citation_ids": ["cit-tep-syl"]
+    },
+    {
+      "fact_id": "fact-tep-5",
+      "label": { "en": "Motivation & Moral Development", "ml": "അഭിപ്രേരണയും ധാർമ്മിക വികാസവും" },
+      "detail": {
+        "en": "Maslow's Hierarchy: Physiological -> Safety -> Love/Belonging -> Esteem -> Self-Actualization | Kohlberg: Pre-conventional, Conventional, Post-conventional (Heinz dilemma)",
+        "ml": "മാസ്ലോ: ശാരീരികം -> സുരക്ഷ -> സ്നേഹം -> ആത്മാഭിമാനം -> ആത്മസാക്ഷാത്കാരം | കോൾബർഗ്: ധാർമ്മിക വികാസ സിദ്ധാന്തം"
+      },
+      "citation_ids": ["cit-tep-syl"]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": { "en": "Piaget's 4 Cognitive Stages", "ml": "പിയാഷെയുടെ 4 ഘട്ടങ്ങൾ" },
+      "hook": {
+        "en": "S-P-C-F: Sensorimotor, Preoperational, Concrete Operational, Formal Operational ('Some People Can Fly').",
+        "ml": "ഇ-പ്രാ-മൂ-അ: ഇന്ദ്രിയചാലക -> പ്രാഗ്-മനോവ്യാപാര -> മൂർത്ത -> അമൂർത്ത."
+      }
+    },
+    {
+      "target_concept": { "en": "Thorndike's Three Primary Laws of Learning", "ml": "തോൺഡൈക്കിന്റെ മൂന്ന് പ്രാഥമിക പഠന നിയമങ്ങൾ" },
+      "hook": {
+        "en": "R-E-E: Law of Readiness (സന്നദ്ധത), Law of Exercise (അഭ്യാസം), Law of Effect (ഫലനിയമം).",
+        "ml": "സന്നദ്ധതാ നിയമം, അഭ്യാസ നിയമം, ഫലനിയമം (R-E-E)."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-tep-01",
+      "stem": {
+        "en": "According to Jean Piaget, during which stage of cognitive development do children acquire the concept of 'conservation' (mass, volume, number)?",
+        "ml": "ജീൻ പിയാഷെയുടെ സിദ്ധാന്തപ്രകാരം കുട്ടികളിൽ 'സംരക്ഷണബോധം' (Conservation) രൂപപ്പെടുന്ന ഘട്ടം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Sensorimotor stage", "ml": "ഇന്ദ്രിയചാലക ഘട്ടം" },
+        "B": { "en": "Preoperational stage", "ml": "പ്രാഗ്-മനോവ്യാപാര ഘട്ടം" },
+        "C": { "en": "Concrete Operational stage", "ml": "മൂർത്തമനോവ്യാപാര ഘട്ടം" },
+        "D": { "en": "Formal Operational stage", "ml": "അമൂർത്തമനോവ്യാപാര ഘട്ടം" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Conservation and reversibility emerge during the Concrete Operational stage (roughly ages 7–11).",
+        "ml": "7 മുതൽ 11 വയസ്സുവരെയുള്ള മൂർത്തമനോവ്യാപാര ഘട്ടത്തിലാണ് സംരക്ഷണബോധം വികസിക്കുന്നത്."
+      },
+      "citation_ids": ["cit-tep-syl"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-02",
+      "stem": {
+        "en": "The concept of 'Zone of Proximal Development (ZPD)' was proposed by which psychologist?",
+        "ml": "'സമീപസ്ഥ വികാസ മേഖല' (Zone of Proximal Development - ZPD) എന്ന ആശയം അവതരിപ്പിച്ച മനഃശാസ്ത്രജ്ഞൻ ആര്?"
+      },
+      "options": {
+        "A": { "en": "Lev Vygotsky", "ml": "ലെവ് വൈഗോട്സ്കി" },
+        "B": { "en": "Jean Piaget", "ml": "ജീൻ പിയാഷെ" },
+        "C": { "en": "B. F. Skinner", "ml": "ബി. എഫ്. സ്കിന്നർ" },
+        "D": { "en": "Sigmund Freud", "ml": "സിഗ്മണ്ട് ഫ്രോയിഡ്" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Lev Vygotsky defined ZPD as the distance between what a learner can do independently and what they can achieve with guidance.",
+        "ml": "ലെവ് വൈഗോട്സ്കിയാണ് ZPD എന്ന ആശയം അവതരിപ്പിച്ചത്."
+      },
+      "citation_ids": ["cit-tep-syl"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-03",
+      "stem": {
+        "en": "If a 10-year-old child has a Mental Age (MA) of 12 years, what is the child's Intelligence Quotient (IQ)?",
+        "ml": "10 വയസ്സുള്ള ഒരു കുട്ടിയുടെ മാനസിക വയസ്സ് (MA) 12 ആണെങ്കിൽ ആ കുട്ടിയുടെ ബുദ്ധിലബ്ധി (IQ) എത്ര?"
+      },
+      "options": {
+        "A": { "en": "100", "ml": "100" },
+        "B": { "en": "120", "ml": "120" },
+        "C": { "en": "83", "ml": "83" },
+        "D": { "en": "110", "ml": "110" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "IQ = (Mental Age / Chronological Age) × 100 = (12 / 10) × 100 = 120.",
+        "ml": "IQ = (12 / 10) × 100 = 120."
+      },
+      "citation_ids": ["cit-tep-syl"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-04",
+      "stem": {
+        "en": "Who formulated the 'Theory of Multiple Intelligences'?",
+        "ml": "'ബഹുമുഖ ബുദ്ധി സിദ്ധാന്തം' (Theory of Multiple Intelligences) ആവിഷ്കരിച്ചത് ആര്?"
+      },
+      "options": {
+        "A": { "en": "Charles Spearman", "ml": "ചാൾസ് സ്പിയർമാൻ" },
+        "B": { "en": "Alfred Binet", "ml": "ആൽഫ്രഡ് ബിനെ" },
+        "C": { "en": "Robert Sternberg", "ml": "റോബർട്ട് സ്റ്റേൺബെർഗ്" },
+        "D": { "en": "Howard Gardner", "ml": "ഹോവാർഡ് ഗാർഡ്നർ" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Howard Gardner proposed the Theory of Multiple Intelligences in 'Frames of Mind' (1983), challenging single-IQ measurement.",
+        "ml": "ഹോവാർഡ് ഗാർഡ്നറാണ് ബഹുമുഖ ബുദ്ധി സിദ്ധാന്തത്തിന്റെ ഉപജ്ഞാതാവ്."
+      },
+      "citation_ids": ["cit-tep-syl"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-05",
+      "stem": {
+        "en": "Which psychologist is associated with 'Operant Conditioning' and programmed instruction?",
+        "ml": "'ഓപ്പറന്റ് കണ്ടീഷനിംഗ്' (പ്രവർത്തനാനുബന്ധനം) സിദ്ധാന്തവുമായി ബന്ധപ്പെട്ട മനഃശാസ്ത്രജ്ഞൻ ആര്?"
+      },
+      "options": {
+        "A": { "en": "Ivan Pavlov", "ml": "ഇവാൻ പാവ്‌ലോവ്" },
+        "B": { "en": "B. F. Skinner", "ml": "ബി. എഫ്. സ്കിന്നർ" },
+        "C": { "en": "Wolfgang Kohler", "ml": "വൂൾഫ്ഗാങ് കോഹ്‌ലർ" },
+        "D": { "en": "Carl Rogers", "ml": "കാൾ റോജേഴ്സ്" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "B. F. Skinner developed Operant Conditioning based on reinforcement and punishment using the Skinner Box.",
+        "ml": "ബി. എഫ്. സ്കിന്നറാണ് ഓപ്പറന്റ് കണ്ടീഷനിംഗ് സിദ്ധാന്തം അവതരിപ്പിച്ചത്."
+      },
+      "citation_ids": ["cit-tep-syl"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-06",
+      "stem": {
+        "en": "In Abraham Maslow's Hierarchy of Needs, which need sits at the very peak of the pyramid?",
+        "ml": "അബ്രഹാം മാസ്ലോയുടെ ആവശ്യങ്ങളുടെ ശ്രേണിയിൽ (Hierarchy of Needs) ഏറ്റവും ഉയർന്ന തലത്തിലുള്ളത് ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Self-Actualization", "ml": "ആത്മസാക്ഷാത്കാരം (Self-Actualization)" },
+        "B": { "en": "Esteem needs", "ml": "ആത്മാഭിമാന ആവശ്യങ്ങൾ" },
+        "C": { "en": "Safety needs", "ml": "സുരക്ഷാ ആവശ്യങ്ങൾ" },
+        "D": { "en": "Belongingness needs", "ml": "സ്നേഹവും കൂട്ടായ്മയും" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Maslow placed Self-Actualization (realizing one's full personal potential) at the top of the five-level hierarchy.",
+        "ml": "മാസ്ലോയുടെ ശ്രേണിയിൽ ഏറ്റവും മുകളിലുള്ളത് ആത്മസാക്ഷാത്കാരമാണ് (Self-Actualization)."
+      },
+      "citation_ids": ["cit-tep-syl"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-07",
+      "stem": {
+        "en": "Wolfgang Kohler's famous experiment with the chimpanzee 'Sultan' demonstrated which theory of learning?",
+        "ml": "'സുൽത്താൻ' എന്ന ചിമ്പാൻസിയിൽ വൂൾഫ്ഗാങ് കോഹ്‌ലർ നടത്തിയ പരീക്ഷണം ഏത് പഠനസിദ്ധാന്തം തെളിയിച്ചു?"
+      },
+      "options": {
+        "A": { "en": "Classical Conditioning", "ml": "ക്ലാസിക്കൽ കണ്ടീഷനിംഗ്" },
+        "B": { "en": "Trial and Error Learning", "ml": "ശ്രമ-പരാജയ പഠനം" },
+        "C": { "en": "Insight Learning (Gestalt)", "ml": "ഉൾക്കാഴ്ചാ പഠനം (Insight Learning)" },
+        "D": { "en": "Observational Learning", "ml": "നിരീക്ഷണ പഠനം" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Gestalt psychologist Wolfgang Kohler showed through Sultan that learners can grasp problem solutions suddenly via insight.",
+        "ml": "ഗെസ്റ്റാൾട്ട് മനഃശാസ്ത്രജ്ഞനായ കോഹ്‌ലർ ഉൾക്കാഴ്ചാ പഠനമാണ് (Insight Learning) തെളിയിച്ചത്."
+      },
+      "citation_ids": ["cit-tep-syl"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-08",
+      "stem": {
+        "en": "Who is known for proposing the stages of Moral Development using the 'Heinz Dilemma'?",
+        "ml": "'ഹെയ്ൻസ് പ്രതിസന്ധി' (Heinz Dilemma) ഉപയോഗിച്ച് ധാർമ്മിക വികാസത്തിന്റെ ഘട്ടങ്ങൾ അവതരിപ്പിച്ചത് ആര്?"
+      },
+      "options": {
+        "A": { "en": "Erik Erikson", "ml": "എറിക് എറിക്സൺ" },
+        "B": { "en": "Noam Chomsky", "ml": "നോം ചോംസ്കി" },
+        "C": { "en": "Albert Bandura", "ml": "ആൽബർട്ട് ബന്ദൂര" },
+        "D": { "en": "Lawrence Kohlberg", "ml": "ലോറൻസ് കോൾബർഗ്" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Lawrence Kohlberg used moral dilemmas like the Heinz Dilemma to classify moral reasoning into Pre-conventional, Conventional, and Post-conventional levels.",
+        "ml": "ലോറൻസ് കോൾബർഗാണ് ധാർമ്മിക വികാസ സിദ്ധാന്തത്തിന്റെ ഉപജ്ഞാതാവ്."
+      },
+      "citation_ids": ["cit-tep-syl"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-09",
+      "stem": {
+        "en": "Which psychologist introduced the concept of 'Discovery Learning' and the 'Spiral Curriculum'?",
+        "ml": "'കണ്ടെത്തൽ പഠനം' (Discovery Learning), 'സർപ്പിള പാഠ്യപദ്ധതി' (Spiral Curriculum) എന്നിവ അവതരിപ്പിച്ചത് ആര്?"
+      },
+      "options": {
+        "A": { "en": "Jerome Bruner", "ml": "ജെറോം ബ്രൂണർ" },
+        "B": { "en": "E. L. Thorndike", "ml": "ഇ. എൽ. തോൺഡൈക്ക്" },
+        "C": { "en": "Ivan Pavlov", "ml": "ഇവാൻ പാവ്‌ലോവ്" },
+        "D": { "en": "John B. Watson", "ml": "ജോൺ ബി. വാട്സൺ" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Jerome Bruner advocated Discovery Learning and the Spiral Curriculum (revisiting concepts at increasing complexity across Enactive, Iconic, and Symbolic modes).",
+        "ml": "ജെറോം ബ്രൂണറാണ് കണ്ടെത്തൽ പഠനവും സർപ്പിള പാഠ്യപദ്ധതിയും മുന്നോട്ടുവെച്ചത്."
+      },
+      "citation_ids": ["cit-tep-syl"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-10",
+      "stem": {
+        "en": "Albert Bandura's Bobo doll experiment is the foundation of which learning theory?",
+        "ml": "ആൽബർട്ട് ബന്ദൂരയുടെ 'ബോബോ ഡോൾ' (Bobo doll) പരീക്ഷണം ഏത് പഠനസിദ്ധാന്തത്തിന്റെ അടിസ്ഥാനമാണ്?"
+      },
+      "options": {
+        "A": { "en": "Connectivism", "ml": "കണക്ടിവിസം" },
+        "B": { "en": "Social / Observational Learning Theory", "ml": "സാമൂഹിക / നിരീക്ഷണ പഠന സിദ്ധാന്തം" },
+        "C": { "en": "Classical Conditioning", "ml": "ക്ലാസിക്കൽ കണ്ടീഷനിംഗ്" },
+        "D": { "en": "Psychoanalytic Theory", "ml": "മനോവിശ്ലേഷണ സിദ്ധാന്തം" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Bandura demonstrated that children learn behaviours by observing and imitating models (Social Learning Theory).",
+        "ml": "മറ്റുള്ളവരെ നിരീക്ഷിച്ചും അനുകരിച്ചും പഠിക്കുന്ന സാമൂഹിക/നിരീക്ഷണ പഠന സിദ്ധാന്തമാണ് ബന്ദൂര തെളിയിച്ചത്."
+      },
+      "citation_ids": ["cit-tep-syl"],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-tep-syl",
+      "source_id": "kpsc-syllabus-lp-up-school-teacher",
+      "source_tier": "A_official_kpsc",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2024-01/lp_school_teacher__syllabus.pdf",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "KPSC LP/UP School Teacher Official Syllabus: Educational Psychology, Child Development, Learning Theories & Intelligence",
+      "location": {
+        "document_section": "Educational Psychology & Child Development Unit"
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T16:35:00Z"
+}

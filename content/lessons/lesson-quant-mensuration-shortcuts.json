@@ -1,0 +1,330 @@
+{
+  "lesson_id": "lesson-quant-mensuration-shortcuts",
+  "module_id": "quantitative-aptitude",
+  "topic_id": "quant-mensuration-shortcuts",
+  "title": {
+    "en": "Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts",
+    "ml": "ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-12",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-12T16:35:00Z",
+    "notes": "Source-verified SCERT Maths & KPSC Quantitative Aptitude lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "Core 2D areas: Square = a² = d²/2; Rectangle = l × b; Triangle = ½bh (Equilateral = (√3/4)a²); Rhombus = ½ × d₁ × d₂; Circle = πr² (Circumference = 2πr).",
+      "Core 3D volumes: Cube = a³; Cuboid = lbh; Cylinder = πr²h; Cone = (1/3)πr²h; Sphere = (4/3)πr³; Hemisphere = (2/3)πr³.",
+      "Scaling shortcut: when every linear dimension scales by k, perimeter scales by k, area scales by k², and volume scales by k³.",
+      "Percentage change shortcut for 2D area: if length changes by x% and breadth by y%, net area change = (x + y + xy/100)%.",
+      "A cone and a cylinder with identical radius and height always have a volume ratio of 1 : 3; a hemisphere, cone (h=r), and cylinder (h=r) have volume ratio 2 : 1 : 3."
+    ],
+    "ml": [
+      "പ്രധാന 2D വിസ്തീർണ്ണങ്ങൾ: സമചതുരം = a² = d²/2; ചതുരം = l × b; സമഭുജ ത്രികോണം = (√3/4)a²; സമഭുജ സാമാന്തരികം = ½ × d₁ × d₂; വൃത്തം = πr².",
+      "പ്രധാന 3D വ്യാപ്തങ്ങൾ: സമചതുരക്കട്ട (Cube) = a³; സിലിണ്ടർ = πr²h; സ്തൂപിക (Cone) = (1/3)πr²h; ഗോളം (Sphere) = (4/3)πr³.",
+      "അളവ് മാറ്റ കുറുക്കുവഴി: വശം അല്ലെങ്കിൽ ആരം k മടങ്ങായാൽ ചുറ്റളവ് k മടങ്ങും, വിസ്തീർണ്ണം k² മടങ്ങും, വ്യാപ്തം k³ മടങ്ങും ആകും.",
+      "ശതമാന മാറ്റ സൂത്രവാക്യം: നീളം x%-ഉം വീതി y%-ഉം മാറിയാൽ വിസ്തീർണ്ണത്തിലെ മാറ്റം = (x + y + xy/100)%.",
+      "തുല്യ ആരവും ഉയരവുമുള്ള സ്തൂപികയുടെയും (Cone) സിലിണ്ടറിന്റെയും വ്യാപ്തങ്ങളുടെ അംശബന്ധം എപ്പോഴും 1 : 3 ആണ്."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-qms-1",
+      "label": { "en": "2D Polygons & Circle", "ml": "2D രൂപങ്ങളുടെ വിസ്തീർണ്ണം" },
+      "detail": {
+        "en": "Square: a² or d²/2 | Equilateral Triangle: (√3/4)a² | Rhombus: ½ d₁d₂ | Trapezium: ½(a+b)h | Circle: πr², C = 2πr",
+        "ml": "സമചതുരം: a² അല്ലെങ്കിൽ d²/2 | സമഭുജ ത്രികോണം: (√3/4)a² | സമഭുജ സാമാന്തരികം: ½ d₁d₂ | വൃത്തം: πr²"
+      },
+      "citation_ids": ["cit-qms-scert"]
+    },
+    {
+      "fact_id": "fact-qms-2",
+      "label": { "en": "Cube & Cuboid", "ml": "സമചതുരക്കട്ടയും ചതുരക്കട്ടയും" },
+      "detail": {
+        "en": "Cube: Vol = a³, TSA = 6a², Diagonal = a√3 | Cuboid: Vol = lbh, TSA = 2(lb+bh+hl), Diagonal = √(l²+b²+h²)",
+        "ml": "ക്യൂബ്: വ്യാപ്തം = a³, ഉപരിതല വിസ്തീർണ്ണം = 6a², വികർണ്ണം = a√3 | ക്യൂബോയിഡ്: വ്യാപ്തം = lbh"
+      },
+      "citation_ids": ["cit-qms-scert"]
+    },
+    {
+      "fact_id": "fact-qms-3",
+      "label": { "en": "Cylinder & Cone", "ml": "സിലിണ്ടറും സ്തൂപികയും (Cone)" },
+      "detail": {
+        "en": "Cylinder: Vol = πr²h, CSA = 2πrh | Cone: Vol = (1/3)πr²h, CSA = πrl where l = √(r²+h²)",
+        "ml": "സിലിണ്ടർ: വ്യാപ്തം = πr²h, CSA = 2πrh | സ്തൂപിക: വ്യാപ്തം = (1/3)πr²h, CSA = πrl"
+      },
+      "citation_ids": ["cit-qms-scert"]
+    },
+    {
+      "fact_id": "fact-qms-4",
+      "label": { "en": "Sphere & Hemisphere", "ml": "ഗോളവും അർദ്ധഗോളവും" },
+      "detail": {
+        "en": "Sphere: Vol = (4/3)πr³, Surface Area = 4πr² | Hemisphere: Vol = (2/3)πr³, CSA = 2πr², TSA = 3πr²",
+        "ml": "ഗോളം: വ്യാപ്തം = (4/3)πr³, വിസ്തീർണ്ണം = 4πr² | അർദ്ധഗോളം: വ്യാപ്തം = (2/3)πr³, ആകെ ഉപരിതല വിസ്തീർണ്ണം = 3πr²"
+      },
+      "citation_ids": ["cit-qms-scert"]
+    },
+    {
+      "fact_id": "fact-qms-5",
+      "label": { "en": "Rapid Percentage & Unit Conversions", "ml": "വേഗത്തിലുള്ള ശതമാന–യൂണിറ്റ് മാറ്റങ്ങൾ" },
+      "detail": {
+        "en": "1 m³ = 1,000 litres | 1 hectare = 10,000 m² | Area % change for +x% side = 2x + x²/100 (e.g., +20% -> +44%)",
+        "ml": "1 m³ = 1,000 ലിറ്റർ | 1 ഹെക്ടർ = 10,000 m² | വശം +20% കൂടിയാൽ വിസ്തീർണ്ണം +44% കൂടും"
+      },
+      "citation_ids": ["cit-qms-kpsc"]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": { "en": "Circle Standard r = 7 Shortcut", "ml": "വൃത്തം: ആരം 7 എളുപ്പവഴി" },
+      "hook": {
+        "en": "Memorize r = 7 -> Circumference = 44, Area = 154. Scale linearly for C and quadratically for Area (r = 14 -> C = 88, Area = 616).",
+        "ml": "r = 7 ആയാൽ ചുറ്റളവ് = 44, വിസ്തീർണ്ണം = 154 (r = 14 ആയാൽ ചുറ്റളവ് = 88, വിസ്തീർണ്ണം = 616)."
+      }
+    },
+    {
+      "target_concept": { "en": "Hemisphere TSA Trap", "ml": "അർദ്ധഗോളത്തിന്റെ ആകെ വിസ്തീർണ്ണം" },
+      "hook": {
+        "en": "Hemisphere curved area is 2πr², but Total Surface Area (TSA) adds the flat circular base πr² -> 3πr².",
+        "ml": "അർദ്ധഗോളത്തിന്റെ വക്രതലം 2πr², അടിത്തറ πr² കൂടി ചേർന്നാൽ ആകെ വിസ്തീർണ്ണം = 3πr²."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-qms-01",
+      "stem": {
+        "en": "If the diagonal of a square is 10√2 cm, what is its area?",
+        "ml": "ഒരു സമചതുരത്തിന്റെ വികർണ്ണം 10√2 സെ.മീ ആണെങ്കിൽ അതിന്റെ വിസ്തീർണ്ണം എത്ര?"
+      },
+      "options": {
+        "A": { "en": "50 cm²", "ml": "50 സെ.മീ²" },
+        "B": { "en": "100 cm²", "ml": "100 സെ.മീ²" },
+        "C": { "en": "200 cm²", "ml": "200 സെ.മീ²" },
+        "D": { "en": "141.4 cm²", "ml": "141.4 സെ.മീ²" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Area = d²/2 = (10√2)² / 2 = 200 / 2 = 100 cm² (side = 10 cm).",
+        "ml": "വിസ്തീർണ്ണം = d²/2 = (10√2)² / 2 = 100 സെ.മീ²."
+      },
+      "citation_ids": ["cit-qms-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-qms-02",
+      "stem": {
+        "en": "What is the area of a circle of radius 7 cm (take π = 22/7)?",
+        "ml": "7 സെ.മീ ആരമുള്ള ഒരു വൃത്തത്തിന്റെ വിസ്തീർണ്ണം എത്ര (π = 22/7)?"
+      },
+      "options": {
+        "A": { "en": "44 cm²", "ml": "44 സെ.മീ²" },
+        "B": { "en": "88 cm²", "ml": "88 സെ.മീ²" },
+        "C": { "en": "154 cm²", "ml": "154 സെ.മീ²" },
+        "D": { "en": "308 cm²", "ml": "308 സെ.മീ²" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Area = πr² = (22/7) × 7 × 7 = 154 cm².",
+        "ml": "വിസ്തീർണ്ണം = (22/7) × 7 × 7 = 154 സെ.മീ²."
+      },
+      "citation_ids": ["cit-qms-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-qms-03",
+      "stem": {
+        "en": "If each side of a square is increased by 20%, by what percentage does its area increase?",
+        "ml": "ഒരു സമചതുരത്തിന്റെ ഓരോ വശവും 20% വർദ്ധിപ്പിച്ചാൽ അതിന്റെ വിസ്തീർണ്ണം എത്ര ശതമാനം വർദ്ധിക്കും?"
+      },
+      "options": {
+        "A": { "en": "44%", "ml": "44%" },
+        "B": { "en": "40%", "ml": "40%" },
+        "C": { "en": "20%", "ml": "20%" },
+        "D": { "en": "48%", "ml": "48%" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Using (x + y + xy/100)%: 20 + 20 + (20 × 20)/100 = 40 + 4 = 44%.",
+        "ml": "20 + 20 + (20 × 20)/100 = 44%."
+      },
+      "citation_ids": ["cit-qms-kpsc"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-qms-04",
+      "stem": {
+        "en": "Find the area of a rhombus whose diagonals measure 12 cm and 16 cm.",
+        "ml": "വികർണ്ണങ്ങൾ 12 സെ.മീ, 16 സെ.മീ ആയ ഒരു സമഭുജ സാമാന്തരികത്തിന്റെ (Rhombus) വിസ്തീർണ്ണം എത്ര?"
+      },
+      "options": {
+        "A": { "en": "192 cm²", "ml": "192 സെ.മീ²" },
+        "B": { "en": "64 cm²", "ml": "64 സെ.മീ²" },
+        "C": { "en": "84 cm²", "ml": "84 സെ.മീ²" },
+        "D": { "en": "96 cm²", "ml": "96 സെ.മീ²" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Area of rhombus = ½ × d₁ × d₂ = ½ × 12 × 16 = 96 cm².",
+        "ml": "വിസ്തീർണ്ണം = ½ × 12 × 16 = 96 സെ.മീ²."
+      },
+      "citation_ids": ["cit-qms-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-qms-05",
+      "stem": {
+        "en": "What is the volume of a right circular cylinder of radius 7 cm and height 10 cm (π = 22/7)?",
+        "ml": "7 സെ.മീ ആരവും 10 സെ.മീ ഉയരവുമുള്ള ഒരു സിലിണ്ടറിന്റെ വ്യാപ്തം എത്ര?"
+      },
+      "options": {
+        "A": { "en": "440 cm³", "ml": "440 സെ.മീ³" },
+        "B": { "en": "1,540 cm³", "ml": "1,540 സെ.മീ³" },
+        "C": { "en": "770 cm³", "ml": "770 സെ.മീ³" },
+        "D": { "en": "3,080 cm³", "ml": "3,080 സെ.മീ³" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Volume = πr²h = (22/7) × 7 × 7 × 10 = 1,540 cm³.",
+        "ml": "വ്യാപ്തം = (22/7) × 49 × 10 = 1,540 സെ.മീ³."
+      },
+      "citation_ids": ["cit-qms-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-qms-06",
+      "stem": {
+        "en": "If the radius of a sphere is doubled, its volume becomes how many times the original volume?",
+        "ml": "ഒരു ഗോളത്തിന്റെ ആരം ഇരട്ടിയാക്കിയാൽ അതിന്റെ വ്യാപ്തം എത്ര മടങ്ങാകും?"
+      },
+      "options": {
+        "A": { "en": "2 times", "ml": "2 മടങ്ങ്" },
+        "B": { "en": "4 times", "ml": "4 മടങ്ങ്" },
+        "C": { "en": "8 times", "ml": "8 മടങ്ങ്" },
+        "D": { "en": "6 times", "ml": "6 മടങ്ങ്" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Volume scales as r³; doubling r multiplies volume by 2³ = 8 times.",
+        "ml": "വ്യാപ്തം r³-ന് ആനുപാതികമായതിനാൽ ആരം ഇരട്ടിച്ചാൽ വ്യാപ്തം 2³ = 8 മടങ്ങാകും."
+      },
+      "citation_ids": ["cit-qms-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-qms-07",
+      "stem": {
+        "en": "What is the ratio of the volume of a cone to the volume of a cylinder having the same base radius and height?",
+        "ml": "തുല്യ ആരവും ഉയരവുമുള്ള ഒരു സ്തൂപികയുടെയും സിലിണ്ടറിന്റെയും വ്യാപ്തങ്ങളുടെ അംശബന്ധം എത്ര?"
+      },
+      "options": {
+        "A": { "en": "1 : 3", "ml": "1 : 3" },
+        "B": { "en": "1 : 2", "ml": "1 : 2" },
+        "C": { "en": "2 : 3", "ml": "2 : 3" },
+        "D": { "en": "3 : 1", "ml": "3 : 1" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Volume of cone = (1/3)πr²h and volume of cylinder = πr²h, giving a ratio of 1 : 3.",
+        "ml": "സ്തൂപികയുടെ വ്യാപ്തം സിലിണ്ടറിന്റെ വ്യാപ്തത്തിന്റെ മൂന്നിലൊന്നായതിനാൽ അംശബന്ധം 1 : 3 ആണ്."
+      },
+      "citation_ids": ["cit-qms-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-qms-08",
+      "stem": {
+        "en": "What is the total surface area of a cube whose side length is 5 cm?",
+        "ml": "5 സെ.മീ വശമുള്ള ഒരു സമചതുരക്കട്ടയുടെ (Cube) ആകെ ഉപരിതല വിസ്തീർണ്ണം എത്ര?"
+      },
+      "options": {
+        "A": { "en": "100 cm²", "ml": "100 സെ.മീ²" },
+        "B": { "en": "125 cm²", "ml": "125 സെ.മീ²" },
+        "C": { "en": "150 cm²", "ml": "150 സെ.മീ²" },
+        "D": { "en": "180 cm²", "ml": "180 സെ.മീ²" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Total surface area of a cube = 6a² = 6 × 5² = 6 × 25 = 150 cm².",
+        "ml": "ആകെ ഉപരിതല വിസ്തീർണ്ണം = 6a² = 6 × 25 = 150 സെ.മീ²."
+      },
+      "citation_ids": ["cit-qms-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-qms-09",
+      "stem": {
+        "en": "What is the area of an equilateral triangle with side length 6 cm?",
+        "ml": "6 സെ.മീ വശമുള്ള ഒരു സമഭുജ ത്രികോണത്തിന്റെ വിസ്തീർണ്ണം എത്ര?"
+      },
+      "options": {
+        "A": { "en": "6√3 cm²", "ml": "6√3 സെ.മീ²" },
+        "B": { "en": "12√3 cm²", "ml": "12√3 സെ.മീ²" },
+        "C": { "en": "18√3 cm²", "ml": "18√3 സെ.മീ²" },
+        "D": { "en": "9√3 cm²", "ml": "9√3 സെ.മീ²" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Area = (√3 / 4) × a² = (√3 / 4) × 36 = 9√3 cm².",
+        "ml": "വിസ്തീർണ്ണം = (√3 / 4) × 6² = 9√3 സെ.മീ²."
+      },
+      "citation_ids": ["cit-qms-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-qms-10",
+      "stem": {
+        "en": "A rectangle has a perimeter of 36 cm and a length of 10 cm. What is its area?",
+        "ml": "ഒരു ചതുരത്തിന്റെ ചുറ്റളവ് 36 സെ.മീ-ഉം നീളം 10 സെ.മീ-ഉം ആണെങ്കിൽ വിസ്തീർണ്ണം എത്ര?"
+      },
+      "options": {
+        "A": { "en": "80 cm²", "ml": "80 സെ.മീ²" },
+        "B": { "en": "72 cm²", "ml": "72 സെ.മീ²" },
+        "C": { "en": "90 cm²", "ml": "90 സെ.മീ²" },
+        "D": { "en": "160 cm²", "ml": "160 സെ.മീ²" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "2(l + b) = 36 -> l + b = 18 -> b = 18 − 10 = 8 cm; Area = 10 × 8 = 80 cm².",
+        "ml": "l + b = 18 -> b = 8 സെ.മീ; വിസ്തീർണ്ണം = 10 × 8 = 80 സെ.മീ²."
+      },
+      "citation_ids": ["cit-qms-kpsc"],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-qms-scert",
+      "source_id": "scert-kl-std10-maths-part2-ml",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/mal/10/3/Maths%20-2_1760767147250_95376349.pdf",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "SCERT Kerala Std 10 Mathematics Part 2 (Solids, Surface Areas & Volumes)",
+      "location": {
+        "textbook_id": "scert-kl-std10-maths-part2-ml",
+        "chapter_no": 1,
+        "page_from": 7,
+        "page_to": 144
+      }
+    },
+    {
+      "citation_id": "cit-qms-kpsc",
+      "source_id": "kpsc-official-portal",
+      "source_tier": "A_official_kpsc",
+      "url": "https://www.keralapsc.gov.in/",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "Kerala PSC Simple Arithmetic & Mensuration Syllabus — 2D/3D Area, Volume & Percentage Shortcuts",
+      "location": {
+        "document_section": "Quantitative Aptitude — Mensuration & Geometry"
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T16:35:00Z"
+}

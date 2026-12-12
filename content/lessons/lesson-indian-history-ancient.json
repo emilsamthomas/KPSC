@@ -1,0 +1,318 @@
+{
+  "lesson_id": "lesson-indian-history-ancient",
+  "module_id": "indian-history",
+  "topic_id": "indian-history-ancient",
+  "title": {
+    "en": "Ancient India: Indus Valley, Vedic Age, Buddhism, Mauryas & Guptas",
+    "ml": "പ്രാചീന ഇന്ത്യ: സിന്ധുനദീതടം, വേദകാലം, ബുദ്ധ–ജൈനമതങ്ങൾ, മൗര്യ–ഗുപ്ത സാമ്രാജ്യങ്ങൾ"
+  },
+  "estimated_read_minutes": 7,
+  "workflow_state": "published",
+  "last_verified": "2026-12-12",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-12T16:35:00Z",
+    "notes": "Source-verified SCERT Ancient Indian History lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "The Indus Valley Civilization (c. 2600–1900 BCE) featured grid-planned cities and covered drainage; key sites include Harappa (Daya Ram Sahni, 1921), Mohenjo-daro (Great Bath, R. D. Banerji, 1922), Lothal (dockyard), and Dholavira (UNESCO site).",
+      "The Vedic Age produced the four Vedas (Rig, Sama, Yajur, Atharva); the Rigveda is the oldest, and the Gayatri Mantra and Sabha/Samiti assemblies originate here.",
+      "Gautama Buddha (born at Lumbini, enlightenment at Bodh Gaya, first sermon at Sarnath, Mahaparinirvana at Kushinagar) founded Buddhism; Vardhamana Mahavira (24th Tirthankara) propagated Jainism.",
+      "Chandragupta Maurya founded the Mauryan Empire (321 BCE) guided by Kautilya (Arthashastra); Megasthenes wrote Indica; Emperor Ashoka embraced Dhamma after the Kalinga War (261 BCE) and issued Prakrit/Brahmi edicts (deciphered by James Prinsep in 1837).",
+      "The Gupta Age (4th–6th century CE) is termed the 'Golden Age' of classical science and literature, marked by Samudragupta ('Indian Napoleon'), Chandragupta II (Vikramaditya, visited by Fa-Hien), Kalidasa, and Aryabhata."
+    ],
+    "ml": [
+      "സിന്ധുനദീതട സംസ്കാരം (ബി.സി.ഇ. 2600–1900) ആസൂത്രിത നഗരങ്ങൾക്കും അഴുക്കുചാൽ സംവിധാനത്തിനും പ്രശസ്തമാണ്: ഹരപ്പ (1921, ദയാറാം സാഹ്നി), മോഹൻജദാരോ (മഹാസ്നാനഘട്ടം), ലോഥൽ (തുറമുഖം), ധോളവീര.",
+      "വേദകാലഘട്ടത്തിൽ നാല് വേദങ്ങൾ രചിക്കപ്പെട്ടു (ഋഗ്വേദം, സാമവേദം, യജുർവേദം, അഥർവ്വവേദം); ഏറ്റവും പഴയത് ഋഗ്വേദമാണ്.",
+      "ഗൗതമബുദ്ധൻ (ജനനം ലുംബിനി, ബോധോദയം ബോധ്ഗയ, ആദ്യ പ്രഭാഷണം സാരനാഥ്) ബുദ്ധമതവും, 24-ാമത്തെ തീർത്ഥങ്കരനായ വർദ്ധമാന മഹാവീരൻ ജൈനമതവും പ്രചരിപ്പിച്ചു.",
+      "കൗടില്യന്റെ സഹായത്തോടെ ചന്ദ്രഗുപ്ത മൗര്യൻ മൗര്യസാമ്രാജ്യം സ്ഥാപിച്ചു; കലിംഗ യുദ്ധത്തിനുശേഷം (ബി.സി.ഇ. 261) അശോകൻ ബുദ്ധമതം സ്വീകരിക്കുകയും ധമ്മം പ്രചരിപ്പിക്കുകയും ചെയ്തു.",
+      "ഗുപ്തകാലഘട്ടം പ്രാചീന ഇന്ത്യയുടെ 'സുവർണ്ണകാലം' എന്നറിയപ്പെടുന്നു: സമുദ്രഗുപ്തൻ ('ഇന്ത്യൻ നെപ്പോളിയൻ'), ചന്ദ്രഗുപ്തൻ II (ഫാഹിയാൻ സന്ദർശിച്ചു), കാളിദാസൻ, ആര്യഭടൻ."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-iha-1",
+      "label": { "en": "Indus Valley Key Sites", "ml": "സിന്ധുനദീതട പ്രധാന കേന്ദ്രങ്ങൾ" },
+      "detail": {
+        "en": "Harappa (Ravi, granaries) | Mohenjo-daro (Indus, Great Bath, Dancing Girl) | Lothal (Gujarat, dockyard) | Kalibangan (ploughed field) | Dholavira (water reservoirs)",
+        "ml": "ഹരപ്പ (ധാന്യപ്പുര) | മോഹൻജദാരോ (മഹാസ്നാനഘട്ടം) | ലോഥൽ (തുറമുഖം) | കാളിബംഗൻ (ഉഴുതുമറിച്ച വയൽ) | ധോളവീര (ജലസംഭരണികൾ)"
+      },
+      "citation_ids": ["cit-iha-scert"]
+    },
+    {
+      "fact_id": "fact-iha-2",
+      "label": { "en": "Four Vedas & Upanishads", "ml": "നാല് വേദങ്ങളും ഉപനിഷത്തുകളും" },
+      "detail": {
+        "en": "Rig (hymns, oldest) | Sama (music/chants) | Yajur (rituals) | Atharva (medicine/spells) | 'Satyameva Jayate' is from Mundaka Upanishad",
+        "ml": "ഋഗ്വേദം (ഏറ്റവും പഴയത്) | സാമവേദം (സംഗീതം) | യജുർവേദം (യാഗങ്ങൾ) | അഥർവ്വവേദം | 'സത്യമേവ ജയതേ': മുണ്ഡകോപനിഷത്ത്"
+      },
+      "citation_ids": ["cit-iha-scert"]
+    },
+    {
+      "fact_id": "fact-iha-3",
+      "label": { "en": "Buddhism & Jainism Milestones", "ml": "ബുദ്ധ–ജൈനമത പ്രധാന വസ്തുതകൾ" },
+      "detail": {
+        "en": "Buddha: Lumbini -> Bodh Gaya -> Sarnath (Dharmachakrapravartana) -> Kushinagar | Texts: Tripitakas (Pali) | Jainism: 1st Tirthankara Rishabhanatha, 24th Mahavira, Triratnas",
+        "ml": "ബുദ്ധൻ: ലുംബിനി -> ബോധ്ഗയ -> സാരനാഥ് -> കുശിനഗർ | ഗ്രന്ഥങ്ങൾ: ത്രിപിടകങ്ങൾ (പാലി) | ജൈനമതം: ഒന്നാം തീർത്ഥങ്കരൻ ഋഷഭനാഥൻ, 24-ാമൻ മഹാവീരൻ"
+      },
+      "citation_ids": ["cit-iha-scert"]
+    },
+    {
+      "fact_id": "fact-iha-4",
+      "label": { "en": "Mauryan Empire & Ashoka", "ml": "മൗര്യസാമ്രാജ്യവും അശോകനും" },
+      "detail": {
+        "en": "Capital: Pataliputra | Kautilya: Arthashastra | Megasthenes: Indica | Ashoka's Kalinga War (261 BCE, Rock Edict XIII) | Sarnath Lion Capital -> National Emblem",
+        "ml": "തലസ്ഥാനം: പാടലീപുത്രം | കൗടില്യൻ: അർത്ഥശാസ്ത്രം | മെഗസ്തനീസ്: ഇൻഡിക്ക | കലിംഗ യുദ്ധം (ബി.സി.ഇ. 261) | സാരനാഥ് സിംഹസ്തംഭം"
+      },
+      "citation_ids": ["cit-iha-scert"]
+    },
+    {
+      "fact_id": "fact-iha-5",
+      "label": { "en": "Gupta Golden Age & Foreign Travellers", "ml": "ഗുപ്തകാലഘട്ടവും വിദേശ സഞ്ചാരികളും" },
+      "detail": {
+        "en": "Founder: Sri Gupta | Samudragupta (Allahabad Pillar by Harisena) | Chandragupta II (Navaratnas, Kalidasa, Fa-Hien) | Nalanda University: Kumaragupta I | Hiuen Tsang visited Harshavardhana",
+        "ml": "സ്ഥാപകൻ: ശ്രീഗുപ്തൻ | സമുദ്രഗുപ്തൻ (അലഹബാദ് സ്തംഭം) | ചന്ദ്രഗുപ്തൻ II (ഫാഹിയാൻ, കാളിദാസൻ) | നളന്ദ: കുമാരഗുപ്തൻ I | ഹ്യൂയാൻ സാങ്: ഹർഷവർദ്ധനൻ"
+      },
+      "citation_ids": ["cit-iha-scert"]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": { "en": "Four Buddhist Council Venues", "ml": "നാല് ബുദ്ധമത സമ്മേളന വേദികൾ" },
+      "hook": {
+        "en": "R-V-P-K: Rajagriha (Ajatashatru) -> Vaishali (Kalashoka) -> Pataliputra (Ashoka) -> Kashmir/Kundalavana (Kanishka).",
+        "ml": "രാ-വൈ-പാ-കാ: രാജഗൃഹം -> വൈശാലി -> പാടലീപുത്രം -> കാശ്മീർ."
+      }
+    },
+    {
+      "target_concept": { "en": "Chinese Travellers & Indian Rulers", "ml": "ചൈനീസ് സഞ്ചാരികളും ഭരണാധികാരികളും" },
+      "hook": {
+        "en": "Fa-Hien -> Chandragupta II (Guptas); Hiuen Tsang -> Harshavardhana (wrote Si-Yu-Ki).",
+        "ml": "ഫാഹിയാൻ -> ചന്ദ്രഗുപ്തൻ രണ്ടാമൻ; ഹ്യൂയാൻ സാങ് -> ഹർഷവർദ്ധനൻ."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-iha-01",
+      "stem": {
+        "en": "Which Indus Valley Civilization site in Gujarat is famous for its ancient brick dockyard?",
+        "ml": "പുരാതന തുറമുഖത്തിന് (Dockyard) പ്രശസ്തമായ ഗുജറാത്തിലെ സിന്ധുനദീതട കേന്ദ്രം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Kalibangan", "ml": "കാളിബംഗൻ" },
+        "B": { "en": "Lothal", "ml": "ലോഥൽ" },
+        "C": { "en": "Banawali", "ml": "ബനാവലി" },
+        "D": { "en": "Rakhigarhi", "ml": "രാഖിഗർഹി" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Lothal in Gujarat (on the Bhogava river, discovered by S. R. Rao) had the world's earliest known tidal dockyard.",
+        "ml": "ഗുജറാത്തിലെ ലോഥൽ ആണ് പ്രശസ്തമായ സിന്ധുനദീതട തുറമുഖ കേന്ദ്രം."
+      },
+      "citation_ids": ["cit-iha-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iha-02",
+      "stem": {
+        "en": "India's national motto 'Satyameva Jayate' (Truth Alone Triumphs) is taken from which Upanishad?",
+        "ml": "ഇന്ത്യയുടെ ദേശീയ ആപ്തവാക്യമായ 'സത്യമേവ ജയതേ' ഏത് ഉപനിഷത്തിൽ നിന്ന് എടുത്തതാണ്?"
+      },
+      "options": {
+        "A": { "en": "Mundaka Upanishad", "ml": "മുണ്ഡകോപനിഷത്ത്" },
+        "B": { "en": "Katha Upanishad", "ml": "കഠോപനിഷത്ത്" },
+        "C": { "en": "Chandogya Upanishad", "ml": "ഛാന്ദോഗ്യോപനിഷത്ത്" },
+        "D": { "en": "Brihadaranyaka Upanishad", "ml": "ബൃഹദാരണ്യകോപനിഷത്ത്" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "'Satyameva Jayate' appears in the Mundaka Upanishad (part of the Atharvaveda tradition).",
+        "ml": "മുണ്ഡകോപനിഷത്തിൽ നിന്നാണ് 'സത്യമേവ ജയതേ' എന്ന ആപ്തവാക്യം സ്വീകരിച്ചത്."
+      },
+      "citation_ids": ["cit-iha-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iha-03",
+      "stem": {
+        "en": "At which place did Gautama Buddha deliver his first sermon (Dharmachakrapravartana)?",
+        "ml": "ഗൗതമബുദ്ധൻ തന്റെ ആദ്യ പ്രഭാഷണം (ധർമ്മചക്രപ്രവർത്തനം) നടത്തിയ സ്ഥലം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Bodh Gaya", "ml": "ബോധ്ഗയ" },
+        "B": { "en": "Lumbini", "ml": "ലുംബിനി" },
+        "C": { "en": "Sarnath", "ml": "സാരനാഥ്" },
+        "D": { "en": "Kushinagar", "ml": "കുശിനഗർ" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Buddha delivered his first sermon at the Deer Park in Sarnath (near Varanasi).",
+        "ml": "വാരണാസിക്ക് സമീപമുള്ള സാരനാഥിലെ മൃഗദാവത്തിലാണ് ബുദ്ധൻ ആദ്യ പ്രഭാഷണം നടത്തിയത്."
+      },
+      "citation_ids": ["cit-iha-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iha-04",
+      "stem": {
+        "en": "Who deciphered the Brahmi script of Emperor Ashoka's edicts for the first time in 1837?",
+        "ml": "1837-ൽ അശോക ചക്രവർത്തിയുടെ ബ്രാഹ്മി ലിപിയിലുള്ള ശാസനങ്ങൾ ആദ്യമായി വായിച്ചെടുത്തത് ആര്?"
+      },
+      "options": {
+        "A": { "en": "Alexander Cunningham", "ml": "അലക്സാണ്ടർ കണ്ണിംഗ്ഹാം" },
+        "B": { "en": "John Marshall", "ml": "ജോൺ മാർഷൽ" },
+        "C": { "en": "William Jones", "ml": "വില്യം ജോൺസ്" },
+        "D": { "en": "James Prinsep", "ml": "ജെയിംസ് പ്രിൻസെപ്" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "James Prinsep deciphered the Brahmi and Kharosthi scripts of Ashokan edicts in 1837.",
+        "ml": "ജെയിംസ് പ്രിൻസെപ് ആണ് 1837-ൽ അശോകശാസനങ്ങളിലെ ബ്രാഹ്മി ലിപി വായിച്ചെടുത്തത്."
+      },
+      "citation_ids": ["cit-iha-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iha-05",
+      "stem": {
+        "en": "Which Greek ambassador to Chandragupta Maurya's court authored the famous account 'Indica'?",
+        "ml": "ചന്ദ്രഗുപ്ത മൗര്യന്റെ സദസ്സിലെ ഗ്രീക്ക് സ്ഥാനപതിയും 'ഇൻഡിക്ക' എന്ന ഗ്രന്ഥത്തിന്റെ കർത്താവും ആര്?"
+      },
+      "options": {
+        "A": { "en": "Seleucus Nicator", "ml": "സെല്യൂക്കസ് നിക്കേറ്റർ" },
+        "B": { "en": "Megasthenes", "ml": "മെഗസ്തനീസ്" },
+        "C": { "en": "Pliny", "ml": "പ്ലിനി" },
+        "D": { "en": "Ptolemy", "ml": "ടോളമി" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Megasthenes, sent by Seleucus Nicator to Pataliputra, wrote Indica describing Mauryan administration and society.",
+        "ml": "സെല്യൂക്കസ് നിക്കേറ്റർ അയച്ച മെഗസ്തനീസ് ആണ് 'ഇൻഡിക്ക' രചിച്ചത്."
+      },
+      "citation_ids": ["cit-iha-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iha-06",
+      "stem": {
+        "en": "Which Ashokan Rock Edict provides a vivid account of the Kalinga War (261 BCE) and Ashoka's remorse?",
+        "ml": "കലിംഗ യുദ്ധത്തെക്കുറിച്ചും (ബി.സി.ഇ. 261) അശോകന്റെ പശ്ചാത്താപത്തെക്കുറിച്ചും വിവരിക്കുന്ന ശിലാശാസനം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Major Rock Edict XIII (13th)", "ml": "പതിമൂന്നാം ശിലാശാസനം (Rock Edict XIII)" },
+        "B": { "en": "Major Rock Edict I", "ml": "ഒന്നാം ശിലാശാസനം" },
+        "C": { "en": "Major Rock Edict VII", "ml": "ഏഴാം ശിലാശാസനം" },
+        "D": { "en": "Pillar Edict II", "ml": "രണ്ടാം സ്തംഭശാസനം" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Major Rock Edict XIII describes the carnage of the Kalinga War and Ashoka's shift to Dhammavijaya (conquest through righteousness).",
+        "ml": "പതിമൂന്നാം ശിലാശാസനത്തിലാണ് കലിംഗ യുദ്ധത്തിന്റെ വിവരങ്ങളുള്ളത്."
+      },
+      "citation_ids": ["cit-iha-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iha-07",
+      "stem": {
+        "en": "Which Gupta ruler founded the famous ancient Nalanda University in Bihar?",
+        "ml": "ബിഹാറിലെ പ്രശസ്തമായ നളന്ദ സർവ്വകലാശാല സ്ഥാപിച്ച ഗുപ്ത ഭരണാധികാരി ആര്?"
+      },
+      "options": {
+        "A": { "en": "Samudragupta", "ml": "സമുദ്രഗുപ്തൻ" },
+        "B": { "en": "Chandragupta I", "ml": "ചന്ദ്രഗുപ്തൻ ഒന്നാമൻ" },
+        "C": { "en": "Kumaragupta I", "ml": "കുമാരഗുപ്തൻ ഒന്നാമൻ" },
+        "D": { "en": "Skandagupta", "ml": "സ്കന്ദഗുപ്തൻ" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Nalanda Mahavihara was founded in the 5th century CE by Gupta emperor Kumaragupta I.",
+        "ml": "കുമാരഗുപ്തൻ ഒന്നാമനാണ് നളന്ദ സർവ്വകലാശാല സ്ഥാപിച്ചത്."
+      },
+      "citation_ids": ["cit-iha-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iha-08",
+      "stem": {
+        "en": "Who was the court poet of Samudragupta who composed the Allahabad Pillar Inscription (Prayag Prashasti)?",
+        "ml": "സമുദ്രഗുപ്തന്റെ നേട്ടങ്ങൾ വിവരിക്കുന്ന അലഹബാദ് സ്തംഭശാസനം (പ്രയാഗ് പ്രശസ്തി) രചിച്ച ആസ്ഥാനകവി ആര്?"
+      },
+      "options": {
+        "A": { "en": "Banabhatta", "ml": "ബാണഭട്ടൻ" },
+        "B": { "en": "Harisena", "ml": "ഹരിസേനൻ" },
+        "C": { "en": "Kalidasa", "ml": "കാളിദാസൻ" },
+        "D": { "en": "Vishakhadatta", "ml": "വിശാഖദത്തൻ" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Harisena composed the Prayag Prashasti (Allahabad Pillar Inscription) eulogizing Samudragupta's military campaigns.",
+        "ml": "ഹരിസേനനാണ് അലഹബാദ് സ്തംഭശാസനം (പ്രയാഗ് പ്രശസ്തി) രചിച്ചത്."
+      },
+      "citation_ids": ["cit-iha-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iha-09",
+      "stem": {
+        "en": "The Chinese Buddhist pilgrim Hiuen Tsang (Xuanzang) visited India during the reign of which ruler?",
+        "ml": "ചൈനീസ് ബുദ്ധമത സഞ്ചാരിയായ ഹ്യൂയാൻ സാങ് ആരുടെ ഭരണകാലത്താണ് ഇന്ത്യ സന്ദർശിച്ചത്?"
+      },
+      "options": {
+        "A": { "en": "Chandragupta Maurya", "ml": "ചന്ദ്രഗുപ്ത മൗര്യൻ" },
+        "B": { "en": "Ashoka", "ml": "അശോകൻ" },
+        "C": { "en": "Chandragupta II", "ml": "ചന്ദ്രഗുപ്തൻ രണ്ടാമൻ" },
+        "D": { "en": "Harshavardhana", "ml": "ഹർഷവർദ്ധനൻ" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Hiuen Tsang visited India (630–645 CE) during Harshavardhana's reign and wrote Si-Yu-Ki (Fa-Hien visited earlier during Chandragupta II).",
+        "ml": "ഹർഷവർദ്ധനന്റെ ഭരണകാലത്താണ് ഹ്യൂയാൻ സാങ് ഇന്ത്യ സന്ദർശിച്ചത് (ഫാഹിയാൻ എത്തിയത് ചന്ദ്രഗുപ്തൻ രണ്ടാമന്റെ കാലത്ത്)."
+      },
+      "citation_ids": ["cit-iha-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-iha-10",
+      "stem": {
+        "en": "In which script and language were the earliest Buddhist canonical texts (Tripitakas) originally compiled?",
+        "ml": "ആദ്യകാല ബുദ്ധമത ഗ്രന്ഥങ്ങളായ 'ത്രിപിടകങ്ങൾ' രചിക്കപ്പെട്ട ഭാഷ ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Pali", "ml": "പാലി" },
+        "B": { "en": "Sanskrit", "ml": "സംസ്കൃതം" },
+        "C": { "en": "Tamil", "ml": "തമിഴ്" },
+        "D": { "en": "Ardhamagadhi", "ml": "അർദ്ധമാഗധി" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "The Tripitakas (Vinaya, Sutta, Abhidhamma Pitaka) were compiled in Pali, while early Jain Agamas used Ardhamagadhi Prakrit.",
+        "ml": "ത്രിപിടകങ്ങൾ പാലി ഭാഷയിലും ആദ്യകാല ജൈന ഗ്രന്ഥങ്ങൾ പ്രാകൃതം (അർദ്ധമാഗധി) ഭാഷയിലുമാണ് രചിക്കപ്പെട്ടത്."
+      },
+      "citation_ids": ["cit-iha-scert"],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-iha-scert",
+      "source_id": "scert-kl-std8-social-part1-ml",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/mal/8/15/Social%20Science%20Malayalam_1750268892555_524375418.pdf",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "SCERT Kerala Std 8 Social Science Part 1 (Indus Valley Civilization, Vedic Age, Mauryan & Gupta Empires)",
+      "location": {
+        "textbook_id": "scert-kl-std8-social-part1-ml",
+        "chapter_no": 1,
+        "page_from": 7,
+        "page_to": 120
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T16:35:00Z"
+}

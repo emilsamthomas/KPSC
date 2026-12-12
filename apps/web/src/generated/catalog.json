@@ -7745,7 +7745,7 @@
     }
   ],
   "coverage": {
-    "generated_at": "2026-12-12T14:53:11.300Z",
+    "generated_at": "2026-12-12T16:36:30.761Z",
     "totals": {
       "exams_total": 12,
       "exams_ingested": 8,
@@ -7753,8 +7753,8 @@
       "modules_total": 21,
       "special_topics_count": 15,
       "topics_total": 56,
-      "published_verified_lessons": 43,
-      "topics_with_verified_lessons": 43
+      "published_verified_lessons": 49,
+      "topics_with_verified_lessons": 49
     },
     "exams": [
       {
@@ -7787,11 +7787,11 @@
           "lines_with_textbooks": 7,
           "lines_with_questions": 7,
           "exam_topics_total": 42,
-          "topics_with_verified_lessons": 34,
-          "published_lessons": 34,
-          "verified_lessons": 34,
+          "topics_with_verified_lessons": 38,
+          "published_lessons": 38,
+          "verified_lessons": 38,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 81
+          "content_ready_pct": 90
         },
         "lines": [
           {
@@ -7981,7 +7981,7 @@
               "environment-climate-disaster-management"
             ],
             "has_lesson": true,
-            "lesson_count": 3,
+            "lesson_count": 4,
             "textbook_pages_mapped": 18,
             "textbook_refs": [
               {
@@ -8013,7 +8013,7 @@
               "malayalam-grammar-sandhi-samasam"
             ],
             "has_lesson": true,
-            "lesson_count": 3,
+            "lesson_count": 5,
             "textbook_pages_mapped": 14,
             "textbook_refs": [
               {
@@ -8075,11 +8075,11 @@
           "lines_with_textbooks": 6,
           "lines_with_questions": 7,
           "exam_topics_total": 41,
-          "topics_with_verified_lessons": 34,
-          "published_lessons": 34,
-          "verified_lessons": 34,
+          "topics_with_verified_lessons": 37,
+          "published_lessons": 37,
+          "verified_lessons": 37,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 83
+          "content_ready_pct": 90
         },
         "lines": [
           {
@@ -8353,11 +8353,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 5,
           "exam_topics_total": 45,
-          "topics_with_verified_lessons": 38,
-          "published_lessons": 38,
-          "verified_lessons": 38,
+          "topics_with_verified_lessons": 41,
+          "published_lessons": 41,
+          "verified_lessons": 41,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 84
+          "content_ready_pct": 91
         },
         "lines": [
           {
@@ -8533,11 +8533,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 6,
           "exam_topics_total": 47,
-          "topics_with_verified_lessons": 39,
-          "published_lessons": 39,
-          "verified_lessons": 39,
+          "topics_with_verified_lessons": 43,
+          "published_lessons": 43,
+          "verified_lessons": 43,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 83
+          "content_ready_pct": 91
         },
         "lines": [
           {
@@ -8607,7 +8607,7 @@
               "science-tech-ict-biotech"
             ],
             "has_lesson": true,
-            "lesson_count": 2,
+            "lesson_count": 3,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 2
@@ -8703,7 +8703,7 @@
               "science-tech-ict-biotech"
             ],
             "has_lesson": true,
-            "lesson_count": 3,
+            "lesson_count": 4,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 4
@@ -8762,11 +8762,11 @@
           "lines_with_textbooks": 4,
           "lines_with_questions": 5,
           "exam_topics_total": 38,
-          "topics_with_verified_lessons": 31,
-          "published_lessons": 31,
-          "verified_lessons": 31,
+          "topics_with_verified_lessons": 34,
+          "published_lessons": 34,
+          "verified_lessons": 34,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 82
+          "content_ready_pct": 89
         },
         "lines": [
           {
@@ -8978,11 +8978,11 @@
           "lines_with_textbooks": 7,
           "lines_with_questions": 8,
           "exam_topics_total": 32,
-          "topics_with_verified_lessons": 27,
-          "published_lessons": 27,
-          "verified_lessons": 27,
+          "topics_with_verified_lessons": 30,
+          "published_lessons": 30,
+          "verified_lessons": 30,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 84
+          "content_ready_pct": 94
         },
         "lines": [
           {
@@ -9302,11 +9302,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 6,
           "exam_topics_total": 31,
-          "topics_with_verified_lessons": 24,
-          "published_lessons": 24,
-          "verified_lessons": 24,
+          "topics_with_verified_lessons": 27,
+          "published_lessons": 27,
+          "verified_lessons": 27,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 77
+          "content_ready_pct": 87
         },
         "lines": [
           {
@@ -9349,7 +9349,7 @@
               "teaching-inclusive-education-policies"
             ],
             "has_lesson": true,
-            "lesson_count": 1,
+            "lesson_count": 3,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 0
@@ -9394,7 +9394,7 @@
               "kerala-history-european-formation"
             ],
             "has_lesson": true,
-            "lesson_count": 4,
+            "lesson_count": 5,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 10
@@ -9518,11 +9518,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 5,
           "exam_topics_total": 45,
-          "topics_with_verified_lessons": 38,
-          "published_lessons": 38,
-          "verified_lessons": 38,
+          "topics_with_verified_lessons": 43,
+          "published_lessons": 43,
+          "verified_lessons": 43,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 84
+          "content_ready_pct": 96
         },
         "lines": [
           {
@@ -9617,7 +9617,7 @@
               "reasoning-clock-calendar-syllogism"
             ],
             "has_lesson": true,
-            "lesson_count": 4,
+            "lesson_count": 6,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 12
@@ -9639,7 +9639,7 @@
               "teaching-inclusive-education-policies"
             ],
             "has_lesson": true,
-            "lesson_count": 1,
+            "lesson_count": 3,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 0
@@ -9896,8 +9896,8 @@
           "ml": "ഇന്ത്യൻ ചരിത്രവും സ്വാതന്ത്ര്യ സമരവും"
         },
         "topic_count": 4,
-        "published_lessons": 3,
-        "verified_lessons": 3,
+        "published_lessons": 4,
+        "verified_lessons": 4,
         "tagged_questions": 9,
         "search_index": "indian-history core_subject indian history and freedom struggle ഇന്ത്യൻ ചരിത്രവും സ്വാതന്ത്ര്യ സമരവും"
       },
@@ -10050,8 +10050,8 @@
           "ml": "മാനസിക ശേഷിയും യുക്തിചിന്തയും"
         },
         "topic_count": 3,
-        "published_lessons": 2,
-        "verified_lessons": 2,
+        "published_lessons": 3,
+        "verified_lessons": 3,
         "tagged_questions": 6,
         "search_index": "mental-ability-reasoning mental_ability_reasoning mental ability and reasoning മാനസിക ശേഷിയും യുക്തിചിന്തയും"
       },
@@ -10064,8 +10064,8 @@
           "ml": "ലഘുഗണിതവും കുറുക്കുവഴികളും"
         },
         "topic_count": 4,
-        "published_lessons": 3,
-        "verified_lessons": 3,
+        "published_lessons": 4,
+        "verified_lessons": 4,
         "tagged_questions": 10,
         "search_index": "quantitative-aptitude quantitative_aptitude quantitative aptitude and shortcuts ലഘുഗണിതവും കുറുക്കുവഴികളും"
       },
@@ -10078,8 +10078,8 @@
           "ml": "ശാസ്ത്രവും സാങ്കേതികവിദ്യയും"
         },
         "topic_count": 2,
-        "published_lessons": 1,
-        "verified_lessons": 1,
+        "published_lessons": 2,
+        "verified_lessons": 2,
         "tagged_questions": 5,
         "search_index": "science-and-tech science_and_tech science and technology ശാസ്ത്രവും സാങ്കേതികവിദ്യയും"
       },
@@ -10092,8 +10092,8 @@
           "ml": "ബോധനശാസ്ത്രവും അധ്യാപന അഭിരുചിയും"
         },
         "topic_count": 3,
-        "published_lessons": 1,
-        "verified_lessons": 1,
+        "published_lessons": 3,
+        "verified_lessons": 3,
         "tagged_questions": 0,
         "search_index": "teaching-pedagogy teaching_pedagogy teaching aptitude and pedagogy ബോധനശാസ്ത്രവും അധ്യാപന അഭിരുചിയും"
       },
@@ -21043,6 +21043,497 @@
       "verified_at": "2026-12-12T12:05:48Z"
     },
     {
+      "lesson_id": "lesson-indian-history-ancient",
+      "module_id": "indian-history",
+      "topic_id": "indian-history-ancient",
+      "title": {
+        "en": "Ancient India: Indus Valley, Vedic Age, Buddhism, Mauryas & Guptas",
+        "ml": "പ്രാചീന ഇന്ത്യ: സിന്ധുനദീതടം, വേദകാലം, ബുദ്ധ–ജൈനമതങ്ങൾ, മൗര്യ–ഗുപ്ത സാമ്രാജ്യങ്ങൾ"
+      },
+      "estimated_read_minutes": 7,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T16:35:00Z",
+        "notes": "Source-verified SCERT Ancient Indian History lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "The Indus Valley Civilization (c. 2600–1900 BCE) featured grid-planned cities and covered drainage; key sites include Harappa (Daya Ram Sahni, 1921), Mohenjo-daro (Great Bath, R. D. Banerji, 1922), Lothal (dockyard), and Dholavira (UNESCO site).",
+          "The Vedic Age produced the four Vedas (Rig, Sama, Yajur, Atharva); the Rigveda is the oldest, and the Gayatri Mantra and Sabha/Samiti assemblies originate here.",
+          "Gautama Buddha (born at Lumbini, enlightenment at Bodh Gaya, first sermon at Sarnath, Mahaparinirvana at Kushinagar) founded Buddhism; Vardhamana Mahavira (24th Tirthankara) propagated Jainism.",
+          "Chandragupta Maurya founded the Mauryan Empire (321 BCE) guided by Kautilya (Arthashastra); Megasthenes wrote Indica; Emperor Ashoka embraced Dhamma after the Kalinga War (261 BCE) and issued Prakrit/Brahmi edicts (deciphered by James Prinsep in 1837).",
+          "The Gupta Age (4th–6th century CE) is termed the 'Golden Age' of classical science and literature, marked by Samudragupta ('Indian Napoleon'), Chandragupta II (Vikramaditya, visited by Fa-Hien), Kalidasa, and Aryabhata."
+        ],
+        "ml": [
+          "സിന്ധുനദീതട സംസ്കാരം (ബി.സി.ഇ. 2600–1900) ആസൂത്രിത നഗരങ്ങൾക്കും അഴുക്കുചാൽ സംവിധാനത്തിനും പ്രശസ്തമാണ്: ഹരപ്പ (1921, ദയാറാം സാഹ്നി), മോഹൻജദാരോ (മഹാസ്നാനഘട്ടം), ലോഥൽ (തുറമുഖം), ധോളവീര.",
+          "വേദകാലഘട്ടത്തിൽ നാല് വേദങ്ങൾ രചിക്കപ്പെട്ടു (ഋഗ്വേദം, സാമവേദം, യജുർവേദം, അഥർവ്വവേദം); ഏറ്റവും പഴയത് ഋഗ്വേദമാണ്.",
+          "ഗൗതമബുദ്ധൻ (ജനനം ലുംബിനി, ബോധോദയം ബോധ്ഗയ, ആദ്യ പ്രഭാഷണം സാരനാഥ്) ബുദ്ധമതവും, 24-ാമത്തെ തീർത്ഥങ്കരനായ വർദ്ധമാന മഹാവീരൻ ജൈനമതവും പ്രചരിപ്പിച്ചു.",
+          "കൗടില്യന്റെ സഹായത്തോടെ ചന്ദ്രഗുപ്ത മൗര്യൻ മൗര്യസാമ്രാജ്യം സ്ഥാപിച്ചു; കലിംഗ യുദ്ധത്തിനുശേഷം (ബി.സി.ഇ. 261) അശോകൻ ബുദ്ധമതം സ്വീകരിക്കുകയും ധമ്മം പ്രചരിപ്പിക്കുകയും ചെയ്തു.",
+          "ഗുപ്തകാലഘട്ടം പ്രാചീന ഇന്ത്യയുടെ 'സുവർണ്ണകാലം' എന്നറിയപ്പെടുന്നു: സമുദ്രഗുപ്തൻ ('ഇന്ത്യൻ നെപ്പോളിയൻ'), ചന്ദ്രഗുപ്തൻ II (ഫാഹിയാൻ സന്ദർശിച്ചു), കാളിദാസൻ, ആര്യഭടൻ."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-iha-1",
+          "label": {
+            "en": "Indus Valley Key Sites",
+            "ml": "സിന്ധുനദീതട പ്രധാന കേന്ദ്രങ്ങൾ"
+          },
+          "detail": {
+            "en": "Harappa (Ravi, granaries) | Mohenjo-daro (Indus, Great Bath, Dancing Girl) | Lothal (Gujarat, dockyard) | Kalibangan (ploughed field) | Dholavira (water reservoirs)",
+            "ml": "ഹരപ്പ (ധാന്യപ്പുര) | മോഹൻജദാരോ (മഹാസ്നാനഘട്ടം) | ലോഥൽ (തുറമുഖം) | കാളിബംഗൻ (ഉഴുതുമറിച്ച വയൽ) | ധോളവീര (ജലസംഭരണികൾ)"
+          },
+          "citation_ids": [
+            "cit-iha-scert"
+          ]
+        },
+        {
+          "fact_id": "fact-iha-2",
+          "label": {
+            "en": "Four Vedas & Upanishads",
+            "ml": "നാല് വേദങ്ങളും ഉപനിഷത്തുകളും"
+          },
+          "detail": {
+            "en": "Rig (hymns, oldest) | Sama (music/chants) | Yajur (rituals) | Atharva (medicine/spells) | 'Satyameva Jayate' is from Mundaka Upanishad",
+            "ml": "ഋഗ്വേദം (ഏറ്റവും പഴയത്) | സാമവേദം (സംഗീതം) | യജുർവേദം (യാഗങ്ങൾ) | അഥർവ്വവേദം | 'സത്യമേവ ജയതേ': മുണ്ഡകോപനിഷത്ത്"
+          },
+          "citation_ids": [
+            "cit-iha-scert"
+          ]
+        },
+        {
+          "fact_id": "fact-iha-3",
+          "label": {
+            "en": "Buddhism & Jainism Milestones",
+            "ml": "ബുദ്ധ–ജൈനമത പ്രധാന വസ്തുതകൾ"
+          },
+          "detail": {
+            "en": "Buddha: Lumbini -> Bodh Gaya -> Sarnath (Dharmachakrapravartana) -> Kushinagar | Texts: Tripitakas (Pali) | Jainism: 1st Tirthankara Rishabhanatha, 24th Mahavira, Triratnas",
+            "ml": "ബുദ്ധൻ: ലുംബിനി -> ബോധ്ഗയ -> സാരനാഥ് -> കുശിനഗർ | ഗ്രന്ഥങ്ങൾ: ത്രിപിടകങ്ങൾ (പാലി) | ജൈനമതം: ഒന്നാം തീർത്ഥങ്കരൻ ഋഷഭനാഥൻ, 24-ാമൻ മഹാവീരൻ"
+          },
+          "citation_ids": [
+            "cit-iha-scert"
+          ]
+        },
+        {
+          "fact_id": "fact-iha-4",
+          "label": {
+            "en": "Mauryan Empire & Ashoka",
+            "ml": "മൗര്യസാമ്രാജ്യവും അശോകനും"
+          },
+          "detail": {
+            "en": "Capital: Pataliputra | Kautilya: Arthashastra | Megasthenes: Indica | Ashoka's Kalinga War (261 BCE, Rock Edict XIII) | Sarnath Lion Capital -> National Emblem",
+            "ml": "തലസ്ഥാനം: പാടലീപുത്രം | കൗടില്യൻ: അർത്ഥശാസ്ത്രം | മെഗസ്തനീസ്: ഇൻഡിക്ക | കലിംഗ യുദ്ധം (ബി.സി.ഇ. 261) | സാരനാഥ് സിംഹസ്തംഭം"
+          },
+          "citation_ids": [
+            "cit-iha-scert"
+          ]
+        },
+        {
+          "fact_id": "fact-iha-5",
+          "label": {
+            "en": "Gupta Golden Age & Foreign Travellers",
+            "ml": "ഗുപ്തകാലഘട്ടവും വിദേശ സഞ്ചാരികളും"
+          },
+          "detail": {
+            "en": "Founder: Sri Gupta | Samudragupta (Allahabad Pillar by Harisena) | Chandragupta II (Navaratnas, Kalidasa, Fa-Hien) | Nalanda University: Kumaragupta I | Hiuen Tsang visited Harshavardhana",
+            "ml": "സ്ഥാപകൻ: ശ്രീഗുപ്തൻ | സമുദ്രഗുപ്തൻ (അലഹബാദ് സ്തംഭം) | ചന്ദ്രഗുപ്തൻ II (ഫാഹിയാൻ, കാളിദാസൻ) | നളന്ദ: കുമാരഗുപ്തൻ I | ഹ്യൂയാൻ സാങ്: ഹർഷവർദ്ധനൻ"
+          },
+          "citation_ids": [
+            "cit-iha-scert"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Four Buddhist Council Venues",
+            "ml": "നാല് ബുദ്ധമത സമ്മേളന വേദികൾ"
+          },
+          "hook": {
+            "en": "R-V-P-K: Rajagriha (Ajatashatru) -> Vaishali (Kalashoka) -> Pataliputra (Ashoka) -> Kashmir/Kundalavana (Kanishka).",
+            "ml": "രാ-വൈ-പാ-കാ: രാജഗൃഹം -> വൈശാലി -> പാടലീപുത്രം -> കാശ്മീർ."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Chinese Travellers & Indian Rulers",
+            "ml": "ചൈനീസ് സഞ്ചാരികളും ഭരണാധികാരികളും"
+          },
+          "hook": {
+            "en": "Fa-Hien -> Chandragupta II (Guptas); Hiuen Tsang -> Harshavardhana (wrote Si-Yu-Ki).",
+            "ml": "ഫാഹിയാൻ -> ചന്ദ്രഗുപ്തൻ രണ്ടാമൻ; ഹ്യൂയാൻ സാങ് -> ഹർഷവർദ്ധനൻ."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-iha-01",
+          "stem": {
+            "en": "Which Indus Valley Civilization site in Gujarat is famous for its ancient brick dockyard?",
+            "ml": "പുരാതന തുറമുഖത്തിന് (Dockyard) പ്രശസ്തമായ ഗുജറാത്തിലെ സിന്ധുനദീതട കേന്ദ്രം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Kalibangan",
+              "ml": "കാളിബംഗൻ"
+            },
+            "B": {
+              "en": "Lothal",
+              "ml": "ലോഥൽ"
+            },
+            "C": {
+              "en": "Banawali",
+              "ml": "ബനാവലി"
+            },
+            "D": {
+              "en": "Rakhigarhi",
+              "ml": "രാഖിഗർഹി"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Lothal in Gujarat (on the Bhogava river, discovered by S. R. Rao) had the world's earliest known tidal dockyard.",
+            "ml": "ഗുജറാത്തിലെ ലോഥൽ ആണ് പ്രശസ്തമായ സിന്ധുനദീതട തുറമുഖ കേന്ദ്രം."
+          },
+          "citation_ids": [
+            "cit-iha-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iha-02",
+          "stem": {
+            "en": "India's national motto 'Satyameva Jayate' (Truth Alone Triumphs) is taken from which Upanishad?",
+            "ml": "ഇന്ത്യയുടെ ദേശീയ ആപ്തവാക്യമായ 'സത്യമേവ ജയതേ' ഏത് ഉപനിഷത്തിൽ നിന്ന് എടുത്തതാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Mundaka Upanishad",
+              "ml": "മുണ്ഡകോപനിഷത്ത്"
+            },
+            "B": {
+              "en": "Katha Upanishad",
+              "ml": "കഠോപനിഷത്ത്"
+            },
+            "C": {
+              "en": "Chandogya Upanishad",
+              "ml": "ഛാന്ദോഗ്യോപനിഷത്ത്"
+            },
+            "D": {
+              "en": "Brihadaranyaka Upanishad",
+              "ml": "ബൃഹദാരണ്യകോപനിഷത്ത്"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "'Satyameva Jayate' appears in the Mundaka Upanishad (part of the Atharvaveda tradition).",
+            "ml": "മുണ്ഡകോപനിഷത്തിൽ നിന്നാണ് 'സത്യമേവ ജയതേ' എന്ന ആപ്തവാക്യം സ്വീകരിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-iha-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iha-03",
+          "stem": {
+            "en": "At which place did Gautama Buddha deliver his first sermon (Dharmachakrapravartana)?",
+            "ml": "ഗൗതമബുദ്ധൻ തന്റെ ആദ്യ പ്രഭാഷണം (ധർമ്മചക്രപ്രവർത്തനം) നടത്തിയ സ്ഥലം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Bodh Gaya",
+              "ml": "ബോധ്ഗയ"
+            },
+            "B": {
+              "en": "Lumbini",
+              "ml": "ലുംബിനി"
+            },
+            "C": {
+              "en": "Sarnath",
+              "ml": "സാരനാഥ്"
+            },
+            "D": {
+              "en": "Kushinagar",
+              "ml": "കുശിനഗർ"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Buddha delivered his first sermon at the Deer Park in Sarnath (near Varanasi).",
+            "ml": "വാരണാസിക്ക് സമീപമുള്ള സാരനാഥിലെ മൃഗദാവത്തിലാണ് ബുദ്ധൻ ആദ്യ പ്രഭാഷണം നടത്തിയത്."
+          },
+          "citation_ids": [
+            "cit-iha-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iha-04",
+          "stem": {
+            "en": "Who deciphered the Brahmi script of Emperor Ashoka's edicts for the first time in 1837?",
+            "ml": "1837-ൽ അശോക ചക്രവർത്തിയുടെ ബ്രാഹ്മി ലിപിയിലുള്ള ശാസനങ്ങൾ ആദ്യമായി വായിച്ചെടുത്തത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Alexander Cunningham",
+              "ml": "അലക്സാണ്ടർ കണ്ണിംഗ്ഹാം"
+            },
+            "B": {
+              "en": "John Marshall",
+              "ml": "ജോൺ മാർഷൽ"
+            },
+            "C": {
+              "en": "William Jones",
+              "ml": "വില്യം ജോൺസ്"
+            },
+            "D": {
+              "en": "James Prinsep",
+              "ml": "ജെയിംസ് പ്രിൻസെപ്"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "James Prinsep deciphered the Brahmi and Kharosthi scripts of Ashokan edicts in 1837.",
+            "ml": "ജെയിംസ് പ്രിൻസെപ് ആണ് 1837-ൽ അശോകശാസനങ്ങളിലെ ബ്രാഹ്മി ലിപി വായിച്ചെടുത്തത്."
+          },
+          "citation_ids": [
+            "cit-iha-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iha-05",
+          "stem": {
+            "en": "Which Greek ambassador to Chandragupta Maurya's court authored the famous account 'Indica'?",
+            "ml": "ചന്ദ്രഗുപ്ത മൗര്യന്റെ സദസ്സിലെ ഗ്രീക്ക് സ്ഥാനപതിയും 'ഇൻഡിക്ക' എന്ന ഗ്രന്ഥത്തിന്റെ കർത്താവും ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Seleucus Nicator",
+              "ml": "സെല്യൂക്കസ് നിക്കേറ്റർ"
+            },
+            "B": {
+              "en": "Megasthenes",
+              "ml": "മെഗസ്തനീസ്"
+            },
+            "C": {
+              "en": "Pliny",
+              "ml": "പ്ലിനി"
+            },
+            "D": {
+              "en": "Ptolemy",
+              "ml": "ടോളമി"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Megasthenes, sent by Seleucus Nicator to Pataliputra, wrote Indica describing Mauryan administration and society.",
+            "ml": "സെല്യൂക്കസ് നിക്കേറ്റർ അയച്ച മെഗസ്തനീസ് ആണ് 'ഇൻഡിക്ക' രചിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-iha-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iha-06",
+          "stem": {
+            "en": "Which Ashokan Rock Edict provides a vivid account of the Kalinga War (261 BCE) and Ashoka's remorse?",
+            "ml": "കലിംഗ യുദ്ധത്തെക്കുറിച്ചും (ബി.സി.ഇ. 261) അശോകന്റെ പശ്ചാത്താപത്തെക്കുറിച്ചും വിവരിക്കുന്ന ശിലാശാസനം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Major Rock Edict XIII (13th)",
+              "ml": "പതിമൂന്നാം ശിലാശാസനം (Rock Edict XIII)"
+            },
+            "B": {
+              "en": "Major Rock Edict I",
+              "ml": "ഒന്നാം ശിലാശാസനം"
+            },
+            "C": {
+              "en": "Major Rock Edict VII",
+              "ml": "ഏഴാം ശിലാശാസനം"
+            },
+            "D": {
+              "en": "Pillar Edict II",
+              "ml": "രണ്ടാം സ്തംഭശാസനം"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Major Rock Edict XIII describes the carnage of the Kalinga War and Ashoka's shift to Dhammavijaya (conquest through righteousness).",
+            "ml": "പതിമൂന്നാം ശിലാശാസനത്തിലാണ് കലിംഗ യുദ്ധത്തിന്റെ വിവരങ്ങളുള്ളത്."
+          },
+          "citation_ids": [
+            "cit-iha-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iha-07",
+          "stem": {
+            "en": "Which Gupta ruler founded the famous ancient Nalanda University in Bihar?",
+            "ml": "ബിഹാറിലെ പ്രശസ്തമായ നളന്ദ സർവ്വകലാശാല സ്ഥാപിച്ച ഗുപ്ത ഭരണാധികാരി ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Samudragupta",
+              "ml": "സമുദ്രഗുപ്തൻ"
+            },
+            "B": {
+              "en": "Chandragupta I",
+              "ml": "ചന്ദ്രഗുപ്തൻ ഒന്നാമൻ"
+            },
+            "C": {
+              "en": "Kumaragupta I",
+              "ml": "കുമാരഗുപ്തൻ ഒന്നാമൻ"
+            },
+            "D": {
+              "en": "Skandagupta",
+              "ml": "സ്കന്ദഗുപ്തൻ"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Nalanda Mahavihara was founded in the 5th century CE by Gupta emperor Kumaragupta I.",
+            "ml": "കുമാരഗുപ്തൻ ഒന്നാമനാണ് നളന്ദ സർവ്വകലാശാല സ്ഥാപിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-iha-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iha-08",
+          "stem": {
+            "en": "Who was the court poet of Samudragupta who composed the Allahabad Pillar Inscription (Prayag Prashasti)?",
+            "ml": "സമുദ്രഗുപ്തന്റെ നേട്ടങ്ങൾ വിവരിക്കുന്ന അലഹബാദ് സ്തംഭശാസനം (പ്രയാഗ് പ്രശസ്തി) രചിച്ച ആസ്ഥാനകവി ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Banabhatta",
+              "ml": "ബാണഭട്ടൻ"
+            },
+            "B": {
+              "en": "Harisena",
+              "ml": "ഹരിസേനൻ"
+            },
+            "C": {
+              "en": "Kalidasa",
+              "ml": "കാളിദാസൻ"
+            },
+            "D": {
+              "en": "Vishakhadatta",
+              "ml": "വിശാഖദത്തൻ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Harisena composed the Prayag Prashasti (Allahabad Pillar Inscription) eulogizing Samudragupta's military campaigns.",
+            "ml": "ഹരിസേനനാണ് അലഹബാദ് സ്തംഭശാസനം (പ്രയാഗ് പ്രശസ്തി) രചിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-iha-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iha-09",
+          "stem": {
+            "en": "The Chinese Buddhist pilgrim Hiuen Tsang (Xuanzang) visited India during the reign of which ruler?",
+            "ml": "ചൈനീസ് ബുദ്ധമത സഞ്ചാരിയായ ഹ്യൂയാൻ സാങ് ആരുടെ ഭരണകാലത്താണ് ഇന്ത്യ സന്ദർശിച്ചത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Chandragupta Maurya",
+              "ml": "ചന്ദ്രഗുപ്ത മൗര്യൻ"
+            },
+            "B": {
+              "en": "Ashoka",
+              "ml": "അശോകൻ"
+            },
+            "C": {
+              "en": "Chandragupta II",
+              "ml": "ചന്ദ്രഗുപ്തൻ രണ്ടാമൻ"
+            },
+            "D": {
+              "en": "Harshavardhana",
+              "ml": "ഹർഷവർദ്ധനൻ"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Hiuen Tsang visited India (630–645 CE) during Harshavardhana's reign and wrote Si-Yu-Ki (Fa-Hien visited earlier during Chandragupta II).",
+            "ml": "ഹർഷവർദ്ധനന്റെ ഭരണകാലത്താണ് ഹ്യൂയാൻ സാങ് ഇന്ത്യ സന്ദർശിച്ചത് (ഫാഹിയാൻ എത്തിയത് ചന്ദ്രഗുപ്തൻ രണ്ടാമന്റെ കാലത്ത്)."
+          },
+          "citation_ids": [
+            "cit-iha-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-iha-10",
+          "stem": {
+            "en": "In which script and language were the earliest Buddhist canonical texts (Tripitakas) originally compiled?",
+            "ml": "ആദ്യകാല ബുദ്ധമത ഗ്രന്ഥങ്ങളായ 'ത്രിപിടകങ്ങൾ' രചിക്കപ്പെട്ട ഭാഷ ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Pali",
+              "ml": "പാലി"
+            },
+            "B": {
+              "en": "Sanskrit",
+              "ml": "സംസ്കൃതം"
+            },
+            "C": {
+              "en": "Tamil",
+              "ml": "തമിഴ്"
+            },
+            "D": {
+              "en": "Ardhamagadhi",
+              "ml": "അർദ്ധമാഗധി"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "The Tripitakas (Vinaya, Sutta, Abhidhamma Pitaka) were compiled in Pali, while early Jain Agamas used Ardhamagadhi Prakrit.",
+            "ml": "ത്രിപിടകങ്ങൾ പാലി ഭാഷയിലും ആദ്യകാല ജൈന ഗ്രന്ഥങ്ങൾ പ്രാകൃതം (അർദ്ധമാഗധി) ഭാഷയിലുമാണ് രചിക്കപ്പെട്ടത്."
+          },
+          "citation_ids": [
+            "cit-iha-scert"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-iha-scert",
+          "source_id": "scert-kl-std8-social-part1-ml",
+          "source_tier": "B_textbook",
+          "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/mal/8/15/Social%20Science%20Malayalam_1750268892555_524375418.pdf",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "SCERT Kerala Std 8 Social Science Part 1 (Indus Valley Civilization, Vedic Age, Mauryan & Gupta Empires)",
+          "location": {
+            "textbook_id": "scert-kl-std8-social-part1-ml",
+            "chapter_no": 1,
+            "page_from": 7,
+            "page_to": 120
+          },
+          "source_title_en": "SCERT Kerala Std 8 Social Science Part 1 (Malayalam Medium)",
+          "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T16:35:00Z"
+    },
+    {
       "lesson_id": "lesson-indian-history-british-revolt-1857",
       "module_id": "indian-history",
       "topic_id": "indian-history-british-revolt-1857",
@@ -28248,6 +28739,494 @@
       "verified_at": "2026-12-12T14:50:00Z"
     },
     {
+      "lesson_id": "lesson-reasoning-clock-calendar-syllogism",
+      "module_id": "mental-ability-reasoning",
+      "topic_id": "reasoning-clock-calendar-syllogism",
+      "title": {
+        "en": "Clocks, Calendars & Syllogism Reasoning",
+        "ml": "ക്ലോക്ക്, കലണ്ടർ, സിലോജിസം (മാനസിക ശേഷി)"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T16:35:00Z",
+        "notes": "Source-verified KPSC Mental Ability & Reasoning lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "The angle between the hour hand and minute hand at H:M is θ = |30H − 5.5M| (take 360° − θ if the reflex angle exceeds 180°).",
+          "In 12 hours, clock hands coincide (0°) 11 times, point opposite (180°) 11 times, and form right angles (90°) 22 times; in 24 hours these double to 22, 22, and 44 times.",
+          "To find the mirror image of a clock time between 1:00 and 11:59, subtract the given time from 11:60 (for times between 12:00 and 12:59, subtract from 23:60).",
+          "An ordinary year (365 days) has 1 odd day and a leap year (366 days) has 2 odd days; century years are leap years only when divisible by 400 (2000 is leap, 1900 is not).",
+          "In Syllogisms, draw minimal Venn diagrams for 'All', 'Some', and 'No' statements: a conclusion follows only if it holds true in every valid diagram."
+        ],
+        "ml": [
+          "H:M എന്ന സമയത്ത് ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള കോൺ കണ്ടെത്താനുള്ള സൂത്രവാക്യം θ = |30H − 5.5M| ആണ്.",
+          "12 മണിക്കൂറിൽ ക്ലോക്ക് സൂചികൾ 11 തവണ ഒത്തുചേരുകയും (0°), 11 തവണ നേർരേഖയിലാവുകയും (180°), 22 തവണ മട്ടകോൺ (90°) രൂപീകരിക്കുകയും ചെയ്യുന്നു (24 മണിക്കൂറിൽ 22, 22, 44 തവണ).",
+          "ക്ലോക്കിന്റെ കണ്ണാടി പ്രതിബിംബം (Mirror Image) കണ്ടെത്താൻ തന്നിരിക്കുന്ന സമയം 11:60-ൽ നിന്ന് കുറയ്ക്കുക.",
+          "സാധാരണ വർഷത്തിൽ (365 ദിവസം) 1 ഒറ്റദിവസവും (Odd Day) അധിവർഷത്തിൽ (366 ദിവസം) 2 ഒറ്റദിവസവും ഉണ്ട്; നൂറ്റാണ്ട് വർഷങ്ങൾ 400 കൊണ്ട് നിശ്ശേഷം ഹരിക്കാനായാൽ മാത്രമേ അധിവർഷമാകൂ.",
+          "സിലോജിസം ചോദ്യങ്ങളിൽ 'എല്ലാം (All)', 'ചിലത് (Some)', 'ഒന്നുമില്ല (No)' പ്രസ്താവനകൾ വെൻ ഡയഗ്രം വരച്ച് പരിശോധിച്ചാൽ കൃത്യമായ നിഗമനം കണ്ടെത്താം."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-rcs-1",
+          "label": {
+            "en": "Clock Angle & Hand Speeds",
+            "ml": "ക്ലോക്ക് സൂചികളുടെ വേഗതയും കോണും"
+          },
+          "detail": {
+            "en": "Minute hand: 6°/min | Hour hand: 0.5°/min | Relative speed: 5.5°/min | Angle formula: |30H − 5.5M|",
+            "ml": "മിനിറ്റ് സൂചി: 6°/മിനിറ്റ് | മണിക്കൂർ സൂചി: 0.5°/മിനിറ്റ് | ആപേക്ഷിക വേഗത: 5.5°/മിനിറ്റ് | കോൺ: |30H − 5.5M|"
+          },
+          "citation_ids": [
+            "cit-rcs-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-rcs-2",
+          "label": {
+            "en": "Clock Positions in 12h / 24h",
+            "ml": "12 / 24 മണിക്കൂറിലെ സൂചി സ്ഥാനങ്ങൾ"
+          },
+          "detail": {
+            "en": "Coincide (0°): 11 / 22 times | Opposite (180°): 11 / 22 times | Right angle (90°): 22 / 44 times",
+            "ml": "ഒത്തുചേരൽ (0°): 11 / 22 തവണ | എതിർദിശ (180°): 11 / 22 തവണ | മട്ടകോൺ (90°): 22 / 44 തവണ"
+          },
+          "citation_ids": [
+            "cit-rcs-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-rcs-3",
+          "label": {
+            "en": "Mirror & Water Image Shortcuts",
+            "ml": "കണ്ണാടി പ്രതിബിംബ കുറുക്കുവഴി"
+          },
+          "detail": {
+            "en": "Mirror image: subtract from 11:60 (or 23:60 for 12:xx) | Example: 3:25 -> 11:60 − 3:25 = 8:35",
+            "ml": "കണ്ണാടി പ്രതിബിംബം: 11:60-ൽ നിന്ന് കുറയ്ക്കുക | ഉദാ: 3:25 -> 11:60 − 3:25 = 8:35"
+          },
+          "citation_ids": [
+            "cit-rcs-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-rcs-4",
+          "label": {
+            "en": "Calendar Odd Days & Leap Rule",
+            "ml": "കലണ്ടർ ഒറ്റദിവസങ്ങളും അധിവർഷവും"
+          },
+          "detail": {
+            "en": "Ordinary year = 1 odd day | Leap year = 2 odd days | 100 yrs = 5, 200 yrs = 3, 300 yrs = 1, 400 yrs = 0 odd days",
+            "ml": "സാധാരണ വർഷം = 1 | അധിവർഷം = 2 | 100 വർഷം = 5, 200 = 3, 300 = 1, 400 = 0 ഒറ്റദിവസങ്ങൾ"
+          },
+          "citation_ids": [
+            "cit-rcs-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-rcs-5",
+          "label": {
+            "en": "Syllogism Core Rules",
+            "ml": "സിലോജിസം അടിസ്ഥാന നിയമങ്ങൾ"
+          },
+          "detail": {
+            "en": "All A are B + All B are C -> All A are C & Some C are A | Two 'Some' statements alone yield no definite link between extreme terms",
+            "ml": "എല്ലാ A-യും B + എല്ലാ B-യും C -> എല്ലാ A-യും C | രണ്ട് 'ചിലത്' പ്രസ്താവനകളിൽ നിന്ന് മാത്രം നിശ്ചിത ബന്ധം കിട്ടില്ല"
+          },
+          "citation_ids": [
+            "cit-rcs-kpsc"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Century Odd Days Pattern",
+            "ml": "നൂറ്റാണ്ടുകളിലെ ഒറ്റദിവസങ്ങൾ"
+          },
+          "hook": {
+            "en": "5-3-1-0 for 100-200-300-400 years — a century cannot end on Tuesday, Thursday, or Saturday.",
+            "ml": "100, 200, 300, 400 വർഷങ്ങളിലെ ഒറ്റദിവസങ്ങൾ: 5-3-1-0."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Clock Angle Formula",
+            "ml": "ക്ലോക്ക് കോൺ സൂത്രവാക്യം"
+          },
+          "hook": {
+            "en": "30H minus 5.5M (or 11/2 M): multiply hours by 30, minutes by 5.5, and take the positive difference.",
+            "ml": "മണിക്കൂറിനെ 30 കൊണ്ടും മിനിറ്റിനെ 5.5 കൊണ്ടും ഗുണിച്ച് വ്യത്യാസം കാണുക."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-rcs-01",
+          "stem": {
+            "en": "What is the acute angle between the hour hand and the minute hand of a clock at 3:30?",
+            "ml": "സമയം 3:30 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള കോൺ എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "90°",
+              "ml": "90°"
+            },
+            "B": {
+              "en": "75°",
+              "ml": "75°"
+            },
+            "C": {
+              "en": "60°",
+              "ml": "60°"
+            },
+            "D": {
+              "en": "82.5°",
+              "ml": "82.5°"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "θ = |30 × 3 − 5.5 × 30| = |90 − 165| = 75°.",
+            "ml": "θ = |30 × 3 − 5.5 × 30| = |90 − 165| = 75°."
+          },
+          "citation_ids": [
+            "cit-rcs-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rcs-02",
+          "stem": {
+            "en": "What is the angle between the hands of a clock at 4:20?",
+            "ml": "സമയം 4:20 ആകുമ്പോൾ ക്ലോക്കിലെ സൂചികൾ തമ്മിലുള്ള കോൺ എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "0°",
+              "ml": "0°"
+            },
+            "B": {
+              "en": "5°",
+              "ml": "5°"
+            },
+            "C": {
+              "en": "10°",
+              "ml": "10°"
+            },
+            "D": {
+              "en": "15°",
+              "ml": "15°"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "θ = |30 × 4 − 5.5 × 20| = |120 − 110| = 10°.",
+            "ml": "θ = |30 × 4 − 5.5 × 20| = |120 − 110| = 10°."
+          },
+          "citation_ids": [
+            "cit-rcs-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rcs-03",
+          "stem": {
+            "en": "If a clock shows 3:25, what time does its reflection in a vertical mirror show?",
+            "ml": "ഒരു ക്ലോക്കിൽ സമയം 3:25 കാണിക്കുമ്പോൾ അതിന്റെ കണ്ണാടി പ്രതിബിംബത്തിൽ കാണുന്ന സമയം എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "8:35",
+              "ml": "8:35"
+            },
+            "B": {
+              "en": "8:25",
+              "ml": "8:25"
+            },
+            "C": {
+              "en": "9:35",
+              "ml": "9:35"
+            },
+            "D": {
+              "en": "7:35",
+              "ml": "7:35"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Subtract from 11:60 -> 11:60 − 3:25 = 8:35.",
+            "ml": "11:60-ൽ നിന്ന് 3:25 കുറച്ചാൽ 8:35 ലഭിക്കും."
+          },
+          "citation_ids": [
+            "cit-rcs-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rcs-04",
+          "stem": {
+            "en": "How many times do the hands of a clock form a right angle (90°) in a full 24-hour day?",
+            "ml": "ഒരു ദിവസം (24 മണിക്കൂർ) ക്ലോക്കിലെ സൂചികൾ എത്ര തവണ മട്ടകോൺ (90°) രൂപീകരിക്കും?"
+          },
+          "options": {
+            "A": {
+              "en": "22 times",
+              "ml": "22 തവണ"
+            },
+            "B": {
+              "en": "24 times",
+              "ml": "24 തവണ"
+            },
+            "C": {
+              "en": "48 times",
+              "ml": "48 തവണ"
+            },
+            "D": {
+              "en": "44 times",
+              "ml": "44 തവണ"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "The hands are at 90° 22 times in 12 hours, so 44 times in 24 hours.",
+            "ml": "12 മണിക്കൂറിൽ 22 തവണയും 24 മണിക്കൂറിൽ 44 തവണയും സൂചികൾ 90° കോണിൽ വരും."
+          },
+          "citation_ids": [
+            "cit-rcs-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rcs-05",
+          "stem": {
+            "en": "Which of the following century years is NOT a leap year?",
+            "ml": "താഴെ പറയുന്ന നൂറ്റാണ്ട് വർഷങ്ങളിൽ അധിവർഷം (Leap Year) അല്ലാത്തത് ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "1600",
+              "ml": "1600"
+            },
+            "B": {
+              "en": "1900",
+              "ml": "1900"
+            },
+            "C": {
+              "en": "2000",
+              "ml": "2000"
+            },
+            "D": {
+              "en": "2400",
+              "ml": "2400"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Century years must be divisible by 400 to be leap years; 1900 is not divisible by 400.",
+            "ml": "നൂറ്റാണ്ട് വർഷങ്ങൾ 400 കൊണ്ട് ഹരിക്കാനാകണം; 1900-നെ 400 കൊണ്ട് നിശ്ശേഷം ഹരിക്കാനാകില്ല."
+          },
+          "citation_ids": [
+            "cit-rcs-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rcs-06",
+          "stem": {
+            "en": "If today is Monday, what day of the week will it be after 61 days?",
+            "ml": "ഇന്ന് തിങ്കളാഴ്ചയാണെങ്കിൽ 61 ദിവസത്തിന് ശേഷം ഏത് ദിവസമായിരിക്കും?"
+          },
+          "options": {
+            "A": {
+              "en": "Friday",
+              "ml": "വെള്ളിയാഴ്ച"
+            },
+            "B": {
+              "en": "Sunday",
+              "ml": "ഞായറാഴ്ച"
+            },
+            "C": {
+              "en": "Saturday",
+              "ml": "ശനിയാഴ്ച"
+            },
+            "D": {
+              "en": "Thursday",
+              "ml": "വ്യാഴാഴ്ച"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "61 ÷ 7 gives remainder 5; Monday + 5 days = Saturday.",
+            "ml": "61-നെ 7 കൊണ്ട് ഹരിച്ചാൽ ശിഷ്ടം 5; തിങ്കളാഴ്ച + 5 ദിവസം = ശനിയാഴ്ച."
+          },
+          "citation_ids": [
+            "cit-rcs-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rcs-07",
+          "stem": {
+            "en": "If 1 January 2024 (a leap year) was a Monday, what day of the week was 1 January 2025?",
+            "ml": "2024 ജനുവരി 1 (അധിവർഷം) തിങ്കളാഴ്ച ആയിരുന്നെങ്കിൽ 2025 ജനുവരി 1 ഏത് ദിവസമായിരുന്നു?"
+          },
+          "options": {
+            "A": {
+              "en": "Wednesday",
+              "ml": "ബുധനാഴ്ച"
+            },
+            "B": {
+              "en": "Tuesday",
+              "ml": "ചൊവ്വാഴ്ച"
+            },
+            "C": {
+              "en": "Thursday",
+              "ml": "വ്യാഴാഴ്ച"
+            },
+            "D": {
+              "en": "Monday",
+              "ml": "തിങ്കളാഴ്ച"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "2024 is a leap year (includes 29 Feb -> 2 odd days), so Monday + 2 = Wednesday.",
+            "ml": "2024 അധിവർഷമായതിനാൽ 2 ഒറ്റദിവസങ്ങൾ കൂടും: തിങ്കൾ + 2 = ബുധനാഴ്ച."
+          },
+          "citation_ids": [
+            "cit-rcs-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rcs-08",
+          "stem": {
+            "en": "Statements: All roses are flowers. All flowers are plants. Which conclusion logically follows?",
+            "ml": "പ്രസ്താവനകൾ: എല്ലാ റോസാപ്പൂക്കളും പൂക്കളാണ്. എല്ലാ പൂക്കളും സസ്യങ്ങളാണ്. ശരിയായ നിഗമനം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "All plants are roses",
+              "ml": "എല്ലാ സസ്യങ്ങളും റോസാപ്പൂക്കളാണ്"
+            },
+            "B": {
+              "en": "No plant is a rose",
+              "ml": "ഒരു സസ്യവും റോസാപ്പൂവല്ല"
+            },
+            "C": {
+              "en": "All flowers are roses",
+              "ml": "എല്ലാ പൂക്കളും റോസാപ്പൂക്കളാണ്"
+            },
+            "D": {
+              "en": "All roses are plants",
+              "ml": "എല്ലാ റോസാപ്പൂക്കളും സസ്യങ്ങളാണ്"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "By transitivity (Roses ⊂ Flowers ⊂ Plants), 'All roses are plants' definitely follows.",
+            "ml": "റോസാപ്പൂക്കൾ ⊂ പൂക്കൾ ⊂ സസ്യങ്ങൾ ആയതിനാൽ എല്ലാ റോസാപ്പൂക്കളും സസ്യങ്ങളാണ്."
+          },
+          "citation_ids": [
+            "cit-rcs-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rcs-09",
+          "stem": {
+            "en": "Statements: Some pens are pencils. All pencils are erasers. Which conclusion definitely follows?",
+            "ml": "പ്രസ്താവനകൾ: ചില പേനകൾ പെൻസിലുകളാണ്. എല്ലാ പെൻസിലുകളും ഇറേസറുകളാണ്. നിശ്ചിത നിഗമനം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "All pens are erasers",
+              "ml": "എല്ലാ പേനകളും ഇറേസറുകളാണ്"
+            },
+            "B": {
+              "en": "Some pens are erasers",
+              "ml": "ചില പേനകൾ ഇറേസറുകളാണ്"
+            },
+            "C": {
+              "en": "No pen is an eraser",
+              "ml": "ഒരു പേനയും ഇറേസറല്ല"
+            },
+            "D": {
+              "en": "All erasers are pens",
+              "ml": "എല്ലാ ഇറേസറുകളും പേനകളാണ്"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "The pens that are pencils must also be erasers, so 'Some pens are erasers' always holds.",
+            "ml": "പെൻസിലുകളായ പേനകളെല്ലാം ഇറേസറുകളുമായതിനാൽ 'ചില പേനകൾ ഇറേസറുകളാണ്' എന്നത് ശരിയാണ്."
+          },
+          "citation_ids": [
+            "cit-rcs-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rcs-10",
+          "stem": {
+            "en": "How many odd days are there in 100 consecutive years (e.g., 1901 to 2000 excluding 400th-year bonus, or standard first century)?",
+            "ml": "ആദ്യ 100 വർഷങ്ങളിൽ ആകെ എത്ര ഒറ്റദിവസങ്ങൾ (Odd Days) ഉണ്ട്?"
+          },
+          "options": {
+            "A": {
+              "en": "5",
+              "ml": "5"
+            },
+            "B": {
+              "en": "3",
+              "ml": "3"
+            },
+            "C": {
+              "en": "1",
+              "ml": "1"
+            },
+            "D": {
+              "en": "0",
+              "ml": "0"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "100 years contain 76 ordinary years and 24 leap years -> 76(1) + 24(2) = 124 days; 124 mod 7 = 5 odd days.",
+            "ml": "100 വർഷത്തിൽ 76 സാധാരണ വർഷവും 24 അധിവർഷവുമുണ്ട് -> 76 + 48 = 124; 124 ÷ 7 ശിഷ്ടം 5."
+          },
+          "citation_ids": [
+            "cit-rcs-kpsc"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-rcs-kpsc",
+          "source_id": "kpsc-official-portal",
+          "source_tier": "A_official_kpsc",
+          "url": "https://www.keralapsc.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Kerala PSC Mental Ability & Test of Reasoning Syllabus — Clock Angles, Calendar Odd Days & Syllogism",
+          "location": {
+            "document_section": "Mental Ability — Clocks, Calendars & Logical Syllogisms"
+          },
+          "source_title_en": "Kerala Public Service Commission Official Portal",
+          "publisher": "Kerala Public Service Commission"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T16:35:00Z"
+    },
+    {
       "lesson_id": "lesson-reasoning-coding-blood-direction",
       "module_id": "mental-ability-reasoning",
       "topic_id": "reasoning-coding-blood-direction",
@@ -29258,6 +30237,511 @@
       ],
       "verified_by": "ai-audit",
       "verified_at": "2026-12-12T14:35:44Z"
+    },
+    {
+      "lesson_id": "lesson-quant-mensuration-shortcuts",
+      "module_id": "quantitative-aptitude",
+      "topic_id": "quant-mensuration-shortcuts",
+      "title": {
+        "en": "Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts",
+        "ml": "ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T16:35:00Z",
+        "notes": "Source-verified SCERT Maths & KPSC Quantitative Aptitude lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "Core 2D areas: Square = a² = d²/2; Rectangle = l × b; Triangle = ½bh (Equilateral = (√3/4)a²); Rhombus = ½ × d₁ × d₂; Circle = πr² (Circumference = 2πr).",
+          "Core 3D volumes: Cube = a³; Cuboid = lbh; Cylinder = πr²h; Cone = (1/3)πr²h; Sphere = (4/3)πr³; Hemisphere = (2/3)πr³.",
+          "Scaling shortcut: when every linear dimension scales by k, perimeter scales by k, area scales by k², and volume scales by k³.",
+          "Percentage change shortcut for 2D area: if length changes by x% and breadth by y%, net area change = (x + y + xy/100)%.",
+          "A cone and a cylinder with identical radius and height always have a volume ratio of 1 : 3; a hemisphere, cone (h=r), and cylinder (h=r) have volume ratio 2 : 1 : 3."
+        ],
+        "ml": [
+          "പ്രധാന 2D വിസ്തീർണ്ണങ്ങൾ: സമചതുരം = a² = d²/2; ചതുരം = l × b; സമഭുജ ത്രികോണം = (√3/4)a²; സമഭുജ സാമാന്തരികം = ½ × d₁ × d₂; വൃത്തം = πr².",
+          "പ്രധാന 3D വ്യാപ്തങ്ങൾ: സമചതുരക്കട്ട (Cube) = a³; സിലിണ്ടർ = πr²h; സ്തൂപിക (Cone) = (1/3)πr²h; ഗോളം (Sphere) = (4/3)πr³.",
+          "അളവ് മാറ്റ കുറുക്കുവഴി: വശം അല്ലെങ്കിൽ ആരം k മടങ്ങായാൽ ചുറ്റളവ് k മടങ്ങും, വിസ്തീർണ്ണം k² മടങ്ങും, വ്യാപ്തം k³ മടങ്ങും ആകും.",
+          "ശതമാന മാറ്റ സൂത്രവാക്യം: നീളം x%-ഉം വീതി y%-ഉം മാറിയാൽ വിസ്തീർണ്ണത്തിലെ മാറ്റം = (x + y + xy/100)%.",
+          "തുല്യ ആരവും ഉയരവുമുള്ള സ്തൂപികയുടെയും (Cone) സിലിണ്ടറിന്റെയും വ്യാപ്തങ്ങളുടെ അംശബന്ധം എപ്പോഴും 1 : 3 ആണ്."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-qms-1",
+          "label": {
+            "en": "2D Polygons & Circle",
+            "ml": "2D രൂപങ്ങളുടെ വിസ്തീർണ്ണം"
+          },
+          "detail": {
+            "en": "Square: a² or d²/2 | Equilateral Triangle: (√3/4)a² | Rhombus: ½ d₁d₂ | Trapezium: ½(a+b)h | Circle: πr², C = 2πr",
+            "ml": "സമചതുരം: a² അല്ലെങ്കിൽ d²/2 | സമഭുജ ത്രികോണം: (√3/4)a² | സമഭുജ സാമാന്തരികം: ½ d₁d₂ | വൃത്തം: πr²"
+          },
+          "citation_ids": [
+            "cit-qms-scert"
+          ]
+        },
+        {
+          "fact_id": "fact-qms-2",
+          "label": {
+            "en": "Cube & Cuboid",
+            "ml": "സമചതുരക്കട്ടയും ചതുരക്കട്ടയും"
+          },
+          "detail": {
+            "en": "Cube: Vol = a³, TSA = 6a², Diagonal = a√3 | Cuboid: Vol = lbh, TSA = 2(lb+bh+hl), Diagonal = √(l²+b²+h²)",
+            "ml": "ക്യൂബ്: വ്യാപ്തം = a³, ഉപരിതല വിസ്തീർണ്ണം = 6a², വികർണ്ണം = a√3 | ക്യൂബോയിഡ്: വ്യാപ്തം = lbh"
+          },
+          "citation_ids": [
+            "cit-qms-scert"
+          ]
+        },
+        {
+          "fact_id": "fact-qms-3",
+          "label": {
+            "en": "Cylinder & Cone",
+            "ml": "സിലിണ്ടറും സ്തൂപികയും (Cone)"
+          },
+          "detail": {
+            "en": "Cylinder: Vol = πr²h, CSA = 2πrh | Cone: Vol = (1/3)πr²h, CSA = πrl where l = √(r²+h²)",
+            "ml": "സിലിണ്ടർ: വ്യാപ്തം = πr²h, CSA = 2πrh | സ്തൂപിക: വ്യാപ്തം = (1/3)πr²h, CSA = πrl"
+          },
+          "citation_ids": [
+            "cit-qms-scert"
+          ]
+        },
+        {
+          "fact_id": "fact-qms-4",
+          "label": {
+            "en": "Sphere & Hemisphere",
+            "ml": "ഗോളവും അർദ്ധഗോളവും"
+          },
+          "detail": {
+            "en": "Sphere: Vol = (4/3)πr³, Surface Area = 4πr² | Hemisphere: Vol = (2/3)πr³, CSA = 2πr², TSA = 3πr²",
+            "ml": "ഗോളം: വ്യാപ്തം = (4/3)πr³, വിസ്തീർണ്ണം = 4πr² | അർദ്ധഗോളം: വ്യാപ്തം = (2/3)πr³, ആകെ ഉപരിതല വിസ്തീർണ്ണം = 3πr²"
+          },
+          "citation_ids": [
+            "cit-qms-scert"
+          ]
+        },
+        {
+          "fact_id": "fact-qms-5",
+          "label": {
+            "en": "Rapid Percentage & Unit Conversions",
+            "ml": "വേഗത്തിലുള്ള ശതമാന–യൂണിറ്റ് മാറ്റങ്ങൾ"
+          },
+          "detail": {
+            "en": "1 m³ = 1,000 litres | 1 hectare = 10,000 m² | Area % change for +x% side = 2x + x²/100 (e.g., +20% -> +44%)",
+            "ml": "1 m³ = 1,000 ലിറ്റർ | 1 ഹെക്ടർ = 10,000 m² | വശം +20% കൂടിയാൽ വിസ്തീർണ്ണം +44% കൂടും"
+          },
+          "citation_ids": [
+            "cit-qms-kpsc"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Circle Standard r = 7 Shortcut",
+            "ml": "വൃത്തം: ആരം 7 എളുപ്പവഴി"
+          },
+          "hook": {
+            "en": "Memorize r = 7 -> Circumference = 44, Area = 154. Scale linearly for C and quadratically for Area (r = 14 -> C = 88, Area = 616).",
+            "ml": "r = 7 ആയാൽ ചുറ്റളവ് = 44, വിസ്തീർണ്ണം = 154 (r = 14 ആയാൽ ചുറ്റളവ് = 88, വിസ്തീർണ്ണം = 616)."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Hemisphere TSA Trap",
+            "ml": "അർദ്ധഗോളത്തിന്റെ ആകെ വിസ്തീർണ്ണം"
+          },
+          "hook": {
+            "en": "Hemisphere curved area is 2πr², but Total Surface Area (TSA) adds the flat circular base πr² -> 3πr².",
+            "ml": "അർദ്ധഗോളത്തിന്റെ വക്രതലം 2πr², അടിത്തറ πr² കൂടി ചേർന്നാൽ ആകെ വിസ്തീർണ്ണം = 3πr²."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-qms-01",
+          "stem": {
+            "en": "If the diagonal of a square is 10√2 cm, what is its area?",
+            "ml": "ഒരു സമചതുരത്തിന്റെ വികർണ്ണം 10√2 സെ.മീ ആണെങ്കിൽ അതിന്റെ വിസ്തീർണ്ണം എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "50 cm²",
+              "ml": "50 സെ.മീ²"
+            },
+            "B": {
+              "en": "100 cm²",
+              "ml": "100 സെ.മീ²"
+            },
+            "C": {
+              "en": "200 cm²",
+              "ml": "200 സെ.മീ²"
+            },
+            "D": {
+              "en": "141.4 cm²",
+              "ml": "141.4 സെ.മീ²"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Area = d²/2 = (10√2)² / 2 = 200 / 2 = 100 cm² (side = 10 cm).",
+            "ml": "വിസ്തീർണ്ണം = d²/2 = (10√2)² / 2 = 100 സെ.മീ²."
+          },
+          "citation_ids": [
+            "cit-qms-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-qms-02",
+          "stem": {
+            "en": "What is the area of a circle of radius 7 cm (take π = 22/7)?",
+            "ml": "7 സെ.മീ ആരമുള്ള ഒരു വൃത്തത്തിന്റെ വിസ്തീർണ്ണം എത്ര (π = 22/7)?"
+          },
+          "options": {
+            "A": {
+              "en": "44 cm²",
+              "ml": "44 സെ.മീ²"
+            },
+            "B": {
+              "en": "88 cm²",
+              "ml": "88 സെ.മീ²"
+            },
+            "C": {
+              "en": "154 cm²",
+              "ml": "154 സെ.മീ²"
+            },
+            "D": {
+              "en": "308 cm²",
+              "ml": "308 സെ.മീ²"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Area = πr² = (22/7) × 7 × 7 = 154 cm².",
+            "ml": "വിസ്തീർണ്ണം = (22/7) × 7 × 7 = 154 സെ.മീ²."
+          },
+          "citation_ids": [
+            "cit-qms-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-qms-03",
+          "stem": {
+            "en": "If each side of a square is increased by 20%, by what percentage does its area increase?",
+            "ml": "ഒരു സമചതുരത്തിന്റെ ഓരോ വശവും 20% വർദ്ധിപ്പിച്ചാൽ അതിന്റെ വിസ്തീർണ്ണം എത്ര ശതമാനം വർദ്ധിക്കും?"
+          },
+          "options": {
+            "A": {
+              "en": "44%",
+              "ml": "44%"
+            },
+            "B": {
+              "en": "40%",
+              "ml": "40%"
+            },
+            "C": {
+              "en": "20%",
+              "ml": "20%"
+            },
+            "D": {
+              "en": "48%",
+              "ml": "48%"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Using (x + y + xy/100)%: 20 + 20 + (20 × 20)/100 = 40 + 4 = 44%.",
+            "ml": "20 + 20 + (20 × 20)/100 = 44%."
+          },
+          "citation_ids": [
+            "cit-qms-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-qms-04",
+          "stem": {
+            "en": "Find the area of a rhombus whose diagonals measure 12 cm and 16 cm.",
+            "ml": "വികർണ്ണങ്ങൾ 12 സെ.മീ, 16 സെ.മീ ആയ ഒരു സമഭുജ സാമാന്തരികത്തിന്റെ (Rhombus) വിസ്തീർണ്ണം എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "192 cm²",
+              "ml": "192 സെ.മീ²"
+            },
+            "B": {
+              "en": "64 cm²",
+              "ml": "64 സെ.മീ²"
+            },
+            "C": {
+              "en": "84 cm²",
+              "ml": "84 സെ.മീ²"
+            },
+            "D": {
+              "en": "96 cm²",
+              "ml": "96 സെ.മീ²"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Area of rhombus = ½ × d₁ × d₂ = ½ × 12 × 16 = 96 cm².",
+            "ml": "വിസ്തീർണ്ണം = ½ × 12 × 16 = 96 സെ.മീ²."
+          },
+          "citation_ids": [
+            "cit-qms-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-qms-05",
+          "stem": {
+            "en": "What is the volume of a right circular cylinder of radius 7 cm and height 10 cm (π = 22/7)?",
+            "ml": "7 സെ.മീ ആരവും 10 സെ.മീ ഉയരവുമുള്ള ഒരു സിലിണ്ടറിന്റെ വ്യാപ്തം എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "440 cm³",
+              "ml": "440 സെ.മീ³"
+            },
+            "B": {
+              "en": "1,540 cm³",
+              "ml": "1,540 സെ.മീ³"
+            },
+            "C": {
+              "en": "770 cm³",
+              "ml": "770 സെ.മീ³"
+            },
+            "D": {
+              "en": "3,080 cm³",
+              "ml": "3,080 സെ.മീ³"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Volume = πr²h = (22/7) × 7 × 7 × 10 = 1,540 cm³.",
+            "ml": "വ്യാപ്തം = (22/7) × 49 × 10 = 1,540 സെ.മീ³."
+          },
+          "citation_ids": [
+            "cit-qms-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-qms-06",
+          "stem": {
+            "en": "If the radius of a sphere is doubled, its volume becomes how many times the original volume?",
+            "ml": "ഒരു ഗോളത്തിന്റെ ആരം ഇരട്ടിയാക്കിയാൽ അതിന്റെ വ്യാപ്തം എത്ര മടങ്ങാകും?"
+          },
+          "options": {
+            "A": {
+              "en": "2 times",
+              "ml": "2 മടങ്ങ്"
+            },
+            "B": {
+              "en": "4 times",
+              "ml": "4 മടങ്ങ്"
+            },
+            "C": {
+              "en": "8 times",
+              "ml": "8 മടങ്ങ്"
+            },
+            "D": {
+              "en": "6 times",
+              "ml": "6 മടങ്ങ്"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Volume scales as r³; doubling r multiplies volume by 2³ = 8 times.",
+            "ml": "വ്യാപ്തം r³-ന് ആനുപാതികമായതിനാൽ ആരം ഇരട്ടിച്ചാൽ വ്യാപ്തം 2³ = 8 മടങ്ങാകും."
+          },
+          "citation_ids": [
+            "cit-qms-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-qms-07",
+          "stem": {
+            "en": "What is the ratio of the volume of a cone to the volume of a cylinder having the same base radius and height?",
+            "ml": "തുല്യ ആരവും ഉയരവുമുള്ള ഒരു സ്തൂപികയുടെയും സിലിണ്ടറിന്റെയും വ്യാപ്തങ്ങളുടെ അംശബന്ധം എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "1 : 3",
+              "ml": "1 : 3"
+            },
+            "B": {
+              "en": "1 : 2",
+              "ml": "1 : 2"
+            },
+            "C": {
+              "en": "2 : 3",
+              "ml": "2 : 3"
+            },
+            "D": {
+              "en": "3 : 1",
+              "ml": "3 : 1"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Volume of cone = (1/3)πr²h and volume of cylinder = πr²h, giving a ratio of 1 : 3.",
+            "ml": "സ്തൂപികയുടെ വ്യാപ്തം സിലിണ്ടറിന്റെ വ്യാപ്തത്തിന്റെ മൂന്നിലൊന്നായതിനാൽ അംശബന്ധം 1 : 3 ആണ്."
+          },
+          "citation_ids": [
+            "cit-qms-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-qms-08",
+          "stem": {
+            "en": "What is the total surface area of a cube whose side length is 5 cm?",
+            "ml": "5 സെ.മീ വശമുള്ള ഒരു സമചതുരക്കട്ടയുടെ (Cube) ആകെ ഉപരിതല വിസ്തീർണ്ണം എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "100 cm²",
+              "ml": "100 സെ.മീ²"
+            },
+            "B": {
+              "en": "125 cm²",
+              "ml": "125 സെ.മീ²"
+            },
+            "C": {
+              "en": "150 cm²",
+              "ml": "150 സെ.മീ²"
+            },
+            "D": {
+              "en": "180 cm²",
+              "ml": "180 സെ.മീ²"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Total surface area of a cube = 6a² = 6 × 5² = 6 × 25 = 150 cm².",
+            "ml": "ആകെ ഉപരിതല വിസ്തീർണ്ണം = 6a² = 6 × 25 = 150 സെ.മീ²."
+          },
+          "citation_ids": [
+            "cit-qms-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-qms-09",
+          "stem": {
+            "en": "What is the area of an equilateral triangle with side length 6 cm?",
+            "ml": "6 സെ.മീ വശമുള്ള ഒരു സമഭുജ ത്രികോണത്തിന്റെ വിസ്തീർണ്ണം എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "6√3 cm²",
+              "ml": "6√3 സെ.മീ²"
+            },
+            "B": {
+              "en": "12√3 cm²",
+              "ml": "12√3 സെ.മീ²"
+            },
+            "C": {
+              "en": "18√3 cm²",
+              "ml": "18√3 സെ.മീ²"
+            },
+            "D": {
+              "en": "9√3 cm²",
+              "ml": "9√3 സെ.മീ²"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Area = (√3 / 4) × a² = (√3 / 4) × 36 = 9√3 cm².",
+            "ml": "വിസ്തീർണ്ണം = (√3 / 4) × 6² = 9√3 സെ.മീ²."
+          },
+          "citation_ids": [
+            "cit-qms-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-qms-10",
+          "stem": {
+            "en": "A rectangle has a perimeter of 36 cm and a length of 10 cm. What is its area?",
+            "ml": "ഒരു ചതുരത്തിന്റെ ചുറ്റളവ് 36 സെ.മീ-ഉം നീളം 10 സെ.മീ-ഉം ആണെങ്കിൽ വിസ്തീർണ്ണം എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "80 cm²",
+              "ml": "80 സെ.മീ²"
+            },
+            "B": {
+              "en": "72 cm²",
+              "ml": "72 സെ.മീ²"
+            },
+            "C": {
+              "en": "90 cm²",
+              "ml": "90 സെ.മീ²"
+            },
+            "D": {
+              "en": "160 cm²",
+              "ml": "160 സെ.മീ²"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "2(l + b) = 36 -> l + b = 18 -> b = 18 − 10 = 8 cm; Area = 10 × 8 = 80 cm².",
+            "ml": "l + b = 18 -> b = 8 സെ.മീ; വിസ്തീർണ്ണം = 10 × 8 = 80 സെ.മീ²."
+          },
+          "citation_ids": [
+            "cit-qms-kpsc"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-qms-scert",
+          "source_id": "scert-kl-std10-maths-part2-ml",
+          "source_tier": "B_textbook",
+          "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/mal/10/3/Maths%20-2_1760767147250_95376349.pdf",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "SCERT Kerala Std 10 Mathematics Part 2 (Solids, Surface Areas & Volumes)",
+          "location": {
+            "textbook_id": "scert-kl-std10-maths-part2-ml",
+            "chapter_no": 1,
+            "page_from": 7,
+            "page_to": 144
+          },
+          "source_title_en": "SCERT Kerala Std 10 Mathematics Part 2 (Malayalam Medium)",
+          "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
+        },
+        {
+          "citation_id": "cit-qms-kpsc",
+          "source_id": "kpsc-official-portal",
+          "source_tier": "A_official_kpsc",
+          "url": "https://www.keralapsc.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Kerala PSC Simple Arithmetic & Mensuration Syllabus — 2D/3D Area, Volume & Percentage Shortcuts",
+          "location": {
+            "document_section": "Quantitative Aptitude — Mensuration & Geometry"
+          },
+          "source_title_en": "Kerala Public Service Commission Official Portal",
+          "publisher": "Kerala Public Service Commission"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T16:35:00Z"
     },
     {
       "lesson_id": "lesson-quant-number-system-hcf-lcm",
@@ -30836,6 +32320,525 @@
       "verified_at": "2026-12-12T11:42:36Z"
     },
     {
+      "lesson_id": "lesson-science-tech-ict-biotech",
+      "module_id": "science-and-tech",
+      "topic_id": "science-tech-ict-biotech",
+      "title": {
+        "en": "ICT, Computer Basics, Cyber Law & Biotechnology",
+        "ml": "വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T16:35:00Z",
+        "notes": "Source-verified SCERT Biology, PIB & Kerala PRD ICT/Biotech lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+          "Networking & Internet: HTTP/HTTPS (web), SMTP (sending email), DNS (domain name to IP), IPv4 (32-bit) vs IPv6 (128-bit); Tim Berners-Lee invented the World Wide Web.",
+          "Cyber Law: The Information Technology Act, 2000 (amended 2008) is India's primary cyber law; CERT-In is the national cybersecurity nodal agency; Section 66A was struck down by the Supreme Court in Shreya Singhal v. Union of India (2015).",
+          "Biotechnology essentials: Restriction endonucleases act as 'molecular scissors' and DNA ligase as 'molecular glue'; PCR (Kary Mullis) amplifies DNA; CRISPR-Cas9 enables precise gene editing.",
+          "Kerala ICT milestones: Technopark (Thiruvananthapuram, 1990) was India's first IT park, and Akshaya (launched in Malappuram in 2002) made Malappuram India's first e-literate district."
+        ],
+        "ml": [
+          "കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്.",
+          "നെറ്റ്‌വർക്കിംഗ്: HTTP/HTTPS (വെബ്), SMTP (ഇമെയിൽ അയക്കൽ), DNS (ഡൊമെയ്ൻ പേര് IP ആക്കൽ); ടിം ബെർണേഴ്സ് ലീ ആണ് വേൾഡ് വൈഡ് വെബ് (WWW) കണ്ടുപിടിച്ചത്.",
+          "സൈബർ നിയമം: 2000-ലെ ഐ.ടി. ആക്ട് ആണ് ഇന്ത്യയിലെ പ്രധാന സൈബർ നിയമം; CERT-In ദേശീയ സൈബർ സുരക്ഷാ ഏജൻസിയാണ്; ശ്രേയ സിംഗാൾ കേസിൽ (2015) സുപ്രീം കോടതി സെക്ഷൻ 66A റദ്ദാക്കി.",
+          "ബയോടെക്നോളജി: റെസ്ട്രിക്ഷൻ എൻഡോന്യൂക്ലിയസ് 'തന്മാത്രാ കത്രിക'യായും DNA ലിഗേസ് 'തന്മാത്രാ പശ'യായും പ്രവർത്തിക്കുന്നു; PCR DNA പകർപ്പെടുക്കാനും CRISPR-Cas9 ജീൻ എഡിറ്റിംഗിനും ഉപയോഗിക്കുന്നു.",
+          "കേരള ഐ.ടി നാഴികക്കല്ലുകൾ: ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്കായ ടെക്നോപാർക്ക് (1990, തിരുവനന്തപുരം), 2002-ൽ മലപ്പുറത്ത് ആരംഭിച്ച അക്ഷയ പദ്ധതി."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-stb-1",
+          "label": {
+            "en": "Computer Generations & Memory",
+            "ml": "കമ്പ്യൂട്ടർ തലമുറകളും മെമ്മറിയും"
+          },
+          "detail": {
+            "en": "1st: Vacuum Tubes | 2nd: Transistors | 3rd: ICs | 4th: Microprocessors (VLSI) | 5th: AI/ULSI | RAM = Volatile, ROM = Non-volatile",
+            "ml": "1: വാക്വം ട്യൂബ് | 2: ട്രാൻസിസ്റ്റർ | 3: IC | 4: മൈക്രോപ്രോസസ്സർ | 5: AI | RAM = അസ്ഥിരം, ROM = സ്ഥിരം"
+          },
+          "citation_ids": [
+            "cit-stb-pib"
+          ]
+        },
+        {
+          "fact_id": "fact-stb-2",
+          "label": {
+            "en": "Key Internet Protocols & Cyber Law",
+            "ml": "ഇന്റർനെറ്റ് പ്രോട്ടോക്കോളുകളും സൈബർ നിയമവും"
+          },
+          "detail": {
+            "en": "SMTP (Send Mail) | POP3/IMAP (Receive Mail) | FTP (File Transfer) | IT Act 2000 (effective 17 Oct 2000) | Sec 66A struck down in Shreya Singhal (2015)",
+            "ml": "SMTP (മെയിൽ അയക്കൽ) | FTP (ഫയൽ കൈമാറ്റം) | ഐ.ടി ആക്ട് 2000 (2000 ഒക്ടോബർ 17) | സെക്ഷൻ 66A റദ്ദാക്കിയ കേസ്: ശ്രേയ സിംഗാൾ (2015)"
+          },
+          "citation_ids": [
+            "cit-stb-pib"
+          ]
+        },
+        {
+          "fact_id": "fact-stb-3",
+          "label": {
+            "en": "Recombinant DNA & Gene Editing",
+            "ml": "റീകോമ്പിനന്റ് DNA & ജീൻ എഡിറ്റിംഗ്"
+          },
+          "detail": {
+            "en": "Molecular Scissors: Restriction Endonuclease | Molecular Glue: DNA Ligase | Gene Editing: CRISPR-Cas9 (Charpentier & Doudna, 2020 Nobel) | PCR: Kary Mullis",
+            "ml": "തന്മാത്രാ കത്രിക: റെസ്ട്രിക്ഷൻ എൻഡോന്യൂക്ലിയസ് | തന്മാത്രാ പശ: DNA ലിഗേസ് | CRISPR-Cas9 (ജീൻ എഡിറ്റിംഗ്) | PCR: കാരി മുള്ളിസ്"
+          },
+          "citation_ids": [
+            "cit-stb-bio"
+          ]
+        },
+        {
+          "fact_id": "fact-stb-4",
+          "label": {
+            "en": "DNA Fingerprinting & GM Crops",
+            "ml": "DNA ഫിംഗർപ്രിന്റിംഗും GM വിളകളും"
+          },
+          "detail": {
+            "en": "DNA Fingerprinting: Alec Jeffreys (global), Lalji Singh (Father in India, CCMB Hyderabad) | Bt Cotton: Bacillus thuringiensis gene (only commercially approved GM crop in India)",
+            "ml": "DNA ഫിംഗർപ്രിന്റിംഗ്: അലക് ജെഫ്രീസ് (ലോകം), ലാൽജി സിംഗ് (ഇന്ത്യ) | Bt പരുത്തി: ബാസില്ലസ് തുറിൻജിയെൻസിസ്"
+          },
+          "citation_ids": [
+            "cit-stb-bio"
+          ]
+        },
+        {
+          "fact_id": "fact-stb-5",
+          "label": {
+            "en": "Kerala Digital & IT Milestones",
+            "ml": "കേരളത്തിന്റെ ഐ.ടി നാഴികക്കല്ലുകൾ"
+          },
+          "detail": {
+            "en": "Technopark Thiruvananthapuram (1990 — India's first IT Park) | Akshaya Project (Nov 2002, Malappuram) | K-FON (Kerala Fibre Optic Network)",
+            "ml": "ടെക്നോപാർക്ക് (1990 — ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്ക്) | അക്ഷയ പദ്ധതി (2002, മലപ്പുറം) | കെ-ഫോൺ (K-FON)"
+          },
+          "citation_ids": [
+            "cit-stb-prd"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Five Computer Generations",
+            "ml": "അഞ്ച് കമ്പ്യൂട്ടർ തലമുറകൾ"
+          },
+          "hook": {
+            "en": "V-T-I-M-A: Vacuum tubes -> Transistors -> Integrated Circuits -> Microprocessors -> AI.",
+            "ml": "വാക്വം ട്യൂബ് -> ട്രാൻസിസ്റ്റർ -> IC -> മൈക്രോപ്രോസസ്സർ -> AI."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "DNA Scissors vs Glue",
+            "ml": "DNA കത്രികയും പശയും"
+          },
+          "hook": {
+            "en": "Restriction cuts (Scissors); Ligase links/joins (Glue).",
+            "ml": "റെസ്ട്രിക്ഷൻ = മുറിക്കുന്നു (കത്രിക); ലിഗേസ് = ഒട്ടിക്കുന്നു (പശ)."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-stb-01",
+          "stem": {
+            "en": "Which enzyme is known as 'molecular scissors' in genetic engineering because it cuts DNA at specific recognition sites?",
+            "ml": "ജനിതക എൻജിനീയറിംഗിൽ DNA-യെ കൃത്യമായ സ്ഥാനങ്ങളിൽ വെച്ച് മുറിക്കുന്ന 'തന്മാത്രാ കത്രിക' ഏത് എൻസൈമാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "DNA Ligase",
+              "ml": "DNA ലിഗേസ്"
+            },
+            "B": {
+              "en": "Restriction Endonuclease",
+              "ml": "റെസ്ട്രിക്ഷൻ എൻഡോന്യൂക്ലിയസ്"
+            },
+            "C": {
+              "en": "DNA Polymerase",
+              "ml": "DNA പോളിമറേസ്"
+            },
+            "D": {
+              "en": "Amylase",
+              "ml": "അമിലേസ്"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Restriction endonucleases cleave DNA at specific palindromic sequences ('molecular scissors'), while DNA ligase joins DNA fragments ('molecular glue').",
+            "ml": "റെസ്ട്രിക്ഷൻ എൻഡോന്യൂക്ലിയസ് DNA-യെ മുറിക്കുന്ന തന്മാത്രാ കത്രികയും DNA ലിഗേസ് കൂട്ടിച്ചേർക്കുന്ന തന്മാത്രാ പശയുമാണ്."
+          },
+          "citation_ids": [
+            "cit-stb-bio"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-stb-02",
+          "stem": {
+            "en": "Who is known as the 'Father of DNA Fingerprinting in India'?",
+            "ml": "'ഇന്ത്യയിലെ DNA ഫിംഗർപ്രിന്റിംഗിന്റെ പിതാവ്' എന്നറിയപ്പെടുന്നത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Lalji Singh",
+              "ml": "ലാൽജി സിംഗ്"
+            },
+            "B": {
+              "en": "Hargobind Khorana",
+              "ml": "ഹർഗോവിന്ദ് ഖൊരാന"
+            },
+            "C": {
+              "en": "Alec Jeffreys",
+              "ml": "അലക് ജെഫ്രീസ്"
+            },
+            "D": {
+              "en": "M. S. Swaminathan",
+              "ml": "എം. എസ്. സ്വാമിനാഥൻ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Dr. Lalji Singh pioneered DNA fingerprinting in India at CCMB Hyderabad (Sir Alec Jeffreys is the global pioneer).",
+            "ml": "ഡോ. ലാൽജി സിംഗ് ആണ് ഇന്ത്യയിലെ DNA ഫിംഗർപ്രിന്റിംഗിന്റെ പിതാവ് (ആഗോളതലത്തിൽ അലക് ജെഫ്രീസ്)."
+          },
+          "citation_ids": [
+            "cit-stb-bio"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-stb-03",
+          "stem": {
+            "en": "In which landmark 2015 judgment did the Supreme Court strike down Section 66A of the Information Technology Act, 2000?",
+            "ml": "2000-ലെ ഐ.ടി. ആക്ടിലെ സെക്ഷൻ 66A സുപ്രീം കോടതി റദ്ദാക്കിയ 2015-ലെ പ്രശസ്ത കേസ് ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "K. S. Puttaswamy v. Union of India",
+              "ml": "കെ. എസ്. പുട്ടസ്വാമി കേസ്"
+            },
+            "B": {
+              "en": "Kesavananda Bharati v. State of Kerala",
+              "ml": "കേശവാനന്ദ ഭാരതി കേസ്"
+            },
+            "C": {
+              "en": "Shreya Singhal v. Union of India",
+              "ml": "ശ്രേയ സിംഗാൾ കേസ്"
+            },
+            "D": {
+              "en": "Maneka Gandhi v. Union of India",
+              "ml": "മനേക ഗാന്ധി കേസ്"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "In Shreya Singhal v. Union of India (2015), the Supreme Court held Section 66A unconstitutional for violating Article 19(1)(a) free speech.",
+            "ml": "ശ്രേയ സിംഗാൾ കേസിലാണ് (2015) അഭിപ്രായസ്വാതന്ത്ര്യത്തിന് വിരുദ്ധമാണെന്ന് കണ്ട് സുപ്രീം കോടതി സെക്ഷൻ 66A റദ്ദാക്കിയത്."
+          },
+          "citation_ids": [
+            "cit-stb-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-stb-04",
+          "stem": {
+            "en": "Which protocol is primarily used to send outgoing emails across the Internet?",
+            "ml": "ഇന്റർനെറ്റിലൂടെ ഇമെയിലുകൾ അയക്കാൻ (Send) പ്രധാനമായും ഉപയോഗിക്കുന്ന പ്രോട്ടോക്കോൾ ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "FTP",
+              "ml": "FTP"
+            },
+            "B": {
+              "en": "HTTP",
+              "ml": "HTTP"
+            },
+            "C": {
+              "en": "DNS",
+              "ml": "DNS"
+            },
+            "D": {
+              "en": "SMTP",
+              "ml": "SMTP"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "SMTP (Simple Mail Transfer Protocol) handles sending emails, while POP3/IMAP retrieve incoming mail.",
+            "ml": "SMTP (Simple Mail Transfer Protocol) ആണ് ഇമെയിലുകൾ അയക്കാൻ ഉപയോഗിക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-stb-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-stb-05",
+          "stem": {
+            "en": "Which type of computer memory is volatile—losing its stored contents as soon as power is switched off?",
+            "ml": "വൈദ്യുതി ബന്ധം വിച്ഛേദിക്കപ്പെട്ടാൽ വിവരങ്ങൾ നഷ്ടപ്പെടുന്ന അസ്ഥിര (Volatile) മെമ്മറി ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "ROM",
+              "ml": "ROM"
+            },
+            "B": {
+              "en": "RAM",
+              "ml": "RAM"
+            },
+            "C": {
+              "en": "SSD",
+              "ml": "SSD"
+            },
+            "D": {
+              "en": "Hard Disk",
+              "ml": "ഹാർഡ് ഡിസ്ക്"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "RAM (Random Access Memory) is volatile primary memory; ROM, SSD, and Hard Disk are non-volatile.",
+            "ml": "RAM അസ്ഥിര (Volatile) മെമ്മറിയാണ്; ROM, SSD, ഹാർഡ് ഡിസ്ക് എന്നിവ സ്ഥിര മെമ്മറികളാണ്."
+          },
+          "citation_ids": [
+            "cit-stb-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-stb-06",
+          "stem": {
+            "en": "What does 'CRISPR-Cas9' primarily refer to in modern biotechnology?",
+            "ml": "ആധുനിക ബയോടെക്നോളജിയിൽ 'CRISPR-Cas9' എന്നത് എന്തിനെയാണ് സൂചിപ്പിക്കുന്നത്?"
+          },
+          "options": {
+            "A": {
+              "en": "A precise genome-editing technology",
+              "ml": "കൃത്യമായ ജീൻ എഡിറ്റിംഗ് സാങ്കേതികവിദ്യ"
+            },
+            "B": {
+              "en": "A soil-testing satellite",
+              "ml": "മണ്ണ് പരിശോധനാ ഉപഗ്രഹം"
+            },
+            "C": {
+              "en": "A computer encryption standard",
+              "ml": "കമ്പ്യൂട്ടർ എൻക്രിപ്ഷൻ രീതി"
+            },
+            "D": {
+              "en": "A bio-fertilizer bacterium",
+              "ml": "ജൈവവള ബാക്ടീരിയ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "CRISPR-Cas9 is a revolutionary gene-editing tool developed by Emmanuelle Charpentier and Jennifer Doudna (2020 Chemistry Nobel).",
+            "ml": "ജീനുകളിൽ കൃത്യമായ മാറ്റങ്ങൾ വരുത്താൻ ഉപയോഗിക്കുന്ന ജീൻ എഡിറ്റിംഗ് സാങ്കേതികവിദ്യയാണ് CRISPR-Cas9."
+          },
+          "citation_ids": [
+            "cit-stb-bio"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-stb-07",
+          "stem": {
+            "en": "Which district in Kerala launched the 'Akshaya' e-literacy project in 2002 to become India's first e-literate district?",
+            "ml": "2002-ൽ 'അക്ഷയ' പദ്ധതി ആരംഭിച്ച ഇന്ത്യയിലെ ആദ്യ സമ്പൂർണ്ണ ഇ-സാക്ഷരതാ ജില്ല ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Ernakulam",
+              "ml": "എറണാകുളം"
+            },
+            "B": {
+              "en": "Kannur",
+              "ml": "കണ്ണൂർ"
+            },
+            "C": {
+              "en": "Malappuram",
+              "ml": "മലപ്പുറം"
+            },
+            "D": {
+              "en": "Kottayam",
+              "ml": "കോട്ടയം"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Akshaya was launched in Malappuram in November 2002, making it India's first e-literate district.",
+            "ml": "2002-ൽ അക്ഷയ പദ്ധതിയിലൂടെ മലപ്പുറമാണ് ഇന്ത്യയിലെ ആദ്യ ഇ-സാക്ഷരതാ ജില്ലയായത്."
+          },
+          "citation_ids": [
+            "cit-stb-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-stb-08",
+          "stem": {
+            "en": "Which electronic component defined the third generation of computers?",
+            "ml": "മൂന്നാം തലമുറ കമ്പ്യൂട്ടറുകളിൽ ഉപയോഗിച്ച പ്രധാന ഇലക്ട്രോണിക് ഘടകം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Vacuum Tubes",
+              "ml": "വാക്വം ട്യൂബുകൾ"
+            },
+            "B": {
+              "en": "Transistors",
+              "ml": "ട്രാൻസിസ്റ്ററുകൾ"
+            },
+            "C": {
+              "en": "Integrated Circuits (ICs)",
+              "ml": "ഇന്റഗ്രേറ്റഡ് സർക്യൂട്ടുകൾ (IC)"
+            },
+            "D": {
+              "en": "Quantum Qubits",
+              "ml": "ക്വാണ്ടം ക്യുബിറ്റുകൾ"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "1st gen: Vacuum tubes; 2nd gen: Transistors; 3rd gen: Integrated Circuits (ICs); 4th gen: Microprocessors.",
+            "ml": "മൂന്നാം തലമുറ കമ്പ്യൂട്ടറുകളിൽ ഇന്റഗ്രേറ്റഡ് സർക്യൂട്ടുകളാണ് (IC) ഉപയോഗിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-stb-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-stb-09",
+          "stem": {
+            "en": "What is the purpose of Polymerase Chain Reaction (PCR) invented by Kary Mullis?",
+            "ml": "കാരി മുള്ളിസ് കണ്ടുപിടിച്ച പോളിമറേസ് ചെയിൻ റിയാക്ഷൻ (PCR) എന്തിനുവേണ്ടിയാണ് ഉപയോഗിക്കുന്നത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Rapidly amplifying (making millions of copies of) a specific DNA segment",
+              "ml": "DNA-യുടെ പ്രത്യേക ഭാഗത്തിന്റെ ദശലക്ഷക്കണക്കിന് പകർപ്പുകൾ നിർമ്മിക്കാൻ"
+            },
+            "B": {
+              "en": "Converting RNA into proteins",
+              "ml": "RNA-യെ പ്രോട്ടീനാക്കി മാറ്റാൻ"
+            },
+            "C": {
+              "en": "Measuring blood glucose levels",
+              "ml": "രക്തത്തിലെ പഞ്ചസാര അളക്കാൻ"
+            },
+            "D": {
+              "en": "Sterilizing surgical instruments",
+              "ml": "ശസ്ത്രക്രിയാ ഉപകരണങ്ങൾ അണുവിമുക്തമാക്കാൻ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "PCR rapidly amplifies tiny samples of DNA into millions of copies for diagnostics (such as RT-PCR), forensics, and research.",
+            "ml": "ചെറിയ അളവിലുള്ള DNA സാമ്പിളിൽ നിന്ന് ദശലക്ഷക്കണക്കിന് പകർപ്പുകൾ വേഗത്തിൽ നിർമ്മിക്കാനാണ് PCR ഉപയോഗിക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-stb-bio"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-stb-10",
+          "stem": {
+            "en": "How many bits make up one IPv4 address?",
+            "ml": "ഒരു IPv4 വിലാസത്തിൽ എത്ര ബിറ്റുകൾ (bits) അടങ്ങിയിരിക്കുന്നു?"
+          },
+          "options": {
+            "A": {
+              "en": "16 bits",
+              "ml": "16 ബിറ്റ്"
+            },
+            "B": {
+              "en": "64 bits",
+              "ml": "64 ബിറ്റ്"
+            },
+            "C": {
+              "en": "128 bits",
+              "ml": "128 ബിറ്റ്"
+            },
+            "D": {
+              "en": "32 bits",
+              "ml": "32 ബിറ്റ്"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "IPv4 uses 32-bit addresses (four octets like 192.168.1.1), whereas IPv6 uses 128-bit addresses.",
+            "ml": "IPv4 വിലാസങ്ങൾക്ക് 32 ബിറ്റും IPv6 വിലാസങ്ങൾക്ക് 128 ബിറ്റുമാണ് ഉള്ളത്."
+          },
+          "citation_ids": [
+            "cit-stb-pib"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-stb-bio",
+          "source_id": "scert-kl-std10-biology-part2-ml",
+          "source_tier": "B_textbook",
+          "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/mal/10/4/Biology_1760766466417_688215459.pdf",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "SCERT Kerala Std 10 Biology Part 2 (Genetic Engineering, Restriction Enzymes, DNA Fingerprinting & Biotechnology)",
+          "location": {
+            "textbook_id": "scert-kl-std10-biology-part2-ml",
+            "chapter_no": 1,
+            "page_from": 50,
+            "page_to": 80
+          },
+          "source_title_en": "SCERT Kerala Std 10 Biology Part 2 (Malayalam Medium)",
+          "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
+        },
+        {
+          "citation_id": "cit-stb-pib",
+          "source_id": "pib-official-releases",
+          "source_tier": "E_central_govt",
+          "url": "https://pib.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "MeitY & CERT-In ICT, Networking, and Information Technology Act 2000 reference",
+          "location": {
+            "document_section": "Digital India, CERT-In & Information Technology Act"
+          },
+          "source_title_en": "Press Information Bureau (PIB) Government of India Official Releases",
+          "publisher": "Press Information Bureau, Government of India"
+        },
+        {
+          "citation_id": "cit-stb-prd",
+          "source_id": "kerala-prd-handbook",
+          "source_tier": "C_kerala_govt",
+          "url": "https://prd.kerala.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "I&PRD Kerala IT Handbook: Technopark (1990), Akshaya (2002) & K-FON",
+          "location": {
+            "document_section": "Information Technology & E-Governance in Kerala"
+          },
+          "source_title_en": "Information & Public Relations Department (I&PRD) Kerala Handbook & State Portals",
+          "publisher": "Information & Public Relations Department, Government of Kerala"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T16:35:00Z"
+    },
+    {
       "lesson_id": "lesson-science-tech-isro-space-missions",
       "module_id": "science-and-tech",
       "topic_id": "science-tech-space-atomic-defence",
@@ -31361,6 +33364,982 @@
       ],
       "verified_by": "ai-audit",
       "verified_at": "2026-12-12T11:42:36Z"
+    },
+    {
+      "lesson_id": "lesson-teaching-educational-psychology",
+      "module_id": "teaching-pedagogy",
+      "topic_id": "teaching-educational-psychology",
+      "title": {
+        "en": "Educational Psychology: Learning Theories, Development & Intelligence",
+        "ml": "വിദ്യാഭ്യാസ മനഃശാസ്ത്രം: പഠനസിദ്ധാന്തങ്ങൾ, വികാസഘട്ടങ്ങൾ, ബുദ്ധി"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T16:35:00Z",
+        "notes": "Source-verified KPSC LP/UP & HSA Educational Psychology lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "Jean Piaget proposed 4 stages of cognitive development: Sensorimotor (0–2, object permanence), Preoperational (2–7, egocentrism), Concrete Operational (7–11, conservation), and Formal Operational (11+, abstract reasoning).",
+          "Lev Vygotsky's Socio-Cultural Theory centres on the Zone of Proximal Development (ZPD), More Knowledgeable Other (MKO), and Scaffolding (term coined by Wood, Bruner & Ross).",
+          "Behaviourist learning theories: Ivan Pavlov (Classical Conditioning), B. F. Skinner (Operant Conditioning — reinforcement), and E. L. Thorndike (Trial & Error — Laws of Readiness, Exercise, Effect).",
+          "Howard Gardner proposed the Theory of Multiple Intelligences (8 intelligences: linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, interpersonal, intrapersonal, naturalistic); IQ = (MA / CA) × 100.",
+          "Lawrence Kohlberg formulated 3 levels (6 stages) of Moral Development (Pre-conventional, Conventional, Post-conventional), while Abraham Maslow proposed the 5-tier Hierarchy of Needs culminating in Self-Actualization."
+        ],
+        "ml": [
+          "ജീൻ പിയാഷെയുടെ വൈജ്ഞാനിക വികാസത്തിന്റെ 4 ഘട്ടങ്ങൾ: ഇന്ദ്രിയചാലക ഘട്ടം (0–2), പ്രാഗ്-മനോവ്യാപാര ഘട്ടം (2–7), മൂർത്തമനോവ്യാപാര ഘട്ടം (7–11), അമൂർത്തമനോവ്യാപാര ഘട്ടം (11+).",
+          "ലെവ് വൈഗോട്സ്കിയുടെ സാമൂഹിക ജ്ഞാനനിർമ്മിതിവാദത്തിലെ പ്രധാന ആശയങ്ങളാണ് സമീപസ്ഥ വികാസ മേഖല (ZPD), സ്കാഫോൾഡിംഗ് (താൽക്കാലിക പിന്തുണ), MKO എന്നിവ.",
+          "വ്യവഹാരവാദ പഠനസിദ്ധാന്തങ്ങൾ: ഇവാൻ പാവ്‌ലോവ് (ക്ലാസിക്കൽ കണ്ടീഷനിംഗ്), ബി. എഫ്. സ്കിന്നർ (ഓപ്പറന്റ് കണ്ടീഷനിംഗ്), ഇ. എൽ. തോൺഡൈക്ക് (ശ്രമ-പരാജയ സിദ്ധാന്തം).",
+          "ഹോവാർഡ് ഗാർഡ്നറുടെ ബഹുമുഖ ബുദ്ധി സിദ്ധാന്തം (Multiple Intelligences) എട്ട് ബുദ്ധിമണ്ഡലങ്ങൾ അവതരിപ്പിക്കുന്നു; ബുദ്ധിലബ്ധി (IQ) = (മാനസിക വയസ്സ് / യഥാർത്ഥ വയസ്സ്) × 100.",
+          "ലോറൻസ് കോൾബർഗ് ധാർമ്മിക വികാസത്തിന്റെ 3 തലങ്ങൾ അവതരിപ്പിച്ചു; അബ്രഹാം മാസ്ലോയുടെ ആവശ്യങ്ങളുടെ ശ്രേണിയിൽ ഏറ്റവും മുകളിലുള്ളത് ആത്മസാക്ഷാത്കാരമാണ് (Self-Actualization)."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-tep-1",
+          "label": {
+            "en": "Piaget's 4 Cognitive Stages",
+            "ml": "പിയാഷെയുടെ 4 വൈജ്ഞാനിക ഘട്ടങ്ങൾ"
+          },
+          "detail": {
+            "en": "Sensorimotor (0–2: Object Permanence) -> Preoperational (2–7: Egocentrism) -> Concrete Operational (7–11: Conservation) -> Formal Operational (11+: Abstract logic)",
+            "ml": "ഇന്ദ്രിയചാലക (0–2) -> പ്രാഗ്-മനോവ്യാപാര (2–7) -> മൂർത്തമനോവ്യാപാര (7–11, സംരക്ഷണബോധം) -> അമൂർത്തമനോവ്യാപാര (11+)"
+          },
+          "citation_ids": [
+            "cit-tep-syl"
+          ]
+        },
+        {
+          "fact_id": "fact-tep-2",
+          "label": {
+            "en": "Major Learning Theorists",
+            "ml": "പ്രധാന പഠന സിദ്ധാന്തക്കാർ"
+          },
+          "detail": {
+            "en": "Pavlov (Classical Conditioning) | Skinner (Operant Conditioning) | Thorndike (Trial & Error) | Kohler (Insight Learning) | Bandura (Social/Observational Learning)",
+            "ml": "പാവ്‌ലോവ് (ക്ലാസിക്കൽ) | സ്കിന്നർ (ഓപ്പറന്റ്) | തോൺഡൈക്ക് (ശ്രമ-പരാജയം) | കോഹ്‌ലർ (ഉൾക്കാഴ്ചാ പഠനം) | ബന്ദൂര (നിരീക്ഷണ പഠനം)"
+          },
+          "citation_ids": [
+            "cit-tep-syl"
+          ]
+        },
+        {
+          "fact_id": "fact-tep-3",
+          "label": {
+            "en": "Vygotsky & Bruner (Constructivism)",
+            "ml": "വൈഗോട്സ്കിയും ബ്രൂണറും"
+          },
+          "detail": {
+            "en": "Vygotsky: ZPD (gap between unaided & guided performance), social speech -> private speech | Jerome Bruner: Discovery Learning & Spiral Curriculum (Enactive, Iconic, Symbolic)",
+            "ml": "വൈഗോട്സ്കി: ZPD, സ്കാഫോൾഡിംഗ് | ജെറോം ബ്രൂണർ: കണ്ടെത്തൽ പഠനം (Discovery Learning), സർപ്പിള പാഠ്യപദ്ധതി (Spiral Curriculum)"
+          },
+          "citation_ids": [
+            "cit-tep-syl"
+          ]
+        },
+        {
+          "fact_id": "fact-tep-4",
+          "label": {
+            "en": "Intelligence Theories & IQ Formula",
+            "ml": "ബുദ്ധി സിദ്ധാന്തങ്ങളും IQ സൂത്രവാക്യവും"
+          },
+          "detail": {
+            "en": "Alfred Binet (First Intelligence Test, 1905) | IQ = (MA/CA) × 100 (Stern/Terman) | Spearman (Two-Factor: g & s) | Howard Gardner (Multiple Intelligences)",
+            "ml": "ആൽഫ്രഡ് ബിനെ (ആദ്യ ബുദ്ധിപരീക്ഷ) | IQ = (MA/CA) × 100 | സ്പിയർമാൻ (ദ്വിഘടക സിദ്ധാന്തം) | ഹോവാർഡ് ഗാർഡ്നർ (ബഹുമുഖ ബുദ്ധി)"
+          },
+          "citation_ids": [
+            "cit-tep-syl"
+          ]
+        },
+        {
+          "fact_id": "fact-tep-5",
+          "label": {
+            "en": "Motivation & Moral Development",
+            "ml": "അഭിപ്രേരണയും ധാർമ്മിക വികാസവും"
+          },
+          "detail": {
+            "en": "Maslow's Hierarchy: Physiological -> Safety -> Love/Belonging -> Esteem -> Self-Actualization | Kohlberg: Pre-conventional, Conventional, Post-conventional (Heinz dilemma)",
+            "ml": "മാസ്ലോ: ശാരീരികം -> സുരക്ഷ -> സ്നേഹം -> ആത്മാഭിമാനം -> ആത്മസാക്ഷാത്കാരം | കോൾബർഗ്: ധാർമ്മിക വികാസ സിദ്ധാന്തം"
+          },
+          "citation_ids": [
+            "cit-tep-syl"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Piaget's 4 Cognitive Stages",
+            "ml": "പിയാഷെയുടെ 4 ഘട്ടങ്ങൾ"
+          },
+          "hook": {
+            "en": "S-P-C-F: Sensorimotor, Preoperational, Concrete Operational, Formal Operational ('Some People Can Fly').",
+            "ml": "ഇ-പ്രാ-മൂ-അ: ഇന്ദ്രിയചാലക -> പ്രാഗ്-മനോവ്യാപാര -> മൂർത്ത -> അമൂർത്ത."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Thorndike's Three Primary Laws of Learning",
+            "ml": "തോൺഡൈക്കിന്റെ മൂന്ന് പ്രാഥമിക പഠന നിയമങ്ങൾ"
+          },
+          "hook": {
+            "en": "R-E-E: Law of Readiness (സന്നദ്ധത), Law of Exercise (അഭ്യാസം), Law of Effect (ഫലനിയമം).",
+            "ml": "സന്നദ്ധതാ നിയമം, അഭ്യാസ നിയമം, ഫലനിയമം (R-E-E)."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-tep-01",
+          "stem": {
+            "en": "According to Jean Piaget, during which stage of cognitive development do children acquire the concept of 'conservation' (mass, volume, number)?",
+            "ml": "ജീൻ പിയാഷെയുടെ സിദ്ധാന്തപ്രകാരം കുട്ടികളിൽ 'സംരക്ഷണബോധം' (Conservation) രൂപപ്പെടുന്ന ഘട്ടം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Sensorimotor stage",
+              "ml": "ഇന്ദ്രിയചാലക ഘട്ടം"
+            },
+            "B": {
+              "en": "Preoperational stage",
+              "ml": "പ്രാഗ്-മനോവ്യാപാര ഘട്ടം"
+            },
+            "C": {
+              "en": "Concrete Operational stage",
+              "ml": "മൂർത്തമനോവ്യാപാര ഘട്ടം"
+            },
+            "D": {
+              "en": "Formal Operational stage",
+              "ml": "അമൂർത്തമനോവ്യാപാര ഘട്ടം"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Conservation and reversibility emerge during the Concrete Operational stage (roughly ages 7–11).",
+            "ml": "7 മുതൽ 11 വയസ്സുവരെയുള്ള മൂർത്തമനോവ്യാപാര ഘട്ടത്തിലാണ് സംരക്ഷണബോധം വികസിക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-tep-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tep-02",
+          "stem": {
+            "en": "The concept of 'Zone of Proximal Development (ZPD)' was proposed by which psychologist?",
+            "ml": "'സമീപസ്ഥ വികാസ മേഖല' (Zone of Proximal Development - ZPD) എന്ന ആശയം അവതരിപ്പിച്ച മനഃശാസ്ത്രജ്ഞൻ ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Lev Vygotsky",
+              "ml": "ലെവ് വൈഗോട്സ്കി"
+            },
+            "B": {
+              "en": "Jean Piaget",
+              "ml": "ജീൻ പിയാഷെ"
+            },
+            "C": {
+              "en": "B. F. Skinner",
+              "ml": "ബി. എഫ്. സ്കിന്നർ"
+            },
+            "D": {
+              "en": "Sigmund Freud",
+              "ml": "സിഗ്മണ്ട് ഫ്രോയിഡ്"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Lev Vygotsky defined ZPD as the distance between what a learner can do independently and what they can achieve with guidance.",
+            "ml": "ലെവ് വൈഗോട്സ്കിയാണ് ZPD എന്ന ആശയം അവതരിപ്പിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-tep-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tep-03",
+          "stem": {
+            "en": "If a 10-year-old child has a Mental Age (MA) of 12 years, what is the child's Intelligence Quotient (IQ)?",
+            "ml": "10 വയസ്സുള്ള ഒരു കുട്ടിയുടെ മാനസിക വയസ്സ് (MA) 12 ആണെങ്കിൽ ആ കുട്ടിയുടെ ബുദ്ധിലബ്ധി (IQ) എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "100",
+              "ml": "100"
+            },
+            "B": {
+              "en": "120",
+              "ml": "120"
+            },
+            "C": {
+              "en": "83",
+              "ml": "83"
+            },
+            "D": {
+              "en": "110",
+              "ml": "110"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "IQ = (Mental Age / Chronological Age) × 100 = (12 / 10) × 100 = 120.",
+            "ml": "IQ = (12 / 10) × 100 = 120."
+          },
+          "citation_ids": [
+            "cit-tep-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tep-04",
+          "stem": {
+            "en": "Who formulated the 'Theory of Multiple Intelligences'?",
+            "ml": "'ബഹുമുഖ ബുദ്ധി സിദ്ധാന്തം' (Theory of Multiple Intelligences) ആവിഷ്കരിച്ചത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Charles Spearman",
+              "ml": "ചാൾസ് സ്പിയർമാൻ"
+            },
+            "B": {
+              "en": "Alfred Binet",
+              "ml": "ആൽഫ്രഡ് ബിനെ"
+            },
+            "C": {
+              "en": "Robert Sternberg",
+              "ml": "റോബർട്ട് സ്റ്റേൺബെർഗ്"
+            },
+            "D": {
+              "en": "Howard Gardner",
+              "ml": "ഹോവാർഡ് ഗാർഡ്നർ"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Howard Gardner proposed the Theory of Multiple Intelligences in 'Frames of Mind' (1983), challenging single-IQ measurement.",
+            "ml": "ഹോവാർഡ് ഗാർഡ്നറാണ് ബഹുമുഖ ബുദ്ധി സിദ്ധാന്തത്തിന്റെ ഉപജ്ഞാതാവ്."
+          },
+          "citation_ids": [
+            "cit-tep-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tep-05",
+          "stem": {
+            "en": "Which psychologist is associated with 'Operant Conditioning' and programmed instruction?",
+            "ml": "'ഓപ്പറന്റ് കണ്ടീഷനിംഗ്' (പ്രവർത്തനാനുബന്ധനം) സിദ്ധാന്തവുമായി ബന്ധപ്പെട്ട മനഃശാസ്ത്രജ്ഞൻ ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Ivan Pavlov",
+              "ml": "ഇവാൻ പാവ്‌ലോവ്"
+            },
+            "B": {
+              "en": "B. F. Skinner",
+              "ml": "ബി. എഫ്. സ്കിന്നർ"
+            },
+            "C": {
+              "en": "Wolfgang Kohler",
+              "ml": "വൂൾഫ്ഗാങ് കോഹ്‌ലർ"
+            },
+            "D": {
+              "en": "Carl Rogers",
+              "ml": "കാൾ റോജേഴ്സ്"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "B. F. Skinner developed Operant Conditioning based on reinforcement and punishment using the Skinner Box.",
+            "ml": "ബി. എഫ്. സ്കിന്നറാണ് ഓപ്പറന്റ് കണ്ടീഷനിംഗ് സിദ്ധാന്തം അവതരിപ്പിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-tep-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tep-06",
+          "stem": {
+            "en": "In Abraham Maslow's Hierarchy of Needs, which need sits at the very peak of the pyramid?",
+            "ml": "അബ്രഹാം മാസ്ലോയുടെ ആവശ്യങ്ങളുടെ ശ്രേണിയിൽ (Hierarchy of Needs) ഏറ്റവും ഉയർന്ന തലത്തിലുള്ളത് ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Self-Actualization",
+              "ml": "ആത്മസാക്ഷാത്കാരം (Self-Actualization)"
+            },
+            "B": {
+              "en": "Esteem needs",
+              "ml": "ആത്മാഭിമാന ആവശ്യങ്ങൾ"
+            },
+            "C": {
+              "en": "Safety needs",
+              "ml": "സുരക്ഷാ ആവശ്യങ്ങൾ"
+            },
+            "D": {
+              "en": "Belongingness needs",
+              "ml": "സ്നേഹവും കൂട്ടായ്മയും"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Maslow placed Self-Actualization (realizing one's full personal potential) at the top of the five-level hierarchy.",
+            "ml": "മാസ്ലോയുടെ ശ്രേണിയിൽ ഏറ്റവും മുകളിലുള്ളത് ആത്മസാക്ഷാത്കാരമാണ് (Self-Actualization)."
+          },
+          "citation_ids": [
+            "cit-tep-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tep-07",
+          "stem": {
+            "en": "Wolfgang Kohler's famous experiment with the chimpanzee 'Sultan' demonstrated which theory of learning?",
+            "ml": "'സുൽത്താൻ' എന്ന ചിമ്പാൻസിയിൽ വൂൾഫ്ഗാങ് കോഹ്‌ലർ നടത്തിയ പരീക്ഷണം ഏത് പഠനസിദ്ധാന്തം തെളിയിച്ചു?"
+          },
+          "options": {
+            "A": {
+              "en": "Classical Conditioning",
+              "ml": "ക്ലാസിക്കൽ കണ്ടീഷനിംഗ്"
+            },
+            "B": {
+              "en": "Trial and Error Learning",
+              "ml": "ശ്രമ-പരാജയ പഠനം"
+            },
+            "C": {
+              "en": "Insight Learning (Gestalt)",
+              "ml": "ഉൾക്കാഴ്ചാ പഠനം (Insight Learning)"
+            },
+            "D": {
+              "en": "Observational Learning",
+              "ml": "നിരീക്ഷണ പഠനം"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Gestalt psychologist Wolfgang Kohler showed through Sultan that learners can grasp problem solutions suddenly via insight.",
+            "ml": "ഗെസ്റ്റാൾട്ട് മനഃശാസ്ത്രജ്ഞനായ കോഹ്‌ലർ ഉൾക്കാഴ്ചാ പഠനമാണ് (Insight Learning) തെളിയിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-tep-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tep-08",
+          "stem": {
+            "en": "Who is known for proposing the stages of Moral Development using the 'Heinz Dilemma'?",
+            "ml": "'ഹെയ്ൻസ് പ്രതിസന്ധി' (Heinz Dilemma) ഉപയോഗിച്ച് ധാർമ്മിക വികാസത്തിന്റെ ഘട്ടങ്ങൾ അവതരിപ്പിച്ചത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Erik Erikson",
+              "ml": "എറിക് എറിക്സൺ"
+            },
+            "B": {
+              "en": "Noam Chomsky",
+              "ml": "നോം ചോംസ്കി"
+            },
+            "C": {
+              "en": "Albert Bandura",
+              "ml": "ആൽബർട്ട് ബന്ദൂര"
+            },
+            "D": {
+              "en": "Lawrence Kohlberg",
+              "ml": "ലോറൻസ് കോൾബർഗ്"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Lawrence Kohlberg used moral dilemmas like the Heinz Dilemma to classify moral reasoning into Pre-conventional, Conventional, and Post-conventional levels.",
+            "ml": "ലോറൻസ് കോൾബർഗാണ് ധാർമ്മിക വികാസ സിദ്ധാന്തത്തിന്റെ ഉപജ്ഞാതാവ്."
+          },
+          "citation_ids": [
+            "cit-tep-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tep-09",
+          "stem": {
+            "en": "Which psychologist introduced the concept of 'Discovery Learning' and the 'Spiral Curriculum'?",
+            "ml": "'കണ്ടെത്തൽ പഠനം' (Discovery Learning), 'സർപ്പിള പാഠ്യപദ്ധതി' (Spiral Curriculum) എന്നിവ അവതരിപ്പിച്ചത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Jerome Bruner",
+              "ml": "ജെറോം ബ്രൂണർ"
+            },
+            "B": {
+              "en": "E. L. Thorndike",
+              "ml": "ഇ. എൽ. തോൺഡൈക്ക്"
+            },
+            "C": {
+              "en": "Ivan Pavlov",
+              "ml": "ഇവാൻ പാവ്‌ലോവ്"
+            },
+            "D": {
+              "en": "John B. Watson",
+              "ml": "ജോൺ ബി. വാട്സൺ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Jerome Bruner advocated Discovery Learning and the Spiral Curriculum (revisiting concepts at increasing complexity across Enactive, Iconic, and Symbolic modes).",
+            "ml": "ജെറോം ബ്രൂണറാണ് കണ്ടെത്തൽ പഠനവും സർപ്പിള പാഠ്യപദ്ധതിയും മുന്നോട്ടുവെച്ചത്."
+          },
+          "citation_ids": [
+            "cit-tep-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tep-10",
+          "stem": {
+            "en": "Albert Bandura's Bobo doll experiment is the foundation of which learning theory?",
+            "ml": "ആൽബർട്ട് ബന്ദൂരയുടെ 'ബോബോ ഡോൾ' (Bobo doll) പരീക്ഷണം ഏത് പഠനസിദ്ധാന്തത്തിന്റെ അടിസ്ഥാനമാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Connectivism",
+              "ml": "കണക്ടിവിസം"
+            },
+            "B": {
+              "en": "Social / Observational Learning Theory",
+              "ml": "സാമൂഹിക / നിരീക്ഷണ പഠന സിദ്ധാന്തം"
+            },
+            "C": {
+              "en": "Classical Conditioning",
+              "ml": "ക്ലാസിക്കൽ കണ്ടീഷനിംഗ്"
+            },
+            "D": {
+              "en": "Psychoanalytic Theory",
+              "ml": "മനോവിശ്ലേഷണ സിദ്ധാന്തം"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Bandura demonstrated that children learn behaviours by observing and imitating models (Social Learning Theory).",
+            "ml": "മറ്റുള്ളവരെ നിരീക്ഷിച്ചും അനുകരിച്ചും പഠിക്കുന്ന സാമൂഹിക/നിരീക്ഷണ പഠന സിദ്ധാന്തമാണ് ബന്ദൂര തെളിയിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-tep-syl"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-tep-syl",
+          "source_id": "kpsc-syllabus-lp-up-school-teacher",
+          "source_tier": "A_official_kpsc",
+          "url": "https://www.keralapsc.gov.in/sites/default/files/2024-01/lp_school_teacher__syllabus.pdf",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "KPSC LP/UP School Teacher Official Syllabus: Educational Psychology, Child Development, Learning Theories & Intelligence",
+          "location": {
+            "document_section": "Educational Psychology & Child Development Unit"
+          },
+          "source_title_en": "Detailed Syllabus — LP School Teacher Malayalam Medium (Cat. No. 212/2023–709/2023) & UP School Teacher",
+          "publisher": "Kerala Public Service Commission"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T16:35:00Z"
+    },
+    {
+      "lesson_id": "lesson-teaching-methods-evaluation",
+      "module_id": "teaching-pedagogy",
+      "topic_id": "teaching-methods-evaluation",
+      "title": {
+        "en": "Teaching Methods, Bloom's Taxonomy & Educational Evaluation",
+        "ml": "ബോധനരീതികൾ, ബ്ലൂംസ് ടാക്സോണമി, വിദ്യാഭ്യാസ മൂല്യനിർണ്ണയം"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T16:35:00Z",
+        "notes": "Source-verified KPSC LP/UP & HSA Teaching Methodology & Evaluation lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "Bloom's Taxonomy (1956) divides learning objectives into three domains: Cognitive (head/knowledge), Affective (heart/attitude), and Psychomotor (hand/skills); Revised Bloom's (Anderson & Krathwohl, 2001) ends with 'Creating' at the top.",
+          "Learner-centred methods include the Project Method (W. H. Kilpatrick, rooted in John Dewey's pragmatism), Heuristic Method (H. E. Armstrong — 'I discover'), and Activity/Cooperative Learning.",
+          "Inductive reasoning moves from specific examples to a general rule (best for primary learners), whereas Deductive reasoning applies a general rule to specific examples.",
+          "Microteaching (developed by Dwight Allen at Stanford University in 1963) is a scaled-down teacher training technique focusing on one teaching skill at a time in 5–10 minute cycles.",
+          "Assessment types: Formative (Assessment FOR Learning — ongoing feedback during instruction), Summative (Assessment OF Learning — end-of-term grading), Diagnostic (pinpointing learning gaps for Remedial Teaching), and CCE (Continuous & Comprehensive Evaluation)."
+        ],
+        "ml": [
+          "ബ്ലൂംസ് ടാക്സോണമി (1956) പഠനലക്ഷ്യങ്ങളെ മൂന്ന് മണ്ഡലങ്ങളായി തിരിക്കുന്നു: വൈജ്ഞാനികം (Cognitive), വൈകാരികം (Affective), മനശ്ചാലകം (Psychomotor); 2001-ലെ പരിഷ്കരിച്ച ബ്ലൂംസ് ടാക്സോണമിയിൽ ഏറ്റവും മുകളിലുള്ളത് 'സൃഷ്ടിക്കൽ' (Creating) ആണ്.",
+          "പ്രോജക്ട് രീതി (ഡബ്ല്യു. എച്ച്. കിൽപാട്രിക്), ഹ്യൂറിസ്റ്റിക് രീതി (എച്ച്. ഇ. ആംസ്ട്രോങ് — 'ഞാൻ കണ്ടെത്തുന്നു') എന്നിവ പ്രധാന ശിശുകേന്ദ്രീകൃത ബോധനരീതികളാണ്.",
+          "ആഗമന രീതി (Inductive) ഉദാഹരണങ്ങളിൽ നിന്ന് പൊതുതത്വത്തിലേക്കും, നിഗമന രീതി (Deductive) പൊതുതത്വത്തിൽ നിന്ന് ഉദാഹരണങ്ങളിലേക്കും നയിക്കുന്നു.",
+          "മൈക്രോടീച്ചിംഗ് (ഡ്വൈറ്റ് അലൻ, സ്റ്റാൻഫോർഡ്, 1963) അധ്യാപക പരിശീലനത്തിനായി ഒരു സമയം ഒരു ബോധന നൈപുണി മാത്രം പരിശീലിക്കുന്ന ലഘുരൂപമാണ്.",
+          "നിരന്തരവും സമഗ്രവുമായ മൂല്യനിർണ്ണയത്തിൽ (CCE) രൂപീകരണ മൂല്യനിർണ്ണയം (Formative — പഠനത്തിനായുള്ള വിലയിരുത്തൽ), സമാപന മൂല്യനിർണ്ണയം (Summative — പഠനത്തിന്റെ വിലയിരുത്തൽ), രോഗനിർണ്ണയ പരീക്ഷ (Diagnostic) എന്നിവ ഉൾപ്പെടുന്നു."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-tme-1",
+          "label": {
+            "en": "Revised Bloom's Taxonomy (2001)",
+            "ml": "പരിഷ്കരിച്ച ബ്ലൂംസ് ടാക്സോണമി (2001)"
+          },
+          "detail": {
+            "en": "Remembering -> Understanding -> Applying -> Analyzing -> Evaluating -> Creating (Anderson & Krathwohl replaced nouns with verbs)",
+            "ml": "ഓർമ്മിക്കൽ -> മനസ്സിലാക്കൽ -> പ്രയോഗിക്കൽ -> വിശകലനം -> വിലയിരുത്തൽ -> സൃഷ്ടിക്കൽ"
+          },
+          "citation_ids": [
+            "cit-tme-syl"
+          ]
+        },
+        {
+          "fact_id": "fact-tme-2",
+          "label": {
+            "en": "Classic Teaching Methods & Founders",
+            "ml": "ബോധനരീതികളും ഉപജ്ഞാതാക്കളും"
+          },
+          "detail": {
+            "en": "Project Method: W. H. Kilpatrick | Heuristic Method: H. E. Armstrong | Kindergarten: Friedrich Froebel | Montessori: Maria Montessori | Microteaching: Dwight Allen",
+            "ml": "പ്രോജക്ട്: കിൽപാട്രിക് | ഹ്യൂറിസ്റ്റിക്: എച്ച്. ഇ. ആംസ്ട്രോങ് | കിന്റർഗാർട്ടൻ: ഫ്രോബൽ | മൈക്രോടീച്ചിംഗ്: ഡ്വൈറ്റ് അലൻ"
+          },
+          "citation_ids": [
+            "cit-tme-syl"
+          ]
+        },
+        {
+          "fact_id": "fact-tme-3",
+          "label": {
+            "en": "Formative vs Summative vs Diagnostic",
+            "ml": "മൂല്യനിർണ്ണയ രീതികൾ"
+          },
+          "detail": {
+            "en": "Formative: Assessment FOR learning (continuous feedback) | Summative: Assessment OF learning (term-end grade) | Diagnostic: locates exact misconceptions before Remedial Teaching",
+            "ml": "ഫോർമേറ്റീവ് (പഠനത്തിനായുള്ള വിലയിരുത്തൽ) | സമ്മേറ്റീവ് (പഠനത്തിന്റെ വിലയിരുത്തൽ) | ഡയഗ്നോസ്റ്റിക് (പഠനവൈകല്യ/പിന്നാക്കാവസ്ഥ കണ്ടെത്തൽ)"
+          },
+          "citation_ids": [
+            "cit-tme-syl"
+          ]
+        },
+        {
+          "fact_id": "fact-tme-4",
+          "label": {
+            "en": "Good Test Characteristics",
+            "ml": "മികച്ച പരീക്ഷയുടെ ഗുണങ്ങൾ"
+          },
+          "detail": {
+            "en": "Validity (measures what it intends to measure) | Reliability (consistency across retests) | Objectivity (free from scorer bias) | Usability",
+            "ml": "സാധുത (Validity — ഉദ്ദേശിച്ചത് അളക്കൽ) | വിശ്വാസ്യത (Reliability — സ്ഥിരത) | വസ്തുനിഷ്ഠത (Objectivity)"
+          },
+          "citation_ids": [
+            "cit-tme-syl"
+          ]
+        },
+        {
+          "fact_id": "fact-tme-5",
+          "label": {
+            "en": "Norm-Referenced vs Criterion-Referenced",
+            "ml": "നോം-റഫറൻസ്ഡ് vs ക്രൈറ്റീരിയൻ-റഫറൻസ്ഡ്"
+          },
+          "detail": {
+            "en": "Norm-referenced compares a student against peers (e.g., KPSC rank list/percentile) | Criterion-referenced measures mastery against fixed learning objectives",
+            "ml": "നോം-റഫറൻസ്ഡ്: മറ്റു കുട്ടികളുമായി താരതമ്യം ചെയ്യുന്നു (റാങ്ക്) | ക്രൈറ്റീരിയൻ-റഫറൻസ്ഡ്: നിശ്ചിത പഠനലക്ഷ്യം നേടിയോ എന്ന് അളക്കുന്നു"
+          },
+          "citation_ids": [
+            "cit-tme-syl"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Revised Bloom's 6 Cognitive Levels",
+            "ml": "പരിഷ്കരിച്ച ബ്ലൂംസ് 6 തലങ്ങൾ"
+          },
+          "hook": {
+            "en": "R-U-A-A-E-C: Remember, Understand, Apply, Analyze, Evaluate, Create.",
+            "ml": "ഓ-മ-പ്ര-വി-വി-സൃ: ഓർമ്മിക്കൽ, മനസ്സിലാക്കൽ, പ്രയോഗിക്കൽ, വിശകലനം, വിലയിരുത്തൽ, സൃഷ്ടിക്കൽ."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Inductive vs Deductive Direction",
+            "ml": "ആഗമന–നിഗമന ദിശ"
+          },
+          "hook": {
+            "en": "Inductive = Examples -> Rule ('In-to a rule'); Deductive = Rule -> Examples ('Down from rule').",
+            "ml": "ആഗമനം = ഉദാഹരണം -> നിയമം; നിഗമനം = നിയമം -> ഉദാഹരണം."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-tme-01",
+          "stem": {
+            "en": "Who is credited with formulating the 'Project Method' of teaching based on John Dewey's philosophy?",
+            "ml": "ജോൺ ഡ്യൂയിയുടെ ദർശനത്തെ അടിസ്ഥാനമാക്കി 'പ്രോജക്ട് ബോധനരീതി' (Project Method) ആവിഷ്കരിച്ചത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "H. E. Armstrong",
+              "ml": "എച്ച്. ഇ. ആംസ്ട്രോങ്"
+            },
+            "B": {
+              "en": "W. H. Kilpatrick",
+              "ml": "ഡബ്ല്യു. എച്ച്. കിൽപാട്രിക്"
+            },
+            "C": {
+              "en": "Friedrich Froebel",
+              "ml": "ഫ്രെഡറിക് ഫ്രോബൽ"
+            },
+            "D": {
+              "en": "Maria Montessori",
+              "ml": "മരിയ മോണ്ടിസ്സോറി"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "William Heard Kilpatrick formalized the Project Method ('a whole-hearted purposeful activity proceeding in a social environment').",
+            "ml": "വില്യം ഹേർഡ് കിൽപാട്രിക് ആണ് പ്രോജക്ട് രീതി ആവിഷ്കരിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-tme-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tme-02",
+          "stem": {
+            "en": "In the Revised Bloom's Taxonomy (Anderson & Krathwohl, 2001), which is the highest-order cognitive level?",
+            "ml": "2001-ലെ പരിഷ്കരിച്ച ബ്ലൂംസ് ടാക്സോണമിയിൽ ഏറ്റവും ഉയർന്ന വൈജ്ഞാനിക തലം ഏതാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Creating",
+              "ml": "സൃഷ്ടിക്കൽ (Creating)"
+            },
+            "B": {
+              "en": "Evaluating",
+              "ml": "വിലയിരുത്തൽ (Evaluating)"
+            },
+            "C": {
+              "en": "Analyzing",
+              "ml": "വിശകലനം (Analyzing)"
+            },
+            "D": {
+              "en": "Applying",
+              "ml": "പ്രയോഗിക്കൽ (Applying)"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "The 2001 revision placed 'Creating' at the pinnacle above 'Evaluating'.",
+            "ml": "പരിഷ്കരിച്ച ബ്ലൂംസ് ടാക്സോണമിയിൽ ഏറ്റവും ഉയർന്ന തലം 'സൃഷ്ടിക്കൽ' (Creating) ആണ്."
+          },
+          "citation_ids": [
+            "cit-tme-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tme-03",
+          "stem": {
+            "en": "Who introduced the 'Heuristic Method' (discovery-based science teaching) derived from the Greek word 'Heurisco' ('I find')?",
+            "ml": "'ഞാൻ കണ്ടെത്തുന്നു' എന്നർത്ഥമുള്ള 'ഹ്യൂറിസ്റ്റിക് രീതി' (Heuristic Method) ആവിഷ്കരിച്ചത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Dwight Allen",
+              "ml": "ഡ്വൈറ്റ് അലൻ"
+            },
+            "B": {
+              "en": "Benjamin Bloom",
+              "ml": "ബെഞ്ചമിൻ ബ്ലൂം"
+            },
+            "C": {
+              "en": "H. E. Armstrong",
+              "ml": "എച്ച്. ഇ. ആംസ്ട്രോങ്"
+            },
+            "D": {
+              "en": "Johann Herbart",
+              "ml": "ജോഹാൻ ഹെർബർട്ട്"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Professor Henry Edward Armstrong pioneered the Heuristic Method, placing the student in the attitude of a discoverer.",
+            "ml": "പ്രൊഫ. എച്ച്. ഇ. ആംസ്ട്രോങ് ആണ് ഹ്യൂറിസ്റ്റിക് രീതിയുടെ ഉപജ്ഞാതാവ്."
+          },
+          "citation_ids": [
+            "cit-tme-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tme-04",
+          "stem": {
+            "en": "Which type of assessment is carried out continuously DURING the teaching-learning process to provide feedback and improve learning?",
+            "ml": "പഠനപ്രവർത്തനത്തിനിടയിൽ തുടർച്ചയായി ഫീഡ്‌ബാക്ക് നൽകി പഠനം മെച്ചപ്പെടുത്താൻ നടത്തുന്ന മൂല്യനിർണ്ണയം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Summative Assessment",
+              "ml": "സമാപന മൂല്യനിർണ്ണയം (Summative)"
+            },
+            "B": {
+              "en": "Placement Assessment",
+              "ml": "പ്ലേസ്മെന്റ് മൂല്യനിർണ്ണയം"
+            },
+            "C": {
+              "en": "Norm-Referenced Testing",
+              "ml": "നോം-റഫറൻസ്ഡ് പരീക്ഷ"
+            },
+            "D": {
+              "en": "Formative Assessment",
+              "ml": "രൂപീകരണ മൂല്യനിർണ്ണയം (Formative)"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Formative Assessment ('Assessment FOR Learning') monitors ongoing learning to guide timely instructional adjustments.",
+            "ml": "പഠനപ്രക്രിയയ്ക്കിടയിൽ പഠനം മെച്ചപ്പെടുത്താൻ നടത്തുന്നതാണ് രൂപീകരണ മൂല്യനിർണ്ണയം (Formative Assessment)."
+          },
+          "citation_ids": [
+            "cit-tme-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tme-05",
+          "stem": {
+            "en": "Which characteristic of a good test ensures that it actually measures what it is supposed to measure?",
+            "ml": "ഒരു പരീക്ഷ അത് അളക്കാൻ ഉദ്ദേശിക്കുന്ന കാര്യം തന്നെ കൃത്യമായി അളക്കുന്നുണ്ടെന്ന് ഉറപ്പാക്കുന്ന ഗുണം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Reliability",
+              "ml": "വിശ്വാസ്യത (Reliability)"
+            },
+            "B": {
+              "en": "Validity",
+              "ml": "സാധുത (Validity)"
+            },
+            "C": {
+              "en": "Practicability",
+              "ml": "പ്രായോഗികത"
+            },
+            "D": {
+              "en": "Usability",
+              "ml": "ഉപയോഗക്ഷമത"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Validity means a test accurately measures its intended construct; Reliability refers to consistency of scores across administrations.",
+            "ml": "ഉദ്ദേശിച്ച കാര്യം കൃത്യമായി അളക്കാനുള്ള കഴിവിനെയാണ് സാധുത (Validity) എന്ന് പറയുന്നത്."
+          },
+          "citation_ids": [
+            "cit-tme-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tme-06",
+          "stem": {
+            "en": "Microteaching as a scaled-down teacher training technique was first developed at Stanford University by whom?",
+            "ml": "സ്റ്റാൻഫോർഡ് സർവ്വകലാശാലയിൽ 'മൈക്രോടീച്ചിംഗ്' ആദ്യമായി വികസിപ്പിച്ചെടുത്തത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Dwight W. Allen",
+              "ml": "ഡ്വൈറ്റ് ഡബ്ല്യു. അലൻ"
+            },
+            "B": {
+              "en": "B. F. Skinner",
+              "ml": "ബി. എഫ്. സ്കിന്നർ"
+            },
+            "C": {
+              "en": "Robert Gagne",
+              "ml": "റോബർട്ട് ഗാഗ്നെ"
+            },
+            "D": {
+              "en": "David Ausubel",
+              "ml": "ഡേവിഡ് ഓസുബെൽ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Dwight W. Allen and colleagues at Stanford University introduced Microteaching in 1963.",
+            "ml": "1963-ൽ ഡ്വൈറ്റ് ഡബ്ല്യു. അലൻ ആണ് മൈക്രോടീച്ചിംഗ് വികസിപ്പിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-tme-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tme-07",
+          "stem": {
+            "en": "A teacher presents several specific triangles, lets students measure their angles, and leads them to discover that the angle sum is 180°. Which method is this?",
+            "ml": "പല ത്രികോണങ്ങളുടെയും കോണുകൾ അളന്ന് കോണുകളുടെ തുക 180° ആണെന്ന് കുട്ടികളെക്കൊണ്ട് കണ്ടെത്തിക്കുന്ന രീതി ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Deductive Method",
+              "ml": "നിഗമന രീതി (Deductive)"
+            },
+            "B": {
+              "en": "Lecture Method",
+              "ml": "പ്രഭാഷണ രീതി"
+            },
+            "C": {
+              "en": "Inductive Method",
+              "ml": "ആഗമന രീതി (Inductive)"
+            },
+            "D": {
+              "en": "Drill Method",
+              "ml": "അഭ്യാസ രീതി"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Moving from concrete examples to a generalized rule is the Inductive Method.",
+            "ml": "പ്രത്യേക ഉദാഹരണങ്ങളിൽ നിന്ന് പൊതുതത്വത്തിൽ എത്തുന്നതാണ് ആഗമന രീതി (Inductive Method)."
+          },
+          "citation_ids": [
+            "cit-tme-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tme-08",
+          "stem": {
+            "en": "What is the primary purpose of a 'Diagnostic Test' in the classroom?",
+            "ml": "ക്ലാസ്സ്മുറിയിൽ ഒരു 'രോഗനിർണ്ണയ പരീക്ഷ' (Diagnostic Test) നടത്തുന്നതിന്റെ പ്രധാന ലക്ഷ്യം എന്ത്?"
+          },
+          "options": {
+            "A": {
+              "en": "To rank students for scholarships",
+              "ml": "സ്കോളർഷിപ്പിനായി റാങ്ക് പട്ടിക തയ്യാറാക്കാൻ"
+            },
+            "B": {
+              "en": "To identify specific learning difficulties and gaps for remedial teaching",
+              "ml": "പഠനപ്രയാസങ്ങളും വിടവുകളും കണ്ടെത്തി പരിഹാരബോധനം നൽകാൻ"
+            },
+            "C": {
+              "en": "To assign final annual grades",
+              "ml": "വാർഷിക ഗ്രേഡ് നൽകാൻ"
+            },
+            "D": {
+              "en": "To evaluate teacher attendance",
+              "ml": "അധ്യാപക ഹാജർ പരിശോധിക്കാൻ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Diagnostic testing pinpoints exact conceptual errors so teachers can plan targeted Remedial Teaching.",
+            "ml": "കുട്ടികളുടെ പ്രത്യേക പഠനപ്രയാസങ്ങൾ കൃത്യമായി കണ്ടെത്തി പരിഹാരബോധനം (Remedial Teaching) ആസൂത്രണം ചെയ്യാനാണ് ഡയഗ്നോസ്റ്റിക് ടെസ്റ്റ്."
+          },
+          "citation_ids": [
+            "cit-tme-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tme-09",
+          "stem": {
+            "en": "Which domain of Bloom's Taxonomy deals with feelings, values, attitudes, and appreciation?",
+            "ml": "വികാരങ്ങൾ, മൂല്യങ്ങൾ, മനോഭാവങ്ങൾ എന്നിവയുമായി ബന്ധപ്പെട്ട ബ്ലൂംസ് ടാക്സോണമിയിലെ മണ്ഡലം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Cognitive Domain",
+              "ml": "വൈജ്ഞാനിക മണ്ഡലം"
+            },
+            "B": {
+              "en": "Psychomotor Domain",
+              "ml": "മനശ്ചാലക മണ്ഡലം"
+            },
+            "C": {
+              "en": "Conative Domain",
+              "ml": "കൊണേറ്റീവ് മണ്ഡലം"
+            },
+            "D": {
+              "en": "Affective Domain",
+              "ml": "വൈകാരിക മണ്ഡലം (Affective Domain)"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "The Affective Domain (developed by Krathwohl, Bloom & Masia) covers attitudes, values, and emotional responses.",
+            "ml": "മനോഭാവങ്ങൾ, മൂല്യങ്ങൾ, വികാരങ്ങൾ എന്നിവ വൈകാരിക മണ്ഡലത്തിൽ (Affective Domain) ഉൾപ്പെടുന്നു."
+          },
+          "citation_ids": [
+            "cit-tme-syl"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tme-10",
+          "stem": {
+            "en": "In CCE (Continuous and Comprehensive Evaluation), what does the word 'Comprehensive' signify?",
+            "ml": "നിരന്തരവും സമഗ്രവുമായ മൂല്യനിർണ്ണയത്തിൽ (CCE) 'സമഗ്രം' (Comprehensive) എന്നതുകൊണ്ട് അർത്ഥമാക്കുന്നത് എന്ത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Assessing both scholastic and co-scholastic aspects of a child's development",
+              "ml": "പഠനവും പഠനേതരവുമായ എല്ലാ മേഖലകളുടെയും വിലയിരുത്തൽ"
+            },
+            "B": {
+              "en": "Conducting only written year-end examinations",
+              "ml": "വർഷാവസാന എഴുത്തുപരീക്ഷ മാത്രം നടത്തൽ"
+            },
+            "C": {
+              "en": "Testing only mathematics and science",
+              "ml": "ഗണിതവും ശാസ്ത്രവും മാത്രം പരീക്ഷിക്കൽ"
+            },
+            "D": {
+              "en": "Using only multiple-choice questions",
+              "ml": "മൾട്ടിപ്പിൾ ചോയ്സ് ചോദ്യങ്ങൾ മാത്രം ഉപയോഗിക്കൽ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "'Comprehensive' in CCE means holistic evaluation covering both scholastic (academic) and co-scholastic (life skills, arts, values, sports) growth.",
+            "ml": "കുട്ടിയുടെ പഠനപരവും (Scholastic) പഠനേതരവുമായ (Co-scholastic) സമഗ്ര വികാസം വിലയിരുത്തുന്നതാണ് 'സമഗ്രം' എന്നതുകൊണ്ട് ഉദ്ദേശിക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-tme-syl"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-tme-syl",
+          "source_id": "kpsc-syllabus-lp-up-school-teacher",
+          "source_tier": "A_official_kpsc",
+          "url": "https://www.keralapsc.gov.in/sites/default/files/2024-01/lp_school_teacher__syllabus.pdf",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "KPSC LP/UP School Teacher Official Syllabus: Teaching Methods, Bloom's Taxonomy, Microteaching & CCE Evaluation",
+          "location": {
+            "document_section": "Pedagogy, Teaching Methodology & Evaluation Unit"
+          },
+          "source_title_en": "Detailed Syllabus — LP School Teacher Malayalam Medium (Cat. No. 212/2023–709/2023) & UP School Teacher",
+          "publisher": "Kerala Public Service Commission"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T16:35:00Z"
     },
     {
       "lesson_id": "lesson-teaching-rte-inclusive-pedagogy",

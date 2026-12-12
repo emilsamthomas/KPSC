@@ -1,0 +1,342 @@
+{
+  "lesson_id": "lesson-science-tech-ict-biotech",
+  "module_id": "science-and-tech",
+  "topic_id": "science-tech-ict-biotech",
+  "title": {
+    "en": "ICT, Computer Basics, Cyber Law & Biotechnology",
+    "ml": "വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-12",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-12T16:35:00Z",
+    "notes": "Source-verified SCERT Biology, PIB & Kerala PRD ICT/Biotech lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+      "Networking & Internet: HTTP/HTTPS (web), SMTP (sending email), DNS (domain name to IP), IPv4 (32-bit) vs IPv6 (128-bit); Tim Berners-Lee invented the World Wide Web.",
+      "Cyber Law: The Information Technology Act, 2000 (amended 2008) is India's primary cyber law; CERT-In is the national cybersecurity nodal agency; Section 66A was struck down by the Supreme Court in Shreya Singhal v. Union of India (2015).",
+      "Biotechnology essentials: Restriction endonucleases act as 'molecular scissors' and DNA ligase as 'molecular glue'; PCR (Kary Mullis) amplifies DNA; CRISPR-Cas9 enables precise gene editing.",
+      "Kerala ICT milestones: Technopark (Thiruvananthapuram, 1990) was India's first IT park, and Akshaya (launched in Malappuram in 2002) made Malappuram India's first e-literate district."
+    ],
+    "ml": [
+      "കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്.",
+      "നെറ്റ്‌വർക്കിംഗ്: HTTP/HTTPS (വെബ്), SMTP (ഇമെയിൽ അയക്കൽ), DNS (ഡൊമെയ്ൻ പേര് IP ആക്കൽ); ടിം ബെർണേഴ്സ് ലീ ആണ് വേൾഡ് വൈഡ് വെബ് (WWW) കണ്ടുപിടിച്ചത്.",
+      "സൈബർ നിയമം: 2000-ലെ ഐ.ടി. ആക്ട് ആണ് ഇന്ത്യയിലെ പ്രധാന സൈബർ നിയമം; CERT-In ദേശീയ സൈബർ സുരക്ഷാ ഏജൻസിയാണ്; ശ്രേയ സിംഗാൾ കേസിൽ (2015) സുപ്രീം കോടതി സെക്ഷൻ 66A റദ്ദാക്കി.",
+      "ബയോടെക്നോളജി: റെസ്ട്രിക്ഷൻ എൻഡോന്യൂക്ലിയസ് 'തന്മാത്രാ കത്രിക'യായും DNA ലിഗേസ് 'തന്മാത്രാ പശ'യായും പ്രവർത്തിക്കുന്നു; PCR DNA പകർപ്പെടുക്കാനും CRISPR-Cas9 ജീൻ എഡിറ്റിംഗിനും ഉപയോഗിക്കുന്നു.",
+      "കേരള ഐ.ടി നാഴികക്കല്ലുകൾ: ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്കായ ടെക്നോപാർക്ക് (1990, തിരുവനന്തപുരം), 2002-ൽ മലപ്പുറത്ത് ആരംഭിച്ച അക്ഷയ പദ്ധതി."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-stb-1",
+      "label": { "en": "Computer Generations & Memory", "ml": "കമ്പ്യൂട്ടർ തലമുറകളും മെമ്മറിയും" },
+      "detail": {
+        "en": "1st: Vacuum Tubes | 2nd: Transistors | 3rd: ICs | 4th: Microprocessors (VLSI) | 5th: AI/ULSI | RAM = Volatile, ROM = Non-volatile",
+        "ml": "1: വാക്വം ട്യൂബ് | 2: ട്രാൻസിസ്റ്റർ | 3: IC | 4: മൈക്രോപ്രോസസ്സർ | 5: AI | RAM = അസ്ഥിരം, ROM = സ്ഥിരം"
+      },
+      "citation_ids": ["cit-stb-pib"]
+    },
+    {
+      "fact_id": "fact-stb-2",
+      "label": { "en": "Key Internet Protocols & Cyber Law", "ml": "ഇന്റർനെറ്റ് പ്രോട്ടോക്കോളുകളും സൈബർ നിയമവും" },
+      "detail": {
+        "en": "SMTP (Send Mail) | POP3/IMAP (Receive Mail) | FTP (File Transfer) | IT Act 2000 (effective 17 Oct 2000) | Sec 66A struck down in Shreya Singhal (2015)",
+        "ml": "SMTP (മെയിൽ അയക്കൽ) | FTP (ഫയൽ കൈമാറ്റം) | ഐ.ടി ആക്ട് 2000 (2000 ഒക്ടോബർ 17) | സെക്ഷൻ 66A റദ്ദാക്കിയ കേസ്: ശ്രേയ സിംഗാൾ (2015)"
+      },
+      "citation_ids": ["cit-stb-pib"]
+    },
+    {
+      "fact_id": "fact-stb-3",
+      "label": { "en": "Recombinant DNA & Gene Editing", "ml": "റീകോമ്പിനന്റ് DNA & ജീൻ എഡിറ്റിംഗ്" },
+      "detail": {
+        "en": "Molecular Scissors: Restriction Endonuclease | Molecular Glue: DNA Ligase | Gene Editing: CRISPR-Cas9 (Charpentier & Doudna, 2020 Nobel) | PCR: Kary Mullis",
+        "ml": "തന്മാത്രാ കത്രിക: റെസ്ട്രിക്ഷൻ എൻഡോന്യൂക്ലിയസ് | തന്മാത്രാ പശ: DNA ലിഗേസ് | CRISPR-Cas9 (ജീൻ എഡിറ്റിംഗ്) | PCR: കാരി മുള്ളിസ്"
+      },
+      "citation_ids": ["cit-stb-bio"]
+    },
+    {
+      "fact_id": "fact-stb-4",
+      "label": { "en": "DNA Fingerprinting & GM Crops", "ml": "DNA ഫിംഗർപ്രിന്റിംഗും GM വിളകളും" },
+      "detail": {
+        "en": "DNA Fingerprinting: Alec Jeffreys (global), Lalji Singh (Father in India, CCMB Hyderabad) | Bt Cotton: Bacillus thuringiensis gene (only commercially approved GM crop in India)",
+        "ml": "DNA ഫിംഗർപ്രിന്റിംഗ്: അലക് ജെഫ്രീസ് (ലോകം), ലാൽജി സിംഗ് (ഇന്ത്യ) | Bt പരുത്തി: ബാസില്ലസ് തുറിൻജിയെൻസിസ്"
+      },
+      "citation_ids": ["cit-stb-bio"]
+    },
+    {
+      "fact_id": "fact-stb-5",
+      "label": { "en": "Kerala Digital & IT Milestones", "ml": "കേരളത്തിന്റെ ഐ.ടി നാഴികക്കല്ലുകൾ" },
+      "detail": {
+        "en": "Technopark Thiruvananthapuram (1990 — India's first IT Park) | Akshaya Project (Nov 2002, Malappuram) | K-FON (Kerala Fibre Optic Network)",
+        "ml": "ടെക്നോപാർക്ക് (1990 — ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്ക്) | അക്ഷയ പദ്ധതി (2002, മലപ്പുറം) | കെ-ഫോൺ (K-FON)"
+      },
+      "citation_ids": ["cit-stb-prd"]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": { "en": "Five Computer Generations", "ml": "അഞ്ച് കമ്പ്യൂട്ടർ തലമുറകൾ" },
+      "hook": {
+        "en": "V-T-I-M-A: Vacuum tubes -> Transistors -> Integrated Circuits -> Microprocessors -> AI.",
+        "ml": "വാക്വം ട്യൂബ് -> ട്രാൻസിസ്റ്റർ -> IC -> മൈക്രോപ്രോസസ്സർ -> AI."
+      }
+    },
+    {
+      "target_concept": { "en": "DNA Scissors vs Glue", "ml": "DNA കത്രികയും പശയും" },
+      "hook": {
+        "en": "Restriction cuts (Scissors); Ligase links/joins (Glue).",
+        "ml": "റെസ്ട്രിക്ഷൻ = മുറിക്കുന്നു (കത്രിക); ലിഗേസ് = ഒട്ടിക്കുന്നു (പശ)."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-stb-01",
+      "stem": {
+        "en": "Which enzyme is known as 'molecular scissors' in genetic engineering because it cuts DNA at specific recognition sites?",
+        "ml": "ജനിതക എൻജിനീയറിംഗിൽ DNA-യെ കൃത്യമായ സ്ഥാനങ്ങളിൽ വെച്ച് മുറിക്കുന്ന 'തന്മാത്രാ കത്രിക' ഏത് എൻസൈമാണ്?"
+      },
+      "options": {
+        "A": { "en": "DNA Ligase", "ml": "DNA ലിഗേസ്" },
+        "B": { "en": "Restriction Endonuclease", "ml": "റെസ്ട്രിക്ഷൻ എൻഡോന്യൂക്ലിയസ്" },
+        "C": { "en": "DNA Polymerase", "ml": "DNA പോളിമറേസ്" },
+        "D": { "en": "Amylase", "ml": "അമിലേസ്" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Restriction endonucleases cleave DNA at specific palindromic sequences ('molecular scissors'), while DNA ligase joins DNA fragments ('molecular glue').",
+        "ml": "റെസ്ട്രിക്ഷൻ എൻഡോന്യൂക്ലിയസ് DNA-യെ മുറിക്കുന്ന തന്മാത്രാ കത്രികയും DNA ലിഗേസ് കൂട്ടിച്ചേർക്കുന്ന തന്മാത്രാ പശയുമാണ്."
+      },
+      "citation_ids": ["cit-stb-bio"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-stb-02",
+      "stem": {
+        "en": "Who is known as the 'Father of DNA Fingerprinting in India'?",
+        "ml": "'ഇന്ത്യയിലെ DNA ഫിംഗർപ്രിന്റിംഗിന്റെ പിതാവ്' എന്നറിയപ്പെടുന്നത് ആര്?"
+      },
+      "options": {
+        "A": { "en": "Lalji Singh", "ml": "ലാൽജി സിംഗ്" },
+        "B": { "en": "Hargobind Khorana", "ml": "ഹർഗോവിന്ദ് ഖൊരാന" },
+        "C": { "en": "Alec Jeffreys", "ml": "അലക് ജെഫ്രീസ്" },
+        "D": { "en": "M. S. Swaminathan", "ml": "എം. എസ്. സ്വാമിനാഥൻ" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Dr. Lalji Singh pioneered DNA fingerprinting in India at CCMB Hyderabad (Sir Alec Jeffreys is the global pioneer).",
+        "ml": "ഡോ. ലാൽജി സിംഗ് ആണ് ഇന്ത്യയിലെ DNA ഫിംഗർപ്രിന്റിംഗിന്റെ പിതാവ് (ആഗോളതലത്തിൽ അലക് ജെഫ്രീസ്)."
+      },
+      "citation_ids": ["cit-stb-bio"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-stb-03",
+      "stem": {
+        "en": "In which landmark 2015 judgment did the Supreme Court strike down Section 66A of the Information Technology Act, 2000?",
+        "ml": "2000-ലെ ഐ.ടി. ആക്ടിലെ സെക്ഷൻ 66A സുപ്രീം കോടതി റദ്ദാക്കിയ 2015-ലെ പ്രശസ്ത കേസ് ഏത്?"
+      },
+      "options": {
+        "A": { "en": "K. S. Puttaswamy v. Union of India", "ml": "കെ. എസ്. പുട്ടസ്വാമി കേസ്" },
+        "B": { "en": "Kesavananda Bharati v. State of Kerala", "ml": "കേശവാനന്ദ ഭാരതി കേസ്" },
+        "C": { "en": "Shreya Singhal v. Union of India", "ml": "ശ്രേയ സിംഗാൾ കേസ്" },
+        "D": { "en": "Maneka Gandhi v. Union of India", "ml": "മനേക ഗാന്ധി കേസ്" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "In Shreya Singhal v. Union of India (2015), the Supreme Court held Section 66A unconstitutional for violating Article 19(1)(a) free speech.",
+        "ml": "ശ്രേയ സിംഗാൾ കേസിലാണ് (2015) അഭിപ്രായസ്വാതന്ത്ര്യത്തിന് വിരുദ്ധമാണെന്ന് കണ്ട് സുപ്രീം കോടതി സെക്ഷൻ 66A റദ്ദാക്കിയത്."
+      },
+      "citation_ids": ["cit-stb-pib"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-stb-04",
+      "stem": {
+        "en": "Which protocol is primarily used to send outgoing emails across the Internet?",
+        "ml": "ഇന്റർനെറ്റിലൂടെ ഇമെയിലുകൾ അയക്കാൻ (Send) പ്രധാനമായും ഉപയോഗിക്കുന്ന പ്രോട്ടോക്കോൾ ഏത്?"
+      },
+      "options": {
+        "A": { "en": "FTP", "ml": "FTP" },
+        "B": { "en": "HTTP", "ml": "HTTP" },
+        "C": { "en": "DNS", "ml": "DNS" },
+        "D": { "en": "SMTP", "ml": "SMTP" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "SMTP (Simple Mail Transfer Protocol) handles sending emails, while POP3/IMAP retrieve incoming mail.",
+        "ml": "SMTP (Simple Mail Transfer Protocol) ആണ് ഇമെയിലുകൾ അയക്കാൻ ഉപയോഗിക്കുന്നത്."
+      },
+      "citation_ids": ["cit-stb-pib"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-stb-05",
+      "stem": {
+        "en": "Which type of computer memory is volatile—losing its stored contents as soon as power is switched off?",
+        "ml": "വൈദ്യുതി ബന്ധം വിച്ഛേദിക്കപ്പെട്ടാൽ വിവരങ്ങൾ നഷ്ടപ്പെടുന്ന അസ്ഥിര (Volatile) മെമ്മറി ഏത്?"
+      },
+      "options": {
+        "A": { "en": "ROM", "ml": "ROM" },
+        "B": { "en": "RAM", "ml": "RAM" },
+        "C": { "en": "SSD", "ml": "SSD" },
+        "D": { "en": "Hard Disk", "ml": "ഹാർഡ് ഡിസ്ക്" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "RAM (Random Access Memory) is volatile primary memory; ROM, SSD, and Hard Disk are non-volatile.",
+        "ml": "RAM അസ്ഥിര (Volatile) മെമ്മറിയാണ്; ROM, SSD, ഹാർഡ് ഡിസ്ക് എന്നിവ സ്ഥിര മെമ്മറികളാണ്."
+      },
+      "citation_ids": ["cit-stb-pib"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-stb-06",
+      "stem": {
+        "en": "What does 'CRISPR-Cas9' primarily refer to in modern biotechnology?",
+        "ml": "ആധുനിക ബയോടെക്നോളജിയിൽ 'CRISPR-Cas9' എന്നത് എന്തിനെയാണ് സൂചിപ്പിക്കുന്നത്?"
+      },
+      "options": {
+        "A": { "en": "A precise genome-editing technology", "ml": "കൃത്യമായ ജീൻ എഡിറ്റിംഗ് സാങ്കേതികവിദ്യ" },
+        "B": { "en": "A soil-testing satellite", "ml": "മണ്ണ് പരിശോധനാ ഉപഗ്രഹം" },
+        "C": { "en": "A computer encryption standard", "ml": "കമ്പ്യൂട്ടർ എൻക്രിപ്ഷൻ രീതി" },
+        "D": { "en": "A bio-fertilizer bacterium", "ml": "ജൈവവള ബാക്ടീരിയ" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "CRISPR-Cas9 is a revolutionary gene-editing tool developed by Emmanuelle Charpentier and Jennifer Doudna (2020 Chemistry Nobel).",
+        "ml": "ജീനുകളിൽ കൃത്യമായ മാറ്റങ്ങൾ വരുത്താൻ ഉപയോഗിക്കുന്ന ജീൻ എഡിറ്റിംഗ് സാങ്കേതികവിദ്യയാണ് CRISPR-Cas9."
+      },
+      "citation_ids": ["cit-stb-bio"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-stb-07",
+      "stem": {
+        "en": "Which district in Kerala launched the 'Akshaya' e-literacy project in 2002 to become India's first e-literate district?",
+        "ml": "2002-ൽ 'അക്ഷയ' പദ്ധതി ആരംഭിച്ച ഇന്ത്യയിലെ ആദ്യ സമ്പൂർണ്ണ ഇ-സാക്ഷരതാ ജില്ല ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Ernakulam", "ml": "എറണാകുളം" },
+        "B": { "en": "Kannur", "ml": "കണ്ണൂർ" },
+        "C": { "en": "Malappuram", "ml": "മലപ്പുറം" },
+        "D": { "en": "Kottayam", "ml": "കോട്ടയം" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Akshaya was launched in Malappuram in November 2002, making it India's first e-literate district.",
+        "ml": "2002-ൽ അക്ഷയ പദ്ധതിയിലൂടെ മലപ്പുറമാണ് ഇന്ത്യയിലെ ആദ്യ ഇ-സാക്ഷരതാ ജില്ലയായത്."
+      },
+      "citation_ids": ["cit-stb-prd"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-stb-08",
+      "stem": {
+        "en": "Which electronic component defined the third generation of computers?",
+        "ml": "മൂന്നാം തലമുറ കമ്പ്യൂട്ടറുകളിൽ ഉപയോഗിച്ച പ്രധാന ഇലക്ട്രോണിക് ഘടകം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Vacuum Tubes", "ml": "വാക്വം ട്യൂബുകൾ" },
+        "B": { "en": "Transistors", "ml": "ട്രാൻസിസ്റ്ററുകൾ" },
+        "C": { "en": "Integrated Circuits (ICs)", "ml": "ഇന്റഗ്രേറ്റഡ് സർക്യൂട്ടുകൾ (IC)" },
+        "D": { "en": "Quantum Qubits", "ml": "ക്വാണ്ടം ക്യുബിറ്റുകൾ" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "1st gen: Vacuum tubes; 2nd gen: Transistors; 3rd gen: Integrated Circuits (ICs); 4th gen: Microprocessors.",
+        "ml": "മൂന്നാം തലമുറ കമ്പ്യൂട്ടറുകളിൽ ഇന്റഗ്രേറ്റഡ് സർക്യൂട്ടുകളാണ് (IC) ഉപയോഗിച്ചത്."
+      },
+      "citation_ids": ["cit-stb-pib"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-stb-09",
+      "stem": {
+        "en": "What is the purpose of Polymerase Chain Reaction (PCR) invented by Kary Mullis?",
+        "ml": "കാരി മുള്ളിസ് കണ്ടുപിടിച്ച പോളിമറേസ് ചെയിൻ റിയാക്ഷൻ (PCR) എന്തിനുവേണ്ടിയാണ് ഉപയോഗിക്കുന്നത്?"
+      },
+      "options": {
+        "A": { "en": "Rapidly amplifying (making millions of copies of) a specific DNA segment", "ml": "DNA-യുടെ പ്രത്യേക ഭാഗത്തിന്റെ ദശലക്ഷക്കണക്കിന് പകർപ്പുകൾ നിർമ്മിക്കാൻ" },
+        "B": { "en": "Converting RNA into proteins", "ml": "RNA-യെ പ്രോട്ടീനാക്കി മാറ്റാൻ" },
+        "C": { "en": "Measuring blood glucose levels", "ml": "രക്തത്തിലെ പഞ്ചസാര അളക്കാൻ" },
+        "D": { "en": "Sterilizing surgical instruments", "ml": "ശസ്ത്രക്രിയാ ഉപകരണങ്ങൾ അണുവിമുക്തമാക്കാൻ" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "PCR rapidly amplifies tiny samples of DNA into millions of copies for diagnostics (such as RT-PCR), forensics, and research.",
+        "ml": "ചെറിയ അളവിലുള്ള DNA സാമ്പിളിൽ നിന്ന് ദശലക്ഷക്കണക്കിന് പകർപ്പുകൾ വേഗത്തിൽ നിർമ്മിക്കാനാണ് PCR ഉപയോഗിക്കുന്നത്."
+      },
+      "citation_ids": ["cit-stb-bio"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-stb-10",
+      "stem": {
+        "en": "How many bits make up one IPv4 address?",
+        "ml": "ഒരു IPv4 വിലാസത്തിൽ എത്ര ബിറ്റുകൾ (bits) അടങ്ങിയിരിക്കുന്നു?"
+      },
+      "options": {
+        "A": { "en": "16 bits", "ml": "16 ബിറ്റ്" },
+        "B": { "en": "64 bits", "ml": "64 ബിറ്റ്" },
+        "C": { "en": "128 bits", "ml": "128 ബിറ്റ്" },
+        "D": { "en": "32 bits", "ml": "32 ബിറ്റ്" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "IPv4 uses 32-bit addresses (four octets like 192.168.1.1), whereas IPv6 uses 128-bit addresses.",
+        "ml": "IPv4 വിലാസങ്ങൾക്ക് 32 ബിറ്റും IPv6 വിലാസങ്ങൾക്ക് 128 ബിറ്റുമാണ് ഉള്ളത്."
+      },
+      "citation_ids": ["cit-stb-pib"],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-stb-bio",
+      "source_id": "scert-kl-std10-biology-part2-ml",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/mal/10/4/Biology_1760766466417_688215459.pdf",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "SCERT Kerala Std 10 Biology Part 2 (Genetic Engineering, Restriction Enzymes, DNA Fingerprinting & Biotechnology)",
+      "location": {
+        "textbook_id": "scert-kl-std10-biology-part2-ml",
+        "chapter_no": 1,
+        "page_from": 50,
+        "page_to": 80
+      }
+    },
+    {
+      "citation_id": "cit-stb-pib",
+      "source_id": "pib-official-releases",
+      "source_tier": "E_central_govt",
+      "url": "https://pib.gov.in/",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "MeitY & CERT-In ICT, Networking, and Information Technology Act 2000 reference",
+      "location": {
+        "document_section": "Digital India, CERT-In & Information Technology Act"
+      }
+    },
+    {
+      "citation_id": "cit-stb-prd",
+      "source_id": "kerala-prd-handbook",
+      "source_tier": "C_kerala_govt",
+      "url": "https://prd.kerala.gov.in/",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "I&PRD Kerala IT Handbook: Technopark (1990), Akshaya (2002) & K-FON",
+      "location": {
+        "document_section": "Information Technology & E-Governance in Kerala"
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T16:35:00Z"
+}
