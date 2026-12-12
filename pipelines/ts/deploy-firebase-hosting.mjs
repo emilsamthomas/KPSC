@@ -7,11 +7,24 @@ import { gzipSync } from "node:zlib";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "../..");
-const distDir = path.join(repoRoot, "apps", "web", "dist");
+const firebaseJson = JSON.parse(await readFile(path.join(repoRoot, "firebase.json"), "utf8"));
+const hosting = firebaseJson.hosting;
+const distDir = path.resolve(repoRoot, hosting.public ?? "apps/web/dist");
 const projectId = process.env.GCP_PROJECT ?? "gen-lang-client-0077863966";
-const siteId = process.env.FIREBASE_SITE ?? "kpsc-self-study";
-const runServiceId = process.env.CLOUD_RUN_SERVICE ?? "kpsc";
-const runRegion = process.env.CLOUD_RUN_REGION ?? "asia-south1";
+const siteId = process.env.FIREBASE_SITE ?? hosting.site ?? "kpsc-self-study";
+
+const hostingConfig = {
+  cleanUrls: Boolean(hosting.cleanUrls),
+  rewrites: (hosting.rewrites ?? []).map((r) => ({
+    glob: r.source,
+    ...(r.run ? { run: r.run } : {}),
+    ...(r.destination ? { path: r.destination } : {}),
+  })),
+  headers: (hosting.headers ?? []).map((h) => ({
+    glob: h.source,
+    headers: Object.fromEntries((h.headers ?? []).map((pair) => [pair.key, pair.value])),
+  })),
+};
 
 const token = execSync("gcloud auth print-access-token", { encoding: "utf8" }).trim();
 const baseHeaders = {
@@ -56,23 +69,7 @@ const version = await api(
   {
     method: "POST",
     headers: baseHeaders,
-    body: JSON.stringify({
-      config: {
-        cleanUrls: true,
-        rewrites: [
-          {
-            glob: "/api/**",
-            run: { serviceId: runServiceId, region: runRegion },
-          },
-        ],
-        headers: [
-          {
-            glob: "/_astro/**",
-            headers: { "Cache-Control": "public, max-age=31536000, immutable" },
-          },
-        ],
-      },
-    }),
+    body: JSON.stringify({ config: hostingConfig }),
   },
 );
 console.log(`Created version: ${version.name}`);

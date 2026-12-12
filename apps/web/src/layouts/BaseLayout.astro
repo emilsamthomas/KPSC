@@ -1,5 +1,5 @@
 ---
-import "../styles/global.css";
+import globalCss from "../styles/global.css?raw";
 import catalog from "../generated/catalog.json";
 
 interface Props {
@@ -21,6 +21,7 @@ const { title } = Astro.props;
       crossorigin
     />
     <title>{title} — {catalog.i18n.en.app_name}</title>
+    <style is:inline set:html={globalCss} />
   </head>
   <body>
     <div class="disclaimer-bar" role="note">

@@ -2,6 +2,7 @@
   "hosting": {
     "site": "kpsc-self-study",
     "public": "apps/web/dist",
+    "cleanUrls": true,
     "ignore": [
       "firebase.json",
       "**/.*",
