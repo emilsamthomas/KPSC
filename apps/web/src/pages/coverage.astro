@@ -52,9 +52,13 @@ const libSummary = catalog.library_summary;
               </span>
             </td>
             <td>
-              <span class={`badge ${exam.scoring_status === "confirmed" ? "badge-ok" : "badge-pending"}`}>
-                {exam.scoring_status}
-              </span>
+              {exam.scoring_rule ? (
+                <span class="badge badge-ok">
+                  +{exam.scoring_rule.marks_per_question} / −{exam.scoring_rule.penalty_label} · {exam.scoring_rule.duration_minutes}m
+                </span>
+              ) : (
+                <span class="badge badge-pending">unconfirmed</span>
+              )}
             </td>
             <td>{exam.summary.syllabus_mapped_pct}% ({exam.summary.lines_with_topics}/{exam.summary.total_lines})</td>
             <td>{exam.summary.content_ready_pct}% ({exam.summary.topics_with_verified_lessons}/{exam.summary.exam_topics_total} topics)</td>

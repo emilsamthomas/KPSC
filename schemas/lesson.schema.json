@@ -27,6 +27,8 @@
     "estimated_read_minutes": { "type": "integer", "minimum": 3, "maximum": 12 },
     "workflow_state": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/WorkflowState" },
     "last_verified": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/IsoDate" },
+    "verified_by": { "type": "string", "minLength": 2 },
+    "verified_at": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/IsoDateTime" },
     "expiry": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/ExpiryInfo" },
     "reviewer_signoff": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/ReviewerSignoff" },
     "must_know_summary": {

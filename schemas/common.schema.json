@@ -191,6 +191,7 @@
           "properties": {
             "status": { "type": "string", "const": "confirmed" },
             "marks_per_question": { "type": "number", "exclusiveMinimum": 0 },
+            "duration_minutes": { "type": "integer", "minimum": 10 },
             "negative_marking": {
               "type": "object",
               "additionalProperties": false,

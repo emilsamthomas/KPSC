@@ -131,6 +131,8 @@ export interface LessonDocument {
   estimated_read_minutes: number;
   workflow_state: WorkflowState;
   last_verified: string;
+  verified_by?: string;
+  verified_at?: string;
   expiry?: ExpiryInfo;
   reviewer_signoff?: {
     reviewer_id: string;
@@ -181,6 +183,7 @@ export type ScoringConfig =
   | {
       status: "confirmed";
       marks_per_question: number;
+      duration_minutes?: number;
       negative_marking: {
         enabled: boolean;
         penalty_per_wrong: number;

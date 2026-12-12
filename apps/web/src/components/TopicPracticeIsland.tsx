@@ -25,11 +25,15 @@ interface PracticeQuestion {
   citation_ids: string[];
 }
 
+const MARKS_PER_QUESTION = 1;
+const NEGATIVE_FRACTION = 0.3333;
+
 export default function TopicPracticeIsland() {
   const [questions, setQuestions] = useState<PracticeQuestion[]>([]);
   const [loading, setLoading] = useState(true);
   const [moduleFilter, setModuleFilter] = useState("all");
   const [topicFilter, setTopicFilter] = useState("all");
+  const [draftPicks, setDraftPicks] = useState<Record<string, "A" | "B" | "C" | "D">>({});
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
   const [snapshot, setSnapshot] = useState<UserProgressSnapshot>(() => createEmptyProgressSnapshot());
   const [visibleCap, setVisibleCap] = useState(20);
@@ -74,7 +78,21 @@ export default function TopicPracticeIsland() {
     [snapshot.topic_stats],
   );
 
-  function recordPick(q: PracticeQuestion, opt: "A" | "B" | "C" | "D") {
+  const sessionScore = useMemo(() => {
+    let correct = 0;
+    let wrong = 0;
+    for (const q of questions) {
+      const picked = answers[q.question_id];
+      if (!picked) continue;
+      if (picked === q.correct_option) correct += 1;
+      else wrong += 1;
+    }
+    const penalty = Number((wrong * NEGATIVE_FRACTION).toFixed(2));
+    const netScore = Number((correct * MARKS_PER_QUESTION - wrong * NEGATIVE_FRACTION).toFixed(2));
+    return { attempted: correct + wrong, correct, wrong, penalty, netScore };
+  }, [questions, answers]);
+
+  function submitAnswer(q: PracticeQuestion, opt: "A" | "B" | "C" | "D") {
     const alreadyAnswered = Boolean(answers[q.question_id]);
     setAnswers((prev) => ({ ...prev, [q.question_id]: opt }));
     if (alreadyAnswered) return;
@@ -107,6 +125,21 @@ export default function TopicPracticeIsland() {
 
   return (
     <section>
+      <div class="card" style="border-left: 4px solid var(--accent);">
+        <div style="display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; margin-bottom: 0.45rem;">
+          <span class="badge badge-accent">KPSC Scoring Active: +{MARKS_PER_QUESTION} / −1/3 (−{NEGATIVE_FRACTION})</span>
+          <span class="badge badge-ok">Net Score: {sessionScore.netScore}</span>
+          <span class="badge">Correct: {sessionScore.correct}</span>
+          <span class="badge badge-pending">Wrong: {sessionScore.wrong} (−{sessionScore.penalty})</span>
+        </div>
+        <p style="margin: 0; font-size: 0.88rem; color: var(--muted);">
+          Select an option and confirm before submitting: every wrong answer deducts <strong>−0.3333 (1/3) mark</strong>; unanswered questions carry 0 penalty.
+        </p>
+        <p lang="ml" style="margin: 0.2rem 0 0; font-size: 0.86rem; color: var(--muted);">
+          ഓരോ തെറ്റായ ഉത്തരത്തിനും −1/3 (−0.3333) മാർക്ക് കുറയ്ക്കും. സമർപ്പിക്കുന്നതിന് മുൻപ് ഉത്തരം ഉറപ്പാക്കുക.
+        </p>
+      </div>
+
       <div class="card">
         <div class="controls">
           <select
@@ -167,7 +200,8 @@ export default function TopicPracticeIsland() {
       )}
 
       {visible.map((q, idx) => {
-        const picked = answers[q.question_id];
+        const submitted = answers[q.question_id];
+        const draft = draftPicks[q.question_id];
         return (
           <article class="card" key={q.question_id}>
             <div style="display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.45rem;">
@@ -185,18 +219,22 @@ export default function TopicPracticeIsland() {
             </p>
             <div class="controls" style="flex-direction: column; align-items: stretch;">
               {(["A", "B", "C", "D"] as const).map((opt) => {
-                const isSelected = picked === opt;
+                const isSubmittedPick = submitted === opt;
+                const isDraftPick = !submitted && draft === opt;
                 const isRight = q.correct_option === opt;
                 let border = "1px solid #d6d3d1";
                 let bg = "var(--surface)";
-                if (picked) {
+                if (submitted) {
                   if (isRight) {
                     bg = "#dcfce7";
                     border = "1px solid #16a34a";
-                  } else if (isSelected) {
+                  } else if (isSubmittedPick) {
                     bg = "#fee2e2";
                     border = "1px solid #dc2626";
                   }
+                } else if (isDraftPick) {
+                  bg = "#eff6ff";
+                  border = "2px solid var(--accent)";
                 }
                 const val = q.options[opt];
                 return (
@@ -204,8 +242,9 @@ export default function TopicPracticeIsland() {
                     type="button"
                     class="btn"
                     key={opt}
+                    disabled={Boolean(submitted)}
                     style={`text-align: left; border: ${border}; background: ${bg};`}
-                    onClick={() => recordPick(q, opt)}
+                    onClick={() => setDraftPicks((prev) => ({ ...prev, [q.question_id]: opt }))}
                   >
                     <strong style="margin-right: 0.4rem;">({opt})</strong>
                     <span>{val.en}</span>
@@ -218,10 +257,30 @@ export default function TopicPracticeIsland() {
                 );
               })}
             </div>
-            {picked && (
-              <div style="font-size: 0.9rem; background: #f5f5f4; padding: 0.5rem 0.7rem; border-radius: 6px;">
+            {!submitted && draft && (
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.55rem; padding: 0.45rem 0.65rem; background: #fffbeb; border-radius: 6px; font-size: 0.88rem;">
+                <span>
+                  Selected <strong>({draft})</strong> — Wrong answer deducts <strong>−{NEGATIVE_FRACTION}</strong> mark.
+                </span>
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  onClick={() => submitAnswer(q, draft)}
+                >
+                  Submit Answer
+                </button>
+              </div>
+            )}
+            {submitted && (
+              <div style="font-size: 0.9rem; background: #f5f5f4; padding: 0.5rem 0.7rem; border-radius: 6px; margin-top: 0.5rem;">
                 <div>
-                  <strong>Answer ({q.correct_option}):</strong> {q.explanation.en}
+                  <strong>
+                    {submitted === q.correct_option
+                      ? `Correct (+${MARKS_PER_QUESTION})`
+                      : `Wrong (−${NEGATIVE_FRACTION})`}
+                    {" · "}Answer ({q.correct_option}):
+                  </strong>{" "}
+                  {q.explanation.en}
                 </div>
                 <div lang="ml" style="color: var(--muted);">
                   {q.explanation.ml}

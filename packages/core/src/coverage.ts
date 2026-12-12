@@ -36,6 +36,12 @@ export interface ExamCoverageEntry {
   syllabus_source: ExamConfig["syllabus_source"];
   expected_pdf_filename?: string;
   scoring_status: ExamConfig["scoring"]["status"];
+  scoring_rule?: {
+    marks_per_question: number;
+    negative_fraction: number;
+    penalty_label: string;
+    duration_minutes: number;
+  };
   pattern_status: ExamConfig["pattern"]["status"];
   stages: string[];
   summary: {
@@ -81,13 +87,7 @@ export interface CoverageMatrixReport {
 }
 
 function isPublishedVerifiedLesson(lesson: LessonDocument): boolean {
-  if (lesson.workflow_state !== "published") return false;
-  const extended = lesson as LessonDocument & { verified_by?: string; verified_at?: string };
-  const hasExplicitVerification = Boolean(extended.verified_by && extended.verified_at);
-  const hasReviewerSignoff = Boolean(
-    lesson.reviewer_signoff?.reviewer_id && lesson.reviewer_signoff?.signed_at,
-  );
-  return hasExplicitVerification || hasReviewerSignoff;
+  return lesson.workflow_state === "published" && Boolean(lesson.verified_by && lesson.verified_at);
 }
 
 async function readJsonDir<T>(dirPath: string): Promise<T[]> {
@@ -266,6 +266,22 @@ export async function computeCoverageMatrix(
         syllabus_source: exam.syllabus_source,
         expected_pdf_filename: exam.expected_pdf_filename,
         scoring_status: exam.scoring.status,
+        ...(exam.scoring.status === "confirmed"
+          ? {
+              scoring_rule: {
+                marks_per_question: exam.scoring.marks_per_question,
+                negative_fraction: exam.scoring.negative_marking.enabled
+                  ? exam.scoring.negative_marking.penalty_per_wrong
+                  : 0,
+                penalty_label: exam.scoring.negative_marking.enabled
+                  ? exam.scoring.negative_marking.penalty_fraction_label
+                  : "0",
+                duration_minutes:
+                  exam.scoring.duration_minutes ??
+                  (exam.pattern.status === "confirmed" ? exam.pattern.duration_minutes : 75),
+              },
+            }
+          : {}),
         pattern_status: exam.pattern.status,
         stages: exam.stages,
         summary: {

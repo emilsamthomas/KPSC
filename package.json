@@ -11,6 +11,7 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "validate": "node --experimental-strip-types packages/core/src/cli/validate.ts",
+    "verify": "node --experimental-strip-types packages/core/src/cli/verify-lesson.ts",
     "coverage": "node --experimental-strip-types packages/core/src/cli/coverage.ts",
     "ingest:syllabi": "python pipelines/py/ingest_syllabi.py",
     "ingest:textbooks": "python pipelines/py/ingest_textbooks.py",

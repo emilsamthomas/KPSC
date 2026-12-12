@@ -5,12 +5,13 @@ import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 import { computeCoverageMatrix } from "../src/coverage.ts";
+import { verifyLessonFile } from "../src/cli/verify-lesson.ts";
 import { validateRepository } from "../src/validator.ts";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "../../..");
 
-test("coverage matrix discovers all configured exams and 15 special topics with M3 textbook mappings", async () => {
+test("coverage matrix discovers all configured exams with confirmed scoring and excludes unverified lessons from content_ready_pct", async () => {
   const matrix = await computeCoverageMatrix(repoRoot);
   assert.equal(matrix.totals.exams_total, 12);
   assert.equal(matrix.totals.exams_ingested, 4);
@@ -18,10 +19,38 @@ test("coverage matrix discovers all configured exams and 15 special topics with 
   assert.equal(matrix.totals.special_topics_count, 15);
   const ingested = matrix.exams.filter((e) => e.syllabus_source === "official_pdf");
   const pending = matrix.exams.filter((e) => e.syllabus_source === "pending");
-  assert.ok(ingested.every((e) => e.summary.total_lines > 0 && e.summary.lines_with_textbooks > 0));
-  assert.ok(ingested.every((e) => e.summary.syllabus_mapped_pct === 100 && e.summary.content_ready_pct > 0 && e.summary.content_ready_pct < 100));
-  assert.ok(pending.every((e) => e.scoring_status === "unconfirmed" && e.summary.total_lines === 0 && e.summary.syllabus_mapped_pct === 0 && e.summary.content_ready_pct === 0));
-  assert.equal(matrix.totals.published_verified_lessons, 25);
+  assert.ok(matrix.exams.every((e) => e.scoring_status === "confirmed" && e.scoring_rule?.negative_fraction === 0.3333));
+  assert.ok(ingested.every((e) => e.summary.total_lines > 0 && e.summary.lines_with_textbooks > 0 && e.summary.syllabus_mapped_pct === 100));
+  assert.ok(pending.every((e) => e.summary.total_lines === 0 && e.summary.syllabus_mapped_pct === 0 && e.summary.content_ready_pct === 0));
+  assert.equal(matrix.totals.published_verified_lessons, 0);
+});
+
+test("verifyLessonFile stamps verified_by and verified_at and increments published_verified_lessons", async () => {
+  const tmpDir = await mkdtemp(path.join(os.tmpdir(), "kpsc-verify-lesson-"));
+  try {
+    await cp(path.join(repoRoot, "content"), path.join(tmpDir, "content"), { recursive: true });
+    await cp(path.join(repoRoot, "config"), path.join(tmpDir, "config"), { recursive: true });
+    await cp(path.join(repoRoot, "schemas"), path.join(tmpDir, "schemas"), { recursive: true });
+
+    const stamped = await verifyLessonFile(
+      tmpDir,
+      "lesson-kerala-renaissance-foundations",
+      "emilsamthomas",
+      "2026-12-12T12:00:00Z",
+    );
+    assert.equal(stamped.verified_by, "emilsamthomas");
+    assert.equal(stamped.verified_at, "2026-12-12T12:00:00Z");
+
+    const validation = await validateRepository(tmpDir, { referenceDateIso: "2026-12-12" });
+    assert.equal(validation.ok, true, validation.errors.join("; "));
+
+    const matrix = await computeCoverageMatrix(tmpDir);
+    assert.equal(matrix.totals.published_verified_lessons, 1);
+    const deg = matrix.exams.find((e) => e.exam_id === "degree-prelims");
+    assert.ok(deg && deg.summary.topics_with_verified_lessons >= 1 && deg.summary.content_ready_pct > 0);
+  } finally {
+    await rm(tmpDir, { recursive: true, force: true });
+  }
 });
 
 test("adding a new exam config updates coverage matrix and validation with zero code changes", async () => {

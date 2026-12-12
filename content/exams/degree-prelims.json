@@ -9,17 +9,28 @@
   "category_numbers": [],
   "level": "degree_prelims",
   "volume_tier": "tier1_high",
-  "stages": ["prelims", "mains"],
+  "stages": [
+    "prelims",
+    "mains"
+  ],
   "pattern": {
     "status": "confirmed",
     "total_questions": 100,
     "total_marks": 100,
     "duration_minutes": 75,
-    "medium_options": ["ml", "en", "ta", "kn"],
+    "medium_options": [
+      "ml",
+      "en",
+      "ta",
+      "kn"
+    ],
     "sections": [
       {
         "section_id": "deg-general-knowledge",
-        "title": { "en": "I. General Knowledge (History, Geography, Economics, Civics, Constitution, Arts/Sports, Computer, Sci/Tech)", "ml": "I. പൊതുവിജ്ഞാനം" },
+        "title": {
+          "en": "I. General Knowledge (History, Geography, Economics, Civics, Constitution, Arts/Sports, Computer, Sci/Tech)",
+          "ml": "I. പൊതുവിജ്ഞാനം"
+        },
         "question_count": 50,
         "marks": 50,
         "module_ids": [
@@ -36,36 +47,65 @@
       },
       {
         "section_id": "deg-quant-reasoning",
-        "title": { "en": "II. Simple Arithmetic, Mental Ability and Reasoning", "ml": "II. ലഘുഗണിതം, മാനസിക ശേഷി, റീസണിംഗ്" },
+        "title": {
+          "en": "II. Simple Arithmetic, Mental Ability and Reasoning",
+          "ml": "II. ലഘുഗണിതം, മാനസിക ശേഷി, റീസണിംഗ്"
+        },
         "question_count": 20,
         "marks": 20,
-        "module_ids": ["quantitative-aptitude", "mental-ability-reasoning"]
+        "module_ids": [
+          "quantitative-aptitude",
+          "mental-ability-reasoning"
+        ]
       },
       {
         "section_id": "deg-general-english",
-        "title": { "en": "III. General English", "ml": "III. ജനറൽ ഇംഗ്ലീഷ്" },
+        "title": {
+          "en": "III. General English",
+          "ml": "III. ജനറൽ ഇംഗ്ലീഷ്"
+        },
         "question_count": 20,
         "marks": 20,
-        "module_ids": ["english-language"]
+        "module_ids": [
+          "english-language"
+        ]
       },
       {
         "section_id": "deg-regional-lang",
-        "title": { "en": "IV. Regional Language (Malayalam / Kannada / Tamil)", "ml": "IV. പ്രാദേശിക ഭാഷ (മലയാളം / കന്നഡ / തമിഴ്)" },
+        "title": {
+          "en": "IV. Regional Language (Malayalam / Kannada / Tamil)",
+          "ml": "IV. പ്രാദേശിക ഭാഷ (മലയാളം / കന്നഡ / തമിഴ്)"
+        },
         "question_count": 10,
         "marks": 10,
-        "module_ids": ["malayalam-language"]
+        "module_ids": [
+          "malayalam-language"
+        ]
       }
     ]
   },
   "scoring": {
-    "status": "unconfirmed",
-    "notes": "Mark distribution confirmed from Degree Prelims 2025 syllabus PDF; cancelled-question policy awaiting official notification confirmation."
+    "status": "confirmed",
+    "marks_per_question": 1,
+    "duration_minutes": 75,
+    "negative_marking": {
+      "enabled": true,
+      "penalty_per_wrong": 0.3333,
+      "penalty_fraction_label": "1/3"
+    },
+    "cancelled_question_policy": "exclude_and_rescale",
+    "rounding_precision": 2
   },
-  "syllabus_source_ids": ["kpsc-syllabus-degree-prelims"],
+  "syllabus_source_ids": [
+    "kpsc-syllabus-degree-prelims"
+  ],
   "syllabus_units": [
     {
       "unit_id": "deg-history",
-      "title": { "en": "History (Kerala, India, World)", "ml": "ചരിത്രം (കേരളം, ഇന്ത്യ, ലോകം)" },
+      "title": {
+        "en": "History (Kerala, India, World)",
+        "ml": "ചരിത്രം (കേരളം, ഇന്ത്യ, ലോകം)"
+      },
       "marks_weight": 10,
       "lines": [
         {
@@ -102,7 +142,9 @@
             "en": "Great Revolution in England, American War of Independence, French, Russian & Chinese Revolutions, Post-WWII History, UNO",
             "ml": "ഇംഗ്ലണ്ട്, അമേരിക്കൻ, ഫ്രഞ്ച്, റഷ്യൻ, ചൈനീസ് വിപ്ലവങ്ങൾ, രണ്ടാം ലോകമഹായുദ്ധാനന്തര ചരിത്രം, ഐക്യരാഷ്ട്രസഭ"
           },
-          "topic_ids": ["general-gk-world-history"],
+          "topic_ids": [
+            "general-gk-world-history"
+          ],
           "textbook_refs": [
             {
               "textbook_id": "scert-kl-std10-social1-part1-en",
@@ -117,7 +159,10 @@
     },
     {
       "unit_id": "deg-geography",
-      "title": { "en": "Geography", "ml": "ഭൂമിശാസ്ത്രം" },
+      "title": {
+        "en": "Geography",
+        "ml": "ഭൂമിശാസ്ത്രം"
+      },
       "marks_weight": 5,
       "lines": [
         {
@@ -164,7 +209,10 @@
             "en": "National Income, NITI Aayog, RBI functions, Tax & Non-Tax Revenue, Public Expenditure, Budget, Fiscal Policy & Consumer Protection",
             "ml": "ദേശീയ വരുമാനം, നീതി ആയോഗ്, റിസർവ് ബാങ്ക്, നികുതി, ബജറ്റ്, ഉപഭോക്തൃ സംരക്ഷണം"
           },
-          "topic_ids": ["economy-planning-niti-banking", "economy-public-finance-gst"],
+          "topic_ids": [
+            "economy-planning-niti-banking",
+            "economy-public-finance-gst"
+          ],
           "textbook_refs": [
             {
               "textbook_id": "scert-kl-std10-social1-part1-en",

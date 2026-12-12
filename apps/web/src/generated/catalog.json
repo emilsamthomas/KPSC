@@ -7745,7 +7745,7 @@
     }
   ],
   "coverage": {
-    "generated_at": "2026-12-12T06:45:12.065Z",
+    "generated_at": "2026-12-12T06:53:20.416Z",
     "totals": {
       "exams_total": 12,
       "exams_ingested": 4,
@@ -7753,8 +7753,8 @@
       "modules_total": 21,
       "special_topics_count": 15,
       "topics_total": 56,
-      "published_verified_lessons": 25,
-      "topics_with_verified_lessons": 25
+      "published_verified_lessons": 0,
+      "topics_with_verified_lessons": 0
     },
     "exams": [
       {
@@ -7768,7 +7768,13 @@
         "category_numbers": [],
         "syllabus_source": "official_pdf",
         "expected_pdf_filename": "degree-prelims-syllabus.pdf",
-        "scoring_status": "unconfirmed",
+        "scoring_status": "confirmed",
+        "scoring_rule": {
+          "marks_per_question": 1,
+          "negative_fraction": 0.3333,
+          "penalty_label": "1/3",
+          "duration_minutes": 75
+        },
         "pattern_status": "confirmed",
         "stages": [
           "prelims",
@@ -7781,9 +7787,9 @@
           "lines_with_textbooks": 7,
           "lines_with_questions": 7,
           "exam_topics_total": 42,
-          "topics_with_verified_lessons": 20,
+          "topics_with_verified_lessons": 0,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 48
+          "content_ready_pct": 0
         },
         "lines": [
           {
@@ -8048,7 +8054,13 @@
         "category_numbers": [],
         "syllabus_source": "official_pdf",
         "expected_pdf_filename": "plus-two-prelims-syllabus.pdf",
-        "scoring_status": "unconfirmed",
+        "scoring_status": "confirmed",
+        "scoring_rule": {
+          "marks_per_question": 1,
+          "negative_fraction": 0.3333,
+          "penalty_label": "1/3",
+          "duration_minutes": 75
+        },
         "pattern_status": "unconfirmed",
         "stages": [
           "prelims",
@@ -8061,9 +8073,9 @@
           "lines_with_textbooks": 6,
           "lines_with_questions": 7,
           "exam_topics_total": 41,
-          "topics_with_verified_lessons": 19,
+          "topics_with_verified_lessons": 0,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 46
+          "content_ready_pct": 0
         },
         "lines": [
           {
@@ -8312,7 +8324,13 @@
         "category_numbers": [],
         "syllabus_source": "pending",
         "expected_pdf_filename": "cpo-fire-excise-syllabus.pdf",
-        "scoring_status": "unconfirmed",
+        "scoring_status": "confirmed",
+        "scoring_rule": {
+          "marks_per_question": 1,
+          "negative_fraction": 0.3333,
+          "penalty_label": "1/3",
+          "duration_minutes": 75
+        },
         "pattern_status": "unconfirmed",
         "stages": [
           "unconfirmed"
@@ -8343,7 +8361,13 @@
         "category_numbers": [],
         "syllabus_source": "pending",
         "expected_pdf_filename": "secretariat-assistant-mains-syllabus.pdf",
-        "scoring_status": "unconfirmed",
+        "scoring_status": "confirmed",
+        "scoring_rule": {
+          "marks_per_question": 1,
+          "negative_fraction": 0.3333,
+          "penalty_label": "1/3",
+          "duration_minutes": 90
+        },
         "pattern_status": "unconfirmed",
         "stages": [
           "unconfirmed"
@@ -8378,7 +8402,13 @@
         ],
         "syllabus_source": "official_pdf",
         "expected_pdf_filename": "sslc-lgs-syllabus.pdf",
-        "scoring_status": "unconfirmed",
+        "scoring_status": "confirmed",
+        "scoring_rule": {
+          "marks_per_question": 1,
+          "negative_fraction": 0.3333,
+          "penalty_label": "1/3",
+          "duration_minutes": 75
+        },
         "pattern_status": "confirmed",
         "stages": [
           "single_omr"
@@ -8390,9 +8420,9 @@
           "lines_with_textbooks": 4,
           "lines_with_questions": 5,
           "exam_topics_total": 38,
-          "topics_with_verified_lessons": 18,
+          "topics_with_verified_lessons": 0,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 47
+          "content_ready_pct": 0
         },
         "lines": [
           {
@@ -8585,7 +8615,13 @@
         "category_numbers": [],
         "syllabus_source": "official_pdf",
         "expected_pdf_filename": "sslc-prelims-ldc-syllabus.pdf",
-        "scoring_status": "unconfirmed",
+        "scoring_status": "confirmed",
+        "scoring_rule": {
+          "marks_per_question": 1,
+          "negative_fraction": 0.3333,
+          "penalty_label": "1/3",
+          "duration_minutes": 75
+        },
         "pattern_status": "confirmed",
         "stages": [
           "prelims",
@@ -8598,9 +8634,9 @@
           "lines_with_textbooks": 7,
           "lines_with_questions": 8,
           "exam_topics_total": 32,
-          "topics_with_verified_lessons": 16,
+          "topics_with_verified_lessons": 0,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 50
+          "content_ready_pct": 0
         },
         "lines": [
           {
@@ -8896,7 +8932,13 @@
         "category_numbers": [],
         "syllabus_source": "pending",
         "expected_pdf_filename": "hsa-social-science-syllabus.pdf",
-        "scoring_status": "unconfirmed",
+        "scoring_status": "confirmed",
+        "scoring_rule": {
+          "marks_per_question": 1,
+          "negative_fraction": 0.3333,
+          "penalty_label": "1/3",
+          "duration_minutes": 75
+        },
         "pattern_status": "unconfirmed",
         "stages": [
           "unconfirmed"
@@ -8927,7 +8969,13 @@
         "category_numbers": [],
         "syllabus_source": "pending",
         "expected_pdf_filename": "lp-up-teacher-syllabus.pdf",
-        "scoring_status": "unconfirmed",
+        "scoring_status": "confirmed",
+        "scoring_rule": {
+          "marks_per_question": 1,
+          "negative_fraction": 0.3333,
+          "penalty_label": "1/3",
+          "duration_minutes": 75
+        },
         "pattern_status": "unconfirmed",
         "stages": [
           "unconfirmed"
@@ -8958,7 +9006,13 @@
         "category_numbers": [],
         "syllabus_source": "pending",
         "expected_pdf_filename": "university-board-assistant-syllabus.pdf",
-        "scoring_status": "unconfirmed",
+        "scoring_status": "confirmed",
+        "scoring_rule": {
+          "marks_per_question": 1,
+          "negative_fraction": 0.3333,
+          "penalty_label": "1/3",
+          "duration_minutes": 75
+        },
         "pattern_status": "unconfirmed",
         "stages": [
           "unconfirmed"
@@ -8989,7 +9043,13 @@
         "category_numbers": [],
         "syllabus_source": "pending",
         "expected_pdf_filename": "departmental-account-test-syllabus.pdf",
-        "scoring_status": "unconfirmed",
+        "scoring_status": "confirmed",
+        "scoring_rule": {
+          "marks_per_question": 1,
+          "negative_fraction": 0.3333,
+          "penalty_label": "1/3",
+          "duration_minutes": 90
+        },
         "pattern_status": "unconfirmed",
         "stages": [
           "unconfirmed"
@@ -9020,7 +9080,13 @@
         "category_numbers": [],
         "syllabus_source": "pending",
         "expected_pdf_filename": "kas-prelims-mains-syllabus.pdf",
-        "scoring_status": "unconfirmed",
+        "scoring_status": "confirmed",
+        "scoring_rule": {
+          "marks_per_question": 1,
+          "negative_fraction": 0.3333,
+          "penalty_label": "1/3",
+          "duration_minutes": 90
+        },
         "pattern_status": "unconfirmed",
         "stages": [
           "unconfirmed"
@@ -9051,7 +9117,13 @@
         "category_numbers": [],
         "syllabus_source": "pending",
         "expected_pdf_filename": "technical-overseer-syllabus.pdf",
-        "scoring_status": "unconfirmed",
+        "scoring_status": "confirmed",
+        "scoring_rule": {
+          "marks_per_question": 1,
+          "negative_fraction": 0.3333,
+          "penalty_label": "1/3",
+          "duration_minutes": 90
+        },
         "pattern_status": "unconfirmed",
         "stages": [
           "unconfirmed"
@@ -9083,7 +9155,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 95,
         "search_index": "general-gk-civics core_subject world history, culture and general knowledge ലോകചരിത്രം, സംസ്കാരം, പൊതുവിജ്ഞാനം"
       },
@@ -9097,7 +9169,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 6,
         "search_index": "general-science core_subject general science (physics, chemistry, biology) പൊതുശാസ്ത്രം (ഭൗതികശാസ്ത്രം, രസതന്ത്രം, ജീവശാസ്ത്രം)"
       },
@@ -9111,7 +9183,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 4,
         "search_index": "indian-geography core_subject indian geography ഇന്ത്യൻ ഭൂമിശാസ്ത്രം"
       },
@@ -9125,7 +9197,7 @@
         },
         "topic_count": 4,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 9,
         "search_index": "indian-history core_subject indian history and freedom struggle ഇന്ത്യൻ ചരിത്രവും സ്വാതന്ത്ര്യ സമരവും"
       },
@@ -9139,7 +9211,7 @@
         },
         "topic_count": 4,
         "published_lessons": 3,
-        "verified_lessons": 3,
+        "verified_lessons": 0,
         "tagged_questions": 18,
         "search_index": "constitution-and-acts constitution_and_acts indian constitution and key acts ഇന്ത്യൻ ഭരണഘടനയും പ്രധാന നിയമങ്ങളും"
       },
@@ -9153,7 +9225,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 11,
         "search_index": "current-affairs current_affairs current affairs (monthly, expiry-tracked) സമകാലിക സംഭവങ്ങൾ (പ്രതിമാസം, കാലാവധി നിരീക്ഷണം)"
       },
@@ -9167,7 +9239,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 3,
         "search_index": "economy-india-kerala economy_india_kerala indian economy and kerala economy ഇന്ത്യൻ സമ്പദ്വ്യവസ്ഥയും കേരള സമ്പദ്വ്യവസ്ഥയും"
       },
@@ -9181,7 +9253,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 5,
         "search_index": "english-language english_language english grammar and comprehension ഇംഗ്ലീഷ് വ്യാകരണവും ഗ്രഹണശേഷിയും"
       },
@@ -9195,7 +9267,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 0,
         "search_index": "environment-disaster environment_disaster environment and disaster management പരിസ്ഥിതിയും ദുരന്തനിവാരണവും"
       },
@@ -9209,7 +9281,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 9,
         "search_index": "kerala-history-geography kerala_history_geography kerala history and geography കേരള ചരിത്രവും ഭൂമിശാസ്ത്രവും"
       },
@@ -9223,7 +9295,7 @@
         },
         "topic_count": 4,
         "published_lessons": 3,
-        "verified_lessons": 3,
+        "verified_lessons": 0,
         "tagged_questions": 4,
         "search_index": "kerala-renaissance kerala_renaissance kerala renaissance and social reform movements കേരള നവോത്ഥാനവും സാമൂഹിക പരിഷ്കരണ പ്രസ്ഥാനങ്ങളും"
       },
@@ -9237,7 +9309,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 0,
         "search_index": "kerala-schemes-governance kerala_schemes_governance kerala schemes and government departments കേരള സർക്കാർ പദ്ധതികളും വകുപ്പുകളും"
       },
@@ -9251,7 +9323,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 1,
         "search_index": "lsg-panchayati-raj lsg_panchayati_raj local self-government and panchayati raj തദ്ദേശ സ്വയംഭരണവും പഞ്ചായത്തീരാജും"
       },
@@ -9265,7 +9337,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 33,
         "search_index": "malayalam-language malayalam_language malayalam grammar, literature and language മലയാള വ്യാകരണം, സാഹിത്യം, ഭാഷ"
       },
@@ -9279,7 +9351,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 6,
         "search_index": "mental-ability-reasoning mental_ability_reasoning mental ability and reasoning മാനസിക ശേഷിയും യുക്തിചിന്തയും"
       },
@@ -9293,7 +9365,7 @@
         },
         "topic_count": 4,
         "published_lessons": 3,
-        "verified_lessons": 3,
+        "verified_lessons": 0,
         "tagged_questions": 10,
         "search_index": "quantitative-aptitude quantitative_aptitude quantitative aptitude and shortcuts ലഘുഗണിതവും കുറുക്കുവഴികളും"
       },
@@ -9307,7 +9379,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 5,
         "search_index": "science-and-tech science_and_tech science and technology ശാസ്ത്രവും സാങ്കേതികവിദ്യയും"
       },
@@ -9321,7 +9393,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 0,
         "search_index": "teaching-pedagogy teaching_pedagogy teaching aptitude and pedagogy ബോധനശാസ്ത്രവും അധ്യാപന അഭിരുചിയും"
       },
@@ -9335,7 +9407,7 @@
         },
         "topic_count": 1,
         "published_lessons": 1,
-        "verified_lessons": 1,
+        "verified_lessons": 0,
         "tagged_questions": 0,
         "search_index": "technical-optional technical_optional technical and optional subjects index സാങ്കേതിക-ഐച്ഛിക വിഷയങ്ങളുടെ സൂചിക"
       },

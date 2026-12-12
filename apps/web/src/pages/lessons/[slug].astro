@@ -13,14 +13,37 @@ export function getStaticPaths() {
 const { lesson } = Astro.props;
 const labels = catalog.i18n.en.lesson;
 const labelsMl = catalog.i18n.ml.lesson;
+const isVerified = Boolean(lesson.verified_by && lesson.verified_at);
 ---
 <BaseLayout title={lesson.title.en}>
+  {!isVerified && (
+    <section
+      class="card"
+      role="status"
+      data-unverified-banner="true"
+      style="border-left: 4px solid #d97706; background: #fffbeb;"
+    >
+      <strong style="color: #92400e;">Unverified Lesson — Pending Human Review</strong>
+      <p style="margin: 0.25rem 0 0; font-size: 0.92rem;">
+        This lesson has citations attached but has not yet passed human reviewer sign-off (<code>verified_by</code> / <code>verified_at</code>). It is excluded from <code>content_ready_pct</code> until stamped via <code>npm run verify -- {lesson.lesson_id}</code>.
+      </p>
+      <p lang="ml" style="margin: 0.25rem 0 0; font-size: 0.9rem; color: #78350f;">
+        ഈ പാഠം ഇതുവരെ ഹ്യൂമൻ റിവ്യൂ പൂർത്തിയാക്കിയിട്ടില്ല. ഔദ്യോഗിക സ്രോതസ്സുകളുമായി ഒത്തുനോക്കുക.
+      </p>
+    </section>
+  )}
   <section class="card">
     <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem;">
       <a class="badge" href="/lessons">&larr; All Lessons</a>
       <span class="badge badge-accent">{lesson.module_id}</span>
       <span class="badge badge-ok">{lesson.estimated_read_minutes} min read</span>
-      <span class="badge">Verified {lesson.last_verified}</span>
+      {isVerified ? (
+        <span class="badge badge-ok">
+          Verified by {lesson.verified_by} ({String(lesson.verified_at).slice(0, 10)})
+        </span>
+      ) : (
+        <span class="badge badge-pending">Unverified</span>
+      )}
       {lesson.expiry?.is_time_sensitive && (
         <span class="badge badge-pending">{labels.stale_badge}</span>
       )}

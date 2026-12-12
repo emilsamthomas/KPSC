@@ -15,6 +15,12 @@ export interface ExamEntry {
   syllabus_source: "pending" | "official_pdf";
   expected_pdf_filename?: string;
   scoring_status: "unconfirmed" | "confirmed";
+  scoring_rule?: {
+    marks_per_question: number;
+    negative_fraction: number;
+    penalty_label: string;
+    duration_minutes: number;
+  };
   pattern_status: "unconfirmed" | "confirmed";
   summary: {
     total_lines: number;
@@ -192,11 +198,13 @@ export default function ExamSelectorIsland({ exams, modules }: Props) {
                 <div style={{ display: "flex", flexWrap: "wrap", gap: "0.35rem", marginTop: "0.6rem" }}>
                   <span class="badge">{exam.level}</span>
                   <span class={`badge ${exam.syllabus_source === "official_pdf" ? "badge-ok" : "badge-pending"}`}>
-                    syllabus_source: {exam.syllabus_source}
+                    syllabus: {exam.syllabus_source === "official_pdf" ? "ingested" : "pending"}
                   </span>
-                  <span class={`badge ${exam.scoring_status === "confirmed" ? "badge-ok" : "badge-pending"}`}>
-                    scoring: {exam.scoring_status}
-                  </span>
+                  {exam.scoring_rule && (
+                    <span class="badge badge-ok">
+                      +{exam.scoring_rule.marks_per_question} / −{exam.scoring_rule.penalty_label} · {exam.scoring_rule.duration_minutes}m
+                    </span>
+                  )}
                 </div>
 
                 <div style={{ fontSize: "0.85rem", color: "var(--muted)", marginTop: "0.5rem" }}>

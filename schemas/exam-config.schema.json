@@ -153,10 +153,6 @@
       "pattern": {
         "type": "object",
         "properties": { "status": { "type": "string", "const": "unconfirmed" } }
-      },
-      "scoring": {
-        "type": "object",
-        "properties": { "status": { "type": "string", "const": "unconfirmed" } }
       }
     }
   },
