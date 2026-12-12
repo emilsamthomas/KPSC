@@ -24,6 +24,7 @@
     "gdrive:verify": "python pipelines/py/gdrive_sync.py --verify-only",
     "build:catalog": "node --experimental-strip-types pipelines/ts/build-catalog.ts",
     "build:web": "npm run build:catalog && npm run build --workspace=@kpsc/web",
+    "start": "node --experimental-strip-types apps/api/src/server.ts",
     "test": "node --test --experimental-strip-types packages/core/test/*.test.ts",
     "check": "npm run typecheck && npm run validate && npm test && npm run test:py"
   },

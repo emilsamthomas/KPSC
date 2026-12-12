@@ -14,7 +14,7 @@ import {
   reconcileProgressSnapshots,
   scoreMockAttempt,
   searchTextbooksFts,
-} from "@kpsc/core";
+} from "../../../packages/core/src/index.ts";
 import type {
   AccessRulesConfig,
   ExamConfig,
@@ -26,7 +26,7 @@ import type {
   RoleName,
   TextbookDocument,
   UserProgressSnapshot,
-} from "@kpsc/core";
+} from "../../../packages/core/src/index.ts";
 
 export interface ApiRequest {
   method: string;

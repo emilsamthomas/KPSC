@@ -1,0 +1,16 @@
+.git
+node_modules
+apps/web/node_modules
+apps/web/.astro
+apps/web/dist
+storage/incoming
+storage/objects
+storage/ocr_cache
+storage/fts
+storage/sync
+pipelines/py
+docs
+*.sqlite
+*.db
+.env
+.env.*
