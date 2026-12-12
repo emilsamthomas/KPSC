@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 7,
   "workflow_state": "published",
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-12",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -179,7 +179,8 @@
       },
       "citation_ids": [
         "cit-kg-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-geography-r-02",
@@ -212,7 +213,8 @@
       },
       "citation_ids": [
         "cit-kg-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-geography-r-03",
@@ -245,7 +247,8 @@
       },
       "citation_ids": [
         "cit-kg-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-geography-r-04",
@@ -278,7 +281,8 @@
       },
       "citation_ids": [
         "cit-kg-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-geography-r-05",
@@ -311,7 +315,8 @@
       },
       "citation_ids": [
         "cit-kg-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-geography-r-06",
@@ -344,7 +349,8 @@
       },
       "citation_ids": [
         "cit-kg-scert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-geography-r-07",
@@ -377,7 +383,8 @@
       },
       "citation_ids": [
         "cit-kg-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-geography-r-08",
@@ -410,7 +417,8 @@
       },
       "citation_ids": [
         "cit-kg-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-geography-r-09",
@@ -443,7 +451,8 @@
       },
       "citation_ids": [
         "cit-kg-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-geography-r-10",
@@ -471,12 +480,13 @@
       },
       "correct_option": "B",
       "explanation": {
-        "en": "Kannur leads districts in coastline length (Kasaragod smallest/Idukki none).",
+        "en": "Kannur has the longest coastline in Kerala (Kollam has the shortest among coastal districts).",
         "ml": "കണ്ണൂർ ജില്ലയ്ക്കാണ് ഏറ്റവും കൂടുതൽ കടൽത്തീരമുള്ളത്."
       },
       "citation_ids": [
         "cit-kg-prd"
-      ]
+      ],
+      "confidence": "verified"
     }
   ],
   "citations": [
@@ -507,5 +517,7 @@
         "page_to": 128
       }
     }
-  ]
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T11:42:35Z"
 }

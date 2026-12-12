@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 7,
   "workflow_state": "published",
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-12",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -179,7 +179,8 @@
       },
       "citation_ids": [
         "cit-con2-ic"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-funda-02",
@@ -212,7 +213,8 @@
       },
       "citation_ids": [
         "cit-con2-ic"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-funda-03",
@@ -245,7 +247,8 @@
       },
       "citation_ids": [
         "cit-con2-ic"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-funda-04",
@@ -278,7 +281,8 @@
       },
       "citation_ids": [
         "cit-con2-ic"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-funda-05",
@@ -311,7 +315,8 @@
       },
       "citation_ids": [
         "cit-con2-ic"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-funda-06",
@@ -344,7 +349,8 @@
       },
       "citation_ids": [
         "cit-con2-ic"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-funda-07",
@@ -377,7 +383,8 @@
       },
       "citation_ids": [
         "cit-con2-rte"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-funda-08",
@@ -410,7 +417,8 @@
       },
       "citation_ids": [
         "cit-con2-ic"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-funda-09",
@@ -443,7 +451,8 @@
       },
       "citation_ids": [
         "cit-con2-rte"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-funda-10",
@@ -476,7 +485,8 @@
       },
       "citation_ids": [
         "cit-con2-ic"
-      ]
+      ],
+      "confidence": "verified"
     }
   ],
   "citations": [
@@ -504,5 +514,7 @@
         "article_or_clause": "Article 21A & 86th Amendment Context"
       }
     }
-  ]
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T11:42:34Z"
 }

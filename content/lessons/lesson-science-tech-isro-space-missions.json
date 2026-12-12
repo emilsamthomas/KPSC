@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-12",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -179,7 +179,8 @@
       },
       "citation_ids": [
         "cit-st-pib"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-science-tech-isro-02",
@@ -212,7 +213,8 @@
       },
       "citation_ids": [
         "cit-st-pib"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-science-tech-isro-03",
@@ -245,7 +247,8 @@
       },
       "citation_ids": [
         "cit-st-pib"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-science-tech-isro-04",
@@ -278,7 +281,8 @@
       },
       "citation_ids": [
         "cit-st-pib"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-science-tech-isro-05",
@@ -311,7 +315,8 @@
       },
       "citation_ids": [
         "cit-st-scert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-science-tech-isro-06",
@@ -344,7 +349,8 @@
       },
       "citation_ids": [
         "cit-st-pib"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-science-tech-isro-07",
@@ -377,7 +383,8 @@
       },
       "citation_ids": [
         "cit-st-pib"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-science-tech-isro-08",
@@ -410,7 +417,8 @@
       },
       "citation_ids": [
         "cit-st-scert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-science-tech-isro-09",
@@ -443,7 +451,8 @@
       },
       "citation_ids": [
         "cit-st-pib"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-science-tech-isro-10",
@@ -476,7 +485,8 @@
       },
       "citation_ids": [
         "cit-st-pib"
-      ]
+      ],
+      "confidence": "verified"
     }
   ],
   "citations": [
@@ -507,5 +517,7 @@
         "page_to": 72
       }
     }
-  ]
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T11:42:36Z"
 }

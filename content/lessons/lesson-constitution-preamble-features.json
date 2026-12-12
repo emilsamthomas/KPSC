@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 7,
   "workflow_state": "published",
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-12",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -157,7 +157,8 @@
       },
       "citation_ids": [
         "cit-con1-scert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-pream-02",
@@ -190,7 +191,8 @@
       },
       "citation_ids": [
         "cit-con1-ic"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-pream-03",
@@ -223,7 +225,8 @@
       },
       "citation_ids": [
         "cit-con1-scert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-pream-04",
@@ -256,7 +259,8 @@
       },
       "citation_ids": [
         "cit-con1-ic"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-pream-05",
@@ -289,7 +293,8 @@
       },
       "citation_ids": [
         "cit-con1-ic"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-pream-06",
@@ -322,7 +327,8 @@
       },
       "citation_ids": [
         "cit-con1-scert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-pream-07",
@@ -355,7 +361,8 @@
       },
       "citation_ids": [
         "cit-con1-scert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-pream-08",
@@ -388,7 +395,8 @@
       },
       "citation_ids": [
         "cit-con1-ic"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-pream-09",
@@ -421,7 +429,8 @@
       },
       "citation_ids": [
         "cit-con1-scert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-constitution-pream-10",
@@ -454,7 +463,8 @@
       },
       "citation_ids": [
         "cit-con1-ic"
-      ]
+      ],
+      "confidence": "verified"
     }
   ],
   "citations": [
@@ -485,5 +495,7 @@
         "page_to": 104
       }
     }
-  ]
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T11:42:35Z"
 }

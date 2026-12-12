@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-12",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -179,7 +179,8 @@
       },
       "citation_ids": [
         "cit-rs-syl1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-reasoning-coding-b-02",
@@ -212,7 +213,8 @@
       },
       "citation_ids": [
         "cit-rs-syl2"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-reasoning-coding-b-03",
@@ -245,7 +247,8 @@
       },
       "citation_ids": [
         "cit-rs-syl1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-reasoning-coding-b-04",
@@ -278,7 +281,8 @@
       },
       "citation_ids": [
         "cit-rs-syl1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-reasoning-coding-b-05",
@@ -311,7 +315,8 @@
       },
       "citation_ids": [
         "cit-rs-syl2"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-reasoning-coding-b-06",
@@ -344,7 +349,8 @@
       },
       "citation_ids": [
         "cit-rs-syl2"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-reasoning-coding-b-07",
@@ -377,7 +383,8 @@
       },
       "citation_ids": [
         "cit-rs-syl1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-reasoning-coding-b-08",
@@ -410,7 +417,8 @@
       },
       "citation_ids": [
         "cit-rs-syl2"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-reasoning-coding-b-09",
@@ -443,7 +451,8 @@
       },
       "citation_ids": [
         "cit-rs-syl1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-reasoning-coding-b-10",
@@ -476,7 +485,8 @@
       },
       "citation_ids": [
         "cit-rs-syl1"
-      ]
+      ],
+      "confidence": "verified"
     }
   ],
   "citations": [
@@ -504,5 +514,7 @@
         "document_section": "10th Preliminary Syllabus — Mental Ability"
       }
     }
-  ]
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T11:42:36Z"
 }

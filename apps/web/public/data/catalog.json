@@ -7745,7 +7745,7 @@
     }
   ],
   "coverage": {
-    "generated_at": "2026-12-12T11:19:58.530Z",
+    "generated_at": "2026-12-12T11:43:38.841Z",
     "totals": {
       "exams_total": 12,
       "exams_ingested": 8,
@@ -7753,8 +7753,8 @@
       "modules_total": 21,
       "special_topics_count": 15,
       "topics_total": 56,
-      "published_verified_lessons": 0,
-      "topics_with_verified_lessons": 0
+      "published_verified_lessons": 25,
+      "topics_with_verified_lessons": 25
     },
     "exams": [
       {
@@ -7787,11 +7787,11 @@
           "lines_with_textbooks": 7,
           "lines_with_questions": 7,
           "exam_topics_total": 42,
-          "topics_with_verified_lessons": 0,
+          "topics_with_verified_lessons": 20,
           "published_lessons": 20,
-          "verified_lessons": 0,
+          "verified_lessons": 20,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 0
+          "content_ready_pct": 48
         },
         "lines": [
           {
@@ -8075,11 +8075,11 @@
           "lines_with_textbooks": 6,
           "lines_with_questions": 7,
           "exam_topics_total": 41,
-          "topics_with_verified_lessons": 0,
+          "topics_with_verified_lessons": 19,
           "published_lessons": 19,
-          "verified_lessons": 0,
+          "verified_lessons": 19,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 0
+          "content_ready_pct": 46
         },
         "lines": [
           {
@@ -8353,11 +8353,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 5,
           "exam_topics_total": 45,
-          "topics_with_verified_lessons": 0,
+          "topics_with_verified_lessons": 21,
           "published_lessons": 21,
-          "verified_lessons": 0,
+          "verified_lessons": 21,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 0
+          "content_ready_pct": 47
         },
         "lines": [
           {
@@ -8533,11 +8533,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 6,
           "exam_topics_total": 47,
-          "topics_with_verified_lessons": 0,
+          "topics_with_verified_lessons": 22,
           "published_lessons": 22,
-          "verified_lessons": 0,
+          "verified_lessons": 22,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 0
+          "content_ready_pct": 47
         },
         "lines": [
           {
@@ -8762,11 +8762,11 @@
           "lines_with_textbooks": 4,
           "lines_with_questions": 5,
           "exam_topics_total": 38,
-          "topics_with_verified_lessons": 0,
+          "topics_with_verified_lessons": 18,
           "published_lessons": 18,
-          "verified_lessons": 0,
+          "verified_lessons": 18,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 0
+          "content_ready_pct": 47
         },
         "lines": [
           {
@@ -8978,11 +8978,11 @@
           "lines_with_textbooks": 7,
           "lines_with_questions": 8,
           "exam_topics_total": 32,
-          "topics_with_verified_lessons": 0,
+          "topics_with_verified_lessons": 16,
           "published_lessons": 16,
-          "verified_lessons": 0,
+          "verified_lessons": 16,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 0
+          "content_ready_pct": 50
         },
         "lines": [
           {
@@ -9302,11 +9302,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 6,
           "exam_topics_total": 31,
-          "topics_with_verified_lessons": 0,
+          "topics_with_verified_lessons": 14,
           "published_lessons": 14,
-          "verified_lessons": 0,
+          "verified_lessons": 14,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 0
+          "content_ready_pct": 45
         },
         "lines": [
           {
@@ -9518,11 +9518,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 5,
           "exam_topics_total": 45,
-          "topics_with_verified_lessons": 0,
+          "topics_with_verified_lessons": 21,
           "published_lessons": 21,
-          "verified_lessons": 0,
+          "verified_lessons": 21,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 0
+          "content_ready_pct": 47
         },
         "lines": [
           {
@@ -9855,7 +9855,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 95,
         "search_index": "general-gk-civics core_subject world history, culture and general knowledge ലോകചരിത്രം, സംസ്കാരം, പൊതുവിജ്ഞാനം"
       },
@@ -9869,7 +9869,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 6,
         "search_index": "general-science core_subject general science (physics, chemistry, biology) പൊതുശാസ്ത്രം (ഭൗതികശാസ്ത്രം, രസതന്ത്രം, ജീവശാസ്ത്രം)"
       },
@@ -9883,7 +9883,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 4,
         "search_index": "indian-geography core_subject indian geography ഇന്ത്യൻ ഭൂമിശാസ്ത്രം"
       },
@@ -9897,7 +9897,7 @@
         },
         "topic_count": 4,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 9,
         "search_index": "indian-history core_subject indian history and freedom struggle ഇന്ത്യൻ ചരിത്രവും സ്വാതന്ത്ര്യ സമരവും"
       },
@@ -9911,7 +9911,7 @@
         },
         "topic_count": 4,
         "published_lessons": 3,
-        "verified_lessons": 0,
+        "verified_lessons": 3,
         "tagged_questions": 18,
         "search_index": "constitution-and-acts constitution_and_acts indian constitution and key acts ഇന്ത്യൻ ഭരണഘടനയും പ്രധാന നിയമങ്ങളും"
       },
@@ -9925,7 +9925,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 11,
         "search_index": "current-affairs current_affairs current affairs (monthly, expiry-tracked) സമകാലിക സംഭവങ്ങൾ (പ്രതിമാസം, കാലാവധി നിരീക്ഷണം)"
       },
@@ -9939,7 +9939,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 3,
         "search_index": "economy-india-kerala economy_india_kerala indian economy and kerala economy ഇന്ത്യൻ സമ്പദ്വ്യവസ്ഥയും കേരള സമ്പദ്വ്യവസ്ഥയും"
       },
@@ -9953,7 +9953,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 5,
         "search_index": "english-language english_language english grammar and comprehension ഇംഗ്ലീഷ് വ്യാകരണവും ഗ്രഹണശേഷിയും"
       },
@@ -9967,7 +9967,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 0,
         "search_index": "environment-disaster environment_disaster environment and disaster management പരിസ്ഥിതിയും ദുരന്തനിവാരണവും"
       },
@@ -9981,7 +9981,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 9,
         "search_index": "kerala-history-geography kerala_history_geography kerala history and geography കേരള ചരിത്രവും ഭൂമിശാസ്ത്രവും"
       },
@@ -9995,7 +9995,7 @@
         },
         "topic_count": 4,
         "published_lessons": 3,
-        "verified_lessons": 0,
+        "verified_lessons": 3,
         "tagged_questions": 4,
         "search_index": "kerala-renaissance kerala_renaissance kerala renaissance and social reform movements കേരള നവോത്ഥാനവും സാമൂഹിക പരിഷ്കരണ പ്രസ്ഥാനങ്ങളും"
       },
@@ -10009,7 +10009,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 0,
         "search_index": "kerala-schemes-governance kerala_schemes_governance kerala schemes and government departments കേരള സർക്കാർ പദ്ധതികളും വകുപ്പുകളും"
       },
@@ -10023,7 +10023,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 1,
         "search_index": "lsg-panchayati-raj lsg_panchayati_raj local self-government and panchayati raj തദ്ദേശ സ്വയംഭരണവും പഞ്ചായത്തീരാജും"
       },
@@ -10037,7 +10037,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 33,
         "search_index": "malayalam-language malayalam_language malayalam grammar, literature and language മലയാള വ്യാകരണം, സാഹിത്യം, ഭാഷ"
       },
@@ -10051,7 +10051,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 6,
         "search_index": "mental-ability-reasoning mental_ability_reasoning mental ability and reasoning മാനസിക ശേഷിയും യുക്തിചിന്തയും"
       },
@@ -10065,7 +10065,7 @@
         },
         "topic_count": 4,
         "published_lessons": 3,
-        "verified_lessons": 0,
+        "verified_lessons": 3,
         "tagged_questions": 10,
         "search_index": "quantitative-aptitude quantitative_aptitude quantitative aptitude and shortcuts ലഘുഗണിതവും കുറുക്കുവഴികളും"
       },
@@ -10079,7 +10079,7 @@
         },
         "topic_count": 2,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 5,
         "search_index": "science-and-tech science_and_tech science and technology ശാസ്ത്രവും സാങ്കേതികവിദ്യയും"
       },
@@ -10093,7 +10093,7 @@
         },
         "topic_count": 3,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 0,
         "search_index": "teaching-pedagogy teaching_pedagogy teaching aptitude and pedagogy ബോധനശാസ്ത്രവും അധ്യാപന അഭിരുചിയും"
       },
@@ -10107,7 +10107,7 @@
         },
         "topic_count": 1,
         "published_lessons": 1,
-        "verified_lessons": 0,
+        "verified_lessons": 1,
         "tagged_questions": 0,
         "search_index": "technical-optional technical_optional technical and optional subjects index സാങ്കേതിക-ഐച്ഛിക വിഷയങ്ങളുടെ സൂചിക"
       },
@@ -10285,7 +10285,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -10456,7 +10456,8 @@
           },
           "citation_ids": [
             "cit-con2-ic"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-funda-02",
@@ -10489,7 +10490,8 @@
           },
           "citation_ids": [
             "cit-con2-ic"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-funda-03",
@@ -10522,7 +10524,8 @@
           },
           "citation_ids": [
             "cit-con2-ic"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-funda-04",
@@ -10555,7 +10558,8 @@
           },
           "citation_ids": [
             "cit-con2-ic"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-funda-05",
@@ -10588,7 +10592,8 @@
           },
           "citation_ids": [
             "cit-con2-ic"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-funda-06",
@@ -10621,7 +10626,8 @@
           },
           "citation_ids": [
             "cit-con2-ic"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-funda-07",
@@ -10654,7 +10660,8 @@
           },
           "citation_ids": [
             "cit-con2-rte"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-funda-08",
@@ -10687,7 +10694,8 @@
           },
           "citation_ids": [
             "cit-con2-ic"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-funda-09",
@@ -10720,7 +10728,8 @@
           },
           "citation_ids": [
             "cit-con2-rte"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-funda-10",
@@ -10753,7 +10762,8 @@
           },
           "citation_ids": [
             "cit-con2-ic"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -10785,7 +10795,9 @@
           "source_title_en": "Right of Children to Free and Compulsory Education Act, 2009 (RTE Act)",
           "publisher": "Legislative Department, Ministry of Law and Justice (India Code)"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:34Z"
     },
     {
       "lesson_id": "lesson-constitution-key-acts-rti-rights",
@@ -10797,7 +10809,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -10968,7 +10980,8 @@
           },
           "citation_ids": [
             "cit-act-rti"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-key-a-02",
@@ -11001,7 +11014,8 @@
           },
           "citation_ids": [
             "cit-act-rti"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-key-a-03",
@@ -11034,7 +11048,8 @@
           },
           "citation_ids": [
             "cit-act-rti"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-key-a-04",
@@ -11067,7 +11082,8 @@
           },
           "citation_ids": [
             "cit-act-rti"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-key-a-05",
@@ -11100,7 +11116,8 @@
           },
           "citation_ids": [
             "cit-act-const"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-key-a-06",
@@ -11133,7 +11150,8 @@
           },
           "citation_ids": [
             "cit-act-rti"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-key-a-07",
@@ -11166,7 +11184,8 @@
           },
           "citation_ids": [
             "cit-act-rti"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-key-a-08",
@@ -11199,7 +11218,8 @@
           },
           "citation_ids": [
             "cit-act-rti"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-key-a-09",
@@ -11232,7 +11252,8 @@
           },
           "citation_ids": [
             "cit-act-rti"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-key-a-10",
@@ -11265,7 +11286,8 @@
           },
           "citation_ids": [
             "cit-act-rti"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -11297,7 +11319,9 @@
           "source_title_en": "India Code — Official Central & State Acts",
           "publisher": "Ministry of Law and Justice, Government of India"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:35Z"
     },
     {
       "lesson_id": "lesson-constitution-preamble-features",
@@ -11309,7 +11333,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -11458,7 +11482,8 @@
           },
           "citation_ids": [
             "cit-con1-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-pream-02",
@@ -11491,7 +11516,8 @@
           },
           "citation_ids": [
             "cit-con1-ic"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-pream-03",
@@ -11524,7 +11550,8 @@
           },
           "citation_ids": [
             "cit-con1-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-pream-04",
@@ -11557,7 +11584,8 @@
           },
           "citation_ids": [
             "cit-con1-ic"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-pream-05",
@@ -11590,7 +11618,8 @@
           },
           "citation_ids": [
             "cit-con1-ic"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-pream-06",
@@ -11623,7 +11652,8 @@
           },
           "citation_ids": [
             "cit-con1-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-pream-07",
@@ -11656,7 +11686,8 @@
           },
           "citation_ids": [
             "cit-con1-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-pream-08",
@@ -11689,7 +11720,8 @@
           },
           "citation_ids": [
             "cit-con1-ic"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-pream-09",
@@ -11722,7 +11754,8 @@
           },
           "citation_ids": [
             "cit-con1-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-constitution-pream-10",
@@ -11755,7 +11788,8 @@
           },
           "citation_ids": [
             "cit-con1-ic"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -11790,7 +11824,9 @@
           "source_title_en": "SCERT Kerala Std 9 Social Science I Part 1 (Malayalam Medium)",
           "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:35Z"
     },
     {
       "lesson_id": "lesson-current-affairs-governance-awards-2026",
@@ -11802,7 +11838,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -11975,7 +12011,8 @@
           },
           "citation_ids": [
             "cit-ca-pib"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-current-affairs-go-02",
@@ -12008,7 +12045,8 @@
           },
           "citation_ids": [
             "cit-ca-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-current-affairs-go-03",
@@ -12041,7 +12079,8 @@
           },
           "citation_ids": [
             "cit-ca-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-current-affairs-go-04",
@@ -12074,7 +12113,8 @@
           },
           "citation_ids": [
             "cit-ca-pib"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-current-affairs-go-05",
@@ -12107,12 +12147,13 @@
           },
           "citation_ids": [
             "cit-ca-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-current-affairs-go-06",
           "stem": {
-            "en": "Who won the first Vallathol Award (1991) or Odakkuzhal Award? Wait: which work earned M.T. his Jnanpith?",
+            "en": "Which is the highest literary honour instituted by the Government of Kerala?",
             "ml": "കേരള സർക്കാരിന്റെ പരമോന്നത സാഹിത്യ പുരസ്കാരം ഏതാണ്?"
           },
           "options": {
@@ -12140,7 +12181,8 @@
           },
           "citation_ids": [
             "cit-ca-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-current-affairs-go-07",
@@ -12173,7 +12215,8 @@
           },
           "citation_ids": [
             "cit-ca-pib"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-current-affairs-go-08",
@@ -12206,7 +12249,8 @@
           },
           "citation_ids": [
             "cit-ca-pib"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-current-affairs-go-09",
@@ -12239,7 +12283,8 @@
           },
           "citation_ids": [
             "cit-ca-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-current-affairs-go-10",
@@ -12272,7 +12317,8 @@
           },
           "citation_ids": [
             "cit-ca-pib"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -12322,7 +12368,9 @@
         "review_after": "2027-03-06",
         "expires_at": "2027-06-04",
         "status": "fresh"
-      }
+      },
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:35Z"
     },
     {
       "lesson_id": "lesson-economy-planning-rbi-kerala-model",
@@ -12334,7 +12382,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -12491,7 +12539,8 @@
           },
           "citation_ids": [
             "cit-eco-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-economy-planning-r-02",
@@ -12524,7 +12573,8 @@
           },
           "citation_ids": [
             "cit-eco-rbi"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-economy-planning-r-03",
@@ -12557,7 +12607,8 @@
           },
           "citation_ids": [
             "cit-eco-rbi"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-economy-planning-r-04",
@@ -12590,7 +12641,8 @@
           },
           "citation_ids": [
             "cit-eco-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-economy-planning-r-05",
@@ -12623,7 +12675,8 @@
           },
           "citation_ids": [
             "cit-eco-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-economy-planning-r-06",
@@ -12656,7 +12709,8 @@
           },
           "citation_ids": [
             "cit-eco-rbi"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-economy-planning-r-07",
@@ -12689,7 +12743,8 @@
           },
           "citation_ids": [
             "cit-eco-spb"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-economy-planning-r-08",
@@ -12722,7 +12777,8 @@
           },
           "citation_ids": [
             "cit-eco-spb"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-economy-planning-r-09",
@@ -12755,7 +12811,8 @@
           },
           "citation_ids": [
             "cit-eco-rbi"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-economy-planning-r-10",
@@ -12788,7 +12845,8 @@
           },
           "citation_ids": [
             "cit-eco-spb"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -12837,7 +12895,9 @@
           "source_title_en": "SCERT Kerala Std 10 Social Science II Part 2 (English Medium)",
           "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:35Z"
     },
     {
       "lesson_id": "lesson-english-tenses-voice-grammar",
@@ -12849,7 +12909,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -13020,7 +13080,8 @@
           },
           "citation_ids": [
             "cit-eng-key"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-english-tenses-voi-02",
@@ -13053,7 +13114,8 @@
           },
           "citation_ids": [
             "cit-eng-key"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-english-tenses-voi-03",
@@ -13086,7 +13148,8 @@
           },
           "citation_ids": [
             "cit-eng-key"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-english-tenses-voi-04",
@@ -13119,7 +13182,8 @@
           },
           "citation_ids": [
             "cit-eng-syl"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-english-tenses-voi-05",
@@ -13152,7 +13216,8 @@
           },
           "citation_ids": [
             "cit-eng-syl"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-english-tenses-voi-06",
@@ -13185,7 +13250,8 @@
           },
           "citation_ids": [
             "cit-eng-syl"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-english-tenses-voi-07",
@@ -13218,7 +13284,8 @@
           },
           "citation_ids": [
             "cit-eng-key"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-english-tenses-voi-08",
@@ -13251,7 +13318,8 @@
           },
           "citation_ids": [
             "cit-eng-syl"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-english-tenses-voi-09",
@@ -13284,7 +13352,8 @@
           },
           "citation_ids": [
             "cit-eng-syl"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-english-tenses-voi-10",
@@ -13317,7 +13386,8 @@
           },
           "citation_ids": [
             "cit-eng-key"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -13349,7 +13419,9 @@
           "source_title_en": "Degree Level Common Preliminary Examination",
           "publisher": "Kerala Public Service Commission"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:35Z"
     },
     {
       "lesson_id": "lesson-environment-kerala-parks-western-ghats",
@@ -13361,7 +13433,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -13510,7 +13582,8 @@
           },
           "citation_ids": [
             "cit-env-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-environment-kerala-02",
@@ -13543,7 +13616,8 @@
           },
           "citation_ids": [
             "cit-env-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-environment-kerala-03",
@@ -13576,7 +13650,8 @@
           },
           "citation_ids": [
             "cit-env-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-environment-kerala-04",
@@ -13609,7 +13684,8 @@
           },
           "citation_ids": [
             "cit-env-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-environment-kerala-05",
@@ -13642,7 +13718,8 @@
           },
           "citation_ids": [
             "cit-env-pib"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-environment-kerala-06",
@@ -13675,7 +13752,8 @@
           },
           "citation_ids": [
             "cit-env-pib"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-environment-kerala-07",
@@ -13708,7 +13786,8 @@
           },
           "citation_ids": [
             "cit-env-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-environment-kerala-08",
@@ -13741,7 +13820,8 @@
           },
           "citation_ids": [
             "cit-env-pib"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-environment-kerala-09",
@@ -13774,7 +13854,8 @@
           },
           "citation_ids": [
             "cit-env-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-environment-kerala-10",
@@ -13807,7 +13888,8 @@
           },
           "citation_ids": [
             "cit-env-pib"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -13839,7 +13921,9 @@
           "source_title_en": "Press Information Bureau (PIB) Government of India Official Releases",
           "publisher": "Press Information Bureau, Government of India"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:35Z"
     },
     {
       "lesson_id": "lesson-world-history-humanism-revolutions",
@@ -13851,7 +13935,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -14022,7 +14106,8 @@
           },
           "citation_ids": [
             "cit-wh-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-world-history-huma-02",
@@ -14055,7 +14140,8 @@
           },
           "citation_ids": [
             "cit-wh-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-world-history-huma-03",
@@ -14088,7 +14174,8 @@
           },
           "citation_ids": [
             "cit-wh-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-world-history-huma-04",
@@ -14121,7 +14208,8 @@
           },
           "citation_ids": [
             "cit-wh-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-world-history-huma-05",
@@ -14154,12 +14242,13 @@
           },
           "citation_ids": [
             "cit-wh-scert2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-world-history-huma-06",
           "stem": {
-            "en": "Who coined 'No taxation without representation' contextually via the American Stamp Act protests?",
+            "en": "Which British colonial tax laws sparked the American protest slogan 'No taxation without representation'?",
             "ml": "അമേരിക്കൻ സ്വാതന്ത്ര്യ സമരത്തിൽ പ്രധാന പങ്കുവഹിച്ച മുദ്രാവാക്യം ഏതു നിയമത്തിനെതിരെ ഉയർന്നു?"
           },
           "options": {
@@ -14187,7 +14276,8 @@
           },
           "citation_ids": [
             "cit-wh-scert2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-world-history-huma-07",
@@ -14220,7 +14310,8 @@
           },
           "citation_ids": [
             "cit-wh-scert2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-world-history-huma-08",
@@ -14253,7 +14344,8 @@
           },
           "citation_ids": [
             "cit-wh-scert2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-world-history-huma-09",
@@ -14286,7 +14378,8 @@
           },
           "citation_ids": [
             "cit-wh-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-world-history-huma-10",
@@ -14319,7 +14412,8 @@
           },
           "citation_ids": [
             "cit-wh-scert2"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -14357,7 +14451,9 @@
           "source_title_en": "SCERT Kerala Std 10 Social Science I Part 1 (English Medium)",
           "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:36Z"
     },
     {
       "lesson_id": "lesson-general-science-optics-electricity",
@@ -14369,7 +14465,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -14540,7 +14636,8 @@
           },
           "citation_ids": [
             "cit-phy-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-general-science-op-02",
@@ -14573,7 +14670,8 @@
           },
           "citation_ids": [
             "cit-phy-scert2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-general-science-op-03",
@@ -14606,7 +14704,8 @@
           },
           "citation_ids": [
             "cit-phy-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-general-science-op-04",
@@ -14639,7 +14738,8 @@
           },
           "citation_ids": [
             "cit-phy-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-general-science-op-05",
@@ -14672,7 +14772,8 @@
           },
           "citation_ids": [
             "cit-phy-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-general-science-op-06",
@@ -14705,7 +14806,8 @@
           },
           "citation_ids": [
             "cit-phy-scert2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-general-science-op-07",
@@ -14738,7 +14840,8 @@
           },
           "citation_ids": [
             "cit-phy-scert2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-general-science-op-08",
@@ -14771,7 +14874,8 @@
           },
           "citation_ids": [
             "cit-phy-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-general-science-op-09",
@@ -14804,7 +14908,8 @@
           },
           "citation_ids": [
             "cit-phy-scert2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-general-science-op-10",
@@ -14837,7 +14942,8 @@
           },
           "citation_ids": [
             "cit-phy-scert2"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -14875,7 +14981,9 @@
           "source_title_en": "SCERT Kerala Std 10 Physics Part 2 (Malayalam Medium)",
           "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:35Z"
     },
     {
       "lesson_id": "lesson-indian-geography-physiography-monsoon",
@@ -14887,7 +14995,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -15044,7 +15152,8 @@
           },
           "citation_ids": [
             "cit-ig-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-geography-p-02",
@@ -15077,7 +15186,8 @@
           },
           "citation_ids": [
             "cit-ig-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-geography-p-03",
@@ -15110,7 +15220,8 @@
           },
           "citation_ids": [
             "cit-ig-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-geography-p-04",
@@ -15143,7 +15254,8 @@
           },
           "citation_ids": [
             "cit-ig-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-geography-p-05",
@@ -15176,7 +15288,8 @@
           },
           "citation_ids": [
             "cit-ig-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-geography-p-06",
@@ -15209,7 +15322,8 @@
           },
           "citation_ids": [
             "cit-ig-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-geography-p-07",
@@ -15242,7 +15356,8 @@
           },
           "citation_ids": [
             "cit-ig-ncert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-geography-p-08",
@@ -15275,7 +15390,8 @@
           },
           "citation_ids": [
             "cit-ig-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-geography-p-09",
@@ -15308,7 +15424,8 @@
           },
           "citation_ids": [
             "cit-ig-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-geography-p-10",
@@ -15341,7 +15458,8 @@
           },
           "citation_ids": [
             "cit-ig-scert"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -15379,7 +15497,9 @@
           "source_title_en": "NCERT Official Textbooks Repository (Classes VI–XII)",
           "publisher": "National Council of Educational Research and Training (NCERT)"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:35Z"
     },
     {
       "lesson_id": "lesson-indian-history-national-movement",
@@ -15391,7 +15511,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -15562,7 +15682,8 @@
           },
           "citation_ids": [
             "cit-ih-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-history-nat-02",
@@ -15595,7 +15716,8 @@
           },
           "citation_ids": [
             "cit-ih-scert2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-history-nat-03",
@@ -15628,7 +15750,8 @@
           },
           "citation_ids": [
             "cit-ih-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-history-nat-04",
@@ -15661,7 +15784,8 @@
           },
           "citation_ids": [
             "cit-ih-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-history-nat-05",
@@ -15694,7 +15818,8 @@
           },
           "citation_ids": [
             "cit-ih-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-history-nat-06",
@@ -15727,7 +15852,8 @@
           },
           "citation_ids": [
             "cit-ih-scert2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-history-nat-07",
@@ -15760,7 +15886,8 @@
           },
           "citation_ids": [
             "cit-ih-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-history-nat-08",
@@ -15793,7 +15920,8 @@
           },
           "citation_ids": [
             "cit-ih-scert2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-history-nat-09",
@@ -15826,7 +15954,8 @@
           },
           "citation_ids": [
             "cit-ih-scert2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-indian-history-nat-10",
@@ -15859,7 +15988,8 @@
           },
           "citation_ids": [
             "cit-ih-scert2"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -15897,7 +16027,9 @@
           "source_title_en": "SCERT Kerala Std 10 Social Science I Part 2 (English Medium)",
           "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:35Z"
     },
     {
       "lesson_id": "lesson-kerala-geography-rivers-districts",
@@ -15909,7 +16041,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -16080,7 +16212,8 @@
           },
           "citation_ids": [
             "cit-kg-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-geography-r-02",
@@ -16113,7 +16246,8 @@
           },
           "citation_ids": [
             "cit-kg-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-geography-r-03",
@@ -16146,7 +16280,8 @@
           },
           "citation_ids": [
             "cit-kg-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-geography-r-04",
@@ -16179,7 +16314,8 @@
           },
           "citation_ids": [
             "cit-kg-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-geography-r-05",
@@ -16212,7 +16348,8 @@
           },
           "citation_ids": [
             "cit-kg-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-geography-r-06",
@@ -16245,7 +16382,8 @@
           },
           "citation_ids": [
             "cit-kg-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-geography-r-07",
@@ -16278,7 +16416,8 @@
           },
           "citation_ids": [
             "cit-kg-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-geography-r-08",
@@ -16311,7 +16450,8 @@
           },
           "citation_ids": [
             "cit-kg-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-geography-r-09",
@@ -16344,7 +16484,8 @@
           },
           "citation_ids": [
             "cit-kg-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-geography-r-10",
@@ -16372,12 +16513,13 @@
           },
           "correct_option": "B",
           "explanation": {
-            "en": "Kannur leads districts in coastline length (Kasaragod smallest/Idukki none).",
+            "en": "Kannur has the longest coastline in Kerala (Kollam has the shortest among coastal districts).",
             "ml": "കണ്ണൂർ ജില്ലയ്ക്കാണ് ഏറ്റവും കൂടുതൽ കടൽത്തീരമുള്ളത്."
           },
           "citation_ids": [
             "cit-kg-prd"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -16412,7 +16554,9 @@
           "source_title_en": "SCERT Kerala Std 10 Social Science II Part 1 (Malayalam Medium)",
           "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:35Z"
     },
     {
       "lesson_id": "lesson-kerala-renaissance-agitations-temple-entry",
@@ -16424,7 +16568,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -16581,7 +16725,8 @@
           },
           "citation_ids": [
             "cit-kr3-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-02",
@@ -16614,7 +16759,8 @@
           },
           "citation_ids": [
             "cit-kr3-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-03",
@@ -16647,7 +16793,8 @@
           },
           "citation_ids": [
             "cit-kr3-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-04",
@@ -16680,7 +16827,8 @@
           },
           "citation_ids": [
             "cit-kr3-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-05",
@@ -16713,7 +16861,8 @@
           },
           "citation_ids": [
             "cit-kr3-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-06",
@@ -16746,7 +16895,8 @@
           },
           "citation_ids": [
             "cit-kr3-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-07",
@@ -16779,7 +16929,8 @@
           },
           "citation_ids": [
             "cit-kr3-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-08",
@@ -16812,7 +16963,8 @@
           },
           "citation_ids": [
             "cit-kr3-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-09",
@@ -16845,7 +16997,8 @@
           },
           "citation_ids": [
             "cit-kr3-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-10",
@@ -16878,7 +17031,8 @@
           },
           "citation_ids": [
             "cit-kr3-scert1"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -16913,7 +17067,9 @@
           "source_title_en": "Information & Public Relations Department (I&PRD) Kerala Handbook & State Portals",
           "publisher": "Information & Public Relations Department, Government of Kerala"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:35Z"
     },
     {
       "lesson_id": "lesson-kerala-renaissance-foundations",
@@ -16925,7 +17081,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -17074,7 +17230,8 @@
           },
           "citation_ids": [
             "cit-kr1-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-02",
@@ -17107,7 +17264,8 @@
           },
           "citation_ids": [
             "cit-kr1-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-03",
@@ -17140,7 +17298,8 @@
           },
           "citation_ids": [
             "cit-kr1-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-04",
@@ -17173,7 +17332,8 @@
           },
           "citation_ids": [
             "cit-kr1-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-05",
@@ -17206,7 +17366,8 @@
           },
           "citation_ids": [
             "cit-kr1-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-06",
@@ -17239,7 +17400,8 @@
           },
           "citation_ids": [
             "cit-kr1-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-07",
@@ -17272,7 +17434,8 @@
           },
           "citation_ids": [
             "cit-kr1-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-08",
@@ -17305,7 +17468,8 @@
           },
           "citation_ids": [
             "cit-kr1-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-09",
@@ -17338,7 +17502,8 @@
           },
           "citation_ids": [
             "cit-kr1-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-10",
@@ -17371,7 +17536,8 @@
           },
           "citation_ids": [
             "cit-kr1-prd"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -17406,7 +17572,9 @@
           "source_title_en": "Information & Public Relations Department (I&PRD) Kerala Handbook & State Portals",
           "publisher": "Information & Public Relations Department, Government of Kerala"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:36Z"
     },
     {
       "lesson_id": "lesson-kerala-renaissance-major-reformers",
@@ -17418,7 +17586,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -17589,7 +17757,8 @@
           },
           "citation_ids": [
             "cit-kr2-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-02",
@@ -17622,7 +17791,8 @@
           },
           "citation_ids": [
             "cit-kr2-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-03",
@@ -17655,7 +17825,8 @@
           },
           "citation_ids": [
             "cit-kr2-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-04",
@@ -17688,7 +17859,8 @@
           },
           "citation_ids": [
             "cit-kr2-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-05",
@@ -17721,7 +17893,8 @@
           },
           "citation_ids": [
             "cit-kr2-scert1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-06",
@@ -17754,7 +17927,8 @@
           },
           "citation_ids": [
             "cit-kr2-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-07",
@@ -17787,12 +17961,13 @@
           },
           "citation_ids": [
             "cit-kr2-scert2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-08",
           "stem": {
-            "en": "Which reformer was fondly addressed as 'Lincoln of Kerala' and 'Karappuram Kesari' / 'Kumaran Asan'?",
+            "en": "Which famous anti-caste literary work was authored by Pandit K.P. Karuppan?",
             "ml": "പണ്ഡിറ്റ് കറുപ്പന്റെ പ്രശസ്തമായ കൃതി ഏതാണ്?"
           },
           "options": {
@@ -17820,7 +17995,8 @@
           },
           "citation_ids": [
             "cit-kr2-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-09",
@@ -17853,12 +18029,13 @@
           },
           "citation_ids": [
             "cit-kr2-scert2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-renaissance-10",
           "stem": {
-            "en": "Who among these was known as the 'Father of Modern Kerala Renaissance Movement' for leading Vaikom and founding SNDP?",
+            "en": "Who were the founding President and first General Secretary of SNDP Yogam (1903)?",
             "ml": "1903-ൽ എസ്.എൻ.ഡി.പി യോഗത്തിന്റെ ആദ്യ അധ്യക്ഷനും ആദ്യ സെക്രട്ടറിയും ആരായിരുന്നു?"
           },
           "options": {
@@ -17886,7 +18063,8 @@
           },
           "citation_ids": [
             "cit-kr2-scert1"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -17938,7 +18116,9 @@
           "source_title_en": "Information & Public Relations Department (I&PRD) Kerala Handbook & State Portals",
           "publisher": "Information & Public Relations Department, Government of Kerala"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:36Z"
     },
     {
       "lesson_id": "lesson-kerala-welfare-missions-governance",
@@ -17950,7 +18130,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -18099,7 +18279,8 @@
           },
           "citation_ids": [
             "cit-ks-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-welfare-mis-02",
@@ -18132,7 +18313,8 @@
           },
           "citation_ids": [
             "cit-ks-spb"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-welfare-mis-03",
@@ -18165,7 +18347,8 @@
           },
           "citation_ids": [
             "cit-ks-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-welfare-mis-04",
@@ -18198,7 +18381,8 @@
           },
           "citation_ids": [
             "cit-ks-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-welfare-mis-05",
@@ -18231,7 +18415,8 @@
           },
           "citation_ids": [
             "cit-ks-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-welfare-mis-06",
@@ -18264,7 +18449,8 @@
           },
           "citation_ids": [
             "cit-ks-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-welfare-mis-07",
@@ -18297,7 +18483,8 @@
           },
           "citation_ids": [
             "cit-ks-spb"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-welfare-mis-08",
@@ -18330,7 +18517,8 @@
           },
           "citation_ids": [
             "cit-ks-prd"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-welfare-mis-09",
@@ -18363,7 +18551,8 @@
           },
           "citation_ids": [
             "cit-ks-spb"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-kerala-welfare-mis-10",
@@ -18396,7 +18585,8 @@
           },
           "citation_ids": [
             "cit-ks-spb"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -18428,7 +18618,9 @@
           "source_title_en": "Kerala Economic Review (State Planning Board, Government of Kerala)",
           "publisher": "Kerala State Planning Board"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:36Z"
     },
     {
       "lesson_id": "lesson-lsg-73rd-74th-kerala-panchayat",
@@ -18440,7 +18632,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -18589,7 +18781,8 @@
           },
           "citation_ids": [
             "cit-lsg-const"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-lsg-73rd-74th-kera-02",
@@ -18622,7 +18815,8 @@
           },
           "citation_ids": [
             "cit-lsg-act"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-lsg-73rd-74th-kera-03",
@@ -18655,7 +18849,8 @@
           },
           "citation_ids": [
             "cit-lsg-const"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-lsg-73rd-74th-kera-04",
@@ -18688,7 +18883,8 @@
           },
           "citation_ids": [
             "cit-lsg-const"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-lsg-73rd-74th-kera-05",
@@ -18721,7 +18917,8 @@
           },
           "citation_ids": [
             "cit-lsg-act"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-lsg-73rd-74th-kera-06",
@@ -18754,7 +18951,8 @@
           },
           "citation_ids": [
             "cit-lsg-const"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-lsg-73rd-74th-kera-07",
@@ -18787,7 +18985,8 @@
           },
           "citation_ids": [
             "cit-lsg-act"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-lsg-73rd-74th-kera-08",
@@ -18820,7 +19019,8 @@
           },
           "citation_ids": [
             "cit-lsg-const"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-lsg-73rd-74th-kera-09",
@@ -18853,7 +19053,8 @@
           },
           "citation_ids": [
             "cit-lsg-const"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-lsg-73rd-74th-kera-10",
@@ -18886,7 +19087,8 @@
           },
           "citation_ids": [
             "cit-lsg-act"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -18918,7 +19120,9 @@
           "source_title_en": "Kerala Panchayat Raj Act, 1994 (Act 13 of 1994)",
           "publisher": "India Code / Kerala Legislature"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:36Z"
     },
     {
       "lesson_id": "lesson-malayalam-sandhi-samasam-grammar",
@@ -18930,7 +19134,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -19101,7 +19305,8 @@
           },
           "citation_ids": [
             "cit-ml-kpsc"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-malayalam-sandhi-s-02",
@@ -19134,7 +19339,8 @@
           },
           "citation_ids": [
             "cit-ml-kpsc"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-malayalam-sandhi-s-03",
@@ -19167,7 +19373,8 @@
           },
           "citation_ids": [
             "cit-ml-key91"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-malayalam-sandhi-s-04",
@@ -19200,7 +19407,8 @@
           },
           "citation_ids": [
             "cit-ml-kpsc"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-malayalam-sandhi-s-05",
@@ -19233,7 +19441,8 @@
           },
           "citation_ids": [
             "cit-ml-key91"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-malayalam-sandhi-s-06",
@@ -19266,7 +19475,8 @@
           },
           "citation_ids": [
             "cit-ml-kpsc"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-malayalam-sandhi-s-07",
@@ -19299,7 +19509,8 @@
           },
           "citation_ids": [
             "cit-ml-kpsc"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-malayalam-sandhi-s-08",
@@ -19332,7 +19543,8 @@
           },
           "citation_ids": [
             "cit-ml-kpsc"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-malayalam-sandhi-s-09",
@@ -19365,7 +19577,8 @@
           },
           "citation_ids": [
             "cit-ml-key91"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-malayalam-sandhi-s-10",
@@ -19398,7 +19611,8 @@
           },
           "citation_ids": [
             "cit-ml-kpsc"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -19430,7 +19644,9 @@
           "source_title_en": "Assistant (Universities in Kerala) — Cat. 454/2025, QP 91/26-M (Malayalam) (question_paper)",
           "publisher": "Kerala Public Service Commission"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:36Z"
     },
     {
       "lesson_id": "lesson-reasoning-coding-blood-direction",
@@ -19442,7 +19658,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -19613,7 +19829,8 @@
           },
           "citation_ids": [
             "cit-rs-syl1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-reasoning-coding-b-02",
@@ -19646,7 +19863,8 @@
           },
           "citation_ids": [
             "cit-rs-syl2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-reasoning-coding-b-03",
@@ -19679,7 +19897,8 @@
           },
           "citation_ids": [
             "cit-rs-syl1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-reasoning-coding-b-04",
@@ -19712,7 +19931,8 @@
           },
           "citation_ids": [
             "cit-rs-syl1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-reasoning-coding-b-05",
@@ -19745,7 +19965,8 @@
           },
           "citation_ids": [
             "cit-rs-syl2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-reasoning-coding-b-06",
@@ -19778,7 +19999,8 @@
           },
           "citation_ids": [
             "cit-rs-syl2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-reasoning-coding-b-07",
@@ -19811,7 +20033,8 @@
           },
           "citation_ids": [
             "cit-rs-syl1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-reasoning-coding-b-08",
@@ -19844,7 +20067,8 @@
           },
           "citation_ids": [
             "cit-rs-syl2"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-reasoning-coding-b-09",
@@ -19877,7 +20101,8 @@
           },
           "citation_ids": [
             "cit-rs-syl1"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-reasoning-coding-b-10",
@@ -19910,7 +20135,8 @@
           },
           "citation_ids": [
             "cit-rs-syl1"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -19942,7 +20168,9 @@
           "source_title_en": "10th Level Preliminary & Lower Division Clerk (LDC)",
           "publisher": "Kerala Public Service Commission"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:36Z"
     },
     {
       "lesson_id": "lesson-quant-number-system-hcf-lcm",
@@ -19954,7 +20182,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -20111,7 +20339,8 @@
           },
           "citation_ids": [
             "cit-qa1-ncert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-number-syste-02",
@@ -20144,7 +20373,8 @@
           },
           "citation_ids": [
             "cit-qa1-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-number-syste-03",
@@ -20177,7 +20407,8 @@
           },
           "citation_ids": [
             "cit-qa1-ncert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-number-syste-04",
@@ -20210,7 +20441,8 @@
           },
           "citation_ids": [
             "cit-qa1-ncert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-number-syste-05",
@@ -20243,7 +20475,8 @@
           },
           "citation_ids": [
             "cit-qa1-ncert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-number-syste-06",
@@ -20276,7 +20509,8 @@
           },
           "citation_ids": [
             "cit-qa1-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-number-syste-07",
@@ -20309,7 +20543,8 @@
           },
           "citation_ids": [
             "cit-qa1-ncert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-number-syste-08",
@@ -20342,7 +20577,8 @@
           },
           "citation_ids": [
             "cit-qa1-ncert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-number-syste-09",
@@ -20375,7 +20611,8 @@
           },
           "citation_ids": [
             "cit-qa1-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-number-syste-10",
@@ -20408,7 +20645,8 @@
           },
           "citation_ids": [
             "cit-qa1-scert"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -20446,7 +20684,9 @@
           "source_title_en": "NCERT Official Textbooks Repository (Classes VI–XII)",
           "publisher": "National Council of Educational Research and Training (NCERT)"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:36Z"
     },
     {
       "lesson_id": "lesson-quant-percentage-profit-interest",
@@ -20458,7 +20698,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -20629,7 +20869,8 @@
           },
           "citation_ids": [
             "cit-qa2-ncert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-percentage-p-02",
@@ -20662,7 +20903,8 @@
           },
           "citation_ids": [
             "cit-qa2-ncert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-percentage-p-03",
@@ -20695,7 +20937,8 @@
           },
           "citation_ids": [
             "cit-qa2-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-percentage-p-04",
@@ -20728,7 +20971,8 @@
           },
           "citation_ids": [
             "cit-qa2-ncert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-percentage-p-05",
@@ -20761,7 +21005,8 @@
           },
           "citation_ids": [
             "cit-qa2-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-percentage-p-06",
@@ -20794,7 +21039,8 @@
           },
           "citation_ids": [
             "cit-qa2-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-percentage-p-07",
@@ -20827,7 +21073,8 @@
           },
           "citation_ids": [
             "cit-qa2-ncert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-percentage-p-08",
@@ -20860,7 +21107,8 @@
           },
           "citation_ids": [
             "cit-qa2-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-percentage-p-09",
@@ -20893,7 +21141,8 @@
           },
           "citation_ids": [
             "cit-qa2-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-percentage-p-10",
@@ -20926,7 +21175,8 @@
           },
           "citation_ids": [
             "cit-qa2-ncert"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -20964,7 +21214,9 @@
           "source_title_en": "NCERT Official Textbooks Repository (Classes VI–XII)",
           "publisher": "National Council of Educational Research and Training (NCERT)"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:36Z"
     },
     {
       "lesson_id": "lesson-quant-ratio-time-work-distance",
@@ -20976,7 +21228,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -21147,7 +21399,8 @@
           },
           "citation_ids": [
             "cit-qa3-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-ratio-time-w-02",
@@ -21180,7 +21433,8 @@
           },
           "citation_ids": [
             "cit-qa3-ncert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-ratio-time-w-03",
@@ -21213,7 +21467,8 @@
           },
           "citation_ids": [
             "cit-qa3-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-ratio-time-w-04",
@@ -21246,7 +21501,8 @@
           },
           "citation_ids": [
             "cit-qa3-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-ratio-time-w-05",
@@ -21279,7 +21535,8 @@
           },
           "citation_ids": [
             "cit-qa3-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-ratio-time-w-06",
@@ -21312,7 +21569,8 @@
           },
           "citation_ids": [
             "cit-qa3-ncert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-ratio-time-w-07",
@@ -21345,7 +21603,8 @@
           },
           "citation_ids": [
             "cit-qa3-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-ratio-time-w-08",
@@ -21378,7 +21637,8 @@
           },
           "citation_ids": [
             "cit-qa3-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-ratio-time-w-09",
@@ -21411,7 +21671,8 @@
           },
           "citation_ids": [
             "cit-qa3-ncert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-quant-ratio-time-w-10",
@@ -21444,7 +21705,8 @@
           },
           "citation_ids": [
             "cit-qa3-scert"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -21482,7 +21744,9 @@
           "source_title_en": "NCERT Official Textbooks Repository (Classes VI–XII)",
           "publisher": "National Council of Educational Research and Training (NCERT)"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:36Z"
     },
     {
       "lesson_id": "lesson-science-tech-isro-space-missions",
@@ -21494,7 +21758,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -21665,7 +21929,8 @@
           },
           "citation_ids": [
             "cit-st-pib"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-science-tech-isro-02",
@@ -21698,7 +21963,8 @@
           },
           "citation_ids": [
             "cit-st-pib"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-science-tech-isro-03",
@@ -21731,7 +21997,8 @@
           },
           "citation_ids": [
             "cit-st-pib"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-science-tech-isro-04",
@@ -21764,7 +22031,8 @@
           },
           "citation_ids": [
             "cit-st-pib"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-science-tech-isro-05",
@@ -21797,7 +22065,8 @@
           },
           "citation_ids": [
             "cit-st-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-science-tech-isro-06",
@@ -21830,7 +22099,8 @@
           },
           "citation_ids": [
             "cit-st-pib"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-science-tech-isro-07",
@@ -21863,7 +22133,8 @@
           },
           "citation_ids": [
             "cit-st-pib"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-science-tech-isro-08",
@@ -21896,7 +22167,8 @@
           },
           "citation_ids": [
             "cit-st-scert"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-science-tech-isro-09",
@@ -21929,7 +22201,8 @@
           },
           "citation_ids": [
             "cit-st-pib"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-science-tech-isro-10",
@@ -21962,7 +22235,8 @@
           },
           "citation_ids": [
             "cit-st-pib"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -21997,7 +22271,9 @@
           "source_title_en": "SCERT Kerala Std 10 Physics Part 2 (Malayalam Medium)",
           "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:36Z"
     },
     {
       "lesson_id": "lesson-teaching-rte-inclusive-pedagogy",
@@ -22009,7 +22285,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -22158,7 +22434,8 @@
           },
           "citation_ids": [
             "cit-ped-rte"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-teaching-rte-inclu-02",
@@ -22191,7 +22468,8 @@
           },
           "citation_ids": [
             "cit-ped-rte"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-teaching-rte-inclu-03",
@@ -22224,7 +22502,8 @@
           },
           "citation_ids": [
             "cit-ped-syl"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-teaching-rte-inclu-04",
@@ -22257,7 +22536,8 @@
           },
           "citation_ids": [
             "cit-ped-rte"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-teaching-rte-inclu-05",
@@ -22290,7 +22570,8 @@
           },
           "citation_ids": [
             "cit-ped-syl"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-teaching-rte-inclu-06",
@@ -22323,7 +22604,8 @@
           },
           "citation_ids": [
             "cit-ped-syl"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-teaching-rte-inclu-07",
@@ -22356,7 +22638,8 @@
           },
           "citation_ids": [
             "cit-ped-rte"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-teaching-rte-inclu-08",
@@ -22389,7 +22672,8 @@
           },
           "citation_ids": [
             "cit-ped-syl"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-teaching-rte-inclu-09",
@@ -22422,7 +22706,8 @@
           },
           "citation_ids": [
             "cit-ped-syl"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-teaching-rte-inclu-10",
@@ -22455,7 +22740,8 @@
           },
           "citation_ids": [
             "cit-ped-rte"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -22487,7 +22773,9 @@
           "source_title_en": "Detailed Syllabus — LP School Teacher Malayalam Medium (Cat. No. 212/2023–709/2023) & UP School Teacher",
           "publisher": "Kerala Public Service Commission"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:36Z"
     },
     {
       "lesson_id": "lesson-technical-optional-kpsc-roadmap",
@@ -22499,7 +22787,7 @@
       },
       "estimated_read_minutes": 5,
       "workflow_state": "published",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -22648,7 +22936,8 @@
           },
           "citation_ids": [
             "cit-tech-over"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-technical-optional-02",
@@ -22681,7 +22970,8 @@
           },
           "citation_ids": [
             "cit-tech-port"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-technical-optional-03",
@@ -22714,7 +23004,8 @@
           },
           "citation_ids": [
             "cit-tech-over"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-technical-optional-04",
@@ -22747,7 +23038,8 @@
           },
           "citation_ids": [
             "cit-tech-port"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-technical-optional-05",
@@ -22780,7 +23072,8 @@
           },
           "citation_ids": [
             "cit-tech-over"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-technical-optional-06",
@@ -22813,7 +23106,8 @@
           },
           "citation_ids": [
             "cit-tech-over"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-technical-optional-07",
@@ -22846,7 +23140,8 @@
           },
           "citation_ids": [
             "cit-tech-over"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-technical-optional-08",
@@ -22879,7 +23174,8 @@
           },
           "citation_ids": [
             "cit-tech-over"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-technical-optional-09",
@@ -22912,7 +23208,8 @@
           },
           "citation_ids": [
             "cit-tech-over"
-          ]
+          ],
+          "confidence": "verified"
         },
         {
           "mcq_id": "mcq-technical-optional-10",
@@ -22945,7 +23242,8 @@
           },
           "citation_ids": [
             "cit-tech-port"
-          ]
+          ],
+          "confidence": "verified"
         }
       ],
       "citations": [
@@ -22977,7 +23275,9 @@
           "source_title_en": "Kerala Public Service Commission Official Portal",
           "publisher": "Kerala Public Service Commission"
         }
-      ]
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T11:42:36Z"
     }
   ]
 }

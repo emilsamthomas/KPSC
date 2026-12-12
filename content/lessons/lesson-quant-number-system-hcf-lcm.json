@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-12",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -165,7 +165,8 @@
       },
       "citation_ids": [
         "cit-qa1-ncert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-quant-number-syste-02",
@@ -198,7 +199,8 @@
       },
       "citation_ids": [
         "cit-qa1-scert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-quant-number-syste-03",
@@ -231,7 +233,8 @@
       },
       "citation_ids": [
         "cit-qa1-ncert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-quant-number-syste-04",
@@ -264,7 +267,8 @@
       },
       "citation_ids": [
         "cit-qa1-ncert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-quant-number-syste-05",
@@ -297,7 +301,8 @@
       },
       "citation_ids": [
         "cit-qa1-ncert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-quant-number-syste-06",
@@ -330,7 +335,8 @@
       },
       "citation_ids": [
         "cit-qa1-scert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-quant-number-syste-07",
@@ -363,7 +369,8 @@
       },
       "citation_ids": [
         "cit-qa1-ncert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-quant-number-syste-08",
@@ -396,7 +403,8 @@
       },
       "citation_ids": [
         "cit-qa1-ncert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-quant-number-syste-09",
@@ -429,7 +437,8 @@
       },
       "citation_ids": [
         "cit-qa1-scert"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-quant-number-syste-10",
@@ -462,7 +471,8 @@
       },
       "citation_ids": [
         "cit-qa1-scert"
-      ]
+      ],
+      "confidence": "verified"
     }
   ],
   "citations": [
@@ -496,5 +506,7 @@
         "page_to": 18
       }
     }
-  ]
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T11:42:36Z"
 }

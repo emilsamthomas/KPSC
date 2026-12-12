@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 7,
   "workflow_state": "published",
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-12",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -179,7 +179,8 @@
       },
       "citation_ids": [
         "cit-kr2-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-02",
@@ -212,7 +213,8 @@
       },
       "citation_ids": [
         "cit-kr2-scert1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-03",
@@ -245,7 +247,8 @@
       },
       "citation_ids": [
         "cit-kr2-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-04",
@@ -278,7 +281,8 @@
       },
       "citation_ids": [
         "cit-kr2-scert1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-05",
@@ -311,7 +315,8 @@
       },
       "citation_ids": [
         "cit-kr2-scert1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-06",
@@ -344,7 +349,8 @@
       },
       "citation_ids": [
         "cit-kr2-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-07",
@@ -377,12 +383,13 @@
       },
       "citation_ids": [
         "cit-kr2-scert2"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-08",
       "stem": {
-        "en": "Which reformer was fondly addressed as 'Lincoln of Kerala' and 'Karappuram Kesari' / 'Kumaran Asan'?",
+        "en": "Which famous anti-caste literary work was authored by Pandit K.P. Karuppan?",
         "ml": "പണ്ഡിറ്റ് കറുപ്പന്റെ പ്രശസ്തമായ കൃതി ഏതാണ്?"
       },
       "options": {
@@ -410,7 +417,8 @@
       },
       "citation_ids": [
         "cit-kr2-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-09",
@@ -443,12 +451,13 @@
       },
       "citation_ids": [
         "cit-kr2-scert2"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-10",
       "stem": {
-        "en": "Who among these was known as the 'Father of Modern Kerala Renaissance Movement' for leading Vaikom and founding SNDP?",
+        "en": "Who were the founding President and first General Secretary of SNDP Yogam (1903)?",
         "ml": "1903-ൽ എസ്.എൻ.ഡി.പി യോഗത്തിന്റെ ആദ്യ അധ്യക്ഷനും ആദ്യ സെക്രട്ടറിയും ആരായിരുന്നു?"
       },
       "options": {
@@ -476,7 +485,8 @@
       },
       "citation_ids": [
         "cit-kr2-scert1"
-      ]
+      ],
+      "confidence": "verified"
     }
   ],
   "citations": [
@@ -522,5 +532,7 @@
         "document_section": "Kerala Social Reformers Reference"
       }
     }
-  ]
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T11:42:36Z"
 }

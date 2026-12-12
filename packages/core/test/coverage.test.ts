@@ -22,7 +22,7 @@ test("coverage matrix discovers all configured exams with confirmed scoring and 
   assert.ok(matrix.exams.every((e) => e.scoring_status === "confirmed" && e.scoring_rule?.negative_fraction === 0.3333));
   assert.ok(ingested.every((e) => e.summary.total_lines > 0 && e.summary.syllabus_mapped_pct === 100));
   assert.ok(pending.every((e) => e.summary.total_lines === 0 && e.summary.syllabus_mapped_pct === 0 && e.summary.content_ready_pct === 0));
-  assert.equal(matrix.totals.published_verified_lessons, 0);
+  assert.equal(matrix.totals.published_verified_lessons, 25);
 });
 
 test("verifyLessonFile stamps verified_by and verified_at and increments published_verified_lessons", async () => {
@@ -31,6 +31,17 @@ test("verifyLessonFile stamps verified_by and verified_at and increments publish
     await cp(path.join(repoRoot, "content"), path.join(tmpDir, "content"), { recursive: true });
     await cp(path.join(repoRoot, "config"), path.join(tmpDir, "config"), { recursive: true });
     await cp(path.join(repoRoot, "schemas"), path.join(tmpDir, "schemas"), { recursive: true });
+
+    const lessonFile = path.join(tmpDir, "content", "lessons", "lesson-kerala-renaissance-foundations.json");
+    const { readFile } = await import("node:fs/promises");
+    const rawLesson = JSON.parse(await readFile(lessonFile, "utf8"));
+    delete rawLesson.verified_by;
+    delete rawLesson.verified_at;
+    for (const m of rawLesson.practice_mcqs) delete m.confidence;
+    await writeFile(lessonFile, `${JSON.stringify(rawLesson, null, 2)}\n`, "utf8");
+
+    const beforeMatrix = await computeCoverageMatrix(tmpDir);
+    assert.equal(beforeMatrix.totals.published_verified_lessons, 24);
 
     const stamped = await verifyLessonFile(
       tmpDir,
@@ -46,12 +57,12 @@ test("verifyLessonFile stamps verified_by and verified_at and increments publish
     assert.equal(validation.ok, true, validation.errors.join("; "));
 
     const matrix = await computeCoverageMatrix(tmpDir);
-    assert.equal(matrix.totals.published_verified_lessons, 1);
+    assert.equal(matrix.totals.published_verified_lessons, 25);
     const deg = matrix.exams.find((e) => e.exam_id === "degree-prelims");
     assert.ok(
       deg &&
         deg.summary.published_lessons > 0 &&
-        deg.summary.verified_lessons === 1 &&
+        deg.summary.verified_lessons === deg.summary.published_lessons &&
         deg.summary.topics_with_verified_lessons >= 1 &&
         deg.summary.content_ready_pct > 0,
     );

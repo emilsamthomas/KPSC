@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 7,
   "workflow_state": "published",
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-12",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -179,7 +179,8 @@
       },
       "citation_ids": [
         "cit-wh-scert1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-world-history-huma-02",
@@ -212,7 +213,8 @@
       },
       "citation_ids": [
         "cit-wh-scert1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-world-history-huma-03",
@@ -245,7 +247,8 @@
       },
       "citation_ids": [
         "cit-wh-scert1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-world-history-huma-04",
@@ -278,7 +281,8 @@
       },
       "citation_ids": [
         "cit-wh-scert1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-world-history-huma-05",
@@ -311,12 +315,13 @@
       },
       "citation_ids": [
         "cit-wh-scert2"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-world-history-huma-06",
       "stem": {
-        "en": "Who coined 'No taxation without representation' contextually via the American Stamp Act protests?",
+        "en": "Which British colonial tax laws sparked the American protest slogan 'No taxation without representation'?",
         "ml": "അമേരിക്കൻ സ്വാതന്ത്ര്യ സമരത്തിൽ പ്രധാന പങ്കുവഹിച്ച മുദ്രാവാക്യം ഏതു നിയമത്തിനെതിരെ ഉയർന്നു?"
       },
       "options": {
@@ -344,7 +349,8 @@
       },
       "citation_ids": [
         "cit-wh-scert2"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-world-history-huma-07",
@@ -377,7 +383,8 @@
       },
       "citation_ids": [
         "cit-wh-scert2"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-world-history-huma-08",
@@ -410,7 +417,8 @@
       },
       "citation_ids": [
         "cit-wh-scert2"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-world-history-huma-09",
@@ -443,7 +451,8 @@
       },
       "citation_ids": [
         "cit-wh-scert1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-world-history-huma-10",
@@ -476,7 +485,8 @@
       },
       "citation_ids": [
         "cit-wh-scert2"
-      ]
+      ],
+      "confidence": "verified"
     }
   ],
   "citations": [
@@ -510,5 +520,7 @@
         "page_to": 46
       }
     }
-  ]
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T11:42:36Z"
 }

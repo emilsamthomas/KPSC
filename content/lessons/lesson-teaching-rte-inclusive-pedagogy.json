@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-12",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -157,7 +157,8 @@
       },
       "citation_ids": [
         "cit-ped-rte"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-teaching-rte-inclu-02",
@@ -190,7 +191,8 @@
       },
       "citation_ids": [
         "cit-ped-rte"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-teaching-rte-inclu-03",
@@ -223,7 +225,8 @@
       },
       "citation_ids": [
         "cit-ped-syl"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-teaching-rte-inclu-04",
@@ -256,7 +259,8 @@
       },
       "citation_ids": [
         "cit-ped-rte"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-teaching-rte-inclu-05",
@@ -289,7 +293,8 @@
       },
       "citation_ids": [
         "cit-ped-syl"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-teaching-rte-inclu-06",
@@ -322,7 +327,8 @@
       },
       "citation_ids": [
         "cit-ped-syl"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-teaching-rte-inclu-07",
@@ -355,7 +361,8 @@
       },
       "citation_ids": [
         "cit-ped-rte"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-teaching-rte-inclu-08",
@@ -388,7 +395,8 @@
       },
       "citation_ids": [
         "cit-ped-syl"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-teaching-rte-inclu-09",
@@ -421,7 +429,8 @@
       },
       "citation_ids": [
         "cit-ped-syl"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-teaching-rte-inclu-10",
@@ -454,7 +463,8 @@
       },
       "citation_ids": [
         "cit-ped-rte"
-      ]
+      ],
+      "confidence": "verified"
     }
   ],
   "citations": [
@@ -482,5 +492,7 @@
         "document_section": "LPSA / UPSA Official Pedagogy Syllabus"
       }
     }
-  ]
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T11:42:36Z"
 }

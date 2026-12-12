@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-12",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -181,7 +181,8 @@
       },
       "citation_ids": [
         "cit-ca-pib"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-current-affairs-go-02",
@@ -214,7 +215,8 @@
       },
       "citation_ids": [
         "cit-ca-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-current-affairs-go-03",
@@ -247,7 +249,8 @@
       },
       "citation_ids": [
         "cit-ca-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-current-affairs-go-04",
@@ -280,7 +283,8 @@
       },
       "citation_ids": [
         "cit-ca-pib"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-current-affairs-go-05",
@@ -313,12 +317,13 @@
       },
       "citation_ids": [
         "cit-ca-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-current-affairs-go-06",
       "stem": {
-        "en": "Who won the first Vallathol Award (1991) or Odakkuzhal Award? Wait: which work earned M.T. his Jnanpith?",
+        "en": "Which is the highest literary honour instituted by the Government of Kerala?",
         "ml": "കേരള സർക്കാരിന്റെ പരമോന്നത സാഹിത്യ പുരസ്കാരം ഏതാണ്?"
       },
       "options": {
@@ -346,7 +351,8 @@
       },
       "citation_ids": [
         "cit-ca-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-current-affairs-go-07",
@@ -379,7 +385,8 @@
       },
       "citation_ids": [
         "cit-ca-pib"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-current-affairs-go-08",
@@ -412,7 +419,8 @@
       },
       "citation_ids": [
         "cit-ca-pib"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-current-affairs-go-09",
@@ -445,7 +453,8 @@
       },
       "citation_ids": [
         "cit-ca-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-current-affairs-go-10",
@@ -478,7 +487,8 @@
       },
       "citation_ids": [
         "cit-ca-pib"
-      ]
+      ],
+      "confidence": "verified"
     }
   ],
   "citations": [
@@ -524,5 +534,7 @@
     "review_after": "2027-03-06",
     "expires_at": "2027-06-04",
     "status": "fresh"
-  }
+  },
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T11:42:35Z"
 }

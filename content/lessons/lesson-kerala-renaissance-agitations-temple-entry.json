@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 7,
   "workflow_state": "published",
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-12",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -165,7 +165,8 @@
       },
       "citation_ids": [
         "cit-kr3-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-02",
@@ -198,7 +199,8 @@
       },
       "citation_ids": [
         "cit-kr3-scert1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-03",
@@ -231,7 +233,8 @@
       },
       "citation_ids": [
         "cit-kr3-scert1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-04",
@@ -264,7 +267,8 @@
       },
       "citation_ids": [
         "cit-kr3-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-05",
@@ -297,7 +301,8 @@
       },
       "citation_ids": [
         "cit-kr3-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-06",
@@ -330,7 +335,8 @@
       },
       "citation_ids": [
         "cit-kr3-scert1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-07",
@@ -363,7 +369,8 @@
       },
       "citation_ids": [
         "cit-kr3-scert1"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-08",
@@ -396,7 +403,8 @@
       },
       "citation_ids": [
         "cit-kr3-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-09",
@@ -429,7 +437,8 @@
       },
       "citation_ids": [
         "cit-kr3-prd"
-      ]
+      ],
+      "confidence": "verified"
     },
     {
       "mcq_id": "mcq-kerala-renaissance-10",
@@ -462,7 +471,8 @@
       },
       "citation_ids": [
         "cit-kr3-scert1"
-      ]
+      ],
+      "confidence": "verified"
     }
   ],
   "citations": [
@@ -493,5 +503,7 @@
         "document_section": "Temple Entry Agitations & Organizations"
       }
     }
-  ]
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T11:42:35Z"
 }
