@@ -1,0 +1,504 @@
+{
+  "lesson_id": "lesson-general-science-chemistry-matter-alloys",
+  "module_id": "general-science",
+  "topic_id": "general-science-chemistry",
+  "title": {
+    "en": "Matter, Periodic Table, Acids, Bases & Alloys",
+    "ml": "പദാർത്ഥം, ആവർത്തനപ്പട്ടിക, ആസിഡുകൾ, ക്ഷാരങ്ങൾ, ലോഹസങ്കരങ്ങൾ"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-12",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-12T12:00:00Z",
+    "notes": "Source-verified SCERT Chemistry curriculum lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "The Modern Periodic Table (Henry Moseley) arranges 118 elements by increasing atomic number across 18 groups and 7 periods.",
+      "pH scale ranges 0–14: below 7 is acidic (turns blue litmus red), 7 is neutral, and above 7 is basic (turns red litmus blue).",
+      "Common everyday chemicals: Baking soda is NaHCO3, Washing soda is Na2CO3·10H2O, Bleaching powder is CaOCl2, and Plaster of Paris is CaSO4·1/2H2O.",
+      "Key alloys: Brass (Cu + Zn), Bronze (Cu + Sn), Solder (Pb + Sn), and Stainless Steel (Fe + Cr + Ni + C).",
+      "Bauxite is the chief ore of aluminium, haematite of iron, cinnabar of mercury, and monazite sand of Kerala is rich in thorium."
+    ],
+    "ml": [
+      "ആധുനിക ആവർത്തനപ്പട്ടിക (ഹെൻറി മോസ്ലി) ആറ്റോമിക നമ്പറിന്റെ അടിസ്ഥാനത്തിൽ 18 ഗ്രൂപ്പുകളിലും 7 പിരീഡുകളിലുമായി മൂലകങ്ങളെ ക്രമീകരിച്ചിരിക്കുന്നു.",
+      "pH മൂല്യം 7-ൽ താഴെ ആസിഡും (നീല ലിറ്റ്മസ് ചുവപ്പാക്കുന്നു), 7 നിർവീര്യവും, 7-ന് മുകളിൽ ക്ഷാരവും (ചുവപ്പ് ലിറ്റ്മസ് നീലയാക്കുന്നു) ആണ്.",
+      "അപ്പക്കാരം (NaHCO3), അലക്കുകാരം (Na2CO3·10H2O), ബ്ലീച്ചിംഗ് പൗഡർ (CaOCl2), പ്ലാസ്റ്റർ ഓഫ് പാരീസ് (CaSO4·1/2H2O) എന്നിവ പ്രധാന രാസവസ്തുക്കളാണ്.",
+      "പിച്ചള (ചെമ്പ് + സിങ്ക്), ഓട്/വെങ്കലം (ചെമ്പ് + ടിൻ), സോൾഡർ (ലെഡ് + ടിൻ), സ്റ്റെയിൻലെസ് സ്റ്റീൽ (ഇരുമ്പ് + ക്രോമിയം + നിക്കൽ + കാർബൺ) എന്നിവ പ്രധാന ലോഹസങ്കരങ്ങളാണ്.",
+      "ബോക്സൈറ്റ് അലൂമിനിയത്തിന്റെയും ഹേമറ്റൈറ്റ് ഇരുമ്പിന്റെയും സിന്നബാർ മെർക്കുറിയുടെയും പ്രധാന അയിരുകളാണ്; കേരളത്തിലെ മോണോസൈറ്റ് മണലിൽ തോറിയം അടങ്ങിയിരിക്കുന്നു."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-chem-1",
+      "label": {
+        "en": "Modern Periodic Law",
+        "ml": "ആധുനിക ആവർത്തന നിയമം"
+      },
+      "detail": {
+        "en": "Henry Moseley (1913) — properties are periodic functions of Atomic Number (18 groups, 7 periods)",
+        "ml": "ഹെൻറി മോസ്ലി (1913) — ആറ്റോമിക നമ്പറിന്റെ അടിസ്ഥാനത്തിൽ 18 ഗ്രൂപ്പുകളും 7 പിരീഡുകളും"
+      },
+      "citation_ids": [
+        "cit-chem-scert1"
+      ]
+    },
+    {
+      "fact_id": "fact-chem-2",
+      "label": {
+        "en": "Brass vs Bronze",
+        "ml": "പിച്ചളയും വെങ്കലവും"
+      },
+      "detail": {
+        "en": "Brass = Copper + Zinc (Cu + Zn) | Bronze = Copper + Tin (Cu + Sn)",
+        "ml": "പിച്ചള = ചെമ്പ് + സിങ്ക് | വെങ്കലം = ചെമ്പ് + ടിൻ"
+      },
+      "citation_ids": [
+        "cit-chem-scert1"
+      ]
+    },
+    {
+      "fact_id": "fact-chem-3",
+      "label": {
+        "en": "Everyday Organic Acids",
+        "ml": "നിത്യജീവിതത്തിലെ ആസിഡുകൾ"
+      },
+      "detail": {
+        "en": "Vinegar: Acetic | Tamarind: Tartaric | Curd: Lactic | Ant sting: Formic | Lemon: Citric",
+        "ml": "വിനാഗിരി: അസറ്റിക് | പുളി: ടാർട്ടാറിക് | തൈര്: ലാക്റ്റിക് | ഉറുമ്പ്: ഫോർമിക് | നാരങ്ങ: സിട്രിക്"
+      },
+      "citation_ids": [
+        "cit-chem-scert2"
+      ]
+    },
+    {
+      "fact_id": "fact-chem-4",
+      "label": {
+        "en": "Aqua Regia (Royal Water)",
+        "ml": "അക്വാറീജിയ (രാജദ്രാവകം)"
+      },
+      "detail": {
+        "en": "3 parts conc. HCl + 1 part conc. HNO3 — dissolves noble metals like Gold and Platinum",
+        "ml": "3 ഭാഗം ഗാഢ HCl + 1 ഭാഗം ഗാഢ HNO3 — സ്വർണ്ണവും പ്ലാറ്റിനവും ലയിപ്പിക്കുന്നു"
+      },
+      "citation_ids": [
+        "cit-chem-scert1"
+      ]
+    },
+    {
+      "fact_id": "fact-chem-5",
+      "label": {
+        "en": "Key Ores & Metals",
+        "ml": "പ്രധാന അയിരുകൾ"
+      },
+      "detail": {
+        "en": "Bauxite -> Aluminium | Haematite -> Iron | Galena -> Lead | Cinnabar -> Mercury",
+        "ml": "ബോക്സൈറ്റ് -> അലൂമിനിയം | ഹേമറ്റൈറ്റ് -> ഇരുമ്പ് | ഗലീന -> ലെഡ് | സിന്നബാർ -> മെർക്കുറി"
+      },
+      "citation_ids": [
+        "cit-chem-scert1"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "Brass vs Bronze",
+        "ml": "പിച്ചളയും വെങ്കലവും വേർതിരിക്കാൻ"
+      },
+      "hook": {
+        "en": "BraSS has Z (Zinc: Cu+Zn); BronZe has no Z-metal — it uses Tin (Cu+Sn).",
+        "ml": "പിച്ചള (Brass) = ചെമ്പ് + സിങ്ക്; വെങ്കലം (Bronze) = ചെമ്പ് + ടിൻ."
+      }
+    },
+    {
+      "target_concept": {
+        "en": "Litmus Test",
+        "ml": "ലിറ്റ്മസ് പരിശോധന"
+      },
+      "hook": {
+        "en": "ABR: Acid turns Blue to Red | BRB: Base turns Red to Blue.",
+        "ml": "ആസിഡ് നീലയെ ചുവപ്പാക്കുന്നു; ക്ഷാരം ചുവപ്പിനെ നീലയാക്കുന്നു."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-chem-01",
+      "stem": {
+        "en": "What is the chemical name of Baking Soda (NaHCO3)?",
+        "ml": "അപ്പക്കാരത്തിന്റെ (NaHCO3) രാസനാമം എന്ത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Sodium Carbonate",
+          "ml": "സോഡിയം കാർബണേറ്റ്"
+        },
+        "B": {
+          "en": "Sodium Bicarbonate (Sodium Hydrogen Carbonate)",
+          "ml": "സോഡിയം ബൈകാർബണേറ്റ്"
+        },
+        "C": {
+          "en": "Sodium Hydroxide",
+          "ml": "സോഡിയം ഹൈഡ്രോക്സൈഡ്"
+        },
+        "D": {
+          "en": "Calcium Carbonate",
+          "ml": "കാൽസ്യം കാർബണേറ്റ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Baking soda is Sodium Hydrogen Carbonate (Sodium Bicarbonate, NaHCO3).",
+        "ml": "സോഡിയം ബൈകാർബണേറ്റ് (NaHCO3) ആണ് അപ്പക്കാരം."
+      },
+      "citation_ids": [
+        "cit-chem-scert2"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-chem-02",
+      "stem": {
+        "en": "Brass is an alloy composed primarily of:",
+        "ml": "പിച്ചള (Brass) ഏതൊക്കെ ലോഹങ്ങളുടെ സങ്കരമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Copper and Tin",
+          "ml": "ചെമ്പും ടിന്നും"
+        },
+        "B": {
+          "en": "Copper and Zinc",
+          "ml": "ചെമ്പും സിങ്കും"
+        },
+        "C": {
+          "en": "Lead and Tin",
+          "ml": "ലെഡും ടിന്നും"
+        },
+        "D": {
+          "en": "Iron and Nickel",
+          "ml": "ഇരുമ്പും നിക്കലും"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Brass is an alloy of Copper (Cu) and Zinc (Zn), whereas Bronze is Copper and Tin.",
+        "ml": "ചെമ്പും സിങ്കും ചേർന്ന ലോഹസങ്കരമാണ് പിച്ചള."
+      },
+      "citation_ids": [
+        "cit-chem-scert1"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-chem-03",
+      "stem": {
+        "en": "Which acid is present in red ant stings?",
+        "ml": "ഉറുമ്പിന്റെ കടിയിൽ അടങ്ങിയിരിക്കുന്ന ആസിഡ് ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Citric acid",
+          "ml": "സിട്രിക് ആസിഡ്"
+        },
+        "B": {
+          "en": "Formic acid (Methanoic acid)",
+          "ml": "ഫോർമിക് ആസിഡ്"
+        },
+        "C": {
+          "en": "Tartaric acid",
+          "ml": "ടാർട്ടാറിക് ആസിഡ്"
+        },
+        "D": {
+          "en": "Oxalic acid",
+          "ml": "ഓക്സാലിക് ആസിഡ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Ant stings inject formic acid (methanoic acid, HCOOH).",
+        "ml": "ഉറുമ്പിന്റെ കടിയിൽ ഫോർമിക് ആസിഡ് (മെഥനോയിക് ആസിഡ്) അടങ്ങിയിരിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-chem-scert2"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-chem-04",
+      "stem": {
+        "en": "Bauxite is the chief ore of which metal?",
+        "ml": "ബോക്സൈറ്റ് ഏത് ലോഹത്തിന്റെ പ്രധാന അയിരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Iron",
+          "ml": "ഇരുമ്പ്"
+        },
+        "B": {
+          "en": "Aluminium",
+          "ml": "അലൂമിനിയം"
+        },
+        "C": {
+          "en": "Copper",
+          "ml": "ചെമ്പ്"
+        },
+        "D": {
+          "en": "Zinc",
+          "ml": "സിങ്ക്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Aluminium is commercially extracted from Bauxite (Al2O3·2H2O) via the Hall-Heroult process.",
+        "ml": "അലൂമിനിയത്തിന്റെ പ്രധാന അയിരാണ് ബോക്സൈറ്റ്."
+      },
+      "citation_ids": [
+        "cit-chem-scert1"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-chem-05",
+      "stem": {
+        "en": "Which is the only metal that remains liquid at standard room temperature?",
+        "ml": "സാധാരണ അന്തരീക്ഷ താപനിലയിൽ ദ്രാവകാവസ്ഥയിലുള്ള ഏക ലോഹം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Bromine",
+          "ml": "ബ്രോമിൻ"
+        },
+        "B": {
+          "en": "Mercury",
+          "ml": "മെർക്കുറി (രസം)"
+        },
+        "C": {
+          "en": "Sodium",
+          "ml": "സോഡിയം"
+        },
+        "D": {
+          "en": "Lead",
+          "ml": "ലെഡ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Mercury (Hg) is the only metal liquid at room temperature (Bromine is a liquid non-metal).",
+        "ml": "മെർക്കുറി (രസം) ആണ് സാധാരണ താപനിലയിൽ ദ്രാവകാവസ്ഥയിലുള്ള ലോഹം (ബ്രോമിൻ അലോഹമാണ്)."
+      },
+      "citation_ids": [
+        "cit-chem-scert1"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-chem-06",
+      "stem": {
+        "en": "What is the pH value of pure neutral water at 25°C?",
+        "ml": "ശുദ്ധജലത്തിന്റെ pH മൂല്യം എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "0",
+          "ml": "0"
+        },
+        "B": {
+          "en": "5.5",
+          "ml": "5.5"
+        },
+        "C": {
+          "en": "7",
+          "ml": "7"
+        },
+        "D": {
+          "en": "14",
+          "ml": "14"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Pure water is neutral with pH = 7 at 25°C.",
+        "ml": "ശുദ്ധജലം നിർവീര്യമാണ്; അതിന്റെ pH മൂല്യം 7 ആണ്."
+      },
+      "citation_ids": [
+        "cit-chem-scert1"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-chem-07",
+      "stem": {
+        "en": "Which noble gas is commonly filled in weather balloons because it is lighter than air and non-flammable?",
+        "ml": "വായുവിനേക്കാൾ ഭാരം കുറഞ്ഞതും കത്താത്തതുമായതിനാൽ കാലാവസ്ഥാ ബലൂണുകളിൽ നിറയ്ക്കുന്ന അലസവാതകം?"
+      },
+      "options": {
+        "A": {
+          "en": "Argon",
+          "ml": "ആർഗൺ"
+        },
+        "B": {
+          "en": "Helium",
+          "ml": "ഹീലിയം"
+        },
+        "C": {
+          "en": "Neon",
+          "ml": "നിയോൺ"
+        },
+        "D": {
+          "en": "Krypton",
+          "ml": "ക്രിപ്റ്റൺ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Helium (He) is inert, non-flammable, and the second lightest element after hydrogen.",
+        "ml": "ഹീലിയം ഭാരം കുറഞ്ഞതും തീപിടിക്കാത്തതുമായ അലസവാതകമാണ്."
+      },
+      "citation_ids": [
+        "cit-chem-scert1"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-chem-08",
+      "stem": {
+        "en": "Which gas is known as 'Laughing Gas'?",
+        "ml": "'ചിരിപ്പിക്കുന്ന വാതകം' (Laughing Gas) എന്നറിയപ്പെടുന്നത് ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Nitric oxide (NO)",
+          "ml": "നൈട്രിക് ഓക്സൈഡ്"
+        },
+        "B": {
+          "en": "Nitrous oxide (N2O)",
+          "ml": "നൈട്രസ് ഓക്സൈഡ് (N2O)"
+        },
+        "C": {
+          "en": "Nitrogen dioxide (NO2)",
+          "ml": "നൈട്രജൻ ഡൈഓക്സൈഡ്"
+        },
+        "D": {
+          "en": "Ammonia (NH3)",
+          "ml": "അമോണിയ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Nitrous oxide (N2O) is called laughing gas and is used as a mild dental anaesthetic.",
+        "ml": "നൈട്രസ് ഓക്സൈഡ് (N2O) ആണ് ചിരിപ്പിക്കുന്ന വാതകം എന്നറിയപ്പെടുന്നത്."
+      },
+      "citation_ids": [
+        "cit-chem-scert2"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-chem-09",
+      "stem": {
+        "en": "Who formulated the Modern Periodic Law based on atomic number?",
+        "ml": "ആറ്റോമിക നമ്പറിന്റെ അടിസ്ഥാനത്തിൽ ആധുനിക ആവർത്തന നിയമം ആവിഷ്കരിച്ചത് ആര്?"
+      },
+      "options": {
+        "A": {
+          "en": "Dmitri Mendeleev",
+          "ml": "മെൻഡലിയേവ്"
+        },
+        "B": {
+          "en": "Henry Moseley",
+          "ml": "ഹെൻറി മോസ്ലി"
+        },
+        "C": {
+          "en": "John Newlands",
+          "ml": "ന്യൂലാൻഡ്സ്"
+        },
+        "D": {
+          "en": "Johann Dobereiner",
+          "ml": "ഡോബറൈനർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Henry Moseley (1913) showed that atomic number is the fundamental property for periodic classification.",
+        "ml": "1913-ൽ ഹെൻറി മോസ്ലിയാണ് ആറ്റോമിക നമ്പർ അടിസ്ഥാനമാക്കി ആധുനിക ആവർത്തന നിയമം അവതരിപ്പിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-chem-scert1"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-chem-10",
+      "stem": {
+        "en": "What is 'Dry Ice'?",
+        "ml": "'ഡ്രൈ ഐസ്' (Dry Ice) എന്നറിയപ്പെടുന്നത് എന്ത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Frozen nitrogen",
+          "ml": "ഖര നൈട്രജൻ"
+        },
+        "B": {
+          "en": "Solid carbon dioxide (CO2)",
+          "ml": "ഖര കാർബൺ ഡൈഓക്സൈഡ് (CO2)"
+        },
+        "C": {
+          "en": "Heavy water ice",
+          "ml": "ഘനജല ഐസ്"
+        },
+        "D": {
+          "en": "Solid ammonia",
+          "ml": "ഖര അമോണിയ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Solid carbon dioxide sublimes directly into gas without forming liquid, hence the name dry ice.",
+        "ml": "ഖരാവസ്ഥയിലുള്ള കാർബൺ ഡൈഓക്സൈഡാണ് ഡ്രൈ ഐസ്."
+      },
+      "citation_ids": [
+        "cit-chem-scert2"
+      ],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-chem-scert1",
+      "source_id": "scert-kl-std10-chemistry-part1-ml",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/mal/10/2/Chemistry_1744349456846_93718318.pdf",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "SCERT Kerala Std 10 Chemistry Part 1 (Periodic Table, Metallurgy & Reactivity)",
+      "location": {
+        "textbook_id": "scert-kl-std10-chemistry-part1-ml",
+        "chapter_no": 1,
+        "page_from": 1,
+        "page_to": 96
+      }
+    },
+    {
+      "citation_id": "cit-chem-scert2",
+      "source_id": "scert-kl-std10-chemistry-part2-ml",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/mal/10/2/Chemistry_1760766592859_883004158.pdf",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "SCERT Kerala Std 10 Chemistry Part 2 (Acids, Salts & Everyday Compounds)",
+      "location": {
+        "textbook_id": "scert-kl-std10-chemistry-part2-ml",
+        "chapter_no": 1,
+        "page_from": 1,
+        "page_to": 72
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T12:05:48Z"
+}

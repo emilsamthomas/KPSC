@@ -1,0 +1,504 @@
+{
+  "lesson_id": "lesson-current-affairs-kerala-state-initiatives",
+  "module_id": "current-affairs",
+  "topic_id": "current-affairs-kerala-monthly",
+  "title": {
+    "en": "Kerala Current Affairs & Flagship State Initiatives",
+    "ml": "കേരള സമകാലിക സംഭവങ്ങളും സംസ്ഥാന പദ്ധതികളും"
+  },
+  "estimated_read_minutes": 5,
+  "workflow_state": "published",
+  "last_verified": "2026-12-12",
+  "expiry": {
+    "is_time_sensitive": true,
+    "review_after": "2027-03-12",
+    "expires_at": "2027-06-10",
+    "status": "fresh"
+  },
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-12T12:00:00Z",
+    "notes": "Source-verified Kerala state initiatives & current affairs lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "Vizhinjam International Seaport (Thiruvananthapuram) is India's first deep-water automated container transshipment port, developed under PPP mode.",
+      "K-SMART (Kerala Solutions for Managing Administrative Reformation and Transformation) digitizes Local Self-Government services across municipalities and corporations.",
+      "Kochi Water Metro is India's first integrated water metro transit system powered by battery-operated electric hybrid boats.",
+      "Kerala became India's first fully e-governed state (2023) and launched K-FON to provide universal high-speed broadband connectivity.",
+      "Kerala's Extreme Poverty Eradication Programme (EPEP) identifies and supports 64,006 extremely poor families through customized micro-plans."
+    ],
+    "ml": [
+      "വിഴിഞ്ഞം അന്താരാഷ്ട്ര തുറമുഖം (തിരുവനന്തപുരം) ഇന്ത്യയിലെ ആദ്യത്തെ ആഴക്കടൽ ഓട്ടോമേറ്റഡ് കണ്ടെയ്‌നർ ട്രാൻസ്ഷിപ്പ്മെന്റ് തുറമുഖമാണ്.",
+      "തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങളിലെ സേവനങ്ങൾ പൂർണ്ണമായി ഡിജിറ്റലൈസ് ചെയ്യുന്ന സംവിധാനമാണ് കെ-സ്മാർട്ട് (K-SMART).",
+      "ബാറ്ററിയിൽ പ്രവർത്തിക്കുന്ന ഇലക്ട്രിക് ഹൈബ്രിഡ് ബോട്ടുകൾ ഉപയോഗിക്കുന്ന ഇന്ത്യയിലെ ആദ്യത്തെ വാട്ടർ മെട്രോയാണ് കൊച്ചി വാട്ടർ മെട്രോ.",
+      "ഇന്ത്യയിലെ ആദ്യത്തെ സമ്പൂർണ്ണ ഇ-ഗവേണൻസ് സംസ്ഥാനമായി കേരളം മാറി; എല്ലാവർക്കും ഇന്റർനെറ്റ് ലക്ഷ്യമിട്ട് കെ-ഫോൺ (K-FON) നടപ്പാക്കി.",
+      "അതിദാരിദ്ര്യ നിർമ്മാർജ്ജന പദ്ധതി (EPEP) വഴി 64,006 അതിദരിദ്ര കുടുംബങ്ങൾക്ക് സൂക്ഷ്മപദ്ധതികളിലൂടെ സഹായം നൽകുന്നു."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-cak-1",
+      "label": {
+        "en": "Vizhinjam International Seaport",
+        "ml": "വിഴിഞ്ഞം അന്താരാഷ്ട്ര തുറമുഖം"
+      },
+      "detail": {
+        "en": "Natural depth ~20 m; Thiruvananthapuram district; India's first deep-water transshipment port",
+        "ml": "ഏകദേശം 20 മീറ്റർ സ്വാഭാവിക ആഴം; തിരുവനന്തപുരം ജില്ല; ഇന്ത്യയിലെ ആദ്യ ആഴക്കടൽ ട്രാൻസ്ഷിപ്പ്മെന്റ് തുറമുഖം"
+      },
+      "citation_ids": [
+        "cit-cak-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-cak-2",
+      "label": {
+        "en": "K-SMART Digital Platform",
+        "ml": "കെ-സ്മാർട്ട് (K-SMART)"
+      },
+      "detail": {
+        "en": "Launched 1 Jan 2024 by Information Kerala Mission (IKM) for online LSG certificates & permits",
+        "ml": "2024 ജനുവരി 1-ന് ഇൻഫർമേഷൻ കേരള മിഷൻ (IKM) വഴി തദ്ദേശ സേവനങ്ങൾക്കായി ആരംഭിച്ചു"
+      },
+      "citation_ids": [
+        "cit-cak-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-cak-3",
+      "label": {
+        "en": "Kochi Water Metro",
+        "ml": "കൊച്ചി വാട്ടർ മെട്രോ"
+      },
+      "detail": {
+        "en": "Inaugurated April 2023; connects islands around Kochi via electric-hybrid ferries built by CSL",
+        "ml": "2023 ഏപ്രിലിൽ ഉദ്ഘാടനം ചെയ്തു; കൊച്ചിൻ ഷിപ്പ്‌യാർഡ് നിർമ്മിച്ച ഇലക്ട്രിക് ഹൈബ്രിഡ് ബോട്ടുകൾ"
+      },
+      "citation_ids": [
+        "cit-cak-prd"
+      ]
+    },
+    {
+      "fact_id": "fact-cak-4",
+      "label": {
+        "en": "Kerala Knowledge Economy Mission",
+        "ml": "കേരള നോളജ് ഇക്കോണമി മിഷൻ (KKEM)"
+      },
+      "detail": {
+        "en": "Implemented by K-DISC to provide skill development and knowledge-sector jobs",
+        "ml": "നൈപുണ്യ വികസനത്തിനും തൊഴിലവസരങ്ങൾക്കുമായി K-DISC നടപ്പാക്കുന്ന പദ്ധതി"
+      },
+      "citation_ids": [
+        "cit-cak-spb"
+      ]
+    },
+    {
+      "fact_id": "fact-cak-5",
+      "label": {
+        "en": "Kerala State Economic Review",
+        "ml": "കേരള സാമ്പത്തിക അവലോകനം"
+      },
+      "detail": {
+        "en": "Published annually by Kerala State Planning Board before the State Budget",
+        "ml": "സംസ്ഥാന ബജറ്റിന് മുന്നോടിയായി കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡ് പ്രസിദ്ധീകരിക്കുന്നു"
+      },
+      "citation_ids": [
+        "cit-cak-spb"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "Kerala's 3 Flagship K-Digital Platforms",
+        "ml": "കേരളത്തിന്റെ 3 പ്രധാന കെ-ഡിജിറ്റൽ പദ്ധതികൾ"
+      },
+      "hook": {
+        "en": "K-FON (Internet) · K-SMART (LSG Services) · K-DISC (Innovation & KKEM).",
+        "ml": "K-FON (ഇന്റർനെറ്റ്) · K-SMART (തദ്ദേശ സേവനങ്ങൾ) · K-DISC (നൂതനാശയവും തൊഴിലും)."
+      }
+    },
+    {
+      "target_concept": {
+        "en": "Kerala Firsts in India",
+        "ml": "ഇന്ത്യയിൽ കേരളത്തിന്റെ ഒന്നാം സ്ഥാനങ്ങൾ"
+      },
+      "hook": {
+        "en": "First Water Metro (Kochi), First Deep-Water Transshipment Port (Vizhinjam), First Fully e-Governed State.",
+        "ml": "ആദ്യ വാട്ടർ മെട്രോ (കൊച്ചി), ആദ്യ ട്രാൻസ്ഷിപ്പ്മെന്റ് തുറമുഖം (വിഴിഞ്ഞം), ആദ്യ സമ്പൂർണ്ണ ഇ-ഗവേണൻസ് സംസ്ഥാനം."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-cak-01",
+      "stem": {
+        "en": "In which district of Kerala is the Vizhinjam International Seaport located?",
+        "ml": "വിഴിഞ്ഞം അന്താരാഷ്ട്ര തുറമുഖം കേരളത്തിലെ ഏത് ജില്ലയിലാണ് സ്ഥിതി ചെയ്യുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Ernakulam",
+          "ml": "എറണാകുളം"
+        },
+        "B": {
+          "en": "Thiruvananthapuram",
+          "ml": "തിരുവനന്തപുരം"
+        },
+        "C": {
+          "en": "Kollam",
+          "ml": "കൊല്ലം"
+        },
+        "D": {
+          "en": "Kozhikode",
+          "ml": "കോഴിക്കോട്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Vizhinjam International Seaport is situated in Thiruvananthapuram district near the international shipping lane.",
+        "ml": "തിരുവനന്തപുരം ജില്ലയിലാണ് വിഴിഞ്ഞം അന്താരാഷ്ട്ര തുറമുഖം സ്ഥിതി ചെയ്യുന്നത്."
+      },
+      "citation_ids": [
+        "cit-cak-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-cak-02",
+      "stem": {
+        "en": "Which agency developed the K-SMART digital governance platform for Kerala's Local Self-Governments?",
+        "ml": "കേരളത്തിലെ തദ്ദേശ സ്ഥാപനങ്ങൾക്കായി കെ-സ്മാർട്ട് (K-SMART) പ്ലാറ്റ്‌ഫോം വികസിപ്പിച്ചത് ആര്?"
+      },
+      "options": {
+        "A": {
+          "en": "C-DIT",
+          "ml": "സി-ഡിറ്റ്"
+        },
+        "B": {
+          "en": "Information Kerala Mission (IKM)",
+          "ml": "ഇൻഫർമേഷൻ കേരള മിഷൻ (IKM)"
+        },
+        "C": {
+          "en": "K-FON",
+          "ml": "കെ-ഫോൺ"
+        },
+        "D": {
+          "en": "KELTRON",
+          "ml": "കെൽട്രോൺ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Information Kerala Mission (IKM) designed and deployed K-SMART for unified online LSG services.",
+        "ml": "ഇൻഫർമേഷൻ കേരള മിഷൻ (IKM) ആണ് കെ-സ്മാർട്ട് വികസിപ്പിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-cak-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-cak-03",
+      "stem": {
+        "en": "Which Indian shipyard built the electric-hybrid boats for the Kochi Water Metro?",
+        "ml": "കൊച്ചി വാട്ടർ മെട്രോയ്ക്കുള്ള ഇലക്ട്രിക് ഹൈബ്രിഡ് ബോട്ടുകൾ നിർമ്മിച്ചത് ഏത് കപ്പൽശാലയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Mazagon Dock",
+          "ml": "മസഗോൺ ഡോക്ക്"
+        },
+        "B": {
+          "en": "Cochin Shipyard Limited (CSL)",
+          "ml": "കൊച്ചിൻ ഷിപ്പ്‌യാർഡ് ലിമിറ്റഡ് (CSL)"
+        },
+        "C": {
+          "en": "Hindustan Shipyard",
+          "ml": "ഹിന്ദുസ്ഥാൻ ഷിപ്പ്‌യാർഡ്"
+        },
+        "D": {
+          "en": "Goa Shipyard",
+          "ml": "ഗോവ ഷിപ്പ്‌യാർഡ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Cochin Shipyard Limited (CSL) built the aluminium-hull electric-hybrid vessels for Kochi Water Metro.",
+        "ml": "കൊച്ചിൻ ഷിപ്പ്‌യാർഡ് ലിമിറ്റഡാണ് കൊച്ചി വാട്ടർ മെട്രോയുടെ ബോട്ടുകൾ നിർമ്മിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-cak-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-cak-04",
+      "stem": {
+        "en": "Which institution publishes the annual 'Economic Review' of Kerala?",
+        "ml": "കേരളത്തിന്റെ വാർഷിക 'സാമ്പത്തിക അവലോകനം' (Economic Review) പ്രസിദ്ധീകരിക്കുന്നത് ആര്?"
+      },
+      "options": {
+        "A": {
+          "en": "Reserve Bank of India",
+          "ml": "റിസർവ് ബാങ്ക് ഓഫ് ഇന്ത്യ"
+        },
+        "B": {
+          "en": "Kerala State Planning Board",
+          "ml": "കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡ്"
+        },
+        "C": {
+          "en": "Kerala Finance Commission",
+          "ml": "കേരള ധനകാര്യ കമ്മീഷൻ"
+        },
+        "D": {
+          "en": "KIIFB",
+          "ml": "കിഫ്ബി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Kerala State Planning Board prepares and tables the Economic Review in the Assembly each year.",
+        "ml": "കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡാണ് എല്ലാ വർഷവും സാമ്പത്തിക അവലോകനം പ്രസിദ്ധീകരിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-cak-spb"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-cak-05",
+      "stem": {
+        "en": "What does KIIFB stand for in Kerala's public infrastructure financing?",
+        "ml": "കേരളത്തിന്റെ അടിസ്ഥാന സൗകര്യ വികസന ഏജൻസിയായ KIIFB-ന്റെ പൂർണ്ണരൂപം എന്ത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Kerala Infrastructure Investment Fund Board",
+          "ml": "കേരള ഇൻഫ്രാസ്ട്രക്ചർ ഇൻവെസ്റ്റ്മെന്റ് ഫണ്ട് ബോർഡ്"
+        },
+        "B": {
+          "en": "Kerala Industrial Innovation Finance Bureau",
+          "ml": "കേരള ഇൻഡസ്ട്രിയൽ ഇന്നൊവേഷൻ ഫിനാൻസ് ബ്യൂറോ"
+        },
+        "C": {
+          "en": "Kerala Integrated Irrigation Fund Board",
+          "ml": "കേരള ഇന്റഗ്രേറ്റഡ് ഇറിഗേഷൻ ഫണ്ട് ബോർഡ്"
+        },
+        "D": {
+          "en": "Kerala Investment & Industries Facilitation Body",
+          "ml": "കേരള ഇൻവെസ്റ്റ്മെന്റ് ഫെസിലിറ്റേഷൻ ബോഡി"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "KIIFB (Kerala Infrastructure Investment Fund Board) mobilizes off-budget funds for large infrastructure projects.",
+        "ml": "കേരള ഇൻഫ്രാസ്ട്രക്ചർ ഇൻവെസ്റ്റ്മെന്റ് ഫണ്ട് ബോർഡ് എന്നതാണ് കിഫ്ബിയുടെ പൂർണ്ണരൂപം."
+      },
+      "citation_ids": [
+        "cit-cak-spb"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-cak-06",
+      "stem": {
+        "en": "Which Kerala initiative aims to provide high-speed broadband as a basic citizen right?",
+        "ml": "അതിവേഗ ഇന്റർനെറ്റ് പൗരാവകാശമായി ലഭ്യമാക്കാനുള്ള കേരള സർക്കാരിന്റെ പദ്ധതി ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "K-RAIL",
+          "ml": "കെ-റെയിൽ"
+        },
+        "B": {
+          "en": "K-FON",
+          "ml": "കെ-ഫോൺ"
+        },
+        "C": {
+          "en": "K-SWIFT",
+          "ml": "കെ-സ്വിഫ്റ്റ്"
+        },
+        "D": {
+          "en": "K-DISC",
+          "ml": "കെ-ഡിസ്ക്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Kerala Fibre Optic Network (K-FON) delivers broadband to government offices and economically weaker households.",
+        "ml": "കേരള ഫൈബർ ഒപ്റ്റിക് നെറ്റ്‌വർക്ക് (K-FON) ആണ് എല്ലാവർക്കും ഇന്റർനെറ്റ് ലഭ്യമാക്കുന്ന പദ്ധതി."
+      },
+      "citation_ids": [
+        "cit-cak-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-cak-07",
+      "stem": {
+        "en": "Which body implements the Kerala Knowledge Economy Mission (KKEM)?",
+        "ml": "കേരള നോളജ് ഇക്കോണമി മിഷൻ (KKEM) നടപ്പാക്കുന്ന ഏജൻസി ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "K-DISC",
+          "ml": "കെ-ഡിസ്ക് (K-DISC)"
+        },
+        "B": {
+          "en": "KSIDC",
+          "ml": "കെ.എസ്.ഐ.ഡി.സി"
+        },
+        "C": {
+          "en": "KFC",
+          "ml": "കെ.എഫ്.സി"
+        },
+        "D": {
+          "en": "NORKA",
+          "ml": "നോർക്ക"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Kerala Development and Innovation Strategic Council (K-DISC) leads the Knowledge Economy Mission.",
+        "ml": "കേരള ഡെവലപ്മെന്റ് ആൻഡ് ഇന്നൊവേഷൻ സ്ട്രാറ്റജിക് കൗൺസിൽ (K-DISC) ആണ് KKEM നടപ്പാക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-cak-spb"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-cak-08",
+      "stem": {
+        "en": "Which Kerala portal serves as the single-window clearance system for starting new businesses and industries?",
+        "ml": "കേരളത്തിൽ പുതിയ വ്യവസായങ്ങൾ തുടങ്ങുന്നതിനുള്ള ഏകജാലക അനുമതി പോർട്ടൽ ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "K-SWIFT",
+          "ml": "കെ-സ്വിഫ്റ്റ് (K-SWIFT)"
+        },
+        "B": {
+          "en": "K-SMART",
+          "ml": "കെ-സ്മാർട്ട്"
+        },
+        "C": {
+          "en": "e-District",
+          "ml": "ഇ-ഡിസ്ട്രിക്ട്"
+        },
+        "D": {
+          "en": "SPARK",
+          "ml": "സ്പാർക്ക്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "K-SWIFT (Kerala Single Window Interface for Fast and Transparent Clearances) streamlines industrial approvals.",
+        "ml": "വ്യവസായ അനുമതികൾ വേഗത്തിലാക്കാനുള്ള ഏകജാലക സംവിധാനമാണ് കെ-സ്വിഫ്റ്റ് (K-SWIFT)."
+      },
+      "citation_ids": [
+        "cit-cak-spb"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-cak-09",
+      "stem": {
+        "en": "Which department looks after the welfare of Non-Resident Keralites (NRKs)?",
+        "ml": "പ്രവാസി മലയാളികളുടെ ക്ഷേമത്തിനായി പ്രവർത്തിക്കുന്ന കേരള സർക്കാർ സംവിധാനം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "NORKA-Roots",
+          "ml": "നോർക്ക-റൂട്ട്സ്"
+        },
+        "B": {
+          "en": "Kudumbashree",
+          "ml": "കുടുംബശ്രീ"
+        },
+        "C": {
+          "en": "KILA",
+          "ml": "കില"
+        },
+        "D": {
+          "en": "Supplyco",
+          "ml": "സപ്ലൈകോ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "NORKA (Department of Non-Resident Keralites Affairs) and its field agency NORKA-Roots support expatriate Keralites.",
+        "ml": "നോർക്ക-റൂട്ട്സ് ആണ് പ്രവാസി മലയാളികളുടെ ക്ഷേമവും പുനരധിവാസവും ഏകോപിപ്പിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-cak-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-cak-10",
+      "stem": {
+        "en": "Which Kerala institution trains elected representatives and officials of Local Self-Governments?",
+        "ml": "കേരളത്തിലെ തദ്ദേശ സ്വയംഭരണ ജനപ്രതിനിധികൾക്കും ഉദ്യോഗസ്ഥർക്കും പരിശീലനം നൽകുന്ന സ്ഥാപനം?"
+      },
+      "options": {
+        "A": {
+          "en": "IMG",
+          "ml": "ഐ.എം.ജി"
+        },
+        "B": {
+          "en": "KILA (Thrissur)",
+          "ml": "കില (KILA, തൃശ്ശൂർ)"
+        },
+        "C": {
+          "en": "SCERT",
+          "ml": "എസ്.സി.ഇ.ആർ.ടി"
+        },
+        "D": {
+          "en": "KIIDC",
+          "ml": "കെ.ഐ.ഐ.ഡി.സി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Kerala Institute of Local Administration (KILA) at Mulamkunnathukavu, Thrissur trains LSG functionaries.",
+        "ml": "തൃശ്ശൂരിലെ കേരള ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ് ലോക്കൽ അഡ്മിനിസ്ട്രേഷൻ (KILA) ആണ് തദ്ദേശ പരിശീലന സ്ഥാപനം."
+      },
+      "citation_ids": [
+        "cit-cak-prd"
+      ],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-cak-prd",
+      "source_id": "kerala-prd-handbook",
+      "source_tier": "C_kerala_govt",
+      "url": "https://prd.kerala.gov.in/",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "PRD Kerala — State Initiatives, Governance & Infrastructure Briefs",
+      "location": {
+        "document_section": "PRD Kerala — State Initiatives, Governance & Infrastructure Briefs"
+      }
+    },
+    {
+      "citation_id": "cit-cak-spb",
+      "source_id": "kerala-spb-economic-review",
+      "source_tier": "C_kerala_govt",
+      "url": "https://spb.kerala.gov.in/",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "Kerala State Planning Board — Annual Economic Review",
+      "location": {
+        "document_section": "Kerala State Planning Board — Annual Economic Review"
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T12:05:48Z"
+}

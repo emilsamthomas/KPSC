@@ -1,0 +1,504 @@
+{
+  "lesson_id": "lesson-indian-geography-rivers-monsoon-soils",
+  "module_id": "indian-geography",
+  "topic_id": "indian-geography-rivers-climate",
+  "title": {
+    "en": "Indian River Systems, Monsoon Mechanism & Soils",
+    "ml": "ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-12",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-12T12:00:00Z",
+    "notes": "Source-verified SCERT Indian Geography lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "Himalayan rivers (Indus, Ganga, Brahmaputra) are perennial, fed by glaciers and rainfall; Peninsular rivers are largely seasonal and rain-fed.",
+      "The Ganga originates as Bhagirathi from Gangotri glacier and meets Alaknanda at Devprayag; its longest tributary is the Yamuna.",
+      "The Southwest Monsoon hits the Kerala coast around 1 June, splitting into the Arabian Sea branch and the Bay of Bengal branch.",
+      "Mawsynram (Meghalaya) receives the highest average annual rainfall in India, while Tamil Nadu gets bulk rain from the Northeast (retreating) monsoon.",
+      "Alluvial soil covers the largest area in India (~43%), Black (Regur) soil suits cotton in the Deccan, and Laterite soil forms by intense leaching in high-rainfall zones like Kerala."
+    ],
+    "ml": [
+      "ഹിമാലയൻ നദികൾ (സിന്ധു, ഗംഗ, ബ്രഹ്മപുത്ര) മഞ്ഞുരുകലും മഴയും മൂലം വറ്റാത്തവയാണ്; ഉപദ്വീപീയ നദികൾ പ്രധാനമായും മഴയെ ആശ്രയിക്കുന്നവയാണ്.",
+      "ഗംഗോത്രി ഹിമാനിയിൽ നിന്ന് ഭാഗീരഥിയായി ഉത്ഭവിക്കുന്ന ഗംഗ ദേവപ്രയാഗിൽ അളകനന്ദയുമായി ചേരുന്നു; യമുനയാണ് ഗംഗയുടെ ഏറ്റവും നീളമുള്ള പോഷകനദി.",
+      "തെക്കുപടിഞ്ഞാറൻ മൺസൂൺ ജൂൺ 1-ഓടെ കേരളതീരത്ത് പ്രവേശിച്ച് അറബിക്കടൽ ശാഖയായും ബംഗാൾ ഉൾക്കടൽ ശാഖയായും പിരിയുന്നു.",
+      "ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ മഴ ലഭിക്കുന്നത് മേഘാലയയിലെ മൗസിൻറാമിലാണ്; തമിഴ്‌നാട്ടിൽ പ്രധാനമായും വടക്കുകിഴക്കൻ മൺസൂൺ മഴയാണ് ലഭിക്കുന്നത്.",
+      "ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ കാണപ്പെടുന്നത് എക്കൽ മണ്ണാണ്; കറുത്ത മണ്ണ് (റിഗർ) പരുത്തി കൃഷിക്കും ലാറ്ററൈറ്റ് മണ്ണ് കേരളത്തിലെ തോട്ടവിളകൾക്കും അനുയോജ്യമാണ്."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-igr-1",
+      "label": {
+        "en": "Ganga Confluence (Devprayag)",
+        "ml": "ദേവപ്രയാഗ് സംഗമം"
+      },
+      "detail": {
+        "en": "Bhagirathi + Alaknanda = Ganga (2,525 km — longest river in India)",
+        "ml": "ഭാഗീരഥി + അളകനന്ദ = ഗംഗ (2,525 കി.മീ — ഇന്ത്യയിലെ ഏറ്റവും നീളമുള്ള നദി)"
+      },
+      "citation_ids": [
+        "cit-igr-scert1"
+      ]
+    },
+    {
+      "fact_id": "fact-igr-2",
+      "label": {
+        "en": "Brahmaputra Names",
+        "ml": "ബ്രഹ്മപുത്രയുടെ വിവിധ പേരുകൾ"
+      },
+      "detail": {
+        "en": "Tsangpo (Tibet) -> Dihang/Siang (Arunachal) -> Brahmaputra (Assam) -> Jamuna (Bangladesh)",
+        "ml": "സാങ്പോ (തിബറ്റ്) -> ദിഹാംഗ് (അരുണാചൽ) -> ബ്രഹ്മപുത്ര (അസം) -> ജമുന (ബംഗ്ലാദേശ്)"
+      },
+      "citation_ids": [
+        "cit-igr-scert1"
+      ]
+    },
+    {
+      "fact_id": "fact-igr-3",
+      "label": {
+        "en": "Southwest vs Northeast Monsoon",
+        "ml": "മൺസൂൺ കാലങ്ങൾ"
+      },
+      "detail": {
+        "en": "SW Monsoon (June–Sept): ~75% of India's rainfall | NE Monsoon (Oct–Dec): Coromandel/Tamil Nadu rain",
+        "ml": "തെക്കുപടിഞ്ഞാറൻ മൺസൂൺ (ജൂൺ–സെപ്റ്റംബർ) | വടക്കുകിഴക്കൻ മൺസൂൺ (ഒക്ടോബർ–ഡിസംബർ)"
+      },
+      "citation_ids": [
+        "cit-igr-scert1"
+      ]
+    },
+    {
+      "fact_id": "fact-igr-4",
+      "label": {
+        "en": "Local Pre-Monsoon Winds",
+        "ml": "പ്രാദേശിക ഉഷ്ണക്കാറ്റുകളും മഴയും"
+      },
+      "detail": {
+        "en": "Loo (North India hot dry wind) | Kalbaisakhi (West Bengal/Assam) | Mango Showers (Kerala/Karnataka)",
+        "ml": "ലൂ (ഉത്തരേന്ത്യ) | കാൽബൈശാഖി (ബംഗാൾ) | മാംഗോ ഷവേഴ്സ് (കേരളം/കർണാടക)"
+      },
+      "citation_ids": [
+        "cit-igr-scert1"
+      ]
+    },
+    {
+      "fact_id": "fact-igr-5",
+      "label": {
+        "en": "Laterite Soil Leaching",
+        "ml": "ലാറ്ററൈറ്റ് (ചെങ്കൽ) മണ്ണ്"
+      },
+      "detail": {
+        "en": "Formed by intense leaching under high temperature & heavy rainfall; rich in iron/aluminium; ideal for tea, coffee, cashew",
+        "ml": "കനത്ത മഴയും ചൂടും മൂലമുള്ള ലീച്ചിംഗ് വഴി രൂപപ്പെടുന്നു; തേയില, കാപ്പി, കശുമാവ് കൃഷിക്ക് അനുയോജ്യം"
+      },
+      "citation_ids": [
+        "cit-igr-scert2"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "Panch Prayag (Alaknanda Confluences)",
+        "ml": "പഞ്ചപ്രയാഗുകൾ"
+      },
+      "hook": {
+        "en": "V-N-K-R-D: Vishnuprayag, Nandprayag, Karnaprayag, Rudraprayag, Devprayag (Bhagirathi joins last).",
+        "ml": "വിഷ്ണു -> നന്ദ -> കർണ്ണ -> രുദ്ര -> ദേവപ്രയാഗ് (ഭാഗീരഥി ചേർന്ന് ഗംഗയാകുന്നു)."
+      }
+    },
+    {
+      "target_concept": {
+        "en": "Major West-Flowing Rivers (Arabian Sea)",
+        "ml": "പടിഞ്ഞാറോട്ടൊഴുകുന്ന പ്രധാന നദികൾ"
+      },
+      "hook": {
+        "en": "Sa-Ma-Na-Ta: Sabarmati, Mahi, Narmada, Tapi (form estuaries, not deltas).",
+        "ml": "സബർമതി, മാഹി, നർമ്മദ, താപ്തി — അറബിക്കടലിൽ പതിക്കുന്ന പ്രധാന നദികൾ."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-igr-01",
+      "stem": {
+        "en": "At which confluence do the Bhagirathi and Alaknanda rivers unite to form the Ganga?",
+        "ml": "ഭാഗീരഥിയും അളകനന്ദയും സംഗമിച്ച് ഗംഗയായി മാറുന്ന സ്ഥലം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Rudraprayag",
+          "ml": "രുദ്രപ്രയാഗ്"
+        },
+        "B": {
+          "en": "Devprayag",
+          "ml": "ദേവപ്രയാഗ്"
+        },
+        "C": {
+          "en": "Karnaprayag",
+          "ml": "കർണ്ണപ്രയാഗ്"
+        },
+        "D": {
+          "en": "Vishnuprayag",
+          "ml": "വിഷ്ണുപ്രയാഗ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Bhagirathi and Alaknanda meet at Devprayag in Uttarakhand to become the Ganga.",
+        "ml": "ഉത്തരാഖണ്ഡിലെ ദേവപ്രയാഗിൽ വെച്ചാണ് ഭാഗീരഥിയും അളകനന്ദയും ചേർന്ന് ഗംഗയാകുന്നത്."
+      },
+      "citation_ids": [
+        "cit-igr-scert1"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-igr-02",
+      "stem": {
+        "en": "By what name is the Brahmaputra river known in Tibet?",
+        "ml": "തിബറ്റിൽ ബ്രഹ്മപുത്ര നദി അറിയപ്പെടുന്ന പേര് എന്ത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Jamuna",
+          "ml": "ജമുന"
+        },
+        "B": {
+          "en": "Tsangpo (Yarlung Tsangpo)",
+          "ml": "സാങ്പോ"
+        },
+        "C": {
+          "en": "Padma",
+          "ml": "പത്മ"
+        },
+        "D": {
+          "en": "Meghna",
+          "ml": "മേഘ്ന"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Brahmaputra originates near Lake Mansarovar and flows across Tibet as the Yarlung Tsangpo.",
+        "ml": "തിബറ്റിൽ സാങ്പോ (യാർലുങ് സാങ്പോ) എന്നാണ് ബ്രഹ്മപുത്ര അറിയപ്പെടുന്നത്."
+      },
+      "citation_ids": [
+        "cit-igr-scert1"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-igr-03",
+      "stem": {
+        "en": "Which river is called the 'Sorrow of Bihar' due to frequent course shifts and flooding?",
+        "ml": "പതിവായ ഗതിമാറ്റവും വെള്ളപ്പൊക്കവും കാരണം 'ബിഹാറിന്റെ ദുഃഖം' എന്നറിയപ്പെടുന്ന നദി?"
+      },
+      "options": {
+        "A": {
+          "en": "Damodar",
+          "ml": "ദാമോദർ"
+        },
+        "B": {
+          "en": "Kosi",
+          "ml": "കോസി"
+        },
+        "C": {
+          "en": "Son",
+          "ml": "സോൺ"
+        },
+        "D": {
+          "en": "Gandak",
+          "ml": "ഗണ്ഡക്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Kosi river is called the Sorrow of Bihar (Damodar was historically called Sorrow of Bengal).",
+        "ml": "കോസി നദിയാണ് ബിഹാറിന്റെ ദുഃഖം എന്നറിയപ്പെടുന്നത്."
+      },
+      "citation_ids": [
+        "cit-igr-scert1"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-igr-04",
+      "stem": {
+        "en": "Which river is the longest tributary of the Ganga?",
+        "ml": "ഗംഗയുടെ ഏറ്റവും നീളമുള്ള പോഷകനദി ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Ghaghara",
+          "ml": "ഘാഗ്ര"
+        },
+        "B": {
+          "en": "Yamuna",
+          "ml": "യമുന"
+        },
+        "C": {
+          "en": "Gomti",
+          "ml": "ഗോമതി"
+        },
+        "D": {
+          "en": "Son",
+          "ml": "സോൺ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Yamuna (~1,376 km) originates at Yamunotri glacier and joins the Ganga at Prayagraj.",
+        "ml": "യമുനോത്രിയിൽ നിന്ന് ഉത്ഭവിക്കുന്ന യമുനയാണ് ഗംഗയുടെ ഏറ്റവും നീളമുള്ള പോഷകനദി."
+      },
+      "citation_ids": [
+        "cit-igr-scert1"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-igr-05",
+      "stem": {
+        "en": "Which place in Meghalaya receives the highest average annual rainfall in India?",
+        "ml": "ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ വാർഷിക മഴ ലഭിക്കുന്ന മേഘാലയയിലെ സ്ഥലം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Shillong",
+          "ml": "ഷില്ലോംഗ്"
+        },
+        "B": {
+          "en": "Mawsynram",
+          "ml": "മൗസിൻറാം"
+        },
+        "C": {
+          "en": "Agumbe",
+          "ml": "ആഗുംബെ"
+        },
+        "D": {
+          "en": "Tura",
+          "ml": "തുറ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Mawsynram on the windward slope of the Khasi Hills records the highest average annual rainfall.",
+        "ml": "ഖാസി കുന്നുകളിലെ മൗസിൻറാമിലാണ് ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ മഴ ലഭിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-igr-scert1"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-igr-06",
+      "stem": {
+        "en": "Which soil type occupies the largest geographical area in India?",
+        "ml": "ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ വിസ്തൃതിയിൽ കാണപ്പെടുന്ന മണ്ണിനം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Black soil",
+          "ml": "കറുത്ത മണ്ണ്"
+        },
+        "B": {
+          "en": "Alluvial soil",
+          "ml": "എക്കൽ മണ്ണ് (Alluvial soil)"
+        },
+        "C": {
+          "en": "Laterite soil",
+          "ml": "ലാറ്ററൈറ്റ് മണ്ണ്"
+        },
+        "D": {
+          "en": "Red soil",
+          "ml": "ചുവന്ന മണ്ണ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Fertile alluvial soil covers roughly 43% of India's total land area across the Indo-Gangetic plains and deltas.",
+        "ml": "ഇന്ത്യയുടെ ഏകദേശം 43% ഭൂഭാഗത്തും എക്കൽ മണ്ണാണ് കാണപ്പെടുന്നത്."
+      },
+      "citation_ids": [
+        "cit-igr-scert2"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-igr-07",
+      "stem": {
+        "en": "Which hot, dry local wind blows across the Northern Plains of India during May–June?",
+        "ml": "മേയ്–ജൂൺ മാസങ്ങളിൽ ഉത്തരേന്ത്യൻ സമതലങ്ങളിൽ വീശുന്ന വരണ്ട ഉഷ്ണക്കാറ്റ് ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Kalbaisakhi",
+          "ml": "കാൽബൈശാഖി"
+        },
+        "B": {
+          "en": "Loo",
+          "ml": "ലൂ (Loo)"
+        },
+        "C": {
+          "en": "Foehn",
+          "ml": "ഫോൺ"
+        },
+        "D": {
+          "en": "Chinook",
+          "ml": "ചിനൂക്ക്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Loo is the scorching, dry afternoon wind that blows across Rajasthan, Punjab, Haryana, and UP in summer.",
+        "ml": "ഉത്തരേന്ത്യയിൽ വേനൽക്കാലത്ത് വീശുന്ന വരണ്ട ഉഷ്ണക്കാറ്റാണ് ലൂ."
+      },
+      "citation_ids": [
+        "cit-igr-scert1"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-igr-08",
+      "stem": {
+        "en": "Which river crosses the Tropic of Cancer twice in India?",
+        "ml": "ഇന്ത്യയിൽ ഉത്തരായനരേഖയെ (Tropic of Cancer) രണ്ടുതവണ മുറിച്ചുകടക്കുന്ന നദി ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Narmada",
+          "ml": "നർമ്മദ"
+        },
+        "B": {
+          "en": "Mahi",
+          "ml": "മാഹി"
+        },
+        "C": {
+          "en": "Sabarmati",
+          "ml": "സബർമതി"
+        },
+        "D": {
+          "en": "Chambal",
+          "ml": "ചമ്പൽ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Mahi river rises in Madhya Pradesh, enters Rajasthan, and turns southwest into Gujarat, crossing the Tropic of Cancer twice.",
+        "ml": "മാഹി നദിയാണ് ഉത്തരായനരേഖയെ രണ്ടുതവണ മുറിച്ചുകടക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-igr-scert1"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-igr-09",
+      "stem": {
+        "en": "Laterite soil, widespread across Kerala's midlands, is formed primarily by which process?",
+        "ml": "കേരളത്തിന്റെ ഇടനാടുകളിൽ വ്യാപകമായ ലാറ്ററൈറ്റ് മണ്ണ് രൂപപ്പെടുന്ന പ്രധാന പ്രക്രിയ ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Volcanic lava solidification",
+          "ml": "അഗ്നിപർവ്വത ലാവ തണുത്തുറയൽ"
+        },
+        "B": {
+          "en": "Intense leaching due to heavy rain and high temperature",
+          "ml": "കനത്ത മഴയും ചൂടും മൂലമുള്ള ലീച്ചിംഗ് (അപക്ഷാളനം)"
+        },
+        "C": {
+          "en": "Glacial moraine deposition",
+          "ml": "ഹിമാനീ നിക്ഷേപം"
+        },
+        "D": {
+          "en": "Aeolian wind deposition",
+          "ml": "കാറ്റിന്റെ നിക്ഷേപം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Heavy monsoon rain washes away soluble silica (leaching), leaving iron and aluminium oxides behind as laterite.",
+        "ml": "കനത്ത മഴയിൽ സിലിക്ക ഒലിച്ചുപോകുന്ന ലീച്ചിംഗ് പ്രക്രിയയിലൂടെയാണ് ലാറ്ററൈറ്റ് മണ്ണ് രൂപപ്പെടുന്നത്."
+      },
+      "citation_ids": [
+        "cit-igr-scert2"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-igr-10",
+      "stem": {
+        "en": "Which world's largest river island is formed by the Brahmaputra in Assam?",
+        "ml": "അസമിൽ ബ്രഹ്മപുത്ര നദി രൂപപ്പെടുത്തിയ ലോകത്തിലെ ഏറ്റവും വലിയ നദീജന്യ ദ്വീപ് ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Majuli",
+          "ml": "മാജുലി"
+        },
+        "B": {
+          "en": "Munroe Island",
+          "ml": "മൺറോ തുരുത്ത്"
+        },
+        "C": {
+          "en": "Srirangam",
+          "ml": "ശ്രീരംഗം"
+        },
+        "D": {
+          "en": "Divar",
+          "ml": "ദിവർ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Majuli in Assam is the world's largest inhabited river island, formed by the Brahmaputra.",
+        "ml": "അസമിലെ മാജുലിയാണ് ബ്രഹ്മപുത്ര നദിയിലെ ലോകപ്രശസ്ത നദീജന്യ ദ്വീപ്."
+      },
+      "citation_ids": [
+        "cit-igr-scert1"
+      ],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-igr-scert1",
+      "source_id": "scert-kl-std10-social2-part1-en",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/10/28/Social%20Science%202_1744354306403_500721457.pdf",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "SCERT Kerala Std 10 Social Science II (Seasons, Monsoon & Himalayan/Peninsular Rivers)",
+      "location": {
+        "textbook_id": "scert-kl-std10-social2-part1-en",
+        "chapter_no": 1,
+        "page_from": 7,
+        "page_to": 128
+      }
+    },
+    {
+      "citation_id": "cit-igr-scert2",
+      "source_id": "scert-kl-std10-social2-part2-en",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/10/28/Social%20Science%20-%20Part-2_1760768769595_810435398.pdf",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "SCERT Kerala Std 10 Social Science II (Soil Types & Natural Vegetation of India)",
+      "location": {
+        "textbook_id": "scert-kl-std10-social2-part2-en",
+        "chapter_no": 6,
+        "page_from": 7,
+        "page_to": 54
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T12:05:48Z"
+}
