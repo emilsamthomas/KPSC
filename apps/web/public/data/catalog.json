@@ -7745,7 +7745,7 @@
     }
   ],
   "coverage": {
-    "generated_at": "2026-12-12T12:06:48.161Z",
+    "generated_at": "2026-12-12T14:36:05.672Z",
     "totals": {
       "exams_total": 12,
       "exams_ingested": 8,
@@ -7753,8 +7753,8 @@
       "modules_total": 21,
       "special_topics_count": 15,
       "topics_total": 56,
-      "published_verified_lessons": 31,
-      "topics_with_verified_lessons": 31
+      "published_verified_lessons": 37,
+      "topics_with_verified_lessons": 37
     },
     "exams": [
       {
@@ -7787,11 +7787,11 @@
           "lines_with_textbooks": 7,
           "lines_with_questions": 7,
           "exam_topics_total": 42,
-          "topics_with_verified_lessons": 23,
-          "published_lessons": 23,
-          "verified_lessons": 23,
+          "topics_with_verified_lessons": 29,
+          "published_lessons": 29,
+          "verified_lessons": 29,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 55
+          "content_ready_pct": 69
         },
         "lines": [
           {
@@ -7981,7 +7981,7 @@
               "environment-climate-disaster-management"
             ],
             "has_lesson": true,
-            "lesson_count": 1,
+            "lesson_count": 3,
             "textbook_pages_mapped": 18,
             "textbook_refs": [
               {
@@ -8075,11 +8075,11 @@
           "lines_with_textbooks": 6,
           "lines_with_questions": 7,
           "exam_topics_total": 41,
-          "topics_with_verified_lessons": 24,
-          "published_lessons": 24,
-          "verified_lessons": 24,
+          "topics_with_verified_lessons": 29,
+          "published_lessons": 29,
+          "verified_lessons": 29,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 59
+          "content_ready_pct": 71
         },
         "lines": [
           {
@@ -8353,11 +8353,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 5,
           "exam_topics_total": 45,
-          "topics_with_verified_lessons": 27,
-          "published_lessons": 27,
-          "verified_lessons": 27,
+          "topics_with_verified_lessons": 32,
+          "published_lessons": 32,
+          "verified_lessons": 32,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 60
+          "content_ready_pct": 71
         },
         "lines": [
           {
@@ -8429,7 +8429,7 @@
               "current-affairs-india-world-monthly"
             ],
             "has_lesson": true,
-            "lesson_count": 5,
+            "lesson_count": 6,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 18
@@ -8455,7 +8455,7 @@
               "malayalam-vocabulary-proverbs"
             ],
             "has_lesson": true,
-            "lesson_count": 5,
+            "lesson_count": 6,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 46
@@ -8529,15 +8529,15 @@
         "summary": {
           "total_lines": 7,
           "lines_with_topics": 7,
-          "lines_with_lessons": 6,
+          "lines_with_lessons": 7,
           "lines_with_textbooks": 0,
           "lines_with_questions": 6,
           "exam_topics_total": 47,
-          "topics_with_verified_lessons": 27,
-          "published_lessons": 27,
-          "verified_lessons": 27,
+          "topics_with_verified_lessons": 33,
+          "published_lessons": 33,
+          "verified_lessons": 33,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 57
+          "content_ready_pct": 70
         },
         "lines": [
           {
@@ -8606,8 +8606,8 @@
               "malayalam-literature-awards",
               "science-tech-ict-biotech"
             ],
-            "has_lesson": false,
-            "lesson_count": 0,
+            "has_lesson": true,
+            "lesson_count": 1,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 2
@@ -8634,7 +8634,7 @@
               "malayalam-vocabulary-proverbs"
             ],
             "has_lesson": true,
-            "lesson_count": 6,
+            "lesson_count": 7,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 50
@@ -8658,7 +8658,7 @@
               "lsg-constitutional-amendments"
             ],
             "has_lesson": true,
-            "lesson_count": 3,
+            "lesson_count": 4,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 17
@@ -8680,7 +8680,7 @@
               "lsg-grama-sabha-decentralization"
             ],
             "has_lesson": true,
-            "lesson_count": 1,
+            "lesson_count": 2,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 0
@@ -8703,7 +8703,7 @@
               "science-tech-ict-biotech"
             ],
             "has_lesson": true,
-            "lesson_count": 2,
+            "lesson_count": 3,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 4
@@ -8762,11 +8762,11 @@
           "lines_with_textbooks": 4,
           "lines_with_questions": 5,
           "exam_topics_total": 38,
-          "topics_with_verified_lessons": 24,
-          "published_lessons": 24,
-          "verified_lessons": 24,
+          "topics_with_verified_lessons": 27,
+          "published_lessons": 27,
+          "verified_lessons": 27,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 63
+          "content_ready_pct": 71
         },
         "lines": [
           {
@@ -8918,7 +8918,7 @@
               "reasoning-series-analogy-odd-one"
             ],
             "has_lesson": true,
-            "lesson_count": 1,
+            "lesson_count": 2,
             "textbook_pages_mapped": 39,
             "textbook_refs": [
               {
@@ -8978,11 +8978,11 @@
           "lines_with_textbooks": 7,
           "lines_with_questions": 8,
           "exam_topics_total": 32,
-          "topics_with_verified_lessons": 21,
-          "published_lessons": 21,
-          "verified_lessons": 21,
+          "topics_with_verified_lessons": 24,
+          "published_lessons": 24,
+          "verified_lessons": 24,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 66
+          "content_ready_pct": 75
         },
         "lines": [
           {
@@ -9239,7 +9239,7 @@
               "reasoning-series-analogy-odd-one"
             ],
             "has_lesson": true,
-            "lesson_count": 2,
+            "lesson_count": 3,
             "textbook_pages_mapped": 14,
             "textbook_refs": [
               {
@@ -9302,11 +9302,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 6,
           "exam_topics_total": 31,
-          "topics_with_verified_lessons": 18,
-          "published_lessons": 18,
-          "verified_lessons": 18,
+          "topics_with_verified_lessons": 21,
+          "published_lessons": 21,
+          "verified_lessons": 21,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 58
+          "content_ready_pct": 68
         },
         "lines": [
           {
@@ -9416,7 +9416,7 @@
               "economy-kerala-model-sectors"
             ],
             "has_lesson": true,
-            "lesson_count": 2,
+            "lesson_count": 3,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 3
@@ -9439,7 +9439,7 @@
               "lsg-constitutional-amendments"
             ],
             "has_lesson": true,
-            "lesson_count": 3,
+            "lesson_count": 4,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 17
@@ -9518,11 +9518,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 5,
           "exam_topics_total": 45,
-          "topics_with_verified_lessons": 27,
-          "published_lessons": 27,
-          "verified_lessons": 27,
+          "topics_with_verified_lessons": 33,
+          "published_lessons": 33,
+          "verified_lessons": 33,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 60
+          "content_ready_pct": 73
         },
         "lines": [
           {
@@ -9569,7 +9569,7 @@
               "constitution-union-state-judiciary"
             ],
             "has_lesson": true,
-            "lesson_count": 5,
+            "lesson_count": 6,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 22
@@ -9617,7 +9617,7 @@
               "reasoning-clock-calendar-syllogism"
             ],
             "has_lesson": true,
-            "lesson_count": 3,
+            "lesson_count": 4,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 12
@@ -9662,7 +9662,7 @@
               "malayalam-literature-awards"
             ],
             "has_lesson": true,
-            "lesson_count": 2,
+            "lesson_count": 3,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 11
@@ -9854,8 +9854,8 @@
           "ml": "ലോകചരിത്രം, സംസ്കാരം, പൊതുവിജ്ഞാനം"
         },
         "topic_count": 2,
-        "published_lessons": 1,
-        "verified_lessons": 1,
+        "published_lessons": 2,
+        "verified_lessons": 2,
         "tagged_questions": 95,
         "search_index": "general-gk-civics core_subject world history, culture and general knowledge ലോകചരിത്രം, സംസ്കാരം, പൊതുവിജ്ഞാനം"
       },
@@ -9910,8 +9910,8 @@
           "ml": "ഇന്ത്യൻ ഭരണഘടനയും പ്രധാന നിയമങ്ങളും"
         },
         "topic_count": 4,
-        "published_lessons": 3,
-        "verified_lessons": 3,
+        "published_lessons": 4,
+        "verified_lessons": 4,
         "tagged_questions": 18,
         "search_index": "constitution-and-acts constitution_and_acts indian constitution and key acts ഇന്ത്യൻ ഭരണഘടനയും പ്രധാന നിയമങ്ങളും"
       },
@@ -9938,8 +9938,8 @@
           "ml": "ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥയും കേരള സമ്പദ്‌വ്യവസ്ഥയും"
         },
         "topic_count": 3,
-        "published_lessons": 2,
-        "verified_lessons": 2,
+        "published_lessons": 3,
+        "verified_lessons": 3,
         "tagged_questions": 3,
         "search_index": "economy-india-kerala economy_india_kerala indian economy and kerala economy ഇന്ത്യൻ സമ്പദ്വ്യവസ്ഥയും കേരള സമ്പദ്വ്യവസ്ഥയും"
       },
@@ -9952,8 +9952,8 @@
           "ml": "ഇംഗ്ലീഷ് വ്യാകരണവും ഗ്രഹണശേഷിയും"
         },
         "topic_count": 2,
-        "published_lessons": 1,
-        "verified_lessons": 1,
+        "published_lessons": 2,
+        "verified_lessons": 2,
         "tagged_questions": 5,
         "search_index": "english-language english_language english grammar and comprehension ഇംഗ്ലീഷ് വ്യാകരണവും ഗ്രഹണശേഷിയും"
       },
@@ -9966,8 +9966,8 @@
           "ml": "പരിസ്ഥിതിയും ദുരന്തനിവാരണവും"
         },
         "topic_count": 2,
-        "published_lessons": 1,
-        "verified_lessons": 1,
+        "published_lessons": 2,
+        "verified_lessons": 2,
         "tagged_questions": 0,
         "search_index": "environment-disaster environment_disaster environment and disaster management പരിസ്ഥിതിയും ദുരന്തനിവാരണവും"
       },
@@ -10050,8 +10050,8 @@
           "ml": "മാനസിക ശേഷിയും യുക്തിചിന്തയും"
         },
         "topic_count": 3,
-        "published_lessons": 1,
-        "verified_lessons": 1,
+        "published_lessons": 2,
+        "verified_lessons": 2,
         "tagged_questions": 6,
         "search_index": "mental-ability-reasoning mental_ability_reasoning mental ability and reasoning മാനസിക ശേഷിയും യുക്തിചിന്തയും"
       },
@@ -11829,6 +11829,494 @@
       "verified_at": "2026-12-12T11:42:35Z"
     },
     {
+      "lesson_id": "lesson-constitution-union-state-judiciary",
+      "module_id": "constitution-and-acts",
+      "topic_id": "constitution-union-state-judiciary",
+      "title": {
+        "en": "Union & State Executive, Parliament, Judiciary & Constitutional Bodies",
+        "ml": "കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T14:30:00Z",
+        "notes": "Source-verified Indian Constitution governance lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
+          "The Prime Minister and Council of Ministers (Art 74–75) are collectively responsible to the Lok Sabha; similarly, State Councils of Ministers (Art 163–164) are responsible to the State Legislative Assembly.",
+          "Parliament comprises the President, Rajya Sabha (permanent house, 1/3rd retire every 2 years), and Lok Sabha (5-year term); joint sittings (Art 108) are presided over by the Lok Sabha Speaker.",
+          "The Supreme Court (Art 124) is the highest appellate court and guardian of the Constitution; High Courts (Art 214) issue writs under Art 226 with wider jurisdiction than Art 32.",
+          "Key constitutional bodies: Election Commission (Art 324), UPSC & State PSCs (Art 315), CAG (Art 148), Attorney General (Art 76), and Advocate General (Art 165)."
+        ],
+        "ml": [
+          "ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54).",
+          "പ്രധാനമന്ത്രിയും കേന്ദ്ര മന്ത്രിസഭയും ലോക്‌സഭയോട് കൂട്ടായി ഉത്തരവാദികളാണ് (ആർട്ടിക്കിൾ 75); സംസ്ഥാന മന്ത്രിസഭ നിയമസഭയോട് ഉത്തരവാദിയാണ് (ആർട്ടിക്കിൾ 164).",
+          "രാഷ്ട്രപതി, രാജ്യസഭ (സ്ഥിരം സഭ), ലോക്‌സഭ എന്നിവ ചേർന്നതാണ് പാർലമെന്റ്; സംയുക്ത സമ്മേളനത്തിൽ (ആർട്ടിക്കിൾ 108) അധ്യക്ഷത വഹിക്കുന്നത് ലോക്‌സഭാ സ്പീക്കറാണ്.",
+          "സുപ്രീം കോടതി (ആർട്ടിക്കിൾ 124) പരമോന്നത നീതിപീഠമാണ്; ഹൈക്കോടതികൾക്ക് ആർട്ടിക്കിൾ 226 പ്രകാരം വിപുലമായ റിട്ട് അധികാരമുണ്ട്.",
+          "തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ (324), യു.പി.എസ്.സി & പി.എസ്.സി (315), സി.എ.ജി (148), അറ്റോർണി ജനറൽ (76), അഡ്വക്കേറ്റ് ജനറൽ (165) എന്നിവ പ്രധാന ഭരണഘടനാ സ്ഥാപനങ്ങളാണ്."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-usj-1",
+          "label": {
+            "en": "President vs Governor Ordinance",
+            "ml": "ഓർഡിനൻസ് അധികാരം"
+          },
+          "detail": {
+            "en": "President: Article 123 | Governor: Article 213 (valid max 6 weeks after legislature reassembles)",
+            "ml": "രാഷ്ട്രപതി: ആർട്ടിക്കിൾ 123 | ഗവർണർ: ആർട്ടിക്കിൾ 213"
+          },
+          "citation_ids": [
+            "cit-usj-const"
+          ]
+        },
+        {
+          "fact_id": "fact-usj-2",
+          "label": {
+            "en": "Minimum Age Requirements",
+            "ml": "കുറഞ്ഞ പ്രായപരിധി"
+          },
+          "detail": {
+            "en": "President/Vice-President/Governor: 35 yrs | Rajya Sabha/MLC: 30 yrs | Lok Sabha/MLA: 25 yrs",
+            "ml": "രാഷ്ട്രപതി/ഉപരാഷ്ട്രപതി/ഗവർണർ: 35 | രാജ്യസഭ: 30 | ലോക്‌സഭ/എം.എൽ.എ: 25"
+          },
+          "citation_ids": [
+            "cit-usj-const"
+          ]
+        },
+        {
+          "fact_id": "fact-usj-3",
+          "label": {
+            "en": "Supreme Court & High Court Writs",
+            "ml": "സുപ്രീം കോടതി & ഹൈക്കോടതി റിട്ടുകൾ"
+          },
+          "detail": {
+            "en": "Supreme Court: Art 32 (Fundamental Rights only) | High Court: Art 226 (FR + other legal rights)",
+            "ml": "സുപ്രീം കോടതി: ആർട്ടിക്കിൾ 32 | ഹൈക്കോടതി: ആർട്ടിക്കിൾ 226"
+          },
+          "citation_ids": [
+            "cit-usj-const"
+          ]
+        },
+        {
+          "fact_id": "fact-usj-4",
+          "label": {
+            "en": "Election Commission & PSCs",
+            "ml": "തിരഞ്ഞെടുപ്പ് കമ്മീഷനും പി.എസ്.സിയും"
+          },
+          "detail": {
+            "en": "ECI: Art 324 (6 yrs or age 65) | UPSC: Art 315 (6 yrs/65) | State PSC: Art 315 (6 yrs/62)",
+            "ml": "ഇ.സി.ഐ: 324 (6 വർഷം/65 വയസ്സ്) | യു.പി.എസ്.സി: 315 (6/65) | സംസ്ഥാന പി.എസ്.സി: 315 (6/62)"
+          },
+          "citation_ids": [
+            "cit-usj-const"
+          ]
+        },
+        {
+          "fact_id": "fact-usj-5",
+          "label": {
+            "en": "Attorney General vs Advocate General",
+            "ml": "അറ്റോർണി ജനറലും അഡ്വക്കേറ്റ് ജനറലും"
+          },
+          "detail": {
+            "en": "Attorney General of India: Art 76 (Union's highest law officer) | Advocate General: Art 165 (State)",
+            "ml": "അറ്റോർണി ജനറൽ: ആർട്ടിക്കിൾ 76 (കേന്ദ്രം) | അഡ്വക്കേറ്റ് ജനറൽ: ആർട്ടിക്കിൾ 165 (സംസ്ഥാനം)"
+          },
+          "citation_ids": [
+            "cit-usj-const"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Union vs State Ordinance Articles",
+            "ml": "ഓർഡിനൻസ് അനുച്ഛേദങ്ങൾ ഓർക്കാൻ"
+          },
+          "hook": {
+            "en": "Flip the first two digits: President = 123, Governor = 213.",
+            "ml": "ആദ്യ രണ്ട് അക്കങ്ങൾ മാറ്റിയാൽ മതി: രാഷ്ട്രപതി = 123, ഗവർണർ = 213."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Supreme Court vs High Court Articles",
+            "ml": "സുപ്രീം കോടതിയും ഹൈക്കോടതിയും"
+          },
+          "hook": {
+            "en": "Flip 124 (Supreme Court) -> 214 (High Court).",
+            "ml": "124 (സുപ്രീം കോടതി) -> ആദ്യ അക്കങ്ങൾ മാറ്റിയാൽ 214 (ഹൈക്കോടതി)."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-usj-01",
+          "stem": {
+            "en": "Which Article empowers the President of India to promulgate ordinances when Parliament is not in session?",
+            "ml": "പാർലമെന്റ് സമ്മേളിക്കാത്ത സമയത്ത് രാഷ്ട്രപതിക്ക് ഓർഡിനൻസ് പുറപ്പെടുവിക്കാൻ അധികാരം നൽകുന്ന അനുച്ഛേദം?"
+          },
+          "options": {
+            "A": {
+              "en": "Article 110",
+              "ml": "ആർട്ടിക്കിൾ 110"
+            },
+            "B": {
+              "en": "Article 123",
+              "ml": "ആർട്ടിക്കിൾ 123"
+            },
+            "C": {
+              "en": "Article 213",
+              "ml": "ആർട്ടിക്കിൾ 213"
+            },
+            "D": {
+              "en": "Article 356",
+              "ml": "ആർട്ടിക്കിൾ 356"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Article 123 grants ordinance-making power to the President (Article 213 to State Governors).",
+            "ml": "ആർട്ടിക്കിൾ 123 രാഷ്ട്രപതിക്കും ആർട്ടിക്കിൾ 213 ഗവർണർക്കും ഓർഡിനൻസ് അധികാരം നൽകുന്നു."
+          },
+          "citation_ids": [
+            "cit-usj-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-usj-02",
+          "stem": {
+            "en": "Who presides over a Joint Sitting of both Houses of Parliament under Article 108?",
+            "ml": "ആർട്ടിക്കിൾ 108 പ്രകാരമുള്ള പാർലമെന്റിന്റെ സംയുക്ത സമ്മേളനത്തിൽ അധ്യക്ഷത വഹിക്കുന്നത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "President of India",
+              "ml": "രാഷ്ട്രപതി"
+            },
+            "B": {
+              "en": "Chairman of Rajya Sabha",
+              "ml": "രാജ്യസഭാ അധ്യക്ഷൻ"
+            },
+            "C": {
+              "en": "Speaker of Lok Sabha",
+              "ml": "ലോക്‌സഭാ സ്പീക്കർ"
+            },
+            "D": {
+              "en": "Prime Minister",
+              "ml": "പ്രധാനമന്ത്രി"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "The President summons the joint sitting, but the Speaker of Lok Sabha presides over it (Art 118(4)).",
+            "ml": "സംയുക്ത സമ്മേളനം വിളിച്ചുകൂട്ടുന്നത് രാഷ്ട്രപതിയാണെങ്കിലും അധ്യക്ഷത വഹിക്കുന്നത് ലോക്‌സഭാ സ്പീക്കറാണ്."
+          },
+          "citation_ids": [
+            "cit-usj-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-usj-03",
+          "stem": {
+            "en": "Under which Article can a State High Court issue writs to enforce Fundamental Rights and other legal rights?",
+            "ml": "മൗലികാവകാശങ്ങളും മറ്റ് നിയമപരമായ അവകാശങ്ങളും സംരക്ഷിക്കാൻ ഹൈക്കോടതികൾക്ക് റിട്ട് പുറപ്പെടുവിക്കാൻ അധികാരം നൽകുന്ന അനുച്ഛേദം?"
+          },
+          "options": {
+            "A": {
+              "en": "Article 32",
+              "ml": "ആർട്ടിക്കിൾ 32"
+            },
+            "B": {
+              "en": "Article 136",
+              "ml": "ആർട്ടിക്കിൾ 136"
+            },
+            "C": {
+              "en": "Article 226",
+              "ml": "ആർട്ടിക്കിൾ 226"
+            },
+            "D": {
+              "en": "Article 227",
+              "ml": "ആർട്ടിക്കിൾ 227"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Article 226 empowers High Courts to issue writs for both Fundamental Rights and any other legal purpose.",
+            "ml": "ആർട്ടിക്കിൾ 226 പ്രകാരം ഹൈക്കോടതികൾക്ക് റിട്ടുകൾ പുറപ്പെടുവിക്കാം."
+          },
+          "citation_ids": [
+            "cit-usj-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-usj-04",
+          "stem": {
+            "en": "What is the retirement age of a Member or Chairperson of a State Public Service Commission (such as Kerala PSC)?",
+            "ml": "സംസ്ഥാന പബ്ലിക് സർവീസ് കമ്മീഷൻ (കേരള പി.എസ്.സി) ചെയർമാന്റെയും അംഗങ്ങളുടെയും വിരമിക്കൽ പ്രായം എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "60 years",
+              "ml": "60 വയസ്സ്"
+            },
+            "B": {
+              "en": "62 years",
+              "ml": "62 വയസ്സ്"
+            },
+            "C": {
+              "en": "65 years",
+              "ml": "65 വയസ്സ്"
+            },
+            "D": {
+              "en": "70 years",
+              "ml": "70 വയസ്സ്"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Under Article 316(2), State PSC members hold office for 6 years or until age 62 (UPSC is 65).",
+            "ml": "ആർട്ടിക്കിൾ 316(2) പ്രകാരം സംസ്ഥാന പി.എസ്.സി അംഗങ്ങളുടെ കാലാവധി 6 വർഷം അല്ലെങ്കിൽ 62 വയസ്സ് ആണ്."
+          },
+          "citation_ids": [
+            "cit-usj-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-usj-05",
+          "stem": {
+            "en": "Who is the highest law officer of the Government of India under Article 76?",
+            "ml": "ആർട്ടിക്കിൾ 76 പ്രകാരം ഇന്ത്യയിലെ പരമോന്നത നിയമ ഉദ്യോഗസ്ഥൻ ആരാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Chief Justice of India",
+              "ml": "സുപ്രീം കോടതി ചീഫ് ജസ്റ്റിസ്"
+            },
+            "B": {
+              "en": "Attorney General of India",
+              "ml": "അറ്റോർണി ജനറൽ ഓഫ് ഇന്ത്യ"
+            },
+            "C": {
+              "en": "Solicitor General",
+              "ml": "സോളിസിറ്റർ ജനറൽ"
+            },
+            "D": {
+              "en": "Union Law Minister",
+              "ml": "കേന്ദ്ര നിയമമന്ത്രി"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "The Attorney General (Art 76) advises the Union Government on legal matters and may speak in Parliament without voting.",
+            "ml": "ആർട്ടിക്കിൾ 76 പ്രകാരം അറ്റോർണി ജനറലാണ് ഇന്ത്യയിലെ പരമോന്നത നിയമ ഉദ്യോഗസ്ഥൻ."
+          },
+          "citation_ids": [
+            "cit-usj-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-usj-06",
+          "stem": {
+            "en": "Which Article provides for the Election Commission of India?",
+            "ml": "ഇന്ത്യൻ തിരഞ്ഞെടുപ്പ് കമ്മീഷനെക്കുറിച്ച് പ്രതിപാദിക്കുന്ന ഭരണഘടനാ അനുച്ഛേദം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Article 315",
+              "ml": "ആർട്ടിക്കിൾ 315"
+            },
+            "B": {
+              "en": "Article 324",
+              "ml": "ആർട്ടിക്കിൾ 324"
+            },
+            "C": {
+              "en": "Article 338",
+              "ml": "ആർട്ടിക്കിൾ 338"
+            },
+            "D": {
+              "en": "Article 352",
+              "ml": "ആർട്ടിക്കിൾ 352"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Article 324 vests superintendence, direction, and control of elections to Parliament, State Legislatures, President, and Vice-President in ECI.",
+            "ml": "ആർട്ടിക്കിൾ 324 ആണ് തിരഞ്ഞെടുപ്പ് കമ്മീഷനെക്കുറിച്ച് പ്രതിപാദിക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-usj-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-usj-07",
+          "stem": {
+            "en": "What is the minimum age required to become a member of the Rajya Sabha?",
+            "ml": "രാജ്യസഭാംഗമാകാൻ വേണ്ട കുറഞ്ഞ പ്രായം എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "21 years",
+              "ml": "21 വയസ്സ്"
+            },
+            "B": {
+              "en": "25 years",
+              "ml": "25 വയസ്സ്"
+            },
+            "C": {
+              "en": "30 years",
+              "ml": "30 വയസ്സ്"
+            },
+            "D": {
+              "en": "35 years",
+              "ml": "35 വയസ്സ്"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Article 84 sets 30 years for Rajya Sabha and 25 years for Lok Sabha.",
+            "ml": "ആർട്ടിക്കിൾ 84 പ്രകാരം രാജ്യസഭയ്ക്ക് 30 വയസ്സും ലോക്‌സഭയ്ക്ക് 25 വയസ്സുമാണ് കുറഞ്ഞ പ്രായം."
+          },
+          "citation_ids": [
+            "cit-usj-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-usj-08",
+          "stem": {
+            "en": "Under which Article can the President of India seek an advisory opinion from the Supreme Court?",
+            "ml": "രാഷ്ട്രപതിക്ക് സുപ്രീം കോടതിയുടെ നിയമോപദേശം തേടാൻ അധികാരം നൽകുന്ന അനുച്ഛേദം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Article 131",
+              "ml": "ആർട്ടിക്കിൾ 131"
+            },
+            "B": {
+              "en": "Article 137",
+              "ml": "ആർട്ടിക്കിൾ 137"
+            },
+            "C": {
+              "en": "Article 143",
+              "ml": "ആർട്ടിക്കിൾ 143"
+            },
+            "D": {
+              "en": "Article 148",
+              "ml": "ആർട്ടിക്കിൾ 148"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Article 143 confers advisory jurisdiction on the Supreme Court when consulted by the President.",
+            "ml": "ആർട്ടിക്കിൾ 143 പ്രകാരം രാഷ്ട്രപതിക്ക് സുപ്രീം കോടതിയുടെ ഉപദേശം തേടാം."
+          },
+          "citation_ids": [
+            "cit-usj-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-usj-09",
+          "stem": {
+            "en": "The Union Council of Ministers is collectively responsible to:",
+            "ml": "കേന്ദ്ര മന്ത്രിസഭ കൂട്ടായി ഉത്തരവാദിയായിരിക്കുന്നത് ആരോടാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "The President",
+              "ml": "രാഷ്ട്രപതിയോട്"
+            },
+            "B": {
+              "en": "The Lok Sabha",
+              "ml": "ലോക്‌സഭയോട്"
+            },
+            "C": {
+              "en": "The Rajya Sabha",
+              "ml": "രാജ്യസഭയോട്"
+            },
+            "D": {
+              "en": "The Supreme Court",
+              "ml": "സുപ്രീം കോടതിയോട്"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Article 75(3) states that the Council of Ministers shall be collectively responsible to the House of the People (Lok Sabha).",
+            "ml": "ആർട്ടിക്കിൾ 75(3) പ്രകാരം കേന്ദ്ര മന്ത്രിസഭ ലോക്‌സഭയോട് കൂട്ടായി ഉത്തരവാദിയാണ്."
+          },
+          "citation_ids": [
+            "cit-usj-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-usj-10",
+          "stem": {
+            "en": "Under which Article is the impeachment procedure of the President of India detailed?",
+            "ml": "രാഷ്ട്രപതിയെ ഇംപീച്ച്മെന്റ് വഴി നീക്കം ചെയ്യുന്ന നടപടിക്രമം പ്രതിപാദിക്കുന്ന അനുച്ഛേദം?"
+          },
+          "options": {
+            "A": {
+              "en": "Article 56",
+              "ml": "ആർട്ടിക്കിൾ 56"
+            },
+            "B": {
+              "en": "Article 61",
+              "ml": "ആർട്ടിക്കിൾ 61"
+            },
+            "C": {
+              "en": "Article 72",
+              "ml": "ആർട്ടിക്കിൾ 72"
+            },
+            "D": {
+              "en": "Article 124",
+              "ml": "ആർട്ടിക്കിൾ 124"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Article 61 lays down the quasi-judicial impeachment process for violation of the Constitution.",
+            "ml": "ആർട്ടിക്കിൾ 61 ആണ് രാഷ്ട്രപതിയുടെ ഇംപീച്ച്മെന്റ് നടപടിക്രമം വിശദീകരിക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-usj-const"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-usj-const",
+          "source_id": "indiacode-constitution",
+          "source_tier": "D_statute",
+          "url": "https://www.indiacode.nic.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Constitution of India Parts V, VI, XIV & XV (Articles 52–329)",
+          "location": {
+            "article_or_clause": "Articles 52, 61, 75, 76, 84, 108, 123, 124, 143, 165, 213, 214, 226, 315, 316, 324"
+          },
+          "source_title_en": "India Code — Official Central & State Acts",
+          "publisher": "Ministry of Law and Justice, Government of India"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T14:35:44Z"
+    },
+    {
       "lesson_id": "lesson-current-affairs-governance-awards-2026",
       "module_id": "current-affairs",
       "topic_id": "current-affairs-india-world-monthly",
@@ -12879,6 +13367,508 @@
       ],
       "verified_by": "ai-audit",
       "verified_at": "2026-12-12T12:05:48Z"
+    },
+    {
+      "lesson_id": "lesson-economy-kerala-model-sectors",
+      "module_id": "economy-india-kerala",
+      "topic_id": "economy-kerala-model-sectors",
+      "title": {
+        "en": "Kerala Economy: Agriculture, Industry, Remittances & Human Development",
+        "ml": "കേരള സമ്പദ്‌വ്യവസ്ഥ: കൃഷി, വ്യവസായം, പ്രവാസ വരുമാനം, മാനവ വികസനം"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T14:30:00Z",
+        "notes": "Source-verified Kerala Economy & Human Development lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "The 'Kerala Model of Development' is globally recognized for achieving high literacy, high life expectancy, and low infant mortality despite moderate per-capita industrial output.",
+          "The Tertiary (Services) sector dominates Kerala's Gross State Value Added (GSVA) at over 60%, led by trade, tourism, IT, transport, and real estate.",
+          "Kerala's agriculture is dominated by perennial cash crops — natural rubber (India's largest producer), coconut, black pepper, cardamom, tea, and coffee — while Kuttanad and Palakkad are the major paddy bowls.",
+          "Non-Resident Keralite (NRK) remittances, tracked periodically by the Kerala Migration Survey (CDS, Thiruvananthapuram), play a vital role in household consumption and banking deposits.",
+          "Key industrial & IT anchors include Technopark (Thiruvananthapuram — India's first IT park, 1990), Infopark (Kochi), Cyberpark (Kozhikode), FACT, Cochin Shipyard, and KMML (Chavara)."
+        ],
+        "ml": [
+          "ഉയർന്ന സാക്ഷരത, ആയുർദൈർഘ്യം, കുറഞ്ഞ ശിശുമരണനിരക്ക് എന്നിവ കൈവരിച്ച സാമൂഹിക മുന്നേറ്റമാണ് 'കേരള വികസന മാതൃക' (Kerala Model).",
+          "കേരളത്തിന്റെ മൊത്തം സംസ്ഥാന മൂല്യവർദ്ധനവിൽ (GSVA) 60 ശതമാനത്തിലധികവും സേവന (തൃതീയ) മേഖലയുടെ സംഭാവനയാണ്.",
+          "റബ്ബർ, നാളികേരം, കുരുമുളക്, ഏലം, തേയില, കാപ്പി തുടങ്ങിയ നാണ്യവിളകളാണ് കേരളത്തിന്റെ കാർഷിക മേഖലയുടെ നട്ടെല്ല്; കുട്ടനാടും പാലക്കാടുമാണ് പ്രധാന നെല്ലറകൾ.",
+          "തിരുവനന്തപുരത്തെ സെന്റർ ഫോർ ഡെവലപ്മെന്റ് സ്റ്റഡീസ് (CDS) നടത്തുന്ന കേരള മൈഗ്രേഷൻ സർവേ പ്രവാസ വരുമാനത്തിന്റെയും കുടിയേറ്റത്തിന്റെയും കണക്കുകൾ പഠിക്കുന്നു.",
+          "ഇന്ത്യയിലെ ആദ്യത്തെ ഐ.ടി പാർക്കായ ടെക്നോപാർക്ക് (തിരുവനന്തപുരം, 1990), ഇൻഫോപാർക്ക് (കൊച്ചി), സൈബർപാർക്ക് (കോഴിക്കോട്), കൊച്ചിൻ ഷിപ്പ്‌യാർഡ്, ഫാക്ട് എന്നിവ പ്രധാന വ്യവസായ കേന്ദ്രങ്ങളാണ്."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-kem-1",
+          "label": {
+            "en": "Technopark (India's First IT Park)",
+            "ml": "ടെക്നോപാർക്ക് (ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്ക്)"
+          },
+          "detail": {
+            "en": "Established in 1990 at Kazhakootam, Thiruvananthapuram",
+            "ml": "1990-ൽ തിരുവനന്തപുരം കഴക്കൂട്ടത്ത് സ്ഥാപിതമായി"
+          },
+          "citation_ids": [
+            "cit-kem-spb"
+          ]
+        },
+        {
+          "fact_id": "fact-kem-2",
+          "label": {
+            "en": "Rubber & Spices Leadership",
+            "ml": "റബ്ബറും സുഗന്ധവ്യഞ്ജനങ്ങളും"
+          },
+          "detail": {
+            "en": "Kerala produces ~70%+ of India's natural rubber (Kottayam hub; Rubber Board HQ: Kottayam); Spices Board HQ: Kochi",
+            "ml": "ഇന്ത്യയിലെ പ്രകൃതിദത്ത റബ്ബറിന്റെ ഭൂരിഭാഗവും കേരളത്തിലാണ് (റബ്ബർ ബോർഡ്: കോട്ടയം; സ്പൈസസ് ബോർഡ്: കൊച്ചി)"
+          },
+          "citation_ids": [
+            "cit-kem-spb"
+          ]
+        },
+        {
+          "fact_id": "fact-kem-3",
+          "label": {
+            "en": "Rice Bowls of Kerala",
+            "ml": "കേരളത്തിന്റെ നെല്ലറകൾ"
+          },
+          "detail": {
+            "en": "Palakkad (largest paddy area/production) & Kuttanad (below-sea-level farming — FAO GIAHS site)",
+            "ml": "പാലക്കാട് (ഏറ്റവും കൂടുതൽ നെല്ലുത്പാദനം), കുട്ടനാട് (സമുദ്രനിരപ്പിന് താഴെയുള്ള കൃഷി — FAO GIAHS)"
+          },
+          "citation_ids": [
+            "cit-kem-spb"
+          ]
+        },
+        {
+          "fact_id": "fact-kem-4",
+          "label": {
+            "en": "Kerala Land Reforms Act",
+            "ml": "കേരള ഭൂപരിഷ്കരണ നിയമം"
+          },
+          "detail": {
+            "en": "Enacted in 1963 (amended 1969, implemented 1 January 1970) abolishing landlordism (Janmi system)",
+            "ml": "1970 ജനുവരി 1-ന് നടപ്പിലാക്കിയ ഭൂപരിഷ്കരണ നിയമം ജന്മിത്വ സമ്പ്രദായം അവസാനിപ്പിച്ചു"
+          },
+          "citation_ids": [
+            "cit-kem-prd"
+          ]
+        },
+        {
+          "fact_id": "fact-kem-5",
+          "label": {
+            "en": "Kerala Migration Survey (KMS)",
+            "ml": "കേരള മൈഗ്രേഷൻ സർവേ (KMS)"
+          },
+          "detail": {
+            "en": "Conducted periodically by Centre for Development Studies (CDS), Thiruvananthapuram (pioneered by K.C. Zachariah & S. Irudaya Rajan)",
+            "ml": "തിരുവനന്തപുരത്തെ CDS നടത്തുന്ന പ്രവാസി കുടിയേറ്റ-വരുമാന സർവേ"
+          },
+          "citation_ids": [
+            "cit-kem-spb"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Commodity Boards Headquartered in Kerala",
+            "ml": "കേരളത്തിൽ ആസ്ഥാനമുള്ള പ്രധാന ബോർഡുകൾ"
+          },
+          "hook": {
+            "en": "Kochi: Spices, Coconut, Coir, Marine (MPEDA) | Kottayam: Rubber Board.",
+            "ml": "കൊച്ചി: സ്പൈസസ്, കോക്കനട്ട്, കയർ, MPEDA | കോട്ടയം: റബ്ബർ ബോർഡ്."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Kerala's 3 Government IT Parks",
+            "ml": "കേരളത്തിലെ 3 സർക്കാർ ഐ.ടി പാർക്കുകൾ"
+          },
+          "hook": {
+            "en": "T-I-C South to North: Technopark (TVM) -> Infopark (Kochi) -> Cyberpark (Kozhikode).",
+            "ml": "തെക്ക് മുതൽ വടക്കോട്ട്: ടെക്നോപാർക്ക് (തിരുവനന്തപുരം) -> ഇൻഫോപാർക്ക് (കൊച്ചി) -> സൈബർപാർക്ക് (കോഴിക്കോട്)."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-kem-01",
+          "stem": {
+            "en": "Where is the headquarters of the Rubber Board of India located?",
+            "ml": "ഇന്ത്യൻ റബ്ബർ ബോർഡിന്റെ ആസ്ഥാനം എവിടെയാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Kochi",
+              "ml": "കൊച്ചി"
+            },
+            "B": {
+              "en": "Kottayam",
+              "ml": "കോട്ടയം"
+            },
+            "C": {
+              "en": "Thrissur",
+              "ml": "തൃശ്ശൂർ"
+            },
+            "D": {
+              "en": "Idukki",
+              "ml": "ഇടുക്കി"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "The Rubber Board of India is headquartered in Kottayam, Kerala's leading rubber-producing district.",
+            "ml": "കോട്ടയത്താണ് ഇന്ത്യൻ റബ്ബർ ബോർഡിന്റെ ആസ്ഥാനം."
+          },
+          "citation_ids": [
+            "cit-kem-spb"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kem-02",
+          "stem": {
+            "en": "Which is India's first IT Park, established in 1990?",
+            "ml": "1990-ൽ സ്ഥാപിതമായ ഇന്ത്യയിലെ ആദ്യത്തെ ഐ.ടി പാർക്ക് ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Infopark, Kochi",
+              "ml": "ഇൻഫോപാർക്ക്, കൊച്ചി"
+            },
+            "B": {
+              "en": "Technopark, Thiruvananthapuram",
+              "ml": "ടെക്നോപാർക്ക്, തിരുവനന്തപുരം"
+            },
+            "C": {
+              "en": "HITEC City, Hyderabad",
+              "ml": "ഹൈടെക് സിറ്റി, ഹൈദരാബാദ്"
+            },
+            "D": {
+              "en": "Electronic City, Bengaluru",
+              "ml": "ഇലക്ട്രോണിക് സിറ്റി, ബെംഗളൂരു"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Technopark in Thiruvananthapuram (1990) was India's first dedicated technology park.",
+            "ml": "1990-ൽ തിരുവനന്തപുരത്ത് ആരംഭിച്ച ടെക്നോപാർക്കാണ് ഇന്ത്യയിലെ ആദ്യത്തെ ഐ.ടി പാർക്ക്."
+          },
+          "citation_ids": [
+            "cit-kem-spb"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kem-03",
+          "stem": {
+            "en": "Which below-sea-level farming region of Kerala is recognized by FAO as a Globally Important Agricultural Heritage System (GIAHS)?",
+            "ml": "സമുദ്രനിരപ്പിന് താഴെയുള്ള കൃഷിരീതിക്ക് FAO-യുടെ GIAHS അംഗീകാരം ലഭിച്ച കേരളത്തിലെ പ്രദേശം?"
+          },
+          "options": {
+            "A": {
+              "en": "Palakkad",
+              "ml": "പാലക്കാട്"
+            },
+            "B": {
+              "en": "Kuttanad",
+              "ml": "കുട്ടനാട്"
+            },
+            "C": {
+              "en": "Wayanad",
+              "ml": "വയനാട്"
+            },
+            "D": {
+              "en": "Kole Wetlands",
+              "ml": "കോൾ നിലങ്ങൾ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Kuttanad's below-sea-level paddy farming system received FAO GIAHS recognition in 2013.",
+            "ml": "കുട്ടനാട്ടിലെ സമുദ്രനിരപ്പിന് താഴെയുള്ള നെൽകൃഷിക്ക് 2013-ൽ FAO-യുടെ GIAHS പദവി ലഭിച്ചു."
+          },
+          "citation_ids": [
+            "cit-kem-spb"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kem-04",
+          "stem": {
+            "en": "Which research institution in Thiruvananthapuram conducts the periodic Kerala Migration Survey (KMS)?",
+            "ml": "കേരള മൈഗ്രേഷൻ സർവേ (KMS) നടത്തുന്ന തിരുവനന്തപുരത്തെ ഗവേഷണ സ്ഥാപനം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "GIFT",
+              "ml": "ഗിഫ്റ്റ് (GIFT)"
+            },
+            "B": {
+              "en": "Centre for Development Studies (CDS)",
+              "ml": "സെന്റർ ഫോർ ഡെവലപ്മെന്റ് സ്റ്റഡീസ് (CDS)"
+            },
+            "C": {
+              "en": "CWRDM",
+              "ml": "സി.ഡബ്ല്യു.ആർ.ഡി.എം"
+            },
+            "D": {
+              "en": "CTCRI",
+              "ml": "സി.ടി.സി.ആർ.ഐ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Centre for Development Studies (CDS), Thiruvananthapuram conducts the Kerala Migration Survey.",
+            "ml": "തിരുവനന്തപുരത്തെ സെന്റർ ഫോർ ഡെവലപ്മെന്റ് സ്റ്റഡീസ് (CDS) ആണ് കേരള മൈഗ്രേഷൻ സർവേ നടത്തുന്നത്."
+          },
+          "citation_ids": [
+            "cit-kem-spb"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kem-05",
+          "stem": {
+            "en": "On which date did the amended Kerala Land Reforms Act come into force, abolishing the Janmi system?",
+            "ml": "ജന്മിത്വ സമ്പ്രദായം അവസാനിപ്പിച്ച കേരള ഭൂപരിഷ്കരണ (ഭേദഗതി) നിയമം പ്രാബല്യത്തിൽ വന്നത് എന്ന്?"
+          },
+          "options": {
+            "A": {
+              "en": "1 November 1956",
+              "ml": "1956 നവംബർ 1"
+            },
+            "B": {
+              "en": "1 January 1970",
+              "ml": "1970 ജനുവരി 1"
+            },
+            "C": {
+              "en": "15 August 1967",
+              "ml": "1967 ഓഗസ്റ്റ് 15"
+            },
+            "D": {
+              "en": "26 January 1975",
+              "ml": "1975 ജനുവരി 26"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "The Kerala Land Reforms (Amendment) Act, 1969 came into force on 1 January 1970.",
+            "ml": "1970 ജനുവരി 1-നാണ് ഭൂപരിഷ്കരണ നിയമം പ്രാബല്യത്തിൽ വന്നത്."
+          },
+          "citation_ids": [
+            "cit-kem-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kem-06",
+          "stem": {
+            "en": "Which Kerala district leads in total paddy (rice) production?",
+            "ml": "കേരളത്തിൽ ഏറ്റവും കൂടുതൽ നെല്ല് ഉത്പാദിപ്പിക്കുന്ന ജില്ല ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Alappuzha",
+              "ml": "ആലപ്പുഴ"
+            },
+            "B": {
+              "en": "Palakkad",
+              "ml": "പാലക്കാട്"
+            },
+            "C": {
+              "en": "Thrissur",
+              "ml": "തൃശ്ശൂർ"
+            },
+            "D": {
+              "en": "Kottayam",
+              "ml": "കോട്ടയം"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Palakkad is known as the 'Granary of Kerala' and ranks first in paddy area and output.",
+            "ml": "കേരളത്തിന്റെ നെല്ലറ എന്നറിയപ്പെടുന്ന പാലക്കാടാണ് നെല്ലുത്പാദനത്തിൽ ഒന്നാമത്."
+          },
+          "citation_ids": [
+            "cit-kem-spb"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kem-07",
+          "stem": {
+            "en": "Where are the headquarters of the Spices Board, Coir Board, and Coconut Development Board located?",
+            "ml": "സ്പൈസസ് ബോർഡ്, കയർ ബോർഡ്, നാളികേര വികസന ബോർഡ് എന്നിവയുടെ ആസ്ഥാനം എവിടെയാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Thiruvananthapuram",
+              "ml": "തിരുവനന്തപുരം"
+            },
+            "B": {
+              "en": "Kochi",
+              "ml": "കൊച്ചി"
+            },
+            "C": {
+              "en": "Kozhikode",
+              "ml": "കോഴിക്കോട്"
+            },
+            "D": {
+              "en": "Alappuzha",
+              "ml": "ആലപ്പുഴ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Spices Board, Coir Board, Coconut Development Board, and MPEDA are all headquartered in Kochi.",
+            "ml": "കൊച്ചിയാണ് ഈ നാല് ബോർഡുകളുടെയും ആസ്ഥാനം."
+          },
+          "citation_ids": [
+            "cit-kem-spb"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kem-08",
+          "stem": {
+            "en": "Which public sector enterprise at Chavara (Kollam) produces titanium dioxide from mineral sands?",
+            "ml": "കൊല്ലം ജില്ലയിലെ ചവറയിൽ ധാതുമണലിൽ നിന്ന് ടൈറ്റാനിയം ഡയോക്സൈഡ് ഉത്പാദിപ്പിക്കുന്ന പൊതുമേഖലാ സ്ഥാപനം?"
+          },
+          "options": {
+            "A": {
+              "en": "FACT",
+              "ml": "ഫാക്ട് (FACT)"
+            },
+            "B": {
+              "en": "KMML",
+              "ml": "കെ.എം.എം.എൽ (KMML)"
+            },
+            "C": {
+              "en": "HLL Lifecare",
+              "ml": "എച്ച്.എൽ.എൽ"
+            },
+            "D": {
+              "en": "KELTRON",
+              "ml": "കെൽട്രോൺ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Kerala Minerals and Metals Limited (KMML) at Chavara is an integrated titanium dioxide producer.",
+            "ml": "ചവറയിലെ കേരള മിനറൽസ് ആൻഡ് മെറ്റൽസ് ലിമിറ്റഡ് (KMML) ആണ് ടൈറ്റാനിയം ഡയോക്സൈഡ് ഉത്പാദിപ്പിക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-kem-spb"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kem-09",
+          "stem": {
+            "en": "Which district in Kerala is the largest producer of black pepper and cardamom?",
+            "ml": "കേരളത്തിൽ ഏറ്റവും കൂടുതൽ കുരുമുളകും ഏലവും ഉത്പാദിപ്പിക്കുന്ന ജില്ല ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Wayanad",
+              "ml": "വയനാട്"
+            },
+            "B": {
+              "en": "Idukki",
+              "ml": "ഇടുക്കി"
+            },
+            "C": {
+              "en": "Pathanamthitta",
+              "ml": "പത്തനംതിട്ട"
+            },
+            "D": {
+              "en": "Kannur",
+              "ml": "കണ്ണൂർ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Idukki (known as the Spice Garden of Kerala) leads in both cardamom and black pepper output.",
+            "ml": "ഇടുക്കി ജില്ലയാണ് ഏലവും കുരുമുളകും ഉത്പാദിപ്പിക്കുന്നതിൽ മുന്നിൽ."
+          },
+          "citation_ids": [
+            "cit-kem-spb"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-kem-10",
+          "stem": {
+            "en": "Which demographic indicator distinguishes Kerala from the Indian national average in Census 2011?",
+            "ml": "2011 സെൻസസ് പ്രകാരം ഇന്ത്യൻ ശരാശരിയിൽ നിന്ന് കേരളത്തെ വേറിട്ടുനിർത്തുന്ന ജനസംഖ്യാപരമായ സവിശേഷത?"
+          },
+          "options": {
+            "A": {
+              "en": "Highest literacy rate (94%) and highest sex ratio (1,084 females per 1,000 males)",
+              "ml": "ഏറ്റവും ഉയർന്ന സാക്ഷരതയും (94%) ഏറ്റവും ഉയർന്ന സ്ത്രീ-പുരുഷ അനുപാതവും (1084)"
+            },
+            "B": {
+              "en": "Highest population growth rate",
+              "ml": "ഏറ്റവും ഉയർന്ന ജനസംഖ്യാ വളർച്ചാ നിരക്ക്"
+            },
+            "C": {
+              "en": "Lowest life expectancy",
+              "ml": "ഏറ്റവും കുറഞ്ഞ ആയുർദൈർഘ്യം"
+            },
+            "D": {
+              "en": "Lowest urbanization rate",
+              "ml": "ഏറ്റവും കുറഞ്ഞ നഗരവൽക്കരണം"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "In Census 2011, Kerala led all Indian states in literacy (94.00%) and sex ratio (1,084).",
+            "ml": "2011 സെൻസസിൽ സാക്ഷരതയിലും (94%) സ്ത്രീ-പുരുഷ അനുപാതത്തിലും (1084) കേരളം ഇന്ത്യയിൽ ഒന്നാമതായിരുന്നു."
+          },
+          "citation_ids": [
+            "cit-kem-spb"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-kem-spb",
+          "source_id": "kerala-spb-economic-review",
+          "source_tier": "C_kerala_govt",
+          "url": "https://spb.kerala.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Kerala State Planning Board Economic Review — Agriculture, Industry, IT & Migration",
+          "location": {
+            "document_section": "Kerala Economic Review — Macro Economy, Agriculture, Industry & Human Development"
+          },
+          "source_title_en": "Kerala Economic Review (State Planning Board, Government of Kerala)",
+          "publisher": "Kerala State Planning Board"
+        },
+        {
+          "citation_id": "cit-kem-prd",
+          "source_id": "kerala-prd-handbook",
+          "source_tier": "C_kerala_govt",
+          "url": "https://prd.kerala.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "PRD Kerala — Land Reforms & Development Model of Kerala",
+          "location": {
+            "document_section": "Kerala Land Reforms and Social Development"
+          },
+          "source_title_en": "Information & Public Relations Department (I&PRD) Kerala Handbook & State Portals",
+          "publisher": "Information & Public Relations Department, Government of Kerala"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T14:35:44Z"
     },
     {
       "lesson_id": "lesson-economy-planning-rbi-kerala-model",
@@ -14437,6 +15427,996 @@
       "verified_at": "2026-12-12T11:42:35Z"
     },
     {
+      "lesson_id": "lesson-english-vocabulary-idioms-comprehension",
+      "module_id": "english-language",
+      "topic_id": "english-vocabulary-idioms-comprehension",
+      "title": {
+        "en": "English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes",
+        "ml": "ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T14:30:00Z",
+        "notes": "Source-verified KPSC English vocabulary & idioms lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "High-frequency KPSC phrasal verbs: put off (postpone), put out (extinguish), put up with (tolerate), call off (cancel), and look into (investigate).",
+          "Core idioms tested repeatedly: 'burn the midnight oil' (study/work late), 'a white elephant' (costly but useless possession), 'once in a blue moon' (very rarely), and 'break the ice' (start conversation).",
+          "One-word substitutes follow Greek/Latin roots: -phobia (fear), -phile (lover), -cide (killing), omni- (all), and poly- (many).",
+          "Confusable homophones to watch: stationary (not moving) vs stationery (writing materials); principal (head/main) vs principle (rule); affect (verb) vs effect (noun).",
+          "In reading comprehension and cloze tests, verify context tone (contrast markers like 'although', 'however', 'despite') before choosing synonyms or antonyms."
+        ],
+        "ml": [
+          "കെ.പി.എസ്.സി പരീക്ഷകളിൽ ആവർത്തിക്കുന്ന ഫ്രേസൽ വെർബുകൾ: put off (മാറ്റിവെക്കുക), put out (കെടുത്തുക), put up with (സഹിക്കുക), call off (റദ്ദാക്കുക), look into (അന്വേഷിക്കുക).",
+          "പ്രധാന ഇഡിയംസ്: 'burn the midnight oil' (രാത്രി വൈകി പഠിക്കുക/അധ്വാനിക്കുക), 'white elephant' (ചെലവേറിയതും ഉപയോഗശൂന്യവുമായ വസ്തു), 'once in a blue moon' (വളരെ അപൂർവ്വമായി).",
+          "ഒറ്റപ്പദങ്ങൾ പഠിക്കാൻ മൂലപദങ്ങൾ സഹായിക്കും: -phobia (ഭയം), -phile (സ്നേഹി), -cide (കൊല), omni- (എല്ലാം).",
+          "ആശയക്കുഴപ്പമുണ്ടാക്കുന്ന പദങ്ങൾ ശ്രദ്ധിക്കുക: stationary (നിശ്ചലം) vs stationery (എഴുത്തുസാമഗ്രികൾ); principal (പ്രധാനി) vs principle (തത്വം).",
+          "വായനാ ഗ്രഹണ ചോദ്യങ്ങളിൽ 'although', 'however', 'despite' തുടങ്ങിയ വിരുദ്ധ സൂചകങ്ങൾ ശ്രദ്ധിച്ച് അർത്ഥം കണ്ടെത്തുക."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-engv-1",
+          "label": {
+            "en": "PUT Phrasal Verbs",
+            "ml": "PUT ഫ്രേസൽ വെർബുകൾ"
+          },
+          "detail": {
+            "en": "put off = postpone | put out = extinguish | put up with = tolerate | put across = communicate",
+            "ml": "put off = മാറ്റിവെക്കുക | put out = കെടുത്തുക | put up with = സഹിക്കുക"
+          },
+          "citation_ids": [
+            "cit-engv-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-engv-2",
+          "label": {
+            "en": "CALL & GIVE Phrasal Verbs",
+            "ml": "CALL & GIVE ഫ്രേസൽ വെർബുകൾ"
+          },
+          "detail": {
+            "en": "call off = cancel | call on = visit | give up = surrender/quit | give in = yield",
+            "ml": "call off = റദ്ദാക്കുക | call on = സന്ദർശിക്കുക | give up = ഉപേക്ഷിക്കുക | give in = കീഴടങ്ങുക"
+          },
+          "citation_ids": [
+            "cit-engv-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-engv-3",
+          "label": {
+            "en": "High-Yield One-Word Substitutes",
+            "ml": "പ്രധാന ഒറ്റപ്പദങ്ങൾ"
+          },
+          "detail": {
+            "en": "Bibliophile (book lover) | Polyglot (knows many languages) | Ephemeral (short-lived) | Panacea (cure-all)",
+            "ml": "Bibliophile (പുസ്തകപ്രേമി) | Polyglot (ബഹുഭാഷാ പണ്ഡിതൻ) | Ephemeral (ക്ഷണികം) | Panacea (സർവ്വരോഗസംഹാരി)"
+          },
+          "citation_ids": [
+            "cit-engv-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-engv-4",
+          "label": {
+            "en": "Commonly Confused Pairs",
+            "ml": "ആശയക്കുഴപ്പമുള്ള പദജോഡികൾ"
+          },
+          "detail": {
+            "en": "Stationary (still) vs Stationery (paper/pens) | Complement (complete) vs Compliment (praise)",
+            "ml": "Stationary (നിശ്ചലം) vs Stationery (എഴുത്തുസാമഗ്രി) | Complement (പൂർണ്ണമാക്കുക) vs Compliment (പ്രശംസ)"
+          },
+          "citation_ids": [
+            "cit-engv-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-engv-5",
+          "label": {
+            "en": "Foreign Phrases in KPSC",
+            "ml": "വിദേശ പദപ്രയോഗങ്ങൾ"
+          },
+          "detail": {
+            "en": "Bona fide (in good faith) | Alma mater (former school/college) | De facto (in fact) | Status quo (existing state)",
+            "ml": "Bona fide (സദുദ്ദേശ്യത്തോടെ) | Alma mater (പഠിച്ച സ്ഥാപനം) | Status quo (നിലവിലെ അവസ്ഥ)"
+          },
+          "citation_ids": [
+            "cit-engv-kpsc"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Stationary vs Stationery",
+            "ml": "Stationary vs Stationery ഓർക്കാൻ"
+          },
+          "hook": {
+            "en": "StationEry has 'E' for Envelopes/Erasers; StationAry has 'A' for At rest.",
+            "ml": "StationEry-യിലെ E = Envelope (എഴുത്തുസാമഗ്രി); StationAry-യിലെ A = At rest (നിശ്ചലം)."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Principal vs Principle",
+            "ml": "Principal vs Principle"
+          },
+          "hook": {
+            "en": "The princiPAL is your pal (person); a principLE is a ruLE.",
+            "ml": "PrinciPAL = പ്രധാനി (വ്യക്തി); PrincipLE = RuLE (തത്വം)."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-engv-01",
+          "stem": {
+            "en": "The committee decided to ____ the meeting due to heavy rain. (Choose the phrasal verb meaning 'postpone')",
+            "ml": "കനത്ത മഴ കാരണം യോഗം മാറ്റിവെക്കാൻ കമ്മിറ്റി തീരുമാനിച്ചു. ('postpone' അർത്ഥമുള്ള ഫ്രേസൽ വെർബ് ഏത്?)"
+          },
+          "options": {
+            "A": {
+              "en": "put out",
+              "ml": "put out"
+            },
+            "B": {
+              "en": "put off",
+              "ml": "put off"
+            },
+            "C": {
+              "en": "put on",
+              "ml": "put on"
+            },
+            "D": {
+              "en": "put up",
+              "ml": "put up"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "'Put off' means to postpone, whereas 'put out' means extinguish and 'call off' means cancel.",
+            "ml": "'Put off' എന്നാൽ മാറ്റിവെക്കുക എന്നാണ് അർത്ഥം."
+          },
+          "citation_ids": [
+            "cit-engv-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-engv-02",
+          "stem": {
+            "en": "What does the idiom 'a white elephant' mean?",
+            "ml": "'A white elephant' എന്ന ശൈലിയുടെ അർത്ഥം എന്ത്?"
+          },
+          "options": {
+            "A": {
+              "en": "A rare lucky charm",
+              "ml": "അപൂർവ്വ ഭാഗ്യചിഹ്നം"
+            },
+            "B": {
+              "en": "A costly possession that is useless or burdensome",
+              "ml": "ചെലവേറിയതും ഉപയോഗശൂന്യവുമായ വസ്തു"
+            },
+            "C": {
+              "en": "A peaceful compromise",
+              "ml": "സമാധാനപരമായ ഒത്തുതീർപ്പ്"
+            },
+            "D": {
+              "en": "An unexpected victory",
+              "ml": "അപ്രതീക്ഷിത വിജയം"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "'A white elephant' refers to something expensive to maintain that yields little or no practical value.",
+            "ml": "പരിപാലിക്കാൻ വലിയ ചെലവും എന്നാൽ പ്രയോജനം കുറവുമായ വസ്തുവിനെയാണ് 'white elephant' എന്ന് വിളിക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-engv-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-engv-03",
+          "stem": {
+            "en": "Choose the one-word substitute for: 'A remedy for all diseases'.",
+            "ml": "'എല്ലാ രോഗങ്ങൾക്കും മരുന്ന്' (A remedy for all diseases) എന്നതിന്റെ ഒറ്റപ്പദം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Antidote",
+              "ml": "Antidote"
+            },
+            "B": {
+              "en": "Panacea",
+              "ml": "Panacea"
+            },
+            "C": {
+              "en": "Placebo",
+              "ml": "Placebo"
+            },
+            "D": {
+              "en": "Antibiotic",
+              "ml": "Antibiotic"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Panacea means a universal remedy or cure-all.",
+            "ml": "സർവ്വരോഗസംഹാരി എന്ന അർത്ഥമുള്ള പദമാണ് Panacea."
+          },
+          "citation_ids": [
+            "cit-engv-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-engv-04",
+          "stem": {
+            "en": "Choose the synonym of 'EPHEMERAL':",
+            "ml": "'EPHEMERAL' എന്ന പദത്തിന്റെ സമാനപദം (Synonym) ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Permanent",
+              "ml": "Permanent"
+            },
+            "B": {
+              "en": "Short-lived / Transitory",
+              "ml": "Short-lived / Transitory"
+            },
+            "C": {
+              "en": "Enormous",
+              "ml": "Enormous"
+            },
+            "D": {
+              "en": "Ancient",
+              "ml": "Ancient"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Ephemeral means lasting for a very short time (transitory).",
+            "ml": "Ephemeral എന്നാൽ ക്ഷണികമായ (short-lived) എന്നാണ് അർത്ഥം."
+          },
+          "citation_ids": [
+            "cit-engv-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-engv-05",
+          "stem": {
+            "en": "I cannot ____ his rude behaviour any longer. (Choose the phrasal verb meaning 'tolerate')",
+            "ml": "'സഹിക്കുക' (tolerate) എന്ന അർത്ഥം വരുന്ന ശരിയായ ഫ്രേസൽ വെർബ് തിരഞ്ഞെടുക്കുക:"
+          },
+          "options": {
+            "A": {
+              "en": "put up with",
+              "ml": "put up with"
+            },
+            "B": {
+              "en": "put down",
+              "ml": "put down"
+            },
+            "C": {
+              "en": "put aside",
+              "ml": "put aside"
+            },
+            "D": {
+              "en": "put by",
+              "ml": "put by"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "'Put up with' means to endure or tolerate something unpleasant.",
+            "ml": "'Put up with' എന്നാൽ സഹിക്കുക എന്നാണ് അർത്ഥം."
+          },
+          "citation_ids": [
+            "cit-engv-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-engv-06",
+          "stem": {
+            "en": "What does the Latin phrase 'Bona fide' mean?",
+            "ml": "'Bona fide' എന്ന ലാറ്റിൻ പ്രയോഗത്തിന്റെ അർത്ഥം എന്ത്?"
+          },
+          "options": {
+            "A": {
+              "en": "By force",
+              "ml": "ബലപ്രയോഗത്തിലൂടെ"
+            },
+            "B": {
+              "en": "Genuine / In good faith",
+              "ml": "യഥാർത്ഥമായ / സദുദ്ദേശ്യത്തോടെ"
+            },
+            "C": {
+              "en": "At first sight",
+              "ml": "പ്രഥമദൃഷ്ട്യാ"
+            },
+            "D": {
+              "en": "In the meantime",
+              "ml": "അതിനിടയിൽ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "'Bona fide' literally means 'in good faith' or genuine (whereas 'prima facie' means at first sight).",
+            "ml": "സദുദ്ദേശ്യത്തോടെയുള്ളത് അല്ലെങ്കിൽ യഥാർത്ഥമായത് എന്നാണ് 'Bona fide' അർത്ഥമാക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-engv-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-engv-07",
+          "stem": {
+            "en": "Choose the antonym of 'BENEVOLENT':",
+            "ml": "'BENEVOLENT' എന്ന പദത്തിന്റെ വിപരീതപദം (Antonym) ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Kind",
+              "ml": "Kind"
+            },
+            "B": {
+              "en": "Generous",
+              "ml": "Generous"
+            },
+            "C": {
+              "en": "Malevolent",
+              "ml": "Malevolent"
+            },
+            "D": {
+              "en": "Charitable",
+              "ml": "Charitable"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Benevolent (well-wishing/kind) is opposite to Malevolent (wishing evil/harm).",
+            "ml": "ദയാലുവായ (Benevolent) എന്നതിന്റെ വിപരീതമാണ് ദ്രോഹബുദ്ധിയുള്ള (Malevolent)."
+          },
+          "citation_ids": [
+            "cit-engv-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-engv-08",
+          "stem": {
+            "en": "What is the meaning of the idiom 'to burn the midnight oil'?",
+            "ml": "'To burn the midnight oil' എന്ന ഇഡിയത്തിന്റെ അർത്ഥം?"
+          },
+          "options": {
+            "A": {
+              "en": "To waste resources",
+              "ml": "വിഭവങ്ങൾ പാഴാക്കുക"
+            },
+            "B": {
+              "en": "To work or study late into the night",
+              "ml": "രാത്രി വൈകിയും കഠിനമായി പഠിക്കുക/ജോലി ചെയ്യുക"
+            },
+            "C": {
+              "en": "To start a quarrel",
+              "ml": "വഴക്ക് തുടങ്ങുക"
+            },
+            "D": {
+              "en": "To escape danger",
+              "ml": "അപകടത്തിൽ നിന്ന് രക്ഷപ്പെടുക"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "'Burn the midnight oil' means working or studying diligently late at night.",
+            "ml": "രാത്രി വൈകിയും കഠിനാധ്വാനം ചെയ്യുക എന്നതാണ് ഇതിന്റെ അർത്ഥം."
+          },
+          "citation_ids": [
+            "cit-engv-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-engv-09",
+          "stem": {
+            "en": "A person who knows and can speak many languages is called a:",
+            "ml": "പല ഭാഷകൾ അറിയുകയും സംസാരിക്കുകയും ചെയ്യുന്ന വ്യക്തിയെ എന്തു വിളിക്കുന്നു?"
+          },
+          "options": {
+            "A": {
+              "en": "Polyglot",
+              "ml": "Polyglot"
+            },
+            "B": {
+              "en": "Bibliophile",
+              "ml": "Bibliophile"
+            },
+            "C": {
+              "en": "Misogynist",
+              "ml": "Misogynist"
+            },
+            "D": {
+              "en": "Cartographer",
+              "ml": "Cartographer"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Polyglot (poly = many, glot = tongue/language) refers to a multilingual person.",
+            "ml": "ബഹുഭാഷാ പണ്ഡിതനെ Polyglot എന്ന് വിളിക്കുന്നു."
+          },
+          "citation_ids": [
+            "cit-engv-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-engv-10",
+          "stem": {
+            "en": "Choose the correctly spelt word:",
+            "ml": "ശരിയായ അക്ഷരവിന്യാസമുള്ള പദം തിരഞ്ഞെടുക്കുക:"
+          },
+          "options": {
+            "A": {
+              "en": "Accomodation",
+              "ml": "Accomodation"
+            },
+            "B": {
+              "en": "Accommodation",
+              "ml": "Accommodation"
+            },
+            "C": {
+              "en": "Acommodation",
+              "ml": "Acommodation"
+            },
+            "D": {
+              "en": "Accommadation",
+              "ml": "Accommadation"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "'Accommodation' has double 'c' and double 'm' (Ac-com-mo-da-tion).",
+            "ml": "'Accommodation' എന്നതിൽ രണ്ട് c-യും രണ്ട് m-ഉം ഉണ്ട്."
+          },
+          "citation_ids": [
+            "cit-engv-kpsc"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-engv-kpsc",
+          "source_id": "kpsc-official-portal",
+          "source_tier": "A_official_kpsc",
+          "url": "https://www.keralapsc.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Kerala PSC General English Syllabus — Vocabulary, Phrasal Verbs, Idioms & Usage",
+          "location": {
+            "document_section": "General English — Vocabulary, Phrasal Verbs, Idioms and One-Word Substitutes"
+          },
+          "source_title_en": "Kerala Public Service Commission Official Portal",
+          "publisher": "Kerala Public Service Commission"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T14:35:44Z"
+    },
+    {
+      "lesson_id": "lesson-environment-climate-disaster-management",
+      "module_id": "environment-disaster",
+      "topic_id": "environment-climate-disaster-management",
+      "title": {
+        "en": "Climate Conventions, Environmental Laws & Disaster Management",
+        "ml": "കാലാവസ്ഥാ ഉടമ്പടികൾ, പരിസ്ഥിതി നിയമങ്ങൾ, ദുരന്തനിവാരണം"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T14:30:00Z",
+        "notes": "Source-verified Environment & Disaster Management lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "Key global treaties: Montreal Protocol (1987, ozone depletion), Rio Earth Summit / UNFCCC (1992), Kyoto Protocol (1997, binding GHG cuts), and Paris Agreement (2015, limit warming well below 2°C, pursue 1.5°C).",
+          "Core Indian environmental laws: Wildlife Protection Act (1972), Water Act (1974), Forest Conservation Act (1980), Air Act (1981), Environment Protection Act (1986 — umbrella act after Bhopal gas tragedy), and Biological Diversity Act (2002).",
+          "The National Green Tribunal (NGT) was established in 2010 for speedy disposal of environmental disputes (Principal Bench: New Delhi).",
+          "India's Disaster Management Act (2005) establishes a 3-tier institutional framework: NDMA (chaired by Prime Minister), SDMA (chaired by Chief Minister; KSDMA in Kerala), and DDMA (chaired by District Collector).",
+          "The Sendai Framework for Disaster Risk Reduction (2015–2030) replaced the Hyogo Framework (2005–2015) as the global disaster-resilience roadmap."
+        ],
+        "ml": [
+          "പ്രധാന അന്താരാഷ്ട്ര പരിസ്ഥിതി ഉടമ്പടികൾ: മോൺട്രിയൽ പ്രോട്ടോക്കോൾ (1987, ഓസോൺ സംരക്ഷണം), റിയോ ഭൗമ ഉച്ചകോടി (1992), ക്യോട്ടോ പ്രോട്ടോക്കോൾ (1997), പാരിസ് ഉടമ്പടി (2015).",
+          "പ്രധാന ഇന്ത്യൻ പരിസ്ഥിതി നിയമങ്ങൾ: വന്യജീവി സംരക്ഷണ നിയമം (1972), ജലമലിനീകരണ നിയമം (1974), വനസംരക്ഷണ നിയമം (1980), വായു നിയമം (1981), പരിസ്ഥിതി സംരക്ഷണ നിയമം (1986).",
+          "പരിസ്ഥിതി തർക്കങ്ങൾ വേഗത്തിൽ തീർപ്പാക്കാൻ 2010-ൽ ദേശീയ ഹരിത ട്രൈബ്യൂണൽ (NGT) സ്ഥാപിച്ചു (പ്രധാന ബെഞ്ച്: ന്യൂഡൽഹി).",
+          "2005-ലെ ദുരന്തനിവാരണ നിയമപ്രകാരം NDMA (പ്രധാനമന്ത്രി അധ്യക്ഷൻ), SDMA/KSDMA (മുഖ്യമന്ത്രി അധ്യക്ഷൻ), DDMA (ജില്ലാ കളക്ടർ അധ്യക്ഷൻ) എന്ന ത്രിതല സംവിധാനമാണുള്ളത്.",
+          "ദുരന്തസാധ്യത കുറയ്ക്കാനുള്ള അന്താരാഷ്ട്ര ചട്ടക്കൂടാണ് സെൻഡായ് ഫ്രെയിംവർക്ക് (Sendai Framework, 2015–2030)."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-ecd-1",
+          "label": {
+            "en": "Montreal Protocol (1987)",
+            "ml": "മോൺട്രിയൽ പ്രോട്ടോക്കോൾ (1987)"
+          },
+          "detail": {
+            "en": "Signed 16 Sept 1987 (World Ozone Day) to phase out CFCs and ozone-depleting substances; Kigali Amendment (2016) covers HFCs",
+            "ml": "1987 സെപ്റ്റംബർ 16 (ലോക ഓസോൺ ദിനം) — ഓസോൺ പാളി സംരക്ഷിക്കാനുള്ള ഉടമ്പടി"
+          },
+          "citation_ids": [
+            "cit-ecd-pib"
+          ]
+        },
+        {
+          "fact_id": "fact-ecd-2",
+          "label": {
+            "en": "Environment Protection Act (1986)",
+            "ml": "പരിസ്ഥിതി സംരക്ഷണ നിയമം (1986)"
+          },
+          "detail": {
+            "en": "Enacted under Art 253 following the 1984 Bhopal Gas Tragedy (Methyl Isocyanate leak) as India's umbrella environmental law",
+            "ml": "1984-ലെ ഭോപ്പാൽ വാതക ദുരന്തത്തിന് (MIC) പിന്നാലെ നടപ്പാക്കിയ സമഗ്ര പരിസ്ഥിതി നിയമം"
+          },
+          "citation_ids": [
+            "cit-ecd-pib"
+          ]
+        },
+        {
+          "fact_id": "fact-ecd-3",
+          "label": {
+            "en": "Disaster Management Act (2005)",
+            "ml": "ദുരന്തനിവാരണ നിയമം (2005)"
+          },
+          "detail": {
+            "en": "NDMA (PM) -> SDMA/KSDMA (CM) -> DDMA (District Collector) | NDRF raised under this Act",
+            "ml": "NDMA (പ്രധാനമന്ത്രി) -> KSDMA (മുഖ്യമന്ത്രി) -> DDMA (ജില്ലാ കളക്ടർ)"
+          },
+          "citation_ids": [
+            "cit-ecd-pib"
+          ]
+        },
+        {
+          "fact_id": "fact-ecd-4",
+          "label": {
+            "en": "India's Net-Zero Target",
+            "ml": "ഇന്ത്യയുടെ നെറ്റ്-സീറോ ലക്ഷ്യം"
+          },
+          "detail": {
+            "en": "India pledged Net-Zero emissions by 2070 (Panchamrit pledge at COP26, Glasgow 2021)",
+            "ml": "2070-ഓടെ നെറ്റ്-സീറോ കാർബൺ ബഹിർഗമനം (COP26 ഗ്ലാസ്ഗോ ഉച്ചകോടി)"
+          },
+          "citation_ids": [
+            "cit-ecd-pib"
+          ]
+        },
+        {
+          "fact_id": "fact-ecd-5",
+          "label": {
+            "en": "Important Environmental Days",
+            "ml": "പ്രധാന പരിസ്ഥിതി ദിനങ്ങൾ"
+          },
+          "detail": {
+            "en": "World Environment Day: June 5 | World Ozone Day: Sept 16 | World Water Day: March 22 | Earth Day: April 22",
+            "ml": "പരിസ്ഥിതി ദിനം: ജൂൺ 5 | ഓസോൺ ദിനം: സെപ്റ്റംബർ 16 | ജലദിനം: മാർച്ച് 22 | ഭൗമദിനം: ഏപ്രിൽ 22"
+          },
+          "citation_ids": [
+            "cit-ecd-pib"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Chronology of Indian Environmental Acts",
+            "ml": "ഇന്ത്യൻ പരിസ്ഥിതി നിയമങ്ങളുടെ കാലക്രമം"
+          },
+          "hook": {
+            "en": "72 Wildlife -> 74 Water -> 80 Forest -> 81 Air -> 86 Environment -> 2002 Biodiversity -> 2010 NGT.",
+            "ml": "72 വന്യജീവി -> 74 ജലം -> 80 വനം -> 81 വായു -> 86 പരിസ്ഥിതി -> 2002 ജൈവവൈവിധ്യം -> 2010 NGT."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "3-Tier Disaster Authority Chairs",
+            "ml": "ത്രിതല ദുരന്തനിവാരണ അധ്യക്ഷന്മാർ"
+          },
+          "hook": {
+            "en": "NDMA = PM | SDMA = CM | DDMA = DC (District Collector).",
+            "ml": "NDMA = പ്രധാനമന്ത്രി | SDMA = മുഖ്യമന്ത്രി | DDMA = ജില്ലാ കളക്ടർ."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-ecd-01",
+          "stem": {
+            "en": "The Montreal Protocol (1987) is an international treaty designed to protect:",
+            "ml": "1987-ലെ മോൺട്രിയൽ പ്രോട്ടോക്കോൾ എന്തിന്റെ സംരക്ഷണവുമായി ബന്ധപ്പെട്ട അന്താരാഷ്ട്ര ഉടമ്പടിയാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Wetlands",
+              "ml": "തണ്ണീർത്തടങ്ങൾ"
+            },
+            "B": {
+              "en": "The Ozone Layer",
+              "ml": "ഓസോൺ പാളി"
+            },
+            "C": {
+              "en": "Coral Reefs",
+              "ml": "പവിഴപ്പുറ്റുകൾ"
+            },
+            "D": {
+              "en": "Migratory Birds",
+              "ml": "ദേശാടനപ്പക്ഷികൾ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Signed on 16 September 1987, the Montreal Protocol phases out ozone-depleting substances like CFCs.",
+            "ml": "സി.എഫ്.സി പോലുള്ള വാതകങ്ങൾ നിയന്ത്രിച്ച് ഓസോൺ പാളിയെ സംരക്ഷിക്കാനുള്ള ഉടമ്പടിയാണ് മോൺട്രിയൽ പ്രോട്ടോക്കോൾ."
+          },
+          "citation_ids": [
+            "cit-ecd-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ecd-02",
+          "stem": {
+            "en": "Who is the ex-officio Chairperson of the National Disaster Management Authority (NDMA) of India?",
+            "ml": "ഇന്ത്യയിലെ ദേശീയ ദുരന്തനിവാരണ അതോറിറ്റിയുടെ (NDMA) അധ്യക്ഷൻ ആരാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "President of India",
+              "ml": "രാഷ്ട്രപതി"
+            },
+            "B": {
+              "en": "Prime Minister of India",
+              "ml": "പ്രധാനമന്ത്രി"
+            },
+            "C": {
+              "en": "Union Home Minister",
+              "ml": "കേന്ദ്ര ആഭ്യന്തര മന്ത്രി"
+            },
+            "D": {
+              "en": "Cabinet Secretary",
+              "ml": "കാബിനറ്റ് സെക്രട്ടറി"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Under the Disaster Management Act, 2005, the Prime Minister chairs NDMA, and Chief Ministers chair SDMAs.",
+            "ml": "2005-ലെ ദുരന്തനിവാരണ നിയമപ്രകാരം പ്രധാനമന്ത്രിയാണ് NDMA അധ്യക്ഷൻ."
+          },
+          "citation_ids": [
+            "cit-ecd-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ecd-03",
+          "stem": {
+            "en": "Which toxic gas leaked during the 1984 Bhopal Gas Tragedy, prompting the Environment Protection Act of 1986?",
+            "ml": "1984-ലെ ഭോപ്പാൽ വാതക ദുരന്തത്തിൽ ചോർന്ന വിഷവാതകം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Carbon monoxide",
+              "ml": "കാർബൺ മോണോക്സൈഡ്"
+            },
+            "B": {
+              "en": "Methyl Isocyanate (MIC)",
+              "ml": "മീഥൈൽ ഐസോസയനേറ്റ് (MIC)"
+            },
+            "C": {
+              "en": "Chlorine gas",
+              "ml": "ക്ലോറിൻ വാതകം"
+            },
+            "D": {
+              "en": "Sulphur dioxide",
+              "ml": "സൾഫർ ഡൈഓക്സൈഡ്"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Methyl Isocyanate (MIC) leaked from the Union Carbide plant in Bhopal on 2–3 December 1984.",
+            "ml": "യൂണിയൻ കാർബൈഡ് പ്ലാന്റിൽ നിന്ന് മീഥൈൽ ഐസോസയനേറ്റ് (MIC) ചോർന്നതാണ് ഭോപ്പാൽ ദുരന്തത്തിന് കാരണം."
+          },
+          "citation_ids": [
+            "cit-ecd-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ecd-04",
+          "stem": {
+            "en": "When is World Environment Day celebrated globally every year?",
+            "ml": "ലോക പരിസ്ഥിതി ദിനമായി എല്ലാ വർഷവും ആചരിക്കുന്നത് എന്ന്?"
+          },
+          "options": {
+            "A": {
+              "en": "22 April",
+              "ml": "ഏപ്രിൽ 22"
+            },
+            "B": {
+              "en": "5 June",
+              "ml": "ജൂൺ 5"
+            },
+            "C": {
+              "en": "16 September",
+              "ml": "സെപ്റ്റംബർ 16"
+            },
+            "D": {
+              "en": "2 February",
+              "ml": "ഫെബ്രുവരി 2"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "June 5 marks the opening of the 1972 Stockholm Conference on the Human Environment.",
+            "ml": "1972-ലെ സ്റ്റോക്ക്‌ഹോം ഉച്ചകോടിയുടെ സ്മരണാർത്ഥം ജൂൺ 5 ലോക പരിസ്ഥിതി ദിനമായി ആചരിക്കുന്നു."
+          },
+          "citation_ids": [
+            "cit-ecd-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ecd-05",
+          "stem": {
+            "en": "The Sendai Framework (2015–2030) is a UN global agreement focused on:",
+            "ml": "സെൻഡായ് ഫ്രെയിംവർക്ക് (Sendai Framework, 2015–2030) എന്തുമായി ബന്ധപ്പെട്ട ആഗോള കരാറാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Nuclear disarmament",
+              "ml": "ആണവ നിരായുധീകരണം"
+            },
+            "B": {
+              "en": "Disaster Risk Reduction",
+              "ml": "ദുരന്തസാധ്യതാ ലഘൂകരണം (Disaster Risk Reduction)"
+            },
+            "C": {
+              "en": "Marine piracy",
+              "ml": "കടൽകൊള്ള തടയൽ"
+            },
+            "D": {
+              "en": "Cybercrime",
+              "ml": "സൈബർ കുറ്റകൃത്യം"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Adopted in Sendai, Japan (2015), the Sendai Framework guides global disaster risk reduction through 2030.",
+            "ml": "ജപ്പാനിലെ സെൻഡായിൽ അംഗീകരിച്ച ഈ കരാർ ദുരന്തസാധ്യതാ ലഘൂകരണത്തിനുള്ള ആഗോള രൂപരേഖയാണ്."
+          },
+          "citation_ids": [
+            "cit-ecd-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ecd-06",
+          "stem": {
+            "en": "In which year was the National Green Tribunal (NGT) established in India?",
+            "ml": "ഇന്ത്യയിൽ ദേശീയ ഹരിത ട്രൈബ്യൂണൽ (NGT) സ്ഥാപിതമായ വർഷം?"
+          },
+          "options": {
+            "A": {
+              "en": "1986",
+              "ml": "1986"
+            },
+            "B": {
+              "en": "2002",
+              "ml": "2002"
+            },
+            "C": {
+              "en": "2010",
+              "ml": "2010"
+            },
+            "D": {
+              "en": "2015",
+              "ml": "2015"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "The NGT was constituted on 18 October 2010 under the National Green Tribunal Act, 2010.",
+            "ml": "2010-ലെ എൻ.ജി.ടി നിയമപ്രകാരം 2010 ഒക്ടോബർ 18-നാണ് ദേശീയ ഹരിത ട്രൈബ്യൂണൽ നിലവിൽ വന്നത്."
+          },
+          "citation_ids": [
+            "cit-ecd-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ecd-07",
+          "stem": {
+            "en": "What is India's target year for achieving Net-Zero carbon emissions announced at COP26?",
+            "ml": "COP26 ഉച്ചകോടിയിൽ ഇന്ത്യ പ്രഖ്യാപിച്ച നെറ്റ്-സീറോ (Net-Zero) കാർബൺ ബഹിർഗമന ലക്ഷ്യവർഷം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "2047",
+              "ml": "2047"
+            },
+            "B": {
+              "en": "2050",
+              "ml": "2050"
+            },
+            "C": {
+              "en": "2060",
+              "ml": "2060"
+            },
+            "D": {
+              "en": "2070",
+              "ml": "2070"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Under the Panchamrit commitments at COP26 Glasgow, India targeted Net-Zero by 2070.",
+            "ml": "2070-ഓടെ നെറ്റ്-സീറോ കൈവരിക്കുക എന്നതാണ് ഇന്ത്യയുടെ ലക്ഷ്യം."
+          },
+          "citation_ids": [
+            "cit-ecd-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ecd-08",
+          "stem": {
+            "en": "Who chairs the District Disaster Management Authority (DDMA) in Kerala?",
+            "ml": "കേരളത്തിൽ ജില്ലാ ദുരന്തനിവാരണ അതോറിറ്റിയുടെ (DDMA) അധ്യക്ഷൻ ആരാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "District Superintendent of Police",
+              "ml": "ജില്ലാ പോലീസ് മേധാവി"
+            },
+            "B": {
+              "en": "District Collector",
+              "ml": "ജില്ലാ കളക്ടർ"
+            },
+            "C": {
+              "en": "District Judge",
+              "ml": "ജില്ലാ ജഡ്ജി"
+            },
+            "D": {
+              "en": "Municipal Chairperson",
+              "ml": "നഗരസഭാ അധ്യക്ഷൻ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Under Section 25 of the Disaster Management Act 2005, the District Collector chairs the DDMA (with the District Panchayat President as Co-Chair).",
+            "ml": "ജില്ലാ കളക്ടറാണ് ജില്ലാ ദുരന്തനിവാരണ അതോറിറ്റിയുടെ അധ്യക്ഷൻ."
+          },
+          "citation_ids": [
+            "cit-ecd-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ecd-09",
+          "stem": {
+            "en": "Which Indian legislation enacted in 1972 provides statutory protection to wild animals, birds, and protected areas?",
+            "ml": "വന്യമൃഗങ്ങൾക്കും സംരക്ഷിത വനമേഖലകൾക്കും നിയമപരമായ സംരക്ഷണം നൽകുന്ന 1972-ലെ നിയമം?"
+          },
+          "options": {
+            "A": {
+              "en": "Forest Conservation Act",
+              "ml": "വനസംരക്ഷണ നിയമം"
+            },
+            "B": {
+              "en": "Wildlife Protection Act",
+              "ml": "വന്യജീവി സംരക്ഷണ നിയമം (Wildlife Protection Act)"
+            },
+            "C": {
+              "en": "Biological Diversity Act",
+              "ml": "ജൈവവൈവിധ്യ നിയമം"
+            },
+            "D": {
+              "en": "Environment Protection Act",
+              "ml": "പരിസ്ഥിതി സംരക്ഷണ നിയമം"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "The Wildlife (Protection) Act, 1972 created statutory schedules for species and frameworks for National Parks and Sanctuaries.",
+            "ml": "1972-ലെ വന്യജീവി സംരക്ഷണ നിയമമാണ് ദേശീയോദ്യാനങ്ങൾക്കും വന്യജീവി സങ്കേതങ്ങൾക്കും നിയമപരമായ അടിത്തറ നൽകുന്നത്."
+          },
+          "citation_ids": [
+            "cit-ecd-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ecd-10",
+          "stem": {
+            "en": "The Paris Agreement (2015) under UNFCCC aims to hold global average temperature rise well below:",
+            "ml": "2015-ലെ പാരിസ് കാലാവസ്ഥാ ഉടമ്പടി പ്രകാരം ആഗോള താപന വർദ്ധനവ് എത്ര ഡിഗ്രി സെൽഷ്യസിൽ താഴെയായി പരിമിതപ്പെടുത്താനാണ് ലക്ഷ്യമിടുന്നത്?"
+          },
+          "options": {
+            "A": {
+              "en": "1.0°C",
+              "ml": "1.0°C"
+            },
+            "B": {
+              "en": "2.0°C (pursuing 1.5°C)",
+              "ml": "2.0°C (1.5°C-ൽ പരിമിതപ്പെടുത്താൻ ശ്രമിക്കുന്നു)"
+            },
+            "C": {
+              "en": "3.5°C",
+              "ml": "3.5°C"
+            },
+            "D": {
+              "en": "4.0°C",
+              "ml": "4.0°C"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "The Paris Agreement seeks to keep global warming well below 2°C above pre-industrial levels while pursuing efforts to limit it to 1.5°C.",
+            "ml": "വ്യാവസായിക യുഗത്തിന് മുൻപുള്ളതിനേക്കാൾ 2°C-ൽ താഴെയായും കഴിയുമെങ്കിൽ 1.5°C-ലായും താപനില നിയന്ത്രിക്കുകയാണ് പാരിസ് ഉടമ്പടിയുടെ ലക്ഷ്യം."
+          },
+          "citation_ids": [
+            "cit-ecd-pib"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-ecd-pib",
+          "source_id": "pib-official-releases",
+          "source_tier": "E_central_govt",
+          "url": "https://pib.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "MoEFCC & NDMA — Environmental Laws, Climate Agreements & Disaster Management Act 2005",
+          "location": {
+            "document_section": "Environment Protection, Climate Treaties and NDMA Framework"
+          },
+          "source_title_en": "Press Information Bureau (PIB) Government of India Official Releases",
+          "publisher": "Press Information Bureau, Government of India"
+        },
+        {
+          "citation_id": "cit-ecd-prd",
+          "source_id": "kerala-prd-handbook",
+          "source_tier": "C_kerala_govt",
+          "url": "https://prd.kerala.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Kerala State Disaster Management Authority (KSDMA) & District Authorities",
+          "location": {
+            "document_section": "KSDMA and District Disaster Management Structure"
+          },
+          "source_title_en": "Information & Public Relations Department (I&PRD) Kerala Handbook & State Portals",
+          "publisher": "Information & Public Relations Department, Government of Kerala"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T14:35:44Z"
+    },
+    {
       "lesson_id": "lesson-environment-kerala-parks-western-ghats",
       "module_id": "environment-disaster",
       "topic_id": "environment-biodiversity-kerala-parks",
@@ -14937,6 +16917,508 @@
       ],
       "verified_by": "ai-audit",
       "verified_at": "2026-12-12T11:42:35Z"
+    },
+    {
+      "lesson_id": "lesson-general-gk-art-culture-sports",
+      "module_id": "general-gk-civics",
+      "topic_id": "general-gk-art-culture-sports",
+      "title": {
+        "en": "Indian & Kerala Art Forms, Heritage & Sports",
+        "ml": "ഇന്ത്യൻ-കേരള കലാരൂപങ്ങൾ, പൈതൃകം, കായികം"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T14:30:00Z",
+        "notes": "Source-verified Art, Culture & Sports GK lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "Sangeet Natak Akademi recognizes 8 classical Indian dances: Bharatanatyam (TN), Kathak (North India), Kathakali & Mohiniyattam (Kerala), Kuchipudi (AP), Odissi (Odisha), Manipuri (Manipur), and Sattriya (Assam).",
+          "Kerala's UNESCO Intangible Cultural Heritage elements include Kutiyattam (2001/2008) and Mudiyettu (2010); Kalaripayattu is Kerala's traditional martial art.",
+          "Kunchan Nambiar originated Ottamthullal in the 18th century as a satirical dance-narrative performed in Malayalam.",
+          "India's highest sporting honour is the Major Dhyan Chand Khel Ratna Award; National Sports Day is celebrated on 29 August (Major Dhyan Chand's birthday).",
+          "Key trophies: Santosh Trophy & Durand Cup (Football), Ranji Trophy & Deodhar Trophy (Cricket), Thomas Cup (Men's Badminton), Uber Cup (Women's Badminton), and Davis Cup (Tennis)."
+        ],
+        "ml": [
+          "സംഗീത നാടക അക്കാദമി അംഗീകരിച്ച 8 ശാസ്ത്രീയ നൃത്തങ്ങളാണ് ഭരതനാട്യം, കഥക്, കഥകളി, മോഹിനിയാട്ടം, കുച്ചിപ്പുടി, ഒഡീസി, മണിപ്പൂരി, സത്രിയ എന്നിവ.",
+          "കേരളത്തിന്റെ കൂടിയാട്ടം, മുടിയേറ്റ് എന്നിവ യുനെസ്കോയുടെ അമൂർത്ത സാംസ്കാരിക പൈതൃക പട്ടികയിൽ ഇടം നേടിയിട്ടുണ്ട്.",
+          "18-ാം നൂറ്റാണ്ടിൽ കുഞ്ചൻ നമ്പ്യാർ ആവിഷ്കരിച്ച മലയാളത്തിലെ ആക്ഷേപഹാസ്യ കലാരൂപമാണ് ഓട്ടൻതുള്ളൽ.",
+          "ഇന്ത്യയിലെ പരമോന്നത കായിക പുരസ്കാരമാണ് മേജർ ധ്യാൻചന്ദ് ഖേൽ രത്ന പുരസ്കാരം; ഓഗസ്റ്റ് 29 ദേശീയ കായിക ദിനമായി ആചരിക്കുന്നു.",
+          "സന്തോഷ് ട്രോഫി & ഡ്യൂറൻഡ് കപ്പ് (ഫുട്ബോൾ), രഞ്ജി ട്രോഫി (ക്രിക്കറ്റ്), തോമസ് കപ്പ് & ഉബർ കപ്പ് (ബാഡ്മിന്റൺ), ഡേവിസ് കപ്പ് (ടെന്നീസ്) എന്നിവ പ്രധാന ട്രോഫികളാണ്."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-acs-1",
+          "label": {
+            "en": "Classical Dances of Kerala",
+            "ml": "കേരളത്തിന്റെ ശാസ്ത്രീയ നൃത്തങ്ങൾ"
+          },
+          "detail": {
+            "en": "Kathakali (evolved from Ramanattam/Krishnanattam) & Mohiniyattam (Lasya style)",
+            "ml": "കഥകളിയും മോഹിനിയാട്ടവും (ലാസ്യഭാവം)"
+          },
+          "citation_ids": [
+            "cit-acs-prd"
+          ]
+        },
+        {
+          "fact_id": "fact-acs-2",
+          "label": {
+            "en": "Kerala Kalamandalam",
+            "ml": "കേരള കലാമണ്ഡലം"
+          },
+          "detail": {
+            "en": "Founded in 1930 by Mahakavi Vallathol Narayana Menon & Mukunda Raja at Cheruthuruthy (Thrissur)",
+            "ml": "1930-ൽ മഹാകവി വള്ളത്തോൾ നാരായണമേനോനും മുകുന്ദരാജയും ചെറുതുരുത്തിയിൽ സ്ഥാപിച്ചു"
+          },
+          "citation_ids": [
+            "cit-acs-prd"
+          ]
+        },
+        {
+          "fact_id": "fact-acs-3",
+          "label": {
+            "en": "UNESCO Heritage from Kerala",
+            "ml": "യുനെസ്കോ പട്ടികയിലെ കേരളീയ കലകൾ"
+          },
+          "detail": {
+            "en": "Kutiyattam (Sanskrit theatre) & Mudiyettu (ritual theatre of Bhadrakali)",
+            "ml": "കൂടിയാട്ടവും മുടിയേറ്റും"
+          },
+          "citation_ids": [
+            "cit-acs-prd"
+          ]
+        },
+        {
+          "fact_id": "fact-acs-4",
+          "label": {
+            "en": "National Sports Awards",
+            "ml": "ദേശീയ കായിക പുരസ്കാരങ്ങൾ"
+          },
+          "detail": {
+            "en": "Major Dhyan Chand Khel Ratna (highest) | Arjuna Award (players) | Dronacharya Award (coaches)",
+            "ml": "ഖേൽ രത്ന (പരമോന്നതം) | അർജുന (താരങ്ങൾ) | ദ്രോണാചാര്യ (പരിശീലകർ)"
+          },
+          "citation_ids": [
+            "cit-acs-pib"
+          ]
+        },
+        {
+          "fact_id": "fact-acs-5",
+          "label": {
+            "en": "Olympic & Kerala Icons",
+            "ml": "കേരളീയ കായിക താരങ്ങൾ"
+          },
+          "detail": {
+            "en": "P.T. Usha (IOA first woman President) | Anju Bobby George (World Athletics medal) | P.R. Sreejesh (2x Olympic Hockey bronze)",
+            "ml": "പി.ടി. ഉഷ (IOA ആദ്യ വനിതാ അധ്യക്ഷ) | അഞ്ജു ബോബി ജോർജ് | പി.ആർ. ശ്രീജേഷ് (2 ഒളിമ്പിക് ഹോക്കി മെഡൽ)"
+          },
+          "citation_ids": [
+            "cit-acs-pib"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Thomas Cup vs Uber Cup",
+            "ml": "തോമസ് കപ്പും ഉബർ കപ്പും"
+          },
+          "hook": {
+            "en": "Thomas = Men's Badminton (Tom is a man's name); Uber = Women's Badminton.",
+            "ml": "തോമസ് കപ്പ് = പുരുഷ ബാഡ്മിന്റൺ; ഉബർ കപ്പ് = വനിതാ ബാഡ്മിന്റൺ."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Kathakali Make-up (Vesham) Types",
+            "ml": "കഥകളി വേഷങ്ങൾ"
+          },
+          "hook": {
+            "en": "Pacha (noble heroes), Kathi (anti-heroes), Thadi (beards: white/red/black), Kari (demons), Minukku (women/sages).",
+            "ml": "പച്ച (സത്സ്വഭാവികൾ), കത്തി (പ്രതിനായകർ), താടി, കരി, മിനുക്ക് (സ്ത്രീകൾ/മുനിമാർ)."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-acs-01",
+          "stem": {
+            "en": "Who founded Kerala Kalamandalam in 1930 to preserve Kathakali and traditional performing arts?",
+            "ml": "1930-ൽ കേരള കലാമണ്ഡലം സ്ഥാപിച്ചത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Kumaran Asan",
+              "ml": "കുമാരനാശാൻ"
+            },
+            "B": {
+              "en": "Vallathol Narayana Menon",
+              "ml": "വള്ളത്തോൾ നാരായണമേനോൻ"
+            },
+            "C": {
+              "en": "Ulloor S. Parameswara Iyer",
+              "ml": "ഉള്ളൂർ എസ്. പരമേശ്വരയ്യർ"
+            },
+            "D": {
+              "en": "Kunchan Nambiar",
+              "ml": "കുഞ്ചൻ നമ്പ്യാർ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Mahakavi Vallathol Narayana Menon (with Manakkulam Mukunda Raja) founded Kerala Kalamandalam in 1930.",
+            "ml": "മഹാകവി വള്ളത്തോൾ നാരായണമേനോനും മുകുന്ദരാജയും ചേർന്നാണ് കേരള കലാമണ്ഡലം സ്ഥാപിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-acs-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-acs-02",
+          "stem": {
+            "en": "Which traditional Sanskrit theatre of Kerala was recognized by UNESCO as a Masterpiece of Intangible Cultural Heritage?",
+            "ml": "യുനെസ്കോയുടെ അമൂർത്ത സാംസ്കാരിക പൈതൃക പട്ടികയിൽ ഇടം നേടിയ കേരളത്തിന്റെ സംസ്കൃത നാട്യരൂപം?"
+          },
+          "options": {
+            "A": {
+              "en": "Chakyar Koothu",
+              "ml": "ചാക്യാർകൂത്ത്"
+            },
+            "B": {
+              "en": "Kutiyattam",
+              "ml": "കൂടിയാട്ടം"
+            },
+            "C": {
+              "en": "Theyyam",
+              "ml": "തെയ്യം"
+            },
+            "D": {
+              "en": "Margamkali",
+              "ml": "മാർഗ്ഗംകളി"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Kutiyattam (alongside Mudiyettu in 2010) is inscribed on UNESCO's Intangible Cultural Heritage list.",
+            "ml": "കൂടിയാട്ടവും മുടിയേറ്റുമാണ് യുനെസ്കോ പട്ടികയിൽ ഇടം നേടിയ കേരളീയ കലാരൂപങ്ങൾ."
+          },
+          "citation_ids": [
+            "cit-acs-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-acs-03",
+          "stem": {
+            "en": "Sattriya is a classical dance form originating from which Indian state?",
+            "ml": "സത്രിയ (Sattriya) ഏത് ഇന്ത്യൻ സംസ്ഥാനത്തിന്റെ ശാസ്ത്രീയ നൃത്തരൂപമാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Manipur",
+              "ml": "മണിപ്പൂർ"
+            },
+            "B": {
+              "en": "Assam",
+              "ml": "അസം"
+            },
+            "C": {
+              "en": "Odisha",
+              "ml": "ഒഡീഷ"
+            },
+            "D": {
+              "en": "Andhra Pradesh",
+              "ml": "ആന്ധ്രാപ്രദേശ്"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Sattriya originated in the Vaishnava monasteries (Sattras) of Assam, introduced by Srimanta Sankardev.",
+            "ml": "ശ്രീമന്ത ശങ്കരദേവൻ പ്രചരിപ്പിച്ച അസമിന്റെ ശാസ്ത്രീയ നൃത്തമാണ് സത്രിയ."
+          },
+          "citation_ids": [
+            "cit-acs-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-acs-04",
+          "stem": {
+            "en": "Who is credited with originating the satirical dance-narrative form 'Ottamthullal'?",
+            "ml": "'ഓട്ടൻതുള്ളൽ' എന്ന കലാരൂപത്തിന്റെ ഉപജ്ഞാതാവ് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Kottarakkara Thampuran",
+              "ml": "കൊട്ടാരക്കര തമ്പുരാൻ"
+            },
+            "B": {
+              "en": "Kunchan Nambiar",
+              "ml": "കുഞ്ചൻ നമ്പ്യാർ"
+            },
+            "C": {
+              "en": "Unnayi Warrier",
+              "ml": "ഉണ്ണായി വാര്യർ"
+            },
+            "D": {
+              "en": "Irayimman Thampi",
+              "ml": "ഇരയിമ്മൻ തമ്പി"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Kunchan Nambiar created Ottamthullal, Seethankan Thullal, and Parayan Thullal in the 18th century.",
+            "ml": "കുഞ്ചൻ നമ്പ്യാരാണ് ഓട്ടൻതുള്ളൽ ആവിഷ്കരിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-acs-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-acs-05",
+          "stem": {
+            "en": "National Sports Day in India is observed on 29 August to honour which legendary athlete?",
+            "ml": "ഓഗസ്റ്റ് 29 ദേശീയ കായിക ദിനമായി ആചരിക്കുന്നത് ഏത് ഇതിഹാസ താരത്തിന്റെ ജന്മദിനത്തോടനുബന്ധിച്ചാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Milkha Singh",
+              "ml": "മിൽഖാ സിംഗ്"
+            },
+            "B": {
+              "en": "Major Dhyan Chand",
+              "ml": "മേജർ ധ്യാൻചന്ദ്"
+            },
+            "C": {
+              "en": "K.D. Jadhav",
+              "ml": "കെ.ഡി. ജാദവ്"
+            },
+            "D": {
+              "en": "P.T. Usha",
+              "ml": "പി.ടി. ഉഷ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "29 August marks the birth anniversary of hockey wizard Major Dhyan Chand.",
+            "ml": "ഹോക്കി മാന്ത്രികൻ മേജർ ധ്യാൻചന്ദിന്റെ ജന്മദിനമാണ് ഓഗസ്റ്റ് 29."
+          },
+          "citation_ids": [
+            "cit-acs-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-acs-06",
+          "stem": {
+            "en": "The Santosh Trophy is associated with which sport in India?",
+            "ml": "സന്തോഷ് ട്രോഫി ഏത് കായിക ഇനവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?"
+          },
+          "options": {
+            "A": {
+              "en": "Cricket",
+              "ml": "ക്രിക്കറ്റ്"
+            },
+            "B": {
+              "en": "Football",
+              "ml": "ഫുട്ബോൾ"
+            },
+            "C": {
+              "en": "Hockey",
+              "ml": "ഹോക്കി"
+            },
+            "D": {
+              "en": "Volleyball",
+              "ml": "വോളിബോൾ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Santosh Trophy is India's premier inter-state football championship.",
+            "ml": "ഇന്ത്യയിലെ പ്രമുഖ അന്തർസംസ്ഥാന ഫുട്ബോൾ ടൂർണമെന്റാണ് സന്തോഷ് ട്രോഫി."
+          },
+          "citation_ids": [
+            "cit-acs-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-acs-07",
+          "stem": {
+            "en": "Which prestigious national sports award is presented specifically to outstanding coaches?",
+            "ml": "മികച്ച കായിക പരിശീലകർക്ക് (Coaches) നൽകുന്ന ദേശീയ പുരസ്കാരം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Arjuna Award",
+              "ml": "അർജുന പുരസ്കാരം"
+            },
+            "B": {
+              "en": "Dronacharya Award",
+              "ml": "ദ്രോണാചാര്യ പുരസ്കാരം"
+            },
+            "C": {
+              "en": "Khel Ratna Award",
+              "ml": "ഖേൽ രത്ന പുരസ്കാരം"
+            },
+            "D": {
+              "en": "G.V. Raja Award",
+              "ml": "ജി.വി. രാജ പുരസ്കാരം"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "The Dronacharya Award (instituted 1985) honours excellence in sports coaching.",
+            "ml": "കായിക പരിശീലകർക്ക് നൽകുന്ന പരമോന്നത ദേശീയ പുരസ്കാരമാണ് ദ്രോണാചാര്യ പുരസ്കാരം."
+          },
+          "citation_ids": [
+            "cit-acs-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-acs-08",
+          "stem": {
+            "en": "The Thomas Cup is an international championship for which sport?",
+            "ml": "തോമസ് കപ്പ് ഏത് അന്താരാഷ്ട്ര കായിക ഇനവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?"
+          },
+          "options": {
+            "A": {
+              "en": "Lawn Tennis",
+              "ml": "ലോൺ ടെന്നീസ്"
+            },
+            "B": {
+              "en": "Men's Badminton",
+              "ml": "പുരുഷ ബാഡ്മിന്റൺ"
+            },
+            "C": {
+              "en": "Table Tennis",
+              "ml": "ടേബിൾ ടെന്നീസ്"
+            },
+            "D": {
+              "en": "Chess",
+              "ml": "ചെസ്സ്"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Thomas Cup is the world men's team badminton championship (India won its maiden title in 2022).",
+            "ml": "ലോക പുരുഷ ടീം ബാഡ്മിന്റൺ ചാമ്പ്യൻഷിപ്പാണ് തോമസ് കപ്പ്."
+          },
+          "citation_ids": [
+            "cit-acs-pib"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-acs-09",
+          "stem": {
+            "en": "Which Kerala ritual folk art is famously performed in the shrines (Kavukal) of North Malabar?",
+            "ml": "വടക്കൻ മലബാറിലെ കാവുകളിൽ അവതരിപ്പിക്കുന്ന പ്രശസ്തമായ അനുഷ്ഠാന കലാരൂപം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Padayani",
+              "ml": "പടയണി"
+            },
+            "B": {
+              "en": "Theyyam",
+              "ml": "തെയ്യം"
+            },
+            "C": {
+              "en": "Chavittu Natakam",
+              "ml": "ചവിട്ടുനാടകം"
+            },
+            "D": {
+              "en": "Koodiyattam",
+              "ml": "കൂടിയാട്ടം"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Theyyam (Kaliyattam) is the iconic ritual performing art of Kannur and Kasaragod in North Malabar.",
+            "ml": "കണ്ണൂർ, കാസർകോട് ജില്ലകളിലെ കാവുകളിൽ അവതരിപ്പിക്കുന്ന അനുഷ്ഠാന കലയാണ് തെയ്യം."
+          },
+          "citation_ids": [
+            "cit-acs-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-acs-10",
+          "stem": {
+            "en": "Who was the first Indian to win an individual Olympic gold medal?",
+            "ml": "ഒളിമ്പിക്സിൽ വ്യക്തിഗത സ്വർണ്ണ മെഡൽ നേടിയ ആദ്യ ഇന്ത്യക്കാരൻ ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Neeraj Chopra",
+              "ml": "നീരജ് ചോപ്ര"
+            },
+            "B": {
+              "en": "Abhinav Bindra",
+              "ml": "അഭിനവ് ബിന്ദ്ര"
+            },
+            "C": {
+              "en": "Leander Paes",
+              "ml": "ലിയാൻഡർ പേസ്"
+            },
+            "D": {
+              "en": "Karnam Malleswari",
+              "ml": "കർണം മല്ലേശ്വരി"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Abhinav Bindra won 10m Air Rifle gold at Beijing 2008; Neeraj Chopra won India's first athletics gold at Tokyo 2020.",
+            "ml": "2008 ബെയ്ജിംഗ് ഒളിമ്പിക്സിൽ ഷൂട്ടിംഗിലാണ് അഭിനവ് ബിന്ദ്ര ഇന്ത്യയുടെ ആദ്യ വ്യക്തിഗത സ്വർണ്ണം നേടിയത്."
+          },
+          "citation_ids": [
+            "cit-acs-pib"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-acs-prd",
+          "source_id": "kerala-prd-handbook",
+          "source_tier": "C_kerala_govt",
+          "url": "https://prd.kerala.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "PRD Kerala — Art Forms, Kalamandalam & Cultural Heritage of Kerala",
+          "location": {
+            "document_section": "Culture, Classical & Ritual Art Forms of Kerala"
+          },
+          "source_title_en": "Information & Public Relations Department (I&PRD) Kerala Handbook & State Portals",
+          "publisher": "Information & Public Relations Department, Government of Kerala"
+        },
+        {
+          "citation_id": "cit-acs-pib",
+          "source_id": "pib-official-releases",
+          "source_tier": "E_central_govt",
+          "url": "https://pib.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Ministry of Culture & Ministry of Youth Affairs and Sports — Classical Dances & National Sports Awards",
+          "location": {
+            "document_section": "Indian Classical Art Forms and National Sports Awards"
+          },
+          "source_title_en": "Press Information Bureau (PIB) Government of India Official Releases",
+          "publisher": "Press Information Bureau, Government of India"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T14:35:44Z"
     },
     {
       "lesson_id": "lesson-world-history-humanism-revolutions",
@@ -23213,6 +25695,494 @@
       ],
       "verified_by": "ai-audit",
       "verified_at": "2026-12-12T11:42:36Z"
+    },
+    {
+      "lesson_id": "lesson-reasoning-series-analogy-odd-one",
+      "module_id": "mental-ability-reasoning",
+      "topic_id": "reasoning-series-analogy-odd-one",
+      "title": {
+        "en": "Number & Letter Series, Analogy & Odd One Out",
+        "ml": "സംഖ്യാ-അക്ഷര ശ്രേണികൾ, സാദൃശ്യം, ഒറ്റയാനെ കണ്ടെത്തൽ"
+      },
+      "estimated_read_minutes": 5,
+      "workflow_state": "published",
+      "last_verified": "2026-12-12",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-12T14:30:00Z",
+        "notes": "Source-verified KPSC Mental Ability & Reasoning lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "Always check first differences and second differences in number series before testing multiplication, squares (n^2), cubes (n^3), or prime patterns.",
+          "Memorize squares up to 25^2 (625) and cubes up to 12^3 (1728) to spot n^2 ± 1 and n^3 ± 1 series instantly.",
+          "For letter series, convert letters to numbers using EJOTY (5, 10, 15, 20, 25) and check uniform step shifts or alternating sequences.",
+          "In verbal analogies, define the exact relationship (capital-country, instrument-measurement, study-subject, cause-effect) in one sentence before scanning options.",
+          "In Odd One Out, test prime vs composite, perfect square/cube, vowel count, or category membership — the odd item must break a rule shared by all three others."
+        ],
+        "ml": [
+          "സംഖ്യാ ശ്രേണികളിൽ ആദ്യം അടുത്തടുത്ത സംഖ്യകൾ തമ്മിലുള്ള വ്യത്യാസം (difference) പരിശോധിക്കുക; തുടർന്ന് ഗുണനം, വർഗ്ഗം (n^2), ഘനം (n^3), അഭാജ്യ സംഖ്യകൾ എന്നിവ നോക്കുക.",
+          "25 വരെയുള്ള വർഗ്ഗങ്ങളും 12 വരെയുള്ള ഘനങ്ങളും മനഃപാഠമാക്കുന്നത് n^2 ± 1, n^3 ± 1 ശ്രേണികൾ വേഗത്തിൽ കണ്ടെത്താൻ സഹായിക്കും.",
+          "അക്ഷര ശ്രേണികളിൽ EJOTY (5, 10, 15, 20, 25) വഴി അക്ഷരങ്ങളെ സംഖ്യകളാക്കി മാറ്റിയാൽ ക്രമം എളുപ്പത്തിൽ പിടികിട്ടും.",
+          "സാദൃശ്യ ചോദ്യങ്ങളിൽ (Analogy) ആദ്യ ജോഡിയിലെ കൃത്യമായ ബന്ധം (ഉദാ: ഉപകരണം-അളവ്, ശാസ്ത്രശാഖ-പഠനവിഷയം) കണ്ടെത്തുക.",
+          "ഒറ്റയാനെ കണ്ടെത്തുമ്പോൾ മറ്റ് മൂന്നെണ്ണത്തിനും പൊതുവായ ഒരു നിയമം ഉണ്ടെന്ന് ഉറപ്പാക്കുക."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-rso-1",
+          "label": {
+            "en": "Common Number Series Patterns",
+            "ml": "പ്രധാന സംഖ്യാ ശ്രേണി രീതികൾ"
+          },
+          "detail": {
+            "en": "Prime numbers (2,3,5,7,11,13) | Squares (n^2) | Cubes (n^3) | Fibonacci (sum of previous two) | Alternating",
+            "ml": "അഭാജ്യ സംഖ്യകൾ | വർഗ്ഗങ്ങൾ | ഘനങ്ങൾ | ഫിബൊനാച്ചി | ഇടവിട്ടുള്ള ശ്രേണികൾ"
+          },
+          "citation_ids": [
+            "cit-rso-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-rso-2",
+          "label": {
+            "en": "Squares & Cubes Anchor",
+            "ml": "വർഗ്ഗങ്ങളും ഘനങ്ങളും"
+          },
+          "detail": {
+            "en": "11^2=121, 12^2=144, 15^2=225, 20^2=400 | 5^3=125, 6^3=216, 7^3=343, 8^3=512, 9^3=729",
+            "ml": "11^2=121, 12^2=144, 15^2=225 | 5^3=125, 6^3=216, 7^3=343, 8^3=512, 9^3=729"
+          },
+          "citation_ids": [
+            "cit-rso-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-rso-3",
+          "label": {
+            "en": "Instrument Analogies",
+            "ml": "ഉപകരണ സാദൃശ്യങ്ങൾ"
+          },
+          "detail": {
+            "en": "Barometer: Pressure | Hygrometer: Humidity | Seismograph: Earthquake | Lactometer: Milk purity",
+            "ml": "ബാരോമീറ്റർ: മർദ്ദം | ഹൈഗ്രോമീറ്റർ: ആർദ്രത | സീസ്മോഗ്രാഫ്: ഭൂകമ്പം | ലാക്ടോമീറ്റർ: പാൽ"
+          },
+          "citation_ids": [
+            "cit-rso-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-rso-4",
+          "label": {
+            "en": "Study-Branch Analogies",
+            "ml": "പഠനശാഖാ സാദൃശ്യങ്ങൾ"
+          },
+          "detail": {
+            "en": "Ornithology: Birds | Entomology: Insects | Mycology: Fungi | Nephrology: Kidneys",
+            "ml": "ഓർണിത്തോളജി: പക്ഷികൾ | എന്റമോളജി: കീടങ്ങൾ | മൈക്കോളജി: ഫംഗസ് | നെഫ്രോളജി: വൃക്ക"
+          },
+          "citation_ids": [
+            "cit-rso-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-rso-5",
+          "label": {
+            "en": "Alternating Series Clue",
+            "ml": "ഇടവിട്ടുള്ള ശ്രേണി സൂചന"
+          },
+          "detail": {
+            "en": "If numbers rise and fall irregularly (e.g., 2, 10, 4, 8, 6, 6), split into odd-position and even-position sub-series",
+            "ml": "സംഖ്യകൾ കൂടുകയും കുറയുകയും ചെയ്യുന്നുവെങ്കിൽ ഒറ്റസ്ഥാനങ്ങളെയും ഇരട്ടസ്ഥാനങ്ങളെയും വേർതിരിച്ച് നോക്കുക"
+          },
+          "citation_ids": [
+            "cit-rso-kpsc"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Number Series Checklist",
+            "ml": "സംഖ്യാ ശ്രേണി പരിശോധനാ ക്രമം"
+          },
+          "hook": {
+            "en": "D-M-S-P-A: Difference -> Multiply -> Squares/Cubes -> Primes -> Alternating.",
+            "ml": "വ്യത്യാസം -> ഗുണനം -> വർഗ്ഗം/ഘനം -> അഭാജ്യ സംഖ്യ -> ഇടവിട്ടുള്ള ക്രമം."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Alphabet Position Anchor",
+            "ml": "അക്ഷരസ്ഥാന സൂത്രവാക്യം"
+          },
+          "hook": {
+            "en": "CFILORUX = 3, 6, 9, 12, 15, 18, 21, 24 (multiples of 3) complements EJOTY (multiples of 5).",
+            "ml": "EJOTY (5-ന്റെ ഗുണിതങ്ങൾ) + CFILORUX (3-ന്റെ ഗുണിതങ്ങൾ)."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-rso-01",
+          "stem": {
+            "en": "Find the next number in the series: 3, 7, 15, 31, 63, ____",
+            "ml": "ശ്രേണിയിലെ അടുത്ത സംഖ്യ കണ്ടെത്തുക: 3, 7, 15, 31, 63, ____"
+          },
+          "options": {
+            "A": {
+              "en": "95",
+              "ml": "95"
+            },
+            "B": {
+              "en": "125",
+              "ml": "125"
+            },
+            "C": {
+              "en": "127",
+              "ml": "127"
+            },
+            "D": {
+              "en": "129",
+              "ml": "129"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Each term follows (previous x 2) + 1: 63 x 2 + 1 = 127.",
+            "ml": "ഓരോ സംഖ്യയെയും 2 കൊണ്ട് ഗുണിച്ച് 1 കൂട്ടുന്നു: 63 x 2 + 1 = 127."
+          },
+          "citation_ids": [
+            "cit-rso-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rso-02",
+          "stem": {
+            "en": "Find the missing term: 2, 6, 12, 20, 30, ____",
+            "ml": "വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക: 2, 6, 12, 20, 30, ____"
+          },
+          "options": {
+            "A": {
+              "en": "40",
+              "ml": "40"
+            },
+            "B": {
+              "en": "42",
+              "ml": "42"
+            },
+            "C": {
+              "en": "44",
+              "ml": "44"
+            },
+            "D": {
+              "en": "48",
+              "ml": "48"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Pattern is n(n+1): 1x2=2, 2x3=6, 3x4=12, 4x5=20, 5x6=30, 6x7=42 (differences +4, +6, +8, +10, +12).",
+            "ml": "വ്യത്യാസം +4, +6, +8, +10, +12 എന്ന ക്രമത്തിൽ 30 + 12 = 42."
+          },
+          "citation_ids": [
+            "cit-rso-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rso-03",
+          "stem": {
+            "en": "Find the odd one out: 27, 64, 125, 144",
+            "ml": "ഒറ്റയാനെ കണ്ടെത്തുക: 27, 64, 125, 144"
+          },
+          "options": {
+            "A": {
+              "en": "27",
+              "ml": "27"
+            },
+            "B": {
+              "en": "64",
+              "ml": "64"
+            },
+            "C": {
+              "en": "125",
+              "ml": "125"
+            },
+            "D": {
+              "en": "144",
+              "ml": "144"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "27 (3^3), 64 (4^3), and 125 (5^3) are perfect cubes, while 144 (12^2) is a perfect square, not a cube.",
+            "ml": "27, 64, 125 എന്നിവ ഘനസംഖ്യകളാണ്; 144 ഒരു വർഗ്ഗസംഖ്യ (12^2) ആണ്."
+          },
+          "citation_ids": [
+            "cit-rso-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rso-04",
+          "stem": {
+            "en": "Complete the letter series: B, E, H, K, N, ____",
+            "ml": "അക്ഷര ശ്രേണി പൂർത്തിയാക്കുക: B, E, H, K, N, ____"
+          },
+          "options": {
+            "A": {
+              "en": "P",
+              "ml": "P"
+            },
+            "B": {
+              "en": "Q",
+              "ml": "Q"
+            },
+            "C": {
+              "en": "R",
+              "ml": "R"
+            },
+            "D": {
+              "en": "S",
+              "ml": "S"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Positions are 2, 5, 8, 11, 14 (+3 each step); 14 + 3 = 17 -> Q.",
+            "ml": "ഓരോ അക്ഷരവും +3 സ്ഥാനം മുന്നോട്ട് പോകുന്നു: N(14) + 3 = 17 (Q)."
+          },
+          "citation_ids": [
+            "cit-rso-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rso-05",
+          "stem": {
+            "en": "Complete the analogy: Ornithology : Birds :: Entomology : ____",
+            "ml": "സാദൃശ്യം പൂർത്തിയാക്കുക: Ornithology : പക്ഷികൾ :: Entomology : ____"
+          },
+          "options": {
+            "A": {
+              "en": "Fungi",
+              "ml": "ഫംഗസ്"
+            },
+            "B": {
+              "en": "Insects",
+              "ml": "കീടങ്ങൾ (Insects)"
+            },
+            "C": {
+              "en": "Fishes",
+              "ml": "മത്സ്യങ്ങൾ"
+            },
+            "D": {
+              "en": "Reptiles",
+              "ml": "ഉരഗങ്ങൾ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Ornithology is the study of birds; Entomology is the scientific study of insects.",
+            "ml": "പക്ഷികളെക്കുറിച്ചുള്ള പഠനം ഓർണിത്തോളജിയും കീടങ്ങളെക്കുറിച്ചുള്ള പഠനം എന്റമോളജിയുമാണ്."
+          },
+          "citation_ids": [
+            "cit-rso-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rso-06",
+          "stem": {
+            "en": "Complete the analogy: Barometer : Atmospheric Pressure :: Hygrometer : ____",
+            "ml": "സാദൃശ്യം പൂർത്തിയാക്കുക: Barometer : അന്തരീക്ഷ മർദ്ദം :: Hygrometer : ____"
+          },
+          "options": {
+            "A": {
+              "en": "Wind speed",
+              "ml": "കാറ്റിന്റെ വേഗത"
+            },
+            "B": {
+              "en": "Humidity",
+              "ml": "ആർദ്രത (Humidity)"
+            },
+            "C": {
+              "en": "Earthquake intensity",
+              "ml": "ഭൂകമ്പ തീവ്രത"
+            },
+            "D": {
+              "en": "Electric current",
+              "ml": "വൈദ്യുത പ്രവാഹം"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "A hygrometer measures relative humidity in the atmosphere.",
+            "ml": "അന്തരീക്ഷത്തിലെ ആർദ്രത (ഈർപ്പം) അളക്കുന്ന ഉപകരണമാണ് ഹൈഗ്രോമീറ്റർ."
+          },
+          "citation_ids": [
+            "cit-rso-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rso-07",
+          "stem": {
+            "en": "Find the next term in the Fibonacci-like series: 1, 1, 2, 3, 5, 8, 13, ____",
+            "ml": "ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏത്: 1, 1, 2, 3, 5, 8, 13, ____"
+          },
+          "options": {
+            "A": {
+              "en": "19",
+              "ml": "19"
+            },
+            "B": {
+              "en": "20",
+              "ml": "20"
+            },
+            "C": {
+              "en": "21",
+              "ml": "21"
+            },
+            "D": {
+              "en": "23",
+              "ml": "23"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Each term is the sum of the previous two terms: 8 + 13 = 21.",
+            "ml": "തൊട്ടുമുൻപുള്ള രണ്ട് സംഖ്യകളുടെ തുകയാണ് അടുത്ത സംഖ്യ: 8 + 13 = 21."
+          },
+          "citation_ids": [
+            "cit-rso-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rso-08",
+          "stem": {
+            "en": "Find the odd one out: 17, 23, 29, 33",
+            "ml": "ഒറ്റയാനെ കണ്ടെത്തുക: 17, 23, 29, 33"
+          },
+          "options": {
+            "A": {
+              "en": "17",
+              "ml": "17"
+            },
+            "B": {
+              "en": "23",
+              "ml": "23"
+            },
+            "C": {
+              "en": "29",
+              "ml": "29"
+            },
+            "D": {
+              "en": "33",
+              "ml": "33"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "17, 23, and 29 are prime numbers; 33 (= 3 x 11) is composite.",
+            "ml": "17, 23, 29 എന്നിവ അഭാജ്യ സംഖ്യകളാണ്; 33 (3 x 11) ഭാജ്യസംഖ്യയാണ്."
+          },
+          "citation_ids": [
+            "cit-rso-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rso-09",
+          "stem": {
+            "en": "Find the next term in the alternating series: 4, 20, 6, 18, 8, 16, ____",
+            "ml": "ഇടവിട്ടുള്ള ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏത്: 4, 20, 6, 18, 8, 16, ____"
+          },
+          "options": {
+            "A": {
+              "en": "10",
+              "ml": "10"
+            },
+            "B": {
+              "en": "12",
+              "ml": "12"
+            },
+            "C": {
+              "en": "14",
+              "ml": "14"
+            },
+            "D": {
+              "en": "18",
+              "ml": "18"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Odd positions increase by +2 (4, 6, 8, 10) while even positions decrease by −2 (20, 18, 16).",
+            "ml": "ഒറ്റസ്ഥാനങ്ങൾ 4, 6, 8, 10 (+2) എന്ന ക്രമത്തിലാണ്; അടുത്ത സംഖ്യ 10."
+          },
+          "citation_ids": [
+            "cit-rso-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-rso-10",
+          "stem": {
+            "en": "Complete the number analogy: 7 : 50 :: 9 : ____",
+            "ml": "സംഖ്യാ സാദൃശ്യം പൂർത്തിയാക്കുക: 7 : 50 :: 9 : ____"
+          },
+          "options": {
+            "A": {
+              "en": "80",
+              "ml": "80"
+            },
+            "B": {
+              "en": "82",
+              "ml": "82"
+            },
+            "C": {
+              "en": "84",
+              "ml": "84"
+            },
+            "D": {
+              "en": "90",
+              "ml": "90"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Rule is n : (n^2 + 1). Since 7^2 + 1 = 50, 9^2 + 1 = 81 + 1 = 82.",
+            "ml": "നിയമം n : (n^2 + 1). അതിനാൽ 9^2 + 1 = 82."
+          },
+          "citation_ids": [
+            "cit-rso-kpsc"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-rso-kpsc",
+          "source_id": "kpsc-official-portal",
+          "source_tier": "A_official_kpsc",
+          "url": "https://www.keralapsc.gov.in/",
+          "accessed_at": "2026-12-12",
+          "last_verified": "2026-12-12",
+          "quote_snippet": "Kerala PSC Mental Ability & Test of Reasoning Syllabus — Series, Analogy & Classification",
+          "location": {
+            "document_section": "Mental Ability — Number/Letter Series, Analogy and Odd One Out"
+          },
+          "source_title_en": "Kerala Public Service Commission Official Portal",
+          "publisher": "Kerala Public Service Commission"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-12T14:35:44Z"
     },
     {
       "lesson_id": "lesson-quant-number-system-hcf-lcm",

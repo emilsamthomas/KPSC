@@ -1,0 +1,486 @@
+{
+  "lesson_id": "lesson-constitution-union-state-judiciary",
+  "module_id": "constitution-and-acts",
+  "topic_id": "constitution-union-state-judiciary",
+  "title": {
+    "en": "Union & State Executive, Parliament, Judiciary & Constitutional Bodies",
+    "ml": "കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-12",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-12T14:30:00Z",
+    "notes": "Source-verified Indian Constitution governance lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
+      "The Prime Minister and Council of Ministers (Art 74–75) are collectively responsible to the Lok Sabha; similarly, State Councils of Ministers (Art 163–164) are responsible to the State Legislative Assembly.",
+      "Parliament comprises the President, Rajya Sabha (permanent house, 1/3rd retire every 2 years), and Lok Sabha (5-year term); joint sittings (Art 108) are presided over by the Lok Sabha Speaker.",
+      "The Supreme Court (Art 124) is the highest appellate court and guardian of the Constitution; High Courts (Art 214) issue writs under Art 226 with wider jurisdiction than Art 32.",
+      "Key constitutional bodies: Election Commission (Art 324), UPSC & State PSCs (Art 315), CAG (Art 148), Attorney General (Art 76), and Advocate General (Art 165)."
+    ],
+    "ml": [
+      "ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54).",
+      "പ്രധാനമന്ത്രിയും കേന്ദ്ര മന്ത്രിസഭയും ലോക്‌സഭയോട് കൂട്ടായി ഉത്തരവാദികളാണ് (ആർട്ടിക്കിൾ 75); സംസ്ഥാന മന്ത്രിസഭ നിയമസഭയോട് ഉത്തരവാദിയാണ് (ആർട്ടിക്കിൾ 164).",
+      "രാഷ്ട്രപതി, രാജ്യസഭ (സ്ഥിരം സഭ), ലോക്‌സഭ എന്നിവ ചേർന്നതാണ് പാർലമെന്റ്; സംയുക്ത സമ്മേളനത്തിൽ (ആർട്ടിക്കിൾ 108) അധ്യക്ഷത വഹിക്കുന്നത് ലോക്‌സഭാ സ്പീക്കറാണ്.",
+      "സുപ്രീം കോടതി (ആർട്ടിക്കിൾ 124) പരമോന്നത നീതിപീഠമാണ്; ഹൈക്കോടതികൾക്ക് ആർട്ടിക്കിൾ 226 പ്രകാരം വിപുലമായ റിട്ട് അധികാരമുണ്ട്.",
+      "തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ (324), യു.പി.എസ്.സി & പി.എസ്.സി (315), സി.എ.ജി (148), അറ്റോർണി ജനറൽ (76), അഡ്വക്കേറ്റ് ജനറൽ (165) എന്നിവ പ്രധാന ഭരണഘടനാ സ്ഥാപനങ്ങളാണ്."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-usj-1",
+      "label": {
+        "en": "President vs Governor Ordinance",
+        "ml": "ഓർഡിനൻസ് അധികാരം"
+      },
+      "detail": {
+        "en": "President: Article 123 | Governor: Article 213 (valid max 6 weeks after legislature reassembles)",
+        "ml": "രാഷ്ട്രപതി: ആർട്ടിക്കിൾ 123 | ഗവർണർ: ആർട്ടിക്കിൾ 213"
+      },
+      "citation_ids": [
+        "cit-usj-const"
+      ]
+    },
+    {
+      "fact_id": "fact-usj-2",
+      "label": {
+        "en": "Minimum Age Requirements",
+        "ml": "കുറഞ്ഞ പ്രായപരിധി"
+      },
+      "detail": {
+        "en": "President/Vice-President/Governor: 35 yrs | Rajya Sabha/MLC: 30 yrs | Lok Sabha/MLA: 25 yrs",
+        "ml": "രാഷ്ട്രപതി/ഉപരാഷ്ട്രപതി/ഗവർണർ: 35 | രാജ്യസഭ: 30 | ലോക്‌സഭ/എം.എൽ.എ: 25"
+      },
+      "citation_ids": [
+        "cit-usj-const"
+      ]
+    },
+    {
+      "fact_id": "fact-usj-3",
+      "label": {
+        "en": "Supreme Court & High Court Writs",
+        "ml": "സുപ്രീം കോടതി & ഹൈക്കോടതി റിട്ടുകൾ"
+      },
+      "detail": {
+        "en": "Supreme Court: Art 32 (Fundamental Rights only) | High Court: Art 226 (FR + other legal rights)",
+        "ml": "സുപ്രീം കോടതി: ആർട്ടിക്കിൾ 32 | ഹൈക്കോടതി: ആർട്ടിക്കിൾ 226"
+      },
+      "citation_ids": [
+        "cit-usj-const"
+      ]
+    },
+    {
+      "fact_id": "fact-usj-4",
+      "label": {
+        "en": "Election Commission & PSCs",
+        "ml": "തിരഞ്ഞെടുപ്പ് കമ്മീഷനും പി.എസ്.സിയും"
+      },
+      "detail": {
+        "en": "ECI: Art 324 (6 yrs or age 65) | UPSC: Art 315 (6 yrs/65) | State PSC: Art 315 (6 yrs/62)",
+        "ml": "ഇ.സി.ഐ: 324 (6 വർഷം/65 വയസ്സ്) | യു.പി.എസ്.സി: 315 (6/65) | സംസ്ഥാന പി.എസ്.സി: 315 (6/62)"
+      },
+      "citation_ids": [
+        "cit-usj-const"
+      ]
+    },
+    {
+      "fact_id": "fact-usj-5",
+      "label": {
+        "en": "Attorney General vs Advocate General",
+        "ml": "അറ്റോർണി ജനറലും അഡ്വക്കേറ്റ് ജനറലും"
+      },
+      "detail": {
+        "en": "Attorney General of India: Art 76 (Union's highest law officer) | Advocate General: Art 165 (State)",
+        "ml": "അറ്റോർണി ജനറൽ: ആർട്ടിക്കിൾ 76 (കേന്ദ്രം) | അഡ്വക്കേറ്റ് ജനറൽ: ആർട്ടിക്കിൾ 165 (സംസ്ഥാനം)"
+      },
+      "citation_ids": [
+        "cit-usj-const"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "Union vs State Ordinance Articles",
+        "ml": "ഓർഡിനൻസ് അനുച്ഛേദങ്ങൾ ഓർക്കാൻ"
+      },
+      "hook": {
+        "en": "Flip the first two digits: President = 123, Governor = 213.",
+        "ml": "ആദ്യ രണ്ട് അക്കങ്ങൾ മാറ്റിയാൽ മതി: രാഷ്ട്രപതി = 123, ഗവർണർ = 213."
+      }
+    },
+    {
+      "target_concept": {
+        "en": "Supreme Court vs High Court Articles",
+        "ml": "സുപ്രീം കോടതിയും ഹൈക്കോടതിയും"
+      },
+      "hook": {
+        "en": "Flip 124 (Supreme Court) -> 214 (High Court).",
+        "ml": "124 (സുപ്രീം കോടതി) -> ആദ്യ അക്കങ്ങൾ മാറ്റിയാൽ 214 (ഹൈക്കോടതി)."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-usj-01",
+      "stem": {
+        "en": "Which Article empowers the President of India to promulgate ordinances when Parliament is not in session?",
+        "ml": "പാർലമെന്റ് സമ്മേളിക്കാത്ത സമയത്ത് രാഷ്ട്രപതിക്ക് ഓർഡിനൻസ് പുറപ്പെടുവിക്കാൻ അധികാരം നൽകുന്ന അനുച്ഛേദം?"
+      },
+      "options": {
+        "A": {
+          "en": "Article 110",
+          "ml": "ആർട്ടിക്കിൾ 110"
+        },
+        "B": {
+          "en": "Article 123",
+          "ml": "ആർട്ടിക്കിൾ 123"
+        },
+        "C": {
+          "en": "Article 213",
+          "ml": "ആർട്ടിക്കിൾ 213"
+        },
+        "D": {
+          "en": "Article 356",
+          "ml": "ആർട്ടിക്കിൾ 356"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Article 123 grants ordinance-making power to the President (Article 213 to State Governors).",
+        "ml": "ആർട്ടിക്കിൾ 123 രാഷ്ട്രപതിക്കും ആർട്ടിക്കിൾ 213 ഗവർണർക്കും ഓർഡിനൻസ് അധികാരം നൽകുന്നു."
+      },
+      "citation_ids": [
+        "cit-usj-const"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-usj-02",
+      "stem": {
+        "en": "Who presides over a Joint Sitting of both Houses of Parliament under Article 108?",
+        "ml": "ആർട്ടിക്കിൾ 108 പ്രകാരമുള്ള പാർലമെന്റിന്റെ സംയുക്ത സമ്മേളനത്തിൽ അധ്യക്ഷത വഹിക്കുന്നത് ആര്?"
+      },
+      "options": {
+        "A": {
+          "en": "President of India",
+          "ml": "രാഷ്ട്രപതി"
+        },
+        "B": {
+          "en": "Chairman of Rajya Sabha",
+          "ml": "രാജ്യസഭാ അധ്യക്ഷൻ"
+        },
+        "C": {
+          "en": "Speaker of Lok Sabha",
+          "ml": "ലോക്‌സഭാ സ്പീക്കർ"
+        },
+        "D": {
+          "en": "Prime Minister",
+          "ml": "പ്രധാനമന്ത്രി"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "The President summons the joint sitting, but the Speaker of Lok Sabha presides over it (Art 118(4)).",
+        "ml": "സംയുക്ത സമ്മേളനം വിളിച്ചുകൂട്ടുന്നത് രാഷ്ട്രപതിയാണെങ്കിലും അധ്യക്ഷത വഹിക്കുന്നത് ലോക്‌സഭാ സ്പീക്കറാണ്."
+      },
+      "citation_ids": [
+        "cit-usj-const"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-usj-03",
+      "stem": {
+        "en": "Under which Article can a State High Court issue writs to enforce Fundamental Rights and other legal rights?",
+        "ml": "മൗലികാവകാശങ്ങളും മറ്റ് നിയമപരമായ അവകാശങ്ങളും സംരക്ഷിക്കാൻ ഹൈക്കോടതികൾക്ക് റിട്ട് പുറപ്പെടുവിക്കാൻ അധികാരം നൽകുന്ന അനുച്ഛേദം?"
+      },
+      "options": {
+        "A": {
+          "en": "Article 32",
+          "ml": "ആർട്ടിക്കിൾ 32"
+        },
+        "B": {
+          "en": "Article 136",
+          "ml": "ആർട്ടിക്കിൾ 136"
+        },
+        "C": {
+          "en": "Article 226",
+          "ml": "ആർട്ടിക്കിൾ 226"
+        },
+        "D": {
+          "en": "Article 227",
+          "ml": "ആർട്ടിക്കിൾ 227"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Article 226 empowers High Courts to issue writs for both Fundamental Rights and any other legal purpose.",
+        "ml": "ആർട്ടിക്കിൾ 226 പ്രകാരം ഹൈക്കോടതികൾക്ക് റിട്ടുകൾ പുറപ്പെടുവിക്കാം."
+      },
+      "citation_ids": [
+        "cit-usj-const"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-usj-04",
+      "stem": {
+        "en": "What is the retirement age of a Member or Chairperson of a State Public Service Commission (such as Kerala PSC)?",
+        "ml": "സംസ്ഥാന പബ്ലിക് സർവീസ് കമ്മീഷൻ (കേരള പി.എസ്.സി) ചെയർമാന്റെയും അംഗങ്ങളുടെയും വിരമിക്കൽ പ്രായം എത്ര?"
+      },
+      "options": {
+        "A": {
+          "en": "60 years",
+          "ml": "60 വയസ്സ്"
+        },
+        "B": {
+          "en": "62 years",
+          "ml": "62 വയസ്സ്"
+        },
+        "C": {
+          "en": "65 years",
+          "ml": "65 വയസ്സ്"
+        },
+        "D": {
+          "en": "70 years",
+          "ml": "70 വയസ്സ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Article 316(2), State PSC members hold office for 6 years or until age 62 (UPSC is 65).",
+        "ml": "ആർട്ടിക്കിൾ 316(2) പ്രകാരം സംസ്ഥാന പി.എസ്.സി അംഗങ്ങളുടെ കാലാവധി 6 വർഷം അല്ലെങ്കിൽ 62 വയസ്സ് ആണ്."
+      },
+      "citation_ids": [
+        "cit-usj-const"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-usj-05",
+      "stem": {
+        "en": "Who is the highest law officer of the Government of India under Article 76?",
+        "ml": "ആർട്ടിക്കിൾ 76 പ്രകാരം ഇന്ത്യയിലെ പരമോന്നത നിയമ ഉദ്യോഗസ്ഥൻ ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Chief Justice of India",
+          "ml": "സുപ്രീം കോടതി ചീഫ് ജസ്റ്റിസ്"
+        },
+        "B": {
+          "en": "Attorney General of India",
+          "ml": "അറ്റോർണി ജനറൽ ഓഫ് ഇന്ത്യ"
+        },
+        "C": {
+          "en": "Solicitor General",
+          "ml": "സോളിസിറ്റർ ജനറൽ"
+        },
+        "D": {
+          "en": "Union Law Minister",
+          "ml": "കേന്ദ്ര നിയമമന്ത്രി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Attorney General (Art 76) advises the Union Government on legal matters and may speak in Parliament without voting.",
+        "ml": "ആർട്ടിക്കിൾ 76 പ്രകാരം അറ്റോർണി ജനറലാണ് ഇന്ത്യയിലെ പരമോന്നത നിയമ ഉദ്യോഗസ്ഥൻ."
+      },
+      "citation_ids": [
+        "cit-usj-const"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-usj-06",
+      "stem": {
+        "en": "Which Article provides for the Election Commission of India?",
+        "ml": "ഇന്ത്യൻ തിരഞ്ഞെടുപ്പ് കമ്മീഷനെക്കുറിച്ച് പ്രതിപാദിക്കുന്ന ഭരണഘടനാ അനുച്ഛേദം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Article 315",
+          "ml": "ആർട്ടിക്കിൾ 315"
+        },
+        "B": {
+          "en": "Article 324",
+          "ml": "ആർട്ടിക്കിൾ 324"
+        },
+        "C": {
+          "en": "Article 338",
+          "ml": "ആർട്ടിക്കിൾ 338"
+        },
+        "D": {
+          "en": "Article 352",
+          "ml": "ആർട്ടിക്കിൾ 352"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Article 324 vests superintendence, direction, and control of elections to Parliament, State Legislatures, President, and Vice-President in ECI.",
+        "ml": "ആർട്ടിക്കിൾ 324 ആണ് തിരഞ്ഞെടുപ്പ് കമ്മീഷനെക്കുറിച്ച് പ്രതിപാദിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-usj-const"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-usj-07",
+      "stem": {
+        "en": "What is the minimum age required to become a member of the Rajya Sabha?",
+        "ml": "രാജ്യസഭാംഗമാകാൻ വേണ്ട കുറഞ്ഞ പ്രായം എത്ര?"
+      },
+      "options": {
+        "A": {
+          "en": "21 years",
+          "ml": "21 വയസ്സ്"
+        },
+        "B": {
+          "en": "25 years",
+          "ml": "25 വയസ്സ്"
+        },
+        "C": {
+          "en": "30 years",
+          "ml": "30 വയസ്സ്"
+        },
+        "D": {
+          "en": "35 years",
+          "ml": "35 വയസ്സ്"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Article 84 sets 30 years for Rajya Sabha and 25 years for Lok Sabha.",
+        "ml": "ആർട്ടിക്കിൾ 84 പ്രകാരം രാജ്യസഭയ്ക്ക് 30 വയസ്സും ലോക്‌സഭയ്ക്ക് 25 വയസ്സുമാണ് കുറഞ്ഞ പ്രായം."
+      },
+      "citation_ids": [
+        "cit-usj-const"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-usj-08",
+      "stem": {
+        "en": "Under which Article can the President of India seek an advisory opinion from the Supreme Court?",
+        "ml": "രാഷ്ട്രപതിക്ക് സുപ്രീം കോടതിയുടെ നിയമോപദേശം തേടാൻ അധികാരം നൽകുന്ന അനുച്ഛേദം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Article 131",
+          "ml": "ആർട്ടിക്കിൾ 131"
+        },
+        "B": {
+          "en": "Article 137",
+          "ml": "ആർട്ടിക്കിൾ 137"
+        },
+        "C": {
+          "en": "Article 143",
+          "ml": "ആർട്ടിക്കിൾ 143"
+        },
+        "D": {
+          "en": "Article 148",
+          "ml": "ആർട്ടിക്കിൾ 148"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Article 143 confers advisory jurisdiction on the Supreme Court when consulted by the President.",
+        "ml": "ആർട്ടിക്കിൾ 143 പ്രകാരം രാഷ്ട്രപതിക്ക് സുപ്രീം കോടതിയുടെ ഉപദേശം തേടാം."
+      },
+      "citation_ids": [
+        "cit-usj-const"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-usj-09",
+      "stem": {
+        "en": "The Union Council of Ministers is collectively responsible to:",
+        "ml": "കേന്ദ്ര മന്ത്രിസഭ കൂട്ടായി ഉത്തരവാദിയായിരിക്കുന്നത് ആരോടാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "The President",
+          "ml": "രാഷ്ട്രപതിയോട്"
+        },
+        "B": {
+          "en": "The Lok Sabha",
+          "ml": "ലോക്‌സഭയോട്"
+        },
+        "C": {
+          "en": "The Rajya Sabha",
+          "ml": "രാജ്യസഭയോട്"
+        },
+        "D": {
+          "en": "The Supreme Court",
+          "ml": "സുപ്രീം കോടതിയോട്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Article 75(3) states that the Council of Ministers shall be collectively responsible to the House of the People (Lok Sabha).",
+        "ml": "ആർട്ടിക്കിൾ 75(3) പ്രകാരം കേന്ദ്ര മന്ത്രിസഭ ലോക്‌സഭയോട് കൂട്ടായി ഉത്തരവാദിയാണ്."
+      },
+      "citation_ids": [
+        "cit-usj-const"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-usj-10",
+      "stem": {
+        "en": "Under which Article is the impeachment procedure of the President of India detailed?",
+        "ml": "രാഷ്ട്രപതിയെ ഇംപീച്ച്മെന്റ് വഴി നീക്കം ചെയ്യുന്ന നടപടിക്രമം പ്രതിപാദിക്കുന്ന അനുച്ഛേദം?"
+      },
+      "options": {
+        "A": {
+          "en": "Article 56",
+          "ml": "ആർട്ടിക്കിൾ 56"
+        },
+        "B": {
+          "en": "Article 61",
+          "ml": "ആർട്ടിക്കിൾ 61"
+        },
+        "C": {
+          "en": "Article 72",
+          "ml": "ആർട്ടിക്കിൾ 72"
+        },
+        "D": {
+          "en": "Article 124",
+          "ml": "ആർട്ടിക്കിൾ 124"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Article 61 lays down the quasi-judicial impeachment process for violation of the Constitution.",
+        "ml": "ആർട്ടിക്കിൾ 61 ആണ് രാഷ്ട്രപതിയുടെ ഇംപീച്ച്മെന്റ് നടപടിക്രമം വിശദീകരിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-usj-const"
+      ],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-usj-const",
+      "source_id": "indiacode-constitution",
+      "source_tier": "D_statute",
+      "url": "https://www.indiacode.nic.in/",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "Constitution of India Parts V, VI, XIV & XV (Articles 52–329)",
+      "location": {
+        "article_or_clause": "Articles 52, 61, 75, 76, 84, 108, 123, 124, 143, 165, 213, 214, 226, 315, 316, 324"
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T14:35:44Z"
+}

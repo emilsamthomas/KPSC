@@ -1,0 +1,486 @@
+{
+  "lesson_id": "lesson-english-vocabulary-idioms-comprehension",
+  "module_id": "english-language",
+  "topic_id": "english-vocabulary-idioms-comprehension",
+  "title": {
+    "en": "English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes",
+    "ml": "ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-12",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-12T14:30:00Z",
+    "notes": "Source-verified KPSC English vocabulary & idioms lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "High-frequency KPSC phrasal verbs: put off (postpone), put out (extinguish), put up with (tolerate), call off (cancel), and look into (investigate).",
+      "Core idioms tested repeatedly: 'burn the midnight oil' (study/work late), 'a white elephant' (costly but useless possession), 'once in a blue moon' (very rarely), and 'break the ice' (start conversation).",
+      "One-word substitutes follow Greek/Latin roots: -phobia (fear), -phile (lover), -cide (killing), omni- (all), and poly- (many).",
+      "Confusable homophones to watch: stationary (not moving) vs stationery (writing materials); principal (head/main) vs principle (rule); affect (verb) vs effect (noun).",
+      "In reading comprehension and cloze tests, verify context tone (contrast markers like 'although', 'however', 'despite') before choosing synonyms or antonyms."
+    ],
+    "ml": [
+      "കെ.പി.എസ്.സി പരീക്ഷകളിൽ ആവർത്തിക്കുന്ന ഫ്രേസൽ വെർബുകൾ: put off (മാറ്റിവെക്കുക), put out (കെടുത്തുക), put up with (സഹിക്കുക), call off (റദ്ദാക്കുക), look into (അന്വേഷിക്കുക).",
+      "പ്രധാന ഇഡിയംസ്: 'burn the midnight oil' (രാത്രി വൈകി പഠിക്കുക/അധ്വാനിക്കുക), 'white elephant' (ചെലവേറിയതും ഉപയോഗശൂന്യവുമായ വസ്തു), 'once in a blue moon' (വളരെ അപൂർവ്വമായി).",
+      "ഒറ്റപ്പദങ്ങൾ പഠിക്കാൻ മൂലപദങ്ങൾ സഹായിക്കും: -phobia (ഭയം), -phile (സ്നേഹി), -cide (കൊല), omni- (എല്ലാം).",
+      "ആശയക്കുഴപ്പമുണ്ടാക്കുന്ന പദങ്ങൾ ശ്രദ്ധിക്കുക: stationary (നിശ്ചലം) vs stationery (എഴുത്തുസാമഗ്രികൾ); principal (പ്രധാനി) vs principle (തത്വം).",
+      "വായനാ ഗ്രഹണ ചോദ്യങ്ങളിൽ 'although', 'however', 'despite' തുടങ്ങിയ വിരുദ്ധ സൂചകങ്ങൾ ശ്രദ്ധിച്ച് അർത്ഥം കണ്ടെത്തുക."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-engv-1",
+      "label": {
+        "en": "PUT Phrasal Verbs",
+        "ml": "PUT ഫ്രേസൽ വെർബുകൾ"
+      },
+      "detail": {
+        "en": "put off = postpone | put out = extinguish | put up with = tolerate | put across = communicate",
+        "ml": "put off = മാറ്റിവെക്കുക | put out = കെടുത്തുക | put up with = സഹിക്കുക"
+      },
+      "citation_ids": [
+        "cit-engv-kpsc"
+      ]
+    },
+    {
+      "fact_id": "fact-engv-2",
+      "label": {
+        "en": "CALL & GIVE Phrasal Verbs",
+        "ml": "CALL & GIVE ഫ്രേസൽ വെർബുകൾ"
+      },
+      "detail": {
+        "en": "call off = cancel | call on = visit | give up = surrender/quit | give in = yield",
+        "ml": "call off = റദ്ദാക്കുക | call on = സന്ദർശിക്കുക | give up = ഉപേക്ഷിക്കുക | give in = കീഴടങ്ങുക"
+      },
+      "citation_ids": [
+        "cit-engv-kpsc"
+      ]
+    },
+    {
+      "fact_id": "fact-engv-3",
+      "label": {
+        "en": "High-Yield One-Word Substitutes",
+        "ml": "പ്രധാന ഒറ്റപ്പദങ്ങൾ"
+      },
+      "detail": {
+        "en": "Bibliophile (book lover) | Polyglot (knows many languages) | Ephemeral (short-lived) | Panacea (cure-all)",
+        "ml": "Bibliophile (പുസ്തകപ്രേമി) | Polyglot (ബഹുഭാഷാ പണ്ഡിതൻ) | Ephemeral (ക്ഷണികം) | Panacea (സർവ്വരോഗസംഹാരി)"
+      },
+      "citation_ids": [
+        "cit-engv-kpsc"
+      ]
+    },
+    {
+      "fact_id": "fact-engv-4",
+      "label": {
+        "en": "Commonly Confused Pairs",
+        "ml": "ആശയക്കുഴപ്പമുള്ള പദജോഡികൾ"
+      },
+      "detail": {
+        "en": "Stationary (still) vs Stationery (paper/pens) | Complement (complete) vs Compliment (praise)",
+        "ml": "Stationary (നിശ്ചലം) vs Stationery (എഴുത്തുസാമഗ്രി) | Complement (പൂർണ്ണമാക്കുക) vs Compliment (പ്രശംസ)"
+      },
+      "citation_ids": [
+        "cit-engv-kpsc"
+      ]
+    },
+    {
+      "fact_id": "fact-engv-5",
+      "label": {
+        "en": "Foreign Phrases in KPSC",
+        "ml": "വിദേശ പദപ്രയോഗങ്ങൾ"
+      },
+      "detail": {
+        "en": "Bona fide (in good faith) | Alma mater (former school/college) | De facto (in fact) | Status quo (existing state)",
+        "ml": "Bona fide (സദുദ്ദേശ്യത്തോടെ) | Alma mater (പഠിച്ച സ്ഥാപനം) | Status quo (നിലവിലെ അവസ്ഥ)"
+      },
+      "citation_ids": [
+        "cit-engv-kpsc"
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": {
+        "en": "Stationary vs Stationery",
+        "ml": "Stationary vs Stationery ഓർക്കാൻ"
+      },
+      "hook": {
+        "en": "StationEry has 'E' for Envelopes/Erasers; StationAry has 'A' for At rest.",
+        "ml": "StationEry-യിലെ E = Envelope (എഴുത്തുസാമഗ്രി); StationAry-യിലെ A = At rest (നിശ്ചലം)."
+      }
+    },
+    {
+      "target_concept": {
+        "en": "Principal vs Principle",
+        "ml": "Principal vs Principle"
+      },
+      "hook": {
+        "en": "The princiPAL is your pal (person); a principLE is a ruLE.",
+        "ml": "PrinciPAL = പ്രധാനി (വ്യക്തി); PrincipLE = RuLE (തത്വം)."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-engv-01",
+      "stem": {
+        "en": "The committee decided to ____ the meeting due to heavy rain. (Choose the phrasal verb meaning 'postpone')",
+        "ml": "കനത്ത മഴ കാരണം യോഗം മാറ്റിവെക്കാൻ കമ്മിറ്റി തീരുമാനിച്ചു. ('postpone' അർത്ഥമുള്ള ഫ്രേസൽ വെർബ് ഏത്?)"
+      },
+      "options": {
+        "A": {
+          "en": "put out",
+          "ml": "put out"
+        },
+        "B": {
+          "en": "put off",
+          "ml": "put off"
+        },
+        "C": {
+          "en": "put on",
+          "ml": "put on"
+        },
+        "D": {
+          "en": "put up",
+          "ml": "put up"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "'Put off' means to postpone, whereas 'put out' means extinguish and 'call off' means cancel.",
+        "ml": "'Put off' എന്നാൽ മാറ്റിവെക്കുക എന്നാണ് അർത്ഥം."
+      },
+      "citation_ids": [
+        "cit-engv-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-engv-02",
+      "stem": {
+        "en": "What does the idiom 'a white elephant' mean?",
+        "ml": "'A white elephant' എന്ന ശൈലിയുടെ അർത്ഥം എന്ത്?"
+      },
+      "options": {
+        "A": {
+          "en": "A rare lucky charm",
+          "ml": "അപൂർവ്വ ഭാഗ്യചിഹ്നം"
+        },
+        "B": {
+          "en": "A costly possession that is useless or burdensome",
+          "ml": "ചെലവേറിയതും ഉപയോഗശൂന്യവുമായ വസ്തു"
+        },
+        "C": {
+          "en": "A peaceful compromise",
+          "ml": "സമാധാനപരമായ ഒത്തുതീർപ്പ്"
+        },
+        "D": {
+          "en": "An unexpected victory",
+          "ml": "അപ്രതീക്ഷിത വിജയം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "'A white elephant' refers to something expensive to maintain that yields little or no practical value.",
+        "ml": "പരിപാലിക്കാൻ വലിയ ചെലവും എന്നാൽ പ്രയോജനം കുറവുമായ വസ്തുവിനെയാണ് 'white elephant' എന്ന് വിളിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-engv-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-engv-03",
+      "stem": {
+        "en": "Choose the one-word substitute for: 'A remedy for all diseases'.",
+        "ml": "'എല്ലാ രോഗങ്ങൾക്കും മരുന്ന്' (A remedy for all diseases) എന്നതിന്റെ ഒറ്റപ്പദം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Antidote",
+          "ml": "Antidote"
+        },
+        "B": {
+          "en": "Panacea",
+          "ml": "Panacea"
+        },
+        "C": {
+          "en": "Placebo",
+          "ml": "Placebo"
+        },
+        "D": {
+          "en": "Antibiotic",
+          "ml": "Antibiotic"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Panacea means a universal remedy or cure-all.",
+        "ml": "സർവ്വരോഗസംഹാരി എന്ന അർത്ഥമുള്ള പദമാണ് Panacea."
+      },
+      "citation_ids": [
+        "cit-engv-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-engv-04",
+      "stem": {
+        "en": "Choose the synonym of 'EPHEMERAL':",
+        "ml": "'EPHEMERAL' എന്ന പദത്തിന്റെ സമാനപദം (Synonym) ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Permanent",
+          "ml": "Permanent"
+        },
+        "B": {
+          "en": "Short-lived / Transitory",
+          "ml": "Short-lived / Transitory"
+        },
+        "C": {
+          "en": "Enormous",
+          "ml": "Enormous"
+        },
+        "D": {
+          "en": "Ancient",
+          "ml": "Ancient"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Ephemeral means lasting for a very short time (transitory).",
+        "ml": "Ephemeral എന്നാൽ ക്ഷണികമായ (short-lived) എന്നാണ് അർത്ഥം."
+      },
+      "citation_ids": [
+        "cit-engv-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-engv-05",
+      "stem": {
+        "en": "I cannot ____ his rude behaviour any longer. (Choose the phrasal verb meaning 'tolerate')",
+        "ml": "'സഹിക്കുക' (tolerate) എന്ന അർത്ഥം വരുന്ന ശരിയായ ഫ്രേസൽ വെർബ് തിരഞ്ഞെടുക്കുക:"
+      },
+      "options": {
+        "A": {
+          "en": "put up with",
+          "ml": "put up with"
+        },
+        "B": {
+          "en": "put down",
+          "ml": "put down"
+        },
+        "C": {
+          "en": "put aside",
+          "ml": "put aside"
+        },
+        "D": {
+          "en": "put by",
+          "ml": "put by"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "'Put up with' means to endure or tolerate something unpleasant.",
+        "ml": "'Put up with' എന്നാൽ സഹിക്കുക എന്നാണ് അർത്ഥം."
+      },
+      "citation_ids": [
+        "cit-engv-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-engv-06",
+      "stem": {
+        "en": "What does the Latin phrase 'Bona fide' mean?",
+        "ml": "'Bona fide' എന്ന ലാറ്റിൻ പ്രയോഗത്തിന്റെ അർത്ഥം എന്ത്?"
+      },
+      "options": {
+        "A": {
+          "en": "By force",
+          "ml": "ബലപ്രയോഗത്തിലൂടെ"
+        },
+        "B": {
+          "en": "Genuine / In good faith",
+          "ml": "യഥാർത്ഥമായ / സദുദ്ദേശ്യത്തോടെ"
+        },
+        "C": {
+          "en": "At first sight",
+          "ml": "പ്രഥമദൃഷ്ട്യാ"
+        },
+        "D": {
+          "en": "In the meantime",
+          "ml": "അതിനിടയിൽ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "'Bona fide' literally means 'in good faith' or genuine (whereas 'prima facie' means at first sight).",
+        "ml": "സദുദ്ദേശ്യത്തോടെയുള്ളത് അല്ലെങ്കിൽ യഥാർത്ഥമായത് എന്നാണ് 'Bona fide' അർത്ഥമാക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-engv-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-engv-07",
+      "stem": {
+        "en": "Choose the antonym of 'BENEVOLENT':",
+        "ml": "'BENEVOLENT' എന്ന പദത്തിന്റെ വിപരീതപദം (Antonym) ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Kind",
+          "ml": "Kind"
+        },
+        "B": {
+          "en": "Generous",
+          "ml": "Generous"
+        },
+        "C": {
+          "en": "Malevolent",
+          "ml": "Malevolent"
+        },
+        "D": {
+          "en": "Charitable",
+          "ml": "Charitable"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Benevolent (well-wishing/kind) is opposite to Malevolent (wishing evil/harm).",
+        "ml": "ദയാലുവായ (Benevolent) എന്നതിന്റെ വിപരീതമാണ് ദ്രോഹബുദ്ധിയുള്ള (Malevolent)."
+      },
+      "citation_ids": [
+        "cit-engv-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-engv-08",
+      "stem": {
+        "en": "What is the meaning of the idiom 'to burn the midnight oil'?",
+        "ml": "'To burn the midnight oil' എന്ന ഇഡിയത്തിന്റെ അർത്ഥം?"
+      },
+      "options": {
+        "A": {
+          "en": "To waste resources",
+          "ml": "വിഭവങ്ങൾ പാഴാക്കുക"
+        },
+        "B": {
+          "en": "To work or study late into the night",
+          "ml": "രാത്രി വൈകിയും കഠിനമായി പഠിക്കുക/ജോലി ചെയ്യുക"
+        },
+        "C": {
+          "en": "To start a quarrel",
+          "ml": "വഴക്ക് തുടങ്ങുക"
+        },
+        "D": {
+          "en": "To escape danger",
+          "ml": "അപകടത്തിൽ നിന്ന് രക്ഷപ്പെടുക"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "'Burn the midnight oil' means working or studying diligently late at night.",
+        "ml": "രാത്രി വൈകിയും കഠിനാധ്വാനം ചെയ്യുക എന്നതാണ് ഇതിന്റെ അർത്ഥം."
+      },
+      "citation_ids": [
+        "cit-engv-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-engv-09",
+      "stem": {
+        "en": "A person who knows and can speak many languages is called a:",
+        "ml": "പല ഭാഷകൾ അറിയുകയും സംസാരിക്കുകയും ചെയ്യുന്ന വ്യക്തിയെ എന്തു വിളിക്കുന്നു?"
+      },
+      "options": {
+        "A": {
+          "en": "Polyglot",
+          "ml": "Polyglot"
+        },
+        "B": {
+          "en": "Bibliophile",
+          "ml": "Bibliophile"
+        },
+        "C": {
+          "en": "Misogynist",
+          "ml": "Misogynist"
+        },
+        "D": {
+          "en": "Cartographer",
+          "ml": "Cartographer"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Polyglot (poly = many, glot = tongue/language) refers to a multilingual person.",
+        "ml": "ബഹുഭാഷാ പണ്ഡിതനെ Polyglot എന്ന് വിളിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-engv-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-engv-10",
+      "stem": {
+        "en": "Choose the correctly spelt word:",
+        "ml": "ശരിയായ അക്ഷരവിന്യാസമുള്ള പദം തിരഞ്ഞെടുക്കുക:"
+      },
+      "options": {
+        "A": {
+          "en": "Accomodation",
+          "ml": "Accomodation"
+        },
+        "B": {
+          "en": "Accommodation",
+          "ml": "Accommodation"
+        },
+        "C": {
+          "en": "Acommodation",
+          "ml": "Acommodation"
+        },
+        "D": {
+          "en": "Accommadation",
+          "ml": "Accommadation"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "'Accommodation' has double 'c' and double 'm' (Ac-com-mo-da-tion).",
+        "ml": "'Accommodation' എന്നതിൽ രണ്ട് c-യും രണ്ട് m-ഉം ഉണ്ട്."
+      },
+      "citation_ids": [
+        "cit-engv-kpsc"
+      ],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-engv-kpsc",
+      "source_id": "kpsc-official-portal",
+      "source_tier": "A_official_kpsc",
+      "url": "https://www.keralapsc.gov.in/",
+      "accessed_at": "2026-12-12",
+      "last_verified": "2026-12-12",
+      "quote_snippet": "Kerala PSC General English Syllabus — Vocabulary, Phrasal Verbs, Idioms & Usage",
+      "location": {
+        "document_section": "General English — Vocabulary, Phrasal Verbs, Idioms and One-Word Substitutes"
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-12T14:35:44Z"
+}
