@@ -88,19 +88,24 @@ const pop = await api(
 const requiredHashes = pop.uploadRequiredHashes ?? [];
 console.log(`Uploading ${requiredHashes.length} files to ${pop.uploadUrl ?? "n/a"}...`);
 
-for (const hash of requiredHashes) {
-  const gz = gzipByHash.get(hash);
-  const res = await fetch(`${pop.uploadUrl}/${hash}`, {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${token}`,
-      "Content-Type": "application/octet-stream",
-    },
-    body: gz,
-  });
-  if (!res.ok) {
-    throw new Error(`Upload failed for ${hash}: ${res.status} ${await res.text()}`);
-  }
+for (let i = 0; i < requiredHashes.length; i += 12) {
+  const batch = requiredHashes.slice(i, i + 12);
+  await Promise.all(
+    batch.map(async (hash) => {
+      const gz = gzipByHash.get(hash);
+      const res = await fetch(`${pop.uploadUrl}/${hash}`, {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${token}`,
+          "Content-Type": "application/octet-stream",
+        },
+        body: gz,
+      });
+      if (!res.ok) {
+        throw new Error(`Upload failed for ${hash}: ${res.status} ${await res.text()}`);
+      }
+    }),
+  );
 }
 
 await api(
