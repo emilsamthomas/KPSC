@@ -17,7 +17,8 @@
         "flashcards:run",
         "progress:local",
         "error_report:create",
-        "waitlist:apply"
+        "waitlist:apply",
+        "auth:public"
       ]
     },
     "member": {
@@ -64,6 +65,7 @@
     { "pattern": "/api/public/*", "required_permission": "syllabi:read", "surface": "api" },
     { "pattern": "/api/error-reports", "required_permission": "error_report:create", "surface": "api" },
     { "pattern": "/api/waitlist", "required_permission": "waitlist:apply", "surface": "api" },
+    { "pattern": "/api/auth/*", "required_permission": "auth:public", "surface": "api" },
     { "pattern": "/api/mocks/*", "required_permission": "mock_tests:full", "surface": "api" },
     { "pattern": "/api/analytics/advanced/*", "required_permission": "analytics:advanced", "surface": "api" },
     { "pattern": "/api/planner/*", "required_permission": "study_plan:personalized", "surface": "api" },
@@ -77,6 +79,7 @@
     { "pattern": "/planner/*", "required_permission": "study_plan:personalized", "surface": "web" },
     { "pattern": "/library/*", "required_permission": "textbook_library:read_search", "surface": "web" },
     { "pattern": "/contributor/*", "required_permission": "drafts:create_edit", "surface": "web" },
+    { "pattern": "/workspace/*", "required_permission": "drafts:create_edit", "surface": "web" },
     { "pattern": "/reviewer/*", "required_permission": "review_queue:resolve", "surface": "web" },
     { "pattern": "/admin/*", "required_permission": "invites:issue_revoke", "surface": "web" }
   ],

@@ -1,0 +1,78 @@
+{
+  "item_id": "rev-keydiff-fire-rescue-officer-2026-063-m",
+  "queue_type": "key_mismatch",
+  "entity_type": "question",
+  "entity_id": "fire-rescue-officer-2026-063-m",
+  "status": "open",
+  "reason": "8 provisional vs. final answer-key difference(s) detected in 063/2026 M (fire-rescue-officer-2026-063-m).",
+  "details": {
+    "paper_id": "fire-rescue-officer-2026-063-m",
+    "diffs": [
+      {
+        "question_id": "fire-rescue-officer-2026-063-m-q038",
+        "qno_series_a": 38,
+        "provisional_answer": "B",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was B)."
+      },
+      {
+        "question_id": "fire-rescue-officer-2026-063-m-q044",
+        "qno_series_a": 44,
+        "provisional_answer": "A",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was A)."
+      },
+      {
+        "question_id": "fire-rescue-officer-2026-063-m-q045",
+        "qno_series_a": 45,
+        "provisional_answer": "D",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was D)."
+      },
+      {
+        "question_id": "fire-rescue-officer-2026-063-m-q055",
+        "qno_series_a": 55,
+        "provisional_answer": "A",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was A)."
+      },
+      {
+        "question_id": "fire-rescue-officer-2026-063-m-q087",
+        "qno_series_a": 87,
+        "provisional_answer": "B",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was B)."
+      },
+      {
+        "question_id": "fire-rescue-officer-2026-063-m-q088",
+        "qno_series_a": 88,
+        "provisional_answer": "B",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was B)."
+      },
+      {
+        "question_id": "fire-rescue-officer-2026-063-m-q094",
+        "qno_series_a": 94,
+        "provisional_answer": "B",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was B)."
+      },
+      {
+        "question_id": "fire-rescue-officer-2026-063-m-q100",
+        "qno_series_a": 100,
+        "provisional_answer": "B",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was B)."
+      }
+    ]
+  },
+  "created_at": "2026-12-13T00:00:00Z"
+}

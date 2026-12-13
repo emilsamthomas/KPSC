@@ -21,6 +21,7 @@
     "test:py": "python -m unittest discover -s pipelines/py -p \"test_*.py\" -v",
     "search:textbooks": "node --experimental-strip-types packages/core/src/cli/search-textbooks.ts",
     "queue:status": "node --experimental-strip-types packages/core/src/cli/review-queue.ts",
+    "auth:admin": "node --experimental-strip-types packages/core/src/cli/auth-admin.ts",
     "gdrive:sync": "python pipelines/py/gdrive_sync.py",
     "gdrive:verify": "python pipelines/py/gdrive_sync.py --verify-only",
     "build:fonts": "python pipelines/py/subset_malayalam_font.py",

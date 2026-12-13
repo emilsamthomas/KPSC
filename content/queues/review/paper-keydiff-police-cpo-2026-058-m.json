@@ -1,0 +1,38 @@
+{
+  "item_id": "rev-keydiff-police-cpo-2026-058-m",
+  "queue_type": "key_mismatch",
+  "entity_type": "question",
+  "entity_id": "police-cpo-2026-058-m",
+  "status": "open",
+  "reason": "3 provisional vs. final answer-key difference(s) detected in 58/2026/M (police-cpo-2026-058-m).",
+  "details": {
+    "paper_id": "police-cpo-2026-058-m",
+    "diffs": [
+      {
+        "question_id": "police-cpo-2026-058-m-q016",
+        "qno_series_a": 16,
+        "provisional_answer": "A",
+        "final_answer": "D",
+        "key_status": "changed",
+        "note": "Revised in final KPSC key from provisional A to final D."
+      },
+      {
+        "question_id": "police-cpo-2026-058-m-q075",
+        "qno_series_a": 75,
+        "provisional_answer": "D",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was D)."
+      },
+      {
+        "question_id": "police-cpo-2026-058-m-q076",
+        "qno_series_a": 76,
+        "provisional_answer": "D",
+        "final_answer": "A",
+        "key_status": "changed",
+        "note": "Revised in final KPSC key from provisional D to final A."
+      }
+    ]
+  },
+  "created_at": "2026-12-13T00:00:00Z"
+}

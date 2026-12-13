@@ -1,0 +1,46 @@
+{
+  "item_id": "rev-keydiff-ldc-assistant-sergeant-2026-069-m",
+  "queue_type": "key_mismatch",
+  "entity_type": "question",
+  "entity_id": "ldc-assistant-sergeant-2026-069-m",
+  "status": "open",
+  "reason": "4 provisional vs. final answer-key difference(s) detected in 069/2026 M (ldc-assistant-sergeant-2026-069-m).",
+  "details": {
+    "paper_id": "ldc-assistant-sergeant-2026-069-m",
+    "diffs": [
+      {
+        "question_id": "ldc-assistant-sergeant-2026-069-m-q028",
+        "qno_series_a": 28,
+        "provisional_answer": "B",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was B)."
+      },
+      {
+        "question_id": "ldc-assistant-sergeant-2026-069-m-q030",
+        "qno_series_a": 30,
+        "provisional_answer": "B",
+        "final_answer": "A",
+        "key_status": "changed",
+        "note": "Revised in final KPSC key from provisional B to final A."
+      },
+      {
+        "question_id": "ldc-assistant-sergeant-2026-069-m-q070",
+        "qno_series_a": 70,
+        "provisional_answer": "A",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was A)."
+      },
+      {
+        "question_id": "ldc-assistant-sergeant-2026-069-m-q089",
+        "qno_series_a": 89,
+        "provisional_answer": "C",
+        "final_answer": "D",
+        "key_status": "changed",
+        "note": "Revised in final KPSC key from provisional C to final D."
+      }
+    ]
+  },
+  "created_at": "2026-12-13T00:00:00Z"
+}

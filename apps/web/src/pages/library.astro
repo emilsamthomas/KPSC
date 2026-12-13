@@ -1,0 +1,20 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import TextbookLibraryIsland from "../components/TextbookLibraryIsland.tsx";
+---
+<BaseLayout title="SCERT Textbook Library (Invite-Only)">
+  <section class="card">
+    <span class="badge badge-pending">Invite-Only Feature · Member Gate</span>
+    <h1 style="margin-top: 0.4rem;">Indexed SCERT Kerala Textbook Search (FTS5)</h1>
+    <p>
+      Search normalized Malayalam and English textbook pages (`624` indexed SCERT pages across Classes 8–10)
+      with page-level references via <code>GET /api/textbooks/search</code>. Full textbook prose is excluded from
+      public static bundles.
+    </p>
+    <p lang="ml">
+      SCERT 8–10 ക്ലാസുകളിലെ 624 പേജുകളുള്ള പാഠപുസ്തക സൂചികയിൽ മലയാളം/ഇംഗ്ലീഷ് കീവേഡുകൾ ഉപയോഗിച്ച് തിരയാൻ ഇൻവൈറ്റ് അംഗത്വം ആവശ്യമാണ്.
+    </p>
+  </section>
+
+  <TextbookLibraryIsland client:load />
+</BaseLayout>

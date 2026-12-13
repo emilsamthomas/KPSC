@@ -1,6 +1,6 @@
 # Official KPSC PDF Download Log
 
-Generated: `2026-12-06` | Downloaded: **19** | Failed: **0**
+Generated: `2026-12-13` | Downloaded: **37** | Failed: **0**
 
 | File | Category | Pages | Size (KB) | Encoding Type | SHA-256 (short) | Status | Source URL |
 | :--- | :--- | ---: | ---: | :--- | :--- | :--- | :--- |
@@ -23,6 +23,24 @@ Generated: `2026-12-06` | Downloaded: **19** | Failed: **0**
 | `sslc-lgs_2026_062-2026-m.pdf` | `paper` | 24 | 165.7 | `mixed` | `82df0a910e4b` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-07/62-2026-M.pdf |
 | `sslc-lgs_2026_062-2026-m_provisional.pdf` | `key` | 1 | 25.4 | `selectable_unicode` | `e8e1f7e5c37b` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-07/AnswerKey%2062-2026%20M.pdf |
 | `sslc-lgs_2026_062-2026-m_final.pdf` | `key` | 1 | 54.5 | `selectable_unicode` | `6fc23922e4d9` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-07/final_answer_key_peon_watchman__m_.pdf |
+| `degree-prelims_2026_054-2026-m.pdf` | `paper` | 32 | 185.4 | `mixed` | `8db334608ef7` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-06/54-2026-M_1.pdf |
+| `degree-prelims_2026_054-2026-m_provisional.pdf` | `key` | 1 | 25.4 | `selectable_unicode` | `afad73267c95` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-06/AnswerKey%2054-2026%20M_1.pdf |
+| `degree-prelims_2026_054-2026-m_final.pdf` | `key` | 1 | 25.6 | `selectable_unicode` | `42c1c18fcfcf` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-07/final_answer_key___malayalam_.pdf |
+| `sslc-prelims-ldc_2026_080-2026-m.pdf` | `paper` | 20 | 233.1 | `mixed` | `38eafffe99c0` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf |
+| `sslc-prelims-ldc_2026_080-2026-m_provisional.pdf` | `key` | 1 | 25.4 | `selectable_unicode` | `c18dd17e30d7` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-08/AnswerKey%2080-2026%20M%20%20.pdf |
+| `sslc-prelims-ldc_2026_080-2026-m_final.pdf` | `key` | 1 | 25.6 | `selectable_unicode` | `f68372022bde` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key__malayalam.pdf |
+| `police-cpo_2026_058-2026-m.pdf` | `paper` | 16 | 163.2 | `mixed` | `f47da06394e7` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-06/58-26-M%20%28Set-A%29.pdf |
+| `police-cpo_2026_058-2026-m_provisional.pdf` | `key` | 1 | 25.4 | `selectable_unicode` | `40803b614af9` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-06/AnswerKey%2058-2026%20M.pdf |
+| `police-cpo_2026_058-2026-m_final.pdf` | `key` | 1 | 39.3 | `selectable_unicode` | `928db0741d0b` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-07/finalkey_malayalam_.pdf |
+| `fire-rescue-officer_2026_063-2026-m.pdf` | `paper` | 24 | 202.5 | `mixed` | `3370d52e882d` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-07/63-2026-M.pdf |
+| `fire-rescue-officer_2026_063-2026-m_provisional.pdf` | `key` | 1 | 25.4 | `selectable_unicode` | `d65f794e0943` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-07/AnswerKey%2063-2026%20M.pdf |
+| `fire-rescue-officer_2026_063-2026-m_final.pdf` | `key` | 1 | 56.0 | `selectable_unicode` | `c16069e9b93d` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-08/final_answer_key__malayalam.pdf |
+| `technical-overseer-civil_2026_071-2026-en.pdf` | `paper` | 20 | 81.3 | `selectable_unicode` | `d6b498126fbf` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-07/071-2026-A.pdf |
+| `technical-overseer-civil_2026_071-2026-en_provisional.pdf` | `key` | 1 | 25.4 | `selectable_unicode` | `e821e3550cac` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-07/AnswerKey%2071-2026%20.pdf |
+| `technical-overseer-civil_2026_071-2026-en_final.pdf` | `key` | 1 | 25.6 | `selectable_unicode` | `7e5e87297bad` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-09/third_grade_draftsman__iii_grade_overseer.pdf |
+| `ldc-assistant-sergeant_2026_069-2026-m.pdf` | `paper` | 40 | 394.3 | `mixed` | `40e83fa65cb5` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf |
+| `ldc-assistant-sergeant_2026_069-2026-m_provisional.pdf` | `key` | 1 | 25.4 | `selectable_unicode` | `4abdd29b0395` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-07/AnswerKey%2069-2026%20M.pdf |
+| `ldc-assistant-sergeant_2026_069-2026-m_final.pdf` | `key` | 1 | 25.5 | `selectable_unicode` | `3039e65fd81a` | OK | https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key_m.pdf |
 
 ## Official Syllabi Kept Pending (No Verified Single PDF Located)
 - `departmental-account-test-syllabus.pdf`

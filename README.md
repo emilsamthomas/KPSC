@@ -13,10 +13,10 @@ This project is actively under construction. Current coverage in the repository:
 - **Exam Syllabi (`12 / 12` ingested, `0` pending):**
   - **Ingested (`official_pdf`):** `degree-prelims`, `plus-two-prelims`, `sslc-prelims-ldc`, `sslc-lgs`, `secretariat-assistant-mains`, `police-cpo-fire-excise`, `lp-up-school-teacher`, `hsa-social-science`, `university-board-assistant`, `kas-prelims-mains`, `technical-overseer-civil`, `departmental-account-test`
 - **Curriculum:** `56` published lessons (`56/56` syllabus topics — 100% covered across all `12` exams; all `56` audited and stamped `verified_by: "ai-audit"`, `560` cited MCQs active in practice mode, `280` SM-2 flashcards) across `21` shared modules
-- **Past Question Papers:** `2` official 2026 Malayalam OMR triplets (`91/26-M` University Assistant and `062-2026-M` LGS — `200 / 200` questions cleanly parsed and audited with provisional-vs-final key diffs, `0` placeholders remaining)
-- **Textbook Index:** `22` SCERT Kerala textbooks (`624` pages indexed in local SQLite FTS5; raw PDFs and body prose are kept out of Git and public static bundles)
-- **Shipped Infrastructure:** Confirmed KPSC `+1 / −1/3` scoring on all 12 exams, verification gate with MCQ confidence gating, curated exam calendar with RFC 5545 `.ics` export (`/calendar`), 84%-smaller subsetted Noto Sans Malayalam WOFF2 fonts, static CDN + Cloud Run `/api/**` split, and `sitemap.xml` / `robots.txt`.
-- **Remaining Roadmap:** Additional official KPSC past question paper triplets and optional zero-cost invite-only auth/sync.
+- **Past Question Papers:** `8` official 2026 KPSC OMR triplets (`91/26-M`, `062-2026-M`, `054/2026-M`, `058/2026-M`, `063/2026-M`, `069/2026-M`, `071/2026-M`, `080/2026-M` — `800 / 800` questions cleanly parsed and audited with provisional-vs-final key diffs, `12` key changes, `29` cancellations, `0` placeholders remaining)
+- **Textbook Index & Cloud Storage:** `22` SCERT Kerala textbooks (`624` pages indexed in local SQLite FTS5) and `66` raw PDF/backup objects stored remotely on Google Drive (`config/gdrive-manifest.json`, `0` local PDFs kept in Git/public builds)
+- **Shipped Infrastructure:** Confirmed KPSC `+1 / −1/3` scoring on all 12 exams, verification gate with MCQ confidence gating, curated exam calendar with RFC 5545 `.ics` export (`/calendar`), SM-2 flashcards + mock runner + study planner (`/mocks`, `/planner`, `/library`), zero-cost `invite_code_scrypt_cookie` auth (`/join`, `/api/auth/*`) & contributor/reviewer quarantine workflow (`/workspace`, `storage/auth/`), 84%-smaller subsetted Noto Sans Malayalam WOFF2 fonts, static CDN + Cloud Run `/api/**` split, and `sitemap.xml` / `robots.txt`.
+- **Remaining Roadmap:** Additional legacy KPSC paper archives as official keys publish, plus optional multi-region edge caching.
 
 ## Architecture Map
 

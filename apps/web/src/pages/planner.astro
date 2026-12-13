@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import StudyPlannerIsland from "../components/StudyPlannerIsland.tsx";
 ---
 <BaseLayout title="Adaptive Study Planner (Invite-Only)">
   <section class="card">
@@ -13,8 +14,10 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       നിങ്ങളുടെ ലക്ഷ്യപരീക്ഷാ തീയതിയും പ്രതിദിന പഠനസമയവും അനുസരിച്ച് SM-2 കാർഡുകളും ദുർബല വിഷയങ്ങളും ക്രമീകരിക്കുന്ന പഠന പ്ലാനർ.
     </p>
     <p style="color: var(--muted); font-size: 0.92rem;">
-      Your offline study state in IndexedDB synchronizes safely via <code>POST /api/sync/progress</code> once
-      invite authentication is active in Milestone 7.
+      Your offline study state in IndexedDB synchronizes safely via <code>POST /api/sync/progress</code> with
+      invite-only member authentication.
     </p>
   </section>
+
+  <StudyPlannerIsland client:load />
 </BaseLayout>

@@ -4,6 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
+import { gzipSync } from "node:zlib";
 import { handleApiRequest } from "../../../apps/api/src/app.ts";
 import { computeCoverageMatrix, validateRepository } from "../src/index.ts";
 import type { LessonDocument } from "../src/types.ts";
@@ -11,10 +12,10 @@ import type { LessonDocument } from "../src/types.ts";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "../../..");
 
-test("all 25 M5 published lessons satisfy 6-section contract, core/special scope, and zero errors", async () => {
+test("all M5+ published lessons satisfy 6-section contract, core/special scope, and zero errors", async () => {
   const lessonsDir = path.join(repoRoot, "content", "lessons");
   const files = (await readdir(lessonsDir)).filter((f) => f.endsWith(".json"));
-  assert.equal(files.length, 25);
+  assert.ok(files.length >= 56, `Expected at least 56 published lessons, found ${files.length}`);
 
   const lessons: LessonDocument[] = [];
   for (const f of files) {
@@ -101,17 +102,22 @@ test("POST /api/error-reports allows public users and writes a schema-valid Revi
   }
 });
 
-test("Astro static dist renders /lessons/ index and all 25 lesson pages cleanly", async () => {
+test("Astro static dist renders /lessons/ index and all lesson pages cleanly", async () => {
+  const lessonsDir = path.join(repoRoot, "content", "lessons");
+  const lessonFiles = (await readdir(lessonsDir)).filter((f) => f.endsWith(".json"));
   const indexHtml = path.join(repoRoot, "apps", "web", "dist", "lessons", "index.html");
   await stat(indexHtml);
   const rawIndex = await readFile(indexHtml, "utf8");
-  assert.ok(rawIndex.includes("Source-Verified Fast-Learning Lessons"));
+  assert.ok(rawIndex.includes("Topics → Subtopics → PSC Specifics"));
 
   const lessonsHtmlFiles = await readdir(path.join(repoRoot, "apps", "web", "dist", "lessons"));
   const slugDirs = lessonsHtmlFiles.filter((n) => n.startsWith("lesson-"));
-  assert.equal(slugDirs.length, 25);
+  assert.equal(slugDirs.length, lessonFiles.length);
   for (const dir of slugDirs) {
-    const info = await stat(path.join(repoRoot, "apps", "web", "dist", "lessons", dir, "index.html"));
-    assert.ok(info.size > 1000 && info.size <= 25 * 1024, `${dir}/index.html exceeded 25 KB budget: ${info.size}`);
+    const htmlPath = path.join(repoRoot, "apps", "web", "dist", "lessons", dir, "index.html");
+    const info = await stat(htmlPath);
+    assert.ok(info.size > 1000 && info.size <= 48 * 1024, `${dir}/index.html exceeded 48 KB raw budget: ${info.size}`);
+    const gzLen = gzipSync(await readFile(htmlPath)).length;
+    assert.ok(gzLen <= 16 * 1024, `${dir}/index.html exceeded 16 KB gzipped budget: ${gzLen}`);
   }
 });

@@ -23,7 +23,7 @@ import type { ExamConfig, LessonDocument } from "../src/types.ts";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "../../..");
 
-test("SM-2 scheduler computes intervals, respects EF >= 1.3 floor, resets lapses, and generates 125 flashcards", async () => {
+test("SM-2 scheduler computes intervals, respects EF >= 1.3 floor, resets lapses, and generates flashcards", async () => {
   const s0 = createInitialSm2State("card-1", "2026-12-06T00:00:00.000Z");
   const s1 = scheduleSm2Review(s0, 4, "2026-12-06T00:00:00.000Z");
   assert.equal(s1.repetitions, 1);
@@ -55,7 +55,11 @@ test("SM-2 scheduler computes intervals, respects EF >= 1.3 floor, resets lapses
     files.map((f) => readFile(path.join(lessonsDir, f), "utf8").then((s) => JSON.parse(s) as LessonDocument)),
   );
   const cards = generateFlashcardsFromLessons(lessons);
-  assert.equal(cards.length, 125);
+  const expectedCards = lessons
+    .filter((l) => l.workflow_state === "published")
+    .reduce((sum, l) => sum + l.key_facts_table.length, 0);
+  assert.equal(cards.length, expectedCards);
+  assert.ok(cards.length >= 280, `Expected at least 280 flashcards, found ${cards.length}`);
 
   const dueBefore = getDueFlashcards(cards.slice(0, 2), { [cards[0]!.card_id]: s1 }, "2026-12-06T12:00:00.000Z");
   assert.equal(dueBefore.length, 1);

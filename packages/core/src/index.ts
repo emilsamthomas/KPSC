@@ -1,5 +1,7 @@
 export * from "./types.ts";
 export * from "./access.ts";
+export * from "./auth.ts";
+export * from "./workflow.ts";
 export * from "./citations.ts";
 export * from "./coverage.ts";
 export * from "./paper-analytics.ts";

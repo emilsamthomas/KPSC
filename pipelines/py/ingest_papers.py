@@ -86,6 +86,96 @@ PAPER_SPECS = [
         "first_question_page": 3,
         "last_question_page": 23,
     },
+    {
+        "paper_id": "degree-prelims-2026-054-m",
+        "exam_ids": ["degree-prelims", "secretariat-assistant-mains", "police-cpo-fire-excise"],
+        "drive_stem": "degree-prelims_2026_054-2026-m",
+        "paper_source_id": "kpsc-qp-degree-prelims-2026-054-2026-m",
+        "provisional_key_source_id": "kpsc-key-degree-prelims-2026-054-2026-m-provisional",
+        "final_key_source_id": "kpsc-key-degree-prelims-2026-054-2026-m-final",
+        "default_code": "054-2026 M",
+        "default_categories": ["017/2025", "187/2025", "188/2025"],
+        "default_date": "2026-06-06",
+        "medium": "bilingual",
+        "first_question_page": 2,
+        "last_question_page": 29,
+        "layout": "bilingual_alternating",
+        "en_pages": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 27, 28],
+        "ml_pages": [3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 28, 29],
+    },
+    {
+        "paper_id": "sslc-prelims-ldc-2026-080-m",
+        "exam_ids": ["sslc-prelims-ldc", "sslc-lgs"],
+        "drive_stem": "sslc-prelims-ldc_2026_080-2026-m",
+        "paper_source_id": "kpsc-qp-sslc-prelims-ldc-2026-080-2026-m",
+        "provisional_key_source_id": "kpsc-key-sslc-prelims-ldc-2026-080-2026-m-provisional",
+        "final_key_source_id": "kpsc-key-sslc-prelims-ldc-2026-080-2026-m-final",
+        "default_code": "080/2026/M",
+        "default_categories": ["423/2025", "618/2025", "619/2025", "620/2025"],
+        "default_date": "2026-08-22",
+        "medium": "ml",
+        "first_question_page": 3,
+        "last_question_page": 18,
+    },
+    {
+        "paper_id": "police-cpo-2026-058-m",
+        "exam_ids": ["police-cpo-fire-excise", "plus-two-prelims"],
+        "drive_stem": "police-cpo_2026_058-2026-m",
+        "paper_source_id": "kpsc-qp-police-cpo-2026-058-2026-m",
+        "provisional_key_source_id": "kpsc-key-police-cpo-2026-058-2026-m-provisional",
+        "final_key_source_id": "kpsc-key-police-cpo-2026-058-2026-m-final",
+        "default_code": "58/2026/M",
+        "default_categories": ["034/2025", "339/2025", "419/2025"],
+        "default_date": "2026-06-20",
+        "medium": "ml",
+        "first_question_page": 3,
+        "last_question_page": 15,
+    },
+    {
+        "paper_id": "fire-rescue-officer-2026-063-m",
+        "exam_ids": ["police-cpo-fire-excise", "plus-two-prelims"],
+        "drive_stem": "fire-rescue-officer_2026_063-2026-m",
+        "paper_source_id": "kpsc-qp-fire-rescue-officer-2026-063-2026-m",
+        "provisional_key_source_id": "kpsc-key-fire-rescue-officer-2026-063-2026-m-provisional",
+        "final_key_source_id": "kpsc-key-fire-rescue-officer-2026-063-2026-m-final",
+        "default_code": "063/2026 M",
+        "default_categories": ["375/2025", "394/2025", "471/2025"],
+        "default_date": "2026-07-04",
+        "medium": "ml",
+        "first_question_page": 3,
+        "last_question_page": 22,
+    },
+    {
+        "paper_id": "technical-overseer-civil-2026-071-en",
+        "exam_ids": ["technical-overseer-civil"],
+        "drive_stem": "technical-overseer-civil_2026_071-2026-en",
+        "paper_source_id": "kpsc-qp-technical-overseer-civil-2026-071-2026-en",
+        "provisional_key_source_id": "kpsc-key-technical-overseer-civil-2026-071-2026-en-provisional",
+        "final_key_source_id": "kpsc-key-technical-overseer-civil-2026-071-2026-en-final",
+        "default_code": "071/2026",
+        "default_categories": ["222/2025", "567/2025", "882/2025"],
+        "default_date": "2026-07-29",
+        "medium": "en",
+        "first_question_page": 3,
+        "last_question_page": 18,
+    },
+    {
+        "paper_id": "ldc-assistant-sergeant-2026-069-m",
+        "exam_ids": ["sslc-prelims-ldc", "plus-two-prelims", "degree-prelims"],
+        "drive_stem": "ldc-assistant-sergeant_2026_069-2026-m",
+        "paper_source_id": "kpsc-qp-ldc-assistant-sergeant-2026-069-2026-m",
+        "provisional_key_source_id": "kpsc-key-ldc-assistant-sergeant-2026-069-2026-m-provisional",
+        "final_key_source_id": "kpsc-key-ldc-assistant-sergeant-2026-069-2026-m-final",
+        "default_code": "069/2026 M",
+        "default_categories": ["083/2025", "207/2025", "208/2025"],
+        "default_date": "2026-07-25",
+        "medium": "bilingual",
+        "first_question_page": 2,
+        "last_question_page": 37,
+        "layout": "bilingual_alternating",
+        "en_pages": [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36],
+        "ml_pages": [3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37],
+    },
 ]
 
 STOPWORDS = {
@@ -277,7 +367,7 @@ def _page_has_legacy_font(pdffonts_bin: str, pdf_path: Path, page_no: int) -> bo
 def _ocr_single_page(args: tuple[int, str, str]) -> tuple[int, str, float]:
     page_no, png_path, tesseract_bin = args
     res = subprocess.run(
-        [tesseract_bin, png_path, "stdout", "-l", "mal+eng", "--psm", "3", "tsv"],
+        [tesseract_bin, png_path, "stdout", "-l", "mal+eng", "--psm", "6", "tsv"],
         capture_output=True,
         text=True,
         encoding="utf-8",
@@ -288,12 +378,39 @@ def _ocr_single_page(args: tuple[int, str, str]) -> tuple[int, str, float]:
     return page_no, txt, conf
 
 
+def _mean_alpha_word_len(text: str) -> float:
+    words = re.findall(r"[A-Za-z]+", text)
+    if len(words) < 6:
+        return 4.0
+    return sum(len(w) for w in words) / len(words)
+
+
+def _page_needs_ocr(pdffonts_bin: str, pdf_path: Path, pno: int, raw_txt: str) -> bool:
+    if _page_has_legacy_font(pdffonts_bin, pdf_path, pno):
+        return True
+    if detect_cmap_corruption(raw_txt)[2]:
+        return True
+    if re.search(r"[\uE000-\uF8FF]", raw_txt):
+        return True
+    clean = normalize_malayalam_text(raw_txt).strip()
+    if len(re.sub(r"\s+", "", clean)) < 30:
+        return True
+    mal_chars = len(re.findall(r"[\u0D00-\u0D7F]", clean))
+    if mal_chars == 0 and _mean_alpha_word_len(clean) < 3.1:
+        return True
+    return False
+
+
 def extract_paper_pages_hybrid(
     pdf_path: Path,
     first_page: int,
     last_page: int,
+    *,
+    force_ocr_pages: set[int] | None = None,
+    force_digital_pages: set[int] | None = None,
+    target_pages: set[int] | None = None,
 ) -> list[dict[str, object]]:
-    """Extract question pages via digital pdftotext OR per-page Tesseract --psm 3 when legacy fonts are present."""
+    """Extract question pages via digital pdftotext OR per-page Tesseract --psm 6 when legacy fonts/PUA are present."""
     refresh_windows_path()
     pdftotext_bin = shutil.which("pdftotext")
     pdftoppm_bin = shutil.which("pdftoppm")
@@ -304,20 +421,35 @@ def extract_paper_pages_hybrid(
 
     digital_pages: dict[int, dict[str, object]] = {}
     ocr_needed_pages: list[int] = []
+    scan_pages = sorted(target_pages) if target_pages is not None else list(range(first_page, last_page + 1))
 
-    for pno in range(first_page, last_page + 1):
-        has_legacy = _page_has_legacy_font(pdffonts_bin, pdf_path, pno)
+    for pno in scan_pages:
+        if force_ocr_pages and pno in force_ocr_pages:
+            ocr_needed_pages.append(pno)
+            continue
         raw_txt = subprocess.run(
-            [pdftotext_bin, "-enc", "UTF-8", "-f", str(pno), "-l", str(pno), str(pdf_path), "-"],
+            [pdftotext_bin, "-layout", "-enc", "UTF-8", "-f", str(pno), "-l", str(pno), str(pdf_path), "-"],
             capture_output=True,
             text=True,
             encoding="utf-8",
             errors="replace",
             check=False,
         ).stdout
-        _, _, corrupted = detect_cmap_corruption(raw_txt)
-        clean = normalize_malayalam_text(raw_txt).strip()
-        if not has_legacy and not corrupted and len(re.sub(r"\s+", "", clean)) >= 30:
+        if force_digital_pages and pno in force_digital_pages:
+            stripped = re.sub(r"[\uE000-\uF8FF]+", "", raw_txt)
+            # Collapse wide alignment runs of spaces inserted by -layout to single spaces per line
+            clean_lines = [re.sub(r"[ \t]{2,}", "  ", ln).rstrip() for ln in normalize_malayalam_text(stripped).splitlines()]
+            clean = "\n".join(clean_lines).strip()
+            digital_pages[pno] = {
+                "page_no": pno,
+                "text": clean,
+                "method": "pdf_text",
+                "confidence": 1.0,
+            }
+            continue
+        if not _page_needs_ocr(pdffonts_bin, pdf_path, pno, raw_txt):
+            clean_lines = [re.sub(r"[ \t]{2,}", "  ", ln).rstrip() for ln in normalize_malayalam_text(raw_txt).splitlines()]
+            clean = "\n".join(clean_lines).strip()
             digital_pages[pno] = {
                 "page_no": pno,
                 "text": clean,
@@ -329,20 +461,19 @@ def extract_paper_pages_hybrid(
 
     if ocr_needed_pages:
         print(
-            f"  OCR --psm 3 on {len(ocr_needed_pages)} page(s) of {pdf_path.name} ({ocr_needed_pages[0]}..{ocr_needed_pages[-1]})...",
+            f"  OCR --psm 6 on {len(ocr_needed_pages)} page(s) of {pdf_path.name} ({ocr_needed_pages[0]}..{ocr_needed_pages[-1]})...",
             flush=True,
         )
         with tempfile.TemporaryDirectory(prefix="kpsc-paper-ocr-") as tmp:
             tmp_dir = Path(tmp)
             tasks: list[tuple[int, str, str]] = []
-            # Render contiguous spans efficiently
             prefix = tmp_dir / "pg"
             subprocess.run(
                 [
                     pdftoppm_bin,
                     "-png",
                     "-r",
-                    "220",
+                    "300",
                     "-f",
                     str(ocr_needed_pages[0]),
                     "-l",
@@ -358,7 +489,7 @@ def extract_paper_pages_hybrid(
                 pnum = int(png.stem.split("-")[-1])
                 if pnum in needed_set:
                     tasks.append((pnum, str(png), tesseract_bin))
-            workers = min(4, max(1, os.cpu_count() or 2))
+            workers = min(6, max(1, os.cpu_count() or 2))
             with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
                 for pnum, txt, conf in pool.map(_ocr_single_page, tasks):
                     digital_pages[pnum] = {
@@ -368,18 +499,37 @@ def extract_paper_pages_hybrid(
                         "confidence": conf,
                     }
 
-    return [digital_pages[pno] for pno in range(first_page, last_page + 1) if pno in digital_pages]
+    return [digital_pages[pno] for pno in scan_pages if pno in digital_pages]
+
+
+STRICT_OPT_TOKEN_RE = re.compile(r"(?<!\S)(?:\(([A-Da-d])\)|([A-Da-d])\))(?=\s|$)")
+
+OPT_TOKEN_RE = re.compile(
+    r"(?<!\S)(?:\(([^()\s]{1,3})\)(?=\s|$|[\u0D00-\u0D7F0-9])|\(([0A-Da-dകമ])(?=\s)|([ABCDabcd8012349യമക൫൬ധ©@]|58|18|13|10|11|൯൫|൮൬|0൬)\)(?=\s|$|[\u0D00-\u0D7F0-9]))"
+)
+OPT_LINE_RE = re.compile(
+    r"(?<!\S)(?:\([ABCDabcd0123489കമധ]\)|\(?[ABCDabcd8012349യമക൫൬ധ©@]|58|18|13|10|11|൯൫|൮൬|0൬)\)(?=\s|$|[\u0D00-\u0D7F0-9])"
+)
+
+ALLOWED_FOR = {
+    "A": {"A", "2", "4", "ക", "മ", "a", "4.", "AA", "IA", "A.", "6", "൫"},
+    "B": {"B", "8", "18", "58", "3", "b", "B.", "IB", "13", "RB", "൫", "൯൫", "1"},
+    "C": {"C", "0", "൦", "©", "ല്‍", "ൽ", "ര", "യ", "c", "C.", "Cc", "CC", "O", "G", "e", "൬", "2", "9", "ധ"},
+    "D": {"D", "0", "2", "9", "10", "11", "O", "d", "D.", "ID", "I)", "o", "യ", "൯൫", "൬", "൮൬", "0൬", "@", "ധ"},
+}
 
 
 def _clean_page_lines(raw_text: str, paper_code: str) -> list[str]:
     cleaned: list[str] = []
-    code_prefix = paper_code.split("-")[0].strip() if paper_code else ""
+    code_prefix = re.split(r"[-/]", paper_code)[0].strip() if paper_code else ""
     for line in raw_text.splitlines():
-        s = normalize_malayalam_text(line).strip()
+        no_pua = re.sub(r"[\uE000-\uF8FF]+", "", line)
+        s = normalize_malayalam_text(no_pua).strip()
+        s = re.sub(r"^[»•*>~\-]+\s*", "", s).strip()
         if not s:
             continue
         low = s.lower()
-        if "space for rough work" in low:
+        if "space for rough work" in low or "do not write" in low or "[p.t.o.]" in low:
             continue
         if s in {"A", "B", "C", "D"}:
             continue
@@ -388,46 +538,93 @@ def _clean_page_lines(raw_text: str, paper_code: str) -> list[str]:
                 continue
         if code_prefix and (low.startswith(code_prefix.lower()) and len(s) < 20):
             continue
-        if re.fullmatch(r"(?:062|91)[/-]20?26\s*[-–]?\s*[A-Za-z]?", s):
+        if re.fullmatch(r"(?:\d{1,2}\s*[|I]?\s*)?(?:0?54|0?58|0?62|0?63|0?69|0?71|0?80|91)[/-]20?26\s*[-–]?\s*[A-Za-z]?(?:\s*[|I]?\s*\d{1,2})?", s):
             continue
+        s = re.sub(r"\s+\d{1,2}\s*[|I]\s*0?\d{2,3}/2026[-A-Z]*\s*$", "", s)
         cleaned.append(s)
     return cleaned
 
 
-def _split_stem_and_options(block_lines: list[str]) -> tuple[str, dict[str, str]]:
+def _split_stem_and_options(
+    block_lines: list[str],
+    *,
+    strict_ascii: bool = False,
+) -> tuple[str, dict[str, str]]:
     joined = "\n".join(block_lines)
-    # Match (A) ... (B) ... (C) ... (D) ... OR A) ... d) ...
-    matches = list(re.finditer(r"(?m)(?:^|\s)\(?([A-Da-d])\)\s+", joined))
-    if not matches:
-        return joined.strip(), {}
+    token_re = STRICT_OPT_TOKEN_RE if strict_ascii else OPT_TOKEN_RE
+    raw_matches = list(token_re.finditer(joined))
+    if not raw_matches:
+        return " ".join(joined.split()).strip(), {}
 
-    # Pick the last contiguous sequence starting with 'A'/'a' so sub-options (a),(b),(c),(d) in statements stay in stem!
-    selected: list[re.Match[str]] = []
-    candidate_starts = [idx for idx, m in enumerate(matches) if m.group(1).upper() == "A"]
-    for start_idx in reversed(candidate_starts):
-        seq: list[re.Match[str]] = []
-        expected = ["A", "B", "C", "D"]
-        pos = 0
-        for m in matches[start_idx:]:
-            ch = m.group(1).upper()
-            if pos < 4 and ch == expected[pos]:
-                seq.append(m)
+    expected = ["A", "B", "C", "D"]
+    best_seq: list[tuple[str, re.Match[str]]] = []
+    best_score = (-1, -1, -1, -1)
+
+    def tok_of(m: re.Match[str]) -> str:
+        if strict_ascii:
+            return (m.group(1) or m.group(2) or "").upper()
+        return m.group(1) or m.group(2) or m.group(3) or ""
+
+    for start_idx in range(len(raw_matches)):
+        tok0 = tok_of(raw_matches[start_idx])
+        if tok0 not in ({"A"} if strict_ascii else ALLOWED_FOR["A"]):
+            continue
+        seq: list[tuple[str, re.Match[str]]] = [("A", raw_matches[start_idx])]
+        pos = 1
+        for m in raw_matches[start_idx + 1 :]:
+            if pos >= 4:
+                break
+            tok = tok_of(m)
+            allowed = {expected[pos]} if strict_ascii else ALLOWED_FOR[expected[pos]]
+            if tok in allowed:
+                seq.append((expected[pos], m))
                 pos += 1
         if len(seq) >= 2:
-            # Prefer uppercase A) if both (a) statement and A) options exist
-            selected = seq
-            break
-    if not selected:
-        selected = matches[:4]
+            strict_cnt = sum(1 for lbl, m in seq if tok_of(m) == lbl)
+            has_ocr_glyph = any(
+                tok_of(m) not in {"1", "2", "3", "4", "i", "ii"} for _, m in seq
+            )
+            is_alpha_start = tok0 in {"A", "a", "ക", "മ"}
+            if (len(seq) == 4 and (strict_cnt >= 1 or has_ocr_glyph)) or (len(seq) < 4 and strict_cnt >= 2):
+                score = (len(seq), strict_cnt, 1 if is_alpha_start else 0, raw_matches[start_idx].start())
+                if score > best_score:
+                    best_score = score
+                    best_seq = seq
 
-    stem = joined[: selected[0].start()].strip()
+    if len(best_seq) < 2:
+        strict_seq = [tok_of(m).upper() for m in raw_matches]
+        if "A" in strict_seq and len(raw_matches) >= 2:
+            best_seq = [
+                (tok_of(m).upper(), m)
+                for m in raw_matches[:4]
+                if tok_of(m).upper() in {"A", "B", "C", "D"}
+            ]
+        if len(best_seq) < 2:
+            return " ".join(joined.split()).strip(), {}
+
+    stem = joined[: best_seq[0][1].start()].strip()
     options: dict[str, str] = {}
-    for i, m in enumerate(selected):
-        key = m.group(1).upper()
-        end = selected[i + 1].start() if i + 1 < len(selected) else len(joined)
+    for i, (key, m) in enumerate(best_seq):
+        end = best_seq[i + 1][1].start() if i + 1 < len(best_seq) else len(joined)
         val = " ".join(joined[m.end() : end].split()).strip()
         if val and key not in options:
             options[key] = val
+
+    if not strict_ascii:
+        if "A" in options and "B" in options and "D" in options and "C" not in options:
+            split_c = re.split(r"\s+(?:ര|©|0)\)?\s+", options["B"], maxsplit=1)
+            if len(split_c) == 2 and split_c[0].strip() and split_c[1].strip():
+                options["B"] = split_c[0].strip()
+                options["C"] = split_c[1].strip()
+        if "A" in options and "B" in options and "C" in options and "D" not in options:
+            split_d = re.split(r"\s+(?:യ|൬|൮൬|0൬|@)\)?\s+", options["C"], maxsplit=1)
+            if len(split_d) == 2 and split_d[0].strip() and split_d[1].strip():
+                options["C"] = split_d[0].strip()
+                options["D"] = split_d[1].strip()
+
+    if "D" in options:
+        options["D"] = re.sub(r"\s+\d{1,2}\s*-\s*A$", "", options["D"]).strip()
+
     return " ".join(stem.split()).strip(), options
 
 
@@ -435,6 +632,8 @@ def parse_numbered_questions(
     page_records: list[dict[str, object]],
     paper_code: str,
     expected_count: int = 100,
+    *,
+    strict_ascii: bool = False,
 ) -> dict[int, dict[str, object]]:
     """Parse numbered questions 1..expected_count monotonically, keeping sub-statements inside stems."""
     parsed: dict[int, dict[str, object]] = {}
@@ -446,7 +645,7 @@ def parse_numbered_questions(
     def flush_current() -> None:
         if current_qno is None:
             return
-        stem, opts = _split_stem_and_options(current_lines)
+        stem, opts = _split_stem_and_options(current_lines, strict_ascii=strict_ascii)
         mean_conf = sum(current_confs) / len(current_confs) if current_confs else 0.5
         parsed[current_qno] = {
             "qno": current_qno,
@@ -455,30 +654,53 @@ def parse_numbered_questions(
             "confidence": round(mean_conf, 4),
         }
 
+    all_lines: list[tuple[str, float]] = []
     for rec in page_records:
         page_conf = float(rec.get("confidence") or 0.0)
-        lines = _clean_page_lines(str(rec.get("text") or ""), paper_code)
-        for ln in lines:
-            m = re.match(r"^(\d{1,3})\s*[.)]\s*(.*)$", ln)
-            if m:
-                cand_no = int(m.group(1))
-                rest = m.group(2).strip()
-                if highest_seen < cand_no <= expected_count:
-                    # Guard against inner numbered statements like "1. ... 2. ... 3. ..." inside Q2:
-                    # only advance when current question is empty OR already has option markers (A)/(B).
-                    already_has_options = current_qno is None or any(
-                        re.search(r"(?:^|\s)\(?[A-Da-d]\)\s+", prev_ln) for prev_ln in current_lines
-                    )
-                    if already_has_options or cand_no > highest_seen + 3:
-                        flush_current()
-                        current_qno = cand_no
-                        highest_seen = cand_no
-                        current_lines = [rest] if rest else []
-                        current_confs = [page_conf]
-                        continue
-            if current_qno is not None:
-                current_lines.append(ln)
-                current_confs.append(page_conf)
+        for ln in _clean_page_lines(str(rec.get("text") or ""), paper_code):
+            all_lines.append((ln, page_conf))
+
+    def next_reasonable_qno(start_idx: int, min_val: int, max_delta: int = 8) -> int | None:
+        for future_ln, _ in all_lines[start_idx + 1 : start_idx + 60]:
+            fm = re.match(r"^(\d{1,3})\s*[.,]\s*", future_ln)
+            if fm:
+                fc = int(fm.group(1))
+                if min_val < fc <= expected_count and fc - min_val <= max_delta:
+                    return fc
+        return None
+
+    for idx, (ln, page_conf) in enumerate(all_lines):
+        # Question stems end their number with '.' or ',', whereas ')' marks OCR option bullets like '18)'
+        m = re.match(r"^(\d{1,3})\s*[.,]\s*(.*)$", ln)
+        if m:
+            cand_no = int(m.group(1))
+            rest = m.group(2).strip()
+            already_has_options = current_qno is None or any(
+                OPT_LINE_RE.search(prev_ln) for prev_ln in current_lines
+            )
+            # Standard KPSC bilingual booklets place Q81..Q90 in English-only, then resume Malayalam at Q91
+            is_regional_jump = 70 <= highest_seen < cand_no <= expected_count and cand_no == 91
+            if (
+                not is_regional_jump
+                and (cand_no > highest_seen + 3 or cand_no <= highest_seen or cand_no > expected_count)
+                and already_has_options
+                and highest_seen >= 1
+            ):
+                nxt = next_reasonable_qno(idx, highest_seen + 1, max_delta=8)
+                same_ones = cand_no % 10 == (highest_seen + 1) % 10
+                if (nxt is not None or same_ones) and (len(rest) >= 8 or re.search(r"[?։:ം്ന]|\u0D00", ln)):
+                    cand_no = highest_seen + 1
+            if (highest_seen < cand_no <= highest_seen + 3 or is_regional_jump) and cand_no <= expected_count:
+                if already_has_options:
+                    flush_current()
+                    current_qno = cand_no
+                    highest_seen = cand_no
+                    current_lines = [rest] if rest else []
+                    current_confs = [page_conf]
+                    continue
+        if current_qno is not None:
+            current_lines.append(ln)
+            current_confs.append(page_conf)
 
     flush_current()
     return parsed
@@ -727,7 +949,28 @@ def _emit_review_queues(repo_root: Path, paper: dict[str, object]) -> dict[str, 
     return {"key_diffs": len(key_diffs), "flagged_parse": len(flagged)}
 
 
-def ingest_papers(repo_root: Path) -> dict[str, object]:
+def _merge_bilingual_field(en_text: str, ml_text: str, fallback: str) -> dict[str, str]:
+    out: dict[str, str] = {}
+    en_clean = normalize_malayalam_text(" ".join(en_text.split())).strip()
+    ml_clean = normalize_malayalam_text(" ".join(ml_text.split())).strip()
+    if en_clean:
+        out["en"] = en_clean
+    if ml_clean and (len(re.findall(r"[\u0D00-\u0D7F]", ml_clean)) >= 2 or not en_clean):
+        if len(re.findall(r"[\u0D00-\u0D7F]", ml_clean)) >= 2:
+            out["ml"] = ml_clean
+        elif "en" not in out:
+            out["en"] = ml_clean
+    if not out:
+        return {"en": fallback}
+    return out
+
+
+def ingest_papers(
+    repo_root: Path,
+    *,
+    skip_existing: bool = False,
+    only_ids: set[str] | None = None,
+) -> dict[str, object]:
     refresh_windows_path()
     pdftotext_bin = shutil.which("pdftotext")
     if not pdftotext_bin:
@@ -744,10 +987,32 @@ def ingest_papers(repo_root: Path) -> dict[str, object]:
     papers_dir = repo_root / "content" / "papers"
     papers_dir.mkdir(parents=True, exist_ok=True)
     built_papers: list[dict[str, object]] = []
+    newly_ingested_ids: set[str] = set()
     summaries: list[dict[str, object]] = []
 
     try:
         for spec in PAPER_SPECS:
+            paper_id = str(spec["paper_id"])
+            existing_path = papers_dir / f"{paper_id}.json"
+            if (skip_existing and existing_path.exists()) or (only_ids is not None and paper_id not in only_ids):
+                if existing_path.exists():
+                    existing_doc = json.loads(existing_path.read_text(encoding="utf-8"))
+                    built_papers.append(existing_doc)
+                    qs = list(existing_doc.get("questions") or [])
+                    summaries.append(
+                        {
+                            "paper_id": paper_id,
+                            "skipped_existing": True,
+                            "total_questions": len(qs),
+                            "changed_count": existing_doc["summary"]["changed_count"],
+                            "cancelled_count": existing_doc["summary"]["cancelled_count"],
+                            "direct_from_textbook": sum(1 for q in qs if q.get("direct_from_textbook")),
+                            "flagged_count": sum(1 for q in qs if q.get("review_status") == "flagged"),
+                        }
+                    )
+                    print(f"[ingest-papers] Loaded existing {paper_id} ({len(qs)} Qs).", flush=True)
+                continue
+
             stem = str(spec["drive_stem"])
             paper_key = f"papers/{stem}.pdf"
             prov_key = f"keys/{stem}_provisional.pdf"
@@ -756,7 +1021,7 @@ def ingest_papers(repo_root: Path) -> dict[str, object]:
                 if req_key not in manifest_objs:
                     raise KeyError(f"Required Drive object {req_key!r} missing from config/gdrive-manifest.json")
 
-            print(f"[ingest-papers] Streaming {spec['paper_id']} from Google Drive...", flush=True)
+            print(f"[ingest-papers] Streaming {paper_id} from Google Drive...", flush=True)
             with open_drive_object_temp(repo_root, prov_key) as prov_pdf:
                 prov_txt = subprocess.run(
                     [pdftotext_bin, "-layout", "-enc", "UTF-8", str(prov_pdf), "-"],
@@ -783,54 +1048,114 @@ def ingest_papers(repo_root: Path) -> dict[str, object]:
                 fin_parsed["answers"],  # type: ignore[arg-type]
                 series="A",
             )
-
-            with open_drive_object_temp(repo_root, paper_key) as qp_pdf:
-                page_records = extract_paper_pages_hybrid(
-                    qp_pdf,
-                    int(spec["first_question_page"]),
-                    int(spec["last_question_page"]),
-                )
-
             qp_code = str(fin_parsed.get("question_paper_code") or spec["default_code"]).strip()
-            parsed_questions = parse_numbered_questions(page_records, qp_code, expected_count=len(reconciled))
+
+            is_alternating = spec.get("layout") == "bilingual_alternating"
+            with open_drive_object_temp(repo_root, paper_key) as qp_pdf:
+                if is_alternating:
+                    en_set = set(spec["en_pages"])  # type: ignore[arg-type]
+                    ml_set = set(spec["ml_pages"])  # type: ignore[arg-type]
+                    en_records = extract_paper_pages_hybrid(
+                        qp_pdf,
+                        int(spec["first_question_page"]),
+                        int(spec["last_question_page"]),
+                        force_digital_pages=en_set,
+                        target_pages=en_set,
+                    )
+                    ml_records = extract_paper_pages_hybrid(
+                        qp_pdf,
+                        int(spec["first_question_page"]),
+                        int(spec["last_question_page"]),
+                        force_ocr_pages=ml_set,
+                        target_pages=ml_set,
+                    )
+                    en_parsed = parse_numbered_questions(
+                        en_records, qp_code, expected_count=len(reconciled), strict_ascii=True
+                    )
+                    ml_parsed = parse_numbered_questions(ml_records, qp_code, expected_count=len(reconciled))
+                else:
+                    page_records = extract_paper_pages_hybrid(
+                        qp_pdf,
+                        int(spec["first_question_page"]),
+                        int(spec["last_question_page"]),
+                    )
+                    parsed_questions = parse_numbered_questions(
+                        page_records,
+                        qp_code,
+                        expected_count=len(reconciled),
+                        strict_ascii=(spec.get("medium") == "en"),
+                    )
 
             questions_out: list[dict[str, object]] = []
             direct_tb_hits = 0
             for key_rec in reconciled:
                 qno = int(key_rec["qno"])
-                q_raw = parsed_questions.get(qno)
-                if q_raw and q_raw.get("stem_raw"):
-                    stem_raw = str(q_raw["stem_raw"])
-                    opts_raw: dict[str, str] = dict(q_raw.get("options_raw") or {})
-                    base_conf = float(q_raw.get("confidence") or 0.75)
+                if is_alternating:
+                    q_en = en_parsed.get(qno)
+                    q_ml = ml_parsed.get(qno)
+                    en_stem = str(q_en["stem_raw"]) if q_en and q_en.get("stem_raw") else ""
+                    ml_stem = str(q_ml["stem_raw"]) if q_ml and q_ml.get("stem_raw") else ""
+                    en_opts: dict[str, str] = dict(q_en.get("options_raw") or {}) if q_en else {}
+                    ml_opts: dict[str, str] = dict(q_ml.get("options_raw") or {}) if q_ml else {}
+                    if en_stem or ml_stem:
+                        base_conf = max(
+                            float(q_en.get("confidence") or 0.0) if q_en else 0.0,
+                            float(q_ml.get("confidence") or 0.0) if q_ml else 0.0,
+                        )
+                    else:
+                        base_conf = 0.0
+                    stem_obj = _merge_bilingual_field(
+                        en_stem, ml_stem, f"[OCR pending human review: Question {qno} of {qp_code}]"
+                    )
+                    options_obj: dict[str, dict[str, str]] = {}
+                    missing_opts = 0
+                    for lbl in ("A", "B", "C", "D"):
+                        ev = en_opts.get(lbl, "")
+                        mv = ml_opts.get(lbl, "")
+                        if not ev and not mv:
+                            missing_opts += 1
+                        options_obj[lbl] = _merge_bilingual_field(ev, mv, f"[Option {lbl} pending verification]")
+                    stem_for_match = f"{en_stem} {ml_stem}".strip()
+                    opts_for_match = {lbl: (en_opts.get(lbl) or ml_opts.get(lbl) or "") for lbl in ("A", "B", "C", "D")}
                 else:
-                    stem_raw = f"[OCR pending human review: Question {qno} of {qp_code}]"
-                    opts_raw = {}
-                    base_conf = 0.0
+                    q_raw = parsed_questions.get(qno)
+                    if q_raw and q_raw.get("stem_raw"):
+                        stem_raw = str(q_raw["stem_raw"])
+                        opts_raw: dict[str, str] = dict(q_raw.get("options_raw") or {})
+                        base_conf = float(q_raw.get("confidence") or 0.75)
+                    else:
+                        stem_raw = f"[OCR pending human review: Question {qno} of {qp_code}]"
+                        opts_raw = {}
+                        base_conf = 0.0
+                    missing_opts = sum(1 for lbl in ("A", "B", "C", "D") if not opts_raw.get(lbl))
+                    stem_obj = _to_optional_bilingual(stem_raw, f"Question {qno}")
+                    options_obj = {}
+                    for lbl in ("A", "B", "C", "D"):
+                        raw_opt = opts_raw.get(lbl, "")
+                        options_obj[lbl] = _to_optional_bilingual(raw_opt, f"[Option {lbl} pending verification]")
+                    stem_for_match = stem_raw
+                    opts_for_match = opts_raw
 
-                missing_opts = sum(1 for lbl in ("A", "B", "C", "D") if not opts_raw.get(lbl))
+                has_placeholder = (
+                    "[OCR pending" in str(stem_obj.get("en") or "")
+                    or any("[Option " in str(v.get("en") or "") for v in options_obj.values())
+                )
                 parse_conf = round(max(0.0, min(1.0, base_conf - 0.12 * missing_opts)), 4)
-                review_status = "flagged" if (parse_conf < 0.80 or missing_opts > 0) else "pending"
+                review_status = "flagged" if (has_placeholder or parse_conf < 0.80 or missing_opts > 0) else "pending"
 
-                stem_obj = _to_optional_bilingual(stem_raw, f"Question {qno}")
-                options_obj: dict[str, dict[str, str]] = {}
-                for lbl in ("A", "B", "C", "D"):
-                    raw_opt = opts_raw.get(lbl, "")
-                    options_obj[lbl] = _to_optional_bilingual(raw_opt, f"[Option {lbl} pending verification]")
-
-                combined_txt = f"{stem_raw} " + " ".join(opts_raw.values())
+                combined_txt = f"{stem_for_match} " + " ".join(opts_for_match.values())
                 topic_ids = tag_question_topics(combined_txt, valid_topic_ids)
 
                 ans_lbl = str(key_rec["final_answer"])
-                ans_text = opts_raw.get(ans_lbl, "") if ans_lbl in ("A", "B", "C", "D") else ""
+                ans_text = opts_for_match.get(ans_lbl, "") if ans_lbl in ("A", "B", "C", "D") else ""
                 tb_refs, direct_hit, tb_excerpt = match_question_to_textbook(
-                    fts_conn, textbooks_by_id, stem_raw, ans_text
+                    fts_conn, textbooks_by_id, stem_for_match, ans_text
                 )
                 if direct_hit:
                     direct_tb_hits += 1
 
                 q_entry: dict[str, object] = {
-                    "question_id": f"{spec['paper_id']}-q{qno:03d}",
+                    "question_id": f"{paper_id}-q{qno:03d}",
                     "number_by_series": {"A": qno},
                     "stem": stem_obj,
                     "options": options_obj,
@@ -857,7 +1182,7 @@ def ingest_papers(repo_root: Path) -> dict[str, object]:
             exam_year = int(exam_date.split("-")[0])
 
             paper_doc: dict[str, object] = {
-                "paper_id": spec["paper_id"],
+                "paper_id": paper_id,
                 "exam_ids": spec["exam_ids"],
                 "category_numbers": cats,
                 "year": exam_year,
@@ -878,9 +1203,11 @@ def ingest_papers(repo_root: Path) -> dict[str, object]:
                 "questions": questions_out,
             }
             built_papers.append(paper_doc)
+            newly_ingested_ids.add(paper_id)
             summaries.append(
                 {
-                    "paper_id": spec["paper_id"],
+                    "paper_id": paper_id,
+                    "skipped_existing": False,
                     "total_questions": len(questions_out),
                     "changed_count": changed_cnt,
                     "cancelled_count": cancelled_cnt,
@@ -891,9 +1218,11 @@ def ingest_papers(repo_root: Path) -> dict[str, object]:
 
         repeated_groups = assign_canonical_groups(built_papers)
         for paper_doc in built_papers:
-            out_path = papers_dir / f"{paper_doc['paper_id']}.json"
+            pid = str(paper_doc["paper_id"])
+            out_path = papers_dir / f"{pid}.json"
             out_path.write_text(json.dumps(paper_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-            _emit_review_queues(repo_root, paper_doc)
+            if pid in newly_ingested_ids:
+                _emit_review_queues(repo_root, paper_doc)
 
         result = {
             "ingested_at": datetime.now().isoformat(),
@@ -910,6 +1239,12 @@ def ingest_papers(repo_root: Path) -> dict[str, object]:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.parse_args()
+    parser.add_argument("--skip-existing", action="store_true")
+    parser.add_argument("--only", nargs="*", default=None)
+    args = parser.parse_args()
     root = Path(__file__).resolve().parents[2]
-    ingest_papers(root)
+    ingest_papers(
+        root,
+        skip_existing=bool(args.skip_existing),
+        only_ids=set(args.only) if args.only else None,
+    )

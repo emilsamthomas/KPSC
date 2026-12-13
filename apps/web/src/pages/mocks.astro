@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import MockRunnerIsland from "../components/MockRunnerIsland.tsx";
 import catalog from "../generated/catalog.json";
 ---
 <BaseLayout title="Full Pattern Mock Tests (Invite-Only)">
@@ -19,6 +20,8 @@ import catalog from "../generated/catalog.json";
       <a href="/practice">/practice</a> and <a href="/papers">/papers</a>.
     </p>
   </section>
+
+  <MockRunnerIsland client:load />
 
   <section class="card">
     <h2 style="margin-top: 0;">Configured Exam Pattern &amp; Scoring Status</h2>

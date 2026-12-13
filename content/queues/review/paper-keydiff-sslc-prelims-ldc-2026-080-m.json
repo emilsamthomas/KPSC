@@ -1,0 +1,54 @@
+{
+  "item_id": "rev-keydiff-sslc-prelims-ldc-2026-080-m",
+  "queue_type": "key_mismatch",
+  "entity_type": "question",
+  "entity_id": "sslc-prelims-ldc-2026-080-m",
+  "status": "open",
+  "reason": "5 provisional vs. final answer-key difference(s) detected in 080/2026/M (sslc-prelims-ldc-2026-080-m).",
+  "details": {
+    "paper_id": "sslc-prelims-ldc-2026-080-m",
+    "diffs": [
+      {
+        "question_id": "sslc-prelims-ldc-2026-080-m-q020",
+        "qno_series_a": 20,
+        "provisional_answer": "C",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was C)."
+      },
+      {
+        "question_id": "sslc-prelims-ldc-2026-080-m-q044",
+        "qno_series_a": 44,
+        "provisional_answer": "D",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was D)."
+      },
+      {
+        "question_id": "sslc-prelims-ldc-2026-080-m-q048",
+        "qno_series_a": 48,
+        "provisional_answer": "D",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was D)."
+      },
+      {
+        "question_id": "sslc-prelims-ldc-2026-080-m-q050",
+        "qno_series_a": 50,
+        "provisional_answer": "C",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was C)."
+      },
+      {
+        "question_id": "sslc-prelims-ldc-2026-080-m-q074",
+        "qno_series_a": 74,
+        "provisional_answer": "C",
+        "final_answer": "CANCELLED",
+        "key_status": "cancelled",
+        "note": "Cancelled in final KPSC key (provisional Series A was C)."
+      }
+    ]
+  },
+  "created_at": "2026-12-13T00:00:00Z"
+}

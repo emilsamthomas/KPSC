@@ -8,6 +8,7 @@ and registers Question Papers & Answer Keys in content/sources/.
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import re
@@ -149,7 +150,7 @@ def discover_additional_syllabi(session: requests.Session) -> dict[str, str]:
 
 
 def discover_omr_triplets(session: requests.Session) -> list[dict[str, str]]:
-    """Return both verified Malayalam-medium OMR triplets from /answerkey_omrexams."""
+    """Return all 8 verified 2026 Malayalam/English OMR triplets from /answerkey_omrexams."""
     return [
         {
             "stem": "university-board-assistant_2026_091-2026-m",
@@ -166,6 +167,54 @@ def discover_omr_triplets(session: requests.Session) -> list[dict[str, str]]:
             "qp_url": "https://www.keralapsc.gov.in/sites/default/files/2026-07/62-2026-M.pdf",
             "prov_url": "https://www.keralapsc.gov.in/sites/default/files/2026-07/AnswerKey%2062-2026%20M.pdf",
             "final_url": "https://www.keralapsc.gov.in/sites/default/files/2026-07/final_answer_key_peon_watchman__m_.pdf",
+        },
+        {
+            "stem": "degree-prelims_2026_054-2026-m",
+            "title": "Common Degree Level Preliminary (SI, Excise Inspector, Assistant) — QP 054-2026-M (Malayalam)",
+            "exam_id": "degree-prelims",
+            "qp_url": "https://www.keralapsc.gov.in/sites/default/files/2026-06/54-2026-M_1.pdf",
+            "prov_url": "https://www.keralapsc.gov.in/sites/default/files/2026-06/AnswerKey%2054-2026%20M_1.pdf",
+            "final_url": "https://www.keralapsc.gov.in/sites/default/files/2026-07/final_answer_key___malayalam_.pdf",
+        },
+        {
+            "stem": "sslc-prelims-ldc_2026_080-2026-m",
+            "title": "SSLC Level Preliminary Stage II (LDC, LGS, Storeman) — QP 080/2026/M (Malayalam)",
+            "exam_id": "sslc-prelims-ldc",
+            "qp_url": "https://www.keralapsc.gov.in/sites/default/files/2026-08/080-2026-M-A.pdf",
+            "prov_url": "https://www.keralapsc.gov.in/sites/default/files/2026-08/AnswerKey%2080-2026%20M%20%20.pdf",
+            "final_url": "https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key__malayalam.pdf",
+        },
+        {
+            "stem": "police-cpo_2026_058-2026-m",
+            "title": "Police Constable (Trainee) Armed Police Battalion / Woman Police Constable — QP 58/2026/M (Malayalam)",
+            "exam_id": "police-cpo-fire-excise",
+            "qp_url": "https://www.keralapsc.gov.in/sites/default/files/2026-06/58-26-M%20%28Set-A%29.pdf",
+            "prov_url": "https://www.keralapsc.gov.in/sites/default/files/2026-06/AnswerKey%2058-2026%20M.pdf",
+            "final_url": "https://www.keralapsc.gov.in/sites/default/files/2026-07/finalkey_malayalam_.pdf",
+        },
+        {
+            "stem": "fire-rescue-officer_2026_063-2026-m",
+            "title": "Fire and Rescue Officer (Trainee) / Woman Fire and Rescue Officer — QP 063/2026 M (Malayalam)",
+            "exam_id": "police-cpo-fire-excise",
+            "qp_url": "https://www.keralapsc.gov.in/sites/default/files/2026-07/63-2026-M.pdf",
+            "prov_url": "https://www.keralapsc.gov.in/sites/default/files/2026-07/AnswerKey%2063-2026%20M.pdf",
+            "final_url": "https://www.keralapsc.gov.in/sites/default/files/2026-08/final_answer_key__malayalam.pdf",
+        },
+        {
+            "stem": "technical-overseer-civil_2026_071-2026-en",
+            "title": "Third Grade Overseer / Third Grade Draftsman (Civil) — QP 071/2026 (English)",
+            "exam_id": "technical-overseer-civil",
+            "qp_url": "https://www.keralapsc.gov.in/sites/default/files/2026-07/071-2026-A.pdf",
+            "prov_url": "https://www.keralapsc.gov.in/sites/default/files/2026-07/AnswerKey%2071-2026%20.pdf",
+            "final_url": "https://www.keralapsc.gov.in/sites/default/files/2026-09/third_grade_draftsman__iii_grade_overseer.pdf",
+        },
+        {
+            "stem": "ldc-assistant-sergeant_2026_069-2026-m",
+            "title": "Lower Division Clerk / Assistant / Assistant Manager / Sergeant — QP 069/2026 M (Malayalam)",
+            "exam_id": "sslc-prelims-ldc",
+            "qp_url": "https://www.keralapsc.gov.in/sites/default/files/2026-07/069-2026-M-A.pdf",
+            "prov_url": "https://www.keralapsc.gov.in/sites/default/files/2026-07/AnswerKey%2069-2026%20M.pdf",
+            "final_url": "https://www.keralapsc.gov.in/sites/default/files/2026-09/final_answer_key_m.pdf",
         },
     ]
 
@@ -318,53 +367,60 @@ def register_paper_or_key_source(repo_root: Path, item: dict[str, object], kind:
     return source_id
 
 
-def main() -> None:
+def main(triplets_only: bool = False) -> None:
     repo_root = Path(__file__).resolve().parents[2]
     incoming = repo_root / "storage" / "incoming"
     incoming.mkdir(parents=True, exist_ok=True)
     log_path = incoming / "KPSC_DOWNLOAD_LOG.json"
     previous_by_key: dict[str, dict[str, object]] = {}
+    previous_syllabi: list[dict[str, object]] = []
     if log_path.exists():
         for entry in json.loads(log_path.read_text(encoding="utf-8")).get("files", []):
             if entry.get("status") == "ok" and entry.get("file_name"):
                 previous_by_key[str(entry["file_name"])] = entry
+                if entry.get("category") == "syllabus":
+                    previous_syllabi.append(entry)
 
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT})
 
-    print("Step 1A: Checking additional official syllabus URLs on keralapsc.gov.in...", flush=True)
-    discovered = discover_additional_syllabi(session)
-    print(f"  Discovered links: {discovered}", flush=True)
-
-    syllabus_targets = dict(KNOWN_SYLLABUS_URLS)
-    for fname in ["hsa-social-science-syllabus.pdf", "departmental-account-test-syllabus.pdf"]:
-        if fname in discovered:
-            syllabus_targets[fname] = {
-                "exam_id": "hsa-social-science" if "hsa" in fname else "departmental-account-test",
-                "title": fname.replace("-", " ").replace(".pdf", "").title(),
-                "url": discovered[fname],
-            }
-    if "plus-two-prelims-upgrade" in discovered:
-        syllabus_targets["plus-two-prelims-syllabus.pdf"]["url"] = discovered["plus-two-prelims-upgrade"]
-    if "university-board-upgrade" in discovered:
-        syllabus_targets["university-board-assistant-syllabus.pdf"]["url"] = discovered["university-board-upgrade"]
-
     downloads: list[dict[str, object]] = []
-    print(f"Step 1B: Syncing {len(syllabus_targets)} syllabi straight to Google Drive via ephemeral temp...", flush=True)
-    for fname, meta in syllabus_targets.items():
-        rel_key = f"syllabi/{fname}"
-        print(f"  -> {rel_key}", flush=True)
-        rec = download_and_verify(
-            repo_root,
-            session,
-            meta["url"],
-            rel_key,
-            "syllabus",
-            {"exam_id": meta["exam_id"], "title": meta["title"]},
-            previous_by_key=previous_by_key,
-        )
-        print(f"     {rec['status']} pages={rec.get('page_count')} enc={(rec.get('classification') or {}).get('encoding_type')}", flush=True)
-        downloads.append(rec)
+    if triplets_only and previous_syllabi:
+        print(f"Step 1A-B: Reusing {len(previous_syllabi)} existing syllabus entries (--triplets-only).", flush=True)
+        downloads.extend(previous_syllabi)
+    else:
+        print("Step 1A: Checking additional official syllabus URLs on keralapsc.gov.in...", flush=True)
+        discovered = discover_additional_syllabi(session)
+        print(f"  Discovered links: {discovered}", flush=True)
+
+        syllabus_targets = dict(KNOWN_SYLLABUS_URLS)
+        for fname in ["hsa-social-science-syllabus.pdf", "departmental-account-test-syllabus.pdf"]:
+            if fname in discovered:
+                syllabus_targets[fname] = {
+                    "exam_id": "hsa-social-science" if "hsa" in fname else "departmental-account-test",
+                    "title": fname.replace("-", " ").replace(".pdf", "").title(),
+                    "url": discovered[fname],
+                }
+        if "plus-two-prelims-upgrade" in discovered:
+            syllabus_targets["plus-two-prelims-syllabus.pdf"]["url"] = discovered["plus-two-prelims-upgrade"]
+        if "university-board-upgrade" in discovered:
+            syllabus_targets["university-board-assistant-syllabus.pdf"]["url"] = discovered["university-board-upgrade"]
+
+        print(f"Step 1B: Syncing {len(syllabus_targets)} syllabi straight to Google Drive via ephemeral temp...", flush=True)
+        for fname, meta in syllabus_targets.items():
+            rel_key = f"syllabi/{fname}"
+            print(f"  -> {rel_key}", flush=True)
+            rec = download_and_verify(
+                repo_root,
+                session,
+                meta["url"],
+                rel_key,
+                "syllabus",
+                {"exam_id": meta["exam_id"], "title": meta["title"]},
+                previous_by_key=previous_by_key,
+            )
+            print(f"     {rec['status']} pages={rec.get('page_count')} enc={(rec.get('classification') or {}).get('encoding_type')}", flush=True)
+            downloads.append(rec)
 
     print("Step 1C: Discovering starter Malayalam OMR paper + dual key triplets...", flush=True)
     triplets = discover_omr_triplets(session)
@@ -453,4 +509,7 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--triplets-only", action="store_true")
+    cli_args = parser.parse_args()
+    main(triplets_only=bool(cli_args.triplets_only))

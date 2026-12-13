@@ -2,21 +2,47 @@ import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import {
   applyOcrCorrection,
+  approveDraftSourceCheck,
+  approveWaitlistApplication,
   assembleExamMock,
+  authenticateWithPassphrase,
+  AuthError,
   authorizeRoute,
+  buildClearSessionSetCookies,
+  buildSessionSetCookies,
   computeCoverageMatrix,
   computePaperAnalytics,
   createEmptyProgressSnapshot,
   detectWeakTopics,
   ForbiddenRoleError,
   generateStudyPlan,
+  getEffectivePermissions,
+  issueInviteCode,
+  issueSingleUseResetCode,
+  listInvites,
+  listLessonDrafts,
   listReviewQueue,
+  listUsers,
+  listWaitlistApplications,
+  publishApprovedDraft,
   reconcileProgressSnapshots,
+  recoverUserAccount,
+  redeemInviteCode,
+  reopenUnverifiedDraft,
+  requestChangesOnDraft,
+  revokeInvite,
+  saveLessonDraft,
   scoreMockAttempt,
   searchTextbooksFts,
+  submitLessonDraft,
+  submitWaitlistApplication,
+  triageReviewItem,
+  updateUserAccess,
+  WorkflowError,
 } from "../../../packages/core/src/index.ts";
 import type {
   AccessRulesConfig,
+  AuthenticatedUser,
   ExamConfig,
   LessonDocument,
   MockAttemptResponse,
@@ -33,12 +59,15 @@ export interface ApiRequest {
   pathname: string;
   searchParams: URLSearchParams;
   role: RoleName;
+  authUser?: AuthenticatedUser;
+  isSecure?: boolean;
   body?: unknown;
 }
 
 export interface ApiResponse {
   status: number;
   body: Record<string, unknown>;
+  cookies?: string[];
 }
 
 async function loadJsonList<T>(dir: string): Promise<T[]> {
@@ -106,9 +135,23 @@ async function getRules(repoRoot: string): Promise<AccessRulesConfig> {
   return JSON.parse(raw) as AccessRulesConfig;
 }
 
+function mapDomainError(err: unknown): ApiResponse | null {
+  if (err instanceof AuthError) {
+    return { status: err.statusCode, body: { error: err.code, reason: err.message } };
+  }
+  if (err instanceof WorkflowError) {
+    return { status: err.statusCode, body: { error: err.code, reason: err.message } };
+  }
+  if (err instanceof ForbiddenRoleError) {
+    return { status: 403, body: { error: "forbidden", reason: err.message } };
+  }
+  return null;
+}
+
 /**
  * Role-gated API dispatcher enforcing `config/access-rules.json` fail-closed defaults
- * across public routes, member-gated FTS5 textbook search, and reviewer OCR verification.
+ * across public routes, invite auth, member mocks/planner/sync/search, contributor drafts,
+ * reviewer queues, and admin user/invite management.
  */
 export async function handleApiRequest(req: ApiRequest, repoRoot: string): Promise<ApiResponse> {
   const rules = await getRules(repoRoot);
@@ -124,6 +167,24 @@ export async function handleApiRequest(req: ApiRequest, repoRoot: string): Promi
     };
   }
 
+  try {
+    return await dispatchAuthorizedRequest(req, repoRoot, rules);
+  } catch (err) {
+    const mapped = mapDomainError(err);
+    if (mapped) return mapped;
+    throw err;
+  }
+}
+
+async function dispatchAuthorizedRequest(
+  req: ApiRequest,
+  repoRoot: string,
+  rules: AccessRulesConfig,
+): Promise<ApiResponse> {
+  const actorId = req.authUser?.user_id ?? req.role;
+  const cookieName = rules.auth.session_cookie_name;
+  const isSecure = Boolean(req.isSecure);
+
   if (req.method === "GET" && req.pathname === "/api/public/status") {
     const matrix = await computeCoverageMatrix(repoRoot);
     return {
@@ -136,6 +197,109 @@ export async function handleApiRequest(req: ApiRequest, repoRoot: string): Promi
     };
   }
 
+  if (req.method === "POST" && req.pathname === "/api/waitlist") {
+    if (!rules.auth.waitlist_enabled) {
+      return { status: 404, body: { error: "waitlist_disabled" } };
+    }
+    const payload = (req.body ?? {}) as {
+      handle_or_name?: string;
+      handleOrName?: string;
+      contact?: string;
+      target_exam_ids?: string[];
+      targetExamIds?: string[];
+      note?: string;
+    };
+    const entry = submitWaitlistApplication(repoRoot, {
+      handleOrName: payload.handle_or_name ?? payload.handleOrName ?? "",
+      contact: payload.contact,
+      targetExamIds: payload.target_exam_ids ?? payload.targetExamIds,
+      note: payload.note,
+    });
+    return { status: 201, body: { ok: true, entry } };
+  }
+
+  // ---- Auth Endpoints (/api/auth/*) ----
+  if (req.method === "GET" && req.pathname === "/api/auth/me") {
+    const permissions = Array.from(getEffectivePermissions(rules, req.role)).sort();
+    return {
+      status: 200,
+      body: {
+        authenticated: Boolean(req.authUser),
+        role: req.role,
+        user: req.authUser ?? null,
+        permissions,
+      },
+    };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/auth/redeem") {
+    const payload = (req.body ?? {}) as {
+      invite_code?: string;
+      handle?: string;
+      passphrase?: string;
+    };
+    const result = redeemInviteCode(repoRoot, {
+      inviteCode: payload.invite_code ?? "",
+      handle: payload.handle ?? "",
+      passphrase: payload.passphrase ?? "",
+    });
+    return {
+      status: 201,
+      body: {
+        ok: true,
+        user: result.user,
+        recovery_code: result.recovery_code,
+      },
+      cookies: buildSessionSetCookies(result.session_token, result.ttl_seconds, cookieName, isSecure),
+    };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/auth/login") {
+    const payload = (req.body ?? {}) as { handle?: string; passphrase?: string };
+    const result = authenticateWithPassphrase(repoRoot, {
+      handle: payload.handle ?? "",
+      passphrase: payload.passphrase ?? "",
+    });
+    return {
+      status: 200,
+      body: { ok: true, user: result.user },
+      cookies: buildSessionSetCookies(result.session_token, result.ttl_seconds, cookieName, isSecure),
+    };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/auth/logout") {
+    return {
+      status: 200,
+      body: { ok: true },
+      cookies: buildClearSessionSetCookies(cookieName, isSecure),
+    };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/auth/recover") {
+    const payload = (req.body ?? {}) as {
+      handle?: string;
+      new_passphrase?: string;
+      recovery_code?: string;
+      reset_code?: string;
+    };
+    const result = recoverUserAccount(repoRoot, {
+      handle: payload.handle ?? "",
+      newPassphrase: payload.new_passphrase ?? "",
+      recoveryCode: payload.recovery_code,
+      resetCode: payload.reset_code,
+    });
+    return {
+      status: 200,
+      body: {
+        ok: true,
+        user: result.user,
+        recovery_code: result.recovery_code,
+      },
+      cookies: buildSessionSetCookies(result.session_token, result.ttl_seconds, cookieName, isSecure),
+    };
+  }
+
+  // ---- Textbooks & Mocks / Planner / Sync ----
   if (req.method === "GET" && req.pathname === "/api/textbooks/search") {
     const q = (req.searchParams.get("q") ?? "").trim();
     const medium = (req.searchParams.get("medium") as "ml" | "en" | null) ?? undefined;
@@ -251,10 +415,27 @@ export async function handleApiRequest(req: ApiRequest, repoRoot: string): Promi
       req.method === "GET"
         ? (req.searchParams.get("user_id") ?? "")
         : String(((req.body ?? {}) as { user_id?: string }).user_id ?? "");
-    const cleanUser = rawUser.trim();
-    if (!/^[a-zA-Z0-9_-]{2,64}$/.test(cleanUser)) {
-      return { status: 400, body: { error: "invalid_user_id" } };
+    const requestedUser = rawUser.trim();
+
+    let cleanUser: string;
+    if (req.authUser) {
+      if (requestedUser && requestedUser !== req.authUser.user_id) {
+        return {
+          status: 403,
+          body: {
+            error: "forbidden_user_mismatch",
+            reason: "Authenticated users can only sync their own progress snapshot.",
+          },
+        };
+      }
+      cleanUser = req.authUser.user_id;
+    } else {
+      cleanUser = requestedUser;
+      if (!/^[a-zA-Z0-9_-]{2,64}$/.test(cleanUser)) {
+        return { status: 400, body: { error: "invalid_user_id" } };
+      }
     }
+
     const syncDir = path.join(repoRoot, "storage", "sync");
     const syncFile = path.join(syncDir, `${cleanUser}.json`);
     let existing: UserProgressSnapshot;
@@ -322,7 +503,9 @@ export async function handleApiRequest(req: ApiRequest, repoRoot: string): Promi
       reason: payload.reason.trim(),
       ...(typeof payload.reported_by === "string" && payload.reported_by.trim()
         ? { reported_by: payload.reported_by.trim() }
-        : {}),
+        : req.authUser
+          ? { reported_by: req.authUser.handle }
+          : {}),
       ...(payload.details && typeof payload.details === "object" ? { details: payload.details } : {}),
       created_at: new Date().toISOString().replace(/\.\d{3}Z$/, "Z"),
     };
@@ -332,11 +515,120 @@ export async function handleApiRequest(req: ApiRequest, repoRoot: string): Promi
     return { status: 201, body: { ok: true, item_id: itemId, status: item.status } };
   }
 
+  // ---- Contributor Workflow Endpoints (/api/contributor/*) ----
+  if (req.method === "GET" && req.pathname === "/api/contributor/drafts") {
+    const drafts = await listLessonDrafts(repoRoot, req.role);
+    return { status: 200, body: { total: drafts.length, drafts } };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/contributor/drafts") {
+    const bodyObj = (req.body ?? {}) as { lesson?: LessonDocument } & Partial<LessonDocument>;
+    const lesson = (bodyObj.lesson ?? bodyObj) as LessonDocument;
+    if (!lesson || typeof lesson.lesson_id !== "string") {
+      return { status: 400, body: { error: "invalid_draft_payload" } };
+    }
+    const saved = await saveLessonDraft(repoRoot, {
+      actorId,
+      actorRole: req.role,
+      lesson,
+    });
+    return { status: 200, body: { ok: true, draft: saved } };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/contributor/drafts/submit") {
+    const payload = (req.body ?? {}) as { lesson_id?: string; reference_date_iso?: string };
+    const result = await submitLessonDraft(repoRoot, {
+      actorId,
+      actorRole: req.role,
+      lessonId: payload.lesson_id ?? "",
+      referenceDateIso: payload.reference_date_iso,
+    });
+    return { status: 200, body: result as unknown as Record<string, unknown> };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/contributor/drafts/reopen") {
+    const payload = (req.body ?? {}) as { lesson_id?: string };
+    const draft = await reopenUnverifiedDraft(repoRoot, {
+      actorId,
+      actorRole: req.role,
+      lessonId: payload.lesson_id ?? "",
+    });
+    return { status: 200, body: { ok: true, draft } };
+  }
+
+  // ---- Reviewer Endpoints (/api/reviewer/*) ----
   if (req.method === "GET" && req.pathname === "/api/reviewer/queue") {
     const queueType = req.searchParams.get("type") ?? undefined;
     const status = req.searchParams.get("status") ?? undefined;
     const items = await listReviewQueue(repoRoot, { queueType, status });
     return { status: 200, body: { total: items.length, items } };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/reviewer/queue/triage") {
+    const payload = (req.body ?? {}) as {
+      item_id?: string;
+      status?: "in_review" | "resolved" | "rejected";
+      resolution_note?: string;
+      reviewer_id?: string;
+    };
+    if (!payload.status || !["in_review", "resolved", "rejected"].includes(payload.status)) {
+      return { status: 400, body: { error: "invalid_triage_status" } };
+    }
+    const updated = await triageReviewItem(repoRoot, {
+      reviewerId: req.authUser?.user_id ?? payload.reviewer_id ?? actorId,
+      reviewerRole: req.role,
+      itemId: payload.item_id ?? "",
+      status: payload.status,
+      resolutionNote: payload.resolution_note,
+    });
+    return { status: 200, body: { ok: true, item: updated } };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/reviewer/drafts/approve") {
+    const payload = (req.body ?? {}) as {
+      lesson_id?: string;
+      notes?: string;
+      reviewer_id?: string;
+      reference_date_iso?: string;
+    };
+    const draft = await approveDraftSourceCheck(repoRoot, {
+      reviewerId: req.authUser?.user_id ?? payload.reviewer_id ?? actorId,
+      reviewerRole: req.role,
+      lessonId: payload.lesson_id ?? "",
+      notes: payload.notes,
+      referenceDateIso: payload.reference_date_iso,
+    });
+    return { status: 200, body: { ok: true, draft } };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/reviewer/drafts/request-changes") {
+    const payload = (req.body ?? {}) as {
+      lesson_id?: string;
+      reason?: string;
+      reviewer_id?: string;
+    };
+    const draft = await requestChangesOnDraft(repoRoot, {
+      reviewerId: req.authUser?.user_id ?? payload.reviewer_id ?? actorId,
+      reviewerRole: req.role,
+      lessonId: payload.lesson_id ?? "",
+      reason: payload.reason ?? "",
+    });
+    return { status: 200, body: { ok: true, draft } };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/reviewer/drafts/publish") {
+    const payload = (req.body ?? {}) as {
+      lesson_id?: string;
+      reviewer_id?: string;
+      reference_date_iso?: string;
+    };
+    const published = await publishApprovedDraft(repoRoot, {
+      reviewerId: req.authUser?.user_id ?? payload.reviewer_id ?? actorId,
+      reviewerRole: req.role,
+      lessonId: payload.lesson_id ?? "",
+      referenceDateIso: payload.reference_date_iso,
+    });
+    return { status: 200, body: { ok: true, ...published } };
   }
 
   if (req.method === "POST" && req.pathname === "/api/reviewer/ocr-verify") {
@@ -350,25 +642,96 @@ export async function handleApiRequest(req: ApiRequest, repoRoot: string): Promi
       !payload.textbook_id ||
       typeof payload.page_no !== "number" ||
       !payload.corrected_text ||
-      !payload.reviewer_id
+      !(payload.reviewer_id || req.authUser)
     ) {
       return { status: 400, body: { error: "missing_required_fields" } };
     }
-    try {
-      const result = await applyOcrCorrection(repoRoot, {
-        role: req.role,
-        textbookId: payload.textbook_id,
-        pageNo: payload.page_no,
-        correctedText: payload.corrected_text,
-        reviewerId: payload.reviewer_id,
-      });
-      return { status: 200, body: { ok: true, ...result } };
-    } catch (err) {
-      if (err instanceof ForbiddenRoleError) {
-        return { status: 403, body: { error: "forbidden", reason: err.message } };
-      }
-      return { status: 400, body: { error: (err as Error).message } };
-    }
+    const result = await applyOcrCorrection(repoRoot, {
+      role: req.role,
+      textbookId: payload.textbook_id,
+      pageNo: payload.page_no,
+      correctedText: payload.corrected_text,
+      reviewerId: payload.reviewer_id ?? actorId,
+    });
+    return { status: 200, body: { ok: true, ...result } };
+  }
+
+  // ---- Admin Endpoints (/api/admin/*) ----
+  if (req.method === "GET" && req.pathname === "/api/admin/invites") {
+    const invites = listInvites(repoRoot);
+    return { status: 200, body: { total: invites.length, invites } };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/admin/invites/issue") {
+    const payload = (req.body ?? {}) as {
+      target_role?: RoleName;
+      max_uses?: number;
+      expires_in_days?: number;
+      note?: string;
+    };
+    const invite = issueInviteCode(repoRoot, {
+      issuedBy: actorId,
+      targetRole: payload.target_role ?? "member",
+      maxUses: payload.max_uses,
+      expiresInDays: payload.expires_in_days,
+      note: payload.note,
+    });
+    return { status: 201, body: { ok: true, invite } };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/admin/invites/revoke") {
+    const payload = (req.body ?? {}) as { invite_id?: string };
+    const result = revokeInvite(repoRoot, payload.invite_id ?? "");
+    return { status: 200, body: { ok: true, ...result } };
+  }
+
+  if (req.method === "GET" && req.pathname === "/api/admin/waitlist") {
+    const status = req.searchParams.get("status") ?? undefined;
+    const entries = listWaitlistApplications(repoRoot, status);
+    return { status: 200, body: { total: entries.length, entries } };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/admin/waitlist/approve") {
+    const payload = (req.body ?? {}) as {
+      entry_id?: string;
+      target_role?: RoleName;
+      expires_in_days?: number;
+    };
+    const result = approveWaitlistApplication(repoRoot, {
+      entryId: payload.entry_id ?? "",
+      approvedBy: actorId,
+      targetRole: payload.target_role,
+      expiresInDays: payload.expires_in_days,
+    });
+    return { status: 200, body: { ok: true, ...result } };
+  }
+
+  if (req.method === "GET" && req.pathname === "/api/admin/users") {
+    const users = listUsers(repoRoot);
+    return { status: 200, body: { total: users.length, users } };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/admin/users/role") {
+    const payload = (req.body ?? {}) as {
+      user_id?: string;
+      role?: RoleName;
+      status?: "active" | "revoked";
+    };
+    const user = updateUserAccess(repoRoot, {
+      userId: payload.user_id ?? "",
+      role: payload.role,
+      status: payload.status,
+    });
+    return { status: 200, body: { ok: true, user } };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/admin/users/reset-code") {
+    const payload = (req.body ?? {}) as { user_id?: string; ttl_minutes?: number };
+    const result = issueSingleUseResetCode(repoRoot, {
+      userId: payload.user_id ?? "",
+      ttlMinutes: payload.ttl_minutes,
+    });
+    return { status: 200, body: { ok: true, ...result } };
   }
 
   return { status: 404, body: { error: "not_found" } };

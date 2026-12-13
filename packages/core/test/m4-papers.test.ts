@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { cp, mkdtemp, readFile, rm, stat, writeFile } from "node:fs/promises";
+import { cp, mkdtemp, readdir, readFile, rm, stat, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import test from "node:test";
@@ -11,13 +11,21 @@ import type { QuestionPaper } from "../src/types.ts";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "../../..");
 
-test("both official 2026 KPSC OMR papers reconcile dual keys and pass analytics checks", async () => {
+test("all 8 official 2026 KPSC OMR papers reconcile dual keys with zero placeholders", async () => {
   const analytics = await computePaperAnalytics(repoRoot);
-  assert.equal(analytics.totals.papers_total, 2);
-  assert.equal(analytics.totals.questions_total, 200);
-  assert.equal(analytics.totals.changed_total, 3);
-  assert.equal(analytics.totals.cancelled_total, 3);
+  assert.equal(analytics.totals.papers_total, 8);
+  assert.equal(analytics.totals.questions_total, 800);
+  assert.equal(analytics.totals.changed_total, 12);
+  assert.equal(analytics.totals.cancelled_total, 29);
   assert.ok(analytics.topic_weightage.length >= 5);
+
+  const paperFiles = (await readdir(path.join(repoRoot, "content", "papers"))).filter((f) => f.endsWith(".json"));
+  assert.equal(paperFiles.length, 8);
+  for (const fname of paperFiles) {
+    const raw = await readFile(path.join(repoRoot, "content", "papers", fname), "utf-8");
+    assert.ok(!raw.includes("[OCR pending"), `${fname} still contains [OCR pending placeholder`);
+    assert.ok(!raw.includes("[Option "), `${fname} still contains [Option placeholder`);
+  }
 
   const uni = analytics.papers.find((p) => p.paper_id === "university-board-assistant-2026-091-m");
   assert.ok(uni);
@@ -160,8 +168,8 @@ test("API enforces member gate on /api/analytics/advanced/papers and public /pap
   );
   assert.equal(memberRes.status, 200);
   const totals = memberRes.body.totals as { papers_total?: number; questions_total?: number };
-  assert.equal(totals.papers_total, 2);
-  assert.equal(totals.questions_total, 200);
+  assert.equal(totals.papers_total, 8);
+  assert.equal(totals.questions_total, 800);
 
   const distPapersHtml = path.join(repoRoot, "apps", "web", "dist", "papers", "index.html");
   await stat(distPapersHtml);

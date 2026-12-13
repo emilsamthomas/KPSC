@@ -7,7 +7,10 @@ storage/objects/
 storage/ocr_cache/
 storage/fts/
 storage/sync/
+storage/auth/
+storage/drafts/
 storage/incoming/**/*.pdf
+storage/cache/**/*.pdf
 storage/incoming/ground_truth/_drafts/
 !storage/incoming/**/README.md
 !storage/incoming/**/DOWNLOAD_MANIFEST.md

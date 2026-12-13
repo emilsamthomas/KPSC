@@ -1,0 +1,22 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import AuthPortalIsland from "../components/AuthPortalIsland.tsx";
+---
+<BaseLayout title="Invite Membership & Account Sync">
+  <section class="card card-hero">
+    <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+      Zero-Cost Invite-Only Access · Member+
+    </span>
+    <h1 style="margin:0.35rem 0 0.25rem;">Invite Membership &amp; Cloud Sync</h1>
+    <p class="hero-sub" style="margin:0 0 0.35rem;">
+      Open-core syllabi, 56 verified lessons, past papers, topic practice, and SM-2 flashcards remain free with
+      zero login. Redeem an invite code or apply to the waitlist to unlock timed mocks, adaptive study planning,
+      SCERT full-textbook search, and cross-device IndexedDB sync.
+    </p>
+    <p lang="ml" class="hero-sub" style="margin:0; font-size:0.94rem;">
+      പൊതു പാഠങ്ങളും പരിശീലന ചോദ്യങ്ങളും ഫ്ലാഷ്കാർഡുകളും ലോഗിൻ ഇല്ലാതെ തന്നെ ഉപയോഗിക്കാം. ഇൻവൈറ്റ് കോഡ് വഴി മോക്ക് ടെസ്റ്റുകളും സ്റ്റഡി പ്ലാനറും പാഠപുസ്തക തിരയലും അൺലോക്ക് ചെയ്യാം.
+    </p>
+  </section>
+
+  <AuthPortalIsland client:load />
+</BaseLayout>
