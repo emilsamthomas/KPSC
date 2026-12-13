@@ -157,8 +157,8 @@ test("M7 live HTTP server ignores x-kpsc-role spoofing, honors Firebase __sessio
     for (const protectedPath of [
       "/api/admin/invites",
       "/api/reviewer/queue",
-      "/api/mocks/list",
-      "/api/textbooks/search?q=Kerala",
+      "/api/contributor/drafts",
+      "/api/sync/progress",
     ]) {
       const res = await fetch(`${baseUrl}${protectedPath}`, {
         headers: { "x-kpsc-role": "admin" },
@@ -247,10 +247,10 @@ test("M7 live HTTP server ignores x-kpsc-role spoofing, honors Firebase __sessio
     });
     assert.equal(revokeRes.status, 200);
 
-    const revokedMocks = await fetch(`${baseUrl}/api/mocks/list`, {
+    const revokedSync = await fetch(`${baseUrl}/api/sync/progress`, {
       headers: { Cookie: cookieB },
     });
-    assert.equal(revokedMocks.status, 403);
+    assert.equal(revokedSync.status, 403);
   } finally {
     await new Promise<void>((resolve) => server.close(() => resolve()));
     await rm(tmpDir, { recursive: true, force: true });

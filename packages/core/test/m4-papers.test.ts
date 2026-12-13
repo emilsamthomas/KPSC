@@ -11,16 +11,16 @@ import type { QuestionPaper } from "../src/types.ts";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "../../..");
 
-test("all 8 official 2026 KPSC OMR papers reconcile dual keys with zero placeholders", async () => {
+test("all 22 KPSC papers reconcile dual keys with zero placeholders", async () => {
   const analytics = await computePaperAnalytics(repoRoot);
-  assert.equal(analytics.totals.papers_total, 8);
-  assert.equal(analytics.totals.questions_total, 800);
+  assert.equal(analytics.totals.papers_total, 22);
+  assert.equal(analytics.totals.questions_total, 2200);
   assert.equal(analytics.totals.changed_total, 12);
   assert.equal(analytics.totals.cancelled_total, 29);
   assert.ok(analytics.topic_weightage.length >= 5);
 
   const paperFiles = (await readdir(path.join(repoRoot, "content", "papers"))).filter((f) => f.endsWith(".json"));
-  assert.equal(paperFiles.length, 8);
+  assert.equal(paperFiles.length, 22);
   for (const fname of paperFiles) {
     const raw = await readFile(path.join(repoRoot, "content", "papers", fname), "utf-8");
     assert.ok(!raw.includes("[OCR pending"), `${fname} still contains [OCR pending placeholder`);
@@ -145,7 +145,7 @@ test("validator catches mismatched key consistency and invalid exam or source re
   }
 });
 
-test("API enforces member gate on /api/analytics/advanced/papers and public /papers HTML omits full textbook pages", async () => {
+test("API serves open /api/analytics/advanced/papers and public /papers HTML omits full textbook pages", async () => {
   const publicRes = await handleApiRequest(
     {
       method: "GET",
@@ -155,7 +155,7 @@ test("API enforces member gate on /api/analytics/advanced/papers and public /pap
     },
     repoRoot,
   );
-  assert.equal(publicRes.status, 403);
+  assert.equal(publicRes.status, 200);
 
   const memberRes = await handleApiRequest(
     {
@@ -168,8 +168,8 @@ test("API enforces member gate on /api/analytics/advanced/papers and public /pap
   );
   assert.equal(memberRes.status, 200);
   const totals = memberRes.body.totals as { papers_total?: number; questions_total?: number };
-  assert.equal(totals.papers_total, 8);
-  assert.equal(totals.questions_total, 800);
+  assert.equal(totals.papers_total, 22);
+  assert.equal(totals.questions_total, 2200);
 
   const distPapersHtml = path.join(repoRoot, "apps", "web", "dist", "papers", "index.html");
   await stat(distPapersHtml);

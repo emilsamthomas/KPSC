@@ -249,19 +249,18 @@ test("detectWeakTopics, assembleExamMock, generateStudyPlan, and reconcileProgre
   assert.equal(merged.mock_attempts.length, 1);
 });
 
-test("API gates mocks, planner, and progress sync to members while public gets 403 and static learning pages build", async () => {
-  for (const [method, pathname] of [
-    ["GET", "/api/mocks/list"],
-    ["POST", "/api/mocks/score"],
-    ["POST", "/api/planner/generate"],
-    ["POST", "/api/sync/progress"],
-  ] as const) {
-    const pub = await handleApiRequest(
-      { method, pathname, searchParams: new URLSearchParams(), role: "public", body: {} },
-      repoRoot,
-    );
-    assert.equal(pub.status, 403, `Expected 403 for public ${method} ${pathname}`);
-  }
+test("API opens mocks/planner to public while gating cloud progress sync to members and building static learning pages", async () => {
+  const pubMocks = await handleApiRequest(
+    { method: "GET", pathname: "/api/mocks/list", searchParams: new URLSearchParams(), role: "public" },
+    repoRoot,
+  );
+  assert.equal(pubMocks.status, 200, "Expected 200 for public GET /api/mocks/list");
+
+  const pubSync = await handleApiRequest(
+    { method: "POST", pathname: "/api/sync/progress", searchParams: new URLSearchParams(), role: "public", body: {} },
+    repoRoot,
+  );
+  assert.equal(pubSync.status, 403, "Expected 403 for public POST /api/sync/progress");
 
   const mocksList = await handleApiRequest(
     { method: "GET", pathname: "/api/mocks/list", searchParams: new URLSearchParams(), role: "member" },

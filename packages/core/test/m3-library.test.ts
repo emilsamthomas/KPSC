@@ -73,7 +73,8 @@ test("API enforces fail-closed role gates for FTS5 search and OCR verification",
     },
     repoRoot,
   );
-  assert.equal(publicSearch.status, 403);
+  assert.equal(publicSearch.status, 200);
+  assert.ok(Array.isArray(publicSearch.body.hits) && publicSearch.body.hits.length > 0);
 
   const memberSearch = await handleApiRequest(
     {
