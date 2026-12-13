@@ -384,14 +384,20 @@ def _page_has_legacy_font(pdffonts_bin: str, pdf_path: Path, page_no: int) -> bo
     return False
 
 
-def _ocr_single_page(args: tuple[int, str, str]) -> tuple[int, str, float]:
-    page_no, png_path, tesseract_bin = args
+def _ocr_single_page(args: tuple[int, str, str] | tuple[int, str, str, str]) -> tuple[int, str, float]:
+    if len(args) == 4:
+        page_no, png_path, tesseract_bin, psm = args
+    else:
+        page_no, png_path, tesseract_bin = args
+        psm = "6"
+    ocr_env = {**os.environ, "OMP_THREAD_LIMIT": "1"}
     res = subprocess.run(
-        [tesseract_bin, png_path, "stdout", "-l", "mal+eng", "--psm", "6", "tsv"],
+        [tesseract_bin, png_path, "stdout", "-l", "mal+eng", "--psm", psm, "tsv"],
         capture_output=True,
         text=True,
         encoding="utf-8",
         errors="replace",
+        env=ocr_env,
         check=True,
     )
     txt, conf = reconstruct_text_and_confidence_from_tsv(res.stdout)
@@ -429,8 +435,10 @@ def extract_paper_pages_hybrid(
     force_ocr_pages: set[int] | None = None,
     force_digital_pages: set[int] | None = None,
     target_pages: set[int] | None = None,
+    dpi: int = 200,
+    psm: str = "6",
 ) -> list[dict[str, object]]:
-    """Extract question pages via digital pdftotext OR per-page Tesseract --psm 6 when legacy fonts/PUA are present."""
+    """Extract question pages via digital pdftotext OR per-page Tesseract when legacy fonts/PUA are present."""
     refresh_windows_path()
     pdftotext_bin = shutil.which("pdftotext")
     pdftoppm_bin = shutil.which("pdftoppm")
@@ -481,19 +489,19 @@ def extract_paper_pages_hybrid(
 
     if ocr_needed_pages:
         print(
-            f"  OCR --psm 6 on {len(ocr_needed_pages)} page(s) of {pdf_path.name} ({ocr_needed_pages[0]}..{ocr_needed_pages[-1]})...",
+            f"  OCR --psm {psm} ({dpi} DPI) on {len(ocr_needed_pages)} page(s) of {pdf_path.name} ({ocr_needed_pages[0]}..{ocr_needed_pages[-1]})...",
             flush=True,
         )
         with tempfile.TemporaryDirectory(prefix="kpsc-paper-ocr-") as tmp:
             tmp_dir = Path(tmp)
-            tasks: list[tuple[int, str, str]] = []
+            tasks: list[tuple[int, str, str, str]] = []
             prefix = tmp_dir / "pg"
             subprocess.run(
                 [
                     pdftoppm_bin,
                     "-png",
                     "-r",
-                    "300",
+                    str(dpi),
                     "-f",
                     str(ocr_needed_pages[0]),
                     "-l",
@@ -508,8 +516,8 @@ def extract_paper_pages_hybrid(
             for png in sorted(tmp_dir.glob("pg-*.png")):
                 pnum = int(png.stem.split("-")[-1])
                 if pnum in needed_set:
-                    tasks.append((pnum, str(png), tesseract_bin))
-            workers = min(6, max(1, os.cpu_count() or 2))
+                    tasks.append((pnum, str(png), tesseract_bin, psm))
+            workers = min(4, max(1, os.cpu_count() or 2))
             with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
                 for pnum, txt, conf in pool.map(_ocr_single_page, tasks):
                     digital_pages[pnum] = {
@@ -558,9 +566,9 @@ def _clean_page_lines(raw_text: str, paper_code: str) -> list[str]:
                 continue
         if code_prefix and (low.startswith(code_prefix.lower()) and len(s) < 20):
             continue
-        if re.fullmatch(r"(?:\d{1,2}\s*[|I]?\s*)?(?:0?54|0?58|0?62|0?63|0?69|0?71|0?80|91)[/-]20?26\s*[-–]?\s*[A-Za-z]?(?:\s*[|I]?\s*\d{1,2})?", s):
+        if re.fullmatch(r"(?:\d{1,2}\s*[|I]?\s*)?\d{1,3}[/-](?:20)?(?:1[4-9]|2[0-6])\s*[-–/]?\s*[A-Za-z]?(?:\s*[|I]?\s*\d{1,2})?", s):
             continue
-        s = re.sub(r"\s+\d{1,2}\s*[|I]\s*0?\d{2,3}/2026[-A-Z]*\s*$", "", s)
+        s = re.sub(r"\s+\d{1,2}\s*[|I]\s*\d{1,3}[/-](?:20)?(?:1[4-9]|2[0-6])[-A-Z]*\s*$", "", s)
         cleaned.append(s)
     return cleaned
 
@@ -576,7 +584,6 @@ def _split_stem_and_options(
     if not raw_matches:
         return " ".join(joined.split()).strip(), {}
 
-    expected = ["A", "B", "C", "D"]
     best_seq: list[tuple[str, re.Match[str]]] = []
     best_score = (-1, -1, -1, -1)
 
@@ -585,31 +592,32 @@ def _split_stem_and_options(
             return (m.group(1) or m.group(2) or "").upper()
         return m.group(1) or m.group(2) or m.group(3) or ""
 
-    for start_idx in range(len(raw_matches)):
-        tok0 = tok_of(raw_matches[start_idx])
-        if tok0 not in ({"A"} if strict_ascii else ALLOWED_FOR["A"]):
-            continue
-        seq: list[tuple[str, re.Match[str]]] = [("A", raw_matches[start_idx])]
-        pos = 1
-        for m in raw_matches[start_idx + 1 :]:
-            if pos >= 4:
-                break
-            tok = tok_of(m)
-            allowed = {expected[pos]} if strict_ascii else ALLOWED_FOR[expected[pos]]
-            if tok in allowed:
-                seq.append((expected[pos], m))
-                pos += 1
-        if len(seq) >= 2:
-            strict_cnt = sum(1 for lbl, m in seq if tok_of(m) == lbl)
-            has_ocr_glyph = any(
-                tok_of(m) not in {"1", "2", "3", "4", "i", "ii"} for _, m in seq
-            )
-            is_alpha_start = tok0 in {"A", "a", "ക", "മ"}
-            if (len(seq) == 4 and (strict_cnt >= 1 or has_ocr_glyph)) or (len(seq) < 4 and strict_cnt >= 2):
-                score = (len(seq), strict_cnt, 1 if is_alpha_start else 0, raw_matches[start_idx].start())
-                if score > best_score:
-                    best_score = score
-                    best_seq = seq
+    for expected in (["A", "B", "C", "D"], ["A", "C", "B", "D"]):
+        for start_idx in range(len(raw_matches)):
+            tok0 = tok_of(raw_matches[start_idx])
+            if tok0 not in ({"A"} if strict_ascii else ALLOWED_FOR["A"]):
+                continue
+            seq: list[tuple[str, re.Match[str]]] = [("A", raw_matches[start_idx])]
+            pos = 1
+            for m in raw_matches[start_idx + 1 :]:
+                if pos >= 4:
+                    break
+                tok = tok_of(m)
+                allowed = {expected[pos]} if strict_ascii else ALLOWED_FOR[expected[pos]]
+                if tok in allowed:
+                    seq.append((expected[pos], m))
+                    pos += 1
+            if len(seq) >= 2:
+                strict_cnt = sum(1 for lbl, m in seq if tok_of(m) == lbl)
+                has_ocr_glyph = any(
+                    tok_of(m) not in {"1", "2", "3", "4", "i", "ii"} for _, m in seq
+                )
+                is_alpha_start = tok0 in {"A", "a", "ക", "മ"}
+                if (len(seq) == 4 and (strict_cnt >= 1 or has_ocr_glyph)) or (len(seq) < 4 and strict_cnt >= 2):
+                    score = (len(seq), strict_cnt, 1 if is_alpha_start else 0, raw_matches[start_idx].start())
+                    if score > best_score:
+                        best_score = score
+                        best_seq = seq
 
     if len(best_seq) < 2:
         strict_seq = [tok_of(m).upper() for m in raw_matches]
@@ -856,6 +864,7 @@ def assign_canonical_groups(papers: list[dict[str, object]], threshold: float = 
             entries.append((q, _question_tokens_for_grouping(q)))
 
     assigned_groups: list[tuple[str, set[str]]] = []
+    token_to_groups: dict[str, set[int]] = {}
     repeated_group_ids: set[str] = set()
 
     for q, toks in entries:
@@ -865,12 +874,16 @@ def assign_canonical_groups(papers: list[dict[str, object]], threshold: float = 
         best_gid: str | None = None
         best_sim = 0.0
         if not is_placeholder:
-            for gid, g_toks in assigned_groups:
-                if not g_toks:
+            cand_hits: dict[int, int] = {}
+            for tok in toks:
+                for g_idx in token_to_groups.get(tok, ()):
+                    cand_hits[g_idx] = cand_hits.get(g_idx, 0) + 1
+            for g_idx, hit_cnt in cand_hits.items():
+                if hit_cnt < 2:
                     continue
-                inter = len(toks & g_toks)
-                union = len(toks | g_toks)
-                sim = inter / union if union else 0.0
+                gid, g_toks = assigned_groups[g_idx]
+                union = len(toks) + len(g_toks) - hit_cnt
+                sim = hit_cnt / union if union else 0.0
                 if sim >= threshold and sim > best_sim:
                     best_sim = sim
                     best_gid = gid
@@ -884,7 +897,10 @@ def assign_canonical_groups(papers: list[dict[str, object]], threshold: float = 
             gid = f"cg-{digest}"
             q["canonical_group_id"] = gid
             if not is_placeholder:
+                g_idx = len(assigned_groups)
                 assigned_groups.append((gid, toks))
+                for tok in toks:
+                    token_to_groups.setdefault(tok, set()).add(g_idx)
 
     return len(repeated_group_ids)
 

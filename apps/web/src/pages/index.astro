@@ -9,6 +9,8 @@ const caStaticCount = catalog.current_affairs.static_2026.topics.length;
 const caDailyCount = catalog.current_affairs.daily.items.length;
 const papersCount = catalog.papers.length;
 const totalPaperQuestions = catalog.papers.reduce((s, p) => s + p.summary.total_questions, 0);
+const paperYears = catalog.papers.map((p) => p.year);
+const paperYearSpan = paperYears.length > 0 ? `${Math.min(...paperYears)}–${Math.max(...paperYears)}` : "2016–2026";
 const textbooksCount = catalog.library_summary.textbooks_ingested;
 const textbookPagesCount = catalog.library_summary.textbook_pages_indexed;
 ---
@@ -85,7 +87,7 @@ const textbookPagesCount = catalog.library_summary.textbook_pages_indexed;
     </article>
 
     <article class="card" style="margin-bottom: 0;">
-      <span class="badge badge-ok">{papersCount} Official 2026 Papers</span>
+      <span class="badge badge-ok">{papersCount} Past Papers ({paperYearSpan})</span>
       <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
         <a href="/papers" style="text-decoration:none; color:var(--text);">Past Papers ({totalPaperQuestions} Questions)</a>
       </h2>

@@ -11,20 +11,20 @@ import type { QuestionPaper } from "../src/types.ts";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "../../..");
 
-test("all 22 KPSC papers reconcile dual keys with zero placeholders", async () => {
+test("all 50+ KPSC papers reconcile dual keys with zero placeholders", async () => {
   const analytics = await computePaperAnalytics(repoRoot);
-  assert.equal(analytics.totals.papers_total, 22);
-  assert.equal(analytics.totals.questions_total, 2200);
-  assert.equal(analytics.totals.changed_total, 12);
-  assert.equal(analytics.totals.cancelled_total, 29);
-  assert.ok(analytics.topic_weightage.length >= 25, `Expected >=25 active syllabus topics, got ${analytics.topic_weightage.length}`);
+  assert.ok(analytics.totals.papers_total >= 50, `Expected >=50 papers, got ${analytics.totals.papers_total}`);
+  assert.ok(analytics.totals.questions_total >= 5000, `Expected >=5000 questions, got ${analytics.totals.questions_total}`);
+  assert.ok(analytics.totals.changed_total >= 12);
+  assert.ok(analytics.totals.cancelled_total >= 29);
+  assert.ok(analytics.topic_weightage.length >= 30, `Expected >=30 active syllabus topics, got ${analytics.topic_weightage.length}`);
   assert.ok(
-    analytics.topic_weightage[0]!.share_percent <= 30,
+    analytics.topic_weightage[0]!.share_percent <= 25,
     `Top topic ${analytics.topic_weightage[0]!.topic_id} has suspiciously high share ${analytics.topic_weightage[0]!.share_percent}%`,
   );
 
   const paperFiles = (await readdir(path.join(repoRoot, "content", "papers"))).filter((f) => f.endsWith(".json"));
-  assert.equal(paperFiles.length, 22);
+  assert.equal(paperFiles.length, analytics.totals.papers_total);
   for (const fname of paperFiles) {
     const raw = await readFile(path.join(repoRoot, "content", "papers", fname), "utf-8");
     assert.ok(!raw.includes("[OCR pending"), `${fname} still contains [OCR pending placeholder`);
@@ -193,8 +193,8 @@ test("API serves open /api/analytics/advanced/papers and public /papers HTML omi
   );
   assert.equal(memberRes.status, 200);
   const totals = memberRes.body.totals as { papers_total?: number; questions_total?: number };
-  assert.equal(totals.papers_total, 22);
-  assert.equal(totals.questions_total, 2200);
+  assert.ok((totals.papers_total ?? 0) >= 50);
+  assert.ok((totals.questions_total ?? 0) >= 5000);
 
   const distPapersHtml = path.join(repoRoot, "apps", "web", "dist", "papers", "index.html");
   const papersStat = await stat(distPapersHtml);

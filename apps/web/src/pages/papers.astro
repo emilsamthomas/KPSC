@@ -7,11 +7,13 @@ import { getPaperTitle } from "../lib/seo";
 const analytics = catalog.paper_analytics;
 const totals = analytics.totals;
 const sortedPapers = [...catalog.papers].sort((a, b) => b.year - a.year || a.paper_id.localeCompare(b.paper_id));
+const years = sortedPapers.map((p) => p.year);
+const yearSpan = years.length > 0 ? `${Math.min(...years)}–${Math.max(...years)}` : "2016–2026";
 const paperSummaries = sortedPapers.map(({ questions: _questions, ...meta }) => meta);
 ---
 <BaseLayout
-  title="Past Question Papers & Official Final Answer Keys (2016–2026)"
-  description="Read all 22 Kerala PSC past question papers (2016–2026) in readable Malayalam & English HTML with official final answer keys inline, provisional-vs-final diffs, SCERT textbook page citations, and free 75-minute timed mocks."
+  title={`Past Question Papers & Official Final Answer Keys (${yearSpan})`}
+  description={`Read all ${sortedPapers.length} Kerala PSC past question papers (${yearSpan}) in readable Malayalam & English HTML with official final answer keys inline, provisional-vs-final diffs, SCERT textbook page citations, and free 75-minute timed mocks.`}
   canonicalPath="/papers/"
 >
   <section class="card">

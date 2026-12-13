@@ -101,6 +101,39 @@ export function getPaperTitle(paperId: string, year: number, code: string): { en
       ml: `കേരള പി.എസ്.സി ${y} മുൻവർഷ ചോദ്യപേപ്പർ & ഉത്തരസൂചിക`,
     };
   }
+  const familyPatterns: Array<[RegExp, string, string]> = [
+    [/^kas-prelims-/i, "KAS Prelims", "കെ.എ.എസ് (KAS) പ്രിലിംസ്"],
+    [/^secretariat-assistant-/i, "Secretariat Assistant / Auditor", "സെക്രട്ടേറിയറ്റ് അസിസ്റ്റന്റ് / ഓഡിറ്റർ"],
+    [/^secretariat-office-attendant-/i, "Secretariat Office Attendant", "സെക്രട്ടേറിയറ്റ് ഓഫീസ് അറ്റൻഡന്റ്"],
+    [/^sub-inspector-mains-/i, "Sub Inspector (SI) Mains", "സബ് ഇൻസ്പെക്ടർ (SI) മെയിൻസ്"],
+    [/^sub-inspector-/i, "Sub Inspector of Police (SI)", "സബ് ഇൻസ്പെക്ടർ ഓഫ് പോലീസ് (SI)"],
+    [/^degree-prelims-/i, "Degree Level Common Prelims", "ഡിഗ്രി ലെവൽ കോമൺ പ്രിലിംസ്"],
+    [/^plus-two-prelims-/i, "Plus Two Level Common Prelims", "പ്ലസ് ടു ലെവൽ പ്രിലിംസ്"],
+    [/^tenth-prelims-/i, "10th Level Common Prelims", "പത്താം ക്ലാസ് ലെവൽ പ്രിലിംസ്"],
+    [/^beat-forest-officer-/i, "Beat Forest Officer (BFO)", "ബീറ്റ് ഫോറസ്റ്റ് ഓഫീസർ (BFO)"],
+    [/^women-civil-excise-officer-/i, "Women Civil Excise Officer", "വുമൺ സിവിൽ എക്സൈസ് ഓഫീസർ"],
+    [/^civil-excise-officer-/i, "Civil Excise Officer", "സിവിൽ എക്സൈസ് ഓഫീസർ"],
+    [/^woman-police-constable-/i, "Woman Police Constable", "വുമൺ പോലീസ് കോൺസ്റ്റബിൾ"],
+    [/^police-constable-/i, "Police Constable (CPO)", "പോലീസ് കോൺസ്റ്റബിൾ (CPO)"],
+    [/^village-field-assistant-/i, "Village Field Assistant (VFA)", "വില്ലേജ് ഫീൽഡ് അസിസ്റ്റന്റ് (VFA)"],
+    [/^lp-school-teacher-/i, "LP School Teacher (Malayalam)", "എൽ.പി സ്കൂൾ ടീച്ചർ (മലയാളം)"],
+    [/^up-school-teacher-/i, "UP School Teacher (Malayalam)", "യു.പി സ്കൂൾ ടീച്ചർ (മലയാളം)"],
+    [/^sslc-prelims-ldc-/i, "SSLC Prelims / LDC", "എൽ.ഡി.സി (SSLC പ്രിലിംസ്)"],
+    [/^ldc-/i, "Lower Division Clerk (LDC)", "ലോവർ ഡിവിഷൻ ക്ലർക്ക് (LDC)"],
+    [/^sslc-lgs-/i, "Last Grade Servants (LGS)", "ലാസ്റ്റ് ഗ്രേഡ് സർവന്റ്സ് (LGS)"],
+    [/^lgs-/i, "Last Grade Servants (LGS)", "ലാസ്റ്റ് ഗ്രേഡ് സർവന്റ്സ് (LGS)"],
+  ];
+  for (const [pat, enName, mlName] of familyPatterns) {
+    if (pat.test(paperId)) {
+      const stageMatch = /stage-?(\d+)/i.exec(paperId);
+      const stageEn = stageMatch ? ` Stage ${stageMatch[1]}` : "";
+      const stageMl = stageMatch ? ` ഘട്ടം ${stageMatch[1]}` : "";
+      return {
+        en: `${enName}${stageEn} ${year} Question Paper (${code})`,
+        ml: `${mlName}${stageMl} ${year} ചോദ്യപേപ്പർ (${code})`,
+      };
+    }
+  }
   const clean = paperId
     .split("-")
     .map((w) => (w.length <= 3 ? w.toUpperCase() : (w[0] ?? "").toUpperCase() + w.slice(1)))

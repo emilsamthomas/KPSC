@@ -21,8 +21,10 @@ from ingest_papers import (  # noqa: E402
     PAPER_SPECS,
     STOPWORDS,
     _load_textbooks_map,
+    _load_valid_topics,
     assign_canonical_groups,
     match_question_to_textbook,
+    tag_question_topics,
 )
 from malayalam_text import normalize_for_search_index, normalize_malayalam_text  # noqa: E402
 
@@ -277,6 +279,7 @@ def enrich_all(repo_root: Path) -> dict[str, object]:
     print(f"[enrich] Applied curated bilingual chapters to {tb_updated} SCERT textbooks.", flush=True)
 
     textbooks_by_id = _load_textbooks_map(repo_root)
+    valid_topic_ids = _load_valid_topics(repo_root)
     lessons_by_topic: dict[str, dict[str, object]] = {}
     for lf in sorted((repo_root / "content" / "lessons").glob("*.json")):
         ldoc = json.loads(lf.read_text(encoding="utf-8"))
@@ -304,11 +307,16 @@ def enrich_all(repo_root: Path) -> dict[str, object]:
     all_papers: list[dict[str, object]] = [json.loads(p.read_text(encoding="utf-8")) for p in ordered_paths]
 
     try:
-        # 1) Refresh FTS5 SCERT textbook matches across all 2,200 questions using the newly expanded index
+        # 1) Re-tag topics & refresh FTS5 SCERT textbook matches across all papers
         new_direct_hits = 0
         for doc in all_papers:
             for q in doc["questions"]:
                 stem_txt = f"{_loc(q['stem'], 'en')} {_loc(q['stem'], 'ml')}".strip()
+                all_opts_txt = " ".join(
+                    f"{_loc(q['options'].get(lbl), 'en')} {_loc(q['options'].get(lbl), 'ml')}".strip()
+                    for lbl in ("A", "B", "C", "D")
+                ).strip()
+                q["topic_ids"] = tag_question_topics(f"{stem_txt} {all_opts_txt}".strip(), valid_topic_ids)
                 ans_lbl = str(q.get("final_answer") or "")
                 ans_txt = (
                     f"{_loc(q['options'].get(ans_lbl), 'en')} {_loc(q['options'].get(ans_lbl), 'ml')}".strip()

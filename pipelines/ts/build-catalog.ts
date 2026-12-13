@@ -368,7 +368,10 @@ const publicShell = {
   disclaimer: catalog.disclaimer,
   i18n: catalog.i18n,
   library_summary: catalog.library_summary,
-  paper_analytics: catalog.paper_analytics,
+  paper_analytics: {
+    ...catalog.paper_analytics,
+    top_repeated: catalog.paper_analytics.top_repeated.slice(0, 15),
+  },
   papers: catalog.papers.map(({ questions: _qs, ...meta }) => meta),
   coverage: catalog.coverage,
   exam_calendar: catalog.exam_calendar,
