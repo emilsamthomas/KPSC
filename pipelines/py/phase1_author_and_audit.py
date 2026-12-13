@@ -30,9 +30,16 @@ TEXTBOOKS_DIR = ROOT / "content" / "textbooks"
 TARGET_MCQS_PER_TOPIC = 50
 TARGET_FLASHCARDS_PER_TOPIC = 12
 
-TIER1_EXAMS = ("sslc-prelims-ldc", "sslc-lgs", "village-field-assistant")
+TIER1_EXAMS = (
+    "sslc-prelims-ldc",
+    "sslc-lgs",
+    "village-field-assistant",
+    "police-cpo-fire-excise",
+    "sub-inspector-police",
+    "beat-forest-officer",
+)
 
-# Module -> keyword hints for matching real 2016-2026 KPSC PYQs to Tier-1 topics
+# Module -> keyword hints for matching real 2016-2026 KPSC PYQs to Tier-1 & Police/Fire/Excise topics
 MODULE_KEYWORDS: dict[str, list[str]] = {
     "kerala-renaissance": ["sree narayana", "ayyankali", "vaikom", "guruvayur", "chattampi", "mannathu", "vagbhatananda", "sahodaran", "temple entry", "നവോത്ഥാന", "അയ്യങ്കാളി", "വൈക്കം", "ശ്രീനാരായണ", "ചട്ടമ്പി", "ഗുരുവായൂർ"],
     "kerala-history-geography": ["kerala", "travancore", "cochin", "malabar", "periyar", "bharathapuzha", "western ghats", "vembanad", "marthanda varma", "കേരള", "തിരുവിതാംകൂർ", "പെരിയാർ", "മലബാർ", "വേമ്പനാട്"],
@@ -44,6 +51,12 @@ MODULE_KEYWORDS: dict[str, list[str]] = {
     "current-affairs": ["2024", "2025", "2026", "nobel", "olympic", "award", "summit", "isro", "minister", "budget", "പുരസ്കാരം", "നോബൽ", "ഉച്ചകോടി"],
     "quantitative-aptitude": ["%", "ratio", "average", "interest", "profit", "speed", "lcm", "hcf", "train", "area", "volume", "ശതമാനം", "ശരാശരി", "അനുപാതം"],
     "mental-ability-reasoning": ["series", "clock", "calendar", "coded", "direction", "blood", "mirror", "odd one", "ക്ലോക്ക്", "കലണ്ടർ", "ശ്രേണി"],
+    "economy-india-kerala": ["rbi", "gst", "gdp", "niti aayog", "five year plan", "budget", "inflation", "bank", "fiscal", "agriculture", "ധനകാര്യ", "ബജറ്റ്", "പഞ്ചവത്സര"],
+    "english-language": ["synonym", "antonym", "idiom", "passive voice", "reported speech", "preposition", "tense", "sentence", "question tag", "plural", "spelling", "article"],
+    "malayalam-language": ["പര്യായം", "വിപരീതം", "സന്ധി", "സമാസം", "ശൈലി", "വാക്യം", "പിരിച്ചെഴുതുക", "കൃതി", "കവി", "നോവൽ", "ജ്ഞാനപീഠം", "എഴുത്തച്ഛൻ"],
+    "general-gk-civics": ["uno", "unesco", "olympics", "award", "bharat ratna", "renaissance", "revolution", "world", "culture", "sports", "കായിക", "സാഹിത്യം", "ലോക"],
+    "kerala-schemes-governance": ["kudumbashree", "life mission", "ardram", "haritha keralam", "panchayat", "collector", "kerala government", "welfare", "കുടുംബശ്രീ", "മിഷൻ", "ഭരണം"],
+    "science-and-tech": ["ms word", "ms excel", "shortcut", "ctrl", "isro", "satellite", "computer", "internet", "cyber", "software", "dna", "biotech", "spreadsheet", "clipboard"],
 }
 
 

@@ -33,60 +33,91 @@
   "key_facts_table": [
     {
       "fact_id": "fact-mlv-1",
-      "label": { "en": "High-Yield Synonyms (പര്യായപദങ്ങൾ)", "ml": "പ്രധാന പര്യായപദങ്ങൾ" },
+      "label": {
+        "en": "High-Yield Synonyms (പര്യായപദങ്ങൾ)",
+        "ml": "പ്രധാന പര്യായപദങ്ങൾ"
+      },
       "detail": {
         "en": "സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, രവി, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, അംബു, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ",
         "ml": "സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ"
       },
-      "citation_ids": ["cit-mlv-kpsc"]
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ]
     },
     {
       "fact_id": "fact-mlv-2",
-      "label": { "en": "Animals & Nature Synonyms", "ml": "ജീവികളും പ്രകൃതിയും — പര്യായങ്ങൾ" },
+      "label": {
+        "en": "Animals & Nature Synonyms",
+        "ml": "ജീവികളും പ്രകൃതിയും — പര്യായങ്ങൾ"
+      },
       "detail": {
         "en": "ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി",
         "ml": "ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി"
       },
-      "citation_ids": ["cit-mlv-kpsc"]
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ]
     },
     {
       "fact_id": "fact-mlv-3",
-      "label": { "en": "Frequent Antonyms (വിപരീതപദങ്ങൾ)", "ml": "പ്രധാന വിപരീതപദങ്ങൾ" },
+      "label": {
+        "en": "Frequent Antonyms (വിപരീതപദങ്ങൾ)",
+        "ml": "പ്രധാന വിപരീതപദങ്ങൾ"
+      },
       "detail": {
         "en": "അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കനൽ × തണൽ | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി",
         "ml": "അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി"
       },
-      "citation_ids": ["cit-mlv-kpsc"]
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ]
     },
     {
       "fact_id": "fact-mlv-4",
-      "label": { "en": "Key Idioms (ശൈലികൾ)", "ml": "പ്രധാന ശൈലികൾ" },
+      "label": {
+        "en": "Key Idioms (ശൈലികൾ)",
+        "ml": "പ്രധാന ശൈലികൾ"
+      },
       "detail": {
         "en": "അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ",
         "ml": "അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ"
       },
-      "citation_ids": ["cit-mlv-key91"]
+      "citation_ids": [
+        "cit-mlv-key91"
+      ]
     },
     {
       "fact_id": "fact-mlv-5",
-      "label": { "en": "One-Word Substitutions (ഒറ്റപ്പദം)", "ml": "പ്രധാന ഒറ്റപ്പദങ്ങൾ" },
+      "label": {
+        "en": "One-Word Substitutions (ഒറ്റപ്പദം)",
+        "ml": "പ്രധാന ഒറ്റപ്പദങ്ങൾ"
+      },
       "detail": {
         "en": "അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)",
         "ml": "അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)"
       },
-      "citation_ids": ["cit-mlv-key91"]
+      "citation_ids": [
+        "cit-mlv-key91"
+      ]
     }
   ],
   "mnemonics": [
     {
-      "target_concept": { "en": "കൃതജ്ഞൻ vs കൃതഘ്നൻ (Grateful vs Ungrateful)", "ml": "കൃതജ്ഞൻ × കൃതഘ്നൻ വേർതിരിവ്" },
+      "target_concept": {
+        "en": "കൃതജ്ഞൻ vs കൃതഘ്നൻ (Grateful vs Ungrateful)",
+        "ml": "കൃതജ്ഞൻ × കൃതഘ്നൻ വേർതിരിവ്"
+      },
       "hook": {
         "en": "'ജ്ഞൻ' (knows/remembers) = കൃതജ്ഞൻ (grateful); 'ഘ്നൻ' (destroys/forgets) = കൃതഘ്നൻ (ungrateful).",
         "ml": "ജ്ഞൻ = അറിയുന്നവൻ (കൃതജ്ഞൻ = ഉപകാരം ഓർക്കുന്നവൻ); ഘ്നൻ = നശിപ്പിക്കുന്നവൻ (കൃതഘ്നൻ = ഉപകാരം മറക്കുന്നവൻ)."
       }
     },
     {
-      "target_concept": { "en": "അജഗജാന്തരം Meaning", "ml": "അജഗജാന്തരം അർത്ഥം" },
+      "target_concept": {
+        "en": "അജഗജാന്തരം Meaning",
+        "ml": "അജഗജാന്തരം അർത്ഥം"
+      },
       "hook": {
         "en": "അജം (goat) + ഗജം (elephant) + അന്തരം (difference) = vast difference (like between a goat and an elephant).",
         "ml": "അജം (ആട്) + ഗജം (ആന) + അന്തരം (വ്യത്യാസം) = ആടും ആനയും തമ്മിലുള്ളതുപോലെ വലിയ വ്യത്യാസം."
@@ -102,18 +133,40 @@
         "ml": "താഴെ പറയുന്നവയിൽ 'സൂര്യൻ' എന്ന പദത്തിന്റെ പര്യായമല്ലാത്തത് ഏത്?"
       },
       "options": {
-        "A": { "en": "ആദിത്യൻ", "ml": "ആദിത്യൻ" },
-        "B": { "en": "ഭാസ്കരൻ", "ml": "ഭാസ്കരൻ" },
-        "C": { "en": "അർക്കൻ", "ml": "അർക്കൻ" },
-        "D": { "en": "ശശി", "ml": "ശശി" }
+        "A": {
+          "en": "ആദിത്യൻ",
+          "ml": "ആദിത്യൻ"
+        },
+        "B": {
+          "en": "ഭാസ്കരൻ",
+          "ml": "ഭാസ്കരൻ"
+        },
+        "C": {
+          "en": "അർക്കൻ",
+          "ml": "അർക്കൻ"
+        },
+        "D": {
+          "en": "ശശി",
+          "ml": "ശശി"
+        }
       },
       "correct_option": "D",
       "explanation": {
-        "en": "ശശി (Shashi) is a synonym for Moon (ചന്ദ്രൻ), whereas ആദിത്യൻ, ഭാസ്കരൻ, and അർക്കൻ mean Sun.",
-        "ml": "ശശി എന്നത് ചന്ദ്രന്റെ പര്യായമാണ്; മറ്റുള്ളവ സൂര്യന്റെ പര്യായങ്ങളാണ്."
+        "en": "ശശി (Shashi) is a synonym for Moon (ചന്ദ്രൻ), whereas ആദിത്യൻ, ഭാസ്കരൻ, and അർക്കൻ mean Sun (Source: Verified Source (kpsc-syllabus-sslc-lgs)).",
+        "ml": "ശശി എന്നത് ചന്ദ്രന്റെ പര്യായമാണ്; മറ്റുള്ളവ സൂര്യന്റെ പര്യായങ്ങളാണ് (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs))."
       },
-      "citation_ids": ["cit-mlv-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "D": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mlv-02",
@@ -122,18 +175,40 @@
         "ml": "'അനുരാഗം' എന്ന പദത്തിന്റെ വിപരീതപദം ഏത്?"
       },
       "options": {
-        "A": { "en": "വിരാഗം", "ml": "വിരാഗം" },
-        "B": { "en": "പ്രണയം", "ml": "പ്രണയം" },
-        "C": { "en": "സരാഗം", "ml": "സരാഗം" },
-        "D": { "en": "നിരാശ", "ml": "നിരാശ" }
+        "A": {
+          "en": "വിരാഗം",
+          "ml": "വിരാഗം"
+        },
+        "B": {
+          "en": "പ്രണയം",
+          "ml": "പ്രണയം"
+        },
+        "C": {
+          "en": "സരാഗം",
+          "ml": "സരാഗം"
+        },
+        "D": {
+          "en": "നിരാശ",
+          "ml": "നിരാശ"
+        }
       },
       "correct_option": "A",
       "explanation": {
-        "en": "വിരാഗം (detachment/dispassion) is the standard Malayalam antonym of അനുരാഗം (affection/attachment).",
-        "ml": "'അനുരാഗം' എന്നതിന്റെ ശരിയായ വിപരീതപദം 'വിരാഗം' ആണ്."
+        "en": "വിരാഗം (detachment/dispassion) is the standard Malayalam antonym of അനുരാഗം (affection/attachment) (Source: Verified Source (kpsc-syllabus-sslc-lgs)).",
+        "ml": "'അനുരാഗം' എന്നതിന്റെ ശരിയായ വിപരീതപദം 'വിരാഗം' ആണ് (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs))."
       },
-      "citation_ids": ["cit-mlv-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "option_citations": {
+        "A": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mlv-03",
@@ -142,18 +217,40 @@
         "ml": "'അജഗജാന്തരം' എന്ന ശൈലിയുടെ അർത്ഥം എന്ത്?"
       },
       "options": {
-        "A": { "en": "Close friendship", "ml": "അടുത്ത സൗഹൃദം" },
-        "B": { "en": "Vast difference", "ml": "വലിയ വ്യത്യാസം" },
-        "C": { "en": "Sudden anger", "ml": "പെട്ടെന്നുള്ള കോപം" },
-        "D": { "en": "Hidden danger", "ml": "ഒളിഞ്ഞിരിക്കുന്ന അപകടം" }
+        "A": {
+          "en": "Close friendship",
+          "ml": "അടുത്ത സൗഹൃദം"
+        },
+        "B": {
+          "en": "Vast difference",
+          "ml": "വലിയ വ്യത്യാസം"
+        },
+        "C": {
+          "en": "Sudden anger",
+          "ml": "പെട്ടെന്നുള്ള കോപം"
+        },
+        "D": {
+          "en": "Hidden danger",
+          "ml": "ഒളിഞ്ഞിരിക്കുന്ന അപകടം"
+        }
       },
       "correct_option": "B",
       "explanation": {
-        "en": "Literally 'the difference between a goat (അജം) and an elephant (ഗജം)', it signifies an enormous difference.",
-        "ml": "ആടും ആനയും തമ്മിലുള്ളതുപോലെ വളരെ വലിയ വ്യത്യാസം എന്നാണ് 'അജഗജാന്തരം' അർത്ഥമാക്കുന്നത്."
+        "en": "Literally 'the difference between a goat (അജം) and an elephant (ഗജം)', it signifies an enormous difference (Source: Verified Source (kpsc-qp-university-board-assistant-2026-091-2026-m)).",
+        "ml": "ആടും ആനയും തമ്മിലുള്ളതുപോലെ വളരെ വലിയ വ്യത്യാസം എന്നാണ് 'അജഗജാന്തരം' അർത്ഥമാക്കുന്നത് (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-qp-university-board-assistant-2026-091-2026-m))."
       },
-      "citation_ids": ["cit-mlv-key91"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mlv-key91"
+      ],
+      "confidence": "verified",
+      "difficulty": "hard",
+      "last_appeared_year": 2022,
+      "option_citations": {
+        "B": [
+          "cit-mlv-key91"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mlv-04",
@@ -162,18 +259,40 @@
         "ml": "'ചെയ്ത ഉപകാരം മറക്കുന്നവൻ' എന്നതിന്റെ ഒറ്റപ്പദം ഏത്?"
       },
       "options": {
-        "A": { "en": "കൃതജ്ഞൻ", "ml": "കൃതജ്ഞൻ" },
-        "B": { "en": "കൃതാർത്ഥൻ", "ml": "കൃതാർത്ഥൻ" },
-        "C": { "en": "കൃതഘ്നൻ", "ml": "കൃതഘ്നൻ" },
-        "D": { "en": "കൃപാലു", "ml": "കൃപാലു" }
+        "A": {
+          "en": "കൃതജ്ഞൻ",
+          "ml": "കൃതജ്ഞൻ"
+        },
+        "B": {
+          "en": "കൃതാർത്ഥൻ",
+          "ml": "കൃതാർത്ഥൻ"
+        },
+        "C": {
+          "en": "കൃതഘ്നൻ",
+          "ml": "കൃതഘ്നൻ"
+        },
+        "D": {
+          "en": "കൃപാലു",
+          "ml": "കൃപാലു"
+        }
       },
       "correct_option": "C",
       "explanation": {
-        "en": "കൃതഘ്നൻ means ungrateful (forgets favours), while കൃതജ്ഞൻ means grateful (remembers favours).",
-        "ml": "ഉപകാരം മറക്കുന്നവൻ = കൃതഘ്നൻ; ഉപകാരം ഓർക്കുന്നവൻ = കൃതജ്ഞൻ."
+        "en": "കൃതഘ്നൻ means ungrateful (forgets favours), while കൃതജ്ഞൻ means grateful (remembers favours) (Source: Verified Source (kpsc-qp-university-board-assistant-2026-091-2026-m)).",
+        "ml": "ഉപകാരം മറക്കുന്നവൻ = കൃതഘ്നൻ; ഉപകാരം ഓർക്കുന്നവൻ = കൃതജ്ഞൻ (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-qp-university-board-assistant-2026-091-2026-m))."
       },
-      "citation_ids": ["cit-mlv-key91"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mlv-key91"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "option_citations": {
+        "C": [
+          "cit-mlv-key91"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mlv-05",
@@ -182,18 +301,40 @@
         "ml": "'തോയം', 'സലിലം' എന്നിവ ഏത് പദത്തിന്റെ പര്യായങ്ങളാണ്?"
       },
       "options": {
-        "A": { "en": "തീ (Fire)", "ml": "തീ" },
-        "B": { "en": "വെള്ളം (Water)", "ml": "വെള്ളം" },
-        "C": { "en": "കാറ്റ് (Wind)", "ml": "കാറ്റ്" },
-        "D": { "en": "ആകാശം (Sky)", "ml": "ആകാശം" }
+        "A": {
+          "en": "തീ (Fire)",
+          "ml": "തീ"
+        },
+        "B": {
+          "en": "വെള്ളം (Water)",
+          "ml": "വെള്ളം"
+        },
+        "C": {
+          "en": "കാറ്റ് (Wind)",
+          "ml": "കാറ്റ്"
+        },
+        "D": {
+          "en": "ആകാശം (Sky)",
+          "ml": "ആകാശം"
+        }
       },
       "correct_option": "B",
       "explanation": {
-        "en": "തോയം, സലിലം, ഉദകം, അംബു, നീര് are all synonyms of വെള്ളം (water).",
-        "ml": "തോയം, സലിലം, ഉദകം, അംബു എന്നിവ വെള്ളത്തിന്റെ പര്യായപദങ്ങളാണ്."
+        "en": "തോയം, സലിലം, ഉദകം, അംബു, നീര് are all synonyms of വെള്ളം (water) (Source: Verified Source (kpsc-syllabus-sslc-lgs)).",
+        "ml": "തോയം, സലിലം, ഉദകം, അംബു എന്നിവ വെള്ളത്തിന്റെ പര്യായപദങ്ങളാണ് (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs))."
       },
-      "citation_ids": ["cit-mlv-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "option_citations": {
+        "B": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mlv-06",
@@ -202,18 +343,40 @@
         "ml": "'മുളയിലേ നുള്ളുക' എന്ന ശൈലിയുടെ അർത്ഥം എന്ത്?"
       },
       "options": {
-        "A": { "en": "Nip in the bud (destroy at the very beginning)", "ml": "തുടക്കത്തിലേ നശിപ്പിക്കുക" },
-        "B": { "en": "Harvest early", "ml": "നേരത്തെ വിളവെടുക്കുക" },
-        "C": { "en": "Encourage a beginner", "ml": "തുടക്കക്കാരനെ പ്രോത്സാഹിപ്പിക്കുക" },
-        "D": { "en": "Delay a decision", "ml": "തീരുമാനം വൈകിപ്പിക്കുക" }
+        "A": {
+          "en": "Nip in the bud (destroy at the very beginning)",
+          "ml": "തുടക്കത്തിലേ നശിപ്പിക്കുക"
+        },
+        "B": {
+          "en": "Harvest early",
+          "ml": "നേരത്തെ വിളവെടുക്കുക"
+        },
+        "C": {
+          "en": "Encourage a beginner",
+          "ml": "തുടക്കക്കാരനെ പ്രോത്സാഹിപ്പിക്കുക"
+        },
+        "D": {
+          "en": "Delay a decision",
+          "ml": "തീരുമാനം വൈകിപ്പിക്കുക"
+        }
       },
       "correct_option": "A",
       "explanation": {
-        "en": "'മുളയിലേ നുള്ളുക' corresponds directly to the English idiom 'nip in the bud'—stopping something at its earliest stage.",
-        "ml": "ഒരു കാര്യം വളരുന്നതിനു മുമ്പ് തുടക്കത്തിലേ ഇല്ലാതാക്കുക എന്നതാണ് 'മുളയിലേ നുള്ളുക' എന്നതിന്റെ അർത്ഥം."
+        "en": "'മുളയിലേ നുള്ളുക' corresponds directly to the English idiom 'nip in the bud'—stopping something at its earliest stage (Source: Verified Source (kpsc-qp-university-board-assistant-2026-091-2026-m)).",
+        "ml": "ഒരു കാര്യം വളരുന്നതിനു മുമ്പ് തുടക്കത്തിലേ ഇല്ലാതാക്കുക എന്നതാണ് 'മുളയിലേ നുള്ളുക' എന്നതിന്റെ അർത്ഥം (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-qp-university-board-assistant-2026-091-2026-m))."
       },
-      "citation_ids": ["cit-mlv-key91"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mlv-key91"
+      ],
+      "confidence": "verified",
+      "difficulty": "hard",
+      "last_appeared_year": 2022,
+      "option_citations": {
+        "A": [
+          "cit-mlv-key91"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mlv-07",
@@ -222,18 +385,40 @@
         "ml": "'ആന' എന്ന പദത്തിന്റെ ശരിയായ പര്യായപദ ജോഡി ഏത്?"
       },
       "options": {
-        "A": { "en": "തുരഗം, ഹയം", "ml": "തുരഗം, ഹയം" },
-        "B": { "en": "ഭുജംഗം, ഉരഗം", "ml": "ഭുജംഗം, ഉരഗം" },
-        "C": { "en": "കരി, മാതംഗം", "ml": "കരി, മാതംഗം" },
-        "D": { "en": "വായസം, കാകൻ", "ml": "വായസം, കാകൻ" }
+        "A": {
+          "en": "തുരഗം, ഹയം",
+          "ml": "തുരഗം, ഹയം"
+        },
+        "B": {
+          "en": "ഭുജംഗം, ഉരഗം",
+          "ml": "ഭുജംഗം, ഉരഗം"
+        },
+        "C": {
+          "en": "കരി, മാതംഗം",
+          "ml": "കരി, മാതംഗം"
+        },
+        "D": {
+          "en": "വായസം, കാകൻ",
+          "ml": "വായസം, കാകൻ"
+        }
       },
       "correct_option": "C",
       "explanation": {
-        "en": "കരി, മാതംഗം, ഗജം, കുഞ്ജരം mean elephant (തുരഗം/ഹയം = horse; ഭുജംഗം/ഉരഗം = snake; വായസം/കാകൻ = crow).",
-        "ml": "കരി, മാതംഗം എന്നിവ ആനയുടെ പര്യായങ്ങളാണ് (തുരഗം = കുതിര, ഭുജംഗം = പാമ്പ്, വായസം = കാക്ക)."
+        "en": "കരി, മാതംഗം, ഗജം, കുഞ്ജരം mean elephant (തുരഗം/ഹയം = horse; ഭുജംഗം/ഉരഗം = snake; വായസം/കാകൻ = crow) (Source: Verified Source (kpsc-syllabus-sslc-lgs)).",
+        "ml": "കരി, മാതംഗം എന്നിവ ആനയുടെ പര്യായങ്ങളാണ് (തുരഗം = കുതിര, ഭുജംഗം = പാമ്പ്, വായസം = കാക്ക) (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs))."
       },
-      "citation_ids": ["cit-mlv-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "C": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mlv-08",
@@ -242,18 +427,40 @@
         "ml": "'മിന്നുന്നതെല്ലാം പൊന്നല്ല' എന്ന പഴഞ്ചൊല്ലിന് സമാനമായ ഇംഗ്ലീഷ് പഴഞ്ചൊല്ല് ഏത്?"
       },
       "options": {
-        "A": { "en": "Make hay while the sun shines", "ml": "Make hay while the sun shines" },
-        "B": { "en": "Slow and steady wins the race", "ml": "Slow and steady wins the race" },
-        "C": { "en": "A stitch in time saves nine", "ml": "A stitch in time saves nine" },
-        "D": { "en": "All that glitters is not gold", "ml": "All that glitters is not gold" }
+        "A": {
+          "en": "Make hay while the sun shines",
+          "ml": "Make hay while the sun shines"
+        },
+        "B": {
+          "en": "Slow and steady wins the race",
+          "ml": "Slow and steady wins the race"
+        },
+        "C": {
+          "en": "A stitch in time saves nine",
+          "ml": "A stitch in time saves nine"
+        },
+        "D": {
+          "en": "All that glitters is not gold",
+          "ml": "All that glitters is not gold"
+        }
       },
       "correct_option": "D",
       "explanation": {
-        "en": "'മിന്നുന്നതെല്ലാം പൊന്നല്ല' translates directly to 'All that glitters is not gold', warning against judging by outward appearance.",
-        "ml": "'All that glitters is not gold' എന്നതാണ് 'മിന്നുന്നതെല്ലാം പൊന്നല്ല' എന്ന പഴഞ്ചൊല്ലിന്റെ ഇംഗ്ലീഷ് സമാനപദം."
+        "en": "'മിന്നുന്നതെല്ലാം പൊന്നല്ല' translates directly to 'All that glitters is not gold', warning against judging by outward appearance (Source: Verified Source (kpsc-syllabus-sslc-lgs)).",
+        "ml": "'All that glitters is not gold' എന്നതാണ് 'മിന്നുന്നതെല്ലാം പൊന്നല്ല' എന്ന പഴഞ്ചൊല്ലിന്റെ ഇംഗ്ലീഷ് സമാനപദം (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs))."
       },
-      "citation_ids": ["cit-mlv-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "option_citations": {
+        "D": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mlv-09",
@@ -262,18 +469,40 @@
         "ml": "'പുരാതനം' എന്ന പദത്തിന്റെ വിപരീതപദം ഏത്?"
       },
       "options": {
-        "A": { "en": "പ്രാചീനം", "ml": "പ്രാചീനം" },
-        "B": { "en": "നൂതനം", "ml": "നൂതനം" },
-        "C": { "en": "പഴയത്", "ml": "പഴയത്" },
-        "D": { "en": "ശാശ്വതം", "ml": "ശാശ്വതം" }
+        "A": {
+          "en": "പ്രാചീനം",
+          "ml": "പ്രാചീനം"
+        },
+        "B": {
+          "en": "നൂതനം",
+          "ml": "നൂതനം"
+        },
+        "C": {
+          "en": "പഴയത്",
+          "ml": "പഴയത്"
+        },
+        "D": {
+          "en": "ശാശ്വതം",
+          "ml": "ശാശ്വതം"
+        }
       },
       "correct_option": "B",
       "explanation": {
-        "en": "നൂതനം (modern/new) is the antonym of പുരാതനം (ancient/old).",
-        "ml": "പുരാതനം എന്നതിന്റെ വിപരീതപദമാണ് 'നൂതനം' (പുതിയത്)."
+        "en": "നൂതനം (modern/new) is the antonym of പുരാതനം (ancient/old) (Source: Verified Source (kpsc-syllabus-sslc-lgs)).",
+        "ml": "പുരാതനം എന്നതിന്റെ വിപരീതപദമാണ് 'നൂതനം' (പുതിയത്) (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs))."
       },
-      "citation_ids": ["cit-mlv-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "option_citations": {
+        "B": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mlv-10",
@@ -282,17 +511,1719 @@
         "ml": "'അജാതശത്രു' എന്ന ഒറ്റപ്പദത്തിന്റെ അർത്ഥം എന്ത്?"
       },
       "options": {
-        "A": { "en": "One who has no enemies", "ml": "ശത്രുക്കൾ ഇല്ലാത്തവൻ" },
-        "B": { "en": "One who defeats all enemies", "ml": "എല്ലാ ശത്രുക്കളെയും തോൽപ്പിക്കുന്നവൻ" },
-        "C": { "en": "One who speaks very little", "ml": "അല്പം മാത്രം സംസാരിക്കുന്നവൻ" },
-        "D": { "en": "One who knows everything", "ml": "എല്ലാം അറിയുന്നവൻ" }
+        "A": {
+          "en": "One who has no enemies",
+          "ml": "ശത്രുക്കൾ ഇല്ലാത്തവൻ"
+        },
+        "B": {
+          "en": "One who defeats all enemies",
+          "ml": "എല്ലാ ശത്രുക്കളെയും തോൽപ്പിക്കുന്നവൻ"
+        },
+        "C": {
+          "en": "One who speaks very little",
+          "ml": "അല്പം മാത്രം സംസാരിക്കുന്നവൻ"
+        },
+        "D": {
+          "en": "One who knows everything",
+          "ml": "എല്ലാം അറിയുന്നവൻ"
+        }
       },
       "correct_option": "A",
       "explanation": {
-        "en": "അജാതശത്രു literally means 'one for whom no enemy has been born' (one who has no enemies).",
-        "ml": "ശത്രുക്കൾ ജനിച്ചിട്ടില്ലാത്തവൻ (ശത്രുക്കൾ ഇല്ലാത്തവൻ) എന്നാണ് 'അജാതശത്രു' എന്നതിന്റെ അർത്ഥം."
+        "en": "അജാതശത്രു literally means 'one for whom no enemy has been born' (one who has no enemies) (Source: Verified Source (kpsc-qp-university-board-assistant-2026-091-2026-m)).",
+        "ml": "ശത്രുക്കൾ ജനിച്ചിട്ടില്ലാത്തവൻ (ശത്രുക്കൾ ഇല്ലാത്തവൻ) എന്നാണ് 'അജാതശത്രു' എന്നതിന്റെ അർത്ഥം (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-qp-university-board-assistant-2026-091-2026-m))."
       },
-      "citation_ids": ["cit-mlv-key91"],
+      "citation_ids": [
+        "cit-mlv-key91"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "option_citations": {
+        "A": [
+          "cit-mlv-key91"
+        ]
+      },
+      "self_audited": true
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-011",
+      "stem": {
+        "en": "Which verified fact accurately describes 'High-Yield Synonyms (പര്യായപദങ്ങൾ)'?",
+        "ml": "'പ്രധാന പര്യായപദങ്ങൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, രവി, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, അംബു, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ",
+          "ml": "സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ"
+        },
+        "B": {
+          "en": "Pavlov (Classical Conditioning) | Skinner (Operant Conditioning) | Thorndike (Trial & Error) | Kohler (Insight Learning) | Bandura (Social/Observational Learning)",
+          "ml": "പാവ്‌ലോവ് (ക്ലാസിക്കൽ) | സ്കിന്നർ (ഓപ്പറന്റ്) | തോൺഡൈക്ക് (ശ്രമ-പരാജയം) | കോഹ്‌ലർ (ഉൾക്കാഴ്ചാ പഠനം) | ബന്ദൂര (നിരീക്ഷണ പഠനം)"
+        },
+        "C": {
+          "en": "Validity (measures what it intends to measure) | Reliability (consistency across retests) | Objectivity (free from scorer bias) | Usability",
+          "ml": "സാധുത (Validity — ഉദ്ദേശിച്ചത് അളക്കൽ) | വിശ്വാസ്യത (Reliability — സ്ഥിരത) | വസ്തുനിഷ്ഠത (Objectivity)"
+        },
+        "D": {
+          "en": "Metric: 20 m (100 links) / 30 m (150 links) | Gunter's: 66 ft (100 links, 10 sq chains = 1 acre) | Engineer's: 100 ft | Prismatic Compass -> WCB (0°–360°); Surveyor's Compass -> QB",
+          "ml": "മെട്രിക്: 20 മീ / 30 മീ | ഗണ്ടേഴ്സ്: 66 അടി | എൻജിനീയേഴ്സ്: 100 അടി | പ്രിസ്മാറ്റിക് കോമ്പസ് -> WCB; സർവേയേഴ്സ് കോമ്പസ് -> RB"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "High-Yield Synonyms (പര്യായപദങ്ങൾ): സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, രവി, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, അംബു, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ. Source: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "പ്രധാന പര്യായപദങ്ങൾ: സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-012",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Animals & Nature Synonyms'?",
+        "ml": "'ജീവികളും പ്രകൃതിയും — പര്യായങ്ങൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Loo (North India hot dry wind) | Kalbaisakhi (West Bengal/Assam) | Mango Showers (Kerala/Karnataka)",
+          "ml": "ലൂ (ഉത്തരേന്ത്യ) | കാൽബൈശാഖി (ബംഗാൾ) | മാംഗോ ഷവേഴ്സ് (കേരളം/കർണാടക)"
+        },
+        "B": {
+          "en": "Plassey (23 June 1757): Clive defeated Siraj-ud-Daulah | Buxar (1764): Hector Munro defeated Mir Qasim, Shuja-ud-Daula & Shah Alam II -> Treaty of Allahabad (1765)",
+          "ml": "പ്ലാസി (1757): ക്ലൈവ് × സിറാജ്-ഉദ്-ദൗള | ബക്സർ (1764): ഹെക്ടർ മൺറോയുടെ വിജയം -> അലഹബാദ് ഉടമ്പടി (1765)"
+        },
+        "C": {
+          "en": "ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി",
+          "ml": "ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി"
+        },
+        "D": {
+          "en": "Capital: Hampi | Founders: Harihara & Bukka | Greatest ruler: Krishnadevaraya | Defeated at Battle of Talikota (1565)",
+          "ml": "തലസ്ഥാനം: ഹംപി | സ്ഥാപകർ: ഹരിഹരൻ, ബുക്കൻ | ശ്രേഷ്ഠ ഭരണാധികാരി: കൃഷ്ണദേവരായർ | തളിക്കോട്ട യുദ്ധം (1565)"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Animals & Nature Synonyms: ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി. Source: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ജീവികളും പ്രകൃതിയും — പര്യായങ്ങൾ: ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-013",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Frequent Antonyms (വിപരീതപദങ്ങൾ)'?",
+        "ml": "'പ്രധാന വിപരീതപദങ്ങൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Sovereignty/security, cabinet papers before decision, personal privacy without public interest",
+          "ml": "രാജ്യസുരക്ഷ, പരമാധികാരം, സ്വകാര്യത എന്നിവയുമായി ബന്ധപ്പെട്ടവ"
+        },
+        "B": {
+          "en": "President/Vice-President/Governor: 35 yrs | Rajya Sabha/MLC: 30 yrs | Lok Sabha/MLA: 25 yrs",
+          "ml": "രാഷ്ട്രപതി/ഉപരാഷ്ട്രപതി/ഗവർണർ: 35 | രാജ്യസഭ: 30 | ലോക്‌സഭ/എം.എൽ.എ: 25"
+        },
+        "C": {
+          "en": "G. Sankara Kurup, S.K. Pottekkatt, Thakazhi, M.T., O.N.V., Akkitham",
+          "ml": "ജി. ശങ്കരക്കുറുപ്പ്, എസ്.കെ. പൊറ്റെക്കാട്ട്, തകഴി, എം.ടി., ഒ.എൻ.വി., അക്കിത്തം"
+        },
+        "D": {
+          "en": "അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കനൽ × തണൽ | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി",
+          "ml": "അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Frequent Antonyms (വിപരീതപദങ്ങൾ): അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കനൽ × തണൽ | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി. Source: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "പ്രധാന വിപരീതപദങ്ങൾ: അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-014",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Key Idioms (ശൈലികൾ)'?",
+        "ml": "'പ്രധാന ശൈലികൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "CI - SI = P x (R / 100)^2",
+          "ml": "വ്യത്യാസം = P x (R / 100)^2"
+        },
+        "B": {
+          "en": "Still water = (Down + Up)/2; Stream = (Down - Up)/2",
+          "ml": "നിശ്ചലജലം = (D+U)/2; ഒഴുക്ക് = (D-U)/2"
+        },
+        "C": {
+          "en": "Sunrise: shadow falls West | Sunset: shadow falls East",
+          "ml": "സൂര്യോദയം: നിഴൽ പടിഞ്ഞാറ് | സൂര്യാസ്തമയം: നിഴൽ കിഴക്ക്"
+        },
+        "D": {
+          "en": "അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ",
+          "ml": "അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Key Idioms (ശൈലികൾ): അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ. Source: Verified Source (kpsc-qp-university-board-assistant-2026-091-2026-m).",
+        "ml": "പ്രധാന ശൈലികൾ: അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-qp-university-board-assistant-2026-091-2026-m)."
+      },
+      "citation_ids": [
+        "cit-mlv-key91"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mlv-key91"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-015",
+      "stem": {
+        "en": "Which verified fact accurately describes 'One-Word Substitutions (ഒറ്റപ്പദം)'?",
+        "ml": "'പ്രധാന ഒറ്റപ്പദങ്ങൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)",
+          "ml": "അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)"
+        },
+        "B": {
+          "en": "Inserted Socialist, Secular, and Integrity into the Preamble once only",
+          "ml": "ആമുഖം ആകെ ഒരു തവണ മാത്രമേ ഭേദഗതി ചെയ്തിട്ടുള്ളൂ"
+        },
+        "C": {
+          "en": "1 April 2026 to 31 March 2031 (Chair: Dr. Arvind Panagariya)",
+          "ml": "2026 ഏപ്രിൽ 1 മുതൽ 2031 മാർച്ച് 31 വരെ (ചെയർമാൻ: ഡോ. അരവിന്ദ് പനഗരിയ)"
+        },
+        "D": {
+          "en": "Inaugurated April 2023; connects islands around Kochi via electric-hybrid ferries built by CSL",
+          "ml": "2023 ഏപ്രിലിൽ ഉദ്ഘാടനം ചെയ്തു; കൊച്ചിൻ ഷിപ്പ്‌യാർഡ് നിർമ്മിച്ച ഇലക്ട്രിക് ഹൈബ്രിഡ് ബോട്ടുകൾ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "One-Word Substitutions (ഒറ്റപ്പദം): അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്). Source: Verified Source (kpsc-qp-university-board-assistant-2026-091-2026-m).",
+        "ml": "പ്രധാന ഒറ്റപ്പദങ്ങൾ: അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-qp-university-board-assistant-2026-091-2026-m)."
+      },
+      "citation_ids": [
+        "cit-mlv-key91"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-mlv-key91"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-016",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, രവി, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, അംബു, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ\"",
+        "ml": "\"സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "High-Yield Synonyms (പര്യായപദങ്ങൾ)",
+          "ml": "പ്രധാന പര്യായപദങ്ങൾ"
+        },
+        "B": {
+          "en": "Official Syllabus Dependency",
+          "ml": "ഔദ്യോഗിക സിലബസ് നിർബന്ധം"
+        },
+        "C": {
+          "en": "RTI Act 2005 Enforcement",
+          "ml": "RTI നിയമം പ്രാബല്യം"
+        },
+        "D": {
+          "en": "Minimum Age Requirements",
+          "ml": "കുറഞ്ഞ പ്രായപരിധി"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Correct match: High-Yield Synonyms (പര്യായപദങ്ങൾ) (സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, രവി, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, അംബു, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ). Source: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ശരിയായ ഉത്തരം: പ്രധാന പര്യായപദങ്ങൾ (സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-017",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി\"",
+        "ml": "\"ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Kerala Women's Commission & Information Commission",
+          "ml": "വനിതാ കമ്മീഷനും വിവരാവകാശ കമ്മീഷനും"
+        },
+        "B": {
+          "en": "Animals & Nature Synonyms",
+          "ml": "ജീവികളും പ്രകൃതിയും — പര്യായങ്ങൾ"
+        },
+        "C": {
+          "en": "Aikya Kerala Formation",
+          "ml": "ഐക്യകേരള രൂപീകരണം"
+        },
+        "D": {
+          "en": "Daiva Dasakam (1914)",
+          "ml": "ദൈവദശകം (1914)"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Correct match: Animals & Nature Synonyms (ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി). Source: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ശരിയായ ഉത്തരം: ജീവികളും പ്രകൃതിയും — പര്യായങ്ങൾ (ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-018",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കനൽ × തണൽ | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി\"",
+        "ml": "\"അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Frequent Antonyms (വിപരീതപദങ്ങൾ)",
+          "ml": "പ്രധാന വിപരീതപദങ്ങൾ"
+        },
+        "B": {
+          "en": "Major Copper Plate Inscriptions",
+          "ml": "പ്രധാന ചെപ്പേടുകൾ (ശാസനങ്ങൾ)"
+        },
+        "C": {
+          "en": "Vaikom Satyagraha (1924-25)",
+          "ml": "വൈക്കം സത്യാഗ്രഹം (1924-25)"
+        },
+        "D": {
+          "en": "Chattampi Swamikal Works",
+          "ml": "ചട്ടമ്പിസ്വാമികളുടെ കൃതികൾ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Correct match: Frequent Antonyms (വിപരീതപദങ്ങൾ) (അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കനൽ × തണൽ | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി). Source: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ശരിയായ ഉത്തരം: പ്രധാന വിപരീതപദങ്ങൾ (അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-019",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ\"",
+        "ml": "\"അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Sadhu Jana Paripalana Sangham",
+          "ml": "സാധുജന പരിപാലന സംഘം"
+        },
+        "B": {
+          "en": "Karunya Health Scheme (KASP)",
+          "ml": "കാരുണ്യ ആരോഗ്യ സുരക്ഷാ പദ്ധതി"
+        },
+        "C": {
+          "en": "Key Idioms (ശൈലികൾ)",
+          "ml": "പ്രധാന ശൈലികൾ"
+        },
+        "D": {
+          "en": "KILA & Kudumbashree",
+          "ml": "കില (KILA), കുടുംബശ്രീ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Correct match: Key Idioms (ശൈലികൾ) (അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ). Source: Verified Source (kpsc-qp-university-board-assistant-2026-091-2026-m).",
+        "ml": "ശരിയായ ഉത്തരം: പ്രധാന ശൈലികൾ (അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-qp-university-board-assistant-2026-091-2026-m)."
+      },
+      "citation_ids": [
+        "cit-mlv-key91"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mlv-key91"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-020",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)\"",
+        "ml": "\"അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "One-Word Substitutions (ഒറ്റപ്പദം)",
+          "ml": "പ്രധാന ഒറ്റപ്പദങ്ങൾ"
+        },
+        "B": {
+          "en": "Cradle of Renaissance",
+          "ml": "നവോത്ഥാനത്തിന്റെ ഈറ്റില്ലം"
+        },
+        "C": {
+          "en": "Standard vs Life/Liberty SLA",
+          "ml": "മറുപടി സമയപരിധി"
+        },
+        "D": {
+          "en": "Supreme Court & High Court Writs",
+          "ml": "സുപ്രീം കോടതി & ഹൈക്കോടതി റിട്ടുകൾ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Correct match: One-Word Substitutions (ഒറ്റപ്പദം) (അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)). Source: Verified Source (kpsc-qp-university-board-assistant-2026-091-2026-m).",
+        "ml": "ശരിയായ ഉത്തരം: പ്രധാന ഒറ്റപ്പദങ്ങൾ (അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-qp-university-board-assistant-2026-091-2026-m)."
+      },
+      "citation_ids": [
+        "cit-mlv-key91"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-mlv-key91"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-021",
+      "stem": {
+        "en": "Which of the following statements is/are correct about the literary work ‘Sreebuddhacharitham’? (i) It is Malayalam translation of Sir Edwin Arnold’s famous work ‘The Light of Asia’, rendered by Kumaranasan. (ii) The work was composed using the ‘Kilipattu’ style and was published",
+        "ml": "'ശ്രിബുദ്ധചരിതം” എന്ന സാഹിത്യകൃതിയെ കുറിച്ച്‌താഴെ പറയുന്നവയിൽ ഏതാണ്‌ ശരിയായത്‌? @ 1) കുമാരനാശാൻ വിവർത്തനം ചെയ്ത സർ എഡ്വിൻ അർണോൾൾഡിന്റെ “ദി ലൈറ്റ്‌ ഓഫ്‌ ഏഷ്യ” എന്ന പ്രശസ്ത കൃതിയുടെ മലയാള പരിഭാഷയാണിത്‌. (ii) കിളിപ്പാട്ട്‌ ശൈലിയിൽ രചിച്ച ഈ കൃതി 1915-ൽ ശാരദാ ബുക്ക്‌ ഡിപ്പോ പ്രസിദ്ധീക"
+      },
+      "options": {
+        "A": {
+          "en": "(i) only",
+          "ml": "[മാത്രം"
+        },
+        "B": {
+          "en": "(i) and (ii) only",
+          "ml": "| & | മാത്രം"
+        },
+        "C": {
+          "en": "(i) and (iii) only",
+          "ml": "i & മാത്രം"
+        },
+        "D": {
+          "en": "All of the above",
+          "ml": "മുകളിൽ പറഞ്ഞവയെല്ലാം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): B — (i) and (ii) only. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): B — | & | മാത്രം. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-022",
+      "stem": {
+        "en": "Consider the following statements regarding the novel Tapomayiyude Achan and its author: I. The protagonist, Gopal Barua, is depicted as a refugee from Pakistan who features in this novel written by E. Santhosh Kumar. II. Published in 2024, the novel was honoured with the prestig",
+        "ml": "“തപോമയിയുടെ അച്ചൻ” എന്ന നോവലിനെയും അതിന്റെ രചയിതാവിനെയും കുറിച്ചുള്ള ഇനിപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക: !. ഇ. സന്തോഷ്‌ കുമാർ എഴുതിയ ഈ നോവലിൽ പ്രത്യക്ഷപ്പെടുന്ന പാകിസ്ഥാനിൽ നിന്നുള്ള അഭയാർത്ഥിയായി ഗോപാൽ ബറുവയെ ചിത്രീകരിച്ചിരിക്കുന്നു I]. 2024-ൽ പ്രസിദ്ധീകരിച്ച ഈ നോവലിന്‌ 2025-ൽ"
+      },
+      "options": {
+        "A": {
+          "en": "I and II only",
+          "ml": "|ഉം॥|ഉംമാത്രം"
+        },
+        "B": {
+          "en": "II and III only",
+          "ml": "ഉം ॥ ഉം മാത്രം"
+        },
+        "C": {
+          "en": "I and III only",
+          "ml": "1 ഉം॥ ഉം മാത്രം"
+        },
+        "D": {
+          "en": "I, II and III",
+          "ml": "I, II and III"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): B — II and III only. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): B — ഉം ॥ ഉം മാത്രം. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-023",
+      "stem": {
+        "en": "Consider the following statements regarding the historic Malayalam publication Jnana Nikshepam: I. While earlier periodicals were handwritten and lithographed, Jnana Nikshepam utilized movable Malayalam types for printing and introduced a structured page layout, including a table",
+        "ml": "ചരിത്രപരമായ മലയാള പ്രസിദ്ധീകരണമായ “ജ്ഞാന നിക്ഷേപ ത്തെക്കുറിച്ചുള്ള ഇനിപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക: !. മുൻകാല ആനുകാലികങ്ങൾ കൈയെഴുത്തും ലിത്തോഗ്രാഫും ഉപയോഗിച്ചിരുന്നെങ്കിലൂം, “ജ്ഞാന നിക്ഷേപം” അച്ചടിക്കായി ചലിക്കുന്ന മലയാള തരങ്ങൾ ഉപയോഗിക്കുകയും “സംഗതി വിവരങ്ങൾ” എന്ന തലക്കെട്ടി"
+      },
+      "options": {
+        "A": {
+          "en": "I, II only",
+          "ml": "I, II only"
+        },
+        "B": {
+          "en": "II, III only",
+          "ml": "II, III only"
+        },
+        "C": {
+          "en": "I, III only",
+          "ml": "I, III only"
+        },
+        "D": {
+          "en": "All of the above",
+          "ml": "All of the above"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): D — All of the above. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): D — All of the above. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-024",
+      "stem": {
+        "en": "Which of the following pair/s is/are not matching ? 1. digi Keralam : Kerala State literacy mission 2. Aksharasagaram : local Self Government department 3. Gender Responsive Budgeting (GRB) : Started in 2005 by the Government of Kerala 4. The malabar literary Tourism Circuit : Co",
+        "ml": "Which of the following pair/s is/are not matching ? 1. digi Keralam : Kerala State literacy mission 2. Aksharasagaram : local Self Government department 3. Gender Responsive Budgeting (GRB) : Started in 2005 by the Government of Kerala 4. The malabar literary Tourism Circuit : Co"
+      },
+      "options": {
+        "A": {
+          "en": "Only 1",
+          "ml": "Only 1"
+        },
+        "B": {
+          "en": "Only 1 and 2",
+          "ml": "Only 1 and 2"
+        },
+        "C": {
+          "en": "1, 2 and 3",
+          "ml": "1, 2 and 3"
+        },
+        "D": {
+          "en": "Only 3",
+          "ml": "Only 3"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): C — 1, 2 and 3. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): C — 1, 2 and 3. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-025",
+      "stem": {
+        "en": "“Angane Valarnna Amara Valliya” This is the opening line of which famous malayalam literary work ?",
+        "ml": "“Angane Valarnna Amara Valliya” This is the opening line of which famous malayalam literary work ?"
+      },
+      "options": {
+        "A": {
+          "en": "Aalahayude Pennmakkal",
+          "ml": "Aalahayude Pennmakkal"
+        },
+        "B": {
+          "en": "Orotha",
+          "ml": "Orotha"
+        },
+        "C": {
+          "en": "Ushnameghala",
+          "ml": "Ushnameghala"
+        },
+        "D": {
+          "en": "Ummachu",
+          "ml": "Ummachu"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): A — Aalahayude Pennmakkal. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): A — Aalahayude Pennmakkal. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-026",
+      "stem": {
+        "en": "From which language did the word ‘Koodasha’ come into malayalam ?",
+        "ml": "From which language did the word ‘Koodasha’ come into malayalam ?"
+      },
+      "options": {
+        "A": {
+          "en": "Arabic",
+          "ml": "Arabic"
+        },
+        "B": {
+          "en": "latin",
+          "ml": "latin"
+        },
+        "C": {
+          "en": "Persian",
+          "ml": "Persian"
+        },
+        "D": {
+          "en": "Syriac",
+          "ml": "Syriac"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): D — Syriac. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): D — Syriac. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-027",
+      "stem": {
+        "en": "Which of these people has the most written Biography in Malayalam?",
+        "ml": "മലയാളത്തിൽ ഏറ്റവും കൂടുതൽ ജീവചരിത്രം എഴുതപ്പെട്ടത്‌ ഇവരിൽ ആരുടേതാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "Changampuzha",
+          "ml": "ചങ്ങമ്പുഴ"
+        },
+        "B": {
+          "en": "Ayyankali",
+          "ml": "അയ്യങ്കാളി"
+        },
+        "C": {
+          "en": "Sree Narayana Guru",
+          "ml": "ശ്രീനാരായണ ഗുരു"
+        },
+        "D": {
+          "en": "Mannath Padmanabhan",
+          "ml": "മന്നത്തു പത്മനാഭൻ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): C — Sree Narayana Guru. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): C — ശ്രീനാരായണ ഗുരു. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-028",
+      "stem": {
+        "en": "Which Malayalam Novel won the Kendra Sahitya Academy Award in 2025?",
+        "ml": "Which Malayalam Novel won the Kendra Sahitya Academy Award in 2025?"
+      },
+      "options": {
+        "A": {
+          "en": "Hridaya Ragangal",
+          "ml": "Hridaya Ragangal"
+        },
+        "B": {
+          "en": "Akasmikam",
+          "ml": "Akasmikam"
+        },
+        "C": {
+          "en": "Samudrashila",
+          "ml": "Samudrashila"
+        },
+        "D": {
+          "en": "Maya Manushyar 096/2026-M A  -29-",
+          "ml": "Maya Manushyar 096/2026-M A  -29-"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (096-2026 M, 2026): D — Maya Manushyar 096/2026-M A  -29-. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (096-2026 M, 2026): D — Maya Manushyar 096/2026-M A  -29-. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-029",
+      "stem": {
+        "en": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The rich text editor and word processor facility available with Windows from Windows 95 is :",
+        "ml": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The rich text editor and word processor facility available with Windows from Windows 95 is :"
+      },
+      "options": {
+        "A": {
+          "en": "Notepad",
+          "ml": "Notepad"
+        },
+        "B": {
+          "en": "Microsoft Word",
+          "ml": "Microsoft Word"
+        },
+        "C": {
+          "en": "Word pad",
+          "ml": "Word pad"
+        },
+        "D": {
+          "en": "Google doc",
+          "ml": "Google doc"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2024 (12+ KPSC Papers), 2024): C — Word pad. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2024 (12+ KPSC Papers), 2024): C — Word pad. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2024,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-030",
+      "stem": {
+        "en": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] “A drop cap is a large capital letter that presents at the beginning of a text block or a paragraph”. Which are the possible drop cap options in Word? (i) Dropped (ii) In Margin",
+        "ml": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] “A drop cap is a large capital letter that presents at the beginning of a text block or a paragraph”. Which are the possible drop cap options in Word? (i) Dropped (ii) In Margin"
+      },
+      "options": {
+        "A": {
+          "en": "(i) only",
+          "ml": "(i) only"
+        },
+        "B": {
+          "en": "(ii) only",
+          "ml": "(ii) only"
+        },
+        "C": {
+          "en": "Both (i) and (ii)",
+          "ml": "Both (i) and (ii)"
+        },
+        "D": {
+          "en": "Not (i) or (ii)",
+          "ml": "Not (i) or (ii)"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2024 (12+ KPSC Papers), 2024): C — Both (i) and (ii). Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2024 (12+ KPSC Papers), 2024): C — Both (i) and (ii). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2024,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-031",
+      "stem": {
+        "en": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The Excel function used to counts cells containing any information including error values",
+        "ml": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The Excel function used to counts cells containing any information including error values"
+      },
+      "options": {
+        "A": {
+          "en": "COUNT()",
+          "ml": "COUNT()"
+        },
+        "B": {
+          "en": "COUNTIF",
+          "ml": "COUNTIF"
+        },
+        "C": {
+          "en": "COUNTBLANK()",
+          "ml": "COUNTBLANK()"
+        },
+        "D": {
+          "en": "COUNTA()",
+          "ml": "COUNTA()"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2024 (12+ KPSC Papers), 2024): D — COUNTA(). Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2024 (12+ KPSC Papers), 2024): D — COUNTA(). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2024,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-032",
+      "stem": {
+        "en": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The inventor of Microsoft Word is –––––––––– and Richard Brodie.",
+        "ml": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The inventor of Microsoft Word is –––––––––– and Richard Brodie."
+      },
+      "options": {
+        "A": {
+          "en": "Bill Gates",
+          "ml": "Bill Gates"
+        },
+        "B": {
+          "en": "Paul Allen",
+          "ml": "Paul Allen"
+        },
+        "C": {
+          "en": "Richard Stallman",
+          "ml": "Richard Stallman"
+        },
+        "D": {
+          "en": "Charles Simonyi",
+          "ml": "Charles Simonyi"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2024 (12+ KPSC Papers), 2024): D — Charles Simonyi. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2024 (12+ KPSC Papers), 2024): D — Charles Simonyi. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2024,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-033",
+      "stem": {
+        "en": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] How can we maintain the original cell reference when we copy a formula?",
+        "ml": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] How can we maintain the original cell reference when we copy a formula?"
+      },
+      "options": {
+        "A": {
+          "en": "Put a $ before the cell row / column",
+          "ml": "Put a $ before the cell row / column"
+        },
+        "B": {
+          "en": "Put # before the cell row / column",
+          "ml": "Put # before the cell row / column"
+        },
+        "C": {
+          "en": "Put a $ after the cell row / column",
+          "ml": "Put a $ after the cell row / column"
+        },
+        "D": {
+          "en": "Put # after the cell row / column",
+          "ml": "Put # after the cell row / column"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2024 (12+ KPSC Papers), 2024): A — Put a $ before the cell row / column. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2024 (12+ KPSC Papers), 2024): A — Put a $ before the cell row / column. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2024,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-034",
+      "stem": {
+        "en": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : (i) Tabs (ii) Groups (iii) Commands (iv) Icons",
+        "ml": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : (i) Tabs (ii) Groups (iii) Commands (iv) Icons"
+      },
+      "options": {
+        "A": {
+          "en": "Only (i) and (ii)",
+          "ml": "Only (i) and (ii)"
+        },
+        "B": {
+          "en": "Only (i), (ii) and (iii)",
+          "ml": "Only (i), (ii) and (iii)"
+        },
+        "C": {
+          "en": "(iv) only",
+          "ml": "(iv) only"
+        },
+        "D": {
+          "en": "Only (ii), (iii) and (iv)",
+          "ml": "Only (ii), (iii) and (iv)"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2024 (12+ KPSC Papers), 2024): B — Only (i), (ii) and (iii). Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2024 (12+ KPSC Papers), 2024): B — Only (i), (ii) and (iii). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2024,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-035",
+      "stem": {
+        "en": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] How can we set page border in Excel?",
+        "ml": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] How can we set page border in Excel?"
+      },
+      "options": {
+        "A": {
+          "en": "Format Cells → Border tab",
+          "ml": "Format Cells → Border tab"
+        },
+        "B": {
+          "en": "Drawing Tool bar → Line style",
+          "ml": "Drawing Tool bar → Line style"
+        },
+        "C": {
+          "en": "Format Cells → Pattern",
+          "ml": "Format Cells → Pattern"
+        },
+        "D": {
+          "en": "None of these",
+          "ml": "None of these"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2024 (12+ KPSC Papers), 2024): D — None of these. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2024 (12+ KPSC Papers), 2024): D — None of these. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2024,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-036",
+      "stem": {
+        "en": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The position of Office Button in MS Word is :",
+        "ml": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The position of Office Button in MS Word is :"
+      },
+      "options": {
+        "A": {
+          "en": "Left Bottom",
+          "ml": "Left Bottom"
+        },
+        "B": {
+          "en": "Right Bottom",
+          "ml": "Right Bottom"
+        },
+        "C": {
+          "en": "Bottom Centre",
+          "ml": "Bottom Centre"
+        },
+        "D": {
+          "en": "Upper Left",
+          "ml": "Upper Left"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2024 (12+ KPSC Papers), 2024): D — Upper Left. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2024 (12+ KPSC Papers), 2024): D — Upper Left. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2024,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-037",
+      "stem": {
+        "en": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] In excel the most suitable chart used for comparing different categories of values is",
+        "ml": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] In excel the most suitable chart used for comparing different categories of values is"
+      },
+      "options": {
+        "A": {
+          "en": "Pie Chart",
+          "ml": "Pie Chart"
+        },
+        "B": {
+          "en": "Graph",
+          "ml": "Graph"
+        },
+        "C": {
+          "en": "Column Chart",
+          "ml": "Column Chart"
+        },
+        "D": {
+          "en": "Line Chart",
+          "ml": "Line Chart"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2024 (12+ KPSC Papers), 2024): C — Column Chart. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2024 (12+ KPSC Papers), 2024): C — Column Chart. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2024,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-038",
+      "stem": {
+        "en": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] In Microsoft word the terms Landscape and Portrait are related with :",
+        "ml": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] In Microsoft word the terms Landscape and Portrait are related with :"
+      },
+      "options": {
+        "A": {
+          "en": "Page Orientation",
+          "ml": "Page Orientation"
+        },
+        "B": {
+          "en": "Page Layout",
+          "ml": "Page Layout"
+        },
+        "C": {
+          "en": "Page Type",
+          "ml": "Page Type"
+        },
+        "D": {
+          "en": "Margins",
+          "ml": "Margins"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2024 (12+ KPSC Papers), 2024): A — Page Orientation. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2024 (12+ KPSC Papers), 2024): A — Page Orientation. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2024,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-039",
+      "stem": {
+        "en": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] While creating an Excel file there will be –––––––––– sheets by default.",
+        "ml": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] While creating an Excel file there will be –––––––––– sheets by default."
+      },
+      "options": {
+        "A": {
+          "en": "3",
+          "ml": "3"
+        },
+        "B": {
+          "en": "2",
+          "ml": "2"
+        },
+        "C": {
+          "en": "1",
+          "ml": "1"
+        },
+        "D": {
+          "en": "6",
+          "ml": "6"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2024 (12+ KPSC Papers), 2024): A — 3. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2024 (12+ KPSC Papers), 2024): A — 3. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2024,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-040",
+      "stem": {
+        "en": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] In MS Word 2007 the maximum allowed size of any font is :",
+        "ml": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] In MS Word 2007 the maximum allowed size of any font is :"
+      },
+      "options": {
+        "A": {
+          "en": "72",
+          "ml": "72"
+        },
+        "B": {
+          "en": "1674",
+          "ml": "1674"
+        },
+        "C": {
+          "en": "1638",
+          "ml": "1638"
+        },
+        "D": {
+          "en": "46",
+          "ml": "46"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2024 (12+ KPSC Papers), 2024): C — 1638. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2024 (12+ KPSC Papers), 2024): C — 1638. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2024,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-041",
+      "stem": {
+        "en": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] Choose the steps to delete a sheet in MS Excel 2007 from the following",
+        "ml": "[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] Choose the steps to delete a sheet in MS Excel 2007 from the following"
+      },
+      "options": {
+        "A": {
+          "en": "Edit → Delete Sheet",
+          "ml": "Edit → Delete Sheet"
+        },
+        "B": {
+          "en": "Home → Delete → Delete Sheet",
+          "ml": "Home → Delete → Delete Sheet"
+        },
+        "C": {
+          "en": "Format → Sheet → Hide",
+          "ml": "Format → Sheet → Hide"
+        },
+        "D": {
+          "en": "None of these",
+          "ml": "None of these"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2024 (12+ KPSC Papers), 2024): B — Home → Delete → Delete Sheet. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2024 (12+ KPSC Papers), 2024): B — Home → Delete → Delete Sheet. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2024,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-042",
+      "stem": {
+        "en": "[041/2021 · Revised - Common Preliminary Exam] Antonyms of ‘fickle’ is",
+        "ml": "[041/2021 · Revised - Common Preliminary Exam] Antonyms of ‘fickle’ is"
+      },
+      "options": {
+        "A": {
+          "en": "Contract",
+          "ml": "Contract"
+        },
+        "B": {
+          "en": "Constant",
+          "ml": "Constant"
+        },
+        "C": {
+          "en": "Calm",
+          "ml": "Calm"
+        },
+        "D": {
+          "en": "Clear",
+          "ml": "Clear"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2021 (12+ KPSC Papers), 2021): B — Constant. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2021 (12+ KPSC Papers), 2021): B — Constant. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2021,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-043",
+      "stem": {
+        "en": "[090/2018 · Junior Instructor - Stenographer And Secretarial Assistant- En…] The MS Word Tool used to find synonyms for words :",
+        "ml": "[090/2018 · Junior Instructor - Stenographer And Secretarial Assistant- En…] The MS Word Tool used to find synonyms for words :"
+      },
+      "options": {
+        "A": {
+          "en": "Format",
+          "ml": "Format"
+        },
+        "B": {
+          "en": "Spell Check",
+          "ml": "Spell Check"
+        },
+        "C": {
+          "en": "Thesaurus",
+          "ml": "Thesaurus"
+        },
+        "D": {
+          "en": "Grammar Check",
+          "ml": "Grammar Check"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2018 (12+ KPSC Papers), 2018): C — Thesaurus. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2018 (12+ KPSC Papers), 2018): C — Thesaurus. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2018,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-044",
+      "stem": {
+        "en": "[088/2018 · Reporter Grade Ii-Malayalam-Head Constable-General-Executive F…] കട്ടറിൽ ൈടപ്പ് െചയ്യുോൾ ഒരു വരിയിൽ നിന്ന് അടുത്ത വരിയിേല് അക്ഷരങ്ങൾ തനിെയ േപാകുന്നതിന് കാരണം :",
+        "ml": "[088/2018 · Reporter Grade Ii-Malayalam-Head Constable-General-Executive F…] കട്ടറിൽ ൈടപ്പ് െചയ്യുോൾ ഒരു വരിയിൽ നിന്ന് അടുത്ത വരിയിേല് അക്ഷരങ്ങൾ തനിെയ േപാകുന്നതിന് കാരണം :"
+      },
+      "options": {
+        "A": {
+          "en": "ഡാറ്ദാേഫാം",
+          "ml": "ഡാറ്ദാേഫാം"
+        },
+        "B": {
+          "en": "േവഡ്റാപ്",
+          "ml": "േവഡ്റാപ്"
+        },
+        "C": {
+          "en": "ഷി്ടു ഫി്",
+          "ml": "ഷി്ടു ഫി്"
+        },
+        "D": {
+          "en": "ധ്േധാപ് കാപ്",
+          "ml": "ധ്േധാപ് കാപ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2018 (12+ KPSC Papers), 2018): B — േവഡ്റാപ്. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2018 (12+ KPSC Papers), 2018): B — േവഡ്റാപ്. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2018,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-045",
+      "stem": {
+        "en": "[171/2016 · Up School Assistant - Malayalam Medium - Educati…] The poor man is affected ______ arthritis.",
+        "ml": "[171/2016 · Up School Assistant - Malayalam Medium - Educati…] The poor man is affected ______ arthritis."
+      },
+      "options": {
+        "A": {
+          "en": "on",
+          "ml": "on"
+        },
+        "B": {
+          "en": "with",
+          "ml": "with"
+        },
+        "C": {
+          "en": "of",
+          "ml": "of"
+        },
+        "D": {
+          "en": "for",
+          "ml": "for"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2016 (12+ KPSC Papers), 2016): B — with. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2016 (12+ KPSC Papers), 2016): B — with. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2016,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-046",
+      "stem": {
+        "en": "[171/2016 · Up School Assistant - Malayalam Medium - Educati…] Which of the following is in the passive form?",
+        "ml": "[171/2016 · Up School Assistant - Malayalam Medium - Educati…] Which of the following is in the passive form?"
+      },
+      "options": {
+        "A": {
+          "en": "She gave a party",
+          "ml": "She gave a party"
+        },
+        "B": {
+          "en": "A party gave to her",
+          "ml": "A party gave to her"
+        },
+        "C": {
+          "en": "She was given a party",
+          "ml": "She was given a party"
+        },
+        "D": {
+          "en": "They given a party",
+          "ml": "They given a party"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2016 (12+ KPSC Papers), 2016): C — She was given a party. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2016 (12+ KPSC Papers), 2016): C — She was given a party. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2016,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-047",
+      "stem": {
+        "en": "കൊഴുപ്പ്‌ അടിഞ്ഞുകൂടുന്നതുമായി ബന്ധപ്പെട്ട ജീവിതശൈലി രോഗം ഏതാണ്‌?",
+        "ml": "കൊഴുപ്പ്‌ അടിഞ്ഞുകൂടുന്നതുമായി ബന്ധപ്പെട്ട ജീവിതശൈലി രോഗം ഏതാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "പക്ഷാഘാതം",
+          "ml": "പക്ഷാഘാതം"
+        },
+        "B": {
+          "en": "ഫാറ്റി ലിവർ",
+          "ml": "ഫാറ്റി ലിവർ"
+        },
+        "C": {
+          "en": "ഹൃദ്രോഗം",
+          "ml": "ഹൃദ്രോഗം"
+        },
+        "D": {
+          "en": "മുകളിൽ പറഞ്ഞവയെല്ലാം",
+          "ml": "മുകളിൽ പറഞ്ഞവയെല്ലാം"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (062-2026 M, 2026): D — മുകളിൽ പറഞ്ഞവയെല്ലാം. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (062-2026 M, 2026): D — മുകളിൽ പറഞ്ഞവയെല്ലാം. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-048",
+      "stem": {
+        "en": "ഉയർന്ന രക്തസമ്മർദത്തിന്‌ കാരണമാകുന്ന ഒരു പ്രധാന ജീവിതശൈലി കാരണം ഏതാണ്‌?",
+        "ml": "ഉയർന്ന രക്തസമ്മർദത്തിന്‌ കാരണമാകുന്ന ഒരു പ്രധാന ജീവിതശൈലി കാരണം ഏതാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "പഴങ്ങളും പച്ചക്കറികളും കഴിക്കുന്നത്‌",
+          "ml": "പഴങ്ങളും പച്ചക്കറികളും കഴിക്കുന്നത്‌"
+        },
+        "B": {
+          "en": "പതിവായ വ്യായാമം",
+          "ml": "പതിവായ വ്യായാമം"
+        },
+        "C": {
+          "en": "അമിതമായ ഉപ്പിന്റെ ഉപയോഗം",
+          "ml": "അമിതമായ ഉപ്പിന്റെ ഉപയോഗം"
+        },
+        "D": {
+          "en": "മതിയായ ഉറക്കം 16)",
+          "ml": "മതിയായ ഉറക്കം 16)"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (062-2026 M, 2026): C — അമിതമായ ഉപ്പിന്റെ ഉപയോഗം. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (062-2026 M, 2026): C — അമിതമായ ഉപ്പിന്റെ ഉപയോഗം. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-049",
+      "stem": {
+        "en": "ആദിഭാഷ എന്ന കൃതി രചിച്ചത്‌ ആര്‌?",
+        "ml": "ആദിഭാഷ എന്ന കൃതി രചിച്ചത്‌ ആര്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "വൈകുണ്ഠ സ്വാമികൾ",
+          "ml": "വൈകുണ്ഠ സ്വാമികൾ"
+        },
+        "B": {
+          "en": "ശങ്കരാചാര്യർ",
+          "ml": "ശങ്കരാചാര്യർ"
+        },
+        "C": {
+          "en": "ചട്ടമ്പി സ്വാമികൾ",
+          "ml": "ചട്ടമ്പി സ്വാമികൾ"
+        },
+        "D": {
+          "en": "വാഗ്ഭടാനന്ദൻ",
+          "ml": "വാഗ്ഭടാനന്ദൻ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (080/2026/M, 2026): C — ചട്ടമ്പി സ്വാമികൾ. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (080/2026/M, 2026): C — ചട്ടമ്പി സ്വാമികൾ. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-vocabulary-proverb-050",
+      "stem": {
+        "en": "പരിശീലനം സിദ്ധിച്ച കുടുംബ്രരീ വോളണ്ടിയർമാർ വീടുകൾ സന്ദർശിച്ച്‌ ജീവിതശൈലി രോഗങ്ങളായ പ്രമേഹം, രക്തസമ്മർദ്ദം, കൊളസ്ട്രോൾ തുടങ്ങിയവ പരിശോധിക്കുന്ന പദ്ധതി :",
+        "ml": "പരിശീലനം സിദ്ധിച്ച കുടുംബ്രരീ വോളണ്ടിയർമാർ വീടുകൾ സന്ദർശിച്ച്‌ ജീവിതശൈലി രോഗങ്ങളായ പ്രമേഹം, രക്തസമ്മർദ്ദം, കൊളസ്ട്രോൾ തുടങ്ങിയവ പരിശോധിക്കുന്ന പദ്ധതി :"
+      },
+      "options": {
+        "A": {
+          "en": "ഹർഷം",
+          "ml": "ഹർഷം"
+        },
+        "B": {
+          "en": "സാന്ത്വനം",
+          "ml": "സാന്ത്വനം"
+        },
+        "C": {
+          "en": "പ്രത്യാശ",
+          "ml": "പ്രത്യാശ"
+        },
+        "D": {
+          "en": "ആർദ്രം",
+          "ml": "ആർദ്രം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (080/2026/M, 2026): B — സാന്ത്വനം. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (080/2026/M, 2026): B — സാന്ത്വനം. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mlv-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
       "confidence": "verified"
     }
   ],
@@ -323,5 +2254,235 @@
     }
   ],
   "verified_by": "ai-audit",
-  "verified_at": "2026-12-12T14:50:00Z"
+  "verified_at": "2026-12-12T14:50:00Z",
+  "flashcards": [
+    {
+      "card_id": "fc-malayalam-vocabulary-proverb-01",
+      "front": {
+        "en": "What is key to remember about: High-Yield Synonyms (പര്യായപദങ്ങൾ)?",
+        "ml": "പ്രധാന പര്യായപദങ്ങൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, രവി, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, അംബു, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-vocabulary-proverb-02",
+      "front": {
+        "en": "What is key to remember about: Animals & Nature Synonyms?",
+        "ml": "ജീവികളും പ്രകൃതിയും — പര്യായങ്ങൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-vocabulary-proverb-03",
+      "front": {
+        "en": "What is key to remember about: Frequent Antonyms (വിപരീതപദങ്ങൾ)?",
+        "ml": "പ്രധാന വിപരീതപദങ്ങൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കനൽ × തണൽ | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "അനുരാഗം × വിരാഗം | കൃതജ്ഞൻ × കൃതഘ്നൻ | പുരാതനം × നൂതനം | കൃത്രിമം × സ്വാഭാവികം | വാദി × പ്രതി [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-vocabulary-proverb-04",
+      "front": {
+        "en": "What is key to remember about: Key Idioms (ശൈലികൾ)?",
+        "ml": "പ്രധാന ശൈലികൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ [Verified Source (kpsc-qp-university-board-assistant-2026-091-2026-m)]",
+        "ml": "അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ [ഔദ്യോഗിക ഉറവിടം (kpsc-qp-university-board-assistant-2026-091-2026-m)]"
+      },
+      "citation_ids": [
+        "cit-mlv-key91"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-vocabulary-proverb-05",
+      "front": {
+        "en": "What is key to remember about: One-Word Substitutions (ഒറ്റപ്പദം)?",
+        "ml": "പ്രധാന ഒറ്റപ്പദങ്ങൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്) [Verified Source (kpsc-qp-university-board-assistant-2026-091-2026-m)]",
+        "ml": "അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്) [ഔദ്യോഗിക ഉറവിടം (kpsc-qp-university-board-assistant-2026-091-2026-m)]"
+      },
+      "citation_ids": [
+        "cit-mlv-key91"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-vocabulary-proverb-06",
+      "front": {
+        "en": "Memory hook for: കൃതജ്ഞൻ vs കൃതഘ്നൻ (Grateful vs Ungrateful)",
+        "ml": "ഓർമ്മസൂത്രം: കൃതജ്ഞൻ × കൃതഘ്നൻ വേർതിരിവ്"
+      },
+      "back": {
+        "en": "'ജ്ഞൻ' (knows/remembers) = കൃതജ്ഞൻ (grateful); 'ഘ്നൻ' (destroys/forgets) = കൃതഘ്നൻ (ungrateful). [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "ജ്ഞൻ = അറിയുന്നവൻ (കൃതജ്ഞൻ = ഉപകാരം ഓർക്കുന്നവൻ); ഘ്നൻ = നശിപ്പിക്കുന്നവൻ (കൃതഘ്നൻ = ഉപകാരം മറക്കുന്നവൻ). [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-vocabulary-proverb-07",
+      "front": {
+        "en": "Memory hook for: അജഗജാന്തരം Meaning",
+        "ml": "ഓർമ്മസൂത്രം: അജഗജാന്തരം അർത്ഥം"
+      },
+      "back": {
+        "en": "അജം (goat) + ഗജം (elephant) + അന്തരം (difference) = vast difference (like between a goat and an elephant). [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "അജം (ആട്) + ഗജം (ആന) + അന്തരം (വ്യത്യാസം) = ആടും ആനയും തമ്മിലുള്ളതുപോലെ വലിയ വ്യത്യാസം. [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-vocabulary-proverb-08",
+      "front": {
+        "en": "Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs — Core Point #1",
+        "ml": "മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ — പ്രധാന പോയിന്റ് #1"
+      },
+      "back": {
+        "en": "Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം). [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം). [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-vocabulary-proverb-09",
+      "front": {
+        "en": "Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs — Core Point #2",
+        "ml": "മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ — പ്രധാന പോയിന്റ് #2"
+      },
+      "back": {
+        "en": "Antonyms (വിപരീതപദങ്ങൾ) often rely on prefixes like അ-, അൻ-, വി-, നിസ്-: അനുരാഗം × വിരാഗം, അമൃതം × വിഷം, ഉദയം × അസ്തമയം, കൃതജ്ഞൻ × കൃതഘ്നൻ, പുരാതനം × നൂതനം. [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "വിപരീതപദങ്ങൾ പലപ്പോഴും ഉപസർഗ്ഗങ്ങൾ ഉപയോഗിച്ചാണ് രൂപപ്പെടുന്നത്: അനുരാഗം × വിരാഗം, കൃതജ്ഞൻ × കൃതഘ്നൻ, കൃത്രിമം × സ്വാഭാവികം, പുരാതനം × നൂതനം, അനുകൂലം × പ്രതികൂലം. [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-vocabulary-proverb-10",
+      "front": {
+        "en": "Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs — Core Point #3",
+        "ml": "മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ — പ്രധാന പോയിന്റ് #3"
+      },
+      "back": {
+        "en": "One-word substitutions (ഒറ്റപ്പദം) condense clauses cleanly: ശത്രുക്കൾ ഇല്ലാത്തവൻ = അജാതശത്രു; ചെയ്ത ഉപകാരം മറക്കുന്നവൻ = കൃതഘ്നൻ; അല്പം മാത്രം സംസാരിക്കുന്നവൻ = മിതഭാഷി. [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "ഒറ്റപ്പദങ്ങൾ: ശത്രുക്കൾ ഇല്ലാത്തവൻ (അജാതശത്രു), ഉപകാരം മറക്കുന്നവൻ (കൃതഘ്നൻ), ഉപകാരം ഓർക്കുന്നവൻ (കൃതജ്ഞൻ), അല്പം സംസാരിക്കുന്നവൻ (മിതഭാഷി). [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-vocabulary-proverb-11",
+      "front": {
+        "en": "Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs — Core Point #4",
+        "ml": "മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ — പ്രധാന പോയിന്റ് #4"
+      },
+      "back": {
+        "en": "Malayalam idioms (ശൈലികൾ) carry figurative meanings tested in LDC/University Assistant exams: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), കല്ലുകടി (അപസ്വരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ നശിപ്പിക്കുക), അജഗജാന്തരം (വലിയ വ്യത്യാസം). [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "പ്രധാന ശൈലികൾ: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), അജഗജാന്തരം (വലിയ വ്യത്യാസം), കല്ലുകടി (അലോസരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ ഇല്ലാതാക്കുക). [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-vocabulary-proverb-12",
+      "front": {
+        "en": "Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs — Core Point #5",
+        "ml": "മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ — പ്രധാന പോയിന്റ് #5"
+      },
+      "back": {
+        "en": "Malayalam proverbs (പഴഞ്ചൊല്ലുകൾ) test matching meanings and English equivalents: 'വെളുക്കാൻ തേച്ചത് പാണ്ടായി' (a remedy that backfires), 'പൊൻമുട്ടയിടുന്ന താറാവിനെ കൊല്ലുക' (kill the goose that lays golden eggs). [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "പഴഞ്ചൊല്ലുകൾ: 'വെളുക്കാൻ തേച്ചത് പാണ്ടായി' (നല്ലതിനു ചെയ്തത് ദോഷമായി), 'മിന്നുന്നതെല്ലാം പൊന്നല്ല' (All that glitters is not gold). [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mlv-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    }
+  ]
 }

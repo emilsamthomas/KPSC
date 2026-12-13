@@ -33,60 +33,91 @@
   "key_facts_table": [
     {
       "fact_id": "fact-mll-1",
-      "label": { "en": "Classical & Medieval Pillars", "ml": "പ്രാചീന–മധ്യകാല കവികൾ" },
+      "label": {
+        "en": "Classical & Medieval Pillars",
+        "ml": "പ്രാചീന–മധ്യകാല കവികൾ"
+      },
       "detail": {
         "en": "Ramacharitam (Cheeraman — earliest extant Pattu) | Cherusseri (Krishnagatha) | Ezhuthachan (Kilippattu) | Poonthanam (Jnanappana) | Kunchan Nambiar (Ottanthullal)",
         "ml": "രാമചരിതം (ചീരാമൻ) | ചെറുശ്ശേരി (കൃഷ്ണഗാഥ) | എഴുത്തച്ഛൻ (കിളിപ്പാട്ട്) | പൂന്താനം (ജ്ഞാനപ്പാന) | കുഞ്ചൻ നമ്പ്യാർ (ഓട്ടൻതുള്ളൽ)"
       },
-      "citation_ids": ["cit-mll-kpsc"]
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ]
     },
     {
       "fact_id": "fact-mll-2",
-      "label": { "en": "Modern Poetic Triumvirate (ആധുനിക കവിത്രയം)", "ml": "ആധുനിക കവിത്രയം" },
+      "label": {
+        "en": "Modern Poetic Triumvirate (ആധുനിക കവിത്രയം)",
+        "ml": "ആധുനിക കവിത്രയം"
+      },
       "detail": {
         "en": "Kumaran Asan (Veena Poovu, 1907 — 'Sneha Gayakan') | Ulloor (Umakeralam, Kerala Sahitya Charitram) | Vallathol (Sahitya Manjari, Kerala Kalamandalam 1930)",
         "ml": "കുമാരനാശാൻ (വീണപൂവ്, 1907) | ഉള്ളൂർ (ഉമാകേരളം, കേരള സാഹിത്യ ചരിത്രം) | വള്ളത്തോൾ (സാഹിത്യമഞ്ജരി, കലാമണ്ഡലം)"
       },
-      "citation_ids": ["cit-mll-kpsc"]
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ]
     },
     {
       "fact_id": "fact-mll-3",
-      "label": { "en": "Early Malayalam Novels & Landmarks", "ml": "ആദ്യകാല മലയാള നോവലുകൾ" },
+      "label": {
+        "en": "Early Malayalam Novels & Landmarks",
+        "ml": "ആദ്യകാല മലയാള നോവലുകൾ"
+      },
       "detail": {
         "en": "Kundalatha (Appu Nedungadi, 1887 — first Malayalam novel) | Indulekha (O. Chandu Menon, 1889 — first major social novel) | Marthandavarma (C. V. Raman Pillai, 1891)",
         "ml": "കുന്ദലത (അപ്പു നെടുങ്ങാടി, 1887 — ആദ്യ നോവൽ) | ഇന്ദുലേഖ (ചന്തുമേനോൻ, 1889) | മാർത്താണ്ഡവർമ്മ (സി. വി. രാമൻപിള്ള, 1891)"
       },
-      "citation_ids": ["cit-mll-kpsc"]
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ]
     },
     {
       "fact_id": "fact-mll-4",
-      "label": { "en": "Six Malayalam Jnanpith Laureates", "ml": "മലയാളത്തിലെ 6 ജ്ഞാനപീഠ ജേതാക്കൾ" },
+      "label": {
+        "en": "Six Malayalam Jnanpith Laureates",
+        "ml": "മലയാളത്തിലെ 6 ജ്ഞാനപീഠ ജേതാക്കൾ"
+      },
       "detail": {
         "en": "1965: G. Sankara Kurup (Odakkuzhal) | 1980: S. K. Pottekkatt (Oru Desathinte Katha) | 1984: Thakazhi | 1995: M. T. Vasudevan Nair | 2007: O. N. V. Kurup | 2019: Akkitham",
         "ml": "1965: ജി. ശങ്കരക്കുറുപ്പ് | 1980: എസ്. കെ. പൊറ്റെക്കാട്ട് | 1984: തകഴി | 1995: എം. ടി. വാസുദേവൻ നായർ | 2007: ഒ. എൻ. വി. കുറുപ്പ് | 2019: അക്കിത്തം"
       },
-      "citation_ids": ["cit-mll-prd"]
+      "citation_ids": [
+        "cit-mll-prd"
+      ]
     },
     {
       "fact_id": "fact-mll-5",
-      "label": { "en": "Major Kerala Literary Honours", "ml": "പ്രധാന മലയാള സാഹിത്യ പുരസ്കാരങ്ങൾ" },
+      "label": {
+        "en": "Major Kerala Literary Honours",
+        "ml": "പ്രധാന മലയാള സാഹിത്യ പുരസ്കാരങ്ങൾ"
+      },
       "detail": {
         "en": "Ezhuthachan Puraskaram (1993 — first: Sooranad Kunjan Pillai) | Vayalar Award (1977 — first: Lalithambika Antharjanam for Agnisakshi) | First Kendra Sahitya Akademi Malayalam winner: R. Narayana Panicker (1955)",
         "ml": "എഴുത്തച്ഛൻ പുരസ്കാരം (1993, ആദ്യം: ശൂരനാട് കുഞ്ഞൻപിള്ള) | വയലാർ അവാർഡ് (1977, ആദ്യം: ലളിതാംബിക അന്തർജ്ജനം — അഗ്നിസാക്ഷി) | ആദ്യ കേന്ദ്ര സാഹിത്യ അക്കാദമി: ആർ. നാരായണപ്പണിക്കർ (1955)"
       },
-      "citation_ids": ["cit-mll-prd"]
+      "citation_ids": [
+        "cit-mll-prd"
+      ]
     }
   ],
   "mnemonics": [
     {
-      "target_concept": { "en": "Six Malayalam Jnanpith Winners in Order", "ml": "6 ജ്ഞാനപീഠ ജേതാക്കൾ ക്രമത്തിൽ" },
+      "target_concept": {
+        "en": "Six Malayalam Jnanpith Winners in Order",
+        "ml": "6 ജ്ഞാനപീഠ ജേതാക്കൾ ക്രമത്തിൽ"
+      },
       "hook": {
         "en": "G-S-T-M-O-A: G. Sankara Kurup (1965), S. K. Pottekkatt (1980), Thakazhi (1984), M. T. (1995), O. N. V. (2007), Akkitham (2019).",
         "ml": "ജി – എസ്.കെ – തകഴി – എം.ടി – ഒ.എൻ.വി – അക്കിത്തം (1965, 1980, 1984, 1995, 2007, 2019)."
       }
     },
     {
-      "target_concept": { "en": "Modern Poetic Triumvirate (ആധുനിക കവിത്രയം)", "ml": "ആധുനിക കവിത്രയം" },
+      "target_concept": {
+        "en": "Modern Poetic Triumvirate (ആധുനിക കവിത്രയം)",
+        "ml": "ആധുനിക കവിത്രയം"
+      },
       "hook": {
         "en": "K-U-V: Kumaran Asan (never wrote a Mahakavya), Ulloor (Umakeralam), Vallathol (Chitrayogam).",
         "ml": "ആശാൻ (മഹാകാവ്യം എഴുതാത്ത മഹാകവി), ഉള്ളൂർ (ഉമാകേരളം), വള്ളത്തോൾ (ചിത്രയോഗം)."
@@ -102,18 +133,40 @@
         "ml": "'ഓടക്കുഴൽ' എന്ന കൃതിക്ക് 1965-ൽ ഇന്ത്യയിലെ ആദ്യ ജ്ഞാനപീഠ പുരസ്കാരം നേടിയത് ആര്?"
       },
       "options": {
-        "A": { "en": "Vallathol Narayana Menon", "ml": "വള്ളത്തോൾ നാരായണമേനോൻ" },
-        "B": { "en": "G. Sankara Kurup", "ml": "ജി. ശങ്കരക്കുറുപ്പ്" },
-        "C": { "en": "Thakazhi Sivasankara Pillai", "ml": "തകഴി ശിവശങ്കരപ്പിള്ള" },
-        "D": { "en": "Changampuzha Krishna Pillai", "ml": "ചങ്ങമ്പുഴ കൃഷ്ണപിള്ള" }
+        "A": {
+          "en": "Vallathol Narayana Menon",
+          "ml": "വള്ളത്തോൾ നാരായണമേനോൻ"
+        },
+        "B": {
+          "en": "G. Sankara Kurup",
+          "ml": "ജി. ശങ്കരക്കുറുപ്പ്"
+        },
+        "C": {
+          "en": "Thakazhi Sivasankara Pillai",
+          "ml": "തകഴി ശിവശങ്കരപ്പിള്ള"
+        },
+        "D": {
+          "en": "Changampuzha Krishna Pillai",
+          "ml": "ചങ്ങമ്പുഴ കൃഷ്ണപിള്ള"
+        }
       },
       "correct_option": "B",
       "explanation": {
-        "en": "Mahakavi G. Sankara Kurup received the inaugural Jnanpith Award in 1965 for Odakkuzhal.",
-        "ml": "മഹാകവി ജി. ശങ്കരക്കുറുപ്പിനാണ് 1965-ൽ ഇന്ത്യയിലെ ആദ്യ ജ്ഞാനപീഠ പുരസ്കാരം ലഭിച്ചത്."
+        "en": "Mahakavi G. Sankara Kurup received the inaugural Jnanpith Award in 1965 for Odakkuzhal (Source: Verified Source (kerala-prd-handbook)).",
+        "ml": "മഹാകവി ജി. ശങ്കരക്കുറുപ്പിനാണ് 1965-ൽ ഇന്ത്യയിലെ ആദ്യ ജ്ഞാനപീഠ പുരസ്കാരം ലഭിച്ചത് (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kerala-prd-handbook))."
       },
-      "citation_ids": ["cit-mll-prd"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mll-prd"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "B": [
+          "cit-mll-prd"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mll-02",
@@ -122,18 +175,40 @@
         "ml": "1993-ൽ കേരള സർക്കാർ ഏർപ്പെടുത്തിയ എഴുത്തച്ഛൻ പുരസ്കാരം ആദ്യമായി ലഭിച്ചത് ആർക്ക്?"
       },
       "options": {
-        "A": { "en": "Sooranad Kunjan Pillai", "ml": "ശൂരനാട് കുഞ്ഞൻപിള്ള" },
-        "B": { "en": "Thakazhi Sivasankara Pillai", "ml": "തകഴി ശിവശങ്കരപ്പിള്ള" },
-        "C": { "en": "Balamani Amma", "ml": "ബാലാമണിയമ്മ" },
-        "D": { "en": "Vaikom Muhammad Basheer", "ml": "വൈക്കം മുഹമ്മദ് ബഷീർ" }
+        "A": {
+          "en": "Sooranad Kunjan Pillai",
+          "ml": "ശൂരനാട് കുഞ്ഞൻപിള്ള"
+        },
+        "B": {
+          "en": "Thakazhi Sivasankara Pillai",
+          "ml": "തകഴി ശിവശങ്കരപ്പിള്ള"
+        },
+        "C": {
+          "en": "Balamani Amma",
+          "ml": "ബാലാമണിയമ്മ"
+        },
+        "D": {
+          "en": "Vaikom Muhammad Basheer",
+          "ml": "വൈക്കം മുഹമ്മദ് ബഷീർ"
+        }
       },
       "correct_option": "A",
       "explanation": {
-        "en": "Scholar and lexicographer Sooranad Kunjan Pillai was the inaugural recipient of the Ezhuthachan Puraskaram in 1993.",
-        "ml": "1993-ൽ ആദ്യ എഴുത്തച്ഛൻ പുരസ്കാരം ലഭിച്ചത് ശൂരനാട് കുഞ്ഞൻപിള്ളയ്ക്കാണ്."
+        "en": "Scholar and lexicographer Sooranad Kunjan Pillai was the inaugural recipient of the Ezhuthachan Puraskaram in 1993 (Source: Verified Source (kerala-prd-handbook)).",
+        "ml": "1993-ൽ ആദ്യ എഴുത്തച്ഛൻ പുരസ്കാരം ലഭിച്ചത് ശൂരനാട് കുഞ്ഞൻപിള്ളയ്ക്കാണ് (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kerala-prd-handbook))."
       },
-      "citation_ids": ["cit-mll-prd"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mll-prd"
+      ],
+      "confidence": "verified",
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "A": [
+          "cit-mll-prd"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mll-03",
@@ -142,18 +217,40 @@
         "ml": "മഹാകാവ്യം എഴുതാതെ തന്നെ മഹാകവിയായി അറിയപ്പെടുന്ന ആധുനിക കവിത്രയത്തിലെ കവി ആര്?"
       },
       "options": {
-        "A": { "en": "Ulloor S. Parameswara Iyer", "ml": "ഉള്ളൂർ എസ്. പരമേശ്വരയ്യർ" },
-        "B": { "en": "Vallathol Narayana Menon", "ml": "വള്ളത്തോൾ നാരായണമേനോൻ" },
-        "C": { "en": "Kumaran Asan", "ml": "കുമാരനാശാൻ" },
-        "D": { "en": "Cherusseri", "ml": "ചെറുശ്ശേരി" }
+        "A": {
+          "en": "Ulloor S. Parameswara Iyer",
+          "ml": "ഉള്ളൂർ എസ്. പരമേശ്വരയ്യർ"
+        },
+        "B": {
+          "en": "Vallathol Narayana Menon",
+          "ml": "വള്ളത്തോൾ നാരായണമേനോൻ"
+        },
+        "C": {
+          "en": "Kumaran Asan",
+          "ml": "കുമാരനാശാൻ"
+        },
+        "D": {
+          "en": "Cherusseri",
+          "ml": "ചെറുശ്ശേരി"
+        }
       },
       "correct_option": "C",
       "explanation": {
-        "en": "Kumaran Asan authored landmark Khandakavyas (Veena Poovu, Nalini, Chandalabhikshuki) without composing a traditional Mahakavya.",
-        "ml": "ഖണ്ഡകാവ്യങ്ങളിലൂടെ (വീണപൂവ്, നളിനി, ചണ്ഡാലഭിക്ഷുകി) മഹാകവി പദവി നേടിയ കവിയാണ് കുമാരനാശാൻ."
+        "en": "Kumaran Asan authored landmark Khandakavyas (Veena Poovu, Nalini, Chandalabhikshuki) without composing a traditional Mahakavya (Source: Verified Source (kpsc-syllabus-sslc-lgs)).",
+        "ml": "ഖണ്ഡകാവ്യങ്ങളിലൂടെ (വീണപൂവ്, നളിനി, ചണ്ഡാലഭിക്ഷുകി) മഹാകവി പദവി നേടിയ കവിയാണ് കുമാരനാശാൻ (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs))."
       },
-      "citation_ids": ["cit-mll-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "option_citations": {
+        "C": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mll-04",
@@ -162,18 +259,40 @@
         "ml": "മലയാളത്തിലെ ആദ്യ നോവലായ 'കുന്ദലത' (1887) രചിച്ചത് ആര്?"
       },
       "options": {
-        "A": { "en": "O. Chandu Menon", "ml": "ഒ. ചന്തുമേനോൻ" },
-        "B": { "en": "C. V. Raman Pillai", "ml": "സി. വി. രാമൻപിള്ള" },
-        "C": { "en": "Joseph Mooliyil", "ml": "ജോസഫ് മൂളിയിൽ" },
-        "D": { "en": "Appu Nedungadi", "ml": "അപ്പു നെടുങ്ങാടി" }
+        "A": {
+          "en": "O. Chandu Menon",
+          "ml": "ഒ. ചന്തുമേനോൻ"
+        },
+        "B": {
+          "en": "C. V. Raman Pillai",
+          "ml": "സി. വി. രാമൻപിള്ള"
+        },
+        "C": {
+          "en": "Joseph Mooliyil",
+          "ml": "ജോസഫ് മൂളിയിൽ"
+        },
+        "D": {
+          "en": "Appu Nedungadi",
+          "ml": "അപ്പു നെടുങ്ങാടി"
+        }
       },
       "correct_option": "D",
       "explanation": {
-        "en": "Appu Nedungadi wrote Kundalatha (1887); O. Chandu Menon wrote Indulekha (1889), the first major modern social novel.",
-        "ml": "അപ്പു നെടുങ്ങാടിയാണ് 'കുന്ദലത' (1887) രചിച്ചത്; 'ഇന്ദുലേഖ' (1889) രചിച്ചത് ഒ. ചന്തുമേനോൻ."
+        "en": "Appu Nedungadi wrote Kundalatha (1887); O. Chandu Menon wrote Indulekha (1889), the first major modern social novel (Source: Verified Source (kpsc-syllabus-sslc-lgs)).",
+        "ml": "അപ്പു നെടുങ്ങാടിയാണ് 'കുന്ദലത' (1887) രചിച്ചത്; 'ഇന്ദുലേഖ' (1889) രചിച്ചത് ഒ. ചന്തുമേനോൻ (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs))."
       },
-      "citation_ids": ["cit-mll-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "D": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mll-05",
@@ -182,18 +301,40 @@
         "ml": "'അഗ്നിസാക്ഷി' എന്ന നോവലിന് 1977-ലെ ആദ്യ വയലാർ അവാർഡ് നേടിയത് ആര്?"
       },
       "options": {
-        "A": { "en": "Lalithambika Antharjanam", "ml": "ലളിതാംബിക അന്തർജ്ജനം" },
-        "B": { "en": "Madhavikutty (Kamala Das)", "ml": "മാധവിക്കുട്ടി" },
-        "C": { "en": "Sugathakumari", "ml": "സുഗതകുമാരി" },
-        "D": { "en": "K. R. Meera", "ml": "കെ. ആർ. മീര" }
+        "A": {
+          "en": "Lalithambika Antharjanam",
+          "ml": "ലളിതാംബിക അന്തർജ്ജനം"
+        },
+        "B": {
+          "en": "Madhavikutty (Kamala Das)",
+          "ml": "മാധവിക്കുട്ടി"
+        },
+        "C": {
+          "en": "Sugathakumari",
+          "ml": "സുഗതകുമാരി"
+        },
+        "D": {
+          "en": "K. R. Meera",
+          "ml": "കെ. ആർ. മീര"
+        }
       },
       "correct_option": "A",
       "explanation": {
-        "en": "Lalithambika Antharjanam won the inaugural Vayalar Award in 1977 for her classic novel Agnisakshi.",
-        "ml": "ലളിതാംബിക അന്തർജ്ജനത്തിന്റെ 'അഗ്നിസാക്ഷി'ക്കാണ് 1977-ലെ ആദ്യ വയലാർ അവാർഡ് ലഭിച്ചത്."
+        "en": "Lalithambika Antharjanam won the inaugural Vayalar Award in 1977 for her classic novel Agnisakshi (Source: Verified Source (kerala-prd-handbook)).",
+        "ml": "ലളിതാംബിക അന്തർജ്ജനത്തിന്റെ 'അഗ്നിസാക്ഷി'ക്കാണ് 1977-ലെ ആദ്യ വയലാർ അവാർഡ് ലഭിച്ചത് (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kerala-prd-handbook))."
       },
-      "citation_ids": ["cit-mll-prd"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mll-prd"
+      ],
+      "confidence": "verified",
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "A": [
+          "cit-mll-prd"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mll-06",
@@ -202,18 +343,40 @@
         "ml": "2019-ൽ 55-ാമത് ജ്ഞാനപീഠ പുരസ്കാരം നേടിയ ആറാമത്തെ മലയാളി സാഹിത്യകാരൻ ആര്?"
       },
       "options": {
-        "A": { "en": "O. N. V. Kurup", "ml": "ഒ. എൻ. വി. കുറുപ്പ്" },
-        "B": { "en": "Akkitham Achuthan Namboothiri", "ml": "അക്കിത്തം അച്യുതൻ നമ്പൂതിരി" },
-        "C": { "en": "M. T. Vasudevan Nair", "ml": "എം. ടി. വാസുദേവൻ നായർ" },
-        "D": { "en": "K. Satchidanandan", "ml": "കെ. സച്ചിദാനന്ദൻ" }
+        "A": {
+          "en": "O. N. V. Kurup",
+          "ml": "ഒ. എൻ. വി. കുറുപ്പ്"
+        },
+        "B": {
+          "en": "Akkitham Achuthan Namboothiri",
+          "ml": "അക്കിത്തം അച്യുതൻ നമ്പൂതിരി"
+        },
+        "C": {
+          "en": "M. T. Vasudevan Nair",
+          "ml": "എം. ടി. വാസുദേവൻ നായർ"
+        },
+        "D": {
+          "en": "K. Satchidanandan",
+          "ml": "കെ. സച്ചിദാനന്ദൻ"
+        }
       },
       "correct_option": "B",
       "explanation": {
-        "en": "Akkitham Achuthan Namboothiri (author of Irupatham Noottandinte Itihasam) won the 2019 Jnanpith Award.",
-        "ml": "'ഇരുപതാം നൂറ്റാണ്ടിന്റെ ഇതിഹാസം' രചിച്ച അക്കിത്തം അച്യുതൻ നമ്പൂതിരിയാണ് 2019-ലെ ജ്ഞാനപീഠ ജേതാവ്."
+        "en": "Akkitham Achuthan Namboothiri (author of Irupatham Noottandinte Itihasam) won the 2019 Jnanpith Award (Source: Verified Source (kerala-prd-handbook)).",
+        "ml": "'ഇരുപതാം നൂറ്റാണ്ടിന്റെ ഇതിഹാസം' രചിച്ച അക്കിത്തം അച്യുതൻ നമ്പൂതിരിയാണ് 2019-ലെ ജ്ഞാനപീഠ ജേതാവ് (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kerala-prd-handbook))."
       },
-      "citation_ids": ["cit-mll-prd"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mll-prd"
+      ],
+      "confidence": "verified",
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "B": [
+          "cit-mll-prd"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mll-07",
@@ -222,18 +385,40 @@
         "ml": "തുള്ളൽ പ്രസ്ഥാനത്തിന്റെയും ഹാസ്യകവിതയുടെയും ഉപജ്ഞാതാവ് എന്നറിയപ്പെടുന്നത് ആര്?"
       },
       "options": {
-        "A": { "en": "Cherusseri", "ml": "ചെറുശ്ശേരി" },
-        "B": { "en": "Poonthanam", "ml": "പൂന്താനം" },
-        "C": { "en": "Kunchan Nambiar", "ml": "കുഞ്ചൻ നമ്പ്യാർ" },
-        "D": { "en": "Unnayi Warrier", "ml": "ഉണ്ണായി വാര്യർ" }
+        "A": {
+          "en": "Cherusseri",
+          "ml": "ചെറുശ്ശേരി"
+        },
+        "B": {
+          "en": "Poonthanam",
+          "ml": "പൂന്താനം"
+        },
+        "C": {
+          "en": "Kunchan Nambiar",
+          "ml": "കുഞ്ചൻ നമ്പ്യാർ"
+        },
+        "D": {
+          "en": "Unnayi Warrier",
+          "ml": "ഉണ്ണായി വാര്യർ"
+        }
       },
       "correct_option": "C",
       "explanation": {
-        "en": "Kunchan Nambiar created Ottanthullal, Seethankanthullal, and Parayanthullal, blending social satire with popular Malayalam verse.",
-        "ml": "കുഞ്ചൻ നമ്പ്യാരാണ് ഓട്ടൻതുള്ളൽ ഉൾപ്പെടെയുള്ള തുള്ളൽ പ്രസ്ഥാനത്തിന്റെ ഉപജ്ഞാതാവ്."
+        "en": "Kunchan Nambiar created Ottanthullal, Seethankanthullal, and Parayanthullal, blending social satire with popular Malayalam verse (Source: Verified Source (kpsc-syllabus-sslc-lgs)).",
+        "ml": "കുഞ്ചൻ നമ്പ്യാരാണ് ഓട്ടൻതുള്ളൽ ഉൾപ്പെടെയുള്ള തുള്ളൽ പ്രസ്ഥാനത്തിന്റെ ഉപജ്ഞാതാവ് (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs))."
       },
-      "citation_ids": ["cit-mll-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "option_citations": {
+        "C": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mll-08",
@@ -242,18 +427,40 @@
         "ml": "'ബേപ്പൂർ സുൽത്താൻ' എന്നറിയപ്പെടുന്നതും 'ബാല്യകാലസഖി' രചിച്ചതുമായ മലയാള സാഹിത്യകാരൻ ആര്?"
       },
       "options": {
-        "A": { "en": "S. K. Pottekkatt", "ml": "എസ്. കെ. പൊറ്റെക്കാട്ട്" },
-        "B": { "en": "Vaikom Muhammad Basheer", "ml": "വൈക്കം മുഹമ്മദ് ബഷീർ" },
-        "C": { "en": "Uroob", "ml": "ഉറൂബ്" },
-        "D": { "en": "O. V. Vijayan", "ml": "ഒ. വി. വിജയൻ" }
+        "A": {
+          "en": "S. K. Pottekkatt",
+          "ml": "എസ്. കെ. പൊറ്റെക്കാട്ട്"
+        },
+        "B": {
+          "en": "Vaikom Muhammad Basheer",
+          "ml": "വൈക്കം മുഹമ്മദ് ബഷീർ"
+        },
+        "C": {
+          "en": "Uroob",
+          "ml": "ഉറൂബ്"
+        },
+        "D": {
+          "en": "O. V. Vijayan",
+          "ml": "ഒ. വി. വിജയൻ"
+        }
       },
       "correct_option": "B",
       "explanation": {
-        "en": "Vaikom Muhammad Basheer ('Beypore Sultan') authored classics like Balyakalasakhi, Pathummayude Aadu, and Mathilukal.",
-        "ml": "വൈക്കം മുഹമ്മദ് ബഷീറാണ് 'ബേപ്പൂർ സുൽത്താൻ' എന്നറിയപ്പെടുന്ന പ്രശസ്ത കഥാകാരൻ."
+        "en": "Vaikom Muhammad Basheer ('Beypore Sultan') authored classics like Balyakalasakhi, Pathummayude Aadu, and Mathilukal (Source: Verified Source (kpsc-syllabus-sslc-lgs)).",
+        "ml": "വൈക്കം മുഹമ്മദ് ബഷീറാണ് 'ബേപ്പൂർ സുൽത്താൻ' എന്നറിയപ്പെടുന്ന പ്രശസ്ത കഥാകാരൻ (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs))."
       },
-      "citation_ids": ["cit-mll-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "B": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mll-09",
@@ -262,18 +469,40 @@
         "ml": "'ഒരു ദേശത്തിന്റെ കഥ' എന്ന കൃതിയിലൂടെ 1980-ൽ ജ്ഞാനപീഠ പുരസ്കാരം നേടിയത് ആര്?"
       },
       "options": {
-        "A": { "en": "Thakazhi Sivasankara Pillai", "ml": "തകഴി ശിവശങ്കരപ്പിള്ള" },
-        "B": { "en": "M. T. Vasudevan Nair", "ml": "എം. ടി. വാസുദേവൻ നായർ" },
-        "C": { "en": "P. Kesavadev", "ml": "പി. കേശവദേവ്" },
-        "D": { "en": "S. K. Pottekkatt", "ml": "എസ്. കെ. പൊറ്റെക്കാട്ട്" }
+        "A": {
+          "en": "Thakazhi Sivasankara Pillai",
+          "ml": "തകഴി ശിവശങ്കരപ്പിള്ള"
+        },
+        "B": {
+          "en": "M. T. Vasudevan Nair",
+          "ml": "എം. ടി. വാസുദേവൻ നായർ"
+        },
+        "C": {
+          "en": "P. Kesavadev",
+          "ml": "പി. കേശവദേവ്"
+        },
+        "D": {
+          "en": "S. K. Pottekkatt",
+          "ml": "എസ്. കെ. പൊറ്റെക്കാട്ട്"
+        }
       },
       "correct_option": "D",
       "explanation": {
-        "en": "S. K. Pottekkatt won the 1980 Jnanpith Award for Oru Desathinte Katha (and was also a pioneer of Malayalam travelogues).",
-        "ml": "എസ്. കെ. പൊറ്റെക്കാട്ടിനാണ് 'ഒരു ദേശത്തിന്റെ കഥ'യ്ക്ക് 1980-ലെ ജ്ഞാനപീഠം ലഭിച്ചത്."
+        "en": "S. K. Pottekkatt won the 1980 Jnanpith Award for Oru Desathinte Katha (and was also a pioneer of Malayalam travelogues) (Source: Verified Source (kerala-prd-handbook)).",
+        "ml": "എസ്. കെ. പൊറ്റെക്കാട്ടിനാണ് 'ഒരു ദേശത്തിന്റെ കഥ'യ്ക്ക് 1980-ലെ ജ്ഞാനപീഠം ലഭിച്ചത് (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kerala-prd-handbook))."
       },
-      "citation_ids": ["cit-mll-prd"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-mll-prd"
+      ],
+      "confidence": "verified",
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "D": [
+          "cit-mll-prd"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-mll-10",
@@ -282,17 +511,1719 @@
         "ml": "കഥകളി സാഹിത്യത്തിലെ ഏറ്റവും ശ്രേഷ്ഠ കൃതിയായ 'നളചരിതം' ആട്ടക്കഥ രചിച്ചത് ആര്?"
       },
       "options": {
-        "A": { "en": "Unnayi Warrier", "ml": "ഉണ്ണായി വാര്യർ" },
-        "B": { "en": "Irayimman Thampi", "ml": "ഇരയിമ്മൻ തമ്പി" },
-        "C": { "en": "Kottayathu Thampuran", "ml": "കോട്ടയത്ത് തമ്പുരാൻ" },
-        "D": { "en": "Thunchaththu Ezhuthachan", "ml": "തുഞ്ചത്ത് എഴുത്തച്ഛൻ" }
+        "A": {
+          "en": "Unnayi Warrier",
+          "ml": "ഉണ്ണായി വാര്യർ"
+        },
+        "B": {
+          "en": "Irayimman Thampi",
+          "ml": "ഇരയിമ്മൻ തമ്പി"
+        },
+        "C": {
+          "en": "Kottayathu Thampuran",
+          "ml": "കോട്ടയത്ത് തമ്പുരാൻ"
+        },
+        "D": {
+          "en": "Thunchaththu Ezhuthachan",
+          "ml": "തുഞ്ചത്ത് എഴുത്തച്ഛൻ"
+        }
       },
       "correct_option": "A",
       "explanation": {
-        "en": "Unnayi Warrier composed the four-day Nalacharitham Attakkatha, celebrated for its psychological depth and dramatic poetry.",
-        "ml": "ഉണ്ണായി വാര്യരാണ് നാല് ദിവസത്തെ കഥകളി കൃതിയായ 'നളചരിതം' ആട്ടക്കഥ രചിച്ചത്."
+        "en": "Unnayi Warrier composed the four-day Nalacharitham Attakkatha, celebrated for its psychological depth and dramatic poetry (Source: Verified Source (kpsc-syllabus-sslc-lgs)).",
+        "ml": "ഉണ്ണായി വാര്യരാണ് നാല് ദിവസത്തെ കഥകളി കൃതിയായ 'നളചരിതം' ആട്ടക്കഥ രചിച്ചത് (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs))."
       },
-      "citation_ids": ["cit-mll-kpsc"],
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "option_citations": {
+        "A": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "self_audited": true
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-011",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Classical & Medieval Pillars'?",
+        "ml": "'പ്രാചീന–മധ്യകാല കവികൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Ramacharitam (Cheeraman — earliest extant Pattu) | Cherusseri (Krishnagatha) | Ezhuthachan (Kilippattu) | Poonthanam (Jnanappana) | Kunchan Nambiar (Ottanthullal)",
+          "ml": "രാമചരിതം (ചീരാമൻ) | ചെറുശ്ശേരി (കൃഷ്ണഗാഥ) | എഴുത്തച്ഛൻ (കിളിപ്പാട്ട്) | പൂന്താനം (ജ്ഞാനപ്പാന) | കുഞ്ചൻ നമ്പ്യാർ (ഓട്ടൻതുള്ളൽ)"
+        },
+        "B": {
+          "en": "P.T. Usha (IOA first woman President) | Anju Bobby George (World Athletics medal) | P.R. Sreejesh (2x Olympic Hockey bronze)",
+          "ml": "പി.ടി. ഉഷ (IOA ആദ്യ വനിതാ അധ്യക്ഷ) | അഞ്ജു ബോബി ജോർജ് | പി.ആർ. ശ്രീജേഷ് (2 ഒളിമ്പിക് ഹോക്കി മെഡൽ)"
+        },
+        "C": {
+          "en": "Brass = Copper + Zinc (Cu + Zn) | Bronze = Copper + Tin (Cu + Sn)",
+          "ml": "പിച്ചള = ചെമ്പ് + സിങ്ക് | വെങ്കലം = ചെമ്പ് + ടിൻ"
+        },
+        "D": {
+          "en": "H = I^2 R t (heating element: Nichrome)",
+          "ml": "H = I^2 R t (താപന കോയിൽ: നിക്രോം)"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Classical & Medieval Pillars: Ramacharitam (Cheeraman — earliest extant Pattu) | Cherusseri (Krishnagatha) | Ezhuthachan (Kilippattu) | Poonthanam (Jnanappana) | Kunchan Nambiar (Ottanthullal). Source: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "പ്രാചീന–മധ്യകാല കവികൾ: രാമചരിതം (ചീരാമൻ) | ചെറുശ്ശേരി (കൃഷ്ണഗാഥ) | എഴുത്തച്ഛൻ (കിളിപ്പാട്ട്) | പൂന്താനം (ജ്ഞാനപ്പാന) | കുഞ്ചൻ നമ്പ്യാർ (ഓട്ടൻതുള്ളൽ). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-012",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Modern Poetic Triumvirate (ആധുനിക കവിത്രയം)'?",
+        "ml": "'ആധുനിക കവിത്രയം' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Inserted Socialist, Secular, and Integrity into the Preamble once only",
+          "ml": "ആമുഖം ആകെ ഒരു തവണ മാത്രമേ ഭേദഗതി ചെയ്തിട്ടുള്ളൂ"
+        },
+        "B": {
+          "en": "Kumaran Asan (Veena Poovu, 1907 — 'Sneha Gayakan') | Ulloor (Umakeralam, Kerala Sahitya Charitram) | Vallathol (Sahitya Manjari, Kerala Kalamandalam 1930)",
+          "ml": "കുമാരനാശാൻ (വീണപൂവ്, 1907) | ഉള്ളൂർ (ഉമാകേരളം, കേരള സാഹിത്യ ചരിത്രം) | വള്ളത്തോൾ (സാഹിത്യമഞ്ജരി, കലാമണ്ഡലം)"
+        },
+        "C": {
+          "en": "1 April 2026 to 31 March 2031 (Chair: Dr. Arvind Panagariya)",
+          "ml": "2026 ഏപ്രിൽ 1 മുതൽ 2031 മാർച്ച് 31 വരെ (ചെയർമാൻ: ഡോ. അരവിന്ദ് പനഗരിയ)"
+        },
+        "D": {
+          "en": "Inaugurated April 2023; connects islands around Kochi via electric-hybrid ferries built by CSL",
+          "ml": "2023 ഏപ്രിലിൽ ഉദ്ഘാടനം ചെയ്തു; കൊച്ചിൻ ഷിപ്പ്‌യാർഡ് നിർമ്മിച്ച ഇലക്ട്രിക് ഹൈബ്രിഡ് ബോട്ടുകൾ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Modern Poetic Triumvirate (ആധുനിക കവിത്രയം): Kumaran Asan (Veena Poovu, 1907 — 'Sneha Gayakan') | Ulloor (Umakeralam, Kerala Sahitya Charitram) | Vallathol (Sahitya Manjari, Kerala Kalamandalam 1930). Source: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ആധുനിക കവിത്രയം: കുമാരനാശാൻ (വീണപൂവ്, 1907) | ഉള്ളൂർ (ഉമാകേരളം, കേരള സാഹിത്യ ചരിത്രം) | വള്ളത്തോൾ (സാഹിത്യമഞ്ജരി, കലാമണ്ഡലം). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-013",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Early Malayalam Novels & Landmarks'?",
+        "ml": "'ആദ്യകാല മലയാള നോവലുകൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Kundalatha (Appu Nedungadi, 1887 — first Malayalam novel) | Indulekha (O. Chandu Menon, 1889 — first major social novel) | Marthandavarma (C. V. Raman Pillai, 1891)",
+          "ml": "കുന്ദലത (അപ്പു നെടുങ്ങാടി, 1887 — ആദ്യ നോവൽ) | ഇന്ദുലേഖ (ചന്തുമേനോൻ, 1889) | മാർത്താണ്ഡവർമ്മ (സി. വി. രാമൻപിള്ള, 1891)"
+        },
+        "B": {
+          "en": "Dwandwa ('and'): രാമലക്ഷ്മണന്മാർ | Dwigu (number prefix): ത്രിലോകം",
+          "ml": "ദ്വന്ദ്വൻ: രാമലക്ഷ്മണന്മാർ | ദ്വിഗു: നവരത്നങ്ങൾ"
+        },
+        "C": {
+          "en": "Square: a² or d²/2 | Equilateral Triangle: (√3/4)a² | Rhombus: ½ d₁d₂ | Trapezium: ½(a+b)h | Circle: πr², C = 2πr",
+          "ml": "സമചതുരം: a² അല്ലെങ്കിൽ d²/2 | സമഭുജ ത്രികോണം: (√3/4)a² | സമഭുജ സാമാന്തരികം: ½ d₁d₂ | വൃത്തം: πr²"
+        },
+        "D": {
+          "en": "1 + 3 + 5 + ... (n terms) = n^2",
+          "ml": "1 + 3 + 5 + ... = n^2"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Early Malayalam Novels & Landmarks: Kundalatha (Appu Nedungadi, 1887 — first Malayalam novel) | Indulekha (O. Chandu Menon, 1889 — first major social novel) | Marthandavarma (C. V. Raman Pillai, 1891). Source: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ആദ്യകാല മലയാള നോവലുകൾ: കുന്ദലത (അപ്പു നെടുങ്ങാടി, 1887 — ആദ്യ നോവൽ) | ഇന്ദുലേഖ (ചന്തുമേനോൻ, 1889) | മാർത്താണ്ഡവർമ്മ (സി. വി. രാമൻപിള്ള, 1891). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-014",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Six Malayalam Jnanpith Laureates'?",
+        "ml": "'മലയാളത്തിലെ 6 ജ്ഞാനപീഠ ജേതാക്കൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Northernmost: Manjeswaram River | Southernmost: Neyyar River",
+          "ml": "വടക്ക്: മഞ്ചേശ്വരം പുഴ | തെക്ക്: നെയ്യാർ"
+        },
+        "B": {
+          "en": "Planning Board (1967, non-statutory): CM is Chairman, publishes Economic Review | Lok Ayukta (1999, statutory): First Lok Ayukta Justice P. C. Balakrishna Menon | Chief Secretary h",
+          "ml": "ആസൂത്രണ ബോർഡ് (1967): മുഖ്യമന്ത്രി ചെയർമാൻ | ലോകായുക്ത (1999): ആദ്യ ലോകായുക്ത ജസ്റ്റിസ് പി. സി. ബാലകൃഷ്ണ മേനോൻ | സെക്രട്ടേറിയറ്റ് തലവൻ: ചീഫ് സെക്രട്ടറി"
+        },
+        "C": {
+          "en": "10 August 1741 — Marthanda Varma defeated Dutch Commander Eustachius De Lannoy",
+          "ml": "1741 ഓഗസ്റ്റ് 10 — മാർത്താണ്ഡവർമ്മ ഡച്ച് കമാൻഡർ ഡി ലനോയിയെ പരാജയപ്പെടുത്തി"
+        },
+        "D": {
+          "en": "1965: G. Sankara Kurup (Odakkuzhal) | 1980: S. K. Pottekkatt (Oru Desathinte Katha) | 1984: Thakazhi | 1995: M. T. Vasudevan Nair | 2007: O. N. V. Kurup | 2019: Akkitham",
+          "ml": "1965: ജി. ശങ്കരക്കുറുപ്പ് | 1980: എസ്. കെ. പൊറ്റെക്കാട്ട് | 1984: തകഴി | 1995: എം. ടി. വാസുദേവൻ നായർ | 2007: ഒ. എൻ. വി. കുറുപ്പ് | 2019: അക്കിത്തം"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Six Malayalam Jnanpith Laureates: 1965: G. Sankara Kurup (Odakkuzhal) | 1980: S. K. Pottekkatt (Oru Desathinte Katha) | 1984: Thakazhi | 1995: M. T. Vasudevan Nair | 2007: O. N. V. Kurup | 2019: Akkitham. Source: Verified Source (kerala-prd-handbook).",
+        "ml": "മലയാളത്തിലെ 6 ജ്ഞാനപീഠ ജേതാക്കൾ: 1965: ജി. ശങ്കരക്കുറുപ്പ് | 1980: എസ്. കെ. പൊറ്റെക്കാട്ട് | 1984: തകഴി | 1995: എം. ടി. വാസുദേവൻ നായർ | 2007: ഒ. എൻ. വി. കുറുപ്പ് | 2019: അക്കിത്തം. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kerala-prd-handbook)."
+      },
+      "citation_ids": [
+        "cit-mll-prd"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mll-prd"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-015",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Major Kerala Literary Honours'?",
+        "ml": "'പ്രധാന മലയാള സാഹിത്യ പുരസ്കാരങ്ങൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Two Rights (or two Lefts) reverse direction (180 degrees)",
+          "ml": "തുടർച്ചയായി രണ്ട് വലത്തോട്ട് തിരിഞ്ഞാൽ എതിർദിശയിലാകും (180°)"
+        },
+        "B": {
+          "en": "1st: Vacuum Tubes | 2nd: Transistors | 3rd: ICs | 4th: Microprocessors (VLSI) | 5th: AI/ULSI | RAM = Volatile, ROM = Non-volatile",
+          "ml": "1: വാക്വം ട്യൂബ് | 2: ട്രാൻസിസ്റ്റർ | 3: IC | 4: മൈക്രോപ്രോസസ്സർ | 5: AI | RAM = അസ്ഥിരം, ROM = സ്ഥിരം"
+        },
+        "C": {
+          "en": "Ezhuthachan Puraskaram (1993 — first: Sooranad Kunjan Pillai) | Vayalar Award (1977 — first: Lalithambika Antharjanam for Agnisakshi) | First Kendra Sahitya Akademi Malayalam winne",
+          "ml": "എഴുത്തച്ഛൻ പുരസ്കാരം (1993, ആദ്യം: ശൂരനാട് കുഞ്ഞൻപിള്ള) | വയലാർ അവാർഡ് (1977, ആദ്യം: ലളിതാംബിക അന്തർജ്ജനം — അഗ്നിസാക്ഷി) | ആദ്യ കേന്ദ്ര സാഹിത്യ അക്കാദമി: ആർ. നാരായണപ്പണിക്കർ (1955)"
+        },
+        "D": {
+          "en": "Vikram Sarabhai Space Centre (VSSC), Thumba, Thiruvananthapuram",
+          "ml": "വി.എസ്.എസ്.സി (VSSC), തുമ്പ, തിരുവനന്തപുരം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Major Kerala Literary Honours: Ezhuthachan Puraskaram (1993 — first: Sooranad Kunjan Pillai) | Vayalar Award (1977 — first: Lalithambika Antharjanam for Agnisakshi) | First Kendra Sahitya Akademi Malayalam winner: R. Narayana Panicker (1955). Source: Verified Source (kerala-prd-handbook).",
+        "ml": "പ്രധാന മലയാള സാഹിത്യ പുരസ്കാരങ്ങൾ: എഴുത്തച്ഛൻ പുരസ്കാരം (1993, ആദ്യം: ശൂരനാട് കുഞ്ഞൻപിള്ള) | വയലാർ അവാർഡ് (1977, ആദ്യം: ലളിതാംബിക അന്തർജ്ജനം — അഗ്നിസാക്ഷി) | ആദ്യ കേന്ദ്ര സാഹിത്യ അക്കാദമി: ആർ. നാരായണപ്പണിക്കർ (1955). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kerala-prd-handbook)."
+      },
+      "citation_ids": [
+        "cit-mll-prd"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mll-prd"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-016",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"Ramacharitam (Cheeraman — earliest extant Pattu) | Cherusseri (Krishnagatha) | Ezhuthachan (Kilippattu) | Poonthanam (Jnanappana) | Kunchan Nambiar (O\"",
+        "ml": "\"രാമചരിതം (ചീരാമൻ) | ചെറുശ്ശേരി (കൃഷ്ണഗാഥ) | എഴുത്തച്ഛൻ (കിളിപ്പാട്ട്) | പൂന്താനം (ജ്ഞാനപ്പാന) | കുഞ്ചൻ നമ്പ്യാർ (ഓട്ടൻതുള്ളൽ)\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Colonial Land Revenue Systems",
+          "ml": "ബ്രിട്ടീഷ് ഭൂനികുതി സമ്പ്രദായങ്ങൾ"
+        },
+        "B": {
+          "en": "Swaraj Party (1923)",
+          "ml": "സ്വരാജ് പാർട്ടി (1923)"
+        },
+        "C": {
+          "en": "Classical & Medieval Pillars",
+          "ml": "പ്രാചീന–മധ്യകാല കവികൾ"
+        },
+        "D": {
+          "en": "Kerala Women's Commission & Information Commission",
+          "ml": "വനിതാ കമ്മീഷനും വിവരാവകാശ കമ്മീഷനും"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Correct match: Classical & Medieval Pillars (Ramacharitam (Cheeraman — earliest extant Pattu) | Cherusseri (Krishnagatha) | Ezhuthachan (Kilippattu) | Poonthanam (Jnanappana) | Kunchan Nambiar (Ottanthullal)). Source: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ശരിയായ ഉത്തരം: പ്രാചീന–മധ്യകാല കവികൾ (രാമചരിതം (ചീരാമൻ) | ചെറുശ്ശേരി (കൃഷ്ണഗാഥ) | എഴുത്തച്ഛൻ (കിളിപ്പാട്ട്) | പൂന്താനം (ജ്ഞാനപ്പാന) | കുഞ്ചൻ നമ്പ്യാർ (ഓട്ടൻതുള്ളൽ)). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-017",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"Kumaran Asan (Veena Poovu, 1907 — 'Sneha Gayakan') | Ulloor (Umakeralam, Kerala Sahitya Charitram) | Vallathol (Sahitya Manjari, Kerala Kalamandalam 1\"",
+        "ml": "\"കുമാരനാശാൻ (വീണപൂവ്, 1907) | ഉള്ളൂർ (ഉമാകേരളം, കേരള സാഹിത്യ ചരിത്രം) | വള്ളത്തോൾ (സാഹിത്യമഞ്ജരി, കലാമണ്ഡലം)\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Selling Price Formula",
+          "ml": "വിറ്റവില സൂത്രവാക്യം"
+        },
+        "B": {
+          "en": "Syllogism Core Rules",
+          "ml": "സിലോജിസം അടിസ്ഥാന നിയമങ്ങൾ"
+        },
+        "C": {
+          "en": "Computer Generations & Memory",
+          "ml": "കമ്പ്യൂട്ടർ തലമുറകളും മെമ്മറിയും"
+        },
+        "D": {
+          "en": "Modern Poetic Triumvirate (ആധുനിക കവിത്രയം)",
+          "ml": "ആധുനിക കവിത്രയം"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Correct match: Modern Poetic Triumvirate (ആധുനിക കവിത്രയം) (Kumaran Asan (Veena Poovu, 1907 — 'Sneha Gayakan') | Ulloor (Umakeralam, Kerala Sahitya Charitram) | Vallathol (Sahitya Manjari, Kerala Kalamandalam 1930)). Source: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ശരിയായ ഉത്തരം: ആധുനിക കവിത്രയം (കുമാരനാശാൻ (വീണപൂവ്, 1907) | ഉള്ളൂർ (ഉമാകേരളം, കേരള സാഹിത്യ ചരിത്രം) | വള്ളത്തോൾ (സാഹിത്യമഞ്ജരി, കലാമണ്ഡലം)). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-018",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"Kundalatha (Appu Nedungadi, 1887 — first Malayalam novel) | Indulekha (O. Chandu Menon, 1889 — first major social novel) | Marthandavarma (C. V. Raman\"",
+        "ml": "\"കുന്ദലത (അപ്പു നെടുങ്ങാടി, 1887 — ആദ്യ നോവൽ) | ഇന്ദുലേഖ (ചന്തുമേനോൻ, 1889) | മാർത്താണ്ഡവർമ്മ (സി. വി. രാമൻപിള്ള, 1891)\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Early Malayalam Novels & Landmarks",
+          "ml": "ആദ്യകാല മലയാള നോവലുകൾ"
+        },
+        "B": {
+          "en": "Kerala PSC (Constitutional — Art. 315)",
+          "ml": "കേരള പി.എസ്.സി (അനുച്ഛേദം 315)"
+        },
+        "C": {
+          "en": "Battle of Colachel (1741)",
+          "ml": "കുളച്ചൽ യുദ്ധം (1741)"
+        },
+        "D": {
+          "en": "First Printing Press in Kerala",
+          "ml": "കേരളത്തിലെ ആദ്യ പ്രിന്റിംഗ് പ്രസ്സ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Correct match: Early Malayalam Novels & Landmarks (Kundalatha (Appu Nedungadi, 1887 — first Malayalam novel) | Indulekha (O. Chandu Menon, 1889 — first major social novel) | Marthandavarma (C. V. Raman Pillai, 1891)). Source: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ശരിയായ ഉത്തരം: ആദ്യകാല മലയാള നോവലുകൾ (കുന്ദലത (അപ്പു നെടുങ്ങാടി, 1887 — ആദ്യ നോവൽ) | ഇന്ദുലേഖ (ചന്തുമേനോൻ, 1889) | മാർത്താണ്ഡവർമ്മ (സി. വി. രാമൻപിള്ള, 1891)). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-019",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"1965: G. Sankara Kurup (Odakkuzhal) | 1980: S. K. Pottekkatt (Oru Desathinte Katha) | 1984: Thakazhi | 1995: M. T. Vasudevan Nair | 2007: O. N. V. Kur\"",
+        "ml": "\"1965: ജി. ശങ്കരക്കുറുപ്പ് | 1980: എസ്. കെ. പൊറ്റെക്കാട്ട് | 1984: തകഴി | 1995: എം. ടി. വാസുദേവൻ നായർ | 2007: ഒ. എൻ. വി. കുറുപ്പ് | 2019: അക്കിത്തം\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Cube & Cuboid",
+          "ml": "സമചതുരക്കട്ടയും ചതുരക്കട്ടയും"
+        },
+        "B": {
+          "en": "2-Year CI - SI Difference",
+          "ml": "2 വർഷത്തെ CI - SI വ്യത്യാസം"
+        },
+        "C": {
+          "en": "Six Malayalam Jnanpith Laureates",
+          "ml": "മലയാളത്തിലെ 6 ജ്ഞാനപീഠ ജേതാക്കൾ"
+        },
+        "D": {
+          "en": "Calendar Odd Days & Leap Rule",
+          "ml": "കലണ്ടർ ഒറ്റദിവസങ്ങളും അധിവർഷവും"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Correct match: Six Malayalam Jnanpith Laureates (1965: G. Sankara Kurup (Odakkuzhal) | 1980: S. K. Pottekkatt (Oru Desathinte Katha) | 1984: Thakazhi | 1995: M. T. Vasudevan Nair | 2007: O. N. V. Kurup | 2019: Akkitham). Source: Verified Source (kerala-prd-handbook).",
+        "ml": "ശരിയായ ഉത്തരം: മലയാളത്തിലെ 6 ജ്ഞാനപീഠ ജേതാക്കൾ (1965: ജി. ശങ്കരക്കുറുപ്പ് | 1980: എസ്. കെ. പൊറ്റെക്കാട്ട് | 1984: തകഴി | 1995: എം. ടി. വാസുദേവൻ നായർ | 2007: ഒ. എൻ. വി. കുറുപ്പ് | 2019: അക്കിത്തം). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kerala-prd-handbook)."
+      },
+      "citation_ids": [
+        "cit-mll-prd"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mll-prd"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-020",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"Ezhuthachan Puraskaram (1993 — first: Sooranad Kunjan Pillai) | Vayalar Award (1977 — first: Lalithambika Antharjanam for Agnisakshi) | First Kendra S\"",
+        "ml": "\"എഴുത്തച്ഛൻ പുരസ്കാരം (1993, ആദ്യം: ശൂരനാട് കുഞ്ഞൻപിള്ള) | വയലാർ അവാർഡ് (1977, ആദ്യം: ലളിതാംബിക അന്തർജ്ജനം — അഗ്നിസാക്ഷി) | ആദ്യ കേന്ദ്ര സാഹിത്യ അക്കാദ\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Cube & Cuboid",
+          "ml": "സമചതുരക്കട്ടയും ചതുരക്കട്ടയും"
+        },
+        "B": {
+          "en": "2-Year CI - SI Difference",
+          "ml": "2 വർഷത്തെ CI - SI വ്യത്യാസം"
+        },
+        "C": {
+          "en": "Calendar Odd Days & Leap Rule",
+          "ml": "കലണ്ടർ ഒറ്റദിവസങ്ങളും അധിവർഷവും"
+        },
+        "D": {
+          "en": "Major Kerala Literary Honours",
+          "ml": "പ്രധാന മലയാള സാഹിത്യ പുരസ്കാരങ്ങൾ"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Correct match: Major Kerala Literary Honours (Ezhuthachan Puraskaram (1993 — first: Sooranad Kunjan Pillai) | Vayalar Award (1977 — first: Lalithambika Antharjanam for Agnisakshi) | First Kendra Sahitya Akademi Malayalam winner: R. Narayana Panicker (1955)). Source: Verified Source (kerala-prd-handbook).",
+        "ml": "ശരിയായ ഉത്തരം: പ്രധാന മലയാള സാഹിത്യ പുരസ്കാരങ്ങൾ (എഴുത്തച്ഛൻ പുരസ്കാരം (1993, ആദ്യം: ശൂരനാട് കുഞ്ഞൻപിള്ള) | വയലാർ അവാർഡ് (1977, ആദ്യം: ലളിതാംബിക അന്തർജ്ജനം — അഗ്നിസാക്ഷി) | ആദ്യ കേന്ദ്ര സാഹിത്യ അക്കാദമി: ആർ. നാരായണപ്പണിക്കർ (1955)). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kerala-prd-handbook)."
+      },
+      "citation_ids": [
+        "cit-mll-prd"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mll-prd"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-021",
+      "stem": {
+        "en": "Which of the following statements is/are correct about the literary work ‘Sreebuddhacharitham’? (i) It is Malayalam translation of Sir Edwin Arnold’s famous work ‘The Light of Asia’, rendered by Kumaranasan. (ii) The work was composed using the ‘Kilipattu’ style and was published",
+        "ml": "'ശ്രിബുദ്ധചരിതം” എന്ന സാഹിത്യകൃതിയെ കുറിച്ച്‌താഴെ പറയുന്നവയിൽ ഏതാണ്‌ ശരിയായത്‌? @ 1) കുമാരനാശാൻ വിവർത്തനം ചെയ്ത സർ എഡ്വിൻ അർണോൾൾഡിന്റെ “ദി ലൈറ്റ്‌ ഓഫ്‌ ഏഷ്യ” എന്ന പ്രശസ്ത കൃതിയുടെ മലയാള പരിഭാഷയാണിത്‌. (ii) കിളിപ്പാട്ട്‌ ശൈലിയിൽ രചിച്ച ഈ കൃതി 1915-ൽ ശാരദാ ബുക്ക്‌ ഡിപ്പോ പ്രസിദ്ധീക"
+      },
+      "options": {
+        "A": {
+          "en": "(i) only",
+          "ml": "[മാത്രം"
+        },
+        "B": {
+          "en": "(i) and (ii) only",
+          "ml": "| & | മാത്രം"
+        },
+        "C": {
+          "en": "(i) and (iii) only",
+          "ml": "i & മാത്രം"
+        },
+        "D": {
+          "en": "All of the above",
+          "ml": "മുകളിൽ പറഞ്ഞവയെല്ലാം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): B — (i) and (ii) only. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): B — | & | മാത്രം. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-022",
+      "stem": {
+        "en": "Consider the following statements regarding the novel Tapomayiyude Achan and its author: I. The protagonist, Gopal Barua, is depicted as a refugee from Pakistan who features in this novel written by E. Santhosh Kumar. II. Published in 2024, the novel was honoured with the prestig",
+        "ml": "“തപോമയിയുടെ അച്ചൻ” എന്ന നോവലിനെയും അതിന്റെ രചയിതാവിനെയും കുറിച്ചുള്ള ഇനിപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക: !. ഇ. സന്തോഷ്‌ കുമാർ എഴുതിയ ഈ നോവലിൽ പ്രത്യക്ഷപ്പെടുന്ന പാകിസ്ഥാനിൽ നിന്നുള്ള അഭയാർത്ഥിയായി ഗോപാൽ ബറുവയെ ചിത്രീകരിച്ചിരിക്കുന്നു I]. 2024-ൽ പ്രസിദ്ധീകരിച്ച ഈ നോവലിന്‌ 2025-ൽ"
+      },
+      "options": {
+        "A": {
+          "en": "I and II only",
+          "ml": "|ഉം॥|ഉംമാത്രം"
+        },
+        "B": {
+          "en": "II and III only",
+          "ml": "ഉം ॥ ഉം മാത്രം"
+        },
+        "C": {
+          "en": "I and III only",
+          "ml": "1 ഉം॥ ഉം മാത്രം"
+        },
+        "D": {
+          "en": "I, II and III",
+          "ml": "I, II and III"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): B — II and III only. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): B — ഉം ॥ ഉം മാത്രം. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-023",
+      "stem": {
+        "en": "Consider the following statements regarding the historic Malayalam publication Jnana Nikshepam: I. While earlier periodicals were handwritten and lithographed, Jnana Nikshepam utilized movable Malayalam types for printing and introduced a structured page layout, including a table",
+        "ml": "ചരിത്രപരമായ മലയാള പ്രസിദ്ധീകരണമായ “ജ്ഞാന നിക്ഷേപ ത്തെക്കുറിച്ചുള്ള ഇനിപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക: !. മുൻകാല ആനുകാലികങ്ങൾ കൈയെഴുത്തും ലിത്തോഗ്രാഫും ഉപയോഗിച്ചിരുന്നെങ്കിലൂം, “ജ്ഞാന നിക്ഷേപം” അച്ചടിക്കായി ചലിക്കുന്ന മലയാള തരങ്ങൾ ഉപയോഗിക്കുകയും “സംഗതി വിവരങ്ങൾ” എന്ന തലക്കെട്ടി"
+      },
+      "options": {
+        "A": {
+          "en": "I, II only",
+          "ml": "I, II only"
+        },
+        "B": {
+          "en": "II, III only",
+          "ml": "II, III only"
+        },
+        "C": {
+          "en": "I, III only",
+          "ml": "I, III only"
+        },
+        "D": {
+          "en": "All of the above",
+          "ml": "All of the above"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): D — All of the above. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): D — All of the above. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-024",
+      "stem": {
+        "en": "ജാതിമതഭേദങ്ങൾക്കതീതമായി ഭക്തി പ്രകടിപ്പിക്കുന്ന ഒരു സാർവ്രതിക പ്രാർത്ഥന. C) ക്രിസ്ത്യൻ മിഷനറിമാർക്കെതിരായ ഒരു വാദപ്രതിവാദം. D) ഭഗവാൻ ശിവന്‌ മാത്രമായി സമർപ്പിച്ചിരിക്കുന്ന ഒരു സ്കൃതിഗീതം. 2. ഇന്ത്യൻ ദേശീയതയ്ക്ക്‌ സാഹിത്യ സംഭാവനകൾ നൽകുന്നതിനെക്കുറിച്ചുള്ള ഇനിപ്പറയുന്ന പ്രസ്താവനകളിൽ",
+        "ml": "ജാതിമതഭേദങ്ങൾക്കതീതമായി ഭക്തി പ്രകടിപ്പിക്കുന്ന ഒരു സാർവ്രതിക പ്രാർത്ഥന. C) ക്രിസ്ത്യൻ മിഷനറിമാർക്കെതിരായ ഒരു വാദപ്രതിവാദം. D) ഭഗവാൻ ശിവന്‌ മാത്രമായി സമർപ്പിച്ചിരിക്കുന്ന ഒരു സ്കൃതിഗീതം. 2. ഇന്ത്യൻ ദേശീയതയ്ക്ക്‌ സാഹിത്യ സംഭാവനകൾ നൽകുന്നതിനെക്കുറിച്ചുള്ള ഇനിപ്പറയുന്ന പ്രസ്താവനകളിൽ"
+      },
+      "options": {
+        "A": {
+          "en": "Coral reefs",
+          "ml": "Coral reefs"
+        },
+        "B": {
+          "en": "Rich fishing grounds",
+          "ml": "Rich fishing grounds"
+        },
+        "C": {
+          "en": "desert climate",
+          "ml": "desert climate"
+        },
+        "D": {
+          "en": "Cyclones",
+          "ml": "Cyclones"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): B — Rich fishing grounds. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): B — Rich fishing grounds. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-025",
+      "stem": {
+        "en": "Examine the following statements: 1. The Men’s Hockey Asia Cup is organized by the Asian Hockey Federation (AHF). 2. The Hockey Champions Trophy was an international hockey tournament conducted by the International Hockey Federation (FIH). 3. The Asia Cup is a major international",
+        "ml": "ഇനിപ്പറയുന്ന പ്രസ്താവന പരിശോധിക്കുന്നു: 1. ഏഷ്യൻ ഹോക്കി ഫെഡറേഷൻ (AHF) പുരുഷന്മാരുടെ ഹോക്കി ഏഷ്യകപ്പ്‌സംഘടിപ്പിക്കുന്നത്‌ @ 2. അന്താരാ്ട്ര ഹോക്കി ഫെഡറേഷൻ (FIH) നടത്തുന്ന ഒരു അന്താരാശ്ര ഹോക്കി ടൂർണമെന്റായിരുന്നു ഹോക്കി ചാമ്പ്യൻസ്‌ ട്രോഫി 3. പ്രൊഫഷണൽ ഗോൾഫിലെ ഒരു പ്രധാന അന്താരാഷ്ട്ര "
+      },
+      "options": {
+        "A": {
+          "en": "1 only",
+          "ml": "1 മാത്രം"
+        },
+        "B": {
+          "en": "1 and 2 only",
+          "ml": "1 and 2 only"
+        },
+        "C": {
+          "en": "2 and 3 only",
+          "ml": "2ഉം3ഉംമാത്രം"
+        },
+        "D": {
+          "en": "All of the above",
+          "ml": "മുകളിലുള്ളവയെല്ലാം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): B — 1 and 2 only. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): B — 1 and 2 only. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-026",
+      "stem": {
+        "en": "The major outcome of SR Bommai’s case was :",
+        "ml": "എസ്‌.ആർ. ബൊമൊ്മൈ കേസിലെ പ്രധാന വിധി എന്തായിരുന്നു?"
+      },
+      "options": {
+        "A": {
+          "en": "Rights under Art 19 cannot be suspended during emergency",
+          "ml": "അടിയന്തരാവസ്ഥാ വേളയിൽ ആർട്ടിക്കിൾ 19 പ്രകാരമുള്ള അവകാശങ്ങൾ റദ്ദാക്കാൻ കഴിയില്ല"
+        },
+        "B": {
+          "en": "Internal disturbance cannot be a ground to declare emergency under Art 352",
+          "ml": "ആർട്ടിക്കിൾ 352 പ്രകാരം അടിയന്തരാവസ്ഥ പ്രഖ്യാപിക്കുന്നതിന്‌ “ആഭ്യന്തര അസ്വസ്ഥത' ഒരു കാരണമാകില്ല"
+        },
+        "C": {
+          "en": "State government cannot be suspended on proclamation of emergency",
+          "ml": "അടിയന്തരാവസ്ഥ പ്രഖ്യാപിക്കുമ്പോൾ സംസ്ഥാന സർക്കാരിനെ പിരിച്ചുവിടാൻ കഴിയില്ല"
+        },
+        "D": {
+          "en": "The validity of a proclamation under Art 356 is subject to judicial review",
+          "ml": "ആർട്ടിക്കിൾ 356 പ്രകാരമുള്ള പ്രഖ്യാപനത്തിൻറെ സാധുത കോടതിയുടെ പുനഃപരിശോധനയ്ക്ക്‌ വിധേയമാണ്‌"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): D — The validity of a proclamation under Art 356 is subject to judicial review. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): D — ആർട്ടിക്കിൾ 356 പ്രകാരമുള്ള പ്രഖ്യാപനത്തിൻറെ സാധുത കോടതിയുടെ പുനഃപരിശോധനയ്ക്ക്‌ വിധേയമാണ്‌. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-027",
+      "stem": {
+        "en": "What four major destinations were initially slated for Kerala’s K-Homes project?",
+        "ml": "കേരളത്തിന്റെ 'കെ-ഹോംസ്‌' (K-Homes) പദ്ധതിക്കായി തുടക്കത്തിൽ നിശ്ചയിച്ചിരുന്ന നാല്‌ പ്രധാന സ്ഥലങ്ങൾ ഏവ?"
+      },
+      "options": {
+        "A": {
+          "en": "Thiruvananthapuram, Wayanad, Alappuzha and Varkala",
+          "ml": "തിരുവനന്തപുരം, വയനാട്‌, ആലപ്പുഴ, വർക്കല"
+        },
+        "B": {
+          "en": "Kannur, Malappuram, Thrissur and Palakkad",
+          "ml": "കണ്ണൂർ, മലപ്പുറം, തൃശൂർ, പാലക്കാട്‌"
+        },
+        "C": {
+          "en": "Kovalam, Kumarakom, Munnar and Fort Kochi",
+          "ml": "കോവളം, കുമരകം, മൂന്നാർ, ഫോർട്ട്‌ കൊച്ചി"
+        },
+        "D": {
+          "en": "Bekal, Kozhikode, Kollam and Thekkady",
+          "ml": "ബേക്കൽ, കോഴിക്കോട്‌, കൊല്ലം, തേക്കടി"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): C — Kovalam, Kumarakom, Munnar and Fort Kochi. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): C — കോവളം, കുമരകം, മൂന്നാർ, ഫോർട്ട്‌ കൊച്ചി. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-028",
+      "stem": {
+        "en": "Identify the correct criteria for granting classical language status : (i) The language must possess an excellent and ancient literary tradition (ii) It must have been used historically in education, administration and literature (iii) It must have documented history of 1500-2000",
+        "ml": "ക്ലാസിക്കൽ ഭാഷാ പദവി നൽകുന്നതിനുള്ള ശരിയായ മാനദണ്ഡം തിരിച്ചറിയുക : 1) ഭാഷയ്ക്ക്‌ മികച്ചതും പുരാതനമായ ഒരു സാഹിത്യ പാരമ്പര്യം ഉണ്ടായിരിക്കണം (ii) ഇത്‌ വൃ ദ്യാഭ്യാസത്തിലും ഭരണത്തിലും സാഹിത്യത്തിലും ചരിത്രപരമായി ഉപയോഗിച്ചിരിക്കണം യ) ഇത്‌ 1500-2000 വർഷത്തെ ചരിത്രം രേഖപ്പെടുത്തിയിരിക്ക"
+      },
+      "options": {
+        "A": {
+          "en": "Only (i)",
+          "ml": "൫ മാത്രം"
+        },
+        "B": {
+          "en": "Only (ii)",
+          "ml": "യ മാത്രം"
+        },
+        "C": {
+          "en": "Only (i), (iii)",
+          "ml": "൫൮, മാത്രം"
+        },
+        "D": {
+          "en": "All of the above ((i), (ii), (iii))",
+          "ml": "മുകളിൽ പറഞ്ഞവയെല്ലാം (0, (ii), യ)"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): C — Only (i), (iii). Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): C — ൫൮, മാത്രം. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-029",
+      "stem": {
+        "en": "Which of the following pair/s is/are not matching ? 1. digi Keralam : Kerala State literacy mission 2. Aksharasagaram : local Self Government department 3. Gender Responsive Budgeting (GRB) : Started in 2005 by the Government of Kerala 4. The malabar literary Tourism Circuit : Co",
+        "ml": "Which of the following pair/s is/are not matching ? 1. digi Keralam : Kerala State literacy mission 2. Aksharasagaram : local Self Government department 3. Gender Responsive Budgeting (GRB) : Started in 2005 by the Government of Kerala 4. The malabar literary Tourism Circuit : Co"
+      },
+      "options": {
+        "A": {
+          "en": "Only 1",
+          "ml": "Only 1"
+        },
+        "B": {
+          "en": "Only 1 and 2",
+          "ml": "Only 1 and 2"
+        },
+        "C": {
+          "en": "1, 2 and 3",
+          "ml": "1, 2 and 3"
+        },
+        "D": {
+          "en": "Only 3",
+          "ml": "Only 3"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): C — 1, 2 and 3. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): C — 1, 2 and 3. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-030",
+      "stem": {
+        "en": "“Angane Valarnna Amara Valliya” This is the opening line of which famous malayalam literary work ?",
+        "ml": "“Angane Valarnna Amara Valliya” This is the opening line of which famous malayalam literary work ?"
+      },
+      "options": {
+        "A": {
+          "en": "Aalahayude Pennmakkal",
+          "ml": "Aalahayude Pennmakkal"
+        },
+        "B": {
+          "en": "Orotha",
+          "ml": "Orotha"
+        },
+        "C": {
+          "en": "Ushnameghala",
+          "ml": "Ushnameghala"
+        },
+        "D": {
+          "en": "Ummachu",
+          "ml": "Ummachu"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): A — Aalahayude Pennmakkal. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): A — Aalahayude Pennmakkal. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-031",
+      "stem": {
+        "en": "ജൈവ വൈവിധ്യ നാശത്തിന്റെ പ്രധാന കാരണങ്ങളിൽ ഉൾപ്പെടാത്തത്‌ ഏത്‌? (i) സഹ വംശ നാശം (ii) അനുദേശ ജീവികളുടെ അധിനിവേശം @ (iii) അമിത ചൂഷണം (iV) പകൃതി നിർദ്ദാരണം",
+        "ml": "ജൈവ വൈവിധ്യ നാശത്തിന്റെ പ്രധാന കാരണങ്ങളിൽ ഉൾപ്പെടാത്തത്‌ ഏത്‌? (i) സഹ വംശ നാശം (ii) അനുദേശ ജീവികളുടെ അധിനിവേശം @ (iii) അമിത ചൂഷണം (iV) പകൃതി നിർദ്ദാരണം"
+      },
+      "options": {
+        "A": {
+          "en": "(i) & (ii)",
+          "ml": "(i) & (ii)"
+        },
+        "B": {
+          "en": "(ii) & (ili)",
+          "ml": "(ii) & (ili)"
+        },
+        "C": {
+          "en": "(iii) & (iv)",
+          "ml": "(iii) & (iv)"
+        },
+        "D": {
+          "en": "(iv) only",
+          "ml": "(iv) only"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (063/2026 M, 2026): D — (iv) only. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (063/2026 M, 2026): D — (iv) only. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-032",
+      "stem": {
+        "en": "പ്രമുഖ നോവലിസ്റ്റും കാർട്ടൂണിസ്റ്റുമായ ഒ. വി. വിജയന്റെ കൃതികൾ താഴെക്കൊടുത്തവയിൽ ഏതെല്പാമാണ്‌ ? 1. പ്രവാചകന്റെ വഴി 2. ഗുരുസാഗരം 3. ഉഷ്ണമേഖല 4. ഓഹരി",
+        "ml": "പ്രമുഖ നോവലിസ്റ്റും കാർട്ടൂണിസ്റ്റുമായ ഒ. വി. വിജയന്റെ കൃതികൾ താഴെക്കൊടുത്തവയിൽ ഏതെല്പാമാണ്‌ ? 1. പ്രവാചകന്റെ വഴി 2. ഗുരുസാഗരം 3. ഉഷ്ണമേഖല 4. ഓഹരി"
+      },
+      "options": {
+        "A": {
+          "en": "1,4",
+          "ml": "1,4"
+        },
+        "B": {
+          "en": "2,4",
+          "ml": "2,4"
+        },
+        "C": {
+          "en": "1,2",
+          "ml": "1,2"
+        },
+        "D": {
+          "en": "2,3",
+          "ml": "2,3"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (58/2026/M, 2026): C — 1,2. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (58/2026/M, 2026): C — 1,2. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-033",
+      "stem": {
+        "en": "ഉയർന്ന രക്തസമ്മർദത്തിന്‌ കാരണമാകുന്ന ഒരു പ്രധാന ജീവിതശൈലി കാരണം ഏതാണ്‌?",
+        "ml": "ഉയർന്ന രക്തസമ്മർദത്തിന്‌ കാരണമാകുന്ന ഒരു പ്രധാന ജീവിതശൈലി കാരണം ഏതാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "പഴങ്ങളും പച്ചക്കറികളും കഴിക്കുന്നത്‌",
+          "ml": "പഴങ്ങളും പച്ചക്കറികളും കഴിക്കുന്നത്‌"
+        },
+        "B": {
+          "en": "പതിവായ വ്യായാമം",
+          "ml": "പതിവായ വ്യായാമം"
+        },
+        "C": {
+          "en": "അമിതമായ ഉപ്പിന്റെ ഉപയോഗം",
+          "ml": "അമിതമായ ഉപ്പിന്റെ ഉപയോഗം"
+        },
+        "D": {
+          "en": "മതിയായ ഉറക്കം 16)",
+          "ml": "മതിയായ ഉറക്കം 16)"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (062-2026 M, 2026): C — അമിതമായ ഉപ്പിന്റെ ഉപയോഗം. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (062-2026 M, 2026): C — അമിതമായ ഉപ്പിന്റെ ഉപയോഗം. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-034",
+      "stem": {
+        "en": "[016/2020 · Kerala PSC Exam] ‘Flash in the pan’ - ഉചിതമായ മലയാള ശൈലി കണ്ടെത്തുക.",
+        "ml": "[016/2020 · Kerala PSC Exam] ‘Flash in the pan’ - ഉചിതമായ മലയാള ശൈലി കണ്ടെത്തുക."
+      },
+      "options": {
+        "A": {
+          "en": "നഖശിഖാന്തം",
+          "ml": "നഖശിഖാന്തം"
+        },
+        "B": {
+          "en": "ആരംഭശൂരത്വം",
+          "ml": "ആരംഭശൂരത്വം"
+        },
+        "C": {
+          "en": "കരിതേയ്ക്കുക",
+          "ml": "കരിതേയ്ക്കുക"
+        },
+        "D": {
+          "en": "കളമൊരുക്കുക",
+          "ml": "കളമൊരുക്കുക"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2020 (8+ KPSC Papers), 2020): B — ആരംഭശൂരത്വം. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2020 (8+ KPSC Papers), 2020): B — ആരംഭശൂരത്വം. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2020,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-035",
+      "stem": {
+        "en": "Who was the prominent Indian Educationalist who served as a member in the University Education Commission (1948-1949) and the Chairman of Secondary Education Commission (1952-53) ? A) dr. Ishwar Bhai Patel B) dr. A. lakshmanaswami mudaliar C) dr. daulat Singh Kothari d) dr. S. Ra",
+        "ml": "Who was the prominent Indian Educationalist who served as a member in the University Education Commission (1948-1949) and the Chairman of Secondary Education Commission (1952-53) ? A) dr. Ishwar Bhai Patel B) dr. A. lakshmanaswami mudaliar C) dr. daulat Singh Kothari d) dr. S. Ra"
+      },
+      "options": {
+        "A": {
+          "en": "ഡോ. ഈശ്വർ ഭായ്‌ പട്ടേൽ",
+          "ml": "ഡോ. ഈശ്വർ ഭായ്‌ പട്ടേൽ"
+        },
+        "B": {
+          "en": "ഡോ. എ. ലക്ഷ്മഷണസ്വാമി മുദലിയാർ",
+          "ml": "ഡോ. എ. ലക്ഷ്മഷണസ്വാമി മുദലിയാർ"
+        },
+        "C": {
+          "en": "ഡോ. ദയലത്‌ സിംഗ്‌ കോത്താരി",
+          "ml": "ഡോ. ദയലത്‌ സിംഗ്‌ കോത്താരി"
+        },
+        "D": {
+          "en": "ഡോ. എസ്‌. രാധാകൃഷ്ണൻ",
+          "ml": "ഡോ. എസ്‌. രാധാകൃഷ്ണൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): B — ഡോ. എ. ലക്ഷ്മഷണസ്വാമി മുദലിയാർ. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): B — ഡോ. എ. ലക്ഷ്മഷണസ്വാമി മുദലിയാർ. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-036",
+      "stem": {
+        "en": "Which of the following best explains why Parliamentary Committees are considered important instruments of legislative control over the executive?",
+        "ml": "എക്സിക്യൂട്ടിവിന്മേലുള്ള നിയമനിർമ്മാണ നിയന്ത്രണത്തിനുള്ള പ്രധാന ഉപകരണങ്ങളായി പാർലമെന്ററി കമ്മിറ്റികളെ കണക്കാക്കുന്നത്‌ എന്തുകൊണ്ടെന്ന്‌ ഇനിപ്പറയുന്നവയിൽ ഏതാണ്‌ ഏറ്റവും നന്നായി വിശദീകരിക്കുന്നത്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "They directly implement government policies",
+          "ml": "അവ നേരിട്ട്‌ സർക്കാർ നയങ്ങൾ നടപ്പിലാക്കുന്നു"
+        },
+        "B": {
+          "en": "They enable detailed examination of administrative actions",
+          "ml": "അവ ഭരണപരമായ നടപടികളുടെ വിശദമായ പരിശോധന സാധ്യമാക്കുന്നു"
+        },
+        "C": {
+          "en": "They replace debates in the legislature",
+          "ml": "അവ നിയമസഭയിലെ ചർച്ചകൾ മാറദ്ദിസ്ഥാപിക്കുന്നു"
+        },
+        "D": {
+          "en": "They exercise judicial authority over ministries",
+          "ml": "അവ മന്ത്രിമാരുടെ മേൽ ജൂഡീഷ്യൽ അധികാരം പ്രയോഗിക്കുന്നു"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): B — They enable detailed examination of administrative actions. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): B — അവ ഭരണപരമായ നടപടികളുടെ വിശദമായ പരിശോധന സാധ്യമാക്കുന്നു. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-037",
+      "stem": {
+        "en": "Which of these people has the most written Biography in Malayalam?",
+        "ml": "മലയാളത്തിൽ ഏറ്റവും കൂടുതൽ ജീവചരിത്രം എഴുതപ്പെട്ടത്‌ ഇവരിൽ ആരുടേതാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "Changampuzha",
+          "ml": "ചങ്ങമ്പുഴ"
+        },
+        "B": {
+          "en": "Ayyankali",
+          "ml": "അയ്യങ്കാളി"
+        },
+        "C": {
+          "en": "Sree Narayana Guru",
+          "ml": "ശ്രീനാരായണ ഗുരു"
+        },
+        "D": {
+          "en": "Mannath Padmanabhan",
+          "ml": "മന്നത്തു പത്മനാഭൻ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): C — Sree Narayana Guru. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): C — ശ്രീനാരായണ ഗുരു. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-038",
+      "stem": {
+        "en": "Which Malayalam Novel won the Kendra Sahitya Academy Award in 2025?",
+        "ml": "Which Malayalam Novel won the Kendra Sahitya Academy Award in 2025?"
+      },
+      "options": {
+        "A": {
+          "en": "Hridaya Ragangal",
+          "ml": "Hridaya Ragangal"
+        },
+        "B": {
+          "en": "Akasmikam",
+          "ml": "Akasmikam"
+        },
+        "C": {
+          "en": "Samudrashila",
+          "ml": "Samudrashila"
+        },
+        "D": {
+          "en": "Maya Manushyar 096/2026-M A  -29-",
+          "ml": "Maya Manushyar 096/2026-M A  -29-"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (096-2026 M, 2026): D — Maya Manushyar 096/2026-M A  -29-. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (096-2026 M, 2026): D — Maya Manushyar 096/2026-M A  -29-. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-039",
+      "stem": {
+        "en": "മൈക്രോവേവ്‌ ഓവനിൽ ഭക്ഷണം ചൂടാകുന്നതിന്റെ പ്രധാന കാരണം ഏതാണ്‌?",
+        "ml": "മൈക്രോവേവ്‌ ഓവനിൽ ഭക്ഷണം ചൂടാകുന്നതിന്റെ പ്രധാന കാരണം ഏതാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "ഭക്ഷണത്തിലെ ഇലക്ര്രോണുകളുടെ ഉത്തേജനം",
+          "ml": "ഭക്ഷണത്തിലെ ഇലക്ര്രോണുകളുടെ ഉത്തേജനം"
+        },
+        "B": {
+          "en": "ജലതൻമാത്രകളുടെ കമ്പനം",
+          "ml": "ജലതൻമാത്രകളുടെ കമ്പനം"
+        },
+        "C": {
+          "en": "പ്രകാശ പ്രതിഫലനം",
+          "ml": "പ്രകാശ പ്രതിഫലനം"
+        },
+        "D": {
+          "en": "താപ ചാലകത",
+          "ml": "താപ ചാലകത"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (063/2026 M, 2026): B — ജലതൻമാത്രകളുടെ കമ്പനം. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (063/2026 M, 2026): B — ജലതൻമാത്രകളുടെ കമ്പനം. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-040",
+      "stem": {
+        "en": "സസ്യങ്ങളുടെ വളർച്ചക്കാവശ്യമായ നൈട്രജൻ വളങ്ങളുടെ നിർമ്മാണത്തിനുവേണ്ട ഒരു പ്രധാന അസംസ്കൃത രാസവസ്തുവാണ്‌?",
+        "ml": "സസ്യങ്ങളുടെ വളർച്ചക്കാവശ്യമായ നൈട്രജൻ വളങ്ങളുടെ നിർമ്മാണത്തിനുവേണ്ട ഒരു പ്രധാന അസംസ്കൃത രാസവസ്തുവാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "ക്ലോറിൻ",
+          "ml": "ക്ലോറിൻ"
+        },
+        "B": {
+          "en": "അമോണിയ",
+          "ml": "അമോണിയ"
+        },
+        "C": {
+          "en": "പ്രൊപ്പെയ്‌ൻ",
+          "ml": "പ്രൊപ്പെയ്‌ൻ"
+        },
+        "D": {
+          "en": "ബ്യൂട്ടെയ്‌ൻ",
+          "ml": "ബ്യൂട്ടെയ്‌ൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (063/2026 M, 2026): B — അമോണിയ. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (063/2026 M, 2026): B — അമോണിയ. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-041",
+      "stem": {
+        "en": "What was the major concern raised by BRICS members regarding the EU's Carbon Border Tax at the 18th BRICS Summit?",
+        "ml": "What was the major concern raised by BRICS members regarding the EU's Carbon Border Tax at the 18th BRICS Summit?"
+      },
+      "options": {
+        "A": {
+          "en": "High tax rate",
+          "ml": "High tax rate"
+        },
+        "B": {
+          "en": "Adverse impact of climate changes on developing countries",
+          "ml": "Adverse impact of climate changes on developing countries"
+        },
+        "C": {
+          "en": "Ukraine war",
+          "ml": "Ukraine war"
+        },
+        "D": {
+          "en": "It reduces employability",
+          "ml": "It reduces employability"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (102-2026 M, 2026): B — Adverse impact of climate changes on developing countries. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (102-2026 M, 2026): B — Adverse impact of climate changes on developing countries. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-042",
+      "stem": {
+        "en": "Which work received the 50th Vayalar Literary Award in 2026?",
+        "ml": "Which work received the 50th Vayalar Literary Award in 2026?"
+      },
+      "options": {
+        "A": {
+          "en": "Thapomayiyude Achan",
+          "ml": "Thapomayiyude Achan"
+        },
+        "B": {
+          "en": "Agneyakam",
+          "ml": "Agneyakam"
+        },
+        "C": {
+          "en": "Meesha",
+          "ml": "Meesha"
+        },
+        "D": {
+          "en": "Aano",
+          "ml": "Aano"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (102-2026 M, 2026): B — Agneyakam. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (102-2026 M, 2026): B — Agneyakam. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-043",
+      "stem": {
+        "en": "A State Government proposes to acquire agricultural land for a major public infrastructure project. The affected families contend that the authorities have ignored the statutory requirements relating to the assessment of social impacts and rehabilitation and resettlement. The Gov",
+        "ml": "A State Government proposes to acquire agricultural land for a major public infrastructure project. The affected families contend that the authorities have ignored the statutory requirements relating to the assessment of social impacts and rehabilitation and resettlement. The Gov"
+      },
+      "options": {
+        "A": {
+          "en": "The acquisition must comply with the applicable statutory requirements concerning Social Impact Assessment, compensation, and rehabilitation and resettlement, subject to relevant s",
+          "ml": "The acquisition must comply with the applicable statutory requirements concerning Social Impact Assessment, compensation, and rehabilitation and resettlement, subject to relevant s"
+        },
+        "B": {
+          "en": "Once a public purpose is declared, the Government may disregard all procedural safeguards.",
+          "ml": "Once a public purpose is declared, the Government may disregard all procedural safeguards."
+        },
+        "C": {
+          "en": "The affected families can prevent acquisition in every case merely by refusing to consent.",
+          "ml": "The affected families can prevent acquisition in every case merely by refusing to consent."
+        },
+        "D": {
+          "en": "The Government is required to pay only the original purchase price of the land, regardless of the statutory compensation criteria. 103/26 – M a -26-",
+          "ml": "The Government is required to pay only the original purchase price of the land, regardless of the statutory compensation criteria. 103/26 – M a -26-"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (103-2026 M, 2026): A — The acquisition must comply with the applicable statutory requirements concerning Social Impact Assessment, compensation, and rehabilitation and resettlement, subject to relevant s. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (103-2026 M, 2026): A — The acquisition must comply with the applicable statutory requirements concerning Social Impact Assessment, compensation, and rehabilitation and resettlement, subject to relevant s. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-044",
+      "stem": {
+        "en": "Which Indian state won the ‘Best State’ title at the 6th National Water Awards 2024?",
+        "ml": "2024-08) ആറാമത്‌ ദേശീയ ജല അവാർഡുകളിൽ “മികച്ച സംസ്ഥാനം' എന്ന ബഹുമതി നേടിയ ഇന്ത്യൻ സംസ്ഥാനം ഏതാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "Tamil Nadu",
+          "ml": "തമിഴ്‌നാട്‌"
+        },
+        "B": {
+          "en": "West Bengal",
+          "ml": "പശ്ചിമ ബംഗാൾ"
+        },
+        "C": {
+          "en": "Maharashtra",
+          "ml": "മഹാരാഷ്ട്ര"
+        },
+        "D": {
+          "en": "Goa",
+          "ml": "ഗോവ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): C — Maharashtra. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): C — മഹാരാഷ്ട്ര. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-045",
+      "stem": {
+        "en": "Which of the following is a key outcome of the Kerala Land Reforms Act after the 1969 amendments?",
+        "ml": "1969ലെ ഭേദഗതികൾക്ക്‌ ശേഷം കേരള ഭൂപരിഷ്കരണ നിയമത്തിന്റെ ഒരു പ്രധാന ഫലം ഇനിപ്പറയുന്നവയിൽ ഏതാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "Significant increase in corporate ownership of agricultural land in Kerala",
+          "ml": "കേരളത്തിൽ കാർഷിക ഭൂമിയുടെ കോർപ്പറേറ്റ്‌ ഉടമസ്ഥതയിൽ ഗണ്യമായ വർദ്ധനവ്‌"
+        },
+        "B": {
+          "en": "Abolition of tenancy and transfer of ownership rights to cultivating tenants",
+          "ml": "കുടിയാൻ നിർത്തലാക്കുകയും കൃഷി ചെയ്യുന്ന കുടിയാന്മാർക്ക്‌ ഉടമസ്ഥാവകാശം കൈമാറുകയും ചെയ്തു"
+        },
+        "C": {
+          "en": "Expansion of plantation estates owned by private families",
+          "ml": "സ്വകാര്യ കുടുംബങ്ങളുടെ ഉടമസ്ഥതയിലുള്ള തോട്ടം എസ്റ്റേറ്റുകളുടെ വ്യാപനം"
+        },
+        "D": {
+          "en": "Increase in land revenue collection by the state due to higher taxation on farmers",
+          "ml": "കർഷകരുടെ മേലുള്ള ഉയർന്ന നികുതി കാരണം സംസ്ഥാനത്തിന്റെ ഭൂനികുതി ശേഖരണത്തിൽ വർദ്ധനവ്‌ 175 A"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): B — Abolition of tenancy and transfer of ownership rights to cultivating tenants. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): B — കുടിയാൻ നിർത്തലാക്കുകയും കൃഷി ചെയ്യുന്ന കുടിയാന്മാർക്ക്‌ ഉടമസ്ഥാവകാശം കൈമാറുകയും ചെയ്തു. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-046",
+      "stem": {
+        "en": "സ്വാത്ന്ത്യലബ്ധിയ്ക്കു ശേഷം പ്രധാനമന്ത്രി ജവഹർലാൽ നെഹ്റുവും മറ്റു പ്രധാന രാഷ്ട്രീയ നേതാക്കളും ചിന്തകരും ചേർന്ന്‌ ഇന്ത്യയ്ക്ക്‌ അനുയോജ്യമായ സമ്പദ്വ്യവസ്ഥ കണ്ടെത്തി. ആ സമ്പദ്വ്ൃവസ്ഥയുടെ ശരിയായ സവിശേഷത ഏത്‌ ?",
+        "ml": "സ്വാത്ന്ത്യലബ്ധിയ്ക്കു ശേഷം പ്രധാനമന്ത്രി ജവഹർലാൽ നെഹ്റുവും മറ്റു പ്രധാന രാഷ്ട്രീയ നേതാക്കളും ചിന്തകരും ചേർന്ന്‌ ഇന്ത്യയ്ക്ക്‌ അനുയോജ്യമായ സമ്പദ്വ്യവസ്ഥ കണ്ടെത്തി. ആ സമ്പദ്വ്ൃവസ്ഥയുടെ ശരിയായ സവിശേഷത ഏത്‌ ?"
+      },
+      "options": {
+        "A": {
+          "en": "പൊതുമേഖലയ്ക്ക്‌ മാത്രം പ്രാധാന്യമുള്ള സമ്പദ്വ്യവസ്ഥ",
+          "ml": "പൊതുമേഖലയ്ക്ക്‌ മാത്രം പ്രാധാന്യമുള്ള സമ്പദ്വ്യവസ്ഥ"
+        },
+        "B": {
+          "en": "സ്വകാര്യമേഖലയ്ക്ക്‌ മാത്രം പ്രാധാന്യമുള്ള സമ്പദ്വ്യവസ്ഥ",
+          "ml": "സ്വകാര്യമേഖലയ്ക്ക്‌ മാത്രം പ്രാധാന്യമുള്ള സമ്പദ്വ്യവസ്ഥ"
+        },
+        "C": {
+          "en": "പൊതുമേഖലയ്ക്കും സ്വകാര്യമേഖലയ്ക്കും തുല്യ പങ്കാളിത്തമുള്ള സമ്പദ്വ്യവസ്ഥ",
+          "ml": "പൊതുമേഖലയ്ക്കും സ്വകാര്യമേഖലയ്ക്കും തുല്യ പങ്കാളിത്തമുള്ള സമ്പദ്വ്യവസ്ഥ"
+        },
+        "D": {
+          "en": "സ്വകാര്യമേഖല പങ്കാളിത്തത്തോടെയുള്ള ശക്തമായ പൊതുമേഖല സമ്പദ്വ്യവസ്ഥ A -4-",
+          "ml": "സ്വകാര്യമേഖല പങ്കാളിത്തത്തോടെയുള്ള ശക്തമായ പൊതുമേഖല സമ്പദ്വ്യവസ്ഥ A -4-"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (58/2026/M, 2026): D — സ്വകാര്യമേഖല പങ്കാളിത്തത്തോടെയുള്ള ശക്തമായ പൊതുമേഖല സമ്പദ്വ്യവസ്ഥ A -4-. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (58/2026/M, 2026): D — സ്വകാര്യമേഖല പങ്കാളിത്തത്തോടെയുള്ള ശക്തമായ പൊതുമേഖല സമ്പദ്വ്യവസ്ഥ A -4-. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-047",
+      "stem": {
+        "en": "1]. കാര്യനിർവ്വഹണ വിഭാഗത്തെ നിയമ നിർമ്മാണ സഭ നിയന്ത്രിക്കുന്നു. |. രാ്ട്രത്തലവന്റെ അധികാരങ്ങൾ നാമമാത്രമായിരിക്കും. lil. ഭരണത്തലവൻ പ്രധാന മന്ത്രിയായിരിക്കും. IV. ഭരണത്തലവനും രാഷ്ട്രത്തലവനും രാഷ്ട്രപതിയായിരിക്കും. ഇവയിൽ പാർലമെന്റി വ്യവസ്ഥയിൽ പെടാത്തത്‌ ഏത്‌ ?",
+        "ml": "1]. കാര്യനിർവ്വഹണ വിഭാഗത്തെ നിയമ നിർമ്മാണ സഭ നിയന്ത്രിക്കുന്നു. |. രാ്ട്രത്തലവന്റെ അധികാരങ്ങൾ നാമമാത്രമായിരിക്കും. lil. ഭരണത്തലവൻ പ്രധാന മന്ത്രിയായിരിക്കും. IV. ഭരണത്തലവനും രാഷ്ട്രത്തലവനും രാഷ്ട്രപതിയായിരിക്കും. ഇവയിൽ പാർലമെന്റി വ്യവസ്ഥയിൽ പെടാത്തത്‌ ഏത്‌ ?"
+      },
+      "options": {
+        "A": {
+          "en": "i 90 ii 90",
+          "ml": "i 90 ii 90"
+        },
+        "B": {
+          "en": "iii 90 i Do",
+          "ml": "iii 90 i Do"
+        },
+        "C": {
+          "en": "മാത്രം",
+          "ml": "മാത്രം"
+        },
+        "D": {
+          "en": "| മാത്രം",
+          "ml": "| മാത്രം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (58/2026/M, 2026): C — മാത്രം. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (58/2026/M, 2026): C — മാത്രം. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-048",
+      "stem": {
+        "en": "ഒരു നാഡീ കോശത്തിലൂടെ ആവേഗങ്ങൾ കടന്നു പോകാൻ സഹായിക്കുന്ന പ്രധാന മൂലകങ്ങൾ i. സോഡിയം li. മാംഗനീസ്‌ lil. പൊട്ടാസിയം IV. മഗ്നീഷ്യം",
+        "ml": "ഒരു നാഡീ കോശത്തിലൂടെ ആവേഗങ്ങൾ കടന്നു പോകാൻ സഹായിക്കുന്ന പ്രധാന മൂലകങ്ങൾ i. സോഡിയം li. മാംഗനീസ്‌ lil. പൊട്ടാസിയം IV. മഗ്നീഷ്യം"
+      },
+      "options": {
+        "A": {
+          "en": "i & ii",
+          "ml": "i & ii"
+        },
+        "B": {
+          "en": "ii & iii",
+          "ml": "ii & iii"
+        },
+        "C": {
+          "en": "i & iii",
+          "ml": "i & iii"
+        },
+        "D": {
+          "en": "ii & iv",
+          "ml": "ii & iv"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (58/2026/M, 2026): C — i & iii. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (58/2026/M, 2026): C — i & iii. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-049",
+      "stem": {
+        "en": "2025 ഫെബ്രുവരി 17-ന്‌ വിക്ഷേപിച്ച INSAT-3DS ഉപഗ്രഹത്തിന്റെ പ്രധാന ഉപയോഗം എന്താണ്‌ ?",
+        "ml": "2025 ഫെബ്രുവരി 17-ന്‌ വിക്ഷേപിച്ച INSAT-3DS ഉപഗ്രഹത്തിന്റെ പ്രധാന ഉപയോഗം എന്താണ്‌ ?"
+      },
+      "options": {
+        "A": {
+          "en": "സൈനിക കമ്മ്യൂണിക്കേഷൻ",
+          "ml": "സൈനിക കമ്മ്യൂണിക്കേഷൻ"
+        },
+        "B": {
+          "en": "നാവിഗേഷൻ",
+          "ml": "നാവിഗേഷൻ"
+        },
+        "C": {
+          "en": "സരപര്യവേഷണം",
+          "ml": "സരപര്യവേഷണം"
+        },
+        "D": {
+          "en": "കാലാവസ്ഥാ നിരീക്ഷണം",
+          "ml": "കാലാവസ്ഥാ നിരീക്ഷണം"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (58/2026/M, 2026): D — കാലാവസ്ഥാ നിരീക്ഷണം. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (58/2026/M, 2026): D — കാലാവസ്ഥാ നിരീക്ഷണം. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-malayalam-literature-awards-050",
+      "stem": {
+        "en": "Strike breaker എന്നതിനു സമാനമായ മലയാള പദം ഏത്‌ ?",
+        "ml": "Strike breaker എന്നതിനു സമാനമായ മലയാള പദം ഏത്‌ ?"
+      },
+      "options": {
+        "A": {
+          "en": "നേതാവ്‌",
+          "ml": "നേതാവ്‌"
+        },
+        "B": {
+          "en": "കരിങ്കാലി",
+          "ml": "കരിങ്കാലി"
+        },
+        "C": {
+          "en": "സമരനായകൻ",
+          "ml": "സമരനായകൻ"
+        },
+        "D": {
+          "en": "വക്താവ്‌",
+          "ml": "വക്താവ്‌"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (58/2026/M, 2026): B — കരിങ്കാലി. Reference: Verified Source (kpsc-syllabus-sslc-lgs).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (58/2026/M, 2026): B — കരിങ്കാലി. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)."
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-mll-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
       "confidence": "verified"
     }
   ],
@@ -323,5 +2254,235 @@
     }
   ],
   "verified_by": "ai-audit",
-  "verified_at": "2026-12-12T14:50:00Z"
+  "verified_at": "2026-12-12T14:50:00Z",
+  "flashcards": [
+    {
+      "card_id": "fc-malayalam-literature-awards-01",
+      "front": {
+        "en": "What is key to remember about: Classical & Medieval Pillars?",
+        "ml": "പ്രാചീന–മധ്യകാല കവികൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "Ramacharitam (Cheeraman — earliest extant Pattu) | Cherusseri (Krishnagatha) | Ezhuthachan (Kilippattu) | Poonthanam (Jnanappana) | Kunchan Nambiar (Ottanthullal) [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "രാമചരിതം (ചീരാമൻ) | ചെറുശ്ശേരി (കൃഷ്ണഗാഥ) | എഴുത്തച്ഛൻ (കിളിപ്പാട്ട്) | പൂന്താനം (ജ്ഞാനപ്പാന) | കുഞ്ചൻ നമ്പ്യാർ (ഓട്ടൻതുള്ളൽ) [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-literature-awards-02",
+      "front": {
+        "en": "What is key to remember about: Modern Poetic Triumvirate (ആധുനിക കവിത്രയം)?",
+        "ml": "ആധുനിക കവിത്രയം — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "Kumaran Asan (Veena Poovu, 1907 — 'Sneha Gayakan') | Ulloor (Umakeralam, Kerala Sahitya Charitram) | Vallathol (Sahitya Manjari, Kerala Kalamandalam 1930) [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "കുമാരനാശാൻ (വീണപൂവ്, 1907) | ഉള്ളൂർ (ഉമാകേരളം, കേരള സാഹിത്യ ചരിത്രം) | വള്ളത്തോൾ (സാഹിത്യമഞ്ജരി, കലാമണ്ഡലം) [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-literature-awards-03",
+      "front": {
+        "en": "What is key to remember about: Early Malayalam Novels & Landmarks?",
+        "ml": "ആദ്യകാല മലയാള നോവലുകൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "Kundalatha (Appu Nedungadi, 1887 — first Malayalam novel) | Indulekha (O. Chandu Menon, 1889 — first major social novel) | Marthandavarma (C. V. Raman Pillai, 1891) [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "കുന്ദലത (അപ്പു നെടുങ്ങാടി, 1887 — ആദ്യ നോവൽ) | ഇന്ദുലേഖ (ചന്തുമേനോൻ, 1889) | മാർത്താണ്ഡവർമ്മ (സി. വി. രാമൻപിള്ള, 1891) [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-literature-awards-04",
+      "front": {
+        "en": "What is key to remember about: Six Malayalam Jnanpith Laureates?",
+        "ml": "മലയാളത്തിലെ 6 ജ്ഞാനപീഠ ജേതാക്കൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "1965: G. Sankara Kurup (Odakkuzhal) | 1980: S. K. Pottekkatt (Oru Desathinte Katha) | 1984: Thakazhi | 1995: M. T. Vasudevan Nair | 2007: O. N. V. Kurup | 2019: Akkitham [Verified Source (kerala-prd-handbook)]",
+        "ml": "1965: ജി. ശങ്കരക്കുറുപ്പ് | 1980: എസ്. കെ. പൊറ്റെക്കാട്ട് | 1984: തകഴി | 1995: എം. ടി. വാസുദേവൻ നായർ | 2007: ഒ. എൻ. വി. കുറുപ്പ് | 2019: അക്കിത്തം [ഔദ്യോഗിക ഉറവിടം (kerala-prd-handbook)]"
+      },
+      "citation_ids": [
+        "cit-mll-prd"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-literature-awards-05",
+      "front": {
+        "en": "What is key to remember about: Major Kerala Literary Honours?",
+        "ml": "പ്രധാന മലയാള സാഹിത്യ പുരസ്കാരങ്ങൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "Ezhuthachan Puraskaram (1993 — first: Sooranad Kunjan Pillai) | Vayalar Award (1977 — first: Lalithambika Antharjanam for Agnisakshi) | First Kendra Sahitya Akademi Malayalam winner: R. Narayana Panicker (1955) [Verified Source (kerala-prd-handbook)]",
+        "ml": "എഴുത്തച്ഛൻ പുരസ്കാരം (1993, ആദ്യം: ശൂരനാട് കുഞ്ഞൻപിള്ള) | വയലാർ അവാർഡ് (1977, ആദ്യം: ലളിതാംബിക അന്തർജ്ജനം — അഗ്നിസാക്ഷി) | ആദ്യ കേന്ദ്ര സാഹിത്യ അക്കാദമി: ആർ. നാരായണപ്പണിക്കർ (1955) [ഔദ്യോഗിക ഉറവിടം (kerala-prd-handbook)]"
+      },
+      "citation_ids": [
+        "cit-mll-prd"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-literature-awards-06",
+      "front": {
+        "en": "Memory hook for: Six Malayalam Jnanpith Winners in Order",
+        "ml": "ഓർമ്മസൂത്രം: 6 ജ്ഞാനപീഠ ജേതാക്കൾ ക്രമത്തിൽ"
+      },
+      "back": {
+        "en": "G-S-T-M-O-A: G. Sankara Kurup (1965), S. K. Pottekkatt (1980), Thakazhi (1984), M. T. (1995), O. N. V. (2007), Akkitham (2019). [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "ജി – എസ്.കെ – തകഴി – എം.ടി – ഒ.എൻ.വി – അക്കിത്തം (1965, 1980, 1984, 1995, 2007, 2019). [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-literature-awards-07",
+      "front": {
+        "en": "Memory hook for: Modern Poetic Triumvirate (ആധുനിക കവിത്രയം)",
+        "ml": "ഓർമ്മസൂത്രം: ആധുനിക കവിത്രയം"
+      },
+      "back": {
+        "en": "K-U-V: Kumaran Asan (never wrote a Mahakavya), Ulloor (Umakeralam), Vallathol (Chitrayogam). [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "ആശാൻ (മഹാകാവ്യം എഴുതാത്ത മഹാകവി), ഉള്ളൂർ (ഉമാകേരളം), വള്ളത്തോൾ (ചിത്രയോഗം). [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-literature-awards-08",
+      "front": {
+        "en": "Malayalam Literary Movements, Classic Works & Major Awards — Core Point #1",
+        "ml": "മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ — പ്രധാന പോയിന്റ് #1"
+      },
+      "back": {
+        "en": "Thunchaththu Ramanujan Ezhuthachan is revered as the Father of Modern Malayalam for his Kilippattu epics (Adhyatma Ramayanam, Mahabharatam); Cherusseri wrote Krishnagatha and Kunchan Nambiar pioneered Ottanthullal. [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "തുഞ്ചത്ത് രാമാനുജൻ എഴുത്തച്ഛൻ 'ആധുനിക മലയാളത്തിന്റെ പിതാവ്' എന്നറിയപ്പെടുന്നു (അധ്യാത്മരാമായണം കിളിപ്പാട്ട്); ചെറുശ്ശേരി കൃഷ്ണഗാഥയും കുഞ്ചൻ നമ്പ്യാർ തുള്ളൽ പ്രസ്ഥാനവും സൃഷ്ടിച്ചു. [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-literature-awards-09",
+      "front": {
+        "en": "Malayalam Literary Movements, Classic Works & Major Awards — Core Point #2",
+        "ml": "മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ — പ്രധാന പോയിന്റ് #2"
+      },
+      "back": {
+        "en": "O. Chandu Menon's 'Indulekha' (1889) is regarded as the first major modern social novel in Malayalam, while C. V. Raman Pillai authored the historical trilogy (Marthandavarma, Dharmaraja, Ramaraja Bahadur). [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "ഒ. ചന്തുമേനോന്റെ 'ഇന്ദുലേഖ' (1889) മലയാളത്തിലെ ആദ്യ ലക്ഷണമൊത്ത സാമൂഹിക നോവലായി കണക്കാക്കപ്പെടുന്നു; സി. വി. രാമൻപിള്ള മാർത്താണ്ഡവർമ്മ, ധർമ്മരാജ, രാമരാജബഹദൂർ എന്നീ ചരിത്രനോവലുകൾ രചിച്ചു. [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-literature-awards-10",
+      "front": {
+        "en": "Malayalam Literary Movements, Classic Works & Major Awards — Core Point #3",
+        "ml": "മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ — പ്രധാന പോയിന്റ് #3"
+      },
+      "back": {
+        "en": "The Modern Poetic Triumvirate (ആധുനിക കവിത്രയം) of Malayalam comprises Kumaran Asan (Veena Poovu), Ulloor S. Parameswara Iyer (Umakeralam), and Vallathol Narayana Menon (founder of Kerala Kalamandalam). [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "കുമാരനാശാൻ (വീണപൂവ്), ഉള്ളൂർ എസ്. പരമേശ്വരയ്യർ (ഉമാകേരളം), വള്ളത്തോൾ നാരായണമേനോൻ (കേരള കലാമണ്ഡലം സ്ഥാപകൻ) എന്നിവരാണ് ആധുനിക കവിത്രയം. [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-literature-awards-11",
+      "front": {
+        "en": "Malayalam Literary Movements, Classic Works & Major Awards — Core Point #4",
+        "ml": "മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ — പ്രധാന പോയിന്റ് #4"
+      },
+      "back": {
+        "en": "Six Malayalam writers have won the Jnanpith Award: G. Sankara Kurup (1965 — India's very first Jnanpith for Odakkuzhal), S. K. Pottekkatt (1980), Thakazhi Sivasankara Pillai (1984), M. T. Vasudevan Nair (1995), O. N. V. Kurup (2007), and Akkitham Achuthan Namboothiri (2019). [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "മലയാളത്തിൽ നിന്ന് ആറു പേർക്ക് ജ്ഞാനപീഠം ലഭിച്ചു: ജി. ശങ്കരക്കുറുപ്പ് (1965, ഓടക്കുഴൽ — ഇന്ത്യയിലെ ആദ്യ ജ്ഞാനപീഠം), എസ്. കെ. പൊറ്റെക്കാട്ട് (1980), തകഴി (1984), എം. ടി. വാസുദേവൻ നായർ (1995), ഒ. എൻ. വി. കുറുപ്പ് (2007), അക്കിത്തം (2019). [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-malayalam-literature-awards-12",
+      "front": {
+        "en": "Malayalam Literary Movements, Classic Works & Major Awards — Core Point #5",
+        "ml": "മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ — പ്രധാന പോയിന്റ് #5"
+      },
+      "back": {
+        "en": "The Ezhuthachan Puraskaram (instituted in 1993) is the highest literary honour of the Government of Kerala; Sooranad Kunjan Pillai was its first recipient. [Verified Source (kpsc-syllabus-sslc-lgs)]",
+        "ml": "കേരള സർക്കാരിന്റെ പരമോന്നത സാഹിത്യ ബഹുമതിയായ എഴുത്തച്ഛൻ പുരസ്കാരം 1993-ൽ ഏർപ്പെടുത്തി; ആദ്യ ജേതാവ് ശൂരനാട് കുഞ്ഞൻപിള്ള. [ഔദ്യോഗിക ഉറവിടം (kpsc-syllabus-sslc-lgs)]"
+      },
+      "citation_ids": [
+        "cit-mll-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    }
+  ]
 }

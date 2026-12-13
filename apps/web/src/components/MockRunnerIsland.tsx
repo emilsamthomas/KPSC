@@ -185,6 +185,193 @@ const OFFICIAL_TIER1_PATTERNS: OfficialPattern[] = [
       },
     ],
   },
+  {
+    pattern_id: "police-cpo-fire-full-100",
+    exam_id: "police-cpo-fire-excise",
+    badge: "Uniformed Services · Official Pattern",
+    title_en: "Police CPO & Fire Rescue Mock (100 Q · 75 min)",
+    title_ml: "സിവിൽ പോലീസ് ഓഫീസർ & ഫയർമാൻ മോക്ക് (100 ചോദ്യം · 75 മിനിറ്റ്)",
+    total_questions: 100,
+    duration_minutes: 75,
+    sections: [
+      {
+        section_id: "cpo-part1-gk",
+        title_en: "Part 1: General Knowledge",
+        title_ml: "പൊതുവിജ്ഞാനം",
+        question_count: 40,
+        target_minutes: 30,
+        module_ids: [
+          "kerala-history-geography",
+          "kerala-renaissance",
+          "indian-history",
+          "indian-geography",
+          "economy-india-kerala",
+          "general-science",
+          "general-gk-civics",
+        ],
+      },
+      {
+        section_id: "cpo-part2-ca",
+        title_en: "Part 2: Current Affairs",
+        title_ml: "ആനുകാലികം",
+        question_count: 10,
+        target_minutes: 8,
+        module_ids: ["current-affairs"],
+      },
+      {
+        section_id: "cpo-part3-quant-reasoning",
+        title_en: "Part 3: Arithmetic & Reasoning",
+        title_ml: "ഗണിതവും മാനസികശേഷിയും",
+        question_count: 10,
+        target_minutes: 10,
+        module_ids: ["quantitative-aptitude", "mental-ability-reasoning"],
+      },
+      {
+        section_id: "cpo-part4-english",
+        title_en: "Part 4: General English",
+        title_ml: "ഇംഗ്ലീഷ്",
+        question_count: 10,
+        target_minutes: 7,
+        module_ids: ["english-language"],
+      },
+      {
+        section_id: "cpo-part5-regional",
+        title_en: "Part 5: Malayalam",
+        title_ml: "മലയാളം",
+        question_count: 10,
+        target_minutes: 7,
+        module_ids: ["malayalam-language"],
+      },
+      {
+        section_id: "cpo-part6-special-topics",
+        title_en: "Part 6: Special Topics (Constitution & Acts)",
+        title_ml: "പ്രത്യേക വിഷയങ്ങൾ (ഭരണഘടന & നിയമങ്ങൾ)",
+        question_count: 20,
+        target_minutes: 13,
+        module_ids: ["constitution-and-acts", "kerala-schemes-governance"],
+      },
+    ],
+  },
+  {
+    pattern_id: "civil-excise-full-100",
+    exam_id: "civil-excise-officer",
+    badge: "Uniformed Services · Official Pattern",
+    title_en: "Civil Excise Officer Mock (100 Q · 75 min)",
+    title_ml: "സിവിൽ എക്സൈസ് ഓഫീസർ മോക്ക് (100 ചോദ്യം · 75 മിനിറ്റ്)",
+    total_questions: 100,
+    duration_minutes: 75,
+    sections: [
+      {
+        section_id: "ceo-part1-gk",
+        title_en: "Part 1: General Knowledge & Science",
+        title_ml: "പൊതുവിജ്ഞാനം & ശാസ്ത്രം",
+        question_count: 40,
+        target_minutes: 30,
+        module_ids: [
+          "kerala-history-geography",
+          "kerala-renaissance",
+          "indian-history",
+          "indian-geography",
+          "economy-india-kerala",
+          "general-science",
+          "general-gk-civics",
+        ],
+      },
+      {
+        section_id: "ceo-part2-ca",
+        title_en: "Part 2: Current Affairs",
+        title_ml: "ആനുകാലികം",
+        question_count: 10,
+        target_minutes: 8,
+        module_ids: ["current-affairs"],
+      },
+      {
+        section_id: "ceo-part3-quant",
+        title_en: "Part 3: Arithmetic & Reasoning",
+        title_ml: "ഗണിതവും മാനസികശേഷിയും",
+        question_count: 10,
+        target_minutes: 10,
+        module_ids: ["quantitative-aptitude", "mental-ability-reasoning"],
+      },
+      {
+        section_id: "ceo-part4-english",
+        title_en: "Part 4: General English",
+        title_ml: "ഇംഗ്ലീഷ്",
+        question_count: 10,
+        target_minutes: 7,
+        module_ids: ["english-language"],
+      },
+      {
+        section_id: "ceo-part5-regional",
+        title_en: "Part 5: Malayalam",
+        title_ml: "മലയാളം",
+        question_count: 10,
+        target_minutes: 7,
+        module_ids: ["malayalam-language"],
+      },
+      {
+        section_id: "ceo-part6-special",
+        title_en: "Part 6: Excise, Constitution & Governance",
+        title_ml: "എക്സൈസ്, ഭരണഘടന & നിയമങ്ങൾ",
+        question_count: 20,
+        target_minutes: 13,
+        module_ids: ["constitution-and-acts", "kerala-schemes-governance"],
+      },
+    ],
+  },
+  {
+    pattern_id: "si-police-full-100",
+    exam_id: "sub-inspector-police",
+    badge: "Uniformed Services · Degree Pattern",
+    title_en: "Sub Inspector of Police (SI) Mock (100 Q · 75 min)",
+    title_ml: "സബ് ഇൻസ്പെക്ടർ ഓഫ് പോലീസ് (SI) മോക്ക് (100 ചോദ്യം · 75 മിനിറ്റ്)",
+    total_questions: 100,
+    duration_minutes: 75,
+    sections: [
+      {
+        section_id: "si-gk",
+        title_en: "GK, Constitution, Economy & Sci-Tech",
+        title_ml: "പൊതുവിജ്ഞാനം, ഭരണഘടന & ശാസ്ത്ര-സാങ്കേതികം",
+        question_count: 50,
+        target_minutes: 35,
+        module_ids: [
+          "kerala-history-geography",
+          "kerala-renaissance",
+          "indian-history",
+          "indian-geography",
+          "economy-india-kerala",
+          "constitution-and-acts",
+          "science-and-tech",
+          "environment-disaster",
+          "general-gk-civics",
+        ],
+      },
+      {
+        section_id: "si-quant",
+        title_en: "Quantitative Aptitude & Reasoning",
+        title_ml: "ഗണിതവും മാനസികശേഷിയും",
+        question_count: 20,
+        target_minutes: 18,
+        module_ids: ["quantitative-aptitude", "mental-ability-reasoning"],
+      },
+      {
+        section_id: "si-english",
+        title_en: "General English",
+        title_ml: "ജനറൽ ഇംഗ്ലീഷ്",
+        question_count: 20,
+        target_minutes: 14,
+        module_ids: ["english-language"],
+      },
+      {
+        section_id: "si-malayalam",
+        title_en: "Malayalam",
+        title_ml: "മലയാളം",
+        question_count: 10,
+        target_minutes: 8,
+        module_ids: ["malayalam-language"],
+      },
+    ],
+  },
 ];
 
 function shuffle<T>(arr: T[]): T[] {
@@ -440,7 +627,18 @@ export default function MockRunnerIsland({ exams }: Props) {
                   class="btn btn-primary"
                   onClick={() => startOfficialPatternMock(pat)}
                 >
-                  Start {pat.exam_id === "sslc-prelims-ldc" ? "LDC" : pat.exam_id === "sslc-lgs" ? "LGS" : "VEO/VFA"} 100-Q Mock →
+                  Start {pat.exam_id === "sslc-prelims-ldc"
+                    ? "LDC"
+                    : pat.exam_id === "sslc-lgs"
+                      ? "LGS"
+                      : pat.exam_id === "village-field-assistant"
+                        ? "VEO/VFA"
+                        : pat.exam_id === "police-cpo-fire-excise"
+                          ? "Police CPO / Fire"
+                          : pat.exam_id === "civil-excise-officer"
+                            ? "Civil Excise"
+                            : "SI Police"}{" "}
+                  100-Q Mock →
                 </button>
               </div>
             ))}
