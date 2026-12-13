@@ -1,4 +1,4 @@
-import { useMemo, useState } from "preact/hooks";
+import { useEffect, useMemo, useState } from "preact/hooks";
 
 interface OptionalBilingual {
   en?: string;
@@ -34,7 +34,7 @@ interface PublicQuestion {
   review_status: "pending" | "verified" | "flagged";
 }
 
-interface PublicPaper {
+interface PublicPaperSummary {
   paper_id: string;
   exam_ids: string[];
   category_numbers: string[];
@@ -48,11 +48,15 @@ interface PublicPaper {
     changed_count: number;
     cancelled_count: number;
   };
+  questions?: PublicQuestion[];
+}
+
+interface PublicPaper extends PublicPaperSummary {
   questions: PublicQuestion[];
 }
 
 interface Props {
-  papers: PublicPaper[];
+  papers: PublicPaperSummary[];
   labels: {
     key_changed: string;
     key_cancelled: string;
@@ -75,6 +79,14 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
   const [topicFilter, setTopicFilter] = useState<string>("all");
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
   const [pageSlice, setPageSlice] = useState<number>(25);
+  const [loadedQuestions, setLoadedQuestions] = useState<Record<string, PublicQuestion[]>>(() => {
+    const init: Record<string, PublicQuestion[]> = {};
+    for (const p of papers) {
+      if (p.questions && p.questions.length > 0) init[p.paper_id] = p.questions;
+    }
+    return init;
+  });
+  const [loadingCount, setLoadingCount] = useState<number>(0);
 
   const availableYears = useMemo(() => {
     const yrs = new Set<number>();
@@ -88,31 +100,66 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
     return papers.filter((p) => p.year === yNum);
   }, [papers, selectedYear]);
 
+  const targetPaperIds = useMemo(() => {
+    if (selectedPaperId !== "all") return [selectedPaperId];
+    return papersInYear.map((p) => p.paper_id);
+  }, [papersInYear, selectedPaperId]);
+
+  useEffect(() => {
+    const missing = targetPaperIds.filter((pid) => !loadedQuestions[pid]);
+    if (missing.length === 0) return;
+    let cancelled = false;
+    setLoadingCount((c) => c + missing.length);
+    Promise.all(
+      missing.map(async (pid) => {
+        try {
+          const res = await fetch(`/data/papers/${encodeURIComponent(pid)}.json`);
+          if (!res.ok) return [pid, []] as const;
+          const data = (await res.json()) as { questions?: PublicQuestion[] };
+          return [pid, data.questions ?? []] as const;
+        } catch {
+          return [pid, []] as const;
+        }
+      }),
+    ).then((entries) => {
+      if (cancelled) return;
+      setLoadedQuestions((prev) => {
+        const next = { ...prev };
+        for (const [pid, qs] of entries) next[pid] = qs;
+        return next;
+      });
+      setLoadingCount((c) => Math.max(0, c - missing.length));
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [targetPaperIds, loadedQuestions]);
+
   const availableTopics = useMemo(() => {
     const s = new Set<string>();
     for (const p of papersInYear) {
       if (selectedPaperId !== "all" && p.paper_id !== selectedPaperId) continue;
-      for (const q of p.questions) {
-        for (const t of q.topic_ids) s.add(t);
+      for (const q of loadedQuestions[p.paper_id] ?? []) {
+        for (const t of q.topic_ids ?? []) s.add(t);
       }
     }
     return Array.from(s).sort();
-  }, [papersInYear, selectedPaperId]);
+  }, [papersInYear, selectedPaperId, loadedQuestions]);
 
   const filteredQuestions = useMemo(() => {
-    const out: Array<{ paper: PublicPaper; q: PublicQuestion }> = [];
+    const out: Array<{ paper: PublicPaperSummary; q: PublicQuestion }> = [];
     for (const paper of papersInYear) {
       if (selectedPaperId !== "all" && paper.paper_id !== selectedPaperId) continue;
-      for (const q of paper.questions) {
+      for (const q of loadedQuestions[paper.paper_id] ?? []) {
         if (statusFilter === "changed" && q.key_status !== "changed") continue;
         if (statusFilter === "cancelled" && q.key_status !== "cancelled") continue;
         if (statusFilter === "direct_from_textbook" && !q.direct_from_textbook) continue;
-        if (topicFilter !== "all" && !q.topic_ids.includes(topicFilter)) continue;
+        if (topicFilter !== "all" && !(q.topic_ids ?? []).includes(topicFilter)) continue;
         out.push({ paper, q });
       }
     }
     return out;
-  }, [papersInYear, selectedPaperId, statusFilter, topicFilter]);
+  }, [papersInYear, selectedPaperId, statusFilter, topicFilter, loadedQuestions]);
 
   if (papers.length === 0) {
     return (
@@ -203,8 +250,14 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
         </div>
 
         <p style="margin: 0; color: var(--muted);">
-          Showing <strong>{visible.length}</strong> of <strong>{filteredQuestions.length}</strong> matching question(s).
-          All grading uses <strong>{labels.final_key}</strong> strictly.
+          {loadingCount > 0 ? (
+            <>Loading paper questions…</>
+          ) : (
+            <>
+              Showing <strong>{visible.length}</strong> of <strong>{filteredQuestions.length}</strong> matching question(s).
+              All grading uses <strong>{labels.final_key}</strong> strictly.
+            </>
+          )}
         </p>
       </div>
 

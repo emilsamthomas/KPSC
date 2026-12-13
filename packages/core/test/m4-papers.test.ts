@@ -17,7 +17,11 @@ test("all 22 KPSC papers reconcile dual keys with zero placeholders", async () =
   assert.equal(analytics.totals.questions_total, 2200);
   assert.equal(analytics.totals.changed_total, 12);
   assert.equal(analytics.totals.cancelled_total, 29);
-  assert.ok(analytics.topic_weightage.length >= 5);
+  assert.ok(analytics.topic_weightage.length >= 25, `Expected >=25 active syllabus topics, got ${analytics.topic_weightage.length}`);
+  assert.ok(
+    analytics.topic_weightage[0]!.share_percent <= 30,
+    `Top topic ${analytics.topic_weightage[0]!.topic_id} has suspiciously high share ${analytics.topic_weightage[0]!.share_percent}%`,
+  );
 
   const paperFiles = (await readdir(path.join(repoRoot, "content", "papers"))).filter((f) => f.endsWith(".json"));
   assert.equal(paperFiles.length, 22);
@@ -25,6 +29,8 @@ test("all 22 KPSC papers reconcile dual keys with zero placeholders", async () =
     const raw = await readFile(path.join(repoRoot, "content", "papers", fname), "utf-8");
     assert.ok(!raw.includes("[OCR pending"), `${fname} still contains [OCR pending placeholder`);
     assert.ok(!raw.includes("[Option "), `${fname} still contains [Option placeholder`);
+    assert.ok(!raw.includes('"Option A"'), `${fname} still contains dummy "Option A" placeholder`);
+    assert.ok(!raw.includes('"Option B"'), `${fname} still contains dummy "Option B" placeholder`);
   }
 
   const uni = analytics.papers.find((p) => p.paper_id === "university-board-assistant-2026-091-m");
@@ -172,7 +178,16 @@ test("API serves open /api/analytics/advanced/papers and public /papers HTML omi
   assert.equal(totals.questions_total, 2200);
 
   const distPapersHtml = path.join(repoRoot, "apps", "web", "dist", "papers", "index.html");
-  await stat(distPapersHtml);
+  const papersStat = await stat(distPapersHtml);
+  assert.ok(
+    papersStat.size < 150 * 1024,
+    `Expected sharded /papers/index.html < 150 KB for 3G speed, got ${Math.round(papersStat.size / 1024)} KB`,
+  );
+  const publicCatalogStat = await stat(path.join(repoRoot, "apps", "web", "public", "data", "catalog.json"));
+  assert.ok(
+    publicCatalogStat.size < 300 * 1024,
+    `Expected sharded public/data/catalog.json < 300 KB, got ${Math.round(publicCatalogStat.size / 1024)} KB`,
+  );
   const html = await readFile(distPapersHtml, "utf8");
   assert.ok(html.includes("KPSC Final Answer Key"));
 });

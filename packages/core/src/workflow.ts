@@ -189,8 +189,8 @@ async function auditLessonCandidate(
       errors.push(`must_know_summary.ml[${idx}] is not Unicode NFC normalized`);
     }
   }
-  if (lesson.practice_mcqs.length !== 10) {
-    errors.push(`published lessons require strictly 10 practice_mcqs (found ${lesson.practice_mcqs.length})`);
+  if (lesson.practice_mcqs.length < 10) {
+    errors.push(`published lessons require at least 10 practice_mcqs (found ${lesson.practice_mcqs.length})`);
   }
 
   for (const cit of lesson.citations) {

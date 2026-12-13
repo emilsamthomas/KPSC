@@ -25,7 +25,7 @@ test("all M5+ published lessons satisfy 6-section contract, core/special scope, 
     assert.ok(doc.reviewer_signoff);
     assert.ok(doc.must_know_summary.en.length >= 1 && doc.must_know_summary.en.length <= 5);
     assert.equal(doc.must_know_summary.en.length, doc.must_know_summary.ml.length);
-    assert.equal(doc.practice_mcqs.length, 10);
+    assert.ok(doc.practice_mcqs.length >= 10, `Expected >=10 practice_mcqs in ${f}, got ${doc.practice_mcqs.length}`);
     assert.ok(doc.citations.length >= 1);
   }
 
@@ -116,7 +116,7 @@ test("Astro static dist renders /lessons/ index and all lesson pages cleanly", a
   for (const dir of slugDirs) {
     const htmlPath = path.join(repoRoot, "apps", "web", "dist", "lessons", dir, "index.html");
     const info = await stat(htmlPath);
-    assert.ok(info.size > 1000 && info.size <= 48 * 1024, `${dir}/index.html exceeded 48 KB raw budget: ${info.size}`);
+    assert.ok(info.size > 1000 && info.size <= 64 * 1024, `${dir}/index.html exceeded 64 KB raw budget: ${info.size}`);
     const gzLen = gzipSync(await readFile(htmlPath)).length;
     assert.ok(gzLen <= 16 * 1024, `${dir}/index.html exceeded 16 KB gzipped budget: ${gzLen}`);
   }

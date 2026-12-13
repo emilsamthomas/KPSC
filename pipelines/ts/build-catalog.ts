@@ -274,10 +274,40 @@ await mkdir(publicPapersDir, { recursive: true });
 const lessonByTopicId = new Map(publishedLessons.map((l) => [l.topic_id, l]));
 
 const payload = `${JSON.stringify(catalog, null, 2)}\n`;
+const publicShell = {
+  disclaimer: catalog.disclaimer,
+  i18n: catalog.i18n,
+  library_summary: catalog.library_summary,
+  paper_analytics: catalog.paper_analytics,
+  papers: catalog.papers.map(({ questions: _qs, ...meta }) => meta),
+  coverage: catalog.coverage,
+  exam_calendar: catalog.exam_calendar,
+  current_affairs: {
+    daily: catalog.current_affairs.daily,
+    static_2026: {
+      version: catalog.current_affairs.static_2026.version,
+      last_updated: catalog.current_affairs.static_2026.last_updated,
+      title: catalog.current_affairs.static_2026.title,
+      topic_count: catalog.current_affairs.static_2026.topics.length,
+    },
+  },
+  lessons: catalog.lessons.map((l) => ({
+    lesson_id: l.lesson_id,
+    module_id: l.module_id,
+    topic_id: l.topic_id,
+    title: l.title,
+    estimated_read_minutes: l.estimated_read_minutes,
+    workflow_state: l.workflow_state,
+    last_verified: l.last_verified,
+    mcq_count: l.practice_mcqs.length,
+  })),
+};
+const publicShellPayload = `${JSON.stringify(publicShell)}\n`;
 const fullIcs = buildExamCalendarIcs(examCalendar.entries, `${examCalendar.curated_at}T00:00:00Z`);
 await Promise.all([
   writeFile(path.join(generatedDir, "catalog.json"), payload, "utf8"),
-  writeFile(path.join(publicDataDir, "catalog.json"), payload, "utf8"),
+  writeFile(path.join(publicDataDir, "catalog.json"), publicShellPayload, "utf8"),
+  writeFile(path.join(publicDataDir, "index-shell.json"), publicShellPayload, "utf8"),
   writeFile(path.join(publicDataDir, "kpsc-exam-calendar.ics"), fullIcs, "utf8"),
   writeFile(path.join(publicDir, "sitemap.xml"), sitemapXml, "utf8"),
   writeFile(path.join(publicDir, "robots.txt"), robotsTxt, "utf8"),
@@ -287,22 +317,35 @@ await Promise.all([
       `${JSON.stringify({
         paper_id: paper.paper_id,
         year: paper.year,
+        exam_date: paper.exam_date,
         question_paper_code: paper.question_paper_code,
         exam_ids: paper.exam_ids,
+        category_numbers: paper.category_numbers,
+        medium: paper.medium ?? "bilingual",
+        source_tier: sourceTierById.get(paper.sources.paper_source_id) ?? "A_official_kpsc",
+        summary: paper.summary,
         questions: paper.questions.map((q, idx) => {
           const matched = (q.topic_ids ?? []).map((tid) => lessonByTopicId.get(tid)).find(Boolean);
           return {
             question_id: q.question_id,
+            canonical_group_id: q.canonical_group_id,
+            number_by_series: q.number_by_series,
             exam_qno: q.number_by_series?.A ?? idx + 1,
             lesson_id: matched?.lesson_id ?? "lesson-kerala-renaissance-foundations",
             module_id: matched?.module_id ?? "general-gk-civics",
             topic_id: q.topic_ids?.[0] ?? matched?.topic_id ?? "general-gk",
+            topic_ids: q.topic_ids,
             stem: q.stem,
             options: q.options,
             correct_option: q.final_answer,
-            provisional_answer: q.provisional_answer,
+            final_answer: q.final_answer,
+            provisional_answer: q.provisional_answer ?? null,
             key_status: q.key_status,
             key_change_note: (q as unknown as { key_change_note?: string }).key_change_note ?? null,
+            textbook_refs: q.textbook_refs ?? [],
+            direct_from_textbook: q.direct_from_textbook,
+            parse_confidence: q.parse_confidence,
+            review_status: q.review_status,
           };
         }),
       })}\n`,

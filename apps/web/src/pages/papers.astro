@@ -7,6 +7,7 @@ import { getPaperTitle } from "../lib/seo";
 const analytics = catalog.paper_analytics;
 const totals = analytics.totals;
 const sortedPapers = [...catalog.papers].sort((a, b) => b.year - a.year || a.paper_id.localeCompare(b.paper_id));
+const paperSummaries = sortedPapers.map(({ questions: _questions, ...meta }) => meta);
 ---
 <BaseLayout
   title="Past Question Papers & Official Final Answer Keys (2016–2026)"
@@ -100,7 +101,7 @@ const sortedPapers = [...catalog.papers].sort((a, b) => b.year - a.year || a.pap
 
   <PastPaperPracticeIsland
     client:load
-    papers={catalog.papers}
+    papers={paperSummaries}
     labels={{
       key_changed: `${catalog.i18n.en.paper.key_changed} / ${catalog.i18n.ml.paper.key_changed}`,
       key_cancelled: `${catalog.i18n.en.paper.key_cancelled} / ${catalog.i18n.ml.paper.key_cancelled}`,
