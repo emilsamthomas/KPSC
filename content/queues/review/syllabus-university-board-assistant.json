@@ -3,7 +3,7 @@
   "queue_type": "draft_submission",
   "entity_type": "exam_config",
   "entity_id": "university-board-assistant",
-  "status": "open",
+  "status": "resolved",
   "reason": "Extracted 312 candidate lines via pdftotext from university-board-assistant-syllabus.pdf; confirm unit boundaries, topic_ids, and scoring.",
   "details": {
     "source_id": "kpsc-syllabus-university-board-assistant",

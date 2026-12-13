@@ -4,17 +4,68 @@
     "en": "Technical Posts — Overseer / Junior Engineer (Civil)",
     "ml": "സാങ്കേതിക തസ്തികകൾ — ഓവർസിയർ / ജൂനിയർ എഞ്ചിനീയർ (സിവിൽ)"
   },
-  "syllabus_source": "pending",
+  "syllabus_source": "official_pdf",
   "expected_pdf_filename": "technical-overseer-syllabus.pdf",
-  "category_numbers": [],
+  "category_numbers": [
+    "033/2024",
+    "238/2024"
+  ],
   "level": "technical",
   "volume_tier": "tier3_specialized",
   "stages": [
-    "unconfirmed"
+    "mains"
   ],
   "pattern": {
-    "status": "unconfirmed",
-    "notes": "Official syllabus PDF downloaded and extracted to content/queues/review/syllabus-technical-overseer-civil.json; awaiting reviewer unit-mapping & confirmation."
+    "status": "confirmed",
+    "total_questions": 100,
+    "total_marks": 100,
+    "duration_minutes": 90,
+    "medium_options": [
+      "en"
+    ],
+    "sections": [
+      {
+        "section_id": "sec-tech-drawing-autocad-mensuration",
+        "title": {
+          "en": "a–c. Basic Engineering Drawing, Units & Mensuration, and AutoCAD",
+          "ml": "a–c. എഞ്ചിനീയറിംഗ് ഡ്രോയിംഗ്, യൂണിറ്റുകളും മെൻസുറേഷനും, AutoCAD"
+        },
+        "question_count": 30,
+        "marks": 30,
+        "module_ids": [
+          "technical-civil-engineering",
+          "technical-optional",
+          "quantitative-aptitude"
+        ]
+      },
+      {
+        "section_id": "sec-tech-surveying-materials-estimating",
+        "title": {
+          "en": "d–f. Surveying, Building Materials & Construction, Building Drawing & Estimating",
+          "ml": "d–f. സർവേയിംഗ്, ബിൽഡിംഗ് മെറ്റീരിയൽസ് & കൺസ്ട്രക്ഷൻ, എസ്റ്റിമേറ്റിംഗ്"
+        },
+        "question_count": 50,
+        "marks": 50,
+        "module_ids": [
+          "technical-civil-engineering",
+          "technical-optional"
+        ]
+      },
+      {
+        "section_id": "sec-tech-hydraulics-irrigation",
+        "title": {
+          "en": "g. Hydraulics, Fluid Properties & Irrigation Engineering",
+          "ml": "g. ഹൈഡ്രോളിക്സ് & ഇറിഗേഷൻ എഞ്ചിനീയറിംഗ്"
+        },
+        "question_count": 20,
+        "marks": 20,
+        "module_ids": [
+          "technical-optional",
+          "general-science",
+          "environment-disaster"
+        ]
+      }
+    ]
   },
   "scoring": {
     "status": "confirmed",
@@ -28,6 +79,94 @@
     "cancelled_question_policy": "exclude_and_rescale",
     "rounding_precision": 2
   },
-  "syllabus_source_ids": [],
-  "syllabus_units": []
+  "syllabus_source_ids": [
+    "kpsc-syllabus-technical-overseer-civil"
+  ],
+  "syllabus_units": [
+    {
+      "unit_id": "tech-unit-drawing-mensuration-cad",
+      "title": {
+        "en": "a–c. Basic Engineering Drawing, Units & Mensuration, and AutoCAD",
+        "ml": "a–c. എഞ്ചിനീയറിംഗ് ഡ്രോയിംഗ്, മെൻസുറേഷൻ & AutoCAD"
+      },
+      "marks_weight": 30,
+      "lines": [
+        {
+          "syllabus_line_id": "tech-drawing-autocad",
+          "text": {
+            "en": "Drawing Instruments, Scales, Projections, Conic Sections & AutoCAD Commands/Plotting",
+            "ml": "ഡ്രോയിംഗ് ഉപകരണങ്ങൾ, സ്കെയിലുകൾ, പ്രൊജക്ഷൻ & AutoCAD കമാൻഡുകൾ"
+          },
+          "topic_ids": [
+            "tech-civil-surveying-materials",
+            "technical-optional-index-overview"
+          ]
+        },
+        {
+          "syllabus_line_id": "tech-units-mensuration",
+          "text": {
+            "en": "Units of Measurement, Perimeter & Area of Polygons/Circles, Volume of Solids",
+            "ml": "അളവുകളുടെ യൂണിറ്റുകൾ, വിസ്തീർണ്ണം & വ്യാപ്തം (മെൻസുറേഷൻ)"
+          },
+          "topic_ids": [
+            "quant-mensuration-shortcuts",
+            "quant-number-system-simplification"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "tech-unit-surveying-materials",
+      "title": {
+        "en": "d–f. Surveying, Building Materials & Construction, Building Drawing & Estimating",
+        "ml": "d–f. സർവേയിംഗ്, ബിൽഡിംഗ് മെറ്റീരിയൽസ് & എസ്റ്റിമേറ്റിംഗ്"
+      },
+      "marks_weight": 50,
+      "lines": [
+        {
+          "syllabus_line_id": "tech-surveying",
+          "text": {
+            "en": "Chain, Compass, Plane Table, Levelling, Contouring, Theodolite & Modern Surveying Instruments",
+            "ml": "ചെയിൻ, കോമ്പസ്, പ്ലെയിൻ ടേബിൾ, ലെവലിംഗ്, കോണ്ടൂറിംഗ് & തിയോഡൊലൈറ്റ് സർവേയിംഗ്"
+          },
+          "topic_ids": [
+            "tech-civil-surveying-materials"
+          ]
+        },
+        {
+          "syllabus_line_id": "tech-materials-estimating",
+          "text": {
+            "en": "Stone, Brick, Cement, PCC, RCC, Timber, Foundation, Masonry, Roofing, Building Rules, Estimation & Valuation",
+            "ml": "കല്ല്, ഇഷ്ടിക, സിമന്റ്, PCC, RCC, തടി, ഫൗണ്ടേഷൻ, ബിൽഡിംഗ് നിയമങ്ങൾ & എസ്റ്റിമേറ്റിംഗ്"
+          },
+          "topic_ids": [
+            "tech-civil-surveying-materials",
+            "technical-optional-index-overview"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "tech-unit-hydraulics-irrigation",
+      "title": {
+        "en": "g. Hydraulics, Fluid Properties & Irrigation Engineering",
+        "ml": "g. ഹൈഡ്രോളിക്സ് & ഇറിഗേഷൻ എഞ്ചിനീയറിംഗ്"
+      },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "tech-hydraulics-irrigation-line",
+          "text": {
+            "en": "Irrigation Head Works, Reservoirs, Dams, Canals, Cross Drainage, Fluid Properties, Pressure & Hydraulic Energy",
+            "ml": "ജലസേചന നിർമ്മിതികൾ, അണക്കെട്ടുകൾ, കനാലുകൾ, ദ്രവമർദ്ദം & ഹൈഡ്രോളിക് ഊർജ്ജം"
+          },
+          "topic_ids": [
+            "general-science-physics",
+            "environment-climate-disaster-management",
+            "technical-optional-index-overview"
+          ]
+        }
+      ]
+    }
+  ]
 }

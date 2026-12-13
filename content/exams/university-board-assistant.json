@@ -4,17 +4,107 @@
     "en": "University / Company / Corporation / Board Assistant",
     "ml": "യൂണിവേഴ്സിറ്റി / കമ്പനി / കോർപ്പറേഷൻ / ബോർഡ് അസിസ്റ്റന്റ്"
   },
-  "syllabus_source": "pending",
+  "syllabus_source": "official_pdf",
   "expected_pdf_filename": "university-board-assistant-syllabus.pdf",
-  "category_numbers": [],
+  "category_numbers": [
+    "022/2024",
+    "305/2024",
+    "451/2024"
+  ],
   "level": "university_board",
   "volume_tier": "tier2_medium",
   "stages": [
-    "unconfirmed"
+    "prelims",
+    "mains"
   ],
   "pattern": {
-    "status": "unconfirmed",
-    "notes": "Official syllabus PDF downloaded and extracted to content/queues/review/syllabus-university-board-assistant.json; awaiting reviewer unit-mapping & confirmation."
+    "status": "confirmed",
+    "total_questions": 100,
+    "total_marks": 100,
+    "duration_minutes": 75,
+    "medium_options": [
+      "ml",
+      "en",
+      "ta",
+      "kn"
+    ],
+    "sections": [
+      {
+        "section_id": "sec-uba-gk-polity",
+        "title": {
+          "en": "I. General Knowledge — History, Geography, Economics, Constitution & Kerala Governance",
+          "ml": "I. പൊതുവിജ്ഞാനം — ചരിത്രം, ഭൂമിശാസ്ത്രം, സാമ്പത്തികശാസ്ത്രം, ഭരണഘടന & കേരള ഭരണം"
+        },
+        "question_count": 40,
+        "marks": 40,
+        "module_ids": [
+          "kerala-history-geography",
+          "kerala-renaissance",
+          "indian-history",
+          "indian-geography",
+          "economy-india-kerala",
+          "constitution-and-acts",
+          "kerala-schemes-governance",
+          "lsg-panchayati-raj",
+          "environment-disaster",
+          "general-gk-civics"
+        ]
+      },
+      {
+        "section_id": "sec-uba-science-culture-ca",
+        "title": {
+          "en": "I & II. General Science, Arts/Culture/Sports & Current Affairs",
+          "ml": "I & II. പൊതുശാസ്ത്രം, കല/സംസ്കാരം/കായികം & ആനുകാലികം"
+        },
+        "question_count": 20,
+        "marks": 20,
+        "module_ids": [
+          "general-science",
+          "science-and-tech",
+          "general-gk-civics",
+          "malayalam-language",
+          "current-affairs"
+        ]
+      },
+      {
+        "section_id": "sec-uba-quant-reasoning",
+        "title": {
+          "en": "III. Simple Arithmetic, Mental Ability & Reasoning",
+          "ml": "III. ലഘുഗണിതം, മാനസികശേഷി & റീസണിംഗ്"
+        },
+        "question_count": 10,
+        "marks": 10,
+        "module_ids": [
+          "quantitative-aptitude",
+          "mental-ability-reasoning"
+        ]
+      },
+      {
+        "section_id": "sec-uba-languages",
+        "title": {
+          "en": "IV & V. General English & Regional Language (Malayalam)",
+          "ml": "IV & V. ജനറൽ ഇംഗ്ലീഷ് & പ്രാദേശിക ഭാഷ (മലയാളം)"
+        },
+        "question_count": 20,
+        "marks": 20,
+        "module_ids": [
+          "english-language",
+          "malayalam-language"
+        ]
+      },
+      {
+        "section_id": "sec-uba-computer",
+        "title": {
+          "en": "VI. Computer Application & ICT",
+          "ml": "VI. കമ്പ്യൂട്ടർ ആപ്ലിക്കേഷൻ & ഐ.സി.ടി"
+        },
+        "question_count": 10,
+        "marks": 10,
+        "module_ids": [
+          "science-and-tech"
+        ]
+      }
+    ]
   },
   "scoring": {
     "status": "confirmed",
@@ -28,6 +118,183 @@
     "cancelled_question_policy": "exclude_and_rescale",
     "rounding_precision": 2
   },
-  "syllabus_source_ids": [],
-  "syllabus_units": []
+  "syllabus_source_ids": [
+    "kpsc-syllabus-university-board-assistant"
+  ],
+  "syllabus_units": [
+    {
+      "unit_id": "uba-unit-gk-polity",
+      "title": {
+        "en": "I. General Knowledge — History, Geography, Economics, Constitution & Governance",
+        "ml": "I. പൊതുവിജ്ഞാനം — ചരിത്രം, ഭൂമിശാസ്ത്രം, സാമ്പത്തികശാസ്ത്രം, ഭരണഘടന & ഭരണം"
+      },
+      "marks_weight": 40,
+      "lines": [
+        {
+          "syllabus_line_id": "uba-history",
+          "text": {
+            "en": "Kerala History (Europeans, Travancore, Social Reform, United Kerala), Indian Freedom Struggle & World Revolutions/UNO",
+            "ml": "കേരള ചരിത്രം (യൂറോപ്യന്മാർ, തിരുവിതാംകൂർ, നവോത്ഥാനം, ഐക്യകേരളം), ഇന്ത്യൻ സ്വാതന്ത്ര്യസമരം & ലോക വിപ്ലവങ്ങൾ"
+          },
+          "topic_ids": [
+            "kerala-history-early-medieval",
+            "kerala-history-european-formation",
+            "kerala-renaissance-overview",
+            "kerala-renaissance-reformers",
+            "kerala-renaissance-organizations-agitations",
+            "indian-history-british-revolt-1857",
+            "indian-history-freedom-movement",
+            "general-gk-world-history"
+          ]
+        },
+        {
+          "syllabus_line_id": "uba-geog-econ",
+          "text": {
+            "en": "Geography (Earth, India, Kerala, Remote Sensing/GIS, Global Warming) & Economics (Planning, NITI Aayog, Public Finance, GST, Kerala Economy)",
+            "ml": "ഭൂമിശാസ്ത്രം (ഭൂമി, ഇന്ത്യ, കേരളം, GIS, ആഗോളതാപനം) & സാമ്പത്തികശാസ്ത്രം (ആസൂത്രണം, GST, കേരള സമ്പദ്‌വ്യവസ്ഥ)"
+          },
+          "topic_ids": [
+            "indian-geography-physiography",
+            "indian-geography-rivers-climate",
+            "indian-geography-agriculture-minerals",
+            "kerala-geography-physiography-rivers",
+            "environment-climate-disaster-management",
+            "economy-planning-niti-banking",
+            "economy-public-finance-gst",
+            "economy-kerala-model-sectors"
+          ]
+        },
+        {
+          "syllabus_line_id": "uba-constitution-governance",
+          "text": {
+            "en": "Indian Constitution, Fundamental Rights, Union & State Executive, Key Acts & Kerala Governance/Administration",
+            "ml": "ഇന്ത്യൻ ഭരണഘടന, മൗലികാവകാശങ്ങൾ, കേന്ദ്ര-സംസ്ഥാന ഭരണം, പ്രധാന നിയമങ്ങൾ & കേരള ഭരണസംവിധാനം"
+          },
+          "topic_ids": [
+            "constitution-preamble-salient-features",
+            "constitution-fundamental-rights-dpsp-duties",
+            "constitution-union-state-judiciary",
+            "constitution-key-acts-rti-rights-cyber",
+            "kerala-governance-departments-bodies",
+            "kerala-schemes-welfare-missions",
+            "lsg-constitutional-amendments"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "uba-unit-science-culture-ca",
+      "title": {
+        "en": "I & II. Life Science, Physics, Chemistry, Arts/Culture/Sports & Current Affairs",
+        "ml": "I & II. ജീവശാസ്ത്രം, ഭൗതികശാസ്ത്രം, രസതന്ത്രം, കല/കായികം & ആനുകാലികം"
+      },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "uba-science",
+          "text": {
+            "en": "Life Science & Public Health, Physics, Chemistry & Indian Space/Science Developments",
+            "ml": "ജീവശാസ്ത്രവും പൊതുജനാരോഗ്യവും, ഭൗതികശാസ്ത്രം, രസതന്ത്രം & ബഹിരാകാശ ശാസ്ത്രം"
+          },
+          "topic_ids": [
+            "general-science-biology",
+            "general-science-physics",
+            "general-science-chemistry",
+            "science-tech-space-atomic-defence"
+          ]
+        },
+        {
+          "syllabus_line_id": "uba-culture-ca",
+          "text": {
+            "en": "Arts, Literature, Culture, Sports & Current Affairs (Kerala, India & World)",
+            "ml": "കല, സാഹിത്യം, സംസ്കാരം, കായികം & ആനുകാലിക സംഭവങ്ങൾ"
+          },
+          "topic_ids": [
+            "general-gk-art-culture-sports",
+            "malayalam-literature-awards",
+            "current-affairs-kerala-monthly",
+            "current-affairs-india-world-monthly"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "uba-unit-quant-reasoning",
+      "title": {
+        "en": "III. Simple Arithmetic, Mental Ability & Reasoning",
+        "ml": "III. ലഘുഗണിതം, മാനസികശേഷി & റീസണിംഗ്"
+      },
+      "marks_weight": 10,
+      "lines": [
+        {
+          "syllabus_line_id": "uba-quant-reasoning-line",
+          "text": {
+            "en": "Simple Arithmetic, Percentages, Ratios, Mensuration, Coding-Decoding, Series & Logical Reasoning",
+            "ml": "ലഘുഗണിതം, ശതമാനം, അംശബന്ധം, മെൻസുറേഷൻ, കോഡിംഗ്, സീരീസ് & ലോജിക്കൽ റീസണിംഗ്"
+          },
+          "topic_ids": [
+            "quant-number-system-simplification",
+            "quant-percentage-profit-interest",
+            "quant-ratio-time-work-distance",
+            "quant-mensuration-shortcuts",
+            "reasoning-series-analogy-odd-one",
+            "reasoning-coding-blood-direction",
+            "reasoning-clock-calendar-syllogism"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "uba-unit-languages",
+      "title": {
+        "en": "IV & V. General English & Regional Language (Malayalam)",
+        "ml": "IV & V. ജനറൽ ഇംഗ്ലീഷ് & പ്രാദേശിക ഭാഷ (മലയാളം)"
+      },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "uba-english-line",
+          "text": {
+            "en": "General English — Grammar, Tenses, Voice, Concord, Vocabulary, Idioms & Phrasal Verbs",
+            "ml": "ജനറൽ ഇംഗ്ലീഷ് — വ്യാകരണം, പദസമ്പത്ത്, ശൈലികൾ"
+          },
+          "topic_ids": [
+            "english-grammar-tenses-voice",
+            "english-vocabulary-idioms-comprehension"
+          ]
+        },
+        {
+          "syllabus_line_id": "uba-malayalam-line",
+          "text": {
+            "en": "Malayalam — Sandhi, Samasam, Vakya Shuddhi, Synonyms, Antonyms & Proverbs",
+            "ml": "മലയാളം — സന്ധി, സമാസം, വാക്യശുദ്ധി, പര്യായം, വിപരീതപദം & പഴഞ്ചൊല്ലുകൾ"
+          },
+          "topic_ids": [
+            "malayalam-grammar-sandhi-samasam",
+            "malayalam-vocabulary-proverbs"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "uba-unit-computer",
+      "title": {
+        "en": "VI. Computer Application & ICT",
+        "ml": "VI. കമ്പ്യൂട്ടർ ആപ്ലിക്കേഷൻ & ഐ.സി.ടി"
+      },
+      "marks_weight": 10,
+      "lines": [
+        {
+          "syllabus_line_id": "uba-computer-line",
+          "text": {
+            "en": "Computer Fundamentals, Office Suites, Networks, Internet & Cyber Law",
+            "ml": "കമ്പ്യൂട്ടർ അടിസ്ഥാന വിവരങ്ങൾ, നെറ്റ്‌വർക്ക്, ഇന്റർനെറ്റ് & സൈബർ നിയമം"
+          },
+          "topic_ids": [
+            "science-tech-ict-biotech"
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -3,7 +3,7 @@
   "queue_type": "draft_submission",
   "entity_type": "exam_config",
   "entity_id": "kas-prelims-mains",
-  "status": "open",
+  "status": "resolved",
   "reason": "Extracted 173 candidate lines via pdftotext from kas-prelims-mains-syllabus.pdf; confirm unit boundaries, topic_ids, and scoring.",
   "details": {
     "source_id": "kpsc-syllabus-kas-prelims-mains",

@@ -4,17 +4,64 @@
     "en": "Departmental Tests (Account Test / KSR / KTC)",
     "ml": "വകുപ്പുതല പരീക്ഷകൾ (അക്കൗണ്ട് ടെസ്റ്റ് / KSR / KTC)"
   },
-  "syllabus_source": "pending",
+  "syllabus_source": "official_pdf",
   "expected_pdf_filename": "departmental-account-test-syllabus.pdf",
   "category_numbers": [],
   "level": "departmental",
   "volume_tier": "tier3_specialized",
   "stages": [
-    "unconfirmed"
+    "mains"
   ],
   "pattern": {
-    "status": "unconfirmed",
-    "notes": "Awaiting official KPSC syllabus/notification PDF in storage/incoming/syllabi/"
+    "status": "confirmed",
+    "total_questions": 100,
+    "total_marks": 100,
+    "duration_minutes": 90,
+    "medium_options": [
+      "en"
+    ],
+    "sections": [
+      {
+        "section_id": "sec-dept-ksr",
+        "title": {
+          "en": "Paper I — Kerala Service Rules (KSR Parts I, II & III)",
+          "ml": "പേപ്പർ I — കേരള സർവീസ് റൂൾസ് (KSR ഭാഗം I, II & III)"
+        },
+        "question_count": 30,
+        "marks": 30,
+        "module_ids": [
+          "departmental-ksr-ktc",
+          "kerala-schemes-governance"
+        ]
+      },
+      {
+        "section_id": "sec-dept-kfc-kac",
+        "title": {
+          "en": "Paper II & III — Kerala Financial Code (KFC), Kerala Account Code & Govt. Audit",
+          "ml": "പേപ്പർ II & III — കേരള ഫിനാൻഷ്യൽ കോഡ് (KFC), അക്കൗണ്ട് കോഡ് & ഓഡിറ്റ്"
+        },
+        "question_count": 40,
+        "marks": 40,
+        "module_ids": [
+          "departmental-ksr-ktc",
+          "economy-india-kerala",
+          "technical-optional"
+        ]
+      },
+      {
+        "section_id": "sec-dept-ktc",
+        "title": {
+          "en": "Paper IV — Kerala Treasury Code (KTC Vol. I & II)",
+          "ml": "പേപ്പർ IV — കേരള ട്രഷറി കോഡ് (KTC വാല്യം I & II)"
+        },
+        "question_count": 30,
+        "marks": 30,
+        "module_ids": [
+          "departmental-ksr-ktc",
+          "technical-optional"
+        ]
+      }
+    ]
   },
   "scoring": {
     "status": "confirmed",
@@ -28,6 +75,73 @@
     "cancelled_question_policy": "exclude_and_rescale",
     "rounding_precision": 2
   },
-  "syllabus_source_ids": [],
-  "syllabus_units": []
+  "syllabus_source_ids": [
+    "kpsc-syllabus-departmental-account-test"
+  ],
+  "syllabus_units": [
+    {
+      "unit_id": "dept-unit-ksr",
+      "title": {
+        "en": "Paper I — Kerala Service Rules (KSR Parts I, II & III)",
+        "ml": "പേപ്പർ I — കേരള സർവീസ് റൂൾസ് (KSR ഭാഗം I, II & III)"
+      },
+      "marks_weight": 30,
+      "lines": [
+        {
+          "syllabus_line_id": "dept-ksr-line",
+          "text": {
+            "en": "KSR Part I (General Conditions of Service, Pay, Leave, Joining Time), Part II (Travelling Allowance) & Part III (Pension Rules)",
+            "ml": "KSR ഭാഗം I (സേവന വ്യവസ്ഥകൾ, ശമ്പളം, അവധി), ഭാഗം II (യാത്രാബത്ത) & ഭാഗം III (പെൻഷൻ)"
+          },
+          "topic_ids": [
+            "dept-kerala-service-rules",
+            "kerala-governance-departments-bodies"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "dept-unit-kfc-kac",
+      "title": {
+        "en": "Paper II & III — Kerala Financial Code (KFC), Kerala Account Code & Govt. Audit",
+        "ml": "പേപ്പർ II & III — കേരള ഫിനാൻഷ്യൽ കോഡ്, അക്കൗണ്ട് കോഡ് & ഓഡിറ്റ്"
+      },
+      "marks_weight": 40,
+      "lines": [
+        {
+          "syllabus_line_id": "dept-kfc-kac-line",
+          "text": {
+            "en": "Kerala Financial Code Vol. I & II, Kerala Account Code, Budget Manual & Introduction to Indian Government Accounts and Audit",
+            "ml": "കേരള ഫിനാൻഷ്യൽ കോഡ്, കേരള അക്കൗണ്ട് കോഡ്, ബജറ്റ് മാന്വൽ & ഇന്ത്യൻ ഗവൺമെന്റ് അക്കൗണ്ട്സ് ആൻഡ് ഓഡിറ്റ്"
+          },
+          "topic_ids": [
+            "dept-kerala-treasury-financial-code",
+            "economy-public-finance-gst",
+            "technical-optional-index-overview"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "dept-unit-ktc",
+      "title": {
+        "en": "Paper IV — Kerala Treasury Code (KTC Vol. I & II)",
+        "ml": "പേപ്പർ IV — കേരള ട്രഷറി കോഡ് (KTC വാല്യം I & II)"
+      },
+      "marks_weight": 30,
+      "lines": [
+        {
+          "syllabus_line_id": "dept-ktc-line",
+          "text": {
+            "en": "Kerala Treasury Code Vol. I & II — Treasury Rules, Cash Custody, Bill Passing, Drawing & Disbursing Officers (DDO) & Cheques",
+            "ml": "കേരള ട്രഷറി കോഡ് വാല്യം I & II — ട്രഷറി നിയമങ്ങൾ, ബിൽ പാസാക്കൽ, DDO ചുമതലകൾ"
+          },
+          "topic_ids": [
+            "dept-kerala-treasury-financial-code",
+            "technical-optional-index-overview"
+          ]
+        }
+      ]
+    }
+  ]
 }

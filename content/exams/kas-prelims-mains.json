@@ -4,17 +4,94 @@
     "en": "Kerala Administrative Service (KAS) — Prelims & Mains",
     "ml": "കേരള അഡ്മിനിസ്ട്രേറ്റീവ് സർവീസ് (KAS)"
   },
-  "syllabus_source": "pending",
+  "syllabus_source": "official_pdf",
   "expected_pdf_filename": "kas-prelims-mains-syllabus.pdf",
-  "category_numbers": [],
+  "category_numbers": [
+    "001/2025",
+    "002/2025",
+    "003/2025"
+  ],
   "level": "kas",
   "volume_tier": "tier3_specialized",
   "stages": [
-    "unconfirmed"
+    "prelims",
+    "mains",
+    "interview"
   ],
   "pattern": {
-    "status": "unconfirmed",
-    "notes": "Official syllabus PDF downloaded and extracted to content/queues/review/syllabus-kas-prelims-mains.json; awaiting reviewer unit-mapping & confirmation."
+    "status": "confirmed",
+    "total_questions": 200,
+    "total_marks": 200,
+    "duration_minutes": 90,
+    "medium_options": [
+      "en",
+      "ml"
+    ],
+    "sections": [
+      {
+        "section_id": "sec-kas-p1-history-culture",
+        "title": {
+          "en": "Paper I (A–C) — History of India, Kerala & World + Cultural Heritage of Kerala",
+          "ml": "പേപ്പർ I (A–C) — ഇന്ത്യ, കേരളം, ലോക ചരിത്രം & കേരള സാംസ്കാരിക പൈതൃകം"
+        },
+        "question_count": 40,
+        "marks": 40,
+        "module_ids": [
+          "indian-history",
+          "kerala-history-geography",
+          "kerala-renaissance",
+          "general-gk-civics",
+          "malayalam-language"
+        ]
+      },
+      {
+        "section_id": "sec-kas-p1-polity-geog-aptitude",
+        "title": {
+          "en": "Paper I (D–F) — Constitution, Governance, Geography & Reasoning/Arithmetic",
+          "ml": "പേപ്പർ I (D–F) — ഭരണഘടന, ഭരണം, ഭൂമിശാസ്ത്രം & റീസണിംഗ്/ഗണിതം"
+        },
+        "question_count": 60,
+        "marks": 60,
+        "module_ids": [
+          "constitution-and-acts",
+          "kerala-schemes-governance",
+          "lsg-panchayati-raj",
+          "indian-geography",
+          "kerala-history-geography",
+          "quantitative-aptitude",
+          "mental-ability-reasoning"
+        ]
+      },
+      {
+        "section_id": "sec-kas-p2-econ-scitech-ca",
+        "title": {
+          "en": "Paper II (A–C) — Economy & Planning, Science & Tech, Environment & Current Events",
+          "ml": "പേപ്പർ II (A–C) — സാമ്പത്തികശാസ്ത്രം, ശാസ്ത്ര-സാങ്കേതികവിദ്യ, പരിസ്ഥിതി & ആനുകാലികം"
+        },
+        "question_count": 50,
+        "marks": 50,
+        "module_ids": [
+          "economy-india-kerala",
+          "science-and-tech",
+          "general-science",
+          "environment-disaster",
+          "current-affairs"
+        ]
+      },
+      {
+        "section_id": "sec-kas-p2-languages",
+        "title": {
+          "en": "Paper II (D) — Language Proficiency: English (30) & Malayalam (20)",
+          "ml": "പേപ്പർ II (D) — ഭാഷാശേഷി: ഇംഗ്ലീഷ് (30) & മലയാളം (20)"
+        },
+        "question_count": 50,
+        "marks": 50,
+        "module_ids": [
+          "english-language",
+          "malayalam-language"
+        ]
+      }
+    ]
   },
   "scoring": {
     "status": "confirmed",
@@ -28,6 +105,161 @@
     "cancelled_question_policy": "exclude_and_rescale",
     "rounding_precision": 2
   },
-  "syllabus_source_ids": [],
-  "syllabus_units": []
+  "syllabus_source_ids": [
+    "kpsc-syllabus-kas-prelims-mains"
+  ],
+  "syllabus_units": [
+    {
+      "unit_id": "kas-p1-history-culture",
+      "title": {
+        "en": "Paper I (A–C) — History (India, Kerala, World) & Cultural Heritage of Kerala",
+        "ml": "പേപ്പർ I (A–C) — ചരിത്രം (ഇന്ത്യ, കേരളം, ലോകം) & കേരള സാംസ്കാരിക പൈതൃകം"
+      },
+      "marks_weight": 40,
+      "lines": [
+        {
+          "syllabus_line_id": "kas-india-kerala-history",
+          "text": {
+            "en": "Ancient, Medieval & Modern Indian History; Kerala History from 18th Century, Reform Movements & State Formation",
+            "ml": "പ്രാചീന, മധ്യകാല, ആധുനിക ഇന്ത്യൻ ചരിത്രം; 18-ാം നൂറ്റാണ്ട് മുതലുള്ള കേരള ചരിത്രവും നവോത്ഥാനവും"
+          },
+          "topic_ids": [
+            "indian-history-ancient",
+            "indian-history-medieval",
+            "indian-history-british-revolt-1857",
+            "indian-history-freedom-movement",
+            "kerala-history-early-medieval",
+            "kerala-history-european-formation",
+            "kerala-renaissance-overview",
+            "kerala-renaissance-reformers",
+            "kerala-renaissance-organizations-agitations",
+            "kerala-renaissance-press-literature"
+          ]
+        },
+        {
+          "syllabus_line_id": "kas-world-history-culture",
+          "text": {
+            "en": "World History from mid-18th Century (Industrial Revolution, World Wars, Ideologies) & Kerala Cultural Heritage, Arts & Literature",
+            "ml": "ലോക ചരിത്രം (വ്യാവസായിക വിപ്ലവം, ലോകയുദ്ധങ്ങൾ) & കേരള സാംസ്കാരിക പൈതൃകം, കല, സാഹിത്യം"
+          },
+          "topic_ids": [
+            "general-gk-world-history",
+            "general-gk-art-culture-sports",
+            "malayalam-literature-awards"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "kas-p1-polity-geog-aptitude",
+      "title": {
+        "en": "Paper I (D–F) — Constitution, Governance, Geography & Reasoning/Arithmetic",
+        "ml": "പേപ്പർ I (D–F) — ഭരണഘടന, പൊതുഭരണം, ഭൂമിശാസ്ത്രം & റീസണിംഗ്"
+      },
+      "marks_weight": 60,
+      "lines": [
+        {
+          "syllabus_line_id": "kas-polity-governance",
+          "text": {
+            "en": "Indian Constitution, Federalism, Constitutional & Statutory Bodies, Panchayati Raj, Rights Issues & Kerala Governance",
+            "ml": "ഇന്ത്യൻ ഭരണഘടന, ഫെഡറലിസം, ഭരണഘടനാ സ്ഥാപനങ്ങൾ, പഞ്ചായത്തിരാജ്, അവകാശ നിയമങ്ങൾ & കേരള ഭരണം"
+          },
+          "topic_ids": [
+            "constitution-preamble-salient-features",
+            "constitution-fundamental-rights-dpsp-duties",
+            "constitution-union-state-judiciary",
+            "constitution-key-acts-rti-rights-cyber",
+            "lsg-constitutional-amendments",
+            "lsg-grama-sabha-decentralization",
+            "lsg-kerala-panchayati-raj-act",
+            "kerala-governance-departments-bodies",
+            "kerala-schemes-welfare-missions"
+          ]
+        },
+        {
+          "syllabus_line_id": "kas-geography-aptitude",
+          "text": {
+            "en": "Physical, Economic & Social Geography of India & Kerala; Reasoning, Mental Ability & Simple Arithmetic",
+            "ml": "ഇന്ത്യയുടെയും കേരളത്തിന്റെയും ഭൂമിശാസ്ത്രം; റീസണിംഗ്, മാനസികശേഷി & ലഘുഗണിതം"
+          },
+          "topic_ids": [
+            "indian-geography-physiography",
+            "indian-geography-rivers-climate",
+            "indian-geography-agriculture-minerals",
+            "kerala-geography-physiography-rivers",
+            "quant-number-system-simplification",
+            "quant-percentage-profit-interest",
+            "quant-ratio-time-work-distance",
+            "quant-mensuration-shortcuts",
+            "reasoning-series-analogy-odd-one",
+            "reasoning-coding-blood-direction",
+            "reasoning-clock-calendar-syllogism"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "kas-p2-econ-scitech-ca",
+      "title": {
+        "en": "Paper II (A–C) — Economy, Science & Technology, Environment & Current Affairs",
+        "ml": "പേപ്പർ II (A–C) — സാമ്പത്തികശാസ്ത്രം, ശാസ്ത്ര-സാങ്കേതികവിദ്യ, പരിസ്ഥിതി & ആനുകാലികം"
+      },
+      "marks_weight": 50,
+      "lines": [
+        {
+          "syllabus_line_id": "kas-economy",
+          "text": {
+            "en": "Indian Economy, Planning, NITI Aayog, Public Finance, GST, Banking & Kerala Development Model",
+            "ml": "ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ, ആസൂത്രണം, പൊതുധനകാര്യം, GST, ബാങ്കിംഗ് & കേരള വികസന മാതൃക"
+          },
+          "topic_ids": [
+            "economy-planning-niti-banking",
+            "economy-public-finance-gst",
+            "economy-kerala-model-sectors"
+          ]
+        },
+        {
+          "syllabus_line_id": "kas-scitech-env-ca",
+          "text": {
+            "en": "Science & Technology (ISRO, Atomic, ICT, Biotech), Biodiversity, Climate/Disaster Management & Current Events",
+            "ml": "ശാസ്ത്ര-സാങ്കേതികവിദ്യ (ISRO, ICT, ബയോടെക്), ജൈവവൈവിധ്യം, ദുരന്തനിവാരണം & ആനുകാലികം"
+          },
+          "topic_ids": [
+            "science-tech-space-atomic-defence",
+            "science-tech-ict-biotech",
+            "general-science-biology",
+            "general-science-physics",
+            "general-science-chemistry",
+            "environment-biodiversity-kerala-parks",
+            "environment-climate-disaster-management",
+            "current-affairs-kerala-monthly",
+            "current-affairs-india-world-monthly"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "kas-p2-languages",
+      "title": {
+        "en": "Paper II (D) — Language Proficiency (English & Malayalam)",
+        "ml": "പേപ്പർ II (D) — ഭാഷാശേഷി (ഇംഗ്ലീഷ് & മലയാളം)"
+      },
+      "marks_weight": 50,
+      "lines": [
+        {
+          "syllabus_line_id": "kas-english-malayalam",
+          "text": {
+            "en": "English Grammar, Comprehension & Vocabulary (30 Marks); Malayalam Grammar, Usage & Vocabulary (20 Marks)",
+            "ml": "ഇംഗ്ലീഷ് വ്യാകരണം & പദസമ്പത്ത് (30 മാർക്ക്); മലയാളം വ്യാകരണം & പദസമ്പത്ത് (20 മാർക്ക്)"
+          },
+          "topic_ids": [
+            "english-grammar-tenses-voice",
+            "english-vocabulary-idioms-comprehension",
+            "malayalam-grammar-sandhi-samasam",
+            "malayalam-vocabulary-proverbs"
+          ]
+        }
+      ]
+    }
+  ]
 }
