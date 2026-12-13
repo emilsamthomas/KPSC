@@ -1,23 +1,37 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import StudyPlannerIsland from "../components/StudyPlannerIsland.tsx";
+import catalog from "../generated/catalog.json";
 ---
-<BaseLayout title="Adaptive Study Planner (Invite-Only)">
-  <section class="card">
-    <span class="badge badge-pending">Invite-Only Feature · Member Gate</span>
-    <h1 style="margin-top: 0.4rem;">Adaptive Daily &amp; Weekly Study Planner</h1>
-    <p>
-      Personalised weekly schedules combine your target KPSC exam dates, hours per day, SM-2 flashcard due queue,
-      weak-topic remediation drills, and unfinished syllabus lines via <code>POST /api/planner/generate</code>.
+<BaseLayout
+  title="Adaptive Daily & Weekly Study Planner"
+  description="Free public Kerala PSC study planner that generates a daily schedule across syllabus lessons, Current Affairs 2026, past papers, and SM-2 flashcards."
+>
+  <section class="card card-hero">
+    <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff; border-color:rgba(255,255,255,0.4);">
+      100% Free &amp; Public · Works Offline
+    </span>
+    <h1 style="margin:0.35rem 0;">Adaptive Daily &amp; Weekly Study Planner</h1>
+    <p class="hero-sub" style="margin:0 0 0.35rem;">
+      Pick your target KPSC exam, exam date, and daily study hours to generate an actionable 7-day roadmap balancing core syllabus lessons, Current Affairs 2026, past papers, and SM-2 flashcard reviews.
     </p>
-    <p lang="ml">
-      നിങ്ങളുടെ ലക്ഷ്യപരീക്ഷാ തീയതിയും പ്രതിദിന പഠനസമയവും അനുസരിച്ച് SM-2 കാർഡുകളും ദുർബല വിഷയങ്ങളും ക്രമീകരിക്കുന്ന പഠന പ്ലാനർ.
-    </p>
-    <p style="color: var(--muted); font-size: 0.92rem;">
-      Your offline study state in IndexedDB synchronizes safely via <code>POST /api/sync/progress</code> with
-      invite-only member authentication.
+    <p lang="ml" class="hero-sub" style="margin:0;">
+      ലക്ഷ്യപരീക്ഷയും പ്രതിദിന പഠനസമയവും നൽകിയാൽ പാഠങ്ങൾ, ആനുകാലികം, മുൻകാല ചോദ്യപേപ്പറുകൾ, ഫ്ലാഷ്കാർഡുകൾ എന്നിവ ഉൾപ്പെടുത്തി 7 ദിവസത്തെ പഠന പ്ലാൻ തയ്യാറാക്കാം.
     </p>
   </section>
 
-  <StudyPlannerIsland client:load />
+  <StudyPlannerIsland
+    client:load
+    exams={catalog.coverage.exams.map((ex) => ({
+      exam_id: ex.exam_id,
+      title_en: ex.title.en,
+      module_ids: ex.module_ids,
+    }))}
+    lessons={catalog.lessons.map((l) => ({
+      lesson_id: l.lesson_id,
+      module_id: l.module_id,
+      title_en: l.title.en,
+      minutes: l.estimated_read_minutes,
+    }))}
+  />
 </BaseLayout>

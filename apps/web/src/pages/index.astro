@@ -6,32 +6,43 @@ import catalog from "../generated/catalog.json";
 const totals = catalog.coverage.totals;
 const caStaticCount = catalog.current_affairs.static_2026.topics.length;
 const caDailyCount = catalog.current_affairs.daily.items.length;
+const papersCount = catalog.papers.length;
+const totalPaperQuestions = catalog.papers.reduce((s, p) => s + p.summary.total_questions, 0);
+const textbooksCount = catalog.library_summary.textbooks_ingested;
+const textbookPagesCount = catalog.library_summary.textbook_pages_indexed;
 ---
-<BaseLayout title="Exam Selector">
+<BaseLayout title="All-in-One Kerala PSC Study Hub">
   <section class="card card-hero">
     <div style="display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.55rem;">
-      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
-        {totals.exams_ingested}/{totals.exams_total} Official Syllabi Mapped
+      <span class="badge" style="background:rgba(255,255,255,0.22); color:#fff; border-color:rgba(255,255,255,0.4);">
+        100% Free &amp; Public · No Login Required
       </span>
       <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
-        {totals.published_verified_lessons}/{totals.topics_total} Verified Lessons
+        {totals.exams_ingested} Official Syllabi
       </span>
       <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
-        {totals.special_topics_count} Special Topics
+        {papersCount} Past Papers ({totalPaperQuestions} Qs)
       </span>
       <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
-        {caStaticCount} Static CA 2026 Dossiers
+        {totals.published_verified_lessons} Lessons · {textbookPagesCount} SCERT Pages
       </span>
     </div>
-    <h1 style="margin: 0 0 0.35rem;">KPSC Self-Study — All-Exam Framework</h1>
-    <p class="hero-sub" style="margin: 0 0 0.35rem;">{catalog.i18n.en.tagline}</p>
-    <p lang="ml" class="hero-sub" style="margin: 0 0 0.85rem;">{catalog.i18n.ml.tagline}</p>
+    <h1 style="margin: 0 0 0.35rem;">KPSC Self-Study — Everything You Need for Kerala PSC</h1>
+    <p class="hero-sub" style="margin: 0 0 0.35rem;">
+      Complete bilingual (Malayalam + English) preparation: official syllabi, consolidated-to-expanded lessons, exact-page highlighted SCERT textbook citations, daily &amp; static CA 2026, {totalPaperQuestions} past KPSC questions, timed 1/3 negative-marking mocks, flashcards, and adaptive study planner.
+    </p>
+    <p lang="ml" class="hero-sub" style="margin: 0 0 0.85rem;">
+      കേരള പി.എസ്.സി പരീക്ഷകൾക്ക് ആവശ്യമായ എല്ലാം ഒരൊറ്റ ഇടത്ത് — ലോഗിൻ ഇല്ലാതെ എല്ലാവർക്കും പൂർണ്ണമായും സൗജന്യം.
+    </p>
     <div style="display: flex; flex-wrap: wrap; gap: 0.55rem;">
       <a class="btn" href="/current-affairs" style="background:#ffffff; color:#0f766e; border-color:#ffffff;">
         Current Affairs 2026 ({caDailyCount} Daily + {caStaticCount} Static) →
       </a>
-      <a class="btn" href="/lessons" style="background:rgba(255,255,255,0.15); color:#ffffff; border-color:rgba(255,255,255,0.4);">
-        Explore Lessons &amp; Special Topics
+      <a class="btn" href="/mocks" style="background:rgba(255,255,255,0.18); color:#ffffff; border-color:rgba(255,255,255,0.45);">
+        Start Timed Mock Test
+      </a>
+      <a class="btn" href="/library" style="background:rgba(255,255,255,0.18); color:#ffffff; border-color:rgba(255,255,255,0.45);">
+        Open SCERT Textbook Reader
       </a>
     </div>
   </section>
@@ -39,35 +50,68 @@ const caDailyCount = catalog.current_affairs.daily.items.length;
   <section class="grid" style="margin-bottom: 1rem;">
     <article class="card special-spotlight" style="margin-bottom: 0;">
       <span class="badge badge-gold">Updated {catalog.current_affairs.daily.last_updated}</span>
-      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.08rem;">
+      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
         <a href="/current-affairs" style="text-decoration:none; color:var(--text);">Daily &amp; Static CA 2026–27</a>
       </h2>
       <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
-        Auto-synced daily PIB &amp; Akashvani updates plus all 29 Static CA dossiers (Nobel 2026, Asian Games, Keralam Act, VB-G RAM G, IBCA, Cabinet &amp; more).
+        Daily official updates + all {caStaticCount} Static CA dossiers (Nobel 2026, Asian Games, Keralam Act, VB-G RAM G, IBCA, Cabinet &amp; more).
       </p>
       <a class="btn btn-primary" href="/current-affairs">Open Current Affairs →</a>
     </article>
 
     <article class="card" style="margin-bottom: 0;">
       <span class="badge badge-accent">Consolidated → Expanded</span>
-      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.08rem;">
+      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
         <a href="/lessons" style="text-decoration:none; color:var(--text);">Topics → Subtopics → Specifics</a>
       </h2>
       <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
-        56 source-verified bilingual lessons including {totals.special_topics_count} Special Topics, 560 MCQs, and 280 flashcards.
+        {totals.published_verified_lessons} verified bilingual lessons including {totals.special_topics_count} Special Topics, 560 MCQs, and 280 SM-2 flashcards.
       </p>
       <a class="btn" href="/lessons">Browse Syllabus Tree →</a>
     </article>
 
     <article class="card" style="margin-bottom: 0; border-color: var(--cite-border); background: var(--cite-bg);">
-      <span class="badge badge-cite">Tier A &amp; B Grounded</span>
-      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.08rem; color: var(--cite-text);">
-        NCERT, SCERT &amp; Official Citations
+      <span class="badge badge-cite">Exact-Page Highlighted</span>
+      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem; color: var(--cite-text);">
+        <a href="/library" style="text-decoration:none; color:var(--cite-text);">SCERT Textbook Reader ({textbooksCount} Books)</a>
       </h2>
       <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
-        Every lesson and CA dossier links directly to official NCERT, SCERT Kerala, KPSC, PRS India, and PIB verification sources.
+        Click any textbook citation in Past Papers or Lessons to jump straight to the exact page ({textbookPagesCount} indexed pages) with the matching passage highlighted.
       </p>
-      <a class="btn" href="/papers">View 200 Past Questions →</a>
+      <a class="btn" href="/library">Open Textbook Reader →</a>
+    </article>
+
+    <article class="card" style="margin-bottom: 0;">
+      <span class="badge badge-ok">{papersCount} Official 2026 Papers</span>
+      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
+        <a href="/papers" style="text-decoration:none; color:var(--text);">Past Papers ({totalPaperQuestions} Questions)</a>
+      </h2>
+      <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
+        LDC, LGS, Degree Prelims, CPO, Fire Officer, VFA, Excise Inspector, KAT Assistant, University Assistant &amp; Overseer with official keys and exact SCERT page links.
+      </p>
+      <a class="btn" href="/papers">Solve Past Papers →</a>
+    </article>
+
+    <article class="card" style="margin-bottom: 0;">
+      <span class="badge badge-gold">1/3 Negative Marking</span>
+      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
+        <a href="/mocks" style="text-decoration:none; color:var(--text);">Timed Mock Tests &amp; Weak-Topic Audit</a>
+      </h2>
+      <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
+        Full 15 / 25 / 50 / 100-question timed mocks with official KPSC +1 / −0.333 scoring and direct lesson revision links.
+      </p>
+      <a class="btn" href="/mocks">Take Timed Mock →</a>
+    </article>
+
+    <article class="card" style="margin-bottom: 0;">
+      <span class="badge badge-accent">7-Day Roadmap</span>
+      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
+        <a href="/planner" style="text-decoration:none; color:var(--text);">Adaptive Study Planner &amp; Flashcards</a>
+      </h2>
+      <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
+        Build a personalized daily schedule balancing syllabus lessons, Current Affairs 2026, past papers, and SM-2 flashcard reviews.
+      </p>
+      <a class="btn" href="/planner">Build Study Plan →</a>
     </article>
   </section>
 

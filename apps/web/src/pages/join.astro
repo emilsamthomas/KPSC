@@ -1,22 +1,26 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import AuthPortalIsland from "../components/AuthPortalIsland.tsx";
 ---
-<BaseLayout title="Invite Membership & Account Sync">
+<BaseLayout
+  title="Open Access — No Invite Required"
+  description="KPSC Self-Study is 100% free and public for every Kerala PSC aspirant — no invite code or login required."
+>
   <section class="card card-hero">
-    <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
-      Zero-Cost Invite-Only Access · Member+
+    <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff; border-color:rgba(255,255,255,0.4);">
+      100% Public &amp; Free · No Invite Needed
     </span>
-    <h1 style="margin:0.35rem 0 0.25rem;">Invite Membership &amp; Cloud Sync</h1>
-    <p class="hero-sub" style="margin:0 0 0.35rem;">
-      Open-core syllabi, 56 verified lessons, past papers, topic practice, and SM-2 flashcards remain free with
-      zero login. Redeem an invite code or apply to the waitlist to unlock timed mocks, adaptive study planning,
-      SCERT full-textbook search, and cross-device IndexedDB sync.
+    <h1 style="margin:0.4rem 0 0.35rem;">Everything Is Unlocked for Everyone</h1>
+    <p class="hero-sub" style="margin:0 0 0.4rem;">
+      No invite code, waitlist, or login is required. Every syllabus, fast-learning lesson, exact-page SCERT textbook reader, past question paper, timed 1/3 negative-marking mock test, SM-2 flashcard deck, and study planner is open to every Kerala PSC aspirant.
     </p>
-    <p lang="ml" class="hero-sub" style="margin:0; font-size:0.94rem;">
-      പൊതു പാഠങ്ങളും പരിശീലന ചോദ്യങ്ങളും ഫ്ലാഷ്കാർഡുകളും ലോഗിൻ ഇല്ലാതെ തന്നെ ഉപയോഗിക്കാം. ഇൻവൈറ്റ് കോഡ് വഴി മോക്ക് ടെസ്റ്റുകളും സ്റ്റഡി പ്ലാനറും പാഠപുസ്തക തിരയലും അൺലോക്ക് ചെയ്യാം.
+    <p lang="ml" class="hero-sub" style="margin:0 0 0.85rem;">
+      ഇൻവൈറ്റ് കോഡോ ലോഗിനോ ആവശ്യമില്ല! എല്ലാ പാഠങ്ങളും, SCERT പാഠപുസ്തക പേജുകളും, മുൻകാല ചോദ്യപേപ്പറുകളും, മോക്ക് ടെസ്റ്റുകളും, സ്റ്റഡി പ്ലാനറും എല്ലാവർക്കും സൗജന്യമായി തുറന്നിരിക്കുന്നു.
     </p>
+    <div style="display:flex; flex-wrap:wrap; gap:0.55rem;">
+      <a class="btn" href="/" style="background:#ffffff; color:#0f766e; border-color:#ffffff;">Start Studying →</a>
+      <a class="btn" href="/mocks" style="background:rgba(255,255,255,0.16); color:#fff; border-color:rgba(255,255,255,0.4);">Take a Timed Mock</a>
+      <a class="btn" href="/library" style="background:rgba(255,255,255,0.16); color:#fff; border-color:rgba(255,255,255,0.4);">Open Textbook Reader</a>
+      <a class="btn" href="/planner" style="background:rgba(255,255,255,0.16); color:#fff; border-color:rgba(255,255,255,0.4);">Build Study Plan</a>
+    </div>
   </section>
-
-  <AuthPortalIsland client:load />
 </BaseLayout>

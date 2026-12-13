@@ -151,9 +151,9 @@ export async function validateRepository(
     }
   }
   // Sanity check that fail-closed API default works as configured
-  const publicApiCheck = authorizeRoute(accessRules, "public", "api", "/api/mocks/test");
+  const publicApiCheck = authorizeRoute(accessRules, "public", "api", "/api/admin/invites");
   if (publicApiCheck.allowed) {
-    errors.push("config/access-rules.json: public role unexpectedly allowed on /api/mocks/test");
+    errors.push("config/access-rules.json: public role unexpectedly allowed on /api/admin/invites");
   }
   const pubTransitionCheck = canTransitionWorkflow(
     accessRules,

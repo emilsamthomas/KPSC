@@ -1,0 +1,243 @@
+{
+  "exam_id": "beat-forest-officer",
+  "title": {
+    "en": "Beat Forest Officer (BFO) — Kerala Forest Department",
+    "ml": "ബീറ്റ് ഫോറസ്റ്റ് ഓഫീസർ (BFO) — കേരള വനം വകുപ്പ്"
+  },
+  "syllabus_source": "official_pdf",
+  "expected_pdf_filename": "beat-forest-officer-syllabus.pdf",
+  "category_numbers": [
+    "027/2025"
+  ],
+  "level": "police_excise_fire",
+  "volume_tier": "tier1_high",
+  "stages": [
+    "prelims",
+    "mains",
+    "physical_endurance"
+  ],
+  "pattern": {
+    "status": "confirmed",
+    "total_questions": 100,
+    "total_marks": 100,
+    "duration_minutes": 75,
+    "medium_options": [
+      "ml",
+      "en",
+      "ta",
+      "kn"
+    ],
+    "sections": [
+      {
+        "section_id": "beat-off-cpo-part1-gk",
+        "title": {
+          "en": "Part I — General Knowledge (History, Geography, Econ, Constitution, Kerala Governance, Science, Arts/Sports)",
+          "ml": "ഭാഗം I — പൊതുവിജ്ഞാനം (ചരിത്രം, ഭൂമിശാസ്ത്രം, സാമ്പത്തികശാസ്ത്രം, ഭരണഘടന, ശാസ്ത്രം, കല/കായികം)"
+        },
+        "question_count": 40,
+        "marks": 40,
+        "module_ids": [
+          "kerala-history-geography",
+          "kerala-renaissance",
+          "indian-history",
+          "indian-geography",
+          "economy-india-kerala",
+          "constitution-and-acts",
+          "kerala-schemes-governance",
+          "general-science",
+          "general-gk-civics"
+        ]
+      },
+      {
+        "section_id": "beat-off-cpo-part2-ca",
+        "title": {
+          "en": "Part II — Current Affairs",
+          "ml": "ഭാഗം II — ആനുകാലിക വിഷയങ്ങൾ"
+        },
+        "question_count": 10,
+        "marks": 10,
+        "module_ids": [
+          "current-affairs"
+        ]
+      },
+      {
+        "section_id": "beat-off-cpo-part3-quant-reasoning",
+        "title": {
+          "en": "Part III — Simple Arithmetic & Mental Ability",
+          "ml": "ഭാഗം III — ലഘുഗണിതവും മാനസികശേഷിയും"
+        },
+        "question_count": 10,
+        "marks": 10,
+        "module_ids": [
+          "quantitative-aptitude",
+          "mental-ability-reasoning"
+        ]
+      },
+      {
+        "section_id": "beat-off-cpo-part4-english",
+        "title": {
+          "en": "Part IV — General English",
+          "ml": "ഭാഗം IV — ജനറൽ ഇംഗ്ലീഷ്"
+        },
+        "question_count": 10,
+        "marks": 10,
+        "module_ids": [
+          "english-language"
+        ]
+      },
+      {
+        "section_id": "beat-off-cpo-part5-regional",
+        "title": {
+          "en": "Part V — Regional Language (Malayalam / Kannada / Tamil)",
+          "ml": "ഭാഗം V — പ്രാദേശിക ഭാഷ (മലയാളം / കന്നഡ / തമിഴ്)"
+        },
+        "question_count": 10,
+        "marks": 10,
+        "module_ids": [
+          "malayalam-language"
+        ]
+      },
+      {
+        "section_id": "beat-off-cpo-part6-special-topics",
+        "title": {
+          "en": "Part VI — Special Topics (Criminal Law, Kerala Police Act, NDPS, POCSO, IT & RTI Acts)",
+          "ml": "ഭാഗം VI — സ്പെഷ്യൽ ടോപ്പിക്സ് (IPC, CrPC, കേരള പോലീസ് ആക്ട്, NDPS, POCSO, IT & RTI ആക്ടുകൾ)"
+        },
+        "question_count": 20,
+        "marks": 20,
+        "module_ids": [
+          "constitution-and-acts",
+          "kerala-schemes-governance"
+        ]
+      }
+    ]
+  },
+  "scoring": {
+    "status": "confirmed",
+    "marks_per_question": 1,
+    "duration_minutes": 75,
+    "negative_marking": {
+      "enabled": true,
+      "penalty_per_wrong": 0.3333,
+      "penalty_fraction_label": "1/3"
+    },
+    "cancelled_question_policy": "exclude_and_rescale",
+    "rounding_precision": 2
+  },
+  "syllabus_source_ids": [
+    "kpsc-syllabus-police-cpo-fire-excise"
+  ],
+  "syllabus_units": [
+    {
+      "unit_id": "beat-off-cpo-gk-social-polity",
+      "title": {
+        "en": "Part I — History, Geography, Economics, Constitution & Kerala Governance (26 Marks)",
+        "ml": "ഭാഗം I — ചരിത്രം, ഭൂമിശാസ്ത്രം, സാമ്പത്തികശാസ്ത്രം, ഭരണഘടന, കേരള ഭരണം (26 മാർക്ക്)"
+      },
+      "marks_weight": 26,
+      "lines": [
+        {
+          "syllabus_line_id": "beat-off-cpo-hist-geog-econ",
+          "text": {
+            "en": "Kerala, Indian & World History (5); Earth, Indian & Kerala Geography (5); Indian Economy, Five Year Plans, NITI Aayog & Green Revolution (5)",
+            "ml": "കേരള/ഇന്ത്യ/ലോക ചരിത്രം (5); ഭൂമിശാസ്ത്രം (5); ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ, നീതി ആയോഗ്, ഹരിതവിപ്ലവം (5)"
+          },
+          "topic_ids": [
+            "kerala-history-european-formation",
+            "kerala-renaissance-reformers",
+            "indian-history-freedom-movement",
+            "indian-geography-physiography",
+            "kerala-geography-physiography-rivers",
+            "economy-planning-niti-banking"
+          ]
+        },
+        {
+          "syllabus_line_id": "beat-off-cpo-constitution-kerala-gov",
+          "text": {
+            "en": "Indian Constitution — Preamble, FR, DPSP, Fundamental Duties, Amendments (42, 44, 52, 73, 74, 86, 91), Panchayati Raj, Union/State/Concurrent Lists (8); Kerala State Civil Service, Commissions, Disaster Management & Welfare (3)",
+            "ml": "ഇന്ത്യൻ ഭരണഘടന, ഭേദഗതികൾ (42, 44, 52, 73, 74, 86, 91), പഞ്ചായത്തീരാജ് (8); കേരള ഭരണസംവിധാനങ്ങളും ക്ഷേമപദ്ധതികളും (3)"
+          },
+          "topic_ids": [
+            "constitution-preamble-salient-features",
+            "constitution-fundamental-rights-dpsp-duties",
+            "lsg-constitutional-amendments",
+            "kerala-schemes-welfare-missions",
+            "kerala-governance-departments-bodies"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "beat-off-cpo-science-culture-ca",
+      "title": {
+        "en": "Parts I & II — General Science, Arts/Sports/Culture & Current Affairs (24 Marks)",
+        "ml": "ഭാഗം I & II — ശാസ്ത്രം, കല/കായികം/സംസ്കാരം, ആനുകാലികം (24 മാർക്ക്)"
+      },
+      "marks_weight": 24,
+      "lines": [
+        {
+          "syllabus_line_id": "beat-off-cpo-sci-culture-ca",
+          "text": {
+            "en": "Life Science & Public Health (4), Physics & ISRO (3), Chemistry (3), Kerala Arts, Sports, Literature & Culture (4), Current Affairs (10)",
+            "ml": "ജീവശാസ്ത്രവും പൊതുജനാരോഗ്യവും (4), ഭൗതികശാസ്ത്രം (3), രസതന്ത്രം (3), കല/കായികം/സാഹിത്യം (4), ആനുകാലികം (10)"
+          },
+          "topic_ids": [
+            "general-science-biology",
+            "general-science-physics",
+            "general-science-chemistry",
+            "general-gk-art-culture-sports",
+            "current-affairs-kerala-monthly",
+            "current-affairs-india-world-monthly"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "beat-off-cpo-quant-languages",
+      "title": {
+        "en": "Parts III, IV & V — Arithmetic/Reasoning, English & Malayalam (30 Marks)",
+        "ml": "ഭാഗം III, IV & V — ഗണിതം/റീസണിംഗ്, ഇംഗ്ലീഷ്, മലയാളം (30 മാർക്ക്)"
+      },
+      "marks_weight": 30,
+      "lines": [
+        {
+          "syllabus_line_id": "beat-off-cpo-quant-eng-mal",
+          "text": {
+            "en": "Simple Arithmetic (5) & Mental Ability/Reasoning (5); English Grammar (5) & Vocabulary (5); Malayalam Grammar & Vocabulary (10)",
+            "ml": "ലഘുഗണിതവും മാനസികശേഷിയും (10); ജനറൽ ഇംഗ്ലീഷ് (10); മലയാളം വ്യാകരണവും പദസമ്പത്തും (10)"
+          },
+          "topic_ids": [
+            "quant-number-system-simplification",
+            "quant-percentage-profit-interest",
+            "reasoning-coding-blood-direction",
+            "english-grammar-tenses-voice",
+            "english-vocabulary-idioms-comprehension",
+            "malayalam-grammar-sandhi-samasam",
+            "malayalam-vocabulary-proverbs"
+          ]
+        }
+      ]
+    },
+    {
+      "unit_id": "beat-off-cpo-special-topics",
+      "title": {
+        "en": "Part VI — Special Topics: Criminal Laws, Kerala Police Act, NDPS, POCSO, IT & RTI (20 Marks)",
+        "ml": "ഭാഗം VI — സ്പെഷ്യൽ ടോപ്പിക്സ്: ക്രിമിനൽ നിയമങ്ങൾ, കേരള പോലീസ് ആക്ട്, NDPS, POCSO, IT & RTI (20 മാർക്ക്)"
+      },
+      "marks_weight": 20,
+      "lines": [
+        {
+          "syllabus_line_id": "beat-off-cpo-special-acts",
+          "text": {
+            "en": "IPC 1860 (4), CrPC 1973 (3), Indian Evidence Act 1872 (2), Kerala Police Act 2011 (3), NDPS Act 1985 (2), POCSO Act 2012 (2), Information Technology Act 2000 (2), Right to Information Act 2005 (2)",
+            "ml": "ഇന്ത്യൻ ശിക്ഷാനിയമം (4), CrPC (3), തെളിവുനിയമം (2), കേരള പോലീസ് ആക്ട് 2011 (3), NDPS ആക്ട് (2), POCSO ആക്ട് (2), ഐ.ടി ആക്ട് 2000 (2), വിവരാവകാശ നിയമം 2005 (2)"
+          },
+          "topic_ids": [
+            "constitution-key-acts-rti-rights-cyber",
+            "kerala-governance-departments-bodies"
+          ]
+        }
+      ]
+    }
+  ]
+}

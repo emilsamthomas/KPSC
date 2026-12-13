@@ -256,11 +256,23 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
                 {q.key_change_note && q.key_status === "changed" && !picked && (
                   <div>{q.key_change_note}</div>
                 )}
-                {q.textbook_refs.map((ref) => (
-                  <div key={`${ref.textbook_id}-${ref.page_from}`}>
-                    SCERT Ref: <code>{ref.textbook_id}</code> Ch.{ref.chapter_no} (p.{ref.page_from})
+                {q.textbook_refs.length > 0 && (
+                  <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-top:0.5rem;">
+                    {q.textbook_refs.map((ref) => {
+                      const readerUrl = `/library/?book=${encodeURIComponent(ref.textbook_id)}&page=${ref.page_from}&q=${encodeURIComponent(renderOptText(q.stem).slice(0, 140))}&from=${encodeURIComponent(`${paper.question_paper_code} Q${qno}`)}`;
+                      return (
+                        <a
+                          key={`${ref.textbook_id}-${ref.page_from}`}
+                          href={readerUrl}
+                          class="btn"
+                          style="background:#eff6ff; border-color:#93c5fd; color:#1e3a8a; font-size:0.84rem; padding:0.32rem 0.65rem;"
+                        >
+                          📖 Open Exact Page (Highlighted): {ref.textbook_id} · Ch.{ref.chapter_no} p.{ref.page_from} ↗
+                        </a>
+                      );
+                    })}
                   </div>
-                ))}
+                )}
               </div>
             )}
           </article>

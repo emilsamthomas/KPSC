@@ -61,19 +61,27 @@ const isVerified = Boolean(lesson.verified_by && lesson.verified_at);
       <a href="#citations" class="badge badge-cite" style="text-decoration:none;">Jump to full bibliography ↓</a>
     </div>
     <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
-      {lesson.citations.map((cit) => (
-        <a
-          href={cit.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="citation-item"
-          style="text-decoration:none; display:inline-flex; align-items:center; gap:0.35rem; padding:0.35rem 0.65rem;"
-        >
-          <span class="badge badge-cite">{cit.citation_id}</span>
-          <span style="color:var(--text); font-weight:600;">{cit.source_title_en}</span>
-          <span style="color:#1d4ed8;">↗</span>
-        </a>
-      ))}
+      {lesson.citations.map((cit) => {
+        const hasLocalBook = Boolean(cit.location.textbook_id && cit.location.textbook_id !== "ncert-official-textbooks");
+        const href = hasLocalBook
+          ? `/library/?book=${encodeURIComponent(cit.location.textbook_id!)}&page=${cit.location.page_from ?? 1}&q=${encodeURIComponent(lesson.title.en)}&from=${encodeURIComponent(lesson.title.en)}`
+          : cit.url;
+        return (
+          <a
+            href={href}
+            target={hasLocalBook ? undefined : "_blank"}
+            rel={hasLocalBook ? undefined : "noopener noreferrer"}
+            class="citation-item"
+            style="text-decoration:none; display:inline-flex; align-items:center; gap:0.35rem; padding:0.35rem 0.65rem;"
+          >
+            <span class="badge badge-cite">{cit.citation_id}</span>
+            <span style="color:var(--text); font-weight:600;">
+              {hasLocalBook ? `📖 Open p.${cit.location.page_from ?? 1} · ` : ""}{cit.source_title_en}
+            </span>
+            <span style="color:#1d4ed8;">↗</span>
+          </a>
+        );
+      })}
     </div>
   </section>
 
@@ -187,7 +195,20 @@ const isVerified = Boolean(lesson.verified_by && lesson.verified_at);
           <div style="font-size:0.85rem; color:var(--muted);">
             Verified {cit.last_verified}
             {cit.location.textbook_id && (
-              <span> · <code>{cit.location.textbook_id}</code> Ch.{cit.location.chapter_no} (p.{cit.location.page_from}–{cit.location.page_to})</span>
+              <span>
+                {" · "}<code>{cit.location.textbook_id}</code> Ch.{cit.location.chapter_no} (p.{cit.location.page_from}–{cit.location.page_to})
+                {cit.location.textbook_id !== "ncert-official-textbooks" && (
+                  <>
+                    {" · "}
+                    <a
+                      href={`/library/?book=${encodeURIComponent(cit.location.textbook_id)}&page=${cit.location.page_from ?? 1}&q=${encodeURIComponent(lesson.title.en)}&from=${encodeURIComponent(lesson.title.en)}`}
+                      style="font-weight:700;"
+                    >
+                      📖 Open Exact Page (Highlighted) →
+                    </a>
+                  </>
+                )}
+              </span>
             )}
             {cit.location.article_or_clause && <span> · {cit.location.article_or_clause}</span>}
             {cit.location.document_section && <span> · {cit.location.document_section}</span>}

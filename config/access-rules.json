@@ -8,7 +8,7 @@
   "roles": {
     "public": {
       "inherits": [],
-      "description": "Unauthenticated visitor; full access to open-core learning resources",
+      "description": "Open public access — full access to all study resources, mocks, planner, and exact-page textbook reader without invite or login",
       "permissions": [
         "syllabi:read",
         "papers:read",
@@ -18,17 +18,17 @@
         "progress:local",
         "error_report:create",
         "waitlist:apply",
-        "auth:public"
+        "auth:public",
+        "mock_tests:full",
+        "analytics:advanced",
+        "study_plan:personalized",
+        "textbook_library:read_search"
       ]
     },
     "member": {
       "inherits": ["public"],
-      "description": "Invite-only aspirant account with mock series, advanced analytics, personalized plans, and textbook library",
+      "description": "Optional signed-in aspirant account with cloud progress sync",
       "permissions": [
-        "mock_tests:full",
-        "analytics:advanced",
-        "study_plan:personalized",
-        "textbook_library:read_search",
         "progress:cloud_sync"
       ]
     },

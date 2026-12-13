@@ -173,9 +173,30 @@ const catalog = {
 const generatedDir = path.join(repoRoot, "apps", "web", "src", "generated");
 const publicDataDir = path.join(repoRoot, "apps", "web", "public", "data");
 const publicLessonsDir = path.join(publicDataDir, "lessons");
+const publicTextbooksDir = path.join(publicDataDir, "textbooks");
 await mkdir(generatedDir, { recursive: true });
 await mkdir(publicDataDir, { recursive: true });
 await mkdir(publicLessonsDir, { recursive: true });
+await mkdir(publicTextbooksDir, { recursive: true });
+
+const textbookIndex = textbooks
+  .map((tb) => {
+    const nonEmptyPages = (tb.pages ?? []).filter((p) => p.text_nfc.trim().length > 0);
+    return {
+      textbook_id: tb.textbook_id,
+      board: tb.board,
+      class_level: tb.class_level,
+      subject: tb.subject,
+      part: tb.part ?? null,
+      medium: tb.medium,
+      edition_year: tb.edition_year,
+      total_pages: tb.total_pages,
+      indexed_pages: nonEmptyPages.length,
+      page_numbers: nonEmptyPages.map((p) => p.page_no),
+      gdrive_url: (tb as unknown as { gdrive_url?: string }).gdrive_url ?? null,
+    };
+  })
+  .sort((a, b) => Number(a.class_level) - Number(b.class_level) || a.textbook_id.localeCompare(b.textbook_id));
 
 const flashcards = generateFlashcardsFromLessons(publishedLessons);
 const practiceBank = publishedLessons.flatMap((lesson) =>
@@ -202,6 +223,7 @@ const staticRoutes = [
   "/coverage",
   "/current-affairs",
   "/lessons",
+  "/library",
   "/practice",
   "/flashcards",
   "/papers",
@@ -231,6 +253,32 @@ await Promise.all([
   writeFile(path.join(publicDataDir, "kpsc-exam-calendar.ics"), fullIcs, "utf8"),
   writeFile(path.join(publicDir, "sitemap.xml"), sitemapXml, "utf8"),
   writeFile(path.join(publicDir, "robots.txt"), robotsTxt, "utf8"),
+  writeFile(
+    path.join(publicTextbooksDir, "index.json"),
+    `${JSON.stringify({ total: textbookIndex.length, indexed_pages: indexedTextbookPages, textbooks: textbookIndex })}\n`,
+    "utf8",
+  ),
+  ...textbooks.map((tb) =>
+    writeFile(
+      path.join(publicTextbooksDir, `${tb.textbook_id}.json`),
+      `${JSON.stringify({
+        textbook_id: tb.textbook_id,
+        board: tb.board,
+        class_level: tb.class_level,
+        subject: tb.subject,
+        part: tb.part ?? null,
+        medium: tb.medium,
+        edition_year: tb.edition_year,
+        total_pages: tb.total_pages,
+        gdrive_url: (tb as unknown as { gdrive_url?: string }).gdrive_url ?? null,
+        chapters: tb.chapters ?? [],
+        pages: (tb.pages ?? [])
+          .filter((p) => p.text_nfc.trim().length > 0)
+          .map((p) => ({ page_no: p.page_no, text_nfc: p.text_nfc })),
+      })}\n`,
+      "utf8",
+    ),
+  ),
   writeFile(
     path.join(publicDataDir, "flashcards.json"),
     `${JSON.stringify({ total: flashcards.length, cards: flashcards })}\n`,

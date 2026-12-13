@@ -1,163 +1,178 @@
-import { useEffect, useState } from "preact/hooks";
-import { loadLocalProgress } from "../lib/idb-progress.ts";
+import { useMemo, useState } from "preact/hooks";
 
-interface StudyBlock {
-  block_type: string;
+interface ExamMeta {
+  exam_id: string;
+  title_en: string;
+  module_ids: string[];
+}
+
+interface LessonMeta {
+  lesson_id: string;
+  module_id: string;
   title_en: string;
   minutes: number;
 }
 
+interface Props {
+  exams: ExamMeta[];
+  lessons: LessonMeta[];
+}
+
+interface PlanBlock {
+  type: "Lesson" | "Current Affairs" | "Past Papers" | "Flashcards" | "Timed Mock";
+  title: string;
+  minutes: number;
+  href: string;
+}
+
 interface DayPlan {
-  date_iso: string;
-  total_minutes: number;
-  blocks: StudyBlock[];
+  dayLabel: string;
+  dateIso: string;
+  totalMinutes: number;
+  blocks: PlanBlock[];
 }
 
-interface StudyPlanResult {
-  total_days: number;
-  hours_per_day: number;
-  days: DayPlan[];
-}
-
-export default function StudyPlannerIsland() {
-  const [role, setRole] = useState<string | null>(null);
-  const [examId, setExamId] = useState("degree-prelims");
+export default function StudyPlannerIsland({ exams, lessons }: Props) {
+  const [examId, setExamId] = useState(exams[0]?.exam_id ?? "");
   const [hoursPerDay, setHoursPerDay] = useState(2);
-  const [examDateIso, setExamDateIso] = useState("2027-03-01");
-  const [plan, setPlan] = useState<StudyPlanResult | null>(null);
-  const [errorMsg, setErrorMsg] = useState<string | null>(null);
-  const [busy, setBusy] = useState(false);
+  const [generated, setGenerated] = useState(true);
 
-  useEffect(() => {
-    void (async () => {
-      try {
-        const res = await fetch("/api/auth/me", { credentials: "include" });
-        const data = (await res.json()) as { authenticated: boolean; role: string };
-        setRole(data.authenticated && data.role !== "public" ? data.role : "public");
-      } catch {
-        setRole("public");
+  const selectedExam = useMemo(
+    () => exams.find((e) => e.exam_id === examId) ?? exams[0],
+    [exams, examId],
+  );
+
+  const days = useMemo<DayPlan[]>(() => {
+    if (!generated) return [];
+    const modSet = new Set(selectedExam?.module_ids ?? []);
+    const relevantLessons = lessons.filter((l) => modSet.size === 0 || modSet.has(l.module_id));
+    const pool = relevantLessons.length > 0 ? relevantLessons : lessons;
+    const totalMins = Math.max(60, Math.round(hoursPerDay * 60));
+    const caMins = Math.min(25, Math.round(totalMins * 0.2));
+    const fcMins = Math.min(20, Math.round(totalMins * 0.15));
+    const practiceMins = Math.min(35, Math.round(totalMins * 0.25));
+    const lessonBudget = Math.max(20, totalMins - caMins - fcMins - practiceMins);
+
+    const out: DayPlan[] = [];
+    const today = new Date();
+    let cursor = 0;
+
+    for (let d = 0; d < 7; d++) {
+      const dt = new Date(today.getTime() + d * 86400000);
+      const dateIso = dt.toISOString().slice(0, 10);
+      const blocks: PlanBlock[] = [];
+
+      // 1-2 syllabus lessons
+      let used = 0;
+      while (used < lessonBudget && pool.length > 0) {
+        const l = pool[cursor % pool.length];
+        cursor += 1;
+        const dur = Math.min(Math.max(l.minutes, 15), lessonBudget - used || 20);
+        blocks.push({
+          type: "Lesson",
+          title: l.title_en,
+          minutes: dur,
+          href: `/lessons/${l.lesson_id}`,
+        });
+        used += dur;
+        if (blocks.length >= 2) break;
       }
-    })();
-  }, []);
 
-  async function onGenerate(e: Event) {
-    e.preventDefault();
-    setBusy(true);
-    setErrorMsg(null);
-    try {
-      const local = await loadLocalProgress();
-      const dueCount = local
-        ? Object.keys(local.sm2_states ?? {}).length
-        : 0;
-      const res = await fetch("/api/planner/generate", {
-        method: "POST",
-        credentials: "include",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          target_exam_ids: [examId],
-          hours_per_day: hoursPerDay,
-          exam_date_iso: examDateIso,
-          completed_lesson_ids: local?.completed_lesson_ids ?? [],
-          due_flashcards_count: dueCount,
-        }),
+      blocks.push({
+        type: "Current Affairs",
+        title: d % 2 === 0 ? "Daily Current Affairs Feed (PIB & Akashvani)" : "Static CA 2026–27 (4 Dossiers)",
+        minutes: caMins,
+        href: "/current-affairs",
       });
-      const data = (await res.json()) as StudyPlanResult & { reason?: string; error?: string };
-      if (!res.ok) throw new Error(data.reason ?? data.error ?? `HTTP ${res.status}`);
-      setPlan(data);
-    } catch (err) {
-      setErrorMsg((err as Error).message);
-    } finally {
-      setBusy(false);
+
+      blocks.push({
+        type: d === 6 ? "Timed Mock" : "Past Papers",
+        title: d === 6 ? `Full Timed Mock — ${selectedExam?.title_en ?? "KPSC"}` : "25 Official Past Paper Questions + SCERT Refs",
+        minutes: practiceMins,
+        href: d === 6 ? "/mocks" : "/papers",
+      });
+
+      blocks.push({
+        type: "Flashcards",
+        title: "SM-2 Spaced-Repetition Flashcard Review",
+        minutes: fcMins,
+        href: "/flashcards",
+      });
+
+      out.push({
+        dayLabel: `Day ${d + 1}`,
+        dateIso,
+        totalMinutes: blocks.reduce((s, b) => s + b.minutes, 0),
+        blocks,
+      });
     }
-  }
-
-  if (role === null) {
-    return (
-      <section class="card">
-        <p style="margin:0; color:var(--muted);">Checking member session...</p>
-      </section>
-    );
-  }
-
-  if (role === "public") {
-    return (
-      <section class="card" style="border-left: 4px solid var(--accent);">
-        <h2 style="margin-top:0;">Member Invite Required for Adaptive Planner</h2>
-        <p style="margin-bottom:0.85rem;">
-          Sign in or redeem an invite code on <code>/join</code> to personalize weekly study blocks from your
-          IndexedDB mastery history and SM-2 card queue.
-        </p>
-        <a
-          href="/join"
-          style="display:inline-block; background: var(--accent); color: #fff; text-decoration:none; padding:0.55rem 1rem; border-radius:8px; font-weight:700;"
-        >
-          Sign In / Redeem Invite &rarr;
-        </a>
-      </section>
-    );
-  }
+    return out;
+  }, [generated, selectedExam, lessons, hoursPerDay]);
 
   return (
-    <section class="card">
-      <span class="badge badge-ok">Member Active ({role})</span>
-      <h2 style="margin:0.3rem 0 0.75rem;">Generate Personalized 7-Day Study Schedule</h2>
-      {errorMsg && (
-        <p style="color:#991b1b; background:#fef2f2; padding:0.55rem; border-radius:8px;">{errorMsg}</p>
-      )}
-      <form onSubmit={onGenerate} style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:end;">
-        <label style="font-weight:600; font-size:0.9rem;">
-          Exam ID
-          <input
-            value={examId}
-            onInput={(e) => setExamId((e.target as HTMLInputElement).value)}
-            style="display:block; margin-top:0.25rem; padding:0.5rem; border-radius:8px; border:1px solid var(--border);"
-          />
-        </label>
-        <label style="font-weight:600; font-size:0.9rem;">
-          Hours / Day
-          <input
-            type="number"
-            min={1}
-            max={12}
-            value={hoursPerDay}
-            onInput={(e) => setHoursPerDay(Number((e.target as HTMLInputElement).value) || 2)}
-            style="display:block; width:90px; margin-top:0.25rem; padding:0.5rem; border-radius:8px; border:1px solid var(--border);"
-          />
-        </label>
-        <label style="font-weight:600; font-size:0.9rem;">
-          Target Exam Date
-          <input
-            type="date"
-            value={examDateIso}
-            onInput={(e) => setExamDateIso((e.target as HTMLInputElement).value)}
-            style="display:block; margin-top:0.25rem; padding:0.5rem; border-radius:8px; border:1px solid var(--border);"
-          />
-        </label>
-        <button
-          type="submit"
-          disabled={busy}
-          style="background:var(--accent); color:#fff; border:0; border-radius:8px; padding:0.55rem 1rem; font-weight:700; cursor:pointer;"
-        >
-          {busy ? "Generating..." : "Build Study Plan"}
-        </button>
-      </form>
-
-      {plan && (
-        <div style="margin-top:1rem; display:grid; gap:0.65rem;">
-          {plan.days.map((d) => (
-            <div key={d.date_iso} style="padding:0.75rem; background:var(--surface-alt); border-radius:8px; border:1px solid var(--border);">
-              <strong>{d.date_iso}</strong> ({d.total_minutes} min)
-              <ul style="margin:0.35rem 0 0; padding-left:1.25rem;">
-                {d.blocks.map((b, idx) => (
-                  <li key={idx}>
-                    <code>{b.block_type}</code> — {b.title_en} ({b.minutes}m)
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+    <section>
+      <div class="card">
+        <span class="badge badge-ok">Public Planner · Instant Schedule</span>
+        <h2 style="margin:0.35rem 0 0.75rem;">Customize Your 7-Day KPSC Study Plan</h2>
+        <div class="controls" style="align-items:flex-end;">
+          <label style="flex:1; min-width:240px; font-weight:600; font-size:0.9rem;">
+            Target Exam
+            <select
+              value={examId}
+              onChange={(e) => {
+                setExamId((e.target as HTMLSelectElement).value);
+                setGenerated(true);
+              }}
+              style="display:block; width:100%; margin-top:0.25rem;"
+            >
+              {exams.map((ex) => (
+                <option key={ex.exam_id} value={ex.exam_id}>
+                  {ex.title_en}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label style="font-weight:600; font-size:0.9rem;">
+            Daily Study Hours
+            <select
+              value={hoursPerDay}
+              onChange={(e) => {
+                setHoursPerDay(Number((e.target as HTMLSelectElement).value));
+                setGenerated(true);
+              }}
+              style="display:block; margin-top:0.25rem;"
+            >
+              <option value={1}>1 hour / day</option>
+              <option value={2}>2 hours / day</option>
+              <option value={3}>3 hours / day</option>
+              <option value={4}>4 hours / day</option>
+              <option value={6}>6 hours / day (Intensive)</option>
+            </select>
+          </label>
         </div>
-      )}
+      </div>
+
+      <div class="grid-2">
+        {days.map((day) => (
+          <article class="card" key={day.dateIso} style="margin-bottom:0;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.55rem;">
+              <strong>{day.dayLabel} · {day.dateIso}</strong>
+              <span class="badge badge-accent">{day.totalMinutes} min</span>
+            </div>
+            <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.45rem;">
+              {day.blocks.map((b, i) => (
+                <li key={i} class="subtopic-card" style="margin-bottom:0; display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+                  <div>
+                    <span class="badge badge-cite" style="margin-right:0.35rem;">{b.type}</span>
+                    <a href={b.href} style="font-weight:600; text-decoration:none;">{b.title}</a>
+                  </div>
+                  <span style="font-size:0.82rem; color:var(--muted); white-space:nowrap;">{b.minutes}m</span>
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
     </section>
   );
 }

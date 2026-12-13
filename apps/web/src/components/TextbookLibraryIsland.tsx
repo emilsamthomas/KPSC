@@ -1,135 +1,390 @@
-import { useEffect, useState } from "preact/hooks";
+import { useEffect, useMemo, useState } from "preact/hooks";
 
-interface SearchHit {
+interface TextbookSummary {
   textbook_id: string;
-  subject_en: string;
-  subject_ml: string;
+  board: string;
   class_level: number;
+  subject: { en?: string; ml?: string };
+  part: string | null;
   medium: string;
+  edition_year: number;
+  total_pages: number;
+  indexed_pages: number;
+  page_numbers: number[];
+  gdrive_url: string | null;
+}
+
+interface TextbookPage {
   page_no: number;
-  chapter_no: number | null;
-  snippet: string;
+  text_nfc: string;
+}
+
+interface TextbookDetail {
+  textbook_id: string;
+  board: string;
+  class_level: number;
+  subject: { en?: string; ml?: string };
+  part: string | null;
+  medium: string;
+  edition_year: number;
+  total_pages: number;
+  gdrive_url: string | null;
+  pages: TextbookPage[];
+}
+
+const STOPWORDS = new Set([
+  "the", "and", "for", "with", "that", "this", "from", "which", "what", "who", "was", "were",
+  "are", "has", "have", "into", "about", "following", "correct", "statement", "statements",
+  "kerala", "india", "indian", "not", "true", "false", "option", "question", "find",
+]);
+
+function extractTokens(q: string): string[] {
+  return q
+    .normalize("NFC")
+    .toLowerCase()
+    .replace(/[^\p{L}\p{M}\p{N}\s]/gu, " ")
+    .split(/\s+/)
+    .filter((w) => w.length >= 3 && !STOPWORDS.has(w))
+    .slice(0, 14);
+}
+
+function splitParagraphs(text: string): string[] {
+  const byBlank = text
+    .split(/\n{2,}/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+  if (byBlank.length > 1) return byBlank;
+  return text
+    .split(/\n/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+}
+
+function scoreParagraph(para: string, tokens: string[]): number {
+  if (tokens.length === 0) return 0;
+  const hay = para.normalize("NFC").toLowerCase();
+  let score = 0;
+  for (const tok of tokens) {
+    if (hay.includes(tok)) {
+      score += tok.length >= 5 ? 3 : 2;
+    }
+  }
+  return score;
 }
 
 export default function TextbookLibraryIsland() {
-  const [role, setRole] = useState<string | null>(null);
-  const [query, setQuery] = useState("");
-  const [medium, setMedium] = useState<"" | "en" | "ml">("");
-  const [hits, setHits] = useState<SearchHit[]>([]);
-  const [searched, setSearched] = useState(false);
-  const [errorMsg, setErrorMsg] = useState<string | null>(null);
-  const [busy, setBusy] = useState(false);
+  const [books, setBooks] = useState<TextbookSummary[]>([]);
+  const [selectedBookId, setSelectedBookId] = useState<string>("");
+  const [bookData, setBookData] = useState<TextbookDetail | null>(null);
+  const [activePageNo, setActivePageNo] = useState<number>(1);
+  const [highlightQuery, setHighlightQuery] = useState<string>("");
+  const [fromLabel, setFromLabel] = useState<string>("");
+  const [searchInput, setSearchInput] = useState<string>("");
+  const [loadingBooks, setLoadingBooks] = useState(true);
+  const [loadingBook, setLoadingBook] = useState(false);
 
+  // Load index & read deep-link query params (?book=...&page=...&q=...&from=...)
   useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const paramBook = params.get("book") ?? "";
+    const paramPage = Number(params.get("page") ?? "0");
+    const paramQ = params.get("q") ?? params.get("highlight") ?? "";
+    const paramFrom = params.get("from") ?? "";
+
+    if (paramQ) {
+      setHighlightQuery(paramQ);
+      setSearchInput(paramQ);
+    }
+    if (paramFrom) setFromLabel(paramFrom);
+
     void (async () => {
       try {
-        const res = await fetch("/api/auth/me", { credentials: "include" });
-        const data = (await res.json()) as { authenticated: boolean; role: string };
-        setRole(data.authenticated && data.role !== "public" ? data.role : "public");
-      } catch {
-        setRole("public");
+        const res = await fetch("/data/textbooks/index.json");
+        const data = (await res.json()) as { textbooks: TextbookSummary[] };
+        const list = data.textbooks ?? [];
+        setBooks(list);
+        const initialBook =
+          list.find((b) => b.textbook_id === paramBook)?.textbook_id ??
+          list.find((b) => b.indexed_pages > 0)?.textbook_id ??
+          list[0]?.textbook_id ??
+          "";
+        if (initialBook) {
+          setSelectedBookId(initialBook);
+          if (paramPage > 0) setActivePageNo(paramPage);
+        }
+      } finally {
+        setLoadingBooks(false);
       }
     })();
   }, []);
 
-  async function onSearch(e: Event) {
+  // Load selected textbook shard
+  useEffect(() => {
+    if (!selectedBookId) return;
+    setLoadingBook(true);
+    void (async () => {
+      try {
+        const res = await fetch(`/data/textbooks/${encodeURIComponent(selectedBookId)}.json`);
+        if (!res.ok) return;
+        const detail = (await res.json()) as TextbookDetail;
+        setBookData(detail);
+        if (detail.pages.length > 0) {
+          setActivePageNo((prev) => {
+            const exact = detail.pages.find((p) => p.page_no === prev);
+            if (exact) return exact.page_no;
+            // Nearest indexed page to requested page_no
+            let best = detail.pages[0].page_no;
+            let bestDiff = Math.abs(best - prev);
+            for (const p of detail.pages) {
+              const d = Math.abs(p.page_no - prev);
+              if (d < bestDiff) {
+                best = p.page_no;
+                bestDiff = d;
+              }
+            }
+            return best;
+          });
+        }
+      } finally {
+        setLoadingBook(false);
+      }
+    })();
+  }, [selectedBookId]);
+
+  const tokens = useMemo(() => extractTokens(highlightQuery), [highlightQuery]);
+
+  const currentPageIndex = useMemo(() => {
+    if (!bookData) return -1;
+    return bookData.pages.findIndex((p) => p.page_no === activePageNo);
+  }, [bookData, activePageNo]);
+
+  const currentPage = currentPageIndex >= 0 && bookData ? bookData.pages[currentPageIndex] : null;
+
+  const paragraphs = useMemo(() => {
+    if (!currentPage) return [];
+    const raw = splitParagraphs(currentPage.text_nfc);
+    const scored = raw.map((text, idx) => ({
+      idx,
+      text,
+      score: scoreParagraph(text, tokens),
+    }));
+    const maxScore = scored.reduce((m, s) => Math.max(m, s.score), 0);
+    return scored.map((s) => ({
+      ...s,
+      isBestMatch: maxScore > 0 && s.score >= Math.max(2, maxScore * 0.75),
+    }));
+  }, [currentPage, tokens]);
+
+  // Auto-scroll to highlighted passage when deep-linked
+  useEffect(() => {
+    if (!currentPage || tokens.length === 0) return;
+    const timer = setTimeout(() => {
+      const el = document.getElementById("cited-passage");
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+    }, 120);
+    return () => clearTimeout(timer);
+  }, [currentPage, tokens]);
+
+  const searchHits = useMemo(() => {
+    if (!bookData || tokens.length === 0) return [];
+    return bookData.pages
+      .map((p) => ({
+        page_no: p.page_no,
+        score: scoreParagraph(p.text_nfc, tokens),
+        snippet: p.text_nfc.slice(0, 180),
+      }))
+      .filter((h) => h.score > 0)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 8);
+  }, [bookData, tokens]);
+
+  function onSearchSubmit(e: Event) {
     e.preventDefault();
-    if (!query.trim()) return;
-    setBusy(true);
-    setErrorMsg(null);
-    try {
-      const params = new URLSearchParams({ q: query.trim() });
-      if (medium) params.set("medium", medium);
-      const res = await fetch(`/api/textbooks/search?${params.toString()}`, {
-        credentials: "include",
-      });
-      const data = (await res.json()) as { hits?: SearchHit[]; reason?: string; error?: string };
-      if (!res.ok) throw new Error(data.reason ?? data.error ?? `HTTP ${res.status}`);
-      setHits(data.hits ?? []);
-      setSearched(true);
-    } catch (err) {
-      setErrorMsg((err as Error).message);
-    } finally {
-      setBusy(false);
+    const q = searchInput.trim();
+    setHighlightQuery(q);
+    if (bookData && q) {
+      const toks = extractTokens(q);
+      let bestPage = activePageNo;
+      let bestScore = 0;
+      for (const p of bookData.pages) {
+        const s = scoreParagraph(p.text_nfc, toks);
+        if (s > bestScore) {
+          bestScore = s;
+          bestPage = p.page_no;
+        }
+      }
+      if (bestScore > 0) setActivePageNo(bestPage);
     }
   }
 
-  if (role === null) {
+  if (loadingBooks) {
     return (
       <section class="card">
-        <p style="margin:0; color:var(--muted);">Checking member access...</p>
-      </section>
-    );
-  }
-
-  if (role === "public") {
-    return (
-      <section class="card" style="border-left: 4px solid var(--accent);">
-        <h2 style="margin-top:0;">Member Invite Required for Full Textbook Search</h2>
-        <p style="margin-bottom:0.85rem;">
-          Public lesson citations link exact chapter and page numbers. Full-text FTS5 snippet search across indexed
-          SCERT textbooks requires an invite-only <code>member+</code> session.
-        </p>
-        <a
-          href="/join"
-          style="display:inline-block; background: var(--accent); color: #fff; text-decoration:none; padding:0.55rem 1rem; border-radius:8px; font-weight:700;"
-        >
-          Sign In / Redeem Invite &rarr;
-        </a>
+        <p style="margin:0; color:var(--muted);">Loading SCERT textbook index...</p>
       </section>
     );
   }
 
   return (
-    <section class="card">
-      <span class="badge badge-ok">Member Active ({role})</span>
-      <h2 style="margin:0.3rem 0 0.75rem;">Search SCERT Textbook Index (SQLite FTS5)</h2>
-      {errorMsg && (
-        <p style="color:#991b1b; background:#fef2f2; padding:0.55rem; border-radius:8px;">{errorMsg}</p>
-      )}
-      <form onSubmit={onSearch} style="display:flex; flex-wrap:wrap; gap:0.65rem; align-items:center;">
-        <input
-          value={query}
-          onInput={(e) => setQuery((e.target as HTMLInputElement).value)}
-          placeholder="Search Malayalam or English keywords..."
-          style="flex:1; min-width:220px; padding:0.55rem 0.75rem; border-radius:8px; border:1px solid var(--border);"
-          required
-        />
-        <select
-          value={medium}
-          onChange={(e) => setMedium((e.target as HTMLSelectElement).value as "" | "en" | "ml")}
-          style="padding:0.55rem; border-radius:8px; border:1px solid var(--border);"
-        >
-          <option value="">All Media</option>
-          <option value="ml">Malayalam</option>
-          <option value="en">English</option>
-        </select>
-        <button
-          type="submit"
-          disabled={busy}
-          style="background:var(--accent); color:#fff; border:0; border-radius:8px; padding:0.55rem 1rem; font-weight:700; cursor:pointer;"
-        >
-          {busy ? "Searching..." : "Search Library"}
-        </button>
-      </form>
+    <section>
+      <div class="card">
+        <div class="controls" style="align-items:flex-end;">
+          <label style="flex:1; min-width:250px; font-weight:600; font-size:0.9rem;">
+            Select SCERT Textbook ({books.length} Books)
+            <select
+              value={selectedBookId}
+              onChange={(e) => {
+                setSelectedBookId((e.target as HTMLSelectElement).value);
+                setActivePageNo(1);
+              }}
+              style="display:block; width:100%; margin-top:0.25rem;"
+            >
+              {books.map((b) => (
+                <option key={b.textbook_id} value={b.textbook_id}>
+                  Std {b.class_level} · {b.subject.en ?? b.subject.ml} ({b.medium.toUpperCase()}) — {b.indexed_pages} indexed pages
+                </option>
+              ))}
+            </select>
+          </label>
 
-      {searched && (
-        <div style="margin-top:1rem;">
-          <p style="font-size:0.9rem; color:var(--muted);">Found {hits.length} matching textbook page(s):</p>
-          <div style="display:grid; gap:0.6rem;">
-            {hits.map((h, i) => (
-              <div key={`${h.textbook_id}-${h.page_no}-${i}`} style="padding:0.75rem; background:var(--surface-alt); border-radius:8px; border:1px solid var(--border);">
-                <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.35rem;">
-                  <span class="badge badge-cite">{h.textbook_id}</span>
-                  <span class="badge">Class {h.class_level} · {h.subject_en}</span>
-                  <span class="badge">Page {h.page_no}</span>
-                  {h.medium && <span class="badge">{h.medium}</span>}
-                </div>
-                <p style="margin:0; font-size:0.92rem;">{h.snippet}</p>
+          <form onSubmit={onSearchSubmit} style="display:flex; gap:0.45rem; flex:1; min-width:250px;">
+            <input
+              type="search"
+              value={searchInput}
+              onInput={(e) => setSearchInput((e.target as HTMLInputElement).value)}
+              placeholder="Highlight / search phrase in book (EN / മലയാളം)..."
+              style="flex:1;"
+            />
+            <button type="submit" class="btn btn-primary">Find &amp; Highlight</button>
+          </form>
+        </div>
+
+        {fromLabel && (
+          <div class="citation-bar" style="margin-bottom:0.5rem;">
+            <div class="citation-bar-title">
+              <span>Opened from Citation: {fromLabel}</span>
+              <span class="badge badge-gold">Auto-Highlighted Passage Below</span>
+            </div>
+            {highlightQuery && (
+              <div style="font-size:0.88rem; color:var(--text);">
+                <strong>Question / Fact Reference:</strong> {highlightQuery}
               </div>
+            )}
+          </div>
+        )}
+
+        {searchHits.length > 0 && (
+          <div style="display:flex; flex-wrap:wrap; gap:0.35rem; align-items:center; margin-top:0.4rem;">
+            <span style="font-size:0.84rem; color:var(--muted); font-weight:600;">Matching pages in this book:</span>
+            {searchHits.map((h) => (
+              <button
+                type="button"
+                key={h.page_no}
+                class={`btn ${h.page_no === activePageNo ? "btn-primary" : ""}`}
+                style="padding:0.2rem 0.55rem; font-size:0.82rem;"
+                onClick={() => setActivePageNo(h.page_no)}
+              >
+                Page {h.page_no}
+              </button>
             ))}
           </div>
+        )}
+      </div>
+
+      {loadingBook ? (
+        <div class="card"><p style="margin:0; color:var(--muted);">Loading textbook pages...</p></div>
+      ) : !bookData || !currentPage ? (
+        <div class="card">
+          <p style="margin:0; color:var(--muted);">
+            This textbook does not have OCR text indexed yet.{" "}
+            {bookData?.gdrive_url && (
+              <a href={bookData.gdrive_url} target="_blank" rel="noopener noreferrer">Open Official PDF ↗</a>
+            )}
+          </p>
         </div>
+      ) : (
+        <article class="card">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; padding-bottom:0.75rem; border-bottom:1px solid var(--border); margin-bottom:0.9rem;">
+            <div>
+              <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.25rem;">
+                <span class="badge badge-cite">{bookData.textbook_id}</span>
+                <span class="badge badge-accent">Std {bookData.class_level} · {bookData.medium.toUpperCase()}</span>
+                <span class="badge badge-gold">Page {currentPage.page_no} of {bookData.total_pages}</span>
+              </div>
+              <h2 style="margin:0; font-size:1.1rem;">
+                {bookData.subject.en ?? bookData.subject.ml} {bookData.part ? `(${bookData.part})` : ""} — Page {currentPage.page_no}
+              </h2>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:0.4rem; align-items:center;">
+              <button
+                type="button"
+                class="btn"
+                disabled={currentPageIndex <= 0}
+                onClick={() => {
+                  if (currentPageIndex > 0) setActivePageNo(bookData.pages[currentPageIndex - 1].page_no);
+                }}
+              >
+                ← Prev Page
+              </button>
+              <select
+                aria-label="Jump to indexed page"
+                value={currentPage.page_no}
+                onChange={(e) => setActivePageNo(Number((e.target as HTMLSelectElement).value))}
+              >
+                {bookData.pages.map((p) => (
+                  <option key={p.page_no} value={p.page_no}>Page {p.page_no}</option>
+                ))}
+              </select>
+              <button
+                type="button"
+                class="btn"
+                disabled={currentPageIndex >= bookData.pages.length - 1}
+                onClick={() => {
+                  if (currentPageIndex < bookData.pages.length - 1) {
+                    setActivePageNo(bookData.pages[currentPageIndex + 1].page_no);
+                  }
+                }}
+              >
+                Next Page →
+              </button>
+              {bookData.gdrive_url && (
+                <a class="btn" href={bookData.gdrive_url} target="_blank" rel="noopener noreferrer">
+                  Official PDF ↗
+                </a>
+              )}
+            </div>
+          </div>
+
+          <div
+            lang={bookData.medium === "ml" ? "ml" : "en"}
+            style="background:#fffdf7; border:1px solid #e2e8f0; border-radius:8px; padding:1.1rem 1.25rem; line-height:1.85; font-size:1.02rem;"
+          >
+            {(() => {
+              let anchorAssigned = false;
+              return paragraphs.map((p) => {
+                if (p.isBestMatch) {
+                  const idAttr = !anchorAssigned ? "cited-passage" : undefined;
+                  anchorAssigned = true;
+                  return (
+                    <p key={p.idx} id={idAttr} style="margin:0 0 0.85rem;">
+                      <mark
+                        style="background:#fef08a; color:#0f172a; padding:0.2rem 0.4rem; border-radius:5px; border-left:4px solid #ca8a04; display:inline-block; font-weight:600;"
+                      >
+                        {p.text}
+                      </mark>
+                    </p>
+                  );
+                }
+                return (
+                  <p key={p.idx} style="margin:0 0 0.75rem; color:#1e293b;">
+                    {p.text}
+                  </p>
+                );
+              });
+            })()}
+          </div>
+        </article>
       )}
     </section>
   );

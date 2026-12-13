@@ -3,47 +3,31 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import MockRunnerIsland from "../components/MockRunnerIsland.tsx";
 import catalog from "../generated/catalog.json";
 ---
-<BaseLayout title="Full Pattern Mock Tests (Invite-Only)">
-  <section class="card">
-    <span class="badge badge-pending">Invite-Only Feature · Member Gate</span>
-    <h1 style="margin-top: 0.4rem;">Full Exam-Pattern Timed Mock Tests</h1>
-    <p>
-      Timed full-length KPSC mocks enforce exact per-exam section counts, negative marking rules, and
-      cancelled-question policies strictly from verified <code>ExamConfig.scoring</code> configurations.
+<BaseLayout
+  title="Full Exam-Pattern Timed Mock Tests"
+  description="Free public Kerala PSC timed mock tests with official 1/3 negative marking, instant score breakdown, and weak-topic diagnosis."
+>
+  <section class="card card-hero">
+    <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff; border-color:rgba(255,255,255,0.4);">
+      100% Free &amp; Public · Official 1/3 Negative Marking
+    </span>
+    <h1 style="margin:0.35rem 0;">Timed KPSC Mock Tests</h1>
+    <p class="hero-sub" style="margin:0 0 0.35rem;">
+      Practice full-pattern timed mocks using verified KPSC syllabus questions and past paper items with exact +1 / −0.333 negative marking and weak-topic diagnostics — no login required.
     </p>
-    <p lang="ml">
-      ഔദ്യോഗിക പരീക്ഷാ മാതൃകയിലുള്ള സമ്പൂർണ്ണ മോക്ക് ടെസ്റ്റുകൾ (നെഗറ്റീവ് മാർക്കും റദ്ദാക്കിയ ചോദ്യങ്ങളുടെ നയവും ഉൾപ്പെടെ) ഇൻവൈറ്റ് അംഗത്വം വഴി ലഭ്യമാണ്.
-    </p>
-    <p style="color: var(--muted); font-size: 0.92rem;">
-      To keep public static bundles compact and open-core gates enforceable, full mock test assembly runs via
-      <code>POST /api/mocks/score</code> for authenticated members. Public topic practice remains unrestricted on{" "}
-      <a href="/practice">/practice</a> and <a href="/papers">/papers</a>.
+    <p lang="ml" class="hero-sub" style="margin:0;">
+      കേരള പി.എസ്.സി മാതൃകയിലുള്ള ടൈംഡ് മോക്ക് ടെസ്റ്റുകൾ (+1 / −1/3 നെഗറ്റീവ് മാർക്ക്) ലോഗിൻ ഇല്ലാതെ തന്നെ പരിശീലിക്കാം.
     </p>
   </section>
 
-  <MockRunnerIsland client:load />
-
-  <section class="card">
-    <h2 style="margin-top: 0;">Configured Exam Pattern &amp; Scoring Status</h2>
-    <div class="table-scroll">
-      <table>
-        <thead>
-          <tr>
-            <th>Exam</th>
-            <th>Pattern</th>
-            <th>Scoring Policy</th>
-          </tr>
-        </thead>
-        <tbody>
-          {catalog.coverage.exams.slice(0, 6).map((ex) => (
-            <tr>
-              <td>{ex.title.en}</td>
-              <td><span class="badge">{ex.pattern_status}</span></td>
-              <td><span class="badge badge-pending">{ex.scoring_status}</span></td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  </section>
+  <MockRunnerIsland
+    client:load
+    exams={catalog.coverage.exams.map((ex) => ({
+      exam_id: ex.exam_id,
+      title_en: ex.title.en,
+      title_ml: ex.title.ml,
+      level: ex.level,
+      module_ids: ex.module_ids,
+    }))}
+  />
 </BaseLayout>

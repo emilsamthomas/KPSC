@@ -13,8 +13,8 @@ const repoRoot = path.resolve(__dirname, "../../..");
 
 test("coverage matrix discovers all configured exams with confirmed scoring and excludes unverified lessons from content_ready_pct", async () => {
   const matrix = await computeCoverageMatrix(repoRoot);
-  assert.equal(matrix.totals.exams_total, 12);
-  assert.equal(matrix.totals.exams_ingested, 12);
+  assert.equal(matrix.totals.exams_total, 18);
+  assert.equal(matrix.totals.exams_ingested, 18);
   assert.equal(matrix.totals.exams_pending, 0);
   assert.equal(matrix.totals.special_topics_count, 15);
   const ingested = matrix.exams.filter((e) => e.syllabus_source === "official_pdf");
@@ -148,7 +148,7 @@ test("adding a new exam config updates coverage matrix and validation with zero 
     assert.equal(validation.ok, true, validation.errors.join("; "));
 
     const matrix = await computeCoverageMatrix(tmpDir);
-    assert.equal(matrix.totals.exams_total, 13);
+    assert.equal(matrix.totals.exams_total, 19);
     const found = matrix.exams.find((e) => e.exam_id === "dummy-zero-code-exam");
     assert.ok(found);
     assert.equal(found.summary.total_lines, 1);

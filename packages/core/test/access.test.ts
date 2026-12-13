@@ -26,7 +26,9 @@ test("role inheritance resolves cumulative permissions accurately", async () => 
   const reviewerPerms = getEffectivePermissions(rules, "reviewer");
 
   assert.equal(publicPerms.has("lessons:read"), true);
-  assert.equal(publicPerms.has("mock_tests:full"), false);
+  assert.equal(publicPerms.has("mock_tests:full"), true);
+  assert.equal(publicPerms.has("textbook_library:read_search"), true);
+  assert.equal(publicPerms.has("study_plan:personalized"), true);
   assert.equal(memberPerms.has("lessons:read"), true);
   assert.equal(memberPerms.has("mock_tests:full"), true);
   assert.equal(memberPerms.has("lessons:approve_publish"), false);
@@ -35,11 +37,14 @@ test("role inheritance resolves cumulative permissions accurately", async () => 
   assert.equal(hasPermission(rules, "admin", "invites:issue_revoke"), true);
 });
 
-test("route authorization enforces open-core gates and fail-closed API defaults", async () => {
+test("route authorization enforces open public study access and fail-closed API defaults", async () => {
   const rules = await loadRules();
 
   assert.equal(authorizeRoute(rules, "public", "web", "/lessons/demo").allowed, true);
-  assert.equal(authorizeRoute(rules, "public", "web", "/mocks/ldc-1").allowed, false);
+  assert.equal(authorizeRoute(rules, "public", "web", "/mocks/ldc-1").allowed, true);
+  assert.equal(authorizeRoute(rules, "public", "web", "/library").allowed, true);
+  assert.equal(authorizeRoute(rules, "public", "web", "/planner").allowed, true);
+  assert.equal(authorizeRoute(rules, "public", "api", "/api/textbooks/search").allowed, true);
   assert.equal(authorizeRoute(rules, "member", "web", "/mocks/ldc-1").allowed, true);
   assert.equal(authorizeRoute(rules, "member", "api", "/api/textbooks/search").allowed, true);
   assert.equal(authorizeRoute(rules, "member", "api", "/api/reviewer/queue").allowed, false);

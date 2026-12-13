@@ -1,176 +1,301 @@
-import { useEffect, useState } from "preact/hooks";
+import { useEffect, useMemo, useState } from "preact/hooks";
 
-interface ExamMeta {
+interface ExamProp {
   exam_id: string;
-  title: { en: string; ml: string };
-  pattern_status: string;
-  scoring_status: string;
-  total_questions: number;
-  duration_minutes: number;
+  title_en: string;
+  title_ml: string;
+  level: string;
+  module_ids: string[];
 }
 
-interface ScoreOutput {
-  score: {
-    exam_id: string;
-    scoring_status: string;
-    correct_count: number;
-    wrong_count: number;
-    unanswered_count: number;
-    cancelled_count: number;
-    net_score: number | null;
-    max_marks: number;
-    accuracy_pct: number;
-    warnings: string[];
-  };
-  weak_topics: Array<{ topic_id: string; status: string; accuracy_pct: number }>;
+interface BankQuestion {
+  question_id: string;
+  lesson_id: string;
+  module_id: string;
+  topic_id: string;
+  stem: { en?: string; ml?: string };
+  options: Record<"A" | "B" | "C" | "D", { en?: string; ml?: string }>;
+  correct_option: "A" | "B" | "C" | "D";
+  explanation: { en?: string; ml?: string };
 }
 
-export default function MockRunnerIsland() {
-  const [role, setRole] = useState<string | null>(null);
-  const [exams, setExams] = useState<ExamMeta[]>([]);
-  const [poolSize, setPoolSize] = useState(0);
-  const [selectedExam, setSelectedExam] = useState("");
-  const [maxQuestions, setMaxQuestions] = useState(20);
-  const [result, setResult] = useState<ScoreOutput | null>(null);
-  const [errorMsg, setErrorMsg] = useState<string | null>(null);
-  const [busy, setBusy] = useState(false);
+interface Props {
+  exams: ExamProp[];
+}
+
+function shuffle<T>(arr: T[]): T[] {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+export default function MockRunnerIsland({ exams }: Props) {
+  const [pool, setPool] = useState<BankQuestion[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [selectedExamId, setSelectedExamId] = useState(exams[0]?.exam_id ?? "");
+  const [qCount, setQCount] = useState(25);
+  const [phase, setPhase] = useState<"setup" | "running" | "results">("setup");
+  const [questions, setQuestions] = useState<BankQuestion[]>([]);
+  const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
+  const [secondsLeft, setSecondsLeft] = useState(0);
 
   useEffect(() => {
     void (async () => {
       try {
-        const meRes = await fetch("/api/auth/me", { credentials: "include" });
-        const me = (await meRes.json()) as { authenticated: boolean; role: string };
-        if (!me.authenticated || me.role === "public") {
-          setRole("public");
-          return;
-        }
-        setRole(me.role);
-        const listRes = await fetch("/api/mocks/list", { credentials: "include" });
-        if (listRes.ok) {
-          const data = (await listRes.json()) as { available_pool_size: number; exams: ExamMeta[] };
-          setPoolSize(data.available_pool_size);
-          setExams(data.exams);
-          if (data.exams[0]) setSelectedExam(data.exams[0].exam_id);
-        }
-      } catch {
-        setRole("public");
+        const res = await fetch("/data/practice-bank.json");
+        const data = (await res.json()) as { questions?: BankQuestion[] };
+        setPool(data.questions ?? []);
+      } finally {
+        setLoading(false);
       }
     })();
   }, []);
 
-  async function runDiagnosticMock() {
-    if (!selectedExam) return;
-    setBusy(true);
-    setErrorMsg(null);
-    try {
-      const res = await fetch("/api/mocks/score", {
-        method: "POST",
-        credentials: "include",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ exam_id: selectedExam, max_questions: maxQuestions, responses: [] }),
-      });
-      const data = (await res.json()) as ScoreOutput & { reason?: string; error?: string };
-      if (!res.ok) throw new Error(data.reason ?? data.error ?? `HTTP ${res.status}`);
-      setResult(data);
-    } catch (err) {
-      setErrorMsg((err as Error).message);
-    } finally {
-      setBusy(false);
+  useEffect(() => {
+    if (phase !== "running") return;
+    if (secondsLeft <= 0) {
+      setPhase("results");
+      return;
     }
+    const id = setInterval(() => setSecondsLeft((s) => (s > 0 ? s - 1 : 0)), 1000);
+    return () => clearInterval(id);
+  }, [phase, secondsLeft]);
+
+  const activeExam = useMemo(
+    () => exams.find((e) => e.exam_id === selectedExamId) ?? exams[0],
+    [exams, selectedExamId],
+  );
+
+  function startMock() {
+    const modSet = new Set(activeExam?.module_ids ?? []);
+    const matched = pool.filter((q) => modSet.size === 0 || modSet.has(q.module_id));
+    const source = matched.length >= qCount ? matched : pool;
+    const picked = shuffle(source).slice(0, Math.min(qCount, source.length));
+    setQuestions(picked);
+    setAnswers({});
+    setSecondsLeft(Math.max(10, Math.round(picked.length * 45))); // 45s per Q (75 min for 100 Qs)
+    setPhase("running");
   }
 
-  if (role === null) {
+  const scoreSummary = useMemo(() => {
+    let correct = 0;
+    let wrong = 0;
+    let skipped = 0;
+    const byModule = new Map<string, { correct: number; total: number; lesson_id: string }>();
+
+    for (const q of questions) {
+      const picked = answers[q.question_id];
+      const entry = byModule.get(q.module_id) ?? { correct: 0, total: 0, lesson_id: q.lesson_id };
+      entry.total += 1;
+      if (!picked) {
+        skipped += 1;
+      } else if (picked === q.correct_option) {
+        correct += 1;
+        entry.correct += 1;
+      } else {
+        wrong += 1;
+      }
+      byModule.set(q.module_id, entry);
+    }
+
+    const net = Number((correct - wrong / 3).toFixed(2));
+    const accuracy = correct + wrong > 0 ? Math.round((correct / (correct + wrong)) * 100) : 0;
+    const weakModules = Array.from(byModule.entries())
+      .map(([module_id, st]) => ({
+        module_id,
+        lesson_id: st.lesson_id,
+        correct: st.correct,
+        total: st.total,
+        pct: Math.round((st.correct / st.total) * 100),
+      }))
+      .sort((a, b) => a.pct - b.pct);
+
+    return { correct, wrong, skipped, net, accuracy, weakModules };
+  }, [questions, answers]);
+
+  const mins = Math.floor(secondsLeft / 60);
+  const secs = String(secondsLeft % 60).padStart(2, "0");
+
+  if (loading) {
     return (
       <section class="card">
-        <p style="margin: 0; color: var(--muted);">Verifying member access...</p>
+        <p style="margin:0; color:var(--muted);">Loading verified question bank...</p>
       </section>
     );
   }
 
-  if (role === "public") {
+  if (phase === "setup") {
     return (
-      <section class="card" style="border-left: 4px solid var(--accent);">
-        <h2 style="margin-top: 0;">Sign In or Redeem Invite to Unlock Mock Runner</h2>
-        <p style="margin-bottom: 0.85rem;">
-          Full exam-pattern mocks require a <code>member</code> session cookie. Public topic practice remains free
-          without login.
+      <section class="card">
+        <span class="badge badge-ok">Public Access · {pool.length} Verified Questions Ready</span>
+        <h2 style="margin:0.35rem 0 0.75rem;">Configure Your Timed Mock Test</h2>
+        <div class="controls" style="align-items:flex-end;">
+          <label style="flex:1; min-width:240px; font-weight:600; font-size:0.9rem;">
+            Target KPSC Exam
+            <select
+              value={selectedExamId}
+              onChange={(e) => setSelectedExamId((e.target as HTMLSelectElement).value)}
+              style="display:block; width:100%; margin-top:0.25rem;"
+            >
+              {exams.map((ex) => (
+                <option key={ex.exam_id} value={ex.exam_id}>
+                  {ex.title_en} ({ex.level})
+                </option>
+              ))}
+            </select>
+          </label>
+          <label style="font-weight:600; font-size:0.9rem;">
+            Questions (45s/Q)
+            <select
+              value={qCount}
+              onChange={(e) => setQCount(Number((e.target as HTMLSelectElement).value))}
+              style="display:block; margin-top:0.25rem;"
+            >
+              <option value={15}>15 Qs (11 min — Quick Drill)</option>
+              <option value={25}>25 Qs (19 min — Mini Mock)</option>
+              <option value={50}>50 Qs (38 min — Half Mock)</option>
+              <option value={100}>100 Qs (75 min — Full PSC Paper)</option>
+            </select>
+          </label>
+          <button type="button" class="btn btn-primary" onClick={startMock}>
+            Start Timed Mock →
+          </button>
+        </div>
+        <p style="margin:0; font-size:0.86rem; color:var(--muted);">
+          Scoring: <strong>+1 mark</strong> per correct answer, <strong>−0.333 mark</strong> per wrong answer, <strong>0</strong> for unanswered.
         </p>
-        <a
-          href="/join"
-          style="display:inline-block; background: var(--accent); color: #fff; text-decoration:none; padding:0.55rem 1rem; border-radius:8px; font-weight:700;"
-        >
-          Go to Sign In / Redeem Invite &rarr;
-        </a>
+      </section>
+    );
+  }
+
+  if (phase === "running") {
+    const answeredCount = Object.keys(answers).length;
+    return (
+      <section>
+        <div class="card" style="position:sticky; top:62px; z-index:20; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; border-color:var(--accent);">
+          <div>
+            <strong>{activeExam?.title_en}</strong>
+            <div style="font-size:0.84rem; color:var(--muted);">
+              Answered: {answeredCount} / {questions.length}
+            </div>
+          </div>
+          <div style="display:flex; align-items:center; gap:0.65rem;">
+            <span class="badge badge-gold" style="font-size:0.95rem;">⏱ {mins}:{secs}</span>
+            <button type="button" class="btn btn-primary" onClick={() => setPhase("results")}>
+              Submit &amp; Score
+            </button>
+          </div>
+        </div>
+
+        {questions.map((q, idx) => {
+          const picked = answers[q.question_id];
+          return (
+            <article class="card" key={q.question_id}>
+              <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.4rem;">
+                <span class="badge badge-accent">Q{idx + 1}</span>
+                <span class="badge">{q.module_id}</span>
+              </div>
+              <p style="margin:0.2rem 0 0.25rem; font-weight:600;">{q.stem.en}</p>
+              {q.stem.ml && <p lang="ml" style="margin:0 0 0.5rem; color:var(--muted); font-size:0.93rem;">{q.stem.ml}</p>}
+              <div class="controls" style="flex-direction:column; align-items:stretch;">
+                {(["A", "B", "C", "D"] as const).map((opt) => (
+                  <button
+                    type="button"
+                    key={opt}
+                    class="btn"
+                    style={`text-align:left; ${picked === opt ? "background:var(--accent-soft); border-color:var(--accent);" : ""}`}
+                    onClick={() => setAnswers((prev) => ({ ...prev, [q.question_id]: opt }))}
+                  >
+                    <strong>({opt})</strong> {q.options[opt].en}
+                    {q.options[opt].ml ? <span lang="ml" style="color:var(--muted); margin-left:0.35rem;">/ {q.options[opt].ml}</span> : null}
+                  </button>
+                ))}
+              </div>
+            </article>
+          );
+        })}
       </section>
     );
   }
 
   return (
-    <section class="card">
-      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem;">
-        <div>
-          <span class="badge badge-ok">Member Active ({role})</span>
-          <h2 style="margin:0.3rem 0 0;">Member Mock Test Runner ({poolSize} Verified Questions)</h2>
+    <section>
+      <div class="card card-hero">
+        <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff; border-color:rgba(255,255,255,0.4);">
+          Mock Test Completed
+        </span>
+        <h2 style="margin:0.35rem 0;">
+          Net KPSC Score: {scoreSummary.net} / {questions.length}
+        </h2>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.8rem;">
+          <span class="badge badge-ok">Correct: {scoreSummary.correct}</span>
+          <span class="badge badge-pending">Wrong: {scoreSummary.wrong} (−{(scoreSummary.wrong / 3).toFixed(2)})</span>
+          <span class="badge">Skipped: {scoreSummary.skipped}</span>
+          <span class="badge badge-cite">Accuracy: {scoreSummary.accuracy}%</span>
         </div>
-      </div>
-
-      {errorMsg && (
-        <p style="color:#991b1b; background:#fef2f2; padding:0.55rem; border-radius:8px;">{errorMsg}</p>
-      )}
-
-      <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:end; margin-top:0.85rem;">
-        <label style="font-weight:600; font-size:0.9rem;">
-          Target Exam
-          <select
-            value={selectedExam}
-            onChange={(e) => setSelectedExam((e.target as HTMLSelectElement).value)}
-            style="display:block; margin-top:0.25rem; padding:0.5rem; border-radius:8px; border:1px solid var(--border);"
-          >
-            {exams.map((ex) => (
-              <option key={ex.exam_id} value={ex.exam_id}>
-                {ex.title.en} ({ex.scoring_status})
-              </option>
-            ))}
-          </select>
-        </label>
-
-        <label style="font-weight:600; font-size:0.9rem;">
-          Question Count
-          <input
-            type="number"
-            min={5}
-            max={100}
-            value={maxQuestions}
-            onInput={(e) => setMaxQuestions(Number((e.target as HTMLInputElement).value) || 20)}
-            style="display:block; width:100px; margin-top:0.25rem; padding:0.5rem; border-radius:8px; border:1px solid var(--border);"
-          />
-        </label>
-
-        <button
-          type="button"
-          onClick={runDiagnosticMock}
-          disabled={busy}
-          style="background:var(--accent); color:#fff; border:0; border-radius:8px; padding:0.55rem 1rem; font-weight:700; cursor:pointer;"
-        >
-          {busy ? "Scoring..." : "Assemble & Verify Scoring"}
+        <button type="button" class="btn" style="background:#fff; color:#0f766e;" onClick={() => setPhase("setup")}>
+          Take Another Mock →
         </button>
       </div>
 
-      {result && (
-        <div style="margin-top:1rem; padding:0.85rem; background:var(--surface-alt); border-radius:8px; border:1px solid var(--border);">
-          <strong>Exam Scoring Verification ({result.score.exam_id})</strong>
-          <p style="margin:0.35rem 0;">
-            Policy: <code>{result.score.scoring_status}</code> · Net Score:{" "}
-            <strong>{result.score.net_score ?? "Unconfirmed (raw only)"}</strong> / {result.score.max_marks} ·
-            Cancelled excluded: {result.score.cancelled_count}
-          </p>
-          {result.score.warnings.length > 0 && (
-            <p style="margin:0.25rem 0; color:var(--warn-text); font-size:0.88rem;">
-              {result.score.warnings.join(" | ")}
-            </p>
-          )}
+      <div class="card">
+        <h3 style="margin-top:0;">Weak-Topic Diagnosis (Revise These First)</h3>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Module</th>
+                <th>Score</th>
+                <th>Accuracy</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              {scoreSummary.weakModules.map((m) => (
+                <tr key={m.module_id}>
+                  <td><code>{m.module_id}</code></td>
+                  <td>{m.correct} / {m.total}</td>
+                  <td>
+                    <span class={`badge ${m.pct >= 70 ? "badge-ok" : "badge-pending"}`}>{m.pct}%</span>
+                  </td>
+                  <td>
+                    <a href={`/lessons/${m.lesson_id}`}>Revise Lesson →</a>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
-      )}
+      </div>
+
+      <div class="card">
+        <h3 style="margin-top:0;">Answer Key &amp; Explanations</h3>
+        {questions.map((q, idx) => {
+          const picked = answers[q.question_id];
+          const isRight = picked === q.correct_option;
+          return (
+            <div key={q.question_id} class="subtopic-card">
+              <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.25rem;">
+                <span class="badge">Q{idx + 1}</span>
+                <span class={`badge ${!picked ? "" : isRight ? "badge-ok" : "badge-pending"}`}>
+                  {!picked ? "Skipped" : isRight ? "Correct (+1)" : `Wrong (${picked}) · −0.333`}
+                </span>
+                <span class="badge badge-cite">Key: {q.correct_option}</span>
+              </div>
+              <p style="margin:0.15rem 0; font-weight:600;">{q.stem.en}</p>
+              <p style="margin:0.2rem 0 0; font-size:0.88rem; color:var(--muted);">
+                {q.explanation.en}
+              </p>
+              {q.explanation.ml && (
+                <p lang="ml" style="margin:0.15rem 0 0; font-size:0.86rem; color:var(--muted);">{q.explanation.ml}</p>
+              )}
+            </div>
+          );
+        })}
+      </div>
     </section>
   );
 }

@@ -2,17 +2,20 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import TextbookLibraryIsland from "../components/TextbookLibraryIsland.tsx";
 ---
-<BaseLayout title="SCERT Textbook Library (Invite-Only)">
-  <section class="card">
-    <span class="badge badge-pending">Invite-Only Feature · Member Gate</span>
-    <h1 style="margin-top: 0.4rem;">Indexed SCERT Kerala Textbook Search (FTS5)</h1>
-    <p>
-      Search normalized Malayalam and English textbook pages (`624` indexed SCERT pages across Classes 8–10)
-      with page-level references via <code>GET /api/textbooks/search</code>. Full textbook prose is excluded from
-      public static bundles.
+<BaseLayout
+  title="SCERT Textbook Reader (Exact-Page Citations)"
+  description="Public interactive SCERT Kerala textbook reader with 624 indexed Malayalam and English pages and automatic line/paragraph highlighting for KPSC citations."
+>
+  <section class="card card-hero">
+    <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff; border-color:rgba(255,255,255,0.4);">
+      100% Free &amp; Public · Exact-Page Citation Highlighting
+    </span>
+    <h1 style="margin:0.35rem 0;">SCERT Kerala Textbook Reader &amp; Search</h1>
+    <p class="hero-sub" style="margin:0 0 0.35rem;">
+      Open exact cited textbook pages directly from any past paper question or lesson — with the matching line or paragraph automatically highlighted and scrolled into view.
     </p>
-    <p lang="ml">
-      SCERT 8–10 ക്ലാസുകളിലെ 624 പേജുകളുള്ള പാഠപുസ്തക സൂചികയിൽ മലയാളം/ഇംഗ്ലീഷ് കീവേഡുകൾ ഉപയോഗിച്ച് തിരയാൻ ഇൻവൈറ്റ് അംഗത്വം ആവശ്യമാണ്.
+    <p lang="ml" class="hero-sub" style="margin:0;">
+      SCERT കേരള പാഠപുസ്തകങ്ങളിലെ 624 പേജുകൾ വായിക്കാനും തിരയാനും ചോദ്യങ്ങളുമായി ബന്ധപ്പെട്ട കൃത്യമായ വരി/ഖണ്ഡിക ഹൈലൈറ്റ് ചെയ്ത് കാണാനും സാധിക്കും.
     </p>
   </section>
 
