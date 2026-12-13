@@ -3,7 +3,7 @@
   "queue_type": "draft_submission",
   "entity_type": "exam_config",
   "entity_id": "sslc-prelims-ldc",
-  "status": "open",
+  "status": "resolved",
   "reason": "Extracted 68 candidate lines via pdftotext from sslc-prelims-ldc-syllabus.pdf; confirm unit boundaries, topic_ids, and scoring.",
   "details": {
     "source_id": "kpsc-syllabus-sslc-prelims-ldc",

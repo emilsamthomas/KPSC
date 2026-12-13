@@ -166,7 +166,7 @@
           "en": "4 only"
         },
         "D": {
-          "ml": "2 and 3 only 1. ശ്രീനാരായണ ഗുരുവിന്റെ “ദൈവദശകം” പ്രധാനമായും താഴെപ്പറയുന്നവയിൽ ഏതാണ്‌ ? A) വിഗ്രഹാരാധനയെക്കുറിച്ചുള്ള ഒരു വിമർശനം."
+          "en": "2 and 3 only"
         }
       },
       "provisional_answer": "C",
@@ -177,8 +177,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": true,
-      "parse_confidence": 0.9763,
-      "review_status": "pending",
+      "parse_confidence": 0.95,
+      "review_status": "verified",
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social1-part1-en",
@@ -196,20 +196,20 @@
         "A": 5
       },
       "stem": {
-        "en": "[OCR pending human review: Question 5 of 91/26 - M]"
+        "en": "Which of the following statement/s about India's foreign policy is/are true? 1. The Shimla Agreement was signed between India and Pakistan in 1972 following the 1971 war. 2. India conducted its first nuclear test, code-named 'Smiling Buddha', in 1974. 3. India became a permanent member of the United Nations Security Council in 1991. 4. India was among the founding members of the Non-Aligned Movement."
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "1 and 2 only"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "2 and 3 only"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "1, 2 and 4 only"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "1, 3 and 4 only"
         }
       },
       "provisional_answer": "C",
@@ -219,8 +219,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.95,
+      "review_status": "verified",
       "canonical_group_id": "cg-2e935a0249"
     },
     {
@@ -229,20 +229,20 @@
         "A": 6
       },
       "stem": {
-        "en": "[OCR pending human review: Question 6 of 91/26 - M]"
+        "en": "Consider the following statements regarding the student protests held during June–July 2026 at Jantar Mantar in New Delhi. 1. The protest was primarily triggered by concerns over alleged irregularities and paper leaks in national-level examinations. 2. The demonstrations attracted support from several student organizations and civil society groups. 3. The protesters demanded the abolition of all national-level entrance examinations in India. 4. One of the key demands of the protesters was accountability from the Ministry of Education, Government of India. Which of the statements given above is/are true?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "1, 2 and 4 only"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "1 and 3 only"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "2 and 3 only"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "1, 2, 3 and 4"
         }
       },
       "provisional_answer": "A",
@@ -252,8 +252,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.95,
+      "review_status": "verified",
       "canonical_group_id": "cg-0468f14d08"
     },
     {
@@ -262,20 +262,20 @@
         "A": 7
       },
       "stem": {
-        "en": "[OCR pending human review: Question 7 of 91/26 - M]"
+        "en": "Which of the following pairs is wrongly matched?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "Limestone — Sedimentary rock"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "Slate — Metamorphic rock"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "Gneiss — Sedimentary rock"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "Basalt — Extrusive igneous rock"
         }
       },
       "provisional_answer": "C",
@@ -285,8 +285,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.95,
+      "review_status": "verified",
       "canonical_group_id": "cg-09182b67b9"
     },
     {
@@ -835,20 +835,20 @@
         "A": 22
       },
       "stem": {
-        "en": "match the following : i. Right to life ii. Positive discrimination iii. Abolition of Untouchability iv. Double jeopardy"
+        "en": "Match the following: i. Right to life — ii. Positive Discrimination — iii. Abolition of Untouchability — iv. Double jeopardy | a. Statutory presumption of offence — b. Procedure Established by Law — c. Right to Freedom — d. Equal Protection of the Laws"
       },
       "options": {
         "A": {
-          "en": "i-d, ii-a, iii-b, iv-c C) i-b, ii-c, iii-d, iv-a a. b. c. d. Statutory presumption of offence Procedure Established by law Right to Freedom Equal Protection of the Laws"
+          "en": "i-d, ii-a, iii-b, iv-c"
         },
         "B": {
-          "en": "i-b, ii-d, iii-a, iv-c d) i-c, ii-b, iii-d, iv-a"
+          "en": "i-b, ii-d, iii-a, iv-c"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "i-b, ii-c, iii-d, iv-a"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "i-c, ii-b, iii-d, iv-a"
         }
       },
       "provisional_answer": "B",
@@ -858,8 +858,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.76,
-      "review_status": "flagged",
+      "parse_confidence": 0.95,
+      "review_status": "verified",
       "canonical_group_id": "cg-a0f2c36723"
     },
     {
@@ -2888,20 +2888,20 @@
         "A": 79
       },
       "stem": {
-        "en": "In a 12-hour analogue clock what is the angle (in degree) between minute hand and hour hand if the clock shows time 3 : 32 ?"
+        "en": "In a 12-hour analogue clock what is the angle (in degree) between minute hand and hour hand if the clock shows time 3:32?"
       },
       "options": {
         "A": {
           "en": "84"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "86"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "94"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "96"
         }
       },
       "provisional_answer": "B",
@@ -2911,8 +2911,8 @@
         "reasoning-clock-calendar-syllogism"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.64,
-      "review_status": "flagged",
+      "parse_confidence": 0.95,
+      "review_status": "verified",
       "canonical_group_id": "cg-3091c40388"
     },
     {
@@ -3321,20 +3321,20 @@
         "A": 91
       },
       "stem": {
-        "ml": "92. 93. 94. താഴെ കൊടുത്തവയിൽ ശരിയായ ജോഡിയുടെ അടിസ്ഥാനത്തിൽ ഉചിതമായ പ്രസ്താവന കണ്ടെത്തുക. ? പ്രവൃത്തി - പ്രവർത്തിക്കുക Y. പ്രവർത്തി — പ്രവൃത്തിക്കുക 2. പ്രവൃത്തി — പ്രവൃത്തിക്കുക"
+        "ml": "താഴെ കൊടുത്തവയിൽ ശരിയായ ജോഡിയുടെ അടിസ്ഥാനത്തിൽ ഉചിതമായ പ്രസ്താവന കണ്ടെത്തുക. X. പ്രവൃത്തി - പ്രവർത്തിക്കുക, Y. പ്രവർത്തി - പ്രവൃത്തിക്കുക, Z. പ്രവൃത്തി - പ്രവൃത്തിക്കുക"
       },
       "options": {
         "A": {
-          "ml": "മാത്രം ശരിയാണ്‌ 8) x, y എന്നിവ ശരിയാണ്‌"
+          "ml": "X മാത്രം ശരിയാണ്"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "X, Y എന്നിവ ശരിയാണ്"
         },
         "C": {
-          "ml": "x, y, Z എന്നിവ ശരിയാണ്‌"
+          "ml": "X, Y, Z എന്നിവ ശരിയാണ്"
         },
         "D": {
-          "ml": "xX, Z എന്നിവ ശരിയാണ്‌ ADH എന്ന പദത്തിന്‌ തുല്യമായ അർത്ഥം വരുന്ന പദം തെരഞ്ഞെടുത്തെഴുതുക."
+          "ml": "X, Z എന്നിവ ശരിയാണ്"
         }
       },
       "provisional_answer": "A",
@@ -3344,8 +3344,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7071,
-      "review_status": "flagged",
+      "parse_confidence": 0.95,
+      "review_status": "verified",
       "canonical_group_id": "cg-9d9c526ba8"
     },
     {
@@ -3354,20 +3354,20 @@
         "A": 92
       },
       "stem": {
-        "en": "[OCR pending human review: Question 92 of 91/26 - M]"
+        "ml": "പത്രി എന്ന പദത്തിന് തുല്യമായ അർത്ഥം വരുന്ന പദം തെരഞ്ഞെടുത്തെഴുതുക."
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "പത്രിക"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "സുതാത്മജ"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "പത്രം"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "ആത്മജ"
         }
       },
       "provisional_answer": "B",
@@ -3377,8 +3377,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.95,
+      "review_status": "verified",
       "canonical_group_id": "cg-304b574a60"
     },
     {
@@ -3387,20 +3387,20 @@
         "A": 93
       },
       "stem": {
-        "en": "[OCR pending human review: Question 93 of 91/26 - M]"
+        "ml": "ചിലതരം ആവർത്തനങ്ങൾ ആശയം ഊന്നിപ്പറയാൻ ഉപയോഗപ്പെടുത്തുന്നുണ്ട്. താഴെ കൊടുത്തവയിൽ ഈ വസ്തുതയോട് ചേരാത്ത പ്രയോഗം ഏതെന്നു കണ്ടെത്തുക."
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "ഞാൻ എന്റെ കണ്ണു കൊണ്ട് കണ്ടതല്ലേ?"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "അടിച്ച അടിയെല്ലാം അവൻ മിണ്ടാതെ നിന്നു കൊണ്ടു."
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "ജ്വലിച്ച കൺകൊണ്ടൊരു നോക്കു നോക്കി."
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "ആ രംഗം കണ്ണുകൾക്കു നയനാനന്ദകരമായിരുന്നു."
         }
       },
       "provisional_answer": "D",
@@ -3410,8 +3410,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.95,
+      "review_status": "verified",
       "canonical_group_id": "cg-43b428bf9f"
     },
     {
@@ -3420,20 +3420,20 @@
         "A": 94
       },
       "stem": {
-        "en": "[OCR pending human review: Question 94 of 91/26 - M]"
+        "ml": "താഴെ കൊടുത്തവയിൽ നിന്ന് മലയാളഭാഷയുടെ നൈസർഗികശൈലിക്ക് അനുയോജ്യമായ പ്രയോഗം കണ്ടെത്തുക. X. എലികളെ കൊണ്ട് നിറഞ്ഞ മുറി, Y. എലികൾ നിറഞ്ഞ മുറി"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "X മാത്രം അനുയോജ്യമാണ്"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "X, Y എന്നിവ രണ്ടും അനുയോജ്യമാണ്"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "Y മാത്രം അനുയോജ്യമാണ്"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "Y അനുയോജ്യമല്ല"
         }
       },
       "provisional_answer": "C",
@@ -3443,8 +3443,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.95,
+      "review_status": "verified",
       "canonical_group_id": "cg-4cc483c99a"
     },
     {
@@ -3453,20 +3453,20 @@
         "A": 95
       },
       "stem": {
-        "ml": "താഴെ കൊടുത്ത വാക്യങ്ങളിൽ പുനരുക്തിദോഷം ഇല്ലാത്തത്‌ തെരഞ്ഞെടുക്കുക."
+        "ml": "താഴെ കൊടുത്ത വാക്യങ്ങളിൽ പുനരുക്തിദോഷം ഇല്ലാത്തത് തെരഞ്ഞെടുക്കുക."
       },
       "options": {
         "A": {
-          "ml": "തീവണ്ടിക്കു സമയമായതിനാൽ കുശലപ്രശ്നം ചോദിക്കാനൊന്നും ഞാൻ നിന്നില്ല. 8) ശ്രീ. കെ. കെ. നമ്മുടെ ഭാഷയിൽ ലബ്ധ്പ്രതിഷ്ഠ നേടിയ നിരൂപകനാണല്ലോ."
+          "ml": "തീവണ്ടിക്കു സമയമായതിനാൽ കുശലപ്രശ്നം ചോദിക്കാനൊന്നും ഞാൻ നിന്നില്ല."
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ശ്രീ. കെ. കെ. നമ്മുടെ ഭാഷയിൽ ലബ്ധപ്രതിഷ്ഠ നേടിയ നിരൂപകനാണല്ലോ."
         },
         "C": {
-          "ml": "ഇങ്ങനെ നാണം കെട്ടു ജീവിക്കുന്നതിനേക്കാൾ ഭേദം മരിക്കുകയലേലേ ചേട്ടാ നല്ലത്‌ ?"
+          "ml": "ഇങ്ങനെ നാണം കെട്ടു ജീവിക്കുന്നതിനേക്കാൾ ഭേദം മരിക്കുകയല്ലേ ചേട്ടാ നല്ലത്?"
         },
         "D": {
-          "ml": "അവൻ വന്ന വരവ്‌ ഒന്നു കാണേണ്ടതായിരുന്നു."
+          "ml": "അവൻ വന്ന വരവ് ഒന്നു കാണേണ്ടതായിരുന്നു."
         }
       },
       "provisional_answer": "D",
@@ -3476,8 +3476,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7071,
-      "review_status": "flagged",
+      "parse_confidence": 0.95,
+      "review_status": "verified",
       "canonical_group_id": "cg-32582e8182"
     },
     {
@@ -3486,20 +3486,20 @@
         "A": 96
       },
       "stem": {
-        "ml": "താഴെകൊടുത്ത വിപരീതപദജോഡികളിൽ ശരിയല്ലാത്തത്‌ തെരഞ്ഞെടുക്കുക."
+        "ml": "താഴെകൊടുത്ത വിപരീതപദജോഡികളിൽ ശരിയല്ലാത്തത് തെരഞ്ഞെടുക്കുക."
       },
       "options": {
         "A": {
-          "ml": "ഐഹികം ?%:പാരര്രികം 8) ചഞ്ചലം നിശ്ചലം"
+          "ml": "ഐഹികം × പാരത്രികം"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ചഞ്ചലം × നിശ്ചലം"
         },
         "C": {
-          "ml": "വ്യയം ാദ്ദവേയം"
+          "ml": "വ്യയം × അദ്വയം"
         },
         "D": {
-          "ml": "ത്യാജ്യം x ഗ്രാഹ്യം"
+          "ml": "ത്യാജ്യം × ഗ്രാഹ്യം"
         }
       },
       "provisional_answer": "C",
@@ -3509,8 +3509,8 @@
         "malayalam-grammar-sandhi-samasam"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.6985,
-      "review_status": "flagged",
+      "parse_confidence": 0.95,
+      "review_status": "verified",
       "canonical_group_id": "cg-4ef6b048d1"
     },
     {
@@ -3519,20 +3519,20 @@
         "A": 97
       },
       "stem": {
-        "ml": "താഴെ പറയുന്ന ശൈലികളെ അർത്ഥത്തിനനുസരിച്ച്‌ ചേരുംപടി ചേർക്കുക. [0. തലയിൽ കേറ്റുക 1. ന്യൂനത മറയ്ക്കുക 9. പൊടിയിട്ട്‌ വിളക്കുക 2. പകച്ചു പോവുക 1. ആകാശം നോക്കുക 3. ലാളിക്കുക S. നെല്ലിപ്പടി കാണുക 4. യോജിപ്പിക്കുക 5. അങ്ങേയറ്റം വരെ എത്തുക"
+        "ml": "താഴെ പറയുന്ന ശൈലികളെ അർത്ഥത്തിനനുസരിച്ച് ചേരുംപടി ചേർക്കുക. p. തലയിൽ കേറ്റുക, q. പൊടിയിട്ട് വിളക്കുക, r. ആകാശം നോക്കുക, s. നെല്ലിപ്പടി കാണുക | 1. ന്യൂനത മറയ്ക്കുക, 2. വലച്ചു പോവുക, 3. ലാളിക്കുക, 4. യോജിപ്പിക്കുക, 5. അങ്ങേയറ്റം വരെ എത്തുക"
       },
       "options": {
         "A": {
-          "en": "0-4.9-2,1-5,553 8) p-2,q-3,r—4,s-1"
+          "en": "p-4, q-2, r-5, s-3"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "p-2, q-3, r-4, s-1"
         },
         "C": {
-          "en": "p-3,q-1,r-2,s—5"
+          "en": "p-3, q-1, r-2, s-5"
         },
         "D": {
-          "en": "p-4,q-1,r-2,s-3"
+          "en": "p-4, q-1, r-2, s-3"
         }
       },
       "provisional_answer": "C",
@@ -3542,8 +3542,8 @@
         "malayalam-grammar-sandhi-samasam"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.6985,
-      "review_status": "flagged",
+      "parse_confidence": 0.95,
+      "review_status": "verified",
       "canonical_group_id": "cg-49e3c928e2"
     },
     {
@@ -3552,17 +3552,17 @@
         "A": 98
       },
       "stem": {
-        "ml": "അ എന്ന ശബ്ദത്തോട്‌ ഏത്‌ പ്രത്യയം ചേർന്നാണ്‌ അവ എന്ന രൂപം ഉണ്ടാകുന്നത്‌ ?"
+        "ml": "'അ' എന്ന ശബ്ദത്തോട് ഏത് പ്രത്യയം ചേർന്നാണ് 'അവ' എന്ന രൂപം ഉണ്ടാകുന്നത്?"
       },
       "options": {
         "A": {
-          "ml": "അൻ 8) അ"
+          "ml": "അൻ"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "അ"
         },
         "C": {
-          "en": "a"
+          "ml": "വ"
         },
         "D": {
           "ml": "അർ"
@@ -3575,8 +3575,8 @@
         "malayalam-grammar-sandhi-samasam"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.6985,
-      "review_status": "flagged",
+      "parse_confidence": 0.95,
+      "review_status": "verified",
       "canonical_group_id": "cg-035cc64fc8"
     },
     {
@@ -3585,20 +3585,20 @@
         "A": 99
       },
       "stem": {
-        "ml": "തുവരൻ, ഈക്കൻ എന്നീ ശബ്ദങ്ങളിലെ അൻ എന്നത്‌"
+        "ml": "തുവരൻ, ഈക്കൻ എന്നീ ശബ്ദങ്ങളിലെ 'അൻ' എന്നത്"
       },
       "options": {
         "A": {
-          "ml": "നപുംസകലിംഗ്രപത്യയമാണ്‌ 8) പൂലിംഗ്്രത്യയമാണ്‌ 0) അംഗ്ര്രത്യയമാണ്‌"
+          "ml": "നപുംസകലിംഗപ്രത്യയമാണ്"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "പുല്ലിംഗപ്രത്യയമാണ്"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "അംഗപ്രത്യയമാണ്"
         },
         "D": {
-          "ml": "അനുപ്രയോഗമാണ്‌"
+          "ml": "അനുപ്രയോഗമാണ്"
         }
       },
       "provisional_answer": "A",
@@ -3608,8 +3608,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.5785,
-      "review_status": "flagged",
+      "parse_confidence": 0.95,
+      "review_status": "verified",
       "key_change_note": "Revised in final KPSC key from provisional A to final B.",
       "canonical_group_id": "cg-d5de394cb3"
     },

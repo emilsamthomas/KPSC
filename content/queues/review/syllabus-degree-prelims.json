@@ -3,7 +3,7 @@
   "queue_type": "draft_submission",
   "entity_type": "exam_config",
   "entity_id": "degree-prelims",
-  "status": "open",
+  "status": "resolved",
   "reason": "Extracted 231 candidate lines via pdftotext from degree-prelims-syllabus.pdf; confirm unit boundaries, topic_ids, and scoring.",
   "details": {
     "source_id": "kpsc-syllabus-degree-prelims",

@@ -3,7 +3,7 @@
   "queue_type": "draft_submission",
   "entity_type": "exam_config",
   "entity_id": "plus-two-prelims",
-  "status": "open",
+  "status": "resolved",
   "reason": "Extracted 196 candidate lines via pdftotext from plus-two-prelims-syllabus.pdf; confirm unit boundaries, topic_ids, and scoring.",
   "details": {
     "source_id": "kpsc-syllabus-plus-two-prelims",

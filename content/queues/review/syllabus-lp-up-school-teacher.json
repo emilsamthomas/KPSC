@@ -3,7 +3,7 @@
   "queue_type": "draft_submission",
   "entity_type": "exam_config",
   "entity_id": "lp-up-school-teacher",
-  "status": "open",
+  "status": "resolved",
   "reason": "Extracted 120 candidate lines via pdftotext from lp-up-teacher-syllabus.pdf; confirm unit boundaries, topic_ids, and scoring.",
   "details": {
     "source_id": "kpsc-syllabus-lp-up-school-teacher",

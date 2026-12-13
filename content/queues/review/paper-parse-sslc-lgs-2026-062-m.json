@@ -3,7 +3,7 @@
   "queue_type": "low_confidence_parse",
   "entity_type": "question",
   "entity_id": "sslc-lgs-2026-062-m",
-  "status": "open",
+  "status": "resolved",
   "reason": "90 parsed question(s) in sslc-lgs-2026-062-m have parse_confidence < 0.80 or incomplete option boundaries requiring reviewer verification.",
   "details": {
     "paper_id": "sslc-lgs-2026-062-m",

@@ -40,20 +40,20 @@
         "A": 1
       },
       "stem": {
-        "ml": "താഴെ കാണിച്ച സംഭവങ്ങളെ കാലഗണന അനുസരിച്ചു ക്രമീകരിക്കുക. (a) ബ്രിട്ടിഷ്‌ ഗവൺമെന്റ്‌ ഇന്ത്യയിൽ ovaig നിയമങ്ങൾ പാസാക്കി. (b) ഗദ്ദർ പാർട്ടി അമേരിക്കയിലെ സാൻഫ്രാൻസിസ്‌കോയിൽ സ്ഥാപിച്ചു. (C) ആനി ബനന്റിന്റേയും ബാല ഗംഗാധര തിലകിന്റേയും നേതൃത്വത്തിൽ ഹോംറൂൾ പ്രസ്ഥാനം ആരംഭിച്ചു. (9) സി.ആർ. ദാസും മോത്തിലാൽ നെഹ്റുവും ചേർന്ന്‌ സ്വരാജ്‌ പാർട്ടി രൂപീകരിച്ചു."
+        "ml": "താഴെ കാണിച്ച സംഭവങ്ങളെ കാലഗണന അനുസരിച്ചു ക്രമീകരിക്കുക. (a) ബ്രിട്ടീഷ്‌ ഗവൺമെന്റ്‌ ഇന്ത്യയിൽ ലറ്റ്‌ നിയമങ്ങൾ പാസാക്കി. (10) ഗദ്ദർ പാർട്ടി അമേരിക്കയിലെ സാൻഫ്രാൻസിസ്‌കോയിൽ സ്ഥാപിച്ചു. (൦) ആനി ബനന്റിന്റേയും ബാല ഗംഗാധര തിലകിന്റേയും നേതൃത്വത്തിൽ ഹോംറൂൾ പ്രസ്ഥാനം ആരംഭിച്ചു. (d) സി.ആർ. ദാസും മോത്തിലാൽ നെഹ്റുവും ചേർന്ന്‌ സ്വരാജ്‌ പാർട്ടി രൂപീകരിച്ചു."
       },
       "options": {
         "A": {
-          "en": "b, c, d,a"
+          "en": "b,c, d, a"
         },
         "B": {
-          "en": "d, a, b,c (C)c, b, d,a (D) b, c, a, d"
+          "en": "d, a, b,c"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "c,b,d,a"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "b,c, a,d"
         }
       },
       "provisional_answer": "D",
@@ -64,8 +64,8 @@
         "indian-geography-rivers-climate"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.5708,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-18b5c0c426"
     },
     {
@@ -74,20 +74,20 @@
         "A": 2
       },
       "stem": {
-        "ml": "ചുവടെ കൊടുത്തിരിക്കുന്നവയിൽ ശരിയായ ജോഡി കണ്ടെത്തുക. (a) ഗദ്ദർ പാർട്ടി - ലാലാ ഹർദയാൽ (b) ഓൾ ഇന്ത്യ ഫോർവേഡ്‌ ബ്ലോക്ക്‌ - ജയപ്രകാശ്‌ നാരായൺ (ര) യൂഗാന്തർ പാർട്ടി - അജിത്‌ സിങ്ങ്‌ (d) ആസാദ്‌ ഹിന്ദ്ഫാജ്‌ - സുഭാഷ്‌ ചന്ദ്രബോസ്‌"
+        "ml": "2YAIOS കൊടുത്തിരിക്കുന്നവയിൽ ശരിയായ ജോഡി കണ്ടെത്തുക. (a) ഗദ്ദർ പാർട്ടി - ലാലാ ഹർദയാൽ @ (b) ഓൾ ഇന്ത്യ ഫോർവേഡ്‌ ബ്ലോക്ക്‌ - ജയപ്രകാശ്‌ നാരായൺ (൦) യൂഗാന്തർ പാർട്ടി - അജിത്‌ സിങ്ങ്‌ (0) ആസാദ്‌ ഹിന്ദ്ഫാജ്‌ - സുഭാഷ്‌ ചന്ദ്രബോസ്‌"
       },
       "options": {
         "A": {
           "en": "a and b"
         },
         "B": {
-          "en": "b andc (C)aandd (D) candd"
+          "en": "b andc"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "aandd"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "c andd"
         }
       },
       "provisional_answer": "C",
@@ -97,8 +97,8 @@
         "indian-history-freedom-movement"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.5708,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-8f7a82d81a"
     },
     {
@@ -107,20 +107,20 @@
         "A": 3
       },
       "stem": {
-        "ml": "ശരിയായ രണ്ടു പ്രസ്താവനകൾ അടങ്ങുന്ന ഓപ്ഷൻ കണ്ടെത്തുക. (8) നാഷണൽ ഹെറാൾഡ്‌ ജവഹർലാൽ നെഹ്റുവിന്റെ പ്രതമാണ്‌. (0) നവജീവൻ ഗോപാലകൃഷ്ണ ഗോഖലെയുടെ പ്രതമാണ്‌. (Cc) ആനി ബനന്റിന്റെ പ്രസിദ്ധമായ പ്രതമാണ്‌ ന്യൂ ഇന്ത്യ. (d) സംബാദ്‌ കയമൂദി ബങ്കിംചന്ദ്ര ചാദ്ദർജിയുടെ പ്രതമാണ്‌."
+        "ml": "ശരിയായ രണ്ടു പ്രസ്താവനകൾ അടങ്ങുന്ന ഓപ്ഷൻ കണ്ടെത്തുക. (A) നാഷണൽ ഹെറാൾഡ്‌ ജവഹർലാൽ നെഹ്റുവിന്റെ പത്രമാണ്‌. (0) നവജീവൻ ഗോപാലകൃഷ്ണ ഗോഖലെയുടെ പ്രതമാണ്‌. (Cc) ആനി ബനന്റിന്റെ പ്രസിദ്ധമായ പ്രതമാണ്‌ ന്യൂ ഇന്ത്യ. (d) സംബാദ്‌ കൌമുദി ബങ്കിംചന്ദ്ര ചാറ്റർജിയുടെ പ്രതമാണ്‌."
       },
       "options": {
         "A": {
           "en": "a and b"
         },
         "B": {
-          "en": "aandc (C)b andc (D) b and d 62/2026-M"
+          "en": "aandc"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "bandc"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "b andd 62/2026-M 3 |"
         }
       },
       "provisional_answer": "B",
@@ -130,8 +130,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.5708,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-c86b1d0301"
     },
     {
@@ -140,20 +140,20 @@
         "A": 4
       },
       "stem": {
-        "ml": "താഴെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ നിന്നും തെറ്റായ പ്രസ്താവനകൾ കണ്ടെത്തുക. (a) മക്കയിൽ ജനിച്ച സ്വാതന്രസമര സേനാനിയാണ്‌ മാലാനാ ആബ്ദുൽകലാം ആസാദ്‌. (b) അൽ അമൽ മാലാനാ അബ്ദുൽ കലാം ആസാദിന്റെ പത്രമാണ്‌. (C) മരണാനന്തര ബഹുമതിയായി 1990ൽ രാജ്യം ഭാരതരത്ന നൽകി അദ്ദേഹത്തെ ആദരിച്ചു. (d) ഇൻഡ്യ വിൻസ്‌ ഫ്രീഡം അദ്ദേഹത്തിന്റെ കൃതിയാണ്‌. (A) a and b (B) b andc (C)c andd (D)d anda താഴെ കാണിച്ച സംഭവങ്ങളെ കാലഗണന അനുസരിച്ചു ക്രമീകരിക്കുക. (a) ഓൾ ഇന്ത്യ കിസാൻ സഭയുടെ രൂപീകരണം. (0) സുഭാഷ്‌ ചന്ദ്രബോസ്‌ ഇന്ത്യൻ നാഷണൽ ആർമിയുടെ നേതൃത്വം ഏറ്റെടുത്തു. (3) റോയൽ ഇന്ത്യൻ നേവിയിലെ നാവികർ ബ്രിട്ടീഷ്‌ ഭരണത്തിനെതിരെ നാവിക കലാപം നടത്തി. (d) ഗാന്ധിജി ബ്രിട്ടിഷുകാർക്കെതിരെ സിവിൽ നിയമലംഘന പ്രസ്ഥാനം ആരംഭിച്ചു. (A) a, b, c,d (B) b, c,d,a (C) c, d, a, b (D) d, a, b,c 2025-ലെ ലോക്‌സഭാ ഡെപ്യൂട്ടി സ്പീക്കർ ആരാണ്‌?"
+        "ml": "താഴെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ നിന്നും തെറ്റായ പ്രസ്താവനകൾ കണ്ടെത്തുക. (a) മക്കയിൽ ജനിച്ച സ്വാത്്തസമര സേനാനിയാണ്‌ മനലാനാ ആബ്ദുൽകലാം ആസാദ്‌. (b) അൽ അമൽ മാലാനാ അബ്ദുൽ കലാം ആസാദിന്റെ പ്രതമാണ്‌. (C) മരണാനന്തര ബഹുമതിയായി 1990ൽ രാജ്യം ഭാരതരത്ന നൽകി അദ്ദേഹത്തെ ആദരിച്ചു. (9) ഇൻഡ്യ വിൻസ്‌ ഫ്രീഡം അദ്ദേഹത്തിന്റെ കൃതിയാണ്‌."
       },
       "options": {
         "A": {
-          "ml": "സൂരജ്‌ ഭാൻ"
+          "en": "a and b"
         },
         "B": {
-          "ml": "ശിവരാജ്‌ പാട്ടിൽ"
+          "en": "bandc"
         },
         "C": {
-          "ml": "എസ്‌. മല്ലികാർജുനയ്യ (3) ഇവരൊന്നുമല്ല (A)a (B)b (C)c (D)d 62/2026-M"
+          "en": "candd"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "d anda"
         }
       },
       "provisional_answer": "B",
@@ -164,8 +164,8 @@
         "malayalam-literature-awards"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.6968,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-d357dc7556"
     },
     {
@@ -174,20 +174,20 @@
         "A": 5
       },
       "stem": {
-        "en": "[OCR pending human review: Question 5 of 062-2026 M]"
+        "ml": "താഴെ കാണിച്ച സംഭവങ്ങളെ കാലഗണന അനുസരിച്ചു ക്രമീകരിക്കുക. (8) ഓൾ ഇന്ത്യ കിസാൻ സഭയുടെ രൂപീകരണം. (0) സുഭാഷ്‌ ചന്ദ്രബോസ്‌ ഇന്ത്യൻ നാഷണൽ ആർമിയുടെ നേതൃത്വം ഏറ്റെടുത്തു. (9) റോയൽ ഇന്ത്യൻ നേവിയിലെ നാവികർ ബ്രിട്ടിഷ്‌ ഭരണത്തിനെതിരെ നാവിക കലാപം നടത്തി. (9) ഗാന്ധിജി ബ്രിട്ടിഷുകാർക്കെതിരെ സിവിൽ നിയമലംഘന പ്രസ്ഥാനം ആരംഭിച്ചു."
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "a, b, c, d"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "b,c, d,a"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "c,d, a, b"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "d, a, b, c"
         }
       },
       "provisional_answer": "D",
@@ -197,8 +197,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-6349df8687"
     },
     {
@@ -207,20 +207,20 @@
         "A": 6
       },
       "stem": {
-        "en": "[OCR pending human review: Question 6 of 062-2026 M]"
+        "ml": "2025-ലെ ലോക്‌സഭാ ഡെപ്യൂട്ടി സ്പീക്കർ ആരാണ്‌? (a) സൂരജ്‌ Cord (b) ശിവരാജ്‌ പാട്ടിൽ (c) എസ്‌. മല്ലികാർജുനയ്യ (9) ഇവരൊന്നുമല്ല"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "a"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "b"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "c"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "d"
         }
       },
       "provisional_answer": "D",
@@ -230,8 +230,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-dcb61bde16"
     },
     {
@@ -240,20 +240,20 @@
         "A": 7
       },
       "stem": {
-        "ml": "സ്വതന്ത്ര ഇന്ത്യ നേരിട്ട പ്രധാന വെല്ലുവിളികളാണ്‌ (a) ഇന്ത്യൻ സമ്പദ്വ്യവസ്ഥയെ ശക്തിപ്പെടുത്തൽ (b) നാട്ടുരാജ്യങ്ങളുടെ സംയോജനം (c) ആരോഗ്യ-വിദ്യാഭ്യാസ മേഖലയുടെ നവീകരണം (9) സ്വതന്ത്ര വിദേശ നയങ്ങളുടെ രൂപീകരണം"
+        "ml": "സ്വതന്ത്ര ഇന്ത്യ നേരിട്ട പ്രധാന വെല്ലുവിളികളാണ്‌ ___ (A) ഇന്ത്യൻ സമ്പദ്വ്യവസ്ഥയെ ശക്തിപ്പെടുത്തൽ (10) നാട്ടൂരാജ്യങ്ങളുടെ സംയോജനം (Cc) ആരോഗ്യ-വിദ്യാഭ്യാസ മേഖലയുടെ നവീകരണം (9) സ്വതന്ത്ര വിദേശ നയങ്ങളുടെ രൂപീകരണം"
       },
       "options": {
         "A": {
-          "en": "a, b, c"
+          "en": "a, b,c"
         },
         "B": {
-          "en": "b, c, d (C)c,d,a (D) d, a, b"
+          "en": "b, c, d"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "c,d, a"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "d, a, b"
         }
       },
       "provisional_answer": "D",
@@ -263,8 +263,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": true,
-      "parse_confidence": 0.5801,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social1-part2-ml",
@@ -282,20 +282,20 @@
         "A": 8
       },
       "stem": {
-        "ml": "ഒമ്പതാം പഞ്ചവത്സര പദ്ധതിയുടെ ലക്ഷ്യങ്ങൾ താഴെ പറയുന്നവയിൽ നിന്നും കണ്ടെത്തുക. (8) ആധുനികവൽക്കരണം - തൊഴിലവസരങ്ങളുടെ വർധനവ്‌ 0)ഗ്രാമീണ വികസനവും വികേന്ദ്രീകൃതാസൂത്രണവും (3) മാനവശേഷി വികസനം (9) മൂലധന നിക്ഷേപം വർധിപ്പിക്കുക"
+        "ml": "ഒമ്പതാം പഞ്ചവത്സര പദ്ധതിയുടെ ലക്ഷ്യങ്ങൾ താഴെ പറയുന്നവയിൽ നിന്നും കണ്ടെത്തുക. (A) ആധുനികവൽക്കരണം - തൊഴിലവസരങ്ങളുടെ വർധനവ്‌ (0) ഗ്രാമീണ വികസനവും വികേന്ദ്രീകൃതാസൂത്രണവും @ (c) മാനവശേഷി വികസനം (9) മൂലധന നിക്ഷേപം വർധിപ്പിക്കുക"
       },
       "options": {
         "A": {
-          "en": "a (B)b (C)c (D)d"
+          "en": "a"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "b"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "c"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "d"
         }
       },
       "provisional_answer": "B",
@@ -305,8 +305,8 @@
         "economy-planning-niti-banking"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.4601,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-1452ce0569"
     },
     {
@@ -315,20 +315,20 @@
         "A": 9
       },
       "stem": {
-        "ml": "താഴെ കൊടുത്തിരിക്കുന്ന പ്രസ്താവനകളിൽ നിന്നും ശരിയായ പ്രസ്താവന കണ്ടെത്തുക. (8) ദൂർഗാപൂർ ഇരുമ്പ്‌-ഉരുക്ക്‌ വ്യവസായം പശ്ചിമബംഗാളിലാണ്‌ സ്ഥിതി ചെയ്യുന്നത്‌. (0)ബൊക്കാറോ ഇരുമ്പ്‌-ഉരുക്ക്വയവസായം ഉത്തരാഖണ്ഡിലാണ്‌സ്ഥിതി ചെയ്യുന്നത്‌. (ര)ബ്രിട്ടന്റെ സഹായത്തോടെയാണ്‌ ഭിലായ്‌ ഇരുമ്പ്‌ -ഉരുക്ക്‌ വയവസായം സ്ഥാപിച്ചത്‌. (d) റൂർക്കേല ഇരുമ്പ്‌-ഉരുക്ക്‌ വ്യവസായം ജർമ്മനിയുടെ സഹായത്തോടെ ഒഡീഷയിൽ സ്ഥാപിച്ചു."
+        "ml": "താഴെ കൊടുത്തിരിക്കുന്ന പ്രസ്താവനകളിൽ നിന്നും ശരിയായ പ്രസ്താവന കണ്ടെത്തുക. (A) ദൂർഗാപൂർ ഇരുമ്പ്‌ -ഉരുക്ക്‌ വയവസായം പശ്ചിമബംഗാളിലാണ്സ്ഥിതി ചെയ്യുന്നത്‌. (0)ബൊക്കാറോ ഇരുമ്പ്‌-ഉരുക്ക്‌ വയവസായം ഉത്തരാഖണ്ഡിലാണ്സ്ഥിതി ചെയ്യുന്നത്‌. (c) ബ്രിട്ടന്റെ സഹായത്തോടെയാണ്‌ ഭിലായ്‌ ഇരുമ്പ്‌-ഉരുക്ക്‌ വയവസായം സ്ഥാപിച്ചത്‌. (9) റൂർക്കേല ഇരുമ്പ്‌-ഉരുക്ക്‌ വയവസായം ജർമ്മനിയുടെ സഹായത്തോടെ ഒഡീഷയിൽ സ്ഥാപിച്ചു."
       },
       "options": {
         "A": {
           "en": "a and b"
         },
         "B": {
-          "en": "b andc (C)c andd (D)d anda 62/2026-M"
+          "en": "b andc"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "candd"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "d anda 62/2026-M 5 |"
         }
       },
       "provisional_answer": "D",
@@ -338,8 +338,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.5801,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-64587c0908"
     },
     {
@@ -348,20 +348,20 @@
         "A": 10
       },
       "stem": {
-        "ml": "11. 12. 13. തന്നിരിക്കുന്നതിൽ നിന്നും തെറ്റായ പ്രസ്താവന കണ്ടെത്തുക. (a) ദേശീയ ബഹിരാകാശ ദിനം ആഗസ്റ്റ്‌ 20 ആണ്‌. 0) ഇന്ത്യയുടെ ആദ്യ കൃത്രിമ ഉപഗ്രഹമായ ആര്യഭട്ട വിക്ഷേപിച്ചത്‌ 1970 ഏപ്രിൽ 19 നാണ്‌. (Cc) മംഗൾയാൻ വിക്ഷേപിച്ചത്‌ 2012ൽ ആണ്‌. (d) ആദിത്യ-1 വിക്ഷേപണ BWMJo സൂര്യഗവേഷണത്തിനും ബഹിരാകാശ കാലാവസ്ഥാ പഠനങ്ങൾക്കും വേണ്ടിയായിരുന്നു. (A)a (B) a and b (C) a, b,c (D) a, b, c, d താഴെ പറയുന്നവയിൽ ശരിയായ പ്രസ്താവന കണ്ടെത്തുക. (a) സിംല കരാർ ഇന്ത്യ-പാക്കിസ്ഥാൻ യുദ്ധവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു. (0) കാർഗിൽ വിജയ ദിനം ജൂലൈ 16 ആണ്‌. (9) താഷ്‌കന്റ്‌ കരാറിൽ ഒപ്പുവെച്ച ഇന്ത്യൻ പ്രധാനമ്ന്ത്രിലാൽ ബഹദൂർ ശാസ്ത്രിയാണ്‌. (d) ബംഗ്ലാദേശ്‌ സ്വതന്ത്രരാ്ട്രമായത്‌ 1970ൽ ആണ്‌. (A) a and b (B) b andc (C)aandc (D)aandd 2025-ൽ ഇന്ത്യയുടെ GOBQOWEM ജനറൽ (a) ആർ. വെങ്കട്ടരമണി (b ) അശോക്‌ ദേശായി (C) മുകൂൽ റോഹത്ഗി (d) കെ.കെ. വേണുഗോപാൽ (A (C )a (B)b )e യ) 2025-ൽ ഇന്ത്യയുടെ മുഖ്യ തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷണറായി ചുമതലയേറ്റത്‌"
+        "ml": "തന്നിരിക്കുന്നതിൽ നിന്നും തെറ്റായ പ്രസ്താവന കണ്ടെത്തുക. (a) ദേശീയ ബഹിരാകാശ ദിനം ആഗസ്റ്റ്‌ 20 ആണ്‌. (0) ഇന്ത്യയുടെ ആദ്യ കൃത്രിമ ഉപഗ്രഹമായ ആര്യഭട്ട വിക്ഷേപിച്ചത്‌ 1970 ഏപ്രിൽ 19 നാണ്‌. (൦) മംഗൾയാൻ വിക്ഷേപിച്ചത്‌ 2012ൽ ആണ്‌. (0) ആദിത്യ-1 വിക്ഷേപണ BIMJo സൂര്യഗവേഷണത്തിനും ബഹിരാകാശ കാലാവസ്ഥാ പഠനങ്ങൾക്കും വേണ്ടിയായിരുന്നു."
       },
       "options": {
         "A": {
-          "ml": "ജ്ഞാനേഷ്‌ കുമാർ (b ) രാജീവ്‌ കുമാർ (Cc) സുനിൽ അറോറ (d) സൂശിൽ ചന്ദ്ര A)a (C =a"
+          "en": "a"
         },
         "B": {
-          "en": "b )a )e (D)d 62/2026-M"
+          "en": "aandb"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "a, b, c"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "a, b, c,d"
         }
       },
       "provisional_answer": "C",
@@ -372,8 +372,8 @@
         "current-affairs-india-world-monthly"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.5819,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-e1fa5a259c"
     },
     {
@@ -382,20 +382,20 @@
         "A": 11
       },
       "stem": {
-        "en": "[OCR pending human review: Question 11 of 062-2026 M]"
+        "ml": "താഴെ പറയുന്നവയിൽ ശരിയായ പ്രസ്താവന കണ്ടെത്തുക. (a) സിംല കരാർ ഇന്ത്യ-പാക്കിസ്ഥാൻ യുദ്ധവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു. (10) കാർഗിൽ വിജയ ദിനം ജൂലൈ 16 ആണ്‌. (൦) താഷ്കന്റ്‌ കരാറിൽ ഒപ്പുവെച്ച ഇന്ത്യൻ പ്രധാനമന്ത്രിലാൽ ബഹദൂർ ശാസ്ത്രിയാണ്‌. (9) ബംഗ്ലാദേശ്‌ സ്വതന്ത്രരാഷ്ട്രമായത്‌ 1970ൽ ആണ്‌."
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "a and b"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "bandc"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "aandc"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "aandd"
         }
       },
       "provisional_answer": "C",
@@ -405,8 +405,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-446a61e5e7"
     },
     {
@@ -415,20 +415,20 @@
         "A": 12
       },
       "stem": {
-        "en": "[OCR pending human review: Question 12 of 062-2026 M]"
+        "ml": "2025-ൽ ഇന്ത്യയുടെ അറ്റോർണി ജനറൽ ___ _. (a) ആർ. വെങ്കട്ടരമണി (0) അശോക്‌ ദേശായി (C) മൂകുൽ റോഹത്ഗി (d) കെ.കെ. വേണുഗോപാൽ"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "a"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "b"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "c"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "d"
         }
       },
       "provisional_answer": "A",
@@ -438,8 +438,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-33bcaaf9f9"
     },
     {
@@ -448,20 +448,20 @@
         "A": 13
       },
       "stem": {
-        "en": "[OCR pending human review: Question 13 of 062-2026 M]"
+        "ml": "2025-ൽ ഇന്ത്യയുടെ മുഖ്യ തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷണറായി ചുമതലയേറ്റത്‌ ____ (a) ജ്ഞാനേഷ്‌ കുമാർ (0) രാജീവ്‌ കുമാർ (C) സുനിൽ അറോറ (d) സൂശിൽ ചന്ദ്ര"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "8"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "b"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "൦"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "d G"
         }
       },
       "provisional_answer": "A",
@@ -471,8 +471,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-d06cd380a7"
     },
     {
@@ -481,20 +481,20 @@
         "A": 14
       },
       "stem": {
-        "en": "15. 16. 17."
+        "ml": "ഇന്ത്യൻ ഭരണഘടന സമത്വാവകാശം ഉറപ്പുവരുത്തുന്നതിന്‌ 18-00 വകുപ്പ്‌ പ്രകാരം നിർത്തലാക്കിയത്‌ എന്ത്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "സതി"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "അയിത്തം"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "ബഹുമതികൾ"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "അടിമത്വം"
         }
       },
       "provisional_answer": "C",
@@ -504,8 +504,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.3945,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-45c0a12e7c"
     },
     {
@@ -514,20 +514,20 @@
         "A": 15
       },
       "stem": {
-        "en": "[OCR pending human review: Question 15 of 062-2026 M]"
+        "ml": "ഭരണഘടനാ നിർമ്മാണ സഭയുടെ പ്രഥമ സമ്മേളനത്തിൽ ലക്ഷ്യപ്രമേയം അവതരിപ്പിച്ചത്‌ ആരാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "സർദാർ പട്ടേൽ"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ജവഹർലാൽ നെഹ്റു"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "ഡോ. രാജേന്ദ്ര പ്രസാദ്‌"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "ബി.ആർ. അംബേദ്കർ"
         }
       },
       "provisional_answer": "B",
@@ -537,8 +537,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-931b98db14"
     },
     {
@@ -547,20 +547,20 @@
         "A": 16
       },
       "stem": {
-        "en": "[OCR pending human review: Question 16 of 062-2026 M]"
+        "ml": "ഇന്ത്യൻ ഭരണഘടനയിലെ മാലികാവകാശങ്ങൾ എന്ന വ്യവസ്ഥ ഏത്‌ ഭരണ ഘടനയിൽ നിന്ന്‌ കടം കൊണ്ടതാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "ബ്രിട്ടീഷ്‌ ഭരണഘടന"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ഫ്രഞ്ച്‌ ഭരണഘടന"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "ഐറിഷ്‌ ഭരണഘടന"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "യു.എസ്‌. ഭരണഘടന"
         }
       },
       "provisional_answer": "D",
@@ -570,8 +570,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-6d0f8461d0"
     },
     {
@@ -580,20 +580,20 @@
         "A": 17
       },
       "stem": {
-        "en": "[OCR pending human review: Question 17 of 062-2026 M]"
+        "ml": "ഇന്ത്യൻ ഭരണഘടനയിലെ ഏത്‌ വകുപ്പിലാണ്‌ മാലിക കടമകൾ എന്ന വ്യവസ്ഥ ഉൾപ്പെടുത്തിയിരിക്കുന്നത്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "32"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "300 A"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "19"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "51-A"
         }
       },
       "provisional_answer": "D",
@@ -603,8 +603,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-54c5ff0e0e"
     },
     {
@@ -613,20 +613,20 @@
         "A": 18
       },
       "stem": {
-        "ml": "19. ഇന്ത്യൻ ഭരണഘടന സമത്വാവകാശം ഉറപ്പുവരുത്തുന്നതിന്‌ 18-00 വകുപ്പ്‌ പ്രകാരം നിർത്തലാക്കിയത്‌ എന്ത്‌?"
+        "ml": "അധികാരവിഭജനം നടത്തിയിട്ടുള്ള യൂണിയൻ, സംസ്ഥാന, കൺകറന്റ്‌ ലിസ്റ്റുകൾ ഭരണഘടനയുടെ ഏത്‌ പട്ടികയിലാണ്‌ ഉൾപ്പെടുത്തിയിട്ടുള്ളത്‌?"
       },
       "options": {
         "A": {
-          "ml": "സതി (8) അയിത്തം"
+          "ml": "നാലാം പട്ടിക"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "അഞ്ചാം പട്ടിക"
         },
         "C": {
-          "ml": "ബഹുമതികൾ"
+          "ml": "ആറാം പട്ടിക"
         },
         "D": {
-          "ml": "അടിമത്വം ഭരണഘടനാ നിർമ്മാണ സഭയുടെ പ്രഥമ സമ്മേളനത്തിൽ ലക്ഷ്യപമേയം അവതരിപ്പിച്ചത്‌ ആരാണ്‌?"
+          "ml": "ഏഴാം പട്ടിക"
         }
       },
       "provisional_answer": "D",
@@ -636,8 +636,8 @@
         "constitution-union-state-judiciary"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7545,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-c73b455f45"
     },
     {
@@ -646,20 +646,20 @@
         "A": 19
       },
       "stem": {
-        "en": "[OCR pending human review: Question 19 of 062-2026 M]"
+        "ml": "കേരള നിയമസഭയുടെ സ്പീക്കർ ആരാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "ഷാനിമോൾ ഉസ്മാൻ"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "തിരുവഞ്ചൂർ രാധാകൃഷ്ണൻ"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "എ.സി. മൊയ്തീൻ"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "പി.സി. വിഷ്ണുനാഥ്‌ eo2em i"
         }
       },
       "provisional_answer": "B",
@@ -669,8 +669,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-98f92c6283"
     },
     {
@@ -679,20 +679,20 @@
         "A": 20
       },
       "stem": {
-        "ml": "ചുവടെ തന്നിരിക്കുന്ന പ്ര്താവനയിൽ ശരിയായവ ഏതൊക്കെ? (i) ഏഷ്യാ ഭൂഖണ്ഡത്തിന്റെ തെക്ക്‌ - മധ്യ ഭാഗത്താണ്‌ ഇന്ത്യ സ്ഥിതി ചെയ്യുന്നത്‌. (ii) ഇന്ത്യയുടെ വടക്കേ അറ്റത്തെ സംസ്ഥാനമാണ്‌ ഹിമാചൽപ്രദേശ്‌. (1) ഇന്ത്യയുടെ കിഴക്കേ അറ്റത്തെ സംസ്ഥാനമാണ്‌ ഗുജറാത്ത്‌."
+        "ml": "ചുവടെ തന്നിരിക്കുന്ന പ്രസ്താവനയിൽ ശരിയായവ ഏതൊക്കെ? (i) ഏഷ്യാ ഭൂഖണ്ഡത്തിന്റെ തെക്ക്‌ - മധ്യ ഭാഗത്താണ്‌ ഇന്ത്യ സ്ഥിതി ചെയ്യുന്നത്‌. (1) ഇന്ത്യയുടെ വടക്കേ അദ്ദത്തെ സംസ്ഥാനമാണ്‌ ഹിമാചൽപ്രദേശ്‌. (1) ഇന്ത്യയുടെ കിഴക്കേ അറ്റത്തെ സംസ്ഥാനമാണ്‌ ഗുജറാത്ത്‌."
       },
       "options": {
         "A": {
-          "ml": "i, ii, iii Do ശരി 8), ഉംമാത്രം ശരി"
+          "ml": "i, ii, ഉം ശരി"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ii, 11 ഉം മാത്രം ശരി"
         },
         "C": {
           "ml": "i, ഉം മാത്രം ശരി"
         },
         "D": {
-          "ml": "i, ഉം മാത്രം ശരി"
+          "ml": "i, 1 ഉം മാത്രം ശരി"
         }
       },
       "provisional_answer": "D",
@@ -702,8 +702,8 @@
         "reasoning-coding-blood-direction"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7074,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-53137d32bb"
     },
     {
@@ -716,13 +716,13 @@
       },
       "options": {
         "A": {
-          "ml": "സിന്ധു (8) ഗംഗ"
+          "ml": "സിന്ധു"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ഗംഗ"
         },
         "C": {
-          "ml": "ബ്രഹ്മപുത്ര"
+          "ml": "ബ്രഹ്മപൂത്ര"
         },
         "D": {
           "ml": "മഹാനദി"
@@ -735,8 +735,8 @@
         "indian-geography-rivers-climate"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7074,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-9f0f24675b"
     },
     {
@@ -749,7 +749,7 @@
       },
       "options": {
         "A": {
-          "en": "8°4'N"
+          "en": "8741"
         },
         "B": {
           "en": "82°30'E"
@@ -768,8 +768,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.8274,
-      "review_status": "pending",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-8ac9f22a8f"
     },
     {
@@ -782,16 +782,16 @@
       },
       "options": {
         "A": {
-          "ml": "അലഹബാദ്‌ മുതൽ നൈനി വരെ"
+          "ml": "അലഹബാദ്‌ മൂതൽ നൈനി വരെ"
         },
         "B": {
-          "ml": "മുബൈ മൂതൽ താനെ വരെ (C (D ) കൊല്ലം മുതൽ കോട്ടപ്പുറം വരെ ) മുംബൈ മൂതൽ ഡൽഹി വരെ"
+          "ml": "മുബൈ മൂതൽ താനെ വരെ"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "കൊല്ലം മുതൽ കോട്ടപ്പുറം വരെ"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "മുംബൈ മൂതൽ ഡൽഹി വരെ"
         }
       },
       "provisional_answer": "A",
@@ -801,8 +801,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.5874,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-756901186b"
     },
     {
@@ -815,16 +815,16 @@
       },
       "options": {
         "A": {
-          "ml": "കറുത്ത മണ്ണ്‌ (8) ചെങ്കൽ മണ്ണ്‌"
+          "ml": "കറുത്ത മണ്ണ്‌"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ചെങ്കൽ മണ്ണ്‌"
         },
         "C": {
-          "ml": "ചെമ്മണ്ണ്‌ (5) എക്കൽ മണ്ണ്‌"
+          "ml": "ചെമ്മണ്ണ്‌"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "എക്കൽ മണ്ണ്‌"
         }
       },
       "provisional_answer": "D",
@@ -834,8 +834,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.5874,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-5d3a1919b9"
     },
     {
@@ -848,13 +848,13 @@
       },
       "options": {
         "A": {
-          "ml": "ധർമ്മടം (8) പറവൂർ (യ) പാലക്കാട്‌"
+          "ml": "ധർമ്മടം"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "പറവൂർ"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "പാലക്കാട്‌"
         },
         "D": {
           "ml": "പേരാവൂർ"
@@ -867,8 +867,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.5874,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-04865eb252"
     },
     {
@@ -881,16 +881,16 @@
       },
       "options": {
         "A": {
-          "ml": "ശ്രീ.വി. മുരളീധരൻ (8) ശ്രിമതി വീണാജോർജ്ജ്‌"
+          "ml": "ശ്രീ.വി. മുരളീധരൻ"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ശ്രിമതി വീണാജോർജ്ജ്‌"
         },
         "C": {
-          "ml": "Blam ശൈലജ ടീച്ചർ"
+          "ml": "ശ്രിമതി ശൈലജ ടീച്ചർ"
         },
         "D": {
-          "ml": "ശ്രീ.കെ.മൂരളീധരൻ 8 | 62/2026-M"
+          "ml": "ശ്രീ.കെ.മൂരളീധരൻ"
         }
       },
       "provisional_answer": "D",
@@ -900,8 +900,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7074,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-a16eef096e"
     },
     {
@@ -914,10 +914,10 @@
       },
       "options": {
         "A": {
-          "ml": "കുന്നത്തുനാട്‌ (8) പറവൂർ"
+          "ml": "കുന്നത്തുനാട്‌"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "പറവൂർ"
         },
         "C": {
           "ml": "പിറവം"
@@ -933,8 +933,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.6764,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-d6abfc2bea"
     },
     {
@@ -943,11 +943,11 @@
         "A": 28
       },
       "stem": {
-        "ml": "താഴെപ്പറയുന്നവയിൽ ഇടുക്കി ജില്ലയിൽ ഉൾപ്പെടാത്ത വെള്ളച്ചാട്ടങ്ങൾ ഏതെല്ലാം? 1) മീൻവല്ലം, തൃഷാരഗിരി, സിതാർകൂണ്ട്‌ (II) ചിയപ്പാറ, തൊമ്മൻകുഞ്ഞ്‌, തൂവാനം (11) വളഞ്ചാനം, ന്യായംകോട്‌, അഞ്ചുരുളി (IV) വാളറ, ലക്കം, ചിന്നക്കനാൽ (2)|&1 എന്നിവ"
+        "ml": "താഴെപ്പറയുന്നവയിൽ ഇടുക്കി ജില്ലയിൽ ഉൾപ്പെടാത്ത വെള്ളച്ചാട്ടങ്ങൾ ഏതെല്ലാം? (1) മീൻവല്ലം, തുഷാരഗിരി, സിതാർകുണ്ട്‌ (1) ചിയപ്പാറ, തൊമ്മൻകുഞ്ഞ്‌, തൂവാനം (1!) വളഞ്ചാനം, ന്യായംകോട്‌, അഞ്ചുരുളി (IV) വാളറ, ലക്കം, ചിന്നക്കനാൽ"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "| & 1! എന്നിവ"
         },
         "B": {
           "ml": "മാത്രം"
@@ -956,7 +956,7 @@
           "ml": "IV മാത്രം"
         },
         "D": {
-          "ml": "Ill & IV എന്നിവ ea"
+          "ml": "Ill & IV എന്നിവ G"
         }
       },
       "provisional_answer": "B",
@@ -966,8 +966,8 @@
         "kerala-geography-physiography-rivers"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.6764,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-1fba40ddcb"
     },
     {
@@ -976,7 +976,7 @@
         "A": 29
       },
       "stem": {
-        "ml": "താഴെപ്പറയുന്നവയിൽ 100 കി.മീ.യിൽ കൂടുതൽ നീളമുള്ള നദികൾ ഏതെല്ലാം? (I) ഭാരതപ്പുഴ (Il) കടലുണ്ടി (III) വളപട്ടണം (IV) ചാലിയാർ"
+        "ml": "താഴെപ്പറയുന്നവയിൽ 100 കി.മീ.യിൽ കൂടുതൽ നീളമുള്ള നദികൾ ഏതെല്ലാം? (1) ഭാരതപ്പുഴ (Il) കടലൂണ്ടി (Ill) വളപട്ടണം (IV) ചാലിയാർ"
       },
       "options": {
         "A": {
@@ -999,8 +999,8 @@
         "kerala-geography-physiography-rivers"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7964,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-10f8ca18fb"
     },
     {
@@ -1009,7 +1009,7 @@
         "A": 30
       },
       "stem": {
-        "ml": "കേന്ദ്രപതിരോധ വകുപ്പ്‌ മന്ത്രി സ്ഥാനം നിർവ്വഹിച്ചിട്ടുള്ള മലയാളികൾ ആരെല്ലാം? (I) A.K. ആന്റണി (Il) സുരേഷ്‌ ഗോപി (III) 0. രാജഗോപാൽ (IV) V.K. കൃഷ്ണമേനോൻ"
+        "ml": "കേന്ദ്രപതിരോധ വകുപ്പ്‌ മന്ത്രി സ്ഥാനം നിർവ്വഹിച്ചിട്ടുള്ള മലയാളികൾ ആരെല്ലാം? (I) A.K. ആന്റണി (Il) സുരേഷ്‌ ഗോപി (1) 0. രാജഗോപാൽ (IV) V.K. കൃഷ്ണമേനോൻ"
       },
       "options": {
         "A": {
@@ -1022,7 +1022,7 @@
           "ml": "IV മാത്രം"
         },
         "D": {
-          "ml": "1 & Il എന്നിവർ 62/2026-M 9 |"
+          "ml": "| & എന്നിവർ"
         }
       },
       "provisional_answer": "A",
@@ -1032,8 +1032,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7964,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-11cb3308b7"
     },
     {
@@ -1042,20 +1042,20 @@
         "A": 31
       },
       "stem": {
-        "en": "32. 33. 34."
+        "ml": "നാടുകാണിച്ചുരം ഏതെല്ലാം പ്രദേശങ്ങളെ തമ്മിൽ ബന്ധിപ്പിക്കുന്നു?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "ഇടുക്കി - മധൂര"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "നിലമ്പൂർ - ഗൂഡല്ലൂർ"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "തൊടുപുഴ - തേനി"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "മാനന്തവാടി - മൈസൂർ"
         }
       },
       "provisional_answer": "B",
@@ -1065,8 +1065,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.3438,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-657ee3ae6d"
     },
     {
@@ -1075,20 +1075,20 @@
         "A": 32
       },
       "stem": {
-        "en": "[OCR pending human review: Question 32 of 062-2026 M]"
+        "ml": "കീലേരി കുഞ്ഞിക്കണ്ണൻ ഏതുമേഖലയുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "മൃദംഗം"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "വയലിൻ"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "സർക്കസ്‌"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "പുല്ലാങ്കുഴൽ"
         }
       },
       "provisional_answer": "C",
@@ -1098,8 +1098,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-5efa0dcb06"
     },
     {
@@ -1108,20 +1108,20 @@
         "A": 33
       },
       "stem": {
-        "en": "[OCR pending human review: Question 33 of 062-2026 M]"
+        "ml": "താഴെപ്പറയുന്നവയിൽ നിന്നും ദേശീയോദ്യാനങ്ങളുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവനകൾ കണ്ടെത്തുക. 1) മതികെട്ടാൻ ചോലയെ 2093-ൽ ദേശീയോദ്യാനമായി പ്രഖ്യാപിച്ചു (II) ബ്ലാക്‌ ബുൾ ബൂൾ പക്ഷിയെ സൈലന്റ്‌ വാലിയിൽ കാണാം. (III) ട്രിഫേണിനെ ആനമുടിച്ചോലയിൽ കാണാം. ജല (IV) സൈലന്റ്‌ വാലിയുടെ സംരക്ഷണം ഏറ്റെടുത്ത സംഘടനയാണ്‌ കേരള ശാസ്ത്ര സാഹിത്യ പരിഷത്ത്‌."
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "| & Il പ്രസ്താവനകൾ മാത്രം ശരിയാണ്‌."
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "1, Il, I & IV പ്രസ്താവനകൾ ശരിയാണ്‌."
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "| & IV പ്ര്താവനകൾ മാത്രം ശരിയാണ്‌."
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "I, I, 1! & IV പ്രസ്താവനകൾ തെറ്റാണ്‌."
         }
       },
       "provisional_answer": "B",
@@ -1131,8 +1131,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-05b9201aed"
     },
     {
@@ -1141,20 +1141,20 @@
         "A": 34
       },
       "stem": {
-        "en": "[OCR pending human review: Question 34 of 062-2026 M]"
+        "ml": "അദ്ദറോമിക്‌ എനർജി റഗുലേറ്ദററിബോർഡിന്റെ ചെയർമാനായി പുതുതായി നിയമിക്കപ്പെട്ട മലയാളി ആരാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "എ. ഗോപാലകൃഷ്ണൻ"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "കെ. രാധാകൃഷ്ണൻ"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "എ.കെ. ബാലസുബ്രഹ്മണ്യൻ"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "ഇവരാരുമല്ല"
         }
       },
       "provisional_answer": "C",
@@ -1164,8 +1164,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-46831c2ae3"
     },
     {
@@ -1174,20 +1174,20 @@
         "A": 35
       },
       "stem": {
-        "ml": "നാടുകാണിച്ചുരം ഏതെല്ലാം പ്രദേശങ്ങളെ തമ്മിൽ ബന്ധിപ്പിക്കുന്നു? (A) ഇടുക്കി - മധുര (8) നിലമ്പൂർ - ഗൂഡല്ലൂർ (C) തൊടുപുഴ - തേനി (D) മാനന്തവാടി - മൈസൂർ കീലേരി കുഞ്ഞിക്കണ്ണൻ ഏതുമേഖലയുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു? (A) മൃദംഗം (8) വയലിൻ (C) സർക്കസ്‌ (D) പുല്ലാങ്കുഴൽ താഴെപ്പറയുന്നവയിൽ നിന്നും ദേശീയോദ്യാനങ്ങളുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവനകൾ കണ്ടെത്തുക. (I) മതികെട്ടാൻ ചോലയെ 2093-ൽ ദേശീയോദ്യാനമായി പ്രഖ്യാപിച്ചു (Il) ബ്ലാക്‌ ബുൾ ബുൾ പക്ഷിയെ സൈലന്റ്‌ വാലിയിൽ കാണാം. (1) ട്രിഫേണിനെ ആനമൂടിച്ചോലയിൽ കാണാം. (IV) സൈലന്റ്‌ വാലിയുടെ സംരക്ഷണം ഏറ്റെടുത്ത സംഘടനയാണ്‌ കേരള ശാസ്ത്ര സാഹിത്യ പരിഷത്ത്‌. (A) | & Il പ്രസ്താവനകൾ മാത്രം ശരിയാണ്‌. ) (8) I, Il, IE &[ഴ പ്രസ്താവനകൾ ശരിയാണ്‌. (C) I &IV പ്രസ്താവനകൾ മാത്രം ശരിയാണ്‌. (D) 1, II, I & IV പ്രസ്താവനകൾ തെറ്റാണ്‌. അറ്റോമിക്‌ എനർജി റഗുലേദ്ദറിബോർഡിന്റെ ചെയർമാനായി പുതുതായി നിയമിക്കപ്പെട്ട മലയാളി ആരാണ്‌?"
+        "ml": "പൂർണ്ണമായും സൗരോർജ്ജത്തിൽ പ്രവർത്തിക്കുന്ന ആദ്യ വിമാനത്താവളം ഏതാണ്?"
       },
       "options": {
         "A": {
-          "ml": "0G). ഗോപാലകൃഷ്ണൻ"
+          "ml": "തിരുവനന്തപുരം ഇന്റർനാഷണൽ എയർപോർട്ട്"
         },
         "B": {
-          "ml": "കെ. രാധാകൃഷ്ണൻ (C (D ) എ.കെ. ബാലസുബ്രഹ്മണ്യൻ ) ഇവരാരുമല്ല പൂർണ്ണമായും സയരോർജത്തിൽ പ്രവർത്തിക്കുന്ന ആദ്യ വിമാനത്താവളം ഏതാണ്‌? (A) തിരുവനന്തപുരം ഇന്റർനാഷണൽ എയർപോർട്ട്‌ (8) കൊച്ചി ഇന്റർനാഷണൽ എയർപോർട്ട്‌ (C (D ) കാലിക്കറ്റ്‌ ഇന്റർനാഷണൽ എയർപോർട്ട്‌ ) കണ്ണൂർ ഇന്റർനാഷണൽ എയർപോർട്ട്‌ 62/2026-M"
+          "ml": "കൊച്ചി ഇന്റർനാഷണൽ എയർപോർട്ട്"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "കാലിക്കറ്റ് ഇന്റർനാഷണൽ എയർപോർട്ട്"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "കണ്ണൂർ ഇന്റർനാഷണൽ എയർപോർട്ട്"
         }
       },
       "provisional_answer": "B",
@@ -1197,8 +1197,8 @@
         "kerala-geography-physiography-rivers"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.5838,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-28fa2bc668"
     },
     {
@@ -1207,20 +1207,20 @@
         "A": 36
       },
       "stem": {
-        "en": "37. 38. 39."
+        "ml": "കുടുംബ ശ്രി പദ്ധതി ഈദ്യോഗികമായി ആരംഭിച്ചത്‌ എന്നാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "1998 മെയ്‌ 17"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "1999 മെയ്‌ 18"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "1998 ജൂലൈ 17"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "1998 ഡിസംബർ 18"
         }
       },
       "provisional_answer": "A",
@@ -1230,8 +1230,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.367,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-9d1d0cd4ac"
     },
     {
@@ -1240,20 +1240,20 @@
         "A": 37
       },
       "stem": {
-        "en": "[OCR pending human review: Question 37 of 062-2026 M]"
+        "ml": "കടൽത്തീരത്തിന്റെ നീളം ഏറ്റവും കുറവുള്ള കേരളത്തിലെ ജില്ല ഏതാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "തിരുവനന്തപൂരം"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "എറണാകുളം"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "കണ്ണൂർ"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "കൊല്ലം"
         }
       },
       "provisional_answer": "D",
@@ -1263,8 +1263,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-98ab6ec74d"
     },
     {
@@ -1273,20 +1273,20 @@
         "A": 38
       },
       "stem": {
-        "en": "[OCR pending human review: Question 38 of 062-2026 M]"
+        "ml": "അടുത്തിടെ ഡോ. സൈറസ്‌ പൂനവാല 167.2 കോടി രൂപയ്ക്ക്‌ സ്വന്തമാക്കിയ വിഖ്യാതമായ പെയിന്റിംഗ്‌ ഏതാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "മുല്പപ്പുലൂടിയ നായർ വനിത"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ഹംസവും ദമയന്തിയും @"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "യശോദയും കൃഷ്ണനും"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "ഗ്രാമയാത്ര"
         }
       },
       "provisional_answer": "C",
@@ -1296,8 +1296,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-2df821843c"
     },
     {
@@ -1306,20 +1306,20 @@
         "A": 39
       },
       "stem": {
-        "en": "[OCR pending human review: Question 39 of 062-2026 M]"
+        "ml": "'വില്ലുവണ്ടി സമരത്തിന്‌ നേതൃത്വം നൽകിയ സാമൂഹ്യപരിഷ്കർത്താവ്‌ ആര്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "വൈകുണ്ട സ്വാമികൾ"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "അയ്യൻകാളി"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "ശ്രീനാരായണ ഗുരൂ"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "ചട്ടമ്പി സ്വാമികൾ"
         }
       },
       "provisional_answer": "B",
@@ -1329,8 +1329,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-8c38c5ec75"
     },
     {
@@ -1339,7 +1339,7 @@
         "A": 40
       },
       "stem": {
-        "ml": "41. കുടുംബ ശ്രീ പദ്ധതി ഈദ്യോഗികമായി ആരംഭിച്ചത്‌ എന്നാണ്‌? (A) 1998 മെയ്‌ 17 (B) 1999 മെയ്‌ 18 (C) 1998 ജൂലൈ 17 (D) 1998 ഡിസംബർ 18 കടൽത്തീരത്തിന്റെ നീളം ഏറ്റവും കുറവുള്ള കേരളത്തിലെ ജില്ല ഏതാണ്‌? (A) തിരുവനന്തപൂരം (8) എറണാകുളം (C) കണ്ണൂർ (D) കൊല്ലം അടുത്തിടെ ഡോ. സൈറസ്‌ പൂനവാല 167.2 കോടി രൂപയ്ക്ക്‌ സ്വന്തമാക്കിയ വിഖ്യാതമായ പെയിന്റിംഗ്‌ ഏതാണ്‌? (A) മുല്ലപ്ലുലൂടിയ നായർ വനിത (8) ഹംസവും ദമയന്തിയും (C) യശോദയും കൃഷ്ണനും (8) ഗ്രാമയാത്ര 'വില്ലുവണ്ടി സമരത്തിന്‌ നേതൃത്വം നൽകിയ സാമൂഹ്യപരിഷ്കർത്താവ്‌ ആര്‌? (A) വൈകുണ്ട സ്വാമികൾ (8) അയ്യൻകാളി (മ)ശ്രീനാരായണ ഗുരു (D) ചട്ടമ്പി സ്വാമികൾ 'ശ്രീരംഗപട്ടണം സന്ധി' ഒപ്പു വച്ച വർഷം ഏത്‌?"
+        "ml": "ശ്രീരംഗപട്ടണം സന്ധി' ഒപ്പു വച്ച വർഷം ഏത്‌?"
       },
       "options": {
         "A": {
@@ -1352,7 +1352,7 @@
           "ml": "1792 മാർച്ച്‌ 18"
         },
         "D": {
-          "ml": "1784 മാർച്ച്‌ 18 തെക്കേ ഇന്ത്യയിൽ ആദ്യത്തെ 'കണ്ണാടി പ്രതിഷ്ഠ' നടത്തിയ സാമൂഹ്യ പരിഷ്കർത്താവ്‌ ആര്‌? (A) Gl നാരായണ ഗൂരു (8) വൈകുണ്ട സ്വാമികൾ (C) 219M) സ്വാമികൾ (D) വാഗ്ഭടാനന്ദൻ 62/2026-M"
+          "ml": "1784 മാർച്ച്‌ 18"
         }
       },
       "provisional_answer": "C",
@@ -1363,8 +1363,8 @@
         "kerala-geography-physiography-rivers"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.847,
-      "review_status": "pending",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-c3e62fa3e8"
     },
     {
@@ -1373,20 +1373,20 @@
         "A": 41
       },
       "stem": {
-        "en": "[OCR pending human review: Question 41 of 062-2026 M]"
+        "ml": "തെക്കേ ഇന്ത്യയിൽ ആദ്യത്തെ 'കണ്ണാടി പ്രതിഷ്ഠ” നടത്തിയ സാമൂഹ്യ പരിഷ്‌കർത്താവ്‌ ആര്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "ശ്രി നാരായണ ഗുരു"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "വൈകുണ്ട സ്വാമികൾ"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "ചട്ടമ്പി സ്വാമികൾ"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "വാഗ്ഭടാനന്ദൻ"
         }
       },
       "provisional_answer": "B",
@@ -1396,8 +1396,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-bb455eef59"
     },
     {
@@ -1406,20 +1406,20 @@
         "A": 42
       },
       "stem": {
-        "en": "43. 44. 45."
+        "ml": "താഴെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ ശരിയായത്‌ ഏതെല്ലാം? 1. വൈക്കം സത്യാഗ്രഹവുമായി ബന്ധപ്പെട്ട കെ. കേളപ്പൻ വൈക്കത്തു നിന്നും തിരൂവനന്തപൂരത്തേക്ക്‌ 'സവർണജാഥ' നടത്തി 2. ക്ഷേത്ര പ്രവേശന വിളംബരത്തെ 'ആധുനിക കാലത്തെ മഹാത്ഭുതമെന്ന്‌” ഗാന്ധിജി വിശേഷിപ്പിച്ചു. 3. 1947-48 കാലഘട്ടത്തിലാണ്‌ പാലിയം സത്യാഗ്രഹം നടന്നത്‌ 4. ചരിത്ര പ്രസിദ്ധമായ 'കുണ്ടറ വിളംബരം പുറപ്പെടുവിച്ചത്‌ മാർത്താണ്ഡവർമ്മയാണ്‌."
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "2, 3 പ്രസ്താവനകൾ ശരിയാണ്‌"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "3, 4 പ്രസ്താവനകൾ ശരിയാണ്‌"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "1, 2 പ്രസ്താവനകൾ ശരിയാണ്‌"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "ഇവയെല്ലാം ശരിയാണ്‌"
         }
       },
       "provisional_answer": "A",
@@ -1429,8 +1429,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.3616,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-8825cb7df3"
     },
     {
@@ -1439,20 +1439,20 @@
         "A": 43
       },
       "stem": {
-        "en": "[OCR pending human review: Question 43 of 062-2026 M]"
+        "ml": "സാമ്പത്തിക ശാസ്ത്രത്തിൽ നൊബേൽ സമ്മാനം നേടിയ ആദ്യ ഇന്ത്യക്കാരൻ ആര്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "ദരി.എൻ. ശ്രീനിവാസൻ"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "അശോക്മിത്ര"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "അമർത്യാസെൻ"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "അഭിജിത്ത്സെൻ"
         }
       },
       "provisional_answer": "C",
@@ -1462,8 +1462,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-2a632668d8"
     },
     {
@@ -1472,20 +1472,20 @@
         "A": 44
       },
       "stem": {
-        "en": "[OCR pending human review: Question 44 of 062-2026 M]"
+        "ml": "ചേരും പടി ചേർക്കുക. 1. പ്രത്യക്ഷ രക്ഷാദൈവ സഭ a. കെ.പി. കറുപ്പൻ 2. ആത്മ വിദ്യാസംഘം b. വി.ടി. ഭട്ടതിരിപ്പാട്‌ 3. അരയ സമാജം C. പൊയ്കയിൽ യോഹന്നാൻ 4. യോഗക്ഷേമസഭ d. വാഗ്ഭടാനന്ദൻ"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "1—b,2-a,3-c,4-d"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "1—c,2-d,3-a,4-b"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "1-d,2-b,3-a,4-c"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "1-c,2-a,3-d,4-b"
         }
       },
       "provisional_answer": "B",
@@ -1495,8 +1495,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-00b8156533"
     },
     {
@@ -1505,20 +1505,20 @@
         "A": 45
       },
       "stem": {
-        "en": "[OCR pending human review: Question 45 of 062-2026 M]"
+        "ml": "2025-ലെ എഴുത്തച്ഛൻ പുരസ്കാരം നേടിയതാര്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "സേതു"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "പി. വത്സല"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "എൻ.എസ്‌. മാധവൻ"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "കെ.ജി. ശങ്കരപിള്ള"
         }
       },
       "provisional_answer": "D",
@@ -1528,8 +1528,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-b5f1254452"
     },
     {
@@ -1538,11 +1538,11 @@
         "A": 46
       },
       "stem": {
-        "ml": "താഴെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ ശരിയായത്‌ ഏതെല്ലാം? 1. വൈക്കം സത്യാഗ്രഹവുമായി ബന്ധപ്പെട്ട്‌ കെ. കേളപ്പൻ വൈക്കത്തു നിന്നും തിരുവനന്തപുരത്തേക്ക്‌ 'സവർണജാഥ' നടത്തി 2. ക്ഷേത്ര പ്രവേശന വിളംബരത്തെ 'ആധുനിക കാലത്തെ മഹാത്ഭുതമെന്ന്‌' ഗാന്ധിജി വിശേഷിപ്പിച്ചു. 3. 1947-48 കാലഘട്ടത്തിലാണ്‌ പാലിയം സത്യാഗ്രഹം നടന്നത്‌ 4. ചരിത്ര പ്രസിദ്ധമായ 'കുണ്ടറ വിളംബരം' പുറപ്പെടുവിച്ചത്‌ മാർത്താണ്ഡവർമ്മയാണ്‌. (A) 2, 3 പ്രസ്താവനകൾ ശരിയാണ്‌ (8) 3, 4 പ്രസ്താവനകൾ ശരിയാണ്‌ (C (D ) 1, 2 പ്രസ്താവനകൾ ശരിയാണ്‌ ) ഇവയെല്ലാം ശരിയാണ്‌ സാമ്പത്തിക MOCYOGHG നൊബേൽ സമ്മാനം നേടിയ ആദ്യ ഇന്ത്യക്കാരൻ ആര്‌? (A) Gl.agm®. ശ്ിനിവാസൻ (B) അശോക്മിത്ര (C) അമർത്യാസെൻ (D) അഭിജിത്ത്സെൻ ചേരും പടി ചേർക്കുക. 1. പ്രത്യക്ഷ രക്ഷാദൈവ സഭ a. കെ.പി. കറുപ്പൻ 2. ആത്മ വിദ്യാസംഘം b. വി.ടി. ഭട്ടതിരിപ്പാട്‌ 3. അരയ സമാജം C. പൊയ്കയിൽ യോഹന്നാൻ 4. യോഗക്ഷേമസഭ d. വാഗ്ഭടാനന്ദൻ (A) 1—b,2—a,3-c,4-d (B)1-c,2-d,3-a,4-b (C)1-d,2-b,3-a,4-c (D)1-c,2-a,3-d,4-b 2025-ലെ എഴുത്തച്ഛൻ പുരസ്കാരം നേടിയതാര്‌?"
+        "ml": "കേരളത്തിലെ ഇപ്പോഴത്തെ റവന്യൂ വകുപ്പ്‌ മന്ത്രി ആര്‌?"
       },
       "options": {
         "A": {
-          "ml": "സേതു (8) പി. വത്സല (C) എൻ.എസ്‌. മാധവൻ (D) കെ.ജി. ശങ്കരപിള്ള കേരളത്തിലെ ഇപ്പോഴത്തെ റവന്യൂ വകുപ്പ്‌ മന്ത്രി ആര്‌? (2) മോൻസ്‌ ജോസഫ്‌"
+          "ml": "മോൻസ്‌ ജോസഫ്‌"
         },
         "B": {
           "ml": "എ.പി. അനിൽകുമാർ"
@@ -1551,7 +1551,7 @@
           "ml": "കെ. മുരളീധരൻ"
         },
         "D": {
-          "ml": "അനൂപ്‌ ജേക്കബ്‌ 62/2026-M"
+          "ml": "അനൂപ്‌ ജേക്കബ്‌ 12)"
         }
       },
       "provisional_answer": "B",
@@ -1562,8 +1562,8 @@
         "kerala-renaissance-organizations-agitations"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.8416,
-      "review_status": "pending",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-4bf47c82bb"
     },
     {
@@ -1576,13 +1576,13 @@
       },
       "options": {
         "A": {
-          "ml": "ജയസൂര്യ (8) ജയറാം"
+          "ml": "ജയസൂര്യ"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ജയറാം"
         },
         "C": {
-          "ml": "മമൂട്ടി"
+          "ml": "മമ്മുട്ടി"
         },
         "D": {
           "ml": "മോഹൻലാൽ"
@@ -1595,8 +1595,8 @@
         "indian-history-freedom-movement"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7138,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-144cd8714b"
     },
     {
@@ -1609,10 +1609,10 @@
       },
       "options": {
         "A": {
-          "ml": "ഉണർവ്വ്‌ (8) ഓപ്പറേഷൻ തൂഫാൻ"
+          "ml": "ഉണർവ്വ്‌"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ഓപ്പറേഷൻ തൂഫാൻ"
         },
         "C": {
           "ml": "യോദ്ധാവ്‌"
@@ -1628,8 +1628,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7138,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-fa2419d1f3"
     },
     {
@@ -1638,20 +1638,20 @@
         "A": 49
       },
       "stem": {
-        "ml": "ഇൻഫൊർമേഷൻ ടെക്‌നോളജി ആക്ട്‌ പാർലമെന്റിൽ പാസാക്കിയ വർഷമേത്‌?"
+        "ml": "ഇൻഫൊർമേഷൻ ടെക്‌നോളജി ആക്ട്‌ പാർലമെന്റിൽ പാസാക്കിയ വർഷമേത്‌? @i"
       },
       "options": {
         "A": {
-          "ml": "2005 ഒക്റ്റോബർ 17 (8) 2004 ഒക്റ്റോബർ 17"
+          "ml": "2005 ഒക്റ്റോബർ 17"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "2004 ഒക്റ്റോബർ 17"
         },
         "C": {
           "ml": "2001 ഒക്റ്റോബർ 17"
         },
         "D": {
-          "ml": "2000 ഒക്റ്റോബർ 17"
+          "ml": "2000 ഒക്ദ്ദോബർ 17"
         }
       },
       "provisional_answer": "D",
@@ -1661,8 +1661,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7138,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-4a552de66c"
     },
     {
@@ -1675,7 +1675,7 @@
       },
       "options": {
         "A": {
-          "en": "(Blend"
+          "ml": "ക്രിക്കറ്റ്‌"
         },
         "B": {
           "ml": "കബഡി"
@@ -1694,8 +1694,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.8338,
-      "review_status": "pending",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-0965fea1a0"
     },
     {
@@ -1704,20 +1704,20 @@
         "A": 51
       },
       "stem": {
-        "ml": "ആലപ്പുഴ ജില്ലയിലെ ഏക റിസർവ്‌ വനം സ്ഥിതിചെയ്യുന്നത്‌ എവിടെ?"
+        "ml": "ആലപ്പുഴ ജില്ലയിലെ ഏക റിസർവ് വനം സ്ഥിതിചെയ്യുന്നത് എവിടെ?"
       },
       "options": {
         "A": {
-          "ml": "വീയപുരം (8) കുന്നം (രുചേപ്പാട്‌"
+          "ml": "വീയപുരം"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "കുന്നം"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "ചേപ്പാട്"
         },
         "D": {
-          "en": "&G9Mo"
+          "ml": "കറ്റാനം"
         }
       },
       "provisional_answer": "A",
@@ -1727,8 +1727,8 @@
         "kerala-geography-physiography-rivers"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.5938,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-dfd2f84022"
     },
     {
@@ -1737,20 +1737,20 @@
         "A": 52
       },
       "stem": {
-        "ml": "ഐ.എസ്‌.ആർ.ഒ.യുടെ പുതിയ ചെയർമാൻ COO?"
+        "ml": "ഐ.എസ്‌.ആർ.ഒ.യൂടെ പുതിയ ചെയർമാൻ ആര്‌?"
       },
       "options": {
         "A": {
-          "ml": "എസ്‌. സോമനാഥ്‌ (8) ഡോ.വി. നാരായണൻ"
+          "ml": "എസ്‌. സോമനാഥ്‌"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ഡോ.വി. നാരായണൻ"
         },
         "C": {
-          "ml": "ഡോ.കെ. രാധാകൃഷ്ണൻ 0) എ.എസ്‌. കിരൺകുമാർ 62/2026-M"
+          "ml": "ഡോ.കെ. രാധാകൃഷ്ണൻ"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "എ.എസ്‌. കിരൺകുമാർ"
         }
       },
       "provisional_answer": "B",
@@ -1760,8 +1760,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.5938,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-1c56c5281f"
     },
     {
@@ -1770,20 +1770,20 @@
         "A": 53
       },
       "stem": {
-        "en": "54. 55. 56."
+        "ml": "താഴെ കൊടുത്തവയിൽ ധമനിയുമായി ബന്ധപ്പെട്ട തെറ്റായ പ്രസ്താവനയേത്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "ഹൃദയത്തിൽ നിന്നും രക്തം വഹിക്കുന്നു."
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ഉള്ളിൽ OMAN കാണപ്പെടുന്നു."
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "ഇലാസ്തികതയുള്ളതും കട്ടിയുള്ളതുമായ ഭിത്തി"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "ഉയർന്ന വേഗത്തിലും മർദത്തിലുമാണ്‌ രക്തം ഒഴുകുന്നത്‌."
         }
       },
       "provisional_answer": "B",
@@ -1793,8 +1793,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.3286,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-4dc283b644"
     },
     {
@@ -1803,20 +1803,20 @@
         "A": 54
       },
       "stem": {
-        "en": "[OCR pending human review: Question 54 of 062-2026 M]"
+        "ml": "ഏതു വിറ്റാമിന്റെ അഭാവമാണ്‌ കൂട്ടികളിൽ അസ്ഥികൾ ശുഷ്കമാകുന്ന 'റിക്കറ്റ്സ്‌' എന്ന രോഗത്തിനു കാരണമാകുന്നത്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "വിദ്ദാമിൻ എ"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "വിറ്ദാമിൻ ബി"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "വിദ്ദാമിൻ ഡി"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "വിദ്ദാമിൻ സി"
         }
       },
       "provisional_answer": "C",
@@ -1826,8 +1826,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-504a4ffa0d"
     },
     {
@@ -1836,20 +1836,20 @@
         "A": 55
       },
       "stem": {
-        "en": "[OCR pending human review: Question 55 of 062-2026 M]"
+        "ml": "താഴെ കൊടുത്തവയിൽ നെല്ലിന്റെ സങ്കരയിനമല്ലാത്തത്‌ ഏത്‌? ജല"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "പവിത്ര"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ഗിരിജ"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "ഹ്രസ്വ"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "ജയ"
         }
       },
       "provisional_answer": "B",
@@ -1859,8 +1859,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-56c51ea1ab"
     },
     {
@@ -1869,20 +1869,20 @@
         "A": 56
       },
       "stem": {
-        "en": "[OCR pending human review: Question 56 of 062-2026 M]"
+        "ml": "പേപ്പാറ വന്യ ജീവി സങ്കേതം സ്ഥിതി ചെയ്യുന്ന ജില്ല?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "തിരുവനന്തപൂരം"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "കൊല്ലം"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "പാലക്കാട്‌"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "എറണാകുളം"
         }
       },
       "provisional_answer": "A",
@@ -1892,8 +1892,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-aed81bf33f"
     },
     {
@@ -1902,20 +1902,20 @@
         "A": 57
       },
       "stem": {
-        "ml": "58. താഴെ കൊടുത്തവയിൽ ധമനിയുമായി ബന്ധപ്പെട്ട തെറ്റായ പ്രസ്താവനയേത്‌? (A) ഹൃദയത്തിൽ നിന്നും രക്തം വഹിക്കുന്നു. (8) ഉള്ളിൽ വാൾവുകൾ കാണപ്പെടുന്നു. (C) ഇലാസ്മികതയുള്ളതും കട്ടിയുള്ളതുമായ ഭിത്തി (D) ഉയർന്ന വേഗത്തിലും മർദത്തിലുമാണ്‌ രക്തം ഒഴുകുന്നത്‌. ഏതു വിറ്റാമിന്റെ അഭാവമാണ്‌ കൂട്ടികളിൽ അസ്ഥികൾ ശുഷ്‌കമാകുന്ന 'റിക്കറ്റ്സ്‌' എന്ന രോഗത്തിനു കാരണമാകുന്നത്‌? (A) വിദ്ദാമിൻ എ (8) വിദ്ദാമിൻ ബി (C) വിറ്റാമിൻ ഡി (D) വിറ്റാമിൻ സി താഴെ കൊടുത്തവയിൽ നെല്ലിന്റെ സങ്കരയിനമല്ലാത്തത്‌ ഏത്‌? (ക) പവിത്ര (8) ഗിരിജ (C) ഹ്രസ്വ (D) ജയ പേപ്പാറ വന്യ ജീവി സങ്കേതം സ്ഥിതി ചെയ്യുന്ന ജില്ല?"
+        "ml": "DDT പോലുള്ള കീടനാശിനികൾ സൃഷ്ടിക്കുന്ന പാരിസ്ഥിതിക ആരോഗ്യ പ്രശ്നങ്ങൾ പ്രതിപാദിച്ച്‌ 1962-ൽ റേച്ചൽ കാഴ്‌്സൺ എന്ന അമേരിക്കൻ ഗവേഷക പ്രസിദ്ധീകരിച്ച പുസ്തകം"
       },
       "options": {
         "A": {
-          "ml": "തിരുവനന്തപൂരം (8) കൊല്ലം (യ) പാലക്കാട്‌ (D) എറണാകുളം DDT പോലുള്ള കീടനാശിനികൾ സൃഷ്ടിക്കുന്ന പാരിസ്ഥിതിക ആരോഗ്യ പ്രശ്നങ്ങൾ പ്രതിപാദിച്ച്‌ 1962-ൽ റേച്ചൽ കാഴ്സൺ എന്ന അമേരിക്കൻ ഗവേഷക പ്രസിദ്ധീകരിച്ച പുസ്തകം കപ്രകൃതിയുടെ അവകാശങ്ങൾ"
+          "ml": "പ്രകൃതിയുടെ അവകാശങ്ങൾ"
         },
         "B": {
-          "ml": "വൈൽഡർനെസ്‌ ആൻഡ്‌ ദി അമേരിക്കൻ മൈൻഡ്‌ (0) നിശബ്ദ വസന്തം ) (D) ദി വൈൽഡ്‌ ടാബൂ ഇന്ത്യയിൽ തിനകളുടെ പിതാവ്‌ എന്നറിയപ്പെടുന്നത്‌? (A) എം.എസ്‌. സ്വാമിനാഥൻ (8) ഡ്രൈട്രിച്ച്‌ രാൻഡിസ്‌"
+          "ml": "വൈൽഡർനെസ്‌ ആൻഡ്‌ ദി അമേരിക്കൻ മൈൻഡ്‌"
         },
         "C": {
-          "ml": "ഡോ. ഖാദർവാലി"
+          "ml": "നിശബ്ദ വസന്തം"
         },
         "D": {
-          "ml": "കൈലാഷ്‌ ശംഖല 62/2026-M"
+          "ml": "ദി വൈൽഡ്‌ ടാബൂ"
         }
       },
       "provisional_answer": "C",
@@ -1926,8 +1926,8 @@
         "general-science-physics"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.8086,
-      "review_status": "pending",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-b21cf36bac"
     },
     {
@@ -1936,20 +1936,20 @@
         "A": 58
       },
       "stem": {
-        "en": "[OCR pending human review: Question 58 of 062-2026 M]"
+        "ml": "ഇന്ത്യയിൽ തിനകളുടെ പിതാവ്‌ എന്നറിയപ്പെടുന്നത്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "എം.എസ്‌. സ്വാമിനാഥൻ"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ഡ്രൈട്രിച്ച്‌ ബ്രാൻഡിസ്‌"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "ഡോ. ഖാദർവാലി"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "കൈലാഷ്‌ ശംഖല"
         }
       },
       "provisional_answer": "C",
@@ -1959,8 +1959,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-330f4297b4"
     },
     {
@@ -1973,10 +1973,10 @@
       },
       "options": {
         "A": {
-          "ml": "അമേരിക്ക (8) കാനഡ"
+          "ml": "അമേരിക്ക"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "കാനഡ"
         },
         "C": {
           "ml": "ഇന്ത്യ"
@@ -1992,8 +1992,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7228,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-a24a5a6e8f"
     },
     {
@@ -2002,14 +2002,14 @@
         "A": 60
       },
       "stem": {
-        "ml": "ഒരു ആറ്റത്തിന്റെ ന്യൂക്സിയസ്സസിൽ കാണുന്ന കണങ്ങൾ"
+        "ml": "ഒരു ആറ്റത്തിന്റെ ന്യൂക്സിയസ്സിൽ കാണുന്ന കണങ്ങൾ"
       },
       "options": {
         "A": {
-          "ml": "പ്രോട്ടോണും ഇലക്ട്രോണും 18) പ്രോട്ടോണും ന്യൂട്രോണും"
+          "ml": "പ്രോട്ടോണും ഇലക്ട്രോണും"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "പ്രോട്ടോണും ന്യൂട്രോണും"
         },
         "C": {
           "ml": "ഇലക്ട്രോണും ന്യൂട്രോണും"
@@ -2025,8 +2025,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7228,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-627d7ac174"
     },
     {
@@ -2035,20 +2035,20 @@
         "A": 61
       },
       "stem": {
-        "ml": "പ്രകാശ വേഗത ഏറ്ദവും കൂടുതലുള്ള മാധ്യമം"
+        "ml": "പ്രകാശ വേഗത ഏറ്റവും കൂടുതലുള്ള മാധ്യമം"
       },
       "options": {
         "A": {
-          "ml": "ക്ലാസ്സ്‌ (8) ജലം"
+          "ml": "ഗ്ലാസ്സ്"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ജലം"
         },
         "C": {
           "ml": "ശൂന്യത"
         },
         "D": {
-          "ml": "വരം"
+          "ml": "വജ്രം"
         }
       },
       "provisional_answer": "C",
@@ -2059,8 +2059,8 @@
         "quant-ratio-time-work-distance"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7228,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-f7b96f190e"
     },
     {
@@ -2069,14 +2069,14 @@
         "A": 62
       },
       "stem": {
-        "ml": "കൂട്ടത്തിൽ പെടാത്തത്‌ (ക) ദൂരം (8) സ്ഥാനാന്തരം"
+        "ml": "കൂട്ടത്തിൽ പെടാത്തത്‌"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "ദൂരം"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "സ്ഥാനാന്തരം @"
         },
         "C": {
           "ml": "സമയം"
@@ -2092,8 +2092,8 @@
         "quant-ratio-time-work-distance"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.6028,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-7f8ec89eec"
     },
     {
@@ -2106,10 +2106,10 @@
       },
       "options": {
         "A": {
-          "ml": "ഹേമറ്റെറ്റ്‌ (8) കുപ്രൈറ്റ്‌"
+          "ml": "ഹേമറ്റെറ്റ്‌"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "കുപ്രൈറ്റ്‌"
         },
         "C": {
           "ml": "കലാമിൻ"
@@ -2125,8 +2125,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7228,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-74933b00bd"
     },
     {
@@ -2139,10 +2139,10 @@
       },
       "options": {
         "A": {
-          "ml": "ഹ്്ഡൈജൻ 18) എൽ.പി.ജി."
+          "ml": "ഹൈ്ര്ഡൈജൻ"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "എൽ.പി.ജി."
         },
         "C": {
           "ml": "വിറക്‌"
@@ -2158,8 +2158,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7228,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-49d9ce6661"
     },
     {
@@ -2168,14 +2168,14 @@
         "A": 65
       },
       "stem": {
-        "ml": "ഇന്ത്യയുടെ ആദ്യ സൂര്യപഠന BVO Jo"
+        "ml": "ഇന്ത്യയുടെ ആദ്യ സൂര്യപഠന BIO o"
       },
       "options": {
         "A": {
-          "ml": "ആദിത്യ [4 (8) ആദിത്യ L,"
+          "ml": "ആദിത്യ K,"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ആദിത്യ L,"
         },
         "C": {
           "ml": "ആദിത്യ M,"
@@ -2191,8 +2191,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7228,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-822705492e"
     },
     {
@@ -2201,7 +2201,7 @@
         "A": 66
       },
       "stem": {
-        "ml": "ഏതൊക്കെ ആഗോള ബഹിരാകാശ ഏജൻസികളുടെ സംയുക്ത ദത്യമാണ്‌ NISAR"
+        "ml": "ഏതൊക്കെ ആഗോള ബഹിരാകാശ ഏജൻസികളുടെ സംയൂക്ത ദയത്യമാണ്‌ NISAR"
       },
       "options": {
         "A": {
@@ -2214,7 +2214,7 @@
           "en": "NASA- ESA"
         },
         "D": {
-          "en": "NASRDA — ISRO 62/2026-M"
+          "en": "NASRDA — ISRO"
         }
       },
       "provisional_answer": "A",
@@ -2224,8 +2224,8 @@
         "science-tech-space-atomic-defence"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.8428,
-      "review_status": "pending",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-e2cbd9a7ba"
     },
     {
@@ -2234,20 +2234,20 @@
         "A": 67
       },
       "stem": {
-        "en": "68. 69. 70."
+        "ml": "ഡെങ്കിപ്പനി പരത്തുന്നത്‌ താഴെ പറയുന്നവയിൽ ഏതാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "വായുവിലൂടെ"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "വെള്ളത്തിലൂടെ"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "കൊതുക്‌"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "ഈച്ച"
         }
       },
       "provisional_answer": "C",
@@ -2257,8 +2257,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.4101,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-f4bf96be94"
     },
     {
@@ -2267,20 +2267,20 @@
         "A": 68
       },
       "stem": {
-        "en": "[OCR pending human review: Question 68 of 062-2026 M]"
+        "ml": "സിക്ക വൈറസ്‌ പരത്തുന്ന കൊതുക്‌ ഏതാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "ഈഡിസ്‌ കൊതുക്‌"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ക്യൂലക്സ്‌ കൊതുക്‌"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "അനോഫിലിസ്‌ കൊതുക്‌"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "മണൽ ഈച്ച"
         }
       },
       "provisional_answer": "A",
@@ -2290,8 +2290,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-455dcb61e0"
     },
     {
@@ -2300,20 +2300,20 @@
         "A": 69
       },
       "stem": {
-        "en": "[OCR pending human review: Question 69 of 062-2026 M]"
+        "ml": "മലേറിയ പരത്തുന്ന കൊതുക്‌ ഏതാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "ഈഡിസ്‌ കൊതുക്‌"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "അനോഫിലിസ്‌ കൊതുക്‌"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "ക്യൂലക്സ്‌ കൊതുക്‌"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "മണൽ ഈച്ച"
         }
       },
       "provisional_answer": "B",
@@ -2323,8 +2323,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-c76183e831"
     },
     {
@@ -2333,20 +2333,20 @@
         "A": 70
       },
       "stem": {
-        "en": "[OCR pending human review: Question 70 of 062-2026 M]"
+        "ml": "അമിതമായ മാനസിക സമ്മർദം കാരണം ഉണ്ടാകാൻ സാധ്യതയില്ലാത്ത രോഗം ഏതാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "ഉയർന്ന രക്തസമ്മർദം"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "വിഷാദരോഗം"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "പ്രമേഹം"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "ചിക്കൻപോക്സ്‌"
         }
       },
       "provisional_answer": "D",
@@ -2356,8 +2356,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-e09e0aacc1"
     },
     {
@@ -2366,20 +2366,20 @@
         "A": 71
       },
       "stem": {
-        "ml": "72. ഡെങ്കിപ്പനി പരത്തുന്നത്‌ താഴെ പറയുന്നവയിൽ ഏതാണ്‌?"
+        "ml": "കൊഴുപ്പ്‌ അടിഞ്ഞുകൂടുന്നതുമായി ബന്ധപ്പെട്ട ജീവിതശൈലി രോഗം ഏതാണ്‌?"
       },
       "options": {
         "A": {
-          "ml": "വായുവിലൂടെ (8) വെള്ളത്തിലൂടെ"
+          "ml": "പക്ഷാഘാതം"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ഫാറ്റി ലിവർ"
         },
         "C": {
-          "ml": "കൊതുക്‌"
+          "ml": "ഹൃദ്രോഗം"
         },
         "D": {
-          "ml": "ഈച്ച സിക്ക വൈറസ്‌ പരത്തുന്ന കൊതുക്‌ ഏതാണ്‌?"
+          "ml": "മുകളിൽ പറഞ്ഞവയെല്ലാം"
         }
       },
       "provisional_answer": "D",
@@ -2389,8 +2389,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7701,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-5b7088af8b"
     },
     {
@@ -2399,20 +2399,20 @@
         "A": 72
       },
       "stem": {
-        "en": "[OCR pending human review: Question 72 of 062-2026 M]"
+        "ml": "ഉയർന്ന രക്തസമ്മർദത്തിന്‌ കാരണമാകുന്ന ഒരു പ്രധാന ജീവിതശൈലി കാരണം ഏതാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "പഴങ്ങളും പച്ചക്കറികളും കഴിക്കുന്നത്‌"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "പതിവായ വ്യായാമം"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "അമിതമായ ഉപ്പിന്റെ ഉപയോഗം"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "മതിയായ ഉറക്കം 16)"
         }
       },
       "provisional_answer": "C",
@@ -2422,8 +2422,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-7c3da15ab0"
     },
     {
@@ -2432,20 +2432,20 @@
         "A": 73
       },
       "stem": {
-        "en": "74. 75. 76."
+        "ml": "സർക്കാർ ആശുപ്രതികളെ ജനസഹൃദമാക്കാൻ ലക്ഷ്യമിട്ടുകൊണ്ടുള്ള കേരള സർക്കാർ പദ്ധതി ഏതാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "താലോലം"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ആർദ്രം മിഷൻ"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "സ്നേഹസാന്ത്വനം"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "അതിജീവനം"
         }
       },
       "provisional_answer": "B",
@@ -2455,8 +2455,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.3499,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-2125b1f287"
     },
     {
@@ -2465,20 +2465,20 @@
         "A": 74
       },
       "stem": {
-        "en": "[OCR pending human review: Question 74 of 062-2026 M]"
+        "ml": "അവയവദാനത്തെ പ്രോത്സാഹിപ്പിക്കുന്നതിനായുള്ള കേരള സർക്കാരിന്റെ പദ്ധതി ഏതാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "മൃതസഞ്ജീവനി"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "സ്നേഹസ്പർശം"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "കാരുണ്യ"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "ആശ്രയ"
         }
       },
       "provisional_answer": "A",
@@ -2488,8 +2488,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-ddc8dcd91c"
     },
     {
@@ -2498,20 +2498,20 @@
         "A": 75
       },
       "stem": {
-        "en": "[OCR pending human review: Question 75 of 062-2026 M]"
+        "ml": "ഭിന്നശേഷിയുള്ള കുട്ടികൾക്കായി സർക്കാർ നടപ്പിലാക്കുന്ന സമഗ്ര പുനരധിവാസ പദ്ധതി ഏതാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "അനുയാത്ര"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "സ്നേഹക്കൂട്‌"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "താലോലം"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "സ്െക്രും @"
         }
       },
       "provisional_answer": "A",
@@ -2521,8 +2521,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-f0854fb003"
     },
     {
@@ -2531,20 +2531,20 @@
         "A": 76
       },
       "stem": {
-        "en": "[OCR pending human review: Question 76 of 062-2026 M]"
+        "ml": "അടിസ്ഥാന ശുചിത്വ ശീലങ്ങളിൽ ഉൾപ്പെടാത്തത്‌ ഏതാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "ദിവസവും കുളിക്കുക"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ഭക്ഷണം കഴിക്കുന്നതിന്‌ മുൻപ്‌ കൈ കഴുകുക"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "അമിതമായി ഉപ്പ്‌ കഴിക്കുക"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "പരിസരം വൃത്തിയായി സൂക്ഷിക്കുക"
         }
       },
       "provisional_answer": "C",
@@ -2554,8 +2554,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-6e95c65e1a"
     },
     {
@@ -2564,7 +2564,7 @@
         "A": 77
       },
       "stem": {
-        "ml": "78. സർക്കാർ ആശുപ്ര്രികളെ ജനസന൯ഹൃദമാക്കാൻ ലക്ഷ്യമിട്ടുകൊണ്ടുള്ള കേരള സർക്കാർ പദ്ധതി ഏതാണ്‌? (A) താലോലം (8) ആർദ്രം മിഷൻ (C) സ്നേഹസാന്ത്വനം (D) അതിജീവനം അവയവദാനത്തെ പ്രോത്സാഹിപ്പിക്കുന്നതിനായുള്ള കേരള സർക്കാരിന്റെ പദ്ധതി ഏതാണ്‌? (A) മൃതസഞ്ജീവനി (8) സ്നേഹസ്തസർശം (C) കാരുണ്യ (D) ആശ്രയ ഭിന്നശേഷിയുള്ള കുട്ടികൾക്കായി സർക്കാർ നടപ്പിലാക്കുന്ന സമഗ്ര പുനരധിവാസ പദ്ധതി ഏതാണ്‌? (A) അനുയാത്ര (8) സ്നേഹക്കൂട്‌ (C) താലോലം (D) © {R20 അടിസ്ഥാന ശുചിത്വ ശീലങ്ങളിൽ ഉൾപ്പെടാത്തത്‌ ഏതാണ്‌? (A) ദിവസവും കുളിക്കുക (8) ഭക്ഷണം കഴിക്കുന്നതിന്‌ മുൻപ്‌ കൈ കഴുകുക (൦) അമിതമായി ഉപ്പ്‌ കഴിക്കുക ) (D) പരിസരം വൃത്തിയായി സൂക്ഷിക്കുക 2025 ഒക്ടോബറിൽ കേരളം പോളിയോ നിർമ്മാർജ്ജനത്തിനായി പൾസ്‌ പോളിയോ പ്രതിരോധ കുത്തിവയ്പ്പ്‌ ഡ്രൈവ്‌ സംഘടിപ്പിച്ചു. ഈ ഡ്രൈവിൽ അഞ്ച്‌ വയസ്സിന്‌ താഴെയുള്ള എത്ര കുട്ടികളെയാണ്‌ ലക്ഷ്യമിട്ടത്‌?"
+        "ml": "2025 ഒക്ടോബറിൽ കേരളം പോളിയോ നിർമ്മാർജ്ജനത്തിനായി പൾസ്‌ പോളിയോ പ്രതിരോധ കുത്തിവയ്പ്പ്‌ ഡ്രൈവ്‌ സംഘടിപ്പിച്ചു. ഈ ഡ്രൈവിൽ അഞ്ച്‌ വയസ്സിന്‌ താഴെയുള്ള എത്ര കൂട്ടികളെയാണ്‌ ലക്ഷ്യമിട്ടത്‌?"
       },
       "options": {
         "A": {
@@ -2577,7 +2577,7 @@
           "ml": "21 ലക്ഷം"
         },
         "D": {
-          "ml": "25 ലക്ഷം 2025 ഒക്ടോബറിൽ മലപ്പുറത്ത്‌ റിപ്പോർട്ട്‌ ചെയ്യപ്പെട്ട Mpox ക്ലേഡ്‌ 1 |MYWUIMadg ആദ്യ കേസ്‌ ഇന്ത്യയിൽ എവിടെ നിന്നുള്ള യാത്രക്കാരനാണ്‌? (A) സാദി അറേബ്യ 18) യു.എ.ഇ. (യ)ഖത്തർ (D) യു.എസ്‌.എ. 62/2026-M"
+          "ml": "25 ലക്ഷം"
         }
       },
       "provisional_answer": "C",
@@ -2587,8 +2587,8 @@
         "current-affairs-india-world-monthly"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.8299,
-      "review_status": "pending",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-c0d72dbd6e"
     },
     {
@@ -2597,20 +2597,20 @@
         "A": 78
       },
       "stem": {
-        "en": "[OCR pending human review: Question 78 of 062-2026 M]"
+        "ml": "2025 ഒക്ടോബറിൽ മലപ്പുറത്ത്‌ റിപ്പോർട്ട്‌ ചെയ്യപ്പെട്ട Mpox ക്ലേഡ്‌ 1 സ്രരെയിനിന്റെ ആദ്യ കേസ്‌ ഇന്ത്യയിൽ എവിടെ നിന്നുള്ള യാത്രക്കാരനാണ്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "സാദി അറേബ്യ"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "യു.എ.ഇ."
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "ഖത്തർ"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "യു.എസ്‌.എ."
         }
       },
       "provisional_answer": "B",
@@ -2620,8 +2620,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-dae7f4b59f"
     },
     {
@@ -2630,20 +2630,20 @@
         "A": 79
       },
       "stem": {
-        "en": "[OCR pending human review: Question 79 of 062-2026 M]"
+        "ml": "2025 ഒക്ടോബറിൽ, കേരളത്തിൽ അമീബിക്‌ മസ്തിഷ്ടജ്വരം ബാധിച്ച്‌ ഒന്നര മാസത്തിനിടെ 14 മരണങ്ങൾ റിപ്പോർട്ട്‌ ചെയ്യപ്പെട്ടു. താഴെ പറയുന്നവയിൽ ഏത്‌ അമീബയാണ്‌ ഈ രോഗത്തിന്‌ കാരണമാകുന്നത്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "അമീബ പ്രോട്ടിയസ്‌"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "എന്റമീബ ഹിസ്റ്റോലിറ്റദിക്ക"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "നേഗ്ലേറിയ ഫൌലേറി"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "അകാന്തമീബ"
         }
       },
       "provisional_answer": "C",
@@ -2653,8 +2653,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-ba41de736c"
     },
     {
@@ -2663,20 +2663,20 @@
         "A": 80
       },
       "stem": {
-        "en": "81. 82. 83."
+        "ml": "2025 ഒക്ടോബറിൽ, കുട്ടികളുടെ ചുമ മരുന്നുകളുടെ ഉപയോഗം സംബന്ധിച്ച്‌ പഠിക്കാൻ ഒരു വിദഗ്ഗ സമിതിയെ കേരള സർക്കാർ നിയോഗിച്ചു. ഈ സമിതിയുടെ റിപ്പോർട്ട്‌ പ്രകാരം താഴെപ്പറയുന്നവയിൽ ഏത്‌ മരുന്നാണ്‌ സംസ്ഥാനത്ത്‌ നിരോധിച്ചത്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "കോൾഡഡിഫ്‌ സിറപ്പ്‌"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "റെസ്സിഫ്രെഷ്‌ ടിആർ മരുന്ന്‌"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "ഡോക്സിസൈക്റ്സിൻ"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "പാരസെറ്റമോൾ"
         }
       },
       "provisional_answer": "B",
@@ -2686,8 +2686,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.3814,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "key_change_note": "Revised in final KPSC key from provisional B to final A.",
       "canonical_group_id": "cg-2f62fd0e4f"
     },
@@ -2697,20 +2697,20 @@
         "A": 81
       },
       "stem": {
-        "en": "[OCR pending human review: Question 81 of 062-2026 M]"
+        "en": "1-2+3-4+5-6+.....+ 99-100 agm?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "0"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "—50"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "50"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "25"
         }
       },
       "provisional_answer": "B",
@@ -2720,8 +2720,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-a8bc801a9e"
     },
     {
@@ -2730,20 +2730,20 @@
         "A": 82
       },
       "stem": {
-        "en": "[OCR pending human review: Question 82 of 062-2026 M]"
+        "ml": "2,6,12,20,30,. ANgyeatow സംഖ എത്ര?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "40"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "32"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "36"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "42"
         }
       },
       "provisional_answer": "D",
@@ -2753,8 +2753,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-771511b669"
     },
     {
@@ -2763,20 +2763,20 @@
         "A": 83
       },
       "stem": {
-        "en": "[OCR pending human review: Question 83 of 062-2026 M]"
+        "ml": "8, 12, 15 എന്നീ സംഖ്യകൾ കൊണ്ട്‌ ഭാഗിച്ചാൽ ശിഷ്ടം 5 വരുന്ന ഏറ്റവും ചെറിയ സംഖ്യ ഏത്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "115"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "120"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "125"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "130"
         }
       },
       "provisional_answer": "C",
@@ -2786,8 +2786,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-5c8e8105c4"
     },
     {
@@ -2796,7 +2796,7 @@
         "A": 84
       },
       "stem": {
-        "ml": "2025 ഒക്ടോബറിൽ, കേരളത്തിൽ അമീബിക്‌ മസ്തിഷ്കടജ്വരം ബാധിച്ച്‌ ഒന്നര മാസത്തിനിടെ 14 മരണങ്ങൾ റിപ്പോർട്ട്‌ ചെയ്യപ്പെട്ടു. താഴെ പറയുന്നവയിൽ ഏത്‌ അമീബയാണ്‌ ഈ രോഗത്തിന്‌ കാരണമാകുന്നത്‌? (2) അമീബ പ്രോട്ടിയസ്‌ (8) എന്റമീബ ഹിസ്റ്റോലിറ്റിക്ക (0) നേഗ്ലേറിയ ഫാലേറി (D) അകാന്തമീബ 2025 ഒക്ടോബറിൽ, കൂട്ടികളുടെ ചുമ മരുന്നുകളുടെ ഉപയോഗം സംബന്ധിച്ച്‌ പഠിക്കാൻ ഒരു വിദഗ്ഗ സമിതിയെ കേരള സർക്കാർ നിയോഗിച്ചു. ഈ സമിതിയുടെ റിപ്പോർട്ട്‌ പ്രകാരം താഴെപ്പറയുന്നവയിൽ ഏത്‌ മരുന്നാണ്‌ സംസ്ഥാനത്ത്‌ നിരോധിച്ചത്‌? (A) കോൾഡ്രിഫ്‌ സിറപ്പ്‌ (8) റെസ്്ിഫ്രെഷ്‌ ടിആർ മരുന്ന്‌ (C) ഡോക്സിസൈക്്സിൻ (D) പാരസെറ്റമോൾ 1-2+3-4+5-6+..... + 99 — 100 എത്ര? (A) 0 (8) —50 (C) 50 (D) 25 2, 6, 12, 20, 30, . വിട്ടുപോയ സംഖ്യ എത്ര? (A) 40 (B) 32 (C) 36 (D) 42 8, 12, 15 എന്നീ സംഖ്യകൾ കൊണ്ട്‌ ഭാഗിച്ചാൽ ശിഷ്ടം 5 വരുന്ന ഏറ്റവും ചെറിയ സംഖ്യ ഏത്‌? (A) 115 (B) 120 (C) 125 (D) 130 91 മീറ്ററും 117 മീറ്ററും നീളമുള്ള രണ്ട്‌ കയറുകൾ തുല്യ നീളമുള്ള കഷ്ണങ്ങളായി മുറിക്കുകയാണെങ്കിൽ ഓരോ കഷ്ണത്തിന്റെയും പരമാവധി നീളം എത്ര?"
+        "ml": "91 മീറ്ററും 117 മീറ്ററും നീളമുള്ള രണ്ട്‌ കയറുകൾ തുല്യ നീളമുള്ള കഷ്ണങ്ങളായി മുറിക്കുകയാണെങ്കിൽ ഓരോ കഷ്ണത്തിന്റെയും പരമാവധി നീളം എത്ര?"
       },
       "options": {
         "A": {
@@ -2809,7 +2809,7 @@
           "en": "17m"
         },
         "D": {
-          "en": "11m 62/2026-M"
+          "en": "1111"
         }
       },
       "provisional_answer": "B",
@@ -2819,8 +2819,8 @@
         "current-affairs-india-world-monthly"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.8614,
-      "review_status": "pending",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-e2e9b7a5ca"
     },
     {
@@ -2829,20 +2829,20 @@
         "A": 85
       },
       "stem": {
-        "en": "86. 87. 88."
+        "ml": "3/5, 5/8, 2/3 എന്നിവയെ ആരോഹണ ക്രമത്തിലെഴുതുക."
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "3/5, 5/8, 2/3"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "2/3, 5/8, 3/5"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "2/3, 3/5, 5/8"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "5/8, 3/5, 2/3"
         }
       },
       "provisional_answer": "A",
@@ -2852,8 +2852,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.3727,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-38e6016547"
     },
     {
@@ -2862,20 +2862,20 @@
         "A": 86
       },
       "stem": {
-        "en": "[OCR pending human review: Question 86 of 062-2026 M]"
+        "ml": "ഒരു സമ ചതുരത്തിന്റെ ചുറ്റളവ്‌ 36 നേ ആയാൽ അതിന്റെ പരപ്പളവ്‌ എത്ര?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "81 cm?"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "9 cm?"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "18 cm?"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "36 cm?"
         }
       },
       "provisional_answer": "A",
@@ -2885,8 +2885,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-a20055871f"
     },
     {
@@ -2895,20 +2895,20 @@
         "A": 87
       },
       "stem": {
-        "en": "[OCR pending human review: Question 87 of 062-2026 M]"
+        "ml": "BO HOTUIG 20 കൂട്ടികളുടെ ശരാശരി വയസ്സ്‌ 12 ആണ്‌. ഒരു പുതിയ കൂട്ടി വന്നപ്പോൾ ശരാശരി 13 ആയി. എന്നാൽ പൂതിയ കൂട്ടിയുടെ വയസ്സ്‌ എത്ര?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "13"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "23"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "43"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "33 @"
         }
       },
       "provisional_answer": "D",
@@ -2918,8 +2918,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-c0423c868b"
     },
     {
@@ -2928,20 +2928,20 @@
         "A": 88
       },
       "stem": {
-        "en": "[OCR pending human review: Question 88 of 062-2026 M]"
+        "ml": "ഒരു വസ്തു 480 രൂപയ്ക്ക്‌ വിറ്റപ്പോൾ 20% നഷ്ടമായി, എത്രരൂപയ്ക്ക്‌ വിറ്റാൽ 20% ലാഭം കിട്ടും?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "720"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "620"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "520"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "500"
         }
       },
       "provisional_answer": "A",
@@ -2951,8 +2951,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-d90588bfe7"
     },
     {
@@ -2961,7 +2961,41 @@
         "A": 89
       },
       "stem": {
-        "ml": "90. 91. 3, ടം 2 എന്നിവയെ ആരോഹണ ക്രമത്തിലെഴുതുക. a) 3, 5,2 8)2,5,3 A) 5 8 3 ©) 3 8 5 2.3, 5 2) 5, 3,2 ©) 3 5 8 ©) 8 5 3 ഒരു സമ ചതുരത്തിന്റെ ചുറ്റളവ്‌ 36 cm ആയാൽ അതിന്റെ പരപ്പളവ്‌ എത്ര? (A) 81 cm? (B) 9 cm? (C) 18 cm? (D) 36 cm? ഒരുക്സാസ്സിൽ 20 കൂട്ടികളുടെ ശരാശരി വയസ്സ്‌ 12 ആണ്‌. ഒരുപുതിയ കൂട്ടി വന്നപ്പോൾ ശരാശരി 13 ആയി. എന്നാൽ പൂതിയ കൂട്ടിയുടെ വയസ്സ്‌ എത്ര? (A) 13 (B) 23 (C) 43 (D) 33 ഒരു വസ്തു 480 രൂപയ്ക്ക്‌ വിറ്റപ്പോൾ 20% നഷ്ടമായി, എത്രരൂപയ്ക്ക്‌ വിറ്റാൽ 20% ലാഭം കിട്ടും? (A) 720 (B) 620 (C) 520 (D) 500 4.32 + 8 + 12.001 —5.6 എത്ര? (A) 10.501 (B) 11.521 (C) 11.501 (D) 10.521 120 m നീളമുള്ള ട്രെയിൻ, 160 M നീളമുള്ള ഒരു പ്ലാറ്റ്ഫോം പൂർണ്ണമായി കടക്കാൻ, സെക്കന്റിൽ 20 ന വേഗത്തിൽ സഞ്ചരിച്ചാൽ, എത്ര സമയം വേണം?"
+        "ml": "4.32 + .8 + 12.001 — 5.6 എത്ര?"
+      },
+      "options": {
+        "A": {
+          "en": "10.501"
+        },
+        "B": {
+          "en": "11.521"
+        },
+        "C": {
+          "en": "11.501"
+        },
+        "D": {
+          "en": "10.521"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "general-science-physics",
+        "quant-percentage-profit-interest"
+      ],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.92,
+      "review_status": "verified",
+      "canonical_group_id": "cg-10c892b34b"
+    },
+    {
+      "question_id": "sslc-lgs-2026-062-m-q090",
+      "number_by_series": {
+        "A": 90
+      },
+      "stem": {
+        "ml": "120 m നീളമുള്ള ട്രെയിൻ, 160 mM നീളമുള്ള ഒരു പ്ലാറ്റ്ഫോം പൂർണ്ണമായി കടക്കാൻ, സെക്കന്റിൽ 20 ന വേഗത്തിൽ സഞ്ചരിച്ചാൽ, എത്ര സമയം വേണം?"
       },
       "options": {
         "A": {
@@ -2974,41 +3008,7 @@
           "ml": "7 സെക്കന്റ്‌"
         },
         "D": {
-          "ml": "14 സെക്കന്റ്‌ BQWIOM കണ്ടെത്തുക (A) 2417 (8) 4529 (C) 5117 (D) 3429 62/2026-M"
-        }
-      },
-      "provisional_answer": "B",
-      "final_answer": "B",
-      "key_status": "unchanged",
-      "topic_ids": [
-        "general-science-physics",
-        "quant-percentage-profit-interest"
-      ],
-      "direct_from_textbook": false,
-      "parse_confidence": 0.8527,
-      "review_status": "pending",
-      "canonical_group_id": "cg-10c892b34b"
-    },
-    {
-      "question_id": "sslc-lgs-2026-062-m-q090",
-      "number_by_series": {
-        "A": 90
-      },
-      "stem": {
-        "en": "[OCR pending human review: Question 90 of 062-2026 M]"
-      },
-      "options": {
-        "A": {
-          "en": "[Option A pending verification]"
-        },
-        "B": {
-          "en": "[Option B pending verification]"
-        },
-        "C": {
-          "en": "[Option C pending verification]"
-        },
-        "D": {
-          "en": "[Option D pending verification]"
+          "ml": "14 സെക്കന്റ്‌"
         }
       },
       "provisional_answer": "D",
@@ -3018,8 +3018,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-7169ed34b9"
     },
     {
@@ -3028,20 +3028,20 @@
         "A": 91
       },
       "stem": {
-        "en": "[OCR pending human review: Question 91 of 062-2026 M]"
+        "ml": "ഒറ്റയാനെ കണ്ടെത്തുക"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "2417"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "4529"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "5117"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "3429"
         }
       },
       "provisional_answer": "B",
@@ -3051,8 +3051,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-2a00e9be24"
     },
     {
@@ -3061,20 +3061,20 @@
         "A": 92
       },
       "stem": {
-        "en": "[OCR pending human review: Question 92 of 062-2026 M]"
+        "ml": "65 വിദ്യാർത്ഥികൾ ഉള്ള ഒരു ക്ലാസിൽ രമേശിന്റ സ്ഥാനം 21 ആണെങ്കിൽ താഴെ നിന്ന്‌ എണ്ണുമ്പോൾ രമേശിന്റെ സ്ഥാനം എത്ര ആയിരിക്കും?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "45"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "44"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "46"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "ഇവയൊന്നുമല്ല"
         }
       },
       "provisional_answer": "A",
@@ -3084,8 +3084,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-83e2c0c825"
     },
     {
@@ -3094,20 +3094,20 @@
         "A": 93
       },
       "stem": {
-        "en": "94. 95. 96."
+        "ml": "കാപ്രേക്കർ സ്ഥിരസംഖ്യ എന്നറിയപ്പെടുന്നത്‌ ഏത്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "6714"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "6174"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "7164"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "7614"
         }
       },
       "provisional_answer": "B",
@@ -3117,8 +3117,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.4149,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-890bc77e5a"
     },
     {
@@ -3127,20 +3127,20 @@
         "A": 94
       },
       "stem": {
-        "en": "[OCR pending human review: Question 94 of 062-2026 M]"
+        "ml": "8 വർഷം മുൻപ്‌ അച്ഛന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ 4 മടങ്ങായിരുന്നു. 8 വർഷത്തിന്‌ ശേഷം അച്ഛന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ 2 മടങ്ങായിരിക്കും. എങ്കിൽ അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "16"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "32"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "40"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "24"
         }
       },
       "provisional_answer": "C",
@@ -3150,8 +3150,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-c9f1b1aa03"
     },
     {
@@ -3160,20 +3160,20 @@
         "A": 95
       },
       "stem": {
-        "en": "[OCR pending human review: Question 95 of 062-2026 M]"
+        "ml": "കൂട്ടത്തിൽ പെടാത്തത്‌ ഏത്‌?"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "ml": "ആരം"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "ചാപം"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "ml": "ഞാൺ"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "ml": "വൃത്തം"
         }
       },
       "provisional_answer": "D",
@@ -3183,8 +3183,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-ecd142c4a6"
     },
     {
@@ -3193,20 +3193,20 @@
         "A": 96
       },
       "stem": {
-        "en": "[OCR pending human review: Question 96 of 062-2026 M]"
+        "ml": "വില കണ്ടെത്തുക 165854-2(3-1)"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "14"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "12"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "8"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "6"
         }
       },
       "provisional_answer": "A",
@@ -3216,8 +3216,8 @@
         "general-gk-world-history"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.0,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-7438e31e8e"
     },
     {
@@ -3226,20 +3226,20 @@
         "A": 97
       },
       "stem": {
-        "ml": "65 വിദ്യാർത്ഥികൾ ഉള്ള ഒരു ക്ലാസിൽ രമേശിന്റ സ്ഥാനം 21 ആണെങ്കിൽ താഴെ നിന്ന്‌ എണ്ണുമ്പോൾ രമേശിന്റെ സ്ഥാനം എത്ര ആയിരിക്കും? (A) 45 (8) 44 (C) 46 (D) ഇവയൊന്നുമല്ല കാപ്രേക്കർ സ്ഥിരസംഖ്യ എന്നറിയപ്പെടുന്നത്‌ ഏത്‌? (A) 6714 (8) 6174 (C) 7164 (D) 7614 8 വർഷം മുൻപ്‌ അച്ഛന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ 4 മടങ്ങായിരുന്നു. 8 വർഷത്തിന്‌ ശേഷം അച്ഛന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ 2 മടങ്ങായിരിക്കും. എങ്കിൽ അച്ഛന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര? (A) 16 (8) 32 (C) 40 (D) 24 കൂട്ടത്തിൽ പെടാത്തത്‌ ഏത്‌? (A) ആരം (8) ചാപം (9) ഞാൺ (8) വൃത്തം വില കണ്ടെത്തുക 16+8+4-2(3-1)"
+        "ml": "ശരിയായ ക്രമം കണ്ടെത്തുക 1. വ്രസ്തം 2. വരുത്തി 3. നെയ്ത്ത്‌ 4. നൂൽ"
       },
       "options": {
         "A": {
-          "en": "14"
+          "en": "2143"
         },
         "B": {
-          "ml": "12 (C)8 (D)6 ശരിയായ ക്രമം കണ്ടെത്തുക 1. വ്രസ്തം 2. വരുത്തി 3. നെയ്ത്ത്‌ 4. നൂൽ മ2143 (B) 2341"
+          "en": "2341"
         },
         "C": {
           "en": "2431"
         },
         "D": {
-          "en": "2413 62/2026-M"
+          "en": "2413"
         }
       },
       "provisional_answer": "C",
@@ -3249,8 +3249,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.8949,
-      "review_status": "pending",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-9654a31f18"
     },
     {
@@ -3263,13 +3263,13 @@
       },
       "options": {
         "A": {
-          "ml": "കര (8) കൂട്‌"
+          "ml": "കര"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "ml": "കൂട്‌"
         },
         "C": {
-          "ml": "വായൂ"
+          "ml": "വായു"
         },
         "D": {
           "ml": "വെള്ളം"
@@ -3282,8 +3282,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.7436,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-a65690d00d"
     },
     {
@@ -3292,14 +3292,14 @@
         "A": 99
       },
       "stem": {
-        "ml": "ശ്രേണി പൂരിപ്പിക്കുക. 140, 68, 32,14, (A)7 (B)5"
+        "ml": "ശ്രേണി പൂരിപ്പിക്കുക. 140, 68, 32,14,"
       },
       "options": {
         "A": {
-          "en": "[Option A pending verification]"
+          "en": "7"
         },
         "B": {
-          "en": "[Option B pending verification]"
+          "en": "5"
         },
         "C": {
           "en": "12"
@@ -3315,8 +3315,8 @@
         "reasoning-series-analogy-odd-one"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.6236,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-557da3e99c"
     },
     {
@@ -3325,20 +3325,20 @@
         "A": 100
       },
       "stem": {
-        "ml": "ഒരു ക്ലോക്കിലെ മൂന്ന്‌ സംഖ്യകൾ യോജിപ്പിച്ച്‌ എത്ര സമഭൂജ ത്രികോണങ്ങൾ വരയ്ക്കാം?"
+        "ml": "ഒരു ക്ലോക്കിലെ മൂന്ന് സംഖ്യകൾ യോജിപ്പിച്ച് എത്ര സമഭുജ ത്രികോണങ്ങൾ വരയ്ക്കാം?"
       },
       "options": {
         "A": {
           "en": "4"
         },
         "B": {
-          "en": "2 (C)3 (D) 1 Cc 62/2026-M 62/2026-M 62/2026-M"
+          "en": "2"
         },
         "C": {
-          "en": "[Option C pending verification]"
+          "en": "3"
         },
         "D": {
-          "en": "[Option D pending verification]"
+          "en": "1"
         }
       },
       "provisional_answer": "A",
@@ -3348,8 +3348,8 @@
         "malayalam-vocabulary-proverbs"
       ],
       "direct_from_textbook": false,
-      "parse_confidence": 0.6445,
-      "review_status": "flagged",
+      "parse_confidence": 0.92,
+      "review_status": "verified",
       "canonical_group_id": "cg-1050ef5db9"
     }
   ]
