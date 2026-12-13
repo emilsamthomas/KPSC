@@ -1,0 +1,211 @@
+export const SITE_BASE_URL = "https://kpsc-self-study.web.app";
+
+export interface ProgrammaticExamConfig {
+  exam_id: string;
+  slug: string;
+  short_en: string;
+  full_en: string;
+  short_ml: string;
+  full_ml: string;
+  pattern_note_en: string;
+}
+
+export const PROGRAMMATIC_EXAMS: ProgrammaticExamConfig[] = [
+  {
+    exam_id: "sslc-prelims-ldc",
+    slug: "ldc",
+    short_en: "LDC",
+    full_en: "Lower Division Clerk (LDC / SSLC Prelims)",
+    short_ml: "എൽ.ഡി.സി (LDC)",
+    full_ml: "ലോവർ ഡിവിഷൻ ക്ലർക്ക് (LDC / SSLC പ്രിലിംസ്)",
+    pattern_note_en: "100 Q · 75 min · +1 / −1/3 negative marking",
+  },
+  {
+    exam_id: "sslc-lgs",
+    slug: "lgs",
+    short_en: "LGS",
+    full_en: "Last Grade Servants (LGS)",
+    short_ml: "എൽ.ജി.എസ് (LGS)",
+    full_ml: "ലാസ്റ്റ് ഗ്രേഡ് സർവന്റ്സ് (LGS)",
+    pattern_note_en: "100 Q · 75 min · +1 / −1/3 negative marking",
+  },
+  {
+    exam_id: "village-field-assistant",
+    slug: "veo-vfa",
+    short_en: "VEO / VFA",
+    full_en: "Village Field Assistant / VEO",
+    short_ml: "വി.ഇ.ഒ / വി.എഫ്.എ (VEO/VFA)",
+    full_ml: "വില്ലേജ് ഫീൽഡ് അസിസ്റ്റന്റ് / വി.ഇ.ഒ",
+    pattern_note_en: "100 Q · 75 min · +1 / −1/3 negative marking",
+  },
+];
+
+const PAPER_LABELS: Record<string, { en: string; ml: string }> = {
+  "degree-prelims-2026-054-m": {
+    en: "Degree Level Prelims 2026 Question Paper (054/2026-M)",
+    ml: "ഡിഗ്രി ലെവൽ പ്രിലിംസ് 2026 ചോദ്യപേപ്പർ (054/2026-M)",
+  },
+  "excise-inspector-2026-096-m": {
+    en: "Excise Inspector 2026 Question Paper (096/2026-M)",
+    ml: "എക്സൈസ് ഇൻസ്പെക്ടർ 2026 ചോദ്യപേപ്പർ (096/2026-M)",
+  },
+  "fire-rescue-officer-2026-063-m": {
+    en: "Fire and Rescue Officer 2026 Question Paper (063/2026-M)",
+    ml: "ഫയർ ആൻഡ് റെസ്ക്യൂ ഓഫീസർ 2026 ചോദ്യപേപ്പർ (063/2026-M)",
+  },
+  "junior-assistant-ldc-2026-102-m": {
+    en: "Junior Assistant / LDC 2026 Question Paper (102/2026-M)",
+    ml: "ജൂനിയർ അസിസ്റ്റന്റ് / എൽ.ഡി.സി 2026 ചോദ്യപേപ്പർ (102/2026-M)",
+  },
+  "kat-assistant-2026-103-m": {
+    en: "KAT Assistant 2026 Question Paper (103/2026-M)",
+    ml: "കെ.എ.ടി അസിസ്റ്റന്റ് 2026 ചോദ്യപേപ്പർ (103/2026-M)",
+  },
+  "ldc-assistant-sergeant-2026-069-m": {
+    en: "LDC / Assistant Sergeant 2026 Question Paper (069/2026-M)",
+    ml: "എൽ.ഡി.സി / അസിസ്റ്റന്റ് സർജന്റ് 2026 ചോദ്യപേപ്പർ (069/2026-M)",
+  },
+  "police-cpo-2026-058-m": {
+    en: "Civil Police Officer (CPO) 2026 Question Paper (058/2026-M)",
+    ml: "സിവിൽ പോലീസ് ഓഫീസർ (CPO) 2026 ചോദ്യപേപ്പർ (058/2026-M)",
+  },
+  "sslc-lgs-2026-062-m": {
+    en: "SSLC / LGS 2026 Question Paper (062/2026-M)",
+    ml: "എൽ.ജി.എസ് (LGS) 2026 ചോദ്യപേപ്പർ (062/2026-M)",
+  },
+  "sslc-prelims-ldc-2026-080-m": {
+    en: "SSLC Prelims / LDC 2026 Question Paper (080/2026-M)",
+    ml: "എൽ.ഡി.സി (LDC / SSLC പ്രിലിംസ്) 2026 ചോദ്യപേപ്പർ (080/2026-M)",
+  },
+  "technical-overseer-civil-2026-071-en": {
+    en: "Technical Overseer (Civil) 2026 Question Paper (071/2026-EN)",
+    ml: "ടെക്നിക്കൽ ഓവർസീയർ (സിവിൽ) 2026 ചോദ്യപേപ്പർ (071/2026-EN)",
+  },
+  "university-board-assistant-2026-091-m": {
+    en: "University / Board Assistant 2026 Question Paper (091/2026-M)",
+    ml: "യൂണിവേഴ്സിറ്റി / ബോർഡ് അസിസ്റ്റന്റ് 2026 ചോദ്യപേപ്പർ (091/2026-M)",
+  },
+  "village-field-assistant-2026-094-m": {
+    en: "Village Field Assistant (VFA) 2026 Question Paper (094/2026-M)",
+    ml: "വില്ലേജ് ഫീൽഡ് അസിസ്റ്റന്റ് (VFA) 2026 ചോദ്യപേപ്പർ (094/2026-M)",
+  },
+};
+
+export function getPaperTitle(paperId: string, year: number, code: string): { en: string; ml: string } {
+  if (PAPER_LABELS[paperId]) return PAPER_LABELS[paperId];
+  const archiveMatch = /^kpsc-pyq-archive-(\d{4})$/.exec(paperId);
+  if (archiveMatch) {
+    const y = archiveMatch[1];
+    return {
+      en: `Kerala PSC ${y} Solved Question Paper Archive (${code})`,
+      ml: `കേരള പി.എസ്.സി ${y} മുൻവർഷ ചോദ്യപേപ്പർ & ഉത്തരസൂചിക`,
+    };
+  }
+  const clean = paperId
+    .split("-")
+    .map((w) => (w.length <= 3 ? w.toUpperCase() : (w[0] ?? "").toUpperCase() + w.slice(1)))
+    .join(" ");
+  return {
+    en: `${clean} (${year} · ${code})`,
+    ml: `കേരള പി.എസ്.സി ${year} ചോദ്യപേപ്പർ (${code})`,
+  };
+}
+
+export function formatTextbookLabel(tbId: string): string {
+  const m = /^scert-kl-std(\d+)-([a-z0-9]+)(?:-part(\d+))?-(en|ml)$/i.exec(tbId);
+  if (!m) return tbId;
+  const std = m[1] ?? "";
+  const subj = m[2] ?? "";
+  const part = m[3];
+  const lang = m[4] ?? "en";
+  const subjMap: Record<string, string> = {
+    social: "Social Science",
+    social1: "Social Science I",
+    social2: "Social Science II",
+    biology: "Biology",
+    chemistry: "Chemistry",
+    physics: "Physics",
+    maths: "Mathematics",
+  };
+  const label = subjMap[subj.toLowerCase()] ?? subj;
+  const partStr = part ? ` Part ${part}` : "";
+  return `SCERT Kerala Std ${std} ${label}${partStr} (${lang.toUpperCase()})`;
+}
+
+export function buildLibraryDeepLink(tbId: string, page: number, query: string, fromTitle?: string): string {
+  const cleanQ = query.replace(/\s+/g, " ").trim().slice(0, 80);
+  const params = new URLSearchParams({
+    book: tbId,
+    page: String(page || 1),
+    q: cleanQ,
+  });
+  if (fromTitle) params.set("from", fromTitle);
+  return `/library/?${params.toString()}`;
+}
+
+export interface QuizSchemaQuestion {
+  stem: string;
+  options: { A: string; B: string; C: string; D: string };
+  correctOption: string;
+  explanation?: string;
+}
+
+export function buildQuizJsonLd(opts: {
+  name: string;
+  description: string;
+  url: string;
+  about?: string;
+  questions: QuizSchemaQuestion[];
+}): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Quiz",
+    name: opts.name,
+    description: opts.description,
+    url: opts.url,
+    ...(opts.about
+      ? {
+          educationalAlignment: {
+            "@type": "AlignmentObject",
+            alignmentType: "educationalSubject",
+            targetName: opts.about,
+          },
+        }
+      : {}),
+    hasPart: opts.questions.slice(0, 20).map((q) => {
+      const ansKey = q.correctOption as "A" | "B" | "C" | "D";
+      const ansText = q.options[ansKey] ?? q.correctOption;
+      return {
+        "@type": "Question",
+        eduQuestionType: "Multiple choice",
+        text: q.stem,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: `${ansKey}: ${ansText}`,
+          ...(q.explanation ? { answerExplanation: { "@type": "Comment", text: q.explanation } } : {}),
+        },
+        suggestedAnswer: (["A", "B", "C", "D"] as const)
+          .filter((k) => k !== ansKey)
+          .map((k) => ({
+            "@type": "Answer",
+            text: `${k}: ${q.options[k]}`,
+          })),
+      };
+    }),
+  };
+}
+
+export function buildFaqJsonLd(items: Array<{ question: string; answer: string }>): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
+  };
+}

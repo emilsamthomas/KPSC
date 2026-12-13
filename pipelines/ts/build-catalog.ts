@@ -236,6 +236,7 @@ const practiceBank = publishedLessons.flatMap((lesson) =>
 const verifiedPracticeTotal = practiceBank.filter((q) => q.confidence === "verified").length;
 
 const siteBaseUrl = "https://kpsc-self-study.web.app";
+const programmaticExamSlugs = ["ldc", "lgs", "veo-vfa"];
 const staticRoutes = [
   "/",
   "/calendar",
@@ -248,7 +249,11 @@ const staticRoutes = [
   "/papers",
   "/mocks",
   "/planner",
-  ...publishedLessons.map((l) => `/lessons/${l.lesson_id}`),
+  ...publishedLessons.map((l) => `/lessons/${l.lesson_id}/`),
+  ...papers.map((p) => `/papers/${p.paper_id}/`),
+  ...programmaticExamSlugs.flatMap((slug) =>
+    publishedLessons.map((l) => `/practice/${slug}/${l.topic_id}/`),
+  ),
 ];
 const lastmod = matrix.generated_at.slice(0, 10);
 const sitemapXml =
@@ -263,6 +268,10 @@ const sitemapXml =
   `\n</urlset>\n`;
 const robotsTxt = `User-agent: *\nAllow: /\n\nSitemap: ${siteBaseUrl}/sitemap.xml\n`;
 const publicDir = path.join(repoRoot, "apps", "web", "public");
+const publicPapersDir = path.join(publicDataDir, "papers");
+await mkdir(publicPapersDir, { recursive: true });
+
+const lessonByTopicId = new Map(publishedLessons.map((l) => [l.topic_id, l]));
 
 const payload = `${JSON.stringify(catalog, null, 2)}\n`;
 const fullIcs = buildExamCalendarIcs(examCalendar.entries, `${examCalendar.curated_at}T00:00:00Z`);
@@ -272,6 +281,34 @@ await Promise.all([
   writeFile(path.join(publicDataDir, "kpsc-exam-calendar.ics"), fullIcs, "utf8"),
   writeFile(path.join(publicDir, "sitemap.xml"), sitemapXml, "utf8"),
   writeFile(path.join(publicDir, "robots.txt"), robotsTxt, "utf8"),
+  ...papers.map((paper) =>
+    writeFile(
+      path.join(publicPapersDir, `${paper.paper_id}.json`),
+      `${JSON.stringify({
+        paper_id: paper.paper_id,
+        year: paper.year,
+        question_paper_code: paper.question_paper_code,
+        exam_ids: paper.exam_ids,
+        questions: paper.questions.map((q, idx) => {
+          const matched = (q.topic_ids ?? []).map((tid) => lessonByTopicId.get(tid)).find(Boolean);
+          return {
+            question_id: q.question_id,
+            exam_qno: q.number_by_series?.A ?? idx + 1,
+            lesson_id: matched?.lesson_id ?? "lesson-kerala-renaissance-foundations",
+            module_id: matched?.module_id ?? "general-gk-civics",
+            topic_id: q.topic_ids?.[0] ?? matched?.topic_id ?? "general-gk",
+            stem: q.stem,
+            options: q.options,
+            correct_option: q.final_answer,
+            provisional_answer: q.provisional_answer,
+            key_status: q.key_status,
+            key_change_note: (q as unknown as { key_change_note?: string }).key_change_note ?? null,
+          };
+        }),
+      })}\n`,
+      "utf8",
+    ),
+  ),
   writeFile(
     path.join(publicTextbooksDir, "index.json"),
     `${JSON.stringify({ total: textbookIndex.length, indexed_pages: indexedTextbookPages, textbooks: textbookIndex })}\n`,

@@ -407,6 +407,82 @@ export default function MockRunnerIsland({ exams }: Props) {
   useEffect(() => {
     void (async () => {
       try {
+        const params = new URLSearchParams(window.location.search);
+        const paperParam = params.get("paper");
+        if (paperParam) {
+          const pRes = await fetch(`/data/papers/${encodeURIComponent(paperParam)}.json`);
+          if (pRes.ok) {
+            const pData = (await pRes.json()) as {
+              paper_id: string;
+              year: number;
+              question_paper_code: string;
+              questions: Array<{
+                question_id: string;
+                exam_qno: number;
+                lesson_id: string;
+                module_id: string;
+                topic_id: string;
+                stem: { en?: string; ml?: string };
+                options: {
+                  A: { en?: string; ml?: string };
+                  B: { en?: string; ml?: string };
+                  C: { en?: string; ml?: string };
+                  D: { en?: string; ml?: string };
+                };
+                correct_option: string;
+                key_status?: string;
+                key_change_note?: string | null;
+              }>;
+            };
+            const validQs = (pData.questions ?? []).filter(
+              (q) => q.correct_option === "A" || q.correct_option === "B" || q.correct_option === "C" || q.correct_option === "D",
+            );
+            if (validQs.length > 0) {
+              const secDefs: PatternSection[] = [
+                { section_id: "p-q1-25", title_en: "Q.1 – 25", title_ml: "ചോദ്യം 1 – 25", question_count: 25, target_minutes: 19, module_ids: [] },
+                { section_id: "p-q26-50", title_en: "Q.26 – 50", title_ml: "ചോദ്യം 26 – 50", question_count: 25, target_minutes: 19, module_ids: [] },
+                { section_id: "p-q51-75", title_en: "Q.51 – 75", title_ml: "ചോദ്യം 51 – 75", question_count: 25, target_minutes: 19, module_ids: [] },
+                { section_id: "p-q76-100", title_en: "Q.76 – 100", title_ml: "ചോദ്യം 76 – 100", question_count: 25, target_minutes: 18, module_ids: [] },
+              ];
+              const assigned: AssignedQuestion[] = validQs.map((q, idx) => {
+                const secIdx = Math.min(3, Math.floor(idx / 25));
+                const sec = secDefs[secIdx];
+                return {
+                  question_id: q.question_id,
+                  lesson_id: q.lesson_id,
+                  module_id: q.module_id,
+                  topic_id: q.topic_id,
+                  stem: { en: q.stem.en || q.stem.ml || "", ml: q.stem.ml || q.stem.en || "" },
+                  options: {
+                    A: { en: q.options.A?.en || q.options.A?.ml || "", ml: q.options.A?.ml || q.options.A?.en || "" },
+                    B: { en: q.options.B?.en || q.options.B?.ml || "", ml: q.options.B?.ml || q.options.B?.en || "" },
+                    C: { en: q.options.C?.en || q.options.C?.ml || "", ml: q.options.C?.ml || q.options.C?.en || "" },
+                    D: { en: q.options.D?.en || q.options.D?.ml || "", ml: q.options.D?.ml || q.options.D?.en || "" },
+                  },
+                  correct_option: q.correct_option as "A" | "B" | "C" | "D",
+                  explanation: {
+                    en: q.key_change_note || `Official KPSC Final Answer Key: Option ${q.correct_option}.`,
+                    ml: `ഔദ്യോഗിക അന്തിമ ഉത്തരസൂചിക: ഓപ്ഷൻ ${q.correct_option}.`,
+                  },
+                  citation_ids: [],
+                  section_id: sec.section_id,
+                  section_title: sec.title_en,
+                  exam_qno: q.exam_qno || idx + 1,
+                };
+              });
+              const activeSecs = secDefs.filter((s) => assigned.some((q) => q.section_id === s.section_id));
+              setMockTitle(`Past Paper Mock: ${pData.question_paper_code} (${pData.year}) · ${assigned.length} Q`);
+              setActiveSections(activeSecs);
+              setActiveSectionId(activeSecs[0]?.section_id ?? "p-q1-25");
+              setSectionElapsed({});
+              setQuestions(assigned);
+              setAnswers({});
+              setAutoSubmitted(false);
+              setSecondsLeft(75 * 60);
+              setPhase("running");
+            }
+          }
+        }
         const res = await fetch("/data/practice-bank.json");
         const data = (await res.json()) as { questions?: BankQuestion[] };
         setPool(data.questions ?? []);

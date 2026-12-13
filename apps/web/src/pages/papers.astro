@@ -2,11 +2,17 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PastPaperPracticeIsland from "../components/PastPaperPracticeIsland.tsx";
 import catalog from "../generated/catalog.json";
+import { getPaperTitle } from "../lib/seo";
 
 const analytics = catalog.paper_analytics;
 const totals = analytics.totals;
+const sortedPapers = [...catalog.papers].sort((a, b) => b.year - a.year || a.paper_id.localeCompare(b.paper_id));
 ---
-<BaseLayout title="Past Papers & Key Reconciliation">
+<BaseLayout
+  title="Past Question Papers & Official Final Answer Keys (2016–2026)"
+  description="Read all 22 Kerala PSC past question papers (2016–2026) in readable Malayalam & English HTML with official final answer keys inline, provisional-vs-final diffs, SCERT textbook page citations, and free 75-minute timed mocks."
+  canonicalPath="/papers/"
+>
   <section class="card">
     <h1 style="margin-top: 0;">Past Question Papers &amp; Dual-Key Analytics</h1>
     <p>
@@ -23,6 +29,42 @@ const totals = analytics.totals;
       <span class="badge badge-pending">Cancelled: {totals.cancelled_total}</span>
       <span class="badge badge-ok">Direct Textbook Hits: {totals.direct_from_textbook_total}</span>
       <span class="badge">Repeated Groups: {totals.repeated_groups_total}</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0;">All {sortedPapers.length} Solved Papers (Readable HTML + Official Final Keys)</h2>
+    <p style="margin-top:0; font-size:0.92rem; color:var(--muted);">
+      Open any paper for full question-by-question HTML with inline final keys, provisional-vs-final diffs, and SCERT page deep-links — or launch it directly as a 75-minute timed mock.
+    </p>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:0.75rem;">
+      {sortedPapers.map((p) => {
+        const pt = getPaperTitle(p.paper_id, p.year, p.question_paper_code);
+        const diffs = p.summary.changed_count + p.summary.cancelled_count;
+        return (
+          <div style="border:1px solid var(--border); border-radius:10px; padding:0.75rem 0.85rem; display:flex; flex-direction:column; justify-content:space-between; gap:0.55rem;">
+            <div>
+              <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.35rem;">
+                <span class="badge badge-accent">{p.year}</span>
+                <span class="badge">{p.question_paper_code}</span>
+                {diffs > 0 && <span class="badge badge-pending">{diffs} Key Diffs</span>}
+              </div>
+              <a href={`/papers/${p.paper_id}/`} style="font-weight:700; color:var(--text); text-decoration:none; display:block; line-height:1.35;">
+                {pt.en}
+              </a>
+              <div lang="ml" style="font-size:0.84rem; color:var(--muted); margin-top:0.2rem;">{pt.ml}</div>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
+              <a href={`/papers/${p.paper_id}/`} class="badge badge-cite" style="text-decoration:none;">
+                Read Full Paper &amp; Key &rarr;
+              </a>
+              <a href={`/mocks/?paper=${encodeURIComponent(p.paper_id)}`} class="badge badge-ok" style="text-decoration:none;">
+                ⏱ Timed Mock
+              </a>
+            </div>
+          </div>
+        );
+      })}
     </div>
   </section>
 

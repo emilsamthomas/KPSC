@@ -5,12 +5,22 @@ import catalog from "../generated/catalog.json";
 interface Props {
   title: string;
   description?: string;
+  canonicalPath?: string;
+  jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
 }
 
 const {
   title,
   description = "Bilingual (Malayalam + English), offline-first, source-verified Kerala PSC (KPSC) self-study platform with syllabus tracking, past papers, and 1/3 negative-marking practice.",
+  canonicalPath,
+  jsonLd,
 } = Astro.props;
+
+const siteBase = "https://kpsc-self-study.web.app";
+const canonicalUrl = canonicalPath
+  ? `${siteBase}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`
+  : `${siteBase}${Astro.url.pathname}`;
+const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 ---
 <!doctype html>
 <html lang="en">
@@ -18,6 +28,13 @@ const {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:site_name" content={catalog.i18n.en.app_name} />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content={`${title} — ${catalog.i18n.en.app_name}`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta name="twitter:card" content="summary" />
     <link
       rel="preload"
       as="font"
@@ -27,6 +44,9 @@ const {
     />
     <title>{title} — {catalog.i18n.en.app_name}</title>
     <style is:inline set:html={globalCss} />
+    {jsonLdList.map((block) => (
+      <script type="application/ld+json" set:html={JSON.stringify(block)} />
+    ))}
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>

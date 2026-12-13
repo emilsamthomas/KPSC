@@ -2,6 +2,12 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import LessonPracticeIsland from "../../components/LessonPracticeIsland.tsx";
 import catalog from "../../generated/catalog.json";
+import {
+  SITE_BASE_URL,
+  PROGRAMMATIC_EXAMS,
+  buildQuizJsonLd,
+  buildFaqJsonLd,
+} from "../../lib/seo";
 
 export function getStaticPaths() {
   return catalog.lessons.map((lesson) => ({
@@ -14,8 +20,53 @@ const { lesson } = Astro.props;
 const labels = catalog.i18n.en.lesson;
 const labelsMl = catalog.i18n.ml.lesson;
 const isVerified = Boolean(lesson.verified_by && lesson.verified_at);
+
+const lessonPath = `/lessons/${lesson.lesson_id}/`;
+const lessonUrl = `${SITE_BASE_URL}${lessonPath}`;
+const lessonMetaDesc = `Bilingual Kerala PSC notes on ${lesson.title.en} (${lesson.title.ml}) with ${lesson.citations.length} verified SCERT/official citations and ${lesson.practice_mcqs.length} source-cited practice MCQs.`;
+
+const lessonQuizJsonLd = buildQuizJsonLd({
+  name: `${lesson.title.en} — Kerala PSC Practice Quiz`,
+  description: lessonMetaDesc,
+  url: lessonUrl,
+  about: lesson.title.en,
+  questions: lesson.practice_mcqs.slice(0, 15).map((m) => ({
+    stem: m.stem.en,
+    options: {
+      A: m.options.A.en,
+      B: m.options.B.en,
+      C: m.options.C.en,
+      D: m.options.D.en,
+    },
+    correctOption: m.correct_option,
+    explanation: m.explanation.en,
+  })),
+});
+
+const lessonFaqJsonLd = buildFaqJsonLd([
+  {
+    question: `What does the Kerala PSC ${lesson.title.en} lesson cover?`,
+    answer: `This bilingual lesson covers ${lesson.title.en} (${lesson.title.ml}) under module ${lesson.module_id}, backed by ${lesson.citations.length} verified SCERT/official citations and ${lesson.practice_mcqs.length} self-audited practice MCQs.`,
+  },
+  {
+    question: `Which SCERT Kerala textbooks are cited for ${lesson.title.en}?`,
+    answer: lesson.citations
+      .slice(0, 4)
+      .map((c) => `${c.source_title_en}${c.location?.page_from ? ` (p.${c.location.page_from})` : ""}`)
+      .join("; "),
+  },
+  {
+    question: `Can I practice ${lesson.title.en} MCQs specifically for LDC, LGS, or VEO/VFA?`,
+    answer: `Yes. Dedicated 20-MCQ practice sets for LDC, LGS, and VEO/VFA are linked directly from this lesson, along with full-length 100 Q / 75 min timed mocks.`,
+  },
+]);
 ---
-<BaseLayout title={lesson.title.en}>
+<BaseLayout
+  title={lesson.title.en}
+  description={lessonMetaDesc}
+  canonicalPath={lessonPath}
+  jsonLd={[lessonQuizJsonLd, lessonFaqJsonLd]}
+>
   {!isVerified && (
     <section
       class="card"
@@ -52,6 +103,18 @@ const isVerified = Boolean(lesson.verified_by && lesson.verified_at);
     </div>
     <h1 style="margin: 0.25rem 0;">{lesson.title.en}</h1>
     <p lang="ml" style="margin: 0; color: var(--muted); font-weight: 600;">{lesson.title.ml}</p>
+    <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-top:0.7rem; align-items:center;">
+      <span style="font-size:0.85rem; color:var(--muted); font-weight:600;">Exam-Wise 20 MCQ Sets:</span>
+      {PROGRAMMATIC_EXAMS.map((ex) => (
+        <a
+          href={`/practice/${ex.slug}/${lesson.topic_id}/`}
+          class="badge badge-accent"
+          style="text-decoration:none;"
+        >
+          {ex.short_en} 20 MCQs &rarr;
+        </a>
+      ))}
+    </div>
   </section>
 
   <!-- Prominent Top Citation Highlight Bar -->

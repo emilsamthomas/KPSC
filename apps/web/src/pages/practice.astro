@@ -2,12 +2,19 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import TopicPracticeIsland from "../components/TopicPracticeIsland.tsx";
 import catalog from "../generated/catalog.json";
+import { PROGRAMMATIC_EXAMS } from "../lib/seo";
+
+const totalMcqs = catalog.lessons.reduce((sum, l) => sum + (l.practice_mcqs?.length ?? 0), 0);
 ---
-<BaseLayout title="Topic Practice">
+<BaseLayout
+  title="Topic-Wise Bilingual Practice (LDC, LGS, VEO/VFA)"
+  description={`Practice ${totalMcqs} source-cited bilingual Kerala PSC MCQs across ${catalog.lessons.length} syllabus topics, with 168 dedicated exam-wise 20-MCQ sets for LDC, LGS, and VEO/VFA.`}
+  canonicalPath="/practice/"
+>
   <section class="card">
     <h1 style="margin-top: 0;">Topic-Wise Bilingual Practice</h1>
     <p>
-      Practice <strong>{catalog.lessons.length * 10}</strong> source-cited MCQs filtered by module or syllabus topic,
+      Practice <strong>{totalMcqs.toLocaleString()}</strong> source-cited MCQs filtered by module or syllabus topic,
       with instant bilingual explanations and local weak-area tracking stored in IndexedDB without requiring sign-in.
     </p>
     <p lang="ml">
@@ -16,4 +23,31 @@ import catalog from "../generated/catalog.json";
   </section>
 
   <TopicPracticeIsland client:load />
+
+  <section class="card">
+    <h2 style="margin-top:0;">Exam-Wise 20-MCQ Practice Sets (168 Pages · LDC, LGS &amp; VEO/VFA)</h2>
+    <p style="margin-top:0; font-size:0.92rem; color:var(--muted);">
+      Browse dedicated bilingual 20-question practice pages for all {catalog.lessons.length} syllabus topics tailored to LDC, LGS, and VEO/VFA:
+    </p>
+    <div style="display:grid; gap:0.75rem;">
+      {PROGRAMMATIC_EXAMS.map((ex) => (
+        <details open={ex.slug === "ldc"} style="border:1px solid var(--border); border-radius:10px; padding:0.7rem 0.85rem;">
+          <summary style="cursor:pointer; font-weight:700;">
+            {ex.full_en} ({catalog.lessons.length} Topic Sets) · <span lang="ml">{ex.short_ml}</span>
+          </summary>
+          <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-top:0.65rem;">
+            {catalog.lessons.map((l) => (
+              <a
+                href={`/practice/${ex.slug}/${l.topic_id}/`}
+                class="badge"
+                style="text-decoration:none;"
+              >
+                {l.title.en}
+              </a>
+            ))}
+          </div>
+        </details>
+      ))}
+    </div>
+  </section>
 </BaseLayout>

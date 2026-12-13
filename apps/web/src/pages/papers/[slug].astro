@@ -1,0 +1,381 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import catalog from "../../generated/catalog.json";
+import {
+  SITE_BASE_URL,
+  getPaperTitle,
+  formatTextbookLabel,
+  buildLibraryDeepLink,
+  buildQuizJsonLd,
+  buildFaqJsonLd,
+} from "../../lib/seo";
+
+export function getStaticPaths() {
+  return catalog.papers.map((paper) => ({
+    params: { slug: paper.paper_id },
+    props: { paper },
+  }));
+}
+
+const { paper } = Astro.props;
+const titleObj = getPaperTitle(paper.paper_id, paper.year, paper.question_paper_code);
+const pageUrl = `${SITE_BASE_URL}/papers/${paper.paper_id}/`;
+
+// Build fast lookup from topic_id -> lesson (with its primary SCERT textbook citation)
+const lessonByTopic = new Map<string, (typeof catalog.lessons)[number]>();
+for (const l of catalog.lessons) {
+  if (!lessonByTopic.has(l.topic_id)) {
+    lessonByTopic.set(l.topic_id, l);
+  }
+}
+
+const changedQuestions = paper.questions.filter((q) => q.key_status !== "unchanged");
+const directTbCount = paper.questions.filter((q) => q.direct_from_textbook).length;
+const refCount = paper.questions.filter((q) => (q.textbook_refs?.length ?? 0) > 0).length;
+
+function getQNum(q: (typeof paper.questions)[number], idx: number): number {
+  const nbs = q.number_by_series as Record<string, number> | undefined;
+  return nbs?.A ?? Object.values(nbs ?? {})[0] ?? idx + 1;
+}
+
+function resolveQuestionMeta(q: (typeof paper.questions)[number], idx: number) {
+  const matchedLesson = (q.topic_ids ?? [])
+    .map((tid) => lessonByTopic.get(tid))
+    .find(Boolean);
+
+  // Prefer direct question textbook_refs; fallback to matched lesson's local SCERT citation
+  const directRef = q.textbook_refs?.[0];
+  let tbId: string | null = directRef?.textbook_id ?? null;
+  let tbPage: number = directRef?.page_from ?? 1;
+  let tbLabel: string | null = tbId ? formatTextbookLabel(tbId) : null;
+
+  if (!tbId && matchedLesson) {
+    const localCit = matchedLesson.citations.find(
+      (c) => c.location?.textbook_id && c.location.textbook_id !== "ncert-official-textbooks",
+    );
+    if (localCit?.location?.textbook_id) {
+      tbId = localCit.location.textbook_id;
+      tbPage = localCit.location.page_from ?? 1;
+      tbLabel = localCit.source_title_en || formatTextbookLabel(tbId);
+    }
+  }
+
+  const finalKey = q.final_answer;
+  const optMap = q.options as Record<string, { en?: string; ml?: string }>;
+  const finalOptText =
+    finalKey && finalKey !== "CANCELLED" && optMap[finalKey]
+      ? (optMap[finalKey].en || optMap[finalKey].ml || "").trim()
+      : "";
+
+  let explanationEn = "";
+  if (q.key_status === "cancelled" || finalKey === "CANCELLED") {
+    explanationEn =
+      q.key_change_note ||
+      `Cancelled in the official KPSC Final Answer Key (provisional key was ${q.provisional_answer ?? "N/A"}).`;
+  } else if (q.key_status === "changed") {
+    explanationEn = `Revised in KPSC Final Key from ${q.provisional_answer} to ${finalKey} (${finalOptText}).`;
+  } else {
+    explanationEn = `Official KPSC Final Key: Option ${finalKey}${finalOptText ? ` — ${finalOptText}` : ""}.`;
+  }
+
+  if (tbLabel && tbId) {
+    explanationEn += ` Source: ${tbLabel}, p.${tbPage}.`;
+  } else if (matchedLesson) {
+    explanationEn += ` Covered in lesson: ${matchedLesson.title.en}.`;
+  }
+
+  const searchSeed =
+    (q as { textbook_match_excerpt?: string }).textbook_match_excerpt?.slice(0, 65) ||
+    finalOptText ||
+    q.stem.en ||
+    q.stem.ml ||
+    "";
+
+  const libraryHref = tbId
+    ? buildLibraryDeepLink(tbId, tbPage, searchSeed, `${titleObj.en} Q.${getQNum(q, idx)}`)
+    : null;
+
+  return { matchedLesson, tbId, tbPage, tbLabel, explanationEn, libraryHref };
+}
+
+const enrichedQuestions = paper.questions.map((q, idx) => ({
+  q,
+  num: getQNum(q, idx),
+  meta: resolveQuestionMeta(q, idx),
+}));
+
+const metaDescription = `Full ${titleObj.en} with official KPSC Final Answer Key inline (${paper.summary.total_questions} questions, ${paper.summary.changed_count} key changes, ${paper.summary.cancelled_count} cancelled), SCERT textbook page citations, and free 75-minute timed mock.`;
+
+const quizJsonLd = buildQuizJsonLd({
+  name: `${titleObj.en} — Official Final Answer Key`,
+  description: metaDescription,
+  url: pageUrl,
+  about: `Kerala PSC ${paper.year} (${paper.question_paper_code})`,
+  questions: enrichedQuestions
+    .filter(({ q }) => q.final_answer && q.final_answer !== "CANCELLED")
+    .slice(0, 20)
+    .map(({ q, meta }) => ({
+      stem: q.stem.en || q.stem.ml || "",
+      options: {
+        A: q.options.A?.en || q.options.A?.ml || "",
+        B: q.options.B?.en || q.options.B?.ml || "",
+        C: q.options.C?.en || q.options.C?.ml || "",
+        D: q.options.D?.en || q.options.D?.ml || "",
+      },
+      correctOption: q.final_answer,
+      explanation: meta.explanationEn,
+    })),
+});
+
+const faqJsonLd = buildFaqJsonLd([
+  {
+    question: `Where can I read the ${titleObj.en} with official answer key?`,
+    answer: `All ${paper.summary.total_questions} questions of ${titleObj.en} (Code ${paper.question_paper_code}) are published on this page in readable Malayalam and English HTML with the official KPSC Final Answer Key inline and no login or PDF paywall.`,
+  },
+  {
+    question: `Were any answers changed or cancelled between the provisional and final KPSC key for ${paper.question_paper_code}?`,
+    answer:
+      changedQuestions.length > 0
+        ? `Yes. ${paper.summary.changed_count} answer(s) were revised and ${paper.summary.cancelled_count} question(s) were cancelled in the KPSC Final Answer Key. Every change is highlighted with provisional-vs-final diff badges on this page.`
+        : `No provisional-to-final revisions were recorded for this paper; all ${paper.summary.total_questions} questions follow the verified final answer key.`,
+  },
+  {
+    question: `How many questions in ${paper.question_paper_code} link directly to SCERT Kerala textbooks?`,
+    answer: `${directTbCount} questions are direct SCERT textbook hits and ${refCount} questions carry exact SCERT textbook page deep-links that open directly to the highlighted source page in the free Textbook Reader.`,
+  },
+  {
+    question: `Can I solve ${titleObj.en} as a timed mock test?`,
+    answer: `Yes. Click "Solve this paper as a timed mock" at the top of the page to attempt all ${paper.summary.total_questions} questions in a 75-minute timed session with official +1 / -1/3 negative marking and weak-topic diagnostics.`,
+  },
+]);
+
+const relatedPapers = catalog.papers
+  .filter((p) => p.paper_id !== paper.paper_id)
+  .slice(0, 6);
+---
+<BaseLayout
+  title={`${titleObj.en} & Official Answer Key`}
+  description={metaDescription}
+  canonicalPath={`/papers/${paper.paper_id}/`}
+  jsonLd={[quizJsonLd, faqJsonLd]}
+>
+  <section class="card card-hero">
+    <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.55rem;">
+      <a
+        class="badge"
+        href="/papers"
+        style="background:rgba(255,255,255,0.16); color:#fff; border-color:rgba(255,255,255,0.35); text-decoration:none;"
+      >
+        &larr; All {catalog.papers.length} Past Papers
+      </a>
+      <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff; border-color:rgba(255,255,255,0.4);">
+        Code: {paper.question_paper_code}
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff; border-color:rgba(255,255,255,0.4);">
+        Year: {paper.year}
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff; border-color:rgba(255,255,255,0.4);">
+        Official Final Key Inline
+      </span>
+    </div>
+
+    <h1 style="margin:0.2rem 0 0.35rem;">{titleObj.en}</h1>
+    <p lang="ml" class="hero-sub" style="margin:0 0 0.85rem; font-weight:600;">{titleObj.ml}</p>
+
+    <div style="display:flex; flex-wrap:wrap; gap:0.65rem; align-items:center;">
+      <a
+        href={`/mocks/?paper=${encodeURIComponent(paper.paper_id)}`}
+        class="btn"
+        style="background:#ffffff; color:var(--accent); font-weight:700; text-decoration:none; border:2px solid #ffffff;"
+      >
+        ⏱ Solve this paper as a timed mock ({paper.summary.total_questions} Q · 75 min)
+      </a>
+      {changedQuestions.length > 0 && (
+        <a
+          href="#key-diffs"
+          class="btn"
+          style="background:rgba(255,255,255,0.14); color:#fff; border:1px solid rgba(255,255,255,0.45); text-decoration:none;"
+        >
+          View {changedQuestions.length} Provisional vs Final Key Diffs ↓
+        </a>
+      )}
+    </div>
+  </section>
+
+  <section class="card">
+    <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+      <span class="badge badge-accent">Total Questions: {paper.summary.total_questions}</span>
+      <span class="badge badge-ok">Direct SCERT Hits: {directTbCount}</span>
+      <span class="badge badge-cite">Textbook Page Links: {refCount}</span>
+      <span class="badge badge-pending">Key Changed: {paper.summary.changed_count}</span>
+      <span class="badge badge-pending">Cancelled: {paper.summary.cancelled_count}</span>
+      {paper.exam_ids.map((eid) => (
+        <span class="badge">{eid}</span>
+      ))}
+    </div>
+  </section>
+
+  {changedQuestions.length > 0 && (
+    <section class="card" id="key-diffs" style="border-left:4px solid #d97706;">
+      <h2 style="margin-top:0;">Provisional vs. Final Answer Key Diffs ({changedQuestions.length})</h2>
+      <p style="margin-top:0; font-size:0.92rem; color:var(--muted);">
+        These questions were revised or cancelled by Kerala PSC between the provisional and final answer keys.
+      </p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Q#</th>
+              <th>Status</th>
+              <th>Provisional</th>
+              <th>Final Key</th>
+              <th>Note</th>
+            </tr>
+          </thead>
+          <tbody>
+            {changedQuestions.map((q) => {
+              const num = getQNum(q, 0);
+              return (
+                <tr>
+                  <td><a href={`#q-${num}`}>Q.{num}</a></td>
+                  <td>
+                    <span class="badge badge-pending">{q.key_status.toUpperCase()}</span>
+                  </td>
+                  <td><code>{q.provisional_answer ?? "—"}</code></td>
+                  <td><strong><code>{q.final_answer}</code></strong></td>
+                  <td>{q.key_change_note || "Updated in official KPSC final key."}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )}
+
+  <section class="card">
+    <h2 style="margin-top:0;">
+      Complete Question Paper &amp; Official Final Answer Key ({paper.summary.total_questions} Questions)
+    </h2>
+    <p style="margin-top:0; color:var(--muted); font-size:0.92rem;">
+      Every question shows the official KPSC Final Answer Key inline, provisional-vs-final diff where applicable, and a one-line explanation cited to the exact SCERT textbook page.
+    </p>
+
+    <div style="display:grid; gap:1rem;">
+      {enrichedQuestions.map(({ q, num, meta }) => {
+        const isChanged = q.key_status === "changed";
+        const isCancelled = q.key_status === "cancelled" || q.final_answer === "CANCELLED";
+        return (
+          <article
+            id={`q-${num}`}
+            style="border:1px solid var(--border); border-radius:10px; padding:0.95rem 1rem; background:var(--surface);"
+          >
+            <div style="display:flex; flex-wrap:wrap; gap:0.4rem; align-items:center; margin-bottom:0.45rem;">
+              <strong style="font-size:0.95rem; color:var(--accent);">Q.{num}</strong>
+              {isCancelled ? (
+                <span class="badge badge-pending">
+                  CANCELLED (Provisional: {q.provisional_answer ?? "—"} → Final: CANCELLED)
+                </span>
+              ) : isChanged ? (
+                <span class="badge badge-pending">
+                  KEY CHANGED (Provisional: {q.provisional_answer} → Final: {q.final_answer})
+                </span>
+              ) : (
+                <span class="badge badge-ok">Final Key: {q.final_answer}</span>
+              )}
+              {q.direct_from_textbook && (
+                <span class="badge badge-cite">Direct SCERT Hit</span>
+              )}
+              {meta.matchedLesson && (
+                <a
+                  href={`/lessons/${meta.matchedLesson.lesson_id}/`}
+                  class="badge"
+                  style="text-decoration:none;"
+                >
+                  Lesson: {meta.matchedLesson.title.en}
+                </a>
+              )}
+            </div>
+
+            {q.stem.en && (
+              <p style="margin:0.2rem 0 0.25rem; font-weight:600; line-height:1.5;">
+                {q.stem.en}
+              </p>
+            )}
+            {q.stem.ml && (
+              <p lang="ml" style="margin:0.15rem 0 0.55rem; color:var(--muted); line-height:1.6;">
+                {q.stem.ml}
+              </p>
+            )}
+
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.45rem; margin:0.45rem 0 0.65rem;">
+              {(["A", "B", "C", "D"] as const).map((key) => {
+                const opt = q.options[key];
+                const isAnswer = !isCancelled && q.final_answer === key;
+                const wasProv = isChanged && q.provisional_answer === key;
+                return (
+                  <div
+                    style={
+                      isAnswer
+                        ? "border:1.5px solid #15803d; background:#f0fdf4; border-radius:8px; padding:0.45rem 0.6rem;"
+                        : wasProv
+                          ? "border:1.5px dashed #d97706; background:#fffbeb; border-radius:8px; padding:0.45rem 0.6rem;"
+                          : "border:1px solid var(--border); border-radius:8px; padding:0.45rem 0.6rem;"
+                    }
+                  >
+                    <div style="font-size:0.9rem;">
+                      <strong>({key})</strong> {opt?.en || ""}
+                      {isAnswer && (
+                        <span style="color:#15803d; font-weight:700; margin-left:0.35rem;">✓ Final Key</span>
+                      )}
+                      {wasProv && (
+                        <span style="color:#b45309; font-weight:600; margin-left:0.35rem;">(Old Provisional)</span>
+                      )}
+                    </div>
+                    {opt?.ml && opt.ml !== opt.en && (
+                      <div lang="ml" style="font-size:0.86rem; color:var(--muted); margin-top:0.15rem;">
+                        {opt.ml}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+
+            <div style="font-size:0.88rem; background:var(--bg); border-radius:8px; padding:0.55rem 0.7rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem; align-items:center;">
+              <span>
+                <strong>Explanation:</strong> {meta.explanationEn}
+              </span>
+              {meta.libraryHref && meta.tbLabel && (
+                <a
+                  href={meta.libraryHref}
+                  class="badge badge-cite"
+                  style="text-decoration:none; white-space:nowrap;"
+                >
+                  📖 Open {meta.tbLabel} p.{meta.tbPage}
+                </a>
+              )}
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0;">More Kerala PSC Solved Question Papers</h2>
+    <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+      {relatedPapers.map((rp) => {
+        const rt = getPaperTitle(rp.paper_id, rp.year, rp.question_paper_code);
+        return (
+          <a href={`/papers/${rp.paper_id}/`} class="badge" style="text-decoration:none; padding:0.4rem 0.65rem;">
+            {rt.en}
+          </a>
+        );
+      })}
+      <a href="/papers" class="badge badge-accent" style="text-decoration:none; padding:0.4rem 0.65rem;">
+        Browse all {catalog.papers.length} papers &rarr;
+      </a>
+    </div>
+  </section>
+</BaseLayout>

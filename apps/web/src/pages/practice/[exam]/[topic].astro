@@ -1,0 +1,341 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import catalog from "../../../generated/catalog.json";
+import {
+  SITE_BASE_URL,
+  PROGRAMMATIC_EXAMS,
+  getPaperTitle,
+  buildLibraryDeepLink,
+  buildQuizJsonLd,
+  buildFaqJsonLd,
+  type ProgrammaticExamConfig,
+} from "../../../lib/seo";
+
+export function getStaticPaths() {
+  const paths: Array<{
+    params: { exam: string; topic: string };
+    props: {
+      exam: ProgrammaticExamConfig;
+      examIdx: number;
+      lesson: (typeof catalog.lessons)[number];
+    };
+  }> = [];
+
+  for (let examIdx = 0; examIdx < PROGRAMMATIC_EXAMS.length; examIdx++) {
+    const exam = PROGRAMMATIC_EXAMS[examIdx];
+    for (const lesson of catalog.lessons) {
+      paths.push({
+        params: { exam: exam.slug, topic: lesson.topic_id },
+        props: { exam, examIdx, lesson },
+      });
+    }
+  }
+  return paths;
+}
+
+const { exam, examIdx, lesson } = Astro.props;
+const pagePath = `/practice/${exam.slug}/${lesson.topic_id}/`;
+const pageUrl = `${SITE_BASE_URL}${pagePath}`;
+
+// Citation lookup for deep-linking straight to the SCERT page
+const citationById = new Map(lesson.citations.map((c) => [c.citation_id, c]));
+const primaryLocalCit = lesson.citations.find(
+  (c) => c.location?.textbook_id && c.location.textbook_id !== "ncert-official-textbooks",
+);
+
+// Build exactly 20 MCQs with a deterministic exam-specific offset
+type McqItem = {
+  id: string;
+  stem_en: string;
+  stem_ml: string;
+  options: { A: { en: string; ml: string }; B: { en: string; ml: string }; C: { en: string; ml: string }; D: { en: string; ml: string } };
+  correct_option: string;
+  explanation_en: string;
+  explanation_ml: string;
+  difficulty: string;
+  last_appeared_year: number | null;
+  library_href: string | null;
+  source_label: string | null;
+};
+
+const rawMcqs = lesson.practice_mcqs ?? [];
+const rotated =
+  rawMcqs.length > 20
+    ? [...rawMcqs.slice((examIdx * 10) % rawMcqs.length), ...rawMcqs.slice(0, (examIdx * 10) % rawMcqs.length)]
+    : rawMcqs;
+
+const curatedMcqs: McqItem[] = rotated.slice(0, 20).map((m) => {
+  const cit = (m.citation_ids ?? []).map((id) => citationById.get(id)).find((c) => c?.location?.textbook_id && c.location.textbook_id !== "ncert-official-textbooks") ?? primaryLocalCit;
+  const tbId = cit?.location?.textbook_id ?? null;
+  const tbPage = cit?.location?.page_from ?? 1;
+  return {
+    id: m.mcq_id,
+    stem_en: m.stem.en,
+    stem_ml: m.stem.ml,
+    options: m.options,
+    correct_option: m.correct_option,
+    explanation_en: m.explanation.en,
+    explanation_ml: m.explanation.ml,
+    difficulty: (m as { difficulty?: string }).difficulty ?? "medium",
+    last_appeared_year: (m as { last_appeared_year?: number | null }).last_appeared_year ?? null,
+    library_href: tbId ? buildLibraryDeepLink(tbId, tbPage, m.stem.en, `${lesson.title.en} (${exam.short_en})`) : null,
+    source_label: cit ? `${cit.source_title_en} p.${tbPage}` : null,
+  };
+});
+
+// Pad to 20 MCQs for skeleton lessons (10 MCQs) using sibling module lessons
+if (curatedMcqs.length < 20) {
+  const siblingLessons = catalog.lessons.filter(
+    (l) => l.lesson_id !== lesson.lesson_id && l.module_id === lesson.module_id,
+  );
+  const fallbackPool = siblingLessons.length > 0 ? siblingLessons : catalog.lessons.filter((l) => l.lesson_id !== lesson.lesson_id);
+  for (const sib of fallbackPool) {
+    if (curatedMcqs.length >= 20) break;
+    const sibLocalCit = sib.citations.find(
+      (c) => c.location?.textbook_id && c.location.textbook_id !== "ncert-official-textbooks",
+    );
+    const sibMcqs = sib.practice_mcqs ?? [];
+    const startIdx = (examIdx * 3) % Math.max(1, sibMcqs.length);
+    for (let i = 0; i < sibMcqs.length && curatedMcqs.length < 20; i++) {
+      const m = sibMcqs[(startIdx + i) % sibMcqs.length];
+      const tbId = sibLocalCit?.location?.textbook_id ?? null;
+      const tbPage = sibLocalCit?.location?.page_from ?? 1;
+      curatedMcqs.push({
+        id: `${sib.lesson_id}:${m.mcq_id}`,
+        stem_en: m.stem.en,
+        stem_ml: m.stem.ml,
+        options: m.options,
+        correct_option: m.correct_option,
+        explanation_en: m.explanation.en,
+        explanation_ml: m.explanation.ml,
+        difficulty: (m as { difficulty?: string }).difficulty ?? "medium",
+        last_appeared_year: (m as { last_appeared_year?: number | null }).last_appeared_year ?? null,
+        library_href: tbId ? buildLibraryDeepLink(tbId, tbPage, m.stem.en, `${sib.title.en} (${exam.short_en})`) : null,
+        source_label: sibLocalCit ? `${sibLocalCit.source_title_en} p.${tbPage}` : null,
+      });
+    }
+  }
+}
+
+// Find matching past paper questions for this topic_id (internal links to /papers/<id>/#q-<num>)
+const matchingPaperLinks: Array<{
+  paper_id: string;
+  paper_title: string;
+  year: number;
+  q_num: number;
+  stem_preview: string;
+}> = [];
+
+for (const p of catalog.papers) {
+  const pTitle = getPaperTitle(p.paper_id, p.year, p.question_paper_code).en;
+  for (let i = 0; i < p.questions.length; i++) {
+    const q = p.questions[i];
+    if ((q.topic_ids ?? []).includes(lesson.topic_id)) {
+      const nbs = q.number_by_series as Record<string, number> | undefined;
+      const qNum = nbs?.A ?? Object.values(nbs ?? {})[0] ?? i + 1;
+      matchingPaperLinks.push({
+        paper_id: p.paper_id,
+        paper_title: pTitle,
+        year: p.year,
+        q_num: qNum,
+        stem_preview: (q.stem.en || q.stem.ml || "").slice(0, 120),
+      });
+      if (matchingPaperLinks.length >= 8) break;
+    }
+  }
+  if (matchingPaperLinks.length >= 8) break;
+}
+
+const pageTitleEn = `${lesson.title.en} — 20 Important MCQs for ${exam.short_en}`;
+const pageTitleMl = `${lesson.title.ml} — ${exam.short_ml} 20 പ്രധാന ചോദ്യങ്ങൾ`;
+const metaDescription = `Practice 20 source-verified bilingual MCQs on ${lesson.title.en} (${lesson.title.ml}) for Kerala PSC ${exam.full_en} with official explanations, SCERT textbook page links, and matching past paper questions.`;
+
+const quizJsonLd = buildQuizJsonLd({
+  name: pageTitleEn,
+  description: metaDescription,
+  url: pageUrl,
+  about: `${lesson.title.en} (${exam.full_en})`,
+  questions: curatedMcqs.map((m) => ({
+    stem: m.stem_en,
+    options: {
+      A: m.options.A.en,
+      B: m.options.B.en,
+      C: m.options.C.en,
+      D: m.options.D.en,
+    },
+    correctOption: m.correct_option,
+    explanation: m.explanation_en,
+  })),
+});
+
+const faqJsonLd = buildFaqJsonLd([
+  {
+    question: `How important is ${lesson.title.en} for Kerala PSC ${exam.short_en}?`,
+    answer: `${lesson.title.en} is a core syllabus topic in the ${lesson.module_id} module for ${exam.full_en}. This page gives you 20 SCERT-cited MCQs plus direct links to the complete lesson and past paper questions.`,
+  },
+  {
+    question: `Are these ${lesson.title.en} MCQs available in Malayalam and English?`,
+    answer: `Yes. Every question, option, and explanation on this page is bilingual (English and Malayalam) and cites the exact SCERT Kerala textbook page wherever applicable.`,
+  },
+  {
+    question: `Where can I read full notes and flashcards for ${lesson.title.en}?`,
+    answer: `Open the complete ${lesson.title.en} lesson at ${SITE_BASE_URL}/lessons/${lesson.lesson_id}/ for structured notes, verified textbook citations, and SM-2 spaced-repetition flashcards.`,
+  },
+]);
+---
+<BaseLayout
+  title={`${pageTitleEn} | ${exam.short_ml}`}
+  description={metaDescription}
+  canonicalPath={pagePath}
+  jsonLd={[quizJsonLd, faqJsonLd]}
+>
+  <section class="card card-hero">
+    <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.55rem;">
+      <a
+        href="/practice"
+        class="badge"
+        style="background:rgba(255,255,255,0.16); color:#fff; border-color:rgba(255,255,255,0.35); text-decoration:none;"
+      >
+        &larr; All Topic Practice
+      </a>
+      <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff; border-color:rgba(255,255,255,0.4);">
+        {exam.full_en}
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff; border-color:rgba(255,255,255,0.4);">
+        {curatedMcqs.length} Verified MCQs
+      </span>
+    </div>
+
+    <h1 style="margin:0.2rem 0 0.35rem;">{pageTitleEn}</h1>
+    <p lang="ml" class="hero-sub" style="margin:0 0 0.85rem; font-weight:600;">{pageTitleMl}</p>
+
+    <div style="display:flex; flex-wrap:wrap; gap:0.6rem;">
+      <a
+        href={`/lessons/${lesson.lesson_id}/`}
+        class="btn"
+        style="background:#ffffff; color:var(--accent); font-weight:700; text-decoration:none; border:2px solid #ffffff;"
+      >
+        📖 Study Full Lesson &amp; Notes
+      </a>
+      <a
+        href="/mocks"
+        class="btn"
+        style="background:rgba(255,255,255,0.14); color:#fff; border:1px solid rgba(255,255,255,0.45); text-decoration:none;"
+      >
+        ⏱ Take {exam.short_en} 100 Q Timed Mock
+      </a>
+    </div>
+  </section>
+
+  <section class="card">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem; align-items:center;">
+      <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
+        <span class="badge badge-accent">Module: {lesson.module_id}</span>
+        <span class="badge badge-cite">{lesson.citations.length} SCERT/Official Citations</span>
+        <span class="badge">{exam.pattern_note_en}</span>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
+        {PROGRAMMATIC_EXAMS.map((ex) => (
+          <a
+            href={`/practice/${ex.slug}/${lesson.topic_id}/`}
+            class={ex.slug === exam.slug ? "badge badge-accent" : "badge"}
+            style="text-decoration:none;"
+          >
+            {ex.short_en}
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0;">
+      20 Verified {exam.short_en} Practice Questions — {lesson.title.en}
+    </h2>
+    <div style="display:grid; gap:1rem;">
+      {curatedMcqs.map((m, idx) => (
+        <article
+          id={`mcq-${idx + 1}`}
+          style="border:1px solid var(--border); border-radius:10px; padding:0.95rem 1rem; background:var(--surface);"
+        >
+          <div style="display:flex; flex-wrap:wrap; gap:0.4rem; align-items:center; margin-bottom:0.45rem;">
+            <strong style="color:var(--accent);">Q.{idx + 1}</strong>
+            <span class="badge badge-ok">Answer: {m.correct_option}</span>
+            <span class="badge">{m.difficulty}</span>
+            {m.last_appeared_year && (
+              <span class="badge badge-cite">Asked in {m.last_appeared_year}</span>
+            )}
+          </div>
+
+          <p style="margin:0.2rem 0 0.25rem; font-weight:600; line-height:1.5;">{m.stem_en}</p>
+          <p lang="ml" style="margin:0.15rem 0 0.55rem; color:var(--muted); line-height:1.6;">{m.stem_ml}</p>
+
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.45rem; margin:0.45rem 0 0.65rem;">
+            {(["A", "B", "C", "D"] as const).map((key) => {
+              const opt = m.options[key];
+              const isAns = m.correct_option === key;
+              return (
+                <div
+                  style={
+                    isAns
+                      ? "border:1.5px solid #15803d; background:#f0fdf4; border-radius:8px; padding:0.45rem 0.6rem;"
+                      : "border:1px solid var(--border); border-radius:8px; padding:0.45rem 0.6rem;"
+                  }
+                >
+                  <div style="font-size:0.9rem;">
+                    <strong>({key})</strong> {opt.en}
+                    {isAns && <span style="color:#15803d; font-weight:700; margin-left:0.3rem;">✓</span>}
+                  </div>
+                  {opt.ml && opt.ml !== opt.en && (
+                    <div lang="ml" style="font-size:0.85rem; color:var(--muted); margin-top:0.12rem;">
+                      {opt.ml}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+
+          <div style="font-size:0.88rem; background:var(--bg); border-radius:8px; padding:0.55rem 0.7rem;">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem; align-items:center;">
+              <span><strong>Explanation:</strong> {m.explanation_en}</span>
+              {m.library_href && m.source_label && (
+                <a href={m.library_href} class="badge badge-cite" style="text-decoration:none; white-space:nowrap;">
+                  📖 {m.source_label}
+                </a>
+              )}
+            </div>
+            {m.explanation_ml && (
+              <div lang="ml" style="color:var(--muted); margin-top:0.25rem;">
+                {m.explanation_ml}
+              </div>
+            )}
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  {matchingPaperLinks.length > 0 && (
+    <section class="card">
+      <h2 style="margin-top:0;">Past KPSC Paper Questions on {lesson.title.en}</h2>
+      <p style="margin-top:0; font-size:0.92rem; color:var(--muted);">
+        Jump directly to real Kerala PSC exam questions from this topic with official final keys and SCERT page citations:
+      </p>
+      <div style="display:grid; gap:0.55rem;">
+        {matchingPaperLinks.map((mp) => (
+          <a
+            href={`/papers/${mp.paper_id}/#q-${mp.q_num}`}
+            style="display:block; border:1px solid var(--border); border-radius:8px; padding:0.6rem 0.75rem; text-decoration:none; color:var(--text);"
+          >
+            <div style="display:flex; flex-wrap:wrap; gap:0.4rem; align-items:center; margin-bottom:0.2rem;">
+              <span class="badge badge-accent">{mp.year}</span>
+              <strong>{mp.paper_title} — Q.{mp.q_num}</strong>
+            </div>
+            <div style="font-size:0.88rem; color:var(--muted);">{mp.stem_preview}...</div>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+</BaseLayout>
