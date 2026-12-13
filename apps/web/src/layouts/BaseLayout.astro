@@ -43,13 +43,14 @@ const {
           {catalog.i18n.en.app_name} <span lang="ml">({catalog.i18n.ml.app_name})</span>
         </a>
         <nav class="main-nav" aria-label="Primary navigation">
-          <a href="/">Exam Selector</a>
-          <a href="/calendar">Calendar</a>
-          <a href="/coverage">Coverage Matrix</a>
+          <a href="/">Exams</a>
+          <a href="/current-affairs" class="nav-highlight">Current Affairs 2026</a>
           <a href="/lessons">Lessons</a>
           <a href="/practice">Practice</a>
           <a href="/flashcards">Flashcards</a>
           <a href="/papers">Past Papers</a>
+          <a href="/coverage">Coverage</a>
+          <a href="/calendar">Calendar</a>
         </nav>
       </div>
     </header>
@@ -58,9 +59,17 @@ const {
       <slot />
     </main>
 
-    <footer class="site-footer wrap">
-      <p>{catalog.disclaimer.text_en}</p>
-      <p lang="ml">{catalog.disclaimer.text_ml}</p>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="credits-box" style="margin-top:0; margin-bottom:0.85rem;">
+          <strong>Credits &amp; Acknowledgements:</strong> Created &amp; maintained by <strong>Emil Sam Thomas</strong> · Suggestions &amp; platform improvements by <strong>Rinju Renny</strong>.
+          <div lang="ml" style="font-size:0.86rem; margin-top:0.2rem;">
+            നിർമ്മാണം: <strong>എമിൽ സാം തോമസ് (Emil Sam Thomas)</strong> · നിർദ്ദേശങ്ങളും മെച്ചപ്പെടുത്തലുകളും: <strong>റിഞ്ജു റെന്നി (Rinju Renny)</strong>.
+          </div>
+        </div>
+        <p style="margin:0.35rem 0;">{catalog.disclaimer.text_en}</p>
+        <p lang="ml" style="margin:0.35rem 0;">{catalog.disclaimer.text_ml}</p>
+      </div>
     </footer>
   </body>
 </html>

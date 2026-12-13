@@ -6,52 +6,176 @@ const lessons = catalog.lessons;
 const modulesById = new Map(catalog.coverage.modules.map((m) => [m.module_id, m]));
 const coreLessons = lessons.filter((l) => modulesById.get(l.module_id)?.layer === "layer1_core");
 const specialLessons = lessons.filter((l) => modulesById.get(l.module_id)?.layer !== "layer1_core");
+
+type LessonItem = (typeof lessons)[number];
+function groupByModule(list: LessonItem[]) {
+  const map = new Map<string, LessonItem[]>();
+  for (const l of list) {
+    const arr = map.get(l.module_id) ?? [];
+    arr.push(l);
+    map.set(l.module_id, arr);
+  }
+  return Array.from(map.entries()).map(([moduleId, items]) => ({
+    moduleId,
+    mod: modulesById.get(moduleId),
+    items,
+  }));
+}
+
+const coreGroups = groupByModule(coreLessons);
+const specialGroups = groupByModule(specialLessons);
+
+const totalFacts = lessons.reduce((s, l) => s + l.key_facts_table.length, 0);
+const totalMcqs = lessons.reduce((s, l) => s + l.practice_mcqs.length, 0);
+const totalCitations = lessons.reduce((s, l) => s + l.citations.length, 0);
 ---
-<BaseLayout title="Fast-Learning Lessons">
-  <section class="card">
-    <h1 style="margin-top: 0;">Source-Verified Fast-Learning Lessons</h1>
-    <p>
-      Every lesson follows the 6-section mobile-first template: 5-line must-know summary, cited key facts table,
-      bilingual mnemonics, past KPSC appearances, 10 practice MCQs, and verified Tier A–E citations.
+<BaseLayout
+  title="Lessons — Consolidated to Expanded"
+  description="Browse 56 source-verified Kerala PSC lessons organized from Consolidated Modules to Expanded Subtopics & PSC Specifics, including Special Topics and NCERT/SCERT references."
+>
+  <section class="card card-hero">
+    <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.5rem;">
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        {lessons.length} Verified Lessons
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        {totalFacts}+ Cited PSC Specifics
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        {totalMcqs} Practice MCQs
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        {totalCitations} Source Citations
+      </span>
+    </div>
+    <h1 style="margin:0 0 0.35rem;">Topics → Subtopics → PSC Specifics</h1>
+    <p class="hero-sub" style="margin:0 0 0.45rem;">
+      Start with a consolidated module overview, expand into individual topics and subtopics, and drill down into verified PSC specifics backed by SCERT, NCERT, and official government citations.
     </p>
-    <p lang="ml">
-      ഓരോ പാഠത്തിലും 5 പ്രധാന ആശയങ്ങൾ, ഉറവിടം ഉറപ്പാക്കിയ വസ്തുതകൾ, ഓർമ്മസൂത്രങ്ങൾ, മുൻ പി.എസ്.സി ചോദ്യങ്ങൾ, 10 പരിശീലന ചോദ്യങ്ങൾ എന്നിവ ഉൾപ്പെടുത്തിയിരിക്കുന്നു.
+    <p lang="ml" class="hero-sub" style="margin:0; font-size:0.96rem;">
+      സംക്ഷിപ്ത മൊഡ്യൂളുകളിൽ നിന്ന് ഉപവിഷയങ്ങളിലേക്കും വിശദമായ പി.എസ്.സി വസ്തുതകളിലേക്കും (SCERT &amp; NCERT റഫറൻസുകളോടെ) എളുപ്പത്തിൽ പഠിക്കാം.
     </p>
-    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
-      <span class="badge badge-ok">Published Lessons: {lessons.length}</span>
-      <span class="badge badge-accent">Core Modules: {coreLessons.length}</span>
-      <span class="badge">Special Topics: {specialLessons.length}</span>
+  </section>
+
+  <section class="card special-spotlight">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.55rem;">
+      <div>
+        <span class="badge badge-gold">High-Scoring Focus</span>
+        <h2 style="margin:0.25rem 0 0.15rem;">Special Topics &amp; Technical Modules ({specialLessons.length})</h2>
+        <p lang="ml" style="margin:0; font-size:0.9rem; color:var(--muted);">
+          കേരള പി.എസ്.സി സ്ഥിരമായി ആഴത്തിലുള്ള ചോദ്യങ്ങൾ ചോദിക്കുന്ന സ്പെഷ്യൽ ടോപ്പിക്കുകളും ടെക്നിക്കൽ മൊഡ്യൂളുകളും.
+        </p>
+      </div>
+      <a class="btn btn-primary" href="/current-affairs">29 Static CA 2026 Dossiers →</a>
+    </div>
+
+    <div class="grid">
+      {specialLessons.map((lesson) => (
+        <article class="card" style="margin-bottom:0; background:#ffffff;">
+          <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.35rem;">
+            <span class="badge badge-gold">{modulesById.get(lesson.module_id)?.title.en ?? lesson.module_id}</span>
+            <span class="badge badge-cite">{lesson.citations.length} Citations</span>
+          </div>
+          <h3 style="margin:0.2rem 0; font-size:1rem;">
+            <a href={`/lessons/${lesson.lesson_id}`}>{lesson.title.en}</a>
+          </h3>
+          <p lang="ml" style="margin:0.15rem 0 0.45rem; color:var(--muted); font-size:0.9rem;">
+            {lesson.title.ml}
+          </p>
+          <div style="font-size:0.82rem; color:var(--muted);">
+            {lesson.key_facts_table.length} Specifics · {lesson.practice_mcqs.length} MCQs · {lesson.estimated_read_minutes} min
+          </div>
+        </article>
+      ))}
     </div>
   </section>
 
-  {[
-    { heading: "Core Subjects (Layer 1)", items: coreLessons },
-    { heading: "Special Topics & Technical Modules", items: specialLessons },
-  ].map((group) => (
-    <section class="card">
-      <h2 style="margin-top: 0;">{group.heading} ({group.items.length})</h2>
-      <div class="grid">
-        {group.items.map((lesson) => (
-          <article class="card" style="margin-bottom: 0;">
-            <div style="display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.4rem;">
-              <span class="badge badge-accent">{lesson.module_id}</span>
-              <span class="badge">{lesson.estimated_read_minutes} min</span>
-              {lesson.expiry?.is_time_sensitive && (
-                <span class="badge badge-pending">{catalog.i18n.en.lesson.stale_badge}</span>
-              )}
-            </div>
-            <h3 style="margin: 0.25rem 0;">
-              <a href={`/lessons/${lesson.lesson_id}`}>{lesson.title.en}</a>
-            </h3>
-            <p lang="ml" style="margin: 0.2rem 0 0.5rem; color: var(--muted); font-size: 0.92rem;">
-              {lesson.title.ml}
-            </p>
-            <div style="font-size: 0.85rem; color: var(--muted);">
-              Facts: {lesson.key_facts_table.length} · MCQs: {lesson.practice_mcqs.length} · Citations: {lesson.citations.length}
-            </div>
-          </article>
-        ))}
+  <section class="card">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.75rem;">
+      <div>
+        <h2 style="margin:0;">Core Syllabus Tree — Consolidated → Expanded ({coreLessons.length} Lessons)</h2>
+        <p style="margin:0.2rem 0 0; font-size:0.9rem; color:var(--muted);">
+          Expand any subject module to inspect its topics, subtopic preview, and verified citation count before opening the full lesson.
+        </p>
       </div>
-    </section>
-  ))}
+    </div>
+
+    {coreGroups.map((group, idx) => (
+      <details class="drill" open={idx < 2}>
+        <summary>
+          <span>
+            <span>{group.mod?.title.en ?? group.moduleId}</span>{" "}
+            {group.mod?.title.ml && (
+              <span lang="ml" style="color:var(--accent-dark); font-weight:600;">({group.mod.title.ml})</span>
+            )}
+          </span>
+          <span style="display:inline-flex; gap:0.35rem; flex-wrap:wrap;">
+            <span class="badge badge-accent">{group.items.length} Topics</span>
+            <span class="badge badge-cite">
+              {group.items.reduce((s, l) => s + l.citations.length, 0)} Citations
+            </span>
+          </span>
+        </summary>
+        <div class="drill-body">
+          <div class="grid">
+            {group.items.map((lesson) => (
+              <article class="subtopic-card" style="margin-bottom:0; background:#ffffff;">
+                <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.35rem;">
+                  <span class="badge badge-ok">{lesson.key_facts_table.length} PSC Specifics</span>
+                  <span class="badge badge-cite">{lesson.citations.length} Citations</span>
+                  <span class="badge">{lesson.estimated_read_minutes} min</span>
+                </div>
+                <h3 style="margin:0.15rem 0; font-size:1rem;">
+                  <a href={`/lessons/${lesson.lesson_id}`}>{lesson.title.en}</a>
+                </h3>
+                <p lang="ml" style="margin:0.15rem 0 0.45rem; color:var(--muted); font-size:0.9rem;">
+                  {lesson.title.ml}
+                </p>
+                {lesson.must_know_summary?.en?.[0] && (
+                  <p style="margin:0 0 0.5rem; font-size:0.84rem; color:var(--muted);">
+                    {lesson.must_know_summary.en[0]}
+                  </p>
+                )}
+                <a class="btn" href={`/lessons/${lesson.lesson_id}`} style="font-size:0.84rem; padding:0.3rem 0.6rem;">
+                  Open Expanded Lesson →
+                </a>
+              </article>
+            ))}
+          </div>
+        </div>
+      </details>
+    ))}
+  </section>
+
+  <section class="citation-bar">
+    <div class="citation-bar-title">
+      <span>Official NCERT, SCERT &amp; Government Study Resources</span>
+      <span class="badge badge-cite">Tier A &amp; B Verified</span>
+    </div>
+    <p style="margin:0 0 0.65rem; font-size:0.9rem;">
+      Kerala PSC increasingly frames deep statement-based questions directly from <strong>NCERT (Classes VI–XII)</strong> and <strong>SCERT Kerala</strong> textbooks. Cross-check chapters directly from these official portals:
+    </p>
+    <ul class="citation-list">
+      <li class="citation-item">
+        <span class="badge badge-cite">Tier B · NCERT</span>{" "}
+        <strong>NCERT Official Textbooks (Classes VI–XII — History, Polity, Geography, Economy, Science):</strong>{" "}
+        <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">ncert.nic.in/textbook.php ↗</a>
+      </li>
+      <li class="citation-item">
+        <span class="badge badge-cite">Tier B · SCERT Kerala</span>{" "}
+        <strong>SCERT Kerala Samagra Textbook Portal (Std V–XII Malayalam &amp; English):</strong>{" "}
+        <a href="https://samagra.kite.kerala.gov.in/" target="_blank" rel="noopener noreferrer">samagra.kite.kerala.gov.in ↗</a>
+      </li>
+      <li class="citation-item">
+        <span class="badge badge-cite">Tier A · KPSC Official</span>{" "}
+        <strong>Kerala Public Service Commission — Official Syllabi, Question Papers &amp; Final Keys:</strong>{" "}
+        <a href="https://www.keralapsc.gov.in/" target="_blank" rel="noopener noreferrer">keralapsc.gov.in ↗</a>
+      </li>
+      <li class="citation-item">
+        <span class="badge badge-cite">Tier A · PIB India</span>{" "}
+        <strong>Press Information Bureau (Government of India Official Releases &amp; Factsheets):</strong>{" "}
+        <a href="https://www.pib.gov.in/" target="_blank" rel="noopener noreferrer">pib.gov.in ↗</a>
+      </li>
+    </ul>
+  </section>
 </BaseLayout>

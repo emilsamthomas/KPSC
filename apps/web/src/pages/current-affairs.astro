@@ -1,0 +1,182 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import catalog from "../generated/catalog.json";
+
+const daily = catalog.current_affairs.daily;
+const staticCa = catalog.current_affairs.static_2026;
+const categories = Array.from(new Set(staticCa.topics.map((t) => t.category))).sort();
+---
+<BaseLayout
+  title="Current Affairs 2026–27 (Daily & Static CA)"
+  description="Daily auto-updated Kerala PSC Current Affairs from PIB & Akashvani plus 29 verified Static CA 2026–27 dossiers in Malayalam and English with official citations."
+>
+  <section class="card card-hero">
+    <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.55rem;">
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        Updated: {daily.last_updated}
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        29 Static CA Dossiers
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        Tier A/B Verified Citations
+      </span>
+    </div>
+    <h1 style="margin:0 0 0.35rem;">Current Affairs 2026–27 — Daily &amp; Static CA</h1>
+    <p lang="ml" class="hero-sub" style="margin:0 0 0.75rem; font-size:1.02rem;">
+      ദൈനംദിന ആനുകാലികം (PIB &amp; ആകാശവാണി) &amp; കേരള PSC പരീക്ഷകൾക്കുള്ള 29 പ്രധാന സ്റ്റാറ്റിക് CA വിഷയങ്ങൾ (സംക്ഷിപ്തത്തിൽ നിന്ന് വിശദമായ വസ്തുതകളിലേക്ക്).
+    </p>
+    <div style="display:flex; flex-wrap:wrap; gap:0.55rem;">
+      <a class="btn" href="#daily-ca" style="background:#ffffff; color:#0f766e; border-color:#ffffff;">Daily Current Affairs ({daily.items.length})</a>
+      <a class="btn" href="#static-ca" style="background:rgba(255,255,255,0.15); color:#ffffff; border-color:rgba(255,255,255,0.4);">29 Static CA 2026 Topics</a>
+    </div>
+  </section>
+
+  <section id="daily-ca" class="card">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.75rem;">
+      <div>
+        <h2 style="margin:0;">Daily Current Affairs Feed <span lang="ml" style="font-weight:600; font-size:0.95rem; color:var(--muted);">(ദൈനംദിന ആനുകാലികം)</span></h2>
+        <p style="margin:0.2rem 0 0; font-size:0.86rem; color:var(--muted);">
+          {daily.auto_update_schedule}
+        </p>
+      </div>
+      <span class="badge badge-ok">Auto-Sync Active</span>
+    </div>
+
+    <div class="grid-2">
+      {daily.items.map((item) => (
+        <article class="card" style="margin-bottom:0; background:var(--bg);">
+          <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
+            <span class="badge badge-accent">{item.date}</span>
+            <span class="badge">{item.category}</span>
+            <span class="badge badge-cite">Tier {item.citation.tier} Source</span>
+          </div>
+          <h3 style="margin:0.15rem 0 0.25rem; font-size:1.02rem;">{item.title_en}</h3>
+          <p lang="ml" style="margin:0 0 0.45rem; font-weight:600; color:var(--accent-dark); font-size:0.94rem;">{item.title_ml}</p>
+          <p style="margin:0 0 0.4rem; font-size:0.92rem;">{item.summary_en}</p>
+          <p lang="ml" style="margin:0 0 0.55rem; font-size:0.9rem; color:var(--muted);">{item.summary_ml}</p>
+          <div style="background:var(--gold-bg); border:1px solid var(--gold-border); border-radius:7px; padding:0.5rem 0.65rem; margin-bottom:0.55rem; font-size:0.86rem;">
+            <strong>PSC Exam Angle:</strong> {item.psc_angle_en}
+            <div lang="ml" style="margin-top:0.2rem; color:var(--gold-text);">{item.psc_angle_ml}</div>
+          </div>
+          <div class="citation-item">
+            <strong>Verified Source:</strong>{" "}
+            <a href={item.citation.url} target="_blank" rel="noopener noreferrer">{item.citation.label} ↗</a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section id="static-ca" class="card">
+    <h2 style="margin:0 0 0.25rem;">Static Current Affairs 2026–27 Master Dossier (29 Topics)</h2>
+    <p lang="ml" style="margin:0 0 0.75rem; color:var(--muted);">
+      ഓരോ വിഷയവും <strong>സംക്ഷിപ്ത വിവരണം → ഉപവിഷയങ്ങൾ → വിശദമായ PSC വസ്തുതകൾ</strong> എന്ന ക്രമത്തിൽ ഔദ്യോഗിക റെഫറൻസുകളോടെ തയ്യാറാക്കിയിരിക്കുന്നു.
+    </p>
+
+    <div class="controls" aria-label="Filter Static Current Affairs">
+      <input
+        id="ca-search"
+        type="search"
+        placeholder="Search 29 Static CA topics (English / മലയാളം)..."
+        style="flex:1; min-width:220px;"
+      />
+      <select id="ca-cat" aria-label="Filter by category">
+        <option value="">All Categories ({staticCa.topics.length})</option>
+        {categories.map((cat) => (
+          <option value={cat}>{cat}</option>
+        ))}
+      </select>
+      <button id="ca-expand-all" type="button" class="btn">Expand All</button>
+      <button id="ca-collapse-all" type="button" class="btn">Collapse All</button>
+    </div>
+
+    <div id="static-ca-list">
+      {staticCa.topics.map((topic) => (
+        <details
+          class="drill ca-topic-item"
+          data-cat={topic.category}
+          data-search={`${topic.number} ${topic.title_en} ${topic.title_ml} ${topic.category} ${topic.consolidated_en} ${topic.consolidated_ml}`.toLowerCase()}
+          open={topic.number <= 2}
+        >
+          <summary>
+            <span>
+              <span class="badge badge-gold" style="margin-right:0.4rem;">#{topic.number}</span>
+              <span style="margin-right:0.45rem;">{topic.title_en}</span>
+              <span lang="ml" style="color:var(--accent-dark); font-weight:600;">({topic.title_ml})</span>
+            </span>
+            <span class="badge badge-accent">{topic.category}</span>
+          </summary>
+
+          <div class="drill-body">
+            <div style="background:#f0fdfa; border-left:4px solid var(--accent); padding:0.65rem 0.85rem; border-radius:6px; margin-bottom:0.75rem;">
+              <div style="font-size:0.78rem; font-weight:800; text-transform:uppercase; color:var(--accent-dark); margin-bottom:0.2rem;">
+                Consolidated Overview (സംക്ഷിപ്ത രൂപം)
+              </div>
+              <p style="margin:0 0 0.35rem; font-size:0.94rem;">{topic.consolidated_en}</p>
+              <p lang="ml" style="margin:0; font-size:0.92rem; color:var(--muted);">{topic.consolidated_ml}</p>
+            </div>
+
+            {topic.subtopics.map((sub) => (
+              <div class="subtopic-card">
+                <h4>
+                  {sub.title_en}{" "}
+                  <span lang="ml" style="font-weight:600; color:var(--muted); font-size:0.9rem;">— {sub.title_ml}</span>
+                </h4>
+                <ul class="specifics-list">
+                  {sub.specifics_en.map((spec, idx) => (
+                    <li>
+                      <div>{spec}</div>
+                      {sub.specifics_ml[idx] && (
+                        <div lang="ml" style="color:var(--muted); font-size:0.9rem;">{sub.specifics_ml[idx]}</div>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+
+            <div class="citation-bar" style="margin-top:0.75rem; margin-bottom:0;">
+              <div class="citation-bar-title">
+                <span>Verified Official Citations</span>
+                <span class="badge badge-cite">{topic.citations.length} Source{topic.citations.length === 1 ? "" : "s"}</span>
+              </div>
+              <ul class="citation-list">
+                {topic.citations.map((cit) => (
+                  <li class="citation-item">
+                    <span class="badge badge-cite" style="margin-right:0.35rem;">Tier {cit.tier}</span>
+                    <a href={cit.url} target="_blank" rel="noopener noreferrer">{cit.label} ↗</a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </details>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const searchInput = document.getElementById("ca-search");
+  const catSelect = document.getElementById("ca-cat");
+  const expandBtn = document.getElementById("ca-expand-all");
+  const collapseBtn = document.getElementById("ca-collapse-all");
+  const items = Array.from(document.querySelectorAll(".ca-topic-item"));
+
+  function applyFilter() {
+    const q = (searchInput && "value" in searchInput ? String(searchInput.value) : "").trim().toLowerCase();
+    const cat = catSelect && "value" in catSelect ? String(catSelect.value) : "";
+    for (const el of items) {
+      const hay = el.getAttribute("data-search") || "";
+      const itemCat = el.getAttribute("data-cat") || "";
+      const match = (!q || hay.includes(q)) && (!cat || itemCat === cat);
+      el.toggleAttribute("hidden", !match);
+    }
+  }
+
+  searchInput?.addEventListener("input", applyFilter);
+  catSelect?.addEventListener("change", applyFilter);
+  expandBtn?.addEventListener("click", () => items.forEach((el) => el.setAttribute("open", "")));
+  collapseBtn?.addEventListener("click", () => items.forEach((el) => el.removeAttribute("open")));
+</script>

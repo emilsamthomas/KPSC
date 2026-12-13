@@ -81,6 +81,16 @@ npm run coverage
 - **Zero-code exam additions:** Adding a new exam requires only a valid config JSON in `content/exams/` that passes `npm run validate`.
 - **Run checks before opening a PR:** Ensure `npm run validate`, `npm test`, and `npm run build:web` pass with zero errors.
 
+## Credits & Acknowledgements
+
+- **Creator & Maintainer:** **Emil Sam Thomas**
+- **Suggestions & Platform Improvements:** **Rinju Renny**
+
+## Daily Current Affairs Sync
+
+- **Daily Feed (`content/current-affairs/daily.json`):** Auto-updated daily at 06:00 IST (00:30 UTC) via `.github/workflows/daily-ca.yml` and `pipelines/ts/update-daily-ca.mjs` from official PIB India & Akashvani RSS feeds.
+- **Static CA 2026–27 Dossier (`content/current-affairs/static-ca-2026.json`):** 29 high-yield Kerala PSC dossiers structured from Consolidated Overview → Subtopics → PSC Specifics with Tier A/B official citations.
+
 ## License
 
 - **Code:** [MIT License](./LICENSE)

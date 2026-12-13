@@ -23,23 +23,25 @@ const isVerified = Boolean(lesson.verified_by && lesson.verified_at);
       data-unverified-banner="true"
       style="border-left: 4px solid #d97706; background: #fffbeb;"
     >
-      <strong style="color: #92400e;">Unverified Lesson — Pending Human Review</strong>
+      <strong style="color: #92400e;">Unverified Lesson — Pending Review</strong>
       <p style="margin: 0.25rem 0 0; font-size: 0.92rem;">
-        This lesson has citations attached but has not yet passed human reviewer sign-off (<code>verified_by</code> / <code>verified_at</code>). It is excluded from <code>content_ready_pct</code> until stamped via <code>npm run verify -- {lesson.lesson_id}</code>.
+        This lesson has citations attached but has not yet passed reviewer sign-off (<code>verified_by</code> / <code>verified_at</code>).
       </p>
       <p lang="ml" style="margin: 0.25rem 0 0; font-size: 0.9rem; color: #78350f;">
-        ഈ പാഠം ഇതുവരെ ഹ്യൂമൻ റിവ്യൂ പൂർത്തിയാക്കിയിട്ടില്ല. ഔദ്യോഗിക സ്രോതസ്സുകളുമായി ഒത്തുനോക്കുക.
+        ഈ പാഠം ഇതുവരെ റിവ്യൂ പൂർത്തിയാക്കിയിട്ടില്ല. ഔദ്യോഗിക സ്രോതസ്സുകളുമായി ഒത്തുനോക്കുക.
       </p>
     </section>
   )}
+
   <section class="card">
     <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem;">
       <a class="badge" href="/lessons">&larr; All Lessons</a>
       <span class="badge badge-accent">{lesson.module_id}</span>
       <span class="badge badge-ok">{lesson.estimated_read_minutes} min read</span>
+      <span class="badge badge-cite">{lesson.citations.length} Verified Citations</span>
       {isVerified ? (
         <span class="badge badge-ok">
-          Verified by {lesson.verified_by} ({String(lesson.verified_at).slice(0, 10)})
+          Verified ({String(lesson.verified_at).slice(0, 10)})
         </span>
       ) : (
         <span class="badge badge-pending">Unverified</span>
@@ -49,15 +51,39 @@ const isVerified = Boolean(lesson.verified_by && lesson.verified_at);
       )}
     </div>
     <h1 style="margin: 0.25rem 0;">{lesson.title.en}</h1>
-    <p lang="ml" style="margin: 0; color: var(--muted); font-weight: 500;">{lesson.title.ml}</p>
+    <p lang="ml" style="margin: 0; color: var(--muted); font-weight: 600;">{lesson.title.ml}</p>
   </section>
 
-  <!-- Section 1: 5-Line Must Know -->
+  <!-- Prominent Top Citation Highlight Bar -->
+  <section class="citation-bar" aria-label="Primary verified sources">
+    <div class="citation-bar-title">
+      <span>Verified Official Citations &amp; Textbooks ({lesson.citations.length})</span>
+      <a href="#citations" class="badge badge-cite" style="text-decoration:none;">Jump to full bibliography ↓</a>
+    </div>
+    <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
+      {lesson.citations.map((cit) => (
+        <a
+          href={cit.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="citation-item"
+          style="text-decoration:none; display:inline-flex; align-items:center; gap:0.35rem; padding:0.35rem 0.65rem;"
+        >
+          <span class="badge badge-cite">{cit.citation_id}</span>
+          <span style="color:var(--text); font-weight:600;">{cit.source_title_en}</span>
+          <span style="color:#1d4ed8;">↗</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- Section 1: Consolidated 5-Line Must Know -->
   <section class="card">
+    <span class="badge badge-accent" style="margin-bottom:0.35rem;">Step 1 · Consolidated Overview</span>
     <h2 style="margin-top: 0;">1. {labels.must_know} <span lang="ml">({labelsMl.must_know})</span></h2>
     <ul>
       {lesson.must_know_summary.en.map((line, i) => (
-        <li>
+        <li style="margin-bottom:0.45rem;">
           <div>{line}</div>
           <div lang="ml" style="color: var(--muted); font-size: 0.94rem;">{lesson.must_know_summary.ml[i]}</div>
         </li>
@@ -65,16 +91,17 @@ const isVerified = Boolean(lesson.verified_by && lesson.verified_at);
     </ul>
   </section>
 
-  <!-- Section 2: Key Facts Table -->
+  <!-- Section 2: Expanded PSC Specifics Table -->
   <section class="card">
+    <span class="badge badge-gold" style="margin-bottom:0.35rem;">Step 2 · Expanded PSC Specifics</span>
     <h2 style="margin-top: 0;">2. {labels.key_facts} <span lang="ml">({labelsMl.key_facts})</span></h2>
     <div class="table-scroll">
       <table>
         <thead>
           <tr>
-            <th>Concept / ആശയം</th>
-            <th>Verified Fact / വസ്തുത</th>
-            <th>Sources</th>
+            <th>Subtopic / Concept (ആശയം)</th>
+            <th>Detailed PSC Specifics (വിശദ വസ്തുത)</th>
+            <th>Citations</th>
           </tr>
         </thead>
         <tbody>
@@ -88,7 +115,13 @@ const isVerified = Boolean(lesson.verified_by && lesson.verified_at);
                 <div>{row.detail.en}</div>
                 <div lang="ml" style="color: var(--muted); font-size: 0.9rem;">{row.detail.ml}</div>
               </td>
-              <td><code>{row.citation_ids.join(", ")}</code></td>
+              <td>
+                <div style="display:flex; flex-wrap:wrap; gap:0.25rem;">
+                  {row.citation_ids.map((cid) => (
+                    <a href={`#cit-${cid}`} class="badge badge-cite" style="text-decoration:none;">{cid}</a>
+                  ))}
+                </div>
+              </td>
             </tr>
           ))}
         </tbody>
@@ -101,7 +134,7 @@ const isVerified = Boolean(lesson.verified_by && lesson.verified_at);
     <h2 style="margin-top: 0;">3. {labels.mnemonics} <span lang="ml">({labelsMl.mnemonics})</span></h2>
     <div class="grid">
       {lesson.mnemonics.map((m) => (
-        <div class="card" style="margin-bottom: 0; background: #fafaf9;">
+        <div class="subtopic-card" style="margin-bottom: 0;">
           <strong>{m.target_concept.en}</strong>
           <div lang="ml" style="font-size: 0.9rem; color: var(--muted);">{m.target_concept.ml}</div>
           <p style="margin: 0.4rem 0 0.2rem;">{m.hook.en}</p>
@@ -137,21 +170,30 @@ const isVerified = Boolean(lesson.verified_by && lesson.verified_at);
     labels={{ practice_heading: labels.practice_mcqs, report_error: labels.report_error }}
   />
 
-  <!-- Section 6: Verified Sources -->
-  <section class="card">
-    <h2 style="margin-top: 0;">6. {labels.sources} <span lang="ml">({labelsMl.sources})</span></h2>
-    <ul>
+  <!-- Section 6: Verified Sources & Citations Registry -->
+  <section id="citations" class="citation-bar">
+    <div class="citation-bar-title">
+      <h2 style="margin: 0; font-size: 1.15rem; color: var(--cite-text);">6. {labels.sources} <span lang="ml">({labelsMl.sources})</span></h2>
+    </div>
+    <ul class="citation-list">
       {lesson.citations.map((cit) => (
-        <li>
-          <code>{cit.citation_id}</code> <span class="badge">{cit.source_tier}</span>{" "}
-          <strong>{cit.source_title_en}</strong> ({cit.publisher}) — Verified {cit.last_verified}
-          {cit.location.textbook_id && (
-            <span> · <code>{cit.location.textbook_id}</code> Ch.{cit.location.chapter_no} (p.{cit.location.page_from}–{cit.location.page_to})</span>
-          )}
-          {cit.location.article_or_clause && <span> · {cit.location.article_or_clause}</span>}
-          {cit.location.document_section && <span> · {cit.location.document_section}</span>}
-          {" · "}
-          <a href={cit.url} target="_blank" rel="noopener noreferrer">{cit.url}</a>
+        <li id={`cit-${cit.citation_id}`} class="citation-item">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.4rem; margin-bottom:0.25rem;">
+            <span class="badge badge-cite">{cit.citation_id}</span>
+            <span class="badge badge-accent">{cit.source_tier}</span>
+            <strong>{cit.source_title_en}</strong>
+            <span style="color:var(--muted);">({cit.publisher})</span>
+          </div>
+          <div style="font-size:0.85rem; color:var(--muted);">
+            Verified {cit.last_verified}
+            {cit.location.textbook_id && (
+              <span> · <code>{cit.location.textbook_id}</code> Ch.{cit.location.chapter_no} (p.{cit.location.page_from}–{cit.location.page_to})</span>
+            )}
+            {cit.location.article_or_clause && <span> · {cit.location.article_or_clause}</span>}
+            {cit.location.document_section && <span> · {cit.location.document_section}</span>}
+            {" · "}
+            <a href={cit.url} target="_blank" rel="noopener noreferrer">{cit.url} ↗</a>
+          </div>
         </li>
       ))}
     </ul>

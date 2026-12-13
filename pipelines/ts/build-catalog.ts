@@ -39,7 +39,7 @@ async function readJsonFiles<T>(dir: string): Promise<T[]> {
   return out;
 }
 
-const [matrix, paperAnalytics, accessRules, enDict, mlDict, textbooks, sources, queues, papers, rawLessons, examCalendar] =
+const [matrix, paperAnalytics, accessRules, enDict, mlDict, textbooks, sources, queues, papers, rawLessons, examCalendar, dailyCa, staticCa] =
   await Promise.all([
     computeCoverageMatrix(repoRoot),
     computePaperAnalytics(repoRoot),
@@ -55,6 +55,12 @@ const [matrix, paperAnalytics, accessRules, enDict, mlDict, textbooks, sources, 
     readJsonFiles<LessonDocument>(path.join(repoRoot, "content", "lessons")),
     readFile(path.join(repoRoot, "content", "calendar", "exam-calendar.json"), "utf8").then(
       (s) => JSON.parse(s) as ExamCalendarDocument,
+    ),
+    readFile(path.join(repoRoot, "content", "current-affairs", "daily.json"), "utf8").then(
+      (s) => JSON.parse(s),
+    ),
+    readFile(path.join(repoRoot, "content", "current-affairs", "static-ca-2026.json"), "utf8").then(
+      (s) => JSON.parse(s),
     ),
   ]);
 
@@ -135,6 +141,20 @@ const catalog = {
     })),
   },
   exam_calendar: examCalendar,
+  current_affairs: {
+    daily: dailyCa,
+    static_2026: staticCa,
+  },
+  reference_sources: sources
+    .filter((s) => s.source_tier === "A_official_kpsc" || s.source_tier === "B_textbook")
+    .map((s) => ({
+      source_id: s.source_id,
+      title_en: s.title.en ?? s.title.ml ?? s.source_id,
+      title_ml: s.title.ml ?? s.title.en ?? s.source_id,
+      publisher: s.publisher,
+      source_tier: s.source_tier,
+      url: s.url,
+    })),
   lessons: publishedLessons.map((lesson) => ({
     ...lesson,
     citations: lesson.citations.map((cit) => {
@@ -143,6 +163,8 @@ const catalog = {
         ...cit,
         source_title_en: src?.title.en ?? src?.title.ml ?? cit.source_id,
         publisher: src?.publisher ?? "Verified Authority",
+        source_url: src?.url ?? cit.url,
+        source_tier: src?.source_tier ?? "B_textbook",
       };
     }),
   })),
@@ -178,6 +200,7 @@ const staticRoutes = [
   "/",
   "/calendar",
   "/coverage",
+  "/current-affairs",
   "/lessons",
   "/practice",
   "/flashcards",

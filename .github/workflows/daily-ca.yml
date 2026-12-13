@@ -1,0 +1,44 @@
+name: Daily Current Affairs Sync
+
+on:
+  schedule:
+    # Runs daily at 00:30 UTC (06:00 IST)
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-daily-ca:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch latest official PIB & Akashvani Current Affairs
+        run: node pipelines/ts/update-daily-ca.mjs
+
+      - name: Rebuild catalog and validate
+        run: npm run build:catalog && npm run validate
+
+      - name: Commit and push updated Daily CA
+        run: |
+          git config user.name "kpsc-daily-ca-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if ! git diff --quiet content/current-affairs/daily.json; then
+            git add content/current-affairs/daily.json
+            git commit -m "chore(ca): daily current affairs sync $(date -u +%Y-%m-%d)"
+            git push
+          else
+            echo "No new Daily CA changes to commit."
+          fi
