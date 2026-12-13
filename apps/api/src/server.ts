@@ -5,11 +5,16 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   extractSessionTokenFromHeaders,
+  peekSessionTokenUid,
   verifySessionToken,
   type AccessRulesConfig,
   type RoleName,
 } from "../../../packages/core/src/index.ts";
 import { handleApiRequest } from "./app.ts";
+import {
+  ensureCloudSessionSecret,
+  hydrateUserByIdFromCloud,
+} from "./firestoreStore.ts";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "../../..");
@@ -149,6 +154,13 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
       }
 
       const token = extractSessionTokenFromHeaders(req.headers, cookieName);
+      if (token) {
+        await ensureCloudSessionSecret(targetRepoRoot);
+        const maybeUid = peekSessionTokenUid(token);
+        if (maybeUid) {
+          await hydrateUserByIdFromCloud(targetRepoRoot, maybeUid);
+        }
+      }
       const authUser = verifySessionToken(targetRepoRoot, token) ?? undefined;
       const resolvedRole: RoleName = authUser?.role ?? "public";
       const isSecure =

@@ -1188,3 +1188,97 @@ export function extractSessionTokenFromHeaders(
   }
   return null;
 }
+
+export interface StoredUserRecord {
+  user_id: string;
+  handle: string;
+  role: RoleName;
+  password_salt: string;
+  password_hash: string;
+  recovery_salt: string;
+  recovery_hash: string;
+  session_version: number;
+  status: "active" | "revoked";
+  created_at: string;
+  updated_at: string;
+}
+
+export function peekSessionTokenUid(token: string | null | undefined): string | null {
+  if (!token || typeof token !== "string") return null;
+  const dotIdx = token.indexOf(".");
+  if (dotIdx <= 0) return null;
+  try {
+    const parsed = JSON.parse(
+      Buffer.from(token.slice(0, dotIdx), "base64url").toString("utf8"),
+    ) as { uid?: unknown };
+    return typeof parsed?.uid === "string" && parsed.uid.length > 0 ? parsed.uid : null;
+  } catch {
+    return null;
+  }
+}
+
+export function getOrSetSessionHmacSecret(repoRoot: string, overrideSecret?: string): string {
+  return withAuthDb(repoRoot, (db) => {
+    if (overrideSecret && overrideSecret.trim().length >= 32) {
+      const clean = overrideSecret.trim();
+      db.prepare(
+        "INSERT OR REPLACE INTO server_secrets (key, value, created_at) VALUES ('session_hmac_secret', ?, ?)",
+      ).run(clean, nowIsoNoMs());
+      return clean;
+    }
+    return getOrCreateHmacSecret(db);
+  });
+}
+
+export function getStoredUserById(repoRoot: string, userId: string): StoredUserRecord | null {
+  const cleanId = userId.trim();
+  if (!cleanId) return null;
+  return withAuthDb(repoRoot, (db) => {
+    const row = db
+      .prepare(
+        `SELECT user_id, handle, role, password_salt, password_hash, recovery_salt, recovery_hash,
+                session_version, status, created_at, updated_at
+         FROM users WHERE user_id = ?`,
+      )
+      .get(cleanId) as StoredUserRecord | undefined;
+    return row ?? null;
+  });
+}
+
+export function getStoredUserByHandle(repoRoot: string, handle: string): StoredUserRecord | null {
+  const cleanHandle = handle.trim().toLowerCase();
+  if (!cleanHandle) return null;
+  return withAuthDb(repoRoot, (db) => {
+    const row = db
+      .prepare(
+        `SELECT user_id, handle, role, password_salt, password_hash, recovery_salt, recovery_hash,
+                session_version, status, created_at, updated_at
+         FROM users WHERE handle = ?`,
+      )
+      .get(cleanHandle) as StoredUserRecord | undefined;
+    return row ?? null;
+  });
+}
+
+export function upsertStoredUser(repoRoot: string, record: StoredUserRecord): void {
+  withAuthDb(repoRoot, (db) => {
+    db.prepare(
+      `INSERT OR REPLACE INTO users
+        (user_id, handle, role, password_salt, password_hash, recovery_salt, recovery_hash,
+         session_version, status, created_at, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    ).run(
+      record.user_id,
+      record.handle,
+      record.role,
+      record.password_salt,
+      record.password_hash,
+      record.recovery_salt,
+      record.recovery_hash,
+      record.session_version,
+      record.status,
+      record.created_at,
+      record.updated_at,
+    );
+  });
+}

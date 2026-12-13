@@ -54,6 +54,14 @@ import type {
   TextbookDocument,
   UserProgressSnapshot,
 } from "../../../packages/core/src/index.ts";
+import {
+  ensureCloudSessionSecret,
+  getFirestoreDoc,
+  hydrateUserByHandleFromCloud,
+  isFirestoreEnabled,
+  persistUserToCloud,
+  setFirestoreDoc,
+} from "./firestoreStore.ts";
 
 export interface ApiRequest {
   method: string;
@@ -235,10 +243,13 @@ async function dispatchAuthorizedRequest(
 
   if (req.method === "POST" && req.pathname === "/api/auth/register") {
     const payload = (req.body ?? {}) as { handle?: string; passphrase?: string };
+    await ensureCloudSessionSecret(repoRoot);
+    await hydrateUserByHandleFromCloud(repoRoot, payload.handle ?? "");
     const result = registerPublicMember(repoRoot, {
       handle: payload.handle ?? "",
       passphrase: payload.passphrase ?? "",
     });
+    await persistUserToCloud(repoRoot, result.user.user_id);
     return {
       status: 201,
       body: {
@@ -256,11 +267,14 @@ async function dispatchAuthorizedRequest(
       handle?: string;
       passphrase?: string;
     };
+    await ensureCloudSessionSecret(repoRoot);
+    await hydrateUserByHandleFromCloud(repoRoot, payload.handle ?? "");
     const result = redeemInviteCode(repoRoot, {
       inviteCode: payload.invite_code ?? "",
       handle: payload.handle ?? "",
       passphrase: payload.passphrase ?? "",
     });
+    await persistUserToCloud(repoRoot, result.user.user_id);
     return {
       status: 201,
       body: {
@@ -274,6 +288,8 @@ async function dispatchAuthorizedRequest(
 
   if (req.method === "POST" && req.pathname === "/api/auth/login") {
     const payload = (req.body ?? {}) as { handle?: string; passphrase?: string };
+    await ensureCloudSessionSecret(repoRoot);
+    await hydrateUserByHandleFromCloud(repoRoot, payload.handle ?? "");
     const result = authenticateWithPassphrase(repoRoot, {
       handle: payload.handle ?? "",
       passphrase: payload.passphrase ?? "",
@@ -300,12 +316,15 @@ async function dispatchAuthorizedRequest(
       recovery_code?: string;
       reset_code?: string;
     };
+    await ensureCloudSessionSecret(repoRoot);
+    await hydrateUserByHandleFromCloud(repoRoot, payload.handle ?? "");
     const result = recoverUserAccount(repoRoot, {
       handle: payload.handle ?? "",
       newPassphrase: payload.new_passphrase ?? "",
       recoveryCode: payload.recovery_code,
       resetCode: payload.reset_code,
     });
+    await persistUserToCloud(repoRoot, result.user.user_id);
     return {
       status: 200,
       body: {
@@ -456,11 +475,16 @@ async function dispatchAuthorizedRequest(
 
     const syncDir = path.join(repoRoot, "storage", "sync");
     const syncFile = path.join(syncDir, `${cleanUser}.json`);
-    let existing: UserProgressSnapshot;
-    try {
-      existing = JSON.parse(await readFile(syncFile, "utf8")) as UserProgressSnapshot;
-    } catch {
-      existing = createEmptyProgressSnapshot(cleanUser, "1970-01-01T00:00:00.000Z");
+    const useCloud = isFirestoreEnabled();
+    let existing: UserProgressSnapshot | null = useCloud
+      ? await getFirestoreDoc<UserProgressSnapshot>("kpsc_progress", cleanUser)
+      : null;
+    if (!existing) {
+      try {
+        existing = JSON.parse(await readFile(syncFile, "utf8")) as UserProgressSnapshot;
+      } catch {
+        existing = createEmptyProgressSnapshot(cleanUser, "1970-01-01T00:00:00.000Z");
+      }
     }
     if (req.method === "GET") {
       return { status: 200, body: existing as unknown as Record<string, unknown> };
@@ -473,9 +497,13 @@ async function dispatchAuthorizedRequest(
       { ...incoming, user_id: cleanUser },
       { ...existing, user_id: cleanUser },
     );
-    await mkdir(syncDir, { recursive: true });
-    await writeFile(syncFile, `${JSON.stringify(merged, null, 2)}\n`, "utf8");
-    return { status: 200, body: { ok: true, snapshot: merged } };
+    if (useCloud) {
+      await setFirestoreDoc("kpsc_progress", cleanUser, merged);
+    } else {
+      await mkdir(syncDir, { recursive: true });
+      await writeFile(syncFile, `${JSON.stringify(merged, null, 2)}\n`, "utf8");
+    }
+    return { status: 200, body: { ok: true, storage: useCloud ? "firestore" : "local", snapshot: merged } };
   }
 
   if (req.pathname === "/api/sync/study-state" && (req.method === "GET" || req.method === "POST")) {
@@ -488,6 +516,7 @@ async function dispatchAuthorizedRequest(
     const cleanUser = req.authUser.user_id;
     const syncDir = path.join(repoRoot, "storage", "sync");
     const syncFile = path.join(syncDir, `study-state-${cleanUser}.json`);
+    const useCloud = isFirestoreEnabled();
 
     type StudyStatePayload = {
       version: 1;
@@ -515,17 +544,26 @@ async function dispatchAuthorizedRequest(
       >;
     };
 
-    let existing: StudyStatePayload | null = null;
-    try {
-      existing = JSON.parse(await readFile(syncFile, "utf8")) as StudyStatePayload;
-    } catch {
-      existing = null;
+    let existing: StudyStatePayload | null = useCloud
+      ? await getFirestoreDoc<StudyStatePayload>("kpsc_study_states", cleanUser)
+      : null;
+    if (!existing && !useCloud) {
+      try {
+        existing = JSON.parse(await readFile(syncFile, "utf8")) as StudyStatePayload;
+      } catch {
+        existing = null;
+      }
     }
 
     if (req.method === "GET") {
       return {
         status: 200,
-        body: { ok: true, has_cloud_state: Boolean(existing), state: existing },
+        body: {
+          ok: true,
+          storage: useCloud ? "firestore" : "local",
+          has_cloud_state: Boolean(existing),
+          state: existing,
+        },
       };
     }
 
@@ -601,11 +639,26 @@ async function dispatchAuthorizedRequest(
       };
     }
 
-    await mkdir(syncDir, { recursive: true });
-    await writeFile(syncFile, `${JSON.stringify(merged, null, 2)}\n`, "utf8");
+    if (useCloud) {
+      const saved = await setFirestoreDoc("kpsc_study_states", cleanUser, merged);
+      if (!saved) {
+        return {
+          status: 503,
+          body: { error: "cloud_storage_unavailable", reason: "Could not persist study state to Firestore." },
+        };
+      }
+    } else {
+      await mkdir(syncDir, { recursive: true });
+      await writeFile(syncFile, `${JSON.stringify(merged, null, 2)}\n`, "utf8");
+    }
     return {
       status: 200,
-      body: { ok: true, synced_at: new Date().toISOString(), state: merged },
+      body: {
+        ok: true,
+        storage: useCloud ? "firestore" : "local",
+        synced_at: new Date().toISOString(),
+        state: merged,
+      },
     };
   }
 
