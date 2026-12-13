@@ -13,15 +13,179 @@ interface BankQuestion {
   lesson_id: string;
   module_id: string;
   topic_id: string;
+  difficulty?: "easy" | "medium" | "hard";
+  last_appeared_year?: number | null;
   stem: { en?: string; ml?: string };
   options: Record<"A" | "B" | "C" | "D", { en?: string; ml?: string }>;
   correct_option: "A" | "B" | "C" | "D";
   explanation: { en?: string; ml?: string };
 }
 
+interface PatternSection {
+  section_id: string;
+  title_en: string;
+  title_ml: string;
+  question_count: number;
+  target_minutes: number;
+  module_ids: string[];
+}
+
+interface OfficialPattern {
+  pattern_id: string;
+  exam_id: string;
+  badge: string;
+  title_en: string;
+  title_ml: string;
+  total_questions: number;
+  duration_minutes: number;
+  sections: PatternSection[];
+}
+
+interface AssignedQuestion extends BankQuestion {
+  section_id: string;
+  section_title: string;
+  exam_qno: number;
+}
+
 interface Props {
   exams: ExamProp[];
 }
+
+const OFFICIAL_TIER1_PATTERNS: OfficialPattern[] = [
+  {
+    pattern_id: "ldc-full-100",
+    exam_id: "sslc-prelims-ldc",
+    badge: "Tier-1 Official Pattern",
+    title_en: "LDC Full-Length Mock (100 Q · 75 min)",
+    title_ml: "LDC ഫുൾ ലെങ്ത് മോക്ക് ടെസ്റ്റ് (100 ചോദ്യം · 75 മിനിറ്റ്)",
+    total_questions: 100,
+    duration_minutes: 75,
+    sections: [
+      {
+        section_id: "gk-ca-renaissance",
+        title_en: "GK, Current Affairs & Renaissance",
+        title_ml: "പൊതുവിജ്ഞാനം, ആനുകാലികം, നവോത്ഥാനം",
+        question_count: 60,
+        target_minutes: 45,
+        module_ids: [
+          "current-affairs",
+          "indian-geography",
+          "indian-history",
+          "constitution-and-acts",
+          "kerala-history-geography",
+          "kerala-renaissance",
+        ],
+      },
+      {
+        section_id: "general-science",
+        title_en: "General Science & Environment",
+        title_ml: "ജനറൽ സയൻസ് & പരിസ്ഥിതി",
+        question_count: 20,
+        target_minutes: 15,
+        module_ids: ["general-science", "environment-disaster"],
+      },
+      {
+        section_id: "arithmetic-mental-ability",
+        title_en: "Simple Arithmetic & Mental Ability",
+        title_ml: "ലഘുഗണിതവും മാനസികശേഷിയും",
+        question_count: 20,
+        target_minutes: 15,
+        module_ids: ["quantitative-aptitude", "mental-ability-reasoning"],
+      },
+    ],
+  },
+  {
+    pattern_id: "lgs-full-100",
+    exam_id: "sslc-lgs",
+    badge: "Tier-1 Official Pattern",
+    title_en: "LGS Full-Length Mock (100 Q · 75 min)",
+    title_ml: "LGS ഫുൾ ലെങ്ത് മോക്ക് ടെസ്റ്റ് (100 ചോദ്യം · 75 മിനിറ്റ്)",
+    total_questions: 100,
+    duration_minutes: 75,
+    sections: [
+      {
+        section_id: "lgs-gk",
+        title_en: "General Knowledge & Renaissance",
+        title_ml: "പൊതുവിജ്ഞാനവും കേരള നവോത്ഥാനവും",
+        question_count: 40,
+        target_minutes: 30,
+        module_ids: [
+          "indian-history",
+          "constitution-and-acts",
+          "indian-geography",
+          "kerala-history-geography",
+          "kerala-renaissance",
+        ],
+      },
+      {
+        section_id: "lgs-ca",
+        title_en: "Current Affairs",
+        title_ml: "ആനുകാലിക സംഭവങ്ങൾ",
+        question_count: 20,
+        target_minutes: 15,
+        module_ids: ["current-affairs"],
+      },
+      {
+        section_id: "lgs-science",
+        title_en: "General Science & Public Health",
+        title_ml: "ജനറൽ സയൻസ് & പൊതുജനാരോഗ്യം",
+        question_count: 20,
+        target_minutes: 15,
+        module_ids: ["general-science", "environment-disaster"],
+      },
+      {
+        section_id: "lgs-arithmetic-reasoning",
+        title_en: "Simple Arithmetic & Reasoning",
+        title_ml: "ലഘുഗണിതവും മാനസികശേഷിയും",
+        question_count: 20,
+        target_minutes: 15,
+        module_ids: ["quantitative-aptitude", "mental-ability-reasoning"],
+      },
+    ],
+  },
+  {
+    pattern_id: "vfa-veo-full-100",
+    exam_id: "village-field-assistant",
+    badge: "Tier-1 Official Pattern",
+    title_en: "VEO / VFA Full-Length Mock (100 Q · 75 min)",
+    title_ml: "VEO / VFA ഫുൾ ലെങ്ത് മോക്ക് (100 ചോദ്യം · 75 മിനിറ്റ്)",
+    total_questions: 100,
+    duration_minutes: 75,
+    sections: [
+      {
+        section_id: "vill-ass-gk-ca-renaissance",
+        title_en: "GK, Current Affairs & Renaissance",
+        title_ml: "പൊതുവിജ്ഞാനം, ആനുകാലികം, നവോത്ഥാനം",
+        question_count: 60,
+        target_minutes: 45,
+        module_ids: [
+          "current-affairs",
+          "indian-geography",
+          "indian-history",
+          "constitution-and-acts",
+          "kerala-history-geography",
+          "kerala-renaissance",
+        ],
+      },
+      {
+        section_id: "vill-ass-general-science",
+        title_en: "General Science & Environment",
+        title_ml: "ജനറൽ സയൻസ് & പരിസ്ഥിതി",
+        question_count: 20,
+        target_minutes: 15,
+        module_ids: ["general-science", "environment-disaster"],
+      },
+      {
+        section_id: "vill-ass-arithmetic-mental-ability",
+        title_en: "Simple Arithmetic & Mental Ability",
+        title_ml: "ലഘുഗണിതവും മാനസികശേഷിയും",
+        question_count: 20,
+        target_minutes: 15,
+        module_ids: ["quantitative-aptitude", "mental-ability-reasoning"],
+      },
+    ],
+  },
+];
 
 function shuffle<T>(arr: T[]): T[] {
   const copy = [...arr];
@@ -32,15 +196,26 @@ function shuffle<T>(arr: T[]): T[] {
   return copy;
 }
 
+function fmtClock(totalSec: number): string {
+  const m = Math.floor(Math.max(0, totalSec) / 60);
+  const s = String(Math.max(0, totalSec) % 60).padStart(2, "0");
+  return `${m}:${s}`;
+}
+
 export default function MockRunnerIsland({ exams }: Props) {
   const [pool, setPool] = useState<BankQuestion[]>([]);
   const [loading, setLoading] = useState(true);
-  const [selectedExamId, setSelectedExamId] = useState(exams[0]?.exam_id ?? "");
+  const [selectedExamId, setSelectedExamId] = useState("sslc-prelims-ldc");
   const [qCount, setQCount] = useState(25);
   const [phase, setPhase] = useState<"setup" | "running" | "results">("setup");
-  const [questions, setQuestions] = useState<BankQuestion[]>([]);
+  const [mockTitle, setMockTitle] = useState("");
+  const [activeSections, setActiveSections] = useState<PatternSection[]>([]);
+  const [activeSectionId, setActiveSectionId] = useState<string>("all");
+  const [sectionElapsed, setSectionElapsed] = useState<Record<string, number>>({});
+  const [questions, setQuestions] = useState<AssignedQuestion[]>([]);
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
   const [secondsLeft, setSecondsLeft] = useState(0);
+  const [autoSubmitted, setAutoSubmitted] = useState(false);
 
   useEffect(() => {
     void (async () => {
@@ -54,70 +229,172 @@ export default function MockRunnerIsland({ exams }: Props) {
     })();
   }, []);
 
+  // Main countdown + sectional pace tracker + auto-submit at 00:00
   useEffect(() => {
     if (phase !== "running") return;
     if (secondsLeft <= 0) {
+      setAutoSubmitted(true);
       setPhase("results");
       return;
     }
-    const id = setInterval(() => setSecondsLeft((s) => (s > 0 ? s - 1 : 0)), 1000);
+    const id = setInterval(() => {
+      setSecondsLeft((s) => (s > 0 ? s - 1 : 0));
+      setSectionElapsed((prev) => ({
+        ...prev,
+        [activeSectionId]: (prev[activeSectionId] ?? 0) + 1,
+      }));
+    }, 1000);
     return () => clearInterval(id);
-  }, [phase, secondsLeft]);
+  }, [phase, secondsLeft, activeSectionId]);
 
   const activeExam = useMemo(
     () => exams.find((e) => e.exam_id === selectedExamId) ?? exams[0],
     [exams, selectedExamId],
   );
 
-  function startMock() {
+  function startOfficialPatternMock(pattern: OfficialPattern) {
+    const usedIds = new Set<string>();
+    const assigned: AssignedQuestion[] = [];
+    let qno = 1;
+
+    for (const sec of pattern.sections) {
+      const modSet = new Set(sec.module_ids);
+      const candidates = shuffle(pool.filter((q) => modSet.has(q.module_id) && !usedIds.has(q.question_id)));
+      const fallback = shuffle(pool.filter((q) => !usedIds.has(q.question_id)));
+      const picked = [...candidates, ...fallback].slice(0, sec.question_count);
+      for (const q of picked) {
+        usedIds.add(q.question_id);
+        assigned.push({
+          ...q,
+          section_id: sec.section_id,
+          section_title: sec.title_en,
+          exam_qno: qno++,
+        });
+      }
+    }
+
+    setMockTitle(pattern.title_en);
+    setActiveSections(pattern.sections);
+    setActiveSectionId(pattern.sections[0]?.section_id ?? "all");
+    setSectionElapsed({});
+    setQuestions(assigned);
+    setAnswers({});
+    setAutoSubmitted(false);
+    setSecondsLeft(pattern.duration_minutes * 60);
+    setPhase("running");
+  }
+
+  function startQuickMock() {
     const modSet = new Set(activeExam?.module_ids ?? []);
     const matched = pool.filter((q) => modSet.size === 0 || modSet.has(q.module_id));
     const source = matched.length >= qCount ? matched : pool;
-    const picked = shuffle(source).slice(0, Math.min(qCount, source.length));
+    const picked = shuffle(source)
+      .slice(0, Math.min(qCount, source.length))
+      .map((q, i) => ({
+        ...q,
+        section_id: "quick",
+        section_title: activeExam?.title_en ?? "Quick Practice",
+        exam_qno: i + 1,
+      }));
+    const durMin = Math.max(1, Math.round((picked.length * 45) / 60));
+    setMockTitle(`${activeExam?.title_en ?? "KPSC"} — ${picked.length} Q Quick Mock`);
+    setActiveSections([
+      {
+        section_id: "quick",
+        title_en: "All Questions",
+        title_ml: "എല്ലാ ചോദ്യങ്ങളും",
+        question_count: picked.length,
+        target_minutes: durMin,
+        module_ids: activeExam?.module_ids ?? [],
+      },
+    ]);
+    setActiveSectionId("quick");
+    setSectionElapsed({});
     setQuestions(picked);
     setAnswers({});
-    setSecondsLeft(Math.max(10, Math.round(picked.length * 45))); // 45s per Q (75 min for 100 Qs)
+    setAutoSubmitted(false);
+    setSecondsLeft(Math.max(60, Math.round(picked.length * 45)));
     setPhase("running");
   }
+
+  const visibleQuestions = useMemo(() => {
+    if (activeSectionId === "all") return questions;
+    return questions.filter((q) => q.section_id === activeSectionId);
+  }, [questions, activeSectionId]);
+
+  const activeSectionMeta = useMemo(
+    () => activeSections.find((s) => s.section_id === activeSectionId) ?? activeSections[0],
+    [activeSections, activeSectionId],
+  );
 
   const scoreSummary = useMemo(() => {
     let correct = 0;
     let wrong = 0;
     let skipped = 0;
-    const byModule = new Map<string, { correct: number; total: number; lesson_id: string }>();
+    const byTopic = new Map<
+      string,
+      { topic_id: string; module_id: string; lesson_id: string; correct: number; wrong: number; total: number }
+    >();
+    const bySection = new Map<
+      string,
+      { section_id: string; title: string; correct: number; wrong: number; total: number }
+    >();
 
     for (const q of questions) {
       const picked = answers[q.question_id];
-      const entry = byModule.get(q.module_id) ?? { correct: 0, total: 0, lesson_id: q.lesson_id };
-      entry.total += 1;
+      const tEntry = byTopic.get(q.topic_id) ?? {
+        topic_id: q.topic_id,
+        module_id: q.module_id,
+        lesson_id: q.lesson_id,
+        correct: 0,
+        wrong: 0,
+        total: 0,
+      };
+      tEntry.total += 1;
+
+      const sEntry = bySection.get(q.section_id) ?? {
+        section_id: q.section_id,
+        title: q.section_title,
+        correct: 0,
+        wrong: 0,
+        total: 0,
+      };
+      sEntry.total += 1;
+
       if (!picked) {
         skipped += 1;
       } else if (picked === q.correct_option) {
         correct += 1;
-        entry.correct += 1;
+        tEntry.correct += 1;
+        sEntry.correct += 1;
       } else {
         wrong += 1;
+        tEntry.wrong += 1;
+        sEntry.wrong += 1;
       }
-      byModule.set(q.module_id, entry);
+      byTopic.set(q.topic_id, tEntry);
+      bySection.set(q.section_id, sEntry);
     }
 
     const net = Number((correct - wrong / 3).toFixed(2));
     const accuracy = correct + wrong > 0 ? Math.round((correct / (correct + wrong)) * 100) : 0;
-    const weakModules = Array.from(byModule.entries())
-      .map(([module_id, st]) => ({
-        module_id,
-        lesson_id: st.lesson_id,
-        correct: st.correct,
-        total: st.total,
+    const weakTopics = Array.from(byTopic.values())
+      .map((st) => ({
+        ...st,
+        net: Number((st.correct - st.wrong / 3).toFixed(2)),
         pct: Math.round((st.correct / st.total) * 100),
       }))
-      .sort((a, b) => a.pct - b.pct);
+      .sort((a, b) => a.pct - b.pct || a.net - b.net);
 
-    return { correct, wrong, skipped, net, accuracy, weakModules };
-  }, [questions, answers]);
+    const sectionStats = Array.from(bySection.values()).map((st) => ({
+      ...st,
+      net: Number((st.correct - st.wrong / 3).toFixed(2)),
+      pct: Math.round((st.correct / st.total) * 100),
+      elapsedSec: sectionElapsed[st.section_id] ?? 0,
+    }));
 
-  const mins = Math.floor(secondsLeft / 60);
-  const secs = String(secondsLeft % 60).padStart(2, "0");
+    return { correct, wrong, skipped, net, accuracy, weakTopics, sectionStats };
+  }, [questions, answers, sectionElapsed]);
 
   if (loading) {
     return (
@@ -129,91 +406,214 @@ export default function MockRunnerIsland({ exams }: Props) {
 
   if (phase === "setup") {
     return (
-      <section class="card">
-        <span class="badge badge-ok">Public Access · {pool.length} Verified Questions Ready</span>
-        <h2 style="margin:0.35rem 0 0.75rem;">Configure Your Timed Mock Test</h2>
-        <div class="controls" style="align-items:flex-end;">
-          <label style="flex:1; min-width:240px; font-weight:600; font-size:0.9rem;">
-            Target KPSC Exam
-            <select
-              value={selectedExamId}
-              onChange={(e) => setSelectedExamId((e.target as HTMLSelectElement).value)}
-              style="display:block; width:100%; margin-top:0.25rem;"
-            >
-              {exams.map((ex) => (
-                <option key={ex.exam_id} value={ex.exam_id}>
-                  {ex.title_en} ({ex.level})
-                </option>
-              ))}
-            </select>
-          </label>
-          <label style="font-weight:600; font-size:0.9rem;">
-            Questions (45s/Q)
-            <select
-              value={qCount}
-              onChange={(e) => setQCount(Number((e.target as HTMLSelectElement).value))}
-              style="display:block; margin-top:0.25rem;"
-            >
-              <option value={15}>15 Qs (11 min — Quick Drill)</option>
-              <option value={25}>25 Qs (19 min — Mini Mock)</option>
-              <option value={50}>50 Qs (38 min — Half Mock)</option>
-              <option value={100}>100 Qs (75 min — Full PSC Paper)</option>
-            </select>
-          </label>
-          <button type="button" class="btn btn-primary" onClick={startMock}>
-            Start Timed Mock →
-          </button>
+      <section>
+        <div class="card">
+          <span class="badge badge-ok">
+            Phase 1 Tier-1 Full-Length Mocks · {pool.length.toLocaleString()} Verified Questions Ready
+          </span>
+          <h2 style="margin:0.4rem 0 0.3rem;">Official Pattern Full-Length Mocks (100 Q · 75 min)</h2>
+          <p style="margin:0 0 0.85rem; color:var(--muted); font-size:0.9rem;">
+            Real KPSC section split, sectional pace timer, auto-submit at 75:00, +1 / −1/3 negative marking, and weak-topic diagnosis linked straight to lessons.
+          </p>
+          <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));">
+            {OFFICIAL_TIER1_PATTERNS.map((pat) => (
+              <div
+                key={pat.pattern_id}
+                style="border:1.5px solid var(--border); border-radius:12px; padding:1rem; background:var(--surface); display:flex; flex-direction:column; justify-content:space-between; gap:0.65rem;"
+              >
+                <div>
+                  <span class="badge badge-primary">{pat.badge}</span>
+                  <h3 style="margin:0.45rem 0 0.2rem; font-size:1.02rem;">{pat.title_en}</h3>
+                  <p lang="ml" style="margin:0 0 0.6rem; font-size:0.84rem; color:var(--muted);">
+                    {pat.title_ml}
+                  </p>
+                  <ul style="margin:0; padding-left:1.1rem; font-size:0.83rem; color:var(--text);">
+                    {pat.sections.map((s) => (
+                      <li key={s.section_id} style="margin-bottom:0.2rem;">
+                        <strong>{s.question_count} Q</strong> — {s.title_en} ({s.target_minutes} min pace)
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  onClick={() => startOfficialPatternMock(pat)}
+                >
+                  Start {pat.exam_id === "sslc-prelims-ldc" ? "LDC" : pat.exam_id === "sslc-lgs" ? "LGS" : "VEO/VFA"} 100-Q Mock →
+                </button>
+              </div>
+            ))}
+          </div>
         </div>
-        <p style="margin:0; font-size:0.86rem; color:var(--muted);">
-          Scoring: <strong>+1 mark</strong> per correct answer, <strong>−0.333 mark</strong> per wrong answer, <strong>0</strong> for unanswered.
-        </p>
+
+        <div class="card">
+          <h3 style="margin:0 0 0.5rem;">Quick Custom Practice (15 / 25 / 50 / 100 Q)</h3>
+          <div class="controls" style="align-items:flex-end;">
+            <label style="flex:1; min-width:240px; font-weight:600; font-size:0.9rem;">
+              Target KPSC Exam
+              <select
+                value={selectedExamId}
+                onChange={(e) => setSelectedExamId((e.target as HTMLSelectElement).value)}
+                style="display:block; width:100%; margin-top:0.3rem;"
+              >
+                {exams.map((ex) => (
+                  <option key={ex.exam_id} value={ex.exam_id}>
+                    {ex.title_en}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label style="font-weight:600; font-size:0.9rem;">
+              Questions
+              <select
+                value={String(qCount)}
+                onChange={(e) => setQCount(Number((e.target as HTMLSelectElement).value))}
+                style="display:block; margin-top:0.3rem;"
+              >
+                <option value="15">15 Qs (11 min)</option>
+                <option value="25">25 Qs (19 min)</option>
+                <option value="50">50 Qs (38 min)</option>
+                <option value="100">100 Qs (75 min)</option>
+              </select>
+            </label>
+            <button type="button" class="btn btn-secondary" onClick={startQuickMock}>
+              Start Quick Mock
+            </button>
+          </div>
+        </div>
       </section>
     );
   }
 
   if (phase === "running") {
     const answeredCount = Object.keys(answers).length;
+    const secElapsed = sectionElapsed[activeSectionId] ?? 0;
+    const secTargetSec = (activeSectionMeta?.target_minutes ?? 15) * 60;
+    const overPace = secElapsed > secTargetSec;
+
     return (
       <section>
-        <div class="card" style="position:sticky; top:62px; z-index:20; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; border-color:var(--accent);">
-          <div>
-            <strong>{activeExam?.title_en}</strong>
-            <div style="font-size:0.84rem; color:var(--muted);">
-              Answered: {answeredCount} / {questions.length}
+        <div
+          class="card"
+          style="position:sticky; top:0.5rem; z-index:20; border:2px solid var(--primary); box-shadow:0 6px 20px rgba(0,0,0,0.08);"
+        >
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.65rem;">
+            <div>
+              <strong style="font-size:0.95rem;">{mockTitle}</strong>
+              <div style="font-size:0.84rem; color:var(--muted);">
+                Answered: <strong>{answeredCount} / {questions.length}</strong> · Scoring: +1 / −1/3 · Auto-submit at 0:00
+              </div>
+            </div>
+            <div style="display:flex; align-items:center; gap:0.65rem; flex-wrap:wrap;">
+              {activeSectionMeta && (
+                <span
+                  class={`badge ${overPace ? "badge-warn" : ""}`}
+                  style="font-size:0.84rem;"
+                  title="Time spent in active section vs recommended sectional pace"
+                >
+                  Section Pace: {fmtClock(secElapsed)} / {activeSectionMeta.target_minutes}:00
+                </span>
+              )}
+              <span
+                class={`badge ${secondsLeft < 300 ? "badge-warn" : "badge-primary"}`}
+                style="font-size:1rem; padding:0.35rem 0.7rem;"
+              >
+                ⏱ {fmtClock(secondsLeft)}
+              </span>
+              <button type="button" class="btn btn-primary" onClick={() => setPhase("results")}>
+                Submit Mock
+              </button>
             </div>
           </div>
-          <div style="display:flex; align-items:center; gap:0.65rem;">
-            <span class="badge badge-gold" style="font-size:0.95rem;">⏱ {mins}:{secs}</span>
-            <button type="button" class="btn btn-primary" onClick={() => setPhase("results")}>
-              Submit &amp; Score
-            </button>
-          </div>
+
+          {activeSections.length > 1 && (
+            <div style="display:flex; gap:0.45rem; flex-wrap:wrap; margin-top:0.75rem; padding-top:0.6rem; border-top:1px solid var(--border);">
+              {activeSections.map((sec) => {
+                const secQs = questions.filter((q) => q.section_id === sec.section_id);
+                const secAns = secQs.filter((q) => Boolean(answers[q.question_id])).length;
+                const isAct = activeSectionId === sec.section_id;
+                return (
+                  <button
+                    key={sec.section_id}
+                    type="button"
+                    class={`btn ${isAct ? "btn-primary" : "btn-secondary"}`}
+                    style="font-size:0.82rem; padding:0.35rem 0.65rem;"
+                    onClick={() => setActiveSectionId(sec.section_id)}
+                  >
+                    {sec.title_en} ({secAns}/{secQs.length})
+                  </button>
+                );
+              })}
+            </div>
+          )}
         </div>
 
-        {questions.map((q, idx) => {
+        {visibleQuestions.map((q) => {
           const picked = answers[q.question_id];
           return (
-            <article class="card" key={q.question_id}>
-              <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.4rem;">
-                <span class="badge badge-accent">Q{idx + 1}</span>
-                <span class="badge">{q.module_id}</span>
+            <article key={q.question_id} class="card">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.35rem;">
+                <span class="badge">
+                  Q{q.exam_qno} · {q.section_title}
+                </span>
+                <div style="display:flex; gap:0.35rem; flex-wrap:wrap;">
+                  {q.difficulty && <span class="badge">{q.difficulty.toUpperCase()}</span>}
+                  {q.last_appeared_year && (
+                    <span class="badge badge-primary">KPSC {q.last_appeared_year}</span>
+                  )}
+                </div>
               </div>
-              <p style="margin:0.2rem 0 0.25rem; font-weight:600;">{q.stem.en}</p>
-              {q.stem.ml && <p lang="ml" style="margin:0 0 0.5rem; color:var(--muted); font-size:0.93rem;">{q.stem.ml}</p>}
-              <div class="controls" style="flex-direction:column; align-items:stretch;">
-                {(["A", "B", "C", "D"] as const).map((opt) => (
+              {q.stem.ml && (
+                <p lang="ml" style="font-weight:700; margin:0 0 0.25rem; font-size:1rem;">
+                  {q.stem.ml}
+                </p>
+              )}
+              {q.stem.en && q.stem.en !== q.stem.ml && (
+                <p style="margin:0 0 0.6rem; color:var(--muted); font-size:0.9rem;">{q.stem.en}</p>
+              )}
+              <div style="display:grid; gap:0.4rem;">
+                {(["A", "B", "C", "D"] as const).map((k) => {
+                  const isSel = picked === k;
+                  return (
+                    <button
+                      key={k}
+                      type="button"
+                      class={`btn ${isSel ? "btn-primary" : "btn-secondary"}`}
+                      style="justify-content:flex-start; text-align:left; font-weight:500;"
+                      onClick={() =>
+                        setAnswers((prev) => ({
+                          ...prev,
+                          [q.question_id]: k,
+                        }))
+                      }
+                    >
+                      <strong>({k})</strong>&nbsp;{q.options[k].ml || q.options[k].en}
+                      {q.options[k].en && q.options[k].ml && q.options[k].en !== q.options[k].ml
+                        ? ` — ${q.options[k].en}`
+                        : ""}
+                    </button>
+                  );
+                })}
+              </div>
+              {picked && (
+                <div style="margin-top:0.45rem;">
                   <button
                     type="button"
-                    key={opt}
-                    class="btn"
-                    style={`text-align:left; ${picked === opt ? "background:var(--accent-soft); border-color:var(--accent);" : ""}`}
-                    onClick={() => setAnswers((prev) => ({ ...prev, [q.question_id]: opt }))}
+                    class="btn btn-secondary"
+                    style="font-size:0.78rem; padding:0.2rem 0.5rem;"
+                    onClick={() =>
+                      setAnswers((prev) => {
+                        const copy = { ...prev };
+                        delete copy[q.question_id];
+                        return copy;
+                      })
+                    }
                   >
-                    <strong>({opt})</strong> {q.options[opt].en}
-                    {q.options[opt].ml ? <span lang="ml" style="color:var(--muted); margin-left:0.35rem;">/ {q.options[opt].ml}</span> : null}
+                    Clear Answer (avoid −1/3 penalty)
                   </button>
-                ))}
-              </div>
+                </div>
+              )}
             </article>
           );
         })}
@@ -223,75 +623,116 @@ export default function MockRunnerIsland({ exams }: Props) {
 
   return (
     <section>
-      <div class="card card-hero">
-        <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff; border-color:rgba(255,255,255,0.4);">
-          Mock Test Completed
+      <div class="card">
+        <span class={`badge ${autoSubmitted ? "badge-warn" : "badge-ok"}`}>
+          {autoSubmitted ? "Time Up — Auto-Submitted at 0:00" : "Mock Completed"} · {mockTitle}
         </span>
-        <h2 style="margin:0.35rem 0;">
+        <h2 style="margin:0.35rem 0 0.75rem;">
           Net KPSC Score: {scoreSummary.net} / {questions.length}
         </h2>
-        <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.8rem;">
-          <span class="badge badge-ok">Correct: {scoreSummary.correct}</span>
-          <span class="badge badge-pending">Wrong: {scoreSummary.wrong} (−{(scoreSummary.wrong / 3).toFixed(2)})</span>
-          <span class="badge">Skipped: {scoreSummary.skipped}</span>
-          <span class="badge badge-cite">Accuracy: {scoreSummary.accuracy}%</span>
+        <div class="kpi-row">
+          <div class="kpi-box">
+            <strong>{scoreSummary.correct}</strong>
+            <span>Correct (+1)</span>
+          </div>
+          <div class="kpi-box">
+            <strong>{scoreSummary.wrong}</strong>
+            <span>Wrong (−1/3)</span>
+          </div>
+          <div class="kpi-box">
+            <strong>{scoreSummary.skipped}</strong>
+            <span>Skipped (0)</span>
+          </div>
+          <div class="kpi-box">
+            <strong>{scoreSummary.accuracy}%</strong>
+            <span>Accuracy</span>
+          </div>
         </div>
-        <button type="button" class="btn" style="background:#fff; color:#0f766e;" onClick={() => setPhase("setup")}>
-          Take Another Mock →
-        </button>
+        <div style="margin-top:0.85rem; display:flex; gap:0.5rem; flex-wrap:wrap;">
+          <button type="button" class="btn btn-primary" onClick={() => setPhase("setup")}>
+            Take Another Mock
+          </button>
+          <a class="btn btn-secondary" href="/flashcards/">
+            Revise with SM-2 Flashcards →
+          </a>
+        </div>
       </div>
 
-      <div class="card">
-        <h3 style="margin-top:0;">Weak-Topic Diagnosis (Revise These First)</h3>
-        <div class="table-scroll">
-          <table>
-            <thead>
-              <tr>
-                <th>Module</th>
-                <th>Score</th>
-                <th>Accuracy</th>
-                <th>Action</th>
-              </tr>
-            </thead>
-            <tbody>
-              {scoreSummary.weakModules.map((m) => (
-                <tr key={m.module_id}>
-                  <td><code>{m.module_id}</code></td>
-                  <td>{m.correct} / {m.total}</td>
-                  <td>
-                    <span class={`badge ${m.pct >= 70 ? "badge-ok" : "badge-pending"}`}>{m.pct}%</span>
-                  </td>
-                  <td>
-                    <a href={`/lessons/${m.lesson_id}`}>Revise Lesson →</a>
-                  </td>
+      {scoreSummary.sectionStats.length > 1 && (
+        <div class="card">
+          <h3 style="margin:0 0 0.55rem;">Section-Wise Score &amp; Pace Breakdown</h3>
+          <div style="overflow-x:auto;">
+            <table style="width:100%; border-collapse:collapse; font-size:0.88rem;">
+              <thead>
+                <tr style="border-bottom:2px solid var(--border); text-align:left;">
+                  <th style="padding:0.45rem;">Section</th>
+                  <th style="padding:0.45rem;">Correct</th>
+                  <th style="padding:0.45rem;">Wrong</th>
+                  <th style="padding:0.45rem;">Net Score</th>
+                  <th style="padding:0.45rem;">Time Spent</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {scoreSummary.sectionStats.map((s) => (
+                  <tr key={s.section_id} style="border-bottom:1px solid var(--border);">
+                    <td style="padding:0.45rem;"><strong>{s.title}</strong></td>
+                    <td style="padding:0.45rem;">{s.correct} / {s.total}</td>
+                    <td style="padding:0.45rem;">{s.wrong}</td>
+                    <td style="padding:0.45rem;"><strong>{s.net}</strong></td>
+                    <td style="padding:0.45rem;">{fmtClock(s.elapsedSec)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </div>
+      )}
+
+      <div class="card">
+        <h3 style="margin:0 0 0.35rem;">Weak-Topic Ranking → Direct Lesson Remediation</h3>
+        <p style="margin:0 0 0.7rem; color:var(--muted); font-size:0.88rem;">
+          Topics ranked from lowest accuracy to highest. Open any weak topic to revise the exact SCERT-cited lesson and flashcards.
+        </p>
+        <ul style="margin:0; padding-left:0; list-style:none; display:grid; gap:0.5rem;">
+          {scoreSummary.weakTopics.map((wt, idx) => (
+            <li
+              key={wt.topic_id}
+              style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; padding:0.6rem 0.75rem; border:1px solid var(--border); border-radius:8px; background:var(--surface);"
+            >
+              <div>
+                <span class={`badge ${wt.pct < 50 ? "badge-warn" : wt.pct >= 80 ? "badge-ok" : ""}`}>
+                  #{idx + 1} · {wt.pct}%
+                </span>{" "}
+                <strong>{wt.topic_id.replace(/-/g, " ")}</strong>{" "}
+                <span style="color:var(--muted); font-size:0.85rem;">
+                  ({wt.correct}/{wt.total} correct · Net {wt.net})
+                </span>
+              </div>
+              <a class="btn btn-primary" style="font-size:0.82rem; padding:0.3rem 0.65rem;" href={`/lessons/${wt.lesson_id}/`}>
+                Revise Lesson →
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
 
       <div class="card">
-        <h3 style="margin-top:0;">Answer Key &amp; Explanations</h3>
-        {questions.map((q, idx) => {
+        <h3 style="margin:0 0 0.6rem;">Detailed Answer Review (with SCERT Source Citations)</h3>
+        {questions.slice(0, 50).map((q) => {
           const picked = answers[q.question_id];
-          const isRight = picked === q.correct_option;
+          const ok = picked === q.correct_option;
           return (
-            <div key={q.question_id} class="subtopic-card">
-              <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.25rem;">
-                <span class="badge">Q{idx + 1}</span>
-                <span class={`badge ${!picked ? "" : isRight ? "badge-ok" : "badge-pending"}`}>
-                  {!picked ? "Skipped" : isRight ? "Correct (+1)" : `Wrong (${picked}) · −0.333`}
+            <div key={q.question_id} style="border-bottom:1px solid var(--border); padding:0.65rem 0;">
+              <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:0.25rem;">
+                <span class={`badge ${ok ? "badge-ok" : picked ? "badge-warn" : ""}`}>
+                  Q{q.exam_qno}: {ok ? "Correct" : picked ? `Wrong (${picked})` : "Skipped"} · Key: {q.correct_option}
                 </span>
-                <span class="badge badge-cite">Key: {q.correct_option}</span>
+                {q.last_appeared_year && <span class="badge badge-primary">KPSC {q.last_appeared_year}</span>}
               </div>
-              <p style="margin:0.15rem 0; font-weight:600;">{q.stem.en}</p>
-              <p style="margin:0.2rem 0 0; font-size:0.88rem; color:var(--muted);">
-                {q.explanation.en}
+              <p style="margin:0.2rem 0; font-weight:600; font-size:0.92rem;">{q.stem.ml || q.stem.en}</p>
+              <p style="margin:0.2rem 0 0; font-size:0.84rem; color:var(--muted);">
+                {q.explanation.en || q.explanation.ml}
               </p>
-              {q.explanation.ml && (
-                <p lang="ml" style="margin:0.15rem 0 0; font-size:0.86rem; color:var(--muted);">{q.explanation.ml}</p>
-              )}
             </div>
           );
         })}

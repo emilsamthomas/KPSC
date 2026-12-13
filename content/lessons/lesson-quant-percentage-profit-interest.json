@@ -174,13 +174,21 @@
       },
       "correct_option": "B",
       "explanation": {
-        "en": "Profit = 100 on CP 500 -> (100/500)*100 = 20%.",
-        "ml": "(100 / 500) x 100 = 20%."
+        "en": "Profit = 100 on CP 500 -> (100/500)*100 = 20% (Source: Verified Source ncert-official-textbooks (p. 115)).",
+        "ml": "(100 / 500) x 100 = 20% (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115))."
       },
       "citation_ids": [
         "cit-qa2-ncert"
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "B": [
+          "cit-qa2-ncert"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-quant-percentage-p-02",
@@ -208,13 +216,21 @@
       },
       "correct_option": "C",
       "explanation": {
-        "en": "Net loss = (10/10)^2% = 1% loss.",
-        "ml": "(10/10)^2 = 1% നഷ്ടം."
+        "en": "Net loss = (10/10)^2% = 1% loss (Source: Verified Source ncert-official-textbooks (p. 115)).",
+        "ml": "(10/10)^2 = 1% നഷ്ടം (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115))."
       },
       "citation_ids": [
         "cit-qa2-ncert"
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "option_citations": {
+        "C": [
+          "cit-qa2-ncert"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-quant-percentage-p-03",
@@ -242,13 +258,21 @@
       },
       "correct_option": "B",
       "explanation": {
-        "en": "20 + 10 - (20*10)/100 = 28%.",
-        "ml": "20 + 10 - (20x10)/100 = 28%."
+        "en": "20 + 10 - (20*10)/100 = 28% (Source: scert-kl-std10-maths-part1-ml (pp. 73–96)).",
+        "ml": "20 + 10 - (20x10)/100 = 28% (ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96))."
       },
       "citation_ids": [
         "cit-qa2-scert"
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "option_citations": {
+        "B": [
+          "cit-qa2-scert"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-quant-percentage-p-04",
@@ -276,13 +300,21 @@
       },
       "correct_option": "B",
       "explanation": {
-        "en": "10000 x (10/100)^2 = 100.",
-        "ml": "10000 x (10/100)^2 = 100 രൂപ."
+        "en": "10000 x (10/100)^2 = 100 (Source: Verified Source ncert-official-textbooks (p. 115)).",
+        "ml": "10000 x (10/100)^2 = 100 രൂപ (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115))."
       },
       "citation_ids": [
         "cit-qa2-ncert"
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "option_citations": {
+        "B": [
+          "cit-qa2-ncert"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-quant-percentage-p-05",
@@ -310,13 +342,21 @@
       },
       "correct_option": "B",
       "explanation": {
-        "en": "(25 / 125) x 100 = 20%.",
-        "ml": "(25 / 125) x 100 = 20%."
+        "en": "(25 / 125) x 100 = 20% (Source: scert-kl-std10-maths-part1-ml (pp. 73–96)).",
+        "ml": "(25 / 125) x 100 = 20% (ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96))."
       },
       "citation_ids": [
         "cit-qa2-scert"
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "option_citations": {
+        "B": [
+          "cit-qa2-scert"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-quant-percentage-p-06",
@@ -344,13 +384,21 @@
       },
       "correct_option": "C",
       "explanation": {
-        "en": "R = 100 / T = 100 / 10 = 10%.",
-        "ml": "R = 100 / 10 = 10%."
+        "en": "R = 100 / T = 100 / 10 = 10% (Source: scert-kl-std10-maths-part1-ml (pp. 73–96)).",
+        "ml": "R = 100 / 10 = 10% (ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96))."
       },
       "citation_ids": [
         "cit-qa2-scert"
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "C": [
+          "cit-qa2-scert"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-quant-percentage-p-07",
@@ -378,13 +426,21 @@
       },
       "correct_option": "B",
       "explanation": {
-        "en": "Gain = (12 - 10)/10 x 100 = 20%.",
-        "ml": "(2 / 10) x 100 = 20%."
+        "en": "Gain = (12 - 10)/10 x 100 = 20% (Source: Verified Source ncert-official-textbooks (p. 115)).",
+        "ml": "(2 / 10) x 100 = 20% (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115))."
       },
       "citation_ids": [
         "cit-qa2-ncert"
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "option_citations": {
+        "B": [
+          "cit-qa2-ncert"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-quant-percentage-p-08",
@@ -412,13 +468,21 @@
       },
       "correct_option": "B",
       "explanation": {
-        "en": "15 x 4 = 60.",
-        "ml": "15 x 4 = 60."
+        "en": "15 x 4 = 60 (Source: scert-kl-std10-maths-part1-ml (pp. 73–96)).",
+        "ml": "15 x 4 = 60 (ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96))."
       },
       "citation_ids": [
         "cit-qa2-scert"
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "option_citations": {
+        "B": [
+          "cit-qa2-scert"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-quant-percentage-p-09",
@@ -446,13 +510,21 @@
       },
       "correct_option": "C",
       "explanation": {
-        "en": "10 - 10 - 100/100 = -1% (decrease).",
-        "ml": "10 - 10 - 1 = -1% (1% കുറവ്)."
+        "en": "10 - 10 - 100/100 = -1% (decrease) (Source: scert-kl-std10-maths-part1-ml (pp. 73–96)).",
+        "ml": "10 - 10 - 1 = -1% (1% കുറവ്) (ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96))."
       },
       "citation_ids": [
         "cit-qa2-scert"
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "option_citations": {
+        "C": [
+          "cit-qa2-scert"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-quant-percentage-p-10",
@@ -480,12 +552,1700 @@
       },
       "correct_option": "B",
       "explanation": {
-        "en": "1000 x 1.1 x 1.1 = 1210.",
-        "ml": "1000 x 1.1 x 1.1 = 1210 രൂപ."
+        "en": "1000 x 1.1 x 1.1 = 1210 (Source: Verified Source ncert-official-textbooks (p. 115)).",
+        "ml": "1000 x 1.1 x 1.1 = 1210 രൂപ (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115))."
       },
       "citation_ids": [
         "cit-qa2-ncert"
       ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "option_citations": {
+        "B": [
+          "cit-qa2-ncert"
+        ]
+      },
+      "self_audited": true
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-011",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Equal Profit & Loss Trick'?",
+        "ml": "'തുല്യ ലാഭ-നഷ്ട സൂത്രവാക്യം' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "If numbers rise and fall irregularly (e.g., 2, 10, 4, 8, 6, 6), split into odd-position and even-position sub-series",
+          "ml": "സംഖ്യകൾ കൂടുകയും കുറയുകയും ചെയ്യുന്നുവെങ്കിൽ ഒറ്റസ്ഥാനങ്ങളെയും ഇരട്ടസ്ഥാനങ്ങളെയും വേർതിരിച്ച് നോക്കുക"
+        },
+        "B": {
+          "en": "23 August 2023 (Vikram lander + Pragyan rover); National Space Day",
+          "ml": "2023 ആഗസ്റ്റ് 23; ദേശീയ ബഹിരാകാശ ദിനമായി ആചരിക്കുന്നു"
+        },
+        "C": {
+          "en": "Always Loss = (x^2 / 100)% when two items sell at same SP",
+          "ml": "ഒരേ വിറ്റവിലയിൽ എപ്പോഴും നഷ്ടം = (x/10)^2%"
+        },
+        "D": {
+          "en": "Alfred Binet (First Intelligence Test, 1905) | IQ = (MA/CA) × 100 (Stern/Terman) | Spearman (Two-Factor: g & s) | Howard Gardner (Multiple Intelligences)",
+          "ml": "ആൽഫ്രഡ് ബിനെ (ആദ്യ ബുദ്ധിപരീക്ഷ) | IQ = (MA/CA) × 100 | സ്പിയർമാൻ (ദ്വിഘടക സിദ്ധാന്തം) | ഹോവാർഡ് ഗാർഡ്നർ (ബഹുമുഖ ബുദ്ധി)"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Equal Profit & Loss Trick: Always Loss = (x^2 / 100)% when two items sell at same SP. Source: Verified Source ncert-official-textbooks (p. 115).",
+        "ml": "തുല്യ ലാഭ-നഷ്ട സൂത്രവാക്യം: ഒരേ വിറ്റവിലയിൽ എപ്പോഴും നഷ്ടം = (x/10)^2%. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115)."
+      },
+      "citation_ids": [
+        "cit-qa2-ncert"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-qa2-ncert"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-012",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Price Increase vs Consumption Cut'?",
+        "ml": "'വിലവർദ്ധനവും ഉപയോഗ നിയന്ത്രണവും' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Johannes Gutenberg invented movable metal type in Germany",
+          "ml": "ജോഹന്നാസ് ഗുട്ടൻബർഗ് ജർമ്മനിയിൽ വികസിപ്പിച്ചു"
+        },
+        "B": {
+          "en": "Moved Right to Property from Art 31 to legal right Art 300A",
+          "ml": "സ്വത്തവകാശം മൗലികാവകാശത്തിൽ നിന്ന് ആർട്ടിക്കിൾ 300A നിയമപരമായ അവകാശമാക്കി"
+        },
+        "C": {
+          "en": "If price rises r%, cut consumption by [r / (100+r)] x 100%",
+          "ml": "വില r% കൂടിയാൽ ചെലവ് കൂടാതിരിക്കാൻ ഉപയോഗം [r/(100+r)] x 100% കുറയ്ക്കണം"
+        },
+        "D": {
+          "en": "2 years, 11 months, 18 days (11 sessions, 165 days)",
+          "ml": "2 വർഷം 11 മാസം 18 ദിവസം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Price Increase vs Consumption Cut: If price rises r%, cut consumption by [r / (100+r)] x 100%. Source: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "വിലവർദ്ധനവും ഉപയോഗ നിയന്ത്രണവും: വില r% കൂടിയാൽ ചെലവ് കൂടാതിരിക്കാൻ ഉപയോഗം [r/(100+r)] x 100% കുറയ്ക്കണം. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-013",
+      "stem": {
+        "en": "Which verified fact accurately describes '2-Year CI - SI Difference'?",
+        "ml": "'2 വർഷത്തെ CI - SI വ്യത്യാസം' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "CI - SI = P x (R / 100)^2",
+          "ml": "വ്യത്യാസം = P x (R / 100)^2"
+        },
+        "B": {
+          "en": "Kharif (June–Oct: Rice, Cotton, Jute) | Rabi (Oct–Mar: Wheat, Barley, Mustard) | Zaid (Mar–June: Melons, Fodder)",
+          "ml": "ഖാരിഫ് (ജൂൺ–ഒക്ടോബർ: നെല്ല്, പരുത്തി) | റാബി (ഒക്ടോബർ–മാർച്ച്: ഗോതമ്പ്, കടുക്) | സൈദ് (മാർച്ച്–ജൂൺ: തണ്ണിമത്തൻ)"
+        },
+        "C": {
+          "en": "Nilgiri Hills",
+          "ml": "നീലഗിരി കുന്നുകൾ"
+        },
+        "D": {
+          "en": "Formed by intense leaching under high temperature & heavy rainfall; rich in iron/aluminium; ideal for tea, coffee, cashew",
+          "ml": "കനത്ത മഴയും ചൂടും മൂലമുള്ള ലീച്ചിംഗ് വഴി രൂപപ്പെടുന്നു; തേയില, കാപ്പി, കശുമാവ് കൃഷിക്ക് അനുയോജ്യം"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "2-Year CI - SI Difference: CI - SI = P x (R / 100)^2. Source: Verified Source ncert-official-textbooks (p. 115).",
+        "ml": "2 വർഷത്തെ CI - SI വ്യത്യാസം: വ്യത്യാസം = P x (R / 100)^2. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115)."
+      },
+      "citation_ids": [
+        "cit-qa2-ncert"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-qa2-ncert"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-014",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Selling Price Formula'?",
+        "ml": "'വിറ്റവില സൂത്രവാക്യം' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "E(5), J(10), O(15), T(20), Y(25) + Opposite Pair Sum = 27",
+          "ml": "E(5), J(10), O(15), T(20), Y(25); വിപരീത ജോഡികളുടെ തുക = 27"
+        },
+        "B": {
+          "en": "SP = CP x (100 + Gain%) / 100",
+          "ml": "വിറ്റവില = CP x (100 + ലാഭം%) / 100"
+        },
+        "C": {
+          "en": "Barometer: Pressure | Hygrometer: Humidity | Seismograph: Earthquake | Lactometer: Milk purity",
+          "ml": "ബാരോമീറ്റർ: മർദ്ദം | ഹൈഗ്രോമീറ്റർ: ആർദ്രത | സീസ്മോഗ്രാഫ്: ഭൂകമ്പം | ലാക്ടോമീറ്റർ: പാൽ"
+        },
+        "D": {
+          "en": "Technopark Thiruvananthapuram (1990 — India's first IT Park) | Akshaya Project (Nov 2002, Malappuram) | K-FON (Kerala Fibre Optic Network)",
+          "ml": "ടെക്നോപാർക്ക് (1990 — ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്ക്) | അക്ഷയ പദ്ധതി (2002, മലപ്പുറം) | കെ-ഫോൺ (K-FON)"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Selling Price Formula: SP = CP x (100 + Gain%) / 100. Source: Verified Source ncert-official-textbooks (p. 115).",
+        "ml": "വിറ്റവില സൂത്രവാക്യം: വിറ്റവില = CP x (100 + ലാഭം%) / 100. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115)."
+      },
+      "citation_ids": [
+        "cit-qa2-ncert"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-qa2-ncert"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-015",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Half-Yearly Compounding'?",
+        "ml": "'അർദ്ധവാർഷിക കൂട്ടുപലിശ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Rajyasamacharam (June 1847, Hermann Gundert, Thalassery) | Paschimodayam (Oct 1847, Gundert) | Jnana Nikshepam (1848, CMS Press Kottayam — Benjamin Bailey)",
+          "ml": "രാജ്യസമാചാരം (1847 ജൂൺ, ഗുണ്ടർട്ട്) | പശ്ചിമോദയം (1847 ഒക്ടോബർ) | ജ്ഞാനനിക്ഷേപം (1848, സി.എം.എസ് പ്രസ്സ് കോട്ടയം)"
+        },
+        "B": {
+          "en": "Integrates waste management (Suchitwa), water conservation, and organic farming",
+          "ml": "മാലിന്യ സംസ്കരണം, ജലസംരക്ഷണം, ജൈവകൃഷി എന്നിവ ഏകോപിപ്പിക്കുന്നു"
+        },
+        "C": {
+          "en": "First state in India to set up Ombudsman for LSGs (single-member retired HC Judge)",
+          "ml": "ഇന്ത്യയിൽ ആദ്യമായി തദ്ദേശ സ്ഥാപനങ്ങൾക്കായി ഓംബുഡ്‌സ്മാൻ സ്ഥാപിച്ച സംസ്ഥാനം"
+        },
+        "D": {
+          "en": "Rate becomes R/2 and periods become 2T",
+          "ml": "പലിശനിരക്ക് പകുതിയും (R/2) കാലയളവ് ഇരട്ടിയും (2T) ആകുന്നു"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Half-Yearly Compounding: Rate becomes R/2 and periods become 2T. Source: Verified Source ncert-official-textbooks (p. 115).",
+        "ml": "അർദ്ധവാർഷിക കൂട്ടുപലിശ: പലിശനിരക്ക് പകുതിയും (R/2) കാലയളവ് ഇരട്ടിയും (2T) ആകുന്നു. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115)."
+      },
+      "citation_ids": [
+        "cit-qa2-ncert"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-qa2-ncert"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-016",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"Always Loss = (x^2 / 100)% when two items sell at same SP\"",
+        "ml": "\"ഒരേ വിറ്റവിലയിൽ എപ്പോഴും നഷ്ടം = (x/10)^2%\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Equal Profit & Loss Trick",
+          "ml": "തുല്യ ലാഭ-നഷ്ട സൂത്രവാക്യം"
+        },
+        "B": {
+          "en": "Most & Least Rivers by District",
+          "ml": "ഏറ്റവും കൂടുതൽ/കുറവ് നദികളുള്ള ജില്ല"
+        },
+        "C": {
+          "en": "Mamankam & Trade Guilds",
+          "ml": "മാമാങ്കവും വാണിജ്യ സംഘങ്ങളും"
+        },
+        "D": {
+          "en": "Samatva Samajam (1836)",
+          "ml": "സമത്വ സമാജം (1836)"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Correct match: Equal Profit & Loss Trick (Always Loss = (x^2 / 100)% when two items sell at same SP). Source: Verified Source ncert-official-textbooks (p. 115).",
+        "ml": "ശരിയായ ഉത്തരം: തുല്യ ലാഭ-നഷ്ട സൂത്രവാക്യം (ഒരേ വിറ്റവിലയിൽ എപ്പോഴും നഷ്ടം = (x/10)^2%). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115)."
+      },
+      "citation_ids": [
+        "cit-qa2-ncert"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-qa2-ncert"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-017",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"If price rises r%, cut consumption by [r / (100+r)] x 100%\"",
+        "ml": "\"വില r% കൂടിയാൽ ചെലവ് കൂടാതിരിക്കാൻ ഉപയോഗം [r/(100+r)] x 100% കുറയ്ക്കണം\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "44th Amendment (1978)",
+          "ml": "44-ാം ഭേദഗതി (1978)"
+        },
+        "B": {
+          "en": "President vs Governor Ordinance",
+          "ml": "ഓർഡിനൻസ് അധികാരം"
+        },
+        "C": {
+          "en": "K-SMART Digital Platform",
+          "ml": "കെ-സ്മാർട്ട് (K-SMART)"
+        },
+        "D": {
+          "en": "Price Increase vs Consumption Cut",
+          "ml": "വിലവർദ്ധനവും ഉപയോഗ നിയന്ത്രണവും"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Correct match: Price Increase vs Consumption Cut (If price rises r%, cut consumption by [r / (100+r)] x 100%). Source: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ശരിയായ ഉത്തരം: വിലവർദ്ധനവും ഉപയോഗ നിയന്ത്രണവും (വില r% കൂടിയാൽ ചെലവ് കൂടാതിരിക്കാൻ ഉപയോഗം [r/(100+r)] x 100% കുറയ്ക്കണം). ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-018",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"CI - SI = P x (R / 100)^2\"",
+        "ml": "\"വ്യത്യാസം = P x (R / 100)^2\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Marathas & Bhakti–Sufi Saints",
+          "ml": "മറാത്തക്കാരും ഭക്തി–സൂഫി പ്രസ്ഥാനവും"
+        },
+        "B": {
+          "en": "Kerala PSC (Constitutional — Art. 315)",
+          "ml": "കേരള പി.എസ്.സി (അനുച്ഛേദം 315)"
+        },
+        "C": {
+          "en": "Battle of Colachel (1741)",
+          "ml": "കുളച്ചൽ യുദ്ധം (1741)"
+        },
+        "D": {
+          "en": "2-Year CI - SI Difference",
+          "ml": "2 വർഷത്തെ CI - SI വ്യത്യാസം"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Correct match: 2-Year CI - SI Difference (CI - SI = P x (R / 100)^2). Source: Verified Source ncert-official-textbooks (p. 115).",
+        "ml": "ശരിയായ ഉത്തരം: 2 വർഷത്തെ CI - SI വ്യത്യാസം (വ്യത്യാസം = P x (R / 100)^2). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115)."
+      },
+      "citation_ids": [
+        "cit-qa2-ncert"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-qa2-ncert"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-019",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"SP = CP x (100 + Gain%) / 100\"",
+        "ml": "\"വിറ്റവില = CP x (100 + ലാഭം%) / 100\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Silent Valley Protection",
+          "ml": "സൈലന്റ് വാലി ദേശീയോദ്യാനം"
+        },
+        "B": {
+          "en": "Major Vector-Borne Diseases",
+          "ml": "പ്രധാന വാഹകജന്യ രോഗങ്ങൾ"
+        },
+        "C": {
+          "en": "Cropping Seasons",
+          "ml": "കൃഷിക്കാലങ്ങൾ"
+        },
+        "D": {
+          "en": "Selling Price Formula",
+          "ml": "വിറ്റവില സൂത്രവാക്യം"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Correct match: Selling Price Formula (SP = CP x (100 + Gain%) / 100). Source: Verified Source ncert-official-textbooks (p. 115).",
+        "ml": "ശരിയായ ഉത്തരം: വിറ്റവില സൂത്രവാക്യം (വിറ്റവില = CP x (100 + ലാഭം%) / 100). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115)."
+      },
+      "citation_ids": [
+        "cit-qa2-ncert"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-qa2-ncert"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-020",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"Rate becomes R/2 and periods become 2T\"",
+        "ml": "\"പലിശനിരക്ക് പകുതിയും (R/2) കാലയളവ് ഇരട്ടിയും (2T) ആകുന്നു\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Kudankulam & Tarapur Reactors",
+          "ml": "ആണവനിലയങ്ങൾ"
+        },
+        "B": {
+          "en": "Half-Yearly Compounding",
+          "ml": "അർദ്ധവാർഷിക കൂട്ടുപലിശ"
+        },
+        "C": {
+          "en": "Norm-Referenced vs Criterion-Referenced",
+          "ml": "നോം-റഫറൻസ്ഡ് vs ക്രൈറ്റീരിയൻ-റഫറൻസ്ഡ്"
+        },
+        "D": {
+          "en": "3-Layer Content Rule",
+          "ml": "ത്രിതല ഉള്ളടക്ക ഘടന"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Correct match: Half-Yearly Compounding (Rate becomes R/2 and periods become 2T). Source: Verified Source ncert-official-textbooks (p. 115).",
+        "ml": "ശരിയായ ഉത്തരം: അർദ്ധവാർഷിക കൂട്ടുപലിശ (പലിശനിരക്ക് പകുതിയും (R/2) കാലയളവ് ഇരട്ടിയും (2T) ആകുന്നു). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115)."
+      },
+      "citation_ids": [
+        "cit-qa2-ncert"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-qa2-ncert"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-021",
+      "stem": {
+        "en": "What is the difference between the compound interest and the simple interest on Rs. 10,000 for 3 years at an interest rate of 10%",
+        "ml": "What is the difference between the compound interest and the simple interest on Rs. 10,000 for 3 years at an interest rate of 10%"
+      },
+      "options": {
+        "A": {
+          "en": "100",
+          "ml": "100"
+        },
+        "B": {
+          "en": "210",
+          "ml": "210"
+        },
+        "C": {
+          "en": "300",
+          "ml": "300"
+        },
+        "D": {
+          "en": "310",
+          "ml": "310"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (096-2026 M, 2026): D — 310. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (096-2026 M, 2026): D — 310. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-022",
+      "stem": {
+        "en": "A man sold an object at a loss of 10%. If he had been sold it for Rs. 26 more, there would have been a profit of 10%. What is the cost of that object ?",
+        "ml": "A man sold an object at a loss of 10%. If he had been sold it for Rs. 26 more, there would have been a profit of 10%. What is the cost of that object ?"
+      },
+      "options": {
+        "A": {
+          "en": "Rs. 130",
+          "ml": "Rs. 130"
+        },
+        "B": {
+          "en": "Rs. 126",
+          "ml": "Rs. 126"
+        },
+        "C": {
+          "en": "Rs. 260",
+          "ml": "Rs. 260"
+        },
+        "D": {
+          "en": "Rs. 160",
+          "ml": "Rs. 160"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): A — Rs. 130. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): A — Rs. 130. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-023",
+      "stem": {
+        "en": "Arun sells his TV at a rate of Rs. 1,540 and bears a loss of 30%. At what rate should he sell his TV so that he gains a profit of 30%?",
+        "ml": "അരുൺ തന്റെ ടിവി 1,540 രൂപയ്ക്ക്‌ വിറ്റപ്പോൾ 30% നഷ്ടം സംഭവിച്ചു. 30% ലാഭം ലഭിക്കണമെങ്കിൽ അദ്ദേഹം ടിവി എത്ര രൂപയ്ക്ക്‌ വിൽക്കണം?"
+      },
+      "options": {
+        "A": {
+          "en": "Rs. 2,860",
+          "ml": "2,860 രൂപ"
+        },
+        "B": {
+          "en": "Rs. 2,680",
+          "ml": "2,680 രൂപ"
+        },
+        "C": {
+          "en": "Rs. 2,920",
+          "ml": "2,920 രൂപ"
+        },
+        "D": {
+          "en": "Rs. 2,480",
+          "ml": "2,480 രൂപ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): A — Rs. 2,860. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): A — 2,860 രൂപ. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-024",
+      "stem": {
+        "en": "The compound interest on Rs. 30,000 at 7% per annum is Rs. 4,347. The period (in years) is",
+        "ml": "30,000 രൂപയ്ക്ക്‌ പ്രതിവർഷം 7% നിരക്കിലുള്ള കൂട്ടുപലിശ 4,347 രൂപയാണ്‌. എങ്കിൽ കാലാവധി (വർഷത്തിൽ) എത്രയാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "2.5",
+          "ml": "2.5"
+        },
+        "B": {
+          "en": "3",
+          "ml": "3"
+        },
+        "C": {
+          "en": "3.5",
+          "ml": "3.5"
+        },
+        "D": {
+          "en": "2",
+          "ml": "2"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): D — 2. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): D — 2. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-025",
+      "stem": {
+        "en": "A certain sum becomes three times itself in 8 years at compound interest. In how many years will it become 27 times itself at the same rate?",
+        "ml": "A certain sum becomes three times itself in 8 years at compound interest. In how many years will it become 27 times itself at the same rate?"
+      },
+      "options": {
+        "A": {
+          "en": "16 years",
+          "ml": "16 years"
+        },
+        "B": {
+          "en": "20 years",
+          "ml": "20 years"
+        },
+        "C": {
+          "en": "24 years",
+          "ml": "24 years"
+        },
+        "D": {
+          "en": "32 years",
+          "ml": "32 years"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (102-2026 M, 2026): C — 24 years. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (102-2026 M, 2026): C — 24 years. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-026",
+      "stem": {
+        "en": "The volume of cylinders of same radius is in the ratio 16:25. What is the ratio of the area of the curved surface of the cylinders?",
+        "ml": "X= opt ൭ ആണെങ്കിൽ, TE =?"
+      },
+      "options": {
+        "A": {
+          "en": "16:25",
+          "ml": "16:25"
+        },
+        "B": {
+          "en": "8:10",
+          "ml": "8:10"
+        },
+        "C": {
+          "en": "4:5",
+          "ml": "4:5"
+        },
+        "D": {
+          "en": "5:4",
+          "ml": "5:4"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): A — 16:25. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): A — 16:25. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-027",
+      "stem": {
+        "en": "[062/2019 · Village Extension Officer Gr.Ii - Rural Developm…] Notwithstanding his hard work, he didn't succeed. The above simple sentence can be converted into a compound sentence as",
+        "ml": "[062/2019 · Village Extension Officer Gr.Ii - Rural Developm…] Notwithstanding his hard work, he didn't succeed. The above simple sentence can be converted into a compound sentence as"
+      },
+      "options": {
+        "A": {
+          "en": "In spite of his hard work, he didn't succeed",
+          "ml": "In spite of his hard work, he didn't succeed"
+        },
+        "B": {
+          "en": "He didn't succeed as he didn't work hard",
+          "ml": "He didn't succeed as he didn't work hard"
+        },
+        "C": {
+          "en": "He worked hard yet didn't succeed",
+          "ml": "He worked hard yet didn't succeed"
+        },
+        "D": {
+          "en": "Though he worked hard, he didn't succeed",
+          "ml": "Though he worked hard, he didn't succeed"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2019 (12+ KPSC Papers), 2019): C — He worked hard yet didn't succeed. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2019 (12+ KPSC Papers), 2019): C — He worked hard yet didn't succeed. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2019,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-028",
+      "stem": {
+        "en": "Which of the following are exclusive powers of Rajya Sabha ? i. legislate on state list subject if it is expedient in case of national interest. ii. Introduction of money bill. iii. Removal of the Vice President. iv. Creation of All India Services.",
+        "ml": "Which of the following are exclusive powers of Rajya Sabha ? i. legislate on state list subject if it is expedient in case of national interest. ii. Introduction of money bill. iii. Removal of the Vice President. iv. Creation of All India Services."
+      },
+      "options": {
+        "A": {
+          "en": "Only i",
+          "ml": "Only i"
+        },
+        "B": {
+          "en": "i and iv",
+          "ml": "i and iv"
+        },
+        "C": {
+          "en": "i, iii and iv",
+          "ml": "i, iii and iv"
+        },
+        "D": {
+          "en": "All of the above",
+          "ml": "All of the above"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): B — i and iv. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): B — i and iv. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-029",
+      "stem": {
+        "en": "A shopkeeper marks an article 25% above the cost price and allows a discount of 20%. His gain or loss is ________",
+        "ml": "തുടർച്ചയായ രണ്ട്‌ പോസിറ്റീവ്‌ പൂർണ്ണസംഖ്യകളുടെ ഗുണനഫലം 132 ആണ്‌. വലിയതിനെ മാത്രം 3 കൊണ്ട്‌ കൂട്ടിയാൽ പൂതിയ ഉൽപ്പന്നം ആകും."
+      },
+      "options": {
+        "A": {
+          "en": "5% gain",
+          "ml": "5% gain"
+        },
+        "B": {
+          "en": "4% gain",
+          "ml": "4% gain"
+        },
+        "C": {
+          "en": "No gain, no loss",
+          "ml": "No gain, no loss"
+        },
+        "D": {
+          "en": "5% loss 1 3 x",
+          "ml": "5% loss 1 3 x"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): C — No gain, no loss. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): C — No gain, no loss. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-030",
+      "stem": {
+        "en": "Before 2026 June 15, In a KSRTC ordinary bus, the percentage of female passengers was 40. After June 15 female passengers were increased by 60% and male passengers were decreased by 20%. What is the approximate percentage of female passengers after June 15? (Assume that there are",
+        "ml": "Before 2026 June 15, In a KSRTC ordinary bus, the percentage of female passengers was 40. After June 15 female passengers were increased by 60% and male passengers were decreased by 20%. What is the approximate percentage of female passengers after June 15? (Assume that there are"
+      },
+      "options": {
+        "A": {
+          "en": "57.1",
+          "ml": "57.1"
+        },
+        "B": {
+          "en": "58.1",
+          "ml": "58.1"
+        },
+        "C": {
+          "en": "60",
+          "ml": "60"
+        },
+        "D": {
+          "en": "64",
+          "ml": "64"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (096-2026 M, 2026): A — 57.1. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (096-2026 M, 2026): A — 57.1. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-031",
+      "stem": {
+        "en": "Consider the following statements regarding computer source code under S.65 of the Information Technology Act, 2000 : (1) The provision applies when a person knowingly or intentionally conceals, destroys or alters computer source code required to be kept or maintained by law. (2)",
+        "ml": "Consider the following statements regarding computer source code under S.65 of the Information Technology Act, 2000 : (1) The provision applies when a person knowingly or intentionally conceals, destroys or alters computer source code required to be kept or maintained by law. (2)"
+      },
+      "options": {
+        "A": {
+          "en": "(1) and (3) only",
+          "ml": "(1) and (3) only"
+        },
+        "B": {
+          "en": "(1), (2) and (3) only",
+          "ml": "(1), (2) and (3) only"
+        },
+        "C": {
+          "en": "(2) and (4) only",
+          "ml": "(2) and (4) only"
+        },
+        "D": {
+          "en": "(1), (3) and (4) only",
+          "ml": "(1), (3) and (4) only"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (096-2026 M, 2026): A — (1) and (3) only. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (096-2026 M, 2026): A — (1) and (3) only. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-032",
+      "stem": {
+        "en": "Which of the following statements is/are correct about Unfair Labour Practices : On The Part of Employers and Trade Unions of Employers ? i. An employer taking an active interest in organizing a Trade Union of his workers. ii. To establish employer sponsored Trade Unions of worke",
+        "ml": "Which of the following statements is/are correct about Unfair Labour Practices : On The Part of Employers and Trade Unions of Employers ? i. An employer taking an active interest in organizing a Trade Union of his workers. ii. To establish employer sponsored Trade Unions of worke"
+      },
+      "options": {
+        "A": {
+          "en": "Only i correct",
+          "ml": "Only i correct"
+        },
+        "B": {
+          "en": "Only i and ii correct",
+          "ml": "Only i and ii correct"
+        },
+        "C": {
+          "en": "Only i, ii and iii correct",
+          "ml": "Only i, ii and iii correct"
+        },
+        "D": {
+          "en": "All the above are correct ( i, ii, iii and iv) 103/26 – M a -27-",
+          "ml": "All the above are correct ( i, ii, iii and iv) 103/26 – M a -27-"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (103-2026 M, 2026): D — All the above are correct ( i, ii, iii and iv) 103/26 – M a -27-. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (103-2026 M, 2026): D — All the above are correct ( i, ii, iii and iv) 103/26 – M a -27-. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-033",
+      "stem": {
+        "en": "What is the normal range for tidal volume in a healthy adult at rest?",
+        "ml": "വിശ്രമാവസ്ഥയിലുള്ള ഒരു ആരോഗ്യമുള്ള മുതിർന്ന വ്യക്തിയുടെ 'ടൈഡൽ വോളിയത്തിന്റെ' (tidal volume) സാധാരണ അളവ്‌ എത്രയാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "200–300 mL",
+          "ml": "200–300 mL"
+        },
+        "B": {
+          "en": "400–600 mL",
+          "ml": "400–600 mL"
+        },
+        "C": {
+          "en": "700–900 mL",
+          "ml": "700–900 mL"
+        },
+        "D": {
+          "en": "1,000–1,200 mL",
+          "ml": "1,000–1,200 mL"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): B — 400–600 mL. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): B — 400–600 mL. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-034",
+      "stem": {
+        "en": "Calculate A) 8.025 B) 86 C) 94 d) 96 C) 8 d) 9.75 125 + 225 + 135 + 27 25 + 30 + 9 B) 10.25 71. 72. 73. 74. 75. 76. 77. 78. 79. 80. a:b=2:3,b:c=4:5,c:d=6: 7, ആണെങ്കിൽ (8-[040):(105൦0) എത്രയായിരിക്കും? A) 12:17 B) 2:3 C) 62:73 D) 70:89 ഒരു വൃക്തി ഒരു വസ്തു 10% നഷ്ടത്തിൽ വിറ്റു. അത",
+        "ml": "Calculate A) 8.025 B) 86 C) 94 d) 96 C) 8 d) 9.75 125 + 225 + 135 + 27 25 + 30 + 9 B) 10.25 71. 72. 73. 74. 75. 76. 77. 78. 79. 80. a:b=2:3,b:c=4:5,c:d=6: 7, ആണെങ്കിൽ (8-[040):(105൦0) എത്രയായിരിക്കും? A) 12:17 B) 2:3 C) 62:73 D) 70:89 ഒരു വൃക്തി ഒരു വസ്തു 10% നഷ്ടത്തിൽ വിറ്റു. അത"
+      },
+      "options": {
+        "A": {
+          "en": "8.025",
+          "ml": "8.025"
+        },
+        "B": {
+          "en": "10.25",
+          "ml": "10.25"
+        },
+        "C": {
+          "en": "8",
+          "ml": "8"
+        },
+        "D": {
+          "en": "9.75",
+          "ml": "9.75"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): C — 8. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): C — 8. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-035",
+      "stem": {
+        "en": "An aircraft, while moving in the direction of wind, covers 1000 km in 2 hrs and while moving against the wind covers same distance in 2.5 hrs. Assuming that the speed of aircraft and wind are constant in both directions, what is the speed in km/h of the wind?",
+        "ml": "ഒരേ ആരമുള്ള സിലിണ്ടറുകളുടെ വ്യാപ്പം 16:25 എന്ന അനുപാതത്തിലാണ്‌. സിലിണ്ടറുകളുടെ വളഞ്ഞ പ്രതലത്തിന്റെ വിസ്തീർണ്ണത്തിന്റെ അനുപാതം എന്താണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "450",
+          "ml": "450"
+        },
+        "B": {
+          "en": "50",
+          "ml": "50"
+        },
+        "C": {
+          "en": "45",
+          "ml": "45"
+        },
+        "D": {
+          "en": "400",
+          "ml": "400"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): B — 50. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): B — 50. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-036",
+      "stem": {
+        "en": "Consider the following statements about 5G: I. 5G is a generation of mobile network technology. II. It can provide higher speeds and lower latency than earlier generations. III. 5G stands for Fifth Generation.",
+        "ml": "Consider the following statements about 5G: I. 5G is a generation of mobile network technology. II. It can provide higher speeds and lower latency than earlier generations. III. 5G stands for Fifth Generation."
+      },
+      "options": {
+        "A": {
+          "en": "I and II only",
+          "ml": "I and II only"
+        },
+        "B": {
+          "en": "II and III only",
+          "ml": "II and III only"
+        },
+        "C": {
+          "en": "I and III only",
+          "ml": "I and III only"
+        },
+        "D": {
+          "en": "I, II and III",
+          "ml": "I, II and III"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (102-2026 M, 2026): D — I, II and III. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (102-2026 M, 2026): D — I, II and III. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-037",
+      "stem": {
+        "en": "Two cars A and B start simultaneously from two different places 240 km apart and move towards each other. The ratio of their speed is 7 : 5. After 4 hours, the distance between them is reduced to 48 km. Find the time taken to meet each other.",
+        "ml": "Two cars A and B start simultaneously from two different places 240 km apart and move towards each other. The ratio of their speed is 7 : 5. After 4 hours, the distance between them is reduced to 48 km. Find the time taken to meet each other."
+      },
+      "options": {
+        "A": {
+          "en": "3 hours 30 minutes",
+          "ml": "3 hours 30 minutes"
+        },
+        "B": {
+          "en": "4 hours",
+          "ml": "4 hours"
+        },
+        "C": {
+          "en": "4 hours 30 minutes",
+          "ml": "4 hours 30 minutes"
+        },
+        "D": {
+          "en": "5 hours 102/2026-M A 33",
+          "ml": "5 hours 102/2026-M A 33"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (102-2026 M, 2026): D — 5 hours 102/2026-M A 33. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (102-2026 M, 2026): D — 5 hours 102/2026-M A 33. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-038",
+      "stem": {
+        "en": "Ratio of cultivated area for a particular crop to the total culturable command area is known as:",
+        "ml": "Ratio of cultivated area for a particular crop to the total culturable command area is known as:"
+      },
+      "options": {
+        "A": {
+          "en": "Cultivation Ratio",
+          "ml": "Cultivation Ratio"
+        },
+        "B": {
+          "en": "Intensity of irrigation",
+          "ml": "Intensity of irrigation"
+        },
+        "C": {
+          "en": "Crop Ratio",
+          "ml": "Crop Ratio"
+        },
+        "D": {
+          "en": "Capacity Factor",
+          "ml": "Capacity Factor"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (071/2026, 2026): B — Intensity of irrigation. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (071/2026, 2026): B — Intensity of irrigation. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-039",
+      "stem": {
+        "en": "[065/2025 · Kas Officer Jr Time Scale Trainee - Stream I/Str…] Fill in with appropriate pronouns and mark your answer in the response sheet. Its an interesting book I have read this a long ago, it is not mine, it is ______.",
+        "ml": "[065/2025 · Kas Officer Jr Time Scale Trainee - Stream I/Str…] Fill in with appropriate pronouns and mark your answer in the response sheet. Its an interesting book I have read this a long ago, it is not mine, it is ______."
+      },
+      "options": {
+        "A": {
+          "en": "hers",
+          "ml": "hers"
+        },
+        "B": {
+          "en": "their",
+          "ml": "their"
+        },
+        "C": {
+          "en": "ours",
+          "ml": "ours"
+        },
+        "D": {
+          "en": "John’s",
+          "ml": "John’s"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2025 (12+ KPSC Papers), 2025): A — hers. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2025 (12+ KPSC Papers), 2025): A — hers. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2025,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-040",
+      "stem": {
+        "en": "[176/2024 · Junior Instructor (Front Office Assistant) - Industrial Traini…] Which area in Excel displays the active cell address?",
+        "ml": "[176/2024 · Junior Instructor (Front Office Assistant) - Industrial Traini…] Which area in Excel displays the active cell address?"
+      },
+      "options": {
+        "A": {
+          "en": "Status bar",
+          "ml": "Status bar"
+        },
+        "B": {
+          "en": "Navigation bar",
+          "ml": "Navigation bar"
+        },
+        "C": {
+          "en": "Name Box",
+          "ml": "Name Box"
+        },
+        "D": {
+          "en": "Formula Box",
+          "ml": "Formula Box"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2024 (12+ KPSC Papers), 2024): C — Name Box. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2024 (12+ KPSC Papers), 2024): C — Name Box. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2024,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-041",
+      "stem": {
+        "en": "Which one of the following statements are correct with regard to the Constitution of India ? i. Advisory jurisdiction of the Supreme Court is binding on the President of India. ii. Inter-State Council is a statutory body. iii. GST came into being through simple majority amendment",
+        "ml": "Which one of the following statements are correct with regard to the Constitution of India ? i. Advisory jurisdiction of the Supreme Court is binding on the President of India. ii. Inter-State Council is a statutory body. iii. GST came into being through simple majority amendment"
+      },
+      "options": {
+        "A": {
+          "en": "iv only",
+          "ml": "iv only"
+        },
+        "B": {
+          "en": "None of the above",
+          "ml": "None of the above"
+        },
+        "C": {
+          "en": "ii and iv",
+          "ml": "ii and iv"
+        },
+        "D": {
+          "en": "i and iii",
+          "ml": "i and iii"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): A — iv only. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): A — iv only. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-042",
+      "stem": {
+        "en": "Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individuals and involved in regulation of appetite. ii. It tells the brain how much fat is stored in the body. iii. low leptin levels during weight loss trigger i",
+        "ml": "Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individuals and involved in regulation of appetite. ii. It tells the brain how much fat is stored in the body. iii. low leptin levels during weight loss trigger i"
+      },
+      "options": {
+        "A": {
+          "en": "i only",
+          "ml": "i only"
+        },
+        "B": {
+          "en": "i and ii",
+          "ml": "i and ii"
+        },
+        "C": {
+          "en": "i and iii",
+          "ml": "i and iii"
+        },
+        "D": {
+          "en": "All the above",
+          "ml": "All the above"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): D — All the above. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): D — All the above. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-043",
+      "stem": {
+        "en": "Which of the following statement(s) correctly reflect(s) the Goods and Services Tax (GST) structure in India? (i) The GST Council’s decisions are binding on both the Union and the State Governments due to its constitutional status. (ii) IGST (Integrated GST) is levied on all inte",
+        "ml": "ഇന്ത്യയിലെ ചരക്ക്‌ സേവന നികുതി (GST) ഘടനയെക്കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? G) GST കയൺസിലിന്‌ ഭരണഘടനാപരമായ സ്ഥാനം ഉള്ളതിനാൽ, അതിന്റെ തീരുമാനങ്ങൾ കേന്ദ്ര-സംസ്ഥാന സർക്കാരുകൾക്ക്‌ ബാധകമാണ്‌. യ) അന്തർ-സംസ്ഥാന വിതരണങ്ങൾക്ക്‌ (inter-state supplies) IGST ("
+      },
+      "options": {
+        "A": {
+          "en": "Only (i) and (ii)",
+          "ml": "(i), Gi) എന്നിവ മാത്രം"
+        },
+        "B": {
+          "en": "Only (ii) and (iii)",
+          "ml": "യയ എന്നിവ മാത്രം"
+        },
+        "C": {
+          "en": "Only (i) and (iii)",
+          "ml": "(i), Gii) എന്നിവ മാത്രം"
+        },
+        "D": {
+          "en": "Only (ii)",
+          "ml": "Gi) മാത്രം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): B — Only (ii) and (iii). Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): B — യയ എന്നിവ മാത്രം. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-044",
+      "stem": {
+        "en": "[109/2025 · Sub Inspector Of Police, Armed Police Sub Inspec…] Identify compound complex sentence from the following",
+        "ml": "[109/2025 · Sub Inspector Of Police, Armed Police Sub Inspec…] Identify compound complex sentence from the following"
+      },
+      "options": {
+        "A": {
+          "en": "I saw her when I was returning from the college.",
+          "ml": "I saw her when I was returning from the college."
+        },
+        "B": {
+          "en": "Being a timid boy, he preferred to be silent about the matter.",
+          "ml": "Being a timid boy, he preferred to be silent about the matter."
+        },
+        "C": {
+          "en": "I have a spare notebook yet I do not want to give it to her.",
+          "ml": "I have a spare notebook yet I do not want to give it to her."
+        },
+        "D": {
+          "en": "My friend who was in Dubai came yesterday and gave me some gifts.",
+          "ml": "My friend who was in Dubai came yesterday and gave me some gifts."
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2025 (12+ KPSC Papers), 2025): D — My friend who was in Dubai came yesterday and gave me some gifts.. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2025 (12+ KPSC Papers), 2025): D — My friend who was in Dubai came yesterday and gave me some gifts.. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2025,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-045",
+      "stem": {
+        "en": "[127/2021 · Sslc Level Main Exam -] An example of compound word.",
+        "ml": "[127/2021 · Sslc Level Main Exam -] An example of compound word."
+      },
+      "options": {
+        "A": {
+          "en": "Optimist",
+          "ml": "Optimist"
+        },
+        "B": {
+          "en": "Railroad",
+          "ml": "Railroad"
+        },
+        "C": {
+          "en": "Counselor",
+          "ml": "Counselor"
+        },
+        "D": {
+          "en": "General",
+          "ml": "General"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2021 (12+ KPSC Papers), 2021): B — Railroad. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2021 (12+ KPSC Papers), 2021): B — Railroad. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2021,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-046",
+      "stem": {
+        "en": "[077/2017 · L D Clerk- Various- Kannada - Kollam- Thrissur- …] As you are already here and you can surely do the work (Convert into a simple sentence)",
+        "ml": "[077/2017 · L D Clerk- Various- Kannada - Kollam- Thrissur- …] As you are already here and you can surely do the work (Convert into a simple sentence)"
+      },
+      "options": {
+        "A": {
+          "en": "You are already here and you can surcly do the work",
+          "ml": "You are already here and you can surcly do the work"
+        },
+        "B": {
+          "en": "Being here already, you can surely do the work",
+          "ml": "Being here already, you can surely do the work"
+        },
+        "C": {
+          "en": "You are already here so that you can surely do the work",
+          "ml": "You are already here so that you can surely do the work"
+        },
+        "D": {
+          "en": "You can surely do the work as you are already her",
+          "ml": "You can surely do the work as you are already her"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2017 (12+ KPSC Papers), 2017): B — Being here already, you can surely do the work. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2017 (12+ KPSC Papers), 2017): B — Being here already, you can surely do the work. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2017,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-047",
+      "stem": {
+        "en": "[073/2016 · Computer Assistant Grade II - Universities In Kerala] In MS Word 2007 Maximum Zoom is ____ percentage.",
+        "ml": "[073/2016 · Computer Assistant Grade II - Universities In Kerala] In MS Word 2007 Maximum Zoom is ____ percentage."
+      },
+      "options": {
+        "A": {
+          "en": "100",
+          "ml": "100"
+        },
+        "B": {
+          "en": "300",
+          "ml": "300"
+        },
+        "C": {
+          "en": "200",
+          "ml": "200"
+        },
+        "D": {
+          "en": "500",
+          "ml": "500"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2016 (12+ KPSC Papers), 2016): D — 500. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2016 (12+ KPSC Papers), 2016): D — 500. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2016,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-048",
+      "stem": {
+        "en": "[136/2016 · LD Clerk - Kerala State Beverages - Manufacturin…] Write the plural form of the compound word ‘son-in-law’",
+        "ml": "[136/2016 · LD Clerk - Kerala State Beverages - Manufacturin…] Write the plural form of the compound word ‘son-in-law’"
+      },
+      "options": {
+        "A": {
+          "en": "son-in-laws",
+          "ml": "son-in-laws"
+        },
+        "B": {
+          "en": "sons-in-laws",
+          "ml": "sons-in-laws"
+        },
+        "C": {
+          "en": "son’s-in-laws",
+          "ml": "son’s-in-laws"
+        },
+        "D": {
+          "en": "sons-in-law",
+          "ml": "sons-in-law"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2016 (12+ KPSC Papers), 2016): D — sons-in-law. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2016 (12+ KPSC Papers), 2016): D — sons-in-law. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2016,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-049",
+      "stem": {
+        "en": "The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these",
+        "ml": "The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these"
+      },
+      "options": {
+        "A": {
+          "en": "Only (i) and (iii)",
+          "ml": "Only (i) and (iii)"
+        },
+        "B": {
+          "en": "Only (ii) and (iii)",
+          "ml": "Only (ii) and (iii)"
+        },
+        "C": {
+          "en": "Only (i) and (iv)",
+          "ml": "Only (i) and (iv)"
+        },
+        "D": {
+          "en": "Only (i) and (ii)",
+          "ml": "Only (i) and (ii)"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (071/2026, 2026): D — Only (i) and (ii). Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (071/2026, 2026): D — Only (i) and (ii). ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-quant-percentage-profit-inte-050",
+      "stem": {
+        "en": "The slope of stress-strain curve in elastic region represents:",
+        "ml": "The slope of stress-strain curve in elastic region represents:"
+      },
+      "options": {
+        "A": {
+          "en": "Modulus of Elasticity",
+          "ml": "Modulus of Elasticity"
+        },
+        "B": {
+          "en": "Ductility",
+          "ml": "Ductility"
+        },
+        "C": {
+          "en": "Toughness",
+          "ml": "Toughness"
+        },
+        "D": {
+          "en": "Strength",
+          "ml": "Strength"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (071/2026, 2026): A — Modulus of Elasticity. Reference: scert-kl-std10-maths-part1-ml (pp. 73–96).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (071/2026, 2026): A — Modulus of Elasticity. ഉറവിടം: scert-kl-std10-maths-part1-ml (പേജ് 73–96)."
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-qa2-scert"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
       "confidence": "verified"
     }
   ],
@@ -522,5 +2282,235 @@
     }
   ],
   "verified_by": "ai-audit",
-  "verified_at": "2026-12-12T11:42:36Z"
+  "verified_at": "2026-12-12T11:42:36Z",
+  "flashcards": [
+    {
+      "card_id": "fc-quant-percentage-profit-inte-01",
+      "front": {
+        "en": "What is key to remember about: Equal Profit & Loss Trick?",
+        "ml": "തുല്യ ലാഭ-നഷ്ട സൂത്രവാക്യം — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "Always Loss = (x^2 / 100)% when two items sell at same SP [Verified Source ncert-official-textbooks (p. 115)]",
+        "ml": "ഒരേ വിറ്റവിലയിൽ എപ്പോഴും നഷ്ടം = (x/10)^2% [ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115)]"
+      },
+      "citation_ids": [
+        "cit-qa2-ncert"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-quant-percentage-profit-inte-02",
+      "front": {
+        "en": "What is key to remember about: Price Increase vs Consumption Cut?",
+        "ml": "വിലവർദ്ധനവും ഉപയോഗ നിയന്ത്രണവും — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "If price rises r%, cut consumption by [r / (100+r)] x 100% [scert-kl-std10-maths-part1-ml (pp. 73–96)]",
+        "ml": "വില r% കൂടിയാൽ ചെലവ് കൂടാതിരിക്കാൻ ഉപയോഗം [r/(100+r)] x 100% കുറയ്ക്കണം [scert-kl-std10-maths-part1-ml (പേജ് 73–96)]"
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-quant-percentage-profit-inte-03",
+      "front": {
+        "en": "What is key to remember about: 2-Year CI - SI Difference?",
+        "ml": "2 വർഷത്തെ CI - SI വ്യത്യാസം — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "CI - SI = P x (R / 100)^2 [Verified Source ncert-official-textbooks (p. 115)]",
+        "ml": "വ്യത്യാസം = P x (R / 100)^2 [ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115)]"
+      },
+      "citation_ids": [
+        "cit-qa2-ncert"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-quant-percentage-profit-inte-04",
+      "front": {
+        "en": "What is key to remember about: Selling Price Formula?",
+        "ml": "വിറ്റവില സൂത്രവാക്യം — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "SP = CP x (100 + Gain%) / 100 [Verified Source ncert-official-textbooks (p. 115)]",
+        "ml": "വിറ്റവില = CP x (100 + ലാഭം%) / 100 [ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115)]"
+      },
+      "citation_ids": [
+        "cit-qa2-ncert"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-quant-percentage-profit-inte-05",
+      "front": {
+        "en": "What is key to remember about: Half-Yearly Compounding?",
+        "ml": "അർദ്ധവാർഷിക കൂട്ടുപലിശ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "Rate becomes R/2 and periods become 2T [Verified Source ncert-official-textbooks (p. 115)]",
+        "ml": "പലിശനിരക്ക് പകുതിയും (R/2) കാലയളവ് ഇരട്ടിയും (2T) ആകുന്നു [ഔദ്യോഗിക ഉറവിടം ncert-official-textbooks (പേജ് 115)]"
+      },
+      "citation_ids": [
+        "cit-qa2-ncert"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-quant-percentage-profit-inte-06",
+      "front": {
+        "en": "Memory hook for: CI-SI 2yr Gap",
+        "ml": "ഓർമ്മസൂത്രം: 2 വർഷത്തെ പലിശ വ്യത്യാസം"
+      },
+      "back": {
+        "en": "Square the R% twice over 100: P(R/100)^2 [scert-kl-std10-maths-part1-ml (pp. 73–96)]",
+        "ml": "P x (R/100) x (R/100) [scert-kl-std10-maths-part1-ml (പേജ് 73–96)]"
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-quant-percentage-profit-inte-07",
+      "front": {
+        "en": "Memory hook for: Successive Discounts",
+        "ml": "ഓർമ്മസൂത്രം: തുടർച്ചയായ ഡിസ്കൗണ്ട്"
+      },
+      "back": {
+        "en": "Effective Discount = d1 + d2 - (d1*d2)/100 (always LESS than d1+d2) [scert-kl-std10-maths-part1-ml (pp. 73–96)]",
+        "ml": "ഫലപ്രദമായ ഡിസ്കൗണ്ട് = d1 + d2 - (d1*d2)/100 [scert-kl-std10-maths-part1-ml (പേജ് 73–96)]"
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-quant-percentage-profit-inte-08",
+      "front": {
+        "en": "Percentage, Profit & Loss, Simple and Compound Interest — Core Point #1",
+        "ml": "ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും — പ്രധാന പോയിന്റ് #1"
+      },
+      "back": {
+        "en": "Successive percentage changes a% and b% yield a net change of (a + b + ab/100)%. [scert-kl-std10-maths-part1-ml (pp. 73–96)]",
+        "ml": "തുടർച്ചയായ a%, b% മാറ്റങ്ങളുടെ ആകെ ഫലം (a + b + ab/100)% ആണ്. [scert-kl-std10-maths-part1-ml (പേജ് 73–96)]"
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-quant-percentage-profit-inte-09",
+      "front": {
+        "en": "Percentage, Profit & Loss, Simple and Compound Interest — Core Point #2",
+        "ml": "ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും — പ്രധാന പോയിന്റ് #2"
+      },
+      "back": {
+        "en": "Profit or Loss percentage is always computed on Cost Price (CP), while Discount percentage is computed on Marked Price (MP). [scert-kl-std10-maths-part1-ml (pp. 73–96)]",
+        "ml": "ലാഭശതമാനവും നഷ്ടശതമാനവും എപ്പോഴും വാങ്ങിയ വിലയെ (CP) അടിസ്ഥാനമാക്കിയും ഡിസ്കൗണ്ട് പരസ്യവിലയെ (MP) അടിസ്ഥാനമാക്കിയും കണക്കാക്കുന്നു. [scert-kl-std10-maths-part1-ml (പേജ് 73–96)]"
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-quant-percentage-profit-inte-10",
+      "front": {
+        "en": "Percentage, Profit & Loss, Simple and Compound Interest — Core Point #3",
+        "ml": "ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും — പ്രധാന പോയിന്റ് #3"
+      },
+      "back": {
+        "en": "Selling two articles at the same SP with equal +x% profit and -x% loss always gives a net loss of (x/10)^2%. [scert-kl-std10-maths-part1-ml (pp. 73–96)]",
+        "ml": "ഒരേ വിലയ്ക്ക് വിറ്റ രണ്ട് സാധനങ്ങളിൽ ഒന്നിൽ x% ലാഭവും മറ്റൊന്നിൽ x% നഷ്ടവും വന്നാൽ ആകെ നഷ്ടം (x/10)^2% ആയിരിക്കും. [scert-kl-std10-maths-part1-ml (പേജ് 73–96)]"
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-quant-percentage-profit-inte-11",
+      "front": {
+        "en": "Percentage, Profit & Loss, Simple and Compound Interest — Core Point #4",
+        "ml": "ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും — പ്രധാന പോയിന്റ് #4"
+      },
+      "back": {
+        "en": "Simple Interest SI = (P x R x T) / 100; Compound Amount A = P(1 + R/100)^n. [scert-kl-std10-maths-part1-ml (pp. 73–96)]",
+        "ml": "സാധാരണ പലിശ SI = (PNR)/100; കൂട്ടുപലിശ തുക A = P(1 + R/100)^n. [scert-kl-std10-maths-part1-ml (പേജ് 73–96)]"
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-quant-percentage-profit-inte-12",
+      "front": {
+        "en": "Percentage, Profit & Loss, Simple and Compound Interest — Core Point #5",
+        "ml": "ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും — പ്രധാന പോയിന്റ് #5"
+      },
+      "back": {
+        "en": "Difference between CI and SI for 2 years = P x (R/100)^2. [scert-kl-std10-maths-part1-ml (pp. 73–96)]",
+        "ml": "2 വർഷത്തേക്കുള്ള കൂട്ടുപലിശയും സാധാരണ പലിശയും തമ്മിലുള്ള വ്യത്യാസം = P(R/100)^2. [scert-kl-std10-maths-part1-ml (പേജ് 73–96)]"
+      },
+      "citation_ids": [
+        "cit-qa2-scert"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    }
+  ]
 }

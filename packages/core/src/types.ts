@@ -121,7 +121,23 @@ export interface PracticeMcq {
   correct_option: "A" | "B" | "C" | "D";
   explanation: BilingualText;
   citation_ids: string[];
+  option_citations?: Partial<Record<"A" | "B" | "C" | "D", string[]>>;
+  difficulty?: "easy" | "medium" | "hard";
+  last_appeared_year?: number | null;
+  self_audited?: boolean;
   confidence?: "verified" | "unverified" | "quarantined";
+}
+
+export interface LessonFlashcard {
+  card_id: string;
+  front: BilingualText;
+  back: BilingualText;
+  citation_ids: string[];
+  sm2_defaults?: {
+    ease_factor?: number;
+    interval_days?: number;
+    repetitions?: number;
+  };
 }
 
 export interface LessonDocument {
@@ -157,6 +173,7 @@ export interface LessonDocument {
     key_status: "unchanged" | "changed" | "cancelled";
   }>;
   practice_mcqs: PracticeMcq[];
+  flashcards?: LessonFlashcard[];
   citations: Citation[];
 }
 

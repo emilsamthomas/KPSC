@@ -198,13 +198,32 @@ const textbookIndex = textbooks
   })
   .sort((a, b) => Number(a.class_level) - Number(b.class_level) || a.textbook_id.localeCompare(b.textbook_id));
 
-const flashcards = generateFlashcardsFromLessons(publishedLessons);
+const explicitFlashcards = publishedLessons.flatMap((lesson) =>
+  (lesson.flashcards ?? []).map((fc) => ({
+    card_id: fc.card_id,
+    lesson_id: lesson.lesson_id,
+    module_id: lesson.module_id,
+    topic_id: lesson.topic_id,
+    front: fc.front,
+    back: fc.back,
+    citation_ids: fc.citation_ids,
+    ease_factor: fc.sm2_defaults?.ease_factor ?? 2.5,
+    interval_days: fc.sm2_defaults?.interval_days ?? 0,
+    repetitions: fc.sm2_defaults?.repetitions ?? 0,
+  })),
+);
+const derivedFlashcards = generateFlashcardsFromLessons(
+  publishedLessons.filter((l) => !l.flashcards || l.flashcards.length === 0),
+);
+const flashcards = [...explicitFlashcards, ...derivedFlashcards];
 const practiceBank = publishedLessons.flatMap((lesson) =>
   lesson.practice_mcqs.map((m) => ({
     question_id: `${lesson.lesson_id}:${m.mcq_id}`,
     lesson_id: lesson.lesson_id,
     module_id: lesson.module_id,
     topic_id: lesson.topic_id,
+    difficulty: m.difficulty ?? "medium",
+    last_appeared_year: m.last_appeared_year ?? null,
     stem: m.stem,
     options: m.options,
     correct_option: m.correct_option,

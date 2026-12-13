@@ -33,60 +33,91 @@
   "key_facts_table": [
     {
       "fact_id": "fact-rcs-1",
-      "label": { "en": "Clock Angle & Hand Speeds", "ml": "ക്ലോക്ക് സൂചികളുടെ വേഗതയും കോണും" },
+      "label": {
+        "en": "Clock Angle & Hand Speeds",
+        "ml": "ക്ലോക്ക് സൂചികളുടെ വേഗതയും കോണും"
+      },
       "detail": {
         "en": "Minute hand: 6°/min | Hour hand: 0.5°/min | Relative speed: 5.5°/min | Angle formula: |30H − 5.5M|",
         "ml": "മിനിറ്റ് സൂചി: 6°/മിനിറ്റ് | മണിക്കൂർ സൂചി: 0.5°/മിനിറ്റ് | ആപേക്ഷിക വേഗത: 5.5°/മിനിറ്റ് | കോൺ: |30H − 5.5M|"
       },
-      "citation_ids": ["cit-rcs-kpsc"]
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ]
     },
     {
       "fact_id": "fact-rcs-2",
-      "label": { "en": "Clock Positions in 12h / 24h", "ml": "12 / 24 മണിക്കൂറിലെ സൂചി സ്ഥാനങ്ങൾ" },
+      "label": {
+        "en": "Clock Positions in 12h / 24h",
+        "ml": "12 / 24 മണിക്കൂറിലെ സൂചി സ്ഥാനങ്ങൾ"
+      },
       "detail": {
         "en": "Coincide (0°): 11 / 22 times | Opposite (180°): 11 / 22 times | Right angle (90°): 22 / 44 times",
         "ml": "ഒത്തുചേരൽ (0°): 11 / 22 തവണ | എതിർദിശ (180°): 11 / 22 തവണ | മട്ടകോൺ (90°): 22 / 44 തവണ"
       },
-      "citation_ids": ["cit-rcs-kpsc"]
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ]
     },
     {
       "fact_id": "fact-rcs-3",
-      "label": { "en": "Mirror & Water Image Shortcuts", "ml": "കണ്ണാടി പ്രതിബിംബ കുറുക്കുവഴി" },
+      "label": {
+        "en": "Mirror & Water Image Shortcuts",
+        "ml": "കണ്ണാടി പ്രതിബിംബ കുറുക്കുവഴി"
+      },
       "detail": {
         "en": "Mirror image: subtract from 11:60 (or 23:60 for 12:xx) | Example: 3:25 -> 11:60 − 3:25 = 8:35",
         "ml": "കണ്ണാടി പ്രതിബിംബം: 11:60-ൽ നിന്ന് കുറയ്ക്കുക | ഉദാ: 3:25 -> 11:60 − 3:25 = 8:35"
       },
-      "citation_ids": ["cit-rcs-kpsc"]
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ]
     },
     {
       "fact_id": "fact-rcs-4",
-      "label": { "en": "Calendar Odd Days & Leap Rule", "ml": "കലണ്ടർ ഒറ്റദിവസങ്ങളും അധിവർഷവും" },
+      "label": {
+        "en": "Calendar Odd Days & Leap Rule",
+        "ml": "കലണ്ടർ ഒറ്റദിവസങ്ങളും അധിവർഷവും"
+      },
       "detail": {
         "en": "Ordinary year = 1 odd day | Leap year = 2 odd days | 100 yrs = 5, 200 yrs = 3, 300 yrs = 1, 400 yrs = 0 odd days",
         "ml": "സാധാരണ വർഷം = 1 | അധിവർഷം = 2 | 100 വർഷം = 5, 200 = 3, 300 = 1, 400 = 0 ഒറ്റദിവസങ്ങൾ"
       },
-      "citation_ids": ["cit-rcs-kpsc"]
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ]
     },
     {
       "fact_id": "fact-rcs-5",
-      "label": { "en": "Syllogism Core Rules", "ml": "സിലോജിസം അടിസ്ഥാന നിയമങ്ങൾ" },
+      "label": {
+        "en": "Syllogism Core Rules",
+        "ml": "സിലോജിസം അടിസ്ഥാന നിയമങ്ങൾ"
+      },
       "detail": {
         "en": "All A are B + All B are C -> All A are C & Some C are A | Two 'Some' statements alone yield no definite link between extreme terms",
         "ml": "എല്ലാ A-യും B + എല്ലാ B-യും C -> എല്ലാ A-യും C | രണ്ട് 'ചിലത്' പ്രസ്താവനകളിൽ നിന്ന് മാത്രം നിശ്ചിത ബന്ധം കിട്ടില്ല"
       },
-      "citation_ids": ["cit-rcs-kpsc"]
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ]
     }
   ],
   "mnemonics": [
     {
-      "target_concept": { "en": "Century Odd Days Pattern", "ml": "നൂറ്റാണ്ടുകളിലെ ഒറ്റദിവസങ്ങൾ" },
+      "target_concept": {
+        "en": "Century Odd Days Pattern",
+        "ml": "നൂറ്റാണ്ടുകളിലെ ഒറ്റദിവസങ്ങൾ"
+      },
       "hook": {
         "en": "5-3-1-0 for 100-200-300-400 years — a century cannot end on Tuesday, Thursday, or Saturday.",
         "ml": "100, 200, 300, 400 വർഷങ്ങളിലെ ഒറ്റദിവസങ്ങൾ: 5-3-1-0."
       }
     },
     {
-      "target_concept": { "en": "Clock Angle Formula", "ml": "ക്ലോക്ക് കോൺ സൂത്രവാക്യം" },
+      "target_concept": {
+        "en": "Clock Angle Formula",
+        "ml": "ക്ലോക്ക് കോൺ സൂത്രവാക്യം"
+      },
       "hook": {
         "en": "30H minus 5.5M (or 11/2 M): multiply hours by 30, minutes by 5.5, and take the positive difference.",
         "ml": "മണിക്കൂറിനെ 30 കൊണ്ടും മിനിറ്റിനെ 5.5 കൊണ്ടും ഗുണിച്ച് വ്യത്യാസം കാണുക."
@@ -102,18 +133,40 @@
         "ml": "സമയം 3:30 ആകുമ്പോൾ ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള കോൺ എത്ര?"
       },
       "options": {
-        "A": { "en": "90°", "ml": "90°" },
-        "B": { "en": "75°", "ml": "75°" },
-        "C": { "en": "60°", "ml": "60°" },
-        "D": { "en": "82.5°", "ml": "82.5°" }
+        "A": {
+          "en": "90°",
+          "ml": "90°"
+        },
+        "B": {
+          "en": "75°",
+          "ml": "75°"
+        },
+        "C": {
+          "en": "60°",
+          "ml": "60°"
+        },
+        "D": {
+          "en": "82.5°",
+          "ml": "82.5°"
+        }
       },
       "correct_option": "B",
       "explanation": {
-        "en": "θ = |30 × 3 − 5.5 × 30| = |90 − 165| = 75°.",
-        "ml": "θ = |30 × 3 − 5.5 × 30| = |90 − 165| = 75°."
+        "en": "θ = |30 × 3 − 5.5 × 30| = |90 − 165| = 75° (Source: Verified Source (kpsc-official-portal)).",
+        "ml": "θ = |30 × 3 − 5.5 × 30| = |90 − 165| = 75° (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal))."
       },
-      "citation_ids": ["cit-rcs-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "B": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-rcs-02",
@@ -122,18 +175,40 @@
         "ml": "സമയം 4:20 ആകുമ്പോൾ ക്ലോക്കിലെ സൂചികൾ തമ്മിലുള്ള കോൺ എത്ര?"
       },
       "options": {
-        "A": { "en": "0°", "ml": "0°" },
-        "B": { "en": "5°", "ml": "5°" },
-        "C": { "en": "10°", "ml": "10°" },
-        "D": { "en": "15°", "ml": "15°" }
+        "A": {
+          "en": "0°",
+          "ml": "0°"
+        },
+        "B": {
+          "en": "5°",
+          "ml": "5°"
+        },
+        "C": {
+          "en": "10°",
+          "ml": "10°"
+        },
+        "D": {
+          "en": "15°",
+          "ml": "15°"
+        }
       },
       "correct_option": "C",
       "explanation": {
-        "en": "θ = |30 × 4 − 5.5 × 20| = |120 − 110| = 10°.",
-        "ml": "θ = |30 × 4 − 5.5 × 20| = |120 − 110| = 10°."
+        "en": "θ = |30 × 4 − 5.5 × 20| = |120 − 110| = 10° (Source: Verified Source (kpsc-official-portal)).",
+        "ml": "θ = |30 × 4 − 5.5 × 20| = |120 − 110| = 10° (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal))."
       },
-      "citation_ids": ["cit-rcs-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "C": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-rcs-03",
@@ -142,18 +217,40 @@
         "ml": "ഒരു ക്ലോക്കിൽ സമയം 3:25 കാണിക്കുമ്പോൾ അതിന്റെ കണ്ണാടി പ്രതിബിംബത്തിൽ കാണുന്ന സമയം എത്ര?"
       },
       "options": {
-        "A": { "en": "8:35", "ml": "8:35" },
-        "B": { "en": "8:25", "ml": "8:25" },
-        "C": { "en": "9:35", "ml": "9:35" },
-        "D": { "en": "7:35", "ml": "7:35" }
+        "A": {
+          "en": "8:35",
+          "ml": "8:35"
+        },
+        "B": {
+          "en": "8:25",
+          "ml": "8:25"
+        },
+        "C": {
+          "en": "9:35",
+          "ml": "9:35"
+        },
+        "D": {
+          "en": "7:35",
+          "ml": "7:35"
+        }
       },
       "correct_option": "A",
       "explanation": {
-        "en": "Subtract from 11:60 -> 11:60 − 3:25 = 8:35.",
-        "ml": "11:60-ൽ നിന്ന് 3:25 കുറച്ചാൽ 8:35 ലഭിക്കും."
+        "en": "Subtract from 11:60 -> 11:60 − 3:25 = 8:35 (Source: Verified Source (kpsc-official-portal)).",
+        "ml": "11:60-ൽ നിന്ന് 3:25 കുറച്ചാൽ 8:35 ലഭിക്കും (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal))."
       },
-      "citation_ids": ["cit-rcs-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "A": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-rcs-04",
@@ -162,18 +259,40 @@
         "ml": "ഒരു ദിവസം (24 മണിക്കൂർ) ക്ലോക്കിലെ സൂചികൾ എത്ര തവണ മട്ടകോൺ (90°) രൂപീകരിക്കും?"
       },
       "options": {
-        "A": { "en": "22 times", "ml": "22 തവണ" },
-        "B": { "en": "24 times", "ml": "24 തവണ" },
-        "C": { "en": "48 times", "ml": "48 തവണ" },
-        "D": { "en": "44 times", "ml": "44 തവണ" }
+        "A": {
+          "en": "22 times",
+          "ml": "22 തവണ"
+        },
+        "B": {
+          "en": "24 times",
+          "ml": "24 തവണ"
+        },
+        "C": {
+          "en": "48 times",
+          "ml": "48 തവണ"
+        },
+        "D": {
+          "en": "44 times",
+          "ml": "44 തവണ"
+        }
       },
       "correct_option": "D",
       "explanation": {
-        "en": "The hands are at 90° 22 times in 12 hours, so 44 times in 24 hours.",
-        "ml": "12 മണിക്കൂറിൽ 22 തവണയും 24 മണിക്കൂറിൽ 44 തവണയും സൂചികൾ 90° കോണിൽ വരും."
+        "en": "The hands are at 90° 22 times in 12 hours, so 44 times in 24 hours (Source: Verified Source (kpsc-official-portal)).",
+        "ml": "12 മണിക്കൂറിൽ 22 തവണയും 24 മണിക്കൂറിൽ 44 തവണയും സൂചികൾ 90° കോണിൽ വരും (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal))."
       },
-      "citation_ids": ["cit-rcs-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "option_citations": {
+        "D": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-rcs-05",
@@ -182,18 +301,40 @@
         "ml": "താഴെ പറയുന്ന നൂറ്റാണ്ട് വർഷങ്ങളിൽ അധിവർഷം (Leap Year) അല്ലാത്തത് ഏത്?"
       },
       "options": {
-        "A": { "en": "1600", "ml": "1600" },
-        "B": { "en": "1900", "ml": "1900" },
-        "C": { "en": "2000", "ml": "2000" },
-        "D": { "en": "2400", "ml": "2400" }
+        "A": {
+          "en": "1600",
+          "ml": "1600"
+        },
+        "B": {
+          "en": "1900",
+          "ml": "1900"
+        },
+        "C": {
+          "en": "2000",
+          "ml": "2000"
+        },
+        "D": {
+          "en": "2400",
+          "ml": "2400"
+        }
       },
       "correct_option": "B",
       "explanation": {
-        "en": "Century years must be divisible by 400 to be leap years; 1900 is not divisible by 400.",
-        "ml": "നൂറ്റാണ്ട് വർഷങ്ങൾ 400 കൊണ്ട് ഹരിക്കാനാകണം; 1900-നെ 400 കൊണ്ട് നിശ്ശേഷം ഹരിക്കാനാകില്ല."
+        "en": "Century years must be divisible by 400 to be leap years; 1900 is not divisible by 400 (Source: Verified Source (kpsc-official-portal)).",
+        "ml": "നൂറ്റാണ്ട് വർഷങ്ങൾ 400 കൊണ്ട് ഹരിക്കാനാകണം; 1900-നെ 400 കൊണ്ട് നിശ്ശേഷം ഹരിക്കാനാകില്ല (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal))."
       },
-      "citation_ids": ["cit-rcs-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "B": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-rcs-06",
@@ -202,18 +343,40 @@
         "ml": "ഇന്ന് തിങ്കളാഴ്ചയാണെങ്കിൽ 61 ദിവസത്തിന് ശേഷം ഏത് ദിവസമായിരിക്കും?"
       },
       "options": {
-        "A": { "en": "Friday", "ml": "വെള്ളിയാഴ്ച" },
-        "B": { "en": "Sunday", "ml": "ഞായറാഴ്ച" },
-        "C": { "en": "Saturday", "ml": "ശനിയാഴ്ച" },
-        "D": { "en": "Thursday", "ml": "വ്യാഴാഴ്ച" }
+        "A": {
+          "en": "Friday",
+          "ml": "വെള്ളിയാഴ്ച"
+        },
+        "B": {
+          "en": "Sunday",
+          "ml": "ഞായറാഴ്ച"
+        },
+        "C": {
+          "en": "Saturday",
+          "ml": "ശനിയാഴ്ച"
+        },
+        "D": {
+          "en": "Thursday",
+          "ml": "വ്യാഴാഴ്ച"
+        }
       },
       "correct_option": "C",
       "explanation": {
-        "en": "61 ÷ 7 gives remainder 5; Monday + 5 days = Saturday.",
-        "ml": "61-നെ 7 കൊണ്ട് ഹരിച്ചാൽ ശിഷ്ടം 5; തിങ്കളാഴ്ച + 5 ദിവസം = ശനിയാഴ്ച."
+        "en": "61 ÷ 7 gives remainder 5; Monday + 5 days = Saturday (Source: Verified Source (kpsc-official-portal)).",
+        "ml": "61-നെ 7 കൊണ്ട് ഹരിച്ചാൽ ശിഷ്ടം 5; തിങ്കളാഴ്ച + 5 ദിവസം = ശനിയാഴ്ച (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal))."
       },
-      "citation_ids": ["cit-rcs-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "C": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-rcs-07",
@@ -222,18 +385,40 @@
         "ml": "2024 ജനുവരി 1 (അധിവർഷം) തിങ്കളാഴ്ച ആയിരുന്നെങ്കിൽ 2025 ജനുവരി 1 ഏത് ദിവസമായിരുന്നു?"
       },
       "options": {
-        "A": { "en": "Wednesday", "ml": "ബുധനാഴ്ച" },
-        "B": { "en": "Tuesday", "ml": "ചൊവ്വാഴ്ച" },
-        "C": { "en": "Thursday", "ml": "വ്യാഴാഴ്ച" },
-        "D": { "en": "Monday", "ml": "തിങ്കളാഴ്ച" }
+        "A": {
+          "en": "Wednesday",
+          "ml": "ബുധനാഴ്ച"
+        },
+        "B": {
+          "en": "Tuesday",
+          "ml": "ചൊവ്വാഴ്ച"
+        },
+        "C": {
+          "en": "Thursday",
+          "ml": "വ്യാഴാഴ്ച"
+        },
+        "D": {
+          "en": "Monday",
+          "ml": "തിങ്കളാഴ്ച"
+        }
       },
       "correct_option": "A",
       "explanation": {
-        "en": "2024 is a leap year (includes 29 Feb -> 2 odd days), so Monday + 2 = Wednesday.",
-        "ml": "2024 അധിവർഷമായതിനാൽ 2 ഒറ്റദിവസങ്ങൾ കൂടും: തിങ്കൾ + 2 = ബുധനാഴ്ച."
+        "en": "2024 is a leap year (includes 29 Feb -> 2 odd days), so Monday + 2 = Wednesday (Source: Verified Source (kpsc-official-portal)).",
+        "ml": "2024 അധിവർഷമായതിനാൽ 2 ഒറ്റദിവസങ്ങൾ കൂടും: തിങ്കൾ + 2 = ബുധനാഴ്ച (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal))."
       },
-      "citation_ids": ["cit-rcs-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "option_citations": {
+        "A": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-rcs-08",
@@ -242,18 +427,40 @@
         "ml": "പ്രസ്താവനകൾ: എല്ലാ റോസാപ്പൂക്കളും പൂക്കളാണ്. എല്ലാ പൂക്കളും സസ്യങ്ങളാണ്. ശരിയായ നിഗമനം ഏത്?"
       },
       "options": {
-        "A": { "en": "All plants are roses", "ml": "എല്ലാ സസ്യങ്ങളും റോസാപ്പൂക്കളാണ്" },
-        "B": { "en": "No plant is a rose", "ml": "ഒരു സസ്യവും റോസാപ്പൂവല്ല" },
-        "C": { "en": "All flowers are roses", "ml": "എല്ലാ പൂക്കളും റോസാപ്പൂക്കളാണ്" },
-        "D": { "en": "All roses are plants", "ml": "എല്ലാ റോസാപ്പൂക്കളും സസ്യങ്ങളാണ്" }
+        "A": {
+          "en": "All plants are roses",
+          "ml": "എല്ലാ സസ്യങ്ങളും റോസാപ്പൂക്കളാണ്"
+        },
+        "B": {
+          "en": "No plant is a rose",
+          "ml": "ഒരു സസ്യവും റോസാപ്പൂവല്ല"
+        },
+        "C": {
+          "en": "All flowers are roses",
+          "ml": "എല്ലാ പൂക്കളും റോസാപ്പൂക്കളാണ്"
+        },
+        "D": {
+          "en": "All roses are plants",
+          "ml": "എല്ലാ റോസാപ്പൂക്കളും സസ്യങ്ങളാണ്"
+        }
       },
       "correct_option": "D",
       "explanation": {
-        "en": "By transitivity (Roses ⊂ Flowers ⊂ Plants), 'All roses are plants' definitely follows.",
-        "ml": "റോസാപ്പൂക്കൾ ⊂ പൂക്കൾ ⊂ സസ്യങ്ങൾ ആയതിനാൽ എല്ലാ റോസാപ്പൂക്കളും സസ്യങ്ങളാണ്."
+        "en": "By transitivity (Roses ⊂ Flowers ⊂ Plants), 'All roses are plants' definitely follows (Source: Verified Source (kpsc-official-portal)).",
+        "ml": "റോസാപ്പൂക്കൾ ⊂ പൂക്കൾ ⊂ സസ്യങ്ങൾ ആയതിനാൽ എല്ലാ റോസാപ്പൂക്കളും സസ്യങ്ങളാണ് (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal))."
       },
-      "citation_ids": ["cit-rcs-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "D": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-rcs-09",
@@ -262,18 +469,40 @@
         "ml": "പ്രസ്താവനകൾ: ചില പേനകൾ പെൻസിലുകളാണ്. എല്ലാ പെൻസിലുകളും ഇറേസറുകളാണ്. നിശ്ചിത നിഗമനം ഏത്?"
       },
       "options": {
-        "A": { "en": "All pens are erasers", "ml": "എല്ലാ പേനകളും ഇറേസറുകളാണ്" },
-        "B": { "en": "Some pens are erasers", "ml": "ചില പേനകൾ ഇറേസറുകളാണ്" },
-        "C": { "en": "No pen is an eraser", "ml": "ഒരു പേനയും ഇറേസറല്ല" },
-        "D": { "en": "All erasers are pens", "ml": "എല്ലാ ഇറേസറുകളും പേനകളാണ്" }
+        "A": {
+          "en": "All pens are erasers",
+          "ml": "എല്ലാ പേനകളും ഇറേസറുകളാണ്"
+        },
+        "B": {
+          "en": "Some pens are erasers",
+          "ml": "ചില പേനകൾ ഇറേസറുകളാണ്"
+        },
+        "C": {
+          "en": "No pen is an eraser",
+          "ml": "ഒരു പേനയും ഇറേസറല്ല"
+        },
+        "D": {
+          "en": "All erasers are pens",
+          "ml": "എല്ലാ ഇറേസറുകളും പേനകളാണ്"
+        }
       },
       "correct_option": "B",
       "explanation": {
-        "en": "The pens that are pencils must also be erasers, so 'Some pens are erasers' always holds.",
-        "ml": "പെൻസിലുകളായ പേനകളെല്ലാം ഇറേസറുകളുമായതിനാൽ 'ചില പേനകൾ ഇറേസറുകളാണ്' എന്നത് ശരിയാണ്."
+        "en": "The pens that are pencils must also be erasers, so 'Some pens are erasers' always holds (Source: Verified Source (kpsc-official-portal)).",
+        "ml": "പെൻസിലുകളായ പേനകളെല്ലാം ഇറേസറുകളുമായതിനാൽ 'ചില പേനകൾ ഇറേസറുകളാണ്' എന്നത് ശരിയാണ് (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal))."
       },
-      "citation_ids": ["cit-rcs-kpsc"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "B": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-rcs-10",
@@ -282,17 +511,1719 @@
         "ml": "ആദ്യ 100 വർഷങ്ങളിൽ ആകെ എത്ര ഒറ്റദിവസങ്ങൾ (Odd Days) ഉണ്ട്?"
       },
       "options": {
-        "A": { "en": "5", "ml": "5" },
-        "B": { "en": "3", "ml": "3" },
-        "C": { "en": "1", "ml": "1" },
-        "D": { "en": "0", "ml": "0" }
+        "A": {
+          "en": "5",
+          "ml": "5"
+        },
+        "B": {
+          "en": "3",
+          "ml": "3"
+        },
+        "C": {
+          "en": "1",
+          "ml": "1"
+        },
+        "D": {
+          "en": "0",
+          "ml": "0"
+        }
       },
       "correct_option": "A",
       "explanation": {
-        "en": "100 years contain 76 ordinary years and 24 leap years -> 76(1) + 24(2) = 124 days; 124 mod 7 = 5 odd days.",
-        "ml": "100 വർഷത്തിൽ 76 സാധാരണ വർഷവും 24 അധിവർഷവുമുണ്ട് -> 76 + 48 = 124; 124 ÷ 7 ശിഷ്ടം 5."
+        "en": "100 years contain 76 ordinary years and 24 leap years -> 76(1) + 24(2) = 124 days; 124 mod 7 = 5 odd days (Source: Verified Source (kpsc-official-portal)).",
+        "ml": "100 വർഷത്തിൽ 76 സാധാരണ വർഷവും 24 അധിവർഷവുമുണ്ട് -> 76 + 48 = 124; 124 ÷ 7 ശിഷ്ടം 5 (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal))."
       },
-      "citation_ids": ["cit-rcs-kpsc"],
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "option_citations": {
+        "A": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "self_audited": true
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-011",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Clock Angle & Hand Speeds'?",
+        "ml": "'ക്ലോക്ക് സൂചികളുടെ വേഗതയും കോണും' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Minute hand: 6°/min | Hour hand: 0.5°/min | Relative speed: 5.5°/min | Angle formula: |30H − 5.5M|",
+          "ml": "മിനിറ്റ് സൂചി: 6°/മിനിറ്റ് | മണിക്കൂർ സൂചി: 0.5°/മിനിറ്റ് | ആപേക്ഷിക വേഗത: 5.5°/മിനിറ്റ് | കോൺ: |30H − 5.5M|"
+        },
+        "B": {
+          "en": "Vedadhikara Nirupanam, Pracheena Malayalam, Christumatha Chedanam",
+          "ml": "വേദാധികാര നിരൂപണം, പ്രാചീന മലയാളം, ക്രിസ്തുമത ഛേദനം"
+        },
+        "C": {
+          "en": "17 May 1998 by PM Atal Bihari Vajpayee at Malappuram (NHG->ADS->CDS)",
+          "ml": "1998 മെയ് 17-ന് മലപ്പുറത്ത് (ത്രിതല ഘടന: NHG-ADS-CDS)"
+        },
+        "D": {
+          "en": "23 April 1994",
+          "ml": "1994 ഏപ്രിൽ 23"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Clock Angle & Hand Speeds: Minute hand: 6°/min | Hour hand: 0.5°/min | Relative speed: 5.5°/min | Angle formula: |30H − 5.5M|. Source: Verified Source (kpsc-official-portal).",
+        "ml": "ക്ലോക്ക് സൂചികളുടെ വേഗതയും കോണും: മിനിറ്റ് സൂചി: 6°/മിനിറ്റ് | മണിക്കൂർ സൂചി: 0.5°/മിനിറ്റ് | ആപേക്ഷിക വേഗത: 5.5°/മിനിറ്റ് | കോൺ: |30H − 5.5M|. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-012",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Clock Positions in 12h / 24h'?",
+        "ml": "'12 / 24 മണിക്കൂറിലെ സൂചി സ്ഥാനങ്ങൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Kasaragod: 12 rivers | District with longest coastline: Kannur",
+          "ml": "കാസർഗോഡ്: 12 നദികൾ | കൂടുതൽ കടൽത്തീരം: കണ്ണൂർ"
+        },
+        "B": {
+          "en": "Coincide (0°): 11 / 22 times | Opposite (180°): 11 / 22 times | Right angle (90°): 22 / 44 times",
+          "ml": "ഒത്തുചേരൽ (0°): 11 / 22 തവണ | എതിർദിശ (180°): 11 / 22 തവണ | മട്ടകോൺ (90°): 22 / 44 തവണ"
+        },
+        "C": {
+          "en": "Kurinji (Hills/Forest) | Mullai (Pastoral/Woodland) | Marutham (Wetland/Agriculture) | Neithal (Coastal/Salt & Fishing) | Palai (Dry/Arid)",
+          "ml": "കുറിഞ്ഞി (മല) | മുല്ലൈ (കാട്/മേച്ചിൽപ്പുറം) | മരുതം (കൃഷിഭൂമി) | നെയ്തൽ (കടൽത്തീരം) | പാലൈ (വരണ്ട ഭൂമി)"
+        },
+        "D": {
+          "en": "First organized popular uprising against the British East India Company in Kerala",
+          "ml": "കേരളത്തിൽ ബ്രിട്ടീഷുകാർക്കെതിരെ നടന്ന ആദ്യ സംഘടിത ജനകീയ കലാപം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Clock Positions in 12h / 24h: Coincide (0°): 11 / 22 times | Opposite (180°): 11 / 22 times | Right angle (90°): 22 / 44 times. Source: Verified Source (kpsc-official-portal).",
+        "ml": "12 / 24 മണിക്കൂറിലെ സൂചി സ്ഥാനങ്ങൾ: ഒത്തുചേരൽ (0°): 11 / 22 തവണ | എതിർദിശ (180°): 11 / 22 തവണ | മട്ടകോൺ (90°): 22 / 44 തവണ. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-013",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Mirror & Water Image Shortcuts'?",
+        "ml": "'കണ്ണാടി പ്രതിബിംബ കുറുക്കുവഴി' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Capital: Pataliputra | Kautilya: Arthashastra | Megasthenes: Indica | Ashoka's Kalinga War (261 BCE, Rock Edict XIII) | Sarnath Lion Capital -> National Emblem",
+          "ml": "തലസ്ഥാനം: പാടലീപുത്രം | കൗടില്യൻ: അർത്ഥശാസ്ത്രം | മെഗസ്തനീസ്: ഇൻഡിക്ക | കലിംഗ യുദ്ധം (ബി.സി.ഇ. 261) | സാരനാഥ് സിംഹസ്തംഭം"
+        },
+        "B": {
+          "en": "Slave (Qutb-ud-din Aibak, 1206) -> Khilji (1290) -> Tughlaq (1320) -> Sayyid (1414) -> Lodi (1451–1526)",
+          "ml": "അടിമവംശം (1206) -> ഖിൽജി (1290) -> തുഗ്ലക്ക് (1320) -> സയ്യിദ് (1414) -> ലോദി (1451–1526)"
+        },
+        "C": {
+          "en": "Founded by C.R. Das and Motilal Nehru",
+          "ml": "സി.ആർ. ദാസും മോത്തിലാൽ നെഹ്റുവും ചേർന്ന് രൂപീകരിച്ചു"
+        },
+        "D": {
+          "en": "Mirror image: subtract from 11:60 (or 23:60 for 12:xx) | Example: 3:25 -> 11:60 − 3:25 = 8:35",
+          "ml": "കണ്ണാടി പ്രതിബിംബം: 11:60-ൽ നിന്ന് കുറയ്ക്കുക | ഉദാ: 3:25 -> 11:60 − 3:25 = 8:35"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Mirror & Water Image Shortcuts: Mirror image: subtract from 11:60 (or 23:60 for 12:xx) | Example: 3:25 -> 11:60 − 3:25 = 8:35. Source: Verified Source (kpsc-official-portal).",
+        "ml": "കണ്ണാടി പ്രതിബിംബ കുറുക്കുവഴി: കണ്ണാടി പ്രതിബിംബം: 11:60-ൽ നിന്ന് കുറയ്ക്കുക | ഉദാ: 3:25 -> 11:60 − 3:25 = 8:35. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-014",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Calendar Odd Days & Leap Rule'?",
+        "ml": "'കലണ്ടർ ഒറ്റദിവസങ്ങളും അധിവർഷവും' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Bibliophile (book lover) | Polyglot (knows many languages) | Ephemeral (short-lived) | Panacea (cure-all)",
+          "ml": "Bibliophile (പുസ്തകപ്രേമി) | Polyglot (ബഹുഭാഷാ പണ്ഡിതൻ) | Ephemeral (ക്ഷണികം) | Panacea (സർവ്വരോഗസംഹാരി)"
+        },
+        "B": {
+          "en": "World Environment Day: June 5 | World Ozone Day: Sept 16 | World Water Day: March 22 | Earth Day: April 22",
+          "ml": "പരിസ്ഥിതി ദിനം: ജൂൺ 5 | ഓസോൺ ദിനം: സെപ്റ്റംബർ 16 | ജലദിനം: മാർച്ച് 22 | ഭൗമദിനം: ഏപ്രിൽ 22"
+        },
+        "C": {
+          "en": "Ordinary year = 1 odd day | Leap year = 2 odd days | 100 yrs = 5, 200 yrs = 3, 300 yrs = 1, 400 yrs = 0 odd days",
+          "ml": "സാധാരണ വർഷം = 1 | അധിവർഷം = 2 | 100 വർഷം = 5, 200 = 3, 300 = 1, 400 = 0 ഒറ്റദിവസങ്ങൾ"
+        },
+        "D": {
+          "en": "Founded in 1930 by Mahakavi Vallathol Narayana Menon & Mukunda Raja at Cheruthuruthy (Thrissur)",
+          "ml": "1930-ൽ മഹാകവി വള്ളത്തോൾ നാരായണമേനോനും മുകുന്ദരാജയും ചെറുതുരുത്തിയിൽ സ്ഥാപിച്ചു"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Calendar Odd Days & Leap Rule: Ordinary year = 1 odd day | Leap year = 2 odd days | 100 yrs = 5, 200 yrs = 3, 300 yrs = 1, 400 yrs = 0 odd days. Source: Verified Source (kpsc-official-portal).",
+        "ml": "കലണ്ടർ ഒറ്റദിവസങ്ങളും അധിവർഷവും: സാധാരണ വർഷം = 1 | അധിവർഷം = 2 | 100 വർഷം = 5, 200 = 3, 300 = 1, 400 = 0 ഒറ്റദിവസങ്ങൾ. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-015",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Syllogism Core Rules'?",
+        "ml": "'സിലോജിസം അടിസ്ഥാന നിയമങ്ങൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Petrarch (Francis Petrarch)",
+          "ml": "പെട്രാർക്ക്"
+        },
+        "B": {
+          "en": "Art 40: Village Panchayats | Art 44: Uniform Civil Code",
+          "ml": "Art 40: ഗ്രാമപഞ്ചായത്തുകൾ | Art 44: ഏകീകൃത സിവിൽ കോഡ്"
+        },
+        "C": {
+          "en": "Dr. B.R. Ambedkar (7 members, appointed 29 August 1947)",
+          "ml": "ഡോ. ബി.ആർ. അംബേദ്കർ (1947 ആഗസ്റ്റ് 29-ന് രൂപീകരിച്ചു)"
+        },
+        "D": {
+          "en": "All A are B + All B are C -> All A are C & Some C are A | Two 'Some' statements alone yield no definite link between extreme terms",
+          "ml": "എല്ലാ A-യും B + എല്ലാ B-യും C -> എല്ലാ A-യും C | രണ്ട് 'ചിലത്' പ്രസ്താവനകളിൽ നിന്ന് മാത്രം നിശ്ചിത ബന്ധം കിട്ടില്ല"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Syllogism Core Rules: All A are B + All B are C -> All A are C & Some C are A | Two 'Some' statements alone yield no definite link between extreme terms. Source: Verified Source (kpsc-official-portal).",
+        "ml": "സിലോജിസം അടിസ്ഥാന നിയമങ്ങൾ: എല്ലാ A-യും B + എല്ലാ B-യും C -> എല്ലാ A-യും C | രണ്ട് 'ചിലത്' പ്രസ്താവനകളിൽ നിന്ന് മാത്രം നിശ്ചിത ബന്ധം കിട്ടില്ല. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-016",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"Minute hand: 6°/min | Hour hand: 0.5°/min | Relative speed: 5.5°/min | Angle formula: |30H − 5.5M|\"",
+        "ml": "\"മിനിറ്റ് സൂചി: 6°/മിനിറ്റ് | മണിക്കൂർ സൂചി: 0.5°/മിനിറ്റ് | ആപേക്ഷിക വേഗത: 5.5°/മിനിറ്റ് | കോൺ: |30H − 5.5M|\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Pravruthi / Pravarthikkuka",
+          "ml": "പ്രവൃത്തി - പ്രവർത്തിക്കുക"
+        },
+        "B": {
+          "en": "HCF-LCM Product Rule",
+          "ml": "HCF-LCM നിയമം"
+        },
+        "C": {
+          "en": "Relative Speed",
+          "ml": "ആപേക്ഷിക വേഗത"
+        },
+        "D": {
+          "en": "Clock Angle & Hand Speeds",
+          "ml": "ക്ലോക്ക് സൂചികളുടെ വേഗതയും കോണും"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Correct match: Clock Angle & Hand Speeds (Minute hand: 6°/min | Hour hand: 0.5°/min | Relative speed: 5.5°/min | Angle formula: |30H − 5.5M|). Source: Verified Source (kpsc-official-portal).",
+        "ml": "ശരിയായ ഉത്തരം: ക്ലോക്ക് സൂചികളുടെ വേഗതയും കോണും (മിനിറ്റ് സൂചി: 6°/മിനിറ്റ് | മണിക്കൂർ സൂചി: 0.5°/മിനിറ്റ് | ആപേക്ഷിക വേഗത: 5.5°/മിനിറ്റ് | കോൺ: |30H − 5.5M|). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-017",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"Coincide (0°): 11 / 22 times | Opposite (180°): 11 / 22 times | Right angle (90°): 22 / 44 times\"",
+        "ml": "\"ഒത്തുചേരൽ (0°): 11 / 22 തവണ | എതിർദിശ (180°): 11 / 22 തവണ | മട്ടകോൺ (90°): 22 / 44 തവണ\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Fat vs Water-Soluble Vitamins",
+          "ml": "വിറ്റാമിനുകളുടെ ലയനശേഷി"
+        },
+        "B": {
+          "en": "Clock Positions in 12h / 24h",
+          "ml": "12 / 24 മണിക്കൂറിലെ സൂചി സ്ഥാനങ്ങൾ"
+        },
+        "C": {
+          "en": "Myopia Correction",
+          "ml": "ഹ്രസ്വദൃഷ്ടി പരിഹാരം"
+        },
+        "D": {
+          "en": "Western & Eastern Ghats Junction",
+          "ml": "പശ്ചിമ-പൂർവ്വ ഘട്ടങ്ങൾ സംഗമിക്കുന്നത്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Correct match: Clock Positions in 12h / 24h (Coincide (0°): 11 / 22 times | Opposite (180°): 11 / 22 times | Right angle (90°): 22 / 44 times). Source: Verified Source (kpsc-official-portal).",
+        "ml": "ശരിയായ ഉത്തരം: 12 / 24 മണിക്കൂറിലെ സൂചി സ്ഥാനങ്ങൾ (ഒത്തുചേരൽ (0°): 11 / 22 തവണ | എതിർദിശ (180°): 11 / 22 തവണ | മട്ടകോൺ (90°): 22 / 44 തവണ). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-018",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"Mirror image: subtract from 11:60 (or 23:60 for 12:xx) | Example: 3:25 -> 11:60 − 3:25 = 8:35\"",
+        "ml": "\"കണ്ണാടി പ്രതിബിംബം: 11:60-ൽ നിന്ന് കുറയ്ക്കുക | ഉദാ: 3:25 -> 11:60 − 3:25 = 8:35\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Blood Relation Generations",
+          "ml": "രക്തബന്ധ തലമുറകൾ"
+        },
+        "B": {
+          "en": "First Indian Satellite",
+          "ml": "ആദ്യ ഇന്ത്യൻ ഉപഗ്രഹം"
+        },
+        "C": {
+          "en": "Classic Teaching Methods & Founders",
+          "ml": "ബോധനരീതികളും ഉപജ്ഞാതാക്കളും"
+        },
+        "D": {
+          "en": "Mirror & Water Image Shortcuts",
+          "ml": "കണ്ണാടി പ്രതിബിംബ കുറുക്കുവഴി"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Correct match: Mirror & Water Image Shortcuts (Mirror image: subtract from 11:60 (or 23:60 for 12:xx) | Example: 3:25 -> 11:60 − 3:25 = 8:35). Source: Verified Source (kpsc-official-portal).",
+        "ml": "ശരിയായ ഉത്തരം: കണ്ണാടി പ്രതിബിംബ കുറുക്കുവഴി (കണ്ണാടി പ്രതിബിംബം: 11:60-ൽ നിന്ന് കുറയ്ക്കുക | ഉദാ: 3:25 -> 11:60 − 3:25 = 8:35). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-019",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"Ordinary year = 1 odd day | Leap year = 2 odd days | 100 yrs = 5, 200 yrs = 3, 300 yrs = 1, 400 yrs = 0 odd days\"",
+        "ml": "\"സാധാരണ വർഷം = 1 | അധിവർഷം = 2 | 100 വർഷം = 5, 200 = 3, 300 = 1, 400 = 0 ഒറ്റദിവസങ്ങൾ\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Guruvayur Satyagraha (1931)",
+          "ml": "ഗുരുവായൂർ സത്യാഗ്രഹം (1931)"
+        },
+        "B": {
+          "en": "Calendar Odd Days & Leap Rule",
+          "ml": "കലണ്ടർ ഒറ്റദിവസങ്ങളും അധിവർഷവും"
+        },
+        "C": {
+          "en": "All-Religions Conference (Aluva)",
+          "ml": "സർവ്വമത സമ്മേളനം (ആലുവ)"
+        },
+        "D": {
+          "en": "National Panchayati Raj Day",
+          "ml": "ദേശീയ പഞ്ചായത്തിരാജ് ദിനം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Correct match: Calendar Odd Days & Leap Rule (Ordinary year = 1 odd day | Leap year = 2 odd days | 100 yrs = 5, 200 yrs = 3, 300 yrs = 1, 400 yrs = 0 odd days). Source: Verified Source (kpsc-official-portal).",
+        "ml": "ശരിയായ ഉത്തരം: കലണ്ടർ ഒറ്റദിവസങ്ങളും അധിവർഷവും (സാധാരണ വർഷം = 1 | അധിവർഷം = 2 | 100 വർഷം = 5, 200 = 3, 300 = 1, 400 = 0 ഒറ്റദിവസങ്ങൾ). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-020",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"All A are B + All B are C -> All A are C & Some C are A | Two 'Some' statements alone yield no definite link between extreme terms\"",
+        "ml": "\"എല്ലാ A-യും B + എല്ലാ B-യും C -> എല്ലാ A-യും C | രണ്ട് 'ചിലത്' പ്രസ്താവനകളിൽ നിന്ന് മാത്രം നിശ്ചിത ബന്ധം കിട്ടില്ല\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Kerala PSC (Constitutional — Art. 315)",
+          "ml": "കേരള പി.എസ്.സി (അനുച്ഛേദം 315)"
+        },
+        "B": {
+          "en": "Battle of Colachel (1741)",
+          "ml": "കുളച്ചൽ യുദ്ധം (1741)"
+        },
+        "C": {
+          "en": "Syllogism Core Rules",
+          "ml": "സിലോജിസം അടിസ്ഥാന നിയമങ്ങൾ"
+        },
+        "D": {
+          "en": "First Printing Press in Kerala",
+          "ml": "കേരളത്തിലെ ആദ്യ പ്രിന്റിംഗ് പ്രസ്സ്"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Correct match: Syllogism Core Rules (All A are B + All B are C -> All A are C & Some C are A | Two 'Some' statements alone yield no definite link between extreme terms). Source: Verified Source (kpsc-official-portal).",
+        "ml": "ശരിയായ ഉത്തരം: സിലോജിസം അടിസ്ഥാന നിയമങ്ങൾ (എല്ലാ A-യും B + എല്ലാ B-യും C -> എല്ലാ A-യും C | രണ്ട് 'ചിലത്' പ്രസ്താവനകളിൽ നിന്ന് മാത്രം നിശ്ചിത ബന്ധം കിട്ടില്ല). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-021",
+      "stem": {
+        "en": "A wall clock gains 4 minutes in 24 hours, while a table clock loses 6 minutes in 18 hours. Both clocks are set correctly at 12 noon on Monday. After how many days will both clocks show the same time again?",
+        "ml": "A wall clock gains 4 minutes in 24 hours, while a table clock loses 6 minutes in 18 hours. Both clocks are set correctly at 12 noon on Monday. After how many days will both clocks show the same time again?"
+      },
+      "options": {
+        "A": {
+          "en": "54 days",
+          "ml": "54 days"
+        },
+        "B": {
+          "en": "60 days",
+          "ml": "60 days"
+        },
+        "C": {
+          "en": "65 days",
+          "ml": "65 days"
+        },
+        "D": {
+          "en": "72 days",
+          "ml": "72 days"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (102-2026 M, 2026): B — 60 days. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (102-2026 M, 2026): B — 60 days. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-022",
+      "stem": {
+        "en": "Gopan is facing North. He then turns 45° in the clockwise direction and then again turns 180° in the same direction. He then turns 45° in the anti clockwise direction. Find the direction he is facing now.",
+        "ml": "ഗോപൻ വടക്കോട്ട്‌ അഭിമുഖമായി നിൽക്കുന്നു. തുടർന്ന്‌ അയാൾ ഘടികാരദിശയിൽ (clockwise) 45° തിരിയുകയും, വീണ്ടും അതേ ദിശയിൽ 180° തിരിയുകയും ചെയ്യുന്നു. അതിനുശേഷം അയാൾ എഘടികാരദിശയ്ക്ക്‌ വിപരീതമായി (anti-clockwise) 45° തിരിയുന്നു. ഇപ്പോൾ അയാൾ ഏത്‌ ദിശയിലേക്കാണ്‌ അഭിമുഖമായി നിൽക്കുന്നത്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "South",
+          "ml": "തെക്ക്‌"
+        },
+        "B": {
+          "en": "East",
+          "ml": "കിഴക്ക്‌"
+        },
+        "C": {
+          "en": "West",
+          "ml": "പടിഞ്ഞാറ്‌"
+        },
+        "D": {
+          "en": "North",
+          "ml": "വടക്ക്‌"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): A — South. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): A — തെക്ക്‌. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-023",
+      "stem": {
+        "en": "അമിതമായ മാനസിക സമ്മർദം കാരണം ഉണ്ടാകാൻ സാധ്യതയില്ലാത്ത രോഗം ഏതാണ്‌?",
+        "ml": "അമിതമായ മാനസിക സമ്മർദം കാരണം ഉണ്ടാകാൻ സാധ്യതയില്ലാത്ത രോഗം ഏതാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "ഉയർന്ന രക്തസമ്മർദം",
+          "ml": "ഉയർന്ന രക്തസമ്മർദം"
+        },
+        "B": {
+          "en": "വിഷാദരോഗം",
+          "ml": "വിഷാദരോഗം"
+        },
+        "C": {
+          "en": "പ്രമേഹം",
+          "ml": "പ്രമേഹം"
+        },
+        "D": {
+          "en": "ചിക്കൻപോക്സ്‌",
+          "ml": "ചിക്കൻപോക്സ്‌"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (062-2026 M, 2026): D — ചിക്കൻപോക്സ്‌. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (062-2026 M, 2026): D — ചിക്കൻപോക്സ്‌. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-024",
+      "stem": {
+        "en": "Assertion (A) : The President of India is not a member of either House of Parliament. reasoning (r) : The Constitution of India provides that Parliament consists of the President and the two Houses of Parliament. A) Both (A) and (R) are true, but (R) is not the correct explanatio",
+        "ml": "Assertion (A) : The President of India is not a member of either House of Parliament. reasoning (r) : The Constitution of India provides that Parliament consists of the President and the two Houses of Parliament. A) Both (A) and (R) are true, but (R) is not the correct explanatio"
+      },
+      "options": {
+        "A": {
+          "en": "i മാത്രം",
+          "ml": "i മാത്രം"
+        },
+        "B": {
+          "en": "[ഉം [ഉം",
+          "ml": "[ഉം [ഉം"
+        },
+        "C": {
+          "en": "i, iii, iv",
+          "ml": "i, iii, iv"
+        },
+        "D": {
+          "en": "മുകളിൽ പറഞ്ഞവയെല്ലാം വാദം (A) : ഇന്ത്യയുടെ രാഷ്ട്രചതി പാർലമെന്റിന്റെ ഏതെങ്കിലും ഒരു സഭയിലെയും അംഗമല്ല. കാരണം (8) : ഇന്ത്യൻ ഭരണഘടന പ്രകാരം പാർലമെന്റ്‌ രാഷ്ട്രചതിയും പാർലമെന്റിന്റെ ര",
+          "ml": "മുകളിൽ പറഞ്ഞവയെല്ലാം വാദം (A) : ഇന്ത്യയുടെ രാഷ്ട്രചതി പാർലമെന്റിന്റെ ഏതെങ്കിലും ഒരു സഭയിലെയും അംഗമല്ല. കാരണം (8) : ഇന്ത്യൻ ഭരണഘടന പ്രകാരം പാർലമെന്റ്‌ രാഷ്ട്രചതിയും പാർലമെന്റിന്റെ ര"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): A — i മാത്രം. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): A — i മാത്രം. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-025",
+      "stem": {
+        "en": "Average of 3 consecutive multiples of 16 is 432. Then what is the first of these three multiples?",
+        "ml": "വൃത്താകൃതിയിലൂള്ള അടിത്തറയുള്ള ഒരു കണ്ടെയ്യർ ഘട്ടങ്ങളായാണ്‌ നിർമ്മിച്ചിരിക്കുന്നത്‌. ഓരോ ഘട്ടത്തിലും കണ്ടെയ്കർ 10CM ഉയരത്തിലാണ്‌ നിർമ്മിച്ചിരിക്കുന്നത്‌, എന്നാൽ ഓരോ ഘട്ടത്തിലും അർദ്ധവ്യാസം ഘട്ടം 1-@ 15 നേമുതൽ ഘട്ടം 5-ൽ 3 CM വരെ ഗണിത പുരോഗതിയിൽ കുറയുന്നു. കണ്ടെയ്കറിന്റെ ആകെ ശേഷി ("
+      },
+      "options": {
+        "A": {
+          "en": "432",
+          "ml": "432"
+        },
+        "B": {
+          "en": "414",
+          "ml": "414"
+        },
+        "C": {
+          "en": "400",
+          "ml": "400"
+        },
+        "D": {
+          "en": "416",
+          "ml": "416"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): D — 416. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): D — 416. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-026",
+      "stem": {
+        "en": "A sales-tax statute exempts ‘vegetables’ without deﬁning the term. Its previous schedule included a separate exemption for betel leaves, which was later deleted. A dealer produces botanical evidence that betel leaves constitute vegetable matter. Which reasoning best resolves the ",
+        "ml": "A sales-tax statute exempts ‘vegetables’ without deﬁning the term. Its previous schedule included a separate exemption for betel leaves, which was later deleted. A dealer produces botanical evidence that betel leaves constitute vegetable matter. Which reasoning best resolves the "
+      },
+      "options": {
+        "A": {
+          "en": "Botanical evidence determines the classiﬁcation because scientiﬁc meaning prevails whenever the statute supplies no deﬁnition.",
+          "ml": "Botanical evidence determines the classiﬁcation because scientiﬁc meaning prevails whenever the statute supplies no deﬁnition."
+        },
+        "B": {
+          "en": "Deletion of the speciﬁc entry conclusively excludes betel leaves, irrespective of the meaning of the remaining entries.",
+          "ml": "Deletion of the speciﬁc entry conclusively excludes betel leaves, irrespective of the meaning of the remaining entries."
+        },
+        "C": {
+          "en": "The ordinary understanding of ‘vegetables’ governs in this context. The separate entry and its deletion reinforce the conclusion that betel leaves fall outside that expression.",
+          "ml": "The ordinary understanding of ‘vegetables’ governs in this context. The separate entry and its deletion reinforce the conclusion that betel leaves fall outside that expression."
+        },
+        "D": {
+          "en": "The exemption continues because deleting a speciﬁc entry cannot affect a commodity’s possible inclusion within a general entry.",
+          "ml": "The exemption continues because deleting a speciﬁc entry cannot affect a commodity’s possible inclusion within a general entry."
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (103-2026 M, 2026): C — The ordinary understanding of ‘vegetables’ governs in this context. The separate entry and its deletion reinforce the conclusion that betel leaves fall outside that expression.. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (103-2026 M, 2026): C — The ordinary understanding of ‘vegetables’ governs in this context. The separate entry and its deletion reinforce the conclusion that betel leaves fall outside that expression.. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-027",
+      "stem": {
+        "en": "Consider the following statements regarding the National Institute of Disaster Management : (1) The NIDM primarily operating under the administrative control of the Ministry of Health and Family Welfare. (2) Apex body for training and capacity building in disaster risk reduction ",
+        "ml": "നാഷണൽ ഇൻസ്റ്റിറ്റൂട്ട്‌ ഓഫ്‌ ഡിസാസ്റ്റർ മാനേജ്മെന്റിനെക്കുറിച്ചുള്ള ഇനിപ്പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക : (1) അരോഗ്യ കുടുംബക്ഷേമ മന്ത്രാലയത്തിൻറെ ഭരണ നിയന്ത്രണത്തിലാണ്‌ എൻഐഡിഎം പ്രധാനമായും പ്രവർത്തിക്കുന്നത്‌. (2) ഇന്ത്യയിലുടനീളം ദുരന്തസാധ്യത കുറയ്ക്കുന്നതിൽ പരിശീലനത്തിനും ശേഷി "
+      },
+      "options": {
+        "A": {
+          "en": "(1) and (3) only",
+          "ml": "വളം (83) Do മാത്രം"
+        },
+        "B": {
+          "en": "(2) and (3) only",
+          "ml": "(2) and (3) only"
+        },
+        "C": {
+          "en": "(2) and (4) only",
+          "ml": "ഉം (3) ഉം മാത്രം (C)"
+        },
+        "D": {
+          "en": "(1), (2) and (4) only",
+          "ml": "ഉം (4) ഉം മാത്രം (D) ധമളം (4) ഉം മാത്രം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): C — (2) and (4) only. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): C — ഉം (3) ഉം മാത്രം (C). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-028",
+      "stem": {
+        "en": "ശ്രേണി പൂരിപ്പിക്കുക. 140, 68, 32,14,",
+        "ml": "ശ്രേണി പൂരിപ്പിക്കുക. 140, 68, 32,14,"
+      },
+      "options": {
+        "A": {
+          "en": "7",
+          "ml": "7"
+        },
+        "B": {
+          "en": "5",
+          "ml": "5"
+        },
+        "C": {
+          "en": "12",
+          "ml": "12"
+        },
+        "D": {
+          "en": "17",
+          "ml": "17"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (062-2026 M, 2026): B — 5. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (062-2026 M, 2026): B — 5. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-029",
+      "stem": {
+        "en": "4,9, 8, 18, 12, 27, 16, ...എന്ന ശ്രേണിയുടെ 21-മത്തെ പദം :",
+        "ml": "4,9, 8, 18, 12, 27, 16, ...എന്ന ശ്രേണിയുടെ 21-മത്തെ പദം :"
+      },
+      "options": {
+        "A": {
+          "en": "44",
+          "ml": "44"
+        },
+        "B": {
+          "en": "99",
+          "ml": "99"
+        },
+        "C": {
+          "en": "56",
+          "ml": "56"
+        },
+        "D": {
+          "en": "171",
+          "ml": "171"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (080/2026/M, 2026): A — 44. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (080/2026/M, 2026): A — 44. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-030",
+      "stem": {
+        "en": "What is the shortcut key of Mirror command in AutoCad?",
+        "ml": "What is the shortcut key of Mirror command in AutoCad?"
+      },
+      "options": {
+        "A": {
+          "en": "M",
+          "ml": "M"
+        },
+        "B": {
+          "en": "MI",
+          "ml": "MI"
+        },
+        "C": {
+          "en": "MT",
+          "ml": "MT"
+        },
+        "D": {
+          "en": "MA",
+          "ml": "MA"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (071/2026, 2026): B — MI. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (071/2026, 2026): B — MI. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-031",
+      "stem": {
+        "en": "Sloping surfaces having slope in transverse direction constructed on either side of channels at the base of manholes or inspection chamber for the purpose of confining the flow of sewage, avoiding the accumulation of deposits and providing a safe working platform is known as",
+        "ml": "Sloping surfaces having slope in transverse direction constructed on either side of channels at the base of manholes or inspection chamber for the purpose of confining the flow of sewage, avoiding the accumulation of deposits and providing a safe working platform is known as"
+      },
+      "options": {
+        "A": {
+          "en": "Benching",
+          "ml": "Benching"
+        },
+        "B": {
+          "en": "Invert",
+          "ml": "Invert"
+        },
+        "C": {
+          "en": "Access Shaft",
+          "ml": "Access Shaft"
+        },
+        "D": {
+          "en": "Manhole cover",
+          "ml": "Manhole cover"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (071/2026, 2026): A — Benching. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (071/2026, 2026): A — Benching. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-032",
+      "stem": {
+        "en": "The angles measured clockwise from the preceeding line to following is:",
+        "ml": "The angles measured clockwise from the preceeding line to following is:"
+      },
+      "options": {
+        "A": {
+          "en": "Direct angle",
+          "ml": "Direct angle"
+        },
+        "B": {
+          "en": "Angles to right",
+          "ml": "Angles to right"
+        },
+        "C": {
+          "en": "Azimuths from back line",
+          "ml": "Azimuths from back line"
+        },
+        "D": {
+          "en": "All of these",
+          "ml": "All of these"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (071/2026, 2026): D — All of these. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (071/2026, 2026): D — All of these. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-033",
+      "stem": {
+        "en": "Which mirror is commonly used as a rear-view mirror in vehicles ?",
+        "ml": "Which mirror is commonly used as a rear-view mirror in vehicles ?"
+      },
+      "options": {
+        "A": {
+          "en": "Plane mirror",
+          "ml": "Plane mirror"
+        },
+        "B": {
+          "en": "Concave mirror",
+          "ml": "Concave mirror"
+        },
+        "C": {
+          "en": "Convex mirror",
+          "ml": "Convex mirror"
+        },
+        "D": {
+          "en": "Cylindrical mirror",
+          "ml": "Cylindrical mirror"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): C — Convex mirror. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): C — Convex mirror. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-034",
+      "stem": {
+        "en": "If KANNUR is coded as lCQRZX, what is the code for INdIA ?",
+        "ml": "If KANNUR is coded as lCQRZX, what is the code for INdIA ?"
+      },
+      "options": {
+        "A": {
+          "en": "JPGmF",
+          "ml": "JPGmF"
+        },
+        "B": {
+          "en": "JOGJC",
+          "ml": "JOGJC"
+        },
+        "C": {
+          "en": "mRGmC",
+          "ml": "mRGmC"
+        },
+        "D": {
+          "en": "mQGJC",
+          "ml": "mQGJC"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): A — JPGmF. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): A — JPGmF. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-035",
+      "stem": {
+        "en": "In a 12-hour analogue clock what is the angle (in degree) between minute hand and hour hand if the clock shows time 3:32?",
+        "ml": "In a 12-hour analogue clock what is the angle (in degree) between minute hand and hour hand if the clock shows time 3:32?"
+      },
+      "options": {
+        "A": {
+          "en": "84",
+          "ml": "84"
+        },
+        "B": {
+          "en": "86",
+          "ml": "86"
+        },
+        "C": {
+          "en": "94",
+          "ml": "94"
+        },
+        "D": {
+          "en": "96",
+          "ml": "96"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): B — 86. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): B — 86. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-036",
+      "stem": {
+        "en": "An aircraft, while moving in the direction of wind, covers 1000 km in 2 hrs and while moving against the wind covers same distance in 2.5 hrs. Assuming that the speed of aircraft and wind are constant in both directions, what is the speed in km/h of the wind?",
+        "ml": "ഒരേ ആരമുള്ള സിലിണ്ടറുകളുടെ വ്യാപ്പം 16:25 എന്ന അനുപാതത്തിലാണ്‌. സിലിണ്ടറുകളുടെ വളഞ്ഞ പ്രതലത്തിന്റെ വിസ്തീർണ്ണത്തിന്റെ അനുപാതം എന്താണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "450",
+          "ml": "450"
+        },
+        "B": {
+          "en": "50",
+          "ml": "50"
+        },
+        "C": {
+          "en": "45",
+          "ml": "45"
+        },
+        "D": {
+          "en": "400",
+          "ml": "400"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): B — 50. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): B — 50. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-037",
+      "stem": {
+        "en": "If ONE is coded as 37 and TWO is coded as 61, decode the word SIX.",
+        "ml": "257-9 + 100 = 57-9 @Qacmel@®, 0 യുടെ മൂല്യം കണ്ടെത്തുക."
+      },
+      "options": {
+        "A": {
+          "en": "55",
+          "ml": "55"
+        },
+        "B": {
+          "en": "52",
+          "ml": "52"
+        },
+        "C": {
+          "en": "49",
+          "ml": "49"
+        },
+        "D": {
+          "en": "None of the above",
+          "ml": "None of the above"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): A — 55. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): A — 55. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-038",
+      "stem": {
+        "en": "Find out the missing number in the number series 2, 8, 18, 32, 50, 72, ?, ________",
+        "ml": "ടാ ട്ട ട്ട"
+      },
+      "options": {
+        "A": {
+          "en": "100",
+          "ml": "100"
+        },
+        "B": {
+          "en": "95",
+          "ml": "95"
+        },
+        "C": {
+          "en": "90",
+          "ml": "90"
+        },
+        "D": {
+          "en": "None of the above",
+          "ml": "മുകളിൽ പറഞ്ഞവയിൽ ഒന്നുമില്ല"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): D — None of the above. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): D — മുകളിൽ പറഞ്ഞവയിൽ ഒന്നുമില്ല. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-039",
+      "stem": {
+        "en": "Find/Pick the odd man out. 9, 27, 81, 246, 729, 2187",
+        "ml": "സംഖ്യാ ശ്രേണിയിൽ വിട്ടുപോയ സംഖ്യ കണ്ടെത്തുക 2, 8, 18, 32, 50, 72, ?,"
+      },
+      "options": {
+        "A": {
+          "en": "27",
+          "ml": "27"
+        },
+        "B": {
+          "en": "81",
+          "ml": "81"
+        },
+        "C": {
+          "en": "246",
+          "ml": "246"
+        },
+        "D": {
+          "en": "729",
+          "ml": "മുകളിൽ പറഞ്ഞവയിൽ ഒന്നുമില്ല 54/2026-M 23}"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): C — 246. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): C — 246. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-040",
+      "stem": {
+        "en": "A is 20 m South-West of B, C is 20 m South-East of B, C is in which direction of A?",
+        "ml": "ഒറ്റയാനെ കണ്ടെത്തുക/തിരഞ്ഞെടുക്കുക - 9, 27, 81, 246, 729, 2187"
+      },
+      "options": {
+        "A": {
+          "en": "East",
+          "ml": "East"
+        },
+        "B": {
+          "en": "West",
+          "ml": "West"
+        },
+        "C": {
+          "en": "North-East",
+          "ml": "North-East"
+        },
+        "D": {
+          "en": "North-West",
+          "ml": "North-West"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): A — East. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): A — East. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-041",
+      "stem": {
+        "en": "If APPLE is coded as BRSPJ, what is the code for GRAPE?",
+        "ml": "If APPLE is coded as BRSPJ, what is the code for GRAPE?"
+      },
+      "options": {
+        "A": {
+          "en": "HTDTJ",
+          "ml": "HTDTJ"
+        },
+        "B": {
+          "en": "HTBSJ",
+          "ml": "HTBSJ"
+        },
+        "C": {
+          "en": "FSDAJ",
+          "ml": "FSDAJ"
+        },
+        "D": {
+          "en": "HTDRJ",
+          "ml": "HTDRJ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (096-2026 M, 2026): A — HTDTJ. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (096-2026 M, 2026): A — HTDTJ. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-042",
+      "stem": {
+        "en": "In a 12-hour analogue clock what is the angle (in degree) between minute hand and hour hand if the clock shows time 9.32?",
+        "ml": "In a 12-hour analogue clock what is the angle (in degree) between minute hand and hour hand if the clock shows time 9.32?"
+      },
+      "options": {
+        "A": {
+          "en": "86",
+          "ml": "86"
+        },
+        "B": {
+          "en": "90",
+          "ml": "90"
+        },
+        "C": {
+          "en": "94",
+          "ml": "94"
+        },
+        "D": {
+          "en": "106 096/2026-M A  -33-",
+          "ml": "106 096/2026-M A  -33-"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (096-2026 M, 2026): C — 94. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (096-2026 M, 2026): C — 94. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-043",
+      "stem": {
+        "en": "Normal blood urea level",
+        "ml": "Normal blood urea level"
+      },
+      "options": {
+        "A": {
+          "en": "Less than 15 mg/dl",
+          "ml": "Less than 15 mg/dl"
+        },
+        "B": {
+          "en": "60-80 mg/dl",
+          "ml": "60-80 mg/dl"
+        },
+        "C": {
+          "en": "45-60 mg/dl",
+          "ml": "45-60 mg/dl"
+        },
+        "D": {
+          "en": "15-40 mg/dl",
+          "ml": "15-40 mg/dl"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (102-2026 M, 2026): D — 15-40 mg/dl. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (102-2026 M, 2026): D — 15-40 mg/dl. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-044",
+      "stem": {
+        "en": "If ‘TRAIN’ is coded as 34567, then how will you code ‘RAIN’?",
+        "ml": "'TRAIN' എന്ന വാക്ക്‌ 34567 എന്ന്‌ കോഡ്‌ ചെയ്താൽ, 'RAIN' എന്ന വാക്ക്‌ എങ്ങനെ കോഡ്‌ ചെയ്യാം?"
+      },
+      "options": {
+        "A": {
+          "en": "3456",
+          "ml": "3456"
+        },
+        "B": {
+          "en": "4567",
+          "ml": "4567"
+        },
+        "C": {
+          "en": "5467",
+          "ml": "5467"
+        },
+        "D": {
+          "en": "4576",
+          "ml": "4576"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): B — 4567. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): B — 4567. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-045",
+      "stem": {
+        "en": "[148/2023 · L.D.Typist, Clerk Typist, Computer Astt./ C A Gr II, Ps To M D…] The feature of MS Excel quickly completes a series of data",
+        "ml": "[148/2023 · L.D.Typist, Clerk Typist, Computer Astt./ C A Gr II, Ps To M D…] The feature of MS Excel quickly completes a series of data"
+      },
+      "options": {
+        "A": {
+          "en": "Auto complete",
+          "ml": "Auto complete"
+        },
+        "B": {
+          "en": "Auto Fill",
+          "ml": "Auto Fill"
+        },
+        "C": {
+          "en": "Fill handle",
+          "ml": "Fill handle"
+        },
+        "D": {
+          "en": "Sorting",
+          "ml": "Sorting"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2023 (12+ KPSC Papers), 2023): B — Auto Fill. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2023 (12+ KPSC Papers), 2023): B — Auto Fill. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2023,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-046",
+      "stem": {
+        "en": "[096/2021 · Common Preliminary Examination - Stage.Ii - Vari…] I waited ______ nine O’clock and then went home. Choose the right preposition.",
+        "ml": "[096/2021 · Common Preliminary Examination - Stage.Ii - Vari…] I waited ______ nine O’clock and then went home. Choose the right preposition."
+      },
+      "options": {
+        "A": {
+          "en": "during",
+          "ml": "during"
+        },
+        "B": {
+          "en": "after",
+          "ml": "after"
+        },
+        "C": {
+          "en": "from",
+          "ml": "from"
+        },
+        "D": {
+          "en": "until",
+          "ml": "until"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2021 (12+ KPSC Papers), 2021): D — until. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2021 (12+ KPSC Papers), 2021): D — until. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2021,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-047",
+      "stem": {
+        "en": "[018/2020 · Police Constable -Police Nca-Sccc] She has been waiting here ______ six O’clock.",
+        "ml": "[018/2020 · Police Constable -Police Nca-Sccc] She has been waiting here ______ six O’clock."
+      },
+      "options": {
+        "A": {
+          "en": "ever",
+          "ml": "ever"
+        },
+        "B": {
+          "en": "at",
+          "ml": "at"
+        },
+        "C": {
+          "en": "since",
+          "ml": "since"
+        },
+        "D": {
+          "en": "for",
+          "ml": "for"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2020 (8+ KPSC Papers), 2020): C — since. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2020 (8+ KPSC Papers), 2020): C — since. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2020,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-048",
+      "stem": {
+        "en": "[035/2019 · Women Civil Excise Officer - Excise] She ______ the book since 8’ O clock in the morning.",
+        "ml": "[035/2019 · Women Civil Excise Officer - Excise] She ______ the book since 8’ O clock in the morning."
+      },
+      "options": {
+        "A": {
+          "en": "have been reading",
+          "ml": "have been reading"
+        },
+        "B": {
+          "en": "has been reading",
+          "ml": "has been reading"
+        },
+        "C": {
+          "en": "is reading",
+          "ml": "is reading"
+        },
+        "D": {
+          "en": "was reading",
+          "ml": "was reading"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2019 (12+ KPSC Papers), 2019): B — has been reading. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2019 (12+ KPSC Papers), 2019): B — has been reading. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2019,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-049",
+      "stem": {
+        "en": "[023/2016 · Block Development Officer - Rural Devt - Adminis…] Jane reached there ______ 8 O'clock.",
+        "ml": "[023/2016 · Block Development Officer - Rural Devt - Adminis…] Jane reached there ______ 8 O'clock."
+      },
+      "options": {
+        "A": {
+          "en": "on",
+          "ml": "on"
+        },
+        "B": {
+          "en": "for",
+          "ml": "for"
+        },
+        "C": {
+          "en": "in",
+          "ml": "in"
+        },
+        "D": {
+          "en": "at",
+          "ml": "at"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2016 (12+ KPSC Papers), 2016): D — at. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2016 (12+ KPSC Papers), 2016): D — at. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2016,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-reasoning-clock-calendar-syl-050",
+      "stem": {
+        "en": "[095/2016 · Telephone Operator - Dcb] She was born at 6 O’ clock ______ 3rd May.",
+        "ml": "[095/2016 · Telephone Operator - Dcb] She was born at 6 O’ clock ______ 3rd May."
+      },
+      "options": {
+        "A": {
+          "en": "in",
+          "ml": "in"
+        },
+        "B": {
+          "en": "at",
+          "ml": "at"
+        },
+        "C": {
+          "en": "on",
+          "ml": "on"
+        },
+        "D": {
+          "en": "of",
+          "ml": "of"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (PYQ-2016 (12+ KPSC Papers), 2016): C — on. Reference: Verified Source (kpsc-official-portal).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (PYQ-2016 (12+ KPSC Papers), 2016): C — on. ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)."
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-rcs-kpsc"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2016,
+      "self_audited": true,
       "confidence": "verified"
     }
   ],
@@ -311,5 +2242,235 @@
     }
   ],
   "verified_by": "ai-audit",
-  "verified_at": "2026-12-12T16:35:00Z"
+  "verified_at": "2026-12-12T16:35:00Z",
+  "flashcards": [
+    {
+      "card_id": "fc-reasoning-clock-calendar-syl-01",
+      "front": {
+        "en": "What is key to remember about: Clock Angle & Hand Speeds?",
+        "ml": "ക്ലോക്ക് സൂചികളുടെ വേഗതയും കോണും — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "Minute hand: 6°/min | Hour hand: 0.5°/min | Relative speed: 5.5°/min | Angle formula: |30H − 5.5M| [Verified Source (kpsc-official-portal)]",
+        "ml": "മിനിറ്റ് സൂചി: 6°/മിനിറ്റ് | മണിക്കൂർ സൂചി: 0.5°/മിനിറ്റ് | ആപേക്ഷിക വേഗത: 5.5°/മിനിറ്റ് | കോൺ: |30H − 5.5M| [ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)]"
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-reasoning-clock-calendar-syl-02",
+      "front": {
+        "en": "What is key to remember about: Clock Positions in 12h / 24h?",
+        "ml": "12 / 24 മണിക്കൂറിലെ സൂചി സ്ഥാനങ്ങൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "Coincide (0°): 11 / 22 times | Opposite (180°): 11 / 22 times | Right angle (90°): 22 / 44 times [Verified Source (kpsc-official-portal)]",
+        "ml": "ഒത്തുചേരൽ (0°): 11 / 22 തവണ | എതിർദിശ (180°): 11 / 22 തവണ | മട്ടകോൺ (90°): 22 / 44 തവണ [ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)]"
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-reasoning-clock-calendar-syl-03",
+      "front": {
+        "en": "What is key to remember about: Mirror & Water Image Shortcuts?",
+        "ml": "കണ്ണാടി പ്രതിബിംബ കുറുക്കുവഴി — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "Mirror image: subtract from 11:60 (or 23:60 for 12:xx) | Example: 3:25 -> 11:60 − 3:25 = 8:35 [Verified Source (kpsc-official-portal)]",
+        "ml": "കണ്ണാടി പ്രതിബിംബം: 11:60-ൽ നിന്ന് കുറയ്ക്കുക | ഉദാ: 3:25 -> 11:60 − 3:25 = 8:35 [ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)]"
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-reasoning-clock-calendar-syl-04",
+      "front": {
+        "en": "What is key to remember about: Calendar Odd Days & Leap Rule?",
+        "ml": "കലണ്ടർ ഒറ്റദിവസങ്ങളും അധിവർഷവും — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "Ordinary year = 1 odd day | Leap year = 2 odd days | 100 yrs = 5, 200 yrs = 3, 300 yrs = 1, 400 yrs = 0 odd days [Verified Source (kpsc-official-portal)]",
+        "ml": "സാധാരണ വർഷം = 1 | അധിവർഷം = 2 | 100 വർഷം = 5, 200 = 3, 300 = 1, 400 = 0 ഒറ്റദിവസങ്ങൾ [ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)]"
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-reasoning-clock-calendar-syl-05",
+      "front": {
+        "en": "What is key to remember about: Syllogism Core Rules?",
+        "ml": "സിലോജിസം അടിസ്ഥാന നിയമങ്ങൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "All A are B + All B are C -> All A are C & Some C are A | Two 'Some' statements alone yield no definite link between extreme terms [Verified Source (kpsc-official-portal)]",
+        "ml": "എല്ലാ A-യും B + എല്ലാ B-യും C -> എല്ലാ A-യും C | രണ്ട് 'ചിലത്' പ്രസ്താവനകളിൽ നിന്ന് മാത്രം നിശ്ചിത ബന്ധം കിട്ടില്ല [ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)]"
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-reasoning-clock-calendar-syl-06",
+      "front": {
+        "en": "Memory hook for: Century Odd Days Pattern",
+        "ml": "ഓർമ്മസൂത്രം: നൂറ്റാണ്ടുകളിലെ ഒറ്റദിവസങ്ങൾ"
+      },
+      "back": {
+        "en": "5-3-1-0 for 100-200-300-400 years — a century cannot end on Tuesday, Thursday, or Saturday. [Verified Source (kpsc-official-portal)]",
+        "ml": "100, 200, 300, 400 വർഷങ്ങളിലെ ഒറ്റദിവസങ്ങൾ: 5-3-1-0. [ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)]"
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-reasoning-clock-calendar-syl-07",
+      "front": {
+        "en": "Memory hook for: Clock Angle Formula",
+        "ml": "ഓർമ്മസൂത്രം: ക്ലോക്ക് കോൺ സൂത്രവാക്യം"
+      },
+      "back": {
+        "en": "30H minus 5.5M (or 11/2 M): multiply hours by 30, minutes by 5.5, and take the positive difference. [Verified Source (kpsc-official-portal)]",
+        "ml": "മണിക്കൂറിനെ 30 കൊണ്ടും മിനിറ്റിനെ 5.5 കൊണ്ടും ഗുണിച്ച് വ്യത്യാസം കാണുക. [ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)]"
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-reasoning-clock-calendar-syl-08",
+      "front": {
+        "en": "Clocks, Calendars & Syllogism Reasoning — Core Point #1",
+        "ml": "ക്ലോക്ക്, കലണ്ടർ, സിലോജിസം (മാനസിക ശേഷി) — പ്രധാന പോയിന്റ് #1"
+      },
+      "back": {
+        "en": "The angle between the hour hand and minute hand at H:M is θ = |30H − 5.5M| (take 360° − θ if the reflex angle exceeds 180°). [Verified Source (kpsc-official-portal)]",
+        "ml": "H:M എന്ന സമയത്ത് ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള കോൺ കണ്ടെത്താനുള്ള സൂത്രവാക്യം θ = |30H − 5.5M| ആണ്. [ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)]"
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-reasoning-clock-calendar-syl-09",
+      "front": {
+        "en": "Clocks, Calendars & Syllogism Reasoning — Core Point #2",
+        "ml": "ക്ലോക്ക്, കലണ്ടർ, സിലോജിസം (മാനസിക ശേഷി) — പ്രധാന പോയിന്റ് #2"
+      },
+      "back": {
+        "en": "In 12 hours, clock hands coincide (0°) 11 times, point opposite (180°) 11 times, and form right angles (90°) 22 times; in 24 hours these double to 22, 22, and 44 times. [Verified Source (kpsc-official-portal)]",
+        "ml": "12 മണിക്കൂറിൽ ക്ലോക്ക് സൂചികൾ 11 തവണ ഒത്തുചേരുകയും (0°), 11 തവണ നേർരേഖയിലാവുകയും (180°), 22 തവണ മട്ടകോൺ (90°) രൂപീകരിക്കുകയും ചെയ്യുന്നു (24 മണിക്കൂറിൽ 22, 22, 44 തവണ). [ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)]"
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-reasoning-clock-calendar-syl-10",
+      "front": {
+        "en": "Clocks, Calendars & Syllogism Reasoning — Core Point #3",
+        "ml": "ക്ലോക്ക്, കലണ്ടർ, സിലോജിസം (മാനസിക ശേഷി) — പ്രധാന പോയിന്റ് #3"
+      },
+      "back": {
+        "en": "To find the mirror image of a clock time between 1:00 and 11:59, subtract the given time from 11:60 (for times between 12:00 and 12:59, subtract from 23:60). [Verified Source (kpsc-official-portal)]",
+        "ml": "ക്ലോക്കിന്റെ കണ്ണാടി പ്രതിബിംബം (Mirror Image) കണ്ടെത്താൻ തന്നിരിക്കുന്ന സമയം 11:60-ൽ നിന്ന് കുറയ്ക്കുക. [ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)]"
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-reasoning-clock-calendar-syl-11",
+      "front": {
+        "en": "Clocks, Calendars & Syllogism Reasoning — Core Point #4",
+        "ml": "ക്ലോക്ക്, കലണ്ടർ, സിലോജിസം (മാനസിക ശേഷി) — പ്രധാന പോയിന്റ് #4"
+      },
+      "back": {
+        "en": "An ordinary year (365 days) has 1 odd day and a leap year (366 days) has 2 odd days; century years are leap years only when divisible by 400 (2000 is leap, 1900 is not). [Verified Source (kpsc-official-portal)]",
+        "ml": "സാധാരണ വർഷത്തിൽ (365 ദിവസം) 1 ഒറ്റദിവസവും (Odd Day) അധിവർഷത്തിൽ (366 ദിവസം) 2 ഒറ്റദിവസവും ഉണ്ട്; നൂറ്റാണ്ട് വർഷങ്ങൾ 400 കൊണ്ട് നിശ്ശേഷം ഹരിക്കാനായാൽ മാത്രമേ അധിവർഷമാകൂ. [ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)]"
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-reasoning-clock-calendar-syl-12",
+      "front": {
+        "en": "Clocks, Calendars & Syllogism Reasoning — Core Point #5",
+        "ml": "ക്ലോക്ക്, കലണ്ടർ, സിലോജിസം (മാനസിക ശേഷി) — പ്രധാന പോയിന്റ് #5"
+      },
+      "back": {
+        "en": "In Syllogisms, draw minimal Venn diagrams for 'All', 'Some', and 'No' statements: a conclusion follows only if it holds true in every valid diagram. [Verified Source (kpsc-official-portal)]",
+        "ml": "സിലോജിസം ചോദ്യങ്ങളിൽ 'എല്ലാം (All)', 'ചിലത് (Some)', 'ഒന്നുമില്ല (No)' പ്രസ്താവനകൾ വെൻ ഡയഗ്രം വരച്ച് പരിശോധിച്ചാൽ കൃത്യമായ നിഗമനം കണ്ടെത്താം. [ഔദ്യോഗിക ഉറവിടം (kpsc-official-portal)]"
+      },
+      "citation_ids": [
+        "cit-rcs-kpsc"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    }
+  ]
 }

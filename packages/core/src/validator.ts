@@ -11,6 +11,7 @@ import type {
   ExamConfig,
   LessonDocument,
   ModuleDocument,
+  PracticeMcq,
   QuestionPaper,
   ReviewItem,
   RoleName,
@@ -18,6 +19,59 @@ import type {
   SourceHierarchyConfig,
   TextbookDocument,
 } from "./types.ts";
+
+/**
+ * Anti-ambiguity MCQ audit rule:
+ * 1. Reject any MCQ where two distinct options share a citation ID (indicates two defensible answers).
+ * 2. Reject any MCQ where two distinct options have identical normalized English or Malayalam text.
+ */
+export function validateMcqOptionIntegrity(mcq: PracticeMcq, rel: string): string[] {
+  const errs: string[] = [];
+  const optionKeys: Array<"A" | "B" | "C" | "D"> = ["A", "B", "C", "D"];
+
+  if (mcq.option_citations) {
+    const citToOptions = new Map<string, string[]>();
+    for (const k of optionKeys) {
+      const cits = mcq.option_citations[k] ?? [];
+      for (const cid of new Set(cits)) {
+        const list = citToOptions.get(cid) ?? [];
+        list.push(k);
+        citToOptions.set(cid, list);
+      }
+    }
+    for (const [cid, opts] of citToOptions.entries()) {
+      if (opts.length > 1) {
+        errs.push(
+          `${rel}: MCQ "${mcq.mcq_id}" rejected — options ${opts.join(" & ")} share citation "${cid}"`,
+        );
+      }
+    }
+  }
+
+  const seenEn = new Map<string, string>();
+  const seenMl = new Map<string, string>();
+  for (const k of optionKeys) {
+    const opt = mcq.options[k];
+    if (!opt) continue;
+    const normEn = opt.en.trim().toLowerCase().replace(/\s+/g, " ");
+    const normMl = opt.ml.trim().normalize("NFC").replace(/\s+/g, " ");
+    if (normEn && seenEn.has(normEn)) {
+      errs.push(
+        `${rel}: MCQ "${mcq.mcq_id}" rejected — duplicate English option text between ${seenEn.get(normEn)} and ${k}`,
+      );
+    } else if (normEn) {
+      seenEn.set(normEn, k);
+    }
+    if (normMl && seenMl.has(normMl)) {
+      errs.push(
+        `${rel}: MCQ "${mcq.mcq_id}" rejected — duplicate Malayalam option text between ${seenMl.get(normMl)} and ${k}`,
+      );
+    } else if (normMl) {
+      seenMl.set(normMl, k);
+    }
+  }
+  return errs;
+}
 
 const applyFormats =
   (addFormatsModule as unknown as { default?: (ajv: Ajv2020) => unknown }).default ??
@@ -288,6 +342,26 @@ export async function validateRepository(
         errors.push(
           `${rel}: citation "${cit.citation_id}" references missing chapter_no=${cit.location.chapter_no} in "${tbId}"`,
         );
+      }
+    }
+    const lessonCitIds = new Set(lesson.citations.map((c) => c.citation_id));
+    for (const mcq of lesson.practice_mcqs) {
+      errors.push(...validateMcqOptionIntegrity(mcq, rel));
+      if (mcq.option_citations) {
+        for (const [optKey, cits] of Object.entries(mcq.option_citations)) {
+          for (const cid of cits ?? []) {
+            if (!lessonCitIds.has(cid)) {
+              errors.push(`${rel}: MCQ "${mcq.mcq_id}" option ${optKey} references unknown citation "${cid}"`);
+            }
+          }
+        }
+      }
+    }
+    for (const fc of lesson.flashcards ?? []) {
+      for (const cid of fc.citation_ids) {
+        if (!lessonCitIds.has(cid)) {
+          errors.push(`${rel}: flashcard "${fc.card_id}" references unknown citation "${cid}"`);
+        }
       }
     }
     const audit = evaluateCitationAudit(lesson, sourceRegistry, hierarchy, referenceDateIso);

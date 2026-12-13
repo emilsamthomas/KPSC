@@ -52,7 +52,7 @@ test("verifyLessonFile stamps verified_by and verified_at and increments publish
     );
     assert.equal(stamped.verified_by, "emilsamthomas");
     assert.equal(stamped.verified_at, "2026-12-12T12:00:00Z");
-    assert.equal(stamped.verified_mcqs, 10);
+    assert.equal(stamped.verified_mcqs, rawLesson.practice_mcqs.length);
 
     const validation = await validateRepository(tmpDir, { referenceDateIso: "2026-12-12" });
     assert.equal(validation.ok, true, validation.errors.join("; "));

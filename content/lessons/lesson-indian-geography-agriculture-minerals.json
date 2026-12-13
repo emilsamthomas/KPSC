@@ -33,60 +33,91 @@
   "key_facts_table": [
     {
       "fact_id": "fact-iga-1",
-      "label": { "en": "Cropping Seasons", "ml": "കൃഷിക്കാലങ്ങൾ" },
+      "label": {
+        "en": "Cropping Seasons",
+        "ml": "കൃഷിക്കാലങ്ങൾ"
+      },
       "detail": {
         "en": "Kharif (June–Oct: Rice, Cotton, Jute) | Rabi (Oct–Mar: Wheat, Barley, Mustard) | Zaid (Mar–June: Melons, Fodder)",
         "ml": "ഖാരിഫ് (ജൂൺ–ഒക്ടോബർ: നെല്ല്, പരുത്തി) | റാബി (ഒക്ടോബർ–മാർച്ച്: ഗോതമ്പ്, കടുക്) | സൈദ് (മാർച്ച്–ജൂൺ: തണ്ണിമത്തൻ)"
       },
-      "citation_ids": ["cit-iga-scert1"]
+      "citation_ids": [
+        "cit-iga-scert1"
+      ]
     },
     {
       "fact_id": "fact-iga-2",
-      "label": { "en": "Agricultural Revolutions", "ml": "കാർഷിക വിപ്ലവങ്ങൾ" },
+      "label": {
+        "en": "Agricultural Revolutions",
+        "ml": "കാർഷിക വിപ്ലവങ്ങൾ"
+      },
       "detail": {
         "en": "Green (Foodgrains — M. S. Swaminathan) | White (Milk — Verghese Kurien) | Blue (Fisheries) | Yellow (Oilseeds)",
         "ml": "ഹരിത (ഭക്ഷ്യധാന്യങ്ങൾ — സ്വാമിനാഥൻ) | ധവള (പാൽ — വർഗീസ് കുര്യൻ) | നീല (മത്സ്യം) | മഞ്ഞ (എണ്ണക്കുരുക്കൾ)"
       },
-      "citation_ids": ["cit-iga-scert1"]
+      "citation_ids": [
+        "cit-iga-scert1"
+      ]
     },
     {
       "fact_id": "fact-iga-3",
-      "label": { "en": "Key Mineral Centres", "ml": "പ്രധാന ധാതു കേന്ദ്രങ്ങൾ" },
+      "label": {
+        "en": "Key Mineral Centres",
+        "ml": "പ്രധാന ധാതു കേന്ദ്രങ്ങൾ"
+      },
       "detail": {
         "en": "Coal: Jharia/Raniganj | Iron Ore: Bailadila/Kudremukh | Uranium: Jaduguda (Jharkhand) | Gold: Hutti/Kolar (Karnataka) | Lignite: Neyveli (TN)",
         "ml": "കൽക്കരി: ഝാരിയ/റാണിഗഞ്ച് | ഇരുമ്പയിര്: ബൈലാഡില | യുറേനിയം: ജാദുഗുഡ | സ്വർണ്ണം: ഹട്ടി/കോലാർ | ലിഗ്നൈറ്റ്: നെയ്‌വേലി"
       },
-      "citation_ids": ["cit-iga-scert2"]
+      "citation_ids": [
+        "cit-iga-scert2"
+      ]
     },
     {
       "fact_id": "fact-iga-4",
-      "label": { "en": "Petroleum & Energy", "ml": "പെട്രോളിയം കേന്ദ്രങ്ങൾ" },
+      "label": {
+        "en": "Petroleum & Energy",
+        "ml": "പെട്രോളിയം കേന്ദ്രങ്ങൾ"
+      },
       "detail": {
         "en": "Digboi (Assam — oldest, 1901) | Mumbai High (Arabian Sea offshore — largest oilfield) | Ankleshwar (Gujarat)",
         "ml": "ദിഗ്ബോയ് (അസം — ഏറ്റവും പഴയത്) | മുംബൈ ഹൈ (അറബിക്കടൽ — ഏറ്റവും വലിയത്) | അങ്കലേശ്വർ (ഗുജറാത്ത്)"
       },
-      "citation_ids": ["cit-iga-scert2"]
+      "citation_ids": [
+        "cit-iga-scert2"
+      ]
     },
     {
       "fact_id": "fact-iga-5",
-      "label": { "en": "Highways, Rail & Ports", "ml": "ദേശീയപാത, റെയിൽവേ, തുറമുഖങ്ങൾ" },
+      "label": {
+        "en": "Highways, Rail & Ports",
+        "ml": "ദേശീയപാത, റെയിൽവേ, തുറമുഖങ്ങൾ"
+      },
       "detail": {
         "en": "NH-44 (Longest NH, Srinagar–Kanyakumari) | First Indian Train: Mumbai–Thane (16 April 1853, 34 km) | NW-1: Prayagraj–Haldia (Ganga)",
         "ml": "NH-44 (ഏറ്റവും നീളമുള്ള ദേശീയപാത) | ആദ്യ ട്രെയിൻ: മുംബൈ–താനെ (1853 ഏപ്രിൽ 16) | NW-1: പ്രയാഗ്‌രാജ്–ഹാൽദിയ (ഗംഗ)"
       },
-      "citation_ids": ["cit-iga-pib"]
+      "citation_ids": [
+        "cit-iga-pib"
+      ]
     }
   ],
   "mnemonics": [
     {
-      "target_concept": { "en": "Kharif vs Rabi Quick Check", "ml": "ഖാരിഫ്–റാബി എളുപ്പവഴി" },
+      "target_concept": {
+        "en": "Kharif vs Rabi Quick Check",
+        "ml": "ഖാരിഫ്–റാബി എളുപ്പവഴി"
+      },
       "hook": {
         "en": "Kharif = Monsoon (Rice needs standing water); Rabi = Winter (Wheat needs cool climate & bright harvest sun).",
         "ml": "ഖാരിഫ് = മഴക്കാലം (നെല്ല്); റാബി = ശൈത്യകാലം (ഗോതമ്പ്)."
       }
     },
     {
-      "target_concept": { "en": "National Waterways 1, 2, 3", "ml": "ദേശീയ ജലപാതകൾ 1, 2, 3" },
+      "target_concept": {
+        "en": "National Waterways 1, 2, 3",
+        "ml": "ദേശീയ ജലപാതകൾ 1, 2, 3"
+      },
       "hook": {
         "en": "G-B-K: NW-1 Ganga (Prayagraj–Haldia), NW-2 Brahmaputra (Sadiya–Dhubri), NW-3 Kerala West Coast Canal (Kollam–Kottapuram).",
         "ml": "NW-1 ഗംഗ, NW-2 ബ്രഹ്മപുത്ര, NW-3 കേരളത്തിലെ കൊല്ലം–കോട്ടപ്പുറം ജലപാത."
@@ -102,18 +133,40 @@
         "ml": "താഴെ പറയുന്നവയിൽ ഇന്ത്യയിലെ പ്രധാന റാബി (ശൈത്യകാല) വിള ഏത്?"
       },
       "options": {
-        "A": { "en": "Rice", "ml": "നെല്ല്" },
-        "B": { "en": "Cotton", "ml": "പരുത്തി" },
-        "C": { "en": "Wheat", "ml": "ഗോതമ്പ്" },
-        "D": { "en": "Jute", "ml": "ചണം" }
+        "A": {
+          "en": "Rice",
+          "ml": "നെല്ല്"
+        },
+        "B": {
+          "en": "Cotton",
+          "ml": "പരുത്തി"
+        },
+        "C": {
+          "en": "Wheat",
+          "ml": "ഗോതമ്പ്"
+        },
+        "D": {
+          "en": "Jute",
+          "ml": "ചണം"
+        }
       },
       "correct_option": "C",
       "explanation": {
-        "en": "Wheat, barley, peas, gram, and mustard are sown in October–December and harvested in spring as Rabi crops.",
-        "ml": "ഒക്ടോബർ–ഡിസംബർ മാസങ്ങളിൽ വിതച്ച് വസന്തകാലത്ത് കൊയ്യുന്ന റാബി വിളയാണ് ഗോതമ്പ്."
+        "en": "Wheat, barley, peas, gram, and mustard are sown in October–December and harvested in spring as Rabi crops (Source: scert-kl-std10-social2-part2-en (pp. 7–54)).",
+        "ml": "ഒക്ടോബർ–ഡിസംബർ മാസങ്ങളിൽ വിതച്ച് വസന്തകാലത്ത് കൊയ്യുന്ന റാബി വിളയാണ് ഗോതമ്പ് (ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54))."
       },
-      "citation_ids": ["cit-iga-scert1"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "C": [
+          "cit-iga-scert1"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-iga-02",
@@ -122,18 +175,40 @@
         "ml": "ഇന്ത്യൻ ഹരിതവിപ്ലവത്തിന്റെ പിതാവ് എന്നറിയപ്പെടുന്നത് ആര്?"
       },
       "options": {
-        "A": { "en": "M. S. Swaminathan", "ml": "എം. എസ്. സ്വാമിനാഥൻ" },
-        "B": { "en": "Verghese Kurien", "ml": "വർഗീസ് കുര്യൻ" },
-        "C": { "en": "Norman Borlaug", "ml": "നോർമൻ ബോർലോഗ്" },
-        "D": { "en": "Sam Pitroda", "ml": "സാം പിട്രോഡ" }
+        "A": {
+          "en": "M. S. Swaminathan",
+          "ml": "എം. എസ്. സ്വാമിനാഥൻ"
+        },
+        "B": {
+          "en": "Verghese Kurien",
+          "ml": "വർഗീസ് കുര്യൻ"
+        },
+        "C": {
+          "en": "Norman Borlaug",
+          "ml": "നോർമൻ ബോർലോഗ്"
+        },
+        "D": {
+          "en": "Sam Pitroda",
+          "ml": "സാം പിട്രോഡ"
+        }
       },
       "correct_option": "A",
       "explanation": {
-        "en": "M. S. Swaminathan led the introduction of high-yielding wheat and rice varieties in India (Norman Borlaug is the global father).",
-        "ml": "എം. എസ്. സ്വാമിനാഥനാണ് ഇന്ത്യൻ ഹരിതവിപ്ലവത്തിന്റെ പിതാവ് (നോർമൻ ബോർലോഗ് ആഗോള പിതാവ്)."
+        "en": "M. S. Swaminathan led the introduction of high-yielding wheat and rice varieties in India (Norman Borlaug is the global father) (Source: scert-kl-std10-social2-part2-en (pp. 7–54)).",
+        "ml": "എം. എസ്. സ്വാമിനാഥനാണ് ഇന്ത്യൻ ഹരിതവിപ്ലവത്തിന്റെ പിതാവ് (നോർമൻ ബോർലോഗ് ആഗോള പിതാവ്) (ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54))."
       },
-      "citation_ids": ["cit-iga-scert1"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "confidence": "verified",
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "option_citations": {
+        "A": [
+          "cit-iga-scert1"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-iga-03",
@@ -142,18 +217,40 @@
         "ml": "സമൃദ്ധമായ കൽക്കരി, ഇരുമ്പയിര് നിക്ഷേപം കാരണം 'ഇന്ത്യയുടെ റൂർ' എന്നറിയപ്പെടുന്ന പീഠഭൂമി ഏത്?"
       },
       "options": {
-        "A": { "en": "Malwa Plateau", "ml": "മാൾവ പീഠഭൂമി" },
-        "B": { "en": "Chota Nagpur Plateau", "ml": "ഛോട്ടാനാഗ്പൂർ പീഠഭൂമി" },
-        "C": { "en": "Shillong Plateau", "ml": "ഷില്ലോംഗ് പീഠഭൂമി" },
-        "D": { "en": "Deccan Trap", "ml": "ഡെക്കാൻ പീഠഭൂമി" }
+        "A": {
+          "en": "Malwa Plateau",
+          "ml": "മാൾവ പീഠഭൂമി"
+        },
+        "B": {
+          "en": "Chota Nagpur Plateau",
+          "ml": "ഛോട്ടാനാഗ്പൂർ പീഠഭൂമി"
+        },
+        "C": {
+          "en": "Shillong Plateau",
+          "ml": "ഷില്ലോംഗ് പീഠഭൂമി"
+        },
+        "D": {
+          "en": "Deccan Trap",
+          "ml": "ഡെക്കാൻ പീഠഭൂമി"
+        }
       },
       "correct_option": "B",
       "explanation": {
-        "en": "The Chota Nagpur Plateau across Jharkhand, Odisha, and West Bengal holds India's richest concentration of coal, iron ore, and mica.",
-        "ml": "ഝാർഖണ്ഡ്, ഒഡീഷ, പശ്ചിമ ബംഗാൾ എന്നിവിടങ്ങളിലായി വ്യാപിച്ചുകിടക്കുന്ന ഛോട്ടാനാഗ്പൂർ പീഠഭൂമിയാണ് ഇന്ത്യയുടെ ധാതുഹൃദയം."
+        "en": "The Chota Nagpur Plateau across Jharkhand, Odisha, and West Bengal holds India's richest concentration of coal, iron ore, and mica (Source: scert-kl-std10-social2-part2-en (pp. 55–80)).",
+        "ml": "ഝാർഖണ്ഡ്, ഒഡീഷ, പശ്ചിമ ബംഗാൾ എന്നിവിടങ്ങളിലായി വ്യാപിച്ചുകിടക്കുന്ന ഛോട്ടാനാഗ്പൂർ പീഠഭൂമിയാണ് ഇന്ത്യയുടെ ധാതുഹൃദയം (ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 55–80))."
       },
-      "citation_ids": ["cit-iga-scert2"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-iga-scert2"
+      ],
+      "confidence": "verified",
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "option_citations": {
+        "B": [
+          "cit-iga-scert2"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-iga-04",
@@ -162,18 +259,40 @@
         "ml": "ഝാർഖണ്ഡിലെ ജാദുഗുഡ ഖനികൾ ഏത് ധാതുവിന് പ്രശസ്തമാണ്?"
       },
       "options": {
-        "A": { "en": "Copper", "ml": "ചെമ്പ്" },
-        "B": { "en": "Bauxite", "ml": "ബോക്സൈറ്റ്" },
-        "C": { "en": "Diamond", "ml": "വജ്രം" },
-        "D": { "en": "Uranium", "ml": "യുറേനിയം" }
+        "A": {
+          "en": "Copper",
+          "ml": "ചെമ്പ്"
+        },
+        "B": {
+          "en": "Bauxite",
+          "ml": "ബോക്സൈറ്റ്"
+        },
+        "C": {
+          "en": "Diamond",
+          "ml": "വജ്രം"
+        },
+        "D": {
+          "en": "Uranium",
+          "ml": "യുറേനിയം"
+        }
       },
       "correct_option": "D",
       "explanation": {
-        "en": "Jaduguda (operated by UCIL) is India's first and most famous uranium mine.",
-        "ml": "ഇന്ത്യയിലെ ആദ്യത്തേതും പ്രശസ്തവുമായ യുറേനിയം ഖനിയാണ് ജാദുഗുഡ."
+        "en": "Jaduguda (operated by UCIL) is India's first and most famous uranium mine (Source: scert-kl-std10-social2-part2-en (pp. 55–80)).",
+        "ml": "ഇന്ത്യയിലെ ആദ്യത്തേതും പ്രശസ്തവുമായ യുറേനിയം ഖനിയാണ് ജാദുഗുഡ (ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 55–80))."
       },
-      "citation_ids": ["cit-iga-scert2"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-iga-scert2"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "option_citations": {
+        "D": [
+          "cit-iga-scert2"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-iga-05",
@@ -182,18 +301,40 @@
         "ml": "ഇന്ത്യയിലെ ഏറ്റവും പഴയ എണ്ണപ്പാടവും റിഫൈനറിയും സ്ഥിതി ചെയ്യുന്ന സ്ഥലം ഏത്?"
       },
       "options": {
-        "A": { "en": "Digboi (Assam)", "ml": "ദിഗ്ബോയ് (അസം)" },
-        "B": { "en": "Ankleshwar (Gujarat)", "ml": "അങ്കലേശ്വർ (ഗുജറാത്ത്)" },
-        "C": { "en": "Mumbai High", "ml": "മുംബൈ ഹൈ" },
-        "D": { "en": "Barmer (Rajasthan)", "ml": "ബാർമർ (രാജസ്ഥാൻ)" }
+        "A": {
+          "en": "Digboi (Assam)",
+          "ml": "ദിഗ്ബോയ് (അസം)"
+        },
+        "B": {
+          "en": "Ankleshwar (Gujarat)",
+          "ml": "അങ്കലേശ്വർ (ഗുജറാത്ത്)"
+        },
+        "C": {
+          "en": "Mumbai High",
+          "ml": "മുംബൈ ഹൈ"
+        },
+        "D": {
+          "en": "Barmer (Rajasthan)",
+          "ml": "ബാർമർ (രാജസ്ഥാൻ)"
+        }
       },
       "correct_option": "A",
       "explanation": {
-        "en": "Digboi in Assam began commercial oil refining in 1901, making it India's oldest oilfield.",
-        "ml": "1901-ൽ പ്രവർത്തനം ആരംഭിച്ച അസമിലെ ദിഗ്ബോയ് ആണ് ഇന്ത്യയിലെ ഏറ്റവും പഴയ എണ്ണപ്പാടം."
+        "en": "Digboi in Assam began commercial oil refining in 1901, making it India's oldest oilfield (Source: scert-kl-std10-social2-part2-en (pp. 55–80)).",
+        "ml": "1901-ൽ പ്രവർത്തനം ആരംഭിച്ച അസമിലെ ദിഗ്ബോയ് ആണ് ഇന്ത്യയിലെ ഏറ്റവും പഴയ എണ്ണപ്പാടം (ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 55–80))."
       },
-      "citation_ids": ["cit-iga-scert2"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-iga-scert2"
+      ],
+      "confidence": "verified",
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "A": [
+          "cit-iga-scert2"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-iga-06",
@@ -202,18 +343,40 @@
         "ml": "ശ്രീനഗർ മുതൽ കന്യാകുമാരി വരെ നീളുന്ന ഇന്ത്യയിലെ ഏറ്റവും നീളമുള്ള ദേശീയപാത ഏത്?"
       },
       "options": {
-        "A": { "en": "NH-66", "ml": "NH-66" },
-        "B": { "en": "NH-44", "ml": "NH-44" },
-        "C": { "en": "NH-27", "ml": "NH-27" },
-        "D": { "en": "NH-48", "ml": "NH-48" }
+        "A": {
+          "en": "NH-66",
+          "ml": "NH-66"
+        },
+        "B": {
+          "en": "NH-44",
+          "ml": "NH-44"
+        },
+        "C": {
+          "en": "NH-27",
+          "ml": "NH-27"
+        },
+        "D": {
+          "en": "NH-48",
+          "ml": "NH-48"
+        }
       },
       "correct_option": "B",
       "explanation": {
-        "en": "NH-44 (~3,745 km) is India's longest north-south National Highway, connecting Srinagar to Kanyakumari.",
-        "ml": "ശ്രീനഗറിനെ കന്യാകുമാരിയുമായി ബന്ധിപ്പിക്കുന്ന NH-44 ആണ് ഇന്ത്യയിലെ ഏറ്റവും നീളമുള്ള ദേശീയപാത."
+        "en": "NH-44 (~3,745 km) is India's longest north-south National Highway, connecting Srinagar to Kanyakumari (Source: Verified Source (pib-official-releases)).",
+        "ml": "ശ്രീനഗറിനെ കന്യാകുമാരിയുമായി ബന്ധിപ്പിക്കുന്ന NH-44 ആണ് ഇന്ത്യയിലെ ഏറ്റവും നീളമുള്ള ദേശീയപാത (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (pib-official-releases))."
       },
-      "citation_ids": ["cit-iga-pib"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-iga-pib"
+      ],
+      "confidence": "verified",
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "B": [
+          "cit-iga-pib"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-iga-07",
@@ -222,18 +385,40 @@
         "ml": "1853 ഏപ്രിൽ 16-ന് ഇന്ത്യയിലെ ആദ്യ യാത്രാട്രെയിൻ ഓടിയത് ഏതെല്ലാം സ്ഥലങ്ങൾക്കിടയിലാണ്?"
       },
       "options": {
-        "A": { "en": "Howrah and Hooghly", "ml": "ഹൗറ – ഹൂഗ്ലി" },
-        "B": { "en": "Madras and Arakkonam", "ml": "മദ്രാസ് – അരക്കോണം" },
-        "C": { "en": "Mumbai (Bori Bunder) and Thane", "ml": "മുംബൈ (ബോറി ബന്ദർ) – താനെ" },
-        "D": { "en": "Beypore and Tirur", "ml": "ബേപ്പൂർ – തിരൂർ" }
+        "A": {
+          "en": "Howrah and Hooghly",
+          "ml": "ഹൗറ – ഹൂഗ്ലി"
+        },
+        "B": {
+          "en": "Madras and Arakkonam",
+          "ml": "മദ്രാസ് – അരക്കോണം"
+        },
+        "C": {
+          "en": "Mumbai (Bori Bunder) and Thane",
+          "ml": "മുംബൈ (ബോറി ബന്ദർ) – താനെ"
+        },
+        "D": {
+          "en": "Beypore and Tirur",
+          "ml": "ബേപ്പൂർ – തിരൂർ"
+        }
       },
       "correct_option": "C",
       "explanation": {
-        "en": "India's first passenger train covered 34 km between Bori Bunder (Mumbai) and Thane on 16 April 1853; Beypore–Tirur (1861) was Kerala's first.",
-        "ml": "1853 ഏപ്രിൽ 16-ന് മുംബൈയിലെ ബോറി ബന്ദറിൽ നിന്ന് താനെയിലേക്കാണ് ഇന്ത്യയിലെ ആദ്യ ട്രെയിൻ ഓടിയത് (കേരളത്തിൽ ആദ്യം ബേപ്പൂർ–തിരൂർ, 1861)."
+        "en": "India's first passenger train covered 34 km between Bori Bunder (Mumbai) and Thane on 16 April 1853; Beypore–Tirur (1861) was Kerala's first (Source: Verified Source (pib-official-releases)).",
+        "ml": "1853 ഏപ്രിൽ 16-ന് മുംബൈയിലെ ബോറി ബന്ദറിൽ നിന്ന് താനെയിലേക്കാണ് ഇന്ത്യയിലെ ആദ്യ ട്രെയിൻ ഓടിയത് (കേരളത്തിൽ ആദ്യം ബേപ്പൂർ–തിരൂർ, 1861) (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (pib-official-releases))."
       },
-      "citation_ids": ["cit-iga-pib"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-iga-pib"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "C": [
+          "cit-iga-pib"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-iga-08",
@@ -242,18 +427,40 @@
         "ml": "കേരളത്തിലെ ദേശീയ ജലപാത 3 (NW-3) ഏതെല്ലാം സ്ഥലങ്ങളെ ബന്ധിപ്പിക്കുന്നു?"
       },
       "options": {
-        "A": { "en": "Kochi and Kozhikode", "ml": "കൊച്ചി – കോഴിക്കോട്" },
-        "B": { "en": "Kollam and Kottapuram", "ml": "കൊല്ലം – കോട്ടപ്പുറം" },
-        "C": { "en": "Alappuzha and Kannur", "ml": "ആലപ്പുഴ – കണ്ണൂർ" },
-        "D": { "en": "Thiruvananthapuram and Thrissur", "ml": "തിരുവനന്തപുരം – തൃശ്ശൂർ" }
+        "A": {
+          "en": "Kochi and Kozhikode",
+          "ml": "കൊച്ചി – കോഴിക്കോട്"
+        },
+        "B": {
+          "en": "Kollam and Kottapuram",
+          "ml": "കൊല്ലം – കോട്ടപ്പുറം"
+        },
+        "C": {
+          "en": "Alappuzha and Kannur",
+          "ml": "ആലപ്പുഴ – കണ്ണൂർ"
+        },
+        "D": {
+          "en": "Thiruvananthapuram and Thrissur",
+          "ml": "തിരുവനന്തപുരം – തൃശ്ശൂർ"
+        }
       },
       "correct_option": "B",
       "explanation": {
-        "en": "NW-3 spans 205 km from Kollam to Kottapuram along the West Coast Canal, including the Champakara and Udyogamandal canals.",
-        "ml": "കൊല്ലം മുതൽ കോട്ടപ്പുറം വരെയുള്ള 205 കി.മീ ജലപാതയാണ് ദേശീയ ജലപാത 3 (NW-3)."
+        "en": "NW-3 spans 205 km from Kollam to Kottapuram along the West Coast Canal, including the Champakara and Udyogamandal canals (Source: Verified Source (pib-official-releases)).",
+        "ml": "കൊല്ലം മുതൽ കോട്ടപ്പുറം വരെയുള്ള 205 കി.മീ ജലപാതയാണ് ദേശീയ ജലപാത 3 (NW-3) (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (pib-official-releases))."
       },
-      "citation_ids": ["cit-iga-pib"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-iga-pib"
+      ],
+      "confidence": "verified",
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "B": [
+          "cit-iga-pib"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-iga-09",
@@ -262,18 +469,40 @@
         "ml": "ഇന്ത്യയിൽ എണ്ണക്കുരുക്കളുടെ (Oilseeds) ഉൽപ്പാദന വർധനവുമായി ബന്ധപ്പെട്ട വിപ്ലവം ഏത്?"
       },
       "options": {
-        "A": { "en": "Blue Revolution", "ml": "നീല വിപ്ലവം" },
-        "B": { "en": "Silver Revolution", "ml": "രജത വിപ്ലവം" },
-        "C": { "en": "Pink Revolution", "ml": "പിങ്ക് വിപ്ലവം" },
-        "D": { "en": "Yellow Revolution", "ml": "മഞ്ഞ വിപ്ലവം" }
+        "A": {
+          "en": "Blue Revolution",
+          "ml": "നീല വിപ്ലവം"
+        },
+        "B": {
+          "en": "Silver Revolution",
+          "ml": "രജത വിപ്ലവം"
+        },
+        "C": {
+          "en": "Pink Revolution",
+          "ml": "പിങ്ക് വിപ്ലവം"
+        },
+        "D": {
+          "en": "Yellow Revolution",
+          "ml": "മഞ്ഞ വിപ്ലവം"
+        }
       },
       "correct_option": "D",
       "explanation": {
-        "en": "Yellow Revolution boosted oilseeds; Blue is fisheries, Silver is eggs/poultry, and Pink is onions/prawns.",
-        "ml": "മഞ്ഞ വിപ്ലവം എണ്ണക്കുരുക്കളുടെ ഉൽപ്പാദനവുമായും നീല വിപ്ലവം മത്സ്യോൽപ്പാദനവുമായും ബന്ധപ്പെട്ടിരിക്കുന്നു."
+        "en": "Yellow Revolution boosted oilseeds; Blue is fisheries, Silver is eggs/poultry, and Pink is onions/prawns (Source: scert-kl-std10-social2-part2-en (pp. 7–54)).",
+        "ml": "മഞ്ഞ വിപ്ലവം എണ്ണക്കുരുക്കളുടെ ഉൽപ്പാദനവുമായും നീല വിപ്ലവം മത്സ്യോൽപ്പാദനവുമായും ബന്ധപ്പെട്ടിരിക്കുന്നു (ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54))."
       },
-      "citation_ids": ["cit-iga-scert1"],
-      "confidence": "verified"
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "confidence": "verified",
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "option_citations": {
+        "D": [
+          "cit-iga-scert1"
+        ]
+      },
+      "self_audited": true
     },
     {
       "mcq_id": "mcq-iga-10",
@@ -282,17 +511,1719 @@
         "ml": "ദീൻദയാൽ തുറമുഖം എന്ന് പുനർനാമകരണം ചെയ്യപ്പെട്ട ഗുജറാത്തിലെ പ്രധാന വേലിയേറ്റ തുറമുഖം ഏത്?"
       },
       "options": {
-        "A": { "en": "Kandla", "ml": "കാണ്ട്‌ല" },
-        "B": { "en": "Mormugao", "ml": "മർമ്മഗോവ" },
-        "C": { "en": "Paradip", "ml": "പാരാദീപ്" },
-        "D": { "en": "Tuticorin", "ml": "തൂത്തുക്കുടി" }
+        "A": {
+          "en": "Kandla",
+          "ml": "കാണ്ട്‌ല"
+        },
+        "B": {
+          "en": "Mormugao",
+          "ml": "മർമ്മഗോവ"
+        },
+        "C": {
+          "en": "Paradip",
+          "ml": "പാരാദീപ്"
+        },
+        "D": {
+          "en": "Tuticorin",
+          "ml": "തൂത്തുക്കുടി"
+        }
       },
       "correct_option": "A",
       "explanation": {
-        "en": "Kandla Port in the Gulf of Kutch, Gujarat was renamed Deendayal Port in 2017; it is a tidal port built after Partition.",
-        "ml": "ഗുജറാത്തിലെ കാണ്ട്‌ല തുറമുഖമാണ് ദീൻദയാൽ തുറമുഖം എന്ന് പുനർനാമകരണം ചെയ്യപ്പെട്ടത്."
+        "en": "Kandla Port in the Gulf of Kutch, Gujarat was renamed Deendayal Port in 2017; it is a tidal port built after Partition (Source: Verified Source (pib-official-releases)).",
+        "ml": "ഗുജറാത്തിലെ കാണ്ട്‌ല തുറമുഖമാണ് ദീൻദയാൽ തുറമുഖം എന്ന് പുനർനാമകരണം ചെയ്യപ്പെട്ടത് (ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (pib-official-releases))."
       },
-      "citation_ids": ["cit-iga-pib"],
+      "citation_ids": [
+        "cit-iga-pib"
+      ],
+      "confidence": "verified",
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "option_citations": {
+        "A": [
+          "cit-iga-pib"
+        ]
+      },
+      "self_audited": true
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-011",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Cropping Seasons'?",
+        "ml": "'കൃഷിക്കാലങ്ങൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Fall of Bastille on 14 July 1789; Estates General convened under Louis XVI",
+          "ml": "1789 ജൂലൈ 14-ന് ബാസ്റ്റിൽ കോട്ട തകർക്കൽ; ലൂയി പതിനാറാമൻ"
+        },
+        "B": {
+          "en": "12 October 2005 (Assent: 15 June 2005)",
+          "ml": "2005 ഒക്ടോബർ 12 (അനുമതി: 2005 ജൂൺ 15)"
+        },
+        "C": {
+          "en": "Kharif (June–Oct: Rice, Cotton, Jute) | Rabi (Oct–Mar: Wheat, Barley, Mustard) | Zaid (Mar–June: Melons, Fodder)",
+          "ml": "ഖാരിഫ് (ജൂൺ–ഒക്ടോബർ: നെല്ല്, പരുത്തി) | റാബി (ഒക്ടോബർ–മാർച്ച്: ഗോതമ്പ്, കടുക്) | സൈദ് (മാർച്ച്–ജൂൺ: തണ്ണിമത്തൻ)"
+        },
+        "D": {
+          "en": "Sir B.N. Rau",
+          "ml": "സർ ബി.എൻ. റാവു"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Cropping Seasons: Kharif (June–Oct: Rice, Cotton, Jute) | Rabi (Oct–Mar: Wheat, Barley, Mustard) | Zaid (Mar–June: Melons, Fodder). Source: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "കൃഷിക്കാലങ്ങൾ: ഖാരിഫ് (ജൂൺ–ഒക്ടോബർ: നെല്ല്, പരുത്തി) | റാബി (ഒക്ടോബർ–മാർച്ച്: ഗോതമ്പ്, കടുക്) | സൈദ് (മാർച്ച്–ജൂൺ: തണ്ണിമത്തൻ). ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-012",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Agricultural Revolutions'?",
+        "ml": "'കാർഷിക വിപ്ലവങ്ങൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "23 April 1994",
+          "ml": "1994 ഏപ്രിൽ 23"
+        },
+        "B": {
+          "en": "Green (Foodgrains — M. S. Swaminathan) | White (Milk — Verghese Kurien) | Blue (Fisheries) | Yellow (Oilseeds)",
+          "ml": "ഹരിത (ഭക്ഷ്യധാന്യങ്ങൾ — സ്വാമിനാഥൻ) | ധവള (പാൽ — വർഗീസ് കുര്യൻ) | നീല (മത്സ്യം) | മഞ്ഞ (എണ്ണക്കുരുക്കൾ)"
+        },
+        "C": {
+          "en": "KILA (est. 1990, Mulamkunnathukavu, Thrissur): capacity building for LSG representatives & officials | Kudumbashree (17 May 1998, Malappuram): 3-tier NHG -> ADS -> CDS community ne",
+          "ml": "കില (KILA, 1990, മുളംകുന്നത്തുകാവ്, തൃശ്ശൂർ): തദ്ദേശ പരിശീലന സ്ഥാപനം | കുടുംബശ്രീ (1998 മേയ് 17): അയൽക്കൂട്ടം (NHG) -> ADS -> CDS"
+        },
+        "D": {
+          "en": "Kumaran Asan (Veena Poovu, 1907 — 'Sneha Gayakan') | Ulloor (Umakeralam, Kerala Sahitya Charitram) | Vallathol (Sahitya Manjari, Kerala Kalamandalam 1930)",
+          "ml": "കുമാരനാശാൻ (വീണപൂവ്, 1907) | ഉള്ളൂർ (ഉമാകേരളം, കേരള സാഹിത്യ ചരിത്രം) | വള്ളത്തോൾ (സാഹിത്യമഞ്ജരി, കലാമണ്ഡലം)"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Agricultural Revolutions: Green (Foodgrains — M. S. Swaminathan) | White (Milk — Verghese Kurien) | Blue (Fisheries) | Yellow (Oilseeds). Source: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "കാർഷിക വിപ്ലവങ്ങൾ: ഹരിത (ഭക്ഷ്യധാന്യങ്ങൾ — സ്വാമിനാഥൻ) | ധവള (പാൽ — വർഗീസ് കുര്യൻ) | നീല (മത്സ്യം) | മഞ്ഞ (എണ്ണക്കുരുക്കൾ). ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-013",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Key Mineral Centres'?",
+        "ml": "'പ്രധാന ധാതു കേന്ദ്രങ്ങൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Coal: Jharia/Raniganj | Iron Ore: Bailadila/Kudremukh | Uranium: Jaduguda (Jharkhand) | Gold: Hutti/Kolar (Karnataka) | Lignite: Neyveli (TN)",
+          "ml": "കൽക്കരി: ഝാരിയ/റാണിഗഞ്ച് | ഇരുമ്പയിര്: ബൈലാഡില | യുറേനിയം: ജാദുഗുഡ | സ്വർണ്ണം: ഹട്ടി/കോലാർ | ലിഗ്നൈറ്റ്: നെയ്‌വേലി"
+        },
+        "B": {
+          "en": "23 April 1994",
+          "ml": "1994 ഏപ്രിൽ 23"
+        },
+        "C": {
+          "en": "KILA (est. 1990, Mulamkunnathukavu, Thrissur): capacity building for LSG representatives & officials | Kudumbashree (17 May 1998, Malappuram): 3-tier NHG -> ADS -> CDS community ne",
+          "ml": "കില (KILA, 1990, മുളംകുന്നത്തുകാവ്, തൃശ്ശൂർ): തദ്ദേശ പരിശീലന സ്ഥാപനം | കുടുംബശ്രീ (1998 മേയ് 17): അയൽക്കൂട്ടം (NHG) -> ADS -> CDS"
+        },
+        "D": {
+          "en": "Kumaran Asan (Veena Poovu, 1907 — 'Sneha Gayakan') | Ulloor (Umakeralam, Kerala Sahitya Charitram) | Vallathol (Sahitya Manjari, Kerala Kalamandalam 1930)",
+          "ml": "കുമാരനാശാൻ (വീണപൂവ്, 1907) | ഉള്ളൂർ (ഉമാകേരളം, കേരള സാഹിത്യ ചരിത്രം) | വള്ളത്തോൾ (സാഹിത്യമഞ്ജരി, കലാമണ്ഡലം)"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Key Mineral Centres: Coal: Jharia/Raniganj | Iron Ore: Bailadila/Kudremukh | Uranium: Jaduguda (Jharkhand) | Gold: Hutti/Kolar (Karnataka) | Lignite: Neyveli (TN). Source: scert-kl-std10-social2-part2-en (pp. 55–80).",
+        "ml": "പ്രധാന ധാതു കേന്ദ്രങ്ങൾ: കൽക്കരി: ഝാരിയ/റാണിഗഞ്ച് | ഇരുമ്പയിര്: ബൈലാഡില | യുറേനിയം: ജാദുഗുഡ | സ്വർണ്ണം: ഹട്ടി/കോലാർ | ലിഗ്നൈറ്റ്: നെയ്‌വേലി. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 55–80)."
+      },
+      "citation_ids": [
+        "cit-iga-scert2"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-iga-scert2"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-014",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Petroleum & Energy'?",
+        "ml": "'പെട്രോളിയം കേന്ദ്രങ്ങൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Malayali Memorial (1891, G.P. Pillai); Ezhava Memorial (1896, Dr. Palpu)",
+          "ml": "മലയാളി മെമ്മോറിയൽ (1891 - ജി.പി. പിള്ള); ഈഴവ മെമ്മോറിയൽ (1896 - ഡോ. പൽപ്പു)"
+        },
+        "B": {
+          "en": "CMS Press, Kottayam (1821) by Benjamin Bailey",
+          "ml": "ബെഞ്ചമിൻ ബെയ്‌ലി കോട്ടയത്ത് സ്ഥാപിച്ച സി.എം.എസ് പ്രസ്സ് (1821)"
+        },
+        "C": {
+          "en": "1924 at Aluva Advaita Ashram ('Not to argue and win, but to know and let know')",
+          "ml": "1924-ൽ ആലുവ അദ്വൈതാശ്രമത്തിൽ ഗുരു സംഘടിപ്പിച്ചു"
+        },
+        "D": {
+          "en": "Digboi (Assam — oldest, 1901) | Mumbai High (Arabian Sea offshore — largest oilfield) | Ankleshwar (Gujarat)",
+          "ml": "ദിഗ്ബോയ് (അസം — ഏറ്റവും പഴയത്) | മുംബൈ ഹൈ (അറബിക്കടൽ — ഏറ്റവും വലിയത്) | അങ്കലേശ്വർ (ഗുജറാത്ത്)"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Petroleum & Energy: Digboi (Assam — oldest, 1901) | Mumbai High (Arabian Sea offshore — largest oilfield) | Ankleshwar (Gujarat). Source: scert-kl-std10-social2-part2-en (pp. 55–80).",
+        "ml": "പെട്രോളിയം കേന്ദ്രങ്ങൾ: ദിഗ്ബോയ് (അസം — ഏറ്റവും പഴയത്) | മുംബൈ ഹൈ (അറബിക്കടൽ — ഏറ്റവും വലിയത്) | അങ്കലേശ്വർ (ഗുജറാത്ത്). ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 55–80)."
+      },
+      "citation_ids": [
+        "cit-iga-scert2"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-iga-scert2"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-015",
+      "stem": {
+        "en": "Which verified fact accurately describes 'Highways, Rail & Ports'?",
+        "ml": "'ദേശീയപാത, റെയിൽവേ, തുറമുഖങ്ങൾ' എന്നതിനെ കൃത്യമായി വിശദീകരിക്കുന്ന വസ്തുത ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Akbar: Mansabdari, Todar Mal's Zabti/Dahsala land revenue, Fatehpur Sikri | Shah Jahan: Taj Mahal, Red Fort | Sher Shah Suri: Grand Trunk Road & Rupiya",
+          "ml": "അക്ബർ: മൻസബ്ദാരി, തോഡർമാലിന്റെ ദഹ്സാല നികുതി | ഷാജഹാൻ: താജ്മഹൽ, ചെങ്കോട്ട | ഷേർഷാ സൂരി: ഗ്രാൻഡ് ട്രങ്ക് റോഡ്, റുപ്പിയ"
+        },
+        "B": {
+          "en": "NH-44 (Longest NH, Srinagar–Kanyakumari) | First Indian Train: Mumbai–Thane (16 April 1853, 34 km) | NW-1: Prayagraj–Haldia (Ganga)",
+          "ml": "NH-44 (ഏറ്റവും നീളമുള്ള ദേശീയപാത) | ആദ്യ ട്രെയിൻ: മുംബൈ–താനെ (1853 ഏപ്രിൽ 16) | NW-1: പ്രയാഗ്‌രാജ്–ഹാൽദിയ (ഗംഗ)"
+        },
+        "C": {
+          "en": "Kabini (Wayanad), Bhavani (Palakkad), Pambar (Idukki) — Kaveri tributaries",
+          "ml": "കബനി, ഭവാനി, പാമ്പാർ (കാവേരിയുടെ പോഷകനദികൾ)"
+        },
+        "D": {
+          "en": "Statutory body under Protection of Human Rights Act 1993 | Formed: 11 Dec 1998 | First Chairman: Justice M. M. Pareed Pillay | Term: 3 years or age 70 (2019 amendment)",
+          "ml": "രൂപീകരണം: 1998 ഡിസംബർ 11 | ആദ്യ ചെയർമാൻ: ജസ്റ്റിസ് എം. എം. പരീത് പിള്ള | കാലാവധി: 3 വർഷം അല്ലെങ്കിൽ 70 വയസ്സ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Highways, Rail & Ports: NH-44 (Longest NH, Srinagar–Kanyakumari) | First Indian Train: Mumbai–Thane (16 April 1853, 34 km) | NW-1: Prayagraj–Haldia (Ganga). Source: Verified Source (pib-official-releases).",
+        "ml": "ദേശീയപാത, റെയിൽവേ, തുറമുഖങ്ങൾ: NH-44 (ഏറ്റവും നീളമുള്ള ദേശീയപാത) | ആദ്യ ട്രെയിൻ: മുംബൈ–താനെ (1853 ഏപ്രിൽ 16) | NW-1: പ്രയാഗ്‌രാജ്–ഹാൽദിയ (ഗംഗ). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (pib-official-releases)."
+      },
+      "citation_ids": [
+        "cit-iga-pib"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-iga-pib"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-016",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"Kharif (June–Oct: Rice, Cotton, Jute) | Rabi (Oct–Mar: Wheat, Barley, Mustard) | Zaid (Mar–June: Melons, Fodder)\"",
+        "ml": "\"ഖാരിഫ് (ജൂൺ–ഒക്ടോബർ: നെല്ല്, പരുത്തി) | റാബി (ഒക്ടോബർ–മാർച്ച്: ഗോതമ്പ്, കടുക്) | സൈദ് (മാർച്ച്–ജൂൺ: തണ്ണിമത്തൻ)\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "RBI Establishment & HQ",
+          "ml": "RBI സ്ഥാപനവും ആസ്ഥാനവും"
+        },
+        "B": {
+          "en": "If-Clause Type 3",
+          "ml": "കണ്ടീഷണൽ ക്ലോസ് (Type 3)"
+        },
+        "C": {
+          "en": "Cropping Seasons",
+          "ml": "കൃഷിക്കാലങ്ങൾ"
+        },
+        "D": {
+          "en": "India's Net-Zero Target",
+          "ml": "ഇന്ത്യയുടെ നെറ്റ്-സീറോ ലക്ഷ്യം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Correct match: Cropping Seasons (Kharif (June–Oct: Rice, Cotton, Jute) | Rabi (Oct–Mar: Wheat, Barley, Mustard) | Zaid (Mar–June: Melons, Fodder)). Source: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ശരിയായ ഉത്തരം: കൃഷിക്കാലങ്ങൾ (ഖാരിഫ് (ജൂൺ–ഒക്ടോബർ: നെല്ല്, പരുത്തി) | റാബി (ഒക്ടോബർ–മാർച്ച്: ഗോതമ്പ്, കടുക്) | സൈദ് (മാർച്ച്–ജൂൺ: തണ്ണിമത്തൻ)). ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-017",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"Green (Foodgrains — M. S. Swaminathan) | White (Milk — Verghese Kurien) | Blue (Fisheries) | Yellow (Oilseeds)\"",
+        "ml": "\"ഹരിത (ഭക്ഷ്യധാന്യങ്ങൾ — സ്വാമിനാഥൻ) | ധവള (പാൽ — വർഗീസ് കുര്യൻ) | നീല (മത്സ്യം) | മഞ്ഞ (എണ്ണക്കുരുക്കൾ)\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Finance Commission (Art 280)",
+          "ml": "ധനകാര്യ കമ്മീഷൻ (ആർട്ടിക്കിൾ 280)"
+        },
+        "B": {
+          "en": "Montreal Protocol (1987)",
+          "ml": "മോൺട്രിയൽ പ്രോട്ടോക്കോൾ (1987)"
+        },
+        "C": {
+          "en": "Agricultural Revolutions",
+          "ml": "കാർഷിക വിപ്ലവങ്ങൾ"
+        },
+        "D": {
+          "en": "Kerala Kalamandalam",
+          "ml": "കേരള കലാമണ്ഡലം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Correct match: Agricultural Revolutions (Green (Foodgrains — M. S. Swaminathan) | White (Milk — Verghese Kurien) | Blue (Fisheries) | Yellow (Oilseeds)). Source: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ശരിയായ ഉത്തരം: കാർഷിക വിപ്ലവങ്ങൾ (ഹരിത (ഭക്ഷ്യധാന്യങ്ങൾ — സ്വാമിനാഥൻ) | ധവള (പാൽ — വർഗീസ് കുര്യൻ) | നീല (മത്സ്യം) | മഞ്ഞ (എണ്ണക്കുരുക്കൾ)). ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-018",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"Coal: Jharia/Raniganj | Iron Ore: Bailadila/Kudremukh | Uranium: Jaduguda (Jharkhand) | Gold: Hutti/Kolar (Karnataka) | Lignite: Neyveli (TN)\"",
+        "ml": "\"കൽക്കരി: ഝാരിയ/റാണിഗഞ്ച് | ഇരുമ്പയിര്: ബൈലാഡില | യുറേനിയം: ജാദുഗുഡ | സ്വർണ്ണം: ഹട്ടി/കോലാർ | ലിഗ്നൈറ്റ്: നെയ്‌വേലി\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Clock Angle & Hand Speeds",
+          "ml": "ക്ലോക്ക് സൂചികളുടെ വേഗതയും കോണും"
+        },
+        "B": {
+          "en": "Squares & Cubes Anchor",
+          "ml": "വർഗ്ഗങ്ങളും ഘനങ്ങളും"
+        },
+        "C": {
+          "en": "Launchport in Kerala",
+          "ml": "കേരളത്തിലെ ബഹിരാകാശ കേന്ദ്രം"
+        },
+        "D": {
+          "en": "Key Mineral Centres",
+          "ml": "പ്രധാന ധാതു കേന്ദ്രങ്ങൾ"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Correct match: Key Mineral Centres (Coal: Jharia/Raniganj | Iron Ore: Bailadila/Kudremukh | Uranium: Jaduguda (Jharkhand) | Gold: Hutti/Kolar (Karnataka) | Lignite: Neyveli (TN)). Source: scert-kl-std10-social2-part2-en (pp. 55–80).",
+        "ml": "ശരിയായ ഉത്തരം: പ്രധാന ധാതു കേന്ദ്രങ്ങൾ (കൽക്കരി: ഝാരിയ/റാണിഗഞ്ച് | ഇരുമ്പയിര്: ബൈലാഡില | യുറേനിയം: ജാദുഗുഡ | സ്വർണ്ണം: ഹട്ടി/കോലാർ | ലിഗ്നൈറ്റ്: നെയ്‌വേലി). ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 55–80)."
+      },
+      "citation_ids": [
+        "cit-iga-scert2"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-iga-scert2"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-019",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"Digboi (Assam — oldest, 1901) | Mumbai High (Arabian Sea offshore — largest oilfield) | Ankleshwar (Gujarat)\"",
+        "ml": "\"ദിഗ്ബോയ് (അസം — ഏറ്റവും പഴയത്) | മുംബൈ ഹൈ (അറബിക്കടൽ — ഏറ്റവും വലിയത്) | അങ്കലേശ്വർ (ഗുജറാത്ത്)\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Petroleum & Energy",
+          "ml": "പെട്രോളിയം കേന്ദ്രങ്ങൾ"
+        },
+        "B": {
+          "en": "GST Rollout & Council",
+          "ml": "ജി.എസ്.ടി നടപ്പാക്കലും കൗൺസിലും"
+        },
+        "C": {
+          "en": "High-Yield One-Word Substitutes",
+          "ml": "പ്രധാന ഒറ്റപ്പദങ്ങൾ"
+        },
+        "D": {
+          "en": "Silent Valley Protection",
+          "ml": "സൈലന്റ് വാലി ദേശീയോദ്യാനം"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Correct match: Petroleum & Energy (Digboi (Assam — oldest, 1901) | Mumbai High (Arabian Sea offshore — largest oilfield) | Ankleshwar (Gujarat)). Source: scert-kl-std10-social2-part2-en (pp. 55–80).",
+        "ml": "ശരിയായ ഉത്തരം: പെട്രോളിയം കേന്ദ്രങ്ങൾ (ദിഗ്ബോയ് (അസം — ഏറ്റവും പഴയത്) | മുംബൈ ഹൈ (അറബിക്കടൽ — ഏറ്റവും വലിയത്) | അങ്കലേശ്വർ (ഗുജറാത്ത്)). ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 55–80)."
+      },
+      "citation_ids": [
+        "cit-iga-scert2"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-iga-scert2"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-020",
+      "stem": {
+        "en": "Identify the syllabus concept linked to: \"NH-44 (Longest NH, Srinagar–Kanyakumari) | First Indian Train: Mumbai–Thane (16 April 1853, 34 km) | NW-1: Prayagraj–Haldia (Ganga)\"",
+        "ml": "\"NH-44 (ഏറ്റവും നീളമുള്ള ദേശീയപാത) | ആദ്യ ട്രെയിൻ: മുംബൈ–താനെ (1853 ഏപ്രിൽ 16) | NW-1: പ്രയാഗ്‌രാജ്–ഹാൽദിയ (ഗംഗ)\" എന്നതുമായി ബന്ധപ്പെട്ട ആശയം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Landmark Social Reform Plays",
+          "ml": "സാമൂഹിക പരിഷ്കരണ നാടകങ്ങൾ"
+        },
+        "B": {
+          "en": "LSG Ombudsman in Kerala",
+          "ml": "തദ്ദേശ സ്വയംഭരണ ഓംബുഡ്‌സ്മാൻ"
+        },
+        "C": {
+          "en": "Highways, Rail & Ports",
+          "ml": "ദേശീയപാത, റെയിൽവേ, തുറമുഖങ്ങൾ"
+        },
+        "D": {
+          "en": "Classical & Medieval Pillars",
+          "ml": "പ്രാചീന–മധ്യകാല കവികൾ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Correct match: Highways, Rail & Ports (NH-44 (Longest NH, Srinagar–Kanyakumari) | First Indian Train: Mumbai–Thane (16 April 1853, 34 km) | NW-1: Prayagraj–Haldia (Ganga)). Source: Verified Source (pib-official-releases).",
+        "ml": "ശരിയായ ഉത്തരം: ദേശീയപാത, റെയിൽവേ, തുറമുഖങ്ങൾ (NH-44 (ഏറ്റവും നീളമുള്ള ദേശീയപാത) | ആദ്യ ട്രെയിൻ: മുംബൈ–താനെ (1853 ഏപ്രിൽ 16) | NW-1: പ്രയാഗ്‌രാജ്–ഹാൽദിയ (ഗംഗ)). ഉറവിടം: ഔദ്യോഗിക ഉറവിടം (pib-official-releases)."
+      },
+      "citation_ids": [
+        "cit-iga-pib"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-iga-pib"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": null,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-021",
+      "stem": {
+        "en": "Over the past few decades, Indian economy has experienced rapid growth in trade, transport, information technology, financial and professional services. But agriculture and allied activities contribute only about one-fifth of India’s national income. Which feature of a developing",
+        "ml": "Over the past few decades, Indian economy has experienced rapid growth in trade, transport, information technology, financial and professional services. But agriculture and allied activities contribute only about one-fifth of India’s national income. Which feature of a developing"
+      },
+      "options": {
+        "A": {
+          "en": "Structural transformation",
+          "ml": "Structural transformation"
+        },
+        "B": {
+          "en": "Fiscal consolidation",
+          "ml": "Fiscal consolidation"
+        },
+        "C": {
+          "en": "Public sector expansion",
+          "ml": "Public sector expansion"
+        },
+        "D": {
+          "en": "Trade liberalisation",
+          "ml": "Trade liberalisation"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): A — Structural transformation. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): A — Structural transformation. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-022",
+      "stem": {
+        "en": "The largest Biosphere Reserve in India is",
+        "ml": "ഇന്ത്യയിലെ ഏറ്റവും വലിയ ബയോസ്റ്റിയർ റിസർവ്‌"
+      },
+      "options": {
+        "A": {
+          "en": "The Great Rann of Kutch",
+          "ml": "ഗ്രേറ്റ്‌ റാൻ ഓഫ്‌ കച്ച്‌"
+        },
+        "B": {
+          "en": "The Nilgiri",
+          "ml": "നീലഗിരി"
+        },
+        "C": {
+          "en": "The Agasthyamalai",
+          "ml": "അഗസ്ത്യമല"
+        },
+        "D": {
+          "en": "The Great Nicobar",
+          "ml": "ഗ്രേറ്റ്‌ നിക്കോബാർ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): A — The Great Rann of Kutch. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): A — ഗ്രേറ്റ്‌ റാൻ ഓഫ്‌ കച്ച്‌. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-023",
+      "stem": {
+        "en": "Match the following : List I List II (i) Aravalli range (a) Block mountain (ii) Himalayas (b) Discontinuous hill chain (iii) Satpura (c) Fold mountains (iv) Eastern Ghats (d) Relict mountains",
+        "ml": "താഴെ പറയുന്നവ യോജിപ്പിക്കുക : പട്ടിക I പട്ടിക II ൫) ആരവല്ലി നിര (a) ബ്ലോക്ക്‌ പർവ്വതം ദ) ഹിമാലയം ൬) തുടർച്ചയില്ലാത്ത മലനിര (iii) സാത്പുര (c) മടക്കുപർവ്വതങ്ങൾ (iv) കിഴക്കൻ ഘാട്ടുകൾ (d) അവശിഷ്ട പർവ്വതങ്ങൾ"
+      },
+      "options": {
+        "A": {
+          "en": "(i)-(d), (ii)-(c), (iii)-(a), (iv)-(b)",
+          "ml": "(i)-(d), (ii)-(c), (iii)-(a), (iv)-(b)"
+        },
+        "B": {
+          "en": "(i)-(b), (ii)-(a), (iii)-(c), (iv)-(d)",
+          "ml": "0-യ,യ-ഭ;യഃ-0,യ-യ"
+        },
+        "C": {
+          "en": "(i)-(c), (ii)-(d), (iii)-(b), (iv)-(a)",
+          "ml": "(i)-(c), (ii)-(d), (iii)-(b), (iv)-(a)"
+        },
+        "D": {
+          "en": "(i)-(c), (ii)-(b), (iii)-(d), (iv)-(a)",
+          "ml": "(i)-(c), (ii)-(b), (iii)-(d), (iv)-(a)"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): A — (i)-(d), (ii)-(c), (iii)-(a), (iv)-(b). Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): A — (i)-(d), (ii)-(c), (iii)-(a), (iv)-(b). ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-024",
+      "stem": {
+        "en": "Which institution conceived the SdG India Index as a comprehensive measurement tool to gauge the performance of India, its States and Union Territories in achieving the Sustainable development Goals ? A) Planning Commission B) Reserve Bank of India C) NITI Aayog d) Finance Commis",
+        "ml": "Which institution conceived the SdG India Index as a comprehensive measurement tool to gauge the performance of India, its States and Union Territories in achieving the Sustainable development Goals ? A) Planning Commission B) Reserve Bank of India C) NITI Aayog d) Finance Commis"
+      },
+      "options": {
+        "A": {
+          "en": "മാസം",
+          "ml": "മാസം"
+        },
+        "B": {
+          "en": "ദാമിനി",
+          "ml": "ദാമിനി"
+        },
+        "C": {
+          "en": "മേഘദൂത്‌",
+          "ml": "മേഘദൂത്‌"
+        },
+        "D": {
+          "en": "ഭുവൻ കഴിഞ്ഞ ഏതാനും പതിറ്റാണ്ടുകളായി, ഇന്ത്യൻ സമ്പദ്വ്യവസ്ഥ വ്യാപാരം, ഗതാഗതം, വിവരസാങ്കേതികവിദ്യ, സാമ്പത്തിക പ്രൊഫഷണൽ സേവനങ്ങൾ എന്നിവയിൽ ദ്രുതഗതിയിലുള്ള വളർച്ച കൈവരിച്ചിട്ടുണ്ട്‌. എ",
+          "ml": "ഭുവൻ കഴിഞ്ഞ ഏതാനും പതിറ്റാണ്ടുകളായി, ഇന്ത്യൻ സമ്പദ്വ്യവസ്ഥ വ്യാപാരം, ഗതാഗതം, വിവരസാങ്കേതികവിദ്യ, സാമ്പത്തിക പ്രൊഫഷണൽ സേവനങ്ങൾ എന്നിവയിൽ ദ്രുതഗതിയിലുള്ള വളർച്ച കൈവരിച്ചിട്ടുണ്ട്‌. എ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): C — മേഘദൂത്‌. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): C — മേഘദൂത്‌. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-025",
+      "stem": {
+        "en": "Which of the following statement is/are correct about Simon Commission? (i) It was an ‘‘all-white commission’’. (ii) The Indian political parties decided to boycott it. (iii) It aimed to review and recommend reforms in the 1919 Government of India Act.",
+        "ml": "സൈമൺ കമ്മീഷനെക്കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? (1) ഇതൊരു 'പൂർണ്ണമായും വെള്ളക്കാരായ അംഗങ്ങളുള്ള Haviland’ (all-white commission) ആയിരുന്നു. യ) ഇന്ത്യൻ രാഷ്ട്രീയ പാർട്ടികൾ ഇതിനെ ബഹിഷ്കരിക്കാൻ തീരുമാനിച്ചു. (iii) 1919-ലെ ഗവൺമെന്റ്‌ ഓഫ്‌ ഇന്ത്യ ആക്റ്റ്‌"
+      },
+      "options": {
+        "A": {
+          "en": "Only (ii) & (iii)",
+          "ml": "Only (ii) & (iii)"
+        },
+        "B": {
+          "en": "Only (i) & (ii)",
+          "ml": "Only (i) & (ii)"
+        },
+        "C": {
+          "en": "All of the above (i), (ii) & (iii)",
+          "ml": "All of the above (i), (ii) & (iii)"
+        },
+        "D": {
+          "en": "Only (i) & (iii)",
+          "ml": "Only (i) & (iii)"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): C — All of the above (i), (ii) & (iii). Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): C — All of the above (i), (ii) & (iii). ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-026",
+      "stem": {
+        "en": "Which Indian state won the ‘Best State’ title at the 6th National Water Awards 2024?",
+        "ml": "2024-08) ആറാമത്‌ ദേശീയ ജല അവാർഡുകളിൽ “മികച്ച സംസ്ഥാനം' എന്ന ബഹുമതി നേടിയ ഇന്ത്യൻ സംസ്ഥാനം ഏതാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "Tamil Nadu",
+          "ml": "തമിഴ്‌നാട്‌"
+        },
+        "B": {
+          "en": "West Bengal",
+          "ml": "പശ്ചിമ ബംഗാൾ"
+        },
+        "C": {
+          "en": "Maharashtra",
+          "ml": "മഹാരാഷ്ട്ര"
+        },
+        "D": {
+          "en": "Goa",
+          "ml": "ഗോവ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): C — Maharashtra. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): C — മഹാരാഷ്ട്ര. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-027",
+      "stem": {
+        "en": "Which of the following statement(s) correctly reflect(s) the Goods and Services Tax (GST) structure in India? (i) The GST Council’s decisions are binding on both the Union and the State Governments due to its constitutional status. (ii) IGST (Integrated GST) is levied on all inte",
+        "ml": "ഇന്ത്യയിലെ ചരക്ക്‌ സേവന നികുതി (GST) ഘടനയെക്കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? G) GST കയൺസിലിന്‌ ഭരണഘടനാപരമായ സ്ഥാനം ഉള്ളതിനാൽ, അതിന്റെ തീരുമാനങ്ങൾ കേന്ദ്ര-സംസ്ഥാന സർക്കാരുകൾക്ക്‌ ബാധകമാണ്‌. യ) അന്തർ-സംസ്ഥാന വിതരണങ്ങൾക്ക്‌ (inter-state supplies) IGST ("
+      },
+      "options": {
+        "A": {
+          "en": "Only (i) and (ii)",
+          "ml": "(i), Gi) എന്നിവ മാത്രം"
+        },
+        "B": {
+          "en": "Only (ii) and (iii)",
+          "ml": "യയ എന്നിവ മാത്രം"
+        },
+        "C": {
+          "en": "Only (i) and (iii)",
+          "ml": "(i), Gii) എന്നിവ മാത്രം"
+        },
+        "D": {
+          "en": "Only (ii)",
+          "ml": "Gi) മാത്രം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): B — Only (ii) and (iii). Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): B — യയ എന്നിവ മാത്രം. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-028",
+      "stem": {
+        "en": "Which of the following statements is/are correct about Non-Banking Financial Companies (NBFCs) in India? (i) NBFCs cannot accept demand deposits, unlike commercial banks. (ii) NBFCs are not part of the payment and settlement system and cannot issue cheques drawn on themselves. (i",
+        "ml": "ഇന്ത്യയിലെ നോൺ-ബാങ്കിംഗ്‌ ഫിനാൻഷ്യൽ കമ്പനികളെ (NBFCs) കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? ദ) വാണിജ്യ ബാങ്കുകളിൽ നിന്ന്‌ വ്യത്യസ്തമായി, NBFC-adey 'ഡിമാൻഡ്‌ ഡെപ്പോസിറ്റുകൾ' (ആവശ്യപ്പെടുമ്പോൾ പിൻവലിക്കാവുന്ന നിക്ഷേപങ്ങൾ) സ്വീകരിക്കാൻ കഴിയില്ല. (ii) NBFC-a&"
+      },
+      "options": {
+        "A": {
+          "en": "Only (i) and (ii)",
+          "ml": "(i), Gi) എന്നിവ മാത്രം"
+        },
+        "B": {
+          "en": "Only (i) and (iii)",
+          "ml": "രയ എന്നിവ മാത്രം"
+        },
+        "C": {
+          "en": "Only (ii) and (iii)",
+          "ml": "(ii), Gil) എന്നിവ മാത്രം"
+        },
+        "D": {
+          "en": "All of the above ((i), (ii) & (iii))",
+          "ml": "മുകളിൽ പറഞ്ഞവയെല്ലാം ((i), (11) ൭൮)"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): A — Only (i) and (ii). Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): A — (i), Gi) എന്നിവ മാത്രം. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-029",
+      "stem": {
+        "en": "The concept of ‘Gross Cropped Area’ in Indian agricultural statistics refers to the total area :",
+        "ml": "ഇന്ത്യൻ കാർഷിക സ്ഥിതിവിവരക്കണക്കുകളിലെ 'മൊത്തം വിളഞ്ഞ വിസ്തീർണ്ണം' എന്ന ആശയം ആകെ വിസ്തൃതിയെ സൂചിപ്പിക്കുന്നു."
+      },
+      "options": {
+        "A": {
+          "en": "Sown with crops once in a year",
+          "ml": "വർഷത്തിലൊരിക്കൽ വിളകൾ വിതയ്ക്കുന്ന"
+        },
+        "B": {
+          "en": "Under cultivation after deducting the barren and uncultivable land",
+          "ml": "തരിശായി കിടക്കുന്നതും കൃഷി ചെയ്യാൻ കഴിയാത്തതുമായ ഭൂമി കുറച്ചതിനുശേഷം കൃഷി ചെയ്യുന്ന"
+        },
+        "C": {
+          "en": "Sown with crops regardless of the number of times they are sown in a year",
+          "ml": "ഒരു വർഷത്തിൽ എത്ര തവണ വിതച്ചാലും, വിളകൾ വിതയ്ക്കുന്ന"
+        },
+        "D": {
+          "en": "Used only for food grain production in a year",
+          "ml": "ഒരു വർഷത്തിൽ ഭക്ഷ്യധാന്യ ഉൽപാദനത്തിന്‌ മാത്രം ഉപയോഗിക്കുന്ന"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): C — Sown with crops regardless of the number of times they are sown in a year. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): C — ഒരു വർഷത്തിൽ എത്ര തവണ വിതച്ചാലും, വിളകൾ വിതയ്ക്കുന്ന. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-030",
+      "stem": {
+        "en": "The Government of India recently included Lithium in the list of ‘‘Critical and Strategic Minerals’’. What is the primary economic rationale for this classification?",
+        "ml": "ഇന്ത്യാ സർക്കാർ അടുത്തിടെ ലിഥിയത്തെ “ക്രിട്ടിക്കൽ ആൻഡ്‌ സ്ട്രാറ്റജിക്‌ മിനറൽസ്‌” പട്ടികയിൽ ഉൾപ്പെടുത്തി. ഈ വർഗ്ഗീകരണത്തിനുള്ള പ്രാഥമിക സാമ്പത്തിക യുക്തി എന്താണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "To boost its use as a traditional fertilizer in agriculture",
+          "ml": "കാർഷിക മേഖലയിൽ പരമ്പരാഗത വളമായി അതിന്റെ ഉപയോഗം വർദ്ധിപ്പിക്കുന്നതിന്‌"
+        },
+        "B": {
+          "en": "To facilitate its auction and exploration for domestic use in EV battery manufacturing",
+          "ml": "EV. ബാറ്ററി നിർമ്മാണത്തിൽ ആഭ്യന്തര ഉപയോഗത്തിനായി അതിന്റെ ലേലവും പര്യവേഷണവും സുഗമമാക്കുന്നതിന്‌"
+        },
+        "C": {
+          "en": "To increase its export revenue to balance the current account deficit",
+          "ml": "കറന്റ്‌ അക്കാണ്ട്‌ കമ്മി സന്തുലിതമാക്കുന്നതിന്‌ അതിന്റെ കയറ്റുമതി വരുമാനം വർദ്ധിപ്പിക്കുന്നതിന്‌"
+        },
+        "D": {
+          "en": "To restrict its use to only defence-related applications",
+          "ml": "പ്രതിരോധവുമായി ബന്ധപ്പെട്ട ആപ്ലിക്കേഷനുകളിൽ മാത്രം അതിന്റെ ഉപയോഗം പരിമിതപ്പെടുത്തുന്നതിന്‌"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): B — To facilitate its auction and exploration for domestic use in EV battery manufacturing. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): B — EV. ബാറ്ററി നിർമ്മാണത്തിൽ ആഭ്യന്തര ഉപയോഗത്തിനായി അതിന്റെ ലേലവും പര്യവേഷണവും സുഗമമാക്കുന്നതിന്‌. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-031",
+      "stem": {
+        "en": "Which among the following item is/are included in concurrent list of Indian constitution? (1) Inter-State trade and commerce (2) Fisheries (3) Legal, medical and other professions (4) Electricity",
+        "ml": "ഇന്ത്യൻ ഭരണഘടനയുടെ കൺകറന്റ്‌ ലിസ്റ്റിൽ (Concurrent List) ഉൾപ്പെടുത്തിയിട്ടുള്ള വയിൽ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം ഉൾപ്പെടുന്നു? 3) അന്തർ-സംസ്ഥാന വ്യാപാരവും വാണിജ്യവും. (2) മത്സ്യബന്ധനം. (3) നിയമം, വൈദ്യശാസ്ത്രം, മറ്റ്‌ തൊഴിലുകൾ. (4) വൈദ്യുതി."
+      },
+      "options": {
+        "A": {
+          "en": "(1) & (2)",
+          "ml": "൮ഭഠ02)"
+        },
+        "B": {
+          "en": "(2) & (3)",
+          "ml": "(2) & (3)"
+        },
+        "C": {
+          "en": "(3) & (4)",
+          "ml": "(3) & (4)"
+        },
+        "D": {
+          "en": "(1), (2) & (3)",
+          "ml": "(1), (2) & (3)"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): C — (3) & (4). Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): C — (3) & (4). ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-032",
+      "stem": {
+        "en": "Identify the wrong statement with regard to the Fundamental Rights in Indian constitution :",
+        "ml": "ഇന്ത്യൻ ഭരണഘടനയിലെ മയലികാവകാശങ്ങളുമായി ബന്ധപ്പെട്ട്‌ തെറ്റായ പ്രസ്താവന ഏതാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "The Fundamental rights are part of the basic structure of the constitution",
+          "ml": "മയലികാവകാശങ്ങൾ ഭരണഘടനയുടെ അടിസ്ഥാന ഘടനയുടെ ഭാഗമാണ്‌"
+        },
+        "B": {
+          "en": "Fundamental rights are granted to everyone residing in India",
+          "ml": "ഇന്ത്യയിൽ താമസിക്കുന്ന എല്ലാവർക്കും മയലികാവകാശങ്ങൾ നൽകിയിട്ടുണ്ട്‌"
+        },
+        "C": {
+          "en": "Fundamental rights are not absolute",
+          "ml": "മയലികാവകാശങ്ങൾ പരിധികളില്ലാത്തവയല്ല (absolute അല്ല)"
+        },
+        "D": {
+          "en": "Fundamental rights constitute a guarantee against state actions",
+          "ml": "സംസ്ഥാന നടപടികൾക്കെതിരായ ഒരു ഉറപ്പാണ്‌ മായലികാവകാശങ്ങൾ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): B — Fundamental rights are granted to everyone residing in India. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): B — ഇന്ത്യയിൽ താമസിക്കുന്ന എല്ലാവർക്കും മയലികാവകാശങ്ങൾ നൽകിയിട്ടുണ്ട്‌. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-033",
+      "stem": {
+        "en": "Consider the following statements regarding Ramsar Sites in India : (I) Kerala’s three designated Ramsar Sites were all added to the list in 2002. (II) The total number of Ramsar Sites in India has reached 94, with Tamil Nadu holding the largest count nationally. (III) The Tawa R",
+        "ml": "ഇന്ത്യയിലെ റാംസർ സൈറ്റുകളെക്കുറിച്ചുള്ള താഴെ പറയുന്ന പ്രസ്താവനകൾ പരിഗണിക്കുക : 0 കേരളത്തിലെ മൂന്ന്‌ റാംസർ സൈറ്റുകളും 2002-ലാണ്‌ പട്ടികയിൽ ഉൾപ്പെടുത്തിയത്‌. (II) ഇന്ത്യയിലെ ആകെ റാംസർ സൈറ്റുകളുടെ എണ്ണം 94 ആയി ഉയർന്നു; ഇതിൽ ഏറ്റവും കൂടുതൽ സൈറ്റുകളുള്ളത്‌ തമിഴ്നാട്ടിലാണ്‌. (IIT) മധ്യ"
+      },
+      "options": {
+        "A": {
+          "en": "(I) and (III) only",
+          "ml": "(I) and (III) only"
+        },
+        "B": {
+          "en": "(I), (II) and (III) only",
+          "ml": "(I), (II) and (III) only"
+        },
+        "C": {
+          "en": "(I), (II) and (IV) only",
+          "ml": "(I), (II) and (IV) only"
+        },
+        "D": {
+          "en": "(I), (II), (III) and (IV)",
+          "ml": "(I), (II), (III) and (IV)"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): A — (I) and (III) only. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): A — (I) and (III) only. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-034",
+      "stem": {
+        "en": "Name the first humanoid robot with appearance of a woman developed by the Indian Space Research Organisation (ISRO) designed for space travel :",
+        "ml": "ബഹിരാകാശ യാത്രയ്ക്കായി ഇന്ത്യൻ ബഹിരാകാശ ഗവേഷണ സംഘടന (ISRO) വികസി ചെടുത്ത സ്ത്രീയുടെ രൂപസാദൃശ്യമുള്ള ആദ്യത്തെ ഹ്യൂമനോയിഡ്‌ റോബോട്ടിന്റെ പേര്‌ എന്താണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "Bharathi",
+          "ml": "ഭാരതി"
+        },
+        "B": {
+          "en": "Ganga",
+          "ml": "ഗംഗ"
+        },
+        "C": {
+          "en": "Vyommitra",
+          "ml": "വ്വോമമിത്ര"
+        },
+        "D": {
+          "en": "Gaganyaan",
+          "ml": "ഗഗൻയാൻ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): C — Vyommitra. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): C — വ്വോമമിത്ര. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-035",
+      "stem": {
+        "en": "What is the punishment of “Assault or criminal force to woman with intent to outrage her modesty” under section 354 of Indian Penal Code, 1860?",
+        "ml": "1860-081 ഇന്ത്യൻ ശിക്ഷാ നിയമത്തിലെ സെക്ഷൻ 354 പ്രകാരം, സ്ത്രീയുടെ 5 1 1 13 1 10 2010 2310 209 93 89.871605 മാന്യതയെ 4 1 1 13 2 0 390 2362 1829 54 -1 5 1 1 13 2 1 390 2374 328 42 92.859444 വ്രണപ്പെടുത്തുക 5 1 1 13 2 2 802 2368 99 42 92.859444 എന്ന 5 1 1 13 2 3 985 2374 294 41 96.2"
+      },
+      "options": {
+        "A": {
+          "en": "Imprisonment of either description for a term which shall not be less than one year, but which may extend to five years, and shall also be liable to fine.",
+          "ml": "ഒരു വർഷത്തിൽ കുറയാത്തതും എന്നാൽ അഞ്ച്‌ വർഷം വരെ നീളാവുന്നതുമായ ഏതെങ്കിലും തരത്തിലുള്ള തടവും ഒപ്പം പിഴയും"
+        },
+        "B": {
+          "en": "Rigorous imprisonment for a term which may extend to three years, or with fine, or with both.",
+          "ml": "മൂന്ന്‌ വർഷം വരെ നീളാവുന്ന കഠിന തടവോ, പിഴയോ, അല്ലെങ്കിൽ രണ്ടും കൂടിയോ"
+        },
+        "C": {
+          "en": "Imprisonment of either description for a term which may extend to one year, or with fine, or with both.",
+          "ml": "ഒരു വർഷം വരെ ന്ളാവുന്ന ഏതെങ്കിലും തരത്തിലുള്ള തടവോ, പിഴയോ, അല്ലെങ്കിൽ രണ്ടും കൂടിയോ"
+        },
+        "D": {
+          "en": "Imprisonment of either description for a term which shall not be less than three years, but which may extend to seven years, and shall also be liable to fine.",
+          "ml": "മൂന്ന്‌ വർഷത്തിൽ കുറയാത്തതും എന്നാൽ ഏഴ്‌ വർഷം വരെ നിളാവുന്നതുമായ ഏതെങ്കിലും തരത്തിലുള്ള തടവും ഒപ്പം പിഴയും"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (069/2026 M, 2026): A — Imprisonment of either description for a term which shall not be less than one year, but which may extend to five years, and shall also be liable to fine.. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (069/2026 M, 2026): A — ഒരു വർഷത്തിൽ കുറയാത്തതും എന്നാൽ അഞ്ച്‌ വർഷം വരെ നീളാവുന്നതുമായ ഏതെങ്കിലും തരത്തിലുള്ള തടവും ഒപ്പം പിഴയും. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-036",
+      "stem": {
+        "en": "ഇന്ത്യയിലെ തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷന്റെ ഘടന",
+        "ml": "ഇന്ത്യയിലെ തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷന്റെ ഘടന"
+      },
+      "options": {
+        "A": {
+          "en": "മുഖ്യ തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷണറും മറ്റ്‌ നാല്‌ കമ്മീഷണർമാരും അടങ്ങുന്നതാണ്‌",
+          "ml": "മുഖ്യ തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷണറും മറ്റ്‌ നാല്‌ കമ്മീഷണർമാരും അടങ്ങുന്നതാണ്‌"
+        },
+        "B": {
+          "en": "മുഖ്യ തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷണറും മറ്റ്‌ മൂന്ന്‌ കമ്മീഷണർമാരും അടങ്ങുന്നതാണ്‌",
+          "ml": "മുഖ്യ തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷണറും മറ്റ്‌ മൂന്ന്‌ കമ്മീഷണർമാരും അടങ്ങുന്നതാണ്‌"
+        },
+        "C": {
+          "en": "മുഖ തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷണറും മറ്റ്‌ രണ്ട്‌ കമ്മീഷണർമാരും അടങ്ങുന്നതാണ്‌",
+          "ml": "മുഖ തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷണറും മറ്റ്‌ രണ്ട്‌ കമ്മീഷണർമാരും അടങ്ങുന്നതാണ്‌"
+        },
+        "D": {
+          "en": "മുഖ്യ തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷണറും മറ്റ്‌ അഞ്ച്‌ കമ്മീഷണർമാരും അടങ്ങുന്നതാണ്‌",
+          "ml": "മുഖ്യ തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷണറും മറ്റ്‌ അഞ്ച്‌ കമ്മീഷണർമാരും അടങ്ങുന്നതാണ്‌"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (58/2026/M, 2026): C — മുഖ തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷണറും മറ്റ്‌ രണ്ട്‌ കമ്മീഷണർമാരും അടങ്ങുന്നതാണ്‌. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (58/2026/M, 2026): C — മുഖ തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷണറും മറ്റ്‌ രണ്ട്‌ കമ്മീഷണർമാരും അടങ്ങുന്നതാണ്‌. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-037",
+      "stem": {
+        "en": "ഇന്ത്യയിലെ ഏറ്റവും വലിയ സാംസ്കാരിക ഉൽസവങ്ങളിൽ ഒന്നായ 'ഹോൺബിൽ' ഫെസ്റ്റിവൽ ആഘോഷിക്കുന്നത്‌ ഏത്‌ സംസ്ഥാനത്താണ്‌?",
+        "ml": "ഇന്ത്യയിലെ ഏറ്റവും വലിയ സാംസ്കാരിക ഉൽസവങ്ങളിൽ ഒന്നായ 'ഹോൺബിൽ' ഫെസ്റ്റിവൽ ആഘോഷിക്കുന്നത്‌ ഏത്‌ സംസ്ഥാനത്താണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "ഉത്തർപ്രദേശ്‌",
+          "ml": "ഉത്തർപ്രദേശ്‌"
+        },
+        "B": {
+          "en": "നാഗാലാന്റ്‌",
+          "ml": "നാഗാലാന്റ്‌"
+        },
+        "C": {
+          "en": "ബീഹാർ",
+          "ml": "ബീഹാർ"
+        },
+        "D": {
+          "en": "ഒഡീഷ",
+          "ml": "ഒഡീഷ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (080/2026/M, 2026): B — നാഗാലാന്റ്‌. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (080/2026/M, 2026): B — നാഗാലാന്റ്‌. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-038",
+      "stem": {
+        "en": "ഇന്ത്യയിലെ നിലവിലെ രാഷ്ട്രപതി ആരാണ്‌?",
+        "ml": "ഇന്ത്യയിലെ നിലവിലെ രാഷ്ട്രപതി ആരാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "ശ്രീ. രാംനാഥ്‌ കോവിന്ദ്‌",
+          "ml": "ശ്രീ. രാംനാഥ്‌ കോവിന്ദ്‌"
+        },
+        "B": {
+          "en": "ശ്രീ. പ്രണബ്‌ മുഖർജി",
+          "ml": "ശ്രീ. പ്രണബ്‌ മുഖർജി"
+        },
+        "C": {
+          "en": "ശ്രീമതി ദ്രയപതി മുർമു",
+          "ml": "ശ്രീമതി ദ്രയപതി മുർമു"
+        },
+        "D": {
+          "en": "ശ്രീമതി പ്രതിഭാ പാട്ടീൽ",
+          "ml": "ശ്രീമതി പ്രതിഭാ പാട്ടീൽ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (080/2026/M, 2026): C — ശ്രീമതി ദ്രയപതി മുർമു. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (080/2026/M, 2026): C — ശ്രീമതി ദ്രയപതി മുർമു. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-039",
+      "stem": {
+        "en": "ഇന്ത്യയിലെ ഏറ്റവും നീളം കൂടിയ ദേശീയപാത :",
+        "ml": "ഇന്ത്യയിലെ ഏറ്റവും നീളം കൂടിയ ദേശീയപാത :"
+      },
+      "options": {
+        "A": {
+          "en": "NH-1",
+          "ml": "NH-1"
+        },
+        "B": {
+          "en": "NH-22",
+          "ml": "NH-22"
+        },
+        "C": {
+          "en": "NH-44",
+          "ml": "NH-44"
+        },
+        "D": {
+          "en": "NH-17",
+          "ml": "NH-17"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (080/2026/M, 2026): C — NH-44. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (080/2026/M, 2026): C — NH-44. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-040",
+      "stem": {
+        "en": "ഇന്ത്യയിലെ സാമൂഹിക പരിഷ്കാര പ്രസ്ഥാനങ്ങളും സ്ഥാപകരും ചേരുംപടി ചേർക്കുക :\n(i) തിയോസഫിക്കൽ സൊസൈറ്റി — (1) ആത്മാറാം പാണ്ഡുരംഗ്\n(ii) സ്വാഭിമാന പ്രസ്ഥാനം — (2) വീരേശലിംഗം പന്തലു\n(iii) ഹിതകാരിണി സമാജം — (3) കേണൽ ഓൽകോട്ട്\n(iv) പ്രാർത്ഥന സമാജം — (4) ഇ.വി. രാമസ്വാമി നായ്ക്കർ",
+        "ml": "ഇന്ത്യയിലെ സാമൂഹിക പരിഷ്കാര പ്രസ്ഥാനങ്ങളും സ്ഥാപകരും ചേരുംപടി ചേർക്കുക :\n(i) തിയോസഫിക്കൽ സൊസൈറ്റി — (1) ആത്മാറാം പാണ്ഡുരംഗ്\n(ii) സ്വാഭിമാന പ്രസ്ഥാനം — (2) വീരേശലിംഗം പന്തലു\n(iii) ഹിതകാരിണി സമാജം — (3) കേണൽ ഓൽകോട്ട്\n(iv) പ്രാർത്ഥന സമാജം — (4) ഇ.വി. രാമസ്വാമി നായ്ക്കർ"
+      },
+      "options": {
+        "A": {
+          "en": "(i)-(1), (ii)-(2), (iii)-(4), (iv)-(3)",
+          "ml": "(i)-(1), (ii)-(2), (iii)-(4), (iv)-(3)"
+        },
+        "B": {
+          "en": "(i)-(3), (ii)-(4), (iii)-(2), (iv)-(1)",
+          "ml": "(i)-(3), (ii)-(4), (iii)-(2), (iv)-(1)"
+        },
+        "C": {
+          "en": "(i)-(2), (ii)-(1), (iii)-(4), (iv)-(3)",
+          "ml": "(i)-(2), (ii)-(1), (iii)-(4), (iv)-(3)"
+        },
+        "D": {
+          "en": "(i)-(4), (ii)-(3), (iii)-(1), (iv)-(2)",
+          "ml": "(i)-(4), (ii)-(3), (iii)-(1), (iv)-(2)"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (080/2026/M, 2026): B — (i)-(3), (ii)-(4), (iii)-(2), (iv)-(1). Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (080/2026/M, 2026): B — (i)-(3), (ii)-(4), (iii)-(2), (iv)-(1). ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-041",
+      "stem": {
+        "en": "2025-ലെ ഇന്ത്യയിലെ മികച്ച ബ്ലോക്ക് പഞ്ചായത്തിനുള്ള നാനാജി ദേശ്മുഖ് സർവോത്തം പഞ്ചായത്ത് സതത് വികാസ് പുരസ്കാരം നേടിയ ബ്ലോക്ക് പഞ്ചായത്ത് :",
+        "ml": "2025-ലെ ഇന്ത്യയിലെ മികച്ച ബ്ലോക്ക് പഞ്ചായത്തിനുള്ള നാനാജി ദേശ്മുഖ് സർവോത്തം പഞ്ചായത്ത് സതത് വികാസ് പുരസ്കാരം നേടിയ ബ്ലോക്ക് പഞ്ചായത്ത് :"
+      },
+      "options": {
+        "A": {
+          "en": "പാമ്പാടി",
+          "ml": "പാമ്പാടി"
+        },
+        "B": {
+          "en": "ബാലുശ്ശേരി",
+          "ml": "ബാലുശ്ശേരി"
+        },
+        "C": {
+          "en": "ഹരിപ്പാട്",
+          "ml": "ഹരിപ്പാട്"
+        },
+        "D": {
+          "en": "പയ്യന്നൂർ",
+          "ml": "പയ്യന്നൂർ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (080/2026/M, 2026): C — ഹരിപ്പാട്. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (080/2026/M, 2026): C — ഹരിപ്പാട്. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-042",
+      "stem": {
+        "en": "ഇന്ത്യയിലെ ഇപ്പോഴത്തെ മുഖ്യ തെരഞ്ഞെടുപ്പ്‌ കമ്മീഷണർ ആരാണ്‌?",
+        "ml": "ഇന്ത്യയിലെ ഇപ്പോഴത്തെ മുഖ്യ തെരഞ്ഞെടുപ്പ്‌ കമ്മീഷണർ ആരാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "രാജീവ്‌ കുമാർ",
+          "ml": "രാജീവ്‌ കുമാർ"
+        },
+        "B": {
+          "en": "ഗ്യാനേഷ്‌ കുമാർ",
+          "ml": "ഗ്യാനേഷ്‌ കുമാർ"
+        },
+        "C": {
+          "en": "ഡോ. വിവേക്‌ ജോഷി",
+          "ml": "ഡോ. വിവേക്‌ ജോഷി"
+        },
+        "D": {
+          "en": "സുകുമാർ സെൻ",
+          "ml": "സുകുമാർ സെൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (080/2026/M, 2026): B — ഗ്യാനേഷ്‌ കുമാർ. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (080/2026/M, 2026): B — ഗ്യാനേഷ്‌ കുമാർ. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-043",
+      "stem": {
+        "en": "ജാതിമതഭേദങ്ങൾക്കതീതമായി ഭക്തി പ്രകടിപ്പിക്കുന്ന ഒരു സാർവ്രതിക പ്രാർത്ഥന. C) ക്രിസ്ത്യൻ മിഷനറിമാർക്കെതിരായ ഒരു വാദപ്രതിവാദം. D) ഭഗവാൻ ശിവന്‌ മാത്രമായി സമർപ്പിച്ചിരിക്കുന്ന ഒരു സ്കൃതിഗീതം. 2. ഇന്ത്യൻ ദേശീയതയ്ക്ക്‌ സാഹിത്യ സംഭാവനകൾ നൽകുന്നതിനെക്കുറിച്ചുള്ള ഇനിപ്പറയുന്ന പ്രസ്താവനകളിൽ",
+        "ml": "ജാതിമതഭേദങ്ങൾക്കതീതമായി ഭക്തി പ്രകടിപ്പിക്കുന്ന ഒരു സാർവ്രതിക പ്രാർത്ഥന. C) ക്രിസ്ത്യൻ മിഷനറിമാർക്കെതിരായ ഒരു വാദപ്രതിവാദം. D) ഭഗവാൻ ശിവന്‌ മാത്രമായി സമർപ്പിച്ചിരിക്കുന്ന ഒരു സ്കൃതിഗീതം. 2. ഇന്ത്യൻ ദേശീയതയ്ക്ക്‌ സാഹിത്യ സംഭാവനകൾ നൽകുന്നതിനെക്കുറിച്ചുള്ള ഇനിപ്പറയുന്ന പ്രസ്താവനകളിൽ"
+      },
+      "options": {
+        "A": {
+          "en": "Coral reefs",
+          "ml": "Coral reefs"
+        },
+        "B": {
+          "en": "Rich fishing grounds",
+          "ml": "Rich fishing grounds"
+        },
+        "C": {
+          "en": "desert climate",
+          "ml": "desert climate"
+        },
+        "D": {
+          "en": "Cyclones",
+          "ml": "Cyclones"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): B — Rich fishing grounds. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): B — Rich fishing grounds. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-044",
+      "stem": {
+        "en": "Consider the following Assertion and reason. Which one of the following statements is/are true ? Assertion (A) : Temperate deciduous forests shed their leaves during autumn. reason (r) : These forests occur in regions with moderate rainfall. A) Both (A) and (R) are true and (R) i",
+        "ml": "Consider the following Assertion and reason. Which one of the following statements is/are true ? Assertion (A) : Temperate deciduous forests shed their leaves during autumn. reason (r) : These forests occur in regions with moderate rainfall. A) Both (A) and (R) are true and (R) i"
+      },
+      "options": {
+        "A": {
+          "en": "1, 2, 4മാത്രം",
+          "ml": "1, 2, 4മാത്രം"
+        },
+        "B": {
+          "en": "1 90 3ഉംമാത്രം 2ഉം3ഉംമാത്രം D) 1,2, 3, 4 ഗ്‌. താഴെ കൊടുത്തിരിക്കുന്ന ജോഡികളിൽ തെറ്റായി പൊരുത്തപ്പെടുന്നത്‌ ഏതാണ്‌ ? A) ചുണ്ണാമ്പുകല്ല്‌ — അവശിഷ്ട പാറ 8) സ്റ്റേറ്റ്‌ - മെറ്റാമോർഫിക്",
+          "ml": "1 90 3ഉംമാത്രം 2ഉം3ഉംമാത്രം D) 1,2, 3, 4 ഗ്‌. താഴെ കൊടുത്തിരിക്കുന്ന ജോഡികളിൽ തെറ്റായി പൊരുത്തപ്പെടുന്നത്‌ ഏതാണ്‌ ? A) ചുണ്ണാമ്പുകല്ല്‌ — അവശിഷ്ട പാറ 8) സ്റ്റേറ്റ്‌ - മെറ്റാമോർഫിക്"
+        },
+        "C": {
+          "en": "സ്സ്‌ - സെഡിമെന്ററി റോക്ക്‌",
+          "ml": "സ്സ്‌ - സെഡിമെന്ററി റോക്ക്‌"
+        },
+        "D": {
+          "en": "ബസാൾട്ട്‌ -- എസ്തൂസിവ്‌ അഗ്നി പാറ 8. ലാബ്രഡോർ പ്രവാഹത്തിന്റെയും ഗൾഫ്‌ പ്രവാഹത്തിന്റെയും സംഗമം മൂലം ഇവ സൃഷ്ടിക്കുന്നത്‌ A) പവിഴപ്പുറ്റുകൾ 8) സമ്പന്നമായ മത്സ്യബന്ധന കേന്ദ്രങ്ങൾ 0) മര",
+          "ml": "ബസാൾട്ട്‌ -- എസ്തൂസിവ്‌ അഗ്നി പാറ 8. ലാബ്രഡോർ പ്രവാഹത്തിന്റെയും ഗൾഫ്‌ പ്രവാഹത്തിന്റെയും സംഗമം മൂലം ഇവ സൃഷ്ടിക്കുന്നത്‌ A) പവിഴപ്പുറ്റുകൾ 8) സമ്പന്നമായ മത്സ്യബന്ധന കേന്ദ്രങ്ങൾ 0) മര"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): B — 1 90 3ഉംമാത്രം 2ഉം3ഉംമാത്രം D) 1,2, 3, 4 ഗ്‌. താഴെ കൊടുത്തിരിക്കുന്ന ജോഡികളിൽ തെറ്റായി പൊരുത്തപ്പെടുന്നത്‌ ഏതാണ്‌ ? A) ചുണ്ണാമ്പുകല്ല്‌ — അവശിഷ്ട പാറ 8) സ്റ്റേറ്റ്‌ - മെറ്റാമോർഫിക്. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): B — 1 90 3ഉംമാത്രം 2ഉം3ഉംമാത്രം D) 1,2, 3, 4 ഗ്‌. താഴെ കൊടുത്തിരിക്കുന്ന ജോഡികളിൽ തെറ്റായി പൊരുത്തപ്പെടുന്നത്‌ ഏതാണ്‌ ? A) ചുണ്ണാമ്പുകല്ല്‌ — അവശിഷ്ട പാറ 8) സ്റ്റേറ്റ്‌ - മെറ്റാമോർഫിക്. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-045",
+      "stem": {
+        "en": "Who was the prominent Indian Educationalist who served as a member in the University Education Commission (1948-1949) and the Chairman of Secondary Education Commission (1952-53) ? A) dr. Ishwar Bhai Patel B) dr. A. lakshmanaswami mudaliar C) dr. daulat Singh Kothari d) dr. S. Ra",
+        "ml": "Who was the prominent Indian Educationalist who served as a member in the University Education Commission (1948-1949) and the Chairman of Secondary Education Commission (1952-53) ? A) dr. Ishwar Bhai Patel B) dr. A. lakshmanaswami mudaliar C) dr. daulat Singh Kothari d) dr. S. Ra"
+      },
+      "options": {
+        "A": {
+          "en": "ഡോ. ഈശ്വർ ഭായ്‌ പട്ടേൽ",
+          "ml": "ഡോ. ഈശ്വർ ഭായ്‌ പട്ടേൽ"
+        },
+        "B": {
+          "en": "ഡോ. എ. ലക്ഷ്മഷണസ്വാമി മുദലിയാർ",
+          "ml": "ഡോ. എ. ലക്ഷ്മഷണസ്വാമി മുദലിയാർ"
+        },
+        "C": {
+          "en": "ഡോ. ദയലത്‌ സിംഗ്‌ കോത്താരി",
+          "ml": "ഡോ. ദയലത്‌ സിംഗ്‌ കോത്താരി"
+        },
+        "D": {
+          "en": "ഡോ. എസ്‌. രാധാകൃഷ്ണൻ",
+          "ml": "ഡോ. എസ്‌. രാധാകൃഷ്ണൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): B — ഡോ. എ. ലക്ഷ്മഷണസ്വാമി മുദലിയാർ. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): B — ഡോ. എ. ലക്ഷ്മഷണസ്വാമി മുദലിയാർ. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-046",
+      "stem": {
+        "en": "‘Operation Blackboard’, a programme aimed at equipping all primary schools in the country with minimum essential facilities, was recommended by which of the following ? A) National Education Policy, 1968 B) National Policy on Education, 1986 C) National Curriculum Framework, 1988",
+        "ml": "‘Operation Blackboard’, a programme aimed at equipping all primary schools in the country with minimum essential facilities, was recommended by which of the following ? A) National Education Policy, 1968 B) National Policy on Education, 1986 C) National Curriculum Framework, 1988"
+      },
+      "options": {
+        "A": {
+          "en": "Performance Assessment, Review, and Analysis of Knowledge for Holistic Development",
+          "ml": "Performance Assessment, Review, and Analysis of Knowledge for Holistic Development"
+        },
+        "B": {
+          "en": "Performance Assessment, Review, and Analysis of Knowledge and Higher Development",
+          "ml": "Performance Assessment, Review, and Analysis of Knowledge and Higher Development"
+        },
+        "C": {
+          "en": "Performance Assessment, Review, and Analysis of Knowledge for Higher Education",
+          "ml": "Performance Assessment, Review, and Analysis of Knowledge for Higher Education"
+        },
+        "D": {
+          "en": "Performance and Research Assessment of Knowledge for Holistic Development 65. രാജ്യത്തെ എല്ലാ പ്രൈമറി സ്കൂളുകളിലും അവശ്യ (WVAOJETB ഏറ്റവും കുറഞ്ഞ അളവിൽ സജ്ജമാക്കുക എന്ന ലക്ഷ്യത്തോട",
+          "ml": "Performance and Research Assessment of Knowledge for Holistic Development 65. രാജ്യത്തെ എല്ലാ പ്രൈമറി സ്കൂളുകളിലും അവശ്യ (WVAOJETB ഏറ്റവും കുറഞ്ഞ അളവിൽ സജ്ജമാക്കുക എന്ന ലക്ഷ്യത്തോട"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (91/26 - M, 2026): B — Performance Assessment, Review, and Analysis of Knowledge and Higher Development. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (91/26 - M, 2026): B — Performance Assessment, Review, and Analysis of Knowledge and Higher Development. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-047",
+      "stem": {
+        "en": "In the context of Indian administration, the concept of “Generalist Administrator” primarily refers to:",
+        "ml": "ഇന്ത്യൻ ഭരണസംവിധാനത്തിന്റെ പശ്ചാത്തലത്തിൽ, “ജനറലിസ്റ്റ്‌ അഡ്മിനിസ്ര്രേറ്റർ” എന്ന ആശയം പ്രാഥമികമായി ഇവയെ സൂചിപ്പിക്കുന്നു:"
+      },
+      "options": {
+        "A": {
+          "en": "Officers with specialized technical expertise",
+          "ml": "പ്രത്യേക സാങ്കേതിക വൈദഗ്ധ്യമുള്ള ഉദ്യോഗസ്ഥർ"
+        },
+        "B": {
+          "en": "Officials appointed on political considerations",
+          "ml": "രാഷ്ട്രിയ പരിഗണനകളിൽ നിയമിതരായ ഉദ്യോഗസ്ഥർ"
+        },
+        "C": {
+          "en": "Civil servants trained to perform diverse administrative roles",
+          "ml": "വൈവിധ്യമാർന്ന ഭരണപരമായ റോളുകൾ നിർവഹിക്കാൻ പരിശീലനം ലഭിച്ച സിവിൽ സർവീസുകാർ"
+        },
+        "D": {
+          "en": "Personnel recruited only for state-level services",
+          "ml": "സംസ്ഥാനതല സേവനങ്ങൾക്കായി മാത്രം നിയമിക്കപ്പെടുന്ന ഉദ്യോഗസ്ഥർ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): C — Civil servants trained to perform diverse administrative roles. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): C — വൈവിധ്യമാർന്ന ഭരണപരമായ റോളുകൾ നിർവഹിക്കാൻ പരിശീലനം ലഭിച്ച സിവിൽ സർവീസുകാർ. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "C": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-048",
+      "stem": {
+        "en": "Among the following, which areas come under the 11th Schedule of the Indian Constitution? (i) Poverty Alleviation Programme (ii) Social Forestry (iii) Maintenance of Community Assets (iv) Non-Conventional Energy Sources",
+        "ml": "താഴെപ്പറയുന്നവയിൽ ഏതാണ്‌ ഇന്ത്യൻ ഭരണഘടനയുടെ 11-0൦ ഷെഡ്യൂളിൽ വരുന്നത്‌? (i) BOMBS നിർമാർജന പരിപാടി. (ii) സാമൂഹ്യ വനവൽക്കരണം. (iii) സമൂഹ ആസ്തികളുടെ പരിപാലനം. (iV) പാരമ്പര്യേതര ഈർജ്ജ സ്രോതസ്സുകൾ"
+      },
+      "options": {
+        "A": {
+          "en": "Only i & ii",
+          "ml": "i Do | ഉംമാത്രം"
+        },
+        "B": {
+          "en": "Only ii, iii & iv",
+          "ml": "ii, ili Bo iv ഉംമാത്രം"
+        },
+        "C": {
+          "en": "Only i, ii & iv",
+          "ml": "i, li Do iV ഉംമാത്രം"
+        },
+        "D": {
+          "en": "All of the above",
+          "ml": "മുകളിൽ പറഞ്ഞവയെല്ലാം"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): D — All of the above. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): D — മുകളിൽ പറഞ്ഞവയെല്ലാം. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "D": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "easy",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-049",
+      "stem": {
+        "en": "Which of the following statement is/are correct about the formation of DRDO? (i) DRDO was formed by merging Technical Development Establishments of the Indian Army. (ii) The Defence Science Organisation was one of the entities merged into DRDO. (iii) DRDO functions only in the fi",
+        "ml": "ഇന്ത്യയുടെ അടിസ്ഥാന WVAO) കുറവ്‌ ഏറ്റവും നന്നായി വിശദീകരിക്കുന്നവ ഏതാണ്‌?"
+      },
+      "options": {
+        "A": {
+          "en": "Only (i & ii)",
+          "ml": "നഗരഘടനയിലെ അധിക നിക്ഷേപം"
+        },
+        "B": {
+          "en": "Only (ii & iii)",
+          "ml": "ആവശ്യമായതും ലഭ്യമായതുമായ അടിസ്ഥാന സാകര്യങ്ങൾ തമ്മിലുള്ള അന്തരം"
+        },
+        "C": {
+          "en": "Only (i & iii)",
+          "ml": "അടിസ്ഥാന സാകര്യങ്ങളിൽ ഉയർന്ന സ്വകാര്യ മേഖലയുടെ പങ്കാളിത്തം"
+        },
+        "D": {
+          "en": "All the above (i, ii & iii)",
+          "ml": "ജനസംഖ്യാ വളർച്ചയിലെ ഇടിവ്‌"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Official KPSC Key (054-2026 M, 2026): A — Only (i & ii). Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (054-2026 M, 2026): A — നഗരഘടനയിലെ അധിക നിക്ഷേപം. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "A": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "medium",
+      "last_appeared_year": 2026,
+      "self_audited": true,
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-p1-indian-geography-agriculture-050",
+      "stem": {
+        "en": "ചുവടെ നൽകിയിരിക്കുന്നതിൽ 1947-ന്‌ ശേഷം ജനിച്ച ഇന്ത്യയിലെ മുഖ്യ തെരെഞ്ഞെടുപ്പ്‌ കമ്മീഷണർ /കമ്മീഷണർമാർ ആരെല്ലാം? (i) എൻ. ഗോപാലസ്വാമി (ii) ഗ്യാനേഷ്‌ കുമാർ (iii) ടി.എൻ. ശേഷൻ (iV) സൂകുമാർ സെൻ",
+        "ml": "ചുവടെ നൽകിയിരിക്കുന്നതിൽ 1947-ന്‌ ശേഷം ജനിച്ച ഇന്ത്യയിലെ മുഖ്യ തെരെഞ്ഞെടുപ്പ്‌ കമ്മീഷണർ /കമ്മീഷണർമാർ ആരെല്ലാം? (i) എൻ. ഗോപാലസ്വാമി (ii) ഗ്യാനേഷ്‌ കുമാർ (iii) ടി.എൻ. ശേഷൻ (iV) സൂകുമാർ സെൻ"
+      },
+      "options": {
+        "A": {
+          "en": "(i), (iv) ഉം",
+          "ml": "(i), (iv) ഉം"
+        },
+        "B": {
+          "en": "(ii) മാത്രം",
+          "ml": "(ii) മാത്രം"
+        },
+        "C": {
+          "en": "(iii) മാത്രം",
+          "ml": "(iii) മാത്രം"
+        },
+        "D": {
+          "en": "(i), (ii), (iii), (iv) ഉം",
+          "ml": "(i), (ii), (iii), (iv) ഉം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Official KPSC Key (063/2026 M, 2026): B — (ii) മാത്രം. Reference: scert-kl-std10-social2-part2-en (pp. 7–54).",
+        "ml": "ഔദ്യോഗിക KPSC ഉത്തരസൂചിക (063/2026 M, 2026): B — (ii) മാത്രം. ഉറവിടം: scert-kl-std10-social2-part2-en (പേജ് 7–54)."
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "option_citations": {
+        "B": [
+          "cit-iga-scert1"
+        ]
+      },
+      "difficulty": "hard",
+      "last_appeared_year": 2026,
+      "self_audited": true,
       "confidence": "verified"
     }
   ],
@@ -341,5 +2272,235 @@
     }
   ],
   "verified_by": "ai-audit",
-  "verified_at": "2026-12-12T14:50:00Z"
+  "verified_at": "2026-12-12T14:50:00Z",
+  "flashcards": [
+    {
+      "card_id": "fc-indian-geography-agriculture-01",
+      "front": {
+        "en": "What is key to remember about: Cropping Seasons?",
+        "ml": "കൃഷിക്കാലങ്ങൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "Kharif (June–Oct: Rice, Cotton, Jute) | Rabi (Oct–Mar: Wheat, Barley, Mustard) | Zaid (Mar–June: Melons, Fodder) [scert-kl-std10-social2-part2-en (pp. 7–54)]",
+        "ml": "ഖാരിഫ് (ജൂൺ–ഒക്ടോബർ: നെല്ല്, പരുത്തി) | റാബി (ഒക്ടോബർ–മാർച്ച്: ഗോതമ്പ്, കടുക്) | സൈദ് (മാർച്ച്–ജൂൺ: തണ്ണിമത്തൻ) [scert-kl-std10-social2-part2-en (പേജ് 7–54)]"
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-indian-geography-agriculture-02",
+      "front": {
+        "en": "What is key to remember about: Agricultural Revolutions?",
+        "ml": "കാർഷിക വിപ്ലവങ്ങൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "Green (Foodgrains — M. S. Swaminathan) | White (Milk — Verghese Kurien) | Blue (Fisheries) | Yellow (Oilseeds) [scert-kl-std10-social2-part2-en (pp. 7–54)]",
+        "ml": "ഹരിത (ഭക്ഷ്യധാന്യങ്ങൾ — സ്വാമിനാഥൻ) | ധവള (പാൽ — വർഗീസ് കുര്യൻ) | നീല (മത്സ്യം) | മഞ്ഞ (എണ്ണക്കുരുക്കൾ) [scert-kl-std10-social2-part2-en (പേജ് 7–54)]"
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-indian-geography-agriculture-03",
+      "front": {
+        "en": "What is key to remember about: Key Mineral Centres?",
+        "ml": "പ്രധാന ധാതു കേന്ദ്രങ്ങൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "Coal: Jharia/Raniganj | Iron Ore: Bailadila/Kudremukh | Uranium: Jaduguda (Jharkhand) | Gold: Hutti/Kolar (Karnataka) | Lignite: Neyveli (TN) [scert-kl-std10-social2-part2-en (pp. 55–80)]",
+        "ml": "കൽക്കരി: ഝാരിയ/റാണിഗഞ്ച് | ഇരുമ്പയിര്: ബൈലാഡില | യുറേനിയം: ജാദുഗുഡ | സ്വർണ്ണം: ഹട്ടി/കോലാർ | ലിഗ്നൈറ്റ്: നെയ്‌വേലി [scert-kl-std10-social2-part2-en (പേജ് 55–80)]"
+      },
+      "citation_ids": [
+        "cit-iga-scert2"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-indian-geography-agriculture-04",
+      "front": {
+        "en": "What is key to remember about: Petroleum & Energy?",
+        "ml": "പെട്രോളിയം കേന്ദ്രങ്ങൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "Digboi (Assam — oldest, 1901) | Mumbai High (Arabian Sea offshore — largest oilfield) | Ankleshwar (Gujarat) [scert-kl-std10-social2-part2-en (pp. 55–80)]",
+        "ml": "ദിഗ്ബോയ് (അസം — ഏറ്റവും പഴയത്) | മുംബൈ ഹൈ (അറബിക്കടൽ — ഏറ്റവും വലിയത്) | അങ്കലേശ്വർ (ഗുജറാത്ത്) [scert-kl-std10-social2-part2-en (പേജ് 55–80)]"
+      },
+      "citation_ids": [
+        "cit-iga-scert2"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-indian-geography-agriculture-05",
+      "front": {
+        "en": "What is key to remember about: Highways, Rail & Ports?",
+        "ml": "ദേശീയപാത, റെയിൽവേ, തുറമുഖങ്ങൾ — പ്രധാന വസ്തുത എന്താണ്?"
+      },
+      "back": {
+        "en": "NH-44 (Longest NH, Srinagar–Kanyakumari) | First Indian Train: Mumbai–Thane (16 April 1853, 34 km) | NW-1: Prayagraj–Haldia (Ganga) [Verified Source (pib-official-releases)]",
+        "ml": "NH-44 (ഏറ്റവും നീളമുള്ള ദേശീയപാത) | ആദ്യ ട്രെയിൻ: മുംബൈ–താനെ (1853 ഏപ്രിൽ 16) | NW-1: പ്രയാഗ്‌രാജ്–ഹാൽദിയ (ഗംഗ) [ഔദ്യോഗിക ഉറവിടം (pib-official-releases)]"
+      },
+      "citation_ids": [
+        "cit-iga-pib"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-indian-geography-agriculture-06",
+      "front": {
+        "en": "Memory hook for: Kharif vs Rabi Quick Check",
+        "ml": "ഓർമ്മസൂത്രം: ഖാരിഫ്–റാബി എളുപ്പവഴി"
+      },
+      "back": {
+        "en": "Kharif = Monsoon (Rice needs standing water); Rabi = Winter (Wheat needs cool climate & bright harvest sun). [scert-kl-std10-social2-part2-en (pp. 7–54)]",
+        "ml": "ഖാരിഫ് = മഴക്കാലം (നെല്ല്); റാബി = ശൈത്യകാലം (ഗോതമ്പ്). [scert-kl-std10-social2-part2-en (പേജ് 7–54)]"
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-indian-geography-agriculture-07",
+      "front": {
+        "en": "Memory hook for: National Waterways 1, 2, 3",
+        "ml": "ഓർമ്മസൂത്രം: ദേശീയ ജലപാതകൾ 1, 2, 3"
+      },
+      "back": {
+        "en": "G-B-K: NW-1 Ganga (Prayagraj–Haldia), NW-2 Brahmaputra (Sadiya–Dhubri), NW-3 Kerala West Coast Canal (Kollam–Kottapuram). [scert-kl-std10-social2-part2-en (pp. 7–54)]",
+        "ml": "NW-1 ഗംഗ, NW-2 ബ്രഹ്മപുത്ര, NW-3 കേരളത്തിലെ കൊല്ലം–കോട്ടപ്പുറം ജലപാത. [scert-kl-std10-social2-part2-en (പേജ് 7–54)]"
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-indian-geography-agriculture-08",
+      "front": {
+        "en": "Indian Agriculture, Minerals & Transport Network — Core Point #1",
+        "ml": "ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല — പ്രധാന പോയിന്റ് #1"
+      },
+      "back": {
+        "en": "India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber). [scert-kl-std10-social2-part2-en (pp. 7–54)]",
+        "ml": "ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി). [scert-kl-std10-social2-part2-en (പേജ് 7–54)]"
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-indian-geography-agriculture-09",
+      "front": {
+        "en": "Indian Agriculture, Minerals & Transport Network — Core Point #2",
+        "ml": "ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല — പ്രധാന പോയിന്റ് #2"
+      },
+      "back": {
+        "en": "The Green Revolution (1960s, M. S. Swaminathan in India) boosted wheat and rice yields using HYV seeds; Operation Flood (Verghese Kurien) drove the White Revolution in milk. [scert-kl-std10-social2-part2-en (pp. 7–54)]",
+        "ml": "ഹരിതവിപ്ലവം (എം. എസ്. സ്വാമിനാഥൻ) ഗോതമ്പ്-നെല്ല് ഉൽപ്പാദനം വർധിപ്പിച്ചു; ധവളവിപ്ലവം (വർഗീസ് കുര്യൻ, ഓപ്പറേഷൻ ഫ്ലഡ്) പാലുൽപ്പാദനത്തിൽ വൻ കുതിപ്പുണ്ടാക്കി. [scert-kl-std10-social2-part2-en (പേജ് 7–54)]"
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-indian-geography-agriculture-10",
+      "front": {
+        "en": "Indian Agriculture, Minerals & Transport Network — Core Point #3",
+        "ml": "ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല — പ്രധാന പോയിന്റ് #3"
+      },
+      "back": {
+        "en": "The Chota Nagpur Plateau (Jharkhand–Odisha–West Bengal) is India's mineral heartland, rich in coal, iron ore, and mica; Digboi (Assam) is India's oldest oilfield. [scert-kl-std10-social2-part2-en (pp. 7–54)]",
+        "ml": "ഛോട്ടാനാഗ്പൂർ പീഠഭൂമി ഇന്ത്യയുടെ ധാതുഹൃദയമാണ് (കൽക്കരി, ഇരുമ്പയിര്, അഭ്രം); അസമിലെ ദിഗ്ബോയ് ഇന്ത്യയിലെ ഏറ്റവും പഴയ എണ്ണപ്പാടമാണ്. [scert-kl-std10-social2-part2-en (പേജ് 7–54)]"
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-indian-geography-agriculture-11",
+      "front": {
+        "en": "Indian Agriculture, Minerals & Transport Network — Core Point #4",
+        "ml": "ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല — പ്രധാന പോയിന്റ് #4"
+      },
+      "back": {
+        "en": "NH-44 (Srinagar to Kanyakumari) is India's longest National Highway; the Golden Quadrilateral links Delhi, Mumbai, Chennai, and Kolkata. [scert-kl-std10-social2-part2-en (pp. 7–54)]",
+        "ml": "ശ്രീനഗർ മുതൽ കന്യാകുമാരി വരെയുള്ള NH-44 ആണ് ഇന്ത്യയിലെ ഏറ്റവും നീളമുള്ള ദേശീയപാത; സുവർണ്ണ ചതുഷ്കോണം ഡൽഹി, മുംബൈ, ചെന്നൈ, കൊൽക്കത്ത നഗരങ്ങളെ ബന്ധിപ്പിക്കുന്നു. [scert-kl-std10-social2-part2-en (പേജ് 7–54)]"
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    },
+    {
+      "card_id": "fc-indian-geography-agriculture-12",
+      "front": {
+        "en": "Indian Agriculture, Minerals & Transport Network — Core Point #5",
+        "ml": "ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല — പ്രധാന പോയിന്റ് #5"
+      },
+      "back": {
+        "en": "India has 12 Major Ports overseen by the Centre (including Kochi, Deendayal/Kandla, and JNPT/Nhava Sheva) and Vizhinjam (Kerala) as India's first deep-water transshipment port. [scert-kl-std10-social2-part2-en (pp. 7–54)]",
+        "ml": "ഇന്ത്യയിൽ കേന്ദ്ര നിയന്ത്രണത്തിലുള്ള 12 മേജർ തുറമുഖങ്ങളുണ്ട് (കൊച്ചി, കാണ്ട്‌ല, ജെ.എൻ.പി.ടി ഉൾപ്പെടെ); കേരളത്തിലെ വിഴിഞ്ഞം ഇന്ത്യയിലെ ആദ്യ ആഴക്കടൽ ട്രാൻസ്ഷിപ്പ്മെന്റ് തുറമുഖമാണ്. [scert-kl-std10-social2-part2-en (പേജ് 7–54)]"
+      },
+      "citation_ids": [
+        "cit-iga-scert1"
+      ],
+      "sm2_defaults": {
+        "ease_factor": 2.5,
+        "interval_days": 0,
+        "repetitions": 0
+      }
+    }
+  ]
 }
