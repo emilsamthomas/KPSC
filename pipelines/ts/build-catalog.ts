@@ -246,6 +246,8 @@ const staticRoutes = [
   "/calendar",
   "/coverage",
   "/current-affairs",
+  "/cutoffs",
+  "/drills",
   "/lessons",
   "/library",
   "/practice",
@@ -253,6 +255,7 @@ const staticRoutes = [
   "/papers",
   "/mocks",
   "/planner",
+  "/trainers",
   ...publishedLessons.map((l) => `/lessons/${l.lesson_id}/`),
   ...papers.map((p) => `/papers/${p.paper_id}/`),
   ...programmaticExamSlugs.flatMap((slug) =>
@@ -276,6 +279,89 @@ const publicPapersDir = path.join(publicDataDir, "papers");
 await mkdir(publicPapersDir, { recursive: true });
 
 const lessonByTopicId = new Map(publishedLessons.map((l) => [l.topic_id, l]));
+
+function classifyTrapTypes(
+  stemText: string,
+  optsText: string,
+  repeatCount?: number,
+  keyStatus?: string,
+): string[] {
+  const traps: string[] = [];
+  const combined = `${stemText}\n${optsText}`;
+  if (/Assertion\s*[\[(]A[\])]|Reason\s*[\[(]R[\])]|വാദം\s*\(A\)|കാരണം\s*\(/i.test(combined)) {
+    traps.push("assertion_reason");
+  }
+  if (/Match\s+(?:the\s+)?following|List\s*[-–]?\s*I\b|ചേരുംപടി\s*ചേർക്കുക|ലിസ്റ്റ്\s*[-–]?\s*I|\(i\)-\(\d\)/i.test(combined)) {
+    traps.push("match_list");
+  }
+  const hasRomanPair = /\(i\)[\s\S]*\(ii\)/i.test(stemText) || /\(1\)[\s\S]*\(2\)/.test(stemText);
+  const hasStmtCue = /\b(?:statements?|incorrect|not correct|correct option|consider the following)\b|പ്രസ്താവന|ശരിയായ|തെറ്റായ/i.test(stemText);
+  if (hasRomanPair && (hasStmtCue || /\(iii\)/i.test(stemText))) {
+    traps.push("multi_statement");
+  }
+  if (repeatCount && repeatCount >= 2) traps.push("repeated_2x");
+  if (keyStatus === "changed") traps.push("key_changed");
+  return traps;
+}
+
+const statementDrills: Array<Record<string, unknown>> = [];
+const drillSeenIds = new Set<string>();
+for (const paper of papers) {
+  for (const [idx, q] of paper.questions.entries()) {
+    if (q.final_answer === "CANCELLED") continue;
+    const stemStr = `${q.stem.en ?? ""} ${q.stem.ml ?? ""}`;
+    const optsStr = ["A", "B", "C", "D"]
+      .map((k) => `${q.options[k as "A"].en ?? ""} ${q.options[k as "A"].ml ?? ""}`)
+      .join(" ");
+    const traps = classifyTrapTypes(stemStr, optsStr, q.repeat_count, q.key_status);
+    if (traps.length === 0) continue;
+    const matched = (q.topic_ids ?? []).map((tid) => lessonByTopicId.get(tid)).find(Boolean);
+    drillSeenIds.add(q.question_id);
+    statementDrills.push({
+      question_id: q.question_id,
+      source_label: `${paper.question_paper_code} Q${q.number_by_series?.A ?? idx + 1}`,
+      trap_types: traps,
+      lesson_id: matched?.lesson_id ?? "lesson-kerala-renaissance-foundations",
+      module_id: matched?.module_id ?? "general-gk-civics",
+      topic_id: q.topic_ids?.[0] ?? matched?.topic_id ?? "general-gk",
+      stem: q.stem,
+      options: q.options,
+      correct_option: q.final_answer,
+      explanation: q.explanation ?? null,
+      textbook_refs: q.textbook_refs ?? [],
+      repeat_count: q.repeat_count ?? 1,
+    });
+  }
+}
+for (const pq of practiceBank) {
+  const stemStr = `${pq.stem.en ?? ""} ${pq.stem.ml ?? ""}`;
+  const optsStr = ["A", "B", "C", "D"]
+    .map((k) => `${pq.options[k as "A"].en ?? ""} ${pq.options[k as "A"].ml ?? ""}`)
+    .join(" ");
+  const traps = classifyTrapTypes(stemStr, optsStr);
+  if (traps.length === 0 || drillSeenIds.has(pq.question_id)) continue;
+  statementDrills.push({
+    question_id: pq.question_id,
+    source_label: `Verified Lesson MCQ (${pq.topic_id})`,
+    trap_types: traps,
+    lesson_id: pq.lesson_id,
+    module_id: pq.module_id,
+    topic_id: pq.topic_id,
+    stem: pq.stem,
+    options: pq.options,
+    correct_option: pq.correct_option,
+    explanation: pq.explanation,
+    textbook_refs: [],
+    repeat_count: 1,
+  });
+}
+const countsByTrap: Record<string, number> = {};
+for (const d of statementDrills) {
+  for (const t of d.trap_types as string[]) {
+    countsByTrap[t] = (countsByTrap[t] ?? 0) + 1;
+  }
+}
+const cutoffsRaw = await readFile(path.join(repoRoot, "content", "cutoffs", "kpsc-cutoffs.json"), "utf8").catch(() => null);
 
 const payload = `${JSON.stringify(catalog, null, 2)}\n`;
 const publicShell = {
@@ -396,6 +482,14 @@ await Promise.all([
     `${JSON.stringify({ total: practiceBank.length, verified_total: verifiedPracticeTotal, questions: practiceBank })}\n`,
     "utf8",
   ),
+  writeFile(
+    path.join(publicDataDir, "statement-drills.json"),
+    `${JSON.stringify({ total: statementDrills.length, counts_by_trap: countsByTrap, questions: statementDrills })}\n`,
+    "utf8",
+  ),
+  ...(cutoffsRaw
+    ? [writeFile(path.join(publicDataDir, "cutoffs.json"), `${cutoffsRaw.trim()}\n`, "utf8")]
+    : []),
   ...publishedLessons.map((lesson) =>
     writeFile(
       path.join(publicLessonsDir, `${lesson.lesson_id}.json`),

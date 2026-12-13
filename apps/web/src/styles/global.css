@@ -432,3 +432,42 @@ footer.site-footer {
   nav.main-nav { gap: 0.25rem; }
   nav.main-nav a { font-size: 0.84rem; padding: 0.28rem 0.45rem; }
 }
+
+.search-trigger { font-size: 0.85rem; padding: 0.34rem 0.65rem; display: inline-flex; align-items: center; gap: 0.35rem; }
+.search-kbd { font-size: 0.72rem; padding: 0.08rem 0.35rem; border: 1px solid var(--border); border-radius: 4px; background: var(--surface-alt); color: var(--muted); }
+.search-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55); z-index: 90; display: flex; align-items: flex-start; justify-content: center; padding: 3.5rem 1rem 1rem; }
+.search-modal { width: 100%; max-width: 680px; background: var(--surface); border-radius: 12px; border: 1px solid var(--border); padding: 1rem; box-shadow: 0 20px 45px rgba(15, 23, 42, 0.25); }
+.search-hit-row { display: flex; align-items: center; gap: 0.6rem; padding: 0.55rem 0.65rem; border: 1px solid var(--border); border-radius: 8px; text-decoration: none; background: var(--surface); }
+.search-hit-row:hover { border-color: var(--accent); background: #f0fdfa; }
+
+.omr-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); gap: 0.35rem; margin-top: 0.7rem; padding-top: 0.65rem; border-top: 1px solid var(--border); }
+.omr-pill { border: 1px solid var(--border); border-radius: 6px; padding: 0.3rem 0.1rem; font-size: 0.78rem; font-weight: 700; cursor: pointer; background: var(--surface); color: var(--text); text-align: center; }
+.omr-pill-ans { background: #dcfce7; border-color: #16a34a; color: #166534; }
+.omr-pill-rev { background: #fef3c7; border-color: #d97706; color: #92400e; }
+
+.mobile-bottom-nav { display: none; }
+@media (max-width: 768px) {
+  body { padding-bottom: 4.5rem; }
+  .search-kbd { display: none; }
+  .mobile-bottom-nav {
+    display: flex;
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 60;
+    background: rgba(255, 255, 255, 0.98);
+    border-top: 1px solid var(--border);
+    justify-content: space-around;
+    padding: 0.35rem 0.25rem;
+    box-shadow: 0 -2px 10px rgba(15, 23, 42, 0.08);
+  }
+  .mobile-bottom-nav a {
+    display: flex; flex-direction: column; align-items: center; gap: 0.1rem;
+    text-decoration: none; color: var(--text); font-size: 0.72rem; font-weight: 700; padding: 0.2rem 0.5rem;
+  }
+}
+
+@media print {
+  .site-header, .disclaimer-bar, .mobile-bottom-nav, .site-footer, .controls, button, .btn { display: none !important; }
+  body { background: #fff !important; padding-bottom: 0 !important; font-size: 11pt; }
+  .card { box-shadow: none !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+}

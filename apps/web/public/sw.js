@@ -1,5 +1,5 @@
-const CACHE_VERSION = "kpsc-shell-v3";
-const RUNTIME_CACHE = "kpsc-runtime-v3";
+const CACHE_VERSION = "kpsc-shell-v4";
+const RUNTIME_CACHE = "kpsc-runtime-v4";
 const OFFLINE_PACK_CACHE = "kpsc-offline-pack-v1";
 
 const PRECACHE_URLS = [
@@ -9,6 +9,9 @@ const PRECACHE_URLS = [
   "/practice/",
   "/mocks/",
   "/papers/",
+  "/drills/",
+  "/trainers/",
+  "/cutoffs/",
   "/lessons/",
   "/library/",
   "/manifest.webmanifest",

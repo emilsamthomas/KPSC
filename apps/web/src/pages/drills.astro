@@ -1,0 +1,18 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import StatementDrillIsland from "../components/StatementDrillIsland.tsx";
+---
+<BaseLayout
+  title="Post-2023 Statement-Type & Trap Drill Studio"
+  description="Master Kerala PSC post-2023 statement-type ((i)-(iv)), Assertion-Reason, Match List I/II, repeated KPSC PYQs, and final-key trap questions with -1/3 negative marking."
+  canonicalPath="/drills/"
+>
+  <section class="card card-hero">
+    <h1 style="margin:0 0 0.3rem;">Statement-Type &amp; KPSC Trap Studio</h1>
+    <p class="hero-sub" style="margin:0;">
+      Focused drills on Kerala PSC's toughest modern formats: Multi-Statement (i)–(iv), Assertion [A] &amp; Reason [R], Match List I ↔ II, Key-Changed revisions, and Repeated PYQs.
+    </p>
+  </section>
+
+  <StatementDrillIsland client:load />
+</BaseLayout>

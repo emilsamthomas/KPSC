@@ -1,0 +1,18 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import SkillTrainersIsland from "../components/SkillTrainersIsland.tsx";
+---
+<BaseLayout
+  title="Maths, Malayalam, English Trainers & Kerala Atlas"
+  description="Infinite worked Quantitative Aptitude & Mental Ability problem generator, Malayalam & English grammar drills, and a printable Kerala Districts, Rivers & Navodhana Mega-Atlas."
+  canonicalPath="/trainers/"
+>
+  <section class="card card-hero">
+    <h1 style="margin:0 0 0.3rem;">KPSC Skill Trainers &amp; Kerala Quick-Atlas</h1>
+    <p class="hero-sub" style="margin:0;">
+      Practice infinite worked Quantitative Aptitude shortcuts, drill Malayalam &amp; English grammar with auto Mistake-Notebook logging, or print the A4 Kerala Facts Mega-Atlas.
+    </p>
+  </section>
+
+  <SkillTrainersIsland client:load />
+</BaseLayout>

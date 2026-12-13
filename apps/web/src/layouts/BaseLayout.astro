@@ -1,6 +1,7 @@
 ---
 import globalCss from "../styles/global.css?raw";
 import catalog from "../generated/catalog.json";
+import GlobalSearchIsland from "../components/GlobalSearchIsland.tsx";
 
 interface Props {
   title: string;
@@ -72,12 +73,16 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
           <a href="/lessons">Lessons</a>
           <a href="/library">Textbooks</a>
           <a href="/papers">Past Papers</a>
+          <a href="/drills">Drills</a>
+          <a href="/trainers">Trainers</a>
           <a href="/mocks">Mocks</a>
+          <a href="/cutoffs">Cutoffs</a>
           <a href="/practice">Practice</a>
           <a href="/flashcards">Flashcards</a>
           <a href="/planner">Planner</a>
           <a href="/calendar">Calendar</a>
         </nav>
+        <GlobalSearchIsland client:idle />
       </div>
     </header>
 
@@ -102,6 +107,13 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
         </div>
       </div>
     </footer>
+    <nav class="mobile-bottom-nav" aria-label="Mobile quick navigation">
+      <a href="/"><span>🏠</span><span>Home</span></a>
+      <a href="/lessons"><span>📚</span><span>Learn</span></a>
+      <a href="/papers"><span>📝</span><span>Papers</span></a>
+      <a href="/drills"><span>🎯</span><span>Drills</span></a>
+      <a href="/mocks"><span>⏱</span><span>Mocks</span></a>
+    </nav>
     <script is:inline>
       if ("serviceWorker" in navigator) {
         window.addEventListener("load", function () {

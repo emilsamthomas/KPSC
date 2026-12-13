@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
+import { recordQuestionAttempt } from "../lib/studyEngine.ts";
 
 interface OptionalBilingual {
   en?: string;
@@ -332,7 +333,27 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
                     class="btn"
                     key={opt}
                     style={`text-align: left; border: ${borderStyle}; background: ${bgStyle};`}
-                    onClick={() => setAnswers((prev) => ({ ...prev, [q.question_id]: opt }))}
+                    onClick={() => {
+                      const firstTime = !answers[q.question_id];
+                      setAnswers((prev) => ({ ...prev, [q.question_id]: opt }));
+                      if (firstTime && q.final_answer !== "CANCELLED") {
+                        const cor = q.options[q.final_answer];
+                        recordQuestionAttempt({
+                          question_id: q.question_id,
+                          lesson_id: (q as { lesson_id?: string }).lesson_id ?? "lesson-kerala-renaissance-foundations",
+                          topic_id: q.topic_ids?.[0] ?? "general-gk-world-history",
+                          module_id: (q as { module_id?: string }).module_id ?? "general-gk-civics",
+                          stem_en: q.stem.en ?? q.stem.ml ?? "",
+                          stem_ml: q.stem.ml ?? q.stem.en ?? "",
+                          chosen_option: opt,
+                          correct_option: q.final_answer,
+                          correct_text_en: cor?.en ?? cor?.ml ?? "",
+                          correct_text_ml: cor?.ml ?? cor?.en ?? "",
+                          explanation_en: q.explanation?.en ?? "",
+                          explanation_ml: q.explanation?.ml ?? q.explanation?.en ?? "",
+                        });
+                      }
+                    }}
                   >
                     <strong style="margin-right: 0.5rem;">({opt})</strong>
                     <span lang={optVal.ml ? "ml" : "en"}>{renderOptText(optVal)}</span>

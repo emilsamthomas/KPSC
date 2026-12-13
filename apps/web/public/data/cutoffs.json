@@ -1,0 +1,213 @@
+{
+  "version": "2026.1",
+  "last_updated": "2026-12-13",
+  "disclaimer_en": "Historical shortlist cutoff bands and physical standard summaries are study benchmarks Compiled from public KPSC shortlist archives (2017–2026). Always verify official advice/cutoff notifications and PET schedules on keralapsc.gov.in.",
+  "disclaimer_ml": "കഴിഞ്ഞ വർഷങ്ങളിലെ KPSC ഷോർട്ട്‌ലിസ്റ്റ് കട്ട്-ഓഫ് നിലവാരവും കായികക്ഷമതാ പരീക്ഷാ മാനദണ്ഡങ്ങളും പഠന റഫറൻസിനായി മാത്രം നൽകുന്നതാണ്. ഔദ്യോഗിക വിജ്ഞാപനങ്ങൾ keralapsc.gov.in-ൽ പരിശോധിക്കുക.",
+  "official_verify_url": "https://www.keralapsc.gov.in/shortlist",
+  "exams": [
+    {
+      "exam_id": "sslc-prelims-ldc",
+      "title_en": "LDC (Lower Division Clerk)",
+      "title_ml": "എൽ.ഡി.സി (ലോവർ ഡിവിഷൻ ക്ലർക്ക്)",
+      "exam_level": "10th / SSLC",
+      "net_score_general_low": 56.0,
+      "net_score_general_high": 66.5,
+      "net_score_obc_low": 53.5,
+      "net_score_sc_low": 46.0,
+      "safe_target_score": 66.0,
+      "notes_en": "Mains shortlist across 14 districts varies significantly by vacancy volume and paper difficulty (typically 56–66.5 out of 100)."
+    },
+    {
+      "exam_id": "sslc-lgs",
+      "title_en": "LGS (Last Grade Servants)",
+      "title_ml": "എൽ.ജി.എസ് (ലാസ്റ്റ് ഗ്രേഡ് സെർവന്റ്സ്)",
+      "exam_level": "7th / SSLC Non-Tech",
+      "net_score_general_low": 60.0,
+      "net_score_general_high": 71.0,
+      "net_score_obc_low": 57.5,
+      "net_score_sc_low": 50.0,
+      "safe_target_score": 70.0,
+      "notes_en": "Higher raw scores than LDC due to absence of English section in many cycles; strong Kerala GK & Maths decide the top ranklist."
+    },
+    {
+      "exam_id": "village-field-assistant",
+      "title_en": "Village Field Assistant (VFA)",
+      "title_ml": "വില്ലേജ് ഫീൽഡ് അസിസ്റ്റന്റ്",
+      "exam_level": "SSLC Level",
+      "net_score_general_low": 59.0,
+      "net_score_general_high": 69.0,
+      "net_score_obc_low": 56.0,
+      "net_score_sc_low": 48.0,
+      "safe_target_score": 68.0,
+      "notes_en": "District-wise recruitment in Revenue Department; statement-type GK and Revenue/Kerala Geography carry high weight."
+    },
+    {
+      "exam_id": "plus-two-prelims",
+      "title_en": "10+2 / Plus Two Common Prelims",
+      "title_ml": "പ്ലസ് ടു കോമൺ പ്രിലിമിനറി പരീക്ഷ",
+      "exam_level": "Plus Two Level",
+      "net_score_general_low": 44.0,
+      "net_score_general_high": 54.0,
+      "net_score_obc_low": 41.0,
+      "net_score_sc_low": 34.0,
+      "safe_target_score": 55.0,
+      "notes_en": "Qualifying prelims cutoff is normalized across phases/slots; 55+ raw score reliably clears mains cutoff even on tough papers."
+    },
+    {
+      "exam_id": "police-cpo-fire-excise",
+      "title_en": "Police Constable (CPO) & Fire Rescue Officer",
+      "title_ml": "സിവിൽ പോലീസ് ഓഫീസർ & ഫയർ ആൻഡ് റെസ്ക്യൂ",
+      "exam_level": "Plus Two + PET/PST",
+      "net_score_general_low": 49.0,
+      "net_score_general_high": 59.5,
+      "net_score_obc_low": 46.5,
+      "net_score_sc_low": 39.0,
+      "safe_target_score": 60.0,
+      "notes_en": "Physical shortlist cutoff tends to stay around 49–59 depending on battalion vacancies; 60+ locks a top ranklist margin before PET."
+    },
+    {
+      "exam_id": "civil-excise-officer",
+      "title_en": "Civil Excise Officer",
+      "title_ml": "സിവിൽ എക്സൈസ് ഓഫീസർ",
+      "exam_level": "Plus Two + PET/PST",
+      "net_score_general_low": 51.0,
+      "net_score_general_high": 62.0,
+      "net_score_obc_low": 48.5,
+      "net_score_sc_low": 41.0,
+      "safe_target_score": 62.0,
+      "notes_en": "Smaller vacancy pool than CPO keeps district cutoffs tighter; Abkari/NDPS statutes + Special Topics make the difference."
+    },
+    {
+      "exam_id": "beat-forest-officer",
+      "title_en": "Beat Forest Officer (BFO)",
+      "title_ml": "ബീറ്റ് ഫോറസ്റ്റ് ഓഫീസർ",
+      "exam_level": "Plus Two + PET/Endurance",
+      "net_score_general_low": 52.0,
+      "net_score_general_high": 63.0,
+      "net_score_obc_low": 49.5,
+      "net_score_sc_low": 42.0,
+      "safe_target_score": 63.0,
+      "notes_en": "Requires Wildlife/Forestry statutes mastery plus a 25km / 16km walking endurance test after clearing PST."
+    },
+    {
+      "exam_id": "degree-prelims",
+      "title_en": "Degree Level Common Prelims",
+      "title_ml": "ഡിഗ്രി ലെവൽ കോമൺ പ്രിലിമിനറി",
+      "exam_level": "Degree Prelims",
+      "net_score_general_low": 43.0,
+      "net_score_general_high": 53.0,
+      "net_score_obc_low": 40.5,
+      "net_score_sc_low": 33.0,
+      "safe_target_score": 56.0,
+      "notes_en": "Heavy statement-type & assertion-reason questions; avoiding negative marks keeps accuracy clean above the ~50 normalized threshold."
+    },
+    {
+      "exam_id": "university-board-assistant",
+      "title_en": "University / Board / Company Assistant",
+      "title_ml": "യൂണിവേഴ്സിറ്റി / ബോർഡ് അസിസ്റ്റന്റ്",
+      "exam_level": "Degree Mains",
+      "net_score_general_low": 55.0,
+      "net_score_general_high": 65.0,
+      "net_score_obc_low": 52.0,
+      "net_score_sc_low": 45.0,
+      "safe_target_score": 66.0,
+      "notes_en": "Direct state-wide ranklist without interview; requires deep SCERT + Plus-Two NCERT clarity and strong English/Maths accuracy."
+    },
+    {
+      "exam_id": "secretariat-assistant-mains",
+      "title_en": "Secretariat / Administrative Assistant",
+      "title_ml": "സെക്രട്ടേറിയറ്റ് അസിസ്റ്റന്റ്",
+      "exam_level": "Degree Mains",
+      "net_score_general_low": 58.0,
+      "net_score_general_high": 68.5,
+      "net_score_obc_low": 55.5,
+      "net_score_sc_low": 48.0,
+      "safe_target_score": 69.0,
+      "notes_en": "Among KPSC's most competitive statewide exams; Constitution, Economics Review, Current Affairs, and English/Malayalam carry decisive weight."
+    },
+    {
+      "exam_id": "sub-inspector-police",
+      "title_en": "Sub Inspector of Police (SI)",
+      "title_ml": "സബ് ഇൻസ്പെക്ടർ ഓഫ് പോലീസ്",
+      "exam_level": "Degree + PET",
+      "net_score_general_low": 50.0,
+      "net_score_general_high": 61.0,
+      "net_score_obc_low": 47.5,
+      "net_score_sc_low": 40.0,
+      "safe_target_score": 62.0,
+      "notes_en": "Shortlist opens physical efficiency test (5/8 events); strong Legal Acts (BNS/BNSS/BSA/IT Act) + Aptitude boosts ranklist standing."
+    },
+    {
+      "exam_id": "kas-prelims-mains",
+      "title_en": "Kerala Administrative Service (KAS) Prelims",
+      "title_ml": "കേരള അഡ്മിനിസ്ട്രേറ്റീവ് സർവീസ് (KAS)",
+      "exam_level": "KAS (Paper I + Paper II)",
+      "net_score_general_low": 86.0,
+      "net_score_general_high": 102.0,
+      "net_score_obc_low": 82.0,
+      "net_score_sc_low": 68.0,
+      "safe_target_score": 105.0,
+      "notes_en": "Total of 200 marks across Paper I (100) + Paper II (100 with English/Malayalam/CSAT). NCERT Class 6-12 + Kerala Economic Review are mandatory."
+    }
+  ],
+  "district_ldc_lgs": [
+    { "district": "Thiruvananthapuram", "district_ml": "തിരുവനന്തപുരം", "ldc_band": "61.0 – 66.5", "lgs_band": "64.0 – 70.0", "competition_tier": "High Advice + High Applicants" },
+    { "district": "Kollam", "district_ml": "കൊല്ലം", "ldc_band": "60.5 – 65.5", "lgs_band": "63.5 – 69.5", "competition_tier": "High Cutoff Band" },
+    { "district": "Pathanamthitta", "district_ml": "പത്തനംതിട്ട", "ldc_band": "58.0 – 63.0", "lgs_band": "61.5 – 67.5", "competition_tier": "Moderate" },
+    { "district": "Alappuzha", "district_ml": "ആലപ്പുഴ", "ldc_band": "59.5 – 64.5", "lgs_band": "62.5 – 68.5", "competition_tier": "Moderate-High" },
+    { "district": "Kottayam", "district_ml": "കോട്ടയം", "ldc_band": "58.5 – 63.5", "lgs_band": "61.5 – 67.0", "competition_tier": "Moderate" },
+    { "district": "Idukki", "district_ml": "ഇടുക്കി", "ldc_band": "56.0 – 61.5", "lgs_band": "60.0 – 65.5", "competition_tier": "Historically Lower Cutoff" },
+    { "district": "Ernakulam", "district_ml": "എറണാകുളം", "ldc_band": "57.5 – 62.5", "lgs_band": "61.0 – 66.5", "competition_tier": "High Vacancy Advice Rate" },
+    { "district": "Thrissur", "district_ml": "തൃശ്ശൂർ", "ldc_band": "59.5 – 64.5", "lgs_band": "62.5 – 68.0", "competition_tier": "Balanced" },
+    { "district": "Palakkad", "district_ml": "പാലക്കാട്", "ldc_band": "59.0 – 64.0", "lgs_band": "62.0 – 68.0", "competition_tier": "Moderate-High" },
+    { "district": "Malappuram", "district_ml": "മലപ്പുറം", "ldc_band": "60.5 – 65.5", "lgs_band": "63.5 – 69.0", "competition_tier": "High Applicant Density" },
+    { "district": "Kozhikode", "district_ml": "കോഴിക്കോട്", "ldc_band": "61.0 – 66.5", "lgs_band": "64.0 – 70.0", "competition_tier": "High Cutoff Band" },
+    { "district": "Wayanad", "district_ml": "വയനാട്", "ldc_band": "55.5 – 60.5", "lgs_band": "59.5 – 65.0", "competition_tier": "Historically Lowest Cutoff" },
+    { "district": "Kannur", "district_ml": "കണ്ണൂർ", "ldc_band": "61.5 – 67.0", "lgs_band": "64.5 – 70.5", "competition_tier": "Highest Cutoff Tier" },
+    { "district": "Kasaragod", "district_ml": "കാസർഗോഡ്", "ldc_band": "57.5 – 62.5", "lgs_band": "61.0 – 66.5", "competition_tier": "High Vacancy Turnover" }
+  ],
+  "physical_standards": [
+    {
+      "post_en": "Civil Police Officer (Men)",
+      "post_ml": "സിവിൽ പോലീസ് ഓഫീസർ (പുരുഷൻ)",
+      "height_general": "168 cm (SC/ST: 160 cm)",
+      "chest": "81 cm (+5 cm expansion)",
+      "pet_events": "Clear any 5 of 8 events: 100m (14s), High Jump (132.20cm), Long Jump (457.20cm), Shot Put (609.60cm), Cricket Ball Throw (6096cm), Rope Climbing (365.80cm), Pull-ups (8), 1500m (5m 44s)"
+    },
+    {
+      "post_en": "Women Civil Police Officer",
+      "post_ml": "വനിതാ സിവിൽ പോലീസ് ഓഫീസർ",
+      "height_general": "157 cm (SC/ST: 150 cm)",
+      "chest": "N/A",
+      "pet_events": "Clear any 5 of 8 events: 100m (17s), High Jump (106cm), Long Jump (305cm), Shot Put 4kg (488cm), Cricket Ball Throw (4267cm), Shuttle Run 4x10m (26s), Skipping 1 min (80 skips), 200m (36s)"
+    },
+    {
+      "post_en": "Sub Inspector of Police (SI)",
+      "post_ml": "സബ് ഇൻസ്പെക്ടർ ഓഫ് പോലീസ്",
+      "height_general": "165.10 cm (SC/ST: 160 cm)",
+      "chest": "81.28 cm (+5.08 cm expansion)",
+      "pet_events": "National Physical Efficiency Test (One-Star Standard — 5 of 8 events: 100m 14s, 1500m 5m44s, Long Jump, High Jump, Shot Put, Pull-ups 8, Rope Climb, Throwing Cricket Ball)"
+    },
+    {
+      "post_en": "Civil Excise Officer",
+      "post_ml": "സിവിൽ എക്സൈസ് ഓഫീസർ",
+      "height_general": "165 cm (SC/ST: 160 cm)",
+      "chest": "81 cm (+5 cm expansion)",
+      "pet_events": "One-Star PET (any 5 of 8 events per Police CPO standard) + strict vision standards without glasses if specified in gazette."
+    },
+    {
+      "post_en": "Fire & Rescue Officer",
+      "post_ml": "ഫയർ & റെസ്ക്യൂ ഓഫീസർ",
+      "height_general": "165 cm (SC/ST: 160 cm); Weight >= 50 kg",
+      "chest": "81 cm (+5 cm expansion)",
+      "pet_events": "One-Star PET (5 of 8 events) PLUS mandatory 50m Swimming Test within 2 minutes + Fireman Ladder / Rope rescue readiness."
+    },
+    {
+      "post_en": "Beat Forest Officer (BFO)",
+      "post_ml": "ബീറ്റ് ഫോറസ്റ്റ് ഓഫീസർ",
+      "height_general": "Men 168 cm / Women 157 cm (SC/ST relaxations per notification)",
+      "chest": "Men 81 cm (+5 cm expansion)",
+      "pet_events": "Endurance Walking Test: Men 25 km within 4 hours; Women 16 km within 4 hours + Forest medical fitness."
+    }
+  ]
+}

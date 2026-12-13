@@ -402,6 +402,9 @@ export default function MockRunnerIsland({ exams }: Props) {
   const [sectionElapsed, setSectionElapsed] = useState<Record<string, number>>({});
   const [questions, setQuestions] = useState<AssignedQuestion[]>([]);
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
+  const [markedReview, setMarkedReview] = useState<Record<string, boolean>>({});
+  const [riskyGuesses, setRiskyGuesses] = useState<Record<string, boolean>>({});
+  const [showOmrPalette, setShowOmrPalette] = useState<boolean>(false);
   const [secondsLeft, setSecondsLeft] = useState(0);
   const [autoSubmitted, setAutoSubmitted] = useState(false);
 
@@ -409,6 +412,10 @@ export default function MockRunnerIsland({ exams }: Props) {
     void (async () => {
       try {
         const params = new URLSearchParams(window.location.search);
+        const examParam = params.get("exam");
+        if (examParam && exams.some((e) => e.exam_id === examParam)) {
+          setSelectedExamId(examParam);
+        }
         const paperParam = params.get("paper");
         if (paperParam) {
           const pRes = await fetch(`/data/papers/${encodeURIComponent(paperParam)}.json`);
@@ -478,6 +485,9 @@ export default function MockRunnerIsland({ exams }: Props) {
               setSectionElapsed({});
               setQuestions(assigned);
               setAnswers({});
+              setMarkedReview({});
+              setRiskyGuesses({});
+              setShowOmrPalette(false);
               setAutoSubmitted(false);
               setSecondsLeft(75 * 60);
               setPhase("running");
@@ -516,6 +526,9 @@ export default function MockRunnerIsland({ exams }: Props) {
           setSectionElapsed({});
           setQuestions(picked);
           setAnswers({});
+          setMarkedReview({});
+          setRiskyGuesses({});
+          setShowOmrPalette(false);
           setAutoSubmitted(false);
           setSecondsLeft(durMin * 60);
           setPhase("running");
@@ -600,6 +613,9 @@ export default function MockRunnerIsland({ exams }: Props) {
     setSectionElapsed({});
     setQuestions(assigned);
     setAnswers({});
+    setMarkedReview({});
+    setRiskyGuesses({});
+    setShowOmrPalette(false);
     setAutoSubmitted(false);
     setSecondsLeft(pattern.duration_minutes * 60);
     setPhase("running");
@@ -633,6 +649,9 @@ export default function MockRunnerIsland({ exams }: Props) {
     setSectionElapsed({});
     setQuestions(picked);
     setAnswers({});
+    setMarkedReview({});
+    setRiskyGuesses({});
+    setShowOmrPalette(false);
     setAutoSubmitted(false);
     setSecondsLeft(Math.max(60, Math.round(picked.length * 45)));
     setPhase("running");
@@ -652,6 +671,8 @@ export default function MockRunnerIsland({ exams }: Props) {
     let correct = 0;
     let wrong = 0;
     let skipped = 0;
+    let riskyCorrect = 0;
+    let riskyWrong = 0;
     const byTopic = new Map<
       string,
       { topic_id: string; module_id: string; lesson_id: string; correct: number; wrong: number; total: number }
@@ -663,6 +684,7 @@ export default function MockRunnerIsland({ exams }: Props) {
 
     for (const q of questions) {
       const picked = answers[q.question_id];
+      const isRisky = Boolean(riskyGuesses[q.question_id]);
       const tEntry = byTopic.get(q.topic_id) ?? {
         topic_id: q.topic_id,
         module_id: q.module_id,
@@ -688,17 +710,35 @@ export default function MockRunnerIsland({ exams }: Props) {
         correct += 1;
         tEntry.correct += 1;
         sEntry.correct += 1;
+        if (isRisky) riskyCorrect += 1;
       } else {
         wrong += 1;
         tEntry.wrong += 1;
         sEntry.wrong += 1;
+        if (isRisky) riskyWrong += 1;
       }
       byTopic.set(q.topic_id, tEntry);
       bySection.set(q.section_id, sEntry);
     }
 
+    const penaltyLost = Number((wrong / 3).toFixed(2));
     const net = Number((correct - wrong / 3).toFixed(2));
+    const riskyNet = Number((riskyCorrect - riskyWrong / 3).toFixed(2));
+    const normalized100 = questions.length > 0 ? Number(((net / questions.length) * 100).toFixed(2)) : 0;
     const accuracy = correct + wrong > 0 ? Math.round((correct / (correct + wrong)) * 100) : 0;
+    const SAFE_TARGETS: Record<string, number> = {
+      "sslc-prelims-ldc": 66,
+      "sslc-lgs": 70,
+      "village-field-assistant": 68,
+      "plus-two-prelims": 55,
+      "police-cpo-fire-excise": 60,
+      "civil-excise-officer": 62,
+      "degree-prelims": 56,
+      "sub-inspector-police": 62,
+      "university-board-assistant": 66,
+      "secretariat-assistant-mains": 69,
+    };
+    const safeTarget100 = SAFE_TARGETS[selectedExamId] ?? 62;
     const weakTopics = Array.from(byTopic.values())
       .map((st) => ({
         ...st,
@@ -714,8 +754,22 @@ export default function MockRunnerIsland({ exams }: Props) {
       elapsedSec: sectionElapsed[st.section_id] ?? 0,
     }));
 
-    return { correct, wrong, skipped, net, accuracy, weakTopics, sectionStats };
-  }, [questions, answers, sectionElapsed]);
+    return {
+      correct,
+      wrong,
+      skipped,
+      penaltyLost,
+      net,
+      normalized100,
+      safeTarget100,
+      riskyCorrect,
+      riskyWrong,
+      riskyNet,
+      accuracy,
+      weakTopics,
+      sectionStats,
+    };
+  }, [questions, answers, riskyGuesses, selectedExamId, sectionElapsed]);
 
   if (loading) {
     return (
@@ -853,11 +907,45 @@ export default function MockRunnerIsland({ exams }: Props) {
               >
                 ⏱ {fmtClock(secondsLeft)}
               </span>
+              <button
+                type="button"
+                class="btn btn-secondary"
+                onClick={() => setShowOmrPalette((v) => !v)}
+              >
+                {showOmrPalette ? "Hide OMR Grid" : `OMR Grid (${questions.length})`}
+              </button>
               <button type="button" class="btn btn-primary" onClick={() => setPhase("results")}>
                 Submit Mock
               </button>
             </div>
           </div>
+
+          {showOmrPalette && (
+            <div class="omr-grid" role="navigation" aria-label="OMR Question Palette">
+              {questions.map((oq) => {
+                const isAns = Boolean(answers[oq.question_id]);
+                const isRev = Boolean(markedReview[oq.question_id]);
+                return (
+                  <button
+                    key={oq.question_id}
+                    type="button"
+                    class={`omr-pill ${isRev ? "omr-pill-rev" : isAns ? "omr-pill-ans" : ""}`}
+                    onClick={() => {
+                      if (activeSectionId !== "all" && activeSectionId !== oq.section_id) {
+                        setActiveSectionId(oq.section_id);
+                      }
+                      setTimeout(() => {
+                        document.getElementById(`mock-q-${oq.exam_qno}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+                      }, 40);
+                    }}
+                    title={`Q${oq.exam_qno} (${isRev ? "Marked Review" : isAns ? "Answered" : "Unanswered"})`}
+                  >
+                    {oq.exam_qno}
+                  </button>
+                );
+              })}
+            </div>
+          )}
 
           {activeSections.length > 1 && (
             <div style="display:flex; gap:0.45rem; flex-wrap:wrap; margin-top:0.75rem; padding-top:0.6rem; border-top:1px solid var(--border);">
@@ -884,7 +972,7 @@ export default function MockRunnerIsland({ exams }: Props) {
         {visibleQuestions.map((q) => {
           const picked = answers[q.question_id];
           return (
-            <article key={q.question_id} class="card">
+            <article id={`mock-q-${q.exam_qno}`} key={q.question_id} class="card">
               <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.35rem;">
                 <span class="badge">
                   Q{q.exam_qno} · {q.section_title}
@@ -928,8 +1016,8 @@ export default function MockRunnerIsland({ exams }: Props) {
                   );
                 })}
               </div>
-              {picked && (
-                <div style="margin-top:0.45rem;">
+              <div style="margin-top:0.55rem; display:flex; flex-wrap:wrap; gap:0.4rem;">
+                {picked && (
                   <button
                     type="button"
                     class="btn btn-secondary"
@@ -944,8 +1032,28 @@ export default function MockRunnerIsland({ exams }: Props) {
                   >
                     Clear Answer (avoid −1/3 penalty)
                   </button>
-                </div>
-              )}
+                )}
+                <button
+                  type="button"
+                  class={`btn ${markedReview[q.question_id] ? "badge-gold" : "btn-secondary"}`}
+                  style="font-size:0.78rem; padding:0.2rem 0.5rem;"
+                  onClick={() =>
+                    setMarkedReview((prev) => ({ ...prev, [q.question_id]: !prev[q.question_id] }))
+                  }
+                >
+                  {markedReview[q.question_id] ? "🚩 Marked Review" : "⚑ Mark Review"}
+                </button>
+                <button
+                  type="button"
+                  class={`btn ${riskyGuesses[q.question_id] ? "badge-pending" : "btn-secondary"}`}
+                  style="font-size:0.78rem; padding:0.2rem 0.5rem;"
+                  onClick={() =>
+                    setRiskyGuesses((prev) => ({ ...prev, [q.question_id]: !prev[q.question_id] }))
+                  }
+                >
+                  {riskyGuesses[q.question_id] ? "🎲 Risky Guess Tagged" : "🎲 Tag Risky Guess"}
+                </button>
+              </div>
             </article>
           );
         })}
@@ -969,15 +1077,32 @@ export default function MockRunnerIsland({ exams }: Props) {
           </div>
           <div class="kpi-box">
             <strong>{scoreSummary.wrong}</strong>
-            <span>Wrong (−1/3)</span>
+            <span>Wrong (−{scoreSummary.penaltyLost} lost)</span>
           </div>
           <div class="kpi-box">
-            <strong>{scoreSummary.skipped}</strong>
-            <span>Skipped (0)</span>
+            <strong>{scoreSummary.normalized100}</strong>
+            <span>Scaled / 100</span>
           </div>
           <div class="kpi-box">
             <strong>{scoreSummary.accuracy}%</strong>
             <span>Accuracy</span>
+          </div>
+        </div>
+
+        <div style="margin-top:0.75rem; padding:0.75rem 0.9rem; border-radius:8px; background:var(--surface-alt); border:1px solid var(--border); font-size:0.9rem;">
+          <div>
+            <strong>Cutoff &amp; Guessing-Risk Audit:</strong> Scaled score{" "}
+            <strong>{scoreSummary.normalized100}/100</strong> vs Safe Target{" "}
+            <span class={`badge ${scoreSummary.normalized100 >= scoreSummary.safeTarget100 ? "badge-ok" : "badge-pending"}`}>
+              {scoreSummary.safeTarget100}+ ({scoreSummary.normalized100 >= scoreSummary.safeTarget100 ? "Safe Zone" : `${(scoreSummary.safeTarget100 - scoreSummary.normalized100).toFixed(1)} marks to Safe Target`})
+            </span>
+          </div>
+          <div style="margin-top:0.35rem; color:var(--muted); font-size:0.86rem;">
+            Penalty lost to wrong answers: <strong>−{scoreSummary.penaltyLost} marks</strong>.
+            {scoreSummary.riskyCorrect + scoreSummary.riskyWrong > 0
+              ? ` Your ${scoreSummary.riskyCorrect + scoreSummary.riskyWrong} flagged risky guesses yielded ${scoreSummary.riskyCorrect} right / ${scoreSummary.riskyWrong} wrong (net ${scoreSummary.riskyNet >= 0 ? "+" : ""}${scoreSummary.riskyNet}).`
+              : " Tip: Tag doubtful answers with 🎲 during mocks to measure if guessing helps or hurts your −1/3 net score."}{" "}
+            <a href="/cutoffs/">Open Full Cutoff &amp; Simulator →</a>
           </div>
         </div>
         <div style="margin-top:0.85rem; display:flex; gap:0.5rem; flex-wrap:wrap;">
