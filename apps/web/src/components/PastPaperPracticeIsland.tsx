@@ -30,6 +30,9 @@ interface PublicQuestion {
   topic_ids: string[];
   textbook_refs: TextbookRef[];
   direct_from_textbook: boolean;
+  explanation?: OptionalBilingual;
+  repeat_count?: number;
+  repeated_in?: Array<{ paper_id: string; question_paper_code: string; year: number }>;
   parse_confidence: number;
   review_status: "pending" | "verified" | "flagged";
 }
@@ -74,7 +77,7 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
   const [selectedYear, setSelectedYear] = useState<string>("all");
   const [selectedPaperId, setSelectedPaperId] = useState<string>(papers[0]?.paper_id ?? "all");
   const [statusFilter, setStatusFilter] = useState<
-    "all" | "changed" | "cancelled" | "direct_from_textbook"
+    "all" | "changed" | "cancelled" | "direct_from_textbook" | "repeated"
   >("all");
   const [topicFilter, setTopicFilter] = useState<string>("all");
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
@@ -154,6 +157,7 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
         if (statusFilter === "changed" && q.key_status !== "changed") continue;
         if (statusFilter === "cancelled" && q.key_status !== "cancelled") continue;
         if (statusFilter === "direct_from_textbook" && !q.direct_from_textbook) continue;
+        if (statusFilter === "repeated" && !(q.repeat_count && q.repeat_count >= 2)) continue;
         if (topicFilter !== "all" && !(q.topic_ids ?? []).includes(topicFilter)) continue;
         out.push({ paper, q });
       }
@@ -230,6 +234,7 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
             <option value="changed">Key Changed (Provisional ≠ Final)</option>
             <option value="cancelled">Cancelled Questions (Excluded / Deleted)</option>
             <option value="direct_from_textbook">Direct from SCERT Textbook</option>
+            <option value="repeated">Repeated Across KPSC Papers (2x+)</option>
           </select>
 
           <select
@@ -279,6 +284,11 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
               )}
               {q.direct_from_textbook && (
                 <span class="badge badge-ok">{labels.direct_from_textbook}</span>
+              )}
+              {q.repeat_count && q.repeat_count >= 2 && (
+                <span class="badge badge-gold">
+                  🔁 Asked {q.repeat_count}x
+                </span>
               )}
               {paper.source_tier === "F_secondary" && (
                 <span class="badge badge-pending">{labels.secondary_badge}</span>
@@ -347,6 +357,19 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
                 ) : null}
                 {q.key_change_note && q.key_status === "changed" && !picked && (
                   <div>{q.key_change_note}</div>
+                )}
+                {picked && q.explanation && (q.explanation.en || q.explanation.ml) && (
+                  <div style="margin-top:0.5rem; padding:0.6rem 0.75rem; background:#f8fafc; border-left:3px solid var(--accent); border-radius:6px; color:var(--text);">
+                    <div style="font-weight:700; font-size:0.83rem; color:var(--accent); margin-bottom:0.2rem;">
+                      Verified Explanation &amp; Source Proof
+                    </div>
+                    {q.explanation.en && <div style="font-size:0.88rem; line-height:1.45;">{q.explanation.en}</div>}
+                    {q.explanation.ml && q.explanation.ml !== q.explanation.en && (
+                      <div lang="ml" style="font-size:0.86rem; line-height:1.5; margin-top:0.25rem; color:var(--muted);">
+                        {q.explanation.ml}
+                      </div>
+                    )}
+                  </div>
                 )}
                 {q.textbook_refs.length > 0 && (
                   <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-top:0.5rem;">

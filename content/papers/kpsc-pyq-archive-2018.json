@@ -67,11 +67,23 @@
       "topic_ids": [
         "english-grammar-tenses-voice"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 6,
+          "page_from": 20,
+          "page_to": 20
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-df00b35571"
+      "canonical_group_id": "cg-df00b35571",
+      "textbook_match_excerpt": "Standard - X Social Science I Kakori Incident On August 9, 1925, revolutionaries stopped the 8 Down Train at Kakori near Lucknow in Uttar Pradesh and robbed the money for the purchase of arm",
+      "explanation": {
+        "en": "Official Final Key: Option B — Adverb. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Mass Movement for Freedom (p.20) — “Standard - X Social Science I Kakori Incident On August 9, 1925, revolutionaries stopped the 8 Down Train at Kakori near Lucknow in Uttar Pradesh and robbe…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Adverb. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജന പ്രസ്ഥാനം (പേജ് 20) — “Standard - X Social Science I Kakori Incident On August 9, 1925, revolutionaries stopped the 8 Down Train at Kakori near Lucknow in Uttar Pradesh and robbe…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q002",
@@ -105,7 +117,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-a9e34d3fbf"
+      "canonical_group_id": "cg-a9e34d3fbf",
+      "explanation": {
+        "en": "Official Final Key: Option A — അല്പജ്ഞാനം ആപത്താണ്.. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — അല്പജ്ഞാനം ആപത്താണ്.. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q003",
@@ -139,7 +155,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-bb24ea3b9f"
+      "canonical_group_id": "cg-bb24ea3b9f",
+      "explanation": {
+        "en": "Official Final Key: Option D — Paper size. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Paper size. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q004",
@@ -173,7 +193,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-a483729127"
+      "canonical_group_id": "cg-a483729127",
+      "explanation": {
+        "en": "Official Final Key: Option D — Formulas. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Formulas. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q005",
@@ -207,7 +231,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-5fcf642737"
+      "canonical_group_id": "cg-5fcf642737",
+      "explanation": {
+        "en": "Official Final Key: Option D — fast. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — fast. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q006",
@@ -241,7 +269,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-885fce782b"
+      "canonical_group_id": "cg-885fce782b",
+      "explanation": {
+        "en": "Official Final Key: Option B — ഹൃദ്വികാരം. Key Concept (Malayalam Grammar: Sandhi, Samasam, Vakya Shuddhi & Usage): Sandhi combines two words cleanly via four Malayalam processes: Lopa (elision), Agama (insertion), Dwitwa (gemination), and Adesa (substitution).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ഹൃദ്വികാരം. പ്രധാന ആശയം (മലയാള വ്യാകരണം: സന്ധി, സമാസം, വാക്യശുദ്ധി, പദപ്രയോഗം): മലയാളത്തിലെ പ്രധാന സന്ധികൾ നാലാണ്: ലോപസന്ധി, ആഗമസന്ധി, ആദേശസന്ധി, ദ്വിത്വസന്ധി."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q007",
@@ -274,7 +306,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 6,
+          "chapter_no": 7,
           "page_from": 47,
           "page_to": 47
         }
@@ -282,7 +314,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-003044f99f"
+      "canonical_group_id": "cg-003044f99f",
+      "explanation": {
+        "en": "Official Final Key: Option A — All capital letters. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Indian Economy: Growth and Transformation (p.47). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — All capital letters. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും (പേജ് 47). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q008",
@@ -316,7 +352,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-aaf8dbaf67"
+      "canonical_group_id": "cg-aaf8dbaf67",
+      "explanation": {
+        "en": "Official Final Key: Option C — Rows and Columns. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Rows and Columns. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q009",
@@ -349,15 +389,20 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 1,
-          "page_from": 55,
-          "page_to": 55
+          "chapter_no": 3,
+          "page_from": 58,
+          "page_to": 58
         }
       ],
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-3f7451aaf5"
+      "canonical_group_id": "cg-3f7451aaf5",
+      "textbook_match_excerpt": "Standard - X Social Science I Some societies expect ‘men’ to be responsible for providing for the entire family, while ‘women’ are to remain at home as the caretaker of the family. This is a",
+      "explanation": {
+        "en": "Official Final Key: Option A — Adjective. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Social Analysis: Through Sociological Imagination (p.58) — “Standard - X Social Science I Some societies expect ‘men’ to be responsible for providing for the entire family, while ‘women’ are to remain at home as the…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Adjective. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — സാമൂഹിക വിശകലനം (പേജ് 58) — “Standard - X Social Science I Some societies expect ‘men’ to be responsible for providing for the entire family, while ‘women’ are to remain at home as the…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q010",
@@ -391,7 +436,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-10282aa6f5"
+      "canonical_group_id": "cg-10282aa6f5",
+      "explanation": {
+        "en": "Official Final Key: Option A — ഹാർദ്ദം. Key Concept (Malayalam Grammar: Sandhi, Samasam, Vakya Shuddhi & Usage): Sandhi combines two words cleanly via four Malayalam processes: Lopa (elision), Agama (insertion), Dwitwa (gemination), and Adesa (substitution).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ഹാർദ്ദം. പ്രധാന ആശയം (മലയാള വ്യാകരണം: സന്ധി, സമാസം, വാക്യശുദ്ധി, പദപ്രയോഗം): മലയാളത്തിലെ പ്രധാന സന്ധികൾ നാലാണ്: ലോപസന്ധി, ആഗമസന്ധി, ആദേശസന്ധി, ദ്വിത്വസന്ധി."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q011",
@@ -424,7 +473,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 1,
+          "chapter_no": 4,
           "page_from": 82,
           "page_to": 82
         }
@@ -432,7 +481,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-625fcc8d28"
+      "canonical_group_id": "cg-625fcc8d28",
+      "explanation": {
+        "en": "Official Final Key: Option A — Ctrl + left/right arrow keys. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Wealth and the World (p.82). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Ctrl + left/right arrow keys. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — സമ്പത്തും ലോകവും (പേജ് 82). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q012",
@@ -465,7 +518,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 6,
+          "chapter_no": 8,
           "page_from": 74,
           "page_to": 74
         }
@@ -473,7 +526,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-5b6fc0ca30"
+      "canonical_group_id": "cg-5b6fc0ca30",
+      "explanation": {
+        "en": "Official Final Key: Option A — Pressing the Alt Key. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Towards Sustainability (p.74). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Pressing the Alt Key. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — സുസ്ഥിരതയിലേയ്ക്ക് (പേജ് 74). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q013",
@@ -514,7 +571,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-3188f5376c"
+      "canonical_group_id": "cg-3188f5376c",
+      "explanation": {
+        "en": "Official Final Key: Option D — The first three chapters of the book. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Humanism (p.3). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Passive voice shifts object to subject with auxiliary 'be' + past participle (V3) preserving original tense.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — The first three chapters of the book. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — മാനവികത (പേജ് 3). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): പാസ്സീവ് വോയ്സിൽ കാലം മാറാതെ തന്നെ 'be + V3' രൂപം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q014",
@@ -548,7 +609,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-d5c385cecf"
+      "canonical_group_id": "cg-d5c385cecf",
+      "explanation": {
+        "en": "Official Final Key: Option C — കവയിത്രി. Key Concept (Malayalam Grammar: Sandhi, Samasam, Vakya Shuddhi & Usage): Sandhi combines two words cleanly via four Malayalam processes: Lopa (elision), Agama (insertion), Dwitwa (gemination), and Adesa (substitution).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — കവയിത്രി. പ്രധാന ആശയം (മലയാള വ്യാകരണം: സന്ധി, സമാസം, വാക്യശുദ്ധി, പദപ്രയോഗം): മലയാളത്തിലെ പ്രധാന സന്ധികൾ നാലാണ്: ലോപസന്ധി, ആഗമസന്ധി, ആദേശസന്ധി, ദ്വിത്വസന്ധി."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q015",
@@ -582,7 +647,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-7eb6d4fe1e"
+      "canonical_group_id": "cg-7eb6d4fe1e",
+      "explanation": {
+        "en": "Official Final Key: Option C — Window. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Window. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q016",
@@ -615,7 +684,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 6,
+          "chapter_no": 7,
           "page_from": 38,
           "page_to": 38
         }
@@ -623,7 +692,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-ac1456cffb"
+      "canonical_group_id": "cg-ac1456cffb",
+      "explanation": {
+        "en": "Official Final Key: Option C — MAX. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Indian Economy: Growth and Transformation (p.38). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — MAX. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും (പേജ് 38). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q017",
@@ -664,7 +737,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-103176cef0"
+      "canonical_group_id": "cg-103176cef0",
+      "explanation": {
+        "en": "Official Final Key: Option D — where. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Humanism (p.8). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — where. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — മാനവികത (പേജ് 8). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q018",
@@ -698,7 +775,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-34fb8803ae"
+      "canonical_group_id": "cg-34fb8803ae",
+      "explanation": {
+        "en": "Official Final Key: Option A — ദാശരഥി. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ദാശരഥി. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q019",
@@ -732,7 +813,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-568284f60d"
+      "canonical_group_id": "cg-568284f60d",
+      "explanation": {
+        "en": "Official Final Key: Option B — View. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — View. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q020",
@@ -766,7 +851,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-4ba79bc3fa"
+      "canonical_group_id": "cg-4ba79bc3fa",
+      "explanation": {
+        "en": "Official Final Key: Option C — C Ctrl + F. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — C Ctrl + F. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q021",
@@ -800,7 +889,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-969177251c"
+      "canonical_group_id": "cg-969177251c",
+      "explanation": {
+        "en": "Official Final Key: Option B — is. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — is. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q022",
@@ -834,7 +927,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-f41676c676"
+      "canonical_group_id": "cg-f41676c676",
+      "explanation": {
+        "en": "Official Final Key: Option C — പൂരണി തദ്ധിതം. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — പൂരണി തദ്ധിതം. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q023",
@@ -868,7 +965,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-04d9ea5340"
+      "canonical_group_id": "cg-04d9ea5340",
+      "explanation": {
+        "en": "Official Final Key: Option C — Office Button → Print → Print Preview. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Office Button → Print → Print Preview. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q024",
@@ -902,7 +1003,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-8154ca19b3"
+      "canonical_group_id": "cg-8154ca19b3",
+      "explanation": {
+        "en": "Official Final Key: Option D — 1048576. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 1048576. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q025",
@@ -936,7 +1041,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-a4f463f2c0"
+      "canonical_group_id": "cg-a4f463f2c0",
+      "explanation": {
+        "en": "Official Final Key: Option D — is. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — is. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q026",
@@ -971,7 +1080,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-b1aeff2729"
+      "canonical_group_id": "cg-b1aeff2729",
+      "explanation": {
+        "en": "Official Final Key: Option A — മിശ്രവിഭക്തി. Key Concept (Malayalam Grammar: Sandhi, Samasam, Vakya Shuddhi & Usage): Sandhi combines two words cleanly via four Malayalam processes: Lopa (elision), Agama (insertion), Dwitwa (gemination), and Adesa (substitution).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — മിശ്രവിഭക്തി. പ്രധാന ആശയം (മലയാള വ്യാകരണം: സന്ധി, സമാസം, വാക്യശുദ്ധി, പദപ്രയോഗം): മലയാളത്തിലെ പ്രധാന സന്ധികൾ നാലാണ്: ലോപസന്ധി, ആഗമസന്ധി, ആദേശസന്ധി, ദ്വിത്വസന്ധി."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q027",
@@ -1004,7 +1117,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social2-part1-en",
-          "chapter_no": 1,
+          "chapter_no": 4,
           "page_from": 86,
           "page_to": 86
         }
@@ -1012,7 +1125,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-5323f3bc03"
+      "canonical_group_id": "cg-5323f3bc03",
+      "explanation": {
+        "en": "Official Final Key: Option C — 63. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Consumer: Rights and Protection (p.86). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 63. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഉപഭോക്താവ്: അവകാശങ്ങളും സംരക്ഷണവും (പേജ് 86). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q028",
@@ -1046,7 +1163,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-05be3abf42"
+      "canonical_group_id": "cg-05be3abf42",
+      "explanation": {
+        "en": "Official Final Key: Option B — Joins several Text Strings in to one text string. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Joins several Text Strings in to one text string. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q029",
@@ -1080,7 +1201,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-0aeb65849a"
+      "canonical_group_id": "cg-0aeb65849a",
+      "explanation": {
+        "en": "Official Final Key: Option C — was. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — was. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q030",
@@ -1114,7 +1239,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-b85e361247"
+      "canonical_group_id": "cg-b85e361247",
+      "explanation": {
+        "en": "Official Final Key: Option C — ആദേശം. Key Concept (Malayalam Grammar: Sandhi, Samasam, Vakya Shuddhi & Usage): Sandhi combines two words cleanly via four Malayalam processes: Lopa (elision), Agama (insertion), Dwitwa (gemination), and Adesa (substitution).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ആദേശം. പ്രധാന ആശയം (മലയാള വ്യാകരണം: സന്ധി, സമാസം, വാക്യശുദ്ധി, പദപ്രയോഗം): മലയാളത്തിലെ പ്രധാന സന്ധികൾ നാലാണ്: ലോപസന്ധി, ആഗമസന്ധി, ആദേശസന്ധി, ദ്വിത്വസന്ധി."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q031",
@@ -1148,7 +1277,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-959758756f"
+      "canonical_group_id": "cg-959758756f",
+      "explanation": {
+        "en": "Official Final Key: Option A — Large. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Large. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q032",
@@ -1182,7 +1315,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-dc1b34e1b5"
+      "canonical_group_id": "cg-dc1b34e1b5",
+      "explanation": {
+        "en": "Official Final Key: Option D — Application. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Application. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q033",
@@ -1215,7 +1352,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 6,
+          "chapter_no": 9,
           "page_from": 93,
           "page_to": 93
         }
@@ -1223,7 +1360,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-a0b75baeff"
+      "canonical_group_id": "cg-a0b75baeff",
+      "explanation": {
+        "en": "Official Final Key: Option A — likes. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Know the Indian Social System (p.93). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Question tags reverse polarity: positive statement -> negative tag; 'Nobody/Everyone' takes 'they', 'Let us' takes 'shall we'.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — likes. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ഇന്ത്യൻ സാമൂഹിക വ്യവസ്ഥയെ അറിയുക (പേജ് 93). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): പോസിറ്റീവ് വാക്യത്തിന് നെഗറ്റീവ് ക്വസ്റ്റ്യൻ ടാഗും, 'Let us' വന്നാൽ 'shall we?' എന്നും ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q034",
@@ -1258,7 +1399,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-f3dc370b60"
+      "canonical_group_id": "cg-f3dc370b60",
+      "explanation": {
+        "en": "Official Final Key: Option A — കോട്ടയം കേരളവർമ്മ. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — കോട്ടയം കേരളവർമ്മ. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q035",
@@ -1293,7 +1438,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-390086ee6f"
+      "canonical_group_id": "cg-390086ee6f",
+      "explanation": {
+        "en": "Official Final Key: Option C — Application Software. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Application Software. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q036",
@@ -1326,7 +1475,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 1,
+          "chapter_no": 5,
           "page_from": 96,
           "page_to": 96
         }
@@ -1334,7 +1483,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-17bd7aac7e"
+      "canonical_group_id": "cg-17bd7aac7e",
+      "explanation": {
+        "en": "Official Final Key: Option A — Move one cell left. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Public Opinion in Democracy (p.96). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Move one cell left. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ജനാധിപത്യത്തിലെ പൊതുജനാഭിപ്രായം (പേജ് 96). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q037",
@@ -1368,7 +1521,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-2e39a0d16d"
+      "canonical_group_id": "cg-2e39a0d16d",
+      "explanation": {
+        "en": "Official Final Key: Option B — is. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — is. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q038",
@@ -1402,7 +1559,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-25212a8775"
+      "canonical_group_id": "cg-25212a8775",
+      "explanation": {
+        "en": "Official Final Key: Option C — തൻ വിനയെച്ചം. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — തൻ വിനയെച്ചം. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q039",
@@ -1437,7 +1598,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-f72d7945f9"
+      "canonical_group_id": "cg-f72d7945f9",
+      "explanation": {
+        "en": "Official Final Key: Option A — Spelling Mistake. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Spelling Mistake. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q040",
@@ -1472,7 +1637,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-a0b242ae65"
+      "canonical_group_id": "cg-a0b242ae65",
+      "explanation": {
+        "en": "Official Final Key: Option D — Triangle. Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Core 2D areas: Square = a² = d²/2; Rectangle = l × b; Triangle = ½bh (Equilateral = (√3/4)a²); Rhombus = ½ × d₁ × d₂; Circle = πr² (Circumference = 2πr).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Triangle. പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): പ്രധാന 2D വിസ്തീർണ്ണങ്ങൾ: സമചതുരം = a² = d²/2; ചതുരം = l × b; സമഭുജ ത്രികോണം = (√3/4)a²; സമഭുജ സാമാന്തരികം = ½ × d₁ × d₂; വൃത്തം = πr²."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q041",
@@ -1502,11 +1671,23 @@
       "topic_ids": [
         "english-grammar-tenses-voice"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 9,
+          "page_from": 104,
+          "page_to": 104
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-dae647ff4d"
+      "canonical_group_id": "cg-dae647ff4d",
+      "textbook_match_excerpt": "CHILDREN'S RIGHTS Dear Children, Wouldn’t you like to know about your rights? Awareness about your rights will inspire and motivate you to ensure your protection and participation, thereby m",
+      "explanation": {
+        "en": "Official Final Key: Option A — go. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Know the Indian Social System (p.104) — “CHILDREN'S RIGHTS Dear Children, Wouldn’t you like to know about your rights? Awareness about your rights will inspire and motivate you to ensure your prot…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — go. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ഇന്ത്യൻ സാമൂഹിക വ്യവസ്ഥയെ അറിയുക (പേജ് 104) — “CHILDREN'S RIGHTS Dear Children, Wouldn’t you like to know about your rights? Awareness about your rights will inspire and motivate you to ensure your prot…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q042",
@@ -1539,7 +1720,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 6,
+          "chapter_no": 8,
           "page_from": 66,
           "page_to": 66
         }
@@ -1547,7 +1728,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-f933284eba"
+      "canonical_group_id": "cg-f933284eba",
+      "explanation": {
+        "en": "Official Final Key: Option C — Thesaurus. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Towards Sustainability (p.66). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Thesaurus. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — സുസ്ഥിരതയിലേയ്ക്ക് (പേജ് 66). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q043",
@@ -1581,7 +1766,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-7c0c0c11ce"
+      "canonical_group_id": "cg-7c0c0c11ce",
+      "explanation": {
+        "en": "Official Final Key: Option A — Calibri. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Calibri. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q044",
@@ -1615,7 +1804,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-b7055bf0af"
+      "canonical_group_id": "cg-b7055bf0af",
+      "explanation": {
+        "en": "Official Final Key: Option D — has not attended. Key Concept (Percentage, Profit & Loss, Simple and Compound Interest): Successive percentage changes a% and b% yield a net change of (a + b + ab/100)%.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — has not attended. പ്രധാന ആശയം (ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും): തുടർച്ചയായ a%, b% മാറ്റങ്ങളുടെ ആകെ ഫലം (a + b + ab/100)% ആണ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q045",
@@ -1657,7 +1850,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-06ca136034"
+      "canonical_group_id": "cg-06ca136034",
+      "explanation": {
+        "en": "Official Final Key: Option D — Track Changes. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Weather and Climate (p.21). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Kerala ICT milestones: Technopark (Thiruvananthapuram, 1990) was India's first IT park, and Akshaya (launched in Malappuram in 2002) made Malappuram India's first e-literate district.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Track Changes. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ദിനാന്തരീക്ഷസ്ഥിതിയും കാലാവസ്ഥയും (പേജ് 21). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കേരള ഐ.ടി നാഴികക്കല്ലുകൾ: ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്കായ ടെക്നോപാർക്ക് (1990, തിരുവനന്തപുരം), 2002-ൽ മലപ്പുറത്ത് ആരംഭിച്ച അക്ഷയ പദ്ധതി."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q046",
@@ -1691,7 +1888,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-a2f18b648c"
+      "canonical_group_id": "cg-a2f18b648c",
+      "explanation": {
+        "en": "Official Final Key: Option B — 200. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 200. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q047",
@@ -1724,7 +1925,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 1,
+          "chapter_no": 4,
           "page_from": 73,
           "page_to": 73
         }
@@ -1732,7 +1933,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-3a29dbdbff"
+      "canonical_group_id": "cg-3a29dbdbff",
+      "explanation": {
+        "en": "Official Final Key: Option C — boy is. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Wealth and the World (p.73). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — boy is. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — സമ്പത്തും ലോകവും (പേജ് 73). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q048",
@@ -1766,7 +1971,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-b04d4c88f6"
+      "canonical_group_id": "cg-b04d4c88f6",
+      "explanation": {
+        "en": "Official Final Key: Option C — Mail Merge. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Mail Merge. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q049",
@@ -1800,7 +2009,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-18311edd10"
+      "canonical_group_id": "cg-18311edd10",
+      "explanation": {
+        "en": "Official Final Key: Option B — C6. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — C6. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q050",
@@ -1834,7 +2047,19 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-0527515c7c"
+      "canonical_group_id": "cg-0527515c7c",
+      "repeat_count": 2,
+      "repeated_in": [
+        {
+          "paper_id": "kpsc-pyq-archive-2019",
+          "question_paper_code": "PYQ-2019 (12+ KPSC Papers)",
+          "year": 2019
+        }
+      ],
+      "explanation": {
+        "en": "Official Final Key: Option B — have. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely). Repeated KPSC Question (2x) — also asked in PYQ-2019 (12+ KPSC Papers) (2019).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — have. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു. ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — PYQ-2019 (12+ KPSC Papers) (2019) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q051",
@@ -1867,7 +2092,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social2-part1-en",
-          "chapter_no": 1,
+          "chapter_no": 3,
           "page_from": 76,
           "page_to": 76
         }
@@ -1875,7 +2100,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-ff013fa54f"
+      "canonical_group_id": "cg-ff013fa54f",
+      "explanation": {
+        "en": "Official Final Key: Option D — Title Bar. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — From the Rainy Forests to the Land of Permafrost (p.76). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Title Bar. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — മഴക്കാടുകളിൽ നിന്നും മഞ്ഞുരുകാത്ത നാട്ടിലേക്ക് (പേജ് 76). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q052",
@@ -1909,7 +2138,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-bc022a4069"
+      "canonical_group_id": "cg-bc022a4069",
+      "explanation": {
+        "en": "Official Final Key: Option B — Formula bar. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Formula bar. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q053",
@@ -1942,7 +2175,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 1,
+          "chapter_no": 4,
           "page_from": 70,
           "page_to": 70
         }
@@ -1950,7 +2183,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-7e560983e0"
+      "canonical_group_id": "cg-7e560983e0",
+      "explanation": {
+        "en": "Official Final Key: Option D — was. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Wealth and the World (p.70). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — was. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — സമ്പത്തും ലോകവും (പേജ് 70). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q054",
@@ -1983,7 +2220,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 1,
+          "chapter_no": 4,
           "page_from": 83,
           "page_to": 83
         }
@@ -1991,7 +2228,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-b6a3d186f5"
+      "canonical_group_id": "cg-b6a3d186f5",
+      "explanation": {
+        "en": "Official Final Key: Option A — Ctrl + Z. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Wealth and the World (p.83). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Ctrl + Z. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — സമ്പത്തും ലോകവും (പേജ് 83). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q055",
@@ -2024,7 +2265,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 6,
+          "chapter_no": 8,
           "page_from": 72,
           "page_to": 72
         }
@@ -2032,7 +2273,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-f898323a5f"
+      "canonical_group_id": "cg-f898323a5f",
+      "explanation": {
+        "en": "Official Final Key: Option B — has. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.72). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — has. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 72). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q056",
@@ -2073,7 +2318,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-2232fb625b"
+      "canonical_group_id": "cg-2232fb625b",
+      "explanation": {
+        "en": "Official Final Key: Option C — Hold ‘Ctrl’ key and click anywhere in the sentence. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Humanism (p.25). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Hold ‘Ctrl’ key and click anywhere in the sentence. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — മാനവികത (പേജ് 25). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q057",
@@ -2107,7 +2356,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-73085eb298"
+      "canonical_group_id": "cg-73085eb298",
+      "explanation": {
+        "en": "Official Final Key: Option A — an. Key Concept (European Advent, Resistance & Formation of Kerala): Marthanda Varma defeated the Dutch East India Company at the Battle of Colachel (1741), ending Dutch political ambitions in Kerala.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — an. പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): 1741-ലെ കുളച്ചൽ യുദ്ധത്തിൽ മാർത്താണ്ഡവർമ്മ ഡച്ചുകാരെ പരാജയപ്പെടുത്തിയത് കേരളത്തിലെ ഡച്ച് രാഷ്ട്രീയ ആധിപത്യത്തിന് അന്ത്യം കുറിച്ചു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q058",
@@ -2141,7 +2394,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-6b0bc74ead"
+      "canonical_group_id": "cg-6b0bc74ead",
+      "explanation": {
+        "en": "Official Final Key: Option A — the cursor to reach the top. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — the cursor to reach the top. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q059",
@@ -2175,7 +2432,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-fd4ba420ab"
+      "canonical_group_id": "cg-fd4ba420ab",
+      "explanation": {
+        "en": "Official Final Key: Option B — an. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — an. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q060",
@@ -2208,7 +2469,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 6,
+          "chapter_no": 9,
           "page_from": 85,
           "page_to": 85
         }
@@ -2216,7 +2477,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-221b5aa069"
+      "canonical_group_id": "cg-221b5aa069",
+      "explanation": {
+        "en": "Official Final Key: Option C — Header. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Know the Indian Social System (p.85). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Header. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ഇന്ത്യൻ സാമൂഹിക വ്യവസ്ഥയെ അറിയുക (പേജ് 85). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q061",
@@ -2250,7 +2515,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-e0fc297f11"
+      "canonical_group_id": "cg-e0fc297f11",
+      "explanation": {
+        "en": "Official Final Key: Option A — a. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — a. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q062",
@@ -2284,7 +2553,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-3fe4375c34"
+      "canonical_group_id": "cg-3fe4375c34",
+      "explanation": {
+        "en": "Official Final Key: Option D — Format. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Format. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q063",
@@ -2317,7 +2590,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 6,
+          "chapter_no": 9,
           "page_from": 94,
           "page_to": 94
         }
@@ -2325,7 +2598,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-99b54e4016"
+      "canonical_group_id": "cg-99b54e4016",
+      "explanation": {
+        "en": "Official Final Key: Option C — the, the. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Know the Indian Social System (p.94). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — the, the. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ഇന്ത്യൻ സാമൂഹിക വ്യവസ്ഥയെ അറിയുക (പേജ് 94). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q064",
@@ -2359,7 +2636,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-3fff964ec9"
+      "canonical_group_id": "cg-3fff964ec9",
+      "explanation": {
+        "en": "Official Final Key: Option C — F7. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — F7. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q065",
@@ -2389,11 +2670,23 @@
       "topic_ids": [
         "english-grammar-tenses-voice"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 6,
+          "page_from": 17,
+          "page_to": 17
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-8473318c8e"
+      "canonical_group_id": "cg-8473318c8e",
+      "textbook_match_excerpt": "Mass Movement for Freedom advised the people gathered along the route on the importance of cleanliness, the need to wear khadi, and fostering social harmony. On April 6, 1930, Gandhiji initi",
+      "explanation": {
+        "en": "Official Final Key: Option B — The. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Mass Movement for Freedom (p.17) — “Mass Movement for Freedom advised the people gathered along the route on the importance of cleanliness, the need to wear khadi, and fostering social harmon…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — The. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജന പ്രസ്ഥാനം (പേജ് 17) — “Mass Movement for Freedom advised the people gathered along the route on the importance of cleanliness, the need to wear khadi, and fostering social harmon…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q066",
@@ -2427,7 +2720,19 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-ef92a48170"
+      "canonical_group_id": "cg-f829d95c0d",
+      "repeat_count": 2,
+      "repeated_in": [
+        {
+          "paper_id": "kpsc-pyq-archive-2017",
+          "question_paper_code": "PYQ-2017 (12+ KPSC Papers)",
+          "year": 2017
+        }
+      ],
+      "explanation": {
+        "en": "Official Final Key: Option C — Ctrl + S. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes. Repeated KPSC Question (2x) — also asked in PYQ-2017 (12+ KPSC Papers) (2017).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Ctrl + S. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്. ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — PYQ-2017 (12+ KPSC Papers) (2017) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q067",
@@ -2461,7 +2766,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-8518c44db4"
+      "canonical_group_id": "cg-8518c44db4",
+      "explanation": {
+        "en": "Official Final Key: Option D — a. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — a. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q068",
@@ -2495,7 +2804,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-4fd8ec4f61"
+      "canonical_group_id": "cg-4fd8ec4f61",
+      "explanation": {
+        "en": "Official Final Key: Option C — Bullet. Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Core 2D areas: Square = a² = d²/2; Rectangle = l × b; Triangle = ½bh (Equilateral = (√3/4)a²); Rhombus = ½ × d₁ × d₂; Circle = πr² (Circumference = 2πr).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Bullet. പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): പ്രധാന 2D വിസ്തീർണ്ണങ്ങൾ: സമചതുരം = a² = d²/2; ചതുരം = l × b; സമഭുജ ത്രികോണം = (√3/4)a²; സമഭുജ സാമാന്തരികം = ½ × d₁ × d₂; വൃത്തം = πr²."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q069",
@@ -2528,7 +2841,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 1,
+          "chapter_no": 5,
           "page_from": 100,
           "page_to": 100
         }
@@ -2536,7 +2849,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-e9613b7190"
+      "canonical_group_id": "cg-e9613b7190",
+      "explanation": {
+        "en": "Official Final Key: Option B — The. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Public Opinion in Democracy (p.100). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — The. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ജനാധിപത്യത്തിലെ പൊതുജനാഭിപ്രായം (പേജ് 100). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q070",
@@ -2570,7 +2887,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-bccab51a49"
+      "canonical_group_id": "cg-bccab51a49",
+      "explanation": {
+        "en": "Official Final Key: Option A — Undo. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Undo. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q071",
@@ -2604,7 +2925,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-ae9f574174"
+      "canonical_group_id": "cg-ae9f574174",
+      "explanation": {
+        "en": "Official Final Key: Option B — Can. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Can. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q072",
@@ -2638,7 +2963,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-b35776a34c"
+      "canonical_group_id": "cg-b35776a34c",
+      "explanation": {
+        "en": "Official Final Key: Option C — Portrait. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Portrait. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q073",
@@ -2672,7 +3001,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-25c63419f8"
+      "canonical_group_id": "cg-25c63419f8",
+      "explanation": {
+        "en": "Official Final Key: Option B — doesn’t she?. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — doesn’t she?. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q074",
@@ -2706,7 +3039,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-9509228731"
+      "canonical_group_id": "cg-9509228731",
+      "explanation": {
+        "en": "Official Final Key: Option D — Page Breaks. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Page Breaks. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q075",
@@ -2740,7 +3077,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-53bba21db5"
+      "canonical_group_id": "cg-53bba21db5",
+      "explanation": {
+        "en": "Official Final Key: Option C — shall we. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Question tags reverse polarity: positive statement -> negative tag; 'Nobody/Everyone' takes 'they', 'Let us' takes 'shall we'.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — shall we. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): പോസിറ്റീവ് വാക്യത്തിന് നെഗറ്റീവ് ക്വസ്റ്റ്യൻ ടാഗും, 'Let us' വന്നാൽ 'shall we?' എന്നും ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q076",
@@ -2774,7 +3115,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-f520104f2e"
+      "canonical_group_id": "cg-f520104f2e",
+      "explanation": {
+        "en": "Official Final Key: Option A — Standard Tool Bar. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Standard Tool Bar. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q077",
@@ -2808,7 +3153,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-392fd94f9b"
+      "canonical_group_id": "cg-392fd94f9b",
+      "explanation": {
+        "en": "Official Final Key: Option C — aren’t you. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Question tags reverse polarity: positive statement -> negative tag; 'Nobody/Everyone' takes 'they', 'Let us' takes 'shall we'.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — aren’t you. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): പോസിറ്റീവ് വാക്യത്തിന് നെഗറ്റീവ് ക്വസ്റ്റ്യൻ ടാഗും, 'Let us' വന്നാൽ 'shall we?' എന്നും ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q078",
@@ -2842,7 +3191,19 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-2965ffa850"
+      "canonical_group_id": "cg-2965ffa850",
+      "repeat_count": 2,
+      "repeated_in": [
+        {
+          "paper_id": "kpsc-pyq-archive-2019",
+          "question_paper_code": "PYQ-2019 (12+ KPSC Papers)",
+          "year": 2019
+        }
+      ],
+      "explanation": {
+        "en": "Official Final Key: Option B — A Sentence. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely). Repeated KPSC Question (2x) — also asked in PYQ-2019 (12+ KPSC Papers) (2019).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — A Sentence. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു. ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — PYQ-2019 (12+ KPSC Papers) (2019) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q079",
@@ -2876,7 +3237,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-dd67aac7c5"
+      "canonical_group_id": "cg-dd67aac7c5",
+      "explanation": {
+        "en": "Official Final Key: Option A — do they. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Question tags reverse polarity: positive statement -> negative tag; 'Nobody/Everyone' takes 'they', 'Let us' takes 'shall we'.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — do they. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): പോസിറ്റീവ് വാക്യത്തിന് നെഗറ്റീവ് ക്വസ്റ്റ്യൻ ടാഗും, 'Let us' വന്നാൽ 'shall we?' എന്നും ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q080",
@@ -2917,7 +3282,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-61a5bb93fc"
+      "canonical_group_id": "cg-61a5bb93fc",
+      "explanation": {
+        "en": "Official Final Key: Option C — Center. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — The Changing Earth (p.18). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Center. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — മാറുന്ന ഭൂമി (പേജ് 18). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q081",
@@ -2951,7 +3320,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-ca9e979bcf"
+      "canonical_group_id": "cg-ca9e979bcf",
+      "explanation": {
+        "en": "Official Final Key: Option B — Don't you?. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Question tags reverse polarity: positive statement -> negative tag; 'Nobody/Everyone' takes 'they', 'Let us' takes 'shall we'.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Don't you?. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): പോസിറ്റീവ് വാക്യത്തിന് നെഗറ്റീവ് ക്വസ്റ്റ്യൻ ടാഗും, 'Let us' വന്നാൽ 'shall we?' എന്നും ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q082",
@@ -2985,7 +3358,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-6eec8d7521"
+      "canonical_group_id": "cg-6eec8d7521",
+      "explanation": {
+        "en": "Official Final Key: Option C — Tools. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Tools. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q083",
@@ -3019,7 +3396,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-e13843c137"
+      "canonical_group_id": "cg-e13843c137",
+      "explanation": {
+        "en": "Official Final Key: Option D — running. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — running. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q084",
@@ -3053,7 +3434,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-0c17beb460"
+      "canonical_group_id": "cg-0c17beb460",
+      "explanation": {
+        "en": "Official Final Key: Option C — Ctrl + E. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Ctrl + E. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q085",
@@ -3086,15 +3471,20 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 1,
-          "page_from": 81,
-          "page_to": 81
+          "chapter_no": 3,
+          "page_from": 57,
+          "page_to": 57
         }
       ],
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-2aa69f1d19"
+      "canonical_group_id": "cg-2aa69f1d19",
+      "textbook_match_excerpt": "Social Analysis: Through Sociological Imagination Suicide Rate and Society Emile Durkheim, one among the founders of Sociology, studied the social causes behind suicide at a time when suicid",
+      "explanation": {
+        "en": "Official Final Key: Option B — the inauguration had already been started. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Social Analysis: Through Sociological Imagination (p.57) — “Social Analysis: Through Sociological Imagination Suicide Rate and Society Emile Durkheim, one among the founders of Sociology, studied the social causes b…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Past Perfect ('By the time we reached, the train had left') shows an action completed before another past action.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — the inauguration had already been started. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — സാമൂഹിക വിശകലനം (പേജ് 57) — “Social Analysis: Through Sociological Imagination Suicide Rate and Society Emile Durkheim, one among the founders of Sociology, studied the social causes b…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): ഭൂതകാലത്തിലെ രണ്ട് പ്രവൃത്തികളിൽ ആദ്യം നടന്നതിന് Past Perfect (had + V3) ഉപയോഗിക്കണം."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q086",
@@ -3127,7 +3517,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social2-part1-en",
-          "chapter_no": 1,
+          "chapter_no": 4,
           "page_from": 85,
           "page_to": 85
         }
@@ -3135,7 +3525,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-b42b808f7d"
+      "canonical_group_id": "cg-b42b808f7d",
+      "explanation": {
+        "en": "Official Final Key: Option C — Ruler. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Consumer: Rights and Protection (p.85). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Ruler. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഉപഭോക്താവ്: അവകാശങ്ങളും സംരക്ഷണവും (പേജ് 85). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q087",
@@ -3176,7 +3570,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-bbad0d6362"
+      "canonical_group_id": "cg-bbad0d6362",
+      "explanation": {
+        "en": "Official Final Key: Option D — have been gossiping. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Humanism (p.25). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Passive voice shifts object to subject with auxiliary 'be' + past participle (V3) preserving original tense.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — have been gossiping. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — മാനവികത (പേജ് 25). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): പാസ്സീവ് വോയ്സിൽ കാലം മാറാതെ തന്നെ 'be + V3' രൂപം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q088",
@@ -3210,7 +3608,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-7999a76fd1"
+      "canonical_group_id": "cg-7999a76fd1",
+      "explanation": {
+        "en": "Official Final Key: Option C — Font. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Font. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q089",
@@ -3244,7 +3646,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-aa2eb41866"
+      "canonical_group_id": "cg-aa2eb41866",
+      "explanation": {
+        "en": "Official Final Key: Option A — moves. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — moves. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q090",
@@ -3278,7 +3684,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-19b0a7fe2a"
+      "canonical_group_id": "cg-19b0a7fe2a",
+      "explanation": {
+        "en": "Official Final Key: Option A — Format. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Format. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q091",
@@ -3308,11 +3718,23 @@
       "topic_ids": [
         "quant-ratio-time-work-distance"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 6,
+          "page_from": 20,
+          "page_to": 20
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-62ddebb075"
+      "canonical_group_id": "cg-62ddebb075",
+      "textbook_match_excerpt": "Standard - X Social Science I Kakori Incident On August 9, 1925, revolutionaries stopped the 8 Down Train at Kakori near Lucknow in Uttar Pradesh and robbed the money for the purchase of arm",
+      "explanation": {
+        "en": "Official Final Key: Option D — had left. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Mass Movement for Freedom (p.20) — “Standard - X Social Science I Kakori Incident On August 9, 1925, revolutionaries stopped the 8 Down Train at Kakori near Lucknow in Uttar Pradesh and robbe…” Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Train crossing a pole covers its own length L; crossing a bridge of length B covers (L + B).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — had left. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജന പ്രസ്ഥാനം (പേജ് 20) — “Standard - X Social Science I Kakori Incident On August 9, 1925, revolutionaries stopped the 8 Down Train at Kakori near Lucknow in Uttar Pradesh and robbe…” പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): തീവണ്ടി ഒരു പോസ്റ്റ് കടക്കാൻ സ്വന്തം നീളവും, പാലം കടക്കാൻ (തീവണ്ടിയുടെ നീളം + പാലത്തിന്റെ നീളം) ദൂരവും സഞ്ചരിക്കണം."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q092",
@@ -3346,7 +3768,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-63ce2b77a5"
+      "canonical_group_id": "cg-63ce2b77a5",
+      "explanation": {
+        "en": "Official Final Key: Option A — Row. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Row. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q093",
@@ -3376,11 +3802,23 @@
       "topic_ids": [
         "english-grammar-tenses-voice"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 5,
+          "page_from": 94,
+          "page_to": 94
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-56928787ac"
+      "canonical_group_id": "cg-56928787ac",
+      "textbook_match_excerpt": "Standard - X Social Science I influence each other on the policies of the government, various social issues and political parties. Such peer group discussions are helpful in eliciting common",
+      "explanation": {
+        "en": "Official Final Key: Option C — I would help you. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Public Opinion in Democracy (p.94) — “Standard - X Social Science I influence each other on the policies of the government, various social issues and political parties. Such peer group discussi…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — I would help you. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ജനാധിപത്യത്തിലെ പൊതുജനാഭിപ്രായം (പേജ് 94) — “Standard - X Social Science I influence each other on the policies of the government, various social issues and political parties. Such peer group discussi…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q094",
@@ -3414,7 +3852,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-e70b68f005"
+      "canonical_group_id": "cg-e70b68f005",
+      "explanation": {
+        "en": "Official Final Key: Option D — Page Set-up. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Page Set-up. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q095",
@@ -3448,7 +3890,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-644bd46b15"
+      "canonical_group_id": "cg-644bd46b15",
+      "explanation": {
+        "en": "Official Final Key: Option C — would have written. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — would have written. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q096",
@@ -3482,7 +3928,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-04c87cdf53"
+      "canonical_group_id": "cg-04c87cdf53",
+      "explanation": {
+        "en": "Official Final Key: Option B — േവഡ്റാപ്. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Malayalam idioms (ശൈലികൾ) carry figurative meanings tested in LDC/University Assistant exams: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), കല്ലുകടി (അപസ്വരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ നശിപ്പിക്കുക), അജഗജാന്തരം (വലിയ വ്യത്യാസം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — േവഡ്റാപ്. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ശൈലികൾ: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), അജഗജാന്തരം (വലിയ വ്യത്യാസം), കല്ലുകടി (അലോസരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ ഇല്ലാതാക്കുക)."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q097",
@@ -3515,7 +3965,7 @@
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 1,
+          "chapter_no": 5,
           "page_from": 94,
           "page_to": 94
         }
@@ -3523,7 +3973,11 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-9b62a6947b"
+      "canonical_group_id": "cg-9b62a6947b",
+      "explanation": {
+        "en": "Official Final Key: Option B — were. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Public Opinion in Democracy (p.94). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — were. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ജനാധിപത്യത്തിലെ പൊതുജനാഭിപ്രായം (പേജ് 94). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q098",
@@ -3557,7 +4011,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-ef2bda2fc6"
+      "canonical_group_id": "cg-ef2bda2fc6",
+      "explanation": {
+        "en": "Official Final Key: Option B — would. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — would. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q099",
@@ -3591,7 +4049,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-8ad25a6144"
+      "canonical_group_id": "cg-8ad25a6144",
+      "explanation": {
+        "en": "Official Final Key: Option D — I would buy a car.. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — I would buy a car.. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      }
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q100",
@@ -3625,7 +4087,11 @@
       "direct_from_textbook": false,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-d42b366619"
+      "canonical_group_id": "cg-d42b366619",
+      "explanation": {
+        "en": "Official Final Key: Option D — on. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Passive voice shifts object to subject with auxiliary 'be' + past participle (V3) preserving original tense.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — on. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): പാസ്സീവ് വോയ്സിൽ കാലം മാറാതെ തന്നെ 'be + V3' രൂപം ഉപയോഗിക്കുന്നു."
+      }
     }
   ]
 }

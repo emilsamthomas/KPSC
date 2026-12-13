@@ -140,16 +140,32 @@ export class GoogleDriveStorageAdapter implements ObjectStorageAdapter {
   }
 
   private async runGdrive(args: string[]): Promise<{ stdout: string; stderr: string }> {
-    if (process.platform === "win32" && this.gdriveBin === "gdrive") {
-      // On Windows, Antigravity routes OAuth credentials through `gdrive.cmd` on PATH;
-      // invoke via cmd.exe directly to avoid Node DEP0190 while still running the `.cmd` shim.
-      const comSpec = process.env.ComSpec || "cmd.exe";
-      return execFile(comSpec, ["/d", "/s", "/c", `"gdrive.cmd ${args.join(" ")}"`], {
-        windowsVerbatimArguments: true,
-        windowsHide: true,
-      });
+    const delaysMs = [0, 5_000, 15_000, 30_000];
+    let lastErr: unknown;
+    for (let attempt = 0; attempt < delaysMs.length; attempt++) {
+      if (delaysMs[attempt]! > 0) {
+        await new Promise((r) => setTimeout(r, delaysMs[attempt]));
+      }
+      try {
+        if (process.platform === "win32" && this.gdriveBin === "gdrive") {
+          // On Windows, Antigravity routes OAuth credentials through `gdrive.cmd` on PATH;
+          // invoke via cmd.exe directly to avoid Node DEP0190 while still running the `.cmd` shim.
+          const comSpec = process.env.ComSpec || "cmd.exe";
+          return await execFile(comSpec, ["/d", "/s", "/c", `"gdrive.cmd ${args.join(" ")}"`], {
+            windowsVerbatimArguments: true,
+            windowsHide: true,
+          });
+        }
+        return await execFile(this.gdriveBin, args, { windowsHide: true });
+      } catch (err) {
+        lastErr = err;
+        const msg = `${(err as { stderr?: string })?.stderr ?? ""} ${(err as Error)?.message ?? ""}`;
+        if (!/rateLimitExceeded|RATE_LIMIT_EXCEEDED|Quota exceeded/i.test(msg)) {
+          throw err;
+        }
+      }
     }
-    return execFile(this.gdriveBin, args, { windowsHide: true });
+    throw lastErr;
   }
 
   async getEntry(key: string): Promise<DriveManifestEntry | undefined> {

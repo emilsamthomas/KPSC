@@ -11,13 +11,16 @@
   "medium": "en",
   "edition_year": 2025,
   "object_storage_key": "textbooks/scert-kl-std10-social1-part2-en.pdf",
+  "gdrive_file_id": "1zuxM3vfZEsKuMjv7TeSE2tNTG35hIUdy",
+  "gdrive_url": "https://drive.google.com/file/d/1zuxM3vfZEsKuMjv7TeSE2tNTG35hIUdy/view?usp=drivesdk",
   "sha256": "420eb72315a5a3eb048029eb3811b42aa724a40aac253ab6c6092d8090dfce31",
   "total_pages": 104,
   "chapters": [
     {
       "chapter_no": 6,
       "title": {
-        "en": "Mass Movement for Freedom"
+        "en": "Mass Movement for Freedom",
+        "ml": "സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജന പ്രസ്ഥാനം"
       },
       "page_start": 7,
       "page_end": 26
@@ -25,7 +28,8 @@
     {
       "chapter_no": 7,
       "title": {
-        "en": "The Glimpses of Free India"
+        "en": "The Glimpses of Free India",
+        "ml": "സ്വതന്ത്ര ഇന്ത്യയുടെ ദൃശ്യങ്ങൾ"
       },
       "page_start": 27,
       "page_end": 50
@@ -33,7 +37,8 @@
     {
       "chapter_no": 8,
       "title": {
-        "en": "Democracy An Indian Experience"
+        "en": "Democracy: An Indian Experience",
+        "ml": "ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം"
       },
       "page_start": 51,
       "page_end": 76
@@ -41,7 +46,8 @@
     {
       "chapter_no": 9,
       "title": {
-        "en": "Know the Indian Social System"
+        "en": "Know the Indian Social System",
+        "ml": "ഇന്ത്യൻ സാമൂഹിക വ്യവസ്ഥയെ അറിയുക"
       },
       "page_start": 77,
       "page_end": 104
@@ -978,7 +984,5 @@
       "review_status": "verified",
       "chapter_no": 9
     }
-  ],
-  "gdrive_file_id": "1zuxM3vfZEsKuMjv7TeSE2tNTG35hIUdy",
-  "gdrive_url": "https://drive.google.com/file/d/1zuxM3vfZEsKuMjv7TeSE2tNTG35hIUdy/view?usp=drivesdk"
+  ]
 }

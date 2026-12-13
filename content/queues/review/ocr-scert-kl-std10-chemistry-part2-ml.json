@@ -4,7 +4,7 @@
   "entity_type": "textbook_page",
   "entity_id": "scert-kl-std10-chemistry-part2-ml",
   "status": "open",
-  "reason": "3 OCR page(s) fell below 80% confidence (lowest: p.1 at 63.9%).",
+  "reason": "12 OCR page(s) fell below 80% confidence (lowest: p.1 at 63.9%).",
   "details": {
     "flagged_pages": [
       {
@@ -18,10 +18,46 @@
       {
         "page_no": 10,
         "ocr_confidence": 0.7771
+      },
+      {
+        "page_no": 13,
+        "ocr_confidence": 0.788
+      },
+      {
+        "page_no": 16,
+        "ocr_confidence": 0.7867
+      },
+      {
+        "page_no": 18,
+        "ocr_confidence": 0.7925
+      },
+      {
+        "page_no": 23,
+        "ocr_confidence": 0.7805
+      },
+      {
+        "page_no": 34,
+        "ocr_confidence": 0.7972
+      },
+      {
+        "page_no": 39,
+        "ocr_confidence": 0.7828
+      },
+      {
+        "page_no": 56,
+        "ocr_confidence": 0.7985
+      },
+      {
+        "page_no": 62,
+        "ocr_confidence": 0.7623
+      },
+      {
+        "page_no": 66,
+        "ocr_confidence": 0.7997
       }
     ],
     "lowest_confidence_page": 1,
-    "ocr_pages_processed": 12
+    "ocr_pages_processed": 72
   },
-  "created_at": "2026-12-06T00:00:00Z"
+  "created_at": "2026-12-13T00:00:00Z"
 }

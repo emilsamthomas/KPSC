@@ -11,21 +11,34 @@
   "medium": "en",
   "edition_year": 2025,
   "object_storage_key": "textbooks/scert-kl-std10-social2-part2-en.pdf",
+  "gdrive_file_id": "1RBnvPQimIqG-7Ao5sroonTBxRJFx3R7y",
+  "gdrive_url": "https://drive.google.com/file/d/1RBnvPQimIqG-7Ao5sroonTBxRJFx3R7y/view?usp=drivesdk",
   "sha256": "1bbfd62b759241d23fec24848e2a566a3a17d037c83b41a575aba67de3458a17",
   "total_pages": 80,
   "chapters": [
     {
       "chapter_no": 6,
       "title": {
-        "en": "The Changing Earth"
+        "en": "The Changing Earth",
+        "ml": "മാറുന്ന ഭൂമി"
       },
       "page_start": 7,
+      "page_end": 29
+    },
+    {
+      "chapter_no": 7,
+      "title": {
+        "en": "Indian Economy: Growth and Transformation",
+        "ml": "ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും"
+      },
+      "page_start": 30,
       "page_end": 54
     },
     {
       "chapter_no": 8,
       "title": {
-        "en": "Towards Sustainability"
+        "en": "Towards Sustainability",
+        "ml": "സുസ്ഥിരതയിലേയ്ക്ക്"
       },
       "page_start": 55,
       "page_end": 80
@@ -294,7 +307,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 31,
@@ -303,7 +316,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 32,
@@ -312,7 +325,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 33,
@@ -321,7 +334,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 34,
@@ -330,7 +343,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 35,
@@ -339,7 +352,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 36,
@@ -348,7 +361,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 37,
@@ -357,7 +370,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 38,
@@ -366,7 +379,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 39,
@@ -375,7 +388,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 40,
@@ -384,7 +397,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 41,
@@ -393,7 +406,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 42,
@@ -402,7 +415,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 43,
@@ -411,7 +424,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 44,
@@ -420,7 +433,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 45,
@@ -429,7 +442,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 46,
@@ -438,7 +451,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 47,
@@ -447,7 +460,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 48,
@@ -456,7 +469,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 49,
@@ -465,7 +478,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 50,
@@ -474,7 +487,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 51,
@@ -483,7 +496,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 52,
@@ -492,7 +505,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 53,
@@ -501,7 +514,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 54,
@@ -510,7 +523,7 @@
       "legacy_font_detected": false,
       "ocr_confidence": 1.0,
       "review_status": "verified",
-      "chapter_no": 6
+      "chapter_no": 7
     },
     {
       "page_no": 55,
@@ -746,7 +759,5 @@
       "review_status": "verified",
       "chapter_no": 8
     }
-  ],
-  "gdrive_file_id": "1RBnvPQimIqG-7Ao5sroonTBxRJFx3R7y",
-  "gdrive_url": "https://drive.google.com/file/d/1RBnvPQimIqG-7Ao5sroonTBxRJFx3R7y/view?usp=drivesdk"
+  ]
 }

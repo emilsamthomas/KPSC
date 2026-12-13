@@ -342,6 +342,13 @@ export interface QuestionPaper {
     }>;
     direct_from_textbook: boolean;
     textbook_match_excerpt?: string;
+    explanation?: OptionalBilingualText;
+    repeat_count?: number;
+    repeated_in?: Array<{
+      paper_id: string;
+      question_paper_code: string;
+      year: number;
+    }>;
     parse_confidence: number;
     review_status: "pending" | "verified" | "flagged";
   }>;

@@ -11,13 +11,16 @@
   "medium": "ml",
   "edition_year": 2025,
   "object_storage_key": "textbooks/scert-kl-std10-biology-part1-ml.pdf",
+  "gdrive_file_id": "1_tVGvlA06-4latuPuUoeydmZDc7mhjXp",
+  "gdrive_url": "https://drive.google.com/file/d/1_tVGvlA06-4latuPuUoeydmZDc7mhjXp/view?usp=drivesdk",
   "sha256": "696bbe5ffe926c17bc64e7afe548f0706cb9eb9c01a38fe4d84e4fbb1ce1fcc3",
   "total_pages": 104,
   "chapters": [
     {
       "chapter_no": 1,
       "title": {
-        "ml": "ജീവന്റെ ജനിതകം"
+        "ml": "ജീവന്റെ ജനിതകം",
+        "en": "Genetics of Life"
       },
       "page_start": 7,
       "page_end": 34
@@ -25,7 +28,8 @@
     {
       "chapter_no": 2,
       "title": {
-        "ml": "പരിണാമത്തിന്റെ വഴികൾ"
+        "ml": "പരിണാമത്തിന്റെ വഴികൾ",
+        "en": "Paths of Evolution"
       },
       "page_start": 35,
       "page_end": 70
@@ -33,7 +37,8 @@
     {
       "chapter_no": 3,
       "title": {
-        "ml": "സംവേദനങ്ങൾക്കുപിന്നിൽ"
+        "ml": "സംവേദനങ്ങൾക്കുപിന്നിൽ",
+        "en": "Behind Sensations"
       },
       "page_start": 71,
       "page_end": 104
@@ -970,7 +975,5 @@
       "review_status": "pending",
       "chapter_no": 3
     }
-  ],
-  "gdrive_file_id": "1_tVGvlA06-4latuPuUoeydmZDc7mhjXp",
-  "gdrive_url": "https://drive.google.com/file/d/1_tVGvlA06-4latuPuUoeydmZDc7mhjXp/view?usp=drivesdk"
+  ]
 }

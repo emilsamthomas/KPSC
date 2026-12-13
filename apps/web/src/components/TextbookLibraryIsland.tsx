@@ -19,6 +19,13 @@ interface TextbookPage {
   text_nfc: string;
 }
 
+interface TextbookChapter {
+  chapter_no: number;
+  title: { en?: string; ml?: string };
+  page_start: number;
+  page_end: number;
+}
+
 interface TextbookDetail {
   textbook_id: string;
   board: string;
@@ -29,6 +36,7 @@ interface TextbookDetail {
   edition_year: number;
   total_pages: number;
   gdrive_url: string | null;
+  chapters?: TextbookChapter[];
   pages: TextbookPage[];
 }
 
@@ -270,6 +278,29 @@ export default function TextbookLibraryIsland() {
                 <strong>Question / Fact Reference:</strong> {highlightQuery}
               </div>
             )}
+          </div>
+        )}
+
+        {bookData?.chapters && bookData.chapters.length > 1 && (
+          <div style="display:flex; flex-wrap:wrap; gap:0.35rem; align-items:center; margin-top:0.55rem; padding-top:0.5rem; border-top:1px solid var(--border);">
+            <span style="font-size:0.84rem; color:var(--muted); font-weight:600;">Chapters:</span>
+            {bookData.chapters.map((ch) => {
+              const isActive = activePageNo >= ch.page_start && activePageNo <= ch.page_end;
+              const chTitle = ch.title.en && ch.title.ml && ch.title.en !== ch.title.ml
+                ? `${ch.title.en} / ${ch.title.ml}`
+                : (ch.title.ml ?? ch.title.en ?? `Ch.${ch.chapter_no}`);
+              return (
+                <button
+                  type="button"
+                  key={ch.chapter_no}
+                  class={`btn ${isActive ? "btn-primary" : ""}`}
+                  style="padding:0.22rem 0.6rem; font-size:0.8rem;"
+                  onClick={() => setActivePageNo(ch.page_start)}
+                >
+                  Ch.{ch.chapter_no}: {chTitle} (p.{ch.page_start}–{ch.page_end})
+                </button>
+              );
+            })}
           </div>
         )}
 

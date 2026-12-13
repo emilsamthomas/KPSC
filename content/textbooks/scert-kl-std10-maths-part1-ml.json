@@ -11,29 +11,52 @@
   "medium": "ml",
   "edition_year": 2025,
   "object_storage_key": "textbooks/scert-kl-std10-maths-part1-ml.pdf",
+  "gdrive_file_id": "1q9_sk3gNUkwUOZ8aMjqOFncoxyS8e4eK",
+  "gdrive_url": "https://drive.google.com/file/d/1q9_sk3gNUkwUOZ8aMjqOFncoxyS8e4eK/view?usp=drivesdk",
   "sha256": "b3b898b1094d6496f83a90522886877ded7434869f60f2fd9632603a61a90f6d",
   "total_pages": 152,
   "chapters": [
     {
       "chapter_no": 1,
       "title": {
-        "ml": "സമാന്തരശ്രേണിയും ബീജഗണിതവും"
+        "ml": "സമാന്തരശ്രേണികൾ",
+        "en": "Arithmetic Sequences"
+      },
+      "page_start": 7,
+      "page_end": 34
+    },
+    {
+      "chapter_no": 2,
+      "title": {
+        "ml": "വൃത്തങ്ങളും കോണുകളും",
+        "en": "Circles and Angles"
+      },
+      "page_start": 35,
+      "page_end": 58
+    },
+    {
+      "chapter_no": 3,
+      "title": {
+        "ml": "സമാന്തരശ്രേണിയും ബീജഗണിതവും",
+        "en": "Arithmetic Sequences and Algebra"
       },
       "page_start": 59,
       "page_end": 72
     },
     {
-      "chapter_no": 2,
+      "chapter_no": 4,
       "title": {
-        "ml": "സാധ്യതകളുടെ ഗണിതം"
+        "ml": "സാധ്യതകളുടെ ഗണിതം",
+        "en": "Mathematics of Chance"
       },
       "page_start": 73,
       "page_end": 96
     },
     {
-      "chapter_no": 3,
+      "chapter_no": 5,
       "title": {
-        "ml": "ത൫ികോണമിതി"
+        "ml": "ത്രികോണമിതി",
+        "en": "Trigonometry"
       },
       "page_start": 97,
       "page_end": 152
@@ -94,7 +117,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.7188,
-      "review_status": "flagged"
+      "review_status": "flagged",
+      "chapter_no": 1
     },
     {
       "page_no": 8,
@@ -102,7 +126,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.7848,
-      "review_status": "flagged"
+      "review_status": "flagged",
+      "chapter_no": 1
     },
     {
       "page_no": 9,
@@ -110,7 +135,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.8231,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 10,
@@ -118,7 +144,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.7959,
-      "review_status": "flagged"
+      "review_status": "flagged",
+      "chapter_no": 1
     },
     {
       "page_no": 11,
@@ -126,7 +153,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.7951,
-      "review_status": "flagged"
+      "review_status": "flagged",
+      "chapter_no": 1
     },
     {
       "page_no": 12,
@@ -134,7 +162,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.765,
-      "review_status": "flagged"
+      "review_status": "flagged",
+      "chapter_no": 1
     },
     {
       "page_no": 13,
@@ -142,7 +171,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 14,
@@ -150,7 +180,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 15,
@@ -158,7 +189,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 16,
@@ -166,7 +198,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 17,
@@ -174,7 +207,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 18,
@@ -182,7 +216,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 19,
@@ -190,7 +225,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 20,
@@ -198,7 +234,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 21,
@@ -206,7 +243,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 22,
@@ -214,7 +252,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 23,
@@ -222,7 +261,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 24,
@@ -230,7 +270,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 25,
@@ -238,7 +279,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 26,
@@ -246,7 +288,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 27,
@@ -254,7 +297,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 28,
@@ -262,7 +306,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 29,
@@ -270,7 +315,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 30,
@@ -278,7 +324,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 31,
@@ -286,7 +333,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 32,
@@ -294,7 +342,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 33,
@@ -302,7 +351,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 34,
@@ -310,7 +360,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 1
     },
     {
       "page_no": 35,
@@ -318,7 +369,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 36,
@@ -326,7 +378,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 37,
@@ -334,7 +387,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 38,
@@ -342,7 +396,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 39,
@@ -350,7 +405,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 40,
@@ -358,7 +414,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 41,
@@ -366,7 +423,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 42,
@@ -374,7 +432,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 43,
@@ -382,7 +441,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 44,
@@ -390,7 +450,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 45,
@@ -398,7 +459,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 46,
@@ -406,7 +468,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 47,
@@ -414,7 +477,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 48,
@@ -422,7 +486,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 49,
@@ -430,7 +495,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 50,
@@ -438,7 +504,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 51,
@@ -446,7 +513,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 52,
@@ -454,7 +522,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 53,
@@ -462,7 +531,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 54,
@@ -470,7 +540,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 55,
@@ -478,7 +549,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 56,
@@ -486,7 +558,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 57,
@@ -494,7 +567,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 58,
@@ -502,7 +576,8 @@
       "extraction_method": "ocr_tesseract",
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
-      "review_status": "pending"
+      "review_status": "pending",
+      "chapter_no": 2
     },
     {
       "page_no": 59,
@@ -511,7 +586,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 1
+      "chapter_no": 3
     },
     {
       "page_no": 60,
@@ -520,7 +595,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 1
+      "chapter_no": 3
     },
     {
       "page_no": 61,
@@ -529,7 +604,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 1
+      "chapter_no": 3
     },
     {
       "page_no": 62,
@@ -538,7 +613,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 1
+      "chapter_no": 3
     },
     {
       "page_no": 63,
@@ -547,7 +622,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 1
+      "chapter_no": 3
     },
     {
       "page_no": 64,
@@ -556,7 +631,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 1
+      "chapter_no": 3
     },
     {
       "page_no": 65,
@@ -565,7 +640,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 1
+      "chapter_no": 3
     },
     {
       "page_no": 66,
@@ -574,7 +649,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 1
+      "chapter_no": 3
     },
     {
       "page_no": 67,
@@ -583,7 +658,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 1
+      "chapter_no": 3
     },
     {
       "page_no": 68,
@@ -592,7 +667,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 1
+      "chapter_no": 3
     },
     {
       "page_no": 69,
@@ -601,7 +676,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 1
+      "chapter_no": 3
     },
     {
       "page_no": 70,
@@ -610,7 +685,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 1
+      "chapter_no": 3
     },
     {
       "page_no": 71,
@@ -619,7 +694,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 1
+      "chapter_no": 3
     },
     {
       "page_no": 72,
@@ -628,7 +703,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 1
+      "chapter_no": 3
     },
     {
       "page_no": 73,
@@ -637,7 +712,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 74,
@@ -646,7 +721,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 75,
@@ -655,7 +730,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 76,
@@ -664,7 +739,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 77,
@@ -673,7 +748,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 78,
@@ -682,7 +757,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 79,
@@ -691,7 +766,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 80,
@@ -700,7 +775,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 81,
@@ -709,7 +784,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 82,
@@ -718,7 +793,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 83,
@@ -727,7 +802,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 84,
@@ -736,7 +811,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 85,
@@ -745,7 +820,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 86,
@@ -754,7 +829,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 87,
@@ -763,7 +838,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 88,
@@ -772,7 +847,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 89,
@@ -781,7 +856,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 90,
@@ -790,7 +865,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 91,
@@ -799,7 +874,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 92,
@@ -808,7 +883,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 93,
@@ -817,7 +892,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 94,
@@ -826,7 +901,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 95,
@@ -835,7 +910,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 96,
@@ -844,7 +919,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 2
+      "chapter_no": 4
     },
     {
       "page_no": 97,
@@ -853,7 +928,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 98,
@@ -862,7 +937,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 99,
@@ -871,7 +946,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 100,
@@ -880,7 +955,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 101,
@@ -889,7 +964,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 102,
@@ -898,7 +973,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 103,
@@ -907,7 +982,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 104,
@@ -916,7 +991,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 105,
@@ -925,7 +1000,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 106,
@@ -934,7 +1009,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 107,
@@ -943,7 +1018,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 108,
@@ -952,7 +1027,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 109,
@@ -961,7 +1036,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 110,
@@ -970,7 +1045,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 111,
@@ -979,7 +1054,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 112,
@@ -988,7 +1063,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 113,
@@ -997,7 +1072,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 114,
@@ -1006,7 +1081,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 115,
@@ -1015,7 +1090,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 116,
@@ -1024,7 +1099,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 117,
@@ -1033,7 +1108,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 118,
@@ -1042,7 +1117,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 119,
@@ -1051,7 +1126,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 120,
@@ -1060,7 +1135,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 121,
@@ -1069,7 +1144,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 122,
@@ -1078,7 +1153,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 123,
@@ -1087,7 +1162,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 124,
@@ -1096,7 +1171,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 125,
@@ -1105,7 +1180,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 126,
@@ -1114,7 +1189,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 127,
@@ -1123,7 +1198,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 128,
@@ -1132,7 +1207,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 129,
@@ -1141,7 +1216,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 130,
@@ -1150,7 +1225,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 131,
@@ -1159,7 +1234,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 132,
@@ -1168,7 +1243,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 133,
@@ -1177,7 +1252,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 134,
@@ -1186,7 +1261,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 135,
@@ -1195,7 +1270,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 136,
@@ -1204,7 +1279,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 137,
@@ -1213,7 +1288,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 138,
@@ -1222,7 +1297,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 139,
@@ -1231,7 +1306,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 140,
@@ -1240,7 +1315,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 141,
@@ -1249,7 +1324,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 142,
@@ -1258,7 +1333,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 143,
@@ -1267,7 +1342,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 144,
@@ -1276,7 +1351,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 145,
@@ -1285,7 +1360,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 146,
@@ -1294,7 +1369,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 147,
@@ -1303,7 +1378,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 148,
@@ -1312,7 +1387,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 149,
@@ -1321,7 +1396,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 150,
@@ -1330,7 +1405,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 151,
@@ -1339,7 +1414,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     },
     {
       "page_no": 152,
@@ -1348,9 +1423,7 @@
       "legacy_font_detected": true,
       "ocr_confidence": 0.0,
       "review_status": "pending",
-      "chapter_no": 3
+      "chapter_no": 5
     }
-  ],
-  "gdrive_file_id": "1q9_sk3gNUkwUOZ8aMjqOFncoxyS8e4eK",
-  "gdrive_url": "https://drive.google.com/file/d/1q9_sk3gNUkwUOZ8aMjqOFncoxyS8e4eK/view?usp=drivesdk"
+  ]
 }

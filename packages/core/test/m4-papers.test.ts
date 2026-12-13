@@ -31,6 +31,25 @@ test("all 22 KPSC papers reconcile dual keys with zero placeholders", async () =
     assert.ok(!raw.includes("[Option "), `${fname} still contains [Option placeholder`);
     assert.ok(!raw.includes('"Option A"'), `${fname} still contains dummy "Option A" placeholder`);
     assert.ok(!raw.includes('"Option B"'), `${fname} still contains dummy "Option B" placeholder`);
+    const doc = JSON.parse(raw) as QuestionPaper;
+    for (const q of doc.questions) {
+      assert.ok(
+        q.explanation?.en && q.explanation.en.trim().length > 10 && q.explanation?.ml && q.explanation.ml.trim().length > 10,
+        `${fname} ${q.question_id} missing bilingual explanation`,
+      );
+    }
+  }
+
+  const tbFiles = (await readdir(path.join(repoRoot, "content", "textbooks"))).filter((f) => f.endsWith(".json"));
+  assert.equal(tbFiles.length, 22);
+  for (const tbName of tbFiles) {
+    const tbDoc = JSON.parse(await readFile(path.join(repoRoot, "content", "textbooks", tbName), "utf-8")) as {
+      chapters?: unknown[];
+    };
+    assert.ok(
+      (tbDoc.chapters?.length ?? 0) >= 3,
+      `${tbName} collapsed to ${tbDoc.chapters?.length ?? 0} chapters (expected >=3 curated chapters)`,
+    );
   }
 
   const uni = analytics.papers.find((p) => p.paper_id === "university-board-assistant-2026-091-m");

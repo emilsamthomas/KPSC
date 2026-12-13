@@ -834,7 +834,10 @@ def match_question_to_textbook(
 
 def _question_tokens_for_grouping(q: dict[str, object]) -> set[str]:
     stem_obj = q.get("stem") or {}
-    stem_txt = str(stem_obj.get("ml") or stem_obj.get("en") or "")
+    raw_stem = str(stem_obj.get("ml") or stem_obj.get("en") or "")
+    # Strip archive provenance prefix "[174/2025 · Kerala PSC Exam]" and stray leading qnos
+    stem_txt = re.sub(r"^\s*\[[^\]]{3,120}\]\s*", "", raw_stem)
+    stem_txt = re.sub(r"^\s*(?:questions?\s+)?\d{1,3}[.):]?\s*", "", stem_txt, flags=re.I)
     opts = q.get("options") or {}
     opt_txts = " ".join(str(v.get("ml") or v.get("en") or "") for v in opts.values() if isinstance(v, dict))
     norm = normalize_for_search_index(f"{stem_txt} {opt_txts}")
@@ -845,7 +848,7 @@ def _question_tokens_for_grouping(q: dict[str, object]) -> set[str]:
     }
 
 
-def assign_canonical_groups(papers: list[dict[str, object]], threshold: float = 0.72) -> int:
+def assign_canonical_groups(papers: list[dict[str, object]], threshold: float = 0.65) -> int:
     """Assign deterministic `canonical_group_id` (`cg-...`) linking repeated questions across papers."""
     entries: list[tuple[dict[str, object], set[str]]] = []
     for paper in papers:

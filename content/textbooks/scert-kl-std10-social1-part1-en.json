@@ -11,13 +11,16 @@
   "medium": "en",
   "edition_year": 2025,
   "object_storage_key": "textbooks/scert-kl-std10-social1-part1-en.pdf",
+  "gdrive_file_id": "1iQLspiWg9IAfCxMqlvOJFHt7kfqDPUdG",
+  "gdrive_url": "https://drive.google.com/file/d/1iQLspiWg9IAfCxMqlvOJFHt7kfqDPUdG/view?usp=drivesdk",
   "sha256": "36e8e3cddd9de34b3f72a4b2f7583c7fe250af8d9289accfa0ad7a236be434bf",
   "total_pages": 104,
   "chapters": [
     {
       "chapter_no": 1,
       "title": {
-        "en": "Humanism"
+        "en": "Humanism",
+        "ml": "മാനവികത"
       },
       "page_start": 7,
       "page_end": 26
@@ -25,7 +28,8 @@
     {
       "chapter_no": 2,
       "title": {
-        "en": "Liberty Equality Fraternity"
+        "en": "Liberty, Equality, Fraternity",
+        "ml": "സ്വാതന്ത്ര്യം, സമത്വം, സാഹോദര്യം"
       },
       "page_start": 27,
       "page_end": 46
@@ -33,7 +37,8 @@
     {
       "chapter_no": 3,
       "title": {
-        "en": "Social Analysis: Through Sociological Imagination"
+        "en": "Social Analysis: Through Sociological Imagination",
+        "ml": "സാമൂഹിക വിശകലനം"
       },
       "page_start": 47,
       "page_end": 64
@@ -41,7 +46,8 @@
     {
       "chapter_no": 4,
       "title": {
-        "en": "Wealth and the World"
+        "en": "Wealth and the World",
+        "ml": "സമ്പത്തും ലോകവും"
       },
       "page_start": 65,
       "page_end": 86
@@ -49,7 +55,8 @@
     {
       "chapter_no": 5,
       "title": {
-        "en": "Public Opinion in Democracy"
+        "en": "Public Opinion in Democracy",
+        "ml": "ജനാധിപത്യത്തിലെ പൊതുജനാഭിപ്രായം"
       },
       "page_start": 87,
       "page_end": 104
@@ -986,7 +993,5 @@
       "review_status": "verified",
       "chapter_no": 5
     }
-  ],
-  "gdrive_file_id": "1iQLspiWg9IAfCxMqlvOJFHt7kfqDPUdG",
-  "gdrive_url": "https://drive.google.com/file/d/1iQLspiWg9IAfCxMqlvOJFHt7kfqDPUdG/view?usp=drivesdk"
+  ]
 }

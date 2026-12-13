@@ -71,12 +71,15 @@ def reconstruct_text_and_confidence_from_tsv(tsv_text: str) -> tuple[str, float]
 
 def _ocr_single_png_psm3(args: tuple[int, str, str]) -> tuple[int, str, float]:
     page_num, png_path, tesseract_bin = args
+    env = os.environ.copy()
+    env["OMP_THREAD_LIMIT"] = "1"
     res = subprocess.run(
         [tesseract_bin, png_path, "stdout", "-l", "mal+eng", "--psm", "3", "tsv"],
         capture_output=True,
         text=True,
         encoding="utf-8",
         errors="replace",
+        env=env,
         check=True,
     )
     text, conf = reconstruct_text_and_confidence_from_tsv(res.stdout)
@@ -215,7 +218,13 @@ def normalize_chapters(
     return chapters_out
 
 
-def ingest_textbooks(repo_root: Path, max_ocr_pages: int = 12, *, keep_local: bool = False) -> dict[str, object]:
+def ingest_textbooks(
+    repo_root: Path,
+    max_ocr_pages: int = 12,
+    *,
+    keep_local: bool = False,
+    only_books: set[str] | None = None,
+) -> dict[str, object]:
     refresh_windows_path()
     pdftotext_bin = shutil.which("pdftotext")
     pdftoppm_bin = shutil.which("pdftoppm")
@@ -327,7 +336,9 @@ def ingest_textbooks(repo_root: Path, max_ocr_pages: int = 12, *, keep_local: bo
                     cached_pages[int(item["page_no"])] = item
 
         need_remote_pdf = total_pages <= 0
-        if not need_remote_pdf:
+        if only_books is not None and textbook_id not in only_books:
+            need_remote_pdf = False
+        elif not need_remote_pdf:
             if is_selectable:
                 need_remote_pdf = any(
                     not (gt_dir / f"{textbook_id}_page_{p}.txt").exists()
@@ -428,7 +439,7 @@ def ingest_textbooks(repo_root: Path, max_ocr_pages: int = 12, *, keep_local: bo
                             tmp_dir = Path(tmp)
                             prefix = tmp_dir / "pg"
                             subprocess.run(
-                                [pdftoppm_bin, "-png", "-r", "220", "-f", str(missing[0]), "-l", str(missing[-1]), str(pdf_path), str(prefix)],
+                                [pdftoppm_bin, "-png", "-r", "165", "-f", str(missing[0]), "-l", str(missing[-1]), str(pdf_path), str(prefix)],
                                 check=True,
                                 capture_output=True,
                             )
@@ -449,6 +460,16 @@ def ingest_textbooks(repo_root: Path, max_ocr_pages: int = 12, *, keep_local: bo
                                         "ocr_confidence": conf,
                                         "review_status": status,
                                     }
+                        cache_file.write_text(
+                            json.dumps(
+                                {
+                                    "textbook_id": textbook_id,
+                                    "pages": [cached_pages[k] for k in sorted(cached_pages.keys())],
+                                },
+                                ensure_ascii=False,
+                            ),
+                            encoding="utf-8",
+                        )
                     for pno in range(1, total_pages + 1):
                         gt_file = gt_dir / f"{textbook_id}_page_{pno}.txt"
                         if gt_file.exists():
@@ -604,6 +625,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--full-ocr", action="store_true", help="OCR all pages of legacy/CMap Malayalam PDFs.")
     parser.add_argument("--max-ocr-pages", type=int, default=12, help="Max pages per Malayalam PDF to OCR (default: 12).")
+    parser.add_argument("--books", type=str, default="", help="Optional comma-separated textbook_ids to OCR.")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[2]
-    ingest_textbooks(root, max_ocr_pages=0 if args.full_ocr else args.max_ocr_pages)
+    only_set = {b.strip() for b in args.books.split(",") if b.strip()} or None
+    ingest_textbooks(root, max_ocr_pages=0 if args.full_ocr else args.max_ocr_pages, only_books=only_set)
