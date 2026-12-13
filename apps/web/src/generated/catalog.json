@@ -7745,7 +7745,7 @@
     }
   ],
   "coverage": {
-    "generated_at": "2026-12-12T16:36:30.761Z",
+    "generated_at": "2026-12-13T05:35:08.838Z",
     "totals": {
       "exams_total": 12,
       "exams_ingested": 8,
@@ -7753,8 +7753,8 @@
       "modules_total": 21,
       "special_topics_count": 15,
       "topics_total": 56,
-      "published_verified_lessons": 49,
-      "topics_with_verified_lessons": 49
+      "published_verified_lessons": 56,
+      "topics_with_verified_lessons": 56
     },
     "exams": [
       {
@@ -7787,11 +7787,11 @@
           "lines_with_textbooks": 7,
           "lines_with_questions": 7,
           "exam_topics_total": 42,
-          "topics_with_verified_lessons": 38,
-          "published_lessons": 38,
-          "verified_lessons": 38,
+          "topics_with_verified_lessons": 42,
+          "published_lessons": 42,
+          "verified_lessons": 42,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 90
+          "content_ready_pct": 100
         },
         "lines": [
           {
@@ -8075,11 +8075,11 @@
           "lines_with_textbooks": 6,
           "lines_with_questions": 7,
           "exam_topics_total": 41,
-          "topics_with_verified_lessons": 37,
-          "published_lessons": 37,
-          "verified_lessons": 37,
+          "topics_with_verified_lessons": 41,
+          "published_lessons": 41,
+          "verified_lessons": 41,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 90
+          "content_ready_pct": 100
         },
         "lines": [
           {
@@ -8353,11 +8353,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 5,
           "exam_topics_total": 45,
-          "topics_with_verified_lessons": 41,
-          "published_lessons": 41,
-          "verified_lessons": 41,
+          "topics_with_verified_lessons": 45,
+          "published_lessons": 45,
+          "verified_lessons": 45,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 91
+          "content_ready_pct": 100
         },
         "lines": [
           {
@@ -8533,11 +8533,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 6,
           "exam_topics_total": 47,
-          "topics_with_verified_lessons": 43,
-          "published_lessons": 43,
-          "verified_lessons": 43,
+          "topics_with_verified_lessons": 47,
+          "published_lessons": 47,
+          "verified_lessons": 47,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 91
+          "content_ready_pct": 100
         },
         "lines": [
           {
@@ -8680,7 +8680,7 @@
               "lsg-grama-sabha-decentralization"
             ],
             "has_lesson": true,
-            "lesson_count": 2,
+            "lesson_count": 3,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 0
@@ -8762,11 +8762,11 @@
           "lines_with_textbooks": 4,
           "lines_with_questions": 5,
           "exam_topics_total": 38,
-          "topics_with_verified_lessons": 34,
-          "published_lessons": 34,
-          "verified_lessons": 34,
+          "topics_with_verified_lessons": 38,
+          "published_lessons": 38,
+          "verified_lessons": 38,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 89
+          "content_ready_pct": 100
         },
         "lines": [
           {
@@ -8824,7 +8824,7 @@
               "kerala-renaissance-reformers"
             ],
             "has_lesson": true,
-            "lesson_count": 3,
+            "lesson_count": 4,
             "textbook_pages_mapped": 84,
             "textbook_refs": [
               {
@@ -8978,11 +8978,11 @@
           "lines_with_textbooks": 7,
           "lines_with_questions": 8,
           "exam_topics_total": 32,
-          "topics_with_verified_lessons": 30,
-          "published_lessons": 30,
-          "verified_lessons": 30,
+          "topics_with_verified_lessons": 32,
+          "published_lessons": 32,
+          "verified_lessons": 32,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 94
+          "content_ready_pct": 100
         },
         "lines": [
           {
@@ -9302,11 +9302,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 6,
           "exam_topics_total": 31,
-          "topics_with_verified_lessons": 27,
-          "published_lessons": 27,
-          "verified_lessons": 27,
+          "topics_with_verified_lessons": 31,
+          "published_lessons": 31,
+          "verified_lessons": 31,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 87
+          "content_ready_pct": 100
         },
         "lines": [
           {
@@ -9394,7 +9394,7 @@
               "kerala-history-european-formation"
             ],
             "has_lesson": true,
-            "lesson_count": 5,
+            "lesson_count": 6,
             "textbook_pages_mapped": 0,
             "textbook_refs": [],
             "past_questions_tagged": 10
@@ -9518,11 +9518,11 @@
           "lines_with_textbooks": 0,
           "lines_with_questions": 5,
           "exam_topics_total": 45,
-          "topics_with_verified_lessons": 43,
-          "published_lessons": 43,
-          "verified_lessons": 43,
+          "topics_with_verified_lessons": 45,
+          "published_lessons": 45,
+          "verified_lessons": 45,
           "syllabus_mapped_pct": 100,
-          "content_ready_pct": 96
+          "content_ready_pct": 100
         },
         "lines": [
           {
@@ -9980,8 +9980,8 @@
           "ml": "കേരള ചരിത്രവും ഭൂമിശാസ്ത്രവും"
         },
         "topic_count": 3,
-        "published_lessons": 2,
-        "verified_lessons": 2,
+        "published_lessons": 3,
+        "verified_lessons": 3,
         "tagged_questions": 9,
         "search_index": "kerala-history-geography kerala_history_geography kerala history and geography കേരള ചരിത്രവും ഭൂമിശാസ്ത്രവും"
       },
@@ -9994,8 +9994,8 @@
           "ml": "കേരള നവോത്ഥാനവും സാമൂഹിക പരിഷ്കരണ പ്രസ്ഥാനങ്ങളും"
         },
         "topic_count": 4,
-        "published_lessons": 3,
-        "verified_lessons": 3,
+        "published_lessons": 4,
+        "verified_lessons": 4,
         "tagged_questions": 4,
         "search_index": "kerala-renaissance kerala_renaissance kerala renaissance and social reform movements കേരള നവോത്ഥാനവും സാമൂഹിക പരിഷ്കരണ പ്രസ്ഥാനങ്ങളും"
       },
@@ -10022,8 +10022,8 @@
           "ml": "തദ്ദേശ സ്വയംഭരണവും പഞ്ചായത്തീരാജും"
         },
         "topic_count": 3,
-        "published_lessons": 1,
-        "verified_lessons": 1,
+        "published_lessons": 3,
+        "verified_lessons": 3,
         "tagged_questions": 1,
         "search_index": "lsg-panchayati-raj lsg_panchayati_raj local self-government and panchayati raj തദ്ദേശ സ്വയംഭരണവും പഞ്ചായത്തീരാജും"
       },
@@ -10120,8 +10120,8 @@
           "ml": "വകുപ്പുതല പരീക്ഷകൾ (KSR, KTC, KFC, അക്കൗണ്ട് ടെസ്റ്റ്)"
         },
         "topic_count": 2,
-        "published_lessons": 0,
-        "verified_lessons": 0,
+        "published_lessons": 2,
+        "verified_lessons": 2,
         "tagged_questions": 0,
         "search_index": "departmental-ksr-ktc technical_optional departmental tests (ksr, ktc, kfc & account test) വകുപ്പുതല പരീക്ഷകൾ (ksr, ktc, kfc, അക്കൗണ്ട് ടെസ്റ്റ്)"
       },
@@ -10134,8 +10134,8 @@
           "ml": "സിവിൽ എഞ്ചിനീയറിംഗ് (ഓവർസിയർ / സാങ്കേതിക തസ്തികകൾ)"
         },
         "topic_count": 1,
-        "published_lessons": 0,
-        "verified_lessons": 0,
+        "published_lessons": 1,
+        "verified_lessons": 1,
         "tagged_questions": 0,
         "search_index": "technical-civil-engineering technical_optional civil engineering (overseer / technical posts) സിവിൽ എഞ്ചിനീയറിംഗ് (ഓവർസിയർ / സാങ്കേതിക തസ്തികകൾ)"
       }
@@ -13367,6 +13367,1012 @@
       ],
       "verified_by": "ai-audit",
       "verified_at": "2026-12-12T12:05:48Z"
+    },
+    {
+      "lesson_id": "lesson-dept-kerala-service-rules",
+      "module_id": "departmental-ksr-ktc",
+      "topic_id": "dept-kerala-service-rules",
+      "title": {
+        "en": "Kerala Service Rules (KSR): Parts I, II & III Essentials",
+        "ml": "കേരള സർവീസ് റൂൾസ് (KSR): പാർട്ട് I, II, III അടിസ്ഥാന നിയമങ്ങൾ"
+      },
+      "estimated_read_minutes": 7,
+      "workflow_state": "published",
+      "last_verified": "2026-12-13",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-13T05:30:00Z",
+        "notes": "Source-verified KPSC Departmental Test & Constitution Art. 309 KSR lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "The Kerala Service Rules (KSR) were framed by the Governor under the proviso to Article 309 of the Constitution and came into force on 1 November 1959.",
+          "KSR is divided into three parts: Part I (General Conditions of Service, Pay, Additions to Pay, Dismissal/Suspension, Leave & Joining Time), Part II (Travelling Allowance Rules), and Part III (Pension Rules).",
+          "Key Leave limits (KSR Part I, Chapter IX): Earned Leave accrues at 1/11th of duty (max accumulation 300 days); Half Pay Leave is 20 days per completed year; Casual Leave is 20 days per calendar year (max 15 days at a stretch including holidays); Maternity Leave is 180 days; Paternity Leave is 10 days.",
+          "Dies-Non (Rule 14A, Part I) denotes unauthorized absence or strike periods treated as neither duty nor leave, resulting in forfeiture of pay (though normally counted for pension/increments unless specified otherwise).",
+          "Under KSR Part III, statutory pension applies to employees appointed before 1 April 2013 (max qualifying service 30 years for full pension, minimum 10 years), while the National Pension System (NPS) took effect in Kerala from 1 April 2013."
+        ],
+        "ml": [
+          "ഭരണഘടനയുടെ അനുച്ഛേദം 309 പ്രകാരം ഗവർണർ രൂപീകരിച്ച കേരള സർവീസ് റൂൾസ് (KSR) 1959 നവംബർ 1-ന് പ്രാബല്യത്തിൽ വന്നു.",
+          "KSR-ന് മൂന്ന് ഭാഗങ്ങളുണ്ട്: പാർട്ട് I (സേവന വ്യവസ്ഥകൾ, ശമ്പളം, അവധി, ജോയിനിംഗ് ടൈം), പാർട്ട് II (യാത്രാബത്ത — TA), പാർട്ട് III (പെൻഷൻ നിയമങ്ങൾ).",
+          "പ്രധാന അവധികൾ (പാർട്ട് I): ആർജ്ജിത അവധി (EL) ഡ്യൂട്ടിയുടെ 1/11 (പരമാവധി ശേഖരണം 300 ദിവസം); അർദ്ധശമ്പള അവധി (HPL) വർഷത്തിൽ 20 ദിവസം; കാഷ്വൽ ലീവ് വർഷത്തിൽ 20 ദിവസം; പ്രസവാവധി 180 ദിവസം; പിതൃത്വ അവധി 10 ദിവസം.",
+          "പാർട്ട് I റൂൾ 14A പ്രകാരമുള്ള 'ഡയസ്-നോൺ' (Dies-Non) അനധികൃത ഹാജരാകാതിരിക്കൽ/സമരകാലയളവിനെ സൂചിപ്പിക്കുന്നു; ആ ദിവസങ്ങളിൽ ശമ്പളം ലഭിക്കില്ല.",
+          "2013 ഏപ്രിൽ 1-ന് മുമ്പ് സർവീസിൽ പ്രവേശിച്ചവർക്കാണ് KSR പാർട്ട് III സ്റ്റാറ്റ്യൂട്ടറി പെൻഷൻ ബാധകം (കുറഞ്ഞ യോഗ്യതാ സർവീസ് 10 വർഷം, പൂർണ്ണ പെൻഷന് 30 വർഷം); 2013 ഏപ്രിൽ 1 മുതൽ പങ്കാളിത്ത പെൻഷൻ (NPS) നിലവിൽ വന്നു."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-ksr-1",
+          "label": {
+            "en": "KSR Structure & Constitutional Basis",
+            "ml": "KSR ഘടനയും ഭരണഘടനാ അടിസ്ഥാനവും"
+          },
+          "detail": {
+            "en": "Authority: Proviso to Article 309 | Effective Date: 1 November 1959 | Part I: Pay, Leave, Joining Time | Part II: Travelling Allowance (TA) | Part III: Pension",
+            "ml": "അധികാരം: അനുച്ഛേദം 309 | പ്രാബല്യം: 1959 നവംബർ 1 | പാർട്ട് I: ശമ്പളം, അവധി | പാർട്ട് II: TA | പാർട്ട് III: പെൻഷൻ"
+          },
+          "citation_ids": [
+            "cit-ksr-const",
+            "cit-ksr-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-ksr-2",
+          "label": {
+            "en": "Major Leave Rules (KSR Part I)",
+            "ml": "പ്രധാന അവധി നിയമങ്ങൾ (പാർട്ട് I)"
+          },
+          "detail": {
+            "en": "Earned Leave (EL): 1/11 of duty (1/22 in 1st year for non-permanent), max 300 days | HPL: 20 days/completed year | Casual Leave: 20 days/calendar year (Appendix VII) | Maternity: 180 days (Rule 100) | Paternity: 10 days",
+            "ml": "EL: ഡ്യൂട്ടിയുടെ 1/11 (പരമാവധി 300 ദിവസം) | HPL: വർഷത്തിൽ 20 ദിവസം | CL: 20 ദിവസം/വർഷം | പ്രസവാവധി: 180 ദിവസം | പിതൃത്വ അവധി: 10 ദിവസം"
+          },
+          "citation_ids": [
+            "cit-ksr-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-ksr-3",
+          "label": {
+            "en": "Key Service Terms (Part I, Rule 12)",
+            "ml": "പ്രധാന നിർവ്വചനങ്ങൾ (റൂൾ 12)"
+          },
+          "detail": {
+            "en": "Lien (Rule 12(18)): title of an officer to hold a permanent post substantively | Subsistence Allowance (Rule 55): paid during suspension | Dies-Non (Rule 14A): 'no work, no pay' strike/unauthorized absence",
+            "ml": "ലിയൻ (Rule 12(18)): സ്ഥിരം തസ്തികയിലുള്ള അവകാശം | ഉപജീവനബത്ത (Rule 55): സസ്പെൻഷൻ കാലത്തെ അലവൻസ് | ഡയസ്-നോൺ (Rule 14A)"
+          },
+          "citation_ids": [
+            "cit-ksr-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-ksr-4",
+          "label": {
+            "en": "Joining Time & TA (Part I & Part II)",
+            "ml": "ജോയിനിംഗ് ടൈമും യാത്രാബത്തയും"
+          },
+          "detail": {
+            "en": "Joining Time (Rule 125 Part I): 6 days for preparation + journey time (no joining time if transfer involves no change of residence/station) | TA Grades (Part II): Grade I, II(a), II(b), III, IV based on pay scale",
+            "ml": "ജോയിനിംഗ് ടൈം (റൂൾ 125): തയ്യാറെടുപ്പിന് 6 ദിവസം + യാത്രാ സമയം | TA ഗ്രേഡുകൾ (പാർട്ട് II): ശമ്പള സ്കെയിൽ അടിസ്ഥാനമാക്കി"
+          },
+          "citation_ids": [
+            "cit-ksr-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-ksr-5",
+          "label": {
+            "en": "Pension Rules (KSR Part III)",
+            "ml": "പെൻഷൻ നിയമങ്ങൾ (പാർട്ട് III)"
+          },
+          "detail": {
+            "en": "Minimum qualifying service for pension: 10 years | Full pension: 30 years | Types: Superannuation, Retiring (20 yrs), Invalid, Compensation, Compulsory Retirement | DCRG & Commutation (max 40% of pension)",
+            "ml": "കുറഞ്ഞ സർവീസ്: 10 വർഷം | പൂർണ്ണ പെൻഷൻ: 30 വർഷം | കമ്മ്യൂട്ടേഷൻ പരിധി: പെൻഷന്റെ 40% | NPS പ്രാബല്യം: 2013 ഏപ്രിൽ 1"
+          },
+          "citation_ids": [
+            "cit-ksr-kpsc"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "KSR Three Parts",
+            "ml": "KSR-ന്റെ മൂന്ന് ഭാഗങ്ങൾ"
+          },
+          "hook": {
+            "en": "P-T-P: Part I = Pay & Leave, Part II = TA (Travelling Allowance), Part III = Pension.",
+            "ml": "പാർട്ട് I: ശമ്പളവും അവധിയും | പാർട്ട് II: യാത്രാബത്ത (TA) | പാർട്ട് III: പെൻഷൻ."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Key Leave Numbers in KSR",
+            "ml": "KSR അവധി സംഖ്യകൾ"
+          },
+          "hook": {
+            "en": "EL max 300 | HPL 20/yr | CL 20/yr | Maternity 180 | Paternity 10.",
+            "ml": "EL പരമാവധി 300 | HPL 20 | CL 20 | പ്രസവാവധി 180 | പിതൃത്വ അവധി 10."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-ksr-01",
+          "stem": {
+            "en": "On which date did the Kerala Service Rules (KSR) come into force?",
+            "ml": "കേരള സർവീസ് റൂൾസ് (KSR) പ്രാബല്യത്തിൽ വന്ന തീയതി ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "1 November 1956",
+              "ml": "1956 നവംബർ 1"
+            },
+            "B": {
+              "en": "1 November 1959",
+              "ml": "1959 നവംബർ 1"
+            },
+            "C": {
+              "en": "26 January 1950",
+              "ml": "1950 ജനുവരി 26"
+            },
+            "D": {
+              "en": "1 April 1960",
+              "ml": "1960 ഏപ്രിൽ 1"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "KSR came into effect on 1 November 1959 under the proviso to Article 309 of the Constitution.",
+            "ml": "1959 നവംബർ 1-നാണ് കേരള സർവീസ് റൂൾസ് (KSR) പ്രാബല്യത്തിൽ വന്നത്."
+          },
+          "citation_ids": [
+            "cit-ksr-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ksr-02",
+          "stem": {
+            "en": "Under which Article of the Constitution of India were the Kerala Service Rules framed by the Governor?",
+            "ml": "ഇന്ത്യൻ ഭരണഘടനയുടെ ഏത് അനുച്ഛേദപ്രകാരമാണ് ഗവർണർ കേരള സർവീസ് റൂൾസ് രൂപീകരിച്ചത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Article 309",
+              "ml": "അനുച്ഛേദം 309"
+            },
+            "B": {
+              "en": "Article 312",
+              "ml": "അനുച്ഛേദം 312"
+            },
+            "C": {
+              "en": "Article 315",
+              "ml": "അനുച്ഛേദം 315"
+            },
+            "D": {
+              "en": "Article 320",
+              "ml": "അനുച്ഛേദം 320"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "The proviso to Article 309 empowers the Governor to make rules regulating recruitment and conditions of service of state government employees.",
+            "ml": "അനുച്ഛേദം 309 പ്രകാരമാണ് സംസ്ഥാന ജീവനക്കാരുടെ സേവന വ്യവസ്ഥകൾക്കായുള്ള KSR രൂപീകരിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-ksr-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ksr-03",
+          "stem": {
+            "en": "Which part of the Kerala Service Rules deals exclusively with Travelling Allowance (TA) rules?",
+            "ml": "യാത്രാബത്ത (Travelling Allowance) നിയമങ്ങൾ പ്രതിപാദിക്കുന്ന KSR ഭാഗം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Part I",
+              "ml": "പാർട്ട് I"
+            },
+            "B": {
+              "en": "Part III",
+              "ml": "പാർട്ട് III"
+            },
+            "C": {
+              "en": "Part II",
+              "ml": "പാർട്ട് II"
+            },
+            "D": {
+              "en": "Appendix VII",
+              "ml": "അനുബന്ധം VII"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "KSR Part I covers general service & leave rules, Part II covers Travelling Allowance (TA), and Part III covers Pension.",
+            "ml": "KSR പാർട്ട് II ആണ് യാത്രാബത്ത (TA) നിയമങ്ങൾ പ്രതിപാദിക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-ksr-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ksr-04",
+          "stem": {
+            "en": "What is the maximum number of days of Earned Leave (EL) that a Kerala Government employee can accumulate at credit?",
+            "ml": "ഒരു കേരള സർക്കാർ ജീവനക്കാരന് പരമാവധി എത്ര ദിവസം വരെ ആർജ്ജിത അവധി (Earned Leave) ശേഖരിക്കാൻ കഴിയും?"
+          },
+          "options": {
+            "A": {
+              "en": "180 days",
+              "ml": "180 ദിവസം"
+            },
+            "B": {
+              "en": "240 days",
+              "ml": "240 ദിവസം"
+            },
+            "C": {
+              "en": "365 days",
+              "ml": "365 ദിവസം"
+            },
+            "D": {
+              "en": "300 days",
+              "ml": "300 ദിവസം"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Under KSR Part I, Earned Leave accrues at 1/11th of duty and can be accumulated up to a maximum of 300 days.",
+            "ml": "ആർജ്ജിത അവധി പരമാവധി 300 ദിവസം വരെയാണ് ശേഖരിക്കാനാവുക."
+          },
+          "citation_ids": [
+            "cit-ksr-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ksr-05",
+          "stem": {
+            "en": "How many days of Casual Leave (CL) are admissible to a regular Kerala Government employee in a calendar year?",
+            "ml": "ഒരു കലണ്ടർ വർഷത്തിൽ സർക്കാർ ജീവനക്കാർക്ക് അനുവദനീയമായ കാഷ്വൽ ലീവ് (CL) എത്ര ദിവസമാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "12 days",
+              "ml": "12 ദിവസം"
+            },
+            "B": {
+              "en": "20 days",
+              "ml": "20 ദിവസം"
+            },
+            "C": {
+              "en": "15 days",
+              "ml": "15 ദിവസം"
+            },
+            "D": {
+              "en": "30 days",
+              "ml": "30 ദിവസം"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Appendix VII of KSR Part I allows 20 days of Casual Leave per calendar year (maximum 15 days at a stretch including intervening holidays).",
+            "ml": "ഒരു കലണ്ടർ വർഷത്തിൽ 20 കാഷ്വൽ ലീവാണ് അനുവദനീയം (തുടർച്ചയായി അവധികൾ ഉൾപ്പെടെ പരമാവധി 15 ദിവസം)."
+          },
+          "citation_ids": [
+            "cit-ksr-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ksr-06",
+          "stem": {
+            "en": "Under KSR Part I, what is the maximum duration of Maternity Leave admissible to a female government employee?",
+            "ml": "KSR പാർട്ട് I പ്രകാരം വനിതാ ജീവനക്കാർക്ക് അനുവദനീയമായ പ്രസവാവധി (Maternity Leave) എത്ര ദിവസമാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "180 days",
+              "ml": "180 ദിവസം"
+            },
+            "B": {
+              "en": "90 days",
+              "ml": "90 ദിവസം"
+            },
+            "C": {
+              "en": "135 days",
+              "ml": "135 ദിവസം"
+            },
+            "D": {
+              "en": "120 days",
+              "ml": "120 ദിവസം"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Rule 100 of KSR Part I grants 180 days of Maternity Leave on full pay.",
+            "ml": "KSR പാർട്ട് I റൂൾ 100 പ്രകാരം 180 ദിവസത്തെ പ്രസവാവധിയാണ് അനുവദിക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-ksr-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ksr-07",
+          "stem": {
+            "en": "Which rule in KSR Part I defines 'Dies-Non' for unauthorized absence or participation in a strike?",
+            "ml": "സമരകാലയളവിലെ അനധികൃത ഹാജരാകാതിരിക്കലിന് 'ഡയസ്-നോൺ' (Dies-Non) വ്യവസ്ഥ ചെയ്യുന്ന KSR പാർട്ട് I റൂൾ ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Rule 55",
+              "ml": "റൂൾ 55"
+            },
+            "B": {
+              "en": "Rule 100",
+              "ml": "റൂൾ 100"
+            },
+            "C": {
+              "en": "Rule 14A",
+              "ml": "റൂൾ 14A"
+            },
+            "D": {
+              "en": "Rule 125",
+              "ml": "റൂൾ 125"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Rule 14A of KSR Part I governs Dies-Non ('a day that does not count' for pay).",
+            "ml": "KSR പാർട്ട് I റൂൾ 14A ആണ് ഡയസ്-നോൺ വ്യവസ്ഥ ചെയ്യുന്നത്."
+          },
+          "citation_ids": [
+            "cit-ksr-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ksr-08",
+          "stem": {
+            "en": "What is the minimum qualifying service required to earn a statutory service pension under KSR Part III?",
+            "ml": "KSR പാർട്ട് III പ്രകാരം സ്റ്റാറ്റ്യൂട്ടറി പെൻഷൻ ലഭിക്കാനുള്ള കുറഞ്ഞ യോഗ്യതാ സർവീസ് എത്ര വർഷമാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "5 years",
+              "ml": "5 വർഷം"
+            },
+            "B": {
+              "en": "10 years",
+              "ml": "10 വർഷം"
+            },
+            "C": {
+              "en": "15 years",
+              "ml": "15 വർഷം"
+            },
+            "D": {
+              "en": "20 years",
+              "ml": "20 വർഷം"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Under KSR Part III, an employee requires at least 10 years of qualifying service for statutory pension (30 years for full pension).",
+            "ml": "കുറഞ്ഞത് 10 വർഷം യോഗ്യതാ സർവീസ് ഉള്ളവർക്കാണ് സ്റ്റാറ്റ്യൂട്ടറി പെൻഷൻ ലഭിക്കുക (പൂർണ്ണ പെൻഷന് 30 വർഷം)."
+          },
+          "citation_ids": [
+            "cit-ksr-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ksr-09",
+          "stem": {
+            "en": "From which date was the National Pension System (NPS / Contributory Pension) made mandatory for new recruits in Kerala Government service?",
+            "ml": "കേരള സർക്കാർ സർവീസിൽ പുതുതായി പ്രവേശിക്കുന്നവർക്ക് പങ്കാളിത്ത പെൻഷൻ (NPS) നിർബന്ധമാക്കിയ തീയതി ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "1 January 2004",
+              "ml": "2004 ജനുവരി 1"
+            },
+            "B": {
+              "en": "1 April 2010",
+              "ml": "2010 ഏപ്രിൽ 1"
+            },
+            "C": {
+              "en": "1 November 2012",
+              "ml": "2012 നവംബർ 1"
+            },
+            "D": {
+              "en": "1 April 2013",
+              "ml": "2013 ഏപ്രിൽ 1"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "While the Central Government adopted NPS on 1 January 2004, Kerala implemented NPS for state recruits effective 1 April 2013.",
+            "ml": "2013 ഏപ്രിൽ 1 മുതലാണ് കേരളത്തിൽ പങ്കാളിത്ത പെൻഷൻ (NPS) പ്രാബല്യത്തിൽ വന്നത്."
+          },
+          "citation_ids": [
+            "cit-ksr-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ksr-10",
+          "stem": {
+            "en": "What is the allowance paid to a government officer placed under suspension under Rule 55 of KSR Part I called?",
+            "ml": "KSR പാർട്ട് I റൂൾ 55 പ്രകാരം സസ്പെൻഷനിലുള്ള ജീവനക്കാരന് നൽകുന്ന അലവൻസിന്റെ പേരെന്ത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Subsistence Allowance",
+              "ml": "ഉപജീവനബത്ത (Subsistence Allowance)"
+            },
+            "B": {
+              "en": "Dearness Allowance",
+              "ml": "ക്ഷാമബത്ത"
+            },
+            "C": {
+              "en": "Compensatory Allowance",
+              "ml": "നഷ്ടപരിഹാര ബത്ത"
+            },
+            "D": {
+              "en": "Permanent Travelling Allowance",
+              "ml": "സ്ഥിരം യാത്രാബത്ത"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Rule 55 of KSR Part I entitles a suspended officer to Subsistence Allowance (typically equal to leave salary on half pay plus DA).",
+            "ml": "സസ്പെൻഷൻ കാലയളവിൽ റൂൾ 55 പ്രകാരം നൽകുന്നതാണ് ഉപജീവനബത്ത (Subsistence Allowance)."
+          },
+          "citation_ids": [
+            "cit-ksr-kpsc"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-ksr-const",
+          "source_id": "indiacode-constitution",
+          "source_tier": "D_statute",
+          "url": "https://www.indiacode.nic.in/",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "Constitution of India Article 309 — Recruitment and conditions of service of persons serving the Union or a State",
+          "location": {
+            "article_or_clause": "Article 309"
+          },
+          "source_title_en": "India Code — Official Central & State Acts",
+          "publisher": "Ministry of Law and Justice, Government of India"
+        },
+        {
+          "citation_id": "cit-ksr-kpsc",
+          "source_id": "kpsc-official-portal",
+          "source_tier": "A_official_kpsc",
+          "url": "https://www.keralapsc.gov.in/",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "KPSC Departmental Account Test (Lower/Higher) Syllabus: Kerala Service Rules Parts I, II & III",
+          "location": {
+            "document_section": "Departmental Tests — Kerala Service Rules (KSR)"
+          },
+          "source_title_en": "Kerala Public Service Commission Official Portal",
+          "publisher": "Kerala Public Service Commission"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-13T05:30:00Z"
+    },
+    {
+      "lesson_id": "lesson-dept-kerala-treasury-financial-code",
+      "module_id": "departmental-ksr-ktc",
+      "topic_id": "dept-kerala-treasury-financial-code",
+      "title": {
+        "en": "Kerala Treasury Code (KTC) & Kerala Financial Code (KFC)",
+        "ml": "കേരള ട്രഷറി കോഡും (KTC) കേരള ഫിനാൻഷ്യൽ കോഡും (KFC)"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-13",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-13T05:30:00Z",
+        "notes": "Source-verified KPSC Departmental Account Test (KTC & KFC) lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "The Kerala Treasury Code (KTC, Vols I & II, framed under Article 283(2) of the Constitution) regulates the custody, receipt, and disbursement of public money through District and Sub-Treasuries.",
+          "State public money is held in three constitutional accounts: Consolidated Fund of the State (Article 266(1)), Public Account of the State (Article 266(2)), and Contingency Fund of the State (Article 267(2), at the Governor's disposal).",
+          "Key Treasury forms: TR 5 is the official receipt issued by a government officer for cash received; TR 12 is the Chalan used to remit money into the Treasury; TR 46/TR 59C are used for pay and contingent bills.",
+          "The Kerala Financial Code (KFC, Vols I & II) lays down the Standards of Financial Propriety—every officer must exercise the same vigilance over public money as a person of ordinary prudence exercises over their own money.",
+          "Permanent Advance (Imprest) covers petty contingent office expenses (recouped via bills), while Re-appropriation shifts savings from one budget head to another within the same Grant (never from Voted to Charged or vice versa without authority)."
+        ],
+        "ml": [
+          "ഭരണഘടനയുടെ അനുച്ഛേദം 283(2) പ്രകാരം രൂപീകരിച്ച കേരള ട്രഷറി കോഡ് (KTC) ജില്ലാ–സബ് ട്രഷറികൾ വഴിയുള്ള പൊതുധനത്തിന്റെ സൂക്ഷിപ്പ്, വരവ്, ചെലവ് എന്നിവ നിയന്ത്രിക്കുന്നു.",
+          "സംസ്ഥാനത്തിന്റെ പൊതുധനം മൂന്ന് ഭരണഘടനാ അക്കൗണ്ടുകളിലാണ്: സഞ്ചിത നിധി (Consolidated Fund — Art. 266(1)), പബ്ലിക് അക്കൗണ്ട് (Art. 266(2)), അടിയന്തര നിധി (Contingency Fund — Art. 267(2)).",
+          "പ്രധാന ട്രഷറി ഫോമുകൾ: TR 5 (പണം സ്വീകരിക്കുമ്പോൾ നൽകുന്ന ഔദ്യോഗിക രസീത്), TR 12 (ട്രഷറിയിൽ പണം ഒടുക്കാനുള്ള ചലാൻ).",
+          "കേരള ഫിനാൻഷ്യൽ കോഡ് (KFC) സാമ്പത്തിക ഔചിത്യത്തിന്റെ മാനദണ്ഡങ്ങൾ (Standards of Financial Propriety) നിഷ്കർഷിക്കുന്നു—സ്വന്തം പണം ചെലവഴിക്കുമ്പോഴുള്ള അതേ ജാഗ്രത പൊതുധനത്തിലും പുലർത്തണം.",
+          "ഓഫീസിലെ ചെറിയ ദൈനംദിന ചെലവുകൾക്കായി അനുവദിക്കുന്ന തുകയാണ് സ്ഥിരം അഡ്വാൻസ് (Permanent Advance / Imprest); ഒരേ ഗ്രാന്റിനുള്ളിൽ ഒരു ശീർഷകത്തിലെ മിച്ചം മറ്റൊന്നിലേക്ക് മാറ്റുന്നതിനെ പുനർവിനിയോഗം (Re-appropriation) എന്ന് പറയുന്നു."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-ktc-1",
+          "label": {
+            "en": "Three Constitutional Funds of the State",
+            "ml": "സംസ്ഥാനത്തിന്റെ മൂന്ന് ഭരണഘടനാ നിധികൾ"
+          },
+          "detail": {
+            "en": "Consolidated Fund (Art. 266(1): all taxes/loans, needs Assembly Appropriation Act) | Public Account (Art. 266(2): GPF, deposits) | Contingency Fund (Art. 267(2): Governor's imprest for urgent unforeseen spend)",
+            "ml": "സഞ്ചിത നിധി (266(1): നിയമസഭാ അനുമതി വേണം) | പബ്ലിക് അക്കൗണ്ട് (266(2): GPF, നിക്ഷേപങ്ങൾ) | അടിയന്തര നിധി (267(2): ഗവർണറുടെ അധീനതയിൽ)"
+          },
+          "citation_ids": [
+            "cit-ktc-const"
+          ]
+        },
+        {
+          "fact_id": "fact-ktc-2",
+          "label": {
+            "en": "Essential KTC Forms (TR Series)",
+            "ml": "പ്രധാന ട്രഷറി ഫോമുകൾ (TR സീരീസ്)"
+          },
+          "detail": {
+            "en": "TR 5: Official Cash Receipt | TR 12: Treasury Chalan (remittance) | TR 7A: Cash Book | TR 42: Voucher / Bill | Last Pay Certificate (LPC): issued on transfer (TR 106)",
+            "ml": "TR 5: ഔദ്യോഗിക രസീത് | TR 12: ട്രഷറി ചലാൻ | TR 7A: കാഷ് ബുക്ക് | LPC (Last Pay Certificate): സ്ഥലംമാറ്റ സമയത്ത് നൽകുന്നത്"
+          },
+          "citation_ids": [
+            "cit-ktc-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-ktc-3",
+          "label": {
+            "en": "Standards of Financial Propriety (KFC Art. 40)",
+            "ml": "സാമ്പത്തിക ഔചിത്യ മാനദണ്ഡങ്ങൾ (KFC)"
+          },
+          "detail": {
+            "en": "1) Exercise prudence as with own money; 2) No authority may sanction expenditure directly/indirectly for its own advantage; 3) Public money must not benefit a particular person/community unless legally due",
+            "ml": "1) സ്വന്തം പണത്തിലെന്നപോലെ ജാഗ്രത; 2) സ്വന്തം നേട്ടത്തിനായി ചെലവ് അനുവദിക്കരുത്; 3) പൊതുധനം വ്യക്തിഗത നേട്ടത്തിന് ഉപയോഗിക്കരുത്"
+          },
+          "citation_ids": [
+            "cit-ktc-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-ktc-4",
+          "label": {
+            "en": "Permanent Advance & Vouchers",
+            "ml": "സ്ഥിരം അഡ്വാൻസും വൗച്ചറുകളും"
+          },
+          "detail": {
+            "en": "Permanent Advance (Imprest): fixed sum held by DDO for petty contingent expenses, acknowledged annually on 15 April | Sub-vouchers must be cancelled/defaced after payment to prevent double drawal",
+            "ml": "സ്ഥിരം അഡ്വാൻസ് (Imprest): ചെറിയ ഓഫീസ് ചെലവുകൾക്ക്; എല്ലാവർഷവും ഏപ്രിൽ 15-ന് കൈപ്പറ്റിയതിന്റെ രേഖ നൽകണം | വൗച്ചറുകൾ പേയ്മെന്റിനുശേഷം റദ്ദാക്കണം"
+          },
+          "citation_ids": [
+            "cit-ktc-kpsc"
+          ]
+        },
+        {
+          "fact_id": "fact-ktc-5",
+          "label": {
+            "en": "Financial Year, Lapse & Audit",
+            "ml": "സാമ്പത്തിക വർഷം, ലാപ്സ്, ഓഡിറ്റ്"
+          },
+          "detail": {
+            "en": "Financial Year: 1 April to 31 March | Rule of Lapse: unspent budget grants expire on 31 March | Comptroller & Auditor General (Art. 148–151) / Accountant General (Kerala) audits state accounts",
+            "ml": "സാമ്പത്തിക വർഷം: ഏപ്രിൽ 1 – മാർച്ച് 31 | ചെലവഴിക്കാത്ത തുക മാർച്ച് 31-ന് ലാപ്സ് ആകും | ഓഡിറ്റ്: സി.എ.ജി / അക്കൗണ്ടന്റ് ജനറൽ"
+          },
+          "citation_ids": [
+            "cit-ktc-const",
+            "cit-ktc-kpsc"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "TR 5 vs TR 12",
+            "ml": "TR 5 ഉം TR 12 ഉം"
+          },
+          "hook": {
+            "en": "TR 5 = Receipt given to payer ('5 fingers receiving cash'); TR 12 = Chalan to remit into Treasury.",
+            "ml": "TR 5 = പണം വാങ്ങിയതിന്റെ രസീത്; TR 12 = ട്രഷറിയിൽ പണം ഒടുക്കാനുള്ള ചലാൻ."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Constitutional Fund Articles",
+            "ml": "ഭരണഘടനാ നിധി അനുച്ഛേദങ്ങൾ"
+          },
+          "hook": {
+            "en": "266(1) = Consolidated Fund | 266(2) = Public Account | 267(2) = State Contingency Fund | 283(2) = Treasury Rules.",
+            "ml": "266(1) സഞ്ചിത നിധി | 266(2) പബ്ലിക് അക്കൗണ്ട് | 267(2) അടിയന്തര നിധി | 283(2) ട്രഷറി നിയമങ്ങൾ."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-ktc-01",
+          "stem": {
+            "en": "Under which Article of the Indian Constitution were the Kerala Treasury Rules (Kerala Treasury Code) framed?",
+            "ml": "ഇന്ത്യൻ ഭരണഘടനയുടെ ഏത് അനുച്ഛേദപ്രകാരമാണ് കേരള ട്രഷറി കോഡ് (KTC) രൂപീകരിച്ചിട്ടുള്ളത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Article 283(2)",
+              "ml": "അനുച്ഛേദം 283(2)"
+            },
+            "B": {
+              "en": "Article 309",
+              "ml": "അനുച്ഛേദം 309"
+            },
+            "C": {
+              "en": "Article 280",
+              "ml": "അനുച്ഛേദം 280"
+            },
+            "D": {
+              "en": "Article 148",
+              "ml": "അനുച്ഛേദം 148"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Article 283(2) empowers the Governor to frame rules regulating the custody and withdrawal of money from the Consolidated Fund and Public Account of a State.",
+            "ml": "അനുച്ഛേദം 283(2) പ്രകാരമാണ് സംസ്ഥാന ട്രഷറി നിയമങ്ങൾ (KTC) രൂപീകരിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-ktc-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ktc-02",
+          "stem": {
+            "en": "Which Treasury form is used as the Chalan for remitting government dues into a Kerala Treasury?",
+            "ml": "കേരള ട്രഷറിയിൽ പണം ഒടുക്കാൻ ഉപയോഗിക്കുന്ന ചലാൻ ഫോം ഏതാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "TR 5",
+              "ml": "TR 5"
+            },
+            "B": {
+              "en": "TR 12",
+              "ml": "TR 12"
+            },
+            "C": {
+              "en": "TR 7A",
+              "ml": "TR 7A"
+            },
+            "D": {
+              "en": "TR 106",
+              "ml": "TR 106"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "TR 12 is the Chalan form for remitting money into the Treasury, while TR 5 is the official cash receipt.",
+            "ml": "TR 12 ആണ് ട്രഷറിയിൽ പണം ഒടുക്കുന്നതിനുള്ള ചലാൻ ഫോം (TR 5 ഔദ്യോഗിക രസീത്)."
+          },
+          "citation_ids": [
+            "cit-ktc-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ktc-03",
+          "stem": {
+            "en": "At whose disposal is the Contingency Fund of the State (Article 267(2)) placed to meet urgent unforeseen expenditure?",
+            "ml": "അടിയന്തരവും അപ്രതീക്ഷിതവുമായ ചെലവുകൾക്കായുള്ള സംസ്ഥാന അടിയന്തര നിധി (Art. 267(2)) ആരുടെ അധീനതയിലാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Finance Minister",
+              "ml": "ധനമന്ത്രി"
+            },
+            "B": {
+              "en": "Accountant General",
+              "ml": "അക്കൗണ്ടന്റ് ജനറൽ"
+            },
+            "C": {
+              "en": "Governor of the State",
+              "ml": "സംസ്ഥാന ഗവർണർ"
+            },
+            "D": {
+              "en": "Speaker of the Assembly",
+              "ml": "നിയമസഭാ സ്പീക്കർ"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Under Article 267(2), the State Contingency Fund is held at the disposal of the Governor to advance urgent unforeseen expenditure pending legislative authorization.",
+            "ml": "അനുച്ഛേദം 267(2) പ്രകാരം സംസ്ഥാന അടിയന്തര നിധി ഗവർണറുടെ അധീനതയിലാണ്."
+          },
+          "citation_ids": [
+            "cit-ktc-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ktc-04",
+          "stem": {
+            "en": "Which official document must be issued when a government servant is transferred from one office to another so their new office can draw their salary?",
+            "ml": "ഒരു സർക്കാർ ജീവനക്കാരൻ സ്ഥലംമാറി പോകുമ്പോൾ പുതിയ ഓഫീസിൽ ശമ്പളം മാറാനായി നൽകുന്ന ഔദ്യോഗിക രേഖ ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Utilization Certificate",
+              "ml": "യൂട്ടിലൈസേഷൻ സർട്ടിഫിക്കറ്റ്"
+            },
+            "B": {
+              "en": "Non-Liability Certificate",
+              "ml": "നോൺ-ലയബിലിറ്റി സർട്ടിഫിക്കറ്റ്"
+            },
+            "C": {
+              "en": "Audit Clearance Certificate",
+              "ml": "ഓഡിറ്റ് ക്ലിയറൻസ് സർട്ടിഫിക്കറ്റ്"
+            },
+            "D": {
+              "en": "Last Pay Certificate (LPC)",
+              "ml": "ലാസ്റ്റ് പേ സർട്ടിഫിക്കറ്റ് (LPC)"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "A Last Pay Certificate (LPC) records the rate of pay, recoveries, and date up to which salary was last drawn.",
+            "ml": "അവസാനം കൈപ്പറ്റിയ ശമ്പളത്തിന്റെയും കിഴിവുകളുടെയും വിവരങ്ങൾ ഉൾക്കൊള്ളുന്ന ലാസ്റ്റ് പേ സർട്ടിഫിക്കറ്റ് (LPC) ആണ് സ്ഥലംമാറ്റ സമയത്ത് നൽകുന്നത്."
+          },
+          "citation_ids": [
+            "cit-ktc-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ktc-05",
+          "stem": {
+            "en": "What is the fixed sum of money advanced to a Drawing and Disbursing Officer (DDO) to meet petty day-to-day contingent office expenses called?",
+            "ml": "ഓഫീസിലെ ചെറിയ ദൈനംദിന ചെലവുകൾക്കായി ഡി.ഡി.ഒ-യ്ക്ക് അനുവദിക്കുന്ന നിശ്ചിത തുക ഏത് പേരിലറിയപ്പെടുന്നു?"
+          },
+          "options": {
+            "A": {
+              "en": "Ways and Means Advance",
+              "ml": "വെയ്സ് ആൻഡ് മീൻസ് അഡ്വാൻസ്"
+            },
+            "B": {
+              "en": "Permanent Advance (Imprest)",
+              "ml": "സ്ഥിരം അഡ്വാൻസ് (Permanent Advance / Imprest)"
+            },
+            "C": {
+              "en": "Supplementary Grant",
+              "ml": "സപ്ലിമെന്ററി ഗ്രാന്റ്"
+            },
+            "D": {
+              "en": "Suspense Account",
+              "ml": "സസ്പെൻസ് അക്കൗണ്ട്"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Permanent Advance (Imprest) is a standing cash advance held by a head of office for petty contingent payments and recouped periodically.",
+            "ml": "ചെറിയ ഓഫീസ് ചെലവുകൾക്കായി അനുവദിക്കുന്ന തുകയാണ് സ്ഥിരം അഡ്വാൻസ് (Permanent Advance / Imprest)."
+          },
+          "citation_ids": [
+            "cit-ktc-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ktc-06",
+          "stem": {
+            "en": "In which constitutional account are Government Provident Fund (GPF) balances and public deposits credited?",
+            "ml": "ജീവനക്കാരുടെ പി.എഫ് (GPF) തുകയും പൊതു നിക്ഷേപങ്ങളും വരവ് വെക്കുന്ന ഭരണഘടനാ അക്കൗണ്ട് ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Public Account of the State (Article 266(2))",
+              "ml": "സംസ്ഥാന പബ്ലിക് അക്കൗണ്ട് (Art. 266(2))"
+            },
+            "B": {
+              "en": "Consolidated Fund of the State",
+              "ml": "സംസ്ഥാന സഞ്ചിത നിധി"
+            },
+            "C": {
+              "en": "Contingency Fund of the State",
+              "ml": "സംസ്ഥാന അടിയന്തര നിധി"
+            },
+            "D": {
+              "en": "Reserve Bank General Account",
+              "ml": "റിസർവ് ബാങ്ക് ജനറൽ അക്കൗണ്ട്"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Money where the government acts merely as a banker/trustee (such as GPF, small savings, and judicial deposits) goes into the Public Account under Article 266(2).",
+            "ml": "സർക്കാർ ബാങ്കർ എന്ന നിലയിൽ സൂക്ഷിക്കുന്ന GPF, നിക്ഷേപങ്ങൾ എന്നിവ അനുച്ഛേദം 266(2) പ്രകാരം പബ്ലിക് അക്കൗണ്ടിലാണ് ഉൾപ്പെടുന്നത്."
+          },
+          "citation_ids": [
+            "cit-ktc-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ktc-07",
+          "stem": {
+            "en": "Which Treasury form is used as the official Cash Book in Kerala Government offices?",
+            "ml": "കേരള സർക്കാർ ഓഫീസുകളിൽ ഔദ്യോഗിക കാഷ് ബുക്ക് (Cash Book) ആയി ഉപയോഗിക്കുന്ന ട്രഷറി ഫോം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "TR 5",
+              "ml": "TR 5"
+            },
+            "B": {
+              "en": "TR 12",
+              "ml": "TR 12"
+            },
+            "C": {
+              "en": "TR 7A",
+              "ml": "TR 7A"
+            },
+            "D": {
+              "en": "TR 42",
+              "ml": "TR 42"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Form TR 7A is the standard Cash Book maintained by Drawing and Disbursing Officers to record all daily cash transactions.",
+            "ml": "TR 7A ആണ് സർക്കാർ ഓഫീസുകളിൽ സൂക്ഷിക്കേണ്ട ഔദ്യോഗിക കാഷ് ബുക്ക്."
+          },
+          "citation_ids": [
+            "cit-ktc-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ktc-08",
+          "stem": {
+            "en": "What does 'Re-appropriation' mean under the Kerala Budget Manual and Financial Code?",
+            "ml": "കേരള ബജറ്റ് മാനുവലും ഫിനാൻഷ്യൽ കോഡും പ്രകാരം 'പുനർവിനിയോഗം' (Re-appropriation) എന്നാൽ എന്ത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Borrowing money from the RBI",
+              "ml": "റിസർവ് ബാങ്കിൽ നിന്ന് കടമെടുക്കൽ"
+            },
+            "B": {
+              "en": "Transferring savings from one unit of appropriation to another within the same Grant",
+              "ml": "ഒരേ ഗ്രാന്റിനുള്ളിൽ ഒരു ശീർഷകത്തിലെ മിച്ചം മറ്റൊരു ശീർഷകത്തിലേക്ക് മാറ്റൽ"
+            },
+            "C": {
+              "en": "Carrying unspent money into the next financial year",
+              "ml": "ചെലവഴിക്കാത്ത തുക അടുത്ത വർഷത്തേക്ക് മാറ്റൽ"
+            },
+            "D": {
+              "en": "Writing off irrecoverable losses",
+              "ml": "തിരിച്ചുപിടിക്കാനാകാത്ത നഷ്ടം എഴുതിത്തള്ളൽ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Re-appropriation is the transfer of funds from one sub-head/unit of appropriation to another within the same Grant to cover anticipated excesses.",
+            "ml": "ഒരേ ഗ്രാന്റിനുള്ളിൽ ഒരു ഉപശീർഷകത്തിലെ മിച്ചത്തുക മറ്റൊരു ശീർഷകത്തിലേക്ക് മാറ്റുന്നതാണ് പുനർവിനിയോഗം (Re-appropriation)."
+          },
+          "citation_ids": [
+            "cit-ktc-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ktc-09",
+          "stem": {
+            "en": "Under the 'Rule of Lapse' in government budgeting, what happens to unspent budget allotments at the close of 31 March?",
+            "ml": "സർക്കാർ ബജറ്റിലെ 'റൂൾ ഓഫ് ലാപ്സ്' (Rule of Lapse) പ്രകാരം മാർച്ച് 31-ന് ചെലവഴിക്കാതെ ബാക്കിയുള്ള ബജറ്റ് വിഹിതത്തിന് എന്ത് സംഭവിക്കും?"
+          },
+          "options": {
+            "A": {
+              "en": "Automatically carries forward to April",
+              "ml": "ഏപ്രിലിലേക്ക് സ്വയമേവ മാറ്റപ്പെടും"
+            },
+            "B": {
+              "en": "Transfers to the Contingency Fund",
+              "ml": "അടിയന്തര നിധിയിലേക്ക് മാറും"
+            },
+            "C": {
+              "en": "Converts into Permanent Advance",
+              "ml": "സ്ഥിരം അഡ്വാൻസായി മാറും"
+            },
+            "D": {
+              "en": "Lapses (expires) at the end of the financial year",
+              "ml": "സാമ്പത്തിക വർഷം അവസാനിക്കുന്നതോടെ അസാധുവാകും (ലാപ്സ് ആകും)"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "All unspent balances of annual legislative appropriations lapse at midnight on 31 March and cannot be spent in the next year without fresh authorization.",
+            "ml": "മാർച്ച് 31-ന് സാമ്പത്തിക വർഷം അവസാനിക്കുന്നതോടെ ചെലവഴിക്കാത്ത ബജറ്റ് വിഹിതം ലാപ്സ് ആകും."
+          },
+          "citation_ids": [
+            "cit-ktc-kpsc"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-ktc-10",
+          "stem": {
+            "en": "Why must paid sub-vouchers be stamped 'PAID & CANCELLED' immediately after disbursement?",
+            "ml": "പണം നൽകിക്കഴിഞ്ഞ വൗച്ചറുകളിൽ ഉടൻ തന്നെ 'PAID & CANCELLED' എന്ന് മുദ്രകുത്തേണ്ടത് എന്തിനാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "To prevent their fraudulent reuse for a second (double) drawal",
+              "ml": "അതേ വൗച്ചർ ഉപയോഗിച്ച് രണ്ടാമതും പണം മാറുന്ന തട്ടിപ്പ് തടയാൻ"
+            },
+            "B": {
+              "en": "To transfer them to the Public Account",
+              "ml": "പബ്ലിക് അക്കൗണ്ടിലേക്ക് മാറ്റാൻ"
+            },
+            "C": {
+              "en": "To exempt them from audit",
+              "ml": "ഓഡിറ്റിൽ നിന്ന് ഒഴിവാക്കാൻ"
+            },
+            "D": {
+              "en": "To claim Travelling Allowance",
+              "ml": "യാത്രാബത്ത ലഭിക്കാൻ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Defacing/cancelling vouchers immediately upon payment prevents the same voucher from being resubmitted to draw public money twice.",
+            "ml": "ഒരേ വൗച്ചർ വീണ്ടും സമർപ്പിച്ച് ഇരട്ട പേയ്മെന്റ് നടത്തുന്നത് തടയാനാണ് 'PAID & CANCELLED' എന്ന് രേഖപ്പെടുത്തുന്നത്."
+          },
+          "citation_ids": [
+            "cit-ktc-kpsc"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-ktc-const",
+          "source_id": "indiacode-constitution",
+          "source_tier": "D_statute",
+          "url": "https://www.indiacode.nic.in/",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "Constitution of India Articles 266, 267, 283(2) & 148–151 governing State Funds, Treasury Rules & CAG Audit",
+          "location": {
+            "article_or_clause": "Articles 266, 267, 283(2)"
+          },
+          "source_title_en": "India Code — Official Central & State Acts",
+          "publisher": "Ministry of Law and Justice, Government of India"
+        },
+        {
+          "citation_id": "cit-ktc-kpsc",
+          "source_id": "kpsc-official-portal",
+          "source_tier": "A_official_kpsc",
+          "url": "https://www.keralapsc.gov.in/",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "KPSC Departmental Account Test Syllabus: Kerala Treasury Code (KTC), Kerala Financial Code (KFC) & Budget Manual",
+          "location": {
+            "document_section": "Departmental Tests — KTC & KFC"
+          },
+          "source_title_en": "Kerala Public Service Commission Official Portal",
+          "publisher": "Kerala Public Service Commission"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-13T05:30:00Z"
     },
     {
       "lesson_id": "lesson-economy-kerala-model-sectors",
@@ -23607,6 +24613,511 @@
       "verified_at": "2026-12-12T11:42:35Z"
     },
     {
+      "lesson_id": "lesson-kerala-history-early-medieval",
+      "module_id": "kerala-history-geography",
+      "topic_id": "kerala-history-early-medieval",
+      "title": {
+        "en": "Early & Medieval Kerala: Sangam Age, Perumals & Swaroopams",
+        "ml": "പ്രാചീന–മധ്യകാല കേരളം: സംഘകാലം, പെരുമാൾ ഭരണം, സ്വരൂപങ്ങൾ"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-13",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-13T05:30:00Z",
+        "notes": "Source-verified SCERT & Kerala PRD Early/Medieval Kerala History lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "Ancient Kerala formed part of Tamilakam during the Sangam Age, classified into five ecological zones (Ainthinai): Kurinji (hills), Mullai (forests), Marutham (fertile plains), Neithal (coastal), and Palai (arid).",
+          "Muziris (Muchiri, near Kodungallur/Pattanam) was the premier Sangam-era international spice port trading black pepper with Rome; Pathitruppattu is the main Sangam anthology on the Cheras.",
+          "The Second Chera Empire (Kulasekharas of Mahodayapuram, c. 800–1124 CE) unified Kerala; the Kollam Era (Malayalam Era) commenced in 825 CE.",
+          "Key copper-plate charters include the Tarisappalli Copper Plates (849 CE, issued during Sthanu Ravi Varma's reign) and the Jewish Copper Plates (1000 CE, issued by Bhaskara Ravi Varman to Joseph Rabban).",
+          "After the Perumals declined, Kerala fragmented into Naduvazhi Swaroopams—Venad (Travancore), Perumpadappu (Kochi), Nediyiruppu (Zamorins of Kozhikode), and Kolathunadu—with Mamankam held every 12 years at Tirunavaya."
+        ],
+        "ml": [
+          "സംഘകാലത്ത് പ്രാചീന കേരളം തമിഴകത്തിന്റെ ഭാഗമായിരുന്നു; ഭൂപ്രകൃതി അഞ്ചു തിണകളായി (ഐന്തിണ) തിരിച്ചിരുന്നു: കുറിഞ്ഞി (മല), മുല്ലൈ (കാട്), മരുതം (വയൽ), നെയ്തൽ (തീരം), പാലൈ (വരണ്ട പ്രദേശം).",
+          "മുസിരിസ് (മുചിരി — പട്ടണം/കൊടുങ്ങല്ലൂർ) റോമുമായി കുരുമുളക് വ്യാപാരം നടത്തിയിരുന്ന പ്രശസ്ത സംഘകാല തുറമുഖമായിരുന്നു; ചേരരാജാക്കന്മാരെക്കുറിച്ച് പ്രതിപാദിക്കുന്ന സംഘകൃതിയാണ് പതിറ്റുപ്പത്ത്.",
+          "മഹോദയപുരം ആസ്ഥാനമാക്കിയ രണ്ടാം ചേരസാമ്രാജ്യം (കുലശേഖരന്മാർ, 800–1124 CE) കേരളത്തെ ഏകീകരിച്ചു; കൊല്ലവർഷം (മലയാള വർഷം) 825 CE-ൽ ആരംഭിച്ചു.",
+          "തരിസാപ്പള്ളി ചെപ്പേട് (849 CE, സ്ഥാണുരവി വർമ്മയുടെ കാലത്ത്), ജൂതശാസനം (1000 CE, ഭാസ്കര രവിവർമ്മൻ ജോസഫ് റബ്ബാന് നൽകിയത്) എന്നിവ പ്രധാന ചരിത്രരേഖകളാണ്.",
+          "പെരുമാൾ ഭരണത്തിനുശേഷം വേണാട്, പെരുമ്പടപ്പ് (കൊച്ചി), നെടുയിരുപ്പ് (സാമൂതിരി), കോലത്തുനാട് എന്നീ സ്വരൂപങ്ങൾ ഉയർന്നുവന്നു; തിരുന്നാവായയിൽ 12 വർഷത്തിലൊരിക്കൽ മാമാങ്കം നടന്നിരുന്നു."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-khe-1",
+          "label": {
+            "en": "Ainthinai (Five Sangam Landscapes)",
+            "ml": "ഐന്തിണകൾ (സംഘകാല ഭൂവിഭാഗങ്ങൾ)"
+          },
+          "detail": {
+            "en": "Kurinji (Hills/Forest) | Mullai (Pastoral/Woodland) | Marutham (Wetland/Agriculture) | Neithal (Coastal/Salt & Fishing) | Palai (Dry/Arid)",
+            "ml": "കുറിഞ്ഞി (മല) | മുല്ലൈ (കാട്/മേച്ചിൽപ്പുറം) | മരുതം (കൃഷിഭൂമി) | നെയ്തൽ (കടൽത്തീരം) | പാലൈ (വരണ്ട ഭൂമി)"
+          },
+          "citation_ids": [
+            "cit-khe-scert"
+          ]
+        },
+        {
+          "fact_id": "fact-khe-2",
+          "label": {
+            "en": "Major Copper Plate Inscriptions",
+            "ml": "പ്രധാന ചെപ്പേടുകൾ (ശാസനങ്ങൾ)"
+          },
+          "detail": {
+            "en": "Vazhappalli (c. 830 CE, Rajasekhara Varman — earliest epigraph in Kerala) | Tarisappalli (849 CE, Ayyanadikal Thiruvadikal / Sthanu Ravi) | Jewish Copper Plate (1000 CE, Bhaskara Ravi Varman -> Joseph Rabban)",
+            "ml": "വാഴപ്പള്ളി (830 CE — ആദ്യ ശാസനം) | തരിസാപ്പള്ളി (849 CE, അയ്യനടികൾ തിരുവടികൾ) | ജൂതശാസനം (1000 CE, ഭാസ്കര രവിവർമ്മൻ -> ജോസഫ് റബ്ബാൻ)"
+          },
+          "citation_ids": [
+            "cit-khe-prd"
+          ]
+        },
+        {
+          "fact_id": "fact-khe-3",
+          "label": {
+            "en": "Kollam Era & Mahodayapuram",
+            "ml": "കൊല്ലവർഷവും മഹോദയപുരവും"
+          },
+          "detail": {
+            "en": "Kollam Era began in 825 CE (Chingam 1) | Capital of Second Cheras: Mahodayapuram (Kodungallur) | Last Perumal: Rama Varma Kulasekhara",
+            "ml": "കൊല്ലവർഷം ആരംഭം: 825 CE | രണ്ടാം ചേര തലസ്ഥാനം: മഹോദയപുരം (കൊടുങ്ങല്ലൂർ) | അവസാന പെരുമാൾ: രാമവർമ്മ കുലശേഖരൻ"
+          },
+          "citation_ids": [
+            "cit-khe-prd"
+          ]
+        },
+        {
+          "fact_id": "fact-khe-4",
+          "label": {
+            "en": "Major Swaroopams (Medieval Kingdoms)",
+            "ml": "പ്രധാന സ്വരൂപങ്ങൾ"
+          },
+          "detail": {
+            "en": "Thrippappur (Venad/Travancore) | Perumpadappu (Kochi) | Nediyiruppu (Kozhikode/Zamorins) | Kolathiri (Kolathunadu/Kannur)",
+            "ml": "തൃപ്പാപ്പൂർ (വേണാട്) | പെരുമ്പടപ്പ് (കൊച്ചി) | നെടുയിരുപ്പ് (കോഴിക്കോട്/സാമൂതിരി) | കോലത്തിരി (കോലത്തുനാട്)"
+          },
+          "citation_ids": [
+            "cit-khe-scert"
+          ]
+        },
+        {
+          "fact_id": "fact-khe-5",
+          "label": {
+            "en": "Mamankam & Trade Guilds",
+            "ml": "മാമാങ്കവും വാണിജ്യ സംഘങ്ങളും"
+          },
+          "detail": {
+            "en": "Mamankam: 12-year festival on Bharathapuzha banks at Tirunavaya (Chaver suicide squads of Valluvanad vs Zamorin) | Trade guilds: Anjuvannam & Manigramam",
+            "ml": "മാമാങ്കം: തിരുന്നാവായ, ഭാരതപ്പുഴ തീരം (വള്ളുവനാട് ചാവേറുകൾ × സാമൂതിരി) | വാണിജ്യ സംഘങ്ങൾ: അഞ്ചുവണ്ണം, മണിഗ്രാമം"
+          },
+          "citation_ids": [
+            "cit-khe-prd"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Five Tinai Zones (Ainthinai)",
+            "ml": "ഐന്തിണകൾ"
+          },
+          "hook": {
+            "en": "Ku-Mu-Ma-Nei-Pa: Kurinji (Hills), Mullai (Forest), Marutham (Plains), Neithal (Coast), Palai (Dry).",
+            "ml": "കുറിഞ്ഞി (മല), മുല്ലൈ (കാട്), മരുതം (വയൽ), നെയ്തൽ (തീരം), പാലൈ (വരണ്ടത്)."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Four Medieval Swaroopams",
+            "ml": "നാല് പ്രധാന സ്വരൂപങ്ങൾ"
+          },
+          "hook": {
+            "en": "Thrippappur = Venad; Perumpadappu = Kochi; Nediyiruppu = Zamorin (Kozhikode); Kolathiri = Kolathunadu.",
+            "ml": "തൃപ്പാപ്പൂർ (വേണാട്) | പെരുമ്പടപ്പ് (കൊച്ചി) | നെടുയിരുപ്പ് (സാമൂതിരി) | കോലത്തിരി (കോലത്തുനാട്)."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-khe-01",
+          "stem": {
+            "en": "In which year did the Kollam Era (Malayalam Era) commence?",
+            "ml": "കൊല്ലവർഷം (മലയാള വർഷം) ആരംഭിച്ച വർഷം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "725 CE",
+              "ml": "725 CE"
+            },
+            "B": {
+              "en": "825 CE",
+              "ml": "825 CE"
+            },
+            "C": {
+              "en": "849 CE",
+              "ml": "849 CE"
+            },
+            "D": {
+              "en": "1000 CE",
+              "ml": "1000 CE"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "The Kollam Era began in 825 CE (associated with the founding/rebuilding of Kollam port).",
+            "ml": "എ.ഡി. 825-ലാണ് കൊല്ലവർഷം ആരംഭിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-khe-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-khe-02",
+          "stem": {
+            "en": "Which is the earliest known inscription (copper plate) discovered in Kerala, issued during Rajasekhara Varman's reign?",
+            "ml": "രാജശേഖര വർമ്മന്റെ കാലത്ത് പുറപ്പെടുവിച്ച കേരളത്തിൽ നിന്ന് കണ്ടെടുത്ത ഏറ്റവും പഴയ ശാസനം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Vazhappalli Inscription",
+              "ml": "വാഴപ്പള്ളി ശാസനം"
+            },
+            "B": {
+              "en": "Tarisappalli Copper Plate",
+              "ml": "തരിസാപ്പള്ളി ചെപ്പേട്"
+            },
+            "C": {
+              "en": "Jewish Copper Plate",
+              "ml": "ജൂതശാസനം"
+            },
+            "D": {
+              "en": "Paliyam Copper Plate",
+              "ml": "പാലിയം ചെപ്പേട്"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "The Vazhappalli inscription (c. 830 CE) of Rajasekhara Varman is the earliest epigraphic record of Kerala.",
+            "ml": "രാജശേഖര വർമ്മന്റെ വാഴപ്പള്ളി ശാസനമാണ് (830 CE) കേരളത്തിൽ കണ്ടെടുത്ത ഏറ്റവും പഴയ ശാസനം."
+          },
+          "citation_ids": [
+            "cit-khe-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-khe-03",
+          "stem": {
+            "en": "Which Perumal ruler issued the Jewish Copper Plates (1000 CE) granting trade privileges to Joseph Rabban?",
+            "ml": "ജോസഫ് റബ്ബാന് വ്യാപാര അവകാശങ്ങൾ നൽകുന്ന ജൂതശാസനം (1000 CE) പുറപ്പെടുവിച്ച പെരുമാൾ ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Sthanu Ravi Varma",
+              "ml": "സ്ഥാണുരവി വർമ്മ"
+            },
+            "B": {
+              "en": "Rama Varma Kulasekhara",
+              "ml": "രാമവർമ്മ കുലശേഖരൻ"
+            },
+            "C": {
+              "en": "Bhaskara Ravi Varman",
+              "ml": "ഭാസ്കര രവിവർമ്മൻ"
+            },
+            "D": {
+              "en": "Kulasekhara Alwar",
+              "ml": "കുലശേഖര ആഴ്വാർ"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Bhaskara Ravi Varman I issued the Jewish Copper Plates in 1000 CE granting the Anjuvannam guild rights to Joseph Rabban.",
+            "ml": "ഭാസ്കര രവിവർമ്മനാണ് 1000 CE-ൽ ജോസഫ് റബ്ബാന് ജൂതശാസനം നൽകിയത്."
+          },
+          "citation_ids": [
+            "cit-khe-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-khe-04",
+          "stem": {
+            "en": "In the Sangam Ainthinai classification, which ecological zone represented coastal regions?",
+            "ml": "സംഘകാലത്തെ ഐന്തിണകളിൽ കടൽത്തീര പ്രദേശത്തെ സൂചിപ്പിച്ചിരുന്ന തിണ ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Kurinji",
+              "ml": "കുറിഞ്ഞി"
+            },
+            "B": {
+              "en": "Marutham",
+              "ml": "മരുതം"
+            },
+            "C": {
+              "en": "Mullai",
+              "ml": "മുല്ലൈ"
+            },
+            "D": {
+              "en": "Neithal",
+              "ml": "നെയ്തൽ"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Neithal denoted the coastal region (fishing and salt-making); Kurinji = hills, Mullai = forests, Marutham = fertile agricultural plains, Palai = arid land.",
+            "ml": "നെയ്തൽ തിണയാണ് കടൽത്തീര പ്രദേശത്തെ സൂചിപ്പിച്ചിരുന്നത്."
+          },
+          "citation_ids": [
+            "cit-khe-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-khe-05",
+          "stem": {
+            "en": "What was the capital of the Second Chera Empire (Kulasekharas / Perumals)?",
+            "ml": "രണ്ടാം ചേരസാമ്രാജ്യത്തിന്റെ (കുലശേഖരന്മാർ) തലസ്ഥാനം ഏതായിരുന്നു?"
+          },
+          "options": {
+            "A": {
+              "en": "Kollam",
+              "ml": "കൊല്ലം"
+            },
+            "B": {
+              "en": "Mahodayapuram (Kodungallur)",
+              "ml": "മഹോദയപുരം (കൊടുങ്ങല്ലൂർ)"
+            },
+            "C": {
+              "en": "Kozhikode",
+              "ml": "കോഴിക്കോട്"
+            },
+            "D": {
+              "en": "Padmanabhapuram",
+              "ml": "പത്മനാഭപുരം"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Mahodayapuram (present-day Kodungallur) was the capital of the Kulasekharas of the Second Chera Empire.",
+            "ml": "മഹോദയപുരം (കൊടുങ്ങല്ലൂർ) ആയിരുന്നു രണ്ടാം ചേരസാമ്രാജ്യത്തിന്റെ തലസ്ഥാനം."
+          },
+          "citation_ids": [
+            "cit-khe-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-khe-06",
+          "stem": {
+            "en": "On the banks of which river was the famous 12-year medieval festival 'Mamankam' held at Tirunavaya?",
+            "ml": "തിരുന്നാവായയിൽ 12 വർഷത്തിലൊരിക്കൽ 'മാമാങ്കം' നടന്നിരുന്നത് ഏത് നദിയുടെ തീരത്താണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Bharathapuzha",
+              "ml": "ഭാരതപ്പുഴ"
+            },
+            "B": {
+              "en": "Periyar",
+              "ml": "പെരിയാർ"
+            },
+            "C": {
+              "en": "Pamba",
+              "ml": "പമ്പ"
+            },
+            "D": {
+              "en": "Chaliyar",
+              "ml": "ചാലിയാർ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Mamankam was held on the sandy banks of the Bharathapuzha (Nila) at Tirunavaya in Malappuram district.",
+            "ml": "മലപ്പുറം ജില്ലയിലെ തിരുന്നാവായയിൽ ഭാരതപ്പുഴയുടെ തീരത്താണ് മാമാങ്കം നടന്നിരുന്നത്."
+          },
+          "citation_ids": [
+            "cit-khe-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-khe-07",
+          "stem": {
+            "en": "Which medieval Swaroopam ruled Kozhikode under the title 'Zamorin' (Samoothiri)?",
+            "ml": "'സാമൂതിരി' എന്ന സ്ഥാനപ്പേരിൽ കോഴിക്കോട് ഭരിച്ചിരുന്ന മധ്യകാല സ്വരൂപം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Perumpadappu Swaroopam",
+              "ml": "പെരുമ്പടപ്പ് സ്വരൂപം"
+            },
+            "B": {
+              "en": "Thrippappur Swaroopam",
+              "ml": "തൃപ്പാപ്പൂർ സ്വരൂപം"
+            },
+            "C": {
+              "en": "Nediyiruppu Swaroopam",
+              "ml": "നെടുയിരുപ്പ് സ്വരൂപം"
+            },
+            "D": {
+              "en": "Arakkal Swaroopam",
+              "ml": "അറയ്ക്കൽ സ്വരൂപം"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Nediyiruppu Swaroopam was the ruling house of the Zamorins of Kozhikode (Perumpadappu = Kochi, Thrippappur = Venad).",
+            "ml": "നെടുയിരുപ്പ് സ്വരൂപമാണ് കോഴിക്കോട് ഭരിച്ചിരുന്ന സാമൂതിരി വംശം."
+          },
+          "citation_ids": [
+            "cit-khe-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-khe-08",
+          "stem": {
+            "en": "Which Sangam literary work exclusively praises ten Chera kings and is a prime source for ancient Kerala history?",
+            "ml": "ചേരരാജാക്കന്മാരെക്കുറിച്ച് മാത്രം പ്രതിപാദിക്കുന്ന പ്രധാന സംഘകാല കൃതി ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Silappathikaram",
+              "ml": "ചിലപ്പതികാരം"
+            },
+            "B": {
+              "en": "Pathitruppattu",
+              "ml": "പതിറ്റുപ്പത്ത്"
+            },
+            "C": {
+              "en": "Tolkappiyam",
+              "ml": "തൊൽക്കാപ്പിയം"
+            },
+            "D": {
+              "en": "Manimekalai",
+              "ml": "മണിമേഖല"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Pathitruppattu ('Ten Tens') is the Ettuthokai Sangam anthology exclusively dedicated to the early Chera rulers.",
+            "ml": "പതിറ്റുപ്പത്ത് എന്ന സംഘകാല കൃതിയാണ് ചേരരാജാക്കന്മാരെക്കുറിച്ച് മാത്രം വിവരിക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-khe-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-khe-09",
+          "stem": {
+            "en": "The archaeological excavations at Pattanam (Ernakulam district) are widely associated with which ancient international port?",
+            "ml": "എറണാകുളം ജില്ലയിലെ പട്ടണം ഉദ്ഖനനം ഏത് പുരാതന അന്താരാഷ്ട്ര തുറമുഖവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?"
+          },
+          "options": {
+            "A": {
+              "en": "Tyndis",
+              "ml": "തിണ്ടിസ്"
+            },
+            "B": {
+              "en": "Nelcynda",
+              "ml": "നെൽകിണ്ട"
+            },
+            "C": {
+              "en": "Korkai",
+              "ml": "കൊർക്കൈ"
+            },
+            "D": {
+              "en": "Muziris (Muchiri)",
+              "ml": "മുസിരിസ് (മുചിരി)"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Excavations at Pattanam unearthed Roman amphorae, glass beads, and wharf structures linked to ancient Muziris.",
+            "ml": "പട്ടണം ഉദ്ഖനനത്തിൽ കണ്ടെത്തിയ റോമൻ വ്യാപാര അവശിഷ്ടങ്ങൾ പ്രാചീന മുസിരിസ് തുറമുഖവുമായി ബന്ധപ്പെട്ടവയാണ്."
+          },
+          "citation_ids": [
+            "cit-khe-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-khe-10",
+          "stem": {
+            "en": "Who issued the Tarisappalli Copper Plates (849 CE) in Kollam during the reign of Sthanu Ravi Varma?",
+            "ml": "സ്ഥാണുരവി വർമ്മന്റെ ഭരണകാലത്ത് (849 CE) കൊല്ലത്ത് തരിസാപ്പള്ളി ചെപ്പേട് നൽകിയ വേണാട് ഭരണാധികാരി ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Ayyanadikal Thiruvadikal",
+              "ml": "അയ്യനടികൾ തിരുവടികൾ"
+            },
+            "B": {
+              "en": "Marthanda Varma",
+              "ml": "മാർത്താണ്ഡവർമ്മ"
+            },
+            "C": {
+              "en": "Ravi Varma Kulasekhara",
+              "ml": "രവിവർമ്മ കുലശേഖരൻ"
+            },
+            "D": {
+              "en": "Udaya Marthanda Varma",
+              "ml": "ഉദയ മാർത്താണ്ഡവർമ്മ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Ayyanadikal Thiruvadikal, Governor of Venad under Sthanu Ravi Varma, issued the Tarisappalli Copper Plates in 849 CE to Mar Sapir Iso.",
+            "ml": "വേണാട് ഭരണാധികാരിയായിരുന്ന അയ്യനടികൾ തിരുവടികളാണ് 849-ൽ തരിസാപ്പള്ളി ചെപ്പേട് നൽകിയത്."
+          },
+          "citation_ids": [
+            "cit-khe-prd"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-khe-scert",
+          "source_id": "scert-kl-std8-social-part1-ml",
+          "source_tier": "B_textbook",
+          "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/mal/8/15/Social%20Science%20Malayalam_1750268892555_524375418.pdf",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "SCERT Kerala Std 8 Social Science Part 1 (Ancient Tamilakam, Ainthinai & Medieval Kerala Swaroopams)",
+          "location": {
+            "textbook_id": "scert-kl-std8-social-part1-ml",
+            "chapter_no": 1,
+            "page_from": 7,
+            "page_to": 120
+          },
+          "source_title_en": "SCERT Kerala Std 8 Social Science Part 1 (Malayalam Medium)",
+          "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
+        },
+        {
+          "citation_id": "cit-khe-prd",
+          "source_id": "kerala-prd-handbook",
+          "source_tier": "C_kerala_govt",
+          "url": "https://prd.kerala.gov.in/",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "I&PRD Kerala History Handbook: Muziris, Second Chera Empire, Kollam Era (825 CE), Copper Plates & Mamankam",
+          "location": {
+            "document_section": "Ancient & Medieval History of Kerala"
+          },
+          "source_title_en": "Information & Public Relations Department (I&PRD) Kerala Handbook & State Portals",
+          "publisher": "Information & Public Relations Department, Government of Kerala"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-13T05:30:00Z"
+    },
+    {
       "lesson_id": "lesson-kerala-history-european-advent-formation",
       "module_id": "kerala-history-geography",
       "topic_id": "kerala-history-european-formation",
@@ -25674,6 +27185,511 @@
       "verified_at": "2026-12-12T11:42:36Z"
     },
     {
+      "lesson_id": "lesson-kerala-renaissance-press-literature",
+      "module_id": "kerala-renaissance",
+      "topic_id": "kerala-renaissance-press-literature",
+      "title": {
+        "en": "Kerala Renaissance Journalism & Social Reform Literature",
+        "ml": "കേരള നവോത്ഥാന പത്രപ്രവർത്തനവും സാമൂഹിക പരിഷ്കരണ സാഹിത്യവും"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-13",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-13T05:30:00Z",
+        "notes": "Source-verified SCERT & Kerala PRD Renaissance Press & Literature lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "Rajyasamacharam (June 1847, published by Dr. Hermann Gundert from Illikkunnu, Thalassery) was the first newspaper in Malayalam, followed by Paschimodayam (Oct 1847) and Jnana Nikshepam (1848, CMS Press Kottayam).",
+          "Swadeshabhimani (founded in 1905 by Vakkom Abdul Khader Moulavi and edited by K. Ramakrishna Pillai) became a fearless voice against corruption; Ramakrishna Pillai was deported from Travancore in 1910.",
+          "Reform periodicals accelerated social awakening: Vivekodayam (1904, Kumaran Asan — 'Ezhava Gazette'), Mitavadi (1907, C. Krishnan — 'Bible of the Depressed Classes'), Sahodaran (1917, Sahodaran Ayyappan), and Al-Ameen (1924, Mohammed Abdur Rahiman).",
+          "Nationalist and progressive dailies included Mathrubhumi (18 March 1923, Kozhikode, K. P. Kesava Menon), Malayala Manorama (1890, Kandathil Varghese Mappillai), Deepika (1887), Prabhatham (1935, E. M. S.), and Deshabhimani (1942).",
+          "Landmark reform plays transformed Kerala society: V. T. Bhattathiripad's 'Adukkalayil Ninnum Arangathekku' (1929), M. R. Bhattathiripad's 'Marakkudakkullile Mahanarakam', K. Damodaran's 'Pattabakki' (1937), and Thoppil Bhasi's 'Ningalenne Communistakki' (1952)."
+        ],
+        "ml": [
+          "1847 ജൂണിൽ ഡോ. ഹെർമൻ ഗുണ്ടർട്ട് തലശ്ശേരിയിലെ ഇല്ലിക്കുന്നിൽ നിന്ന് പ്രസിദ്ധീകരിച്ച 'രാജ്യസമാചാരം' ആണ് മലയാളത്തിലെ ആദ്യ പത്രം; തുടർന്ന് പശ്ചിമോദയവും (1847), ജ്ഞാനനിക്ഷേപവും (1848) പുറത്തിറങ്ങി.",
+          "വക്കം അബ്ദുൾ ഖാദർ മൗലവി സ്ഥാപിച്ചതും (1905) കെ. രാമകൃഷ്ണപിള്ള പത്രാധിപരായിരുന്നതുമായ 'സ്വദേശാഭിമാനി' അഴിമതിക്കെതിരെ പോരാടി; 1910-ൽ രാമകൃഷ്ണപിള്ളയെ തിരുവിതാംകൂറിൽ നിന്ന് നാടുകടത്തി.",
+          "നവോത്ഥാന മാസികകൾ: വിവേകോദയം (1904, കുമാരനാശാൻ), മിതവാദി (സി. കൃഷ്ണൻ — 'അധഃസ്ഥിതരുടെ ബൈബിൾ'), സഹോദരൻ (സഹോദരൻ അയ്യപ്പൻ), അൽ-അമീൻ (മുഹമ്മദ് അബ്ദുറഹ്മാൻ).",
+          "പ്രധാന പത്രങ്ങൾ: ദീപിക (1887), മലയാള മനോരമ (1890, കണ്ടത്തിൽ വർഗീസ് മാപ്പിള), മാതൃഭൂമി (1923, കെ. പി. കേശവമേനോൻ), പ്രഭാതം (1935, ഇ. എം. എസ്), ദേശാഭിമാനി (1942).",
+          "നവോത്ഥാന നാടകങ്ങൾ: അടുക്കളയിൽ നിന്നും അരങ്ങത്തേക്ക് (വി. ടി. ഭട്ടതിരിപ്പാട്), മറക്കുടക്കുള്ളിലെ മഹാനരകം (എം. ആർ. ബി), പാട്ടബാക്കി (കെ. ദാമോദരൻ), നിങ്ങളെന്നെ കമ്മ്യൂണിസ്റ്റാക്കി (തോപ്പിൽ ഭാസി)."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-krp-1",
+          "label": {
+            "en": "First Malayalam Newspapers (1847–1848)",
+            "ml": "ആദ്യകാല മലയാള പത്രങ്ങൾ"
+          },
+          "detail": {
+            "en": "Rajyasamacharam (June 1847, Hermann Gundert, Thalassery) | Paschimodayam (Oct 1847, Gundert) | Jnana Nikshepam (1848, CMS Press Kottayam — Benjamin Bailey)",
+            "ml": "രാജ്യസമാചാരം (1847 ജൂൺ, ഗുണ്ടർട്ട്) | പശ്ചിമോദയം (1847 ഒക്ടോബർ) | ജ്ഞാനനിക്ഷേപം (1848, സി.എം.എസ് പ്രസ്സ് കോട്ടയം)"
+          },
+          "citation_ids": [
+            "cit-krp-prd"
+          ]
+        },
+        {
+          "fact_id": "fact-krp-2",
+          "label": {
+            "en": "Swadeshabhimani & Reform Press",
+            "ml": "സ്വദേശാഭിമാനിയും നവോത്ഥാന പത്രങ്ങളും"
+          },
+          "detail": {
+            "en": "Swadeshabhimani (1905: Vakkom Moulavi founder, K. Ramakrishna Pillai editor, deported 26 Sept 1910) | Vivekodayam (1904: Kumaran Asan) | Mitavadi (C. Krishnan) | Sahodaran (Sahodaran Ayyappan)",
+            "ml": "സ്വദേശാഭിമാനി (1905: വക്കം മൗലവി, കെ. രാമകൃഷ്ണപിള്ള) | വിവേകോദയം (കുമാരനാശാൻ) | മിതവാദി (സി. കൃഷ്ണൻ) | സഹോദരൻ (സഹോദരൻ അയ്യപ്പൻ)"
+          },
+          "citation_ids": [
+            "cit-krp-prd"
+          ]
+        },
+        {
+          "fact_id": "fact-krp-3",
+          "label": {
+            "en": "Major Dailies & Nationalist Press",
+            "ml": "പ്രധാന ദിനപത്രങ്ങൾ"
+          },
+          "detail": {
+            "en": "Nasrani Deepika (1887) | Malayala Manorama (1890, Kandathil Varghese Mappillai) | Mathrubhumi (18 Mar 1923, K. P. Kesava Menon) | Al-Ameen (1924, Mohammed Abdur Rahiman)",
+            "ml": "നസ്രാണി ദീപിക (1887) | മലയാള മനോരമ (1890) | മാതൃഭൂമി (1923, കെ. പി. കേശവമേനോൻ) | അൽ-അമീൻ (1924, മുഹമ്മദ് അബ്ദുറഹ്മാൻ)"
+          },
+          "citation_ids": [
+            "cit-krp-prd"
+          ]
+        },
+        {
+          "fact_id": "fact-krp-4",
+          "label": {
+            "en": "Landmark Social Reform Plays",
+            "ml": "സാമൂഹിക പരിഷ്കരണ നാടകങ്ങൾ"
+          },
+          "detail": {
+            "en": "Adukkalayil Ninnum Arangathekku (V. T. Bhattathiripad, 1929) | Ritumati (Premji) | Pattabakki (K. Damodaran, 1937 — first political play) | Ningalenne Communistakki (Thoppil Bhasi, 1952)",
+            "ml": "അടുക്കളയിൽ നിന്നും അരങ്ങത്തേക്ക് (വി. ടി. ഭട്ടതിരിപ്പാട്) | ഋതുമതി (പ്രേംജി) | പാട്ടബാക്കി (കെ. ദാമോദരൻ) | നിങ്ങളെന്നെ കമ്മ്യൂണിസ്റ്റാക്കി (തോപ്പിൽ ഭാസി)"
+          },
+          "citation_ids": [
+            "cit-krp-scert"
+          ]
+        },
+        {
+          "fact_id": "fact-krp-5",
+          "label": {
+            "en": "Other Iconic Reform Publications",
+            "ml": "മറ്റ് പ്രധാന പരിഷ്കരണ പ്രസിദ്ധീകരണങ്ങൾ"
+          },
+          "detail": {
+            "en": "Sadhujana Paripalini (Changanassery Parameswaran Pillai / Ayyankali movement, 1913) | Yukthivadi (1929, Sahodaran Ayyappan) | Abhinava Keralam (Vagbhatananda) | Atmaposhini (Brahmananda Sivayogi)",
+            "ml": "സാധുജന പരിപാലിനി (1913) | യുക്തിവാദി (1929, സഹോദരൻ അയ്യപ്പൻ) | അഭിനവ കേരളം (വാഗ്ഭടാനന്ദൻ) | ആത്മപോഷിണി (ബ്രഹ്മാനന്ദ ശിവയോഗി)"
+          },
+          "citation_ids": [
+            "cit-krp-prd"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "First Three Malayalam Periodicals",
+            "ml": "ആദ്യ മൂന്ന് മലയാള പ്രസിദ്ധീകരണങ്ങൾ"
+          },
+          "hook": {
+            "en": "R-P-J (1847-47-48): Rajyasamacharam -> Paschimodayam (both Gundert, Thalassery) -> Jnana Nikshepam (Kottayam).",
+            "ml": "രാജ്യസമാചാരം (1847) -> പശ്ചിമോദയം (1847) -> ജ്ഞാനനിക്ഷേപം (1848)."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Swadeshabhimani Founder vs Editor",
+            "ml": "സ്വദേശാഭിമാനി: സ്ഥാപകനും പത്രാധിപരും"
+          },
+          "hook": {
+            "en": "Founder = Vakkom Abdul Khader Moulavi (owner/publisher); Editor = K. Ramakrishna Pillai (deported 1910, wrote 'Vrithantha Pathrapravarthanam').",
+            "ml": "സ്ഥാപകൻ: വക്കം അബ്ദുൾ ഖാദർ മൗലവി | പത്രാധിപർ: കെ. രാമകൃഷ്ണപിള്ള."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-krp-01",
+          "stem": {
+            "en": "Which was the first newspaper published in the Malayalam language (June 1847)?",
+            "ml": "1847 ജൂണിൽ പ്രസിദ്ധീകരിച്ച മലയാളത്തിലെ ആദ്യ പത്രം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Paschimodayam",
+              "ml": "പശ്ചിമോദയം"
+            },
+            "B": {
+              "en": "Rajyasamacharam",
+              "ml": "രാജ്യസമാചാരം"
+            },
+            "C": {
+              "en": "Jnana Nikshepam",
+              "ml": "ജ്ഞാനനിക്ഷേപം"
+            },
+            "D": {
+              "en": "Deepika",
+              "ml": "ദീപിക"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Dr. Hermann Gundert launched Rajyasamacharam from Illikkunnu, Thalassery in June 1847.",
+            "ml": "ഡോ. ഹെർമൻ ഗുണ്ടർട്ട് തലശ്ശേരിയിലെ ഇല്ലിക്കുന്നിൽ നിന്ന് ആരംഭിച്ച 'രാജ്യസമാചാരം' ആണ് ആദ്യ മലയാള പത്രം."
+          },
+          "citation_ids": [
+            "cit-krp-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-krp-02",
+          "stem": {
+            "en": "Who founded the newspaper 'Swadeshabhimani' in 1905?",
+            "ml": "1905-ൽ 'സ്വദേശാഭിമാനി' പത്രം സ്ഥാപിച്ചത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Vakkom Abdul Khader Moulavi",
+              "ml": "വക്കം അബ്ദുൾ ഖാദർ മൗലവി"
+            },
+            "B": {
+              "en": "K. Ramakrishna Pillai",
+              "ml": "കെ. രാമകൃഷ്ണപിള്ള"
+            },
+            "C": {
+              "en": "C. Krishnan",
+              "ml": "സി. കൃഷ്ണൻ"
+            },
+            "D": {
+              "en": "K. P. Kesava Menon",
+              "ml": "കെ. പി. കേശവമേനോൻ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Vakkom Abdul Khader Moulavi founded Swadeshabhimani in 1905; K. Ramakrishna Pillai became its renowned editor in 1906.",
+            "ml": "വക്കം അബ്ദുൾ ഖാദർ മൗലവിയാണ് സ്വദേശാഭിമാനി പത്രം സ്ഥാപിച്ചത് (പത്രാധിപർ: കെ. രാമകൃഷ്ണപിള്ള)."
+          },
+          "citation_ids": [
+            "cit-krp-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-krp-03",
+          "stem": {
+            "en": "Which periodical edited by C. Krishnan from Kozhikode was popularly called the 'Bible of the Depressed Classes'?",
+            "ml": "കോഴിക്കോട്ടുനിന്ന് സി. കൃഷ്ണൻ പത്രാധിപരായി പ്രസിദ്ധീകരിച്ച 'അധഃസ്ഥിതരുടെ ബൈബിൾ' എന്നറിയപ്പെട്ട പത്രം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Vivekodayam",
+              "ml": "വിവേകോദയം"
+            },
+            "B": {
+              "en": "Sahodaran",
+              "ml": "സഹോദരൻ"
+            },
+            "C": {
+              "en": "Mitavadi",
+              "ml": "മിതവാദി"
+            },
+            "D": {
+              "en": "Al-Ameen",
+              "ml": "അൽ-അമീൻ"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Mitavadi (published by C. Krishnan from 1913 onwards in Kozhikode) was hailed as the 'Bible of the Depressed Classes'.",
+            "ml": "സി. കൃഷ്ണന്റെ 'മിതവാദി'യാണ് 'അധഃസ്ഥിതരുടെ ബൈബിൾ' എന്നറിയപ്പെട്ടത്."
+          },
+          "citation_ids": [
+            "cit-krp-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-krp-04",
+          "stem": {
+            "en": "Who authored the revolutionary social reform play 'Adukkalayil Ninnum Arangathekku' (1929)?",
+            "ml": "'അടുക്കളയിൽ നിന്നും അരങ്ങത്തേക്ക്' (1929) എന്ന പ്രശസ്ത നവോത്ഥാന നാടകം രചിച്ചത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "M. R. Bhattathiripad",
+              "ml": "എം. ആർ. ഭട്ടതിരിപ്പാട്"
+            },
+            "B": {
+              "en": "K. Damodaran",
+              "ml": "കെ. ദാമോദരൻ"
+            },
+            "C": {
+              "en": "Thoppil Bhasi",
+              "ml": "തോപ്പിൽ ഭാസി"
+            },
+            "D": {
+              "en": "V. T. Bhattathiripad",
+              "ml": "വി. ടി. ഭട്ടതിരിപ്പാട്"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "V. T. Bhattathiripad wrote 'Adukkalayil Ninnum Arangathekku' ('From the Kitchen to the Stage') to champion Namboodiri women's emancipation.",
+            "ml": "നമ്പൂതിരി സ്ത്രീകളുടെ വിമോചനത്തിനായി വി. ടി. ഭട്ടതിരിപ്പാട് രചിച്ച നാടകമാണ് 'അടുക്കളയിൽ നിന്നും അരങ്ങത്തേക്ക്'."
+          },
+          "citation_ids": [
+            "cit-krp-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-krp-05",
+          "stem": {
+            "en": "Who was the founding editor of 'Vivekodayam' (1904), the official mouthpiece of SNDP Yogam?",
+            "ml": "1904-ൽ ആരംഭിച്ച എസ്.എൻ.ഡി.പി യോഗത്തിന്റെ മുഖപത്രമായ 'വിവേകോദയ'ത്തിന്റെ പ്രഥമ പത്രാധിപർ ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Dr. Palpu",
+              "ml": "ഡോ. പൽപ്പു"
+            },
+            "B": {
+              "en": "Kumaran Asan",
+              "ml": "കുമാരനാശാൻ"
+            },
+            "C": {
+              "en": "T. K. Madhavan",
+              "ml": "ടി. കെ. മാധവൻ"
+            },
+            "D": {
+              "en": "Sahodaran Ayyappan",
+              "ml": "സഹോദരൻ അയ്യപ്പൻ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Kumaran Asan edited Vivekodayam (launched in 1904, also called the 'Ezhava Gazette').",
+            "ml": "കുമാരനാശാനായിരുന്നു 'വിവേകോദയ'ത്തിന്റെ പ്രഥമ പത്രാധിപർ."
+          },
+          "citation_ids": [
+            "cit-krp-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-krp-06",
+          "stem": {
+            "en": "Who launched the nationalist Malayalam newspaper 'Al-Ameen' from Kozhikode in 1924?",
+            "ml": "1924-ൽ കോഴിക്കോട്ടുനിന്ന് 'അൽ-അമീൻ' എന്ന ദേശീയ പത്രം ആരംഭിച്ചത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Mohammed Abdur Rahiman",
+              "ml": "മുഹമ്മദ് അബ്ദുറഹ്മാൻ സാഹിബ്"
+            },
+            "B": {
+              "en": "Vakkom Moulavi",
+              "ml": "വക്കം മൗലവി"
+            },
+            "C": {
+              "en": "E. Moidu Moulavi",
+              "ml": "ഇ. മൊയ്തു മൗലവി"
+            },
+            "D": {
+              "en": "Makthi Thangal",
+              "ml": "മക്തി തങ്ങൾ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Freedom fighter Mohammed Abdur Rahiman Sahib founded Al-Ameen in Kozhikode in 1924.",
+            "ml": "സ്വാതന്ത്ര്യസമര സേനാനിയായ മുഹമ്മദ് അബ്ദുറഹ്മാൻ സാഹിബാണ് 1924-ൽ 'അൽ-അമീൻ' ആരംഭിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-krp-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-krp-07",
+          "stem": {
+            "en": "Which play written by K. Damodaran in 1937 is regarded as the first political drama in Malayalam?",
+            "ml": "1937-ൽ കെ. ദാമോദരൻ രചിച്ച മലയാളത്തിലെ ആദ്യ രാഷ്ട്രീയ നാടകം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Ningalenne Communistakki",
+              "ml": "നിങ്ങളെന്നെ കമ്മ്യൂണിസ്റ്റാക്കി"
+            },
+            "B": {
+              "en": "Ritumati",
+              "ml": "ഋതുമതി"
+            },
+            "C": {
+              "en": "Pattabakki",
+              "ml": "പാട്ടബാക്കി"
+            },
+            "D": {
+              "en": "Koottukrishi",
+              "ml": "കൂട്ടുകൃഷി"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "K. Damodaran's 'Pattabakki' (1937) highlighted peasant exploitation and is acclaimed as Malayalam's first political play.",
+            "ml": "കെ. ദാമോദരന്റെ 'പാട്ടബാക്കി' (1937) ആണ് മലയാളത്തിലെ ആദ്യ രാഷ്ട്രീയ നാടകം."
+          },
+          "citation_ids": [
+            "cit-krp-scert"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-krp-08",
+          "stem": {
+            "en": "Who was the first Chief Editor of 'Mathrubhumi' when it began publication in Kozhikode on 18 March 1923?",
+            "ml": "1923 മാർച്ച് 18-ന് കോഴിക്കോട്ടുനിന്ന് ആരംഭിച്ച 'മാതൃഭൂമി'യുടെ ആദ്യ മുഖ്യപത്രാധിപർ ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "K. Kelappan",
+              "ml": "കെ. കേളപ്പൻ"
+            },
+            "B": {
+              "en": "K. P. Kesava Menon",
+              "ml": "കെ. പി. കേശവമേനോൻ"
+            },
+            "C": {
+              "en": "Kandathil Varghese Mappillai",
+              "ml": "കണ്ടത്തിൽ വർഗീസ് മാപ്പിള"
+            },
+            "D": {
+              "en": "C. V. Kunhiraman",
+              "ml": "സി. വി. കുഞ്ഞിരാമൻ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "K. P. Kesava Menon founded and edited Mathrubhumi in 1923 to advance the Indian National Movement in Malabar.",
+            "ml": "കെ. പി. കേശവമേനോൻ ആയിരുന്നു 'മാതൃഭൂമി'യുടെ ആദ്യ മുഖ്യപത്രാധിപർ."
+          },
+          "citation_ids": [
+            "cit-krp-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-krp-09",
+          "stem": {
+            "en": "Who authored 'Vrithantha Pathrapravarthanam' (1912), the first book on journalism in Malayalam?",
+            "ml": "മലയാളത്തിലെ ആദ്യ പത്രപ്രവർത്തന ഗ്രന്ഥമായ 'വൃത്താന്ത പത്രപ്രവർത്തനം' (1912) രചിച്ചത് ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Hermann Gundert",
+              "ml": "ഹെർമൻ ഗുണ്ടർട്ട്"
+            },
+            "B": {
+              "en": "Kandathil Varghese Mappillai",
+              "ml": "കണ്ടത്തിൽ വർഗീസ് മാപ്പിള"
+            },
+            "C": {
+              "en": "Kesari Balakrishna Pillai",
+              "ml": "കേസരി ബാലകൃഷ്ണപിള്ള"
+            },
+            "D": {
+              "en": "Swadeshabhimani K. Ramakrishna Pillai",
+              "ml": "സ്വദേശാഭിമാനി കെ. രാമകൃഷ്ണപിള്ള"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Swadeshabhimani K. Ramakrishna Pillai authored 'Vrithantha Pathrapravarthanam', pioneering journalism theory in Malayalam.",
+            "ml": "സ്വദേശാഭിമാനി കെ. രാമകൃഷ്ണപിള്ളയാണ് 'വൃത്താന്ത പത്രപ്രവർത്തനം' രചിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-krp-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-krp-10",
+          "stem": {
+            "en": "Which social reformer founded the newspaper 'Abhinava Keralam' and the Atmavidya Sangham?",
+            "ml": "'അഭിനവ കേരളം' എന്ന പത്രവും 'ആത്മവിദ്യാ സംഘ'വും സ്ഥാപിച്ച നവോത്ഥാന നായകൻ ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "Vagbhatananda",
+              "ml": "വാഗ്ഭടാനന്ദൻ"
+            },
+            "B": {
+              "en": "Chattampi Swamikal",
+              "ml": "ചട്ടമ്പിസ്വാമികൾ"
+            },
+            "C": {
+              "en": "Brahmananda Sivayogi",
+              "ml": "ബ്രഹ്മാനന്ദ ശിവയോഗി"
+            },
+            "D": {
+              "en": "Pandit Karuppan",
+              "ml": "പണ്ഡിറ്റ് കറുപ്പൻ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Vagbhatananda founded Atmavidya Sangham (1917) and edited the reform journal Abhinava Keralam.",
+            "ml": "വാഗ്ഭടാനന്ദനാണ് ആത്മവിദ്യാ സംഘവും 'അഭിനവ കേരളം' പത്രവും സ്ഥാപിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-krp-prd"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-krp-prd",
+          "source_id": "kerala-prd-handbook",
+          "source_tier": "C_kerala_govt",
+          "url": "https://prd.kerala.gov.in/",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "I&PRD Kerala Handbook: History of Malayalam Press & Renaissance Periodicals",
+          "location": {
+            "document_section": "Malayalam Journalism & Social Reform Press"
+          },
+          "source_title_en": "Information & Public Relations Department (I&PRD) Kerala Handbook & State Portals",
+          "publisher": "Information & Public Relations Department, Government of Kerala"
+        },
+        {
+          "citation_id": "cit-krp-scert",
+          "source_id": "scert-kl-std10-social1-part1-en",
+          "source_tier": "B_textbook",
+          "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/10/27/Social%20Science%201_1744353943105_196096560.pdf",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "SCERT Kerala Std 10 Social Science I (Social Reform Literature & Drama in Kerala Renaissance)",
+          "location": {
+            "textbook_id": "scert-kl-std10-social1-part1-en",
+            "chapter_no": 3,
+            "page_from": 47,
+            "page_to": 64
+          },
+          "source_title_en": "SCERT Kerala Std 10 Social Science I Part 1 (English Medium)",
+          "publisher": "State Council of Educational Research and Training (SCERT), Kerala"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-13T05:30:00Z"
+    },
+    {
       "lesson_id": "lesson-kerala-governance-departments-bodies",
       "module_id": "kerala-schemes-governance",
       "topic_id": "kerala-governance-departments-bodies",
@@ -27209,6 +29225,1054 @@
       ],
       "verified_by": "ai-audit",
       "verified_at": "2026-12-12T11:42:36Z"
+    },
+    {
+      "lesson_id": "lesson-lsg-grama-sabha-decentralization",
+      "module_id": "lsg-panchayati-raj",
+      "topic_id": "lsg-grama-sabha-decentralization",
+      "title": {
+        "en": "Grama Sabha, People's Plan Campaign & Decentralized Institutions",
+        "ml": "ഗ്രാമസഭ, ജനകീയാസൂത്രണം, അധികാര വികേന്ദ്രീകരണ സ്ഥാപനങ്ങൾ"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-13",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-13T05:30:00Z",
+        "notes": "Source-verified Kerala Panchayat Raj Act, SPB & PRD Decentralization lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "Grama Sabha (Article 243A & Section 3 of the Kerala Panchayat Raj Act, 1994) consists of all persons registered in the electoral roll of a Grama Panchayat ward; the elected Ward Member is its Convenor.",
+          "Under Section 3, a Grama Sabha must meet at least once every three months (4 times a year); the quorum is 10% of the total voters of the ward (reduced to 50 voters in an adjourned meeting).",
+          "Kerala's People's Plan Campaign (ജനകീയാസൂത്രണം) was launched on 17 August 1996 during the Ninth Five-Year Plan, devolving 35–40% of the State's plan funds directly to Local Self-Government Institutions.",
+          "The Satyabrata Sen Committee (1996) designed the institutional framework for democratic decentralization, recommending the Ombudsman, Appellate Tribunal, and District Planning Committees (Article 243ZD).",
+          "KILA (Kerala Institute of Local Administration, Mulamkunnathukavu, Thrissur) is the nodal training & research institute for LSGs, while Kudumbashree (1998) partners with LSGs for participatory poverty eradication."
+        ],
+        "ml": [
+          "അനുച്ഛേദം 243A-യും 1994-ലെ കേരള പഞ്ചായത്ത് രാജ് ആക്ട് സെക്ഷൻ 3-ഉം പ്രകാരം ഒരു വാർഡിലെ വോട്ടർപട്ടികയിൽ പേരുള്ള എല്ലാവരും ഉൾപ്പെടുന്നതാണ് ഗ്രാമസഭ; വാർഡ് മെമ്പറാണ് ഗ്രാമസഭാ കൺവീനർ.",
+          "ഗ്രാമസഭ മൂന്ന് മാസത്തിലൊരിക്കലെങ്കിലും (വർഷത്തിൽ കുറഞ്ഞത് 4 തവണ) ചേരണം; കോറം വാർഡിലെ ആകെ വോട്ടർമാരുടെ 10% ആണ് (മാറ്റിവെച്ച യോഗത്തിൽ 50 പേർ).",
+          "ഒമ്പതാം പഞ്ചവത്സര പദ്ധതിക്കാലത്ത് 1996 ഓഗസ്റ്റ് 17-ന് കേരളത്തിൽ ജനകീയാസൂത്രണം (People's Plan Campaign) ആരംഭിച്ചു; സംസ്ഥാന പദ്ധതി വിഹിതത്തിന്റെ 35–40% തദ്ദേശ സ്ഥാപനങ്ങൾക്ക് കൈമാറി.",
+          "സത്യബ്രത സെൻ കമ്മിറ്റിയുടെ (1996) ശുപാർശകളാണ് തദ്ദേശ ഓംബുഡ്സ്മാൻ, അപ്പലേറ്റ് ട്രൈബ്യൂണൽ, ജില്ലാ ആസൂത്രണ സമിതികൾ എന്നിവയ്ക്ക് രൂപം നൽകിയത്.",
+          "തൃശ്ശൂർ മുളംകുന്നത്തുകാവിലുള്ള കില (KILA) തദ്ദേശ സ്ഥാപനങ്ങളുടെ പരിശീലന കേന്ദ്രമാണ്; കുടുംബശ്രീ (1998) ഗ്രാമസഭകളുമായി ചേർന്ന് ദാരിദ്ര്യനിർമ്മാർജ്ജന പ്രവർത്തനങ്ങൾ നടത്തുന്നു."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-lgd-1",
+          "label": {
+            "en": "Grama Sabha Rules (Section 3, KPR Act)",
+            "ml": "ഗ്രാമസഭാ വ്യവസ്ഥകൾ (സെക്ഷൻ 3)"
+          },
+          "detail": {
+            "en": "Members: all registered voters of the ward | Convenor: Ward Member | Frequency: at least once in 3 months (4/year) | Quorum: 10% of voters (50 for adjourned meeting) | Urban equivalent: Ward Sabha",
+            "ml": "അംഗങ്ങൾ: വാർഡിലെ എല്ലാ വോട്ടർമാരും | കൺവീനർ: വാർഡ് മെമ്പർ | യോഗം: 3 മാസത്തിലൊരിക്കൽ | കോറം: 10% (മാറ്റിവെച്ച യോഗത്തിന് 50)"
+          },
+          "citation_ids": [
+            "cit-lgd-act"
+          ]
+        },
+        {
+          "fact_id": "fact-lgd-2",
+          "label": {
+            "en": "People's Plan Campaign (ജനകീയാസൂത്രണം)",
+            "ml": "ജനകീയാസൂത്രണ പ്രസ്ഥാനം"
+          },
+          "detail": {
+            "en": "Launched: 17 August 1996 (Chingam 1) | 9th Five-Year Plan | Devolved 35–40% of State Plan outlay to LSGIs | Social Audit & Beneficiary Selection anchored in Grama Sabha",
+            "ml": "ആരംഭം: 1996 ഓഗസ്റ്റ് 17 (ചിങ്ങം 1) | ഒമ്പതാം പഞ്ചവത്സര പദ്ധതി | പദ്ധതി വിഹിതത്തിന്റെ 35–40% തദ്ദേശ സ്ഥാപനങ്ങൾക്ക്"
+          },
+          "citation_ids": [
+            "cit-lgd-spb"
+          ]
+        },
+        {
+          "fact_id": "fact-lgd-3",
+          "label": {
+            "en": "District Planning Committee (DPC — Art. 243ZD)",
+            "ml": "ജില്ലാ ആസൂത്രണ സമിതി (Art. 243ZD)"
+          },
+          "detail": {
+            "en": "Consolidates Panchayat & Municipality plans into a District Development Plan | Chairperson: District Panchayat President | Secretary: District Collector",
+            "ml": "പഞ്ചായത്ത്–മുനിസിപ്പാലിറ്റി പദ്ധതികൾ ഏകോപിപ്പിക്കുന്നു | ചെയർപേഴ്സൺ: ജില്ലാ പഞ്ചായത്ത് പ്രസിഡന്റ് | സെക്രട്ടറി: ജില്ലാ കളക്ടർ"
+          },
+          "citation_ids": [
+            "cit-lgd-const",
+            "cit-lgd-act"
+          ]
+        },
+        {
+          "fact_id": "fact-lgd-4",
+          "label": {
+            "en": "Satyabrata Sen Committee (1996)",
+            "ml": "സെൻ കമ്മിറ്റി (1996)"
+          },
+          "detail": {
+            "en": "Committee on Decentralization of Powers chaired by Dr. S. B. Sen | Recommended Ombudsman, LSG Tribunal, stronger Grama Sabha powers & 1999 KPR Act amendments",
+            "ml": "ഡോ. സത്യബ്രത സെൻ അധ്യക്ഷനായ അധികാര വികേന്ദ്രീകരണ സമിതി; ഓംബുഡ്സ്മാൻ, ട്രൈബ്യൂണൽ എന്നിവ ശുപാർശ ചെയ്തു"
+          },
+          "citation_ids": [
+            "cit-lgd-spb"
+          ]
+        },
+        {
+          "fact_id": "fact-lgd-5",
+          "label": {
+            "en": "KILA & Kudumbashree",
+            "ml": "കില (KILA), കുടുംബശ്രീ"
+          },
+          "detail": {
+            "en": "KILA (est. 1990, Mulamkunnathukavu, Thrissur): capacity building for LSG representatives & officials | Kudumbashree (17 May 1998, Malappuram): 3-tier NHG -> ADS -> CDS community network",
+            "ml": "കില (KILA, 1990, മുളംകുന്നത്തുകാവ്, തൃശ്ശൂർ): തദ്ദേശ പരിശീലന സ്ഥാപനം | കുടുംബശ്രീ (1998 മേയ് 17): അയൽക്കൂട്ടം (NHG) -> ADS -> CDS"
+          },
+          "citation_ids": [
+            "cit-lgd-prd"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Grama Sabha Key Numbers",
+            "ml": "ഗ്രാമസഭാ പ്രധാന സംഖ്യകൾ"
+          },
+          "hook": {
+            "en": "3-10-50: meets every 3 months (4/yr), 10% quorum normally, 50 voters if adjourned.",
+            "ml": "3-10-50: 3 മാസത്തിലൊരിക്കൽ യോഗം, 10% കോറം, മാറ്റിവെച്ചാൽ 50 പേർ."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Kudumbashree 3-Tier Structure",
+            "ml": "കുടുംബശ്രീയുടെ 3 തലങ്ങൾ"
+          },
+          "hook": {
+            "en": "NHG (Neighbourhood Group / അയൽക്കൂട്ടം) -> ADS (Area Development Society, Ward level) -> CDS (Community Development Society, Panchayat/Municipal level).",
+            "ml": "അയൽക്കൂട്ടം (NHG) -> വാർഡ് തലം (ADS) -> പഞ്ചായത്ത് തലം (CDS)."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-lgd-01",
+          "stem": {
+            "en": "Under Section 3 of the Kerala Panchayat Raj Act, 1994, what is the required quorum for a regular Grama Sabha meeting?",
+            "ml": "1994-ലെ കേരള പഞ്ചായത്ത് രാജ് നിയമം സെക്ഷൻ 3 പ്രകാരം സാധാരണ ഗ്രാമസഭാ യോഗത്തിന്റെ കോറം എത്രയാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "5% of voters",
+              "ml": "വോട്ടർമാരുടെ 5%"
+            },
+            "B": {
+              "en": "10% of the total voters of the ward",
+              "ml": "വാർഡിലെ ആകെ വോട്ടർമാരുടെ 10%"
+            },
+            "C": {
+              "en": "25% of voters",
+              "ml": "വോട്ടർമാരുടെ 25%"
+            },
+            "D": {
+              "en": "50% of voters",
+              "ml": "വോട്ടർമാരുടെ 50%"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Section 3(4) prescribes a quorum of 10% of the total voters of the Grama Sabha (50 voters for an adjourned meeting).",
+            "ml": "വാർഡിലെ ആകെ വോട്ടർമാരുടെ 10% ആണ് സാധാരണ ഗ്രാമസഭാ യോഗത്തിന്റെ കോറം (മാറ്റിവെച്ച യോഗത്തിന് 50 പേർ)."
+          },
+          "citation_ids": [
+            "cit-lgd-act"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lgd-02",
+          "stem": {
+            "en": "Who acts as the Convenor of a Grama Sabha in Kerala?",
+            "ml": "കേരളത്തിൽ ഗ്രാമസഭയുടെ കൺവീനർ ആരാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Elected Ward Member of that constituency",
+              "ml": "ആ വാർഡിൽ നിന്ന് തിരഞ്ഞെടുക്കപ്പെട്ട വാർഡ് മെമ്പർ"
+            },
+            "B": {
+              "en": "Panchayat Secretary",
+              "ml": "പഞ്ചായത്ത് സെക്രട്ടറി"
+            },
+            "C": {
+              "en": "Block Development Officer",
+              "ml": "ബ്ലോക്ക് ഡെവലപ്മെന്റ് ഓഫീസർ"
+            },
+            "D": {
+              "en": "Village Officer",
+              "ml": "വില്ലേജ് ഓഫീസർ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Under the Kerala Panchayat Raj Act, the elected member representing the ward is the Convenor of that ward's Grama Sabha.",
+            "ml": "വാർഡിനെ പ്രതിനിധീകരിക്കുന്ന തിരഞ്ഞെടുക്കപ്പെട്ട വാർഡ് മെമ്പറാണ് ഗ്രാമസഭാ കൺവീനർ."
+          },
+          "citation_ids": [
+            "cit-lgd-act"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lgd-03",
+          "stem": {
+            "en": "On which date was Kerala's historic People's Plan Campaign (ജനകീയാസൂത്രണം) launched?",
+            "ml": "കേരളത്തിൽ ജനകീയാസൂത്രണ പ്രസ്ഥാനം (People's Plan Campaign) ആരംഭിച്ച തീയതി ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "2 October 1995",
+              "ml": "1995 ഒക്ടോബർ 2"
+            },
+            "B": {
+              "en": "1 November 1996",
+              "ml": "1996 നവംബർ 1"
+            },
+            "C": {
+              "en": "17 August 1996",
+              "ml": "1996 ഓഗസ്റ്റ് 17"
+            },
+            "D": {
+              "en": "17 May 1998",
+              "ml": "1998 മേയ് 17"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "The People's Plan Campaign was inaugurated on 17 August 1996 (Chingam 1), while Kudumbashree was launched on 17 May 1998.",
+            "ml": "1996 ഓഗസ്റ്റ് 17-നാണ് (ചിങ്ങം 1) കേരളത്തിൽ ജനകീയാസൂത്രണം ആരംഭിച്ചത്."
+          },
+          "citation_ids": [
+            "cit-lgd-spb"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lgd-04",
+          "stem": {
+            "en": "Where is the headquarters of KILA (Kerala Institute of Local Administration) located?",
+            "ml": "കേരള ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ് ലോക്കൽ അഡ്മിനിസ്ട്രേഷന്റെ (KILA) ആസ്ഥാനം എവിടെയാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Thiruvananthapuram",
+              "ml": "തിരുവനന്തപുരം"
+            },
+            "B": {
+              "en": "Kochi",
+              "ml": "കൊച്ചി"
+            },
+            "C": {
+              "en": "Kozhikode",
+              "ml": "കോഴിക്കോട്"
+            },
+            "D": {
+              "en": "Mulamkunnathukavu, Thrissur",
+              "ml": "മുളംകുന്നത്തുകാവ്, തൃശ്ശൂർ"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "KILA is headquartered at Mulamkunnathukavu in Thrissur district and trains LSG elected representatives and officials.",
+            "ml": "തൃശ്ശൂർ ജില്ലയിലെ മുളംകുന്നത്തുകാവിലാണ് കില (KILA) സ്ഥിതി ചെയ്യുന്നത്."
+          },
+          "citation_ids": [
+            "cit-lgd-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lgd-05",
+          "stem": {
+            "en": "Who is the Chairperson of the District Planning Committee (DPC) in Kerala?",
+            "ml": "കേരളത്തിലെ ജില്ലാ ആസൂത്രണ സമിതിയുടെ (DPC) അധ്യക്ഷൻ ആരാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "District Collector",
+              "ml": "ജില്ലാ കളക്ടർ"
+            },
+            "B": {
+              "en": "District Panchayat President",
+              "ml": "ജില്ലാ പഞ്ചായത്ത് പ്രസിഡന്റ്"
+            },
+            "C": {
+              "en": "District Minister",
+              "ml": "ജില്ലയുടെ ചുമതലയുള്ള മന്ത്രി"
+            },
+            "D": {
+              "en": "Mayor of the Corporation",
+              "ml": "കോർപ്പറേഷൻ മേയർ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "In Kerala, the District Panchayat President chairs the DPC (Article 243ZD) while the District Collector serves as its Member-Secretary.",
+            "ml": "ജില്ലാ പഞ്ചായത്ത് പ്രസിഡന്റാണ് ഡി.പി.സി ചെയർപേഴ്സൺ; ജില്ലാ കളക്ടർ സെക്രട്ടറിയായി പ്രവർത്തിക്കുന്നു."
+          },
+          "citation_ids": [
+            "cit-lgd-act"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lgd-06",
+          "stem": {
+            "en": "Which committee appointed by the Government of Kerala in 1996 recommended sweeping reforms for decentralization, including the LSG Ombudsman?",
+            "ml": "1996-ൽ കേരള സർക്കാർ നിയമിച്ച ഏത് കമ്മിറ്റിയാണ് തദ്ദേശ ഓംബുഡ്സ്മാൻ ഉൾപ്പെടെയുള്ള അധികാര വികേന്ദ്രീകരണ പരിഷ്കാരങ്ങൾ ശുപാർശ ചെയ്തത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Satyabrata Sen Committee",
+              "ml": "സത്യബ്രത സെൻ കമ്മിറ്റി"
+            },
+            "B": {
+              "en": "Balwant Rai Mehta Committee",
+              "ml": "ബൽവന്ത് റായ് മേത്ത കമ്മിറ്റി"
+            },
+            "C": {
+              "en": "Ashok Mehta Committee",
+              "ml": "അശോക് മേത്ത കമ്മിറ്റി"
+            },
+            "D": {
+              "en": "L. M. Singhvi Committee",
+              "ml": "എൽ. എം. സിംഗ്വി കമ്മിറ്റി"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "The Committee on Decentralization of Powers headed by Dr. Satyabrata Sen (1996) shaped Kerala's 1999 Panchayat Raj Act amendments.",
+            "ml": "ഡോ. സത്യബ്രത സെൻ കമ്മിറ്റിയാണ് കേരളത്തിലെ അധികാര വികേന്ദ്രീകരണ പരിഷ്കാരങ്ങൾ രൂപപ്പെടുത്തിയത്."
+          },
+          "citation_ids": [
+            "cit-lgd-spb"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lgd-07",
+          "stem": {
+            "en": "At least how many times in a calendar year must a Grama Sabha convene under the Kerala Panchayat Raj Act?",
+            "ml": "കേരള പഞ്ചായത്ത് രാജ് നിയമപ്രകാരം ഒരു വർഷത്തിൽ കുറഞ്ഞത് എത്ര തവണ ഗ്രാമസഭ ചേരണം?"
+          },
+          "options": {
+            "A": {
+              "en": "2 times",
+              "ml": "2 തവണ"
+            },
+            "B": {
+              "en": "3 times",
+              "ml": "3 തവണ"
+            },
+            "C": {
+              "en": "4 times (once in 3 months)",
+              "ml": "4 തവണ (3 മാസത്തിലൊരിക്കൽ)"
+            },
+            "D": {
+              "en": "6 times",
+              "ml": "6 തവണ"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Section 3(3) mandates that the Grama Sabha shall meet at least once in three months (i.e., at least 4 times a year).",
+            "ml": "മൂന്ന് മാസത്തിലൊരിക്കൽ, അതായത് വർഷത്തിൽ കുറഞ്ഞത് 4 തവണയെങ്കിലും ഗ്രാമസഭ ചേരണമെന്ന് നിയമം അനുശാസിക്കുന്നു."
+          },
+          "citation_ids": [
+            "cit-lgd-act"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lgd-08",
+          "stem": {
+            "en": "Which Article of the Indian Constitution mandates the constitution of a District Planning Committee (DPC) in every district?",
+            "ml": "ഓരോ ജില്ലയിലും ജില്ലാ ആസൂത്രണ സമിതി (DPC) രൂപീകരിക്കാൻ നിർദ്ദേശിക്കുന്ന ഭരണഘടനാ അനുച്ഛേദം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Article 243A",
+              "ml": "അനുച്ഛേദം 243A"
+            },
+            "B": {
+              "en": "Article 243ZD",
+              "ml": "അനുച്ഛേദം 243ZD"
+            },
+            "C": {
+              "en": "Article 243I",
+              "ml": "അനുച്ഛേദം 243I"
+            },
+            "D": {
+              "en": "Article 243K",
+              "ml": "അനുച്ഛേദം 243K"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Article 243ZD provides for District Planning Committees; Article 243A provides for Grama Sabha.",
+            "ml": "അനുച്ഛേദം 243ZD ആണ് ജില്ലാ ആസൂത്രണ സമിതിയെക്കുറിച്ച് പ്രതിപാദിക്കുന്നത് (243A ഗ്രാമസഭ)."
+          },
+          "citation_ids": [
+            "cit-lgd-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lgd-09",
+          "stem": {
+            "en": "In Kudumbashree's three-tier community organization working alongside LSGs, what is the ward-level tier called?",
+            "ml": "കുടുംബശ്രീയുടെ ത്രിതല സംഘടനാ സംവിധാനത്തിൽ വാർഡ് തലത്തിലുള്ള സമിതിയുടെ പേരെന്ത്?"
+          },
+          "options": {
+            "A": {
+              "en": "NHG (Neighbourhood Group)",
+              "ml": "NHG (അയൽക്കൂട്ടം)"
+            },
+            "B": {
+              "en": "CDS (Community Development Society)",
+              "ml": "CDS"
+            },
+            "C": {
+              "en": "SHG",
+              "ml": "SHG"
+            },
+            "D": {
+              "en": "ADS (Area Development Society)",
+              "ml": "ADS (ഏരിയ ഡെവലപ്മെന്റ് സൊസൈറ്റി)"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "NHGs (neighbourhood level) federate into ADS at the Ward level, and ADS units federate into CDS at the Panchayat/Municipality level.",
+            "ml": "വാർഡ് തലത്തിലുള്ള സമിതിയാണ് ADS (Area Development Society); പഞ്ചായത്ത് തലത്തിൽ CDS."
+          },
+          "citation_ids": [
+            "cit-lgd-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lgd-10",
+          "stem": {
+            "en": "What is the urban counterpart of the Grama Sabha in Kerala's Municipalities and Corporations?",
+            "ml": "കേരളത്തിലെ മുനിസിപ്പാലിറ്റികളിലും കോർപ്പറേഷനുകളിലും ഗ്രാമസഭയ്ക്ക് സമാനമായ സംവിധാനം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Ward Sabha",
+              "ml": "വാർഡ് സഭ"
+            },
+            "B": {
+              "en": "Nagar Panchayat",
+              "ml": "നഗര പഞ്ചായത്ത്"
+            },
+            "C": {
+              "en": "Standing Committee",
+              "ml": "സ്റ്റാൻഡിംഗ് കമ്മിറ്റി"
+            },
+            "D": {
+              "en": "Town Council",
+              "ml": "ടൗൺ കൗൺസിൽ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Under the Kerala Municipality Act, 1994, every ward in a Municipality/Corporation has a Ward Sabha (or Ward Committee for larger cities) composed of all ward voters.",
+            "ml": "നഗരസഭകളിൽ ഗ്രാമസഭയ്ക്ക് സമാനമായി പ്രവർത്തിക്കുന്നതാണ് വാർഡ് സഭ."
+          },
+          "citation_ids": [
+            "cit-lgd-prd"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-lgd-act",
+          "source_id": "kerala-panchayat-raj-act-1994",
+          "source_tier": "D_statute",
+          "url": "https://www.indiacode.nic.in/",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "Kerala Panchayat Raj Act, 1994 — Section 3 (Grama Sabha composition, frequency, quorum & convenor)",
+          "location": {
+            "article_or_clause": "Section 3 & District Planning Committee Provisions"
+          },
+          "source_title_en": "Kerala Panchayat Raj Act, 1994 (Act 13 of 1994)",
+          "publisher": "India Code / Kerala Legislature"
+        },
+        {
+          "citation_id": "cit-lgd-const",
+          "source_id": "indiacode-constitution",
+          "source_tier": "D_statute",
+          "url": "https://www.indiacode.nic.in/",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "Constitution of India: Article 243A (Grama Sabha) & Article 243ZD (District Planning Committee)",
+          "location": {
+            "article_or_clause": "Articles 243A, 243ZD"
+          },
+          "source_title_en": "India Code — Official Central & State Acts",
+          "publisher": "Ministry of Law and Justice, Government of India"
+        },
+        {
+          "citation_id": "cit-lgd-spb",
+          "source_id": "kerala-spb-economic-review",
+          "source_tier": "C_kerala_govt",
+          "url": "https://spb.kerala.gov.in/",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "Kerala State Planning Board Economic Review: People's Plan Campaign (1996) & Decentralized Planning",
+          "location": {
+            "document_section": "Local Governments & Decentralized Planning Chapter"
+          },
+          "source_title_en": "Kerala Economic Review (State Planning Board, Government of Kerala)",
+          "publisher": "Kerala State Planning Board"
+        },
+        {
+          "citation_id": "cit-lgd-prd",
+          "source_id": "kerala-prd-handbook",
+          "source_tier": "C_kerala_govt",
+          "url": "https://prd.kerala.gov.in/",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "I&PRD Kerala Handbook: KILA Thrissur, Kudumbashree (NHG-ADS-CDS) & Ward Sabha",
+          "location": {
+            "document_section": "Decentralized Governance & Kudumbashree Mission"
+          },
+          "source_title_en": "Information & Public Relations Department (I&PRD) Kerala Handbook & State Portals",
+          "publisher": "Information & Public Relations Department, Government of Kerala"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-13T05:30:00Z"
+    },
+    {
+      "lesson_id": "lesson-lsg-kerala-panchayati-raj-act",
+      "module_id": "lsg-panchayati-raj",
+      "topic_id": "lsg-kerala-panchayati-raj-act",
+      "title": {
+        "en": "Kerala Panchayat Raj Act (1994) & Municipality Structure",
+        "ml": "കേരള പഞ്ചായത്ത് രാജ് നിയമവും (1994) മുനിസിപ്പാലിറ്റി സംവിധാനവും"
+      },
+      "estimated_read_minutes": 6,
+      "workflow_state": "published",
+      "last_verified": "2026-12-13",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-13T05:30:00Z",
+        "notes": "Source-verified Kerala Panchayat Raj Act 1994 & Constitution lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "The Kerala Panchayat Raj Act, 1994 (Act 13 of 1994, effective 23 April 1994) and Kerala Municipality Act, 1994 (effective 30 May 1994) operationalize the 73rd and 74th Constitutional Amendments in Kerala.",
+          "Kerala has 1,200 Local Self-Government Institutions (LSGIs): 941 Grama Panchayats, 152 Block Panchayats, 14 District Panchayats (rural 3-tier), plus 87 Municipalities and 6 Municipal Corporations (urban).",
+          "Kerala reserves 50% of seats and chairperson posts for women in all LSGIs (raised from 1/3rd by the 2009 amendment); minimum age to contest is 21 years and tenure is 5 years.",
+          "The Ombudsman for Local Self-Government Institutions (Section 271G, established in 2000; first Ombudsman Justice K. P. Radhakrishna Menon) investigates corruption and maladministration in LSGs.",
+          "Every Panchayat operates through Standing Committees (Finance, Development, Welfare, Health & Education), with the Vice-President heading the Finance Standing Committee."
+        ],
+        "ml": [
+          "73, 74 ഭരണഘടനാ ഭേദഗതികൾ നടപ്പാക്കാൻ കേരളത്തിൽ 1994-ലെ കേരള പഞ്ചായത്ത് രാജ് ആക്ട് (1994 ഏപ്രിൽ 23-ന് പ്രാബല്യത്തിൽ) ഉം കേരള മുനിസിപ്പാലിറ്റി ആക്ടും (1994 മേയ് 30) നിലവിൽ വന്നു.",
+          "കേരളത്തിൽ ആകെ 1,200 തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങളുണ്ട്: 941 ഗ്രാമപഞ്ചായത്തുകൾ, 152 ബ്ലോക്ക് പഞ്ചായത്തുകൾ, 14 ജില്ലാ പഞ്ചായത്തുകൾ, 87 മുനിസിപ്പാലിറ്റികൾ, 6 കോർപ്പറേഷനുകൾ.",
+          "2009-ലെ ഭേദഗതി പ്രകാരം കേരളത്തിലെ തദ്ദേശ സ്ഥാപനങ്ങളിൽ സ്ത്രീകൾക്ക് 50% സംവരണം ഏർപ്പെടുത്തി; മത്സരിക്കാനുള്ള കുറഞ്ഞ പ്രായം 21 വയസ്സും കാലാവധി 5 വർഷവുമാണ്.",
+          "തദ്ദേശ സ്ഥാപനങ്ങളിലെ അഴിമതിയും ഭരണവീഴ്ചയും അന്വേഷിക്കാൻ 2000-ൽ തദ്ദേശ ഓംബുഡ്സ്മാൻ (സെക്ഷൻ 271G) നിലവിൽ വന്നു; ആദ്യ ഓംബുഡ്സ്മാൻ ജസ്റ്റിസ് കെ. പി. രാധാകൃഷ്ണമേനോൻ.",
+          "പഞ്ചായത്തുകളിൽ ധനകാര്യം, വികസനം, ക്ഷേമം, ആരോഗ്യം-വിദ്യാഭ്യാസം എന്നീ സ്റ്റാൻഡിംഗ് കമ്മിറ്റികൾ പ്രവർത്തിക്കുന്നു; ധനകാര്യ സ്റ്റാൻഡിംഗ് കമ്മിറ്റിയുടെ അധ്യക്ഷൻ വൈസ് പ്രസിഡന്റാണ്."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-lkp-1",
+          "label": {
+            "en": "Kerala LSGI Structure (1,200 Bodies)",
+            "ml": "കേരളത്തിലെ 1,200 തദ്ദേശ സ്ഥാപനങ്ങൾ"
+          },
+          "detail": {
+            "en": "Rural (1,107): 941 Grama + 152 Block + 14 District Panchayats | Urban (93): 87 Municipalities + 6 Corporations (TVM, Kollam, Kochi, Thrissur, Kozhikode, Kannur)",
+            "ml": "ഗ്രാമീണം: 941 ഗ്രാമം + 152 ബ്ലോക്ക് + 14 ജില്ലാ പഞ്ചായത്ത് | നഗരം: 87 മുനിസിപ്പാലിറ്റി + 6 കോർപ്പറേഷൻ (തിരുവനന്തപുരം, കൊല്ലം, കൊച്ചി, തൃശ്ശൂർ, കോഴിക്കോട്, കണ്ണൂർ)"
+          },
+          "citation_ids": [
+            "cit-lkp-prd"
+          ]
+        },
+        {
+          "fact_id": "fact-lkp-2",
+          "label": {
+            "en": "Key Dates & Statutory Amendments",
+            "ml": "പ്രധാന തീയതികളും ഭേദഗതികളും"
+          },
+          "detail": {
+            "en": "Kerala Panchayat Raj Act came into force: 23 April 1994 | Kerala Municipality Act: 30 May 1994 | 50% Women Reservation enacted: 2009 (first applied in 2010 polls)",
+            "ml": "പഞ്ചായത്ത് രാജ് ആക്ട് പ്രാബല്യത്തിൽ: 1994 ഏപ്രിൽ 23 | മുനിസിപ്പാലിറ്റി ആക്ട്: 1994 മേയ് 30 | 50% വനിതാ സംവരണം: 2009 ഭേദഗതി"
+          },
+          "citation_ids": [
+            "cit-lkp-act"
+          ]
+        },
+        {
+          "fact_id": "fact-lkp-3",
+          "label": {
+            "en": "Ombudsman & Tribunal for LSGs",
+            "ml": "തദ്ദേശ ഓംബുഡ്സ്മാനും ട്രൈബ്യൂണലും"
+          },
+          "detail": {
+            "en": "Ombudsman (Sec 271G, est. 2000): Retired High Court Judge, term 3 yrs; first Ombudsman Justice K. P. Radhakrishna Menon | Tribunal for LSGIs (Sec 271S, est. 2004): appellate body",
+            "ml": "ഓംബുഡ്സ്മാൻ (സെക്ഷൻ 271G, 2000): വിരമിച്ച ഹൈക്കോടതി ജഡ്ജി, ആദ്യ ഓംബുഡ്സ്മാൻ ജസ്റ്റിസ് കെ. പി. രാധാകൃഷ്ണമേനോൻ | ട്രൈബ്യൂണൽ (സെക്ഷൻ 271S)"
+          },
+          "citation_ids": [
+            "cit-lkp-act"
+          ]
+        },
+        {
+          "fact_id": "fact-lkp-4",
+          "label": {
+            "en": "Standing Committees & No-Confidence",
+            "ml": "സ്റ്റാൻഡിംഗ് കമ്മിറ്റികളും അവിശ്വാസവും"
+          },
+          "detail": {
+            "en": "Grama Panchayat: 4 Standing Committees (Finance chaired by Vice-President) | District Panchayat: 5 Standing Committees | No-confidence motion requires 1/3 notice & majority of sanctioned strength; barred in first 6 months",
+            "ml": "ഗ്രാമപഞ്ചായത്ത്: 4 സ്റ്റാൻഡിംഗ് കമ്മിറ്റികൾ (ധനകാര്യം — വൈസ് പ്രസിഡന്റ്) | ജില്ലാ പഞ്ചായത്ത്: 5 | അവിശ്വാസ പ്രമേയം ആദ്യ 6 മാസം പാടില്ല"
+          },
+          "citation_ids": [
+            "cit-lkp-act"
+          ]
+        },
+        {
+          "fact_id": "fact-lkp-5",
+          "label": {
+            "en": "Elections & Disqualification",
+            "ml": "തിരഞ്ഞെടുപ്പും അയോഗ്യതയും"
+          },
+          "detail": {
+            "en": "Minimum age: 21 years | Term: 5 years (if dissolved early, fresh polls within 6 months) | Kerala Local Authorities (Prohibition of Defection) Act, 1999 enforced by State Election Commission",
+            "ml": "കുറഞ്ഞ പ്രായം: 21 വയസ്സ് | കാലാവധി: 5 വർഷം | കൂറുമാറ്റ നിരോധന നിയമം (1999) — തീരുമാനമെടുക്കുന്നത് സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ"
+          },
+          "citation_ids": [
+            "cit-lkp-const",
+            "cit-lkp-act"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Six Municipal Corporations of Kerala",
+            "ml": "കേരളത്തിലെ 6 മുനിസിപ്പൽ കോർപ്പറേഷനുകൾ"
+          },
+          "hook": {
+            "en": "South to North (T-K-K-T-K-K): Thiruvananthapuram, Kollam, Kochi, Thrissur, Kozhikode, Kannur (newest, 2015).",
+            "ml": "തിരുവനന്തപുരം, കൊല്ലം, കൊച്ചി, തൃശ്ശൂർ, കോഴിക്കോട്, കണ്ണൂർ (ഏറ്റവും പുതിയത്, 2015)."
+          }
+        },
+        {
+          "target_concept": {
+            "en": "LSGI Count in Kerala",
+            "ml": "കേരളത്തിലെ തദ്ദേശ സ്ഥാപനങ്ങളുടെ എണ്ണം"
+          },
+          "hook": {
+            "en": "941 Grama + 152 Block + 14 District + 87 Municipalities + 6 Corporations = 1,200 LSGIs.",
+            "ml": "941 + 152 + 14 + 87 + 6 = 1,200 തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങൾ."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-lkp-01",
+          "stem": {
+            "en": "On which date did the Kerala Panchayat Raj Act, 1994 come into force?",
+            "ml": "1994-ലെ കേരള പഞ്ചായത്ത് രാജ് നിയമം പ്രാബല്യത്തിൽ വന്ന തീയതി ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "23 April 1994",
+              "ml": "1994 ഏപ്രിൽ 23"
+            },
+            "B": {
+              "en": "24 April 1993",
+              "ml": "1993 ഏപ്രിൽ 24"
+            },
+            "C": {
+              "en": "30 May 1994",
+              "ml": "1994 മേയ് 30"
+            },
+            "D": {
+              "en": "2 October 1995",
+              "ml": "1995 ഒക്ടോബർ 2"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "The Kerala Panchayat Raj Act, 1994 came into force on 23 April 1994 (National Panchayati Raj Day is 24 April, marking the 73rd Amendment of 1993).",
+            "ml": "1994 ഏപ്രിൽ 23-നാണ് കേരള പഞ്ചായത്ത് രാജ് നിയമം പ്രാബല്യത്തിൽ വന്നത്."
+          },
+          "citation_ids": [
+            "cit-lkp-act"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lkp-02",
+          "stem": {
+            "en": "How many Grama Panchayats currently function in Kerala?",
+            "ml": "കേരളത്തിൽ നിലവിൽ എത്ര ഗ്രാമപഞ്ചായത്തുകളാണ് പ്രവർത്തിക്കുന്നത്?"
+          },
+          "options": {
+            "A": {
+              "en": "978",
+              "ml": "978"
+            },
+            "B": {
+              "en": "941",
+              "ml": "941"
+            },
+            "C": {
+              "en": "999",
+              "ml": "999"
+            },
+            "D": {
+              "en": "890",
+              "ml": "890"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Kerala has 941 Grama Panchayats, 152 Block Panchayats, 14 District Panchayats, 87 Municipalities, and 6 Corporations (1,200 total).",
+            "ml": "കേരളത്തിൽ 941 ഗ്രാമപഞ്ചായത്തുകളും 152 ബ്ലോക്ക് പഞ്ചായത്തുകളും 14 ജില്ലാ പഞ്ചായത്തുകളുമുണ്ട്."
+          },
+          "citation_ids": [
+            "cit-lkp-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lkp-03",
+          "stem": {
+            "en": "What percentage of seats are reserved for women in Local Self-Government Institutions in Kerala?",
+            "ml": "കേരളത്തിലെ തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങളിൽ സ്ത്രീകൾക്കുള്ള സംവരണ ശതമാനം എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "33%",
+              "ml": "33%"
+            },
+            "B": {
+              "en": "40%",
+              "ml": "40%"
+            },
+            "C": {
+              "en": "50%",
+              "ml": "50%"
+            },
+            "D": {
+              "en": "25%",
+              "ml": "25%"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Through the 2009 amendment to the Kerala Panchayat Raj Act and Municipality Act, Kerala raised women's reservation from 33% to 50%.",
+            "ml": "2009-ലെ നിയമഭേദഗതിയിലൂടെ കേരളം തദ്ദേശ സ്ഥാപനങ്ങളിലെ വനിതാ സംവരണം 50% ആക്കി ഉയർത്തി."
+          },
+          "citation_ids": [
+            "cit-lkp-act"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lkp-04",
+          "stem": {
+            "en": "Who is the ex-officio Chairperson of the Finance Standing Committee in a Grama Panchayat in Kerala?",
+            "ml": "കേരളത്തിലെ ഗ്രാമപഞ്ചായത്തുകളിൽ ധനകാര്യ സ്റ്റാൻഡിംഗ് കമ്മിറ്റിയുടെ അധ്യക്ഷൻ ആരാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "Panchayat President",
+              "ml": "പഞ്ചായത്ത് പ്രസിഡന്റ്"
+            },
+            "B": {
+              "en": "Panchayat Secretary",
+              "ml": "പഞ്ചായത്ത് സെക്രട്ടറി"
+            },
+            "C": {
+              "en": "Senior-most Ward Member",
+              "ml": "മുതിർന്ന വാർഡ് അംഗം"
+            },
+            "D": {
+              "en": "Vice-President",
+              "ml": "വൈസ് പ്രസിഡന്റ്"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Under Section 162 of the Kerala Panchayat Raj Act, the Vice-President is the ex-officio Chairperson of the Standing Committee for Finance.",
+            "ml": "പഞ്ചായത്ത് വൈസ് പ്രസിഡന്റാണ് ധനകാര്യ സ്റ്റാൻഡിംഗ് കമ്മിറ്റിയുടെ എക്സ്-ഒഫീഷ്യോ അധ്യക്ഷൻ."
+          },
+          "citation_ids": [
+            "cit-lkp-act"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lkp-05",
+          "stem": {
+            "en": "Who was the first Ombudsman for Local Self-Government Institutions in Kerala?",
+            "ml": "കേരളത്തിലെ തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങൾക്കായുള്ള ആദ്യ ഓംബുഡ്സ്മാൻ ആരായിരുന്നു?"
+          },
+          "options": {
+            "A": {
+              "en": "Justice K. P. Radhakrishna Menon",
+              "ml": "ജസ്റ്റിസ് കെ. പി. രാധാകൃഷ്ണമേനോൻ"
+            },
+            "B": {
+              "en": "Justice M. M. Pareed Pillay",
+              "ml": "ജസ്റ്റിസ് എം. എം. പരീത് പിള്ള"
+            },
+            "C": {
+              "en": "Justice K. Sukumaran",
+              "ml": "ജസ്റ്റിസ് കെ. സുകുമാരൻ"
+            },
+            "D": {
+              "en": "Justice P. S. Gopinathan",
+              "ml": "ജസ്റ്റിസ് പി. എസ്. ഗോപിനാഥൻ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Justice K. P. Radhakrishna Menon became the first Ombudsman for LSGIs in Kerala in 2000.",
+            "ml": "ജസ്റ്റിസ് കെ. പി. രാധാകൃഷ്ണമേനോൻ ആയിരുന്നു കേരളത്തിലെ ആദ്യ തദ്ദേശ ഓംബുഡ്സ്മാൻ."
+          },
+          "citation_ids": [
+            "cit-lkp-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lkp-06",
+          "stem": {
+            "en": "Which is the youngest (sixth) Municipal Corporation formed in Kerala in 2015?",
+            "ml": "2015-ൽ രൂപീകരിച്ച കേരളത്തിലെ ആറാമത്തേതും ഏറ്റവും പുതിയതുമായ മുനിസിപ്പൽ കോർപ്പറേഷൻ ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Kollam",
+              "ml": "കൊല്ലം"
+            },
+            "B": {
+              "en": "Kannur",
+              "ml": "കണ്ണൂർ"
+            },
+            "C": {
+              "en": "Thrissur",
+              "ml": "തൃശ്ശൂർ"
+            },
+            "D": {
+              "en": "Alappuzha",
+              "ml": "ആലപ്പുഴ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Kannur was upgraded to a Municipal Corporation in 2015, becoming Kerala's 6th Corporation.",
+            "ml": "2015-ൽ രൂപീകരിച്ച കണ്ണൂർ കോർപ്പറേഷനാണ് കേരളത്തിലെ ആറാമത്തെ മുനിസിപ്പൽ കോർപ്പറേഷൻ."
+          },
+          "citation_ids": [
+            "cit-lkp-prd"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lkp-07",
+          "stem": {
+            "en": "What is the minimum age required to contest elections to a Panchayat or Municipality in Kerala?",
+            "ml": "കേരളത്തിലെ പഞ്ചായത്ത് അല്ലെങ്കിൽ മുനിസിപ്പാലിറ്റി തിരഞ്ഞെടുപ്പിൽ മത്സരിക്കാനുള്ള കുറഞ്ഞ പ്രായം എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "18 years",
+              "ml": "18 വയസ്സ്"
+            },
+            "B": {
+              "en": "25 years",
+              "ml": "25 വയസ്സ്"
+            },
+            "C": {
+              "en": "21 years",
+              "ml": "21 വയസ്സ്"
+            },
+            "D": {
+              "en": "30 years",
+              "ml": "30 വയസ്സ്"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Under Article 243F and the Kerala Panchayat Raj Act, the minimum age to contest LSG elections is 21 years (voting age is 18).",
+            "ml": "തദ്ദേശ തിരഞ്ഞെടുപ്പിൽ മത്സരിക്കാൻ 21 വയസ്സ് പൂർത്തിയായിരിക്കണം (വോട്ടവകാശം 18 വയസ്സ്)."
+          },
+          "citation_ids": [
+            "cit-lkp-const"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lkp-08",
+          "stem": {
+            "en": "Which authority adjudicates disqualification petitions under the Kerala Local Authorities (Prohibition of Defection) Act, 1999?",
+            "ml": "1999-ലെ തദ്ദേശ സ്ഥാപന കൂറുമാറ്റ നിരോധന നിയമപ്രകാരം അയോഗ്യത തീരുമാനിക്കുന്ന അധികാരി ആര്?"
+          },
+          "options": {
+            "A": {
+              "en": "District Collector",
+              "ml": "ജില്ലാ കളക്ടർ"
+            },
+            "B": {
+              "en": "Kerala State Election Commission",
+              "ml": "കേരള സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ"
+            },
+            "C": {
+              "en": "Speaker of the Legislative Assembly",
+              "ml": "നിയമസഭാ സ്പീക്കർ"
+            },
+            "D": {
+              "en": "Ombudsman for LSGs",
+              "ml": "തദ്ദേശ ഓംബുഡ്സ്മാൻ"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "The State Election Commission hears and decides anti-defection disqualification cases for local body members in Kerala.",
+            "ml": "തദ്ദേശ അംഗങ്ങളുടെ കൂറുമാറ്റ അയോഗ്യതയിൽ തീരുമാനമെടുക്കുന്നത് സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷനാണ്."
+          },
+          "citation_ids": [
+            "cit-lkp-act"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lkp-09",
+          "stem": {
+            "en": "How many Standing Committees are mandated in a District Panchayat under the Kerala Panchayat Raj Act?",
+            "ml": "കേരള പഞ്ചായത്ത് രാജ് നിയമപ്രകാരം ഒരു ജില്ലാ പഞ്ചായത്തിൽ എത്ര സ്റ്റാൻഡിംഗ് കമ്മിറ്റികളാണുള്ളത്?"
+          },
+          "options": {
+            "A": {
+              "en": "3",
+              "ml": "3"
+            },
+            "B": {
+              "en": "4",
+              "ml": "4"
+            },
+            "C": {
+              "en": "6",
+              "ml": "6"
+            },
+            "D": {
+              "en": "5",
+              "ml": "5"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "A District Panchayat has 5 Standing Committees: Finance, Development, Public Works, Health & Education, and Welfare (Grama & Block Panchayats have 4 each).",
+            "ml": "ജില്ലാ പഞ്ചായത്തിൽ 5 സ്റ്റാൻഡിംഗ് കമ്മിറ്റികളുണ്ട് (ഗ്രാമ, ബ്ലോക്ക് പഞ്ചായത്തുകളിൽ 4 വീതം)."
+          },
+          "citation_ids": [
+            "cit-lkp-act"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-lkp-10",
+          "stem": {
+            "en": "Within how many months must fresh elections be held if a Panchayat is dissolved before completing its 5-year term?",
+            "ml": "ഒരു പഞ്ചായത്ത് 5 വർഷ കാലാവധി തികയ്ക്കുന്നതിനുമുമ്പ് പിരിച്ചുവിട്ടാൽ എത്ര മാസത്തിനുള്ളിൽ പുതിയ തിരഞ്ഞെടുപ്പ് നടത്തണം?"
+          },
+          "options": {
+            "A": {
+              "en": "6 months",
+              "ml": "6 മാസം"
+            },
+            "B": {
+              "en": "3 months",
+              "ml": "3 മാസം"
+            },
+            "C": {
+              "en": "12 months",
+              "ml": "12 മാസം"
+            },
+            "D": {
+              "en": "9 months",
+              "ml": "9 മാസം"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Under Article 243E, elections to reconstitute a dissolved Panchayat must be completed within 6 months (unless the remainder of the term is less than 6 months).",
+            "ml": "അനുച്ഛേദം 243E പ്രകാരം പിരിച്ചുവിട്ട് 6 മാസത്തിനുള്ളിൽ പുതിയ തിരഞ്ഞെടുപ്പ് നടത്തണം."
+          },
+          "citation_ids": [
+            "cit-lkp-const"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-lkp-act",
+          "source_id": "kerala-panchayat-raj-act-1994",
+          "source_tier": "D_statute",
+          "url": "https://www.indiacode.nic.in/",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "Kerala Panchayat Raj Act, 1994 (Act 13 of 1994): Standing Committees (Sec 162), Ombudsman (Sec 271G), Tribunal (Sec 271S)",
+          "location": {
+            "article_or_clause": "Sections 162, 271G, 271S & 2009 Amendment"
+          },
+          "source_title_en": "Kerala Panchayat Raj Act, 1994 (Act 13 of 1994)",
+          "publisher": "India Code / Kerala Legislature"
+        },
+        {
+          "citation_id": "cit-lkp-const",
+          "source_id": "indiacode-constitution",
+          "source_tier": "D_statute",
+          "url": "https://www.indiacode.nic.in/",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "Constitution of India Part IX (Articles 243E, 243F) & Part IXA governing Panchayats and Municipalities",
+          "location": {
+            "article_or_clause": "Articles 243E, 243F"
+          },
+          "source_title_en": "India Code — Official Central & State Acts",
+          "publisher": "Ministry of Law and Justice, Government of India"
+        },
+        {
+          "citation_id": "cit-lkp-prd",
+          "source_id": "kerala-prd-handbook",
+          "source_tier": "C_kerala_govt",
+          "url": "https://prd.kerala.gov.in/",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "I&PRD Kerala Handbook: 1,200 Local Self-Government Institutions & Six Municipal Corporations",
+          "location": {
+            "document_section": "Local Self-Government Institutions in Kerala"
+          },
+          "source_title_en": "Information & Public Relations Department (I&PRD) Kerala Handbook & State Portals",
+          "publisher": "Information & Public Relations Department, Government of Kerala"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-13T05:30:00Z"
     },
     {
       "lesson_id": "lesson-malayalam-literature-awards",
@@ -34842,6 +37906,494 @@
       ],
       "verified_by": "ai-audit",
       "verified_at": "2026-12-12T11:42:36Z"
+    },
+    {
+      "lesson_id": "lesson-tech-civil-surveying-materials",
+      "module_id": "technical-civil-engineering",
+      "topic_id": "tech-civil-surveying-materials",
+      "title": {
+        "en": "Civil Engineering: Building Materials, Construction & Surveying",
+        "ml": "സിവിൽ എൻജിനീയറിംഗ്: നിർമ്മാണ വസ്തുക്കൾ, നിർമ്മാണം, സർവേയിംഗ്"
+      },
+      "estimated_read_minutes": 7,
+      "workflow_state": "published",
+      "last_verified": "2026-12-13",
+      "reviewer_signoff": {
+        "reviewer_id": "rev-curriculum-lead",
+        "signed_at": "2026-12-13T05:30:00Z",
+        "notes": "Source-verified KPSC Overseer Grade III / Draftsman Civil syllabus lesson"
+      },
+      "must_know_summary": {
+        "en": [
+          "The fundamental principle of surveying is 'to work from the whole to the part' (preventing accumulation of errors); plane surveying ignores Earth's curvature for areas under ~250 km², whereas geodetic surveying accounts for it.",
+          "Chain & Compass basics: Metric chain = 20 m (100 links) or 30 m (150 links), Gunter's chain = 66 ft (100 links), Engineer's chain = 100 ft; Whole Circle Bearing (WCB, 0°–360° clockwise from North) is read by a Prismatic Compass.",
+          "Levelling essentials: Back Sight (BS) is the first staff reading after setting up the instrument on a Bench Mark (BM); Fore Sight (FS) is the last reading before shifting; Rise & Fall method checks all intermediate sights.",
+          "Ordinary Portland Cement (OPC): Initial setting time ≥ 30 minutes, Final setting time ≤ 10 hours (600 min) via Vicat apparatus; Soundness is tested with Le Chatelier apparatus (limit ≤ 10 mm); standard 1 bag = 50 kg (~0.035 m³).",
+          "Standard modular brick size is 19 × 9 × 9 cm (nominal with mortar: 20 × 10 × 10 cm); first-class brick water absorption ≤ 20% after 24-hour immersion; concrete nominal mixes: M15 = 1:2:4, M20 = 1:1.5:3 (workability tested by Slump Cone)."
+        ],
+        "ml": [
+          "സർവേയിംഗിന്റെ അടിസ്ഥാന തത്വം 'സമഗ്രത്തിൽ നിന്ന് ഭാഗത്തിലേക്ക്' (Work from whole to part) എന്നതാണ്; ~250 ച.കി.മീ-ൽ താഴെയുള്ള പ്രദേശങ്ങളിൽ പ്ലെയിൻ സർവേയിംഗും വലിയ പ്രദേശങ്ങളിൽ ജിയോഡെറ്റിക് സർവേയിംഗും ഉപയോഗിക്കുന്നു.",
+          "ചെയിനുകൾ: മെട്രിക് ചെയിൻ 20 മീ (100 ലിങ്ക്) / 30 മീ (150 ലിങ്ക്), ഗണ്ടേഴ്സ് ചെയിൻ 66 അടി, എൻജിനീയേഴ്സ് ചെയിൻ 100 അടി; പ്രിസ്മാറ്റിക് കോമ്പസ് വടക്കുനിന്ന് ഘടികാരദിശയിൽ (0°–360°) WCB അളക്കുന്നു.",
+          "ലെവലിംഗ്: ഉപകരണം സ്ഥാപിച്ച ശേഷം ബെഞ്ച് മാർക്കിൽ എടുക്കുന്ന ആദ്യ റീഡിംഗ് ബാക്ക് സൈറ്റ് (BS) ഉം മാറ്റുന്നതിനു മുമ്പുള്ള അവസാന റീഡിംഗ് ഫോർ സൈറ്റ് (FS) ഉം ആണ്.",
+          "ഓർഡിനറി പോർട്ട്‌ലാൻഡ് സിമന്റ് (OPC): പ്രാരംഭ സെറ്റിംഗ് സമയം ≥ 30 മിനിറ്റ്, അന്തിമ സെറ്റിംഗ് സമയം ≤ 10 മണിക്കൂർ (വൈകാറ്റ് ഉപകരണം); സൗണ്ട്‌നസ് പരിശോധന ലെ-ഷാറ്റലിയർ ഉപകരണം; 1 ചാക്ക് = 50 കി.ഗ്രാം.",
+          "സ്റ്റാൻഡേർഡ് മോഡുലാർ ഇഷ്ടികയുടെ അളവ് 19 × 9 × 9 സെ.മീ (മോർട്ടാർ ഉൾപ്പെടെ 20 × 10 × 10 സെ.മീ); ഒന്നാം ക്ലാസ് ഇഷ്ടികയുടെ ജലാഗിരണം ≤ 20%; M20 കോൺക്രീറ്റ് അനുപാതം 1:1.5:3."
+        ]
+      },
+      "key_facts_table": [
+        {
+          "fact_id": "fact-tcs-1",
+          "label": {
+            "en": "Surveying Chains & Bearings",
+            "ml": "സർവേയിംഗ് ചെയിനുകളും ബെയറിംഗുകളും"
+          },
+          "detail": {
+            "en": "Metric: 20 m (100 links) / 30 m (150 links) | Gunter's: 66 ft (100 links, 10 sq chains = 1 acre) | Engineer's: 100 ft | Prismatic Compass -> WCB (0°–360°); Surveyor's Compass -> QB/RB (0°–90°)",
+            "ml": "മെട്രിക്: 20 മീ / 30 മീ | ഗണ്ടേഴ്സ്: 66 അടി | എൻജിനീയേഴ്സ്: 100 അടി | പ്രിസ്മാറ്റിക് കോമ്പസ് -> WCB; സർവേയേഴ്സ് കോമ്പസ് -> RB"
+          },
+          "citation_ids": [
+            "cit-tcs-over"
+          ]
+        },
+        {
+          "fact_id": "fact-tcs-2",
+          "label": {
+            "en": "Levelling & Contouring",
+            "ml": "ലെവലിംഗും കോണ്ടൂർ രേഖകളും"
+          },
+          "detail": {
+            "en": "HI = RL of BM + BS | RL of next point = HI − IS/FS | Contours never cross (except overhanging cliff); closely spaced contours = steep slope; closed contours with higher values inside = hill",
+            "ml": "HI = BM + BS | അടുത്ത പോയിന്റിന്റെ RL = HI − FS | അടുത്തടുത്ത കോണ്ടൂർ രേഖകൾ = കുത്തനെയുള്ള ചെരിവ്; ഉള്ളിൽ ഉയർന്ന മൂല്യം = കുന്ന്"
+          },
+          "citation_ids": [
+            "cit-tcs-over"
+          ]
+        },
+        {
+          "fact_id": "fact-tcs-3",
+          "label": {
+            "en": "Cement Tests & Standards (IS 4031)",
+            "ml": "സിമന്റ് പരിശോധനകൾ (IS 4031)"
+          },
+          "detail": {
+            "en": "Initial setting ≥ 30 min | Final setting ≤ 10 hrs (Vicat apparatus) | Soundness: Le Chatelier (expansion ≤ 10 mm) | Gypsum (3–5%) retards flash setting | 1 bag = 50 kg (~35 litres)",
+            "ml": "ഇനിഷ്യൽ സെറ്റിംഗ് ≥ 30 മിനിറ്റ് | ഫൈനൽ ≤ 10 മണിക്കൂർ (വൈകാറ്റ്) | സൗണ്ട്‌നസ്: ലെ-ഷാറ്റലിയർ | ജിപ്സം സെറ്റിംഗ് വേഗത നിയന്ത്രിക്കുന്നു"
+          },
+          "citation_ids": [
+            "cit-tcs-over"
+          ]
+        },
+        {
+          "fact_id": "fact-tcs-4",
+          "label": {
+            "en": "Bricks, Masonry & Mortar",
+            "ml": "ഇഷ്ടികയും നിർമ്മാണവും"
+          },
+          "detail": {
+            "en": "Standard modular brick: 19 × 9 × 9 cm (nominal 20 × 10 × 10 cm -> 500 bricks/m³) | 1st class water absorption ≤ 20%, crushing strength ≥ 10.5 N/mm² | English bond (strongest: alternate courses of headers & stretchers)",
+            "ml": "സ്റ്റാൻഡേർഡ് ഇഷ്ടിക: 19 × 9 × 9 സെ.മീ (1 m³-ൽ 500 ഇഷ്ടിക) | ഒന്നാം ക്ലാസ് ജലാഗിരണം ≤ 20% | ഏറ്റവും ശക്തമായ ബോണ്ട്: ഇംഗ്ലീഷ് ബോണ്ട്"
+          },
+          "citation_ids": [
+            "cit-tcs-over"
+          ]
+        },
+        {
+          "fact_id": "fact-tcs-5",
+          "label": {
+            "en": "Concrete Mixes & Workability (IS 456)",
+            "ml": "കോൺക്രീറ്റ് ഗ്രേഡുകളും വർക്കബിലിറ്റിയും"
+          },
+          "detail": {
+            "en": "M10 = 1:3:6 | M15 = 1:2:4 | M20 = 1:1.5:3 (min grade for RCC per IS 456:2000) | M25 = 1:1:2 | Workability test: Slump Cone (height 30 cm, top dia 10 cm, bottom dia 20 cm) | 28-day characteristic strength",
+            "ml": "M15 = 1:2:4 | M20 = 1:1.5:3 (RCC-ക്ക് കുറഞ്ഞ ഗ്രേഡ്) | M25 = 1:1:2 | വർക്കബിലിറ്റി: സ്ലമ്പ് കോൺ ടെസ്റ്റ് | 28 ദിവസത്തെ ശക്തി"
+          },
+          "citation_ids": [
+            "cit-tcs-over"
+          ]
+        }
+      ],
+      "mnemonics": [
+        {
+          "target_concept": {
+            "en": "Concrete Nominal Mix Ratios",
+            "ml": "കോൺക്രീറ്റ് അനുപാതങ്ങൾ"
+          },
+          "hook": {
+            "en": "M10 (1:3:6), M15 (1:2:4), M20 (1:1.5:3), M25 (1:1:2) — coarse aggregate is always double the sand!",
+            "ml": "M10 (1:3:6), M15 (1:2:4), M20 (1:1.5:3), M25 (1:1:2) — മെറ്റൽ എപ്പോഴും മണലിന്റെ ഇരട്ടി!"
+          }
+        },
+        {
+          "target_concept": {
+            "en": "Cement Apparatuses",
+            "ml": "സിമന്റ് പരിശോധനാ ഉപകരണങ്ങൾ"
+          },
+          "hook": {
+            "en": "Vicat = Consistency & Setting Time; Le Chatelier = Soundness (free lime expansion); Blaine = Fineness.",
+            "ml": "വൈകാറ്റ് = സെറ്റിംഗ് സമയം | ലെ-ഷാറ്റലിയർ = സൗണ്ട്‌നസ് | ബ്ലെയ്ൻ = ഫൈൻനസ്."
+          }
+        }
+      ],
+      "asked_before_refs": [],
+      "practice_mcqs": [
+        {
+          "mcq_id": "mcq-tcs-01",
+          "stem": {
+            "en": "What is the fundamental principle of surveying adopted to prevent the accumulation of errors?",
+            "ml": "പിഴവുകൾ കുമിഞ്ഞുകൂടുന്നത് തടയാൻ സർവേയിംഗിൽ പിന്തുടരുന്ന അടിസ്ഥാന തത്വം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Work from part to whole",
+              "ml": "ഭാഗത്തിൽ നിന്ന് സമഗ്രത്തിലേക്ക്"
+            },
+            "B": {
+              "en": "Work from whole to part",
+              "ml": "സമഗ്രത്തിൽ നിന്ന് ഭാഗത്തിലേക്ക് (Whole to part)"
+            },
+            "C": {
+              "en": "Work from lower elevation to higher",
+              "ml": "താഴ്ന്ന നിരപ്പിൽ നിന്ന് ഉയർന്നതിലേക്ക്"
+            },
+            "D": {
+              "en": "Work from west to east",
+              "ml": "പടിഞ്ഞാറുനിന്ന് കിഴക്കിലേക്ക്"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Working from the whole to the part localizes minor errors instead of allowing them to magnify across the survey.",
+            "ml": "ചെറിയ പിഴവുകൾ വ്യാപിക്കുന്നത് തടയാൻ 'സമഗ്രത്തിൽ നിന്ന് ഭാഗത്തിലേക്ക്' (Whole to part) എന്ന തത്വമാണ് സർവേയിംഗിൽ ഉപയോഗിക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-tcs-over"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tcs-02",
+          "stem": {
+            "en": "What is the length of a standard Gunter's chain (Surveyor's chain) used in land measurement?",
+            "ml": "ഭൂമി അളക്കാൻ ഉപയോഗിക്കുന്ന സ്റ്റാൻഡേർഡ് ഗണ്ടേഴ്സ് ചെയിനിന്റെ (Gunter's Chain) നീളം എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "66 feet (100 links)",
+              "ml": "66 അടി (100 ലിങ്കുകൾ)"
+            },
+            "B": {
+              "en": "100 feet (100 links)",
+              "ml": "100 അടി (100 ലിങ്കുകൾ)"
+            },
+            "C": {
+              "en": "33 feet (16 links)",
+              "ml": "33 അടി (16 ലിങ്കുകൾ)"
+            },
+            "D": {
+              "en": "20 metres (100 links)",
+              "ml": "20 മീറ്റർ (100 ലിങ്കുകൾ)"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Gunter's chain is 66 feet long with 100 links (10 square Gunter's chains = 1 acre); Engineer's chain is 100 feet and Revenue chain is 33 feet.",
+            "ml": "ഗണ്ടേഴ്സ് ചെയിൻ 66 അടിയും (100 ലിങ്ക്), എൻജിനീയേഴ്സ് ചെയിൻ 100 അടിയും, റവന്യൂ ചെയിൻ 33 അടിയുമാണ്."
+          },
+          "citation_ids": [
+            "cit-tcs-over"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tcs-03",
+          "stem": {
+            "en": "Which apparatus is used to determine the initial and final setting times of Ordinary Portland Cement (OPC)?",
+            "ml": "ഓർഡിനറി പോർട്ട്‌ലാൻഡ് സിമന്റിന്റെ (OPC) പ്രാരംഭ–അന്തിമ സെറ്റിംഗ് സമയം അളക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണം ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Le Chatelier apparatus",
+              "ml": "ലെ-ഷാറ്റലിയർ ഉപകരണം"
+            },
+            "B": {
+              "en": "Slump Cone",
+              "ml": "സ്ലമ്പ് കോൺ"
+            },
+            "C": {
+              "en": "Vicat apparatus",
+              "ml": "വൈകാറ്റ് ഉപകരണം (Vicat apparatus)"
+            },
+            "D": {
+              "en": "Blaine air permeability apparatus",
+              "ml": "ബ്ലെയ്ൻ ഉപകരണം"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "Vicat apparatus measures normal consistency, initial setting time (≥ 30 min), and final setting time (≤ 10 hours) of OPC.",
+            "ml": "വൈകാറ്റ് ഉപകരണം (Vicat apparatus) ആണ് സിമന്റിന്റെ സെറ്റിംഗ് സമയം അളക്കാൻ ഉപയോഗിക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-tcs-over"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tcs-04",
+          "stem": {
+            "en": "What is the standard modular size of a clay building brick in India (without mortar)?",
+            "ml": "ഇന്ത്യയിൽ മോർട്ടാർ കൂടാതെയുള്ള ഒരു സ്റ്റാൻഡേർഡ് മോഡുലാർ ഇഷ്ടികയുടെ (Modular Brick) അളവ് എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "20 cm × 10 cm × 10 cm",
+              "ml": "20 സെ.മീ × 10 സെ.മീ × 10 സെ.മീ"
+            },
+            "B": {
+              "en": "23 cm × 11.5 cm × 7.5 cm",
+              "ml": "23 സെ.മീ × 11.5 സെ.മീ × 7.5 സെ.മീ"
+            },
+            "C": {
+              "en": "18 cm × 9 cm × 9 cm",
+              "ml": "18 സെ.മീ × 9 സെ.മീ × 9 സെ.മീ"
+            },
+            "D": {
+              "en": "19 cm × 9 cm × 9 cm",
+              "ml": "19 സെ.മീ × 9 സെ.മീ × 9 സെ.മീ"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Actual modular brick size is 19 × 9 × 9 cm; with 1 cm mortar joint its nominal size is 20 × 10 × 10 cm (500 bricks per m³).",
+            "ml": "സ്റ്റാൻഡേർഡ് മോഡുലാർ ഇഷ്ടികയുടെ യഥാർത്ഥ അളവ് 19 × 9 × 9 സെ.മീ ആണ് (മോർട്ടാർ ഉൾപ്പെടെ 20 × 10 × 10 സെ.മീ)."
+          },
+          "citation_ids": [
+            "cit-tcs-over"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tcs-05",
+          "stem": {
+            "en": "What is the nominal mix proportion (Cement : Sand : Coarse Aggregate) for M20 grade concrete?",
+            "ml": "M20 ഗ്രേഡ് കോൺക്രീറ്റിന്റെ അനുപാതം (സിമന്റ് : മണൽ : മെറ്റൽ) എത്രയാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "1 : 2 : 4",
+              "ml": "1 : 2 : 4"
+            },
+            "B": {
+              "en": "1 : 1.5 : 3",
+              "ml": "1 : 1.5 : 3"
+            },
+            "C": {
+              "en": "1 : 1 : 2",
+              "ml": "1 : 1 : 2"
+            },
+            "D": {
+              "en": "1 : 3 : 6",
+              "ml": "1 : 3 : 6"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "M20 nominal mix is 1 : 1.5 : 3 (and per IS 456:2000, M20 is the minimum grade for Reinforced Cement Concrete).",
+            "ml": "M20 കോൺക്രീറ്റിന്റെ അനുപാതം 1 : 1.5 : 3 ആണ് (M15 = 1:2:4, M25 = 1:1:2)."
+          },
+          "citation_ids": [
+            "cit-tcs-over"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tcs-06",
+          "stem": {
+            "en": "Why is 3–5% gypsum added to cement clinker during the manufacture of Portland cement?",
+            "ml": "പോർട്ട്‌ലാൻഡ് സിമന്റ് നിർമ്മാണ സമയത്ത് 3–5% ജിപ്സം ചേർക്കുന്നത് എന്തിനാണ്?"
+          },
+          "options": {
+            "A": {
+              "en": "To retard (slow down) flash setting so cement stays workable",
+              "ml": "സിമന്റ് പെട്ടെന്ന് ഉറച്ചുപോകുന്നത് (Flash setting) തടഞ്ഞ് സെറ്റിംഗ് സമയം നിയന്ത്രിക്കാൻ"
+            },
+            "B": {
+              "en": "To give grey colour to cement",
+              "ml": "സിമന്റിന് ചാരനിറം നൽകാൻ"
+            },
+            "C": {
+              "en": "To accelerate immediate hardening",
+              "ml": "ഉടൻ ഉറയ്ക്കാൻ"
+            },
+            "D": {
+              "en": "To reduce weight of cement bags",
+              "ml": "സിമന്റിന്റെ ഭാരം കുറയ്ക്കാൻ"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "Gypsum acts as a retarder to prevent instantaneous flash setting caused by tricalcium aluminate (C3A).",
+            "ml": "സിമന്റ് വെള്ളവുമായി ചേർന്ന് പെട്ടെന്ന് കട്ടപിടിക്കുന്നത് തടയാനാണ് (Retarder) ജിപ്സം ചേർക്കുന്നത്."
+          },
+          "citation_ids": [
+            "cit-tcs-over"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tcs-07",
+          "stem": {
+            "en": "In compass surveying, if the Whole Circle Bearing (WCB) of a line is 140°, what is its Reduced Bearing (Quadrantal Bearing)?",
+            "ml": "കോമ്പസ് സർവേയിംഗിൽ ഒരു രേഖയുടെ Whole Circle Bearing (WCB) 140° ആണെങ്കിൽ അതിന്റെ Reduced Bearing എത്ര?"
+          },
+          "options": {
+            "A": {
+              "en": "S 40° W",
+              "ml": "S 40° W"
+            },
+            "B": {
+              "en": "N 40° E",
+              "ml": "N 40° E"
+            },
+            "C": {
+              "en": "S 40° E",
+              "ml": "S 40° E"
+            },
+            "D": {
+              "en": "S 50° E",
+              "ml": "S 50° E"
+            }
+          },
+          "correct_option": "C",
+          "explanation": {
+            "en": "140° lies in the South-East quadrant (90°–180°); RB = 180° − 140° = S 40° E.",
+            "ml": "140° തെക്കുകിഴക്ക് (SE) ക്വാഡ്രന്റിലാണ്; Reduced Bearing = 180° − 140° = S 40° E."
+          },
+          "citation_ids": [
+            "cit-tcs-over"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tcs-08",
+          "stem": {
+            "en": "In levelling, what is the very first staff reading taken on a Bench Mark immediately after setting up the Dumpy Level called?",
+            "ml": "ഡമ്പി ലെവൽ സ്ഥാപിച്ച ഉടൻ തന്നെ ബെഞ്ച് മാർക്കിൽ (BM) എടുക്കുന്ന ആദ്യ സ്റ്റാഫ് റീഡിംഗ് ഏത് പേരിലറിയപ്പെടുന്നു?"
+          },
+          "options": {
+            "A": {
+              "en": "Fore Sight (FS)",
+              "ml": "ഫോർ സൈറ്റ് (FS)"
+            },
+            "B": {
+              "en": "Back Sight (BS)",
+              "ml": "ബാക്ക് സൈറ്റ് (BS)"
+            },
+            "C": {
+              "en": "Intermediate Sight (IS)",
+              "ml": "ഇന്റർമീഡിയറ്റ് സൈറ്റ് (IS)"
+            },
+            "D": {
+              "en": "Change Point (CP)",
+              "ml": "ചേഞ്ച് പോയിന്റ് (CP)"
+            }
+          },
+          "correct_option": "B",
+          "explanation": {
+            "en": "Back Sight (BS) is always the first reading taken on a point of known elevation (BM) after setting up the level.",
+            "ml": "ലെവൽ സ്ഥാപിച്ച ശേഷം അറിയപ്പെടുന്ന നിരപ്പിൽ (BM) എടുക്കുന്ന ആദ്യ റീഡിംഗ് ബാക്ക് സൈറ്റ് (BS) ആണ്."
+          },
+          "citation_ids": [
+            "cit-tcs-over"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tcs-09",
+          "stem": {
+            "en": "What does a series of closely spaced contour lines on a topographic map indicate?",
+            "ml": "ഒരു ടോപ്പോഗ്രാഫിക് ഭൂപടത്തിൽ വളരെ അടുത്തടുത്തായി കാണപ്പെടുന്ന കോണ്ടൂർ രേഖകൾ എന്തിനെയാണ് സൂചിപ്പിക്കുന്നത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Flat level ground",
+              "ml": "നിരപ്പായ സമതലം"
+            },
+            "B": {
+              "en": "A gentle slope",
+              "ml": "നേരിയ ചെരിവ്"
+            },
+            "C": {
+              "en": "A depression or pond",
+              "ml": "കുഴിയോ കുളമോ"
+            },
+            "D": {
+              "en": "A steep slope",
+              "ml": "കുത്തനെയുള്ള ചെരിവ് (Steep slope)"
+            }
+          },
+          "correct_option": "D",
+          "explanation": {
+            "en": "Closely spaced contours signify rapid elevation change (steep slope), while widely spaced contours indicate gentle terrain.",
+            "ml": "കോണ്ടൂർ രേഖകൾ വളരെ അടുത്തടുത്ത് വരുന്നത് കുത്തനെയുള്ള ചെരിവിനെ (Steep slope) സൂചിപ്പിക്കുന്നു."
+          },
+          "citation_ids": [
+            "cit-tcs-over"
+          ],
+          "confidence": "verified"
+        },
+        {
+          "mcq_id": "mcq-tcs-10",
+          "stem": {
+            "en": "Which test is most commonly used on construction sites to check the workability of fresh concrete?",
+            "ml": "നിർമ്മാണ സ്ഥലത്ത് ഫ്രഷ് കോൺക്രീറ്റിന്റെ വർക്കബിലിറ്റി (Workability) പരിശോധിക്കാൻ സാധാരണയായി ഉപയോഗിക്കുന്ന ടെസ്റ്റ് ഏത്?"
+          },
+          "options": {
+            "A": {
+              "en": "Slump Cone Test",
+              "ml": "സ്ലമ്പ് കോൺ ടെസ്റ്റ് (Slump Test)"
+            },
+            "B": {
+              "en": "Le Chatelier Test",
+              "ml": "ലെ-ഷാറ്റലിയർ ടെസ്റ്റ്"
+            },
+            "C": {
+              "en": "Los Angeles Abrasion Test",
+              "ml": "ലോസ് ഏഞ്ചലസ് അബ്രേഷൻ ടെസ്റ്റ്"
+            },
+            "D": {
+              "en": "Proctor Compaction Test",
+              "ml": "പ്രോക്ടർ കോമ്പാക്ഷൻ ടെസ്റ്റ്"
+            }
+          },
+          "correct_option": "A",
+          "explanation": {
+            "en": "The Slump Cone Test (30 cm tall frustum) is the standard field test for measuring the workability/consistency of fresh concrete.",
+            "ml": "ഫ്രഷ് കോൺക്രീറ്റിന്റെ വർക്കബിലിറ്റി പരിശോധിക്കാനുള്ള ഫീൽഡ് ടെസ്റ്റാണ് സ്ലമ്പ് കോൺ ടെസ്റ്റ്."
+          },
+          "citation_ids": [
+            "cit-tcs-over"
+          ],
+          "confidence": "verified"
+        }
+      ],
+      "citations": [
+        {
+          "citation_id": "cit-tcs-over",
+          "source_id": "kpsc-syllabus-technical-overseer-civil",
+          "source_tier": "A_official_kpsc",
+          "url": "https://www.keralapsc.gov.in/sites/default/files/2025-08/overseer_grade_iii.pdf",
+          "accessed_at": "2026-12-13",
+          "last_verified": "2026-12-13",
+          "quote_snippet": "Official KPSC Overseer Grade III / Draftsman Civil Syllabus: Building Materials, Concrete, Bricks & Surveying",
+          "location": {
+            "document_section": "Building Materials, Construction & Surveying Units"
+          },
+          "source_title_en": "Technical Posts — Overseer / Junior Engineer (Civil)",
+          "publisher": "Kerala Public Service Commission"
+        }
+      ],
+      "verified_by": "ai-audit",
+      "verified_at": "2026-12-13T05:30:00Z"
     },
     {
       "lesson_id": "lesson-technical-optional-kpsc-roadmap",

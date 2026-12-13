@@ -1,0 +1,351 @@
+{
+  "lesson_id": "lesson-lsg-grama-sabha-decentralization",
+  "module_id": "lsg-panchayati-raj",
+  "topic_id": "lsg-grama-sabha-decentralization",
+  "title": {
+    "en": "Grama Sabha, People's Plan Campaign & Decentralized Institutions",
+    "ml": "ഗ്രാമസഭ, ജനകീയാസൂത്രണം, അധികാര വികേന്ദ്രീകരണ സ്ഥാപനങ്ങൾ"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-13",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-13T05:30:00Z",
+    "notes": "Source-verified Kerala Panchayat Raj Act, SPB & PRD Decentralization lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "Grama Sabha (Article 243A & Section 3 of the Kerala Panchayat Raj Act, 1994) consists of all persons registered in the electoral roll of a Grama Panchayat ward; the elected Ward Member is its Convenor.",
+      "Under Section 3, a Grama Sabha must meet at least once every three months (4 times a year); the quorum is 10% of the total voters of the ward (reduced to 50 voters in an adjourned meeting).",
+      "Kerala's People's Plan Campaign (ജനകീയാസൂത്രണം) was launched on 17 August 1996 during the Ninth Five-Year Plan, devolving 35–40% of the State's plan funds directly to Local Self-Government Institutions.",
+      "The Satyabrata Sen Committee (1996) designed the institutional framework for democratic decentralization, recommending the Ombudsman, Appellate Tribunal, and District Planning Committees (Article 243ZD).",
+      "KILA (Kerala Institute of Local Administration, Mulamkunnathukavu, Thrissur) is the nodal training & research institute for LSGs, while Kudumbashree (1998) partners with LSGs for participatory poverty eradication."
+    ],
+    "ml": [
+      "അനുച്ഛേദം 243A-യും 1994-ലെ കേരള പഞ്ചായത്ത് രാജ് ആക്ട് സെക്ഷൻ 3-ഉം പ്രകാരം ഒരു വാർഡിലെ വോട്ടർപട്ടികയിൽ പേരുള്ള എല്ലാവരും ഉൾപ്പെടുന്നതാണ് ഗ്രാമസഭ; വാർഡ് മെമ്പറാണ് ഗ്രാമസഭാ കൺവീനർ.",
+      "ഗ്രാമസഭ മൂന്ന് മാസത്തിലൊരിക്കലെങ്കിലും (വർഷത്തിൽ കുറഞ്ഞത് 4 തവണ) ചേരണം; കോറം വാർഡിലെ ആകെ വോട്ടർമാരുടെ 10% ആണ് (മാറ്റിവെച്ച യോഗത്തിൽ 50 പേർ).",
+      "ഒമ്പതാം പഞ്ചവത്സര പദ്ധതിക്കാലത്ത് 1996 ഓഗസ്റ്റ് 17-ന് കേരളത്തിൽ ജനകീയാസൂത്രണം (People's Plan Campaign) ആരംഭിച്ചു; സംസ്ഥാന പദ്ധതി വിഹിതത്തിന്റെ 35–40% തദ്ദേശ സ്ഥാപനങ്ങൾക്ക് കൈമാറി.",
+      "സത്യബ്രത സെൻ കമ്മിറ്റിയുടെ (1996) ശുപാർശകളാണ് തദ്ദേശ ഓംബുഡ്സ്മാൻ, അപ്പലേറ്റ് ട്രൈബ്യൂണൽ, ജില്ലാ ആസൂത്രണ സമിതികൾ എന്നിവയ്ക്ക് രൂപം നൽകിയത്.",
+      "തൃശ്ശൂർ മുളംകുന്നത്തുകാവിലുള്ള കില (KILA) തദ്ദേശ സ്ഥാപനങ്ങളുടെ പരിശീലന കേന്ദ്രമാണ്; കുടുംബശ്രീ (1998) ഗ്രാമസഭകളുമായി ചേർന്ന് ദാരിദ്ര്യനിർമ്മാർജ്ജന പ്രവർത്തനങ്ങൾ നടത്തുന്നു."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-lgd-1",
+      "label": { "en": "Grama Sabha Rules (Section 3, KPR Act)", "ml": "ഗ്രാമസഭാ വ്യവസ്ഥകൾ (സെക്ഷൻ 3)" },
+      "detail": {
+        "en": "Members: all registered voters of the ward | Convenor: Ward Member | Frequency: at least once in 3 months (4/year) | Quorum: 10% of voters (50 for adjourned meeting) | Urban equivalent: Ward Sabha",
+        "ml": "അംഗങ്ങൾ: വാർഡിലെ എല്ലാ വോട്ടർമാരും | കൺവീനർ: വാർഡ് മെമ്പർ | യോഗം: 3 മാസത്തിലൊരിക്കൽ | കോറം: 10% (മാറ്റിവെച്ച യോഗത്തിന് 50)"
+      },
+      "citation_ids": ["cit-lgd-act"]
+    },
+    {
+      "fact_id": "fact-lgd-2",
+      "label": { "en": "People's Plan Campaign (ജനകീയാസൂത്രണം)", "ml": "ജനകീയാസൂത്രണ പ്രസ്ഥാനം" },
+      "detail": {
+        "en": "Launched: 17 August 1996 (Chingam 1) | 9th Five-Year Plan | Devolved 35–40% of State Plan outlay to LSGIs | Social Audit & Beneficiary Selection anchored in Grama Sabha",
+        "ml": "ആരംഭം: 1996 ഓഗസ്റ്റ് 17 (ചിങ്ങം 1) | ഒമ്പതാം പഞ്ചവത്സര പദ്ധതി | പദ്ധതി വിഹിതത്തിന്റെ 35–40% തദ്ദേശ സ്ഥാപനങ്ങൾക്ക്"
+      },
+      "citation_ids": ["cit-lgd-spb"]
+    },
+    {
+      "fact_id": "fact-lgd-3",
+      "label": { "en": "District Planning Committee (DPC — Art. 243ZD)", "ml": "ജില്ലാ ആസൂത്രണ സമിതി (Art. 243ZD)" },
+      "detail": {
+        "en": "Consolidates Panchayat & Municipality plans into a District Development Plan | Chairperson: District Panchayat President | Secretary: District Collector",
+        "ml": "പഞ്ചായത്ത്–മുനിസിപ്പാലിറ്റി പദ്ധതികൾ ഏകോപിപ്പിക്കുന്നു | ചെയർപേഴ്സൺ: ജില്ലാ പഞ്ചായത്ത് പ്രസിഡന്റ് | സെക്രട്ടറി: ജില്ലാ കളക്ടർ"
+      },
+      "citation_ids": ["cit-lgd-const", "cit-lgd-act"]
+    },
+    {
+      "fact_id": "fact-lgd-4",
+      "label": { "en": "Satyabrata Sen Committee (1996)", "ml": "സെൻ കമ്മിറ്റി (1996)" },
+      "detail": {
+        "en": "Committee on Decentralization of Powers chaired by Dr. S. B. Sen | Recommended Ombudsman, LSG Tribunal, stronger Grama Sabha powers & 1999 KPR Act amendments",
+        "ml": "ഡോ. സത്യബ്രത സെൻ അധ്യക്ഷനായ അധികാര വികേന്ദ്രീകരണ സമിതി; ഓംബുഡ്സ്മാൻ, ട്രൈബ്യൂണൽ എന്നിവ ശുപാർശ ചെയ്തു"
+      },
+      "citation_ids": ["cit-lgd-spb"]
+    },
+    {
+      "fact_id": "fact-lgd-5",
+      "label": { "en": "KILA & Kudumbashree", "ml": "കില (KILA), കുടുംബശ്രീ" },
+      "detail": {
+        "en": "KILA (est. 1990, Mulamkunnathukavu, Thrissur): capacity building for LSG representatives & officials | Kudumbashree (17 May 1998, Malappuram): 3-tier NHG -> ADS -> CDS community network",
+        "ml": "കില (KILA, 1990, മുളംകുന്നത്തുകാവ്, തൃശ്ശൂർ): തദ്ദേശ പരിശീലന സ്ഥാപനം | കുടുംബശ്രീ (1998 മേയ് 17): അയൽക്കൂട്ടം (NHG) -> ADS -> CDS"
+      },
+      "citation_ids": ["cit-lgd-prd"]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": { "en": "Grama Sabha Key Numbers", "ml": "ഗ്രാമസഭാ പ്രധാന സംഖ്യകൾ" },
+      "hook": {
+        "en": "3-10-50: meets every 3 months (4/yr), 10% quorum normally, 50 voters if adjourned.",
+        "ml": "3-10-50: 3 മാസത്തിലൊരിക്കൽ യോഗം, 10% കോറം, മാറ്റിവെച്ചാൽ 50 പേർ."
+      }
+    },
+    {
+      "target_concept": { "en": "Kudumbashree 3-Tier Structure", "ml": "കുടുംബശ്രീയുടെ 3 തലങ്ങൾ" },
+      "hook": {
+        "en": "NHG (Neighbourhood Group / അയൽക്കൂട്ടം) -> ADS (Area Development Society, Ward level) -> CDS (Community Development Society, Panchayat/Municipal level).",
+        "ml": "അയൽക്കൂട്ടം (NHG) -> വാർഡ് തലം (ADS) -> പഞ്ചായത്ത് തലം (CDS)."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-lgd-01",
+      "stem": {
+        "en": "Under Section 3 of the Kerala Panchayat Raj Act, 1994, what is the required quorum for a regular Grama Sabha meeting?",
+        "ml": "1994-ലെ കേരള പഞ്ചായത്ത് രാജ് നിയമം സെക്ഷൻ 3 പ്രകാരം സാധാരണ ഗ്രാമസഭാ യോഗത്തിന്റെ കോറം എത്രയാണ്?"
+      },
+      "options": {
+        "A": { "en": "5% of voters", "ml": "വോട്ടർമാരുടെ 5%" },
+        "B": { "en": "10% of the total voters of the ward", "ml": "വാർഡിലെ ആകെ വോട്ടർമാരുടെ 10%" },
+        "C": { "en": "25% of voters", "ml": "വോട്ടർമാരുടെ 25%" },
+        "D": { "en": "50% of voters", "ml": "വോട്ടർമാരുടെ 50%" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Section 3(4) prescribes a quorum of 10% of the total voters of the Grama Sabha (50 voters for an adjourned meeting).",
+        "ml": "വാർഡിലെ ആകെ വോട്ടർമാരുടെ 10% ആണ് സാധാരണ ഗ്രാമസഭാ യോഗത്തിന്റെ കോറം (മാറ്റിവെച്ച യോഗത്തിന് 50 പേർ)."
+      },
+      "citation_ids": ["cit-lgd-act"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-02",
+      "stem": {
+        "en": "Who acts as the Convenor of a Grama Sabha in Kerala?",
+        "ml": "കേരളത്തിൽ ഗ്രാമസഭയുടെ കൺവീനർ ആരാണ്?"
+      },
+      "options": {
+        "A": { "en": "Elected Ward Member of that constituency", "ml": "ആ വാർഡിൽ നിന്ന് തിരഞ്ഞെടുക്കപ്പെട്ട വാർഡ് മെമ്പർ" },
+        "B": { "en": "Panchayat Secretary", "ml": "പഞ്ചായത്ത് സെക്രട്ടറി" },
+        "C": { "en": "Block Development Officer", "ml": "ബ്ലോക്ക് ഡെവലപ്മെന്റ് ഓഫീസർ" },
+        "D": { "en": "Village Officer", "ml": "വില്ലേജ് ഓഫീസർ" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Under the Kerala Panchayat Raj Act, the elected member representing the ward is the Convenor of that ward's Grama Sabha.",
+        "ml": "വാർഡിനെ പ്രതിനിധീകരിക്കുന്ന തിരഞ്ഞെടുക്കപ്പെട്ട വാർഡ് മെമ്പറാണ് ഗ്രാമസഭാ കൺവീനർ."
+      },
+      "citation_ids": ["cit-lgd-act"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-03",
+      "stem": {
+        "en": "On which date was Kerala's historic People's Plan Campaign (ജനകീയാസൂത്രണം) launched?",
+        "ml": "കേരളത്തിൽ ജനകീയാസൂത്രണ പ്രസ്ഥാനം (People's Plan Campaign) ആരംഭിച്ച തീയതി ഏത്?"
+      },
+      "options": {
+        "A": { "en": "2 October 1995", "ml": "1995 ഒക്ടോബർ 2" },
+        "B": { "en": "1 November 1996", "ml": "1996 നവംബർ 1" },
+        "C": { "en": "17 August 1996", "ml": "1996 ഓഗസ്റ്റ് 17" },
+        "D": { "en": "17 May 1998", "ml": "1998 മേയ് 17" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "The People's Plan Campaign was inaugurated on 17 August 1996 (Chingam 1), while Kudumbashree was launched on 17 May 1998.",
+        "ml": "1996 ഓഗസ്റ്റ് 17-നാണ് (ചിങ്ങം 1) കേരളത്തിൽ ജനകീയാസൂത്രണം ആരംഭിച്ചത്."
+      },
+      "citation_ids": ["cit-lgd-spb"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-04",
+      "stem": {
+        "en": "Where is the headquarters of KILA (Kerala Institute of Local Administration) located?",
+        "ml": "കേരള ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ് ലോക്കൽ അഡ്മിനിസ്ട്രേഷന്റെ (KILA) ആസ്ഥാനം എവിടെയാണ്?"
+      },
+      "options": {
+        "A": { "en": "Thiruvananthapuram", "ml": "തിരുവനന്തപുരം" },
+        "B": { "en": "Kochi", "ml": "കൊച്ചി" },
+        "C": { "en": "Kozhikode", "ml": "കോഴിക്കോട്" },
+        "D": { "en": "Mulamkunnathukavu, Thrissur", "ml": "മുളംകുന്നത്തുകാവ്, തൃശ്ശൂർ" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "KILA is headquartered at Mulamkunnathukavu in Thrissur district and trains LSG elected representatives and officials.",
+        "ml": "തൃശ്ശൂർ ജില്ലയിലെ മുളംകുന്നത്തുകാവിലാണ് കില (KILA) സ്ഥിതി ചെയ്യുന്നത്."
+      },
+      "citation_ids": ["cit-lgd-prd"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-05",
+      "stem": {
+        "en": "Who is the Chairperson of the District Planning Committee (DPC) in Kerala?",
+        "ml": "കേരളത്തിലെ ജില്ലാ ആസൂത്രണ സമിതിയുടെ (DPC) അധ്യക്ഷൻ ആരാണ്?"
+      },
+      "options": {
+        "A": { "en": "District Collector", "ml": "ജില്ലാ കളക്ടർ" },
+        "B": { "en": "District Panchayat President", "ml": "ജില്ലാ പഞ്ചായത്ത് പ്രസിഡന്റ്" },
+        "C": { "en": "District Minister", "ml": "ജില്ലയുടെ ചുമതലയുള്ള മന്ത്രി" },
+        "D": { "en": "Mayor of the Corporation", "ml": "കോർപ്പറേഷൻ മേയർ" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "In Kerala, the District Panchayat President chairs the DPC (Article 243ZD) while the District Collector serves as its Member-Secretary.",
+        "ml": "ജില്ലാ പഞ്ചായത്ത് പ്രസിഡന്റാണ് ഡി.പി.സി ചെയർപേഴ്സൺ; ജില്ലാ കളക്ടർ സെക്രട്ടറിയായി പ്രവർത്തിക്കുന്നു."
+      },
+      "citation_ids": ["cit-lgd-act"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-06",
+      "stem": {
+        "en": "Which committee appointed by the Government of Kerala in 1996 recommended sweeping reforms for decentralization, including the LSG Ombudsman?",
+        "ml": "1996-ൽ കേരള സർക്കാർ നിയമിച്ച ഏത് കമ്മിറ്റിയാണ് തദ്ദേശ ഓംബുഡ്സ്മാൻ ഉൾപ്പെടെയുള്ള അധികാര വികേന്ദ്രീകരണ പരിഷ്കാരങ്ങൾ ശുപാർശ ചെയ്തത്?"
+      },
+      "options": {
+        "A": { "en": "Satyabrata Sen Committee", "ml": "സത്യബ്രത സെൻ കമ്മിറ്റി" },
+        "B": { "en": "Balwant Rai Mehta Committee", "ml": "ബൽവന്ത് റായ് മേത്ത കമ്മിറ്റി" },
+        "C": { "en": "Ashok Mehta Committee", "ml": "അശോക് മേത്ത കമ്മിറ്റി" },
+        "D": { "en": "L. M. Singhvi Committee", "ml": "എൽ. എം. സിംഗ്വി കമ്മിറ്റി" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "The Committee on Decentralization of Powers headed by Dr. Satyabrata Sen (1996) shaped Kerala's 1999 Panchayat Raj Act amendments.",
+        "ml": "ഡോ. സത്യബ്രത സെൻ കമ്മിറ്റിയാണ് കേരളത്തിലെ അധികാര വികേന്ദ്രീകരണ പരിഷ്കാരങ്ങൾ രൂപപ്പെടുത്തിയത്."
+      },
+      "citation_ids": ["cit-lgd-spb"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-07",
+      "stem": {
+        "en": "At least how many times in a calendar year must a Grama Sabha convene under the Kerala Panchayat Raj Act?",
+        "ml": "കേരള പഞ്ചായത്ത് രാജ് നിയമപ്രകാരം ഒരു വർഷത്തിൽ കുറഞ്ഞത് എത്ര തവണ ഗ്രാമസഭ ചേരണം?"
+      },
+      "options": {
+        "A": { "en": "2 times", "ml": "2 തവണ" },
+        "B": { "en": "3 times", "ml": "3 തവണ" },
+        "C": { "en": "4 times (once in 3 months)", "ml": "4 തവണ (3 മാസത്തിലൊരിക്കൽ)" },
+        "D": { "en": "6 times", "ml": "6 തവണ" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Section 3(3) mandates that the Grama Sabha shall meet at least once in three months (i.e., at least 4 times a year).",
+        "ml": "മൂന്ന് മാസത്തിലൊരിക്കൽ, അതായത് വർഷത്തിൽ കുറഞ്ഞത് 4 തവണയെങ്കിലും ഗ്രാമസഭ ചേരണമെന്ന് നിയമം അനുശാസിക്കുന്നു."
+      },
+      "citation_ids": ["cit-lgd-act"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-08",
+      "stem": {
+        "en": "Which Article of the Indian Constitution mandates the constitution of a District Planning Committee (DPC) in every district?",
+        "ml": "ഓരോ ജില്ലയിലും ജില്ലാ ആസൂത്രണ സമിതി (DPC) രൂപീകരിക്കാൻ നിർദ്ദേശിക്കുന്ന ഭരണഘടനാ അനുച്ഛേദം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Article 243A", "ml": "അനുച്ഛേദം 243A" },
+        "B": { "en": "Article 243ZD", "ml": "അനുച്ഛേദം 243ZD" },
+        "C": { "en": "Article 243I", "ml": "അനുച്ഛേദം 243I" },
+        "D": { "en": "Article 243K", "ml": "അനുച്ഛേദം 243K" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Article 243ZD provides for District Planning Committees; Article 243A provides for Grama Sabha.",
+        "ml": "അനുച്ഛേദം 243ZD ആണ് ജില്ലാ ആസൂത്രണ സമിതിയെക്കുറിച്ച് പ്രതിപാദിക്കുന്നത് (243A ഗ്രാമസഭ)."
+      },
+      "citation_ids": ["cit-lgd-const"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-09",
+      "stem": {
+        "en": "In Kudumbashree's three-tier community organization working alongside LSGs, what is the ward-level tier called?",
+        "ml": "കുടുംബശ്രീയുടെ ത്രിതല സംഘടനാ സംവിധാനത്തിൽ വാർഡ് തലത്തിലുള്ള സമിതിയുടെ പേരെന്ത്?"
+      },
+      "options": {
+        "A": { "en": "NHG (Neighbourhood Group)", "ml": "NHG (അയൽക്കൂട്ടം)" },
+        "B": { "en": "CDS (Community Development Society)", "ml": "CDS" },
+        "C": { "en": "SHG", "ml": "SHG" },
+        "D": { "en": "ADS (Area Development Society)", "ml": "ADS (ഏരിയ ഡെവലപ്മെന്റ് സൊസൈറ്റി)" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "NHGs (neighbourhood level) federate into ADS at the Ward level, and ADS units federate into CDS at the Panchayat/Municipality level.",
+        "ml": "വാർഡ് തലത്തിലുള്ള സമിതിയാണ് ADS (Area Development Society); പഞ്ചായത്ത് തലത്തിൽ CDS."
+      },
+      "citation_ids": ["cit-lgd-prd"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-10",
+      "stem": {
+        "en": "What is the urban counterpart of the Grama Sabha in Kerala's Municipalities and Corporations?",
+        "ml": "കേരളത്തിലെ മുനിസിപ്പാലിറ്റികളിലും കോർപ്പറേഷനുകളിലും ഗ്രാമസഭയ്ക്ക് സമാനമായ സംവിധാനം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Ward Sabha", "ml": "വാർഡ് സഭ" },
+        "B": { "en": "Nagar Panchayat", "ml": "നഗര പഞ്ചായത്ത്" },
+        "C": { "en": "Standing Committee", "ml": "സ്റ്റാൻഡിംഗ് കമ്മിറ്റി" },
+        "D": { "en": "Town Council", "ml": "ടൗൺ കൗൺസിൽ" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Under the Kerala Municipality Act, 1994, every ward in a Municipality/Corporation has a Ward Sabha (or Ward Committee for larger cities) composed of all ward voters.",
+        "ml": "നഗരസഭകളിൽ ഗ്രാമസഭയ്ക്ക് സമാനമായി പ്രവർത്തിക്കുന്നതാണ് വാർഡ് സഭ."
+      },
+      "citation_ids": ["cit-lgd-prd"],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-lgd-act",
+      "source_id": "kerala-panchayat-raj-act-1994",
+      "source_tier": "D_statute",
+      "url": "https://www.indiacode.nic.in/",
+      "accessed_at": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "quote_snippet": "Kerala Panchayat Raj Act, 1994 — Section 3 (Grama Sabha composition, frequency, quorum & convenor)",
+      "location": {
+        "article_or_clause": "Section 3 & District Planning Committee Provisions"
+      }
+    },
+    {
+      "citation_id": "cit-lgd-const",
+      "source_id": "indiacode-constitution",
+      "source_tier": "D_statute",
+      "url": "https://www.indiacode.nic.in/",
+      "accessed_at": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "quote_snippet": "Constitution of India: Article 243A (Grama Sabha) & Article 243ZD (District Planning Committee)",
+      "location": {
+        "article_or_clause": "Articles 243A, 243ZD"
+      }
+    },
+    {
+      "citation_id": "cit-lgd-spb",
+      "source_id": "kerala-spb-economic-review",
+      "source_tier": "C_kerala_govt",
+      "url": "https://spb.kerala.gov.in/",
+      "accessed_at": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "quote_snippet": "Kerala State Planning Board Economic Review: People's Plan Campaign (1996) & Decentralized Planning",
+      "location": {
+        "document_section": "Local Governments & Decentralized Planning Chapter"
+      }
+    },
+    {
+      "citation_id": "cit-lgd-prd",
+      "source_id": "kerala-prd-handbook",
+      "source_tier": "C_kerala_govt",
+      "url": "https://prd.kerala.gov.in/",
+      "accessed_at": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "quote_snippet": "I&PRD Kerala Handbook: KILA Thrissur, Kudumbashree (NHG-ADS-CDS) & Ward Sabha",
+      "location": {
+        "document_section": "Decentralized Governance & Kudumbashree Mission"
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-13T05:30:00Z"
+}

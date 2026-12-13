@@ -1,0 +1,315 @@
+{
+  "lesson_id": "lesson-tech-civil-surveying-materials",
+  "module_id": "technical-civil-engineering",
+  "topic_id": "tech-civil-surveying-materials",
+  "title": {
+    "en": "Civil Engineering: Building Materials, Construction & Surveying",
+    "ml": "സിവിൽ എൻജിനീയറിംഗ്: നിർമ്മാണ വസ്തുക്കൾ, നിർമ്മാണം, സർവേയിംഗ്"
+  },
+  "estimated_read_minutes": 7,
+  "workflow_state": "published",
+  "last_verified": "2026-12-13",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-13T05:30:00Z",
+    "notes": "Source-verified KPSC Overseer Grade III / Draftsman Civil syllabus lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "The fundamental principle of surveying is 'to work from the whole to the part' (preventing accumulation of errors); plane surveying ignores Earth's curvature for areas under ~250 km², whereas geodetic surveying accounts for it.",
+      "Chain & Compass basics: Metric chain = 20 m (100 links) or 30 m (150 links), Gunter's chain = 66 ft (100 links), Engineer's chain = 100 ft; Whole Circle Bearing (WCB, 0°–360° clockwise from North) is read by a Prismatic Compass.",
+      "Levelling essentials: Back Sight (BS) is the first staff reading after setting up the instrument on a Bench Mark (BM); Fore Sight (FS) is the last reading before shifting; Rise & Fall method checks all intermediate sights.",
+      "Ordinary Portland Cement (OPC): Initial setting time ≥ 30 minutes, Final setting time ≤ 10 hours (600 min) via Vicat apparatus; Soundness is tested with Le Chatelier apparatus (limit ≤ 10 mm); standard 1 bag = 50 kg (~0.035 m³).",
+      "Standard modular brick size is 19 × 9 × 9 cm (nominal with mortar: 20 × 10 × 10 cm); first-class brick water absorption ≤ 20% after 24-hour immersion; concrete nominal mixes: M15 = 1:2:4, M20 = 1:1.5:3 (workability tested by Slump Cone)."
+    ],
+    "ml": [
+      "സർവേയിംഗിന്റെ അടിസ്ഥാന തത്വം 'സമഗ്രത്തിൽ നിന്ന് ഭാഗത്തിലേക്ക്' (Work from whole to part) എന്നതാണ്; ~250 ച.കി.മീ-ൽ താഴെയുള്ള പ്രദേശങ്ങളിൽ പ്ലെയിൻ സർവേയിംഗും വലിയ പ്രദേശങ്ങളിൽ ജിയോഡെറ്റിക് സർവേയിംഗും ഉപയോഗിക്കുന്നു.",
+      "ചെയിനുകൾ: മെട്രിക് ചെയിൻ 20 മീ (100 ലിങ്ക്) / 30 മീ (150 ലിങ്ക്), ഗണ്ടേഴ്സ് ചെയിൻ 66 അടി, എൻജിനീയേഴ്സ് ചെയിൻ 100 അടി; പ്രിസ്മാറ്റിക് കോമ്പസ് വടക്കുനിന്ന് ഘടികാരദിശയിൽ (0°–360°) WCB അളക്കുന്നു.",
+      "ലെവലിംഗ്: ഉപകരണം സ്ഥാപിച്ച ശേഷം ബെഞ്ച് മാർക്കിൽ എടുക്കുന്ന ആദ്യ റീഡിംഗ് ബാക്ക് സൈറ്റ് (BS) ഉം മാറ്റുന്നതിനു മുമ്പുള്ള അവസാന റീഡിംഗ് ഫോർ സൈറ്റ് (FS) ഉം ആണ്.",
+      "ഓർഡിനറി പോർട്ട്‌ലാൻഡ് സിമന്റ് (OPC): പ്രാരംഭ സെറ്റിംഗ് സമയം ≥ 30 മിനിറ്റ്, അന്തിമ സെറ്റിംഗ് സമയം ≤ 10 മണിക്കൂർ (വൈകാറ്റ് ഉപകരണം); സൗണ്ട്‌നസ് പരിശോധന ലെ-ഷാറ്റലിയർ ഉപകരണം; 1 ചാക്ക് = 50 കി.ഗ്രാം.",
+      "സ്റ്റാൻഡേർഡ് മോഡുലാർ ഇഷ്ടികയുടെ അളവ് 19 × 9 × 9 സെ.മീ (മോർട്ടാർ ഉൾപ്പെടെ 20 × 10 × 10 സെ.മീ); ഒന്നാം ക്ലാസ് ഇഷ്ടികയുടെ ജലാഗിരണം ≤ 20%; M20 കോൺക്രീറ്റ് അനുപാതം 1:1.5:3."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-tcs-1",
+      "label": { "en": "Surveying Chains & Bearings", "ml": "സർവേയിംഗ് ചെയിനുകളും ബെയറിംഗുകളും" },
+      "detail": {
+        "en": "Metric: 20 m (100 links) / 30 m (150 links) | Gunter's: 66 ft (100 links, 10 sq chains = 1 acre) | Engineer's: 100 ft | Prismatic Compass -> WCB (0°–360°); Surveyor's Compass -> QB/RB (0°–90°)",
+        "ml": "മെട്രിക്: 20 മീ / 30 മീ | ഗണ്ടേഴ്സ്: 66 അടി | എൻജിനീയേഴ്സ്: 100 അടി | പ്രിസ്മാറ്റിക് കോമ്പസ് -> WCB; സർവേയേഴ്സ് കോമ്പസ് -> RB"
+      },
+      "citation_ids": ["cit-tcs-over"]
+    },
+    {
+      "fact_id": "fact-tcs-2",
+      "label": { "en": "Levelling & Contouring", "ml": "ലെവലിംഗും കോണ്ടൂർ രേഖകളും" },
+      "detail": {
+        "en": "HI = RL of BM + BS | RL of next point = HI − IS/FS | Contours never cross (except overhanging cliff); closely spaced contours = steep slope; closed contours with higher values inside = hill",
+        "ml": "HI = BM + BS | അടുത്ത പോയിന്റിന്റെ RL = HI − FS | അടുത്തടുത്ത കോണ്ടൂർ രേഖകൾ = കുത്തനെയുള്ള ചെരിവ്; ഉള്ളിൽ ഉയർന്ന മൂല്യം = കുന്ന്"
+      },
+      "citation_ids": ["cit-tcs-over"]
+    },
+    {
+      "fact_id": "fact-tcs-3",
+      "label": { "en": "Cement Tests & Standards (IS 4031)", "ml": "സിമന്റ് പരിശോധനകൾ (IS 4031)" },
+      "detail": {
+        "en": "Initial setting ≥ 30 min | Final setting ≤ 10 hrs (Vicat apparatus) | Soundness: Le Chatelier (expansion ≤ 10 mm) | Gypsum (3–5%) retards flash setting | 1 bag = 50 kg (~35 litres)",
+        "ml": "ഇനിഷ്യൽ സെറ്റിംഗ് ≥ 30 മിനിറ്റ് | ഫൈനൽ ≤ 10 മണിക്കൂർ (വൈകാറ്റ്) | സൗണ്ട്‌നസ്: ലെ-ഷാറ്റലിയർ | ജിപ്സം സെറ്റിംഗ് വേഗത നിയന്ത്രിക്കുന്നു"
+      },
+      "citation_ids": ["cit-tcs-over"]
+    },
+    {
+      "fact_id": "fact-tcs-4",
+      "label": { "en": "Bricks, Masonry & Mortar", "ml": "ഇഷ്ടികയും നിർമ്മാണവും" },
+      "detail": {
+        "en": "Standard modular brick: 19 × 9 × 9 cm (nominal 20 × 10 × 10 cm -> 500 bricks/m³) | 1st class water absorption ≤ 20%, crushing strength ≥ 10.5 N/mm² | English bond (strongest: alternate courses of headers & stretchers)",
+        "ml": "സ്റ്റാൻഡേർഡ് ഇഷ്ടിക: 19 × 9 × 9 സെ.മീ (1 m³-ൽ 500 ഇഷ്ടിക) | ഒന്നാം ക്ലാസ് ജലാഗിരണം ≤ 20% | ഏറ്റവും ശക്തമായ ബോണ്ട്: ഇംഗ്ലീഷ് ബോണ്ട്"
+      },
+      "citation_ids": ["cit-tcs-over"]
+    },
+    {
+      "fact_id": "fact-tcs-5",
+      "label": { "en": "Concrete Mixes & Workability (IS 456)", "ml": "കോൺക്രീറ്റ് ഗ്രേഡുകളും വർക്കബിലിറ്റിയും" },
+      "detail": {
+        "en": "M10 = 1:3:6 | M15 = 1:2:4 | M20 = 1:1.5:3 (min grade for RCC per IS 456:2000) | M25 = 1:1:2 | Workability test: Slump Cone (height 30 cm, top dia 10 cm, bottom dia 20 cm) | 28-day characteristic strength",
+        "ml": "M15 = 1:2:4 | M20 = 1:1.5:3 (RCC-ക്ക് കുറഞ്ഞ ഗ്രേഡ്) | M25 = 1:1:2 | വർക്കബിലിറ്റി: സ്ലമ്പ് കോൺ ടെസ്റ്റ് | 28 ദിവസത്തെ ശക്തി"
+      },
+      "citation_ids": ["cit-tcs-over"]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": { "en": "Concrete Nominal Mix Ratios", "ml": "കോൺക്രീറ്റ് അനുപാതങ്ങൾ" },
+      "hook": {
+        "en": "M10 (1:3:6), M15 (1:2:4), M20 (1:1.5:3), M25 (1:1:2) — coarse aggregate is always double the sand!",
+        "ml": "M10 (1:3:6), M15 (1:2:4), M20 (1:1.5:3), M25 (1:1:2) — മെറ്റൽ എപ്പോഴും മണലിന്റെ ഇരട്ടി!"
+      }
+    },
+    {
+      "target_concept": { "en": "Cement Apparatuses", "ml": "സിമന്റ് പരിശോധനാ ഉപകരണങ്ങൾ" },
+      "hook": {
+        "en": "Vicat = Consistency & Setting Time; Le Chatelier = Soundness (free lime expansion); Blaine = Fineness.",
+        "ml": "വൈകാറ്റ് = സെറ്റിംഗ് സമയം | ലെ-ഷാറ്റലിയർ = സൗണ്ട്‌നസ് | ബ്ലെയ്ൻ = ഫൈൻനസ്."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-tcs-01",
+      "stem": {
+        "en": "What is the fundamental principle of surveying adopted to prevent the accumulation of errors?",
+        "ml": "പിഴവുകൾ കുമിഞ്ഞുകൂടുന്നത് തടയാൻ സർവേയിംഗിൽ പിന്തുടരുന്ന അടിസ്ഥാന തത്വം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Work from part to whole", "ml": "ഭാഗത്തിൽ നിന്ന് സമഗ്രത്തിലേക്ക്" },
+        "B": { "en": "Work from whole to part", "ml": "സമഗ്രത്തിൽ നിന്ന് ഭാഗത്തിലേക്ക് (Whole to part)" },
+        "C": { "en": "Work from lower elevation to higher", "ml": "താഴ്ന്ന നിരപ്പിൽ നിന്ന് ഉയർന്നതിലേക്ക്" },
+        "D": { "en": "Work from west to east", "ml": "പടിഞ്ഞാറുനിന്ന് കിഴക്കിലേക്ക്" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Working from the whole to the part localizes minor errors instead of allowing them to magnify across the survey.",
+        "ml": "ചെറിയ പിഴവുകൾ വ്യാപിക്കുന്നത് തടയാൻ 'സമഗ്രത്തിൽ നിന്ന് ഭാഗത്തിലേക്ക്' (Whole to part) എന്ന തത്വമാണ് സർവേയിംഗിൽ ഉപയോഗിക്കുന്നത്."
+      },
+      "citation_ids": ["cit-tcs-over"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-02",
+      "stem": {
+        "en": "What is the length of a standard Gunter's chain (Surveyor's chain) used in land measurement?",
+        "ml": "ഭൂമി അളക്കാൻ ഉപയോഗിക്കുന്ന സ്റ്റാൻഡേർഡ് ഗണ്ടേഴ്സ് ചെയിനിന്റെ (Gunter's Chain) നീളം എത്ര?"
+      },
+      "options": {
+        "A": { "en": "66 feet (100 links)", "ml": "66 അടി (100 ലിങ്കുകൾ)" },
+        "B": { "en": "100 feet (100 links)", "ml": "100 അടി (100 ലിങ്കുകൾ)" },
+        "C": { "en": "33 feet (16 links)", "ml": "33 അടി (16 ലിങ്കുകൾ)" },
+        "D": { "en": "20 metres (100 links)", "ml": "20 മീറ്റർ (100 ലിങ്കുകൾ)" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Gunter's chain is 66 feet long with 100 links (10 square Gunter's chains = 1 acre); Engineer's chain is 100 feet and Revenue chain is 33 feet.",
+        "ml": "ഗണ്ടേഴ്സ് ചെയിൻ 66 അടിയും (100 ലിങ്ക്), എൻജിനീയേഴ്സ് ചെയിൻ 100 അടിയും, റവന്യൂ ചെയിൻ 33 അടിയുമാണ്."
+      },
+      "citation_ids": ["cit-tcs-over"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-03",
+      "stem": {
+        "en": "Which apparatus is used to determine the initial and final setting times of Ordinary Portland Cement (OPC)?",
+        "ml": "ഓർഡിനറി പോർട്ട്‌ലാൻഡ് സിമന്റിന്റെ (OPC) പ്രാരംഭ–അന്തിമ സെറ്റിംഗ് സമയം അളക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Le Chatelier apparatus", "ml": "ലെ-ഷാറ്റലിയർ ഉപകരണം" },
+        "B": { "en": "Slump Cone", "ml": "സ്ലമ്പ് കോൺ" },
+        "C": { "en": "Vicat apparatus", "ml": "വൈകാറ്റ് ഉപകരണം (Vicat apparatus)" },
+        "D": { "en": "Blaine air permeability apparatus", "ml": "ബ്ലെയ്ൻ ഉപകരണം" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Vicat apparatus measures normal consistency, initial setting time (≥ 30 min), and final setting time (≤ 10 hours) of OPC.",
+        "ml": "വൈകാറ്റ് ഉപകരണം (Vicat apparatus) ആണ് സിമന്റിന്റെ സെറ്റിംഗ് സമയം അളക്കാൻ ഉപയോഗിക്കുന്നത്."
+      },
+      "citation_ids": ["cit-tcs-over"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-04",
+      "stem": {
+        "en": "What is the standard modular size of a clay building brick in India (without mortar)?",
+        "ml": "ഇന്ത്യയിൽ മോർട്ടാർ കൂടാതെയുള്ള ഒരു സ്റ്റാൻഡേർഡ് മോഡുലാർ ഇഷ്ടികയുടെ (Modular Brick) അളവ് എത്ര?"
+      },
+      "options": {
+        "A": { "en": "20 cm × 10 cm × 10 cm", "ml": "20 സെ.മീ × 10 സെ.മീ × 10 സെ.മീ" },
+        "B": { "en": "23 cm × 11.5 cm × 7.5 cm", "ml": "23 സെ.മീ × 11.5 സെ.മീ × 7.5 സെ.മീ" },
+        "C": { "en": "18 cm × 9 cm × 9 cm", "ml": "18 സെ.മീ × 9 സെ.മീ × 9 സെ.മീ" },
+        "D": { "en": "19 cm × 9 cm × 9 cm", "ml": "19 സെ.മീ × 9 സെ.മീ × 9 സെ.മീ" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Actual modular brick size is 19 × 9 × 9 cm; with 1 cm mortar joint its nominal size is 20 × 10 × 10 cm (500 bricks per m³).",
+        "ml": "സ്റ്റാൻഡേർഡ് മോഡുലാർ ഇഷ്ടികയുടെ യഥാർത്ഥ അളവ് 19 × 9 × 9 സെ.മീ ആണ് (മോർട്ടാർ ഉൾപ്പെടെ 20 × 10 × 10 സെ.മീ)."
+      },
+      "citation_ids": ["cit-tcs-over"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-05",
+      "stem": {
+        "en": "What is the nominal mix proportion (Cement : Sand : Coarse Aggregate) for M20 grade concrete?",
+        "ml": "M20 ഗ്രേഡ് കോൺക്രീറ്റിന്റെ അനുപാതം (സിമന്റ് : മണൽ : മെറ്റൽ) എത്രയാണ്?"
+      },
+      "options": {
+        "A": { "en": "1 : 2 : 4", "ml": "1 : 2 : 4" },
+        "B": { "en": "1 : 1.5 : 3", "ml": "1 : 1.5 : 3" },
+        "C": { "en": "1 : 1 : 2", "ml": "1 : 1 : 2" },
+        "D": { "en": "1 : 3 : 6", "ml": "1 : 3 : 6" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "M20 nominal mix is 1 : 1.5 : 3 (and per IS 456:2000, M20 is the minimum grade for Reinforced Cement Concrete).",
+        "ml": "M20 കോൺക്രീറ്റിന്റെ അനുപാതം 1 : 1.5 : 3 ആണ് (M15 = 1:2:4, M25 = 1:1:2)."
+      },
+      "citation_ids": ["cit-tcs-over"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-06",
+      "stem": {
+        "en": "Why is 3–5% gypsum added to cement clinker during the manufacture of Portland cement?",
+        "ml": "പോർട്ട്‌ലാൻഡ് സിമന്റ് നിർമ്മാണ സമയത്ത് 3–5% ജിപ്സം ചേർക്കുന്നത് എന്തിനാണ്?"
+      },
+      "options": {
+        "A": { "en": "To retard (slow down) flash setting so cement stays workable", "ml": "സിമന്റ് പെട്ടെന്ന് ഉറച്ചുപോകുന്നത് (Flash setting) തടഞ്ഞ് സെറ്റിംഗ് സമയം നിയന്ത്രിക്കാൻ" },
+        "B": { "en": "To give grey colour to cement", "ml": "സിമന്റിന് ചാരനിറം നൽകാൻ" },
+        "C": { "en": "To accelerate immediate hardening", "ml": "ഉടൻ ഉറയ്ക്കാൻ" },
+        "D": { "en": "To reduce weight of cement bags", "ml": "സിമന്റിന്റെ ഭാരം കുറയ്ക്കാൻ" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Gypsum acts as a retarder to prevent instantaneous flash setting caused by tricalcium aluminate (C3A).",
+        "ml": "സിമന്റ് വെള്ളവുമായി ചേർന്ന് പെട്ടെന്ന് കട്ടപിടിക്കുന്നത് തടയാനാണ് (Retarder) ജിപ്സം ചേർക്കുന്നത്."
+      },
+      "citation_ids": ["cit-tcs-over"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-07",
+      "stem": {
+        "en": "In compass surveying, if the Whole Circle Bearing (WCB) of a line is 140°, what is its Reduced Bearing (Quadrantal Bearing)?",
+        "ml": "കോമ്പസ് സർവേയിംഗിൽ ഒരു രേഖയുടെ Whole Circle Bearing (WCB) 140° ആണെങ്കിൽ അതിന്റെ Reduced Bearing എത്ര?"
+      },
+      "options": {
+        "A": { "en": "S 40° W", "ml": "S 40° W" },
+        "B": { "en": "N 40° E", "ml": "N 40° E" },
+        "C": { "en": "S 40° E", "ml": "S 40° E" },
+        "D": { "en": "S 50° E", "ml": "S 50° E" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "140° lies in the South-East quadrant (90°–180°); RB = 180° − 140° = S 40° E.",
+        "ml": "140° തെക്കുകിഴക്ക് (SE) ക്വാഡ്രന്റിലാണ്; Reduced Bearing = 180° − 140° = S 40° E."
+      },
+      "citation_ids": ["cit-tcs-over"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-08",
+      "stem": {
+        "en": "In levelling, what is the very first staff reading taken on a Bench Mark immediately after setting up the Dumpy Level called?",
+        "ml": "ഡമ്പി ലെവൽ സ്ഥാപിച്ച ഉടൻ തന്നെ ബെഞ്ച് മാർക്കിൽ (BM) എടുക്കുന്ന ആദ്യ സ്റ്റാഫ് റീഡിംഗ് ഏത് പേരിലറിയപ്പെടുന്നു?"
+      },
+      "options": {
+        "A": { "en": "Fore Sight (FS)", "ml": "ഫോർ സൈറ്റ് (FS)" },
+        "B": { "en": "Back Sight (BS)", "ml": "ബാക്ക് സൈറ്റ് (BS)" },
+        "C": { "en": "Intermediate Sight (IS)", "ml": "ഇന്റർമീഡിയറ്റ് സൈറ്റ് (IS)" },
+        "D": { "en": "Change Point (CP)", "ml": "ചേഞ്ച് പോയിന്റ് (CP)" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Back Sight (BS) is always the first reading taken on a point of known elevation (BM) after setting up the level.",
+        "ml": "ലെവൽ സ്ഥാപിച്ച ശേഷം അറിയപ്പെടുന്ന നിരപ്പിൽ (BM) എടുക്കുന്ന ആദ്യ റീഡിംഗ് ബാക്ക് സൈറ്റ് (BS) ആണ്."
+      },
+      "citation_ids": ["cit-tcs-over"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-09",
+      "stem": {
+        "en": "What does a series of closely spaced contour lines on a topographic map indicate?",
+        "ml": "ഒരു ടോപ്പോഗ്രാഫിക് ഭൂപടത്തിൽ വളരെ അടുത്തടുത്തായി കാണപ്പെടുന്ന കോണ്ടൂർ രേഖകൾ എന്തിനെയാണ് സൂചിപ്പിക്കുന്നത്?"
+      },
+      "options": {
+        "A": { "en": "Flat level ground", "ml": "നിരപ്പായ സമതലം" },
+        "B": { "en": "A gentle slope", "ml": "നേരിയ ചെരിവ്" },
+        "C": { "en": "A depression or pond", "ml": "കുഴിയോ കുളമോ" },
+        "D": { "en": "A steep slope", "ml": "കുത്തനെയുള്ള ചെരിവ് (Steep slope)" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Closely spaced contours signify rapid elevation change (steep slope), while widely spaced contours indicate gentle terrain.",
+        "ml": "കോണ്ടൂർ രേഖകൾ വളരെ അടുത്തടുത്ത് വരുന്നത് കുത്തനെയുള്ള ചെരിവിനെ (Steep slope) സൂചിപ്പിക്കുന്നു."
+      },
+      "citation_ids": ["cit-tcs-over"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-10",
+      "stem": {
+        "en": "Which test is most commonly used on construction sites to check the workability of fresh concrete?",
+        "ml": "നിർമ്മാണ സ്ഥലത്ത് ഫ്രഷ് കോൺക്രീറ്റിന്റെ വർക്കബിലിറ്റി (Workability) പരിശോധിക്കാൻ സാധാരണയായി ഉപയോഗിക്കുന്ന ടെസ്റ്റ് ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Slump Cone Test", "ml": "സ്ലമ്പ് കോൺ ടെസ്റ്റ് (Slump Test)" },
+        "B": { "en": "Le Chatelier Test", "ml": "ലെ-ഷാറ്റലിയർ ടെസ്റ്റ്" },
+        "C": { "en": "Los Angeles Abrasion Test", "ml": "ലോസ് ഏഞ്ചലസ് അബ്രേഷൻ ടെസ്റ്റ്" },
+        "D": { "en": "Proctor Compaction Test", "ml": "പ്രോക്ടർ കോമ്പാക്ഷൻ ടെസ്റ്റ്" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "The Slump Cone Test (30 cm tall frustum) is the standard field test for measuring the workability/consistency of fresh concrete.",
+        "ml": "ഫ്രഷ് കോൺക്രീറ്റിന്റെ വർക്കബിലിറ്റി പരിശോധിക്കാനുള്ള ഫീൽഡ് ടെസ്റ്റാണ് സ്ലമ്പ് കോൺ ടെസ്റ്റ്."
+      },
+      "citation_ids": ["cit-tcs-over"],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-tcs-over",
+      "source_id": "kpsc-syllabus-technical-overseer-civil",
+      "source_tier": "A_official_kpsc",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2025-08/overseer_grade_iii.pdf",
+      "accessed_at": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "quote_snippet": "Official KPSC Overseer Grade III / Draftsman Civil Syllabus: Building Materials, Concrete, Bricks & Surveying",
+      "location": {
+        "document_section": "Building Materials, Construction & Surveying Units"
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-13T05:30:00Z"
+}

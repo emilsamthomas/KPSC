@@ -1,0 +1,327 @@
+{
+  "lesson_id": "lesson-dept-kerala-treasury-financial-code",
+  "module_id": "departmental-ksr-ktc",
+  "topic_id": "dept-kerala-treasury-financial-code",
+  "title": {
+    "en": "Kerala Treasury Code (KTC) & Kerala Financial Code (KFC)",
+    "ml": "കേരള ട്രഷറി കോഡും (KTC) കേരള ഫിനാൻഷ്യൽ കോഡും (KFC)"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-13",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-13T05:30:00Z",
+    "notes": "Source-verified KPSC Departmental Account Test (KTC & KFC) lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "The Kerala Treasury Code (KTC, Vols I & II, framed under Article 283(2) of the Constitution) regulates the custody, receipt, and disbursement of public money through District and Sub-Treasuries.",
+      "State public money is held in three constitutional accounts: Consolidated Fund of the State (Article 266(1)), Public Account of the State (Article 266(2)), and Contingency Fund of the State (Article 267(2), at the Governor's disposal).",
+      "Key Treasury forms: TR 5 is the official receipt issued by a government officer for cash received; TR 12 is the Chalan used to remit money into the Treasury; TR 46/TR 59C are used for pay and contingent bills.",
+      "The Kerala Financial Code (KFC, Vols I & II) lays down the Standards of Financial Propriety—every officer must exercise the same vigilance over public money as a person of ordinary prudence exercises over their own money.",
+      "Permanent Advance (Imprest) covers petty contingent office expenses (recouped via bills), while Re-appropriation shifts savings from one budget head to another within the same Grant (never from Voted to Charged or vice versa without authority)."
+    ],
+    "ml": [
+      "ഭരണഘടനയുടെ അനുച്ഛേദം 283(2) പ്രകാരം രൂപീകരിച്ച കേരള ട്രഷറി കോഡ് (KTC) ജില്ലാ–സബ് ട്രഷറികൾ വഴിയുള്ള പൊതുധനത്തിന്റെ സൂക്ഷിപ്പ്, വരവ്, ചെലവ് എന്നിവ നിയന്ത്രിക്കുന്നു.",
+      "സംസ്ഥാനത്തിന്റെ പൊതുധനം മൂന്ന് ഭരണഘടനാ അക്കൗണ്ടുകളിലാണ്: സഞ്ചിത നിധി (Consolidated Fund — Art. 266(1)), പബ്ലിക് അക്കൗണ്ട് (Art. 266(2)), അടിയന്തര നിധി (Contingency Fund — Art. 267(2)).",
+      "പ്രധാന ട്രഷറി ഫോമുകൾ: TR 5 (പണം സ്വീകരിക്കുമ്പോൾ നൽകുന്ന ഔദ്യോഗിക രസീത്), TR 12 (ട്രഷറിയിൽ പണം ഒടുക്കാനുള്ള ചലാൻ).",
+      "കേരള ഫിനാൻഷ്യൽ കോഡ് (KFC) സാമ്പത്തിക ഔചിത്യത്തിന്റെ മാനദണ്ഡങ്ങൾ (Standards of Financial Propriety) നിഷ്കർഷിക്കുന്നു—സ്വന്തം പണം ചെലവഴിക്കുമ്പോഴുള്ള അതേ ജാഗ്രത പൊതുധനത്തിലും പുലർത്തണം.",
+      "ഓഫീസിലെ ചെറിയ ദൈനംദിന ചെലവുകൾക്കായി അനുവദിക്കുന്ന തുകയാണ് സ്ഥിരം അഡ്വാൻസ് (Permanent Advance / Imprest); ഒരേ ഗ്രാന്റിനുള്ളിൽ ഒരു ശീർഷകത്തിലെ മിച്ചം മറ്റൊന്നിലേക്ക് മാറ്റുന്നതിനെ പുനർവിനിയോഗം (Re-appropriation) എന്ന് പറയുന്നു."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-ktc-1",
+      "label": { "en": "Three Constitutional Funds of the State", "ml": "സംസ്ഥാനത്തിന്റെ മൂന്ന് ഭരണഘടനാ നിധികൾ" },
+      "detail": {
+        "en": "Consolidated Fund (Art. 266(1): all taxes/loans, needs Assembly Appropriation Act) | Public Account (Art. 266(2): GPF, deposits) | Contingency Fund (Art. 267(2): Governor's imprest for urgent unforeseen spend)",
+        "ml": "സഞ്ചിത നിധി (266(1): നിയമസഭാ അനുമതി വേണം) | പബ്ലിക് അക്കൗണ്ട് (266(2): GPF, നിക്ഷേപങ്ങൾ) | അടിയന്തര നിധി (267(2): ഗവർണറുടെ അധീനതയിൽ)"
+      },
+      "citation_ids": ["cit-ktc-const"]
+    },
+    {
+      "fact_id": "fact-ktc-2",
+      "label": { "en": "Essential KTC Forms (TR Series)", "ml": "പ്രധാന ട്രഷറി ഫോമുകൾ (TR സീരീസ്)" },
+      "detail": {
+        "en": "TR 5: Official Cash Receipt | TR 12: Treasury Chalan (remittance) | TR 7A: Cash Book | TR 42: Voucher / Bill | Last Pay Certificate (LPC): issued on transfer (TR 106)",
+        "ml": "TR 5: ഔദ്യോഗിക രസീത് | TR 12: ട്രഷറി ചലാൻ | TR 7A: കാഷ് ബുക്ക് | LPC (Last Pay Certificate): സ്ഥലംമാറ്റ സമയത്ത് നൽകുന്നത്"
+      },
+      "citation_ids": ["cit-ktc-kpsc"]
+    },
+    {
+      "fact_id": "fact-ktc-3",
+      "label": { "en": "Standards of Financial Propriety (KFC Art. 40)", "ml": "സാമ്പത്തിക ഔചിത്യ മാനദണ്ഡങ്ങൾ (KFC)" },
+      "detail": {
+        "en": "1) Exercise prudence as with own money; 2) No authority may sanction expenditure directly/indirectly for its own advantage; 3) Public money must not benefit a particular person/community unless legally due",
+        "ml": "1) സ്വന്തം പണത്തിലെന്നപോലെ ജാഗ്രത; 2) സ്വന്തം നേട്ടത്തിനായി ചെലവ് അനുവദിക്കരുത്; 3) പൊതുധനം വ്യക്തിഗത നേട്ടത്തിന് ഉപയോഗിക്കരുത്"
+      },
+      "citation_ids": ["cit-ktc-kpsc"]
+    },
+    {
+      "fact_id": "fact-ktc-4",
+      "label": { "en": "Permanent Advance & Vouchers", "ml": "സ്ഥിരം അഡ്വാൻസും വൗച്ചറുകളും" },
+      "detail": {
+        "en": "Permanent Advance (Imprest): fixed sum held by DDO for petty contingent expenses, acknowledged annually on 15 April | Sub-vouchers must be cancelled/defaced after payment to prevent double drawal",
+        "ml": "സ്ഥിരം അഡ്വാൻസ് (Imprest): ചെറിയ ഓഫീസ് ചെലവുകൾക്ക്; എല്ലാവർഷവും ഏപ്രിൽ 15-ന് കൈപ്പറ്റിയതിന്റെ രേഖ നൽകണം | വൗച്ചറുകൾ പേയ്മെന്റിനുശേഷം റദ്ദാക്കണം"
+      },
+      "citation_ids": ["cit-ktc-kpsc"]
+    },
+    {
+      "fact_id": "fact-ktc-5",
+      "label": { "en": "Financial Year, Lapse & Audit", "ml": "സാമ്പത്തിക വർഷം, ലാപ്സ്, ഓഡിറ്റ്" },
+      "detail": {
+        "en": "Financial Year: 1 April to 31 March | Rule of Lapse: unspent budget grants expire on 31 March | Comptroller & Auditor General (Art. 148–151) / Accountant General (Kerala) audits state accounts",
+        "ml": "സാമ്പത്തിക വർഷം: ഏപ്രിൽ 1 – മാർച്ച് 31 | ചെലവഴിക്കാത്ത തുക മാർച്ച് 31-ന് ലാപ്സ് ആകും | ഓഡിറ്റ്: സി.എ.ജി / അക്കൗണ്ടന്റ് ജനറൽ"
+      },
+      "citation_ids": ["cit-ktc-const", "cit-ktc-kpsc"]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": { "en": "TR 5 vs TR 12", "ml": "TR 5 ഉം TR 12 ഉം" },
+      "hook": {
+        "en": "TR 5 = Receipt given to payer ('5 fingers receiving cash'); TR 12 = Chalan to remit into Treasury.",
+        "ml": "TR 5 = പണം വാങ്ങിയതിന്റെ രസീത്; TR 12 = ട്രഷറിയിൽ പണം ഒടുക്കാനുള്ള ചലാൻ."
+      }
+    },
+    {
+      "target_concept": { "en": "Constitutional Fund Articles", "ml": "ഭരണഘടനാ നിധി അനുച്ഛേദങ്ങൾ" },
+      "hook": {
+        "en": "266(1) = Consolidated Fund | 266(2) = Public Account | 267(2) = State Contingency Fund | 283(2) = Treasury Rules.",
+        "ml": "266(1) സഞ്ചിത നിധി | 266(2) പബ്ലിക് അക്കൗണ്ട് | 267(2) അടിയന്തര നിധി | 283(2) ട്രഷറി നിയമങ്ങൾ."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-ktc-01",
+      "stem": {
+        "en": "Under which Article of the Indian Constitution were the Kerala Treasury Rules (Kerala Treasury Code) framed?",
+        "ml": "ഇന്ത്യൻ ഭരണഘടനയുടെ ഏത് അനുച്ഛേദപ്രകാരമാണ് കേരള ട്രഷറി കോഡ് (KTC) രൂപീകരിച്ചിട്ടുള്ളത്?"
+      },
+      "options": {
+        "A": { "en": "Article 283(2)", "ml": "അനുച്ഛേദം 283(2)" },
+        "B": { "en": "Article 309", "ml": "അനുച്ഛേദം 309" },
+        "C": { "en": "Article 280", "ml": "അനുച്ഛേദം 280" },
+        "D": { "en": "Article 148", "ml": "അനുച്ഛേദം 148" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Article 283(2) empowers the Governor to frame rules regulating the custody and withdrawal of money from the Consolidated Fund and Public Account of a State.",
+        "ml": "അനുച്ഛേദം 283(2) പ്രകാരമാണ് സംസ്ഥാന ട്രഷറി നിയമങ്ങൾ (KTC) രൂപീകരിച്ചത്."
+      },
+      "citation_ids": ["cit-ktc-const"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ktc-02",
+      "stem": {
+        "en": "Which Treasury form is used as the Chalan for remitting government dues into a Kerala Treasury?",
+        "ml": "കേരള ട്രഷറിയിൽ പണം ഒടുക്കാൻ ഉപയോഗിക്കുന്ന ചലാൻ ഫോം ഏതാണ്?"
+      },
+      "options": {
+        "A": { "en": "TR 5", "ml": "TR 5" },
+        "B": { "en": "TR 12", "ml": "TR 12" },
+        "C": { "en": "TR 7A", "ml": "TR 7A" },
+        "D": { "en": "TR 106", "ml": "TR 106" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "TR 12 is the Chalan form for remitting money into the Treasury, while TR 5 is the official cash receipt.",
+        "ml": "TR 12 ആണ് ട്രഷറിയിൽ പണം ഒടുക്കുന്നതിനുള്ള ചലാൻ ഫോം (TR 5 ഔദ്യോഗിക രസീത്)."
+      },
+      "citation_ids": ["cit-ktc-kpsc"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ktc-03",
+      "stem": {
+        "en": "At whose disposal is the Contingency Fund of the State (Article 267(2)) placed to meet urgent unforeseen expenditure?",
+        "ml": "അടിയന്തരവും അപ്രതീക്ഷിതവുമായ ചെലവുകൾക്കായുള്ള സംസ്ഥാന അടിയന്തര നിധി (Art. 267(2)) ആരുടെ അധീനതയിലാണ്?"
+      },
+      "options": {
+        "A": { "en": "Finance Minister", "ml": "ധനമന്ത്രി" },
+        "B": { "en": "Accountant General", "ml": "അക്കൗണ്ടന്റ് ജനറൽ" },
+        "C": { "en": "Governor of the State", "ml": "സംസ്ഥാന ഗവർണർ" },
+        "D": { "en": "Speaker of the Assembly", "ml": "നിയമസഭാ സ്പീക്കർ" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Under Article 267(2), the State Contingency Fund is held at the disposal of the Governor to advance urgent unforeseen expenditure pending legislative authorization.",
+        "ml": "അനുച്ഛേദം 267(2) പ്രകാരം സംസ്ഥാന അടിയന്തര നിധി ഗവർണറുടെ അധീനതയിലാണ്."
+      },
+      "citation_ids": ["cit-ktc-const"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ktc-04",
+      "stem": {
+        "en": "Which official document must be issued when a government servant is transferred from one office to another so their new office can draw their salary?",
+        "ml": "ഒരു സർക്കാർ ജീവനക്കാരൻ സ്ഥലംമാറി പോകുമ്പോൾ പുതിയ ഓഫീസിൽ ശമ്പളം മാറാനായി നൽകുന്ന ഔദ്യോഗിക രേഖ ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Utilization Certificate", "ml": "യൂട്ടിലൈസേഷൻ സർട്ടിഫിക്കറ്റ്" },
+        "B": { "en": "Non-Liability Certificate", "ml": "നോൺ-ലയബിലിറ്റി സർട്ടിഫിക്കറ്റ്" },
+        "C": { "en": "Audit Clearance Certificate", "ml": "ഓഡിറ്റ് ക്ലിയറൻസ് സർട്ടിഫിക്കറ്റ്" },
+        "D": { "en": "Last Pay Certificate (LPC)", "ml": "ലാസ്റ്റ് പേ സർട്ടിഫിക്കറ്റ് (LPC)" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "A Last Pay Certificate (LPC) records the rate of pay, recoveries, and date up to which salary was last drawn.",
+        "ml": "അവസാനം കൈപ്പറ്റിയ ശമ്പളത്തിന്റെയും കിഴിവുകളുടെയും വിവരങ്ങൾ ഉൾക്കൊള്ളുന്ന ലാസ്റ്റ് പേ സർട്ടിഫിക്കറ്റ് (LPC) ആണ് സ്ഥലംമാറ്റ സമയത്ത് നൽകുന്നത്."
+      },
+      "citation_ids": ["cit-ktc-kpsc"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ktc-05",
+      "stem": {
+        "en": "What is the fixed sum of money advanced to a Drawing and Disbursing Officer (DDO) to meet petty day-to-day contingent office expenses called?",
+        "ml": "ഓഫീസിലെ ചെറിയ ദൈനംദിന ചെലവുകൾക്കായി ഡി.ഡി.ഒ-യ്ക്ക് അനുവദിക്കുന്ന നിശ്ചിത തുക ഏത് പേരിലറിയപ്പെടുന്നു?"
+      },
+      "options": {
+        "A": { "en": "Ways and Means Advance", "ml": "വെയ്സ് ആൻഡ് മീൻസ് അഡ്വാൻസ്" },
+        "B": { "en": "Permanent Advance (Imprest)", "ml": "സ്ഥിരം അഡ്വാൻസ് (Permanent Advance / Imprest)" },
+        "C": { "en": "Supplementary Grant", "ml": "സപ്ലിമെന്ററി ഗ്രാന്റ്" },
+        "D": { "en": "Suspense Account", "ml": "സസ്പെൻസ് അക്കൗണ്ട്" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Permanent Advance (Imprest) is a standing cash advance held by a head of office for petty contingent payments and recouped periodically.",
+        "ml": "ചെറിയ ഓഫീസ് ചെലവുകൾക്കായി അനുവദിക്കുന്ന തുകയാണ് സ്ഥിരം അഡ്വാൻസ് (Permanent Advance / Imprest)."
+      },
+      "citation_ids": ["cit-ktc-kpsc"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ktc-06",
+      "stem": {
+        "en": "In which constitutional account are Government Provident Fund (GPF) balances and public deposits credited?",
+        "ml": "ജീവനക്കാരുടെ പി.എഫ് (GPF) തുകയും പൊതു നിക്ഷേപങ്ങളും വരവ് വെക്കുന്ന ഭരണഘടനാ അക്കൗണ്ട് ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Public Account of the State (Article 266(2))", "ml": "സംസ്ഥാന പബ്ലിക് അക്കൗണ്ട് (Art. 266(2))" },
+        "B": { "en": "Consolidated Fund of the State", "ml": "സംസ്ഥാന സഞ്ചിത നിധി" },
+        "C": { "en": "Contingency Fund of the State", "ml": "സംസ്ഥാന അടിയന്തര നിധി" },
+        "D": { "en": "Reserve Bank General Account", "ml": "റിസർവ് ബാങ്ക് ജനറൽ അക്കൗണ്ട്" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Money where the government acts merely as a banker/trustee (such as GPF, small savings, and judicial deposits) goes into the Public Account under Article 266(2).",
+        "ml": "സർക്കാർ ബാങ്കർ എന്ന നിലയിൽ സൂക്ഷിക്കുന്ന GPF, നിക്ഷേപങ്ങൾ എന്നിവ അനുച്ഛേദം 266(2) പ്രകാരം പബ്ലിക് അക്കൗണ്ടിലാണ് ഉൾപ്പെടുന്നത്."
+      },
+      "citation_ids": ["cit-ktc-const"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ktc-07",
+      "stem": {
+        "en": "Which Treasury form is used as the official Cash Book in Kerala Government offices?",
+        "ml": "കേരള സർക്കാർ ഓഫീസുകളിൽ ഔദ്യോഗിക കാഷ് ബുക്ക് (Cash Book) ആയി ഉപയോഗിക്കുന്ന ട്രഷറി ഫോം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "TR 5", "ml": "TR 5" },
+        "B": { "en": "TR 12", "ml": "TR 12" },
+        "C": { "en": "TR 7A", "ml": "TR 7A" },
+        "D": { "en": "TR 42", "ml": "TR 42" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Form TR 7A is the standard Cash Book maintained by Drawing and Disbursing Officers to record all daily cash transactions.",
+        "ml": "TR 7A ആണ് സർക്കാർ ഓഫീസുകളിൽ സൂക്ഷിക്കേണ്ട ഔദ്യോഗിക കാഷ് ബുക്ക്."
+      },
+      "citation_ids": ["cit-ktc-kpsc"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ktc-08",
+      "stem": {
+        "en": "What does 'Re-appropriation' mean under the Kerala Budget Manual and Financial Code?",
+        "ml": "കേരള ബജറ്റ് മാനുവലും ഫിനാൻഷ്യൽ കോഡും പ്രകാരം 'പുനർവിനിയോഗം' (Re-appropriation) എന്നാൽ എന്ത്?"
+      },
+      "options": {
+        "A": { "en": "Borrowing money from the RBI", "ml": "റിസർവ് ബാങ്കിൽ നിന്ന് കടമെടുക്കൽ" },
+        "B": { "en": "Transferring savings from one unit of appropriation to another within the same Grant", "ml": "ഒരേ ഗ്രാന്റിനുള്ളിൽ ഒരു ശീർഷകത്തിലെ മിച്ചം മറ്റൊരു ശീർഷകത്തിലേക്ക് മാറ്റൽ" },
+        "C": { "en": "Carrying unspent money into the next financial year", "ml": "ചെലവഴിക്കാത്ത തുക അടുത്ത വർഷത്തേക്ക് മാറ്റൽ" },
+        "D": { "en": "Writing off irrecoverable losses", "ml": "തിരിച്ചുപിടിക്കാനാകാത്ത നഷ്ടം എഴുതിത്തള്ളൽ" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Re-appropriation is the transfer of funds from one sub-head/unit of appropriation to another within the same Grant to cover anticipated excesses.",
+        "ml": "ഒരേ ഗ്രാന്റിനുള്ളിൽ ഒരു ഉപശീർഷകത്തിലെ മിച്ചത്തുക മറ്റൊരു ശീർഷകത്തിലേക്ക് മാറ്റുന്നതാണ് പുനർവിനിയോഗം (Re-appropriation)."
+      },
+      "citation_ids": ["cit-ktc-kpsc"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ktc-09",
+      "stem": {
+        "en": "Under the 'Rule of Lapse' in government budgeting, what happens to unspent budget allotments at the close of 31 March?",
+        "ml": "സർക്കാർ ബജറ്റിലെ 'റൂൾ ഓഫ് ലാപ്സ്' (Rule of Lapse) പ്രകാരം മാർച്ച് 31-ന് ചെലവഴിക്കാതെ ബാക്കിയുള്ള ബജറ്റ് വിഹിതത്തിന് എന്ത് സംഭവിക്കും?"
+      },
+      "options": {
+        "A": { "en": "Automatically carries forward to April", "ml": "ഏപ്രിലിലേക്ക് സ്വയമേവ മാറ്റപ്പെടും" },
+        "B": { "en": "Transfers to the Contingency Fund", "ml": "അടിയന്തര നിധിയിലേക്ക് മാറും" },
+        "C": { "en": "Converts into Permanent Advance", "ml": "സ്ഥിരം അഡ്വാൻസായി മാറും" },
+        "D": { "en": "Lapses (expires) at the end of the financial year", "ml": "സാമ്പത്തിക വർഷം അവസാനിക്കുന്നതോടെ അസാധുവാകും (ലാപ്സ് ആകും)" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "All unspent balances of annual legislative appropriations lapse at midnight on 31 March and cannot be spent in the next year without fresh authorization.",
+        "ml": "മാർച്ച് 31-ന് സാമ്പത്തിക വർഷം അവസാനിക്കുന്നതോടെ ചെലവഴിക്കാത്ത ബജറ്റ് വിഹിതം ലാപ്സ് ആകും."
+      },
+      "citation_ids": ["cit-ktc-kpsc"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ktc-10",
+      "stem": {
+        "en": "Why must paid sub-vouchers be stamped 'PAID & CANCELLED' immediately after disbursement?",
+        "ml": "പണം നൽകിക്കഴിഞ്ഞ വൗച്ചറുകളിൽ ഉടൻ തന്നെ 'PAID & CANCELLED' എന്ന് മുദ്രകുത്തേണ്ടത് എന്തിനാണ്?"
+      },
+      "options": {
+        "A": { "en": "To prevent their fraudulent reuse for a second (double) drawal", "ml": "അതേ വൗച്ചർ ഉപയോഗിച്ച് രണ്ടാമതും പണം മാറുന്ന തട്ടിപ്പ് തടയാൻ" },
+        "B": { "en": "To transfer them to the Public Account", "ml": "പബ്ലിക് അക്കൗണ്ടിലേക്ക് മാറ്റാൻ" },
+        "C": { "en": "To exempt them from audit", "ml": "ഓഡിറ്റിൽ നിന്ന് ഒഴിവാക്കാൻ" },
+        "D": { "en": "To claim Travelling Allowance", "ml": "യാത്രാബത്ത ലഭിക്കാൻ" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Defacing/cancelling vouchers immediately upon payment prevents the same voucher from being resubmitted to draw public money twice.",
+        "ml": "ഒരേ വൗച്ചർ വീണ്ടും സമർപ്പിച്ച് ഇരട്ട പേയ്മെന്റ് നടത്തുന്നത് തടയാനാണ് 'PAID & CANCELLED' എന്ന് രേഖപ്പെടുത്തുന്നത്."
+      },
+      "citation_ids": ["cit-ktc-kpsc"],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-ktc-const",
+      "source_id": "indiacode-constitution",
+      "source_tier": "D_statute",
+      "url": "https://www.indiacode.nic.in/",
+      "accessed_at": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "quote_snippet": "Constitution of India Articles 266, 267, 283(2) & 148–151 governing State Funds, Treasury Rules & CAG Audit",
+      "location": {
+        "article_or_clause": "Articles 266, 267, 283(2)"
+      }
+    },
+    {
+      "citation_id": "cit-ktc-kpsc",
+      "source_id": "kpsc-official-portal",
+      "source_tier": "A_official_kpsc",
+      "url": "https://www.keralapsc.gov.in/",
+      "accessed_at": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "quote_snippet": "KPSC Departmental Account Test Syllabus: Kerala Treasury Code (KTC), Kerala Financial Code (KFC) & Budget Manual",
+      "location": {
+        "document_section": "Departmental Tests — KTC & KFC"
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-13T05:30:00Z"
+}

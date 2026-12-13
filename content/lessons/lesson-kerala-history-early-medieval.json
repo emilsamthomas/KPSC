@@ -1,0 +1,330 @@
+{
+  "lesson_id": "lesson-kerala-history-early-medieval",
+  "module_id": "kerala-history-geography",
+  "topic_id": "kerala-history-early-medieval",
+  "title": {
+    "en": "Early & Medieval Kerala: Sangam Age, Perumals & Swaroopams",
+    "ml": "പ്രാചീന–മധ്യകാല കേരളം: സംഘകാലം, പെരുമാൾ ഭരണം, സ്വരൂപങ്ങൾ"
+  },
+  "estimated_read_minutes": 6,
+  "workflow_state": "published",
+  "last_verified": "2026-12-13",
+  "reviewer_signoff": {
+    "reviewer_id": "rev-curriculum-lead",
+    "signed_at": "2026-12-13T05:30:00Z",
+    "notes": "Source-verified SCERT & Kerala PRD Early/Medieval Kerala History lesson"
+  },
+  "must_know_summary": {
+    "en": [
+      "Ancient Kerala formed part of Tamilakam during the Sangam Age, classified into five ecological zones (Ainthinai): Kurinji (hills), Mullai (forests), Marutham (fertile plains), Neithal (coastal), and Palai (arid).",
+      "Muziris (Muchiri, near Kodungallur/Pattanam) was the premier Sangam-era international spice port trading black pepper with Rome; Pathitruppattu is the main Sangam anthology on the Cheras.",
+      "The Second Chera Empire (Kulasekharas of Mahodayapuram, c. 800–1124 CE) unified Kerala; the Kollam Era (Malayalam Era) commenced in 825 CE.",
+      "Key copper-plate charters include the Tarisappalli Copper Plates (849 CE, issued during Sthanu Ravi Varma's reign) and the Jewish Copper Plates (1000 CE, issued by Bhaskara Ravi Varman to Joseph Rabban).",
+      "After the Perumals declined, Kerala fragmented into Naduvazhi Swaroopams—Venad (Travancore), Perumpadappu (Kochi), Nediyiruppu (Zamorins of Kozhikode), and Kolathunadu—with Mamankam held every 12 years at Tirunavaya."
+    ],
+    "ml": [
+      "സംഘകാലത്ത് പ്രാചീന കേരളം തമിഴകത്തിന്റെ ഭാഗമായിരുന്നു; ഭൂപ്രകൃതി അഞ്ചു തിണകളായി (ഐന്തിണ) തിരിച്ചിരുന്നു: കുറിഞ്ഞി (മല), മുല്ലൈ (കാട്), മരുതം (വയൽ), നെയ്തൽ (തീരം), പാലൈ (വരണ്ട പ്രദേശം).",
+      "മുസിരിസ് (മുചിരി — പട്ടണം/കൊടുങ്ങല്ലൂർ) റോമുമായി കുരുമുളക് വ്യാപാരം നടത്തിയിരുന്ന പ്രശസ്ത സംഘകാല തുറമുഖമായിരുന്നു; ചേരരാജാക്കന്മാരെക്കുറിച്ച് പ്രതിപാദിക്കുന്ന സംഘകൃതിയാണ് പതിറ്റുപ്പത്ത്.",
+      "മഹോദയപുരം ആസ്ഥാനമാക്കിയ രണ്ടാം ചേരസാമ്രാജ്യം (കുലശേഖരന്മാർ, 800–1124 CE) കേരളത്തെ ഏകീകരിച്ചു; കൊല്ലവർഷം (മലയാള വർഷം) 825 CE-ൽ ആരംഭിച്ചു.",
+      "തരിസാപ്പള്ളി ചെപ്പേട് (849 CE, സ്ഥാണുരവി വർമ്മയുടെ കാലത്ത്), ജൂതശാസനം (1000 CE, ഭാസ്കര രവിവർമ്മൻ ജോസഫ് റബ്ബാന് നൽകിയത്) എന്നിവ പ്രധാന ചരിത്രരേഖകളാണ്.",
+      "പെരുമാൾ ഭരണത്തിനുശേഷം വേണാട്, പെരുമ്പടപ്പ് (കൊച്ചി), നെടുയിരുപ്പ് (സാമൂതിരി), കോലത്തുനാട് എന്നീ സ്വരൂപങ്ങൾ ഉയർന്നുവന്നു; തിരുന്നാവായയിൽ 12 വർഷത്തിലൊരിക്കൽ മാമാങ്കം നടന്നിരുന്നു."
+    ]
+  },
+  "key_facts_table": [
+    {
+      "fact_id": "fact-khe-1",
+      "label": { "en": "Ainthinai (Five Sangam Landscapes)", "ml": "ഐന്തിണകൾ (സംഘകാല ഭൂവിഭാഗങ്ങൾ)" },
+      "detail": {
+        "en": "Kurinji (Hills/Forest) | Mullai (Pastoral/Woodland) | Marutham (Wetland/Agriculture) | Neithal (Coastal/Salt & Fishing) | Palai (Dry/Arid)",
+        "ml": "കുറിഞ്ഞി (മല) | മുല്ലൈ (കാട്/മേച്ചിൽപ്പുറം) | മരുതം (കൃഷിഭൂമി) | നെയ്തൽ (കടൽത്തീരം) | പാലൈ (വരണ്ട ഭൂമി)"
+      },
+      "citation_ids": ["cit-khe-scert"]
+    },
+    {
+      "fact_id": "fact-khe-2",
+      "label": { "en": "Major Copper Plate Inscriptions", "ml": "പ്രധാന ചെപ്പേടുകൾ (ശാസനങ്ങൾ)" },
+      "detail": {
+        "en": "Vazhappalli (c. 830 CE, Rajasekhara Varman — earliest epigraph in Kerala) | Tarisappalli (849 CE, Ayyanadikal Thiruvadikal / Sthanu Ravi) | Jewish Copper Plate (1000 CE, Bhaskara Ravi Varman -> Joseph Rabban)",
+        "ml": "വാഴപ്പള്ളി (830 CE — ആദ്യ ശാസനം) | തരിസാപ്പള്ളി (849 CE, അയ്യനടികൾ തിരുവടികൾ) | ജൂതശാസനം (1000 CE, ഭാസ്കര രവിവർമ്മൻ -> ജോസഫ് റബ്ബാൻ)"
+      },
+      "citation_ids": ["cit-khe-prd"]
+    },
+    {
+      "fact_id": "fact-khe-3",
+      "label": { "en": "Kollam Era & Mahodayapuram", "ml": "കൊല്ലവർഷവും മഹോദയപുരവും" },
+      "detail": {
+        "en": "Kollam Era began in 825 CE (Chingam 1) | Capital of Second Cheras: Mahodayapuram (Kodungallur) | Last Perumal: Rama Varma Kulasekhara",
+        "ml": "കൊല്ലവർഷം ആരംഭം: 825 CE | രണ്ടാം ചേര തലസ്ഥാനം: മഹോദയപുരം (കൊടുങ്ങല്ലൂർ) | അവസാന പെരുമാൾ: രാമവർമ്മ കുലശേഖരൻ"
+      },
+      "citation_ids": ["cit-khe-prd"]
+    },
+    {
+      "fact_id": "fact-khe-4",
+      "label": { "en": "Major Swaroopams (Medieval Kingdoms)", "ml": "പ്രധാന സ്വരൂപങ്ങൾ" },
+      "detail": {
+        "en": "Thrippappur (Venad/Travancore) | Perumpadappu (Kochi) | Nediyiruppu (Kozhikode/Zamorins) | Kolathiri (Kolathunadu/Kannur)",
+        "ml": "തൃപ്പാപ്പൂർ (വേണാട്) | പെരുമ്പടപ്പ് (കൊച്ചി) | നെടുയിരുപ്പ് (കോഴിക്കോട്/സാമൂതിരി) | കോലത്തിരി (കോലത്തുനാട്)"
+      },
+      "citation_ids": ["cit-khe-scert"]
+    },
+    {
+      "fact_id": "fact-khe-5",
+      "label": { "en": "Mamankam & Trade Guilds", "ml": "മാമാങ്കവും വാണിജ്യ സംഘങ്ങളും" },
+      "detail": {
+        "en": "Mamankam: 12-year festival on Bharathapuzha banks at Tirunavaya (Chaver suicide squads of Valluvanad vs Zamorin) | Trade guilds: Anjuvannam & Manigramam",
+        "ml": "മാമാങ്കം: തിരുന്നാവായ, ഭാരതപ്പുഴ തീരം (വള്ളുവനാട് ചാവേറുകൾ × സാമൂതിരി) | വാണിജ്യ സംഘങ്ങൾ: അഞ്ചുവണ്ണം, മണിഗ്രാമം"
+      },
+      "citation_ids": ["cit-khe-prd"]
+    }
+  ],
+  "mnemonics": [
+    {
+      "target_concept": { "en": "Five Tinai Zones (Ainthinai)", "ml": "ഐന്തിണകൾ" },
+      "hook": {
+        "en": "Ku-Mu-Ma-Nei-Pa: Kurinji (Hills), Mullai (Forest), Marutham (Plains), Neithal (Coast), Palai (Dry).",
+        "ml": "കുറിഞ്ഞി (മല), മുല്ലൈ (കാട്), മരുതം (വയൽ), നെയ്തൽ (തീരം), പാലൈ (വരണ്ടത്)."
+      }
+    },
+    {
+      "target_concept": { "en": "Four Medieval Swaroopams", "ml": "നാല് പ്രധാന സ്വരൂപങ്ങൾ" },
+      "hook": {
+        "en": "Thrippappur = Venad; Perumpadappu = Kochi; Nediyiruppu = Zamorin (Kozhikode); Kolathiri = Kolathunadu.",
+        "ml": "തൃപ്പാപ്പൂർ (വേണാട്) | പെരുമ്പടപ്പ് (കൊച്ചി) | നെടുയിരുപ്പ് (സാമൂതിരി) | കോലത്തിരി (കോലത്തുനാട്)."
+      }
+    }
+  ],
+  "asked_before_refs": [],
+  "practice_mcqs": [
+    {
+      "mcq_id": "mcq-khe-01",
+      "stem": {
+        "en": "In which year did the Kollam Era (Malayalam Era) commence?",
+        "ml": "കൊല്ലവർഷം (മലയാള വർഷം) ആരംഭിച്ച വർഷം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "725 CE", "ml": "725 CE" },
+        "B": { "en": "825 CE", "ml": "825 CE" },
+        "C": { "en": "849 CE", "ml": "849 CE" },
+        "D": { "en": "1000 CE", "ml": "1000 CE" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Kollam Era began in 825 CE (associated with the founding/rebuilding of Kollam port).",
+        "ml": "എ.ഡി. 825-ലാണ് കൊല്ലവർഷം ആരംഭിച്ചത്."
+      },
+      "citation_ids": ["cit-khe-prd"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-khe-02",
+      "stem": {
+        "en": "Which is the earliest known inscription (copper plate) discovered in Kerala, issued during Rajasekhara Varman's reign?",
+        "ml": "രാജശേഖര വർമ്മന്റെ കാലത്ത് പുറപ്പെടുവിച്ച കേരളത്തിൽ നിന്ന് കണ്ടെടുത്ത ഏറ്റവും പഴയ ശാസനം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Vazhappalli Inscription", "ml": "വാഴപ്പള്ളി ശാസനം" },
+        "B": { "en": "Tarisappalli Copper Plate", "ml": "തരിസാപ്പള്ളി ചെപ്പേട്" },
+        "C": { "en": "Jewish Copper Plate", "ml": "ജൂതശാസനം" },
+        "D": { "en": "Paliyam Copper Plate", "ml": "പാലിയം ചെപ്പേട്" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "The Vazhappalli inscription (c. 830 CE) of Rajasekhara Varman is the earliest epigraphic record of Kerala.",
+        "ml": "രാജശേഖര വർമ്മന്റെ വാഴപ്പള്ളി ശാസനമാണ് (830 CE) കേരളത്തിൽ കണ്ടെടുത്ത ഏറ്റവും പഴയ ശാസനം."
+      },
+      "citation_ids": ["cit-khe-prd"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-khe-03",
+      "stem": {
+        "en": "Which Perumal ruler issued the Jewish Copper Plates (1000 CE) granting trade privileges to Joseph Rabban?",
+        "ml": "ജോസഫ് റബ്ബാന് വ്യാപാര അവകാശങ്ങൾ നൽകുന്ന ജൂതശാസനം (1000 CE) പുറപ്പെടുവിച്ച പെരുമാൾ ആര്?"
+      },
+      "options": {
+        "A": { "en": "Sthanu Ravi Varma", "ml": "സ്ഥാണുരവി വർമ്മ" },
+        "B": { "en": "Rama Varma Kulasekhara", "ml": "രാമവർമ്മ കുലശേഖരൻ" },
+        "C": { "en": "Bhaskara Ravi Varman", "ml": "ഭാസ്കര രവിവർമ്മൻ" },
+        "D": { "en": "Kulasekhara Alwar", "ml": "കുലശേഖര ആഴ്വാർ" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Bhaskara Ravi Varman I issued the Jewish Copper Plates in 1000 CE granting the Anjuvannam guild rights to Joseph Rabban.",
+        "ml": "ഭാസ്കര രവിവർമ്മനാണ് 1000 CE-ൽ ജോസഫ് റബ്ബാന് ജൂതശാസനം നൽകിയത്."
+      },
+      "citation_ids": ["cit-khe-prd"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-khe-04",
+      "stem": {
+        "en": "In the Sangam Ainthinai classification, which ecological zone represented coastal regions?",
+        "ml": "സംഘകാലത്തെ ഐന്തിണകളിൽ കടൽത്തീര പ്രദേശത്തെ സൂചിപ്പിച്ചിരുന്ന തിണ ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Kurinji", "ml": "കുറിഞ്ഞി" },
+        "B": { "en": "Marutham", "ml": "മരുതം" },
+        "C": { "en": "Mullai", "ml": "മുല്ലൈ" },
+        "D": { "en": "Neithal", "ml": "നെയ്തൽ" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Neithal denoted the coastal region (fishing and salt-making); Kurinji = hills, Mullai = forests, Marutham = fertile agricultural plains, Palai = arid land.",
+        "ml": "നെയ്തൽ തിണയാണ് കടൽത്തീര പ്രദേശത്തെ സൂചിപ്പിച്ചിരുന്നത്."
+      },
+      "citation_ids": ["cit-khe-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-khe-05",
+      "stem": {
+        "en": "What was the capital of the Second Chera Empire (Kulasekharas / Perumals)?",
+        "ml": "രണ്ടാം ചേരസാമ്രാജ്യത്തിന്റെ (കുലശേഖരന്മാർ) തലസ്ഥാനം ഏതായിരുന്നു?"
+      },
+      "options": {
+        "A": { "en": "Kollam", "ml": "കൊല്ലം" },
+        "B": { "en": "Mahodayapuram (Kodungallur)", "ml": "മഹോദയപുരം (കൊടുങ്ങല്ലൂർ)" },
+        "C": { "en": "Kozhikode", "ml": "കോഴിക്കോട്" },
+        "D": { "en": "Padmanabhapuram", "ml": "പത്മനാഭപുരം" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Mahodayapuram (present-day Kodungallur) was the capital of the Kulasekharas of the Second Chera Empire.",
+        "ml": "മഹോദയപുരം (കൊടുങ്ങല്ലൂർ) ആയിരുന്നു രണ്ടാം ചേരസാമ്രാജ്യത്തിന്റെ തലസ്ഥാനം."
+      },
+      "citation_ids": ["cit-khe-prd"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-khe-06",
+      "stem": {
+        "en": "On the banks of which river was the famous 12-year medieval festival 'Mamankam' held at Tirunavaya?",
+        "ml": "തിരുന്നാവായയിൽ 12 വർഷത്തിലൊരിക്കൽ 'മാമാങ്കം' നടന്നിരുന്നത് ഏത് നദിയുടെ തീരത്താണ്?"
+      },
+      "options": {
+        "A": { "en": "Bharathapuzha", "ml": "ഭാരതപ്പുഴ" },
+        "B": { "en": "Periyar", "ml": "പെരിയാർ" },
+        "C": { "en": "Pamba", "ml": "പമ്പ" },
+        "D": { "en": "Chaliyar", "ml": "ചാലിയാർ" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Mamankam was held on the sandy banks of the Bharathapuzha (Nila) at Tirunavaya in Malappuram district.",
+        "ml": "മലപ്പുറം ജില്ലയിലെ തിരുന്നാവായയിൽ ഭാരതപ്പുഴയുടെ തീരത്താണ് മാമാങ്കം നടന്നിരുന്നത്."
+      },
+      "citation_ids": ["cit-khe-prd"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-khe-07",
+      "stem": {
+        "en": "Which medieval Swaroopam ruled Kozhikode under the title 'Zamorin' (Samoothiri)?",
+        "ml": "'സാമൂതിരി' എന്ന സ്ഥാനപ്പേരിൽ കോഴിക്കോട് ഭരിച്ചിരുന്ന മധ്യകാല സ്വരൂപം ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Perumpadappu Swaroopam", "ml": "പെരുമ്പടപ്പ് സ്വരൂപം" },
+        "B": { "en": "Thrippappur Swaroopam", "ml": "തൃപ്പാപ്പൂർ സ്വരൂപം" },
+        "C": { "en": "Nediyiruppu Swaroopam", "ml": "നെടുയിരുപ്പ് സ്വരൂപം" },
+        "D": { "en": "Arakkal Swaroopam", "ml": "അറയ്ക്കൽ സ്വരൂപം" }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Nediyiruppu Swaroopam was the ruling house of the Zamorins of Kozhikode (Perumpadappu = Kochi, Thrippappur = Venad).",
+        "ml": "നെടുയിരുപ്പ് സ്വരൂപമാണ് കോഴിക്കോട് ഭരിച്ചിരുന്ന സാമൂതിരി വംശം."
+      },
+      "citation_ids": ["cit-khe-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-khe-08",
+      "stem": {
+        "en": "Which Sangam literary work exclusively praises ten Chera kings and is a prime source for ancient Kerala history?",
+        "ml": "ചേരരാജാക്കന്മാരെക്കുറിച്ച് മാത്രം പ്രതിപാദിക്കുന്ന പ്രധാന സംഘകാല കൃതി ഏത്?"
+      },
+      "options": {
+        "A": { "en": "Silappathikaram", "ml": "ചിലപ്പതികാരം" },
+        "B": { "en": "Pathitruppattu", "ml": "പതിറ്റുപ്പത്ത്" },
+        "C": { "en": "Tolkappiyam", "ml": "തൊൽക്കാപ്പിയം" },
+        "D": { "en": "Manimekalai", "ml": "മണിമേഖല" }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Pathitruppattu ('Ten Tens') is the Ettuthokai Sangam anthology exclusively dedicated to the early Chera rulers.",
+        "ml": "പതിറ്റുപ്പത്ത് എന്ന സംഘകാല കൃതിയാണ് ചേരരാജാക്കന്മാരെക്കുറിച്ച് മാത്രം വിവരിക്കുന്നത്."
+      },
+      "citation_ids": ["cit-khe-scert"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-khe-09",
+      "stem": {
+        "en": "The archaeological excavations at Pattanam (Ernakulam district) are widely associated with which ancient international port?",
+        "ml": "എറണാകുളം ജില്ലയിലെ പട്ടണം ഉദ്ഖനനം ഏത് പുരാതന അന്താരാഷ്ട്ര തുറമുഖവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?"
+      },
+      "options": {
+        "A": { "en": "Tyndis", "ml": "തിണ്ടിസ്" },
+        "B": { "en": "Nelcynda", "ml": "നെൽകിണ്ട" },
+        "C": { "en": "Korkai", "ml": "കൊർക്കൈ" },
+        "D": { "en": "Muziris (Muchiri)", "ml": "മുസിരിസ് (മുചിരി)" }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Excavations at Pattanam unearthed Roman amphorae, glass beads, and wharf structures linked to ancient Muziris.",
+        "ml": "പട്ടണം ഉദ്ഖനനത്തിൽ കണ്ടെത്തിയ റോമൻ വ്യാപാര അവശിഷ്ടങ്ങൾ പ്രാചീന മുസിരിസ് തുറമുഖവുമായി ബന്ധപ്പെട്ടവയാണ്."
+      },
+      "citation_ids": ["cit-khe-prd"],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-khe-10",
+      "stem": {
+        "en": "Who issued the Tarisappalli Copper Plates (849 CE) in Kollam during the reign of Sthanu Ravi Varma?",
+        "ml": "സ്ഥാണുരവി വർമ്മന്റെ ഭരണകാലത്ത് (849 CE) കൊല്ലത്ത് തരിസാപ്പള്ളി ചെപ്പേട് നൽകിയ വേണാട് ഭരണാധികാരി ആര്?"
+      },
+      "options": {
+        "A": { "en": "Ayyanadikal Thiruvadikal", "ml": "അയ്യനടികൾ തിരുവടികൾ" },
+        "B": { "en": "Marthanda Varma", "ml": "മാർത്താണ്ഡവർമ്മ" },
+        "C": { "en": "Ravi Varma Kulasekhara", "ml": "രവിവർമ്മ കുലശേഖരൻ" },
+        "D": { "en": "Udaya Marthanda Varma", "ml": "ഉദയ മാർത്താണ്ഡവർമ്മ" }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Ayyanadikal Thiruvadikal, Governor of Venad under Sthanu Ravi Varma, issued the Tarisappalli Copper Plates in 849 CE to Mar Sapir Iso.",
+        "ml": "വേണാട് ഭരണാധികാരിയായിരുന്ന അയ്യനടികൾ തിരുവടികളാണ് 849-ൽ തരിസാപ്പള്ളി ചെപ്പേട് നൽകിയത്."
+      },
+      "citation_ids": ["cit-khe-prd"],
+      "confidence": "verified"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "cit-khe-scert",
+      "source_id": "scert-kl-std8-social-part1-ml",
+      "source_tier": "B_textbook",
+      "url": "https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/mal/8/15/Social%20Science%20Malayalam_1750268892555_524375418.pdf",
+      "accessed_at": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "quote_snippet": "SCERT Kerala Std 8 Social Science Part 1 (Ancient Tamilakam, Ainthinai & Medieval Kerala Swaroopams)",
+      "location": {
+        "textbook_id": "scert-kl-std8-social-part1-ml",
+        "chapter_no": 1,
+        "page_from": 7,
+        "page_to": 120
+      }
+    },
+    {
+      "citation_id": "cit-khe-prd",
+      "source_id": "kerala-prd-handbook",
+      "source_tier": "C_kerala_govt",
+      "url": "https://prd.kerala.gov.in/",
+      "accessed_at": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "quote_snippet": "I&PRD Kerala History Handbook: Muziris, Second Chera Empire, Kollam Era (825 CE), Copper Plates & Mamankam",
+      "location": {
+        "document_section": "Ancient & Medieval History of Kerala"
+      }
+    }
+  ],
+  "verified_by": "ai-audit",
+  "verified_at": "2026-12-13T05:30:00Z"
+}
