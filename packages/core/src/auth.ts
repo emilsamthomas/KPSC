@@ -623,6 +623,91 @@ export function approveWaitlistApplication(
   });
 }
 
+export function registerPublicMember(
+  repoRoot: string,
+  input: {
+    handle: string;
+    passphrase: string;
+  },
+): {
+  user: AuthenticatedUser;
+  recovery_code: string;
+  session_token: string;
+  ttl_seconds: number;
+} {
+  const rules = readAccessRulesSync(repoRoot);
+  const cleanHandle = normalizeHandle(input.handle);
+  const passphrase = validatePassphrase(input.passphrase);
+  const now = nowIsoNoMs();
+
+  return withAuthDb(repoRoot, (db) => {
+    db.exec("BEGIN IMMEDIATE");
+    try {
+      const dupHandle = db
+        .prepare("SELECT user_id FROM users WHERE handle = ?")
+        .get(cleanHandle) as { user_id: string } | undefined;
+      if (dupHandle) {
+        throw new AuthError("handle_taken", `Handle "${cleanHandle}" is already registered.`, 409);
+      }
+
+      const userId = `usr-${crypto.randomBytes(6).toString("hex")}`;
+      const passwordSalt = crypto.randomBytes(16).toString("hex");
+      const passwordHash = scryptHash(passphrase, passwordSalt);
+      const recoveryCode = generateFormattedRecoveryCode();
+      const recoverySalt = crypto.randomBytes(16).toString("hex");
+      const recoveryHash = scryptHash(normalizeRecoveryCodeInput(recoveryCode), recoverySalt);
+
+      db.prepare(
+        `INSERT INTO users
+          (user_id, handle, role, password_salt, password_hash, recovery_salt, recovery_hash, session_version, status, created_at, updated_at)
+         VALUES (?, ?, 'member', ?, ?, ?, ?, 1, 'active', ?, ?)`,
+      ).run(
+        userId,
+        cleanHandle,
+        passwordSalt,
+        passwordHash,
+        recoverySalt,
+        recoveryHash,
+        now,
+        now,
+      );
+
+      const user: AuthenticatedUser = {
+        user_id: userId,
+        handle: cleanHandle,
+        role: "member",
+        session_version: 1,
+      };
+      const secret = getOrCreateHmacSecret(db);
+      const ttlSeconds = Math.max(60, Math.floor(rules.auth.session_ttl_days * 86400));
+      const sessionToken = signPayloadWithSecret(
+        {
+          uid: user.user_id,
+          role: user.role,
+          ver: user.session_version,
+          exp: Math.floor(Date.now() / 1000) + ttlSeconds,
+        },
+        secret,
+      );
+
+      db.exec("COMMIT");
+      return {
+        user,
+        recovery_code: recoveryCode,
+        session_token: sessionToken,
+        ttl_seconds: ttlSeconds,
+      };
+    } catch (err) {
+      try {
+        db.exec("ROLLBACK");
+      } catch {
+        // Ignore rollback failure
+      }
+      throw err;
+    }
+  });
+}
+
 export function redeemInviteCode(
   repoRoot: string,
   input: {

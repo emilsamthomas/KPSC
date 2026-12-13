@@ -48,6 +48,15 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
   const [cachingOffline, setCachingOffline] = useState(false);
   const [isOnline, setIsOnline] = useState(true);
 
+  // Optional Cloud Run account sync state
+  const [cloudUser, setCloudUser] = useState<{ user_id: string; handle: string; role: string } | null>(null);
+  const [authMode, setAuthMode] = useState<"login" | "register">("register");
+  const [authHandle, setAuthHandle] = useState("");
+  const [authPassphrase, setAuthPassphrase] = useState("");
+  const [recoveryCode, setRecoveryCode] = useState<string | null>(null);
+  const [syncStatus, setSyncStatus] = useState<string | null>(null);
+  const [syncBusy, setSyncBusy] = useState(false);
+
   useEffect(() => {
     const loaded = loadStudyState();
     setState(loaded);
@@ -63,6 +72,19 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
     const onOffline = () => setIsOnline(false);
     window.addEventListener("online", onOnline);
     window.addEventListener("offline", onOffline);
+
+    // Silently check optional Cloud Run session if online
+    if (typeof navigator === "undefined" || navigator.onLine) {
+      fetch("/api/auth/me", { credentials: "include" })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data: { authenticated?: boolean; user?: { user_id: string; handle: string; role: string } | null } | null) => {
+          if (data?.authenticated && data.user) {
+            setCloudUser(data.user);
+          }
+        })
+        .catch(() => {});
+    }
+
     return () => {
       window.removeEventListener("online", onOnline);
       window.removeEventListener("offline", onOffline);
@@ -257,6 +279,89 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
       setOfflineStatus("Could not finish offline caching. Check storage space and try again.");
     } finally {
       setCachingOffline(false);
+    }
+  }
+
+  async function handleCloudAuth(e: Event) {
+    e.preventDefault();
+    setSyncBusy(true);
+    setSyncStatus(null);
+    setRecoveryCode(null);
+    try {
+      const endpoint = authMode === "register" ? "/api/auth/register" : "/api/auth/login";
+      const resp = await fetch(endpoint, {
+        method: "POST",
+        credentials: "include",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ handle: authHandle.trim(), passphrase: authPassphrase }),
+      });
+      const data = (await resp.json()) as {
+        ok?: boolean;
+        user?: { user_id: string; handle: string; role: string };
+        recovery_code?: string;
+        reason?: string;
+        error?: string;
+      };
+      if (!resp.ok || !data.user) {
+        setSyncStatus(data.reason || data.error || "Authentication failed.");
+        return;
+      }
+      setCloudUser(data.user);
+      setAuthPassphrase("");
+      if (data.recovery_code) setRecoveryCode(data.recovery_code);
+      setSyncStatus(`Signed in as @${data.user.handle}. Syncing progress...`);
+      await handleCloudSyncNow();
+    } catch {
+      setSyncStatus("Could not reach Cloud Run sync server (offline or network error).");
+    } finally {
+      setSyncBusy(false);
+    }
+  }
+
+  async function handleCloudSyncNow() {
+    setSyncBusy(true);
+    try {
+      const current = loadStudyState();
+      const resp = await fetch("/api/sync/study-state", {
+        method: "POST",
+        credentials: "include",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ state: current }),
+      });
+      const data = (await resp.json()) as {
+        ok?: boolean;
+        synced_at?: string;
+        state?: StudyEngineState;
+        reason?: string;
+        error?: string;
+      };
+      if (!resp.ok || !data.state) {
+        setSyncStatus(data.reason || data.error || "Sync failed.");
+        return;
+      }
+      saveStudyState(data.state);
+      setState(data.state);
+      setExamId(data.state.profile.exam_id);
+      setExamDate(data.state.profile.exam_date);
+      setHoursPerDay(data.state.profile.hours_per_day);
+      setLanguage(data.state.profile.language);
+      setSyncStatus(`Synced with Cloud Run at ${new Date(data.synced_at ?? Date.now()).toLocaleTimeString()}.`);
+    } catch {
+      setSyncStatus("Offline — local progress is safe and will sync once you reconnect.");
+    } finally {
+      setSyncBusy(false);
+    }
+  }
+
+  async function handleCloudLogout() {
+    setSyncBusy(true);
+    try {
+      await fetch("/api/auth/logout", { method: "POST", credentials: "include" });
+    } finally {
+      setCloudUser(null);
+      setRecoveryCode(null);
+      setSyncStatus("Signed out. Your local study progress remains stored on this device.");
+      setSyncBusy(false);
     }
   }
 
@@ -587,6 +692,113 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
         {backupMsg && (
           <p style="margin:0.45rem 0 0; font-size:0.88rem; color:#15803d; font-weight:600;">
             {backupMsg}
+          </p>
+        )}
+      </section>
+
+      {/* 6. Optional Cloud Run Account Sync */}
+      <section class="card" style="border-left:4px solid #0f766e;">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.4rem; align-items:center; margin-bottom:0.35rem;">
+          <h2 style="margin:0;">Optional Cloud Account Sync (Multi-Device)</h2>
+          <span class="badge">{cloudUser ? `Signed in: @${cloudUser.handle}` : "Optional · Local-First"}</span>
+        </div>
+        <p style="margin-top:0; font-size:0.9rem; color:var(--muted);">
+          Completely optional. Keep studying offline with localStorage &amp; JSON backups, or create a free sync handle to merge your error log, review cards, and readiness score across phone and laptop via Cloud Run.
+        </p>
+
+        {!isOnline ? (
+          <p style="margin:0; font-size:0.88rem; color:#b45309; font-weight:600;">
+            You are offline. Keep studying locally &mdash; cloud sync will be ready whenever you reconnect.
+          </p>
+        ) : cloudUser ? (
+          <div style="display:grid; gap:0.6rem;">
+            <div style="display:flex; flex-wrap:wrap; gap:0.55rem; align-items:center;">
+              <button
+                type="button"
+                class="btn btn-primary"
+                disabled={syncBusy}
+                onClick={handleCloudSyncNow}
+              >
+                {syncBusy ? "Syncing..." : "☁ Sync Now (Push & Pull)"}
+              </button>
+              <button
+                type="button"
+                class="btn"
+                disabled={syncBusy}
+                onClick={handleCloudLogout}
+              >
+                Sign Out
+              </button>
+            </div>
+            {recoveryCode && (
+              <div style="background:#fffbeb; border:1px solid #d97706; border-radius:8px; padding:0.6rem 0.75rem; font-size:0.88rem;">
+                <strong>Save your one-time recovery code:</strong> <code>{recoveryCode}</code> (shown once — needed if you ever forget your passphrase).
+              </div>
+            )}
+          </div>
+        ) : (
+          <form onSubmit={handleCloudAuth} style="display:grid; gap:0.65rem;">
+            <div style="display:flex; gap:0.45rem;">
+              <button
+                type="button"
+                class={authMode === "register" ? "btn btn-primary" : "btn"}
+                style="font-size:0.84rem;"
+                onClick={() => setAuthMode("register")}
+              >
+                Create Free Sync Account
+              </button>
+              <button
+                type="button"
+                class={authMode === "login" ? "btn btn-primary" : "btn"}
+                style="font-size:0.84rem;"
+                onClick={() => setAuthMode("login")}
+              >
+                Sign In
+              </button>
+            </div>
+
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.6rem;">
+              <label style="display:flex; flex-direction:column; gap:0.2rem; font-size:0.88rem; font-weight:600;">
+                Handle (3+ chars, e.g. emil.kpsc)
+                <input
+                  type="text"
+                  value={authHandle}
+                  onInput={(e) => setAuthHandle((e.target as HTMLInputElement).value)}
+                  placeholder="your.handle"
+                  minLength={3}
+                  maxLength={64}
+                  required
+                />
+              </label>
+              <label style="display:flex; flex-direction:column; gap:0.2rem; font-size:0.88rem; font-weight:600;">
+                Passphrase (8+ characters)
+                <input
+                  type="password"
+                  value={authPassphrase}
+                  onInput={(e) => setAuthPassphrase((e.target as HTMLInputElement).value)}
+                  placeholder="••••••••"
+                  minLength={8}
+                  maxLength={256}
+                  required
+                />
+              </label>
+            </div>
+
+            <div>
+              <button type="submit" class="btn btn-primary" disabled={syncBusy}>
+                {syncBusy
+                  ? "Connecting..."
+                  : authMode === "register"
+                    ? "Create Sync Account & Sync Progress"
+                    : "Sign In & Sync Progress"}
+              </button>
+            </div>
+          </form>
+        )}
+
+        {syncStatus && (
+          <p style="margin:0.55rem 0 0; font-size:0.88rem; color:var(--accent); font-weight:600;">
+            {syncStatus}
           </p>
         )}
       </section>

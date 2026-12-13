@@ -28,6 +28,7 @@ import {
   reconcileProgressSnapshots,
   recoverUserAccount,
   redeemInviteCode,
+  registerPublicMember,
   reopenUnverifiedDraft,
   requestChangesOnDraft,
   revokeInvite,
@@ -229,6 +230,23 @@ async function dispatchAuthorizedRequest(
         user: req.authUser ?? null,
         permissions,
       },
+    };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/auth/register") {
+    const payload = (req.body ?? {}) as { handle?: string; passphrase?: string };
+    const result = registerPublicMember(repoRoot, {
+      handle: payload.handle ?? "",
+      passphrase: payload.passphrase ?? "",
+    });
+    return {
+      status: 201,
+      body: {
+        ok: true,
+        user: result.user,
+        recovery_code: result.recovery_code,
+      },
+      cookies: buildSessionSetCookies(result.session_token, result.ttl_seconds, cookieName, isSecure),
     };
   }
 
@@ -458,6 +476,137 @@ async function dispatchAuthorizedRequest(
     await mkdir(syncDir, { recursive: true });
     await writeFile(syncFile, `${JSON.stringify(merged, null, 2)}\n`, "utf8");
     return { status: 200, body: { ok: true, snapshot: merged } };
+  }
+
+  if (req.pathname === "/api/sync/study-state" && (req.method === "GET" || req.method === "POST")) {
+    if (!req.authUser) {
+      return {
+        status: 401,
+        body: { error: "unauthorized", reason: "Sign in to sync your study state across devices." },
+      };
+    }
+    const cleanUser = req.authUser.user_id;
+    const syncDir = path.join(repoRoot, "storage", "sync");
+    const syncFile = path.join(syncDir, `study-state-${cleanUser}.json`);
+
+    type StudyStatePayload = {
+      version: 1;
+      profile: {
+        exam_id: string;
+        exam_date: string;
+        hours_per_day: number;
+        language: string;
+        onboarded: boolean;
+        updated_at: string;
+      };
+      topic_stats: Record<
+        string,
+        { topic_id: string; lesson_id: string; module_id: string; correct: number; wrong: number; attempts: number; last_seen: string }
+      >;
+      error_log: Array<{ question_id: string; created_at: string; [k: string]: unknown }>;
+      auto_cards: Array<{ card_id: string; created_at: string; [k: string]: unknown }>;
+      lesson_revisits: Record<
+        string,
+        { lesson_id: string; topic_id: string; module_id: string; wrong_count: number; last_wrong_at: string; cleared: boolean }
+      >;
+      daily_log: Record<
+        string,
+        { questions_answered: number; correct: number; wrong: number; cards_reviewed: number; lessons_revisited: number }
+      >;
+    };
+
+    let existing: StudyStatePayload | null = null;
+    try {
+      existing = JSON.parse(await readFile(syncFile, "utf8")) as StudyStatePayload;
+    } catch {
+      existing = null;
+    }
+
+    if (req.method === "GET") {
+      return {
+        status: 200,
+        body: { ok: true, has_cloud_state: Boolean(existing), state: existing },
+      };
+    }
+
+    const incoming = ((req.body ?? {}) as { state?: StudyStatePayload }).state;
+    if (!incoming || incoming.version !== 1 || !incoming.profile) {
+      return { status: 400, body: { error: "invalid_study_state" } };
+    }
+
+    let merged: StudyStatePayload;
+    if (!existing) {
+      merged = incoming;
+    } else {
+      const newerProfile =
+        (incoming.profile.updated_at || "") >= (existing.profile.updated_at || "")
+          ? incoming.profile
+          : existing.profile;
+
+      const topic_stats: StudyStatePayload["topic_stats"] = { ...existing.topic_stats };
+      for (const [tid, inc] of Object.entries(incoming.topic_stats ?? {})) {
+        const cur = topic_stats[tid];
+        if (!cur || inc.attempts > cur.attempts || (inc.attempts === cur.attempts && inc.last_seen >= cur.last_seen)) {
+          topic_stats[tid] = inc;
+        }
+      }
+
+      const errMap = new Map<string, StudyStatePayload["error_log"][number]>();
+      for (const e of [...(incoming.error_log ?? []), ...(existing.error_log ?? [])]) {
+        const prev = errMap.get(e.question_id);
+        if (!prev || (e.created_at || "") > (prev.created_at || "")) errMap.set(e.question_id, e);
+      }
+      const error_log = Array.from(errMap.values())
+        .sort((a, b) => (b.created_at || "").localeCompare(a.created_at || ""))
+        .slice(0, 300);
+
+      const cardMap = new Map<string, StudyStatePayload["auto_cards"][number]>();
+      for (const c of [...(incoming.auto_cards ?? []), ...(existing.auto_cards ?? [])]) {
+        if (!cardMap.has(c.card_id)) cardMap.set(c.card_id, c);
+      }
+      const auto_cards = Array.from(cardMap.values()).slice(0, 250);
+
+      const lesson_revisits: StudyStatePayload["lesson_revisits"] = { ...existing.lesson_revisits };
+      for (const [lid, inc] of Object.entries(incoming.lesson_revisits ?? {})) {
+        const cur = lesson_revisits[lid];
+        if (!cur || (inc.last_wrong_at || "") >= (cur.last_wrong_at || "")) {
+          lesson_revisits[lid] = inc;
+        }
+      }
+
+      const daily_log: StudyStatePayload["daily_log"] = { ...existing.daily_log };
+      for (const [day, inc] of Object.entries(incoming.daily_log ?? {})) {
+        const cur = daily_log[day];
+        if (!cur) {
+          daily_log[day] = inc;
+        } else {
+          daily_log[day] = {
+            questions_answered: Math.max(cur.questions_answered, inc.questions_answered),
+            correct: Math.max(cur.correct, inc.correct),
+            wrong: Math.max(cur.wrong, inc.wrong),
+            cards_reviewed: Math.max(cur.cards_reviewed, inc.cards_reviewed),
+            lessons_revisited: Math.max(cur.lessons_revisited, inc.lessons_revisited),
+          };
+        }
+      }
+
+      merged = {
+        version: 1,
+        profile: newerProfile,
+        topic_stats,
+        error_log,
+        auto_cards,
+        lesson_revisits,
+        daily_log,
+      };
+    }
+
+    await mkdir(syncDir, { recursive: true });
+    await writeFile(syncFile, `${JSON.stringify(merged, null, 2)}\n`, "utf8");
+    return {
+      status: 200,
+      body: { ok: true, synced_at: new Date().toISOString(), state: merged },
+    };
   }
 
   if (req.method === "GET" && req.pathname === "/api/analytics/advanced/papers") {
