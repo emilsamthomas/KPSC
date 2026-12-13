@@ -1,178 +1,595 @@
-import { useMemo, useState } from "preact/hooks";
+import { useEffect, useMemo, useState } from "preact/hooks";
+import {
+  computeDailyTargets,
+  computeHonestReadiness,
+  computeStreak,
+  createDefaultStudyState,
+  exportStudyStateJson,
+  importStudyStateJson,
+  loadStudyState,
+  markLessonRevisitCleared,
+  saveStudyState,
+  todayDateStr,
+  type PlannerLessonRef,
+  type StudyEngineState,
+  type StudyLanguage,
+} from "../lib/studyEngine.ts";
 
-interface ExamMeta {
+interface ExamProp {
   exam_id: string;
   title_en: string;
+  title_ml: string;
   module_ids: string[];
 }
 
-interface LessonMeta {
-  lesson_id: string;
-  module_id: string;
-  title_en: string;
-  minutes: number;
-}
-
 interface Props {
-  exams: ExamMeta[];
-  lessons: LessonMeta[];
+  exams: ExamProp[];
+  lessons: PlannerLessonRef[];
 }
 
-interface PlanBlock {
-  type: "Lesson" | "Current Affairs" | "Past Papers" | "Flashcards" | "Timed Mock";
-  title: string;
-  minutes: number;
-  href: string;
-}
-
-interface DayPlan {
-  dayLabel: string;
-  dateIso: string;
-  totalMinutes: number;
-  blocks: PlanBlock[];
-}
+const OFFLINE_CACHE_NAME = "kpsc-offline-pack-v1";
 
 export default function StudyPlannerIsland({ exams, lessons }: Props) {
-  const [examId, setExamId] = useState(exams[0]?.exam_id ?? "");
-  const [hoursPerDay, setHoursPerDay] = useState(2);
-  const [generated, setGenerated] = useState(true);
+  const [state, setState] = useState<StudyEngineState>(() => createDefaultStudyState());
+  const [hydrated, setHydrated] = useState(false);
+  const [editingProfile, setEditingProfile] = useState(false);
 
-  const selectedExam = useMemo(
-    () => exams.find((e) => e.exam_id === examId) ?? exams[0],
-    [exams, examId],
+  // Onboarding / profile form state
+  const [examId, setExamId] = useState("sslc-prelims-ldc");
+  const [examDate, setExamDate] = useState(state.profile.exam_date);
+  const [hoursPerDay, setHoursPerDay] = useState(2);
+  const [language, setLanguage] = useState<StudyLanguage>("bilingual");
+
+  // Backup import/export feedback
+  const [backupMsg, setBackupMsg] = useState<string | null>(null);
+
+  // Offline pack caching state
+  const [offlineStatus, setOfflineStatus] = useState<string | null>(null);
+  const [cachingOffline, setCachingOffline] = useState(false);
+  const [isOnline, setIsOnline] = useState(true);
+
+  useEffect(() => {
+    const loaded = loadStudyState();
+    setState(loaded);
+    setExamId(loaded.profile.exam_id);
+    setExamDate(loaded.profile.exam_date);
+    setHoursPerDay(loaded.profile.hours_per_day);
+    setLanguage(loaded.profile.language);
+    setEditingProfile(!loaded.profile.onboarded);
+    setHydrated(true);
+
+    setIsOnline(typeof navigator !== "undefined" ? navigator.onLine : true);
+    const onOnline = () => setIsOnline(true);
+    const onOffline = () => setIsOnline(false);
+    window.addEventListener("online", onOnline);
+    window.addEventListener("offline", onOffline);
+    return () => {
+      window.removeEventListener("online", onOnline);
+      window.removeEventListener("offline", onOffline);
+    };
+  }, []);
+
+  const activeExam = useMemo(
+    () => exams.find((e) => e.exam_id === state.profile.exam_id) ?? exams[0],
+    [exams, state.profile.exam_id],
   );
 
-  const days = useMemo<DayPlan[]>(() => {
-    if (!generated) return [];
-    const modSet = new Set(selectedExam?.module_ids ?? []);
-    const relevantLessons = lessons.filter((l) => modSet.size === 0 || modSet.has(l.module_id));
-    const pool = relevantLessons.length > 0 ? relevantLessons : lessons;
-    const totalMins = Math.max(60, Math.round(hoursPerDay * 60));
-    const caMins = Math.min(25, Math.round(totalMins * 0.2));
-    const fcMins = Math.min(20, Math.round(totalMins * 0.15));
-    const practiceMins = Math.min(35, Math.round(totalMins * 0.25));
-    const lessonBudget = Math.max(20, totalMins - caMins - fcMins - practiceMins);
+  const examLessons = useMemo(() => {
+    const modSet = new Set(activeExam?.module_ids ?? []);
+    const matched = lessons.filter((l) => modSet.size === 0 || modSet.has(l.module_id));
+    return matched.length > 0 ? matched : lessons;
+  }, [lessons, activeExam]);
 
-    const out: DayPlan[] = [];
-    const today = new Date();
-    let cursor = 0;
+  const lessonById = useMemo(() => new Map(lessons.map((l) => [l.lesson_id, l])), [lessons]);
 
-    for (let d = 0; d < 7; d++) {
-      const dt = new Date(today.getTime() + d * 86400000);
-      const dateIso = dt.toISOString().slice(0, 10);
-      const blocks: PlanBlock[] = [];
+  const readiness = useMemo(
+    () => computeHonestReadiness(examLessons, state),
+    [examLessons, state],
+  );
 
-      // 1-2 syllabus lessons
-      let used = 0;
-      while (used < lessonBudget && pool.length > 0) {
-        const l = pool[cursor % pool.length];
-        cursor += 1;
-        const dur = Math.min(Math.max(l.minutes, 15), lessonBudget - used || 20);
-        blocks.push({
-          type: "Lesson",
-          title: l.title_en,
-          minutes: dur,
-          href: `/lessons/${l.lesson_id}`,
-        });
-        used += dur;
-        if (blocks.length >= 2) break;
+  const streak = useMemo(() => computeStreak(state.daily_log), [state.daily_log]);
+  const targets = useMemo(
+    () => computeDailyTargets(state.profile.hours_per_day),
+    [state.profile.hours_per_day],
+  );
+  const todayStats = state.daily_log[todayDateStr()] ?? {
+    questions_answered: 0,
+    correct: 0,
+    wrong: 0,
+    cards_reviewed: 0,
+    lessons_revisited: 0,
+  };
+
+  const daysRemaining = useMemo(() => {
+    const targetMs = new Date(`${state.profile.exam_date}T00:00:00`).getTime();
+    if (Number.isNaN(targetMs)) return 90;
+    return Math.max(1, Math.ceil((targetMs - Date.now()) / 86400_000));
+  }, [state.profile.exam_date]);
+
+  // Build tomorrow's / next-session queue automatically:
+  // 1. Weak topics & pending lesson revisits first
+  // 2. New untested material
+  // 3. Flashcard reviews (auto-created error cards + SM-2 due)
+  // 4. One sectional drill
+  const nextQueue = useMemo(() => {
+    const pendingRevisits = Object.values(state.lesson_revisits)
+      .filter((r) => !r.cleared)
+      .sort((a, b) => b.wrong_count - a.wrong_count)
+      .map((r) => ({
+        lesson: lessonById.get(r.lesson_id),
+        wrongCount: r.wrong_count,
+        reason: `Auto-queued from ${r.wrong_count} wrong answer${r.wrong_count === 1 ? "" : "s"}`,
+      }))
+      .filter((x): x is { lesson: PlannerLessonRef; wrongCount: number; reason: string } => Boolean(x.lesson));
+
+    const weakIds = new Set(pendingRevisits.map((x) => x.lesson.lesson_id));
+    const weakList = [
+      ...pendingRevisits.map((x) => {
+        const st = state.topic_stats[x.lesson.topic_id];
+        const acc = st && st.attempts > 0 ? Math.round((st.correct / st.attempts) * 100) : 0;
+        return { lesson: x.lesson, accuracyPct: acc, wrongCount: x.wrongCount, reason: x.reason };
+      }),
+      ...readiness.weakTopics
+        .filter((w) => !weakIds.has(w.lesson.lesson_id))
+        .map((w) => ({
+          lesson: w.lesson,
+          accuracyPct: w.accuracyPct,
+          wrongCount: w.wrongCount,
+          reason: `Accuracy ${w.accuracyPct}% (below 70% mastery threshold)`,
+        })),
+    ].slice(0, Math.max(2, targets.lessonsTarget));
+
+    const usedIds = new Set(weakList.map((w) => w.lesson.lesson_id));
+    const newMaterial = examLessons
+      .filter((l) => !usedIds.has(l.lesson_id) && !(state.topic_stats[l.topic_id]?.attempts > 0))
+      .slice(0, targets.lessonsTarget);
+
+    const drillModule =
+      weakList[0]?.lesson.module_id ??
+      newMaterial[0]?.module_id ??
+      activeExam?.module_ids[0] ??
+      "kerala-renaissance";
+
+    const drillCount = state.profile.hours_per_day >= 3 ? 25 : 15;
+
+    return {
+      weakList,
+      newMaterial,
+      autoCardCount: state.auto_cards.length,
+      drillModule,
+      drillCount,
+    };
+  }, [state, lessonById, readiness.weakTopics, examLessons, targets.lessonsTarget, activeExam]);
+
+  function handleSaveProfile(e: Event) {
+    e.preventDefault();
+    const next: StudyEngineState = {
+      ...state,
+      profile: {
+        exam_id: examId,
+        exam_date: examDate || state.profile.exam_date,
+        hours_per_day: Math.max(0.5, Math.min(12, Number(hoursPerDay) || 2)),
+        language,
+        onboarded: true,
+        updated_at: new Date().toISOString(),
+      },
+    };
+    saveStudyState(next);
+    setState(next);
+    setEditingProfile(false);
+  }
+
+  function handleClearRevisit(lessonId: string) {
+    const next = markLessonRevisitCleared(lessonId);
+    setState(next);
+  }
+
+  function handleExportJson() {
+    const json = exportStudyStateJson(state);
+    const blob = new Blob([json], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `kpsc-study-backup-${todayDateStr()}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+    setBackupMsg("Backup JSON downloaded. Keep it safe or import it on another phone.");
+  }
+
+  function handleImportJson(e: Event) {
+    const input = e.target as HTMLInputElement;
+    const file = input.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const res = importStudyStateJson(String(reader.result ?? ""));
+      if (res.ok) {
+        setState(res.state);
+        setExamId(res.state.profile.exam_id);
+        setExamDate(res.state.profile.exam_date);
+        setHoursPerDay(res.state.profile.hours_per_day);
+        setLanguage(res.state.profile.language);
+        setEditingProfile(!res.state.profile.onboarded);
+        setBackupMsg("Progress restored from backup JSON!");
+      } else {
+        setBackupMsg(`Import failed: ${res.error}`);
       }
+    };
+    reader.readAsText(file);
+  }
 
-      blocks.push({
-        type: "Current Affairs",
-        title: d % 2 === 0 ? "Daily Current Affairs Feed (PIB & Akashvani)" : "Static CA 2026–27 (4 Dossiers)",
-        minutes: caMins,
-        href: "/current-affairs",
-      });
-
-      blocks.push({
-        type: d === 6 ? "Timed Mock" : "Past Papers",
-        title: d === 6 ? `Full Timed Mock — ${selectedExam?.title_en ?? "KPSC"}` : "25 Official Past Paper Questions + SCERT Refs",
-        minutes: practiceMins,
-        href: d === 6 ? "/mocks" : "/papers",
-      });
-
-      blocks.push({
-        type: "Flashcards",
-        title: "SM-2 Spaced-Repetition Flashcard Review",
-        minutes: fcMins,
-        href: "/flashcards",
-      });
-
-      out.push({
-        dayLabel: `Day ${d + 1}`,
-        dateIso,
-        totalMinutes: blocks.reduce((s, b) => s + b.minutes, 0),
-        blocks,
-      });
+  async function handleDownloadOfflinePack() {
+    if (typeof caches === "undefined") {
+      setOfflineStatus("Offline Cache API not supported in this browser.");
+      return;
     }
-    return out;
-  }, [generated, selectedExam, lessons, hoursPerDay]);
+    setCachingOffline(true);
+    setOfflineStatus("Downloading exam lessons, flashcards & practice bank for offline use...");
+    try {
+      const cache = await caches.open(OFFLINE_CACHE_NAME);
+      const urls = [
+        "/",
+        "/planner/",
+        "/flashcards/",
+        "/practice/",
+        "/mocks/",
+        "/papers/",
+        "/lessons/",
+        "/data/flashcards.json",
+        "/data/practice-bank.json",
+        ...examLessons.map((l) => `/lessons/${l.lesson_id}/`),
+        ...examLessons.map((l) => `/data/lessons/${l.lesson_id}.json`),
+      ];
+      let cached = 0;
+      for (const url of urls) {
+        try {
+          const resp = await fetch(url);
+          if (resp.ok) {
+            await cache.put(url, resp.clone());
+            cached++;
+          }
+        } catch {
+          // Continue caching remaining items even on flaky 3G
+        }
+      }
+      setOfflineStatus(`Offline Ready: cached ${cached} / ${urls.length} files for ${activeExam?.title_en ?? "your exam"}. Works with zero internet.`);
+    } catch {
+      setOfflineStatus("Could not finish offline caching. Check storage space and try again.");
+    } finally {
+      setCachingOffline(false);
+    }
+  }
+
+  const showMl = state.profile.language !== "en";
+  const showEn = state.profile.language !== "ml";
+
+  if (!hydrated) {
+    return (
+      <section class="card">
+        <p style="margin:0; color:var(--muted);">Loading your adaptive study queue...</p>
+      </section>
+    );
+  }
 
   return (
-    <section>
-      <div class="card">
-        <span class="badge badge-ok">Public Planner · Instant Schedule</span>
-        <h2 style="margin:0.35rem 0 0.75rem;">Customize Your 7-Day KPSC Study Plan</h2>
-        <div class="controls" style="align-items:flex-end;">
-          <label style="flex:1; min-width:240px; font-weight:600; font-size:0.9rem;">
-            Target Exam
-            <select
-              value={examId}
-              onChange={(e) => {
-                setExamId((e.target as HTMLSelectElement).value);
-                setGenerated(true);
-              }}
-              style="display:block; width:100%; margin-top:0.25rem;"
-            >
-              {exams.map((ex) => (
-                <option key={ex.exam_id} value={ex.exam_id}>
-                  {ex.title_en}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label style="font-weight:600; font-size:0.9rem;">
-            Daily Study Hours
-            <select
-              value={hoursPerDay}
-              onChange={(e) => {
-                setHoursPerDay(Number((e.target as HTMLSelectElement).value));
-                setGenerated(true);
-              }}
-              style="display:block; margin-top:0.25rem;"
-            >
-              <option value={1}>1 hour / day</option>
-              <option value={2}>2 hours / day</option>
-              <option value={3}>3 hours / day</option>
-              <option value={4}>4 hours / day</option>
-              <option value={6}>6 hours / day (Intensive)</option>
-            </select>
-          </label>
+    <section style="display:grid; gap:1rem;">
+      {/* 1. Onboarding / Study Profile Setup */}
+      {editingProfile ? (
+        <form class="card" onSubmit={handleSaveProfile} style="border-left:4px solid var(--accent);">
+          <h2 style="margin-top:0;">Set Up Your Decision-Free Study System (30 seconds)</h2>
+          <p style="margin-top:0; font-size:0.92rem; color:var(--muted);">
+            Answer 4 quick questions. We will decide what you study every day based on your actual accuracy and mistakes.
+          </p>
+
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.75rem; margin-bottom:0.85rem;">
+            <label style="display:flex; flex-direction:column; gap:0.25rem; font-weight:600; font-size:0.9rem;">
+              1. Which Exam?
+              <select value={examId} onChange={(e) => setExamId((e.target as HTMLSelectElement).value)}>
+                {exams.map((ex) => (
+                  <option key={ex.exam_id} value={ex.exam_id}>
+                    {ex.title_en}
+                  </option>
+                ))}
+              </select>
+            </label>
+
+            <label style="display:flex; flex-direction:column; gap:0.25rem; font-weight:600; font-size:0.9rem;">
+              2. Target Exam Date
+              <input
+                type="date"
+                value={examDate}
+                onInput={(e) => setExamDate((e.target as HTMLInputElement).value)}
+                required
+              />
+            </label>
+
+            <label style="display:flex; flex-direction:column; gap:0.25rem; font-weight:600; font-size:0.9rem;">
+              3. Study Hours / Day
+              <input
+                type="number"
+                min="0.5"
+                max="12"
+                step="0.5"
+                value={hoursPerDay}
+                onInput={(e) => setHoursPerDay(Number((e.target as HTMLInputElement).value))}
+                required
+              />
+            </label>
+
+            <label style="display:flex; flex-direction:column; gap:0.25rem; font-weight:600; font-size:0.9rem;">
+              4. Language Preference
+              <select
+                value={language}
+                onChange={(e) => setLanguage((e.target as HTMLSelectElement).value as StudyLanguage)}
+              >
+                <option value="bilingual">Bilingual (Malayalam + English)</option>
+                <option value="ml">Malayalam Priority (മലയാളം)</option>
+                <option value="en">English Priority</option>
+              </select>
+            </label>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+            <button type="submit" class="btn btn-primary">
+              Generate My Daily Study Queue &rarr;
+            </button>
+            {state.profile.onboarded && (
+              <button type="button" class="btn" onClick={() => setEditingProfile(false)}>
+                Cancel
+              </button>
+            )}
+          </div>
+        </form>
+      ) : (
+        <div class="card" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.65rem; align-items:center;">
+          <div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.25rem;">
+              <span class="badge badge-accent">{activeExam?.title_en}</span>
+              <span class="badge">{daysRemaining} days left ({state.profile.exam_date})</span>
+              <span class="badge">{state.profile.hours_per_day} hrs/day</span>
+              <span class="badge">{state.profile.language}</span>
+              <span class={isOnline ? "badge badge-ok" : "badge badge-pending"}>
+                {isOnline ? "Online" : "Offline Mode"}
+              </span>
+            </div>
+            {showMl && activeExam?.title_ml && (
+              <div lang="ml" style="font-size:0.86rem; color:var(--muted);">{activeExam.title_ml}</div>
+            )}
+          </div>
+          <button type="button" class="btn" onClick={() => setEditingProfile(true)}>
+            Edit Goal / Hours
+          </button>
+        </div>
+      )}
+
+      {/* 2. Honest Readiness Score, Streak & Daily Target */}
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:0.85rem;">
+        <div class="card" style="margin:0; border-top:4px solid var(--accent);">
+          <div style="font-size:0.82rem; color:var(--muted); font-weight:600; text-transform:uppercase;">
+            Honest Readiness Score
+          </div>
+          <div style="font-size:2rem; font-weight:800; color:var(--accent); line-height:1.2; margin:0.2rem 0;">
+            {readiness.readinessPct}%
+          </div>
+          <div style="font-size:0.84rem; color:var(--muted);">
+            <strong>{readiness.masteredCount} / {readiness.totalTopics}</strong> syllabus topics at &ge;70% accuracy (min 3 Qs).
+            Never counts lessons merely opened.
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-top:0.5rem;">
+            <span class="badge badge-ok">Mastered: {readiness.masteredCount}</span>
+            <span class="badge badge-pending">Weak: {readiness.weakCount}</span>
+            <span class="badge">Untested: {readiness.untestedCount}</span>
+          </div>
+        </div>
+
+        <div class="card" style="margin:0; border-top:4px solid #15803d;">
+          <div style="font-size:0.82rem; color:var(--muted); font-weight:600; text-transform:uppercase;">
+            Study Streak &amp; Pace
+          </div>
+          <div style="font-size:2rem; font-weight:800; color:#15803d; line-height:1.2; margin:0.2rem 0;">
+            {streak} {streak === 1 ? "day" : "days"}
+          </div>
+          <div style="font-size:0.84rem; color:var(--muted);">
+            Auto-created error cards: <strong>{state.auto_cards.length}</strong> &middot; Pending lesson revisits: <strong>{Object.values(state.lesson_revisits).filter((r) => !r.cleared).length}</strong>
+          </div>
+        </div>
+
+        <div class="card" style="margin:0; border-top:4px solid #d97706;">
+          <div style="font-size:0.82rem; color:var(--muted); font-weight:600; text-transform:uppercase;">
+            Today&rsquo;s Target ({state.profile.hours_per_day} hr/day)
+          </div>
+          <div style="display:grid; gap:0.35rem; margin-top:0.45rem; font-size:0.88rem;">
+            <div>
+              Questions: <strong>{todayStats.questions_answered} / {targets.questionsTarget}</strong>
+              {todayStats.wrong > 0 && <span style="color:#b45309;"> ({todayStats.wrong} added to error log)</span>}
+            </div>
+            <div>
+              Flashcards Reviewed: <strong>{todayStats.cards_reviewed} / {targets.cardsTarget}</strong>
+            </div>
+            <div>
+              Lesson Revisits Cleared: <strong>{todayStats.lessons_revisited} / {targets.lessonsTarget}</strong>
+            </div>
+          </div>
         </div>
       </div>
 
-      <div class="grid-2">
-        {days.map((day) => (
-          <article class="card" key={day.dateIso} style="margin-bottom:0;">
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.55rem;">
-              <strong>{day.dayLabel} · {day.dateIso}</strong>
-              <span class="badge badge-accent">{day.totalMinutes} min</span>
+      {/* 3. Auto-Generated Decision-Free Study Queue */}
+      <section class="card">
+        <h2 style="margin-top:0;">Next Session Queue (Generated Automatically From Your Error Log)</h2>
+        <p style="margin-top:0; font-size:0.9rem; color:var(--muted);">
+          Follow steps 1 to 4 in order. Every wrong answer in Practice, Lessons, or Mocks updates this queue automatically.
+        </p>
+
+        <div style="display:grid; gap:0.85rem;">
+          {/* Step 1: Weak Topics & Lesson Revisits First */}
+          <div style="border:1px solid var(--border); border-left:4px solid #dc2626; border-radius:10px; padding:0.85rem;">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.4rem; align-items:center; margin-bottom:0.45rem;">
+              <strong>1. Weak Topics &amp; Lesson Revisits First</strong>
+              <span class="badge badge-pending">{nextQueue.weakList.length} priority item(s)</span>
             </div>
-            <ul style="list-style:none; margin:0; padding:0; display:grid; gap:0.45rem;">
-              {day.blocks.map((b, i) => (
-                <li key={i} class="subtopic-card" style="margin-bottom:0; display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
-                  <div>
-                    <span class="badge badge-cite" style="margin-right:0.35rem;">{b.type}</span>
-                    <a href={b.href} style="font-weight:600; text-decoration:none;">{b.title}</a>
+            {nextQueue.weakList.length === 0 ? (
+              <p style="margin:0; font-size:0.88rem; color:var(--muted);">
+                No weak topics logged yet! Answer questions in Step 2 or Step 4 &mdash; any wrong answer will appear here automatically.
+              </p>
+            ) : (
+              <div style="display:grid; gap:0.5rem;">
+                {nextQueue.weakList.map((item) => (
+                  <div
+                    key={item.lesson.lesson_id}
+                    style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem; align-items:center; background:var(--bg); padding:0.55rem 0.7rem; border-radius:8px;"
+                  >
+                    <div>
+                      {showEn && <div style="font-weight:600;">{item.lesson.title_en}</div>}
+                      {showMl && <div lang="ml" style="font-size:0.85rem; color:var(--muted);">{item.lesson.title_ml}</div>}
+                      <div style="font-size:0.82rem; color:#b45309;">{item.reason}</div>
+                    </div>
+                    <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
+                      <a href={`/lessons/${item.lesson.lesson_id}/`} class="btn btn-primary" style="text-decoration:none; font-size:0.84rem;">
+                        Revisit Lesson &rarr;
+                      </a>
+                      {state.lesson_revisits[item.lesson.lesson_id] && !state.lesson_revisits[item.lesson.lesson_id]?.cleared && (
+                        <button
+                          type="button"
+                          class="btn"
+                          style="font-size:0.82rem;"
+                          onClick={() => handleClearRevisit(item.lesson.lesson_id)}
+                        >
+                          Mark Done
+                        </button>
+                      )}
+                    </div>
                   </div>
-                  <span style="font-size:0.82rem; color:var(--muted); white-space:nowrap;">{b.minutes}m</span>
-                </li>
-              ))}
-            </ul>
-          </article>
-        ))}
-      </div>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {/* Step 2: New Material */}
+          <div style="border:1px solid var(--border); border-left:4px solid var(--accent); border-radius:10px; padding:0.85rem;">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.4rem; align-items:center; margin-bottom:0.45rem;">
+              <strong>2. New Syllabus Material</strong>
+              <span class="badge badge-accent">{nextQueue.newMaterial.length} lesson(s) queued</span>
+            </div>
+            {nextQueue.newMaterial.length === 0 ? (
+              <p style="margin:0; font-size:0.88rem; color:var(--muted);">
+                You have attempted every syllabus topic for {activeExam?.title_en}! Focus on pushing weak topics past 70%.
+              </p>
+            ) : (
+              <div style="display:grid; gap:0.5rem;">
+                {nextQueue.newMaterial.map((l) => (
+                  <div
+                    key={l.lesson_id}
+                    style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem; align-items:center; background:var(--bg); padding:0.55rem 0.7rem; border-radius:8px;"
+                  >
+                    <div>
+                      {showEn && <div style="font-weight:600;">{l.title_en}</div>}
+                      {showMl && <div lang="ml" style="font-size:0.85rem; color:var(--muted);">{l.title_ml}</div>}
+                      <div style="font-size:0.82rem; color:var(--muted);">{l.module_id} &middot; ~{l.minutes} min read + quiz</div>
+                    </div>
+                    <a href={`/lessons/${l.lesson_id}/`} class="btn" style="text-decoration:none; font-size:0.84rem;">
+                      Study &amp; Take Quiz &rarr;
+                    </a>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {/* Step 3: Flashcard Reviews */}
+          <div style="border:1px solid var(--border); border-left:4px solid #15803d; border-radius:10px; padding:0.85rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem; align-items:center;">
+            <div>
+              <strong>3. Flashcard Reviews (SM-2 + Error-Log Cards)</strong>
+              <div style="font-size:0.86rem; color:var(--muted); margin-top:0.2rem;">
+                Target: {targets.cardsTarget} cards today &middot; <strong>{nextQueue.autoCardCount}</strong> auto-created from your wrong answers are pinned at the front.
+              </div>
+            </div>
+            <a href="/flashcards/" class="btn btn-primary" style="text-decoration:none; font-size:0.86rem;">
+              Review Flashcards &rarr;
+            </a>
+          </div>
+
+          {/* Step 4: One Sectional Drill */}
+          <div style="border:1px solid var(--border); border-left:4px solid #d97706; border-radius:10px; padding:0.85rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem; align-items:center;">
+            <div>
+              <strong>4. One Timed Sectional Drill</strong>
+              <div style="font-size:0.86rem; color:var(--muted); margin-top:0.2rem;">
+                Module: <code>{nextQueue.drillModule}</code> &middot; {nextQueue.drillCount} questions with +1 / &minus;1/3 negative marking.
+              </div>
+            </div>
+            <a
+              href={`/mocks/?module=${encodeURIComponent(nextQueue.drillModule)}&count=${nextQueue.drillCount}`}
+              class="btn btn-primary"
+              style="text-decoration:none; font-size:0.86rem;"
+            >
+              Start {nextQueue.drillCount} Q Drill &rarr;
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* 4. Recent Error Log */}
+      {state.error_log.length > 0 && (
+        <section class="card">
+          <h2 style="margin-top:0;">Recent Error Log ({state.error_log.length} auto-converted to review cards)</h2>
+          <div style="display:grid; gap:0.5rem;">
+            {state.error_log.slice(0, 5).map((err) => (
+              <div
+                key={err.question_id}
+                style="border:1px solid var(--border); border-radius:8px; padding:0.6rem 0.75rem; font-size:0.88rem;"
+              >
+                <div style="font-weight:600;">{err.stem_en}</div>
+                <div style="margin-top:0.2rem; color:var(--muted);">
+                  You picked <strong>{err.chosen_option}</strong> &middot; Correct: <strong style="color:#15803d;">({err.correct_option}) {err.correct_text_en}</strong>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* 5. Offline Pack & LocalStorage Export/Import */}
+      <section class="card">
+        <h2 style="margin-top:0;">Offline Study Pack (3G / No-Signal) &amp; Progress Backup</h2>
+        <p style="margin-top:0; font-size:0.9rem; color:var(--muted);">
+          Your entire study progress lives locally on this device in <code>localStorage</code> with zero login required. Cache your exam pack on Wi-Fi and study completely offline.
+        </p>
+
+        <div style="display:flex; flex-wrap:wrap; gap:0.6rem; align-items:center;">
+          <button
+            type="button"
+            class="btn btn-primary"
+            disabled={cachingOffline}
+            onClick={handleDownloadOfflinePack}
+          >
+            {cachingOffline ? "Caching Exam Pack..." : `Download ${activeExam?.title_en ?? "Exam"} for Offline Use`}
+          </button>
+
+          <button type="button" class="btn" onClick={handleExportJson}>
+            Export Progress JSON
+          </button>
+
+          <label class="btn" style="cursor:pointer;">
+            Import Progress JSON
+            <input
+              type="file"
+              accept="application/json,.json"
+              style="display:none;"
+              onChange={handleImportJson}
+            />
+          </label>
+        </div>
+
+        {offlineStatus && (
+          <p style="margin:0.6rem 0 0; font-size:0.88rem; color:var(--accent); font-weight:600;">
+            {offlineStatus}
+          </p>
+        )}
+        {backupMsg && (
+          <p style="margin:0.45rem 0 0; font-size:0.88rem; color:#15803d; font-weight:600;">
+            {backupMsg}
+          </p>
+        )}
+      </section>
     </section>
   );
 }

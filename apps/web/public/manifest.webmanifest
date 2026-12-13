@@ -1,0 +1,21 @@
+{
+  "name": "KPSC Self-Study — Kerala PSC Exam Prep",
+  "short_name": "KPSC Study",
+  "description": "Free bilingual (Malayalam + English) offline-first Kerala PSC study system with SCERT textbook citations, past papers, SM-2 flashcards, and adaptive daily study queue.",
+  "start_url": "/planner/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fafaf9",
+  "theme_color": "#0f5132",
+  "lang": "en-IN",
+  "categories": ["education", "books"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

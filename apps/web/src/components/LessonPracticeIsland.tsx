@@ -1,4 +1,5 @@
 import { useEffect, useState } from "preact/hooks";
+import { recordQuestionAttempt } from "../lib/studyEngine.ts";
 
 interface BilingualText {
   en: string;
@@ -21,6 +22,8 @@ interface PracticeMcq {
 
 interface Props {
   lessonId: string;
+  moduleId?: string;
+  topicId?: string;
   mcqsUrl: string;
   initialCount: number;
   labels: {
@@ -29,7 +32,7 @@ interface Props {
   };
 }
 
-export default function LessonPracticeIsland({ lessonId, mcqsUrl, initialCount, labels }: Props) {
+export default function LessonPracticeIsland({ lessonId, moduleId, topicId, mcqsUrl, initialCount, labels }: Props) {
   const [mcqs, setMcqs] = useState<PracticeMcq[]>([]);
   const [loading, setLoading] = useState(true);
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
@@ -131,7 +134,27 @@ export default function LessonPracticeIsland({ lessonId, mcqsUrl, initialCount, 
                     class="btn"
                     key={opt}
                     style={`text-align: left; border: ${border}; background: ${bg};`}
-                    onClick={() => setAnswers((prev) => ({ ...prev, [q.mcq_id]: opt }))}
+                    onClick={() => {
+                      const already = Boolean(answers[q.mcq_id]);
+                      setAnswers((prev) => ({ ...prev, [q.mcq_id]: opt }));
+                      if (!already) {
+                        recordQuestionAttempt({
+                          question_id: `${lessonId}:${q.mcq_id}`,
+                          lesson_id: lessonId,
+                          topic_id: topicId || lessonId,
+                          module_id: moduleId || "general-gk-civics",
+                          stem_en: q.stem.en,
+                          stem_ml: q.stem.ml,
+                          chosen_option: opt,
+                          correct_option: q.correct_option,
+                          correct_text_en: q.options[q.correct_option].en,
+                          correct_text_ml: q.options[q.correct_option].ml,
+                          explanation_en: q.explanation.en,
+                          explanation_ml: q.explanation.ml,
+                          citation_ids: q.citation_ids,
+                        });
+                      }
+                    }}
                   >
                     <strong style="margin-right: 0.45rem;">({opt})</strong>
                     <span>{val.en}</span>

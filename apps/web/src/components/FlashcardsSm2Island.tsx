@@ -8,9 +8,11 @@ import {
 } from "@kpsc/core/sm2";
 import { useEffect, useMemo, useState } from "preact/hooks";
 import { loadLocalProgress, saveLocalProgress } from "../lib/idb-progress.ts";
+import { loadStudyState, recordFlashcardReview } from "../lib/studyEngine.ts";
 
 export default function FlashcardsSm2Island() {
   const [cards, setCards] = useState<Flashcard[]>([]);
+  const [autoCardCount, setAutoCardCount] = useState(0);
   const [loading, setLoading] = useState(true);
   const [moduleFilter, setModuleFilter] = useState("all");
   const [flipped, setFlipped] = useState(false);
@@ -19,13 +21,30 @@ export default function FlashcardsSm2Island() {
 
   useEffect(() => {
     void loadLocalProgress().then(setSnapshot);
+    const engineState = loadStudyState();
+    const autoCards: Flashcard[] = engineState.auto_cards.map((c) => ({
+      card_id: c.card_id,
+      lesson_id: c.lesson_id,
+      module_id: c.module_id,
+      topic_id: c.topic_id,
+      front: c.front,
+      back: c.back,
+      citation_ids: c.citation_ids,
+      is_time_sensitive: false,
+    }));
+    setAutoCardCount(autoCards.length);
+
     fetch("/data/flashcards.json")
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
       .then((data: { cards?: Flashcard[] }) => {
-        setCards(Array.isArray(data.cards) ? data.cards : []);
+        const baseCards = Array.isArray(data.cards) ? data.cards : [];
+        setCards([...autoCards, ...baseCards]);
         setLoading(false);
       })
-      .catch(() => setLoading(false));
+      .catch(() => {
+        setCards(autoCards);
+        setLoading(false);
+      });
   }, []);
 
   const modules = useMemo(
@@ -63,6 +82,7 @@ export default function FlashcardsSm2Island() {
     setNowIso(reviewNow);
     setFlipped(false);
     void saveLocalProgress(nextSnapshot);
+    recordFlashcardReview();
   }
 
   return (
@@ -85,7 +105,10 @@ export default function FlashcardsSm2Island() {
             ))}
           </select>
 
-          <div style="display: flex; gap: 0.4rem;">
+          <div style="display: flex; flex-wrap: wrap; gap: 0.4rem;">
+            {autoCardCount > 0 && (
+              <span class="badge badge-pending">From Error Log: {autoCardCount}</span>
+            )}
             <span class="badge badge-accent">Due Now: {dueQueue.length}</span>
             <span class="badge badge-ok">
               Reviewed: {Object.keys(snapshot.sm2_states).length} / {cards.length}

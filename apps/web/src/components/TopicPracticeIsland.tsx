@@ -2,6 +2,7 @@ import { detectWeakTopics } from "@kpsc/core/mock-engine";
 import { createEmptyProgressSnapshot, type UserProgressSnapshot } from "@kpsc/core/progress-sync";
 import { useEffect, useMemo, useState } from "preact/hooks";
 import { loadLocalProgress, saveLocalProgress } from "../lib/idb-progress.ts";
+import { recordQuestionAttempt } from "../lib/studyEngine.ts";
 
 interface BilingualText {
   en: string;
@@ -141,6 +142,21 @@ export default function TopicPracticeIsland() {
     };
     setSnapshot(nextSnapshot);
     void saveLocalProgress(nextSnapshot);
+    recordQuestionAttempt({
+      question_id: q.question_id,
+      lesson_id: q.lesson_id,
+      topic_id: q.topic_id,
+      module_id: q.module_id,
+      stem_en: q.stem.en,
+      stem_ml: q.stem.ml,
+      chosen_option: opt,
+      correct_option: q.correct_option,
+      correct_text_en: q.options[q.correct_option].en,
+      correct_text_ml: q.options[q.correct_option].ml,
+      explanation_en: q.explanation.en,
+      explanation_ml: q.explanation.ml,
+      citation_ids: q.citation_ids,
+    });
   }
 
   const visible = filtered.slice(0, visibleCap);

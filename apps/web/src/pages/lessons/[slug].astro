@@ -236,6 +236,8 @@ const lessonFaqJsonLd = buildFaqJsonLd([
   <LessonPracticeIsland
     client:load
     lessonId={lesson.lesson_id}
+    moduleId={lesson.module_id}
+    topicId={lesson.topic_id}
     mcqsUrl={`/data/lessons/${lesson.lesson_id}.json`}
     initialCount={lesson.practice_mcqs.length}
     labels={{ practice_heading: labels.practice_mcqs, report_error: labels.report_error }}

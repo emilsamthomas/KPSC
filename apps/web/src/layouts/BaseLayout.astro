@@ -35,6 +35,10 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#0f5132" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
     <link
       rel="preload"
       as="font"
@@ -91,7 +95,36 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
         </div>
         <p style="margin:0.35rem 0;">{catalog.disclaimer.text_en}</p>
         <p lang="ml" style="margin:0.35rem 0;">{catalog.disclaimer.text_ml}</p>
+        <div style="margin-top:0.5rem;">
+          <button id="pwa-install-btn" type="button" class="btn btn-primary" style="display:none; font-size:0.84rem;">
+            📲 Install KPSC Self-Study App (Works Offline)
+          </button>
+        </div>
       </div>
     </footer>
+    <script is:inline>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", function () {
+          navigator.serviceWorker.register("/sw.js").catch(function () {});
+        });
+      }
+      var deferredPwaPrompt = null;
+      window.addEventListener("beforeinstallprompt", function (e) {
+        e.preventDefault();
+        deferredPwaPrompt = e;
+        var btn = document.getElementById("pwa-install-btn");
+        if (btn) {
+          btn.style.display = "inline-flex";
+          btn.onclick = function () {
+            if (!deferredPwaPrompt) return;
+            deferredPwaPrompt.prompt();
+            deferredPwaPrompt.userChoice.then(function () {
+              deferredPwaPrompt = null;
+              btn.style.display = "none";
+            });
+          };
+        }
+      });
+    </script>
   </body>
 </html>

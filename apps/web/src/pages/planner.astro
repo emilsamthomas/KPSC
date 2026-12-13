@@ -4,19 +4,20 @@ import StudyPlannerIsland from "../components/StudyPlannerIsland.tsx";
 import catalog from "../generated/catalog.json";
 ---
 <BaseLayout
-  title="Adaptive Daily & Weekly Study Planner"
-  description="Free public Kerala PSC study planner that generates a daily schedule across syllabus lessons, Current Affairs 2026, past papers, and SM-2 flashcards."
+  title="Decision-Free Adaptive Study System"
+  description="Zero-decision Kerala PSC study system: generates tomorrow's queue from today's error log (weak topics, new lessons, auto-created review cards, sectional drill), tracks honest 70%+ topic mastery readiness, and works 100% offline."
+  canonicalPath="/planner/"
 >
   <section class="card card-hero">
     <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff; border-color:rgba(255,255,255,0.4);">
-      100% Free &amp; Public · Works Offline
+      Zero Decisions · Error-Driven · 100% Offline PWA
     </span>
-    <h1 style="margin:0.35rem 0;">Adaptive Daily &amp; Weekly Study Planner</h1>
+    <h1 style="margin:0.35rem 0;">Your Daily KPSC Study Queue</h1>
     <p class="hero-sub" style="margin:0 0 0.35rem;">
-      Pick your target KPSC exam, exam date, and daily study hours to generate an actionable 7-day roadmap balancing core syllabus lessons, Current Affairs 2026, past papers, and SM-2 flashcard reviews.
+      Don&rsquo;t waste time building schedules. Tell us your exam, exam date, and daily hours &mdash; every wrong answer automatically creates a review flashcard, queues a lesson revisit, and builds tomorrow&rsquo;s session for you.
     </p>
     <p lang="ml" class="hero-sub" style="margin:0;">
-      ലക്ഷ്യപരീക്ഷയും പ്രതിദിന പഠനസമയവും നൽകിയാൽ പാഠങ്ങൾ, ആനുകാലികം, മുൻകാല ചോദ്യപേപ്പറുകൾ, ഫ്ലാഷ്കാർഡുകൾ എന്നിവ ഉൾപ്പെടുത്തി 7 ദിവസത്തെ പഠന പ്ലാൻ തയ്യാറാക്കാം.
+      ടൈംടേബിൾ ഉണ്ടാക്കാൻ സമയം കളയേണ്ട. പരീക്ഷയും ദിവസേനയുള്ള പഠനസമയവും നൽകിയാൽ തെറ്റിയ ചോദ്യങ്ങൾ അടിസ്ഥാനമാക്കി നാളത്തെ പഠനക്രമം സ്വയം തയ്യാറാകും.
     </p>
   </section>
 
@@ -25,12 +26,15 @@ import catalog from "../generated/catalog.json";
     exams={catalog.coverage.exams.map((ex) => ({
       exam_id: ex.exam_id,
       title_en: ex.title.en,
+      title_ml: ex.title.ml,
       module_ids: ex.module_ids,
     }))}
     lessons={catalog.lessons.map((l) => ({
       lesson_id: l.lesson_id,
+      topic_id: l.topic_id,
       module_id: l.module_id,
       title_en: l.title.en,
+      title_ml: l.title.ml,
       minutes: l.estimated_read_minutes,
     }))}
   />

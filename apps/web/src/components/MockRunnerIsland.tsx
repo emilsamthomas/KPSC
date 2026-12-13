@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
+import { recordQuestionAttempt } from "../lib/studyEngine.ts";
 
 interface ExamProp {
   exam_id: string;
@@ -485,12 +486,69 @@ export default function MockRunnerIsland({ exams }: Props) {
         }
         const res = await fetch("/data/practice-bank.json");
         const data = (await res.json()) as { questions?: BankQuestion[] };
-        setPool(data.questions ?? []);
+        const bank = data.questions ?? [];
+        setPool(bank);
+
+        // Support ?module=<module_id>&count=<n> sectional drills from Study Planner
+        const moduleParam = params.get("module");
+        if (!paperParam && moduleParam && bank.length > 0) {
+          const drillCount = Math.max(5, Math.min(50, Number(params.get("count") ?? 15) || 15));
+          const modQs = shuffle(bank.filter((q) => q.module_id === moduleParam)).slice(0, drillCount);
+          const picked = (modQs.length > 0 ? modQs : shuffle(bank).slice(0, drillCount)).map((q, i) => ({
+            ...q,
+            section_id: "sectional-drill",
+            section_title: `Sectional Drill: ${moduleParam}`,
+            exam_qno: i + 1,
+          }));
+          const durMin = Math.max(5, Math.round((picked.length * 45) / 60));
+          setMockTitle(`Sectional Drill: ${moduleParam} (${picked.length} Q · ${durMin} min)`);
+          setActiveSections([
+            {
+              section_id: "sectional-drill",
+              title_en: `Sectional Drill (${moduleParam})`,
+              title_ml: "സെക്ഷണൽ ഡ്രിൽ",
+              question_count: picked.length,
+              target_minutes: durMin,
+              module_ids: [moduleParam],
+            },
+          ]);
+          setActiveSectionId("sectional-drill");
+          setSectionElapsed({});
+          setQuestions(picked);
+          setAnswers({});
+          setAutoSubmitted(false);
+          setSecondsLeft(durMin * 60);
+          setPhase("running");
+        }
       } finally {
         setLoading(false);
       }
     })();
   }, []);
+
+  // Log mock attempts into unified Study Engine error log + auto-review cards when results open
+  useEffect(() => {
+    if (phase !== "results" || questions.length === 0) return;
+    for (const q of questions) {
+      const chosen = answers[q.question_id];
+      if (!chosen) continue;
+      recordQuestionAttempt({
+        question_id: q.question_id,
+        lesson_id: q.lesson_id,
+        topic_id: q.topic_id,
+        module_id: q.module_id,
+        stem_en: q.stem.en,
+        stem_ml: q.stem.ml,
+        chosen_option: chosen,
+        correct_option: q.correct_option,
+        correct_text_en: q.options[q.correct_option].en,
+        correct_text_ml: q.options[q.correct_option].ml,
+        explanation_en: q.explanation.en,
+        explanation_ml: q.explanation.ml,
+        citation_ids: q.citation_ids,
+      });
+    }
+  }, [phase]);
 
   // Main countdown + sectional pace tracker + auto-submit at 00:00
   useEffect(() => {
