@@ -1,0 +1,3581 @@
+{
+  "paper_id": "kpsc-pyq-archive-2022",
+  "exam_ids": [
+    "sslc-prelims-ldc",
+    "sslc-lgs",
+    "degree-prelims",
+    "secretariat-assistant-mains",
+    "university-board-assistant"
+  ],
+  "category_numbers": [
+    "017/2022",
+    "021/2022",
+    "022/2022",
+    "023/2022",
+    "025/2022",
+    "042/2022",
+    "045/2022",
+    "061/2022",
+    "064/2022",
+    "070/2022",
+    "080/2022",
+    "101/2022"
+  ],
+  "year": 2022,
+  "exam_date": "2022-06-15",
+  "question_paper_code": "PYQ-2022 (12+ KPSC Papers)",
+  "series_variants": [
+    "A"
+  ],
+  "medium": "ml",
+  "sources": {
+    "paper_source_id": "secondary-pachavellam-pyq-english-2014-2026",
+    "provisional_key_source_id": "secondary-pachavellam-pyq-english-2014-2026",
+    "final_key_source_id": "secondary-pachavellam-pyq-english-2014-2026"
+  },
+  "summary": {
+    "total_questions": 100,
+    "changed_count": 0,
+    "cancelled_count": 0
+  },
+  "questions": [
+    {
+      "question_id": "kpsc-pyq-archive-2022-q001",
+      "number_by_series": {
+        "A": 1
+      },
+      "stem": {
+        "en": "[080/2022 · Common Preliminary Exam 2022 - Various] The following sentence is a ______ sentence. Owing to laziness, he couldn’t accomplish his dreams."
+      },
+      "options": {
+        "A": {
+          "en": "Simple"
+        },
+        "B": {
+          "en": "Complex"
+        },
+        "C": {
+          "en": "Compound"
+        },
+        "D": {
+          "en": "Compound-Complex"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q002",
+      "number_by_series": {
+        "A": 2
+      },
+      "stem": {
+        "ml": "[134/2022 · Kerala PSC Exam] questions Do not count the chickens before they are hatched – ഇതിന് സമാനമായ പഴഞ്ചൊല്ല് ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "വെറുതെ പട്ടർ പുഴയിൽ ചാടുമോ ?"
+        },
+        "B": {
+          "ml": "ഉള്ളതുകൊണ്ട് ഓണം പോലെ കഴിയുക."
+        },
+        "C": {
+          "ml": "ഇരിക്കും മുമ്പേ കാൽ നീട്ടരുത്."
+        },
+        "D": {
+          "ml": "പലനാൾ കള്ളൻ ഒരു നാൾ പിടിയിൽ."
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 56,
+          "page_to": 56
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q003",
+      "number_by_series": {
+        "A": 3
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] Consider the following two statements : Statement 1 : In MS Word, Software program’s interface window contains tool bar that contains buttons that give quick access to commonly used features such as opening, closing, saving and printing document. Statement 2 : Status Bar are that appear on the right side of the interface window of the MS Word. It appears automatically when you are working on certain tasks and displays shortcuts to common functions. Which of the statements given above is/are correct/wrong?"
+      },
+      "options": {
+        "A": {
+          "en": "Statement 1 is correct and Statement 2 is wrong"
+        },
+        "B": {
+          "en": "Statement 2 is correct and Statement 1 is wrong"
+        },
+        "C": {
+          "en": "Statement 1 and Statement 2 are correct"
+        },
+        "D": {
+          "en": "Statement 1 and Statement 2 are wrong"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 1,
+          "page_from": 85,
+          "page_to": 85
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q004",
+      "number_by_series": {
+        "A": 4
+      },
+      "stem": {
+        "en": "[120/2022 · Data Entry Operator] Which operator is used to concatenate contents of two cells in excel ?"
+      },
+      "options": {
+        "A": {
+          "en": "Plus (+)"
+        },
+        "B": {
+          "en": "Hash(#)"
+        },
+        "C": {
+          "en": "Dot(.)"
+        },
+        "D": {
+          "en": "Ampersand(&)"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 74,
+          "page_to": 74
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q005",
+      "number_by_series": {
+        "A": 5
+      },
+      "stem": {
+        "en": "[106/2022 · Lower Division Clerk In Kerala Water Authority] Change into affirmative sentence : “I do not deny the fact”."
+      },
+      "options": {
+        "A": {
+          "en": "I do deny the fact."
+        },
+        "B": {
+          "en": "I am not denying the fact."
+        },
+        "C": {
+          "en": "I accept the fact."
+        },
+        "D": {
+          "en": "I am accepting the fact."
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q006",
+      "number_by_series": {
+        "A": 6
+      },
+      "stem": {
+        "ml": "[134/2022 · Kerala PSC Exam] ആഗമസന്ധിക്ക് ഉദാഹരണം ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "ഹരി + ഉടെ"
+        },
+        "B": {
+          "ml": "വയ്യ + എങ്കിൽ"
+        },
+        "C": {
+          "ml": "കുമ്പളം + കായ്"
+        },
+        "D": {
+          "ml": "പച്ച + അരി"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q007",
+      "number_by_series": {
+        "A": 7
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] To delete text Press delete button on keyboard Which of the pairs given above are correctly matched?"
+      },
+      "options": {
+        "A": {
+          "en": "1 and 2 only"
+        },
+        "B": {
+          "en": "1 and 3 only"
+        },
+        "C": {
+          "en": "2, 3 and 4 only"
+        },
+        "D": {
+          "en": "1, 3 and 4 only"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 20,
+          "page_to": 20
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q008",
+      "number_by_series": {
+        "A": 8
+      },
+      "stem": {
+        "en": "[120/2022 · Data Entry Operator] The basic unit of a worksheet into which you enter data in excel is called a"
+      },
+      "options": {
+        "A": {
+          "en": "Tab"
+        },
+        "B": {
+          "en": "Cell"
+        },
+        "C": {
+          "en": "Box"
+        },
+        "D": {
+          "en": "Range"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 44,
+          "page_to": 44
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q009",
+      "number_by_series": {
+        "A": 9
+      },
+      "stem": {
+        "en": "[119/2022 · Asst. Jailor Gr.I/Supdt./Armorour-Sica Etc.. - J…] Which of the following is a complex sentence?"
+      },
+      "options": {
+        "A": {
+          "en": "The box is too heavy to carry"
+        },
+        "B": {
+          "en": "The box is very heavy and hence he cannot carry it"
+        },
+        "C": {
+          "en": "The box is so heavy that he cannot carry"
+        },
+        "D": {
+          "en": "The box is very heavy."
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q010",
+      "number_by_series": {
+        "A": 10
+      },
+      "stem": {
+        "ml": "[134/2022 · Kerala PSC Exam] ബഹുവചന പ്രത്യയമല്ലാത്തത് ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "മാർ"
+        },
+        "B": {
+          "ml": "അർ"
+        },
+        "C": {
+          "ml": "കൾ"
+        },
+        "D": {
+          "ml": "അൻ"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q011",
+      "number_by_series": {
+        "A": 11
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] To execute Cut and Paste in a document of MS Word, the shortcut keys are"
+      },
+      "options": {
+        "A": {
+          "en": "Ctrl + C & Ctrl + P"
+        },
+        "B": {
+          "en": "Ctrl + X & Ctrl + V"
+        },
+        "C": {
+          "en": "Ctrl + Y & Ctrl + Z"
+        },
+        "D": {
+          "en": "Ctrl + O & Ctrl + P"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q012",
+      "number_by_series": {
+        "A": 12
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam)] What are the item displayed in the name box in MS Excel ?"
+      },
+      "options": {
+        "A": {
+          "en": "Address of an active"
+        },
+        "B": {
+          "en": "Name of the selected cell"
+        },
+        "C": {
+          "en": "Selected cell range"
+        },
+        "D": {
+          "en": "All the above"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q013",
+      "number_by_series": {
+        "A": 13
+      },
+      "stem": {
+        "en": "[127/2022 · Common Preliminary Exam 2022- Stage.Iii] He is polite to everyone. = (Rewrite the sentence as a negative sentence without changing the meaning.)"
+      },
+      "options": {
+        "A": {
+          "en": "He is not polite to everyone"
+        },
+        "B": {
+          "en": "He is impolite to everyone"
+        },
+        "C": {
+          "en": "He is never impolite to anyone"
+        },
+        "D": {
+          "en": "He is polite to anyone"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q014",
+      "number_by_series": {
+        "A": 14
+      },
+      "stem": {
+        "ml": "[134/2022 · Kerala PSC Exam] 678 യാചകൻ എന്ന പദത്തിന്റെ സ്ത്രീലിംഗ പദം."
+      },
+      "options": {
+        "A": {
+          "ml": "യാചകി"
+        },
+        "B": {
+          "ml": "യാചിക"
+        },
+        "C": {
+          "ml": "യാചികി"
+        },
+        "D": {
+          "ml": "യാചികാ"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q015",
+      "number_by_series": {
+        "A": 15
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] How to Switch between Insert Mode and Overwrite Mode in MS Word :"
+      },
+      "options": {
+        "A": {
+          "en": "Double-Click “OVR” status indicator on the Status bar"
+        },
+        "B": {
+          "en": "Press the Function key F2"
+        },
+        "C": {
+          "en": "Go to the Insert Menu and click the Command “Text Box”"
+        },
+        "D": {
+          "en": "Short cut key Ctrl + O"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q016",
+      "number_by_series": {
+        "A": 16
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam)] COUNT function is used in MS Excel is to"
+      },
+      "options": {
+        "A": {
+          "en": "Find total number of rows for certain criteria"
+        },
+        "B": {
+          "en": "Used to find maximum value"
+        },
+        "C": {
+          "en": "Used to find average value"
+        },
+        "D": {
+          "en": "Used to calculate sum of cell values"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q017",
+      "number_by_series": {
+        "A": 17
+      },
+      "stem": {
+        "en": "[021/2022 · Beat Forest Officer - Forest] Identify the part of speech of the underlined part in the sentence given below. The athlete ran with great speed."
+      },
+      "options": {
+        "A": {
+          "en": "Adverb"
+        },
+        "B": {
+          "en": "Adverb phrase"
+        },
+        "C": {
+          "en": "Adverb clause"
+        },
+        "D": {
+          "en": "Adjective"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 1,
+          "page_from": 58,
+          "page_to": 58
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q018",
+      "number_by_series": {
+        "A": 18
+      },
+      "stem": {
+        "ml": "[134/2022 · Kerala PSC Exam] ചിന്മുദ്ര – ശരിയായി പിരിച്ചെഴുതിയത് ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "ചിത് + മുദ്ര"
+        },
+        "B": {
+          "ml": "ചിൻ + മുദ്ര"
+        },
+        "C": {
+          "ml": "ചിദ് + മുദ്ര"
+        },
+        "D": {
+          "ml": "ചിത്തം + മുദ്ര"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q019",
+      "number_by_series": {
+        "A": 19
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] Select the command in the File Menu of the MS Word to close a file :"
+      },
+      "options": {
+        "A": {
+          "en": "Quit"
+        },
+        "B": {
+          "en": "Exit"
+        },
+        "C": {
+          "en": "Close"
+        },
+        "D": {
+          "en": "All the above"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q020",
+      "number_by_series": {
+        "A": 20
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam)] Doughnut chart in MS Excel is similar to"
+      },
+      "options": {
+        "A": {
+          "en": "Area chart"
+        },
+        "B": {
+          "en": "Column chart"
+        },
+        "C": {
+          "en": "Pie chart"
+        },
+        "D": {
+          "en": "Line chart"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q021",
+      "number_by_series": {
+        "A": 21
+      },
+      "stem": {
+        "en": "[023/2022 · Office Superintendent(+2 Level Main Exam -Kpsc] See the broken window.’ The underlined word is"
+      },
+      "options": {
+        "A": {
+          "en": "a verb"
+        },
+        "B": {
+          "en": "a participle"
+        },
+        "C": {
+          "en": "a noun"
+        },
+        "D": {
+          "en": "an adjective"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q022",
+      "number_by_series": {
+        "A": 22
+      },
+      "stem": {
+        "ml": "[134/2022 · Kerala PSC Exam] ഒറ്റപ്പദമെഴുതുക – സുമിത്രയുടെ മകൻ"
+      },
+      "options": {
+        "A": {
+          "ml": "സൗമിത്രി"
+        },
+        "B": {
+          "ml": "സുമിത്രി"
+        },
+        "C": {
+          "ml": "സുമിത്രൻ"
+        },
+        "D": {
+          "ml": "സൗമിത്രൻ"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q023",
+      "number_by_series": {
+        "A": 23
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] “MS Word can automatically hyphenate your text as you type, or you can manually hyphenate your entire document” Among the following hyphens, select the one that does not support by MS Word :"
+      },
+      "options": {
+        "A": {
+          "en": "Regular hyphens"
+        },
+        "B": {
+          "en": "Non breaking hyphens"
+        },
+        "C": {
+          "en": "Breaking hyphens"
+        },
+        "D": {
+          "en": "Optional hyphens"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 95,
+          "page_to": 95
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q024",
+      "number_by_series": {
+        "A": 24
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam)] How many worksheets are in every workbook in MS Excel 2007 by default ?"
+      },
+      "options": {
+        "A": {
+          "en": "4"
+        },
+        "B": {
+          "en": "3"
+        },
+        "C": {
+          "en": "2"
+        },
+        "D": {
+          "en": "5"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q025",
+      "number_by_series": {
+        "A": 25
+      },
+      "stem": {
+        "en": "[025/2022 · Civil Excise Officer/Women Civil Excise Officer …] Identify the part of speech of the underlined portion of the sentence given below I will die before I yield."
+      },
+      "options": {
+        "A": {
+          "en": "adverb"
+        },
+        "B": {
+          "en": "adverb phrase"
+        },
+        "C": {
+          "en": "adverb clause"
+        },
+        "D": {
+          "en": "adjective"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 12,
+          "page_to": 12
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q026",
+      "number_by_series": {
+        "A": 26
+      },
+      "stem": {
+        "ml": "[134/2022 · Kerala PSC Exam] \"ആകാശം നോക്കുക' എന്ന ശൈലിയുടെ അർത്ഥം എന്ത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "ആകാശത്തേക്ക് നോക്കിയിരിക്കുക"
+        },
+        "B": {
+          "ml": "മുകളിലേക്ക് നോക്കുക"
+        },
+        "C": {
+          "ml": "ഉത്തരം മുട്ടുക"
+        },
+        "D": {
+          "ml": "നക്ഷത്രം എണ്ണുക"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part2-ml",
+          "chapter_no": 1,
+          "page_from": 8,
+          "page_to": 8
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q027",
+      "number_by_series": {
+        "A": 27
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] Click the Cropping tool on the Picture toolbar. Select the correct order for resizing a picture"
+      },
+      "options": {
+        "A": {
+          "en": "Order 1, 2, 3, 4 is correct"
+        },
+        "B": {
+          "en": "Order 1, 3, 4, 2 is correct"
+        },
+        "C": {
+          "en": "Order 3, 4, 2, 1 is correct"
+        },
+        "D": {
+          "en": "Order 3, 4, 1, 2 is correct"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q028",
+      "number_by_series": {
+        "A": 28
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam)] The AutoFill feature in MS Excel can apply from"
+      },
+      "options": {
+        "A": {
+          "en": "left to right"
+        },
+        "B": {
+          "en": "right to left"
+        },
+        "C": {
+          "en": "up to down"
+        },
+        "D": {
+          "en": "all of these"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q029",
+      "number_by_series": {
+        "A": 29
+      },
+      "stem": {
+        "en": "[101/2022 · Common Preliminary Exam 2022 - Stage.I] Receptionist : “The interviews resume on Monday. Please bring a copy of your resume today itself.” (Identify the parts of speech of the underlined words respectively)"
+      },
+      "options": {
+        "A": {
+          "en": "noun and adjective"
+        },
+        "B": {
+          "en": "noun and verb"
+        },
+        "C": {
+          "en": "adjective and noun"
+        },
+        "D": {
+          "en": "none of these"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 95,
+          "page_to": 95
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q030",
+      "number_by_series": {
+        "A": 30
+      },
+      "stem": {
+        "ml": "[134/2022 · Kerala PSC Exam] \"ആഹാരം' എന്ന പദത്തിന്റെ പര്യായമായി വരുന്നത്"
+      },
+      "options": {
+        "A": {
+          "ml": "അബ്ദം"
+        },
+        "B": {
+          "ml": "അഷ്ടി"
+        },
+        "C": {
+          "ml": "വിഭൂതി"
+        },
+        "D": {
+          "ml": "ശ്രുതി"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q031",
+      "number_by_series": {
+        "A": 31
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] How MS Word document will respond if you type the same word repeatedly in a sentence :"
+      },
+      "options": {
+        "A": {
+          "en": "A Blue wavy line under the repeated word"
+        },
+        "B": {
+          "en": "A Black wavy line under the repeated word"
+        },
+        "C": {
+          "en": "A Green wavy line under the repeated word"
+        },
+        "D": {
+          "en": "A Red wavy line under the repeated word"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q032",
+      "number_by_series": {
+        "A": 32
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam)] Which is the term that is used in spreadsheet which forces a line break in a cell when the cell entry is too large to fit in the cell ?"
+      },
+      "options": {
+        "A": {
+          "en": "Line break"
+        },
+        "B": {
+          "en": "Wrap"
+        },
+        "C": {
+          "en": "Cell break"
+        },
+        "D": {
+          "en": "Multiline cell"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 75,
+          "page_to": 75
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q033",
+      "number_by_series": {
+        "A": 33
+      },
+      "stem": {
+        "en": "[117/2022 · Si Of Police, Women Si Of Police - Police] Many religions require 2 their followers to fast at certain time of the year."
+      },
+      "options": {
+        "A": {
+          "en": "Adjective, noun, verb"
+        },
+        "B": {
+          "en": "Verb, adverb, adjective"
+        },
+        "C": {
+          "en": "Adjective, verb, adverb"
+        },
+        "D": {
+          "en": "None of the above"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 7,
+          "page_to": 7
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q034",
+      "number_by_series": {
+        "A": 34
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] പികം – എന്ന വാക്കിന്റെ അർത്ഥം"
+      },
+      "options": {
+        "A": {
+          "ml": "തത്ത"
+        },
+        "B": {
+          "ml": "പാട്ട്"
+        },
+        "C": {
+          "ml": "പൂവ്"
+        },
+        "D": {
+          "ml": "കുയിൽ"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q035",
+      "number_by_series": {
+        "A": 35
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] Which among the following is the Shortcut key to Redo the last action in MS Word document :"
+      },
+      "options": {
+        "A": {
+          "en": "Ctrl + Y"
+        },
+        "B": {
+          "en": "Ctrl + Z"
+        },
+        "C": {
+          "en": "Ctrl + X"
+        },
+        "D": {
+          "en": "Ctrl + A"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 6,
+          "page_from": 24,
+          "page_to": 24
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q036",
+      "number_by_series": {
+        "A": 36
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam)] Cell referencing features in MS Excel is/are"
+      },
+      "options": {
+        "A": {
+          "en": "Absolute"
+        },
+        "B": {
+          "en": "Mixed"
+        },
+        "C": {
+          "en": "Relative"
+        },
+        "D": {
+          "en": "All the above"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q037",
+      "number_by_series": {
+        "A": 37
+      },
+      "stem": {
+        "en": "[123/2022 · Jr. Receptionist - M&M Ltd., Drugs & Pharmaceut…] The students were loath to leave the school after the final examination. The word ‘loath’ is an example for the part of speech, ______"
+      },
+      "options": {
+        "A": {
+          "en": "noun"
+        },
+        "B": {
+          "en": "verb"
+        },
+        "C": {
+          "en": "adjective"
+        },
+        "D": {
+          "en": "adverb"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 3,
+          "page_to": 3
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q038",
+      "number_by_series": {
+        "A": 38
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] \"ആകാശകുസുമം' എന്ന പ്രയോഗത്തിന്റെ അർത്ഥം"
+      },
+      "options": {
+        "A": {
+          "ml": "അബദ്ധം പ്രവർത്തിക്കുക"
+        },
+        "B": {
+          "ml": "തീരെ ഉണ്ടാകാൻ ഇടയില്ലാത്തത്"
+        },
+        "C": {
+          "ml": "മനോരാജ്യം കാണുക"
+        },
+        "D": {
+          "ml": "വിപരീതാനുഭവങ്ങൾക്ക് വിധേയമാകുക"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q039",
+      "number_by_series": {
+        "A": 39
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] Which among the following is not a Section Break in MS Word document?"
+      },
+      "options": {
+        "A": {
+          "en": "Last Page"
+        },
+        "B": {
+          "en": "Next Page"
+        },
+        "C": {
+          "en": "Continuous"
+        },
+        "D": {
+          "en": "Even Page"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 82,
+          "page_to": 82
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q040",
+      "number_by_series": {
+        "A": 40
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam)] Which is the symbol is used to start formula in MS Excel ?"
+      },
+      "options": {
+        "A": {
+          "en": "="
+        },
+        "B": {
+          "en": "+"
+        },
+        "C": {
+          "en": "^"
+        },
+        "D": {
+          "en": "&"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 46,
+          "page_to": 46
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q041",
+      "number_by_series": {
+        "A": 41
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr.Ii] The thief, ______ the police caught, is punished."
+      },
+      "options": {
+        "A": {
+          "en": "whose"
+        },
+        "B": {
+          "en": "when"
+        },
+        "C": {
+          "en": "whom"
+        },
+        "D": {
+          "en": "if"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q042",
+      "number_by_series": {
+        "A": 42
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] 685 \"വഞ്ചി ഇപ്പോഴും തിരുനക്കരെത്തന്നെ' – ഈ ശൈലിയുടെ അർത്ഥം സൂചിപ്പിക്കുന്നത്"
+      },
+      "options": {
+        "A": {
+          "ml": "പുരോഗതി ഇല്ലാത്ത അവസ്ഥയെ"
+        },
+        "B": {
+          "ml": "പ്രതീക്ഷ ഇല്ലാത്ത അവസ്ഥയെ"
+        },
+        "C": {
+          "ml": "പരാജയത്തെ"
+        },
+        "D": {
+          "ml": "അനിശ്ചിതത്വത്തെ"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q043",
+      "number_by_series": {
+        "A": 43
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] What is the default file extension for all Word documents?"
+      },
+      "options": {
+        "A": {
+          "en": "TXT"
+        },
+        "B": {
+          "en": "WRD"
+        },
+        "C": {
+          "en": "DOCX"
+        },
+        "D": {
+          "en": "FILE"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q044",
+      "number_by_series": {
+        "A": 44
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam)] Name the reference operators in MS Excel."
+      },
+      "options": {
+        "A": {
+          "en": "Colon (:)"
+        },
+        "B": {
+          "en": "Comma"
+        },
+        "C": {
+          "en": "Space"
+        },
+        "D": {
+          "en": "All the above"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q045",
+      "number_by_series": {
+        "A": 45
+      },
+      "stem": {
+        "en": "[080/2022 · Common Preliminary Exam 2022 - Various] Many a man ______ urged me to quit this job."
+      },
+      "options": {
+        "A": {
+          "en": "were"
+        },
+        "B": {
+          "en": "have"
+        },
+        "C": {
+          "en": "has"
+        },
+        "D": {
+          "en": "is"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q046",
+      "number_by_series": {
+        "A": 46
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] ഭാഗിനേയൻ – സ്ത്രീലിംഗം"
+      },
+      "options": {
+        "A": {
+          "ml": "ഭഗിനി"
+        },
+        "B": {
+          "ml": "ഭാഗിനേയി"
+        },
+        "C": {
+          "ml": "ഭാഗി"
+        },
+        "D": {
+          "ml": "ഭാഗിനി"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q047",
+      "number_by_series": {
+        "A": 47
+      },
+      "stem": {
+        "en": "[023/2022 · Office Superintendent(Sr For Sc/St)(+2 Level Main Exam -Kpsc] How do scroll bars appear in a Word Document?"
+      },
+      "options": {
+        "A": {
+          "en": "Vertically"
+        },
+        "B": {
+          "en": "Horizontally"
+        },
+        "C": {
+          "en": "Vertically and Horizontally"
+        },
+        "D": {
+          "en": "None of these"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q048",
+      "number_by_series": {
+        "A": 48
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam)] Which is the term used to arrange data according to given criteria in MS Excel ?"
+      },
+      "options": {
+        "A": {
+          "en": "Filter"
+        },
+        "B": {
+          "en": "Sorting"
+        },
+        "C": {
+          "en": "Formatting"
+        },
+        "D": {
+          "en": "None of these"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 22,
+          "page_to": 22
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q049",
+      "number_by_series": {
+        "A": 49
+      },
+      "stem": {
+        "en": "[118/2022 · Sr.Superintendent / Asst.Treasury Offcr/Subtreas…] The brothers as well as their sister ______ good at their studies."
+      },
+      "options": {
+        "A": {
+          "en": "is"
+        },
+        "B": {
+          "en": "was"
+        },
+        "C": {
+          "en": "has"
+        },
+        "D": {
+          "en": "are"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 2,
+          "page_to": 2
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q050",
+      "number_by_series": {
+        "A": 50
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] പൂർവ്വം – വിപരീതപദം"
+      },
+      "options": {
+        "A": {
+          "ml": "ദക്ഷിണം"
+        },
+        "B": {
+          "ml": "ഉത്തരം"
+        },
+        "C": {
+          "ml": "പശ്ചിമം"
+        },
+        "D": {
+          "ml": "മധ്യം"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q051",
+      "number_by_series": {
+        "A": 51
+      },
+      "stem": {
+        "en": "[023/2022 · Office Superintendent(Sr For Sc/St)(+2 Level Main Exam -Kpsc] What represents the margin that specifies writable region in word?"
+      },
+      "options": {
+        "A": {
+          "en": "Scroll bars"
+        },
+        "B": {
+          "en": "Status bars"
+        },
+        "C": {
+          "en": "Title bars"
+        },
+        "D": {
+          "en": "Rulers"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 1,
+          "page_from": 36,
+          "page_to": 36
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q052",
+      "number_by_series": {
+        "A": 52
+      },
+      "stem": {
+        "en": "[106/2022 · Lower Division Clerk In Kerala Water Authority] What is the Intersection of a column and a row on a worksheet?"
+      },
+      "options": {
+        "A": {
+          "en": "Address"
+        },
+        "B": {
+          "en": "Cell"
+        },
+        "C": {
+          "en": "Column"
+        },
+        "D": {
+          "en": "Value"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q053",
+      "number_by_series": {
+        "A": 53
+      },
+      "stem": {
+        "en": "[123/2022 · Jr. Receptionist - M&M Ltd., Drugs & Pharmaceut…] The singer and dancer ______ left the meeting."
+      },
+      "options": {
+        "A": {
+          "en": "has"
+        },
+        "B": {
+          "en": "have"
+        },
+        "C": {
+          "en": "were"
+        },
+        "D": {
+          "en": "none"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q054",
+      "number_by_series": {
+        "A": 54
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] Status quo എന്നതിന്റെ മലയാള പരിഭാഷയാണ്"
+      },
+      "options": {
+        "A": {
+          "ml": "ഔന്നത്യം"
+        },
+        "B": {
+          "ml": "പദവി"
+        },
+        "C": {
+          "ml": "അടിസ്ഥാന സൗകര്യം"
+        },
+        "D": {
+          "ml": "മാറ്റമില്ലാത്ത സ്ഥിതി"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q055",
+      "number_by_series": {
+        "A": 55
+      },
+      "stem": {
+        "en": "[023/2022 · Office Superintendent(Sr For Sc/St)(+2 Level Main Exam -Kpsc] Which among the following is used to scroll vertically and horizontally through a document in word?"
+      },
+      "options": {
+        "A": {
+          "en": "Status bar"
+        },
+        "B": {
+          "en": "Scroll bar"
+        },
+        "C": {
+          "en": "Rules"
+        },
+        "D": {
+          "en": "None of these"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 82,
+          "page_to": 82
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q056",
+      "number_by_series": {
+        "A": 56
+      },
+      "stem": {
+        "en": "[106/2022 · Lower Division Clerk In Kerala Water Authority] MS Excel is a _______ application."
+      },
+      "options": {
+        "A": {
+          "en": "Word processing"
+        },
+        "B": {
+          "en": "Database"
+        },
+        "C": {
+          "en": "Spread Sheet"
+        },
+        "D": {
+          "en": "All the above"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q057",
+      "number_by_series": {
+        "A": 57
+      },
+      "stem": {
+        "en": "[130/2022 · Assistant Director Of National Savings In The Ke…] Supply the correct verb. Jim, together with his son ______ the project."
+      },
+      "options": {
+        "A": {
+          "en": "introducing"
+        },
+        "B": {
+          "en": "introduces"
+        },
+        "C": {
+          "en": "introduce"
+        },
+        "D": {
+          "en": "are introducing"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 94,
+          "page_to": 94
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q058",
+      "number_by_series": {
+        "A": 58
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] നദി എന്ന് അർത്ഥം ഇല്ലാത്ത പദം ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "നദപതി"
+        },
+        "B": {
+          "ml": "ആപഗ"
+        },
+        "C": {
+          "ml": "തടിനി"
+        },
+        "D": {
+          "ml": "നിമ്നഗ"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q059",
+      "number_by_series": {
+        "A": 59
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam) - Malabar Cement L…] MS Word is _________ kind of software."
+      },
+      "options": {
+        "A": {
+          "en": "Web designing software"
+        },
+        "B": {
+          "en": "Antivirus software"
+        },
+        "C": {
+          "en": "Web processing"
+        },
+        "D": {
+          "en": "Word processing"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q060",
+      "number_by_series": {
+        "A": 60
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] Which of the method cannot be used to enter data in a cell in excel sheet?"
+      },
+      "options": {
+        "A": {
+          "en": "Pressing the Tab Key"
+        },
+        "B": {
+          "en": "Clicking the formula bar"
+        },
+        "C": {
+          "en": "Pressing the Shift Key"
+        },
+        "D": {
+          "en": "Pressing the Arrow Key"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 54,
+          "page_to": 54
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q061",
+      "number_by_series": {
+        "A": 61
+      },
+      "stem": {
+        "en": "[017/2022 · Police Constable, Women Police Constable, Armed …] Which articles are suitable in the sentences? He ordered ______ cake and ______ eclair. ______ cake was not good."
+      },
+      "options": {
+        "A": {
+          "en": "a, an, a"
+        },
+        "B": {
+          "en": "the, an, a"
+        },
+        "C": {
+          "en": "a, an, the"
+        },
+        "D": {
+          "en": "the, an, the"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q062",
+      "number_by_series": {
+        "A": 62
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] ശരിയായ വാക്യം ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "പരമാവധി അഞ്ചുദിവസം വരെ മഴ പെയ്യാം"
+        },
+        "B": {
+          "ml": "ആരോഗ്യകാര്യങ്ങളിൽ ശ്രദ്ധ വേണമെന്ന് പ്രത്യേകം എടുത്തു പറഞ്ഞു"
+        },
+        "C": {
+          "ml": "കുഞ്ചൻ നമ്പ്യാർ മലയാളത്തിൽ ലബœപ്രതിഷ്ഠനായ കവിയാണ്"
+        },
+        "D": {
+          "ml": "വീണ്ടും ഒരിയ്ക്കൽക്കൂടി ലേഖനം തിരുത്തേണ്ടി വന്നു"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q063",
+      "number_by_series": {
+        "A": 63
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam) - Malabar Cement L…] Mail merge features used in MS Word are"
+      },
+      "options": {
+        "A": {
+          "en": "Send bulk mails"
+        },
+        "B": {
+          "en": "Adding pictures to mail"
+        },
+        "C": {
+          "en": "Creating multiple columns"
+        },
+        "D": {
+          "en": "None of these"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q064",
+      "number_by_series": {
+        "A": 64
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] Name the Cell reference that is “locked” so that rows and columns won’t change when copied"
+      },
+      "options": {
+        "A": {
+          "en": "Relative cell reference"
+        },
+        "B": {
+          "en": "Absolute cell reference"
+        },
+        "C": {
+          "en": "Single cell reference"
+        },
+        "D": {
+          "en": "All the Above are correct"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 36,
+          "page_to": 36
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q065",
+      "number_by_series": {
+        "A": 65
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr.Ii/Ca Grt.Ii Etc... - In Kat/T…] This is a school for ______ blind."
+      },
+      "options": {
+        "A": {
+          "en": "a"
+        },
+        "B": {
+          "en": "an"
+        },
+        "C": {
+          "en": "no article needed"
+        },
+        "D": {
+          "en": "the"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q066",
+      "number_by_series": {
+        "A": 66
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] ഒറ്റപ്പദം ഏത് – പഠിക്കാനുള്ള ആഗ്രഹം."
+      },
+      "options": {
+        "A": {
+          "ml": "പിപഠിഷ"
+        },
+        "B": {
+          "ml": "പിപാസ"
+        },
+        "C": {
+          "ml": "പിപാഠ"
+        },
+        "D": {
+          "ml": "പിപീലിക"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q067",
+      "number_by_series": {
+        "A": 67
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam) - Malabar Cement L…] Text formatting features of MS Word are i. Cut ii. Copy iii. Numbering iv. Bulleting"
+      },
+      "options": {
+        "A": {
+          "en": "i and ii"
+        },
+        "B": {
+          "en": "i, ii and iii"
+        },
+        "C": {
+          "en": "ii and iii"
+        },
+        "D": {
+          "en": "All the above (i, ii, iii and iv)"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q068",
+      "number_by_series": {
+        "A": 68
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] Name the Function that count up the number of cells containing data – either numbers or labels in a selected range"
+      },
+      "options": {
+        "A": {
+          "en": "Countif"
+        },
+        "B": {
+          "en": "Count"
+        },
+        "C": {
+          "en": "Counta"
+        },
+        "D": {
+          "en": "All the above"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 1,
+          "page_from": 66,
+          "page_to": 66
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q069",
+      "number_by_series": {
+        "A": 69
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr.Ii/Ca Grt.Ii Etc... - In Kat/T…] The train was going at eighty kilometers ______ hour"
+      },
+      "options": {
+        "A": {
+          "en": "the"
+        },
+        "B": {
+          "en": "an"
+        },
+        "C": {
+          "en": "a"
+        },
+        "D": {
+          "en": "no article required"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q070",
+      "number_by_series": {
+        "A": 70
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] 692 വിഹഗം പര്യായപദമായി വരുന്ന വാക്ക്."
+      },
+      "options": {
+        "A": {
+          "ml": "ആകാശം"
+        },
+        "B": {
+          "ml": "കാഴ്ച"
+        },
+        "C": {
+          "ml": "ശബ്ദം"
+        },
+        "D": {
+          "ml": "പക്ഷി"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q071",
+      "number_by_series": {
+        "A": 71
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam) - Malabar Cement L…] In word document, shortcut key for subscript is"
+      },
+      "options": {
+        "A": {
+          "en": "Press Ctrl, Shift and the Plus sign (+)"
+        },
+        "B": {
+          "en": "Press Ctrl + F2"
+        },
+        "C": {
+          "en": "Press Ctrl and the Equal sign (=)"
+        },
+        "D": {
+          "en": "Press Ctrl + F10"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q072",
+      "number_by_series": {
+        "A": 72
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] If you want to quickly jump to cell A1 from anywhere of the worksheet in excel without using Mouse or Arrow Key then what is the step to do?"
+      },
+      "options": {
+        "A": {
+          "en": "Press Shift + Home"
+        },
+        "B": {
+          "en": "Press Ctrl + Home"
+        },
+        "C": {
+          "en": "Press Home"
+        },
+        "D": {
+          "en": "Press Alt + Home"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 48,
+          "page_to": 48
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q073",
+      "number_by_series": {
+        "A": 73
+      },
+      "stem": {
+        "en": "[042/2022 · Up School Teacher - Education] He is ______ best actor I know."
+      },
+      "options": {
+        "A": {
+          "en": "a"
+        },
+        "B": {
+          "en": "an"
+        },
+        "C": {
+          "en": "the"
+        },
+        "D": {
+          "en": "none of the above"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q074",
+      "number_by_series": {
+        "A": 74
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] സന്ധി നിർണ്ണയിക്കുക – തൊണ്ണൂറ്"
+      },
+      "options": {
+        "A": {
+          "ml": "ആഗമ സന്ധി"
+        },
+        "B": {
+          "ml": "ആദേശ സന്ധി"
+        },
+        "C": {
+          "ml": "യൺ സന്ധി"
+        },
+        "D": {
+          "ml": "ലോപ സന്ധി"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q075",
+      "number_by_series": {
+        "A": 75
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam) - Malabar Cement L…] Which feature is used to set left and right margin of the paragraph or text in MS Word ?"
+      },
+      "options": {
+        "A": {
+          "en": "Align text left"
+        },
+        "B": {
+          "en": "Align text right"
+        },
+        "C": {
+          "en": "Justify"
+        },
+        "D": {
+          "en": "Indent"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 1,
+          "page_from": 20,
+          "page_to": 20
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q076",
+      "number_by_series": {
+        "A": 76
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] To highlight an entire sheet quickly in excel sheet, you can"
+      },
+      "options": {
+        "A": {
+          "en": "Press key Ctrl + Shift + Alt"
+        },
+        "B": {
+          "en": "Click the gray button to the left of Column A heading"
+        },
+        "C": {
+          "en": "Press the END key on the keyboard"
+        },
+        "D": {
+          "en": "All the above are correct"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q077",
+      "number_by_series": {
+        "A": 77
+      },
+      "stem": {
+        "en": "[045/2022 · L.P School Teacher - Education] Fill in the blank with suitable article, if required. Choose from the alternatives given : I hope to reach home in ______ hour."
+      },
+      "options": {
+        "A": {
+          "en": "a"
+        },
+        "B": {
+          "en": "an"
+        },
+        "C": {
+          "en": "the"
+        },
+        "D": {
+          "en": "none required"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 6,
+          "page_from": 83,
+          "page_to": 83
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q078",
+      "number_by_series": {
+        "A": 78
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] ശരിയായ രൂപം ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "അർത്ഥാന്തരന്യാസം"
+        },
+        "B": {
+          "ml": "അർദ്ധാന്തരന്യാസം"
+        },
+        "C": {
+          "ml": "അർദ്ധാന്ദര ന്യാസം"
+        },
+        "D": {
+          "ml": "അർത്ഥാന്ദര ന്യാസം"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q079",
+      "number_by_series": {
+        "A": 79
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam) - Malabar Cement L…] Which is the shortcut key for center alignment of a text in word document ?"
+      },
+      "options": {
+        "A": {
+          "en": "Ctrl + L"
+        },
+        "B": {
+          "en": "Ctrl + R"
+        },
+        "C": {
+          "en": "Ctrl + C"
+        },
+        "D": {
+          "en": "Ctrl + E"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q080",
+      "number_by_series": {
+        "A": 80
+      },
+      "stem": {
+        "en": "[023/2022 · Office Superintendent(Sr For Sc/St)(+2 Level Main Exam -Kpsc] What is mouse pointer in Microsoft excel?"
+      },
+      "options": {
+        "A": {
+          "en": "Label"
+        },
+        "B": {
+          "en": "Cell Pointer"
+        },
+        "C": {
+          "en": "Formula"
+        },
+        "D": {
+          "en": "Blinking Cursor"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q081",
+      "number_by_series": {
+        "A": 81
+      },
+      "stem": {
+        "en": "[064/2022 · Legal Asst. / Legal Asst. Gr.Ii - Ksidc Ltd. / L…] I saw Mr. John ______ year ago."
+      },
+      "options": {
+        "A": {
+          "en": "an"
+        },
+        "B": {
+          "en": "a"
+        },
+        "C": {
+          "en": "the"
+        },
+        "D": {
+          "en": "no article"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q082",
+      "number_by_series": {
+        "A": 82
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] അധസ്തലം – പിരിച്ചെഴുതുക."
+      },
+      "options": {
+        "A": {
+          "ml": "അധ + തലം"
+        },
+        "B": {
+          "ml": "അധ + സ്തലം"
+        },
+        "C": {
+          "ml": "അധഃ + തലം"
+        },
+        "D": {
+          "ml": "അധഃ + സ്തലം"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q083",
+      "number_by_series": {
+        "A": 83
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam) - Malabar Cement L…] Instead of having drop down menus, MS-Word 2007 creates a system, where buttons and commands are grouped under the tabs is called"
+      },
+      "options": {
+        "A": {
+          "en": "Title bar"
+        },
+        "B": {
+          "en": "Ribbon system"
+        },
+        "C": {
+          "en": "Menu bar"
+        },
+        "D": {
+          "en": "Task bar"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 42,
+          "page_to": 42
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q084",
+      "number_by_series": {
+        "A": 84
+      },
+      "stem": {
+        "en": "[061/2022 · Jr.Asst./Asst.Gr II/Edp Asst. - Ksbcdc Ltd./Odepc Ltd./Ksiel./…] \u0007COUNTA( ) function in Excel"
+      },
+      "options": {
+        "A": {
+          "en": "Counts cells having numbers"
+        },
+        "B": {
+          "en": "Counts cells having alphabets"
+        },
+        "C": {
+          "en": "Counts cells that are empty"
+        },
+        "D": {
+          "en": "Counts cells that are not empty"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q085",
+      "number_by_series": {
+        "A": 85
+      },
+      "stem": {
+        "en": "[070/2022 · Tahsildar/Sr.Superintendent - Land Revenue] Choose the correct article : ______ MLA donated one lakh rupees from ______ MLA fund."
+      },
+      "options": {
+        "A": {
+          "en": "A, a"
+        },
+        "B": {
+          "en": "The, a"
+        },
+        "C": {
+          "en": "A, the"
+        },
+        "D": {
+          "en": "An, the"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 32,
+          "page_to": 32
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q086",
+      "number_by_series": {
+        "A": 86
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] ഇനൻ എന്ന വാക്കിന്റെ അർത്ഥം."
+      },
+      "options": {
+        "A": {
+          "ml": "ദിക്ക്"
+        },
+        "B": {
+          "ml": "മേഘം"
+        },
+        "C": {
+          "ml": "ദിവസം"
+        },
+        "D": {
+          "ml": "സൂര്യൻ"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q087",
+      "number_by_series": {
+        "A": 87
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam) - Malabar Cement L…] In MS-Word _________ is a pre-designed document that you can use to create new documents with the same formatting."
+      },
+      "options": {
+        "A": {
+          "en": "Template"
+        },
+        "B": {
+          "en": "Themes"
+        },
+        "C": {
+          "en": "Live preview"
+        },
+        "D": {
+          "en": "Smart art"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 6,
+          "page_from": 65,
+          "page_to": 65
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q088",
+      "number_by_series": {
+        "A": 88
+      },
+      "stem": {
+        "en": "[061/2022 · Jr.Asst./Asst.Gr II/Edp Asst. - Ksbcdc Ltd./Odepc Ltd./Ksiel./…] ______ key can be used to update formulas in an Excel Sheet when Auto Calculate mode is disabled."
+      },
+      "options": {
+        "A": {
+          "en": "F8"
+        },
+        "B": {
+          "en": "F9"
+        },
+        "C": {
+          "en": "F10"
+        },
+        "D": {
+          "en": "F11"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q089",
+      "number_by_series": {
+        "A": 89
+      },
+      "stem": {
+        "en": "[101/2022 · Common Preliminary Exam 2022 - Stage.I] I have ______ terrible headache now as I could not sleep last night. (Choose the suitable article)"
+      },
+      "options": {
+        "A": {
+          "en": "a"
+        },
+        "B": {
+          "en": "an"
+        },
+        "C": {
+          "en": "the"
+        },
+        "D": {
+          "en": "no article required"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 7,
+          "page_to": 7
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q090",
+      "number_by_series": {
+        "A": 90
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] അലിംഗ ബഹുവചനത്തിന് ഉദാഹരണം ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "മിടുക്കന്മാർ"
+        },
+        "B": {
+          "ml": "മരങ്ങൾ"
+        },
+        "C": {
+          "ml": "മക്കൾ"
+        },
+        "D": {
+          "ml": "ദ്രോണർ"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q091",
+      "number_by_series": {
+        "A": 91
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam) - Malabar Cement L…] Which of the following is not an Auto shape in MS Word ?"
+      },
+      "options": {
+        "A": {
+          "en": "Lines"
+        },
+        "B": {
+          "en": "Clip Art"
+        },
+        "C": {
+          "en": "Circle"
+        },
+        "D": {
+          "en": "Curves"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 82,
+          "page_to": 82
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q092",
+      "number_by_series": {
+        "A": 92
+      },
+      "stem": {
+        "en": "[022/2022 · Computer Asst. Gr II/Ca Grt.II Etc...(+2 Level Main Exam) - In…] To move a column over to fit just what is needed (autofit)"
+      },
+      "options": {
+        "A": {
+          "en": "double click on the column number"
+        },
+        "B": {
+          "en": "use the left arrow key"
+        },
+        "C": {
+          "en": "use the right arrow key"
+        },
+        "D": {
+          "en": "double click on the line between the column letters"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 17,
+          "page_to": 17
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q093",
+      "number_by_series": {
+        "A": 93
+      },
+      "stem": {
+        "en": "[106/2022 · Lower Division Clerk In Kerala Water Authority] She kept the money in a box made of ______ rosewood."
+      },
+      "options": {
+        "A": {
+          "en": "a"
+        },
+        "B": {
+          "en": "an"
+        },
+        "C": {
+          "en": "the"
+        },
+        "D": {
+          "en": "no article"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q094",
+      "number_by_series": {
+        "A": 94
+      },
+      "stem": {
+        "ml": "[133/2022 · Kerala PSC Exam] ശരിയായ പദം കണ്ടെത്തുക."
+      },
+      "options": {
+        "A": {
+          "ml": "ജന്മിത്വം"
+        },
+        "B": {
+          "ml": "ആജാനുബാഹു"
+        },
+        "C": {
+          "ml": "അസന്നിഗ്ദ്ധം"
+        },
+        "D": {
+          "ml": "ധൃതഗതി"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q095",
+      "number_by_series": {
+        "A": 95
+      },
+      "stem": {
+        "en": "[133/2022 · Typist Clerk Gr II (Degree Level Main Exam) - Malabar Cement L…] Which is the shortcut key is used in MS Word to make the selected text italic ?"
+      },
+      "options": {
+        "A": {
+          "en": "Ctrl + Z"
+        },
+        "B": {
+          "en": "Ctrl + Alt + I"
+        },
+        "C": {
+          "en": "Ctrl + U"
+        },
+        "D": {
+          "en": "Ctrl + I"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 86,
+          "page_to": 86
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q096",
+      "number_by_series": {
+        "A": 96
+      },
+      "stem": {
+        "en": "[116/2022 · Common Preliminary Exam - 2022 - Stage.Ii] Choose the appropriate option to fill in the blank. Can you speak ______ Spanish?"
+      },
+      "options": {
+        "A": {
+          "en": "a"
+        },
+        "B": {
+          "en": "an"
+        },
+        "C": {
+          "en": "the"
+        },
+        "D": {
+          "en": "no article"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q097",
+      "number_by_series": {
+        "A": 97
+      },
+      "stem": {
+        "ml": "[131/2022 · Kerala PSC Exam] 699 താഴെപ്പറയുന്നവയിൽ നിന്ന് രൂപകസമാസത്തിന് ഉദാഹരണം കണ്ടെത്തുക."
+      },
+      "options": {
+        "A": {
+          "ml": "പാദപങ്കജം"
+        },
+        "B": {
+          "ml": "കൈകാൽ"
+        },
+        "C": {
+          "ml": "മരച്ചിള"
+        },
+        "D": {
+          "ml": "തോൾവള !"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q098",
+      "number_by_series": {
+        "A": 98
+      },
+      "stem": {
+        "en": "[120/2022 · Data Entry Operator] Keyboard shortcuts used for find and replace functions"
+      },
+      "options": {
+        "A": {
+          "en": "Ctrl+F, Ctrl+H"
+        },
+        "B": {
+          "en": "Ctrl+F, Ctrl+R"
+        },
+        "C": {
+          "en": "Ctrl+C, Ctrl+V"
+        },
+        "D": {
+          "en": "Ctrl+S, Ctrl+X"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q099",
+      "number_by_series": {
+        "A": 99
+      },
+      "stem": {
+        "en": "[118/2022 · Sr.Superintendent / Asst.Treasury Offcr/Subtreas…] I saw ______ one eyed person."
+      },
+      "options": {
+        "A": {
+          "en": "a"
+        },
+        "B": {
+          "en": "an"
+        },
+        "C": {
+          "en": "the"
+        },
+        "D": {
+          "en": "no article"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2022-q100",
+      "number_by_series": {
+        "A": 100
+      },
+      "stem": {
+        "ml": "[131/2022 · Kerala PSC Exam] അഭിനേതാവ് എന്ന പദത്തിന്റെ സ്ത്രീലിംഗരൂപം,"
+      },
+      "options": {
+        "A": {
+          "ml": "അഭിനയിത്രി"
+        },
+        "B": {
+          "ml": "അഭിനയ്ത്രി"
+        },
+        "C": {
+          "ml": "അഭിനേത്രി"
+        },
+        "D": {
+          "ml": "അഭിനയ്യേതി"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    }
+  ]
+}

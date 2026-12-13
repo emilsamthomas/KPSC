@@ -67,6 +67,7 @@ function renderOptText(val: OptionalBilingual): string {
 }
 
 export default function PastPaperPracticeIsland({ papers, labels }: Props) {
+  const [selectedYear, setSelectedYear] = useState<string>("all");
   const [selectedPaperId, setSelectedPaperId] = useState<string>(papers[0]?.paper_id ?? "all");
   const [statusFilter, setStatusFilter] = useState<
     "all" | "changed" | "cancelled" | "direct_from_textbook"
@@ -75,20 +76,32 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
   const [pageSlice, setPageSlice] = useState<number>(25);
 
+  const availableYears = useMemo(() => {
+    const yrs = new Set<number>();
+    for (const p of papers) yrs.add(p.year);
+    return Array.from(yrs).sort((a, b) => b - a);
+  }, [papers]);
+
+  const papersInYear = useMemo(() => {
+    if (selectedYear === "all") return papers;
+    const yNum = Number(selectedYear);
+    return papers.filter((p) => p.year === yNum);
+  }, [papers, selectedYear]);
+
   const availableTopics = useMemo(() => {
     const s = new Set<string>();
-    for (const p of papers) {
+    for (const p of papersInYear) {
       if (selectedPaperId !== "all" && p.paper_id !== selectedPaperId) continue;
       for (const q of p.questions) {
         for (const t of q.topic_ids) s.add(t);
       }
     }
     return Array.from(s).sort();
-  }, [papers, selectedPaperId]);
+  }, [papersInYear, selectedPaperId]);
 
   const filteredQuestions = useMemo(() => {
     const out: Array<{ paper: PublicPaper; q: PublicQuestion }> = [];
-    for (const paper of papers) {
+    for (const paper of papersInYear) {
       if (selectedPaperId !== "all" && paper.paper_id !== selectedPaperId) continue;
       for (const q of paper.questions) {
         if (statusFilter === "changed" && q.key_status !== "changed") continue;
@@ -99,7 +112,7 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
       }
     }
     return out;
-  }, [papers, selectedPaperId, statusFilter, topicFilter]);
+  }, [papersInYear, selectedPaperId, statusFilter, topicFilter]);
 
   if (papers.length === 0) {
     return (
@@ -116,6 +129,32 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
       <div class="card">
         <div class="controls">
           <select
+            aria-label="Filter by exam year"
+            value={selectedYear}
+            onChange={(e) => {
+              const yr = (e.target as HTMLSelectElement).value;
+              setSelectedYear(yr);
+              if (yr === "all") {
+                setSelectedPaperId("all");
+              } else {
+                const matching = papers.filter((p) => p.year === Number(yr));
+                setSelectedPaperId(matching.length === 1 ? matching[0].paper_id : "all");
+              }
+              setPageSlice(25);
+            }}
+          >
+            <option value="all">
+              All years ({availableYears[availableYears.length - 1]}–{availableYears[0]})
+            </option>
+            {availableYears.map((yr) => (
+              <option key={yr} value={String(yr)}>
+                {yr} ({papers.filter((p) => p.year === yr).length} paper
+                {papers.filter((p) => p.year === yr).length === 1 ? "" : "s"})
+              </option>
+            ))}
+          </select>
+
+          <select
             aria-label="Filter by question paper"
             value={selectedPaperId}
             onChange={(e) => {
@@ -124,10 +163,10 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
               setPageSlice(25);
             }}
           >
-            <option value="all">All Papers ({papers.length})</option>
-            {papers.map((p) => (
+            <option value="all">All Papers ({papersInYear.length})</option>
+            {papersInYear.map((p) => (
               <option key={p.paper_id} value={p.paper_id}>
-                {p.question_paper_code} ({p.exam_date}) — {p.summary.total_questions} Qs
+                {p.year} · {p.question_paper_code} — {p.summary.total_questions} Qs
               </option>
             ))}
           </select>

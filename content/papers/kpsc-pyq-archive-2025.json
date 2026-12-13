@@ -1,0 +1,3588 @@
+{
+  "paper_id": "kpsc-pyq-archive-2025",
+  "exam_ids": [
+    "sslc-prelims-ldc",
+    "sslc-lgs",
+    "degree-prelims",
+    "secretariat-assistant-mains",
+    "university-board-assistant"
+  ],
+  "category_numbers": [
+    "010/2025",
+    "024/2025",
+    "050/2025",
+    "051/2025",
+    "054/2025",
+    "060/2025",
+    "065/2025",
+    "068/2025",
+    "072/2025",
+    "083/2025",
+    "092/2025",
+    "109/2025"
+  ],
+  "year": 2025,
+  "exam_date": "2025-06-15",
+  "question_paper_code": "PYQ-2025 (12+ KPSC Papers)",
+  "series_variants": [
+    "A"
+  ],
+  "medium": "ml",
+  "sources": {
+    "paper_source_id": "secondary-pachavellam-pyq-english-2014-2026",
+    "provisional_key_source_id": "secondary-pachavellam-pyq-english-2014-2026",
+    "final_key_source_id": "secondary-pachavellam-pyq-english-2014-2026"
+  },
+  "summary": {
+    "total_questions": 100,
+    "changed_count": 0,
+    "cancelled_count": 0
+  },
+  "questions": [
+    {
+      "question_id": "kpsc-pyq-archive-2025-q001",
+      "number_by_series": {
+        "A": 1
+      },
+      "stem": {
+        "en": "[065/2025 · Kas Officer Jr Time Scale Trainee - Stream I/Str…] Convert the sentence into complex sentence and mark your answer in the response sheet. He was indifferent and they punished him."
+      },
+      "options": {
+        "A": {
+          "en": "They punished him for his indifference."
+        },
+        "B": {
+          "en": "He was punished for his indifference."
+        },
+        "C": {
+          "en": "As he was indifferent they punished him."
+        },
+        "D": {
+          "en": "His indifference made them punish him."
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 56,
+          "page_to": 56
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q002",
+      "number_by_series": {
+        "A": 2
+      },
+      "stem": {
+        "ml": "[174/2025 · Kerala PSC Exam] questions 'അക്കാലം' സന്ധി നിർണ്ണയിക്കുക :"
+      },
+      "options": {
+        "A": {
+          "ml": "ദ്വിത്വസന്ധി"
+        },
+        "B": {
+          "ml": "ആദേശസന്ധി"
+        },
+        "C": {
+          "ml": "ആഗമസന്ധി"
+        },
+        "D": {
+          "ml": "ലോപസന്ധി"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q003",
+      "number_by_series": {
+        "A": 3
+      },
+      "stem": {
+        "en": "[010/2025 · Junior Instructor (Mechanic Consumer Electronic Appliances)] In Microsoft word, ctrl+j is used for"
+      },
+      "options": {
+        "A": {
+          "en": "select the text"
+        },
+        "B": {
+          "en": "move the text"
+        },
+        "C": {
+          "en": "justify the text"
+        },
+        "D": {
+          "en": "delete the text"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q004",
+      "number_by_series": {
+        "A": 4
+      },
+      "stem": {
+        "en": "[051/2025 · Lower Division Accountant - Kerala Small Industries] In a spreadsheet, letters are used to represent"
+      },
+      "options": {
+        "A": {
+          "en": "Cells"
+        },
+        "B": {
+          "en": "Rows"
+        },
+        "C": {
+          "en": "Columns"
+        },
+        "D": {
+          "en": "Blocks"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q005",
+      "number_by_series": {
+        "A": 5
+      },
+      "stem": {
+        "en": "[109/2025 · Sub Inspector Of Police, Armed Police Sub Inspec…] Identify compound complex sentence from the following"
+      },
+      "options": {
+        "A": {
+          "en": "I saw her when I was returning from the college."
+        },
+        "B": {
+          "en": "Being a timid boy, he preferred to be silent about the matter."
+        },
+        "C": {
+          "en": "I have a spare notebook yet I do not want to give it to her."
+        },
+        "D": {
+          "en": "My friend who was in Dubai came yesterday and gave me some gifts."
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 6,
+          "page_from": 28,
+          "page_to": 28
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q006",
+      "number_by_series": {
+        "A": 6
+      },
+      "stem": {
+        "ml": "[174/2025 · Kerala PSC Exam] 'മുഖം' എന്ന പദത്തിന് പര്യായമായി വരുന്ന പദം കണ്ടെത്തുക :"
+      },
+      "options": {
+        "A": {
+          "ml": "ആസ്യം"
+        },
+        "B": {
+          "ml": "നസ്യം"
+        },
+        "C": {
+          "ml": "ഭാഷ്യം"
+        },
+        "D": {
+          "ml": "ഹാസ്യം"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q007",
+      "number_by_series": {
+        "A": 7
+      },
+      "stem": {
+        "en": "[024/2025 · Accountant- Kerafed] Which MS Word feature allows the user to apply a uniform look to the document using predefined formatting elements?"
+      },
+      "options": {
+        "A": {
+          "en": "Styles"
+        },
+        "B": {
+          "en": "Themes"
+        },
+        "C": {
+          "en": "Templates"
+        },
+        "D": {
+          "en": "Clip Art"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 82,
+          "page_to": 82
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q008",
+      "number_by_series": {
+        "A": 8
+      },
+      "stem": {
+        "en": "[051/2025 · Lower Division Accountant - Kerala Small Industries] In a computer spreadsheet, a pre-programmed formula is basically a"
+      },
+      "options": {
+        "A": {
+          "en": "Function"
+        },
+        "B": {
+          "en": "Cell"
+        },
+        "C": {
+          "en": "Graph"
+        },
+        "D": {
+          "en": "Range"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q009",
+      "number_by_series": {
+        "A": 9
+      },
+      "stem": {
+        "en": "[119/2025 · Assistant Grade II/Junior Assistant] If only I were young again! Change the above exclamatory sentence into assertive sentence (i) I want to be young again. (ii) I wish I were young again. (iii) I wish I was young again (iv) none of these"
+      },
+      "options": {
+        "A": {
+          "en": "(ii)"
+        },
+        "B": {
+          "en": "(i)"
+        },
+        "C": {
+          "en": "(iii)"
+        },
+        "D": {
+          "en": "(iv)"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 36,
+          "page_to": 36
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q010",
+      "number_by_series": {
+        "A": 10
+      },
+      "stem": {
+        "ml": "[174/2025 · Kerala PSC Exam] 'ദൃഢം” എന്ന വാക്കിന് വിപരീതമായി വരുന്ന പദം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "ml": "ശിഥിലം"
+        },
+        "B": {
+          "ml": "ശൈഥില്യം"
+        },
+        "C": {
+          "ml": "ശീതളം"
+        },
+        "D": {
+          "ml": "ശൈത്യം"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q011",
+      "number_by_series": {
+        "A": 11
+      },
+      "stem": {
+        "en": "[024/2025 · Accountant- Kerafed] What is the purpose of the ‘Track Changes’ feature in MS Word?"
+      },
+      "options": {
+        "A": {
+          "en": "To automatically save the document"
+        },
+        "B": {
+          "en": "To highlight the modifications made by different users"
+        },
+        "C": {
+          "en": "To enable auto-correction of text"
+        },
+        "D": {
+          "en": "To convert text into speech"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q012",
+      "number_by_series": {
+        "A": 12
+      },
+      "stem": {
+        "en": "[051/2025 · Lower Division Accountant - Kerala Small Industries] In a computer spreadsheet, a workbook is a group of"
+      },
+      "options": {
+        "A": {
+          "en": "many rows"
+        },
+        "B": {
+          "en": "many columns"
+        },
+        "C": {
+          "en": "Worksheet"
+        },
+        "D": {
+          "en": "Cells"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q013",
+      "number_by_series": {
+        "A": 13
+      },
+      "stem": {
+        "en": "[050/2025 · Divisional Accountant/ Divisional Accounts Offic…] Which sentence correctly uses a possessive pronoun?"
+      },
+      "options": {
+        "A": {
+          "en": "This book is mine."
+        },
+        "B": {
+          "en": "The cat licks it tail."
+        },
+        "C": {
+          "en": "Hers is a beautiful painting."
+        },
+        "D": {
+          "en": "Both (A) and (C)"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q014",
+      "number_by_series": {
+        "A": 14
+      },
+      "stem": {
+        "ml": "[173/2025 · Kerala PSC Exam] 98 “യാചകൻ' എന്ന പദത്തിന്റെ എതിർലിംഗം ഏത്?"
+      },
+      "options": {
+        "A": {
+          "ml": "യാചകി"
+        },
+        "B": {
+          "ml": "യാചികി"
+        },
+        "C": {
+          "ml": "യാചിക"
+        },
+        "D": {
+          "ml": "യാചിണി"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q015",
+      "number_by_series": {
+        "A": 15
+      },
+      "stem": {
+        "en": "[173/2025 · Office Assistant (Kerala Tourism Development Corpn. Ltd.)] WordArt is used to :"
+      },
+      "options": {
+        "A": {
+          "en": "Insert tables"
+        },
+        "B": {
+          "en": "Apply decorative text effects"
+        },
+        "C": {
+          "en": "Insert images"
+        },
+        "D": {
+          "en": "Create footnotes"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q016",
+      "number_by_series": {
+        "A": 16
+      },
+      "stem": {
+        "en": "[051/2025 · Lower Division Accountant - Kerala Small Industries] In a computer spreadsheet, sum, average, min and max are examples of"
+      },
+      "options": {
+        "A": {
+          "en": "Functions"
+        },
+        "B": {
+          "en": "Calculations"
+        },
+        "C": {
+          "en": "Formulas"
+        },
+        "D": {
+          "en": "Relative addressing"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q017",
+      "number_by_series": {
+        "A": 17
+      },
+      "stem": {
+        "en": "[050/2025 · Divisional Accountant/ Divisional Accounts Offic…] Identify the countable noun from the list"
+      },
+      "options": {
+        "A": {
+          "en": "Water"
+        },
+        "B": {
+          "en": "Rice"
+        },
+        "C": {
+          "en": "Chair"
+        },
+        "D": {
+          "en": "Happiness"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 17,
+          "page_to": 17
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q018",
+      "number_by_series": {
+        "A": 18
+      },
+      "stem": {
+        "ml": "[173/2025 · Kerala PSC Exam] ഇറങ്ങി + പോയി > ഇറങ്ങിപ്പോയി - സന്ധി ഏത്?"
+      },
+      "options": {
+        "A": {
+          "ml": "ആഗമസന്ധി"
+        },
+        "B": {
+          "ml": "ആദേശസന്ധി"
+        },
+        "C": {
+          "ml": "ദ്വിത്വസന്ധി"
+        },
+        "D": {
+          "ml": "ലോപസന്ധി"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q019",
+      "number_by_series": {
+        "A": 19
+      },
+      "stem": {
+        "en": "[173/2025 · Office Assistant (Kerala Tourism Development Corpn. Ltd.)] You are preparing invitation letters for 100 parents. Which MS Word feature will help you avoid typing each name separately?"
+      },
+      "options": {
+        "A": {
+          "en": "Find and Replace"
+        },
+        "B": {
+          "en": "Mail Merge"
+        },
+        "C": {
+          "en": "Format Painter"
+        },
+        "D": {
+          "en": "Copy and Paste"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 37,
+          "page_to": 37
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q020",
+      "number_by_series": {
+        "A": 20
+      },
+      "stem": {
+        "en": "[024/2025 · Accountant- Kerafed 009/2024,010/2024] In a spreadsheet, what is the function of an absolute cell reference in formulas?"
+      },
+      "options": {
+        "A": {
+          "en": "It updates automatically when the formula is copied to another cell"
+        },
+        "B": {
+          "en": "It allows referencing cells from different worksheets without linking"
+        },
+        "C": {
+          "en": "It applies a predefined set of formatting rules"
+        },
+        "D": {
+          "en": "It locks the reference to a specific cell, even when the formula is copied"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q021",
+      "number_by_series": {
+        "A": 21
+      },
+      "stem": {
+        "en": "[050/2025 · Divisional Accountant/ Divisional Accounts Offic…] Which sentence contains an adjective?"
+      },
+      "options": {
+        "A": {
+          "en": "She drives carefully."
+        },
+        "B": {
+          "en": "The tall building is visible from here."
+        },
+        "C": {
+          "en": "He wrote a letter."
+        },
+        "D": {
+          "en": "They arrived early."
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q022",
+      "number_by_series": {
+        "A": 22
+      },
+      "stem": {
+        "ml": "[172/2025 · Kerala PSC Exam] Tit for tat എന്ന ഇംഗ്ലീഷ് ശൈലിയുടെ ശരിയായ പരിഭാഷ ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "അടിപതറുക"
+        },
+        "B": {
+          "ml": "ചരടുപിടിക്കുക"
+        },
+        "C": {
+          "ml": "ഉരുളയ്ക്കുപ്പേരി"
+        },
+        "D": {
+          "ml": "ചതുർഥി കാണുക"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q023",
+      "number_by_series": {
+        "A": 23
+      },
+      "stem": {
+        "en": "[173/2025 · Office Assistant (Kerala Tourism Development Corpn. Ltd.)] How do you change this?"
+      },
+      "options": {
+        "A": {
+          "en": "Modify TOC Style → Levels → Set to 5"
+        },
+        "B": {
+          "en": "Right-click TOC → Update Entire Table"
+        },
+        "C": {
+          "en": "Custom TOC → Show levels → Set to 5"
+        },
+        "D": {
+          "en": "Switch to Outline View"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q024",
+      "number_by_series": {
+        "A": 24
+      },
+      "stem": {
+        "en": "[024/2025 · Accountant- Kerafed 009/2024,010/2024] Which feature in a worksheet allows you to keep row and column labels visible while scrolling through a large dataset?"
+      },
+      "options": {
+        "A": {
+          "en": "Freeze Panes"
+        },
+        "B": {
+          "en": "Split View"
+        },
+        "C": {
+          "en": "Filter"
+        },
+        "D": {
+          "en": "Conditional Formatting"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 6,
+          "page_from": 97,
+          "page_to": 97
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q025",
+      "number_by_series": {
+        "A": 25
+      },
+      "stem": {
+        "en": "[050/2025 · Divisional Accountant/ Divisional Accounts Offic…] Identify the irregular verb from the options"
+      },
+      "options": {
+        "A": {
+          "en": "Walk"
+        },
+        "B": {
+          "en": "Buy"
+        },
+        "C": {
+          "en": "Laugh"
+        },
+        "D": {
+          "en": "Talk"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q026",
+      "number_by_series": {
+        "A": 26
+      },
+      "stem": {
+        "ml": "[172/2025 · Kerala PSC Exam] \"പത്തുപതിനഞ്ച്' എന്ന പദത്തെ ഘടകപദങ്ങളാക്കുക."
+      },
+      "options": {
+        "A": {
+          "ml": "പത്തും പതിനഞ്ചും"
+        },
+        "B": {
+          "ml": "പത്തോ പതിനഞ്ചോ"
+        },
+        "C": {
+          "ml": "പതിനഞ്ചിൽ പത്ത്"
+        },
+        "D": {
+          "ml": "പത്ത് അല്ലെങ്കിൽ പതിനഞ്ച്"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q027",
+      "number_by_series": {
+        "A": 27
+      },
+      "stem": {
+        "en": "[173/2025 · Office Assistant (Kerala Tourism Development Corpn. Ltd.)] You insert a footnote in MS Word document and later convert it into an endnote. Where will Word place that note by default?"
+      },
+      "options": {
+        "A": {
+          "en": "At the bottom of the current page"
+        },
+        "B": {
+          "en": "At the location of the cursor"
+        },
+        "C": {
+          "en": "At the end of the current section"
+        },
+        "D": {
+          "en": "At the end of the document"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 6,
+          "page_from": 46,
+          "page_to": 46
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q028",
+      "number_by_series": {
+        "A": 28
+      },
+      "stem": {
+        "en": "[010/2025 · Junior Instructor (Mechanic Consumer Electronic Appliances)] Which property allows multiple line in one cell in Excel?"
+      },
+      "options": {
+        "A": {
+          "en": "Drop caps"
+        },
+        "B": {
+          "en": "Wrap text"
+        },
+        "C": {
+          "en": "Merge cells"
+        },
+        "D": {
+          "en": "Thesaure"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q029",
+      "number_by_series": {
+        "A": 29
+      },
+      "stem": {
+        "en": "[065/2025 · Kas Officer Jr Time Scale Trainee - Stream I/Str…] Fill in with appropriate pronouns and mark your answer in the response sheet. Its an interesting book I have read this a long ago, it is not mine, it is ______."
+      },
+      "options": {
+        "A": {
+          "en": "hers"
+        },
+        "B": {
+          "en": "their"
+        },
+        "C": {
+          "en": "ours"
+        },
+        "D": {
+          "en": "John’s"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 1,
+          "page_from": 75,
+          "page_to": 75
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q030",
+      "number_by_series": {
+        "A": 30
+      },
+      "stem": {
+        "ml": "[172/2025 · Kerala PSC Exam] \"കുടിക്കാൻ ആഗ്രഹിക്കുന്നവൻ' എന്നതിന്റെ ഒറ്റപ്പദം ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "പിപാസു"
+        },
+        "B": {
+          "ml": "ബുഭുക്ഷു"
+        },
+        "C": {
+          "ml": "പിപാസൻ"
+        },
+        "D": {
+          "ml": "ബുഭുക്ഷൻ"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q031",
+      "number_by_series": {
+        "A": 31
+      },
+      "stem": {
+        "en": "[173/2025 · Office Assistant (Kerala Tourism Development Corpn. Ltd.)] Which Change Case option will convert “mICROSOFT word” into “Microsoft Word”?"
+      },
+      "options": {
+        "A": {
+          "en": "Sentence case"
+        },
+        "B": {
+          "en": "Capitalize Each Word"
+        },
+        "C": {
+          "en": "UPPERCASE"
+        },
+        "D": {
+          "en": "Toggle Case"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 1,
+          "page_from": 47,
+          "page_to": 47
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q032",
+      "number_by_series": {
+        "A": 32
+      },
+      "stem": {
+        "en": "[173/2025 · Office Assistant (Kerala Tourism Development Corpn. Ltd.)] In Excel 2019, the maximum number of rows in a worksheet is"
+      },
+      "options": {
+        "A": {
+          "en": "1,048,576"
+        },
+        "B": {
+          "en": "65,536"
+        },
+        "C": {
+          "en": "1,000,000"
+        },
+        "D": {
+          "en": "999,999"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q033",
+      "number_by_series": {
+        "A": 33
+      },
+      "stem": {
+        "en": "[072/2025 · Graduate Level Preliminary Examination(Si Of Pol…] There is little water in the glass' means."
+      },
+      "options": {
+        "A": {
+          "en": "There is some water in the glass"
+        },
+        "B": {
+          "en": "There is very little water in the glass"
+        },
+        "C": {
+          "en": "There is no water in the glass"
+        },
+        "D": {
+          "en": "There is enough water in the glass"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 76,
+          "page_to": 76
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q034",
+      "number_by_series": {
+        "A": 34
+      },
+      "stem": {
+        "ml": "[172/2025 · Kerala PSC Exam] അമരം പിടിക്കുക എന്ന ശൈലിയുടെ അർത്ഥമായി വരുന്ന പ്രയോഗം ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "ശരിയായി പിടിക്കുക"
+        },
+        "B": {
+          "ml": "വെളിച്ചമില്ലാതാക്കുക"
+        },
+        "C": {
+          "ml": "വഴികാണിക്കുക"
+        },
+        "D": {
+          "ml": "കഠിനപ്രയത്നം ചെയ്യുക"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q035",
+      "number_by_series": {
+        "A": 35
+      },
+      "stem": {
+        "en": "[173/2025 · Office Assistant (Kerala Tourism Development Corpn. Ltd.)] You press Ctrl + Enter in the middle of a page. What happens?"
+      },
+      "options": {
+        "A": {
+          "en": "Inserts a section break"
+        },
+        "B": {
+          "en": "Inserts a page break"
+        },
+        "C": {
+          "en": "Creates a line break"
+        },
+        "D": {
+          "en": "Opens a new document"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q036",
+      "number_by_series": {
+        "A": 36
+      },
+      "stem": {
+        "en": "[173/2025 · Office Assistant (Kerala Tourism Development Corpn. Ltd.)] Which symbol is always used to begin a formula in Excel?"
+      },
+      "options": {
+        "A": {
+          "en": "@"
+        },
+        "B": {
+          "en": "="
+        },
+        "C": {
+          "en": "+"
+        },
+        "D": {
+          "en": "#"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 46,
+          "page_to": 46
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q037",
+      "number_by_series": {
+        "A": 37
+      },
+      "stem": {
+        "en": "[092/2025 · Assistant Sub Inspector Trainee, Police Constabl…] Choose the correct option to complete the sentence: \"She performed ______ in the dance competition.\""
+      },
+      "options": {
+        "A": {
+          "en": "good"
+        },
+        "B": {
+          "en": "well"
+        },
+        "C": {
+          "en": "better"
+        },
+        "D": {
+          "en": "best"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q038",
+      "number_by_series": {
+        "A": 38
+      },
+      "stem": {
+        "ml": "[172/2025 · Kerala PSC Exam] താഴെ തന്നിട്ടുള്ളവയിൽ ബഹുവചനത്തിന് ഉദാഹരണമേത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "വൈദ്യർ"
+        },
+        "B": {
+          "ml": "ശൂദ്രർ"
+        },
+        "C": {
+          "ml": "പണിക്കർ"
+        },
+        "D": {
+          "ml": "മിടുക്കർ"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q039",
+      "number_by_series": {
+        "A": 39
+      },
+      "stem": {
+        "en": "[173/2025 · Office Assistant (Kerala Tourism Development Corpn. Ltd.)] To change the margin settings or page orientation for only a part of the document, which break must be inserted?"
+      },
+      "options": {
+        "A": {
+          "en": "Page Break"
+        },
+        "B": {
+          "en": "Column Break"
+        },
+        "C": {
+          "en": "Section Break"
+        },
+        "D": {
+          "en": "Line Break"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 36,
+          "page_to": 36
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q040",
+      "number_by_series": {
+        "A": 40
+      },
+      "stem": {
+        "en": "[173/2025 · Office Assistant (Kerala Tourism Development Corpn. Ltd.)] Which bar shows the contents of the active cell?"
+      },
+      "options": {
+        "A": {
+          "en": "Status bar"
+        },
+        "B": {
+          "en": "Formula bar"
+        },
+        "C": {
+          "en": "Title bar"
+        },
+        "D": {
+          "en": "Scroll bar"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q041",
+      "number_by_series": {
+        "A": 41
+      },
+      "stem": {
+        "en": "[109/2025 · Sub Inspector Of Police, Armed Police Sub Inspec…] Find the name of the part of speech given in bold in the given sentence from the following options : I will never follow you."
+      },
+      "options": {
+        "A": {
+          "en": "Adjective"
+        },
+        "B": {
+          "en": "Adverb"
+        },
+        "C": {
+          "en": "Conjunction"
+        },
+        "D": {
+          "en": "Interjection"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 1,
+          "page_from": 20,
+          "page_to": 20
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q042",
+      "number_by_series": {
+        "A": 42
+      },
+      "stem": {
+        "ml": "[172/2025 · Kerala PSC Exam] 105 മഞ്ഞ് എന്നർത്ഥം വരാത്ത പദം ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "ഹിമം"
+        },
+        "B": {
+          "ml": "തൂലം"
+        },
+        "C": {
+          "ml": "നീഹാരം"
+        },
+        "D": {
+          "ml": "തുകിനം"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q043",
+      "number_by_series": {
+        "A": 43
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which is the correct method to select a paragraph in Microsoft Word 2007 ?"
+      },
+      "options": {
+        "A": {
+          "en": "Shift + click anywhere in the paragraph"
+        },
+        "B": {
+          "en": "Double click anywhere in the paragraph"
+        },
+        "C": {
+          "en": "Ctrl + click anywhere in the paragraph"
+        },
+        "D": {
+          "en": "Triple click anywhere in the paragraph"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q044",
+      "number_by_series": {
+        "A": 44
+      },
+      "stem": {
+        "en": "[173/2025 · Office Assistant (Kerala Tourism Development Corpn. Ltd.)] Which shortcut opens the “Save As” dialog box in Excel?"
+      },
+      "options": {
+        "A": {
+          "en": "Ctrl + S"
+        },
+        "B": {
+          "en": "Ctrl + Shift + S"
+        },
+        "C": {
+          "en": "F12"
+        },
+        "D": {
+          "en": "Alt + F4"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q045",
+      "number_by_series": {
+        "A": 45
+      },
+      "stem": {
+        "en": "[125/2025 · Assistant Time Keeper - Main Examination] Which of the following is an adjective?"
+      },
+      "options": {
+        "A": {
+          "en": "Sad"
+        },
+        "B": {
+          "en": "Sadly"
+        },
+        "C": {
+          "en": "Sadness"
+        },
+        "D": {
+          "en": "Sadden"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q046",
+      "number_by_series": {
+        "A": 46
+      },
+      "stem": {
+        "ml": "[172/2025 · Kerala PSC Exam] താഴെ തന്നിരിക്കുന്നതിൽ സ്ത്രീലിംഗത്തിന് ഉദാഹരണം"
+      },
+      "options": {
+        "A": {
+          "ml": "നങ്ങ്യാർ"
+        },
+        "B": {
+          "ml": "കയ്മൾ"
+        },
+        "C": {
+          "ml": "തപസ്വി"
+        },
+        "D": {
+          "ml": "സഞ്ചാരി"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q047",
+      "number_by_series": {
+        "A": 47
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which tool is a part of the Clipboard Group in Word 2007 ?"
+      },
+      "options": {
+        "A": {
+          "en": "Format painter"
+        },
+        "B": {
+          "en": "Shapes"
+        },
+        "C": {
+          "en": "Smart Art"
+        },
+        "D": {
+          "en": "Page Break"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q048",
+      "number_by_series": {
+        "A": 48
+      },
+      "stem": {
+        "en": "[173/2025 · Office Assistant (Kerala Tourism Development Corpn. Ltd.)] Which tab in the Ribbon contains the “Filter” button in most Excel versions?"
+      },
+      "options": {
+        "A": {
+          "en": "Home"
+        },
+        "B": {
+          "en": "Insert"
+        },
+        "C": {
+          "en": "Data"
+        },
+        "D": {
+          "en": "View"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q049",
+      "number_by_series": {
+        "A": 49
+      },
+      "stem": {
+        "en": "[149/2025 · Lift Operator/Mixing Yard Supervisor/Salesman/Co…] Oh! I just forgot to bring the book. Identify the part of speech of the underlined word."
+      },
+      "options": {
+        "A": {
+          "en": "Conjunction"
+        },
+        "B": {
+          "en": "Interjection"
+        },
+        "C": {
+          "en": "Adverb"
+        },
+        "D": {
+          "en": "Pronoun"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 55,
+          "page_to": 55
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q050",
+      "number_by_series": {
+        "A": 50
+      },
+      "stem": {
+        "ml": "[172/2025 · Kerala PSC Exam] \"പൂവമ്പ്' എന്ന പദം പിരിച്ചെഴുതുക."
+      },
+      "options": {
+        "A": {
+          "ml": "പൂവ് + അമ്പ്"
+        },
+        "B": {
+          "ml": "പൂ + അമ്പ്"
+        },
+        "C": {
+          "ml": "പൂം + അമ്പ്"
+        },
+        "D": {
+          "ml": "പൂ + വമ്പ്"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q051",
+      "number_by_series": {
+        "A": 51
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which of the following option is not a paragraph formatting option in Word 2007 ?"
+      },
+      "options": {
+        "A": {
+          "en": "Alignment"
+        },
+        "B": {
+          "en": "Spacing"
+        },
+        "C": {
+          "en": "Indentation"
+        },
+        "D": {
+          "en": "Orientation"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 82,
+          "page_to": 82
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q052",
+      "number_by_series": {
+        "A": 52
+      },
+      "stem": {
+        "en": "[173/2025 · Office Assistant (Kerala Tourism Development Corpn. Ltd.)] What is the primary purpose of Pivot Table in Excel?"
+      },
+      "options": {
+        "A": {
+          "en": "To create charts automatically"
+        },
+        "B": {
+          "en": "To summarize and analyze data"
+        },
+        "C": {
+          "en": "A worksheet function"
+        },
+        "D": {
+          "en": "A database file"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q053",
+      "number_by_series": {
+        "A": 53
+      },
+      "stem": {
+        "en": "[060/2025 · Computer Operator / Analyst - Kerala Water Autho…] Correct the following sentence by choosing the right option. Neither the Principal nor the teachers is going for the tour."
+      },
+      "options": {
+        "A": {
+          "en": "Will going"
+        },
+        "B": {
+          "en": "Goes"
+        },
+        "C": {
+          "en": "Are going"
+        },
+        "D": {
+          "en": "Has gone"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q054",
+      "number_by_series": {
+        "A": 54
+      },
+      "stem": {
+        "ml": "[172/2025 · Kerala PSC Exam] ഉപക്രമം എന്ന പദത്തിന്റെ വിപരീതാർത്ഥമായി വരുന്ന പദം"
+      },
+      "options": {
+        "A": {
+          "ml": "ക്രമം"
+        },
+        "B": {
+          "ml": "വിപ്രമം"
+        },
+        "C": {
+          "ml": "ഉപമം"
+        },
+        "D": {
+          "ml": "ഉപസംഹാരം"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q055",
+      "number_by_series": {
+        "A": 55
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] What is happening when enabling kerning for fonts option in Word ?"
+      },
+      "options": {
+        "A": {
+          "en": "Stretches the selected characters vertically"
+        },
+        "B": {
+          "en": "Adjust the spacing between particular pairs of letters"
+        },
+        "C": {
+          "en": "Scale the text horizontally"
+        },
+        "D": {
+          "en": "Lowered the letter position by selected points"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 36,
+          "page_to": 36
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q056",
+      "number_by_series": {
+        "A": 56
+      },
+      "stem": {
+        "en": "[173/2025 · Office Assistant (Kerala Tourism Development Corpn. Ltd.)] Which tab contains the Data Validation option in Excel?"
+      },
+      "options": {
+        "A": {
+          "en": "Home Tab"
+        },
+        "B": {
+          "en": "Data Tab"
+        },
+        "C": {
+          "en": "Insert Tab"
+        },
+        "D": {
+          "en": "Review Tab"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q057",
+      "number_by_series": {
+        "A": 57
+      },
+      "stem": {
+        "en": "[065/2025 · Kas Officer Jr Time Scale Trainee - Stream I/Str…] Complete the sentence using the correct verb form and mark your answer in the response sheet. The life span of certain species ______ very short."
+      },
+      "options": {
+        "A": {
+          "en": "were"
+        },
+        "B": {
+          "en": "is"
+        },
+        "C": {
+          "en": "are"
+        },
+        "D": {
+          "en": "have been"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 64,
+          "page_to": 64
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q058",
+      "number_by_series": {
+        "A": 58
+      },
+      "stem": {
+        "ml": "[167/2025 · Kerala PSC Exam] \"അക്രതു' എന്ന പദത്തിന്റെ അർത്ഥമെന്ത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "വളവില്ലാത്ത"
+        },
+        "B": {
+          "ml": "ബുദ്ധിയില്ലാത്ത"
+        },
+        "C": {
+          "ml": "ആകൃതിയില്ലാത്ത"
+        },
+        "D": {
+          "ml": "ഭംഗിയില്ലാത്ത"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q059",
+      "number_by_series": {
+        "A": 59
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which of the following statements is/are true in the aspects of templates in MS Word 2007 ? i. Can create a template from an existing document. ii. Can create a template from an existing template. iii. Can create a macro enabled template."
+      },
+      "options": {
+        "A": {
+          "en": "Only i"
+        },
+        "B": {
+          "en": "Only i and ii"
+        },
+        "C": {
+          "en": "Only i and iii"
+        },
+        "D": {
+          "en": "All of the above (i, ii and iii)"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 82,
+          "page_to": 82
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q060",
+      "number_by_series": {
+        "A": 60
+      },
+      "stem": {
+        "en": "[173/2025 · Office Assistant (Kerala Tourism Development Corpn. Ltd.)] Which function is used to calculate the “sum of a range of cells”?"
+      },
+      "options": {
+        "A": {
+          "en": "ADD( )"
+        },
+        "B": {
+          "en": "Sum( )"
+        },
+        "C": {
+          "en": "TOTAL( )"
+        },
+        "D": {
+          "en": "COUNT( )"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 74,
+          "page_to": 74
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q061",
+      "number_by_series": {
+        "A": 61
+      },
+      "stem": {
+        "en": "[068/2025 · Laboratory Assistant- Hse - Main Examination] One of the boys ______ absent today."
+      },
+      "options": {
+        "A": {
+          "en": "are"
+        },
+        "B": {
+          "en": "were"
+        },
+        "C": {
+          "en": "have"
+        },
+        "D": {
+          "en": "is"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q062",
+      "number_by_series": {
+        "A": 62
+      },
+      "stem": {
+        "ml": "[167/2025 · Kerala PSC Exam] ശൗരി-ശൂരസേനന്റെ വംശത്തിൽ ജനിച്ചവൻ. സമാസം ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "പ്രതിഗ്രാഹികാതൽപ്പുരുഷൻ"
+        },
+        "B": {
+          "ml": "സംബന്ധികതൽപ്പുരുഷൻ"
+        },
+        "C": {
+          "ml": "കർമ്മധാരയൻ"
+        },
+        "D": {
+          "ml": "ബഹുവ്രീഹി"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q063",
+      "number_by_series": {
+        "A": 63
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] What maximum levels are supported in a multilevel list in a Word 2007 ?"
+      },
+      "options": {
+        "A": {
+          "en": "7"
+        },
+        "B": {
+          "en": "8"
+        },
+        "C": {
+          "en": "9"
+        },
+        "D": {
+          "en": "10"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q064",
+      "number_by_series": {
+        "A": 64
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which of the following tabs contains the option to create charts in Excel 2007 ?"
+      },
+      "options": {
+        "A": {
+          "en": "Home"
+        },
+        "B": {
+          "en": "Insert"
+        },
+        "C": {
+          "en": "PageLayout"
+        },
+        "D": {
+          "en": "Review"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q065",
+      "number_by_series": {
+        "A": 65
+      },
+      "stem": {
+        "en": "[092/2025 · Assistant Sub Inspector Trainee, Police Constabl…] Choose the correct form of the verb to complete the sentence: \"Neither the team nor the coach ______ satisfied with the result.\""
+      },
+      "options": {
+        "A": {
+          "en": "is"
+        },
+        "B": {
+          "en": "are"
+        },
+        "C": {
+          "en": "has"
+        },
+        "D": {
+          "en": "have"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 6,
+          "page_from": 8,
+          "page_to": 8
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q066",
+      "number_by_series": {
+        "A": 66
+      },
+      "stem": {
+        "ml": "[167/2025 · Kerala PSC Exam] ശരിയായ പദം ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "അഭ്യസ്ഥവിദ്യൻ"
+        },
+        "B": {
+          "ml": "അഭ്യസ്തവിദ്യൻ"
+        },
+        "C": {
+          "ml": "അഭ്യസ്ഥവിധ്യൻ"
+        },
+        "D": {
+          "ml": "അഭ്യസ്തവിധ്യൻ"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q067",
+      "number_by_series": {
+        "A": 67
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which of the below option is not listed under the “Select Recipients” command in the “Start Mail Merge” group for mail merge ?"
+      },
+      "options": {
+        "A": {
+          "en": "Import from a CSV file"
+        },
+        "B": {
+          "en": "Choose from Outlook Contacts"
+        },
+        "C": {
+          "en": "Type a New List"
+        },
+        "D": {
+          "en": "Use an Existing List"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 6,
+          "page_from": 35,
+          "page_to": 35
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q068",
+      "number_by_series": {
+        "A": 68
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which of the following functions can be used to find the highest value in a range of cells in Excel 2007 ?"
+      },
+      "options": {
+        "A": {
+          "en": "TOP"
+        },
+        "B": {
+          "en": "MAX"
+        },
+        "C": {
+          "en": "COUNT"
+        },
+        "D": {
+          "en": "SQRT"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 1,
+          "page_from": 62,
+          "page_to": 62
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q069",
+      "number_by_series": {
+        "A": 69
+      },
+      "stem": {
+        "en": "[115/2025 · Caretaker] Neither of the two men ______ very tall."
+      },
+      "options": {
+        "A": {
+          "en": "were"
+        },
+        "B": {
+          "en": "has"
+        },
+        "C": {
+          "en": "was"
+        },
+        "D": {
+          "en": "be"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q070",
+      "number_by_series": {
+        "A": 70
+      },
+      "stem": {
+        "ml": "[167/2025 · Kerala PSC Exam] 112 \"ഐഹികം' എന്ന പദത്തിന്റെ വിപരീത പദം ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "പാരത്രികം"
+        },
+        "B": {
+          "ml": "നാഗരികം"
+        },
+        "C": {
+          "ml": "അജ്ഞാതം"
+        },
+        "D": {
+          "ml": "ശിഥിലം"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q071",
+      "number_by_series": {
+        "A": 71
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] In Word, the feature Gutter margin is used for"
+      },
+      "options": {
+        "A": {
+          "en": "To insert numbers in the margin"
+        },
+        "B": {
+          "en": "To manage better document binding"
+        },
+        "C": {
+          "en": "To insert images and shapes"
+        },
+        "D": {
+          "en": "To improve printing quality"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q072",
+      "number_by_series": {
+        "A": 72
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] In Excel 2007, what is the keyboard shortcut to delete a selected row ?"
+      },
+      "options": {
+        "A": {
+          "en": "Shift + D"
+        },
+        "B": {
+          "en": "Ctrl + –"
+        },
+        "C": {
+          "en": "Alt + R"
+        },
+        "D": {
+          "en": "Shift + Alt + X"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q073",
+      "number_by_series": {
+        "A": 73
+      },
+      "stem": {
+        "en": "[122/2025 · Assistant Auditor Secretariat/ Kpsc Etc. - Paper…] Neither Riya nor Gina ______ any knowledge of the incident. (Choose the correct verb)"
+      },
+      "options": {
+        "A": {
+          "en": "has"
+        },
+        "B": {
+          "en": "have"
+        },
+        "C": {
+          "en": "were"
+        },
+        "D": {
+          "en": "are"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q074",
+      "number_by_series": {
+        "A": 74
+      },
+      "stem": {
+        "ml": "[167/2025 · Kerala PSC Exam] \"സഖാവ്' എന്നതിന്റെ സ്ത്രീലിംഗം ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "സഖാവി"
+        },
+        "B": {
+          "ml": "സാമന്ത"
+        },
+        "C": {
+          "ml": "സഖി"
+        },
+        "D": {
+          "ml": "സഹപാഠിനി"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q075",
+      "number_by_series": {
+        "A": 75
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which shortcut key is used to paste the copied content in Word ?"
+      },
+      "options": {
+        "A": {
+          "en": "Ctrl + Shift + P"
+        },
+        "B": {
+          "en": "Shift + T"
+        },
+        "C": {
+          "en": "Ctrl + V"
+        },
+        "D": {
+          "en": "Alt + C"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q076",
+      "number_by_series": {
+        "A": 76
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which of the following options allows you to freeze panes in Excel 2007 ?"
+      },
+      "options": {
+        "A": {
+          "en": "Click on the view tab and select Freeze Panes"
+        },
+        "B": {
+          "en": "Right-click on the row or column header and select Freeze Panes"
+        },
+        "C": {
+          "en": "Select a row or column and press Alt + F + P keys"
+        },
+        "D": {
+          "en": "None of the above"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q077",
+      "number_by_series": {
+        "A": 77
+      },
+      "stem": {
+        "en": "[128/2025 · Store Keeper , Theatre Assistant 134/2023] Give the correct verb form. Seven hundred rupees ______ too much for this sari."
+      },
+      "options": {
+        "A": {
+          "en": "is"
+        },
+        "B": {
+          "en": "are"
+        },
+        "C": {
+          "en": "has"
+        },
+        "D": {
+          "en": "has been"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 6,
+          "page_from": 10,
+          "page_to": 10
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q078",
+      "number_by_series": {
+        "A": 78
+      },
+      "stem": {
+        "ml": "[167/2025 · Kerala PSC Exam] അവളുടെ പേന കളഞ്ഞുപോയി. ഈ വാക്യത്തിലെ \"പോയി' എന്ന പ്രയോഗത്തിന്റെ പ്രത്യേകത എന്ത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "കൃത്ത്"
+        },
+        "B": {
+          "ml": "അനുപ്രയോഗം"
+        },
+        "C": {
+          "ml": "പ്രാക്പ്രയോഗം"
+        },
+        "D": {
+          "ml": "തദ്ധിതം"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q079",
+      "number_by_series": {
+        "A": 79
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which of the below option helps the users to insert a large capital letter used as a decorative element at the beginning of a paragraph ?"
+      },
+      "options": {
+        "A": {
+          "en": "Drop Caps"
+        },
+        "B": {
+          "en": "Word Art"
+        },
+        "C": {
+          "en": "Symbols"
+        },
+        "D": {
+          "en": "Header"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 24,
+          "page_to": 24
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q080",
+      "number_by_series": {
+        "A": 80
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which of the following Excel 2007 features is used to analyse data by creating tables and charts based on it ?"
+      },
+      "options": {
+        "A": {
+          "en": "Goal Seek"
+        },
+        "B": {
+          "en": "Conditional Formatting"
+        },
+        "C": {
+          "en": "Thesaurus"
+        },
+        "D": {
+          "en": "PivotTable"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 6,
+          "page_from": 33,
+          "page_to": 33
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q081",
+      "number_by_series": {
+        "A": 81
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant …] Honour and glory ______ his reward."
+      },
+      "options": {
+        "A": {
+          "en": "are"
+        },
+        "B": {
+          "en": "is"
+        },
+        "C": {
+          "en": "have"
+        },
+        "D": {
+          "en": "were"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q082",
+      "number_by_series": {
+        "A": 82
+      },
+      "stem": {
+        "ml": "[167/2025 · Kerala PSC Exam] ബാഹ്യമായി കരുത്തുറ്റതെന്ന പ്രതീതി ജനിപ്പിക്കുന്നതും എന്നാൽ നിരുപദ്രവകാരി യുമാണെന്ന് സൂചിപ്പിക്കുന്ന ശൈലി ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "നാലും തുനിഞ്ഞു നടക്കുക"
+        },
+        "B": {
+          "ml": "രണ്ടറ്റവേല"
+        },
+        "C": {
+          "ml": "മാരീച വിദ്യ"
+        },
+        "D": {
+          "ml": "കടലാസു പുലി"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q083",
+      "number_by_series": {
+        "A": 83
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] What command is used to assign a name to a specific point in a Word document ?"
+      },
+      "options": {
+        "A": {
+          "en": "Header"
+        },
+        "B": {
+          "en": "Macro"
+        },
+        "C": {
+          "en": "Page Number"
+        },
+        "D": {
+          "en": "Bookmark"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 1,
+          "page_from": 28,
+          "page_to": 28
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q084",
+      "number_by_series": {
+        "A": 84
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which of the following chart types in Excel 2007 is best suited for displaying trends over time ?"
+      },
+      "options": {
+        "A": {
+          "en": "Pie chart"
+        },
+        "B": {
+          "en": "Column chart"
+        },
+        "C": {
+          "en": "Line chart"
+        },
+        "D": {
+          "en": "Scatter chart"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 1,
+          "page_from": 16,
+          "page_to": 16
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q085",
+      "number_by_series": {
+        "A": 85
+      },
+      "stem": {
+        "en": "[167/2025 · Woman Fire & Rescue Officer] Twenty percent of the students ______ completed the assignment on time."
+      },
+      "options": {
+        "A": {
+          "en": "has"
+        },
+        "B": {
+          "en": "was"
+        },
+        "C": {
+          "en": "is"
+        },
+        "D": {
+          "en": "have"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 6,
+          "page_from": 8,
+          "page_to": 8
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q086",
+      "number_by_series": {
+        "A": 86
+      },
+      "stem": {
+        "ml": "[167/2025 · Kerala PSC Exam] സന്ദർഭാനുസരണം വേണ്ടത് ആലോചിച്ച് പ്രവർത്തിക്കാൻ മനസ്സാന്നിധ്യവും പ്രാഗത്ഭ്യവും ഉള്ളവൻ – ഒറ്റപ്പദം ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "പ്രത്യുൽപന്നമതി"
+        },
+        "B": {
+          "ml": "പ്രത്യക്ഷവാദി"
+        },
+        "C": {
+          "ml": "പ്രത്യർത്ഥി"
+        },
+        "D": {
+          "ml": "പ്രത്യുൽഗമനീയ"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q087",
+      "number_by_series": {
+        "A": 87
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] How does the shortcut key Ctrl + I in Word works ?"
+      },
+      "options": {
+        "A": {
+          "en": "Makes the selected text italic"
+        },
+        "B": {
+          "en": "Increase the font size"
+        },
+        "C": {
+          "en": "Add an indent to left"
+        },
+        "D": {
+          "en": "Capitalize the selected text"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q088",
+      "number_by_series": {
+        "A": 88
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which Excel 2007 feature is used to create a formula that adjusts its cell references relative to the position of the formula in the worksheet ?"
+      },
+      "options": {
+        "A": {
+          "en": "Relative references"
+        },
+        "B": {
+          "en": "Absolute references"
+        },
+        "C": {
+          "en": "Mixed references"
+        },
+        "D": {
+          "en": "Circular references"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 46,
+          "page_to": 46
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q089",
+      "number_by_series": {
+        "A": 89
+      },
+      "stem": {
+        "en": "[172/2025 · Beat Forest Officer] Either you or I ______ to choose the post."
+      },
+      "options": {
+        "A": {
+          "en": "are"
+        },
+        "B": {
+          "en": "am"
+        },
+        "C": {
+          "en": "was"
+        },
+        "D": {
+          "en": "were"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q090",
+      "number_by_series": {
+        "A": 90
+      },
+      "stem": {
+        "ml": "[167/2025 · Kerala PSC Exam] ഡ്രൈവറുടെ അശ്രദ്ധ മൂലം തീവണ്ടി മറിഞ്ഞു. ഈ വാക്യത്തിലെ വിഭക്തി ഏത് ?"
+      },
+      "options": {
+        "A": {
+          "ml": "സംബന്ധിക വിഭക്തി"
+        },
+        "B": {
+          "ml": "സമാസ വിഭക്തി"
+        },
+        "C": {
+          "ml": "സംയോജിക വിഭക്തി"
+        },
+        "D": {
+          "ml": "മിശ്ര വിഭക്തി"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q091",
+      "number_by_series": {
+        "A": 91
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which of the following is not a method for creating a table in Word 2007 ?"
+      },
+      "options": {
+        "A": {
+          "en": "Using the Insert Table command"
+        },
+        "B": {
+          "en": "Drawing the table with the mouse"
+        },
+        "C": {
+          "en": "Using the Convert Text to Table command"
+        },
+        "D": {
+          "en": "Using shortcut key Ctrl + T"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 82,
+          "page_to": 82
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q092",
+      "number_by_series": {
+        "A": 92
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which of the following is not a valid Excel 2007 function for text manipulation ?"
+      },
+      "options": {
+        "A": {
+          "en": "LEFT"
+        },
+        "B": {
+          "en": "RIGHT"
+        },
+        "C": {
+          "en": "UPPER"
+        },
+        "D": {
+          "en": "CENTRE"
+        }
+      },
+      "provisional_answer": "D",
+      "final_answer": "D",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q093",
+      "number_by_series": {
+        "A": 93
+      },
+      "stem": {
+        "en": "[054/2025 · Office Attendant (Govt. Secretariat/Kpsc/Local F…] Europeans conquered many parts of the world before First World War."
+      },
+      "options": {
+        "A": {
+          "en": "The"
+        },
+        "B": {
+          "en": "A"
+        },
+        "C": {
+          "en": "An"
+        },
+        "D": {
+          "en": "None of these"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 94,
+          "page_to": 94
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q094",
+      "number_by_series": {
+        "A": 94
+      },
+      "stem": {
+        "ml": "[149/2025 · Kerala PSC Exam] ഒറ്റപ്പദം കണ്ടെത്തുക — ന്യായശാസ്ത്രം പഠിച്ചവൻ"
+      },
+      "options": {
+        "A": {
+          "ml": "നൈദേശികൻ"
+        },
+        "B": {
+          "ml": "നൈദാനികൻ"
+        },
+        "C": {
+          "ml": "നൈയായികൻ"
+        },
+        "D": {
+          "ml": "നൈരയികൻ"
+        }
+      },
+      "provisional_answer": "C",
+      "final_answer": "C",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q095",
+      "number_by_series": {
+        "A": 95
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] Which of the following is a way to insert a page break in Word 2007 ? i. Pressing Ctrl + Enter. ii. Double-click on the left mouse button. iii. Selecting the Page Break command from the Insert tab."
+      },
+      "options": {
+        "A": {
+          "en": "Only iii"
+        },
+        "B": {
+          "en": "Both i and iii"
+        },
+        "C": {
+          "en": "Both ii and iii"
+        },
+        "D": {
+          "en": "All of the above"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 82,
+          "page_to": 82
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q096",
+      "number_by_series": {
+        "A": 96
+      },
+      "stem": {
+        "en": "[119/2025 · Assistant Grade Ii/Junior Assistant] Pressing Ctrl key and right arrow in excel will"
+      },
+      "options": {
+        "A": {
+          "en": "Move the value in current cell to next cell"
+        },
+        "B": {
+          "en": "Cursor is transferred to last column"
+        },
+        "C": {
+          "en": "Increments the value of current cell by one"
+        },
+        "D": {
+          "en": "Just moves the cursor to next empty column in right side"
+        }
+      },
+      "provisional_answer": "B",
+      "final_answer": "B",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q097",
+      "number_by_series": {
+        "A": 97
+      },
+      "stem": {
+        "en": "[083/2025 · Sales Assistant Grade II - Kannada] Fill in the blanks with suitable article. ______ university in which she is studying is one of the best universities in the world."
+      },
+      "options": {
+        "A": {
+          "en": "the"
+        },
+        "B": {
+          "en": "a"
+        },
+        "C": {
+          "en": "an"
+        },
+        "D": {
+          "en": "no article"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 3,
+          "page_to": 3
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q098",
+      "number_by_series": {
+        "A": 98
+      },
+      "stem": {
+        "ml": "[149/2025 · Kerala PSC Exam] 119 'കഷ്ടപ്പെടുത്തുക' എന്നർത്ഥം വരുന്ന ശൈലിയേത്?"
+      },
+      "options": {
+        "A": {
+          "ml": "ശതകം ചൊല്ലിക്കുക"
+        },
+        "B": {
+          "ml": "ശിങ്കിടി പാടുക"
+        },
+        "C": {
+          "ml": "മല മറിക്കുക"
+        },
+        "D": {
+          "ml": "ചെണ്ട കൊട്ടിക്കുക"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q099",
+      "number_by_series": {
+        "A": 99
+      },
+      "stem": {
+        "en": "[132/2025 · LD Typist, Stenographer, Confidential Assistant Etc.] How do you secure a document from editing in Word 2007 using a password ?"
+      },
+      "options": {
+        "A": {
+          "en": "Click on the “Review” tab, then click on “Protect Document”"
+        },
+        "B": {
+          "en": "Click on the “View” tab, then click on “Encrypt Document”"
+        },
+        "C": {
+          "en": "Press Ctrl + P"
+        },
+        "D": {
+          "en": "None of the above"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 82,
+          "page_to": 82
+        }
+      ],
+      "direct_from_textbook": true,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2025-q100",
+      "number_by_series": {
+        "A": 100
+      },
+      "stem": {
+        "en": "[119/2025 · Assistant Grade Ii/Junior Assistant] Circular reference is occurred in Excel during"
+      },
+      "options": {
+        "A": {
+          "en": "Same cell address is referred in the cell’s equation"
+        },
+        "B": {
+          "en": "Value loss due to use of format cells usage"
+        },
+        "C": {
+          "en": "Adjacent columns are referred in an equation"
+        },
+        "D": {
+          "en": "Protected cells are a part of the given equation"
+        }
+      },
+      "provisional_answer": "A",
+      "final_answer": "A",
+      "key_status": "unchanged",
+      "topic_ids": [
+        "kerala-history-european-formation"
+      ],
+      "textbook_refs": [],
+      "direct_from_textbook": false,
+      "parse_confidence": 0.94,
+      "review_status": "verified"
+    }
+  ]
+}
