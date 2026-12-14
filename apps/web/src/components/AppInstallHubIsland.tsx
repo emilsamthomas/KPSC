@@ -1,13 +1,39 @@
 import { useEffect, useState } from "preact/hooks";
+import {
+  ANDROID_PACKAGE_ID,
+  compareSemver,
+  formatApkSize,
+  GITHUB_LATEST_RELEASE_API,
+  GITHUB_RELEASES_PAGE,
+  parseLatestApkRelease,
+  type ApkReleaseInfo,
+} from "../lib/apkRelease.ts";
 
 interface DeferredPromptEvent extends Event {
   prompt: () => Promise<void>;
   userChoice: Promise<{ outcome: "accepted" | "dismissed" }>;
 }
 
+interface NativeCapacitorBridge {
+  isNativePlatform?: () => boolean;
+  Plugins?: {
+    App?: {
+      getInfo?: () => Promise<{ version?: string; build?: string }>;
+    };
+  };
+}
+
 declare global {
   interface Window {
     __kpscDeferredInstallPrompt?: DeferredPromptEvent | null;
+    Capacitor?: NativeCapacitorBridge;
+    __kpscCheckApkUpdate?: (force: boolean) => Promise<{
+      checked: boolean;
+      installedVersion?: string;
+      latestTag?: string;
+      apkUrl?: string;
+      updateAvailable?: boolean;
+    }>;
   }
 }
 
@@ -22,6 +48,7 @@ const APP_CORE_URLS = [
   "/drills/",
   "/lessons/",
   "/library/",
+  "/native-bridge.js",
   "/icon-192.png",
   "/icon-512.png",
   "/manifest.webmanifest",
@@ -34,6 +61,10 @@ const APP_CORE_URLS = [
 export default function AppInstallHubIsland() {
   const [canPrompt, setCanPrompt] = useState(false);
   const [isStandalone, setIsStandalone] = useState(false);
+  const [isNativeAndroid, setIsNativeAndroid] = useState(false);
+  const [nativeVersion, setNativeVersion] = useState<string>("1.0.0");
+  const [apkRelease, setApkRelease] = useState<ApkReleaseInfo | null>(null);
+  const [apkFetchDone, setApkFetchDone] = useState(false);
   const [isOnline, setIsOnline] = useState(true);
   const [swStatus, setSwStatus] = useState("Checking...");
   const [cachedCount, setCachedCount] = useState<number | null>(null);
@@ -83,6 +114,17 @@ export default function AppInstallHubIsland() {
       Boolean(navAny.standalone);
     setIsStandalone(standalone);
 
+    const cap = window.Capacitor;
+    const nativeApp = Boolean(cap && typeof cap.isNativePlatform === "function" && cap.isNativePlatform());
+    setIsNativeAndroid(nativeApp);
+    if (nativeApp && cap?.Plugins?.App?.getInfo) {
+      void cap.Plugins.App.getInfo()
+        .then((info) => {
+          if (info?.version) setNativeVersion(info.version);
+        })
+        .catch(() => undefined);
+    }
+
     const ua = navigator.userAgent || "";
     if (/iphone|ipad|ipod/i.test(ua)) setPlatformHint("ios");
     else if (/android/i.test(ua)) setPlatformHint("android");
@@ -107,6 +149,16 @@ export default function AppInstallHubIsland() {
     window.addEventListener("online", onOnline);
     window.addEventListener("offline", onOffline);
 
+    void fetch(GITHUB_LATEST_RELEASE_API, {
+      headers: { Accept: "application/vnd.github+json" },
+    })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((json) => {
+        setApkRelease(parseLatestApkRelease(json));
+      })
+      .catch(() => null)
+      .finally(() => setApkFetchDone(true));
+
     void refreshAppDiagnostics();
 
     return () => {
@@ -117,6 +169,40 @@ export default function AppInstallHubIsland() {
       window.removeEventListener("offline", onOffline);
     };
   }, []);
+
+  async function handleCheckApkUpdate() {
+    setBusy(true);
+    try {
+      if (window.__kpscCheckApkUpdate) {
+        const res = await window.__kpscCheckApkUpdate(true);
+        if (res?.updateAvailable && res.latestTag) {
+          setActionMsg(`🆕 Update found: KPSC Self-Study ${res.latestTag}. Tap "Download Official Android APK" above to install.`);
+        } else if (res?.checked) {
+          setActionMsg(`✅ You are running the latest Android APK (v${res.installedVersion || nativeVersion}).`);
+        } else {
+          setActionMsg("Could not reach GitHub Releases right now. Please retry when online.");
+        }
+      } else {
+        const resp = await fetch(GITHUB_LATEST_RELEASE_API, {
+          headers: { Accept: "application/vnd.github+json" },
+        }).catch(() => null);
+        const rel = resp && resp.ok ? parseLatestApkRelease(await resp.json()) : null;
+        if (rel) {
+          setApkRelease(rel);
+          const newer = isNativeAndroid && compareSemver(rel.tag, nativeVersion) > 0;
+          setActionMsg(
+            newer
+              ? `🆕 Update found: ${rel.tag} (${formatApkSize(rel.sizeBytes)}).`
+              : `Latest published release on GitHub: ${rel.tag} (${formatApkSize(rel.sizeBytes)}).`,
+          );
+        } else {
+          setActionMsg("Check the GitHub Releases page for the newest signed Android APK build.");
+        }
+      }
+    } finally {
+      setBusy(false);
+    }
+  }
 
   async function handleNativeInstall() {
     const deferred = window.__kpscDeferredInstallPrompt;
@@ -151,7 +237,7 @@ export default function AppInstallHubIsland() {
         const reg = await navigator.serviceWorker.getRegistration();
         await reg?.update().catch(() => undefined);
       }
-      const cache = await caches.open("kpsc-runtime-v7");
+      const cache = await caches.open("kpsc-runtime-v8");
       let okCount = 0;
       for (const u of APP_CORE_URLS) {
         try {
@@ -184,10 +270,17 @@ export default function AppInstallHubIsland() {
     }
   }
 
+  const primaryApkHref = apkRelease?.apkUrl || GITHUB_RELEASES_PAGE;
+  const apkBadgeText = apkRelease
+    ? `Signed APK ${apkRelease.tag} · ${formatApkSize(apkRelease.sizeBytes)}`
+    : apkFetchDone
+      ? "Direct Android APK (GitHub Releases) · Android 7.0+"
+      : "Checking Latest Android APK Release...";
+
   return (
     <section>
-      {/* Primary Install Card */}
-      <article class="card" style="display:flex; flex-wrap:wrap; gap:1rem; align-items:center;">
+      {/* Primary CTA: Official Android APK Download */}
+      <article class="card" style="display:flex; flex-wrap:wrap; gap:1rem; align-items:center; border-left:5px solid #0f5132;">
         <img
           src="/icon-192.png"
           alt="KPSC Self-Study App Icon"
@@ -197,30 +290,42 @@ export default function AppInstallHubIsland() {
         />
         <div style="flex:1; min-width:min(240px, 100%);">
           <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.35rem;">
-            <span class={`badge ${isStandalone ? "badge-ok" : "badge-accent"}`}>
-              {isStandalone ? "✅ Installed Standalone App" : "Installable PWA · Zero Play Store Account Needed"}
+            <span class={`badge ${isNativeAndroid ? "badge-ok" : "badge-accent"}`}>
+              {isNativeAndroid
+                ? `✅ Running Native Android App (v${nativeVersion})`
+                : apkBadgeText}
             </span>
             <span class="badge">{isOnline ? "🟢 Online" : "🟡 Offline Ready"}</span>
+            <span class="badge">Package: {ANDROID_PACKAGE_ID}</span>
           </div>
-          <h2 style="margin:0.15rem 0 0.3rem;">KPSC Self-Study App (Android · iOS · Desktop)</h2>
+
+          <h2 style="margin:0.15rem 0 0.3rem;">Download KPSC Self-Study Android App (Direct APK)</h2>
           <p style="margin:0 0 0.7rem; font-size:0.92rem; color:var(--muted);">
-            Install directly onto your home screen as a fast full-screen app (~2 MB core shell, zero ads, instant app shortcuts to Mistake Vault, Timed Mocks, Past Papers &amp; SM-2 Flashcards).
+            Official signed Capacitor Android app (~5 MB, Android 7.0+) — includes native hardware Back navigation, emerald full-screen experience, built-in auto-update alerts, and instant live sync for 154 past papers, 72 SCERT/NCERT books, Daily CA, and Mistake Vault. Zero Play Store account or ads.
           </p>
 
           <div class="controls" style="margin-bottom:0;">
-            {!isStandalone && (
-              <button
-                type="button"
-                class="btn btn-primary"
-                onClick={() => void handleNativeInstall()}
-              >
-                {canPrompt
-                  ? "📲 Install KPSC Self-Study App Now"
-                  : "📲 Install App / Add to Home Screen Guide"}
-              </button>
-            )}
-            <a href="/mistakes/" class="btn">🎯 Open Mistake Vault</a>
-            <a href="/mocks/" class="btn">⏱ Timed Mocks</a>
+            <a
+              href={primaryApkHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              {apkRelease
+                ? `⬇ Download Official Android APK (${apkRelease.tag} · ${formatApkSize(apkRelease.sizeBytes)})`
+                : "⬇ Get Official Android APK on GitHub Releases ↗"}
+            </a>
+
+            <button
+              type="button"
+              class="btn"
+              disabled={busy}
+              onClick={() => void handleCheckApkUpdate()}
+            >
+              🔄 Check for APK Updates
+            </button>
+
+            <a href="/mistakes/" class="btn">🎯 Mistake Vault</a>
           </div>
         </div>
       </article>
@@ -231,28 +336,37 @@ export default function AppInstallHubIsland() {
         </div>
       )}
 
-      {/* Platform Install Instructions */}
+      {/* Install Steps: Direct APK on Android + iOS/Desktop PWA */}
       <div class="grid-2">
         <article class="card" style={platformHint === "android" ? "border-left:4px solid var(--accent);" : ""}>
-          <span class="badge badge-ok">Android Chrome / Brave / Edge</span>
-          <h3 style="margin:0.45rem 0 0.35rem;">Install on Android Phone (WebAPK App)</h3>
+          <span class="badge badge-ok">Android Phones (Android 7.0+)</span>
+          <h3 style="margin:0.45rem 0 0.35rem;">How to Install the Direct APK (3 Steps)</h3>
           <ol style="margin:0; padding-left:1.2rem; font-size:0.9rem; color:var(--text);">
-            <li>Tap <strong>Install KPSC Self-Study App Now</strong> above if shown, or tap Chrome’s <strong>⋮ menu</strong> (top-right).</li>
-            <li>Select <strong>Install app</strong> (or <strong>Add to Home screen → Install</strong>).</li>
-            <li>The green <strong>KPSC Study</strong> app icon appears in your launcher with long-press shortcuts to Mistakes, Mocks, Papers &amp; Cards.</li>
+            <li>Tap <strong>Download Official Android APK</strong> above to download the signed <code>.apk</code> (~5 MB).</li>
+            <li>Open the downloaded file from your notification bar and, if prompted once, tap <strong>Settings → Allow from this source</strong> (Chrome).</li>
+            <li>Tap <strong>Install</strong>. Future updates from GitHub Releases upgrade smoothly in place without wiping your streaks or Mistake Vault.</li>
           </ol>
           <p lang="ml" style="margin:0.55rem 0 0; font-size:0.86rem; color:var(--muted);">
-            Android ഫോണിൽ Chrome മെനു (⋮) തുറന്ന് <strong>Install app</strong> അമർത്തിയാൽ KPSC Study ആപ്പ് ഹോം സ്ക്രീനിൽ ലഭിക്കും.
+            മുകളിലുള്ള <strong>Download Official Android APK</strong> ബട്ടൺ അമർത്തി <code>.apk</code> ഫയൽ ഡൗൺലോഡ് ചെയ്ത് നേരിട്ട് ഇൻസ്റ്റാൾ ചെയ്യാം (പരസ്യങ്ങളില്ല, പൂർണ്ണമായും സൗജന്യം).
           </p>
         </article>
 
-        <article class="card" style={platformHint === "ios" ? "border-left:4px solid var(--accent);" : ""}>
-          <span class="badge badge-cite">iPhone / iPad Safari &amp; Desktop</span>
-          <h3 style="margin:0.45rem 0 0.35rem;">Install on iOS Safari or Laptop</h3>
-          <ul style="margin:0; padding-left:1.2rem; font-size:0.9rem; color:var(--text);">
-            <li><strong>iPhone / iPad (Safari):</strong> Tap the <strong>Share (□↑)</strong> button → scroll down → tap <strong>Add to Home Screen</strong>.</li>
-            <li><strong>Windows / Mac (Chrome or Edge):</strong> Click the <strong>Install icon (⊕ / monitor+arrow)</strong> on the right side of the address bar.</li>
+        <article class="card" style={platformHint !== "android" ? "border-left:4px solid var(--accent);" : ""}>
+          <span class="badge badge-cite">iPhone / iPad Safari &amp; Desktop (PWA)</span>
+          <h3 style="margin:0.45rem 0 0.35rem;">Add to Home Screen (iOS &amp; Laptop)</h3>
+          <ul style="margin:0 0 0.65rem; padding-left:1.2rem; font-size:0.9rem; color:var(--text);">
+            <li><strong>iPhone / iPad (Safari):</strong> Tap <strong>Share (□↑)</strong> → scroll down → tap <strong>Add to Home Screen</strong>.</li>
+            <li><strong>Windows / Mac (Chrome or Edge):</strong> Click the <strong>Install icon</strong> in the address bar or the button below.</li>
           </ul>
+          {!isStandalone && !isNativeAndroid && (
+            <button
+              type="button"
+              class="btn"
+              onClick={() => void handleNativeInstall()}
+            >
+              {canPrompt ? "📲 Install Web App on This Device" : "📲 Show Web App Install Tip"}
+            </button>
+          )}
           <p lang="ml" style="margin:0.55rem 0 0; font-size:0.86rem; color:var(--muted);">
             iPhone Safari-യിൽ Share ബട്ടൺ വഴി <strong>Add to Home Screen</strong> തിരഞ്ഞെടുക്കാം.
           </p>

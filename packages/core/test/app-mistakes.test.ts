@@ -174,9 +174,9 @@ test("Installable App PNG icons, manifest shortcuts, SW v6 (no offline packs), /
   assert.ok(manifest.shortcuts.some((s) => s.url.startsWith("/mistakes/")));
   assert.ok(manifest.screenshots.length >= 1);
 
-  // Verify Service Worker v7 removes legacy offline-pack cache & precaches /app/ and /mistakes/
+  // Verify Service Worker v8 removes legacy offline-pack cache & precaches /app/ and /mistakes/
   const swSrc = await readFile(path.join(pubDir, "sw.js"), "utf8");
-  assert.ok(swSrc.includes("kpsc-shell-v7"));
+  assert.ok(swSrc.includes("kpsc-shell-v8"));
   assert.ok(!swSrc.includes("OFFLINE_PACK_CACHE"));
   assert.ok(!swSrc.includes("kpsc-offline-pack"));
   assert.ok(swSrc.includes('"/app/"') && swSrc.includes('"/mistakes/"'));

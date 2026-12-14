@@ -1,5 +1,5 @@
-const CACHE_VERSION = "kpsc-shell-v7";
-const RUNTIME_CACHE = "kpsc-runtime-v7";
+const CACHE_VERSION = "kpsc-shell-v8";
+const RUNTIME_CACHE = "kpsc-runtime-v8";
 
 const PRECACHE_URLS = [
   "/",
@@ -19,6 +19,7 @@ const PRECACHE_URLS = [
   "/lessons/",
   "/library/",
   "/manifest.webmanifest",
+  "/native-bridge.js",
   "/icon.svg",
   "/icon-192.png",
   "/icon-512.png",
@@ -76,6 +77,7 @@ self.addEventListener("fetch", (event) => {
   const isCacheFirst =
     url.pathname.startsWith("/fonts/") ||
     url.pathname.startsWith("/_astro/") ||
+    url.pathname === "/native-bridge.js" ||
     url.pathname === "/icon.svg" ||
     url.pathname === "/icon-192.png" ||
     url.pathname === "/icon-512.png" ||

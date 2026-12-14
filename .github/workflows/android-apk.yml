@@ -1,0 +1,150 @@
+name: Build & Release Android APK
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      version_name:
+        description: "Semantic version (e.g. 1.0.0)"
+        required: true
+        default: "1.0.0"
+      publish_release:
+        description: "Publish signed APK to GitHub Releases (requires keystore secrets)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  build-android-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "npm"
+
+      - name: Setup Java 21 (required by Capacitor 9 / AGP 9)
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "21"
+
+      - name: Setup Gradle cache
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Sync Capacitor Android project
+        working-directory: apps/android
+        run: npx cap sync android
+
+      - name: Compute APK versionCode and versionName
+        id: ver
+        shell: bash
+        run: |
+          if [[ "${GITHUB_REF_TYPE}" == "tag" ]]; then
+            RAW_VER="${GITHUB_REF_NAME#v}"
+          else
+            RAW_VER="${{ inputs.version_name }}"
+          fi
+          CLEAN_VER="${RAW_VER%%-*}"
+          IFS='.' read -r MAJ MIN PAT <<< "$CLEAN_VER"
+          MAJ="${MAJ:-1}"
+          MIN="${MIN:-0}"
+          PAT="${PAT:-0}"
+          VERSION_CODE=$(( 10#$MAJ * 10000 + 10#$MIN * 100 + 10#$PAT ))
+          echo "version_name=${RAW_VER}" >> "$GITHUB_OUTPUT"
+          echo "version_code=${VERSION_CODE}" >> "$GITHUB_OUTPUT"
+          echo "Building versionName=${RAW_VER}, versionCode=${VERSION_CODE}"
+
+      - name: Decode persistent release keystore (if configured)
+        id: keystore
+        shell: bash
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [[ -n "$KEYSTORE_B64" ]]; then
+            echo "$KEYSTORE_B64" | base64 --decode > "$RUNNER_TEMP/release-keystore.jks"
+            echo "has_keystore=true" >> "$GITHUB_OUTPUT"
+            echo "keystore_path=$RUNNER_TEMP/release-keystore.jks" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_keystore=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Require release keystore on v* tag or release publish
+        if: (startsWith(github.ref, 'refs/tags/v') || inputs.publish_release) && steps.keystore.outputs.has_keystore != 'true'
+        shell: bash
+        run: |
+          echo "::error::Missing ANDROID_KEYSTORE_BASE64 secret. Follow docs/android-apk-release.md to add ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, and ANDROID_KEY_PASSWORD before cutting a signed release."
+          exit 1
+
+      - name: Make gradlew executable
+        working-directory: apps/android/android
+        run: chmod +x gradlew
+
+      - name: Assemble signed Release APK
+        if: steps.keystore.outputs.has_keystore == 'true'
+        working-directory: apps/android/android
+        env:
+          ANDROID_KEYSTORE_PATH: ${{ steps.keystore.outputs.keystore_path }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          ./gradlew assembleRelease \
+            -PversionCode=${{ steps.ver.outputs.version_code }} \
+            -PversionName=${{ steps.ver.outputs.version_name }} \
+            --no-daemon
+          OUT_DIR="$RUNNER_TEMP/apk-out"
+          mkdir -p "$OUT_DIR"
+          APK_NAME="KPSC-Self-Study-v${{ steps.ver.outputs.version_name }}.apk"
+          cp app/build/outputs/apk/release/app-release.apk "$OUT_DIR/$APK_NAME"
+          (cd "$OUT_DIR" && sha256sum "$APK_NAME" > "${APK_NAME}.sha256")
+          echo "APK ready: $OUT_DIR/$APK_NAME"
+
+      - name: Assemble unsigned Debug APK (smoke test without keystore secrets)
+        if: steps.keystore.outputs.has_keystore != 'true'
+        working-directory: apps/android/android
+        run: |
+          ./gradlew assembleDebug \
+            -PversionCode=${{ steps.ver.outputs.version_code }} \
+            -PversionName=${{ steps.ver.outputs.version_name }} \
+            --no-daemon
+          OUT_DIR="$RUNNER_TEMP/apk-out"
+          mkdir -p "$OUT_DIR"
+          APK_NAME="KPSC-Self-Study-v${{ steps.ver.outputs.version_name }}-debug.apk"
+          cp app/build/outputs/apk/debug/app-debug.apk "$OUT_DIR/$APK_NAME"
+          (cd "$OUT_DIR" && sha256sum "$APK_NAME" > "${APK_NAME}.sha256")
+          echo "Debug smoke-test APK ready: $OUT_DIR/$APK_NAME"
+
+      - name: Upload APK build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: kpsc-self-study-android-apk
+          path: ${{ runner.temp }}/apk-out/*
+          if-no-files-found: error
+
+      - name: Publish signed APK to GitHub Releases
+        if: steps.keystore.outputs.has_keystore == 'true' && (startsWith(github.ref, 'refs/tags/v') || inputs.publish_release)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.ver.outputs.version_name }}
+          name: KPSC Self-Study Android v${{ steps.ver.outputs.version_name }}
+          body: |
+            Official signed **KPSC Self-Study** Android APK (`com.emilsamthomas.kpscselfstudy`, Android 7.0+ / minSdk 24).
+
+            - **Direct install:** Download `KPSC-Self-Study-v${{ steps.ver.outputs.version_name }}.apk`, open it on your Android phone, and tap **Install**.
+            - **Always current:** Connects to https://kpsc-self-study.web.app so Daily Current Affairs, 154 past papers, 72 SCERT/NCERT books, and Mistake Vault updates arrive live without reinstalling the APK.
+            - **In-app update alerts:** Automatically notifies you whenever a newer signed APK is published here.
+          files: |
+            ${{ runner.temp }}/apk-out/*.apk
+            ${{ runner.temp }}/apk-out/*.sha256

@@ -1,0 +1,33 @@
+{
+  "appId": "com.emilsamthomas.kpscselfstudy",
+  "appName": "KPSC Self-Study",
+  "webDir": "web-fallback",
+  "server": {
+    "url": "https://kpsc-self-study.web.app/?source=android-apk",
+    "androidScheme": "https",
+    "errorPath": "error.html",
+    "allowNavigation": [
+      "kpsc-self-study.web.app",
+      "*.kpsc-self-study.web.app"
+    ]
+  },
+  "android": {
+    "backgroundColor": "#0f5132",
+    "allowMixedContent": false,
+    "captureInput": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1600,
+      "launchAutoHide": true,
+      "backgroundColor": "#0f5132",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#0f5132",
+      "overlaysWebView": false
+    }
+  }
+}
