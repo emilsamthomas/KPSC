@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { cp, mkdtemp, readFile, rm } from "node:fs/promises";
+import { cp, mkdir, mkdtemp, readFile, rm, stat, writeFile } from "node:fs/promises";
 import type { AddressInfo } from "node:net";
 import os from "node:os";
 import path from "node:path";
@@ -9,16 +9,25 @@ import { fileURLToPath } from "node:url";
 import { createKpscHttpServer } from "../../../apps/api/src/server.ts";
 import {
   approveWaitlistApplication,
+  closeAuthDbForTests,
   issueInviteCode,
   issueSingleUseResetCode,
   recoverUserAccount,
   redeemInviteCode,
   submitWaitlistApplication,
+  updateUserAccess,
   verifySessionToken,
 } from "../src/auth.ts";
-import { createEmptyProgressSnapshot } from "../src/progress-sync.ts";
 import type { LessonDocument } from "../src/types.ts";
 import { validateRepository } from "../src/validator.ts";
+import {
+  approveDraftSourceCheck,
+  publishApprovedDraft,
+  reopenUnverifiedDraft,
+  saveLessonDraft,
+  submitLessonDraft,
+  triageReviewItem,
+} from "../src/workflow.ts";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "../../..");
@@ -58,7 +67,7 @@ test("M7 invite issuance, scrypt hashing, single-use guard, and recovery rotatio
     });
     assert.match(invite.invite_code, /^KPSC-[A-Z0-9]{4}-[A-Z0-9]{4}$/);
 
-    const redeemed = redeemInviteCode(tmpDir, {
+    const redeemed = await redeemInviteCode(tmpDir, {
       inviteCode: invite.invite_code,
       handle: "Anjali.KPSC",
       passphrase: "kerala-psc-passphrase",
@@ -93,7 +102,7 @@ test("M7 invite issuance, scrypt hashing, single-use guard, and recovery rotatio
     }
 
     // Single-use invite must reject second redemption
-    assert.throws(
+    await assert.rejects(
       () =>
         redeemInviteCode(tmpDir, {
           inviteCode: invite.invite_code,
@@ -104,7 +113,7 @@ test("M7 invite issuance, scrypt hashing, single-use guard, and recovery rotatio
     );
 
     // Recovery rotates recovery code, bumps session_version, and invalidates old session tokens
-    const recovered = recoverUserAccount(tmpDir, {
+    const recovered = await recoverUserAccount(tmpDir, {
       handle: "anjali.kpsc",
       recoveryCode: redeemed.recovery_code,
       newPassphrase: "rotated-new-passphrase",
@@ -116,13 +125,13 @@ test("M7 invite issuance, scrypt hashing, single-use guard, and recovery rotatio
 
     // Single-use 15-min admin reset code works once and fails on replay
     const reset = issueSingleUseResetCode(tmpDir, { userId: redeemed.user.user_id, ttlMinutes: 15 });
-    const recovered2 = recoverUserAccount(tmpDir, {
+    const recovered2 = await recoverUserAccount(tmpDir, {
       handle: "anjali.kpsc",
       resetCode: reset.reset_code,
       newPassphrase: "third-passphrase-value",
     });
     assert.equal(recovered2.user.session_version, 3);
-    assert.throws(
+    await assert.rejects(
       () =>
         recoverUserAccount(tmpDir, {
           handle: "anjali.kpsc",
@@ -132,20 +141,17 @@ test("M7 invite issuance, scrypt hashing, single-use guard, and recovery rotatio
       /invalid or expired/i,
     );
   } finally {
+    closeAuthDbForTests(tmpDir);
     await rm(tmpDir, { recursive: true, force: true });
   }
 });
 
-test("M7 live HTTP server ignores x-kpsc-role spoofing, honors Firebase __session cookies, prevents IDOR, and invalidates revoked users", async () => {
+test("Lean Cloud Sync HTTP server enforces auth, __session cookies, IDOR, body caps, rightmost XFF rate limit, and error reports", async () => {
   const tmpDir = await mkdtemp(path.join(os.tmpdir(), "kpsc-m7-http-"));
   await cp(path.join(repoRoot, "config"), path.join(tmpDir, "config"), { recursive: true });
   await cp(path.join(repoRoot, "content", "exams"), path.join(tmpDir, "content", "exams"), {
     recursive: true,
   });
-
-  const adminInvite = issueInviteCode(tmpDir, { issuedBy: "bootstrap", targetRole: "admin" });
-  const invA = issueInviteCode(tmpDir, { issuedBy: "bootstrap", targetRole: "member" });
-  const invB = issueInviteCode(tmpDir, { issuedBy: "bootstrap", targetRole: "member" });
 
   const server = createKpscHttpServer(tmpDir);
   await new Promise<void>((resolve) => server.listen(0, "127.0.0.1", resolve));
@@ -154,105 +160,160 @@ test("M7 live HTTP server ignores x-kpsc-role spoofing, honors Firebase __sessio
 
   try {
     // 1) Spoofed x-kpsc-role: admin must still receive 403 and Cache-Control: private, no-store
-    for (const protectedPath of [
-      "/api/admin/invites",
-      "/api/reviewer/queue",
-      "/api/contributor/drafts",
-      "/api/sync/progress",
-    ]) {
-      const res = await fetch(`${baseUrl}${protectedPath}`, {
-        headers: { "x-kpsc-role": "admin" },
-      });
-      assert.equal(res.status, 403, `Expected 403 on ${protectedPath} with spoofed header`);
-      assert.equal(res.headers.get("cache-control"), "private, no-store");
-    }
+    const spoofRes = await fetch(`${baseUrl}/api/sync/study-state`, {
+      headers: { "x-kpsc-role": "admin" },
+    });
+    assert.equal(spoofRes.status, 403);
+    assert.equal(spoofRes.headers.get("cache-control"), "private, no-store");
 
-    // 2) Redeem invite via HTTP and test Firebase Hosting __session forwarding cookie
-    const redeemRes = await fetch(`${baseUrl}/api/auth/redeem`, {
+    // 2) Public self-registration sets kpsc_session & __session HttpOnly cookies
+    const regARes = await fetch(`${baseUrl}/api/auth/register`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        invite_code: invA.invite_code,
-        handle: "member.alpha",
-        passphrase: "member-alpha-secret",
-      }),
+      body: JSON.stringify({ handle: "member.alpha", passphrase: "member-alpha-secret" }),
     });
-    assert.equal(redeemRes.status, 201);
-    const setCookies = redeemRes.headers.getSetCookie();
-    assert.ok(setCookies.some((c) => c.startsWith("kpsc_session=")));
-    const fbCookieLine = setCookies.find((c) => c.startsWith("__session="));
-    assert.ok(fbCookieLine, "Expected __session cookie for Firebase Hosting rewrite parity");
-    assert.ok(fbCookieLine.includes("HttpOnly"));
-    const fbCookiePair = fbCookieLine.split(";")[0]!;
-    const redeemBody = (await redeemRes.json()) as { user: { user_id: string } };
-    const memberAId = redeemBody.user.user_id;
+    assert.equal(regARes.status, 201);
+    const cookiesA = regARes.headers.getSetCookie();
+    assert.ok(cookiesA.some((c) => c.startsWith("kpsc_session=")));
+    const fbCookieLine = cookiesA.find((c) => c.startsWith("__session="));
+    assert.ok(fbCookieLine && fbCookieLine.includes("HttpOnly"));
+    const fbCookieA = fbCookieLine.split(";")[0]!;
+    const regABody = (await regARes.json()) as {
+      user: { user_id: string };
+      recovery_code: string;
+    };
 
-    // Request sending ONLY Cookie: __session=...
-    const meRes = await fetch(`${baseUrl}/api/auth/me`, {
-      headers: { Cookie: fbCookiePair },
-    });
+    const meRes = await fetch(`${baseUrl}/api/auth/me`, { headers: { Cookie: fbCookieA } });
     assert.equal(meRes.status, 200);
     const meJson = (await meRes.json()) as { authenticated: boolean; role: string };
     assert.equal(meJson.authenticated, true);
     assert.equal(meJson.role, "member");
 
-    const mocksRes = await fetch(`${baseUrl}/api/mocks/list`, {
-      headers: { Cookie: fbCookiePair },
+    // 3) Sync Member A bookmark, then recover -> old __session cookie invalidated
+    const syncA = await fetch(`${baseUrl}/api/sync/study-state`, {
+      method: "POST",
+      headers: { Cookie: fbCookieA, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        state: {
+          version: 1,
+          profile: {
+            exam_id: "sslc-prelims-ldc",
+            exam_date: "2027-06-30",
+            hours_per_day: 2,
+            language: "bilingual",
+            onboarded: true,
+            updated_at: "2026-12-15T10:00:00.000Z",
+          },
+          bookmarks: [
+            {
+              question_id: "alpha-q1",
+              lesson_id: "lesson-1",
+              topic_id: "topic-1",
+              module_id: "mod-1",
+              stem_en: "Alpha question?",
+              stem_ml: "",
+              correct_option: "A",
+              correct_text_en: "Ans",
+              correct_text_ml: "",
+              explanation_en: "Exp",
+              explanation_ml: "",
+              created_at: "2026-12-15T10:00:00.000Z",
+            },
+          ],
+          error_log: [],
+        },
+      }),
     });
-    assert.equal(mocksRes.status, 200);
+    assert.equal(syncA.status, 200);
 
-    // 3) Create Member B and verify IDOR protection on /api/sync/progress
-    const redeemB = await fetch(`${baseUrl}/api/auth/redeem`, {
+    const recARes = await fetch(`${baseUrl}/api/auth/recover`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        invite_code: invB.invite_code,
-        handle: "member.beta",
-        passphrase: "member-beta-secret",
+        handle: "member.alpha",
+        recovery_code: regABody.recovery_code,
+        new_passphrase: "member-alpha-rotated-secret",
       }),
     });
-    assert.equal(redeemB.status, 201);
-    const cookieB = redeemB.headers.getSetCookie().find((c) => c.startsWith("kpsc_session="))!.split(";")[0]!;
-    const bodyB = (await redeemB.json()) as { user: { user_id: string } };
+    assert.equal(recARes.status, 200);
+    const oldMeRes = await fetch(`${baseUrl}/api/auth/me`, { headers: { Cookie: fbCookieA } });
+    const oldMeJson = (await oldMeRes.json()) as { authenticated: boolean };
+    assert.equal(oldMeJson.authenticated, false);
 
-    const idorGet = await fetch(`${baseUrl}/api/sync/progress?user_id=${encodeURIComponent(memberAId)}`, {
+    // 4) Member B cannot see or overwrite Member A's state, and revocation immediately blocks Member B
+    const regBRes = await fetch(`${baseUrl}/api/auth/register`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ handle: "member.beta", passphrase: "member-beta-secret" }),
+    });
+    assert.equal(regBRes.status, 201);
+    const cookieB = regBRes.headers.getSetCookie().find((c) => c.startsWith("kpsc_session="))!.split(";")[0]!;
+    const bodyB = (await regBRes.json()) as { user: { user_id: string } };
+
+    const bGet = await fetch(`${baseUrl}/api/sync/study-state?user_id=${encodeURIComponent(regABody.user.user_id)}`, {
       headers: { Cookie: cookieB },
     });
-    assert.equal(idorGet.status, 403);
+    assert.equal(bGet.status, 200);
+    const bGetJson = (await bGet.json()) as { has_cloud_state: boolean };
+    assert.equal(bGetJson.has_cloud_state, false);
 
-    const ownSnap = createEmptyProgressSnapshot(bodyB.user.user_id, "2026-12-13T10:00:00.000Z");
-    const ownPost = await fetch(`${baseUrl}/api/sync/progress`, {
-      method: "POST",
-      headers: { Cookie: cookieB, "Content-Type": "application/json" },
-      body: JSON.stringify({ snapshot: ownSnap }),
-    });
-    assert.equal(ownPost.status, 200);
-
-    // 4) Admin revokes Member B -> existing cookie immediately drops back to public / 403
-    const adminRedeem = await fetch(`${baseUrl}/api/auth/redeem`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        invite_code: adminInvite.invite_code,
-        handle: "emil.admin",
-        passphrase: "admin-super-secret",
-      }),
-    });
-    const adminCookie = adminRedeem.headers.getSetCookie().find((c) => c.startsWith("kpsc_session="))!.split(";")[0]!;
-
-    const revokeRes = await fetch(`${baseUrl}/api/admin/users/role`, {
-      method: "POST",
-      headers: { Cookie: adminCookie, "Content-Type": "application/json" },
-      body: JSON.stringify({ user_id: bodyB.user.user_id, status: "revoked" }),
-    });
-    assert.equal(revokeRes.status, 200);
-
-    const revokedSync = await fetch(`${baseUrl}/api/sync/progress`, {
+    updateUserAccess(tmpDir, { userId: bodyB.user.user_id, status: "revoked" });
+    const revokedSync = await fetch(`${baseUrl}/api/sync/study-state`, {
       headers: { Cookie: cookieB },
     });
     assert.equal(revokedSync.status, 403);
+
+    // 5) /api/error-reports accepts valid report, returns 400 on malformed JSON, and 413 over 64 KB
+    const errOk = await fetch(`${baseUrl}/api/error-reports`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        entity_type: "lesson",
+        entity_id: "lesson-kerala-renaissance-foundations",
+        reason: "Date formatting minor typo in fact #2",
+      }),
+    });
+    assert.equal(errOk.status, 201);
+
+    const errBadJson = await fetch(`${baseUrl}/api/error-reports`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: "{not-valid-json",
+    });
+    assert.equal(errBadJson.status, 400);
+
+    const errHuge = await fetch(`${baseUrl}/api/error-reports`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        entity_type: "lesson",
+        entity_id: "lesson-kerala-renaissance-foundations",
+        reason: "x".repeat(70_000),
+      }),
+    });
+    assert.equal(errHuge.status, 413);
+
+    // 6) Rate limiter reads rightmost X-Forwarded-For IP (ignoring changing leftmost spoofs)
+    let got429 = false;
+    for (let i = 0; i < 12; i++) {
+      const loginFail = await fetch(`${baseUrl}/api/auth/login`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "X-Forwarded-For": `198.51.100.${i + 1}, 203.0.113.55`,
+        },
+        body: JSON.stringify({ handle: "member.alpha", passphrase: "wrong-password-123" }),
+      });
+      if (loginFail.status === 429) {
+        got429 = true;
+        break;
+      }
+      assert.equal(loginFail.status, 401);
+    }
+    assert.equal(got429, true, "Expected 429 after repeated failures sharing rightmost X-Forwarded-For IP");
   } finally {
     await new Promise<void>((resolve) => server.close(() => resolve()));
+    closeAuthDbForTests(tmpDir);
     await rm(tmpDir, { recursive: true, force: true });
   }
 });
@@ -276,18 +337,19 @@ test("M7 waitlist application and admin approval flow issues valid single-use in
     assert.equal(approved.entry.status, "approved");
     assert.match(approved.invite.invite_code, /^KPSC-[A-Z0-9]{4}-[A-Z0-9]{4}$/);
 
-    const redeemed = redeemInviteCode(tmpDir, {
+    const redeemed = await redeemInviteCode(tmpDir, {
       inviteCode: approved.invite.invite_code,
       handle: "rinju.member",
       passphrase: "rinju-strong-passphrase",
     });
     assert.equal(redeemed.user.role, "member");
   } finally {
+    closeAuthDbForTests(tmpDir);
     await rm(tmpDir, { recursive: true, force: true });
   }
 });
 
-test("M7 contributor workflow quarantines missing citations and requires reviewer sign-off before publish", async () => {
+test("M7 contributor workflow quarantines missing citations, requires reviewer sign-off, and triages mismatched review filenames", async () => {
   const tmpDir = await setupIsolatedRepo("kpsc-m7-workflow-");
   const baseLessonRaw = await readFile(
     path.join(repoRoot, "content", "lessons", "lesson-kerala-renaissance-foundations.json"),
@@ -295,30 +357,7 @@ test("M7 contributor workflow quarantines missing citations and requires reviewe
   );
   const templateLesson = JSON.parse(baseLessonRaw) as LessonDocument;
 
-  const contribInv = issueInviteCode(tmpDir, { issuedBy: "root", targetRole: "contributor" });
-  const reviewerInv = issueInviteCode(tmpDir, { issuedBy: "root", targetRole: "reviewer" });
-  const memberInv = issueInviteCode(tmpDir, { issuedBy: "root", targetRole: "member" });
-
-  const server = createKpscHttpServer(tmpDir);
-  await new Promise<void>((resolve) => server.listen(0, "127.0.0.1", resolve));
-  const addr = server.address() as AddressInfo;
-  const baseUrl = `http://127.0.0.1:${addr.port}`;
-
-  async function redeemCookie(code: string, handle: string): Promise<string> {
-    const res = await fetch(`${baseUrl}/api/auth/redeem`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ invite_code: code, handle, passphrase: "workflow-password-123" }),
-    });
-    assert.equal(res.status, 201);
-    return res.headers.getSetCookie().find((c) => c.startsWith("kpsc_session="))!.split(";")[0]!;
-  }
-
   try {
-    const contribCookie = await redeemCookie(contribInv.invite_code, "writer.one");
-    const reviewerCookie = await redeemCookie(reviewerInv.invite_code, "editor.one");
-    const memberCookie = await redeemCookie(memberInv.invite_code, "reader.one");
-
     const draftLesson: LessonDocument = {
       ...templateLesson,
       lesson_id: "lesson-m7-workflow-demo",
@@ -328,113 +367,114 @@ test("M7 contributor workflow quarantines missing citations and requires reviewe
       ),
     };
 
-    // Member cannot save drafts (403)
-    const memberAttempt = await fetch(`${baseUrl}/api/contributor/drafts`, {
-      method: "POST",
-      headers: { Cookie: memberCookie, "Content-Type": "application/json" },
-      body: JSON.stringify({ lesson: draftLesson }),
-    });
-    assert.equal(memberAttempt.status, 403);
+    // Member cannot save drafts (ForbiddenRoleError)
+    await assert.rejects(() =>
+      saveLessonDraft(tmpDir, { actorId: "reader.one", actorRole: "member", lesson: draftLesson }),
+    );
 
-    // Contributor saves broken draft and submits -> goes to unverified quarantine
-    const saveBad = await fetch(`${baseUrl}/api/contributor/drafts`, {
-      method: "POST",
-      headers: { Cookie: contribCookie, "Content-Type": "application/json" },
-      body: JSON.stringify({ lesson: draftLesson }),
+    // Contributor saves broken draft and submits -> unverified quarantine
+    await saveLessonDraft(tmpDir, { actorId: "writer.one", actorRole: "contributor", lesson: draftLesson });
+    const submitBad = await submitLessonDraft(tmpDir, {
+      actorId: "writer.one",
+      actorRole: "contributor",
+      lessonId: draftLesson.lesson_id,
     });
-    assert.equal(saveBad.status, 200);
+    assert.equal(submitBad.ok, false);
+    assert.equal(submitBad.workflow_state, "unverified");
+    assert.equal(submitBad.review_item.item_id, `unv-${draftLesson.lesson_id}`);
 
-    const submitBad = await fetch(`${baseUrl}/api/contributor/drafts/submit`, {
-      method: "POST",
-      headers: { Cookie: contribCookie, "Content-Type": "application/json" },
-      body: JSON.stringify({ lesson_id: draftLesson.lesson_id }),
+    // Reopen unverified draft, fix citation, resubmit -> source_check
+    await reopenUnverifiedDraft(tmpDir, {
+      actorId: "writer.one",
+      actorRole: "contributor",
+      lessonId: draftLesson.lesson_id,
     });
-    assert.equal(submitBad.status, 200);
-    const submitBadJson = (await submitBad.json()) as {
-      ok: boolean;
-      workflow_state: string;
-      review_item: { item_id: string };
-    };
-    assert.equal(submitBadJson.ok, false);
-    assert.equal(submitBadJson.workflow_state, "unverified");
-    assert.equal(submitBadJson.review_item.item_id, `unv-${draftLesson.lesson_id}`);
-
-    // Reopen unverified draft, fix citation, and resubmit -> source_check
-    const reopen = await fetch(`${baseUrl}/api/contributor/drafts/reopen`, {
-      method: "POST",
-      headers: { Cookie: contribCookie, "Content-Type": "application/json" },
-      body: JSON.stringify({ lesson_id: draftLesson.lesson_id }),
-    });
-    assert.equal(reopen.status, 200);
-
     const fixedDraft: LessonDocument = {
       ...templateLesson,
       lesson_id: "lesson-m7-workflow-demo",
       workflow_state: "draft",
     };
-    await fetch(`${baseUrl}/api/contributor/drafts`, {
-      method: "POST",
-      headers: { Cookie: contribCookie, "Content-Type": "application/json" },
-      body: JSON.stringify({ lesson: fixedDraft }),
+    await saveLessonDraft(tmpDir, { actorId: "writer.one", actorRole: "contributor", lesson: fixedDraft });
+    const submitGood = await submitLessonDraft(tmpDir, {
+      actorId: "writer.one",
+      actorRole: "contributor",
+      lessonId: fixedDraft.lesson_id,
+    });
+    assert.equal(submitGood.ok, true);
+    assert.equal(submitGood.workflow_state, "source_check");
+
+    // Contributor MUST be blocked from approving or publishing
+    await assert.rejects(() =>
+      publishApprovedDraft(tmpDir, {
+        reviewerId: "writer.one",
+        reviewerRole: "contributor",
+        lessonId: fixedDraft.lesson_id,
+      }),
+    );
+
+    // Reviewer approves and publishes to content/lessons/
+    await approveDraftSourceCheck(tmpDir, {
+      reviewerId: "editor.one",
+      reviewerRole: "reviewer",
+      lessonId: fixedDraft.lesson_id,
+      notes: "Checked SCERT citations",
+    });
+    await publishApprovedDraft(tmpDir, {
+      reviewerId: "editor.one",
+      reviewerRole: "reviewer",
+      lessonId: fixedDraft.lesson_id,
     });
 
-    const submitGood = await fetch(`${baseUrl}/api/contributor/drafts/submit`, {
-      method: "POST",
-      headers: { Cookie: contribCookie, "Content-Type": "application/json" },
-      body: JSON.stringify({ lesson_id: fixedDraft.lesson_id }),
+    // triageReviewItem matches item_id inside JSON even when filename differs from item_id
+    const reviewDir = path.join(tmpDir, "content", "queues", "review");
+    await mkdir(reviewDir, { recursive: true });
+    await writeFile(
+      path.join(reviewDir, "mismatch-filename.json"),
+      JSON.stringify(
+        {
+          item_id: "err-internal-999",
+          queue_type: "user_error_report",
+          entity_type: "lesson",
+          entity_id: fixedDraft.lesson_id,
+          status: "open",
+          reason: "Typo check",
+          created_at: "2026-12-15T00:00:00Z",
+        },
+        null,
+        2,
+      ),
+      "utf8",
+    );
+    const triaged = await triageReviewItem(tmpDir, {
+      reviewerId: "editor.one",
+      reviewerRole: "reviewer",
+      itemId: "err-internal-999",
+      status: "resolved",
+      resolutionNote: "Fixed in published lesson",
     });
-    const submitGoodJson = (await submitGood.json()) as { ok: boolean; workflow_state: string };
-    assert.equal(submitGoodJson.ok, true);
-    assert.equal(submitGoodJson.workflow_state, "source_check");
+    assert.equal(triaged.status, "resolved");
 
-    // Contributor MUST be blocked from self-approving or publishing
-    const contribPublish = await fetch(`${baseUrl}/api/reviewer/drafts/publish`, {
-      method: "POST",
-      headers: { Cookie: contribCookie, "Content-Type": "application/json" },
-      body: JSON.stringify({ lesson_id: fixedDraft.lesson_id }),
-    });
-    assert.equal(contribPublish.status, 403);
-
-    // Reviewer records sign-off -> reviewer_approval, then publishes to content/lessons/
-    const approveRes = await fetch(`${baseUrl}/api/reviewer/drafts/approve`, {
-      method: "POST",
-      headers: { Cookie: reviewerCookie, "Content-Type": "application/json" },
-      body: JSON.stringify({ lesson_id: fixedDraft.lesson_id, notes: "Checked SCERT citations" }),
-    });
-    assert.equal(approveRes.status, 200);
-
-    const publishRes = await fetch(`${baseUrl}/api/reviewer/drafts/publish`, {
-      method: "POST",
-      headers: { Cookie: reviewerCookie, "Content-Type": "application/json" },
-      body: JSON.stringify({ lesson_id: fixedDraft.lesson_id }),
-    });
-    assert.equal(publishRes.status, 200);
-
-    // Verify published file passes full repository validator cleanly
     const valReport = await validateRepository(tmpDir);
     assert.equal(valReport.ok, true, `Unexpected validation errors: ${valReport.errors.join("; ")}`);
     assert.equal(valReport.stats.lessons, 1);
   } finally {
-    await new Promise<void>((resolve) => server.close(() => resolve()));
     await rm(tmpDir, { recursive: true, force: true });
   }
 });
 
-test("M7 static Astro pages exist and leak zero gated textbook prose or drafts", async () => {
+test("M7 static Astro pages verify active study routes and removal of orphan join/workspace pages", async () => {
   const distDir = path.join(repoRoot, "apps", "web", "dist");
   for (const rel of [
-    "join/index.html",
     "library/index.html",
-    "workspace/index.html",
     "mocks/index.html",
     "planner/index.html",
+    "mistakes/index.html",
+    "app/index.html",
   ]) {
     const html = await readFile(path.join(distDir, rel), "utf8");
     assert.ok(html.length > 500, `Expected non-empty built HTML at ${rel}`);
-    assert.equal(
-      html.includes("The rapid spread of Bubonic Plague disrupted economic activity"),
-      false,
-      `Found textbook prose leak in ${rel}`,
-    );
+  }
+  for (const orphan of ["join/index.html", "workspace/index.html"]) {
+    await assert.rejects(() => stat(path.join(distDir, orphan)), `Expected removed orphan route ${orphan} to be absent`);
   }
 });

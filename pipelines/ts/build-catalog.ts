@@ -1,4 +1,4 @@
-import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { computeCoverageMatrix } from "../../packages/core/src/coverage.ts";
@@ -8,7 +8,9 @@ import { generateFlashcardsFromLessons } from "../../packages/core/src/sm2.ts";
 import { normalizeForSearchIndex } from "../../packages/core/src/text-norm.ts";
 import type {
   AccessRulesConfig,
+  ExamConfig,
   LessonDocument,
+  ModuleDocument,
   QuestionPaper,
   ReviewItem,
   SourceDocument,
@@ -39,10 +41,10 @@ async function readJsonFiles<T>(dir: string): Promise<T[]> {
   return out;
 }
 
-const [matrix, paperAnalytics, accessRules, enDict, mlDict, textbooks, sources, queues, papers, rawLessons, examCalendar, dailyCa, staticCa] =
+const [modules, exams, accessRules, enDict, mlDict, textbooks, sources, queues, papers, rawLessons, examCalendar, dailyCa, staticCa] =
   await Promise.all([
-    computeCoverageMatrix(repoRoot),
-    computePaperAnalytics(repoRoot),
+    readJsonFiles<ModuleDocument>(path.join(repoRoot, "content", "modules")),
+    readJsonFiles<ExamConfig>(path.join(repoRoot, "content", "exams")),
     readFile(path.join(repoRoot, "config", "access-rules.json"), "utf8").then(
       (s) => JSON.parse(s) as AccessRulesConfig,
     ),
@@ -63,6 +65,15 @@ const [matrix, paperAnalytics, accessRules, enDict, mlDict, textbooks, sources, 
       (s) => JSON.parse(s),
     ),
   ]);
+
+const [matrix, paperAnalytics] = await Promise.all([
+  computeCoverageMatrix(repoRoot, {
+    preloaded: { modules, exams, lessons: rawLessons, papers },
+  }),
+  computePaperAnalytics(repoRoot, {
+    preloaded: { papers, modules, sources },
+  }),
+]);
 
 const sourceById = new Map(sources.map((s) => [s.source_id, s]));
 const sourceTierById = new Map(sources.map((s) => [s.source_id, s.source_tier]));
@@ -281,24 +292,24 @@ const siteBaseUrl = "https://kpsc-self-study.web.app";
 const programmaticExamSlugs = ["ldc", "lgs", "veo-vfa"];
 const staticRoutes = [
   "/",
-  "/calendar",
-  "/coverage",
-  "/current-affairs",
-  "/cutoffs",
-  "/dossiers",
-  "/drills",
-  "/key-challenge",
-  "/lessons",
-  "/library",
-  "/mains",
-  "/mistakes",
-  "/app",
-  "/practice",
-  "/flashcards",
-  "/papers",
-  "/mocks",
-  "/planner",
-  "/trainers",
+  "/calendar/",
+  "/coverage/",
+  "/current-affairs/",
+  "/cutoffs/",
+  "/dossiers/",
+  "/drills/",
+  "/key-challenge/",
+  "/lessons/",
+  "/library/",
+  "/mains/",
+  "/mistakes/",
+  "/app/",
+  "/practice/",
+  "/flashcards/",
+  "/papers/",
+  "/mocks/",
+  "/planner/",
+  "/trainers/",
   ...matrix.exams.map((e) => `/exams/${e.exam_id}/`),
   ...publishedLessons.map((l) => `/topics/${l.topic_id}/`),
   ...publishedLessons.map((l) => `/lessons/${l.lesson_id}/`),
@@ -366,7 +377,7 @@ for (const paper of papers) {
       question_id: q.question_id,
       source_label: `${paper.question_paper_code} Q${q.number_by_series?.A ?? idx + 1}`,
       trap_types: traps,
-      lesson_id: matched?.lesson_id ?? "lesson-kerala-renaissance-foundations",
+      lesson_id: matched?.lesson_id ?? "",
       module_id: matched?.module_id ?? "general-gk-civics",
       topic_id: q.topic_ids?.[0] ?? matched?.topic_id ?? "general-gk",
       stem: q.stem,
@@ -456,15 +467,43 @@ const versionManifest = `${JSON.stringify({
   lessons: publishedLessons.length,
   textbooks: textbooks.length,
 })}\n`;
+async function pruneStaleShards(dir: string, validFiles: Set<string>): Promise<void> {
+  let entries;
+  try {
+    entries = await readdir(dir, { withFileTypes: true });
+  } catch {
+    return;
+  }
+  const stale = entries
+    .filter((e) => e.isFile() && e.name.endsWith(".json") && !validFiles.has(e.name))
+    .map((e) => rm(path.join(dir, e.name), { force: true }));
+  await Promise.all(stale);
+}
+
+async function runWriteBatch(tasks: Array<() => Promise<void>>, concurrency = 24): Promise<void> {
+  for (let i = 0; i < tasks.length; i += concurrency) {
+    await Promise.all(tasks.slice(i, i + concurrency).map((fn) => fn()));
+  }
+}
+
 await Promise.all([
-  writeFile(path.join(generatedDir, "catalog.json"), payload, "utf8"),
-  writeFile(path.join(publicDataDir, "catalog.json"), publicShellPayload, "utf8"),
-  writeFile(path.join(publicDataDir, "index-shell.json"), publicShellPayload, "utf8"),
-  writeFile(path.join(publicDataDir, "kpsc-exam-calendar.ics"), fullIcs, "utf8"),
-  writeFile(path.join(publicDir, "version.json"), versionManifest, "utf8"),
-  writeFile(path.join(publicDir, "sitemap.xml"), sitemapXml, "utf8"),
-  writeFile(path.join(publicDir, "robots.txt"), robotsTxt, "utf8"),
-  ...papers.map((paper) =>
+  pruneStaleShards(publicPapersDir, new Set(papers.map((p) => `${p.paper_id}.json`))),
+  pruneStaleShards(
+    publicTextbooksDir,
+    new Set(["index.json", ...textbooks.map((tb) => `${tb.textbook_id}.json`)]),
+  ),
+  pruneStaleShards(publicLessonsDir, new Set(publishedLessons.map((l) => `${l.lesson_id}.json`))),
+  rm(path.join(publicDataDir, "catalog.json"), { force: true }),
+]);
+
+const writeTasks: Array<() => Promise<void>> = [
+  () => writeFile(path.join(generatedDir, "catalog.json"), payload, "utf8"),
+  () => writeFile(path.join(publicDataDir, "index-shell.json"), publicShellPayload, "utf8"),
+  () => writeFile(path.join(publicDataDir, "kpsc-exam-calendar.ics"), fullIcs, "utf8"),
+  () => writeFile(path.join(publicDir, "version.json"), versionManifest, "utf8"),
+  () => writeFile(path.join(publicDir, "sitemap.xml"), sitemapXml, "utf8"),
+  () => writeFile(path.join(publicDir, "robots.txt"), robotsTxt, "utf8"),
+  ...papers.map((paper) => () =>
     writeFile(
       path.join(publicPapersDir, `${paper.paper_id}.json`),
       `${JSON.stringify({
@@ -484,7 +523,7 @@ await Promise.all([
             canonical_group_id: q.canonical_group_id,
             number_by_series: q.number_by_series,
             exam_qno: q.number_by_series?.A ?? idx + 1,
-            lesson_id: matched?.lesson_id ?? "lesson-kerala-renaissance-foundations",
+            lesson_id: matched?.lesson_id ?? "",
             module_id: matched?.module_id ?? "general-gk-civics",
             topic_id: q.topic_ids?.[0] ?? matched?.topic_id ?? "general-gk",
             topic_ids: q.topic_ids,
@@ -512,12 +551,12 @@ await Promise.all([
       "utf8",
     ),
   ),
-  writeFile(
+  () => writeFile(
     path.join(publicTextbooksDir, "index.json"),
     `${JSON.stringify({ total: textbookIndex.length, indexed_pages: indexedTextbookPages, textbooks: textbookIndex })}\n`,
     "utf8",
   ),
-  ...textbooks.map((tb) =>
+  ...textbooks.map((tb) => () =>
     writeFile(
       path.join(publicTextbooksDir, `${tb.textbook_id}.json`),
       `${JSON.stringify({
@@ -539,38 +578,39 @@ await Promise.all([
       "utf8",
     ),
   ),
-  writeFile(
+  () => writeFile(
     path.join(publicDataDir, "flashcards.json"),
     `${JSON.stringify({ total: flashcards.length, cards: flashcards })}\n`,
     "utf8",
   ),
-  writeFile(
+  () => writeFile(
     path.join(publicDataDir, "practice-bank.json"),
     `${JSON.stringify({ total: practiceBank.length, verified_total: verifiedPracticeTotal, questions: practiceBank })}\n`,
     "utf8",
   ),
-  writeFile(
+  () => writeFile(
     path.join(publicDataDir, "statement-drills.json"),
     `${JSON.stringify({ total: statementDrills.length, counts_by_trap: countsByTrap, questions: statementDrills })}\n`,
     "utf8",
   ),
   ...(cutoffsRaw
-    ? [writeFile(path.join(publicDataDir, "cutoffs.json"), `${cutoffsRaw.trim()}\n`, "utf8")]
+    ? [() => writeFile(path.join(publicDataDir, "cutoffs.json"), `${cutoffsRaw.trim()}\n`, "utf8")]
     : []),
   ...(dossiersRaw
-    ? [writeFile(path.join(publicDataDir, "dossiers.json"), `${dossiersRaw.trim()}\n`, "utf8")]
+    ? [() => writeFile(path.join(publicDataDir, "dossiers.json"), `${dossiersRaw.trim()}\n`, "utf8")]
     : []),
   ...(mainsRaw
-    ? [writeFile(path.join(publicDataDir, "mains-studio.json"), `${mainsRaw.trim()}\n`, "utf8")]
+    ? [() => writeFile(path.join(publicDataDir, "mains-studio.json"), `${mainsRaw.trim()}\n`, "utf8")]
     : []),
-  ...publishedLessons.map((lesson) =>
+  ...publishedLessons.map((lesson) => () =>
     writeFile(
       path.join(publicLessonsDir, `${lesson.lesson_id}.json`),
       `${JSON.stringify({ lesson_id: lesson.lesson_id, practice_mcqs: lesson.practice_mcqs })}\n`,
       "utf8",
     ),
   ),
-]);
+];
+await runWriteBatch(writeTasks, 24);
 
 console.log(
   `Built catalog: ${matrix.totals.exams_total} exams, ${matrix.totals.modules_total} modules, ${textbooks.length} textbooks (${indexedTextbookPages} indexed pages), ${papers.length} papers, ${publishedLessons.length} published lessons -> apps/web/src/generated/catalog.json`,

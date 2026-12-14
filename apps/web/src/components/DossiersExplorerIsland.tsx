@@ -60,6 +60,7 @@ export default function DossiersExplorerIsland() {
         d.publisher,
         ...d.stats_table.flatMap((r) => [r.indicator_en, r.value_en, r.indicator_ml, r.value_ml]),
         ...d.key_bullets_en,
+        ...(d.key_bullets_ml ?? []),
       ]
         .join(" ")
         .toLowerCase();
@@ -172,7 +173,7 @@ export default function DossiersExplorerIsland() {
             </table>
           </div>
 
-          <div style="background:#f8fafc; border:1px solid var(--border); border-radius:8px; padding:0.75rem 0.9rem; margin-bottom:0.7rem;">
+          <div style="background:var(--surface-subtle); border:1px solid var(--border); border-radius:8px; padding:0.75rem 0.9rem; margin-bottom:0.7rem;">
             <strong style="font-size:0.88rem;">High-Yield Exam Takeaways</strong>
             <ul style="margin:0.35rem 0 0; padding-left:1.15rem;">
               {d.key_bullets_en.map((b, idx) => (

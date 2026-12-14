@@ -99,13 +99,13 @@ const lessonFaqJsonLd = buildFaqJsonLd([
       class="card"
       role="status"
       data-unverified-banner="true"
-      style="border-left: 4px solid #d97706; background: #fffbeb;"
+      style="border-left: 4px solid var(--warn-border); background: var(--warn-bg);"
     >
-      <strong style="color: #92400e;">Unverified Lesson — Pending Review</strong>
+      <strong style="color: var(--warn-text);">Unverified Lesson — Pending Review</strong>
       <p style="margin: 0.25rem 0 0; font-size: 0.92rem;">
         This lesson has citations attached but has not yet passed reviewer sign-off (<code>verified_by</code> / <code>verified_at</code>).
       </p>
-      <p lang="ml" style="margin: 0.25rem 0 0; font-size: 0.9rem; color: #78350f;">
+      <p lang="ml" style="margin: 0.25rem 0 0; font-size: 0.9rem; color: var(--warn-text);">
         ഈ പാഠം ഇതുവരെ റിവ്യൂ പൂർത്തിയാക്കിയിട്ടില്ല. ഔദ്യോഗിക സ്രോതസ്സുകളുമായി ഒത്തുനോക്കുക.
       </p>
     </section>
@@ -113,7 +113,7 @@ const lessonFaqJsonLd = buildFaqJsonLd([
 
   <section class="card">
     <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem;">
-      <a class="badge" href="/lessons">&larr; All Lessons</a>
+      <a class="badge" href="/lessons/">&larr; All Lessons</a>
       <span class="badge badge-accent">{lesson.module_id}</span>
       <span class="badge badge-ok">{lesson.estimated_read_minutes} min read</span>
       <span class="badge badge-cite">{lesson.citations.length} Verified Citations</span>
@@ -171,7 +171,7 @@ const lessonFaqJsonLd = buildFaqJsonLd([
             <span style="color:var(--text); font-weight:600;">
               {hasLocalBook ? `📖 Open p.${cit.location.page_from ?? 1} · ` : ""}{cit.source_title_en}
             </span>
-            <span style="color:#1d4ed8;">↗</span>
+            <span style="color:var(--accent);">↗</span>
           </a>
         );
       })}
@@ -280,7 +280,7 @@ const lessonFaqJsonLd = buildFaqJsonLd([
     )}
   </section>
 
-  <!-- Section 5: 10 Practice MCQs + Report Error -->
+  <!-- Section 5: {lesson.practice_mcqs.length} Practice MCQs + Report Error -->
   <LessonPracticeIsland
     client:load
     lessonId={lesson.lesson_id}

@@ -33,7 +33,7 @@ function validateDriveId(id: string): string {
  */
 export function normalizeSafeStorageKey(key: string): string {
   const trimmed = key.trim().replace(/^\/+/, "");
-  if (!trimmed || trimmed.includes("\\")) {
+  if (!trimmed || trimmed.includes("\\") || !/^[a-zA-Z0-9._/-]+$/.test(trimmed)) {
     throw new Error(`Unsafe object storage key: ${key}`);
   }
   const segments = trimmed.split("/");
@@ -63,11 +63,12 @@ export class LocalFsStorageAdapter implements ObjectStorageAdapter {
   }
 
   async putObject(key: string, data: Uint8Array): Promise<StoredObjectMeta> {
-    const targetPath = this.resolveSafeKey(key);
+    const safeKey = normalizeSafeStorageKey(key);
+    const targetPath = this.resolveSafeKey(safeKey);
     await mkdir(path.dirname(targetPath), { recursive: true });
     await writeFile(targetPath, data);
     const sha256 = createHash("sha256").update(data).digest("hex");
-    return { key, sizeBytes: data.byteLength, sha256 };
+    return { key: safeKey, sizeBytes: data.byteLength, sha256 };
   }
 
   async getObject(key: string): Promise<Uint8Array> {
@@ -122,6 +123,7 @@ export interface GoogleDriveAdapterOptions {
 export class GoogleDriveStorageAdapter implements ObjectStorageAdapter {
   private readonly manifestPath: string;
   private readonly gdriveBin: string;
+  private cachedManifest: DriveManifest | null = null;
 
   constructor(options: GoogleDriveAdapterOptions) {
     this.manifestPath = path.resolve(options.manifestPath);
@@ -129,12 +131,15 @@ export class GoogleDriveStorageAdapter implements ObjectStorageAdapter {
   }
 
   private async loadManifest(): Promise<DriveManifest> {
+    if (this.cachedManifest) return this.cachedManifest;
     const raw = await readFile(this.manifestPath, "utf8");
-    return JSON.parse(raw) as DriveManifest;
+    this.cachedManifest = JSON.parse(raw) as DriveManifest;
+    return this.cachedManifest;
   }
 
   private async saveManifest(manifest: DriveManifest): Promise<void> {
     manifest.updated_at = new Date().toISOString();
+    this.cachedManifest = manifest;
     await mkdir(path.dirname(this.manifestPath), { recursive: true });
     await writeFile(this.manifestPath, JSON.stringify(manifest, null, 2) + "\n", "utf8");
   }
@@ -148,10 +153,11 @@ export class GoogleDriveStorageAdapter implements ObjectStorageAdapter {
       }
       try {
         if (process.platform === "win32" && this.gdriveBin === "gdrive") {
-          // On Windows, Antigravity routes OAuth credentials through `gdrive.cmd` on PATH;
-          // invoke via cmd.exe directly to avoid Node DEP0190 while still running the `.cmd` shim.
           const comSpec = process.env.ComSpec || "cmd.exe";
-          return await execFile(comSpec, ["/d", "/s", "/c", `"gdrive.cmd ${args.join(" ")}"`], {
+          const quotedArgs = args.map((a) =>
+            /^[\w./:=+-]+$/.test(a) ? a : `"${a.replace(/"/g, '\\"')}"`,
+          );
+          return await execFile(comSpec, ["/d", "/s", "/c", `"gdrive.cmd ${quotedArgs.join(" ")}"`], {
             windowsVerbatimArguments: true,
             windowsHide: true,
           });
@@ -200,7 +206,7 @@ export class GoogleDriveStorageAdapter implements ObjectStorageAdapter {
     const tmpDir = await mkdtemp(path.join(os.tmpdir(), "kpsc-gdrive-ts-"));
     try {
       const tmpFile = path.join(tmpDir, path.basename(safeKey));
-      await this.runGdrive(["readonly", "download", fileId, "--out", `"${tmpFile}"`]);
+      await this.runGdrive(["readonly", "download", fileId, "--out", tmpFile]);
       const data = new Uint8Array(await readFile(tmpFile));
       if (entry.sha256) {
         const actualSha = createHash("sha256").update(data).digest("hex");
@@ -240,12 +246,12 @@ export class GoogleDriveStorageAdapter implements ObjectStorageAdapter {
       let fileId: string;
       if (existing?.gdrive_file_id) {
         fileId = validateDriveId(existing.gdrive_file_id);
-        await this.runGdrive(["mutate", "update", fileId, `"${tmpFile}"`, "--mime-type", mimeType]);
+        await this.runGdrive(["mutate", "update", fileId, tmpFile, "--mime-type", mimeType]);
       } else {
         const { stdout } = await this.runGdrive([
           "mutate",
           "upload",
-          `"${tmpFile}"`,
+          tmpFile,
           "--parent",
           parentId,
           "--mime-type",

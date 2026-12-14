@@ -280,7 +280,7 @@ export default function AppInstallHubIsland() {
   return (
     <section>
       {/* Primary CTA: Official Android APK Download */}
-      <article class="card" style="display:flex; flex-wrap:wrap; gap:1rem; align-items:center; border-left:5px solid #0f5132;">
+      <article class="card" style="display:flex; flex-wrap:wrap; gap:1rem; align-items:center; border-left:5px solid var(--accent);">
         <img
           src="/icon-192.png"
           alt="KPSC Self-Study App Icon"
@@ -331,7 +331,7 @@ export default function AppInstallHubIsland() {
       </article>
 
       {actionMsg && (
-        <div class="card" role="status" style="background:#f0fdf4; border-color:#86efac; font-weight:600; font-size:0.9rem;">
+        <div class="card" role="status" style="background:var(--surface-tint-ok); border-color:var(--ok-border); color:var(--ok-text); font-weight:600; font-size:0.9rem;">
           {actionMsg}
         </div>
       )}

@@ -77,6 +77,8 @@ export interface SourceDocument {
   object_storage_key?: string;
   sha256?: string;
   special_topic_tags?: string[];
+  gdrive_file_id?: string;
+  gdrive_url?: string;
   verified_status: "verified" | "pending_review" | "unverified" | "deprecated";
   notes?: string;
 }
@@ -190,6 +192,14 @@ export interface ModuleDocument {
     title: BilingualText;
     order: number;
     lesson_ids?: string[];
+    default_textbook_refs?: Array<{
+      textbook_id: string;
+      chapter_no: number;
+      chapter_title?: string;
+      page_from: number;
+      page_to: number;
+      line_anchor?: string;
+    }>;
   }>;
 }
 
@@ -258,6 +268,8 @@ export interface TextbookDocument {
   medium: LocaleCode;
   edition_year: number;
   object_storage_key?: string;
+  gdrive_file_id?: string;
+  gdrive_url?: string;
   sha256?: string;
   total_pages?: number;
   chapters: TextbookChapter[];
@@ -416,5 +428,9 @@ export interface ReviewItem {
   status: "open" | "in_review" | "resolved" | "rejected";
   reason: string;
   details?: Record<string, unknown>;
+  reported_by?: string;
+  assigned_reviewer_id?: string;
+  resolved_at?: string;
+  resolution_note?: string;
   created_at: string;
 }

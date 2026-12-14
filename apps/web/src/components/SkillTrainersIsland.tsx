@@ -68,18 +68,22 @@ export default function SkillTrainersIsland() {
 
   const [bank, setBank] = useState<BankMcq[]>([]);
   const [bankLoading, setBankLoading] = useState(false);
+  const [bankError, setBankError] = useState("");
   const [langPicked, setLangPicked] = useState<Record<string, "A" | "B" | "C" | "D">>({});
   const [atlasFilter, setAtlasFilter] = useState("");
 
   useEffect(() => {
     if ((tab !== "ml" && tab !== "en") || bank.length > 0 || bankLoading) return;
     setBankLoading(true);
+    setBankError("");
     void (async () => {
       try {
         const res = await fetch("/data/practice-bank.json");
-        if (!res.ok) return;
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const json = (await res.json()) as { questions?: BankMcq[] };
         setBank(json.questions ?? []);
+      } catch (err) {
+        setBankError(err instanceof Error ? err.message : "Could not load question bank.");
       } finally {
         setBankLoading(false);
       }
@@ -167,14 +171,14 @@ export default function SkillTrainersIsland() {
               const isSel = mathPicked === k;
               const isCor = mathQ.correct_option === k;
               let bg = "var(--surface)";
-              let border = "1px solid #cbd5e1";
+              let border = "1px solid var(--border-subtle)";
               if (mathPicked) {
                 if (isCor) {
-                  bg = "#dcfce7";
-                  border = "1px solid #16a34a";
+                  bg = "var(--ok-bg)";
+                  border = "1px solid var(--ok-border)";
                 } else if (isSel) {
-                  bg = "#fee2e2";
-                  border = "1px solid #dc2626";
+                  bg = "var(--err-bg)";
+                  border = "1px solid var(--err-border)";
                 }
               }
               return (
@@ -213,10 +217,15 @@ export default function SkillTrainersIsland() {
                 : `English Grammar, Vocabulary & Comprehension (${langQuestions.length} Verified Questions)`}
             </h2>
             <p style="margin:0; font-size:0.88rem; color:var(--muted);">
-              Every wrong attempt automatically enters your <a href="/planner/">Mistake Notebook &amp; SM-2 Flashcards</a>.
+              Every wrong attempt automatically enters your <a href="/mistakes/">Mistake Vault &amp; SM-2 Flashcards</a>.
             </p>
           </div>
           {bankLoading && <div class="card">Loading question bank…</div>}
+          {bankError && (
+            <div class="card" style="background:var(--err-bg); color:var(--err-text); border-color:var(--err-border);">
+              Failed to load question bank ({bankError}). Check your connection and switch tabs to retry.
+            </div>
+          )}
           {langQuestions.slice(0, 30).map((q, idx) => {
             const picked = langPicked[q.question_id];
             return (
@@ -233,14 +242,14 @@ export default function SkillTrainersIsland() {
                     const isSel = picked === opt;
                     const isCor = q.correct_option === opt;
                     let bg = "var(--surface)";
-                    let border = "1px solid #cbd5e1";
+                    let border = "1px solid var(--border-subtle)";
                     if (picked) {
                       if (isCor) {
-                        bg = "#dcfce7";
-                        border = "1px solid #16a34a";
+                        bg = "var(--ok-bg)";
+                        border = "1px solid var(--ok-border)";
                       } else if (isSel) {
-                        bg = "#fee2e2";
-                        border = "1px solid #dc2626";
+                        bg = "var(--err-bg)";
+                        border = "1px solid var(--err-border)";
                       }
                     }
                     const val = q.options[opt];
@@ -249,6 +258,7 @@ export default function SkillTrainersIsland() {
                         key={opt}
                         type="button"
                         class="btn"
+                        disabled={Boolean(picked)}
                         style={`text-align:left; background:${bg}; border:${border};`}
                         onClick={() => {
                           const first = !langPicked[q.question_id];

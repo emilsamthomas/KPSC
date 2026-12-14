@@ -3,7 +3,7 @@
  * and bilingual search indexing.
  */
 
-export const ZWJ_CHILLU_MAP: ReadonlyArray<readonly [RegExp, string]> = [
+const ZWJ_CHILLU_MAP: ReadonlyArray<readonly [RegExp, string]> = [
   [/\u0D23\u0D4D\u200D/g, "\u0D7A"], // ണ + ് + ZWJ -> ൺ
   [/\u0D28\u0D4D\u200D/g, "\u0D7B"], // ന + ് + ZWJ -> ൻ
   [/\u0D30\u0D4D\u200D/g, "\u0D7C"], // ര + ് + ZWJ -> ർ

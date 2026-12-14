@@ -250,7 +250,11 @@ export default function ScorecardShareBar({ payload, compact = false }: Props) {
         }
       }
       window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, "_blank", "noopener,noreferrer");
-    } catch {
+    } catch (err) {
+      if (err instanceof Error && err.name === "AbortError") {
+        setStatus("Share cancelled.");
+        return;
+      }
       window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, "_blank", "noopener,noreferrer");
     } finally {
       setBusy(false);
@@ -286,7 +290,7 @@ export default function ScorecardShareBar({ payload, compact = false }: Props) {
       <button
         type="button"
         class="btn"
-        style={`background:#dcfce7; border-color:#86efac; color:#166534; ${compact ? "font-size:0.8rem; padding:0.28rem 0.6rem;" : "font-size:0.86rem;"}`}
+        style={`background:var(--ok-bg); border-color:var(--ok-border); color:var(--ok-text); ${compact ? "font-size:0.8rem; padding:0.28rem 0.6rem;" : "font-size:0.86rem;"}`}
         disabled={busy}
         onClick={() => void handleWhatsApp()}
       >
@@ -295,7 +299,7 @@ export default function ScorecardShareBar({ payload, compact = false }: Props) {
       <button
         type="button"
         class="btn"
-        style={`background:#eff6ff; border-color:#93c5fd; color:#1e40af; ${compact ? "font-size:0.8rem; padding:0.28rem 0.6rem;" : "font-size:0.86rem;"}`}
+        style={`background:var(--surface-tint-info); border-color:var(--accent); color:var(--accent-dark); ${compact ? "font-size:0.8rem; padding:0.28rem 0.6rem;" : "font-size:0.86rem;"}`}
         onClick={handleTelegram}
       >
         ✈️ Telegram Share

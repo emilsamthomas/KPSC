@@ -67,6 +67,7 @@ export default function KeyChallengeIsland() {
   const [proofUrl, setProofUrl] = useState("https://samagra.kite.kerala.gov.in/");
   const [reasoning, setReasoning] = useState("");
   const [copied, setCopied] = useState(false);
+  const [loadError, setLoadError] = useState("");
 
   // Load textbook index + prefill from ?paper=...&qno=...
   useEffect(() => {
@@ -75,6 +76,7 @@ export default function KeyChallengeIsland() {
     const paramQno = Number(params.get("qno") ?? "0");
 
     void (async () => {
+      setLoadError("");
       const tbRes = await fetch("/data/textbooks/index.json").catch(() => null);
       let loadedBooks: TextbookSummary[] = [];
       if (tbRes && tbRes.ok) {
@@ -84,6 +86,8 @@ export default function KeyChallengeIsland() {
         if (loadedBooks[0] && !paramPaper) {
           setSelectedBookId(loadedBooks[0].textbook_id);
         }
+      } else {
+        setLoadError("Unable to load textbook index for proof search.");
       }
 
       if (paramPaper) {
@@ -147,6 +151,9 @@ export default function KeyChallengeIsland() {
       if (res && res.ok) {
         const doc = (await res.json()) as TextbookDetail;
         setBookDetail(doc);
+      } else {
+        setLoadError(`Unable to load pages for textbook "${selectedBookId}".`);
+        setBookDetail(null);
       }
     })();
   }, [selectedBookId]);
@@ -252,16 +259,16 @@ export default function KeyChallengeIsland() {
           <div style="display:grid; gap:0.6rem;">
             <label style="font-size:0.86rem; font-weight:600;">
               Exam / Post Name
-              <input type="text" value={examName} onInput={(e) => setExamName((e.target as HTMLInputElement).value)} placeholder="e.g. SSLC Prelims / LDC" style="width:100%; margin-top:0.2rem; padding:0.4rem 0.6rem; border:1px solid #cbd5e1; border-radius:6px;" />
+              <input type="text" value={examName} onInput={(e) => setExamName((e.target as HTMLInputElement).value)} placeholder="e.g. SSLC Prelims / LDC" style="width:100%; margin-top:0.2rem; padding:0.4rem 0.6rem; border:1px solid var(--border-subtle); border-radius:6px;" />
             </label>
             <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.5rem;">
               <label style="font-size:0.86rem; font-weight:600;">
                 Category No.
-                <input type="text" value={categoryNo} onInput={(e) => setCategoryNo((e.target as HTMLInputElement).value)} placeholder="e.g. 503/2023" style="width:100%; margin-top:0.2rem; padding:0.4rem 0.6rem; border:1px solid #cbd5e1; border-radius:6px;" />
+                <input type="text" value={categoryNo} onInput={(e) => setCategoryNo((e.target as HTMLInputElement).value)} placeholder="e.g. 503/2023" style="width:100%; margin-top:0.2rem; padding:0.4rem 0.6rem; border:1px solid var(--border-subtle); border-radius:6px;" />
               </label>
               <label style="font-size:0.86rem; font-weight:600;">
                 QP Code
-                <input type="text" value={qpCode} onInput={(e) => setQpCode((e.target as HTMLInputElement).value)} placeholder="e.g. 080/2026-M" style="width:100%; margin-top:0.2rem; padding:0.4rem 0.6rem; border:1px solid #cbd5e1; border-radius:6px;" />
+                <input type="text" value={qpCode} onInput={(e) => setQpCode((e.target as HTMLInputElement).value)} placeholder="e.g. 080/2026-M" style="width:100%; margin-top:0.2rem; padding:0.4rem 0.6rem; border:1px solid var(--border-subtle); border-radius:6px;" />
               </label>
             </div>
             <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(110px, 1fr)); gap:0.45rem;">
@@ -273,7 +280,7 @@ export default function KeyChallengeIsland() {
               </label>
               <label style="font-size:0.84rem; font-weight:600;">
                 Q. No.
-                <input type="text" value={qno} onInput={(e) => setQno((e.target as HTMLInputElement).value)} style="width:100%; margin-top:0.2rem; padding:0.4rem; border:1px solid #cbd5e1; border-radius:6px;" />
+                <input type="text" value={qno} onInput={(e) => setQno((e.target as HTMLInputElement).value)} style="width:100%; margin-top:0.2rem; padding:0.4rem; border:1px solid var(--border-subtle); border-radius:6px;" />
               </label>
               <label style="font-size:0.84rem; font-weight:600;">
                 Provisional
@@ -290,17 +297,20 @@ export default function KeyChallengeIsland() {
             </div>
             <label style="font-size:0.86rem; font-weight:600;">
               Question Statement
-              <textarea rows={3} value={questionStem} onInput={(e) => setQuestionStem((e.target as HTMLTextAreaElement).value)} style="width:100%; margin-top:0.2rem; padding:0.45rem; border:1px solid #cbd5e1; border-radius:6px; font:inherit;" />
+              <textarea rows={3} value={questionStem} onInput={(e) => setQuestionStem((e.target as HTMLTextAreaElement).value)} style="width:100%; margin-top:0.2rem; padding:0.45rem; border:1px solid var(--border-subtle); border-radius:6px; font:inherit;" />
             </label>
             <label style="font-size:0.86rem; font-weight:600;">
               Reasoning Note (Optional)
-              <textarea rows={2} value={reasoning} onInput={(e) => setReasoning((e.target as HTMLTextAreaElement).value)} placeholder="State clearly why the textbook excerpt supports your claimed key..." style="width:100%; margin-top:0.2rem; padding:0.45rem; border:1px solid #cbd5e1; border-radius:6px; font:inherit;" />
+              <textarea rows={2} value={reasoning} onInput={(e) => setReasoning((e.target as HTMLTextAreaElement).value)} placeholder="State clearly why the textbook excerpt supports your claimed key..." style="width:100%; margin-top:0.2rem; padding:0.45rem; border:1px solid var(--border-subtle); border-radius:6px; font:inherit;" />
             </label>
           </div>
         </div>
 
         <div class="card">
           <h2 style="margin-top:0;">2. Attach SCERT / NCERT Page Proof ({books.length} Books)</h2>
+          {loadError && (
+            <p style="margin:0 0 0.55rem; color:var(--err-text); font-size:0.86rem;">{loadError}</p>
+          )}
           <div style="display:grid; gap:0.55rem;">
             <label style="font-size:0.85rem; font-weight:600;">
               Search Inside Official SCERT / NCERT Library
@@ -320,7 +330,7 @@ export default function KeyChallengeIsland() {
               style="width:100%;"
             />
             {matchedPages.length > 0 && (
-              <div style="background:#f8fafc; border:1px solid var(--border); border-radius:8px; padding:0.5rem;">
+              <div style="background:var(--surface-subtle); border:1px solid var(--border); border-radius:8px; padding:0.5rem;">
                 <div style="font-size:0.78rem; font-weight:700; color:var(--muted); margin-bottom:0.35rem;">
                   Click any matched page to attach proof:
                 </div>
@@ -343,26 +353,26 @@ export default function KeyChallengeIsland() {
             <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(130px, 1fr)); gap:0.45rem;">
               <label style="font-size:0.84rem; font-weight:600;">
                 Textbook Title
-                <input type="text" value={proofBookTitle} onInput={(e) => setProofBookTitle((e.target as HTMLInputElement).value)} style="width:100%; margin-top:0.2rem; padding:0.4rem; border:1px solid #cbd5e1; border-radius:6px;" />
+                <input type="text" value={proofBookTitle} onInput={(e) => setProofBookTitle((e.target as HTMLInputElement).value)} style="width:100%; margin-top:0.2rem; padding:0.4rem; border:1px solid var(--border-subtle); border-radius:6px;" />
               </label>
               <label style="font-size:0.84rem; font-weight:600;">
                 Edition Year
-                <input type="text" value={proofEditionYear} onInput={(e) => setProofEditionYear((e.target as HTMLInputElement).value)} style="width:100%; margin-top:0.2rem; padding:0.4rem; border:1px solid #cbd5e1; border-radius:6px;" />
+                <input type="text" value={proofEditionYear} onInput={(e) => setProofEditionYear((e.target as HTMLInputElement).value)} style="width:100%; margin-top:0.2rem; padding:0.4rem; border:1px solid var(--border-subtle); border-radius:6px;" />
               </label>
             </div>
             <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(130px, 1fr)); gap:0.45rem;">
               <label style="font-size:0.84rem; font-weight:600;">
                 Chapter No / Title
-                <input type="text" value={proofChapter} onInput={(e) => setProofChapter((e.target as HTMLInputElement).value)} style="width:100%; margin-top:0.2rem; padding:0.4rem; border:1px solid #cbd5e1; border-radius:6px;" />
+                <input type="text" value={proofChapter} onInput={(e) => setProofChapter((e.target as HTMLInputElement).value)} style="width:100%; margin-top:0.2rem; padding:0.4rem; border:1px solid var(--border-subtle); border-radius:6px;" />
               </label>
               <label style="font-size:0.84rem; font-weight:600;">
                 Page No.
-                <input type="text" value={proofPageNo} onInput={(e) => setProofPageNo((e.target as HTMLInputElement).value)} style="width:100%; margin-top:0.2rem; padding:0.4rem; border:1px solid #cbd5e1; border-radius:6px;" />
+                <input type="text" value={proofPageNo} onInput={(e) => setProofPageNo((e.target as HTMLInputElement).value)} style="width:100%; margin-top:0.2rem; padding:0.4rem; border:1px solid var(--border-subtle); border-radius:6px;" />
               </label>
             </div>
             <label style="font-size:0.84rem; font-weight:600;">
               Supporting Text Excerpt
-              <textarea rows={3} value={proofExcerpt} onInput={(e) => setProofExcerpt((e.target as HTMLTextAreaElement).value)} style="width:100%; margin-top:0.2rem; padding:0.45rem; border:1px solid #cbd5e1; border-radius:6px; font:inherit;" />
+              <textarea rows={3} value={proofExcerpt} onInput={(e) => setProofExcerpt((e.target as HTMLTextAreaElement).value)} style="width:100%; margin-top:0.2rem; padding:0.45rem; border:1px solid var(--border-subtle); border-radius:6px; font:inherit;" />
             </label>
           </div>
         </div>
@@ -379,7 +389,7 @@ export default function KeyChallengeIsland() {
             <button type="button" class="btn" onClick={() => window.print()}>🖨 Print / Save PDF</button>
           </div>
         </div>
-        <pre style="white-space:pre-wrap; overflow-wrap:anywhere; word-break:break-word; max-width:100%; overflow-x:auto; background:#f8fafc; border:1px solid var(--border); border-radius:8px; padding:1rem; font-size:0.86rem; line-height:1.55; margin:0;">
+        <pre style="white-space:pre-wrap; overflow-wrap:anywhere; word-break:break-word; max-width:100%; overflow-x:auto; background:var(--surface-subtle); border:1px solid var(--border); border-radius:8px; padding:1rem; font-size:0.86rem; line-height:1.55; margin:0;">
           {formattedPacket}
         </pre>
       </article>

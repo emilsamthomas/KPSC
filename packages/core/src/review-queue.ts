@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { DatabaseSync } from "node:sqlite";
@@ -71,6 +72,14 @@ export async function applyOcrCorrection(
     );
   }
 
+  const cleanBookId = typeof input.textbookId === "string" ? input.textbookId.trim() : "";
+  if (!/^[a-z0-9-]+$/.test(cleanBookId)) {
+    throw new Error(`Invalid textbookId "${input.textbookId}".`);
+  }
+  if (!Number.isInteger(input.pageNo) || input.pageNo < 1) {
+    throw new Error(`Invalid pageNo "${input.pageNo}".`);
+  }
+
   const normalized = normalizeMalayalamText(input.correctedText).trim();
   if (!normalized) {
     throw new Error("Corrected text cannot be empty.");
@@ -79,14 +88,14 @@ export async function applyOcrCorrection(
   // 1. Save human-verified ground truth text
   const gtDir = path.join(repoRoot, "storage", "incoming", "ground_truth");
   await mkdir(gtDir, { recursive: true });
-  await writeFile(path.join(gtDir, `${input.textbookId}_page_${input.pageNo}.txt`), normalized + "\n", "utf8");
+  await writeFile(path.join(gtDir, `${cleanBookId}_page_${input.pageNo}.txt`), normalized + "\n", "utf8");
 
   // 2. Update content/textbooks/<textbookId>.json
-  const tbPath = path.join(repoRoot, "content", "textbooks", `${input.textbookId}.json`);
+  const tbPath = path.join(repoRoot, "content", "textbooks", `${cleanBookId}.json`);
   const book = JSON.parse(await readFile(tbPath, "utf8")) as TextbookDocument;
   const pageObj = (book.pages ?? []).find((p) => p.page_no === input.pageNo);
   if (!pageObj) {
-    throw new Error(`Page ${input.pageNo} not found in textbook ${input.textbookId}.`);
+    throw new Error(`Page ${input.pageNo} not found in textbook ${cleanBookId}.`);
   }
   pageObj.text_nfc = normalized;
   pageObj.extraction_method = "manual_corrected";
@@ -96,24 +105,24 @@ export async function applyOcrCorrection(
 
   // 3. Update SQLite FTS5 index if built
   const ftsPath = path.join(repoRoot, "storage", "fts", "kpsc_library.sqlite");
-  try {
+  if (existsSync(ftsPath)) {
     const db = new DatabaseSync(ftsPath);
     try {
       db.prepare(
         `UPDATE textbook_pages
          SET text_nfc = ?, extraction_method = 'manual_corrected', ocr_confidence = 1.0, review_status = 'verified'
          WHERE textbook_id = ? AND page_no = ?`,
-      ).run(normalized, input.textbookId, input.pageNo);
+      ).run(normalized, cleanBookId, input.pageNo);
 
       db.prepare(`DELETE FROM textbook_pages_fts WHERE textbook_id = ? AND page_no = ?`).run(
-        input.textbookId,
+        cleanBookId,
         input.pageNo,
       );
       db.prepare(
         `INSERT INTO textbook_pages_fts (textbook_id, page_no, subject_en, subject_ml, text_nfc, norm_text)
          VALUES (?, ?, ?, ?, ?, ?)`,
       ).run(
-        input.textbookId,
+        cleanBookId,
         input.pageNo,
         book.subject.en,
         book.subject.ml,
@@ -123,21 +132,13 @@ export async function applyOcrCorrection(
     } finally {
       db.close();
     }
-  } catch (err) {
-    if ((err as NodeJS.ErrnoException).code !== "ENOENT") {
-      // Ignore missing SQLite file when testing in isolated temp dir
-    }
   }
 
   // 4. Update review queue item status if all flagged pages in that book are now verified
   const remainingFlagged = (book.pages ?? []).filter((p) => p.review_status === "flagged").length;
-  const reviewPath = path.join(repoRoot, "content", "queues", "review", `ocr-${input.textbookId}.json`);
+  const reviewPath = path.join(repoRoot, "content", "queues", "review", `ocr-${cleanBookId}.json`);
   try {
-    const rev = JSON.parse(await readFile(reviewPath, "utf8")) as ReviewItem & {
-      assigned_reviewer_id?: string;
-      resolved_at?: string;
-      resolution_note?: string;
-    };
+    const rev = JSON.parse(await readFile(reviewPath, "utf8")) as ReviewItem;
     rev.assigned_reviewer_id = input.reviewerId;
     if (remainingFlagged === 0) {
       rev.status = "resolved";
@@ -152,5 +153,5 @@ export async function applyOcrCorrection(
     if ((err as NodeJS.ErrnoException).code !== "ENOENT") throw err;
   }
 
-  return { textbookId: input.textbookId, pageNo: input.pageNo, remainingFlagged };
+  return { textbookId: cleanBookId, pageNo: input.pageNo, remainingFlagged };
 }

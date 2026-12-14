@@ -150,7 +150,7 @@ export default function MainsStudioIsland() {
               <div class="no-print" style="margin-bottom:0.75rem;">
                 <div style="display:flex; justify-content:space-between; font-size:0.82rem; font-weight:700; margin-bottom:0.25rem;">
                   <span>Your Timed Practice Draft</span>
-                  <span style={`color:${words === 0 ? "var(--muted)" : inBand ? "#166534" : "#b45309"};`}>
+                  <span style={`color:${words === 0 ? "var(--muted)" : inBand ? "var(--ok-text)" : "var(--warn-text)"};`}>
                     {words} / {ans.word_limit} words
                   </span>
                 </div>
@@ -161,7 +161,7 @@ export default function MainsStudioIsland() {
                     setDrafts((prev) => ({ ...prev, [ans.id]: (e.target as HTMLTextAreaElement).value }))
                   }
                   placeholder={`Write your ${ans.word_limit}-word structured answer (Intro → Core Facts → Conclusion) in English or Malayalam...`}
-                  style="width:100%; padding:0.55rem 0.7rem; border:1px solid #cbd5e1; border-radius:8px; font:inherit; line-height:1.55;"
+                  style="width:100%; padding:0.55rem 0.7rem; border:1px solid var(--border-subtle); border-radius:8px; font:inherit; line-height:1.55;"
                 />
                 <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center; margin-top:0.45rem;">
                   <button
@@ -179,7 +179,7 @@ export default function MainsStudioIsland() {
               </div>
 
               {isOpen && (
-                <div style="background:#f8fafc; border:1px solid var(--border); border-radius:8px; padding:0.85rem 1rem;">
+                <div style="background:var(--surface-subtle); border:1px solid var(--border); border-radius:8px; padding:0.85rem 1rem;">
                   <div style="font-weight:700; font-size:0.88rem; color:var(--accent-dark); margin-bottom:0.3rem;">
                     Model {ans.word_limit}-Word Answer (EN / മലയാളം)
                   </div>
@@ -225,7 +225,7 @@ export default function MainsStudioIsland() {
               <h2 style="margin:0.15rem 0 0.25rem; font-size:1.05rem;">{tr.title_en}</h2>
               <p lang="ml" style="margin:0 0 0.55rem; color:var(--accent-dark); font-weight:600;">{tr.title_ml}</p>
 
-              <div lang={tr.source_lang} style="background:#fffdf7; border:1px solid #e2e8f0; border-radius:8px; padding:0.75rem 0.9rem; margin-bottom:0.65rem; font-size:0.95rem;">
+              <div lang={tr.source_lang} style="background:var(--surface-subtle); border:1px solid var(--border); border-radius:8px; padding:0.75rem 0.9rem; margin-bottom:0.65rem; font-size:0.95rem;">
                 {tr.source_text}
               </div>
 
@@ -247,7 +247,7 @@ export default function MainsStudioIsland() {
                     setDrafts((prev) => ({ ...prev, [tr.id]: (e.target as HTMLTextAreaElement).value }))
                   }
                   placeholder="Write your administrative translation or précis here..."
-                  style="width:100%; padding:0.5rem 0.7rem; border:1px solid #cbd5e1; border-radius:8px; font:inherit;"
+                  style="width:100%; padding:0.5rem 0.7rem; border:1px solid var(--border-subtle); border-radius:8px; font:inherit;"
                 />
                 <button
                   type="button"
@@ -260,7 +260,7 @@ export default function MainsStudioIsland() {
               </div>
 
               {isOpen && (
-                <div style="margin-top:0.65rem; background:#f0fdf4; border:1px solid #86efac; border-radius:8px; padding:0.75rem 0.9rem; font-size:0.93rem; white-space:pre-line;">
+                <div style="margin-top:0.65rem; background:var(--surface-tint-ok); border:1px solid var(--ok-border); border-radius:8px; padding:0.75rem 0.9rem; font-size:0.93rem; white-space:pre-line;">
                   <strong>Model Translation / Précis:</strong>
                   <div style="margin-top:0.25rem;">{tr.model_output}</div>
                 </div>

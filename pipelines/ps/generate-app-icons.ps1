@@ -31,7 +31,7 @@ function Write-AppIcon {
   $bgBrush = New-Object System.Drawing.Drawing2D.LinearGradientBrush(
     (New-Object System.Drawing.Rectangle(0, 0, $Size, $Size)),
     [System.Drawing.Color]::FromArgb(6, 78, 59),
-    [System.Drawing.Color]::FromArgb(15, 118, 110),
+    [System.Drawing.Color]::FromArgb(15, 81, 50),
     45.0
   )
 

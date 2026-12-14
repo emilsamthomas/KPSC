@@ -44,11 +44,12 @@ test("route authorization enforces open public study access and fail-closed API 
   assert.equal(authorizeRoute(rules, "public", "web", "/mocks/ldc-1").allowed, true);
   assert.equal(authorizeRoute(rules, "public", "web", "/library").allowed, true);
   assert.equal(authorizeRoute(rules, "public", "web", "/planner").allowed, true);
-  assert.equal(authorizeRoute(rules, "public", "api", "/api/textbooks/search").allowed, true);
-  assert.equal(authorizeRoute(rules, "member", "web", "/mocks/ldc-1").allowed, true);
-  assert.equal(authorizeRoute(rules, "member", "api", "/api/textbooks/search").allowed, true);
-  assert.equal(authorizeRoute(rules, "member", "api", "/api/reviewer/queue").allowed, false);
-  assert.equal(authorizeRoute(rules, "reviewer", "api", "/api/reviewer/queue").allowed, true);
+  assert.equal(authorizeRoute(rules, "public", "api", "/api/health").allowed, true);
+  assert.equal(authorizeRoute(rules, "public", "api", "/api/auth/me").allowed, true);
+  assert.equal(authorizeRoute(rules, "public", "api", "/api/auth/register").allowed, true);
+  assert.equal(authorizeRoute(rules, "public", "api", "/api/error-reports").allowed, true);
+  assert.equal(authorizeRoute(rules, "public", "api", "/api/sync/study-state").allowed, false);
+  assert.equal(authorizeRoute(rules, "member", "api", "/api/sync/study-state").allowed, true);
 
   // Fail closed on unmatched API routes regardless of role
   assert.equal(authorizeRoute(rules, "admin", "api", "/api/undocumented").allowed, false);

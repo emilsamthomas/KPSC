@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ExamHomeWorkspaceIsland from "../components/ExamHomeWorkspaceIsland.tsx";
+import { getSafeTargetForExam } from "../lib/examTargets.ts";
 import catalog from "../generated/catalog.json";
 
 const totals = catalog.coverage.totals;
@@ -11,19 +12,6 @@ const totalPaperQuestions = catalog.papers.reduce((s, p) => s + p.summary.total_
 const textbooksCount = catalog.library_summary.textbooks_ingested;
 const textbookPagesCount = catalog.library_summary.textbook_pages_indexed;
 
-const SAFE_TARGETS: Record<string, number> = {
-  "sslc-prelims-ldc": 66,
-  "sslc-lgs": 70,
-  "village-field-assistant": 68,
-  "plus-two-prelims": 55,
-  "police-cpo-fire-excise": 60,
-  "civil-excise-officer": 62,
-  "degree-prelims": 56,
-  "sub-inspector-police": 62,
-  "university-board-assistant": 66,
-  "secretariat-assistant-mains": 69,
-};
-
 const homeExams = catalog.coverage.exams.map((ex) => ({
   exam_id: ex.exam_id,
   title_en: ex.title.en,
@@ -31,7 +19,7 @@ const homeExams = catalog.coverage.exams.map((ex) => ({
   level: ex.level,
   module_ids: ex.referenced_module_ids,
   published_lessons: ex.summary.published_lessons,
-  safe_target: SAFE_TARGETS[ex.exam_id] ?? 64,
+  safe_target: getSafeTargetForExam(ex.exam_id, 64),
 }));
 
 const initialLessons = catalog.lessons.slice(0, 6).map((l) => ({

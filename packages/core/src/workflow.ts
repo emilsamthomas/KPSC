@@ -14,9 +14,20 @@ import type {
   SourceHierarchyConfig,
   TextbookDocument,
 } from "./types.ts";
-import { createSchemaRegistry } from "./validator.ts";
+import { createSchemaRegistry, validateMcqOptionIntegrity } from "./validator.ts";
 
 const LESSON_SCHEMA_ID = "https://kpsc-self-study.local/schemas/lesson.schema.json";
+const schemaRegistryCache = new Map<string, Awaited<ReturnType<typeof createSchemaRegistry>>>();
+
+async function getCachedSchemaRegistry(repoRoot: string) {
+  const key = path.resolve(repoRoot);
+  let reg = schemaRegistryCache.get(key);
+  if (!reg) {
+    reg = await createSchemaRegistry(key);
+    schemaRegistryCache.set(key, reg);
+  }
+  return reg;
+}
 
 export class WorkflowError extends Error {
   readonly code: string;
@@ -36,7 +47,7 @@ function nowIsoNoMs(): string {
 
 function assertValidLessonId(lessonId: string): string {
   const clean = typeof lessonId === "string" ? lessonId.trim() : "";
-  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(clean) || clean.length > 96) {
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(clean) || clean.length < 2 || clean.length > 120) {
     throw new WorkflowError("invalid_lesson_id", `Invalid lesson_id "${lessonId}".`, 400);
   }
   return clean;
@@ -99,6 +110,15 @@ function normalizeLessonStrings(lesson: LessonDocument): LessonDocument {
       },
       explanation: normalizeBilingual(q.explanation) as { en: string; ml: string },
     })),
+    ...(lesson.flashcards
+      ? {
+          flashcards: lesson.flashcards.map((fc) => ({
+            ...fc,
+            front: { en: fc.front.en, ml: normalizeMalayalamText(fc.front.ml) },
+            back: { en: fc.back.en, ml: normalizeMalayalamText(fc.back.ml) },
+          })),
+        }
+      : {}),
   };
 }
 
@@ -156,7 +176,7 @@ async function auditLessonCandidate(
   const referenceDateIso = options.referenceDateIso ?? new Date().toISOString().slice(0, 10);
 
   const [registry, sources, modules, textbooks, hierarchyRaw] = await Promise.all([
-    createSchemaRegistry(repoRoot),
+    getCachedSchemaRegistry(repoRoot),
     loadJsonMapFromDir<SourceDocument>(path.join(repoRoot, "content", "sources"), (d) => d.source_id),
     loadJsonMapFromDir<ModuleDocument>(path.join(repoRoot, "content", "modules"), (d) => d.module_id),
     loadJsonMapFromDir<TextbookDocument>(path.join(repoRoot, "content", "textbooks"), (d) => d.textbook_id),
@@ -218,6 +238,27 @@ async function auditLessonCandidate(
       errors.push(
         `citation "${cit.citation_id}" references missing chapter_no=${cit.location.chapter_no} in "${tbId}"`,
       );
+    }
+  }
+
+  const lessonCitIds = new Set(lesson.citations.map((c) => c.citation_id));
+  for (const mcq of lesson.practice_mcqs) {
+    errors.push(...validateMcqOptionIntegrity(mcq, lesson.lesson_id));
+    if (mcq.option_citations) {
+      for (const [optKey, cits] of Object.entries(mcq.option_citations)) {
+        for (const cid of cits ?? []) {
+          if (!lessonCitIds.has(cid)) {
+            errors.push(`MCQ "${mcq.mcq_id}" option ${optKey} references unknown citation "${cid}"`);
+          }
+        }
+      }
+    }
+  }
+  for (const fc of lesson.flashcards ?? []) {
+    for (const cid of fc.citation_ids) {
+      if (!lessonCitIds.has(cid)) {
+        errors.push(`flashcard "${fc.card_id}" references unknown citation "${cid}"`);
+      }
     }
   }
 
@@ -312,7 +353,7 @@ export async function saveLessonDraft(
   delete sanitized.verified_by;
   delete sanitized.verified_at;
 
-  const registry = await createSchemaRegistry(repoRoot);
+  const registry = await getCachedSchemaRegistry(repoRoot);
   const schemaErrors = registry.validateById(
     LESSON_SCHEMA_ID,
     sanitized,
@@ -365,12 +406,18 @@ export async function submitLessonDraft(
   });
 
   if (!check.allowed || !allValid) {
-    const unvCheck = canTransitionWorkflow(rules, input.actorRole, "source_check", "unverified", {
+    const unvCheck = canTransitionWorkflow(rules, input.actorRole, "draft", "unverified", {
       hasAllCitations: false,
       hasReviewerSignoff: false,
     });
-    if (!unvCheck.allowed) {
-      throw new ForbiddenRoleError(unvCheck.reason);
+    const legacyUnvCheck = unvCheck.allowed
+      ? unvCheck
+      : canTransitionWorkflow(rules, input.actorRole, "source_check", "unverified", {
+          hasAllCitations: false,
+          hasReviewerSignoff: false,
+        });
+    if (!legacyUnvCheck.allowed) {
+      throw new ForbiddenRoleError(legacyUnvCheck.reason);
     }
     const quarantinedDraft: LessonDocument = { ...draft, workflow_state: "unverified" };
     await writeDraft(repoRoot, quarantinedDraft);
@@ -550,20 +597,19 @@ export async function requestChangesOnDraft(
     throw new WorkflowError("invalid_reason", "Provide a reason (>=3 chars) when requesting edits.", 400);
   }
   const draft = await readDraftOrThrow(repoRoot, input.lessonId);
-  if (draft.workflow_state === "reviewer_approval") {
-    const check = canTransitionWorkflow(rules, input.reviewerRole, "reviewer_approval", "draft", {
-      hasAllCitations: false,
-      hasReviewerSignoff: false,
-    });
-    if (!check.allowed) {
-      throw new ForbiddenRoleError(check.reason);
-    }
-  } else if (draft.workflow_state !== "source_check") {
+  if (draft.workflow_state !== "reviewer_approval" && draft.workflow_state !== "source_check") {
     throw new WorkflowError(
       "transition_denied",
       `Cannot request changes from state "${draft.workflow_state}".`,
       409,
     );
+  }
+  const check = canTransitionWorkflow(rules, input.reviewerRole, draft.workflow_state, "draft", {
+    hasAllCitations: false,
+    hasReviewerSignoff: false,
+  });
+  if (!check.allowed) {
+    throw new ForbiddenRoleError(check.reason);
   }
 
   const next: LessonDocument & {
@@ -686,26 +732,45 @@ export async function triageReviewItem(
     throw new ForbiddenRoleError(`Role "${input.reviewerRole}" lacks review triage permission.`);
   }
   const cleanId = assertValidItemId(input.itemId);
-  const candidates = [
-    path.join(repoRoot, "content", "queues", "review", `${cleanId}.json`),
-    path.join(repoRoot, "content", "queues", "unverified", `${cleanId}.json`),
+  const candidateDirs = [
+    path.join(repoRoot, "content", "queues", "review"),
+    path.join(repoRoot, "content", "queues", "unverified"),
   ];
 
   let targetPath: string | null = null;
-  let item: (ReviewItem & { assigned_reviewer_id?: string; resolved_at?: string; resolution_note?: string }) | null = null;
-  for (const p of candidates) {
+  let item: ReviewItem | null = null;
+  for (const dir of candidateDirs) {
+    const directPath = path.join(dir, `${cleanId}.json`);
     try {
-      const raw = await readFile(p, "utf8");
-      item = JSON.parse(raw) as ReviewItem & {
-        assigned_reviewer_id?: string;
-        resolved_at?: string;
-        resolution_note?: string;
-      };
-      targetPath = p;
-      break;
+      const raw = await readFile(directPath, "utf8");
+      const parsed = JSON.parse(raw) as ReviewItem;
+      if (parsed.item_id === cleanId) {
+        targetPath = directPath;
+        item = parsed;
+        break;
+      }
     } catch (err) {
       if ((err as NodeJS.ErrnoException).code !== "ENOENT") throw err;
     }
+
+    let entries;
+    try {
+      entries = await readdir(dir, { withFileTypes: true });
+    } catch (err) {
+      if ((err as NodeJS.ErrnoException).code === "ENOENT") continue;
+      throw err;
+    }
+    for (const entry of entries) {
+      if (!entry.isFile() || !entry.name.endsWith(".json")) continue;
+      const p = path.join(dir, entry.name);
+      const parsed = JSON.parse(await readFile(p, "utf8")) as ReviewItem;
+      if (parsed.item_id === cleanId) {
+        targetPath = p;
+        item = parsed;
+        break;
+      }
+    }
+    if (targetPath && item) break;
   }
   if (!targetPath || !item) {
     throw new WorkflowError("review_item_not_found", `Review item "${cleanId}" not found.`, 404);

@@ -3,9 +3,11 @@ node_modules
 apps/web/node_modules
 apps/web/.astro
 apps/web/dist
+apps/android
 storage/incoming
 storage/objects
 storage/ocr_cache
+storage/cache
 storage/fts
 storage/sync
 pipelines/py

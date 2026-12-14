@@ -1,4 +1,4 @@
-import { normalizeUnicodeNfc } from "./citations.ts";
+import { normalizeMalayalamText } from "./text-norm.ts";
 
 export interface I18nParityResult {
   ok: boolean;
@@ -51,7 +51,7 @@ export function verifyI18nParity(
     if (!enMap.has(k)) {
       missingInEn.push(k);
     }
-    if (normalizeUnicodeNfc(v) !== v) {
+    if (normalizeMalayalamText(v) !== v) {
       nonNfcMlKeys.push(k);
     }
   }

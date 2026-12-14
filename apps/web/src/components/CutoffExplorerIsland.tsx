@@ -41,6 +41,7 @@ interface CutoffsDoc {
 
 export default function CutoffExplorerIsland() {
   const [data, setData] = useState<CutoffsDoc | null>(null);
+  const [loadError, setLoadError] = useState("");
   const [tab, setTab] = useState<"simulator" | "districts" | "physical">("simulator");
   const [simExamId, setSimExamId] = useState<string>("sslc-prelims-ldc");
   const [attempted, setAttempted] = useState<number>(85);
@@ -51,10 +52,13 @@ export default function CutoffExplorerIsland() {
     void (async () => {
       try {
         const res = await fetch("/data/cutoffs.json");
-        if (!res.ok) return;
+        if (!res.ok) {
+          setLoadError(`Could not load cutoff benchmarks (HTTP ${res.status}).`);
+          return;
+        }
         setData((await res.json()) as CutoffsDoc);
       } catch {
-        // Handled cleanly below
+        setLoadError("Network error while loading cutoff benchmark tables.");
       }
     })();
   }, []);
@@ -64,9 +68,20 @@ export default function CutoffExplorerIsland() {
     [data, simExamId],
   );
 
+  const maxMarks = simExamId === "kas-prelims-mains" ? 200 : 100;
+
+  useEffect(() => {
+    if (simExamId === "kas-prelims-mains" && attempted <= 100) {
+      setAttempted(155);
+    } else if (simExamId !== "kas-prelims-mains" && attempted > 100) {
+      setAttempted(85);
+    }
+  }, [simExamId]);
+
   const simResult = useMemo(() => {
-    const correct = Math.round((attempted * accuracy) / 100);
-    const wrong = Math.max(0, attempted - correct);
+    const safeAttempted = Math.min(maxMarks, Math.max(20, attempted));
+    const correct = Math.round((safeAttempted * accuracy) / 100);
+    const wrong = Math.max(0, safeAttempted - correct);
     const penalty = Number((wrong / 3).toFixed(2));
     const net = Number((correct - penalty).toFixed(2));
     const target = simExam?.safe_target_score ?? 65;
@@ -77,8 +92,17 @@ export default function CutoffExplorerIsland() {
         : net >= low
           ? "Borderline (Within Historical Cutoff Band)"
           : "Below Historical Shortlist Band — Focus on Accuracy";
-    return { correct, wrong, skipped: Math.max(0, 100 - attempted), penalty, net, target, verdict };
-  }, [attempted, accuracy, simExam]);
+    return {
+      attempted: safeAttempted,
+      correct,
+      wrong,
+      skipped: Math.max(0, maxMarks - safeAttempted),
+      penalty,
+      net,
+      target,
+      verdict,
+    };
+  }, [attempted, accuracy, simExam, maxMarks]);
 
   const filteredDistricts = useMemo(() => {
     const q = districtFilter.trim().toLowerCase();
@@ -90,6 +114,14 @@ export default function CutoffExplorerIsland() {
         d.competition_tier.toLowerCase().includes(q),
     );
   }, [data, districtFilter]);
+
+  if (loadError) {
+    return (
+      <section class="card">
+        <p style="margin:0; color:var(--err-text); font-weight:600;">{loadError}</p>
+      </section>
+    );
+  }
 
   if (!data) {
     return (
@@ -154,12 +186,12 @@ export default function CutoffExplorerIsland() {
               </label>
 
               <label style="min-width:190px; font-weight:600; font-size:0.9rem;">
-                Questions Attempted: <strong>{attempted}/100</strong>
+                Questions Attempted: <strong>{simResult.attempted}/{maxMarks}</strong>
                 <input
                   type="range"
                   min={20}
-                  max={100}
-                  value={attempted}
+                  max={maxMarks}
+                  value={simResult.attempted}
                   onInput={(e) => setAttempted(Number((e.target as HTMLInputElement).value))}
                   style="display:block; width:100%; margin-top:0.35rem;"
                 />
@@ -189,7 +221,7 @@ export default function CutoffExplorerIsland() {
               </div>
               <div class="kpi-box">
                 <strong>{simResult.net}</strong>
-                <span>Net Score / 100</span>
+                <span>Net Score / {maxMarks}</span>
               </div>
               <div class="kpi-box">
                 <strong>{simResult.target}+</strong>

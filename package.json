@@ -27,6 +27,9 @@
     "build:fonts": "python pipelines/py/subset_malayalam_font.py",
     "build:catalog": "node --experimental-strip-types pipelines/ts/build-catalog.ts",
     "build:web": "npm run build:catalog && npm run build --workspace=@kpsc/web",
+    "deploy:web": "node pipelines/ts/deploy-firebase-hosting.mjs",
+    "ca:update": "node pipelines/ts/update-daily-ca.mjs",
+    "kpsc:watch": "node pipelines/ts/check-kpsc-updates.mjs",
     "start": "node --experimental-strip-types apps/api/src/server.ts",
     "test": "node --test --experimental-strip-types packages/core/test/*.test.ts",
     "check": "npm run typecheck && npm run validate && npm test && npm run test:py"

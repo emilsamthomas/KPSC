@@ -99,6 +99,63 @@ async function readJson<T>(filePath: string): Promise<T> {
   return JSON.parse(raw) as T;
 }
 
+async function mapWithConcurrency<T, R>(
+  items: T[],
+  concurrency: number,
+  fn: (item: T) => Promise<R>,
+): Promise<R[]> {
+  const out: R[] = new Array(items.length);
+  let idx = 0;
+  const workers = Array.from({ length: Math.min(concurrency, Math.max(1, items.length)) }, async () => {
+    while (idx < items.length) {
+      const cur = idx++;
+      out[cur] = await fn(items[cur]!);
+    }
+  });
+  await Promise.all(workers);
+  return out;
+}
+
+type TextbookEntry = { doc: TextbookDocument; chapterSet: Set<number> };
+
+function validateTextbookRefs(
+  refs: Array<{
+    textbook_id?: string;
+    chapter_no?: number;
+    page_from?: number;
+    page_to?: number;
+  }>,
+  labelFn: (idx: number) => string,
+  textbookMap: Map<string, TextbookEntry>,
+  errors: string[],
+  warnings: string[],
+): void {
+  for (let i = 0; i < refs.length; i++) {
+    const ref = refs[i]!;
+    const tbId = ref.textbook_id;
+    if (!tbId) continue;
+    const label = labelFn(i);
+    const pFrom = ref.page_from ?? 1;
+    const pTo = ref.page_to ?? pFrom;
+    if (pFrom > pTo) {
+      errors.push(`${label} has page_from (${pFrom}) > page_to (${pTo})`);
+    }
+    const tbEntry = textbookMap.get(tbId);
+    if (!tbEntry) {
+      warnings.push(`${label} references non-ingested textbook "${tbId}"`);
+      continue;
+    }
+    if (tbEntry.doc.total_pages && pTo > tbEntry.doc.total_pages) {
+      errors.push(
+        `${label} references page_to=${pTo} > total_pages=${tbEntry.doc.total_pages} of "${tbId}"`,
+      );
+    }
+    if (typeof ref.chapter_no === "number" && !tbEntry.chapterSet.has(ref.chapter_no)) {
+      errors.push(`${label} references missing chapter_no=${ref.chapter_no} in "${tbId}"`);
+    }
+  }
+}
+
 async function collectJsonFiles(dirPath: string): Promise<string[]> {
   try {
     const entries = await readdir(dirPath, { withFileTypes: true });
@@ -248,9 +305,11 @@ export async function validateRepository(
   // 3. Sources registry
   const sourceRegistry = new Map<string, SourceDocument>();
   const sourceFiles = await collectJsonFiles(path.join(contentRoot, "sources"));
-  for (const file of sourceFiles) {
-    const rel = path.relative(repoRoot, file);
-    const doc = await readJson<SourceDocument>(file);
+  const sourceDocs = await mapWithConcurrency(sourceFiles, 16, async (file) => ({
+    rel: path.relative(repoRoot, file),
+    doc: await readJson<SourceDocument>(file),
+  }));
+  for (const { rel, doc } of sourceDocs) {
     checkedFiles++;
     errors.push(...registry.validateById(SCHEMA_IDS.source, doc, rel));
     if (sourceRegistry.has(doc.source_id)) {
@@ -260,29 +319,47 @@ export async function validateRepository(
   }
 
   // 4. Textbooks
-  const textbookMap = new Map<string, TextbookDocument>();
+  const textbookMap = new Map<string, TextbookEntry>();
   const textbookFiles = await collectJsonFiles(path.join(contentRoot, "textbooks"));
-  for (const file of textbookFiles) {
-    const rel = path.relative(repoRoot, file);
-    const book = await readJson<TextbookDocument>(file);
+  const textbookDocs = await mapWithConcurrency(textbookFiles, 16, async (file) => ({
+    rel: path.relative(repoRoot, file),
+    doc: await readJson<TextbookDocument>(file),
+  }));
+  for (const { rel, doc: book } of textbookDocs) {
     checkedFiles++;
     errors.push(...registry.validateById(SCHEMA_IDS.textbook, book, rel));
+    if (textbookMap.has(book.textbook_id)) {
+      errors.push(`${rel}: duplicate textbook_id "${book.textbook_id}"`);
+    }
     if (book.source_id && !sourceRegistry.has(book.source_id)) {
       errors.push(`${rel}: textbook references unknown source_id "${book.source_id}"`);
     }
-    textbookMap.set(book.textbook_id, book);
+    textbookMap.set(book.textbook_id, {
+      doc: book,
+      chapterSet: new Set(book.chapters.map((ch) => ch.chapter_no)),
+    });
   }
 
   // 5. Modules (Layer 1 & Layer 3)
   const moduleFiles = await collectJsonFiles(path.join(contentRoot, "modules"));
   const topicRegistry = new Set<string>();
   const moduleRegistry = new Map<string, ModuleDocument>();
-  for (const file of moduleFiles) {
-    const rel = path.relative(repoRoot, file);
-    const mod = await readJson<ModuleDocument>(file);
+  const moduleDocs = await mapWithConcurrency(moduleFiles, 16, async (file) => ({
+    rel: path.relative(repoRoot, file),
+    doc: await readJson<ModuleDocument>(file),
+  }));
+  for (const { rel, doc: mod } of moduleDocs) {
     checkedFiles++;
     errors.push(...registry.validateById(SCHEMA_IDS.module, mod, rel));
+    if (moduleRegistry.has(mod.module_id)) {
+      errors.push(`${rel}: duplicate module_id "${mod.module_id}"`);
+    }
     moduleRegistry.set(mod.module_id, mod);
+    for (const srcId of mod.special_reference_source_ids ?? []) {
+      if (!sourceRegistry.has(srcId)) {
+        errors.push(`${rel}: special_reference_source_ids contains unknown source_id "${srcId}"`);
+      }
+    }
     for (const topic of mod.topics) {
       if (topicRegistry.has(topic.topic_id)) {
         errors.push(`${rel}: duplicate topic_id "${topic.topic_id}"`);
@@ -294,9 +371,11 @@ export async function validateRepository(
   // 6. Lessons + citation audit
   const lessonFiles = await collectJsonFiles(path.join(contentRoot, "lessons"));
   const lessonIdsSeen = new Set<string>();
-  for (const file of lessonFiles) {
-    const rel = path.relative(repoRoot, file);
-    const lesson = await readJson<LessonDocument>(file);
+  const lessonDocs = await mapWithConcurrency(lessonFiles, 16, async (file) => ({
+    rel: path.relative(repoRoot, file),
+    doc: await readJson<LessonDocument>(file),
+  }));
+  for (const { rel, doc: lesson } of lessonDocs) {
     checkedFiles++;
     errors.push(...registry.validateById(SCHEMA_IDS.lesson, lesson, rel));
     if (lessonIdsSeen.has(lesson.lesson_id)) {
@@ -319,33 +398,26 @@ export async function validateRepository(
         errors.push(`${rel}: must_know_summary.ml[${idx}] is not Unicode NFC normalized`);
       }
     }
+    validateTextbookRefs(
+      lesson.citations.map((c) => c.location ?? {}),
+      (i) => `${rel}: citation "${lesson.citations[i]!.citation_id}"`,
+      textbookMap,
+      errors,
+      warnings,
+    );
+    const lessonCitIds = new Set<string>();
     for (const cit of lesson.citations) {
-      const tbId = cit.location?.textbook_id;
-      if (!tbId) continue;
-      const tb = textbookMap.get(tbId);
-      if (!tb) {
-        warnings.push(`${rel}: citation "${cit.citation_id}" references non-ingested textbook "${tbId}"`);
-        continue;
+      if (lessonCitIds.has(cit.citation_id)) {
+        errors.push(`${rel}: duplicate citation_id "${cit.citation_id}"`);
       }
-      const pFrom = cit.location.page_from ?? 1;
-      const pTo = cit.location.page_to ?? pFrom;
-      if (pFrom > pTo) {
-        errors.push(`${rel}: citation "${cit.citation_id}" has page_from (${pFrom}) > page_to (${pTo})`);
-      }
-      if (tb.total_pages && pTo > tb.total_pages) {
-        errors.push(`${rel}: citation "${cit.citation_id}" has page_to=${pTo} > total_pages=${tb.total_pages} of "${tbId}"`);
-      }
-      if (
-        typeof cit.location.chapter_no === "number" &&
-        !tb.chapters.some((ch) => ch.chapter_no === cit.location.chapter_no)
-      ) {
-        errors.push(
-          `${rel}: citation "${cit.citation_id}" references missing chapter_no=${cit.location.chapter_no} in "${tbId}"`,
-        );
-      }
+      lessonCitIds.add(cit.citation_id);
     }
-    const lessonCitIds = new Set(lesson.citations.map((c) => c.citation_id));
+    const mcqIdsSeen = new Set<string>();
     for (const mcq of lesson.practice_mcqs) {
+      if (mcqIdsSeen.has(mcq.mcq_id)) {
+        errors.push(`${rel}: duplicate mcq_id "${mcq.mcq_id}"`);
+      }
+      mcqIdsSeen.add(mcq.mcq_id);
       errors.push(...validateMcqOptionIntegrity(mcq, rel));
       if (mcq.option_citations) {
         for (const [optKey, cits] of Object.entries(mcq.option_citations)) {
@@ -382,11 +454,16 @@ export async function validateRepository(
   // 7. Exams (Layer 2)
   const examRegistry = new Set<string>();
   const examFiles = await collectJsonFiles(path.join(contentRoot, "exams"));
-  for (const file of examFiles) {
-    const rel = path.relative(repoRoot, file);
-    const exam = await readJson<ExamConfig>(file);
+  const examDocs = await mapWithConcurrency(examFiles, 16, async (file) => ({
+    rel: path.relative(repoRoot, file),
+    doc: await readJson<ExamConfig>(file),
+  }));
+  for (const { rel, doc: exam } of examDocs) {
     checkedFiles++;
     errors.push(...registry.validateById(SCHEMA_IDS.examConfig, exam, rel));
+    if (examRegistry.has(exam.exam_id)) {
+      errors.push(`${rel}: duplicate exam_id "${exam.exam_id}"`);
+    }
     examRegistry.add(exam.exam_id);
     for (const srcId of exam.syllabus_source_ids) {
       if (!sourceRegistry.has(srcId)) {
@@ -400,30 +477,14 @@ export async function validateRepository(
             errors.push(`${rel}: syllabus line "${line.syllabus_line_id}" references unknown topic_id "${tid}"`);
           }
         }
-        for (const tref of line.textbook_refs ?? []) {
-          if (tref.page_from > tref.page_to) {
-            errors.push(
-              `${rel}: syllabus line "${line.syllabus_line_id}" has page_from (${tref.page_from}) > page_to (${tref.page_to})`,
-            );
-          }
-          const tb = textbookMap.get(tref.textbook_id);
-          if (!tb) {
-            warnings.push(
-              `${rel}: syllabus line "${line.syllabus_line_id}" references non-ingested textbook "${tref.textbook_id}"`,
-            );
-            continue;
-          }
-          if (tb.total_pages && tref.page_to > tb.total_pages) {
-            errors.push(
-              `${rel}: syllabus line "${line.syllabus_line_id}" references page_to=${tref.page_to} > total_pages=${tb.total_pages} of "${tref.textbook_id}"`,
-            );
-          }
-          if (!tb.chapters.some((ch) => ch.chapter_no === tref.chapter_no)) {
-            errors.push(
-              `${rel}: syllabus line "${line.syllabus_line_id}" references missing chapter_no=${tref.chapter_no} in "${tref.textbook_id}"`,
-            );
-          }
-        }
+        const trefs = line.textbook_refs ?? [];
+        validateTextbookRefs(
+          trefs,
+          () => `${rel}: syllabus line "${line.syllabus_line_id}"`,
+          textbookMap,
+          errors,
+          warnings,
+        );
       }
     }
     if (exam.pattern.status === "confirmed") {
@@ -433,16 +494,30 @@ export async function validateRepository(
           `${rel}: section question_count sum (${sectionTotal}) !== pattern.total_questions (${exam.pattern.total_questions})`,
         );
       }
+      for (const sec of exam.pattern.sections) {
+        for (const modId of sec.module_ids ?? []) {
+          if (!moduleRegistry.has(modId)) {
+            errors.push(`${rel}: pattern section "${sec.section_id}" references unknown module_id "${modId}"`);
+          }
+        }
+      }
     }
   }
 
   // 8. Question Papers + Key Consistency
   const paperFiles = await collectJsonFiles(path.join(contentRoot, "papers"));
-  for (const file of paperFiles) {
-    const rel = path.relative(repoRoot, file);
-    const paper = await readJson<QuestionPaper>(file);
+  const paperIdsSeen = new Set<string>();
+  const paperDocs = await mapWithConcurrency(paperFiles, 16, async (file) => ({
+    rel: path.relative(repoRoot, file),
+    doc: await readJson<QuestionPaper>(file),
+  }));
+  for (const { rel, doc: paper } of paperDocs) {
     checkedFiles++;
     errors.push(...registry.validateById(SCHEMA_IDS.questionPaper, paper, rel));
+    if (paperIdsSeen.has(paper.paper_id)) {
+      errors.push(`${rel}: duplicate paper_id "${paper.paper_id}"`);
+    }
+    paperIdsSeen.add(paper.paper_id);
 
     for (const examId of paper.exam_ids) {
       if (!examRegistry.has(examId)) {
@@ -472,17 +547,21 @@ export async function validateRepository(
       );
     }
 
-    const actualChanged = paper.questions.filter((q) => q.key_status === "changed").length;
-    const actualCancelled = paper.questions.filter((q) => q.key_status === "cancelled").length;
-    if (actualChanged !== paper.summary.changed_count) {
-      errors.push(`${rel}: summary.changed_count (${paper.summary.changed_count}) !== actual (${actualChanged})`);
-    }
-    if (actualCancelled !== paper.summary.cancelled_count) {
-      errors.push(`${rel}: summary.cancelled_count (${paper.summary.cancelled_count}) !== actual (${actualCancelled})`);
-    }
+    let actualChanged = 0;
+    let actualCancelled = 0;
+    const paperQuestionIds = new Set<string>();
     for (const q of paper.questions) {
+      if (paperQuestionIds.has(q.question_id)) {
+        errors.push(`${rel}: duplicate question_id "${q.question_id}"`);
+      }
+      paperQuestionIds.add(q.question_id);
+      if (q.key_status === "changed") actualChanged++;
+      if (q.key_status === "cancelled") actualCancelled++;
       if (q.key_status === "cancelled" && q.final_answer !== "CANCELLED") {
         errors.push(`${rel}: question "${q.question_id}" is cancelled but final_answer is "${q.final_answer}"`);
+      }
+      if (q.key_status === "changed" && q.final_answer === "CANCELLED") {
+        errors.push(`${rel}: question "${q.question_id}" is changed but final_answer is CANCELLED`);
       }
       if (q.key_status === "unchanged" && q.final_answer === "CANCELLED") {
         errors.push(`${rel}: question "${q.question_id}" is unchanged but final_answer is CANCELLED`);
@@ -500,40 +579,36 @@ export async function validateRepository(
           errors.push(`${rel}: question "${q.question_id}" references unknown topic_id "${tid}"`);
         }
       }
-      for (const tref of q.textbook_refs ?? []) {
-        if (tref.page_from > tref.page_to) {
-          errors.push(
-            `${rel}: question "${q.question_id}" has page_from (${tref.page_from}) > page_to (${tref.page_to})`,
-          );
-        }
-        const tb = textbookMap.get(tref.textbook_id);
-        if (!tb) {
-          warnings.push(
-            `${rel}: question "${q.question_id}" references non-ingested textbook "${tref.textbook_id}"`,
-          );
-          continue;
-        }
-        if (tb.total_pages && tref.page_to > tb.total_pages) {
-          errors.push(
-            `${rel}: question "${q.question_id}" references page_to=${tref.page_to} > total_pages=${tb.total_pages} of "${tref.textbook_id}"`,
-          );
-        }
-        if (!tb.chapters.some((ch) => ch.chapter_no === tref.chapter_no)) {
-          errors.push(
-            `${rel}: question "${q.question_id}" references missing chapter_no=${tref.chapter_no} in "${tref.textbook_id}"`,
-          );
-        }
-      }
+      validateTextbookRefs(
+        q.textbook_refs ?? [],
+        () => `${rel}: question "${q.question_id}"`,
+        textbookMap,
+        errors,
+        warnings,
+      );
+    }
+    if (actualChanged !== paper.summary.changed_count) {
+      errors.push(`${rel}: summary.changed_count (${paper.summary.changed_count}) !== actual (${actualChanged})`);
+    }
+    if (actualCancelled !== paper.summary.cancelled_count) {
+      errors.push(`${rel}: summary.cancelled_count (${paper.summary.cancelled_count}) !== actual (${actualCancelled})`);
     }
   }
 
   // 9. Review & Unverified Queue Items
   const queueFiles = await collectJsonFiles(path.join(contentRoot, "queues"));
-  for (const file of queueFiles) {
-    const rel = path.relative(repoRoot, file);
-    const item = await readJson<ReviewItem>(file);
+  const queueIdsSeen = new Set<string>();
+  const queueDocs = await mapWithConcurrency(queueFiles, 16, async (file) => ({
+    rel: path.relative(repoRoot, file),
+    doc: await readJson<ReviewItem>(file),
+  }));
+  for (const { rel, doc: item } of queueDocs) {
     checkedFiles++;
     errors.push(...registry.validateById(SCHEMA_IDS.reviewItem, item, rel));
+    if (queueIdsSeen.has(item.item_id)) {
+      errors.push(`${rel}: duplicate queue item_id "${item.item_id}"`);
+    }
+    queueIdsSeen.add(item.item_id);
   }
 
   return {

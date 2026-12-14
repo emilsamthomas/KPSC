@@ -121,17 +121,34 @@ async function readJsonDir<T>(dirPath: string): Promise<T[]> {
  */
 export async function computeCoverageMatrix(
   repoRoot: string,
-  options: { contentDir?: string; generatedAt?: string } = {},
+  options: {
+    contentDir?: string;
+    generatedAt?: string;
+    preloaded?: {
+      modules?: ModuleDocument[];
+      exams?: ExamConfig[];
+      lessons?: LessonDocument[];
+      papers?: QuestionPaper[];
+    };
+  } = {},
 ): Promise<CoverageMatrixReport> {
   const contentRoot = options.contentDir
     ? path.resolve(repoRoot, options.contentDir)
     : path.join(repoRoot, "content");
 
   const [modules, exams, lessons, papers] = await Promise.all([
-    readJsonDir<ModuleDocument>(path.join(contentRoot, "modules")),
-    readJsonDir<ExamConfig>(path.join(contentRoot, "exams")),
-    readJsonDir<LessonDocument>(path.join(contentRoot, "lessons")),
-    readJsonDir<QuestionPaper>(path.join(contentRoot, "papers")),
+    options.preloaded?.modules
+      ? Promise.resolve(options.preloaded.modules)
+      : readJsonDir<ModuleDocument>(path.join(contentRoot, "modules")),
+    options.preloaded?.exams
+      ? Promise.resolve(options.preloaded.exams)
+      : readJsonDir<ExamConfig>(path.join(contentRoot, "exams")),
+    options.preloaded?.lessons
+      ? Promise.resolve(options.preloaded.lessons)
+      : readJsonDir<LessonDocument>(path.join(contentRoot, "lessons")),
+    options.preloaded?.papers
+      ? Promise.resolve(options.preloaded.papers)
+      : readJsonDir<QuestionPaper>(path.join(contentRoot, "papers")),
   ]);
 
   const topicToModule = new Map<string, string>();
@@ -233,10 +250,16 @@ export async function computeCoverageMatrix(
       }
 
       const totalLines = lines.length;
-      const linesWithTopics = lines.filter((l) => l.topic_ids.length > 0).length;
-      const linesWithLessons = lines.filter((l) => l.has_lesson).length;
-      const linesWithTextbooks = lines.filter((l) => l.textbook_pages_mapped > 0).length;
-      const linesWithQuestions = lines.filter((l) => l.past_questions_tagged > 0).length;
+      let linesWithTopics = 0;
+      let linesWithLessons = 0;
+      let linesWithTextbooks = 0;
+      let linesWithQuestions = 0;
+      for (const l of lines) {
+        if (l.topic_ids.length > 0) linesWithTopics++;
+        if (l.has_lesson) linesWithLessons++;
+        if (l.textbook_pages_mapped > 0) linesWithTextbooks++;
+        if (l.past_questions_tagged > 0) linesWithQuestions++;
+      }
 
       const examTopicIds = new Set<string>();
       for (const modId of referencedModuleIds) {

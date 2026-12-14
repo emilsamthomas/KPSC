@@ -47,6 +47,7 @@ export default function MistakeVaultIsland() {
   const [drillMode, setDrillMode] = useState<"guided" | "list">("guided");
   const [drillIndex, setDrillIndex] = useState(0);
   const [pickedById, setPickedById] = useState<Record<string, string>>({});
+  const [sessionLatchedGraduated, setSessionLatchedGraduated] = useState<Record<string, boolean>>({});
   const [revealedFlash, setRevealedFlash] = useState<Record<string, boolean>>({});
   const [revealedBookmarks, setRevealedBookmarks] = useState<Record<string, boolean>>({});
   const [feedbackBanner, setFeedbackBanner] = useState<string | null>(null);
@@ -68,6 +69,10 @@ export default function MistakeVaultIsland() {
     () => state.error_log.filter((e) => !e.graduated),
     [state.error_log],
   );
+  const drillDeckMistakes = useMemo(
+    () => state.error_log.filter((e) => !e.graduated || Boolean(sessionLatchedGraduated[e.question_id])),
+    [state.error_log, sessionLatchedGraduated],
+  );
   const graduatedMistakes = useMemo(
     () => state.error_log.filter((e) => Boolean(e.graduated)),
     [state.error_log],
@@ -87,9 +92,9 @@ export default function MistakeVaultIsland() {
   const filteredActive = useMemo(
     () =>
       moduleFilter === "all"
-        ? activeMistakes
-        : activeMistakes.filter((e) => e.module_id === moduleFilter),
-    [activeMistakes, moduleFilter],
+        ? drillDeckMistakes
+        : drillDeckMistakes.filter((e) => e.module_id === moduleFilter),
+    [drillDeckMistakes, moduleFilter],
   );
 
   const filteredBookmarks = useMemo(
@@ -108,10 +113,12 @@ export default function MistakeVaultIsland() {
   const currentMistake = filteredActive[safeDrillIdx];
 
   function handleDrillAnswer(entry: ErrorLogEntry, chosen: string) {
+    if (pickedById[entry.question_id]) return;
     const res = recordMistakeDrillAttempt(entry.question_id, chosen);
     setState(res.state);
     setPickedById((prev) => ({ ...prev, [entry.question_id]: chosen }));
     if (res.graduatedNow) {
+      setSessionLatchedGraduated((prev) => ({ ...prev, [entry.question_id]: true }));
       setFeedbackBanner(
         `🎓 Mastered & Graduated! "${entry.stem_en.slice(0, 70)}…" cleared after ${MISTAKE_GRADUATION_STREAK} consecutive correct answers.`,
       );
@@ -276,14 +283,14 @@ export default function MistakeVaultIsland() {
               const isPicked = picked === opt;
               const isCorrect = entry.correct_option === opt;
               let bg = "var(--surface)";
-              let border = "1px solid #cbd5e1";
+              let border = "1px solid var(--border-subtle)";
               if (picked) {
                 if (isCorrect) {
-                  bg = "#dcfce7";
-                  border = "1px solid #16a34a";
+                  bg = "var(--ok-bg)";
+                  border = "1px solid var(--ok-border)";
                 } else if (isPicked) {
-                  bg = "#fee2e2";
-                  border = "1px solid #dc2626";
+                  bg = "var(--err-bg)";
+                  border = "1px solid var(--err-border)";
                 }
               }
               return (
@@ -291,7 +298,8 @@ export default function MistakeVaultIsland() {
                   type="button"
                   class="btn"
                   key={opt}
-                  style={`text-align:left; background:${bg}; border:${border};`}
+                  disabled={Boolean(picked)}
+                  style={`text-align:left; background:${bg}; border:${border}; opacity:1;`}
                   onClick={() => handleDrillAnswer(entry, opt)}
                 >
                   <strong>({opt})</strong> {optLabel(entry.options![opt])}
@@ -331,7 +339,7 @@ export default function MistakeVaultIsland() {
         )}
 
         {(picked || flashRevealed) && (
-          <div style="margin-top:0.65rem; padding:0.65rem 0.8rem; background:#f8fafc; border:1px solid var(--border); border-radius:8px; font-size:0.88rem;">
+          <div style="margin-top:0.65rem; padding:0.65rem 0.8rem; background:var(--surface-subtle); border:1px solid var(--border); border-radius:8px; font-size:0.88rem;">
             <div>
               <strong>Official Key ({entry.correct_option}):</strong> {entry.correct_text_en}
               {entry.correct_text_ml && entry.correct_text_ml !== entry.correct_text_en && (
@@ -360,13 +368,13 @@ export default function MistakeVaultIsland() {
         <div class="grid" style="grid-template-columns:repeat(auto-fit, minmax(150px, 1fr));">
           <div style="border:1px solid var(--border); border-radius:8px; padding:0.7rem;">
             <div style="font-size:0.8rem; color:var(--muted);">Active Mistakes</div>
-            <div style="font-size:1.45rem; font-weight:800; color:#b45309;">
+            <div style="font-size:1.45rem; font-weight:800; color:var(--warn-text);">
               {hydrated ? activeMistakes.length : "—"}
             </div>
           </div>
           <div style="border:1px solid var(--border); border-radius:8px; padding:0.7rem;">
             <div style="font-size:0.8rem; color:var(--muted);">Graduated (2x Right)</div>
-            <div style="font-size:1.45rem; font-weight:800; color:#15803d;">
+            <div style="font-size:1.45rem; font-weight:800; color:var(--ok-text);">
               {hydrated ? graduatedMistakes.length : "—"}
             </div>
           </div>
@@ -452,7 +460,7 @@ export default function MistakeVaultIsland() {
       </div>
 
       {feedbackBanner && (
-        <div class="card" role="status" style="background:#f0fdf4; border-color:#86efac; font-weight:600; font-size:0.9rem;">
+        <div class="card" role="status" style="background:var(--surface-tint-ok); border-color:var(--ok-border); font-weight:600; font-size:0.9rem;">
           {feedbackBanner}
         </div>
       )}
@@ -487,13 +495,24 @@ export default function MistakeVaultIsland() {
                 type="button"
                 class="btn btn-primary"
                 onClick={() => {
+                  const curId = currentMistake.question_id;
+                  const wasLatched = Boolean(sessionLatchedGraduated[curId]);
                   setFeedbackBanner(null);
                   setPickedById((prev) => {
                     const copy = { ...prev };
-                    delete copy[currentMistake.question_id];
+                    delete copy[curId];
                     return copy;
                   });
-                  setDrillIndex((i) => (i + 1 >= filteredActive.length ? 0 : i + 1));
+                  if (wasLatched) {
+                    setSessionLatchedGraduated((prev) => {
+                      const copy = { ...prev };
+                      delete copy[curId];
+                      return copy;
+                    });
+                    setDrillIndex((i) => (i >= filteredActive.length - 1 ? 0 : i));
+                  } else {
+                    setDrillIndex((i) => (i + 1 >= filteredActive.length ? 0 : i + 1));
+                  }
                 }}
               >
                 Next Mistake →
@@ -582,7 +601,7 @@ export default function MistakeVaultIsland() {
                     </div>
 
                     {shown && (
-                      <div style="padding:0.6rem 0.75rem; background:#f8fafc; border-radius:8px; border:1px solid var(--border); font-size:0.88rem; margin-bottom:0.55rem;">
+                      <div style="padding:0.6rem 0.75rem; background:var(--surface-subtle); border-radius:8px; border:1px solid var(--border); font-size:0.88rem; margin-bottom:0.55rem;">
                         <strong>({bm.correct_option}) {bm.correct_text_en}</strong>
                         {bm.explanation_en && <p style="margin:0.3rem 0 0;">{bm.explanation_en}</p>}
                         {bm.explanation_ml && bm.explanation_ml !== bm.explanation_en && (
@@ -600,7 +619,7 @@ export default function MistakeVaultIsland() {
                         onChange={(e) =>
                           setState(updateBookmarkNote(bm.question_id, (e.target as HTMLInputElement).value))
                         }
-                        style="width:100%; margin-top:0.2rem; padding:0.38rem 0.55rem; border:1px solid #cbd5e1; border-radius:6px;"
+                        style="width:100%; margin-top:0.2rem; padding:0.38rem 0.55rem; border:1px solid var(--border-subtle); border-radius:6px;"
                       />
                     </label>
                   </article>
@@ -635,7 +654,7 @@ export default function MistakeVaultIsland() {
                   </button>
                 </div>
                 <p style="margin:0 0 0.25rem; font-weight:600;">{g.stem_en}</p>
-                <div style="font-size:0.88rem; color:#15803d;">
+                <div style="font-size:0.88rem; color:var(--ok-text);">
                   Key ({g.correct_option}): {g.correct_text_en}
                 </div>
               </article>
@@ -676,7 +695,7 @@ export default function MistakeVaultIsland() {
               value={pasteJson}
               onInput={(e) => setPasteJson((e.target as HTMLTextAreaElement).value)}
               placeholder='Paste JSON starting with { "version": 2, ... }'
-              style="width:100%; padding:0.5rem; border:1px solid #cbd5e1; border-radius:8px; font:inherit; font-size:0.84rem;"
+              style="width:100%; padding:0.5rem; border:1px solid var(--border-subtle); border-radius:8px; font:inherit; font-size:0.84rem;"
             />
             <div style="margin-top:0.45rem;">
               <button

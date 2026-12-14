@@ -148,8 +148,8 @@
           },
           "last_appeared_year": {
             "type": ["integer", "null"],
-            "minimum": 2010,
-            "maximum": 2030
+            "minimum": 1990,
+            "maximum": 2100
           },
           "self_audited": { "type": "boolean" },
           "confidence": {

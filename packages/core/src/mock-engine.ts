@@ -1,3 +1,7 @@
+import {
+  STRONG_ACCURACY_THRESHOLD,
+  WEAK_ACCURACY_THRESHOLD,
+} from "./study-state.ts";
 import type {
   BilingualText,
   CancelledQuestionPolicy,
@@ -84,7 +88,9 @@ export interface WeakTopicInsight {
 
 function roundTo(value: number, precision: number): number {
   const factor = Math.pow(10, precision);
-  return Math.round((value + Number.EPSILON) * factor) / factor;
+  const scaled = value * factor;
+  const nudge = scaled >= 0 ? 1e-12 : -1e-12;
+  return Math.round(scaled + nudge) / factor;
 }
 
 /**
@@ -186,9 +192,10 @@ export function scoreMockAttempt(
   let maxMarks: number;
 
   if (cfg.cancelled_question_policy === "award_full_marks") {
-    grossMarks = roundTo(baseGross + cancelled * mpq, prec);
+    const rawWithCancelled = baseGross + cancelled * mpq;
+    grossMarks = roundTo(rawWithCancelled, prec);
     penaltyMarks = roundTo(basePenalty, prec);
-    netScore = roundTo(grossMarks - basePenalty, prec);
+    netScore = roundTo(rawWithCancelled - basePenalty, prec);
     maxMarks = roundTo(total * mpq, prec);
   } else if (cfg.cancelled_question_policy === "exclude_reduce_max_marks") {
     grossMarks = roundTo(baseGross, prec);
@@ -233,23 +240,35 @@ export function assembleExamMock(
   pool: MockQuestionItem[],
   options: { maxQuestions?: number } = {},
 ): AssembledMock {
-  const targetQuestions =
-    options.maxQuestions ??
-    (exam.pattern.status === "confirmed" ? exam.pattern.total_questions : Math.min(25, pool.length));
-  const durationMinutes = exam.pattern.status === "confirmed" ? exam.pattern.duration_minutes : 30;
+  const rawTarget =
+    typeof options.maxQuestions === "number" && Number.isFinite(options.maxQuestions)
+      ? Math.max(0, Math.floor(options.maxQuestions))
+      : exam.pattern.status === "confirmed"
+        ? exam.pattern.total_questions
+        : Math.min(25, pool.length);
+  const targetQuestions = Math.min(rawTarget, pool.length);
+  const rawDuration = exam.pattern.status === "confirmed" ? exam.pattern.duration_minutes : 30;
+  const durationMinutes = Number.isFinite(rawDuration) && rawDuration > 0 ? rawDuration : 30;
 
   const picked: MockQuestionItem[] = [];
   const usedIds = new Set<string>();
 
   if (exam.pattern.status === "confirmed") {
+    const byModule = new Map<string, MockQuestionItem[]>();
+    for (const q of pool) {
+      if (!q.module_id) continue;
+      const list = byModule.get(q.module_id);
+      if (list) list.push(q);
+      else byModule.set(q.module_id, [q]);
+    }
     for (const sec of exam.pattern.sections) {
-      const secMods = new Set(sec.module_ids);
       const secLimit = Math.min(sec.question_count, Math.max(0, targetQuestions - picked.length));
       let added = 0;
-      for (const q of pool) {
+      for (const modId of sec.module_ids ?? []) {
         if (added >= secLimit) break;
-        if (usedIds.has(q.question_id)) continue;
-        if (q.module_id && secMods.has(q.module_id)) {
+        for (const q of byModule.get(modId) ?? []) {
+          if (added >= secLimit) break;
+          if (usedIds.has(q.question_id)) continue;
           picked.push(q);
           usedIds.add(q.question_id);
           added++;
@@ -286,8 +305,8 @@ export function detectWeakTopics(
   lessons: LessonDocument[] = [],
   thresholds: { weakBelow?: number; strongAtOrAbove?: number } = {},
 ): WeakTopicInsight[] {
-  const weakBelow = thresholds.weakBelow ?? 0.6;
-  const strongAt = thresholds.strongAtOrAbove ?? 0.8;
+  const weakBelow = thresholds.weakBelow ?? WEAK_ACCURACY_THRESHOLD;
+  const strongAt = thresholds.strongAtOrAbove ?? STRONG_ACCURACY_THRESHOLD;
 
   const lessonsByTopic = new Map<string, string[]>();
   for (const lesson of lessons) {

@@ -1,5 +1,5 @@
-import { useMemo, useState } from "preact/hooks";
-import { buildExamCalendarIcs, type ExamCalendarEntry } from "../../../../packages/core/src/calendar-ics.ts";
+import { useEffect, useMemo, useState } from "preact/hooks";
+import { buildExamCalendarIcs, type ExamCalendarEntry } from "@kpsc/core/calendar-ics";
 
 interface Props {
   curatedAt: string;
@@ -8,17 +8,20 @@ interface Props {
   entries: ExamCalendarEntry[];
 }
 
-function daysUntil(isoDate: string | null): number | null {
-  if (!isoDate) return null;
-  const now = new Date();
-  const todayUtc = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+function daysUntil(isoDate: string | null, todayUtcMs: number | null): number | null {
+  if (!isoDate || todayUtcMs === null) return null;
   const [y, m, d] = isoDate.split("-").map(Number);
   const targetUtc = Date.UTC(y, m - 1, d);
-  return Math.round((targetUtc - todayUtc) / 86_400_000);
+  return Math.round((targetUtc - todayUtcMs) / 86_400_000);
 }
 
-function formatCountdown(days: number | null, label: string): { text: string; tone: "urgent" | "ok" | "muted" } {
-  if (days === null) return { text: "Date TBA", tone: "muted" };
+function formatCountdown(
+  days: number | null,
+  label: string,
+  hasDate: boolean,
+): { text: string; tone: "urgent" | "ok" | "muted" } {
+  if (!hasDate) return { text: "Date TBA", tone: "muted" };
+  if (days === null) return { text: `${label}: Scheduled`, tone: "ok" };
   if (days < 0) return { text: `${label}: closed (${Math.abs(days)}d ago)`, tone: "muted" };
   if (days === 0) return { text: `${label}: TODAY`, tone: "urgent" };
   if (days <= 7) return { text: `${label} in ${days}d`, tone: "urgent" };
@@ -46,6 +49,12 @@ export default function ExamCalendarIsland({
 }: Props) {
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState<"all" | "application" | "confirmation" | "exam_scheduled">("all");
+  const [todayUtcMs, setTodayUtcMs] = useState<number | null>(null);
+
+  useEffect(() => {
+    const now = new Date();
+    setTodayUtcMs(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()));
+  }, []);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -61,7 +70,7 @@ export default function ExamCalendarIsland({
     <section aria-label="KPSC Exam Calendar">
       <div
         class="card"
-        style="background:var(--warn-bg);color:var(--warn-text);border-color:#fcd34d"
+        style="background:var(--warn-bg);color:var(--warn-text);border-color:var(--warn-border)"
       >
         <strong>Manually curated dates (last checked {curatedAt}):</strong>{" "}
         Always verify official deadlines, confirmation windows, and exam schedules directly on{" "}
@@ -109,12 +118,13 @@ export default function ExamCalendarIsland({
 
       <div class="grid">
         {filtered.map((entry) => {
-          const lastDays = daysUntil(entry.last_date);
-          const examDays = daysUntil(entry.exam_date);
-          const primaryCountdown =
-            lastDays !== null && lastDays >= 0
-              ? formatCountdown(lastDays, entry.window_type === "confirmation" ? "Confirm" : "Last date")
-              : formatCountdown(examDays, "Exam");
+          const lastDays = daysUntil(entry.last_date, todayUtcMs);
+          const examDays = daysUntil(entry.exam_date, todayUtcMs);
+          const primaryCountdown = entry.last_date
+            ? todayUtcMs === null || (lastDays !== null && lastDays >= 0)
+              ? formatCountdown(lastDays, entry.window_type === "confirmation" ? "Confirm" : "Last date", true)
+              : formatCountdown(examDays, "Exam", Boolean(entry.exam_date))
+            : formatCountdown(examDays, "Exam", Boolean(entry.exam_date));
 
           const badgeClass =
             primaryCountdown.tone === "urgent"

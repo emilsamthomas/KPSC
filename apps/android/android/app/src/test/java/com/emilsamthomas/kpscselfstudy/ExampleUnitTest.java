@@ -1,13 +1,11 @@
-package com.getcapacitor.myapp;
+package com.emilsamthomas.kpscselfstudy;
 
 import static org.junit.Assert.*;
 
 import org.junit.Test;
 
 /**
- * Example local unit test, which will execute on the development machine (host).
- *
- * @see <a href="http://d.android.com/tools/testing">Testing documentation</a>
+ * Local unit test for KPSC Self-Study Android module.
  */
 public class ExampleUnitTest {
 

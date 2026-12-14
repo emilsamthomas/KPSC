@@ -11,6 +11,62 @@ interface SearchHit {
 const STATIC_STUDIO_HITS: SearchHit[] = [
   {
     kind: "Studio",
+    title: "Timed KPSC Mock Tests (100 Q · 75 min)",
+    subtitle: "Official tier-1 pattern mocks with +1 / −1/3 negative marking & cutoff verdict",
+    href: "/mocks/",
+    haystack: "mock test timed ldc lgs cpo veo si omr 100 questions മോക്ക് ടെസ്റ്റ്",
+  },
+  {
+    kind: "Studio",
+    title: "SM-2 Spaced Repetition Flashcards",
+    subtitle: "600+ active-recall flashcards with scientific SuperMemo-2 scheduling",
+    href: "/flashcards/",
+    haystack: "flashcards sm2 spaced repetition active recall memory ഫ്ലാഷ്കാർഡ്",
+  },
+  {
+    kind: "Studio",
+    title: "All 56 KPSC Study Lessons",
+    subtitle: "5-Line Must Know, Key Facts, Mnemonics, SCERT citations & practice MCQs",
+    href: "/lessons/",
+    haystack: "lessons notes modules syllabus kerala renaissance constitution history science പാഠങ്ങൾ",
+  },
+  {
+    kind: "Studio",
+    title: "SCERT & NCERT Textbook Reader (72 Books)",
+    subtitle: "Full-text search across 9,855 SCERT Kerala & NCERT pages (Malayalam + English)",
+    href: "/library/",
+    haystack: "textbook library scert ncert std 5 6 7 8 9 10 plus one two reader പാഠപുസ്തകം",
+  },
+  {
+    kind: "Studio",
+    title: "Past KPSC Question Papers (154 Papers · 2014–2026)",
+    subtitle: "Official question archive with Provisional vs Final Answer Key diff & explanations",
+    href: "/papers/",
+    haystack: "past papers previous question paper archive final key diff ചോദ്യപേപ്പർ",
+  },
+  {
+    kind: "Studio",
+    title: "Topic-Wise Practice Bank (2,400+ MCQs)",
+    subtitle: "Filter by module, difficulty, or PYQ repeat year with +1 / −1/3 scoring",
+    href: "/practice/",
+    haystack: "topic practice mcq bank drill questions പരിശീലനം",
+  },
+  {
+    kind: "Studio",
+    title: "Current Affairs 2026 Hub (Daily + Static)",
+    subtitle: "Daily PIB/Akashvani India & Kerala news bulletins + curated 2026 KPSC topics",
+    href: "/current-affairs/",
+    haystack: "current affairs 2026 news pib akashvani awards budget ആനുകാലികം",
+  },
+  {
+    kind: "Studio",
+    title: "KPSC Exam & Application Calendar (.ics)",
+    subtitle: "Notification last dates, confirmation windows, exam dates & Google Calendar export",
+    href: "/calendar/",
+    haystack: "exam calendar schedule last date confirmation ics notification കലണ്ടർ",
+  },
+  {
+    kind: "Studio",
     title: "Statement-Type & Assertion-Reason Drills",
     subtitle: "Multi-statement (i)-(iv), Assertion-Reason, Match List I/II & Repeated 2x+ traps",
     href: "/drills/",
@@ -39,17 +95,17 @@ const STATIC_STUDIO_HITS: SearchHit[] = [
   },
   {
     kind: "Studio",
-    title: "Install KPSC Self-Study App (PWA)",
-    subtitle: "Install free Android/Desktop app icon & check offline readiness cache",
+    title: "Install KPSC Self-Study App (PWA & Android APK)",
+    subtitle: "Install free Android APK or desktop PWA & check offline readiness cache",
     href: "/app/",
-    haystack: "install app pwa android ios home screen offline cache icon apk",
+    haystack: "install app pwa android ios home screen offline cache icon apk update",
   },
   {
     kind: "Studio",
     title: "Today's Adaptive Mission & Study Planner",
-    subtitle: "Error-driven daily queue, 70% readiness score, auto review cards & sync",
+    subtitle: "Error-driven daily queue, 70% readiness score, auto review cards & optional cloud sync",
     href: "/planner/",
-    haystack: "planner today mission readiness mistake notebook error log backup sync",
+    haystack: "planner today mission readiness error log backup cloud sync",
   },
   {
     kind: "Studio",
@@ -84,9 +140,21 @@ export default function GlobalSearchIsland() {
   const [items, setItems] = useState<SearchHit[]>(STATIC_STUDIO_HITS);
   const [loaded, setLoaded] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [loadError, setLoadError] = useState("");
   const inputRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
+    const win = window as unknown as { __kpscSearchPending?: boolean };
+    if (win.__kpscSearchPending) {
+      win.__kpscSearchPending = false;
+      setOpen(true);
+    }
+
+    function onOpenEvent() {
+      win.__kpscSearchPending = false;
+      setOpen(true);
+    }
+
     function onKey(e: KeyboardEvent) {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
@@ -95,184 +163,194 @@ export default function GlobalSearchIsland() {
         setOpen(false);
       }
     }
+
+    window.addEventListener("kpsc:open-search", onOpenEvent);
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    return () => {
+      window.removeEventListener("kpsc:open-search", onOpenEvent);
+      window.removeEventListener("keydown", onKey);
+    };
   }, []);
+
+  async function loadSearchCatalog(): Promise<void> {
+    if (loaded || loading) return;
+    setLoading(true);
+    setLoadError("");
+    try {
+      const [shellRes, tbRes] = await Promise.all([
+        fetch("/data/index-shell.json"),
+        fetch("/data/textbooks/index.json").catch(() => null),
+      ]);
+      if (!shellRes.ok) {
+        setLoadError(`Could not load full catalog (HTTP ${shellRes.status}). Showing studio shortcuts.`);
+        return;
+      }
+      const built: SearchHit[] = [...STATIC_STUDIO_HITS];
+      const shell = (await shellRes.json()) as {
+        lessons?: Array<{ lesson_id: string; module_id: string; topic_id: string; title: { en?: string; ml?: string } }>;
+        papers?: Array<{ paper_id: string; year: number; question_paper_code: string; exam_ids: string[] }>;
+        coverage?: { exams?: Array<{ exam_id: string; level: string; title: { en?: string; ml?: string } }> };
+        current_affairs?: { daily?: { items?: Array<{ title_en?: string; title_ml?: string; category?: string }> } };
+      };
+      for (const l of shell.lessons ?? []) {
+        const en = l.title.en ?? l.lesson_id;
+        const ml = l.title.ml ?? "";
+        built.push({
+          kind: "Lesson",
+          title: en,
+          subtitle: ml || l.module_id,
+          href: `/lessons/${l.lesson_id}/`,
+          haystack: norm(`${en} ${ml} ${l.module_id} ${l.topic_id}`),
+        });
+      }
+      for (const p of shell.papers ?? []) {
+        const label = `${p.year} · ${p.question_paper_code} (${p.paper_id.replace(/-/g, " ")})`;
+        built.push({
+          kind: "Paper",
+          title: label,
+          subtitle: `Exams: ${p.exam_ids.join(", ")}`,
+          href: `/papers/${p.paper_id}/`,
+          haystack: norm(`${p.paper_id} ${p.question_paper_code} ${p.year} ${p.exam_ids.join(" ")}`),
+        });
+      }
+      for (const ex of shell.coverage?.exams ?? []) {
+        const en = ex.title.en ?? ex.exam_id;
+        const ml = ex.title.ml ?? "";
+        built.push({
+          kind: "Exam",
+          title: en,
+          subtitle: `${ex.level}${ml ? ` · ${ml}` : ""}`,
+          href: `/exams/${encodeURIComponent(ex.exam_id)}/`,
+          haystack: norm(`${ex.exam_id} ${en} ${ml} ${ex.level}`),
+        });
+      }
+      for (const ca of (shell.current_affairs?.daily?.items ?? []).slice(0, 25)) {
+        const en = ca.title_en ?? ca.title_ml ?? "";
+        if (!en) continue;
+        built.push({
+          kind: "CA 2026",
+          title: en,
+          subtitle: ca.title_ml || ca.category || "Daily Current Affairs",
+          href: "/current-affairs/",
+          haystack: norm(`${en} ${ca.title_ml ?? ""} ${ca.category ?? ""}`),
+        });
+      }
+      if (tbRes && tbRes.ok) {
+        const tbJson = (await tbRes.json()) as {
+          textbooks?: Array<{ textbook_id: string; board?: string; class_level: number | string; subject: { en?: string; ml?: string }; medium: string; indexed_pages: number }>;
+        };
+        for (const tb of tbJson.textbooks ?? []) {
+          const bTag = tb.board === "ncert" ? "NCERT" : "SCERT";
+          const title = `${bTag} Std ${tb.class_level} ${tb.subject.en ?? tb.textbook_id} (${tb.medium.toUpperCase()})`;
+          built.push({
+            kind: "SCERT",
+            title,
+            subtitle: `${tb.subject.ml ?? ""} · ${tb.indexed_pages} indexed pages`,
+            href: `/library/?book=${encodeURIComponent(tb.textbook_id)}`,
+            haystack: norm(`${title} ${tb.subject.ml ?? ""} ${tb.textbook_id}`),
+          });
+        }
+      }
+      setItems(built);
+      setLoaded(true);
+    } catch {
+      setLoadError("Offline or network error loading full catalog. Showing cached studio shortcuts.");
+    } finally {
+      setLoading(false);
+    }
+  }
 
   useEffect(() => {
     if (!open) return;
     setTimeout(() => inputRef.current?.focus(), 40);
-    if (loaded || loading) return;
-    setLoading(true);
-    void (async () => {
-      try {
-        const [shellRes, tbRes] = await Promise.all([
-          fetch("/data/index-shell.json"),
-          fetch("/data/textbooks/index.json").catch(() => null),
-        ]);
-        const built: SearchHit[] = [...STATIC_STUDIO_HITS];
-        if (shellRes.ok) {
-          const shell = (await shellRes.json()) as {
-            lessons?: Array<{ lesson_id: string; module_id: string; topic_id: string; title: { en?: string; ml?: string } }>;
-            papers?: Array<{ paper_id: string; year: number; question_paper_code: string; exam_ids: string[] }>;
-            coverage?: { exams?: Array<{ exam_id: string; level: string; title: { en?: string; ml?: string } }> };
-            current_affairs?: { daily?: { items?: Array<{ title_en?: string; title_ml?: string; category?: string }> } };
-          };
-          for (const l of shell.lessons ?? []) {
-            const en = l.title.en ?? l.lesson_id;
-            const ml = l.title.ml ?? "";
-            built.push({
-              kind: "Lesson",
-              title: en,
-              subtitle: ml || l.module_id,
-              href: `/lessons/${l.lesson_id}/`,
-              haystack: norm(`${en} ${ml} ${l.module_id} ${l.topic_id}`),
-            });
-          }
-          for (const p of shell.papers ?? []) {
-            const label = `${p.year} · ${p.question_paper_code} (${p.paper_id.replace(/-/g, " ")})`;
-            built.push({
-              kind: "Paper",
-              title: label,
-              subtitle: `Exams: ${p.exam_ids.join(", ")}`,
-              href: `/papers/${p.paper_id}/`,
-              haystack: norm(`${p.paper_id} ${p.question_paper_code} ${p.year} ${p.exam_ids.join(" ")}`),
-            });
-          }
-          for (const ex of shell.coverage?.exams ?? []) {
-            const en = ex.title.en ?? ex.exam_id;
-            const ml = ex.title.ml ?? "";
-            built.push({
-              kind: "Exam",
-              title: en,
-              subtitle: `${ex.level}${ml ? ` · ${ml}` : ""}`,
-              href: `/exams/${encodeURIComponent(ex.exam_id)}/`,
-              haystack: norm(`${ex.exam_id} ${en} ${ml} ${ex.level}`),
-            });
-          }
-          for (const ca of (shell.current_affairs?.daily?.items ?? []).slice(0, 25)) {
-            const en = ca.title_en ?? ca.title_ml ?? "";
-            if (!en) continue;
-            built.push({
-              kind: "CA 2026",
-              title: en,
-              subtitle: ca.title_ml || ca.category || "Daily Current Affairs",
-              href: "/current-affairs/",
-              haystack: norm(`${en} ${ca.title_ml ?? ""} ${ca.category ?? ""}`),
-            });
-          }
-        }
-        if (tbRes && tbRes.ok) {
-          const tbJson = (await tbRes.json()) as {
-            textbooks?: Array<{ textbook_id: string; board?: string; class_level: number; subject: { en?: string; ml?: string }; medium: string; indexed_pages: number }>;
-          };
-          for (const tb of tbJson.textbooks ?? []) {
-            const bTag = tb.board === "ncert" ? "NCERT" : "SCERT";
-            const title = `${bTag} Std ${tb.class_level} ${tb.subject.en ?? tb.textbook_id} (${tb.medium.toUpperCase()})`;
-            built.push({
-              kind: "SCERT",
-              title,
-              subtitle: `${tb.subject.ml ?? ""} · ${tb.indexed_pages} indexed pages`,
-              href: `/library/?book=${encodeURIComponent(tb.textbook_id)}`,
-              haystack: norm(`${title} ${tb.subject.ml ?? ""} ${tb.textbook_id}`),
-            });
-          }
-        }
-        setItems(built);
-        setLoaded(true);
-      } finally {
-        setLoading(false);
-      }
-    })();
+    if (!loaded && !loading) {
+      void loadSearchCatalog();
+    }
   }, [open, loaded, loading]);
 
   const results = useMemo(() => {
     const q = norm(query).trim();
-    if (!q) return items.slice(0, 10);
+    if (!q) return items.slice(0, 12);
     const toks = q.split(/\s+/).filter(Boolean);
     return items.filter((it) => toks.every((t) => it.haystack.includes(t))).slice(0, 16);
   }, [query, items]);
 
-  return (
-    <>
-      <button
-        type="button"
-        class="btn search-trigger"
-        onClick={() => setOpen(true)}
-        aria-label="Search lessons, past papers, SCERT books, and tools (Ctrl+K)"
-        title="Global Search (Ctrl+K)"
-      >
-        🔍 Search <kbd class="search-kbd">Ctrl+K</kbd>
-      </button>
+  if (!open) return null;
 
-      {open && (
-        <div
-          class="search-backdrop"
-          role="dialog"
-          aria-modal="true"
-          aria-label="Global KPSC Self-Study Search"
-          onClick={(e) => {
-            if (e.target === e.currentTarget) setOpen(false);
-          }}
-        >
-          <div class="search-modal">
-            <div style="display:flex; gap:0.5rem; align-items:center; border-bottom:1px solid var(--border); padding-bottom:0.65rem;">
-              <input
-                ref={inputRef}
-                type="search"
-                value={query}
-                onInput={(e) => setQuery((e.target as HTMLInputElement).value)}
-                placeholder="Search Lessons, 150+ Papers, SCERT & NCERT Books, Mistake Vault (EN / മലയാളം)…"
-                style="flex:1; min-width:0; font-size:0.98rem; padding:0.55rem 0.75rem;"
-              />
-              <button type="button" class="btn" style="flex-shrink:0;" onClick={() => setOpen(false)}>
-                Esc
+  return (
+    <div
+      class="search-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Global KPSC Self-Study Search"
+      onClick={(e) => {
+        if (e.target === e.currentTarget) setOpen(false);
+      }}
+    >
+      <div class="search-modal">
+        <div style="display:flex; gap:0.5rem; align-items:center; border-bottom:1px solid var(--border); padding-bottom:0.65rem;">
+          <input
+            ref={inputRef}
+            type="search"
+            value={query}
+            onInput={(e) => setQuery((e.target as HTMLInputElement).value)}
+            placeholder="Search Lessons, 150+ Papers, SCERT & NCERT Books, Mistake Vault (EN / മലയാളം)…"
+            style="flex:1; min-width:0; font-size:0.98rem; padding:0.55rem 0.75rem;"
+          />
+          <button type="button" class="btn" style="flex-shrink:0;" onClick={() => setOpen(false)}>
+            Esc
+          </button>
+        </div>
+
+        <div style="max-height:60vh; overflow-y:auto; overflow-x:hidden; margin-top:0.65rem; display:grid; grid-template-columns:minmax(0, 1fr); gap:0.4rem;">
+          {loading && (
+            <p style="margin:0.5rem 0; color:var(--muted); font-size:0.88rem;">Indexing platform catalog…</p>
+          )}
+          {loadError && (
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; padding:0.45rem 0.6rem; border-radius:8px; background:var(--warn-bg); color:var(--warn-text); font-size:0.82rem;">
+              <span>{loadError}</span>
+              <button type="button" class="btn" style="padding:0.2rem 0.5rem; min-height:auto;" onClick={() => void loadSearchCatalog()}>
+                Retry
               </button>
             </div>
-
-            <div style="max-height:60vh; overflow-y:auto; overflow-x:hidden; margin-top:0.65rem; display:grid; grid-template-columns:minmax(0, 1fr); gap:0.4rem;">
-              {loading && (
-                <p style="margin:0.5rem 0; color:var(--muted); font-size:0.88rem;">Indexing platform catalog…</p>
-              )}
-              {!loading && results.length === 0 && (
-                <p style="margin:0.5rem 0; color:var(--muted); font-size:0.9rem;">
-                  No instant matches for “{query}”. Try searching inside{" "}
-                  <a href={`/library/?q=${encodeURIComponent(query)}`}>SCERT Textbook Reader →</a>
-                </p>
-              )}
-              {results.map((hit, idx) => (
-                <a
-                  key={`${hit.href}-${idx}`}
-                  href={hit.href}
-                  class="search-hit-row"
-                  onClick={() => setOpen(false)}
-                >
-                  <span
-                    class={`badge ${
-                      hit.kind === "Studio"
-                        ? "badge-gold"
-                        : hit.kind === "SCERT"
-                          ? "badge-cite"
-                          : hit.kind === "Paper"
-                            ? "badge-ok"
-                            : "badge-accent"
-                    }`}
-                  >
-                    {hit.kind}
-                  </span>
-                  <div style="min-width:0; flex:1;">
-                    <div style="font-weight:700; color:var(--text); font-size:0.92rem; overflow-wrap:anywhere;">{hit.title}</div>
-                    <div style="font-size:0.82rem; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
-                      {hit.subtitle}
-                    </div>
-                  </div>
-                  <span style="color:var(--accent); font-weight:700; flex-shrink:0;">→</span>
-                </a>
-              ))}
-            </div>
-          </div>
+          )}
+          {!loading && results.length === 0 && (
+            <p style="margin:0.5rem 0; color:var(--muted); font-size:0.9rem;">
+              No instant matches for “{query}”. Try searching inside{" "}
+              <a href={`/library/?q=${encodeURIComponent(query)}`}>SCERT Textbook Reader →</a>
+            </p>
+          )}
+          {results.map((hit, idx) => (
+            <a
+              key={`${hit.href}-${idx}`}
+              href={hit.href}
+              class="search-hit-row"
+              onClick={() => setOpen(false)}
+            >
+              <span
+                class={`badge ${
+                  hit.kind === "Studio"
+                    ? "badge-gold"
+                    : hit.kind === "SCERT"
+                      ? "badge-cite"
+                      : hit.kind === "Paper"
+                        ? "badge-ok"
+                        : "badge-accent"
+                }`}
+              >
+                {hit.kind}
+              </span>
+              <div style="min-width:0; flex:1;">
+                <div style="font-weight:700; color:var(--text); font-size:0.92rem; overflow-wrap:anywhere;">{hit.title}</div>
+                <div style="font-size:0.82rem; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
+                  {hit.subtitle}
+                </div>
+              </div>
+              <span style="color:var(--accent); font-weight:700; flex-shrink:0;">→</span>
+            </a>
+          ))}
         </div>
-      )}
-    </>
+      </div>
+    </div>
   );
 }

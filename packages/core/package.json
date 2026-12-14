@@ -9,6 +9,12 @@
     "./sm2": "./src/sm2.ts",
     "./mock-engine": "./src/mock-engine.ts",
     "./planner": "./src/planner.ts",
-    "./progress-sync": "./src/progress-sync.ts"
+    "./progress-sync": "./src/progress-sync.ts",
+    "./study-state": "./src/study-state.ts",
+    "./calendar-ics": "./src/calendar-ics.ts"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
   }
 }

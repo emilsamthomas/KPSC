@@ -4,6 +4,27 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { evaluateCitationAudit } from "../citations.ts";
 import type { LessonDocument, SourceDocument, SourceHierarchyConfig } from "../types.ts";
+import { validateMcqOptionIntegrity } from "../validator.ts";
+
+async function collectJsonFiles(dirPath: string): Promise<string[]> {
+  const out: string[] = [];
+  let entries;
+  try {
+    entries = await readdir(dirPath, { withFileTypes: true });
+  } catch (err) {
+    if ((err as NodeJS.ErrnoException).code === "ENOENT") return out;
+    throw err;
+  }
+  for (const e of entries) {
+    const full = path.join(dirPath, e.name);
+    if (e.isDirectory()) {
+      out.push(...(await collectJsonFiles(full)));
+    } else if (e.isFile() && e.name.endsWith(".json")) {
+      out.push(full);
+    }
+  }
+  return out;
+}
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const defaultRepoRoot = path.resolve(__dirname, "../../../..");
@@ -57,10 +78,10 @@ export async function verifyLessonFile(
   const lesson = JSON.parse(raw) as LessonDocument;
 
   const sourcesDir = path.join(repoRoot, "content", "sources");
-  const sourceFiles = (await readdir(sourcesDir)).filter((f) => f.endsWith(".json"));
+  const sourceFiles = await collectJsonFiles(sourcesDir);
   const sourcesById = new Map<string, SourceDocument>();
   for (const f of sourceFiles) {
-    const src = JSON.parse(await readFile(path.join(sourcesDir, f), "utf8")) as SourceDocument;
+    const src = JSON.parse(await readFile(f, "utf8")) as SourceDocument;
     sourcesById.set(src.source_id, src);
   }
   const hierarchy = JSON.parse(
@@ -71,6 +92,13 @@ export async function verifyLessonFile(
   const audit = evaluateCitationAudit(lesson, sourcesById, hierarchy, verifiedAt.slice(0, 10));
   if (!audit.ok) {
     throw new Error(`Citation audit failed for ${lesson.lesson_id}: ${audit.errors.join("; ")}`);
+  }
+  const optionErrs: string[] = [];
+  for (const mcq of lesson.practice_mcqs) {
+    optionErrs.push(...validateMcqOptionIntegrity(mcq, lesson.lesson_id));
+  }
+  if (optionErrs.length > 0) {
+    throw new Error(`MCQ option integrity failed for ${lesson.lesson_id}: ${optionErrs.join("; ")}`);
   }
 
   const verifiedBy = (reviewerName && reviewerName.trim().length >= 2

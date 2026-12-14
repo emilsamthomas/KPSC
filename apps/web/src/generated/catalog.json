@@ -8,7 +8,7 @@
     "en": {
       "app_name": "KPSC Self-Study",
       "tagline": "Fast, text-first, source-verified Kerala PSC preparation",
-      "disclaimer": "Independent study aid, not affiliated with Kerala PSC. Confirm dates, eligibility, and rules against official keralapsc.gov.in notifications.",
+      "disclaimer": "Independent study aid, not affiliated with Kerala PSC. Confirm exam dates, eligibility, and rules against official keralapsc.gov.in notifications.",
       "nav": {
         "home": "Home",
         "exams": "Exams",
@@ -25,7 +25,7 @@
         "key_facts": "Key Facts",
         "mnemonics": "Mnemonics & Memory Hooks",
         "asked_before": "Asked Before in KPSC",
-        "practice_mcqs": "10 Practice MCQs",
+        "practice_mcqs": "Practice MCQs",
         "sources": "Verified Sources",
         "report_error": "Report an error",
         "secondary_badge": "Secondary Source",
@@ -40,18 +40,12 @@
         "key_changed": "Key Changed",
         "key_cancelled": "Cancelled Question",
         "direct_from_textbook": "Direct from Textbook"
-      },
-      "gate": {
-        "invite_only_title": "Invite-Only Feature",
-        "invite_only_body": "Full mock series, advanced analytics, personalized study plans, and the SCERT/NCERT source library require an invite code.",
-        "redeem_invite": "Redeem Invite Code",
-        "join_waitlist": "Apply for Waitlist"
       }
     },
     "ml": {
       "app_name": "കെ.പി.എസ്.സി സെൽഫ്-സ്റ്റഡി",
       "tagline": "വേഗത്തിലുള്ള, പാഠപുസ്തക-അധിഷ്ഠിത, ഉറവിടം ഉറപ്പാക്കിയ കേരള പി.എസ്.സി പഠനം",
-      "disclaimer": "ഇത് സ്വതന്ത്ര പഠന സഹായിയാണ്; കേരള പി.എസ്.സി-യുമായി ഔദ്യോഗിക ബന്ധമില്ല. പരീക്ഷാ തീയതികളും യോഗ്യതയും നിബന്ധനകളും keralapsc.gov.in വിജ്ഞാപനങ്ങളിൽ ഉറപ്പുവരുത്തുക.",
+      "disclaimer": "ഇത് സ്വതന്ത്ര പഠന സഹായിയാണ്; കേരള പി.എസ്.സി-യുമായി ഔദ്യോഗിക ബന്ധമില്ല. പരീക്ഷാ തീയതികളും യോഗ്യതയും ഔദ്യോഗിക keralapsc.gov.in വിജ്ഞാപനങ്ങളിൽ ഉറപ്പുവരുത്തുക.",
       "nav": {
         "home": "ഹോം",
         "exams": "പരീക്ഷകൾ",
@@ -68,7 +62,7 @@
         "key_facts": "പ്രധാന വസ്തുതകൾ",
         "mnemonics": "ഓർമ്മിക്കാനുള്ള സൂത്രങ്ങൾ",
         "asked_before": "മുൻപ് പി.എസ്.സി ചോദിച്ചവ",
-        "practice_mcqs": "10 പരിശീലന ചോദ്യങ്ങൾ",
+        "practice_mcqs": "പരിശീലന ചോദ്യങ്ങൾ",
         "sources": "ആധികാരിക ഉറവിടങ്ങൾ",
         "report_error": "തെറ്റ് റിപ്പോർട്ട് ചെയ്യുക",
         "secondary_badge": "ദ്വിതീയ ഉറവിടം",
@@ -83,12 +77,6 @@
         "key_changed": "ഉത്തരം മാറ്റി",
         "key_cancelled": "റദ്ദാക്കിയ ചോദ്യം",
         "direct_from_textbook": "പാഠപുസ്തകത്തിൽ നിന്ന് നേരിട്ട്"
-      },
-      "gate": {
-        "invite_only_title": "ക്ഷണം വഴി മാത്രം ലഭ്യമായ സൗകര്യം",
-        "invite_only_body": "പൂർണ്ണ മോക്ക് ടെസ്റ്റുകൾ, വിശദമായ അനലിറ്റിക്സ്, വ്യക്തിഗത പഠന പ്ലാൻ, SCERT/NCERT പാഠപുസ്തക ശേഖരം എന്നിവയ്ക്ക് ഇൻവൈറ്റ് കോഡ് ആവശ്യമാണ്.",
-        "redeem_invite": "ഇൻവൈറ്റ് കോഡ് നൽകുക",
-        "join_waitlist": "വെയ്റ്റ്‌ലിസ്റ്റിൽ ചേരുക"
       }
     }
   },
@@ -648400,7 +648388,7 @@
     }
   ],
   "coverage": {
-    "generated_at": "2026-12-14T18:23:39.356Z",
+    "generated_at": "2026-12-14T19:38:13.979Z",
     "totals": {
       "exams_total": 18,
       "exams_ingested": 18,

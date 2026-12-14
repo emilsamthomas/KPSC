@@ -103,7 +103,7 @@ export default function LessonStudyToolbarIsland({ lessonTitleEn }: Props) {
 
       {mode === "cram" && (
         <p style="margin:0.5rem 0 0; font-size:0.83rem; color:var(--gold-text); background:var(--gold-bg); border:1px solid var(--gold-border); border-radius:6px; padding:0.35rem 0.6rem;">
-          ⚡ <strong>5-Min Cram Mode Active:</strong> Showing Must-Know Summary, Key Facts, Mnemonics, and 10 Practice MCQs (deep reference timelines hidden).
+          ⚡ <strong>5-Min Cram Mode Active:</strong> Showing Must-Know Summary, Key Facts, Mnemonics, and All Practice MCQs (deep reference timelines hidden).
         </p>
       )}
 

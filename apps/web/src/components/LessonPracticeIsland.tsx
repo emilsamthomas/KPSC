@@ -149,15 +149,15 @@ export default function LessonPracticeIsland({ lessonId, moduleId, topicId, mcqs
               {(["A", "B", "C", "D"] as const).map((opt) => {
                 const isSelected = picked === opt;
                 const isRight = q.correct_option === opt;
-                let border = "1px solid #d6d3d1";
+                let border = "1px solid var(--border-subtle)";
                 let bg = "var(--surface)";
                 if (picked) {
                   if (isRight) {
-                    bg = "#dcfce7";
-                    border = "1px solid #16a34a";
+                    bg = "var(--ok-bg)";
+                    border = "1px solid var(--ok-border)";
                   } else if (isSelected) {
-                    bg = "#fee2e2";
-                    border = "1px solid #dc2626";
+                    bg = "var(--err-bg)";
+                    border = "1px solid var(--err-border)";
                   }
                 }
                 const val = q.options[opt];
@@ -166,6 +166,7 @@ export default function LessonPracticeIsland({ lessonId, moduleId, topicId, mcqs
                     type="button"
                     class="btn"
                     key={opt}
+                    disabled={Boolean(picked)}
                     style={`text-align: left; border: ${border}; background: ${bg};`}
                     onClick={() => {
                       const already = Boolean(answers[q.mcq_id]);
@@ -204,7 +205,7 @@ export default function LessonPracticeIsland({ lessonId, moduleId, topicId, mcqs
             </div>
 
             {picked && (
-              <div style="font-size: 0.9rem; color: var(--text); background: #f5f5f4; padding: 0.5rem 0.7rem; border-radius: 6px;">
+              <div style="font-size: 0.9rem; color: var(--text); background: var(--surface-muted); padding: 0.5rem 0.7rem; border-radius: 6px;">
                 <div>
                   <strong>Answer ({q.correct_option}):</strong> {q.explanation.en}
                 </div>
@@ -231,7 +232,7 @@ export default function LessonPracticeIsland({ lessonId, moduleId, topicId, mcqs
               value={reason}
               onInput={(e) => setReason((e.target as HTMLTextAreaElement).value)}
               placeholder="Describe factual, citation, or Malayalam typo..."
-              style="font: inherit; padding: 0.5rem; border: 1px solid #d6d3d1; border-radius: 6px;"
+              style="font: inherit; padding: 0.5rem; border: 1px solid var(--border-subtle); border-radius: 6px;"
             />
             <div>
               <button type="submit" class="btn btn-primary">

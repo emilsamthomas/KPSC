@@ -1,5 +1,6 @@
-import { useEffect, useMemo, useState } from "preact/hooks";
-import { loadStudyState, recordQuestionAttempt, toggleBookmark } from "../lib/studyEngine.ts";
+import { useEffect, useMemo, useRef, useState } from "preact/hooks";
+import { getSafeTargetForExam } from "../lib/examTargets.ts";
+import { loadStudyState, recordQuestionAttemptsBatch, toggleBookmark } from "../lib/studyEngine.ts";
 import ScorecardShareBar from "./ScorecardShareBar.tsx";
 
 interface ExamProp {
@@ -394,6 +395,7 @@ function fmtClock(totalSec: number): string {
 export default function MockRunnerIsland({ exams }: Props) {
   const [pool, setPool] = useState<BankQuestion[]>([]);
   const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState("");
   const [selectedExamId, setSelectedExamId] = useState("sslc-prelims-ldc");
   const [qCount, setQCount] = useState(25);
   const [phase, setPhase] = useState<"setup" | "running" | "results">("setup");
@@ -409,6 +411,10 @@ export default function MockRunnerIsland({ exams }: Props) {
   const [bookmarked, setBookmarked] = useState<Record<string, boolean>>({});
   const [secondsLeft, setSecondsLeft] = useState(0);
   const [autoSubmitted, setAutoSubmitted] = useState(false);
+  const [showAllReview, setShowAllReview] = useState(false);
+  const [reviewFilter, setReviewFilter] = useState<"all" | "wrong_or_skipped">("all");
+  const activeSectionRef = useRef(activeSectionId);
+  activeSectionRef.current = activeSectionId;
 
   useEffect(() => {
     const map: Record<string, boolean> = {};
@@ -503,6 +509,10 @@ export default function MockRunnerIsland({ exams }: Props) {
           }
         }
         const res = await fetch("/data/practice-bank.json");
+        if (!res.ok) {
+          setLoadError(`Could not load verified question bank (HTTP ${res.status}).`);
+          return;
+        }
         const data = (await res.json()) as { questions?: BankQuestion[] };
         const bank = data.questions ?? [];
         setPool(bank);
@@ -541,19 +551,22 @@ export default function MockRunnerIsland({ exams }: Props) {
           setSecondsLeft(durMin * 60);
           setPhase("running");
         }
+      } catch {
+        setLoadError("Network error loading mock question bank. Please check connection and reload.");
       } finally {
         setLoading(false);
       }
     })();
   }, []);
 
-  // Log mock attempts into unified Study Engine error log + auto-review cards when results open
+  // Log mock attempts into unified Study Engine error log + auto-review cards in 1 batch write
   useEffect(() => {
     if (phase !== "results" || questions.length === 0) return;
+    const batch = [];
     for (const q of questions) {
       const chosen = answers[q.question_id];
       if (!chosen) continue;
-      recordQuestionAttempt({
+      batch.push({
         question_id: q.question_id,
         lesson_id: q.lesson_id,
         topic_id: q.topic_id,
@@ -571,25 +584,30 @@ export default function MockRunnerIsland({ exams }: Props) {
         citation_ids: q.citation_ids,
       });
     }
+    recordQuestionAttemptsBatch(batch);
   }, [phase]);
 
-  // Main countdown + sectional pace tracker + auto-submit at 00:00
+  // Main countdown + sectional pace tracker
   useEffect(() => {
     if (phase !== "running") return;
-    if (secondsLeft <= 0) {
-      setAutoSubmitted(true);
-      setPhase("results");
-      return;
-    }
     const id = setInterval(() => {
       setSecondsLeft((s) => (s > 0 ? s - 1 : 0));
+      const secId = activeSectionRef.current;
       setSectionElapsed((prev) => ({
         ...prev,
-        [activeSectionId]: (prev[activeSectionId] ?? 0) + 1,
+        [secId]: (prev[secId] ?? 0) + 1,
       }));
     }, 1000);
     return () => clearInterval(id);
-  }, [phase, secondsLeft, activeSectionId]);
+  }, [phase]);
+
+  // Auto-submit at 00:00
+  useEffect(() => {
+    if (phase === "running" && secondsLeft <= 0) {
+      setAutoSubmitted(true);
+      setPhase("results");
+    }
+  }, [phase, secondsLeft]);
 
   const activeExam = useMemo(
     () => exams.find((e) => e.exam_id === selectedExamId) ?? exams[0],
@@ -617,6 +635,7 @@ export default function MockRunnerIsland({ exams }: Props) {
       }
     }
 
+    setSelectedExamId(pattern.exam_id);
     setMockTitle(pattern.title_en);
     setActiveSections(pattern.sections);
     setActiveSectionId(pattern.sections[0]?.section_id ?? "all");
@@ -627,6 +646,8 @@ export default function MockRunnerIsland({ exams }: Props) {
     setRiskyGuesses({});
     setShowOmrPalette(false);
     setAutoSubmitted(false);
+    setShowAllReview(false);
+    setReviewFilter("all");
     setSecondsLeft(pattern.duration_minutes * 60);
     setPhase("running");
   }
@@ -736,19 +757,7 @@ export default function MockRunnerIsland({ exams }: Props) {
     const riskyNet = Number((riskyCorrect - riskyWrong / 3).toFixed(2));
     const normalized100 = questions.length > 0 ? Number(((net / questions.length) * 100).toFixed(2)) : 0;
     const accuracy = correct + wrong > 0 ? Math.round((correct / (correct + wrong)) * 100) : 0;
-    const SAFE_TARGETS: Record<string, number> = {
-      "sslc-prelims-ldc": 66,
-      "sslc-lgs": 70,
-      "village-field-assistant": 68,
-      "plus-two-prelims": 55,
-      "police-cpo-fire-excise": 60,
-      "civil-excise-officer": 62,
-      "degree-prelims": 56,
-      "sub-inspector-police": 62,
-      "university-board-assistant": 66,
-      "secretariat-assistant-mains": 69,
-    };
-    const safeTarget100 = SAFE_TARGETS[selectedExamId] ?? 62;
+    const safeTarget100 = getSafeTargetForExam(selectedExamId, 62);
     const weakTopics = Array.from(byTopic.values())
       .map((st) => ({
         ...st,
@@ -789,9 +798,17 @@ export default function MockRunnerIsland({ exams }: Props) {
     );
   }
 
+  if (loadError) {
+    return (
+      <section class="card">
+        <p style="margin:0; color:var(--err-text); font-weight:600;">{loadError}</p>
+      </section>
+    );
+  }
+
   if (phase === "setup") {
     return (
-      <section>
+      <section data-mock-running="true">
         <div class="card">
           <span class="badge badge-ok">
             Phase 1 Tier-1 Full-Length Mocks · {pool.length.toLocaleString()} Verified Questions Ready
@@ -889,7 +906,7 @@ export default function MockRunnerIsland({ exams }: Props) {
     const overPace = secElapsed > secTargetSec;
 
     return (
-      <section>
+      <section data-mock-running="true">
         <div
           class="card"
           style="position:sticky; top:0.5rem; z-index:20; border:2px solid var(--primary); box-shadow:0 6px 20px rgba(0,0,0,0.08);"
@@ -1206,52 +1223,94 @@ export default function MockRunnerIsland({ exams }: Props) {
       </div>
 
       <div class="card">
-        <h3 style="margin:0 0 0.6rem;">Detailed Answer Review (with SCERT Source Citations)</h3>
-        {questions.slice(0, 50).map((q) => {
-          const picked = answers[q.question_id];
-          const ok = picked === q.correct_option;
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
+          <h3 style="margin:0;">Detailed Answer Review (with SCERT Source Citations)</h3>
+          <div style="display:flex; gap:0.4rem; flex-wrap:wrap;">
+            <button
+              type="button"
+              class={`btn ${reviewFilter === "all" ? "btn-primary" : "btn-secondary"}`}
+              style="font-size:0.82rem; padding:0.3rem 0.65rem;"
+              onClick={() => setReviewFilter("all")}
+            >
+              All ({questions.length})
+            </button>
+            <button
+              type="button"
+              class={`btn ${reviewFilter === "wrong_or_skipped" ? "btn-primary" : "btn-secondary"}`}
+              style="font-size:0.82rem; padding:0.3rem 0.65rem;"
+              onClick={() => setReviewFilter("wrong_or_skipped")}
+            >
+              Wrong &amp; Skipped ({scoreSummary.wrong + scoreSummary.skipped})
+            </button>
+          </div>
+        </div>
+        {(() => {
+          const filteredReview =
+            reviewFilter === "wrong_or_skipped"
+              ? questions.filter((q) => answers[q.question_id] !== q.correct_option)
+              : questions;
+          const visibleReview = showAllReview ? filteredReview : filteredReview.slice(0, 50);
           return (
-            <div key={q.question_id} style="border-bottom:1px solid var(--border); padding:0.65rem 0;">
-              <div style="display:flex; gap:0.4rem; flex-wrap:wrap; align-items:center; margin-bottom:0.25rem;">
-                <span class={`badge ${ok ? "badge-ok" : picked ? "badge-warn" : ""}`}>
-                  Q{q.exam_qno}: {ok ? "Correct" : picked ? `Wrong (${picked})` : "Skipped"} · Key: {q.correct_option}
-                </span>
-                {q.last_appeared_year && <span class="badge badge-primary">KPSC {q.last_appeared_year}</span>}
-                <button
-                  type="button"
-                  class="badge"
-                  style="cursor:pointer; margin-left:auto;"
-                  onClick={() => {
-                    const cor = q.options[q.correct_option];
-                    const res = toggleBookmark({
-                      question_id: q.question_id,
-                      lesson_id: q.lesson_id,
-                      topic_id: q.topic_id,
-                      module_id: q.module_id,
-                      source_label: `${mockTitle} · Q${q.exam_qno}`,
-                      stem_en: q.stem.en ?? q.stem.ml ?? "",
-                      stem_ml: q.stem.ml ?? q.stem.en ?? "",
-                      options: q.options,
-                      correct_option: q.correct_option,
-                      correct_text_en: cor?.en ?? cor?.ml ?? "",
-                      correct_text_ml: cor?.ml ?? cor?.en ?? "",
-                      explanation_en: q.explanation.en ?? "",
-                      explanation_ml: q.explanation.ml ?? q.explanation.en ?? "",
-                      citation_ids: q.citation_ids,
-                    });
-                    setBookmarked((prev) => ({ ...prev, [q.question_id]: res.bookmarked }));
-                  }}
-                >
-                  {bookmarked[q.question_id] ? "🔖 Saved" : "🔖 Save"}
-                </button>
-              </div>
-              <p style="margin:0.2rem 0; font-weight:600; font-size:0.92rem;">{q.stem.ml || q.stem.en}</p>
-              <p style="margin:0.2rem 0 0; font-size:0.84rem; color:var(--muted);">
-                {q.explanation.en || q.explanation.ml}
-              </p>
-            </div>
+            <>
+              {visibleReview.map((q) => {
+                const picked = answers[q.question_id];
+                const ok = picked === q.correct_option;
+                return (
+                  <div key={q.question_id} style="border-bottom:1px solid var(--border); padding:0.65rem 0;">
+                    <div style="display:flex; gap:0.4rem; flex-wrap:wrap; align-items:center; margin-bottom:0.25rem;">
+                      <span class={`badge ${ok ? "badge-ok" : picked ? "badge-warn" : ""}`}>
+                        Q{q.exam_qno}: {ok ? "Correct" : picked ? `Wrong (${picked})` : "Skipped"} · Key: {q.correct_option}
+                      </span>
+                      {q.last_appeared_year && <span class="badge badge-primary">KPSC {q.last_appeared_year}</span>}
+                      <button
+                        type="button"
+                        class="badge"
+                        style="cursor:pointer; margin-left:auto;"
+                        onClick={() => {
+                          const cor = q.options[q.correct_option];
+                          const res = toggleBookmark({
+                            question_id: q.question_id,
+                            lesson_id: q.lesson_id,
+                            topic_id: q.topic_id,
+                            module_id: q.module_id,
+                            source_label: `${mockTitle} · Q${q.exam_qno}`,
+                            stem_en: q.stem.en ?? q.stem.ml ?? "",
+                            stem_ml: q.stem.ml ?? q.stem.en ?? "",
+                            options: q.options,
+                            correct_option: q.correct_option,
+                            correct_text_en: cor?.en ?? cor?.ml ?? "",
+                            correct_text_ml: cor?.ml ?? cor?.en ?? "",
+                            explanation_en: q.explanation.en ?? "",
+                            explanation_ml: q.explanation.ml ?? q.explanation.en ?? "",
+                            citation_ids: q.citation_ids,
+                          });
+                          setBookmarked((prev) => ({ ...prev, [q.question_id]: res.bookmarked }));
+                        }}
+                      >
+                        {bookmarked[q.question_id] ? "🔖 Saved" : "🔖 Save"}
+                      </button>
+                    </div>
+                    <p style="margin:0.2rem 0; font-weight:600; font-size:0.92rem;">{q.stem.ml || q.stem.en}</p>
+                    <p style="margin:0.2rem 0 0; font-size:0.84rem; color:var(--muted);">
+                      {q.explanation.en || q.explanation.ml}
+                    </p>
+                  </div>
+                );
+              })}
+              {filteredReview.length > visibleReview.length && (
+                <div style="margin-top:0.85rem; text-align:center;">
+                  <button
+                    type="button"
+                    class="btn btn-primary"
+                    onClick={() => setShowAllReview(true)}
+                  >
+                    Show All {filteredReview.length} Questions ({filteredReview.length - visibleReview.length} more)
+                  </button>
+                </div>
+              )}
+            </>
           );
-        })}
+        })()}
       </div>
     </section>
   );

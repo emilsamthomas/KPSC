@@ -12,6 +12,7 @@ import {
   parseFullBackupJson,
   recordMistakeDrillAttempt,
   recordQuestionAttempt,
+  recordQuestionAttemptsBatch,
   removeMistakeEntry,
   reopenGraduatedMistake,
   STUDY_STORAGE_KEY,
@@ -174,11 +175,12 @@ test("Installable App PNG icons, manifest shortcuts, SW v6 (no offline packs), /
   assert.ok(manifest.shortcuts.some((s) => s.url.startsWith("/mistakes/")));
   assert.ok(manifest.screenshots.length >= 1);
 
-  // Verify Service Worker v9 removes legacy offline-pack cache & precaches /app/ and /mistakes/
+  // Verify Service Worker v10 removes offline packs & lazy-caches practice-bank.json (not precached)
   const swSrc = await readFile(path.join(pubDir, "sw.js"), "utf8");
-  assert.ok(swSrc.includes("kpsc-shell-v9"));
+  assert.ok(swSrc.includes("kpsc-shell-v10"));
   assert.ok(!swSrc.includes("OFFLINE_PACK_CACHE"));
   assert.ok(!swSrc.includes("kpsc-offline-pack"));
+  assert.ok(!swSrc.includes('"/data/practice-bank.json"'));
   assert.ok(swSrc.includes('"/app/"') && swSrc.includes('"/mistakes/"'));
 
   // Verify Planner replaced legacy offline-pack downloader
@@ -198,6 +200,61 @@ test("Installable App PNG icons, manifest shortcuts, SW v6 (no offline packs), /
   }
 
   const sitemap = await readFile(path.join(pubDir, "sitemap.xml"), "utf8");
-  assert.ok(sitemap.includes("/mistakes"));
-  assert.ok(sitemap.includes("/app"));
+  assert.ok(sitemap.includes("/mistakes/"));
+  assert.ok(sitemap.includes("/app/"));
+});
+
+test("recordQuestionAttemptsBatch logs mistakes and graduation/remove clean up err:* auto-cards", () => {
+  installMockLocalStorage();
+
+  const afterBatch = recordQuestionAttemptsBatch([
+    {
+      question_id: "q-batch-1",
+      lesson_id: "lesson-1",
+      topic_id: "topic-1",
+      module_id: "mod-1",
+      stem_en: "Batch Wrong Q?",
+      stem_ml: "",
+      options: SAMPLE_OPTIONS,
+      chosen_option: "B",
+      correct_option: "A",
+      correct_text_en: "1888 Aruvippuram",
+      correct_text_ml: "",
+      explanation_en: "Exp 1",
+      explanation_ml: "",
+    },
+    {
+      question_id: "q-batch-2",
+      lesson_id: "lesson-1",
+      topic_id: "topic-1",
+      module_id: "mod-1",
+      stem_en: "Batch Wrong Q2?",
+      stem_ml: "",
+      options: SAMPLE_OPTIONS,
+      chosen_option: "C",
+      correct_option: "D",
+      correct_text_en: "1936 Temple Entry",
+      correct_text_ml: "",
+      explanation_en: "Exp 2",
+      explanation_ml: "",
+    },
+  ]);
+
+  assert.equal(afterBatch.error_log.length, 2);
+  assert.ok(afterBatch.auto_cards.some((c) => c.card_id === "err:q-batch-1"));
+  assert.ok(afterBatch.auto_cards.some((c) => c.card_id === "err:q-batch-2"));
+
+  // Graduating q-batch-1 removes its err:q-batch-1 auto-card
+  recordMistakeDrillAttempt("q-batch-1", "A");
+  const gradRes = recordMistakeDrillAttempt("q-batch-1", "A");
+  assert.equal(gradRes.graduatedNow, true);
+  assert.equal(
+    gradRes.state.auto_cards.some((c) => c.card_id === "err:q-batch-1"),
+    false,
+  );
+
+  // Removing q-batch-2 removes both error_log entry and err:q-batch-2 auto-card
+  const afterRemove = removeMistakeEntry("q-batch-2");
+  assert.equal(afterRemove.error_log.some((e) => e.question_id === "q-batch-2"), false);
+  assert.equal(afterRemove.auto_cards.some((c) => c.card_id === "err:q-batch-2"), false);
 });

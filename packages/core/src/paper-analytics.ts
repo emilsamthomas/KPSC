@@ -117,16 +117,30 @@ async function readJsonDir<T>(dirPath: string): Promise<T[]> {
  */
 export async function computePaperAnalytics(
   repoRoot: string,
-  options: { contentDir?: string; generatedAt?: string } = {},
+  options: {
+    contentDir?: string;
+    generatedAt?: string;
+    preloaded?: {
+      papers?: QuestionPaper[];
+      modules?: ModuleDocument[];
+      sources?: SourceDocument[];
+    };
+  } = {},
 ): Promise<PaperAnalyticsReport> {
   const contentRoot = options.contentDir
     ? path.resolve(repoRoot, options.contentDir)
     : path.join(repoRoot, "content");
 
   const [papers, modules, sources] = await Promise.all([
-    readJsonDir<QuestionPaper>(path.join(contentRoot, "papers")),
-    readJsonDir<ModuleDocument>(path.join(contentRoot, "modules")),
-    readJsonDir<SourceDocument>(path.join(contentRoot, "sources")),
+    options.preloaded?.papers
+      ? Promise.resolve(options.preloaded.papers)
+      : readJsonDir<QuestionPaper>(path.join(contentRoot, "papers")),
+    options.preloaded?.modules
+      ? Promise.resolve(options.preloaded.modules)
+      : readJsonDir<ModuleDocument>(path.join(contentRoot, "modules")),
+    options.preloaded?.sources
+      ? Promise.resolve(options.preloaded.sources)
+      : readJsonDir<SourceDocument>(path.join(contentRoot, "sources")),
   ]);
 
   const sourceTierById = new Map<string, SourceDocument["source_tier"]>();
@@ -309,7 +323,7 @@ export async function computePaperAnalytics(
     .sort((a, b) => b.hit_count - a.hit_count || a.textbook_id.localeCompare(b.textbook_id));
 
   return {
-    generated_at: options.generatedAt ?? new Date().toISOString().slice(0, 10),
+    generated_at: options.generatedAt ?? new Date().toISOString(),
     totals: {
       papers_total: papers.length,
       questions_total: questionsTotal,

@@ -46,7 +46,11 @@ export function buildExamCalendarIcs(
   entries: ExamCalendarEntry[],
   nowIso: string = new Date().toISOString()
 ): string {
-  const dtStamp = nowIso.replace(/[-:]/g, "").replace(/\.\d{3}Z$/, "Z");
+  const parsedNow = Date.parse(nowIso);
+  const dtStamp = (Number.isNaN(parsedNow) ? new Date() : new Date(parsedNow))
+    .toISOString()
+    .replace(/[-:]/g, "")
+    .replace(/\.\d{3}Z$/, "Z");
   const lines: string[] = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",

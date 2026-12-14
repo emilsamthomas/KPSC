@@ -8,9 +8,17 @@ import { gzipSync } from "node:zlib";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "../..");
 const firebaseJson = JSON.parse(await readFile(path.join(repoRoot, "firebase.json"), "utf8"));
+const firebaserc = JSON.parse(await readFile(path.join(repoRoot, ".firebaserc"), "utf8").catch(() => "{}"));
 const hosting = firebaseJson.hosting;
 const distDir = path.resolve(repoRoot, hosting.public ?? "apps/web/dist");
-const projectId = process.env.GCP_PROJECT ?? "gen-lang-client-0077863966";
+const projectId =
+  process.env.GCP_PROJECT ??
+  process.env.GOOGLE_CLOUD_PROJECT ??
+  firebaserc?.projects?.default ??
+  "";
+if (!projectId) {
+  throw new Error("Missing GCP_PROJECT / GOOGLE_CLOUD_PROJECT and no default project found in .firebaserc");
+}
 const siteId = process.env.FIREBASE_SITE ?? hosting.site ?? "kpsc-self-study";
 
 const hostingConfig = {

@@ -161,10 +161,19 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
       .filter((l) => !usedIds.has(l.lesson_id) && !(state.topic_stats[l.topic_id]?.attempts > 0))
       .slice(0, targets.lessonsTarget);
 
+function readLsJson<T>(key: string): T | undefined {
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? (JSON.parse(raw) as T) : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
     const drillModule =
       weakList[0]?.lesson.module_id ??
       newMaterial[0]?.module_id ??
-      activeExam?.module_ids[0] ??
+      activeExam?.module_ids?.[0] ??
       "kerala-renaissance";
 
     const drillCount = state.profile.hours_per_day >= 3 ? 25 : 15;
@@ -203,7 +212,13 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
 
   async function handleExportJson() {
     const sm2Snap = await loadLocalProgress().catch(() => undefined);
-    const json = exportFullBackupJson(state, { sm2_snapshot: sm2Snap });
+    const selectedExams = readLsJson<string[]>("kpsc_selected_exam_ids");
+    const mainsRubric = readLsJson<Record<string, unknown>>("kpsc_mains_rubric_v1");
+    const json = exportFullBackupJson(state, {
+      sm2_snapshot: sm2Snap,
+      selected_exams: selectedExams,
+      mains_rubric: mainsRubric,
+    });
     const blob = new Blob([json], { type: "application/json" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
@@ -211,7 +226,7 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
     a.download = `kpsc-study-backup-${todayDateStr()}.json`;
     a.click();
     URL.revokeObjectURL(url);
-    setBackupMsg("Full backup JSON downloaded (includes streaks, mistakes, bookmarks & SM-2 cards).");
+    setBackupMsg("Full backup JSON downloaded (includes streaks, mistakes, bookmarks, SM-2 cards & mains rubric).");
   }
 
   function handleImportJson(e: Event) {
@@ -225,6 +240,16 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
         if (res.ok) {
           if (res.extras.sm2_snapshot) {
             await saveLocalProgress(res.extras.sm2_snapshot as Parameters<typeof saveLocalProgress>[0]);
+          }
+          if (res.extras.selected_exams) {
+            try {
+              localStorage.setItem("kpsc_selected_exam_ids", JSON.stringify(res.extras.selected_exams));
+            } catch {}
+          }
+          if (res.extras.mains_rubric) {
+            try {
+              localStorage.setItem("kpsc_mains_rubric_v1", JSON.stringify(res.extras.mains_rubric));
+            } catch {}
           }
           setState(res.state);
           setExamId(res.state.profile.exam_id);
@@ -281,22 +306,48 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
     setSyncBusy(true);
     try {
       const current = loadStudyState();
+      const sm2Snap = await loadLocalProgress().catch(() => undefined);
+      const selectedExams = readLsJson<string[]>("kpsc_selected_exam_ids");
+      const mainsRubric = readLsJson<Record<string, unknown>>("kpsc_mains_rubric_v1");
+      const syncPayload = {
+        ...current,
+        ...(sm2Snap ? { sm2_snapshot: { version: 1, sm2_states: sm2Snap.sm2_states, updated_at: sm2Snap.updated_at } } : {}),
+        ...(selectedExams ? { selected_exams: selectedExams } : {}),
+        ...(mainsRubric ? { mains_rubric: mainsRubric } : {}),
+      };
       const resp = await fetch("/api/sync/study-state", {
         method: "POST",
         credentials: "include",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ state: current }),
+        body: JSON.stringify({ state: syncPayload }),
       });
       const data = (await resp.json()) as {
         ok?: boolean;
         synced_at?: string;
-        state?: StudyEngineState;
+        state?: StudyEngineState & {
+          sm2_snapshot?: Parameters<typeof saveLocalProgress>[0];
+          selected_exams?: string[];
+          mains_rubric?: Record<string, unknown>;
+        };
         reason?: string;
         error?: string;
       };
       if (!resp.ok || !data.state) {
         setSyncStatus(data.reason || data.error || "Sync failed.");
         return;
+      }
+      if (data.state.sm2_snapshot && typeof data.state.sm2_snapshot === "object") {
+        await saveLocalProgress({
+          ...(sm2Snap ?? { version: 1, user_id: "local-anonymous", updated_at: new Date().toISOString(), completed_lesson_ids: [], sm2_states: {}, topic_stats: {}, mock_attempts: [], selected_exam_ids: [] }),
+          sm2_states: data.state.sm2_snapshot.sm2_states ?? {},
+          updated_at: data.state.sm2_snapshot.updated_at ?? new Date().toISOString(),
+        }).catch(() => undefined);
+      }
+      if (Array.isArray(data.state.selected_exams)) {
+        try { localStorage.setItem("kpsc_selected_exam_ids", JSON.stringify(data.state.selected_exams)); } catch {}
+      }
+      if (data.state.mains_rubric) {
+        try { localStorage.setItem("kpsc_mains_rubric_v1", JSON.stringify(data.state.mains_rubric)); } catch {}
       }
       saveStudyState(data.state);
       setState(data.state);
@@ -446,11 +497,11 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
           </div>
         </div>
 
-        <div class="card" style="margin:0; border-top:4px solid #15803d;">
+        <div class="card" style="margin:0; border-top:4px solid var(--ok-text);">
           <div style="font-size:0.82rem; color:var(--muted); font-weight:600; text-transform:uppercase;">
             Study Streak &amp; Pace
           </div>
-          <div style="font-size:2rem; font-weight:800; color:#15803d; line-height:1.2; margin:0.2rem 0;">
+          <div style="font-size:2rem; font-weight:800; color:var(--ok-text); line-height:1.2; margin:0.2rem 0;">
             {streak} {streak === 1 ? "day" : "days"}
           </div>
           <div style="font-size:0.84rem; color:var(--muted);">
@@ -458,14 +509,14 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
           </div>
         </div>
 
-        <div class="card" style="margin:0; border-top:4px solid #d97706;">
+        <div class="card" style="margin:0; border-top:4px solid var(--warn-border);">
           <div style="font-size:0.82rem; color:var(--muted); font-weight:600; text-transform:uppercase;">
             Today&rsquo;s Target ({state.profile.hours_per_day} hr/day)
           </div>
           <div style="display:grid; gap:0.35rem; margin-top:0.45rem; font-size:0.88rem;">
             <div>
               Questions: <strong>{todayStats.questions_answered} / {targets.questionsTarget}</strong>
-              {todayStats.wrong > 0 && <span style="color:#b45309;"> ({todayStats.wrong} added to error log)</span>}
+              {todayStats.wrong > 0 && <span style="color:var(--warn-text);"> ({todayStats.wrong} added to error log)</span>}
             </div>
             <div>
               Flashcards Reviewed: <strong>{todayStats.cards_reviewed} / {targets.cardsTarget}</strong>
@@ -486,7 +537,7 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
 
         <div style="display:grid; gap:0.85rem;">
           {/* Step 1: Weak Topics & Lesson Revisits First */}
-          <div style="border:1px solid var(--border); border-left:4px solid #dc2626; border-radius:10px; padding:0.85rem;">
+          <div style="border:1px solid var(--border); border-left:4px solid var(--err-border); border-radius:10px; padding:0.85rem;">
             <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.4rem; align-items:center; margin-bottom:0.45rem;">
               <strong>1. Weak Topics &amp; Lesson Revisits First</strong>
               <span class="badge badge-pending">{nextQueue.weakList.length} priority item(s)</span>
@@ -505,7 +556,7 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
                     <div>
                       {showEn && <div style="font-weight:600;">{item.lesson.title_en}</div>}
                       {showMl && <div lang="ml" style="font-size:0.85rem; color:var(--muted);">{item.lesson.title_ml}</div>}
-                      <div style="font-size:0.82rem; color:#b45309;">{item.reason}</div>
+                      <div style="font-size:0.82rem; color:var(--warn-text);">{item.reason}</div>
                     </div>
                     <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
                       <a href={`/lessons/${item.lesson.lesson_id}/`} class="btn btn-primary" style="text-decoration:none; font-size:0.84rem;">
@@ -560,7 +611,7 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
           </div>
 
           {/* Step 3: Flashcard Reviews */}
-          <div style="border:1px solid var(--border); border-left:4px solid #15803d; border-radius:10px; padding:0.85rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem; align-items:center;">
+          <div style="border:1px solid var(--border); border-left:4px solid var(--ok-border); border-radius:10px; padding:0.85rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem; align-items:center;">
             <div>
               <strong>3. Flashcard Reviews (SM-2 + Error-Log Cards)</strong>
               <div style="font-size:0.86rem; color:var(--muted); margin-top:0.2rem;">
@@ -573,7 +624,7 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
           </div>
 
           {/* Step 4: One Sectional Drill */}
-          <div style="border:1px solid var(--border); border-left:4px solid #d97706; border-radius:10px; padding:0.85rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem; align-items:center;">
+          <div style="border:1px solid var(--border); border-left:4px solid var(--warn-border); border-radius:10px; padding:0.85rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem; align-items:center;">
             <div>
               <strong>4. One Timed Sectional Drill</strong>
               <div style="font-size:0.86rem; color:var(--muted); margin-top:0.2rem;">
@@ -608,7 +659,7 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
               >
                 <div style="font-weight:600;">{err.stem_en}</div>
                 <div style="margin-top:0.2rem; color:var(--muted);">
-                  You picked <strong>{err.chosen_option}</strong> &middot; Correct: <strong style="color:#15803d;">({err.correct_option}) {err.correct_text_en}</strong>
+                  You picked <strong>{err.chosen_option}</strong> &middot; Correct: <strong style="color:var(--ok-text);">({err.correct_option}) {err.correct_text_en}</strong>
                 </div>
               </div>
             ))}
@@ -648,14 +699,14 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
         </div>
 
         {backupMsg && (
-          <p style="margin:0.55rem 0 0; font-size:0.88rem; color:#15803d; font-weight:600;">
+          <p style="margin:0.55rem 0 0; font-size:0.88rem; color:var(--ok-text); font-weight:600;">
             {backupMsg}
           </p>
         )}
       </section>
 
       {/* 6. Optional Cloud Run Account Sync */}
-      <section class="card" style="border-left:4px solid #0f766e;">
+      <section class="card" style="border-left:4px solid var(--accent);">
         <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.4rem; align-items:center; margin-bottom:0.35rem;">
           <h2 style="margin:0;">Optional Cloud Account Sync (Multi-Device)</h2>
           <span class="badge">{cloudUser ? `Signed in: @${cloudUser.handle}` : "Optional · Local-First"}</span>
@@ -665,7 +716,7 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
         </p>
 
         {!isOnline ? (
-          <p style="margin:0; font-size:0.88rem; color:#b45309; font-weight:600;">
+          <p style="margin:0; font-size:0.88rem; color:var(--warn-text); font-weight:600;">
             You are offline. Keep studying locally &mdash; cloud sync will be ready whenever you reconnect.
           </p>
         ) : cloudUser ? (
@@ -689,7 +740,7 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
               </button>
             </div>
             {recoveryCode && (
-              <div style="background:#fffbeb; border:1px solid #d97706; border-radius:8px; padding:0.6rem 0.75rem; font-size:0.88rem;">
+              <div style="background:var(--warn-bg); color:var(--warn-text); border:1px solid var(--warn-border); border-radius:8px; padding:0.6rem 0.75rem; font-size:0.88rem;">
                 <strong>Save your one-time recovery code:</strong> <code>{recoveryCode}</code> (shown once — needed if you ever forget your passphrase).
               </div>
             )}

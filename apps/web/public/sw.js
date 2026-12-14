@@ -1,9 +1,11 @@
-const CACHE_VERSION = "kpsc-shell-v9";
-const RUNTIME_CACHE = "kpsc-runtime-v9";
+const CACHE_VERSION = "kpsc-shell-v10";
+const RUNTIME_CACHE = "kpsc-runtime-v10";
 
 const PRECACHE_URLS = [
   "/",
   "/app/",
+  "/current-affairs/",
+  "/calendar/",
   "/mistakes/",
   "/planner/",
   "/flashcards/",
@@ -26,9 +28,10 @@ const PRECACHE_URLS = [
   "/icon-512.png",
   "/icon-512-maskable.png",
   "/fonts/noto-sans-malayalam-400.woff2",
+  "/fonts/noto-sans-malayalam-700.woff2",
   "/data/index-shell.json",
   "/data/flashcards.json",
-  "/data/practice-bank.json",
+  "/data/cutoffs.json",
   "/data/dossiers.json",
   "/data/mains-studio.json",
 ];
@@ -74,7 +77,7 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
   if (url.pathname.startsWith("/api/") || url.pathname === "/version.json") return;
 
-  // Cache-first for immutable-like assets: fonts, icons, lessons JSON, textbooks JSON, papers JSON
+  // Cache-first for immutable-like assets: fonts, icons, bundled CSS/JS, lessons JSON, textbooks JSON, papers JSON
   const isCacheFirst =
     url.pathname.startsWith("/fonts/") ||
     url.pathname.startsWith("/_astro/") ||
@@ -105,7 +108,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Network-first for HTML navigations so newly deployed hashed /_astro/*.js chunks never 404
+  // Network-first for HTML navigations so newly deployed hashed /_astro/*.js & .css chunks never 404
   if (req.mode === "navigate") {
     event.respondWith(
       fetch(req)
@@ -132,7 +135,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Stale-while-revalidate for JSON data (flashcards, practice-bank, index-shell)
+  // Stale-while-revalidate for JSON data (index-shell, flashcards, practice-bank lazy cached on demand)
   event.respondWith(
     caches.match(req).then((cached) => {
       const networkPromise = fetch(req)
@@ -150,21 +153,7 @@ self.addEventListener("fetch", (event) => {
         return cached;
       }
 
-      return networkPromise.then(async (resp) => {
-        if (resp) return resp;
-        if (req.mode === "navigate") {
-          return (
-            (await caches.match("/app/")) ||
-            (await caches.match("/planner/")) ||
-            (await caches.match("/")) ||
-            new Response("Offline — open a cached lesson or flashcard deck.", {
-              status: 503,
-              headers: { "Content-Type": "text/plain" },
-            })
-          );
-        }
-        return new Response("Offline", { status: 503 });
-      });
+      return networkPromise.then((resp) => resp || new Response("Offline", { status: 503 }));
     }),
   );
 });

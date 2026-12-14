@@ -22,13 +22,6 @@ export interface CitationAuditResult {
   quarantine_item?: ReviewItem;
 }
 
-/**
- * Normalizes Malayalam and English text to Unicode NFC with atomic chillu conversion.
- */
-export function normalizeUnicodeNfc(input: string): string {
-  return normalizeMalayalamText(input);
-}
-
 function parseIsoDay(isoDate: string): number {
   return Date.parse(`${isoDate}T00:00:00Z`);
 }
@@ -41,7 +34,7 @@ function daysBetween(olderIso: string, newerIso: string): number {
 /**
  * Evaluates whether a citation is stale or expired relative to the audit date.
  */
-export function evaluateCitationStaleness(
+function evaluateCitationStaleness(
   citation: Citation,
   hierarchy: SourceHierarchyConfig,
   referenceDateIso: string,

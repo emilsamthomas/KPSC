@@ -1,12 +1,11 @@
 import type { AccessRulesConfig, RoleName, WorkflowState } from "./types.ts";
 
-/**
- * Resolves all permissions for a role including inherited roles, guarding against cycles.
- */
-export function getEffectivePermissions(
+const permissionsCache = new WeakMap<AccessRulesConfig, Map<RoleName, Set<string>>>();
+
+function resolveRolePermissions(
   rules: AccessRulesConfig,
   role: RoleName,
-  visited: Set<RoleName> = new Set(),
+  visited: Set<RoleName>,
 ): Set<string> {
   if (visited.has(role)) {
     throw new Error(`Circular role inheritance detected at "${role}"`);
@@ -16,11 +15,34 @@ export function getEffectivePermissions(
   const def = rules.roles[role];
   const permissions = new Set<string>(def.permissions);
   for (const parentRole of def.inherits) {
-    for (const perm of getEffectivePermissions(rules, parentRole, new Set(visited))) {
+    for (const perm of resolveRolePermissions(rules, parentRole, new Set(visited))) {
       permissions.add(perm);
     }
   }
   return permissions;
+}
+
+/**
+ * Resolves all permissions for a role including inherited roles, guarding against cycles.
+ */
+export function getEffectivePermissions(
+  rules: AccessRulesConfig,
+  role: RoleName,
+  visited?: Set<RoleName>,
+): Set<string> {
+  if (visited && visited.size > 0) {
+    return resolveRolePermissions(rules, role, visited);
+  }
+  let ruleCache = permissionsCache.get(rules);
+  if (!ruleCache) {
+    ruleCache = new Map();
+    permissionsCache.set(rules, ruleCache);
+  }
+  const cached = ruleCache.get(role);
+  if (cached) return cached;
+  const computed = resolveRolePermissions(rules, role, new Set());
+  ruleCache.set(role, computed);
+  return computed;
 }
 
 export function hasPermission(

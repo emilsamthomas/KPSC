@@ -5,6 +5,8 @@ import { DatabaseSync } from "node:sqlite";
 import type { AccessRulesConfig, RoleName } from "./types.ts";
 
 const SCRYPT_PARAMS = { N: 16384, r: 8, p: 1 } as const;
+const DUMMY_SALT_HEX = "00112233445566778899aabbccddeeff";
+const authDbCache = new Map<string, DatabaseSync>();
 const VALID_ASSIGNABLE_ROLES: ReadonlySet<RoleName> = new Set([
   "member",
   "contributor",
@@ -89,10 +91,20 @@ function getAuthDbPath(repoRoot: string): string {
 }
 
 function withAuthDb<T>(repoRoot: string, fn: (db: DatabaseSync) => T): T {
-  const dbPath = getAuthDbPath(repoRoot);
-  fs.mkdirSync(path.dirname(dbPath), { recursive: true });
-  const db = new DatabaseSync(dbPath);
-  try {
+  const dbPath = path.resolve(getAuthDbPath(repoRoot));
+  let db = authDbCache.get(dbPath);
+  if (db && !fs.existsSync(dbPath)) {
+    try {
+      db.close();
+    } catch {
+      // ignore
+    }
+    authDbCache.delete(dbPath);
+    db = undefined;
+  }
+  if (!db) {
+    fs.mkdirSync(path.dirname(dbPath), { recursive: true });
+    db = new DatabaseSync(dbPath);
     db.exec(`
       PRAGMA journal_mode = WAL;
       PRAGMA busy_timeout = 5000;
@@ -147,9 +159,26 @@ function withAuthDb<T>(repoRoot: string, fn: (db: DatabaseSync) => T): T {
         created_at TEXT NOT NULL
       );
     `);
-    return fn(db);
-  } finally {
+    authDbCache.set(dbPath, db);
+  }
+  return fn(db);
+}
+
+export function closeAuthDbForTests(repoRootOrDbPath?: string): void {
+  if (repoRootOrDbPath) {
+    const resolved = repoRootOrDbPath.endsWith(".sqlite")
+      ? path.resolve(repoRootOrDbPath)
+      : path.resolve(getAuthDbPath(repoRootOrDbPath));
+    const db = authDbCache.get(resolved);
+    if (db) {
+      db.close();
+      authDbCache.delete(resolved);
+    }
+    return;
+  }
+  for (const [key, db] of authDbCache.entries()) {
     db.close();
+    authDbCache.delete(key);
   }
 }
 
@@ -157,8 +186,13 @@ function sha256Hex(value: string): string {
   return crypto.createHash("sha256").update(value, "utf8").digest("hex");
 }
 
-function scryptHash(secret: string, saltHex: string): string {
-  return crypto.scryptSync(secret, saltHex, 64, SCRYPT_PARAMS).toString("hex");
+function scryptHash(secret: string, saltHex: string): Promise<string> {
+  return new Promise((resolve, reject) => {
+    crypto.scrypt(secret, saltHex, 64, SCRYPT_PARAMS, (err, derivedKey) => {
+      if (err) reject(err);
+      else resolve(derivedKey.toString("hex"));
+    });
+  });
 }
 
 function timingSafeHexEqual(aHex: string, bHex: string): boolean {
@@ -191,10 +225,16 @@ function generateFormattedRecoveryCode(): string {
 }
 
 function normalizeRecoveryCodeInput(raw: string): string {
+  if (typeof raw !== "string") {
+    throw new AuthError("invalid_recovery_code", "Recovery code must be a string.", 400);
+  }
   return raw.trim().toUpperCase().replace(/[^A-Z0-9]/g, "");
 }
 
 function normalizeHandle(raw: string): string {
+  if (typeof raw !== "string") {
+    throw new AuthError("invalid_handle", "Handle must be a string.", 400);
+  }
   const clean = raw.trim().toLowerCase();
   if (!/^[a-z0-9._@-]{3,64}$/.test(clean)) {
     throw new AuthError(
@@ -249,27 +289,6 @@ function signPayloadWithSecret(payload: SessionPayload, secret: string): string 
   const encoded = Buffer.from(JSON.stringify(payload), "utf8").toString("base64url");
   const sig = crypto.createHmac("sha256", secret).update(encoded, "utf8").digest("base64url");
   return `${encoded}.${sig}`;
-}
-
-export function signSessionToken(
-  repoRoot: string,
-  user: AuthenticatedUser,
-  ttlDays?: number,
-): { token: string; ttl_seconds: number } {
-  const rules = readAccessRulesSync(repoRoot);
-  const days = ttlDays ?? rules.auth.session_ttl_days;
-  const ttlSeconds = Math.max(60, Math.floor(days * 86400));
-  const payload: SessionPayload = {
-    uid: user.user_id,
-    role: user.role,
-    ver: user.session_version,
-    exp: Math.floor(Date.now() / 1000) + ttlSeconds,
-  };
-  const token = withAuthDb(repoRoot, (db) => {
-    const secret = getOrCreateHmacSecret(db);
-    return signPayloadWithSecret(payload, secret);
-  });
-  return { token, ttl_seconds: ttlSeconds };
 }
 
 export function verifySessionToken(
@@ -353,11 +372,13 @@ function issueInviteInDb(
   },
 ): PublicInviteSummary & { invite_code: string } {
   assertAssignableRole(input.targetRole);
-  const maxUses = Math.max(1, Math.min(100, Math.floor(input.maxUses ?? 1)));
+  const rawMaxUses = typeof input.maxUses === "number" && Number.isFinite(input.maxUses) ? input.maxUses : 1;
+  const maxUses = Math.max(1, Math.min(100, Math.floor(rawMaxUses)));
   const expiresAt =
-    typeof input.expiresInDays === "number" && input.expiresInDays > 0
-      ? nowIsoNoMs(input.expiresInDays * 86400 * 1000)
+    typeof input.expiresInDays === "number" && Number.isFinite(input.expiresInDays) && input.expiresInDays > 0
+      ? nowIsoNoMs(Math.min(3650, input.expiresInDays) * 86400 * 1000)
       : null;
+  const cleanNote = typeof input.note === "string" ? input.note.trim().slice(0, 500) || null : null;
   const createdAt = nowIsoNoMs();
 
   for (let attempt = 0; attempt < 5; attempt++) {
@@ -378,7 +399,7 @@ function issueInviteInDb(
         maxUses,
         expiresAt,
         input.issuedBy,
-        input.note?.trim() || null,
+        cleanNote,
         createdAt,
       );
       return {
@@ -391,7 +412,7 @@ function issueInviteInDb(
         expires_at: expiresAt,
         revoked: false,
         issued_by: input.issuedBy,
-        note: input.note?.trim() || null,
+        note: cleanNote,
         created_at: createdAt,
       };
     } catch (err) {
@@ -450,17 +471,18 @@ export function listInvites(repoRoot: string): PublicInviteSummary[] {
 }
 
 export function revokeInvite(repoRoot: string, inviteId: string): { invite_id: string; revoked: true } {
-  if (!inviteId.trim()) {
+  const cleanId = typeof inviteId === "string" ? inviteId.trim() : "";
+  if (!cleanId) {
     throw new AuthError("invalid_invite_id", "Invite ID is required.", 400);
   }
   return withAuthDb(repoRoot, (db) => {
     const info = db
       .prepare("UPDATE invites SET revoked = 1 WHERE invite_id = ?")
-      .run(inviteId.trim());
+      .run(cleanId);
     if (info.changes === 0) {
-      throw new AuthError("invite_not_found", `Invite "${inviteId}" was not found.`, 404);
+      throw new AuthError("invite_not_found", `Invite "${cleanId}" was not found.`, 404);
     }
-    return { invite_id: inviteId.trim(), revoked: true };
+    return { invite_id: cleanId, revoked: true };
   });
 }
 
@@ -489,8 +511,8 @@ export function submitWaitlistApplication(
     : [];
   const entryId = `wait-${crypto.randomBytes(6).toString("hex")}`;
   const now = nowIsoNoMs();
-  const cleanContact = input.contact?.trim().slice(0, 120) || null;
-  const cleanNote = input.note?.trim().slice(0, 500) || null;
+  const cleanContact = typeof input.contact === "string" ? input.contact.trim().slice(0, 120) || null : null;
+  const cleanNote = typeof input.note === "string" ? input.note.trim().slice(0, 500) || null : null;
 
   return withAuthDb(repoRoot, (db) => {
     db.prepare(
@@ -558,7 +580,7 @@ export function approveWaitlistApplication(
     expiresInDays?: number;
   },
 ): { entry: WaitlistEntry; invite: PublicInviteSummary & { invite_code: string } } {
-  const cleanId = input.entryId.trim();
+  const cleanId = typeof input.entryId === "string" ? input.entryId.trim() : "";
   if (!cleanId) {
     throw new AuthError("invalid_waitlist_id", "Waitlist entry_id is required.", 400);
   }
@@ -623,22 +645,31 @@ export function approveWaitlistApplication(
   });
 }
 
-export function registerPublicMember(
+export async function registerPublicMember(
   repoRoot: string,
   input: {
     handle: string;
     passphrase: string;
   },
-): {
+): Promise<{
   user: AuthenticatedUser;
   recovery_code: string;
   session_token: string;
   ttl_seconds: number;
-} {
+}> {
   const rules = readAccessRulesSync(repoRoot);
   const cleanHandle = normalizeHandle(input.handle);
   const passphrase = validatePassphrase(input.passphrase);
   const now = nowIsoNoMs();
+
+  const userId = `usr-${crypto.randomBytes(6).toString("hex")}`;
+  const passwordSalt = crypto.randomBytes(16).toString("hex");
+  const recoveryCode = generateFormattedRecoveryCode();
+  const recoverySalt = crypto.randomBytes(16).toString("hex");
+  const [passwordHash, recoveryHash] = await Promise.all([
+    scryptHash(passphrase, passwordSalt),
+    scryptHash(normalizeRecoveryCodeInput(recoveryCode), recoverySalt),
+  ]);
 
   return withAuthDb(repoRoot, (db) => {
     db.exec("BEGIN IMMEDIATE");
@@ -649,13 +680,6 @@ export function registerPublicMember(
       if (dupHandle) {
         throw new AuthError("handle_taken", `Handle "${cleanHandle}" is already registered.`, 409);
       }
-
-      const userId = `usr-${crypto.randomBytes(6).toString("hex")}`;
-      const passwordSalt = crypto.randomBytes(16).toString("hex");
-      const passwordHash = scryptHash(passphrase, passwordSalt);
-      const recoveryCode = generateFormattedRecoveryCode();
-      const recoverySalt = crypto.randomBytes(16).toString("hex");
-      const recoveryHash = scryptHash(normalizeRecoveryCodeInput(recoveryCode), recoverySalt);
 
       db.prepare(
         `INSERT INTO users
@@ -708,19 +732,19 @@ export function registerPublicMember(
   });
 }
 
-export function redeemInviteCode(
+export async function redeemInviteCode(
   repoRoot: string,
   input: {
     inviteCode: string;
     handle: string;
     passphrase: string;
   },
-): {
+): Promise<{
   user: AuthenticatedUser;
   recovery_code: string;
   session_token: string;
   ttl_seconds: number;
-} {
+}> {
   const rules = readAccessRulesSync(repoRoot);
   const cleanCode = typeof input.inviteCode === "string" ? input.inviteCode.trim().toUpperCase() : "";
   const codePattern = new RegExp(rules.auth.invite_code_pattern);
@@ -735,6 +759,15 @@ export function redeemInviteCode(
   const passphrase = validatePassphrase(input.passphrase);
   const codeHash = sha256Hex(cleanCode);
   const now = nowIsoNoMs();
+
+  const userId = `usr-${crypto.randomBytes(6).toString("hex")}`;
+  const passwordSalt = crypto.randomBytes(16).toString("hex");
+  const recoveryCode = generateFormattedRecoveryCode();
+  const recoverySalt = crypto.randomBytes(16).toString("hex");
+  const [passwordHash, recoveryHash] = await Promise.all([
+    scryptHash(passphrase, passwordSalt),
+    scryptHash(normalizeRecoveryCodeInput(recoveryCode), recoverySalt),
+  ]);
 
   return withAuthDb(repoRoot, (db) => {
     db.exec("BEGIN IMMEDIATE");
@@ -775,13 +808,6 @@ export function redeemInviteCode(
       if (dupHandle) {
         throw new AuthError("handle_taken", `Handle "${cleanHandle}" is already registered.`, 409);
       }
-
-      const userId = `usr-${crypto.randomBytes(6).toString("hex")}`;
-      const passwordSalt = crypto.randomBytes(16).toString("hex");
-      const passwordHash = scryptHash(passphrase, passwordSalt);
-      const recoveryCode = generateFormattedRecoveryCode();
-      const recoverySalt = crypto.randomBytes(16).toString("hex");
-      const recoveryHash = scryptHash(normalizeRecoveryCodeInput(recoveryCode), recoverySalt);
 
       db.prepare(
         `INSERT INTO users
@@ -834,24 +860,28 @@ export function redeemInviteCode(
         ttl_seconds: ttlSeconds,
       };
     } catch (err) {
-      db.exec("ROLLBACK");
+      try {
+        db.exec("ROLLBACK");
+      } catch {
+        // Ignore rollback failure
+      }
       throw err;
     }
   });
 }
 
-export function authenticateWithPassphrase(
+export async function authenticateWithPassphrase(
   repoRoot: string,
   input: { handle: string; passphrase: string },
-): { user: AuthenticatedUser; session_token: string; ttl_seconds: number } {
+): Promise<{ user: AuthenticatedUser; session_token: string; ttl_seconds: number }> {
   const rules = readAccessRulesSync(repoRoot);
   const cleanHandle = normalizeHandle(input.handle);
   if (typeof input.passphrase !== "string" || input.passphrase.length === 0) {
     throw new AuthError("invalid_credentials", "Invalid handle or passphrase.", 401);
   }
 
-  return withAuthDb(repoRoot, (db) => {
-    const row = db
+  const row = withAuthDb(repoRoot, (db) => {
+    return db
       .prepare(
         `SELECT user_id, handle, role, password_salt, password_hash, session_version, status
          FROM users WHERE handle = ?`,
@@ -867,52 +897,56 @@ export function authenticateWithPassphrase(
           status: string;
         }
       | undefined;
-
-    if (!row) {
-      // Equalize timing for unknown handles
-      scryptHash(input.passphrase, "00112233445566778899aabbccddeeff");
-      throw new AuthError("invalid_credentials", "Invalid handle or passphrase.", 401);
-    }
-
-    const candidateHash = scryptHash(input.passphrase, row.password_salt);
-    if (!timingSafeHexEqual(candidateHash, row.password_hash)) {
-      throw new AuthError("invalid_credentials", "Invalid handle or passphrase.", 401);
-    }
-    if (row.status !== "active") {
-      throw new AuthError("account_revoked", "This account has been suspended or revoked.", 403);
-    }
-
-    const user: AuthenticatedUser = {
-      user_id: row.user_id,
-      handle: row.handle,
-      role: row.role,
-      session_version: row.session_version,
-    };
-    const secret = getOrCreateHmacSecret(db);
-    const ttlSeconds = Math.max(60, Math.floor(rules.auth.session_ttl_days * 86400));
-    const sessionToken = signPayloadWithSecret(
-      {
-        uid: user.user_id,
-        role: user.role,
-        ver: user.session_version,
-        exp: Math.floor(Date.now() / 1000) + ttlSeconds,
-      },
-      secret,
-    );
-    return {
-      user,
-      session_token: sessionToken,
-      ttl_seconds: ttlSeconds,
-    };
   });
+
+  if (!row) {
+    await scryptHash(input.passphrase, DUMMY_SALT_HEX);
+    throw new AuthError("invalid_credentials", "Invalid handle or passphrase.", 401);
+  }
+
+  const candidateHash = await scryptHash(input.passphrase, row.password_salt);
+  if (!timingSafeHexEqual(candidateHash, row.password_hash)) {
+    throw new AuthError("invalid_credentials", "Invalid handle or passphrase.", 401);
+  }
+  if (row.status !== "active") {
+    throw new AuthError("account_revoked", "This account has been suspended or revoked.", 403);
+  }
+
+  const user: AuthenticatedUser = {
+    user_id: row.user_id,
+    handle: row.handle,
+    role: row.role,
+    session_version: row.session_version,
+  };
+  const secret = withAuthDb(repoRoot, (db) => getOrCreateHmacSecret(db));
+  const ttlSeconds = Math.max(60, Math.floor(rules.auth.session_ttl_days * 86400));
+  const sessionToken = signPayloadWithSecret(
+    {
+      uid: user.user_id,
+      role: user.role,
+      ver: user.session_version,
+      exp: Math.floor(Date.now() / 1000) + ttlSeconds,
+    },
+    secret,
+  );
+  return {
+    user,
+    session_token: sessionToken,
+    ttl_seconds: ttlSeconds,
+  };
 }
 
 export function issueSingleUseResetCode(
   repoRoot: string,
   input: { userId: string; ttlMinutes?: number },
 ): { user_id: string; reset_code: string; expires_at: string } {
-  const cleanUserId = input.userId.trim();
-  const ttlMinutes = Math.max(1, Math.min(120, Math.floor(input.ttlMinutes ?? 15)));
+  const cleanUserId = typeof input.userId === "string" ? input.userId.trim() : "";
+  if (!cleanUserId) {
+    throw new AuthError("invalid_user_id", "user_id is required.", 400);
+  }
+  const rawTtl =
+    typeof input.ttlMinutes === "number" && Number.isFinite(input.ttlMinutes) ? input.ttlMinutes : 15;
+  const ttlMinutes = Math.max(1, Math.min(120, Math.floor(rawTtl)));
   const resetCode = `RST-${randomFromAlphabet(4)}-${randomFromAlphabet(4)}`;
   const tokenHash = sha256Hex(resetCode);
   const now = nowIsoNoMs();
@@ -933,7 +967,7 @@ export function issueSingleUseResetCode(
   });
 }
 
-export function recoverUserAccount(
+export async function recoverUserAccount(
   repoRoot: string,
   input: {
     handle: string;
@@ -941,15 +975,21 @@ export function recoverUserAccount(
     recoveryCode?: string;
     resetCode?: string;
   },
-): {
+): Promise<{
   user: AuthenticatedUser;
   recovery_code: string;
   session_token: string;
   ttl_seconds: number;
-} {
+}> {
   const rules = readAccessRulesSync(repoRoot);
   const cleanHandle = normalizeHandle(input.handle);
   const newPassphrase = validatePassphrase(input.newPassphrase);
+  if (input.recoveryCode !== undefined && typeof input.recoveryCode !== "string") {
+    throw new AuthError("invalid_recovery_code", "Recovery code must be a string.", 400);
+  }
+  if (input.resetCode !== undefined && typeof input.resetCode !== "string") {
+    throw new AuthError("invalid_reset_code", "Reset code must be a string.", 400);
+  }
   const cleanRecovery = input.recoveryCode ? normalizeRecoveryCodeInput(input.recoveryCode) : "";
   const cleanReset = input.resetCode ? input.resetCode.trim().toUpperCase() : "";
   if (!cleanRecovery && !cleanReset) {
@@ -961,21 +1001,59 @@ export function recoverUserAccount(
   }
   const now = nowIsoNoMs();
 
+  const existingRow = withAuthDb(repoRoot, (db) => {
+    return db
+      .prepare(
+        `SELECT user_id, handle, role, recovery_salt, recovery_hash, session_version, status
+         FROM users WHERE handle = ?`,
+      )
+      .get(cleanHandle) as
+      | {
+          user_id: string;
+          handle: string;
+          role: RoleName;
+          recovery_salt: string;
+          recovery_hash: string;
+          session_version: number;
+          status: string;
+        }
+      | undefined;
+  });
+
+  if (!existingRow || existingRow.status !== "active") {
+    await scryptHash(cleanRecovery || cleanReset, DUMMY_SALT_HEX);
+    throw new AuthError("recovery_failed", "Invalid handle or recovery credential.", 401);
+  }
+
+  let recoveryVerified = false;
+  if (cleanRecovery) {
+    const candidateRec = await scryptHash(cleanRecovery, existingRow.recovery_salt);
+    if (timingSafeHexEqual(candidateRec, existingRow.recovery_hash)) {
+      recoveryVerified = true;
+    }
+  }
+
+  const newPassSalt = crypto.randomBytes(16).toString("hex");
+  const nextRecoveryCode = generateFormattedRecoveryCode();
+  const nextRecoverySalt = crypto.randomBytes(16).toString("hex");
+  const [newPassHash, nextRecoveryHash] = await Promise.all([
+    scryptHash(newPassphrase, newPassSalt),
+    scryptHash(normalizeRecoveryCodeInput(nextRecoveryCode), nextRecoverySalt),
+  ]);
+
   return withAuthDb(repoRoot, (db) => {
     db.exec("BEGIN IMMEDIATE");
     try {
       const row = db
         .prepare(
-          `SELECT user_id, handle, role, recovery_salt, recovery_hash, session_version, status
-           FROM users WHERE handle = ?`,
+          `SELECT user_id, handle, role, session_version, status
+           FROM users WHERE user_id = ?`,
         )
-        .get(cleanHandle) as
+        .get(existingRow.user_id) as
         | {
             user_id: string;
             handle: string;
             role: RoleName;
-            recovery_salt: string;
-            recovery_hash: string;
             session_version: number;
             status: string;
           }
@@ -985,14 +1063,7 @@ export function recoverUserAccount(
         throw new AuthError("recovery_failed", "Invalid handle or recovery credential.", 401);
       }
 
-      let verified = false;
-      if (cleanRecovery) {
-        const candidateRec = scryptHash(cleanRecovery, row.recovery_salt);
-        if (timingSafeHexEqual(candidateRec, row.recovery_hash)) {
-          verified = true;
-        }
-      }
-
+      let verified = recoveryVerified;
       if (!verified && cleanReset) {
         const resetHash = sha256Hex(cleanReset);
         const tokenRow = db
@@ -1012,16 +1083,7 @@ export function recoverUserAccount(
         throw new AuthError("recovery_failed", "Recovery code or reset code is invalid or expired.", 401);
       }
 
-      const newPassSalt = crypto.randomBytes(16).toString("hex");
-      const newPassHash = scryptHash(newPassphrase, newPassSalt);
-      const nextRecoveryCode = generateFormattedRecoveryCode();
-      const nextRecoverySalt = crypto.randomBytes(16).toString("hex");
-      const nextRecoveryHash = scryptHash(
-        normalizeRecoveryCodeInput(nextRecoveryCode),
-        nextRecoverySalt,
-      );
       const nextVersion = row.session_version + 1;
-
       db.prepare(
         `UPDATE users
          SET password_salt = ?, password_hash = ?, recovery_salt = ?, recovery_hash = ?, session_version = ?, updated_at = ?
@@ -1054,7 +1116,11 @@ export function recoverUserAccount(
         ttl_seconds: ttlSeconds,
       };
     } catch (err) {
-      db.exec("ROLLBACK");
+      try {
+        db.exec("ROLLBACK");
+      } catch {
+        // Ignore rollback failure
+      }
       throw err;
     }
   });
@@ -1076,7 +1142,7 @@ export function updateUserAccess(
   repoRoot: string,
   input: { userId: string; role?: RoleName; status?: "active" | "revoked" },
 ): PublicUserSummary {
-  const cleanId = input.userId.trim();
+  const cleanId = typeof input.userId === "string" ? input.userId.trim() : "";
   if (!cleanId) {
     throw new AuthError("invalid_user_id", "user_id is required.", 400);
   }
@@ -1231,7 +1297,7 @@ export function getOrSetSessionHmacSecret(repoRoot: string, overrideSecret?: str
 }
 
 export function getStoredUserById(repoRoot: string, userId: string): StoredUserRecord | null {
-  const cleanId = userId.trim();
+  const cleanId = typeof userId === "string" ? userId.trim() : "";
   if (!cleanId) return null;
   return withAuthDb(repoRoot, (db) => {
     const row = db
@@ -1245,28 +1311,23 @@ export function getStoredUserById(repoRoot: string, userId: string): StoredUserR
   });
 }
 
-export function getStoredUserByHandle(repoRoot: string, handle: string): StoredUserRecord | null {
-  const cleanHandle = handle.trim().toLowerCase();
-  if (!cleanHandle) return null;
-  return withAuthDb(repoRoot, (db) => {
-    const row = db
-      .prepare(
-        `SELECT user_id, handle, role, password_salt, password_hash, recovery_salt, recovery_hash,
-                session_version, status, created_at, updated_at
-         FROM users WHERE handle = ?`,
-      )
-      .get(cleanHandle) as StoredUserRecord | undefined;
-    return row ?? null;
-  });
-}
-
 export function upsertStoredUser(repoRoot: string, record: StoredUserRecord): void {
   withAuthDb(repoRoot, (db) => {
     db.prepare(
-      `INSERT OR REPLACE INTO users
+      `INSERT INTO users
         (user_id, handle, role, password_salt, password_hash, recovery_salt, recovery_hash,
          session_version, status, created_at, updated_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+       ON CONFLICT(user_id) DO UPDATE SET
+         handle = excluded.handle,
+         role = excluded.role,
+         password_salt = excluded.password_salt,
+         password_hash = excluded.password_hash,
+         recovery_salt = excluded.recovery_salt,
+         recovery_hash = excluded.recovery_hash,
+         session_version = excluded.session_version,
+         status = excluded.status,
+         updated_at = excluded.updated_at`,
     ).run(
       record.user_id,
       record.handle,

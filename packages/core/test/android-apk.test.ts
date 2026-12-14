@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFile, stat } from "node:fs/promises";
+import { readdir, readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
@@ -106,12 +106,50 @@ test("Capacitor Android workspace, signing config, mipmaps, native-bridge, CI wo
   assert.ok(updaterJava.includes("https://github.com/emilsamthomas/KPSC/releases/download/"));
   assert.ok(updaterJava.includes("FileProvider"));
   assert.ok(updaterJava.includes("downloadAndInstall"));
+  assert.ok(updaterJava.includes("MessageDigest") && updaterJava.includes("SHA-256"));
+  assert.ok(updaterJava.includes("handleOnDestroy") && updaterJava.includes("AtomicBoolean"));
+  assert.ok(updaterJava.includes("apk-updates"));
+
+  const filePathsXml = await readFile(
+    path.join(androidRoot, "android", "app", "src", "main", "res", "xml", "file_paths.xml"),
+    "utf8",
+  );
+  assert.ok(filePathsXml.includes("apk-updates/") && !filePathsXml.includes("external-path"));
 
   const mainActivity = await readFile(
     path.join(androidRoot, "android", "app", "src", "main", "java", "com", "emilsamthomas", "kpscselfstudy", "MainActivity.java"),
     "utf8",
   );
   assert.ok(mainActivity.includes("registerPlugin(ApkUpdaterPlugin.class)"));
+  assert.equal(mainActivity.includes("EdgeToEdge"), false);
+
+  const capSettings = await readFile(path.join(androidRoot, "android", "capacitor.settings.gradle"), "utf8");
+  assert.equal(/[A-Za-z]:\//.test(capSettings), false, "Expected relative paths in capacitor.settings.gradle");
+  assert.ok(capSettings.includes("../../../node_modules/@capacitor/android"));
+
+  const rootGradle = await readFile(path.join(androidRoot, "android", "build.gradle"), "utf8");
+  assert.equal(rootGradle.includes("google-services"), false);
+  assert.equal(appGradle.includes("google-services"), false);
+
+  await stat(path.join(androidRoot, "android", "app", "src", "test", "java", "com", "emilsamthomas", "kpscselfstudy", "ExampleUnitTest.java"));
+  await stat(path.join(androidRoot, "android", "app", "src", "androidTest", "java", "com", "emilsamthomas", "kpscselfstudy", "ExampleInstrumentedTest.java"));
+  await assert.rejects(() => stat(path.join(androidRoot, "android", "app", "src", "test", "java", "com", "getcapacitor")));
+
+  // Splash drawables size check (< 350 KB total)
+  const resDir = path.join(androidRoot, "android", "app", "src", "main", "res");
+  let splashTotal = 0;
+  for (const dirEntry of await readdir(resDir, { withFileTypes: true })) {
+    if (!dirEntry.isDirectory()) continue;
+    const sp = path.join(resDir, dirEntry.name, "splash.png");
+    try {
+      const st = await stat(sp);
+      splashTotal += st.size;
+    } catch {}
+  }
+  assert.ok(splashTotal > 0 && splashTotal < 350_000, `Splash PNG total size too large: ${splashTotal}`);
+
+  // CI workflow exists
+  await stat(path.join(repoRoot, ".github", "workflows", "ci.yml"));
 
   const manifestXml = await readFile(
     path.join(androidRoot, "android", "app", "src", "main", "AndroidManifest.xml"),

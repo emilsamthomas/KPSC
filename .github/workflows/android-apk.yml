@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       version_name:
-        description: "Semantic version (e.g. 1.0.0)"
+        description: "Semantic version (e.g. 1.2.0)"
         required: true
-        default: "1.0.0"
+        default: "1.2.0"
       publish_release:
         description: "Publish signed APK to GitHub Releases (requires keystore secrets)"
         type: boolean
@@ -18,9 +18,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: android-apk-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   build-android-apk:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -50,21 +55,37 @@ jobs:
       - name: Compute APK versionCode and versionName
         id: ver
         shell: bash
+        env:
+          INPUT_VERSION: ${{ inputs.version_name }}
         run: |
           if [[ "${GITHUB_REF_TYPE}" == "tag" ]]; then
             RAW_VER="${GITHUB_REF_NAME#v}"
           else
-            RAW_VER="${{ inputs.version_name }}"
+            RAW_VER="${INPUT_VERSION#v}"
           fi
-          CLEAN_VER="${RAW_VER%%-*}"
-          IFS='.' read -r MAJ MIN PAT <<< "$CLEAN_VER"
-          MAJ="${MAJ:-1}"
-          MIN="${MIN:-0}"
-          PAT="${PAT:-0}"
+          if [[ ! "$RAW_VER" =~ ^([0-9]+)\.([0-9]+)\.([0-9]+)(-[A-Za-z0-9.-]+)?$ ]]; then
+            echo "::error::Invalid semantic version: $RAW_VER"
+            exit 1
+          fi
+          MAJ="${BASH_REMATCH[1]}"
+          MIN="${BASH_REMATCH[2]}"
+          PAT="${BASH_REMATCH[3]}"
           VERSION_CODE=$(( 10#$MAJ * 10000 + 10#$MIN * 100 + 10#$PAT ))
           echo "version_name=${RAW_VER}" >> "$GITHUB_OUTPUT"
           echo "version_code=${VERSION_CODE}" >> "$GITHUB_OUTPUT"
           echo "Building versionName=${RAW_VER}, versionCode=${VERSION_CODE}"
+
+      - name: Read platform archive metrics from version.json
+        id: stats
+        shell: bash
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const v = JSON.parse(fs.readFileSync("apps/web/public/version.json", "utf8"));
+            fs.appendFileSync(process.env.GITHUB_OUTPUT,
+              `papers=${v.papers ?? 154}\ntextbooks=${v.textbooks ?? 72}\nlessons=${v.lessons ?? 56}\nexams=${v.exams ?? 18}\n`
+            );
+          '
 
       - name: Decode persistent release keystore (if configured)
         id: keystore
@@ -143,7 +164,8 @@ jobs:
             Official signed **KPSC Self-Study** Android APK (`com.emilsamthomas.kpscselfstudy`, Android 7.0+ / minSdk 24).
 
             - **Direct install:** Download `KPSC-Self-Study-v${{ steps.ver.outputs.version_name }}.apk`, open it on your Android phone, and tap **Install**.
-            - **Always current:** Connects to https://kpsc-self-study.web.app so Daily Current Affairs, 154 past papers, 72 SCERT/NCERT books, and Mistake Vault updates arrive live without reinstalling the APK.
+            - **SHA-256 verified updater:** In-app updater verifies release checksums against `KPSC-Self-Study-v${{ steps.ver.outputs.version_name }}.apk.sha256` before launch.
+            - **Always current:** Connects to https://kpsc-self-study.web.app so Daily Current Affairs, ${{ steps.stats.outputs.papers }} past papers, ${{ steps.stats.outputs.textbooks }} SCERT/NCERT books, ${{ steps.stats.outputs.lessons }} lessons, and Mistake Vault updates arrive live without reinstalling the APK.
             - **In-app update alerts:** Automatically notifies you whenever a newer signed APK is published here.
           files: |
             ${{ runner.temp }}/apk-out/*.apk

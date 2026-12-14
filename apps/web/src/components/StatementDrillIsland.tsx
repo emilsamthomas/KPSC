@@ -34,6 +34,15 @@ function txt(v?: OptText): string {
   return (v?.ml && v.en && v.ml !== v.en) ? `${v.ml}\n${v.en}` : (v?.ml ?? v?.en ?? "");
 }
 
+function fnv1a32(str: string, seed: number): number {
+  let h = (2166136261 ^ seed) >>> 0;
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619) >>> 0;
+  }
+  return h;
+}
+
 export default function StatementDrillIsland() {
   const [drills, setDrills] = useState<DrillQuestion[]>([]);
   const [counts, setCounts] = useState<Record<string, number>>({});
@@ -78,11 +87,9 @@ export default function StatementDrillIsland() {
       return true;
     });
     if (shuffleSeed > 0) {
-      list = [...list].sort((a, b) => {
-        const ha = ((a.question_id.length * 31 + a.question_id.charCodeAt(0) + shuffleSeed) * 1103515245) % 997;
-        const hb = ((b.question_id.length * 31 + b.question_id.charCodeAt(0) + shuffleSeed) * 1103515245) % 997;
-        return ha - hb;
-      });
+      list = [...list].sort(
+        (a, b) => fnv1a32(a.question_id, shuffleSeed) - fnv1a32(b.question_id, shuffleSeed),
+      );
     }
     return list;
   }, [drills, trapFilter, moduleFilter, shuffleSeed]);
@@ -234,14 +241,14 @@ export default function StatementDrillIsland() {
                 const isSel = picked === opt;
                 const isCor = q.correct_option === opt;
                 let bg = "var(--surface)";
-                let border = "1px solid #cbd5e1";
+                let border = "1px solid var(--border-subtle)";
                 if (picked) {
                   if (isCor) {
-                    bg = "#dcfce7";
-                    border = "1px solid #16a34a";
+                    bg = "var(--ok-bg)";
+                    border = "1px solid var(--ok-border)";
                   } else if (isSel) {
-                    bg = "#fee2e2";
-                    border = "1px solid #dc2626";
+                    bg = "var(--err-bg)";
+                    border = "1px solid var(--err-border)";
                   }
                 }
                 const val = q.options[opt];
@@ -261,7 +268,7 @@ export default function StatementDrillIsland() {
             </div>
 
             {picked && (
-              <div style="margin-top:0.6rem; padding:0.65rem 0.8rem; border-left:3px solid var(--accent); background:#f8fafc; border-radius:6px;">
+              <div style="margin-top:0.6rem; padding:0.65rem 0.8rem; border-left:3px solid var(--accent); background:var(--surface-subtle); border-radius:6px;">
                 <div style="font-size:0.86rem;">
                   <strong>Verified Answer: Option {q.correct_option}.</strong>{" "}
                   {q.explanation?.en || ""}

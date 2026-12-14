@@ -234,7 +234,7 @@ const relatedPapers = catalog.papers
   </section>
 
   {changedQuestions.length > 0 && (
-    <section class="card" id="key-diffs" style="border-left:4px solid #d97706;">
+    <section class="card" id="key-diffs" style="border-left:4px solid var(--warn-border);">
       <h2 style="margin-top:0;">Provisional vs. Final Answer Key Diffs ({changedQuestions.length})</h2>
       <p style="margin-top:0; font-size:0.92rem; color:var(--muted);">
         These questions were revised or cancelled by Kerala PSC between the provisional and final answer keys.
@@ -338,19 +338,19 @@ const relatedPapers = catalog.papers
                   <div
                     style={
                       isAnswer
-                        ? "border:1.5px solid #15803d; background:#f0fdf4; border-radius:8px; padding:0.45rem 0.6rem;"
+                        ? "border:1.5px solid var(--ok-border); background:var(--ok-bg); border-radius:8px; padding:0.45rem 0.6rem;"
                         : wasProv
-                          ? "border:1.5px dashed #d97706; background:#fffbeb; border-radius:8px; padding:0.45rem 0.6rem;"
+                          ? "border:1.5px dashed var(--warn-border); background:var(--warn-bg); border-radius:8px; padding:0.45rem 0.6rem;"
                           : "border:1px solid var(--border); border-radius:8px; padding:0.45rem 0.6rem;"
                     }
                   >
                     <div style="font-size:0.9rem;">
                       <strong>({key})</strong> {opt?.en || ""}
                       {isAnswer && (
-                        <span style="color:#15803d; font-weight:700; margin-left:0.35rem;">✓ Final Key</span>
+                        <span style="color:var(--ok-text); font-weight:700; margin-left:0.35rem;">✓ Final Key</span>
                       )}
                       {wasProv && (
-                        <span style="color:#b45309; font-weight:600; margin-left:0.35rem;">(Old Provisional)</span>
+                        <span style="color:var(--warn-text); font-weight:600; margin-left:0.35rem;">(Old Provisional)</span>
                       )}
                     </div>
                     {opt?.ml && opt.ml !== opt.en && (

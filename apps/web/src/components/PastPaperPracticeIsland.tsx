@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "preact/hooks";
+import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { loadStudyState, recordQuestionAttempt, toggleBookmark } from "../lib/studyEngine.ts";
 import ScorecardShareBar from "./ScorecardShareBar.tsx";
 
@@ -57,10 +57,6 @@ interface PublicPaperSummary {
   questions?: PublicQuestion[];
 }
 
-interface PublicPaper extends PublicPaperSummary {
-  questions: PublicQuestion[];
-}
-
 interface Props {
   papers?: PublicPaperSummary[];
   labels: {
@@ -71,6 +67,9 @@ interface Props {
     final_key: string;
   };
 }
+
+const PAPER_BATCH_SIZE = 8;
+const FETCH_CONCURRENCY = 4;
 
 function renderOptText(val: OptionalBilingual): string {
   return val.ml ?? val.en ?? "";
@@ -88,6 +87,7 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
   const [bookmarked, setBookmarked] = useState<Record<string, boolean>>({});
   const [pageSlice, setPageSlice] = useState<number>(25);
+  const [loadedBatchLimit, setLoadedBatchLimit] = useState<number>(PAPER_BATCH_SIZE);
   const [loadedQuestions, setLoadedQuestions] = useState<Record<string, PublicQuestion[]>>(() => {
     const init: Record<string, PublicQuestion[]> = {};
     for (const p of initialPapers) {
@@ -95,7 +95,9 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
     }
     return init;
   });
-  const [loadingCount, setLoadingCount] = useState<number>(0);
+  const loadedQuestionsRef = useRef(loadedQuestions);
+  loadedQuestionsRef.current = loadedQuestions;
+  const [loadingPapers, setLoadingPapers] = useState<boolean>(false);
 
   useEffect(() => {
     const map: Record<string, boolean> = {};
@@ -139,38 +141,63 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
 
   const targetPaperIds = useMemo(() => {
     if (selectedPaperId !== "all") return [selectedPaperId];
-    return papersInYear.map((p) => p.paper_id);
-  }, [papersInYear, selectedPaperId]);
+    return papersInYear.slice(0, loadedBatchLimit).map((p) => p.paper_id);
+  }, [papersInYear, selectedPaperId, loadedBatchLimit]);
 
   useEffect(() => {
-    const missing = targetPaperIds.filter((pid) => !loadedQuestions[pid]);
-    if (missing.length === 0) return;
-    let cancelled = false;
-    setLoadingCount((c) => c + missing.length);
-    Promise.all(
-      missing.map(async (pid) => {
-        try {
-          const res = await fetch(`/data/papers/${encodeURIComponent(pid)}.json`);
-          if (!res.ok) return [pid, []] as const;
-          const data = (await res.json()) as { questions?: PublicQuestion[] };
-          return [pid, data.questions ?? []] as const;
-        } catch {
-          return [pid, []] as const;
+    const missing = targetPaperIds.filter((pid) => !loadedQuestionsRef.current[pid]);
+    if (missing.length === 0) {
+      setLoadingPapers(false);
+      return;
+    }
+    const controller = new AbortController();
+    setLoadingPapers(true);
+
+    void (async () => {
+      try {
+        const fetched: Array<readonly [string, PublicQuestion[]]> = [];
+        let cursor = 0;
+        const workers = Array.from(
+          { length: Math.min(FETCH_CONCURRENCY, missing.length) },
+          async () => {
+            while (cursor < missing.length && !controller.signal.aborted) {
+              const pid = missing[cursor++]!;
+              try {
+                const res = await fetch(`/data/papers/${encodeURIComponent(pid)}.json`, {
+                  signal: controller.signal,
+                });
+                if (!res.ok) {
+                  fetched.push([pid, []]);
+                } else {
+                  const data = (await res.json()) as { questions?: PublicQuestion[] };
+                  fetched.push([pid, data.questions ?? []]);
+                }
+              } catch {
+                if (!controller.signal.aborted) fetched.push([pid, []]);
+              }
+            }
+          },
+        );
+        await Promise.all(workers);
+        if (!controller.signal.aborted && fetched.length > 0) {
+          setLoadedQuestions((prev) => {
+            const next = { ...prev };
+            for (const [pid, qs] of fetched) next[pid] = qs;
+            return next;
+          });
         }
-      }),
-    ).then((entries) => {
-      if (cancelled) return;
-      setLoadedQuestions((prev) => {
-        const next = { ...prev };
-        for (const [pid, qs] of entries) next[pid] = qs;
-        return next;
-      });
-      setLoadingCount((c) => Math.max(0, c - missing.length));
-    });
+      } finally {
+        if (!controller.signal.aborted) {
+          setLoadingPapers(false);
+        }
+      }
+    })();
+
     return () => {
-      cancelled = true;
+      controller.abort();
+      setLoadingPapers(false);
     };
-  }, [targetPaperIds, loadedQuestions]);
+  }, [targetPaperIds]);
 
   const availableTopics = useMemo(() => {
     const s = new Set<string>();
@@ -276,6 +303,7 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
                 const matching = papers.filter((p) => p.year === Number(yr));
                 setSelectedPaperId(matching.length === 1 ? matching[0].paper_id : "all");
               }
+              setLoadedBatchLimit(PAPER_BATCH_SIZE);
               setPageSlice(25);
             }}
           >
@@ -340,15 +368,30 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
         </div>
 
         <p style="margin: 0; color: var(--muted);">
-          {loadingCount > 0 ? (
+          {loadingPapers ? (
             <>Loading paper questions…</>
           ) : (
             <>
-              Showing <strong>{visible.length}</strong> of <strong>{filteredQuestions.length}</strong> matching question(s).
-              All grading uses <strong>{labels.final_key}</strong> strictly.
+              Showing <strong>{visible.length}</strong> of <strong>{filteredQuestions.length}</strong> matching question(s)
+              {selectedPaperId === "all" && papersInYear.length > loadedBatchLimit
+                ? ` (from newest ${loadedBatchLimit} of ${papersInYear.length} papers)`
+                : ""}.
+              {" "}All grading uses <strong>{labels.final_key}</strong> strictly.
             </>
           )}
         </p>
+        {selectedPaperId === "all" && papersInYear.length > loadedBatchLimit && !loadingPapers && (
+          <div style="margin-top:0.55rem;">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              style="font-size:0.84rem;"
+              onClick={() => setLoadedBatchLimit((n) => n + PAPER_BATCH_SIZE)}
+            >
+              Load {Math.min(PAPER_BATCH_SIZE, papersInYear.length - loadedBatchLimit)} More Papers ({papersInYear.length - loadedBatchLimit} more in filter)
+            </button>
+          </div>
+        )}
 
         {practiceSummary.attempted > 0 && (
           <div style="margin-top:0.75rem; padding:0.7rem 0.85rem; border-radius:8px; background:var(--surface-alt); border:1px solid var(--border);">
@@ -380,9 +423,10 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
         )}
       </div>
 
-      {visible.map(({ paper, q }) => {
+      {visible.map(({ paper, q }, qIdx) => {
         const picked = answers[q.question_id];
-        const qno = q.number_by_series["A"] ?? 0;
+        const fallbackQno = Object.values(q.number_by_series ?? {})[0];
+        const qno = q.number_by_series["A"] ?? (typeof fallbackQno === "number" ? fallbackQno : qIdx + 1);
         const isMl = Boolean(q.stem.ml);
         return (
           <article class="card" key={q.question_id}>
@@ -452,18 +496,18 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
               {(["A", "B", "C", "D"] as const).map((opt) => {
                 const isSelected = picked === opt;
                 const isFinal = q.final_answer === opt;
-                let borderStyle = "1px solid #d6d3d1";
+                let borderStyle = "1px solid var(--border-subtle)";
                 let bgStyle = "var(--surface)";
                 if (picked) {
                   if (q.final_answer === "CANCELLED") {
-                    bgStyle = "#fef3c7";
-                    borderStyle = "1px solid #fcd34d";
+                    bgStyle = "var(--warn-bg)";
+                    borderStyle = "1px solid var(--warn-border)";
                   } else if (isFinal) {
-                    bgStyle = "#dcfce7";
-                    borderStyle = "1px solid #16a34a";
+                    bgStyle = "var(--ok-bg)";
+                    borderStyle = "1px solid var(--ok-border)";
                   } else if (isSelected) {
-                    bgStyle = "#fee2e2";
-                    borderStyle = "1px solid #dc2626";
+                    bgStyle = "var(--err-bg)";
+                    borderStyle = "1px solid var(--err-border)";
                   }
                 }
                 const optVal = q.options[opt];
@@ -522,7 +566,7 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
                   <div>{q.key_change_note}</div>
                 )}
                 {picked && q.explanation && (q.explanation.en || q.explanation.ml) && (
-                  <div style="margin-top:0.5rem; padding:0.6rem 0.75rem; background:#f8fafc; border-left:3px solid var(--accent); border-radius:6px; color:var(--text);">
+                  <div style="margin-top:0.5rem; padding:0.6rem 0.75rem; background:var(--surface-subtle); border-left:3px solid var(--accent); border-radius:6px; color:var(--text);">
                     <div style="font-weight:700; font-size:0.83rem; color:var(--accent); margin-bottom:0.2rem;">
                       Verified Explanation &amp; Source Proof
                     </div>
@@ -535,8 +579,8 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
                   </div>
                 )}
                 {picked && q.distractor_notes && Object.keys(q.distractor_notes).length > 0 && (
-                  <details style="margin-top:0.45rem; background:#fffdf7; border:1px solid #fde68a; border-radius:6px; padding:0.45rem 0.7rem;">
-                    <summary style="cursor:pointer; font-weight:700; font-size:0.84rem; color:#92400e;">
+                  <details style="margin-top:0.45rem; background:var(--surface-tint-warn); border:1px solid var(--warn-border); border-radius:6px; padding:0.45rem 0.7rem;">
+                    <summary style="cursor:pointer; font-weight:700; font-size:0.84rem; color:var(--warn-text);">
                       Why the other options matter (Distractor Notes · {Object.keys(q.distractor_notes).length})
                     </summary>
                     <ul style="margin:0.4rem 0 0; padding-left:1.1rem; font-size:0.84rem; color:var(--text);">
@@ -564,7 +608,7 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
                         key={`${ref.textbook_id}-${ref.page_from}`}
                         href={readerUrl}
                         class="btn"
-                        style="background:#eff6ff; border-color:#93c5fd; color:#1e3a8a; font-size:0.84rem; padding:0.32rem 0.65rem;"
+                        style="background:var(--cite-bg); border-color:var(--cite-border); color:var(--cite-text); font-size:0.84rem; padding:0.32rem 0.65rem;"
                       >
                         📖 Open Exact Page (Highlighted): {ref.textbook_id} · Ch.{ref.chapter_no} p.{ref.page_from} ↗
                       </a>

@@ -238,8 +238,8 @@
     searchBtn.textContent = "🔍";
     searchBtn.setAttribute("aria-label", "Search");
     searchBtn.onclick = function () {
-      var trig = document.querySelector(".search-trigger");
-      if (trig && typeof trig.click === "function") trig.click();
+      window.__kpscSearchPending = true;
+      window.dispatchEvent(new CustomEvent("kpsc:open-search"));
     };
     bar.appendChild(searchBtn);
 
@@ -281,7 +281,7 @@
 
   async function mountSeamlessLessonFlow() {
     var path = window.location.pathname || "";
-    var match = path.match(/^\/lessons\/(lesson-[^/]+)\/?$/);
+    var match = path.match(/^\/lessons\/(lesson-[^/]+)(?:\/index\.html)?\/?$/);
     if (!match) return;
     var currentLessonId = match[1];
 
@@ -293,10 +293,15 @@
     function updateProg() {
       var doc = document.documentElement;
       var max = Math.max(1, doc.scrollHeight - window.innerHeight);
-      var pct = Math.max(0, Math.min(100, Math.round((window.scrollY / max) * 100)));
+      var scrollTop = window.scrollY || doc.scrollTop || 0;
+      var pct = Math.max(0, Math.min(100, Math.round((scrollTop / max) * 100)));
       prog.style.width = pct + "%";
     }
     window.addEventListener("scroll", updateProg, { passive: true });
+    window.addEventListener("resize", updateProg, { passive: true });
+    if (typeof ResizeObserver === "function" && document.body) {
+      new ResizeObserver(updateProg).observe(document.body);
+    }
     updateProg();
 
     try {
@@ -320,16 +325,17 @@
           break;
         }
       }
-      var modSet = new Set(examObj && Array.isArray(examObj.module_ids) ? examObj.module_ids : []);
+      var modList = examObj && Array.isArray(examObj.referenced_module_ids)
+        ? examObj.referenced_module_ids
+        : (examObj && Array.isArray(examObj.module_ids) ? examObj.module_ids : []);
+      var modSet = new Set(modList);
       var pool = lessons.filter(function (l) {
         return modSet.size === 0 || modSet.has(l.module_id);
       });
       if (pool.length === 0) pool = lessons;
 
       var idx = pool.findIndex(function (l) { return l.lesson_id === currentLessonId; });
-      if (idx < 0) idx = lessons.findIndex(function (l) { return l.lesson_id === currentLessonId; });
-      var nextList = idx >= 0 && pool.length > 0 ? pool : lessons;
-      var nextLesson = nextList[(Math.max(0, idx) + 1) % nextList.length];
+      var nextLesson = idx >= 0 ? pool[(idx + 1) % pool.length] : pool[0];
       if (!nextLesson) return;
 
       var main = document.querySelector("main");

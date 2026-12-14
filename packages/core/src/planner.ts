@@ -51,9 +51,12 @@ function addDaysIsoDate(startIso: string, offsetDays: number): string {
  * weak-area remediation, unfinished exam syllabus lessons, and periodic mock drills.
  */
 export function generateStudyPlan(input: StudyPlanInput): StudyPlanResult {
-  const daysCount = Math.max(1, Math.min(30, Math.round(input.daysCount ?? 7)));
-  const dailyMinutes = Math.max(30, Math.round(input.hoursPerDay * 60));
-  const completedSet = new Set(input.completedLessonIds);
+  const safeDaysRaw = typeof input.daysCount === "number" && Number.isFinite(input.daysCount) ? input.daysCount : 7;
+  const safeHoursRaw =
+    typeof input.hoursPerDay === "number" && Number.isFinite(input.hoursPerDay) ? input.hoursPerDay : 2;
+  const daysCount = Math.max(1, Math.min(30, Math.round(safeDaysRaw)));
+  const dailyMinutes = Math.max(30, Math.min(720, Math.round(safeHoursRaw * 60)));
+  const completedSet = new Set(Array.isArray(input.completedLessonIds) ? input.completedLessonIds : []);
 
   const publishedLessons = input.lessons
     .filter((l) => l.workflow_state === "published")

@@ -112,6 +112,7 @@ export default function TextbookLibraryIsland() {
   const [searchInput, setSearchInput] = useState<string>("");
   const [loadingBooks, setLoadingBooks] = useState(true);
   const [loadingBook, setLoadingBook] = useState(false);
+  const [loadError, setLoadError] = useState("");
   const [viewMode, setViewMode] = useState<"reader" | "capsule">("reader");
   const [capsuleAnswers, setCapsuleAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
 
@@ -131,7 +132,9 @@ export default function TextbookLibraryIsland() {
 
     void (async () => {
       try {
+        setLoadError("");
         const res = await fetch("/data/textbooks/index.json");
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = (await res.json()) as { textbooks: TextbookSummary[] };
         const list = data.textbooks ?? [];
         setBooks(list);
@@ -144,6 +147,8 @@ export default function TextbookLibraryIsland() {
           setSelectedBookId(initialBook);
           if (paramPage > 0) setActivePageNo(paramPage);
         }
+      } catch (err) {
+        setLoadError(err instanceof Error ? err.message : "Could not load textbook index.");
       } finally {
         setLoadingBooks(false);
       }
@@ -154,10 +159,11 @@ export default function TextbookLibraryIsland() {
   useEffect(() => {
     if (!selectedBookId) return;
     setLoadingBook(true);
+    setLoadError("");
     void (async () => {
       try {
         const res = await fetch(`/data/textbooks/${encodeURIComponent(selectedBookId)}.json`);
-        if (!res.ok) return;
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const detail = (await res.json()) as TextbookDetail;
         setBookData(detail);
         if (detail.pages.length > 0) {
@@ -177,6 +183,9 @@ export default function TextbookLibraryIsland() {
             return best;
           });
         }
+      } catch (err) {
+        setLoadError(err instanceof Error ? err.message : "Failed to load textbook pages.");
+        setBookData(null);
       } finally {
         setLoadingBook(false);
       }
@@ -496,7 +505,11 @@ export default function TextbookLibraryIsland() {
         </div>
       )}
 
-      {loadingBook ? (
+      {loadError ? (
+        <div class="card" style="background:var(--err-bg); color:var(--err-text); border-color:var(--err-border);">
+          <p style="margin:0;">Unable to load textbook data ({loadError}). Check your connection and try another book.</p>
+        </div>
+      ) : loadingBook ? (
         <div class="card"><p style="margin:0; color:var(--muted);">Loading textbook pages...</p></div>
       ) : !bookData || !currentPage ? (
         <div class="card">
@@ -519,7 +532,7 @@ export default function TextbookLibraryIsland() {
               )}
             </h2>
             {capsuleBullets.length > 0 && (
-              <div style="background:#f8fafc; border:1px solid var(--border); border-radius:8px; padding:0.75rem 0.95rem; margin-bottom:0.8rem;">
+              <div style="background:var(--surface-subtle); border:1px solid var(--border); border-radius:8px; padding:0.75rem 0.95rem; margin-bottom:0.8rem;">
                 <strong style="font-size:0.88rem; color:var(--accent-dark);">Key Concept Bullets from Indexed Pages:</strong>
                 <ul style="margin:0.4rem 0 0; padding-left:1.15rem;">
                   {capsuleBullets.map((b, i) => (
@@ -588,14 +601,14 @@ export default function TextbookLibraryIsland() {
                       const isSel = picked === opt;
                       const isAns = pq.final_answer === opt;
                       let bg = "var(--surface)";
-                      let brd = "1px solid #d6d3d1";
+                      let brd = "1px solid var(--border-subtle)";
                       if (picked) {
                         if (isAns) {
-                          bg = "#dcfce7";
-                          brd = "1px solid #16a34a";
+                          bg = "var(--ok-bg)";
+                          brd = "1px solid var(--ok-border)";
                         } else if (isSel) {
-                          bg = "#fee2e2";
-                          brd = "1px solid #dc2626";
+                          bg = "var(--err-bg)";
+                          brd = "1px solid var(--err-border)";
                         }
                       }
                       return (
@@ -612,7 +625,7 @@ export default function TextbookLibraryIsland() {
                     })}
                   </div>
                   {picked && pq.explanation && (pq.explanation.en || pq.explanation.ml) && (
-                    <div style="background:#f8fafc; border-left:3px solid var(--accent); padding:0.5rem 0.75rem; border-radius:6px; font-size:0.86rem; margin-bottom:0.5rem;">
+                    <div style="background:var(--surface-subtle); border-left:3px solid var(--accent); padding:0.5rem 0.75rem; border-radius:6px; font-size:0.86rem; margin-bottom:0.5rem;">
                       {pq.explanation.en && <div>{pq.explanation.en}</div>}
                       {pq.explanation.ml && pq.explanation.ml !== pq.explanation.en && (
                         <div lang="ml" style="color:var(--muted); margin-top:0.2rem;">{pq.explanation.ml}</div>
@@ -699,7 +712,7 @@ export default function TextbookLibraryIsland() {
 
           <div
             lang={bookData.medium === "ml" ? "ml" : "en"}
-            style="background:#fffdf7; border:1px solid #e2e8f0; border-radius:8px; padding:1.1rem 1.25rem; line-height:1.85; font-size:1.02rem;"
+            style="background:var(--surface-subtle); border:1px solid var(--border); border-radius:8px; padding:1.1rem 1.25rem; line-height:1.85; font-size:1.02rem;"
           >
             {(() => {
               let anchorAssigned = false;
@@ -718,7 +731,7 @@ export default function TextbookLibraryIsland() {
                   );
                 }
                 return (
-                  <p key={p.idx} style="margin:0 0 0.75rem; color:#1e293b;">
+                  <p key={p.idx} style="margin:0 0 0.75rem; color:var(--text);">
                     {p.text}
                   </p>
                 );

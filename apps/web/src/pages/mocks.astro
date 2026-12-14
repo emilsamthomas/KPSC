@@ -27,7 +27,7 @@ import catalog from "../generated/catalog.json";
       title_en: ex.title.en,
       title_ml: ex.title.ml,
       level: ex.level,
-      module_ids: ex.module_ids,
+      module_ids: ex.referenced_module_ids ?? [],
     }))}
   />
 </BaseLayout>

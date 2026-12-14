@@ -11,12 +11,12 @@ $g = [System.Drawing.Graphics]::FromImage($bmp)
 $g.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::AntiAlias
 $g.TextRenderingHint = [System.Drawing.Text.TextRenderingHint]::AntiAliasGridFit
 
-# Background emerald-to-teal gradient
+# Background deep emerald gradient
 $bgRect = New-Object System.Drawing.Rectangle(0, 0, $width, $height)
 $bgBrush = New-Object System.Drawing.Drawing2D.LinearGradientBrush(
   $bgRect,
   [System.Drawing.Color]::FromArgb(6, 78, 59),
-  [System.Drawing.Color]::FromArgb(15, 118, 110),
+  [System.Drawing.Color]::FromArgb(15, 81, 50),
   35.0
 )
 $g.FillRectangle($bgBrush, $bgRect)

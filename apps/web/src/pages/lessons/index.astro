@@ -23,7 +23,6 @@ function groupByModule(list: LessonItem[]) {
 }
 
 const coreGroups = groupByModule(coreLessons);
-const specialGroups = groupByModule(specialLessons);
 
 const totalFacts = lessons.reduce((s, l) => s + l.key_facts_table.length, 0);
 const totalMcqs = lessons.reduce((s, l) => s + l.practice_mcqs.length, 0);
@@ -66,18 +65,18 @@ const totalCitations = lessons.reduce((s, l) => s + l.citations.length, 0);
           കേരള പി.എസ്.സി സ്ഥിരമായി ആഴത്തിലുള്ള ചോദ്യങ്ങൾ ചോദിക്കുന്ന സ്പെഷ്യൽ ടോപ്പിക്കുകളും ടെക്നിക്കൽ മൊഡ്യൂളുകളും.
         </p>
       </div>
-      <a class="btn btn-primary" href="/current-affairs">29 Static CA 2026 Dossiers →</a>
+      <a class="btn btn-primary" href="/current-affairs/">29 Static CA 2026 Dossiers →</a>
     </div>
 
     <div class="grid">
       {specialLessons.map((lesson) => (
-        <article class="card" style="margin-bottom:0; background:#ffffff;">
+        <article class="card" style="margin-bottom:0; background:var(--surface);">
           <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.35rem;">
             <span class="badge badge-gold">{modulesById.get(lesson.module_id)?.title.en ?? lesson.module_id}</span>
             <span class="badge badge-cite">{lesson.citations.length} Citations</span>
           </div>
           <h3 style="margin:0.2rem 0; font-size:1rem;">
-            <a href={`/lessons/${lesson.lesson_id}`}>{lesson.title.en}</a>
+            <a href={`/lessons/${lesson.lesson_id}/`}>{lesson.title.en}</a>
           </h3>
           <p lang="ml" style="margin:0.15rem 0 0.45rem; color:var(--muted); font-size:0.9rem;">
             {lesson.title.ml}
@@ -119,14 +118,14 @@ const totalCitations = lessons.reduce((s, l) => s + l.citations.length, 0);
         <div class="drill-body">
           <div class="grid">
             {group.items.map((lesson) => (
-              <article class="subtopic-card" style="margin-bottom:0; background:#ffffff;">
+              <article class="subtopic-card" style="margin-bottom:0; background:var(--surface);">
                 <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.35rem;">
                   <span class="badge badge-ok">{lesson.key_facts_table.length} PSC Specifics</span>
                   <span class="badge badge-cite">{lesson.citations.length} Citations</span>
                   <span class="badge">{lesson.estimated_read_minutes} min</span>
                 </div>
                 <h3 style="margin:0.15rem 0; font-size:1rem;">
-                  <a href={`/lessons/${lesson.lesson_id}`}>{lesson.title.en}</a>
+                  <a href={`/lessons/${lesson.lesson_id}/`}>{lesson.title.en}</a>
                 </h3>
                 <p lang="ml" style="margin:0.15rem 0 0.45rem; color:var(--muted); font-size:0.9rem;">
                   {lesson.title.ml}

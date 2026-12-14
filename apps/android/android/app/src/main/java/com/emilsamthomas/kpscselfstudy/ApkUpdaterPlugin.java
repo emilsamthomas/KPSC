@@ -12,27 +12,156 @@ import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
 import com.getcapacitor.annotation.CapacitorPlugin;
 import java.io.BufferedInputStream;
+import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.InputStream;
 import java.net.HttpURLConnection;
-import java.net.URL;
+import java.net.URI;
+import java.nio.charset.StandardCharsets;
+import java.security.MessageDigest;
+import java.util.Locale;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 @CapacitorPlugin(name = "ApkUpdater")
 public class ApkUpdaterPlugin extends Plugin {
 
     private static final String ALLOWED_URL_PREFIX =
         "https://github.com/emilsamthomas/KPSC/releases/download/";
+    private static final Pattern SHA256_PATTERN = Pattern.compile("\\b([0-9a-fA-F]{64})\\b");
     private final ExecutorService executor = Executors.newSingleThreadExecutor();
+    private final AtomicBoolean downloading = new AtomicBoolean(false);
+
+    @Override
+    protected void handleOnDestroy() {
+        executor.shutdownNow();
+        super.handleOnDestroy();
+    }
 
     private boolean canRequestInstallsCompat() {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) {
             return true;
         }
         return getContext().getPackageManager().canRequestPackageInstalls();
+    }
+
+    private static boolean isAllowedHost(String host) {
+        if (host == null) {
+            return false;
+        }
+        String lower = host.toLowerCase(Locale.ROOT);
+        return (
+            "github.com".equals(lower) ||
+            lower.endsWith(".github.com") ||
+            lower.endsWith(".githubusercontent.com")
+        );
+    }
+
+    private static String validateReleaseUrl(String rawUrl) {
+        if (rawUrl == null || rawUrl.trim().isEmpty()) {
+            throw new SecurityException("Missing release URL.");
+        }
+        URI uri;
+        try {
+            uri = new URI(rawUrl.trim()).normalize();
+        } catch (Exception ex) {
+            throw new SecurityException("Malformed release URL.");
+        }
+        if (!"https".equalsIgnoreCase(uri.getScheme())) {
+            throw new SecurityException("Only HTTPS release URLs are permitted.");
+        }
+        String path = uri.getPath();
+        if (path != null && (path.contains("/../") || path.endsWith("/.."))) {
+            throw new SecurityException("Path traversal blocked in release URL.");
+        }
+        String normalized = uri.toString();
+        if (!normalized.startsWith(ALLOWED_URL_PREFIX)) {
+            throw new SecurityException("Only official KPSC GitHub Release downloads are allowed.");
+        }
+        return normalized;
+    }
+
+    private static HttpURLConnection openSafeHttpsConnection(String startUrl) throws Exception {
+        String currentUrl = startUrl;
+        for (int redirects = 0; redirects < 6; redirects++) {
+            URI u = new URI(currentUrl).normalize();
+            if (!"https".equalsIgnoreCase(u.getScheme())) {
+                throw new SecurityException("Only HTTPS APK downloads are permitted.");
+            }
+            if (!isAllowedHost(u.getHost())) {
+                throw new SecurityException("Blocked redirect host: " + u.getHost());
+            }
+            HttpURLConnection conn = (HttpURLConnection) u.toURL().openConnection();
+            conn.setInstanceFollowRedirects(false);
+            conn.setConnectTimeout(15000);
+            conn.setReadTimeout(30000);
+            conn.setRequestProperty("User-Agent", "KPSC-Self-Study-Android");
+            int code = conn.getResponseCode();
+            if (
+                code == HttpURLConnection.HTTP_MOVED_PERM ||
+                code == HttpURLConnection.HTTP_MOVED_TEMP ||
+                code == HttpURLConnection.HTTP_SEE_OTHER ||
+                code == 307 ||
+                code == 308
+            ) {
+                String loc = conn.getHeaderField("Location");
+                conn.disconnect();
+                if (loc == null || loc.trim().isEmpty()) {
+                    throw new SecurityException("Blocked empty redirect location.");
+                }
+                URI nextUri = u.resolve(loc.trim()).normalize();
+                if (!"https".equalsIgnoreCase(nextUri.getScheme())) {
+                    throw new SecurityException("Blocked non-HTTPS redirect.");
+                }
+                if (!isAllowedHost(nextUri.getHost())) {
+                    throw new SecurityException("Blocked redirect host: " + nextUri.getHost());
+                }
+                currentUrl = nextUri.toString();
+                continue;
+            }
+            if (code != HttpURLConnection.HTTP_OK) {
+                conn.disconnect();
+                throw new RuntimeException("HTTP error downloading APK: " + code);
+            }
+            return conn;
+        }
+        throw new RuntimeException("Too many HTTP redirects");
+    }
+
+    private static String fetchExpectedSha256(String shaUrl) throws Exception {
+        HttpURLConnection conn = openSafeHttpsConnection(shaUrl);
+        try (InputStream in = new BufferedInputStream(conn.getInputStream())) {
+            ByteArrayOutputStream baos = new ByteArrayOutputStream();
+            byte[] buf = new byte[1024];
+            int total = 0;
+            int n;
+            while (total < 4096 && (n = in.read(buf, 0, Math.min(buf.length, 4096 - total))) != -1) {
+                baos.write(buf, 0, n);
+                total += n;
+            }
+            String body = baos.toString(StandardCharsets.UTF_8.name());
+            Matcher m = SHA256_PATTERN.matcher(body);
+            if (!m.find()) {
+                throw new SecurityException("Checksum manifest does not contain a valid SHA-256 digest.");
+            }
+            return m.group(1).toLowerCase(Locale.ROOT);
+        } finally {
+            conn.disconnect();
+        }
+    }
+
+    private static String toHex(byte[] bytes) {
+        StringBuilder sb = new StringBuilder(bytes.length * 2);
+        for (byte b : bytes) {
+            sb.append(Character.forDigit((b >> 4) & 0xF, 16));
+            sb.append(Character.forDigit(b & 0xF, 16));
+        }
+        return sb.toString();
     }
 
     @PluginMethod
@@ -59,9 +188,16 @@ public class ApkUpdaterPlugin extends Plugin {
 
     @PluginMethod
     public void downloadAndInstall(PluginCall call) {
-        String urlStr = call.getString("url", "");
-        if (urlStr == null || !urlStr.startsWith(ALLOWED_URL_PREFIX)) {
-            call.reject("Invalid APK release URL; only official KPSC GitHub Release downloads are allowed.");
+        String safeUrl;
+        String safeShaUrl = null;
+        try {
+            safeUrl = validateReleaseUrl(call.getString("url", ""));
+            String rawSha = call.getString("sha256Url", null);
+            if (rawSha != null && !rawSha.trim().isEmpty()) {
+                safeShaUrl = validateReleaseUrl(rawSha);
+            }
+        } catch (SecurityException ex) {
+            call.reject(ex.getMessage());
             return;
         }
 
@@ -80,57 +216,34 @@ public class ApkUpdaterPlugin extends Plugin {
             return;
         }
 
+        if (!downloading.compareAndSet(false, true)) {
+            call.reject("An APK update download is already in progress.");
+            return;
+        }
+
+        final String finalApkUrl = safeUrl;
+        final String finalShaUrl = safeShaUrl;
         executor.execute(() -> {
             HttpURLConnection conn = null;
+            File outFile = null;
             try {
-                String currentUrl = urlStr;
-                int redirects = 0;
-                while (redirects < 6) {
-                    URL u = new URL(currentUrl);
-                    if (!"https".equalsIgnoreCase(u.getProtocol())) {
-                        throw new SecurityException("Only HTTPS APK downloads are permitted.");
-                    }
-                    conn = (HttpURLConnection) u.openConnection();
-                    conn.setInstanceFollowRedirects(false);
-                    conn.setConnectTimeout(15000);
-                    conn.setReadTimeout(30000);
-                    conn.setRequestProperty("User-Agent", "KPSC-Self-Study-Android");
-                    int code = conn.getResponseCode();
-                    if (
-                        code == HttpURLConnection.HTTP_MOVED_PERM ||
-                        code == HttpURLConnection.HTTP_MOVED_TEMP ||
-                        code == 307 ||
-                        code == 308
-                    ) {
-                        String loc = conn.getHeaderField("Location");
-                        conn.disconnect();
-                        if (loc == null || !loc.startsWith("https://")) {
-                            throw new SecurityException("Blocked non-HTTPS redirect.");
-                        }
-                        currentUrl = loc;
-                        redirects++;
-                        continue;
-                    }
-                    if (code != HttpURLConnection.HTTP_OK) {
-                        throw new RuntimeException("HTTP error downloading APK: " + code);
-                    }
-                    break;
+                File updatesDir = new File(getContext().getCacheDir(), "apk-updates");
+                if (!updatesDir.exists() && !updatesDir.mkdirs()) {
+                    throw new RuntimeException("Unable to create apk-updates cache directory.");
                 }
-
-                if (conn == null) {
-                    throw new RuntimeException("No HTTP connection established.");
-                }
-
-                long totalBytes = conn.getContentLengthLong();
-                File outFile = new File(getContext().getCacheDir(), "kpsc-update.apk");
+                outFile = new File(updatesDir, "kpsc-update.apk");
                 if (outFile.exists()) {
                     //noinspection ResultOfMethodCallIgnored
                     outFile.delete();
                 }
 
+                conn = openSafeHttpsConnection(finalApkUrl);
+                long totalBytes = conn.getContentLengthLong();
                 long downloaded = 0;
                 int lastReportedPct = -1;
                 byte[] buf = new byte[16384];
+                MessageDigest md = MessageDigest.getInstance("SHA-256");
+
                 try (
                     InputStream in = new BufferedInputStream(conn.getInputStream());
                     FileOutputStream fos = new FileOutputStream(outFile)
@@ -138,6 +251,7 @@ public class ApkUpdaterPlugin extends Plugin {
                     int n;
                     while ((n = in.read(buf)) != -1) {
                         fos.write(buf, 0, n);
+                        md.update(buf, 0, n);
                         downloaded += n;
                         if (totalBytes > 0) {
                             int pct = (int) Math.min(100, (downloaded * 100L) / totalBytes);
@@ -153,15 +267,30 @@ public class ApkUpdaterPlugin extends Plugin {
                     }
                 } finally {
                     conn.disconnect();
+                    conn = null;
                 }
 
                 if (outFile.length() < 500_000L) {
+                    //noinspection ResultOfMethodCallIgnored
+                    outFile.delete();
                     throw new RuntimeException("Downloaded APK appears incomplete (" + outFile.length() + " bytes).");
                 }
                 byte[] header = new byte[2];
                 try (FileInputStream fis = new FileInputStream(outFile)) {
                     if (fis.read(header) != 2 || header[0] != 0x50 || header[1] != 0x4B) {
+                        //noinspection ResultOfMethodCallIgnored
+                        outFile.delete();
                         throw new RuntimeException("Downloaded file is not a valid APK/ZIP archive.");
+                    }
+                }
+
+                String actualHex = toHex(md.digest());
+                if (finalShaUrl != null) {
+                    String expectedHex = fetchExpectedSha256(finalShaUrl);
+                    if (!expectedHex.equals(actualHex)) {
+                        //noinspection ResultOfMethodCallIgnored
+                        outFile.delete();
+                        throw new SecurityException("APK SHA-256 checksum verification failed.");
                     }
                 }
 
@@ -172,26 +301,40 @@ public class ApkUpdaterPlugin extends Plugin {
                 );
 
                 Activity act = getActivity();
-                if (act != null) {
-                    act.runOnUiThread(() -> {
+                if (act == null || act.isFinishing() || act.isDestroyed()) {
+                    call.reject("APK downloaded but Activity is unavailable to launch installer.");
+                    return;
+                }
+
+                final long finalBytes = outFile.length();
+                act.runOnUiThread(() -> {
+                    try {
                         Intent installIntent = new Intent(Intent.ACTION_VIEW);
                         installIntent.setDataAndType(apkUri, "application/vnd.android.package-archive");
                         installIntent.addFlags(
                             Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK
                         );
                         act.startActivity(installIntent);
-                    });
-                }
-
-                JSObject done = new JSObject();
-                done.put("status", "installing");
-                done.put("bytes", outFile.length());
-                call.resolve(done);
+                        JSObject done = new JSObject();
+                        done.put("status", "installing");
+                        done.put("bytes", finalBytes);
+                        done.put("sha256", actualHex);
+                        call.resolve(done);
+                    } catch (Exception uiEx) {
+                        call.reject("Unable to launch Android installer: " + uiEx.getMessage(), uiEx);
+                    }
+                });
             } catch (Exception ex) {
                 if (conn != null) {
                     conn.disconnect();
                 }
+                if (outFile != null && outFile.exists() && ex instanceof SecurityException) {
+                    //noinspection ResultOfMethodCallIgnored
+                    outFile.delete();
+                }
                 call.reject("APK update failed: " + ex.getMessage(), ex);
+            } finally {
+                downloading.set(false);
             }
         });
     }

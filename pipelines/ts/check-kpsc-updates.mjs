@@ -53,17 +53,24 @@ export function loadKnownSourceUrls(repoRoot) {
   const srcDir = path.join(repoRoot, "content", "sources");
   const urls = new Set();
   if (!fs.existsSync(srcDir)) return urls;
-  for (const name of fs.readdirSync(srcDir)) {
-    if (!name.endsWith(".json")) continue;
-    try {
-      const doc = JSON.parse(fs.readFileSync(path.join(srcDir, name), "utf8"));
-      if (typeof doc.url === "string" && doc.url.trim()) {
-        urls.add(doc.url.trim().toLowerCase());
+  function walk(dir) {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        walk(full);
+      } else if (entry.isFile() && entry.name.endsWith(".json")) {
+        try {
+          const doc = JSON.parse(fs.readFileSync(full, "utf8"));
+          if (typeof doc.url === "string" && doc.url.trim()) {
+            urls.add(doc.url.trim().toLowerCase());
+          }
+        } catch {
+          // Ignore malformed file in watcher helper; validate.ts handles schema checks
+        }
       }
-    } catch {
-      // Ignore malformed file in watcher helper; validate.ts handles schema checks
     }
   }
+  walk(srcDir);
   return urls;
 }
 

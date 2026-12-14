@@ -15,10 +15,11 @@ Original study summaries, mnemonics, practice MCQ explanations, and schema metad
 ## 3. SCERT Kerala & NCERT Textbooks (`B_textbook`)
 
 - **Sources**: SCERT Kerala (`samagra.kite.kerala.gov.in`) and NCERT (`ncert.nic.in`) textbooks.
-- **Local Indexing vs. Public Serving (No Full-Text Reproduction)**:
-  - **Local author/verification index only:** The 22 SCERT Kerala textbooks (`624` pages) are indexed in a local SQLite FTS5 database solely for offline author search, syllabus-to-chapter mapping, and citation verification. Raw textbook PDFs and extracted page text (`pages[]`) are **excluded** from Git and **never** bundled into the public static build (`apps/web/dist/`), enforced by automated build tests (`packages/core/test/m3-library.test.ts`).
-  - **What is served publicly:** Public pages serve **only original study summaries, structured fact tables, and short factual anchors** — never verbatim chapters, full textbook prose, or downloadable textbook copies.
-- **Per-Chapter Attribution**: Every textbook reference in exam syllabus mappings (`content/exams/`) and lesson citations (`content/lessons/`) attributes the specific source at chapter/page granularity using `textbook_id`, `chapter_no`, `chapter_title` (when mapped), and `page_from`–`page_to`, linking back to the official portal metadata in `content/sources/`.
+- **Fair-Use Study Indexing & Raw PDF Exclusion**:
+  - **Public study index & proof lookup:** `72` SCERT Kerala & NCERT textbooks (`9,855` pages) are indexed in compressed static shards and a unified SQLite FTS5 database for **non-commercial fair-use KPSC study search, syllabus-to-chapter mapping, chapter-level PYQ proof lookup, and Answer Key Objection verification**.
+  - **Raw PDF exclusion:** Original proprietary textbook `.pdf` files are **strictly excluded** from Git and **never** bundled into the public static build (`apps/web/dist/`), stored solely as private backup archives (`config/gdrive-manifest.json`), and enforced automatically by `packages/core/test/m3-library.test.ts`.
+  - **Structured study companions:** Alongside searchable page proofs, original lesson summaries, structured fact tables, and 560 bilingual practice MCQs in `content/lessons/` are newly authored study aids.
+- **Per-Chapter Attribution**: Every textbook reference in exam syllabus mappings (`content/exams/`), past papers (`content/papers/`), and lesson citations (`content/lessons/`) attributes the specific source at chapter/page granularity using `textbook_id`, `chapter_no`, `chapter_title` (when mapped), and `page_from`–`page_to`, linking back to the official portal metadata in `content/sources/`.
 
 ## 4. Statutes, Government Portals & Secondary Sources (`C`–`F`)
 

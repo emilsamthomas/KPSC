@@ -31,7 +31,7 @@ function Write-KpscLauncherBitmap {
   $bgBrush = New-Object System.Drawing.Drawing2D.LinearGradientBrush(
     (New-Object System.Drawing.Rectangle(0, 0, $Size, $Size)),
     [System.Drawing.Color]::FromArgb(6, 78, 59),
-    [System.Drawing.Color]::FromArgb(15, 118, 110),
+    [System.Drawing.Color]::FromArgb(15, 81, 50),
     45.0
   )
 
@@ -89,17 +89,12 @@ function Write-KpscLauncherBitmap {
 
 function Write-SplashBitmap {
   param([string]$Path, [int]$W, [int]$H)
-  $bmp = New-Object System.Drawing.Bitmap($W, $H)
+  $bmp = New-Object System.Drawing.Bitmap($W, $H, [System.Drawing.Imaging.PixelFormat]::Format24bppRgb)
   $g = [System.Drawing.Graphics]::FromImage($bmp)
   $g.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::AntiAlias
   $g.TextRenderingHint = [System.Drawing.Text.TextRenderingHint]::AntiAliasGridFit
 
-  $bgBrush = New-Object System.Drawing.Drawing2D.LinearGradientBrush(
-    (New-Object System.Drawing.Rectangle(0, 0, $W, $H)),
-    [System.Drawing.Color]::FromArgb(6, 78, 59),
-    [System.Drawing.Color]::FromArgb(15, 118, 110),
-    35.0
-  )
+  $bgBrush = New-Object System.Drawing.SolidBrush([System.Drawing.Color]::FromArgb(15, 81, 50))
   $g.FillRectangle($bgBrush, 0, 0, $W, $H)
 
   $minDim = [Math]::Min($W, $H)
@@ -119,7 +114,7 @@ function Write-SplashBitmap {
   $sf.Alignment = [System.Drawing.StringAlignment]::Center
   $sf.LineAlignment = [System.Drawing.StringAlignment]::Center
   $g.DrawString("KPSC Self-Study", $tFont, $whiteBrush, (New-Object System.Drawing.RectangleF(0, [float]($H * 0.42), $W, [float]($H * 0.12))), $sf)
-  $g.DrawString("154 Past Papers  ·  72 SCERT Books  ·  Free App", $sFont, $mintBrush, (New-Object System.Drawing.RectangleF(0, [float]($H * 0.53), $W, [float]($H * 0.08))), $sf)
+  $g.DrawString("Official KPSC Archive  ·  SCERT & NCERT  ·  Free App", $sFont, $mintBrush, (New-Object System.Drawing.RectangleF(0, [float]($H * 0.53), $W, [float]($H * 0.08))), $sf)
 
   $sf.Dispose(); $tFont.Dispose(); $sFont.Dispose(); $goldBrush.Dispose(); $whiteBrush.Dispose(); $mintBrush.Dispose(); $bgBrush.Dispose()
   $dir = [System.IO.Path]::GetDirectoryName($Path)

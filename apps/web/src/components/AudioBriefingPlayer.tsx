@@ -1,4 +1,4 @@
-import { useEffect, useState } from "preact/hooks";
+import { useEffect, useRef, useState } from "preact/hooks";
 
 export interface AudioItem {
   id: string;
@@ -21,6 +21,9 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
   const [idx, setIdx] = useState(0);
   const [rate, setRate] = useState(1.0);
   const [lang, setLang] = useState<"en" | "ml">(defaultLang);
+  const playTokenRef = useRef(0);
+  const itemsRef = useRef<AudioItem[]>(items);
+  itemsRef.current = items;
 
   useEffect(() => {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) {
@@ -28,6 +31,7 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
       return;
     }
     return () => {
+      playTokenRef.current++;
       try {
         window.speechSynthesis.cancel();
       } catch {
@@ -39,10 +43,13 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
   const hasMl = items.some((it) => Boolean(it.text_ml && it.text_ml.trim().length > 0));
 
   function speakAt(targetIdx: number, speechRate = rate, speechLang = lang) {
-    if (!("speechSynthesis" in window) || items.length === 0) return;
-    const bounded = ((targetIdx % items.length) + items.length) % items.length;
+    const list = itemsRef.current;
+    if (!("speechSynthesis" in window) || list.length === 0) return;
+    const bounded = ((targetIdx % list.length) + list.length) % list.length;
+    const myToken = ++playTokenRef.current;
     window.speechSynthesis.cancel();
-    const item = items[bounded];
+    const item = list[bounded];
+    if (!item) return;
     const spokenText =
       speechLang === "ml" && item.text_ml && item.text_ml.trim()
         ? item.text_ml
@@ -56,7 +63,8 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
     );
     if (matchVoice) utter.voice = matchVoice;
     utter.onend = () => {
-      if (bounded + 1 < items.length) {
+      if (playTokenRef.current !== myToken) return;
+      if (bounded + 1 < itemsRef.current.length) {
         setIdx(bounded + 1);
         speakAt(bounded + 1, speechRate, speechLang);
       } else {
@@ -66,6 +74,7 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
       }
     };
     utter.onerror = () => {
+      if (playTokenRef.current !== myToken) return;
       setPlaying(false);
       setPaused(false);
     };
@@ -92,6 +101,7 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
 
   function stopPlayback() {
     if (!("speechSynthesis" in window)) return;
+    playTokenRef.current++;
     window.speechSynthesis.cancel();
     setPlaying(false);
     setPaused(false);
@@ -112,7 +122,7 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
   return (
     <div
       class="no-print"
-      style={`background:#f0fdfa; border:1px solid #99f6e4; border-radius:9px; padding:${compact ? "0.65rem 0.8rem" : "0.85rem 1rem"};`}
+      style={`background:var(--surface-tint-accent); border:1px solid var(--ok-border); border-radius:9px; padding:${compact ? "0.65rem 0.8rem" : "0.85rem 1rem"};`}
       role="region"
       aria-label={title}
     >
@@ -194,7 +204,7 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
         </div>
       </div>
       {playing && activeItem && (
-        <p style="margin:0.45rem 0 0; font-size:0.84rem; color:var(--text); background:#ffffff; padding:0.4rem 0.6rem; border-radius:6px; border:1px solid var(--border);">
+        <p style="margin:0.45rem 0 0; font-size:0.84rem; color:var(--text); background:var(--surface); padding:0.4rem 0.6rem; border-radius:6px; border:1px solid var(--border);">
           {(lang === "ml" && activeItem.text_ml ? activeItem.text_ml : activeItem.text_en).slice(0, 220)}
           {(lang === "ml" && activeItem.text_ml ? activeItem.text_ml : activeItem.text_en).length > 220 ? "…" : ""}
         </p>

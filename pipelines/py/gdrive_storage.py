@@ -115,7 +115,7 @@ def load_manifest(repo_root: Path) -> dict[str, object]:
     return {
         "schema_version": 1,
         "provider": "google_drive",
-        "account": "emilsamthomas@gmail.com",
+        "account": "configured-via-gdrive-cli",
         **DEFAULT_SUBFOLDERS,
         "updated_at": datetime.now(timezone.utc).isoformat(),
         "objects": {},

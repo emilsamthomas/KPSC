@@ -14,6 +14,7 @@ export default function FlashcardsSm2Island() {
   const [cards, setCards] = useState<Flashcard[]>([]);
   const [autoCardCount, setAutoCardCount] = useState(0);
   const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState("");
   const [moduleFilter, setModuleFilter] = useState("all");
   const [flipped, setFlipped] = useState(false);
   const [snapshot, setSnapshot] = useState<UserProgressSnapshot>(() => createEmptyProgressSnapshot());
@@ -41,7 +42,8 @@ export default function FlashcardsSm2Island() {
         setCards([...autoCards, ...baseCards]);
         setLoading(false);
       })
-      .catch(() => {
+      .catch((err) => {
+        setLoadError(err instanceof Error ? err.message : "Could not load the main flashcard deck.");
         setCards(autoCards);
         setLoading(false);
       });
@@ -114,6 +116,11 @@ export default function FlashcardsSm2Island() {
               Reviewed: {Object.keys(snapshot.sm2_states).length} / {cards.length}
             </span>
           </div>
+          {loadError && (
+            <p style="margin:0.45rem 0 0; font-size:0.85rem; color:var(--err-text);">
+              Unable to load shared flashcard bank ({loadError}). Showing your saved Mistake Vault auto-cards only.
+            </p>
+          )}
         </div>
       </div>
 
@@ -134,7 +141,7 @@ export default function FlashcardsSm2Island() {
             <span class="badge badge-accent">{currentCard.module_id}</span>
             <span class="badge">{currentCard.topic_id}</span>
             {currentCard.is_time_sensitive && <span class="badge badge-pending">Time-Sensitive</span>}
-            <a class="badge" href={`/lessons/${currentCard.lesson_id}`}>
+            <a class="badge" href={`/lessons/${currentCard.lesson_id}/`}>
               Source Lesson &rarr;
             </a>
           </div>
@@ -150,7 +157,7 @@ export default function FlashcardsSm2Island() {
             </button>
           ) : (
             <div>
-              <div style="background: #f5f5f4; padding: 0.85rem; border-radius: 6px; margin-bottom: 1rem;">
+              <div style="background: var(--surface-muted); padding: 0.85rem; border-radius: 6px; margin-bottom: 1rem;">
                 <p style="margin: 0 0 0.35rem; font-weight: 600;">{currentCard.back.en}</p>
                 <p lang="ml" style="margin: 0; color: var(--muted);">
                   {currentCard.back.ml}

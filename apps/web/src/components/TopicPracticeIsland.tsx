@@ -319,18 +319,18 @@ export default function TopicPracticeIsland() {
                 const isSubmittedPick = submitted === opt;
                 const isDraftPick = !submitted && draft === opt;
                 const isRight = q.correct_option === opt;
-                let border = "1px solid #d6d3d1";
+                let border = "1px solid var(--border-subtle)";
                 let bg = "var(--surface)";
                 if (submitted) {
                   if (isRight) {
-                    bg = "#dcfce7";
-                    border = "1px solid #16a34a";
+                    bg = "var(--ok-bg)";
+                    border = "1px solid var(--ok-border)";
                   } else if (isSubmittedPick) {
-                    bg = "#fee2e2";
-                    border = "1px solid #dc2626";
+                    bg = "var(--err-bg)";
+                    border = "1px solid var(--err-border)";
                   }
                 } else if (isDraftPick) {
-                  bg = "#eff6ff";
+                  bg = "var(--surface-tint-info)";
                   border = "2px solid var(--accent)";
                 }
                 const val = q.options[opt];
@@ -355,7 +355,7 @@ export default function TopicPracticeIsland() {
               })}
             </div>
             {!submitted && draft && (
-              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.55rem; padding: 0.45rem 0.65rem; background: #fffbeb; border-radius: 6px; font-size: 0.88rem;">
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.55rem; padding: 0.45rem 0.65rem; background: var(--surface-tint-warn); border: 1px solid var(--warn-border); border-radius: 6px; font-size: 0.88rem;">
                 <span>
                   Selected <strong>({draft})</strong> — Wrong answer deducts <strong>−{NEGATIVE_FRACTION}</strong> mark.
                 </span>
@@ -369,7 +369,7 @@ export default function TopicPracticeIsland() {
               </div>
             )}
             {submitted && (
-              <div style="font-size: 0.9rem; background: #f5f5f4; padding: 0.5rem 0.7rem; border-radius: 6px; margin-top: 0.5rem;">
+              <div style="font-size: 0.9rem; background: var(--surface-muted); padding: 0.5rem 0.7rem; border-radius: 6px; margin-top: 0.5rem;">
                 <div>
                   <strong>
                     {submitted === q.correct_option

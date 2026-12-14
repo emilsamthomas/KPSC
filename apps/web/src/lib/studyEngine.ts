@@ -1,109 +1,37 @@
-export type StudyLanguage = "bilingual" | "ml" | "en";
+import {
+  AUTO_CARDS_MAX_ENTRIES,
+  BOOKMARKS_MAX_ENTRIES,
+  ERROR_LOG_MAX_ENTRIES,
+  MASTERY_ACCURACY_THRESHOLD,
+  MASTERY_MIN_ATTEMPTS,
+  MISTAKE_GRADUATION_STREAK,
+  type AutoReviewCard,
+  type BookmarkedQuestion,
+  type DailyActivity,
+  type ErrorLogEntry,
+  type LessonRevisit,
+  type QuestionOptionMap,
+  type StudyEngineState,
+  type StudyLanguage,
+  type StudyProfile,
+  type TopicStat,
+} from "@kpsc/core/study-state";
 
-export type QuestionOptionMap = Record<"A" | "B" | "C" | "D", { en?: string; ml?: string }>;
-
-export const MISTAKE_GRADUATION_STREAK = 2;
-
-export interface StudyProfile {
-  exam_id: string;
-  exam_date: string; // YYYY-MM-DD
-  hours_per_day: number;
-  language: StudyLanguage;
-  onboarded: boolean;
-  updated_at: string;
-}
-
-export interface TopicStat {
-  topic_id: string;
-  lesson_id: string;
-  module_id: string;
-  correct: number;
-  wrong: number;
-  attempts: number;
-  last_seen: string;
-}
-
-export interface ErrorLogEntry {
-  question_id: string;
-  lesson_id: string;
-  topic_id: string;
-  module_id: string;
-  source_label?: string;
-  stem_en: string;
-  stem_ml: string;
-  options?: QuestionOptionMap;
-  chosen_option: string;
-  correct_option: string;
-  correct_text_en: string;
-  correct_text_ml: string;
-  explanation_en: string;
-  explanation_ml: string;
-  citation_ids?: string[];
-  consecutive_correct?: number;
-  graduated?: boolean;
-  graduated_at?: string;
-  wrong_count?: number;
-  created_at: string;
-}
-
-export interface BookmarkedQuestion {
-  question_id: string;
-  lesson_id: string;
-  topic_id: string;
-  module_id: string;
-  source_label?: string;
-  stem_en: string;
-  stem_ml: string;
-  options?: QuestionOptionMap;
-  correct_option: string;
-  correct_text_en: string;
-  correct_text_ml: string;
-  explanation_en: string;
-  explanation_ml: string;
-  citation_ids?: string[];
-  note?: string;
-  created_at: string;
-}
-
-export interface AutoReviewCard {
-  card_id: string;
-  lesson_id: string;
-  module_id: string;
-  topic_id: string;
-  front: { en: string; ml: string };
-  back: { en: string; ml: string };
-  citation_ids: string[];
-  created_at: string;
-  source: "error-log";
-}
-
-export interface LessonRevisit {
-  lesson_id: string;
-  topic_id: string;
-  module_id: string;
-  wrong_count: number;
-  last_wrong_at: string;
-  cleared: boolean;
-}
-
-export interface DailyActivity {
-  questions_answered: number;
-  correct: number;
-  wrong: number;
-  cards_reviewed: number;
-  lessons_revisited: number;
-}
-
-export interface StudyEngineState {
-  version: 1;
-  profile: StudyProfile;
-  topic_stats: Record<string, TopicStat>;
-  error_log: ErrorLogEntry[];
-  bookmarks: BookmarkedQuestion[];
-  auto_cards: AutoReviewCard[];
-  lesson_revisits: Record<string, LessonRevisit>;
-  daily_log: Record<string, DailyActivity>;
-}
+export {
+  MASTERY_ACCURACY_THRESHOLD,
+  MASTERY_MIN_ATTEMPTS,
+  MISTAKE_GRADUATION_STREAK,
+  type AutoReviewCard,
+  type BookmarkedQuestion,
+  type DailyActivity,
+  type ErrorLogEntry,
+  type LessonRevisit,
+  type QuestionOptionMap,
+  type StudyEngineState,
+  type StudyLanguage,
+  type StudyProfile,
+  type TopicStat,
+};
 
 export const STUDY_STORAGE_KEY = "kpsc_study_engine_v1";
 
@@ -197,13 +125,9 @@ export interface RecordAttemptInput {
   citation_ids?: string[];
 }
 
-export function recordQuestionAttempt(input: RecordAttemptInput): StudyEngineState {
-  const state = loadStudyState();
-  const nowIso = new Date().toISOString();
-  const day = todayDateStr();
+function applyAttemptToState(state: StudyEngineState, input: RecordAttemptInput, nowIso: string, day: string): void {
   const isCorrect = input.chosen_option === input.correct_option;
 
-  // 1. Update topic accuracy stats
   const prevTopic = state.topic_stats[input.topic_id] ?? {
     topic_id: input.topic_id,
     lesson_id: input.lesson_id,
@@ -224,7 +148,6 @@ export function recordQuestionAttempt(input: RecordAttemptInput): StudyEngineSta
   };
   state.topic_stats[input.topic_id] = nextTopic;
 
-  // 2. Update daily activity log
   const prevDay = state.daily_log[day] ?? {
     questions_answered: 0,
     correct: 0,
@@ -239,7 +162,6 @@ export function recordQuestionAttempt(input: RecordAttemptInput): StudyEngineSta
     wrong: prevDay.wrong + (isCorrect ? 0 : 1),
   };
 
-  // 3. On wrong answer: log error + auto-create review flashcard + auto-queue lesson revisit
   if (!isCorrect) {
     const existingErr = state.error_log.find((e) => e.question_id === input.question_id);
     state.error_log = [
@@ -263,10 +185,11 @@ export function recordQuestionAttempt(input: RecordAttemptInput): StudyEngineSta
         graduated: false,
         graduated_at: undefined,
         wrong_count: (existingErr?.wrong_count ?? (existingErr ? 1 : 0)) + 1,
-        created_at: nowIso,
+        created_at: existingErr?.created_at ?? nowIso,
+        updated_at: nowIso,
       },
       ...state.error_log.filter((e) => e.question_id !== input.question_id),
-    ].slice(0, 500);
+    ].slice(0, ERROR_LOG_MAX_ENTRIES);
 
     const cardId = `err:${input.question_id}`;
     if (!state.auto_cards.some((c) => c.card_id === cardId)) {
@@ -289,24 +212,27 @@ export function recordQuestionAttempt(input: RecordAttemptInput): StudyEngineSta
           source: "error-log" as const,
         },
         ...state.auto_cards,
-      ].slice(0, 250);
+      ].slice(0, AUTO_CARDS_MAX_ENTRIES);
     }
 
-    const prevRev = state.lesson_revisits[input.lesson_id];
-    state.lesson_revisits[input.lesson_id] = {
-      lesson_id: input.lesson_id,
-      topic_id: input.topic_id,
-      module_id: input.module_id,
-      wrong_count: (prevRev?.wrong_count ?? 0) + 1,
-      last_wrong_at: nowIso,
-      cleared: false,
-    };
+    if (input.lesson_id) {
+      const prevRev = state.lesson_revisits[input.lesson_id];
+      state.lesson_revisits[input.lesson_id] = {
+        lesson_id: input.lesson_id,
+        topic_id: input.topic_id,
+        module_id: input.module_id,
+        wrong_count: (prevRev?.wrong_count ?? 0) + 1,
+        last_wrong_at: nowIso,
+        cleared: false,
+      };
+    }
   } else {
-    // Also advance graduation streak if this question is currently active in the Mistake Vault
+    let graduatedCardId: string | null = null;
     state.error_log = state.error_log.map((e) => {
       if (e.question_id !== input.question_id || e.graduated) return e;
       const nextStreak = (e.consecutive_correct ?? 0) + 1;
       const graduated = nextStreak >= MISTAKE_GRADUATION_STREAK;
+      if (graduated) graduatedCardId = `err:${e.question_id}`;
       return {
         ...e,
         options: input.options ?? e.options,
@@ -314,16 +240,39 @@ export function recordQuestionAttempt(input: RecordAttemptInput): StudyEngineSta
         consecutive_correct: nextStreak,
         graduated,
         graduated_at: graduated ? nowIso : undefined,
+        updated_at: nowIso,
       };
     });
+    if (graduatedCardId) {
+      state.auto_cards = state.auto_cards.filter((c) => c.card_id !== graduatedCardId);
+    }
 
-    // If topic accuracy reaches >= 70% with at least 3 attempts, auto-clear pending revisit
-    if (nextTopic.attempts >= 3 && nextTopic.correct / nextTopic.attempts >= 0.7) {
+    if (
+      input.lesson_id &&
+      nextTopic.attempts >= MASTERY_MIN_ATTEMPTS &&
+      nextTopic.correct / nextTopic.attempts >= MASTERY_ACCURACY_THRESHOLD
+    ) {
       const rev = state.lesson_revisits[input.lesson_id];
       if (rev) rev.cleared = true;
     }
   }
+}
 
+export function recordQuestionAttempt(input: RecordAttemptInput): StudyEngineState {
+  const state = loadStudyState();
+  applyAttemptToState(state, input, new Date().toISOString(), todayDateStr());
+  saveStudyState(state);
+  return state;
+}
+
+export function recordQuestionAttemptsBatch(inputs: RecordAttemptInput[]): StudyEngineState {
+  const state = loadStudyState();
+  if (inputs.length === 0) return state;
+  const nowIso = new Date().toISOString();
+  const day = todayDateStr();
+  for (const input of inputs) {
+    applyAttemptToState(state, input, nowIso, day);
+  }
   saveStudyState(state);
   return state;
 }
@@ -342,7 +291,6 @@ export function recordMistakeDrillAttempt(
   const day = todayDateStr();
   const isCorrect = chosenOption === entry.correct_option;
 
-  // Update topic stats
   const prevTopic = state.topic_stats[entry.topic_id] ?? {
     topic_id: entry.topic_id,
     lesson_id: entry.lesson_id,
@@ -360,7 +308,6 @@ export function recordMistakeDrillAttempt(
     last_seen: nowIso,
   };
 
-  // Update daily activity log
   const prevDay = state.daily_log[day] ?? {
     questions_answered: 0,
     correct: 0,
@@ -389,6 +336,7 @@ export function recordMistakeDrillAttempt(
         consecutive_correct: nextStreak,
         graduated,
         graduated_at: graduated ? (e.graduated_at ?? nowIso) : undefined,
+        updated_at: nowIso,
       };
     }
     nextStreak = 0;
@@ -399,8 +347,13 @@ export function recordMistakeDrillAttempt(
       graduated: false,
       graduated_at: undefined,
       wrong_count: (e.wrong_count ?? 1) + 1,
+      updated_at: nowIso,
     };
   });
+
+  if (graduatedNow) {
+    state.auto_cards = state.auto_cards.filter((c) => c.card_id !== `err:${questionId}`);
+  }
 
   saveStudyState(state);
   return { state, isCorrect, graduatedNow, streak: nextStreak };
@@ -408,9 +361,10 @@ export function recordMistakeDrillAttempt(
 
 export function reopenGraduatedMistake(questionId: string): StudyEngineState {
   const state = loadStudyState();
+  const nowIso = new Date().toISOString();
   state.error_log = state.error_log.map((e) =>
     e.question_id === questionId
-      ? { ...e, consecutive_correct: 0, graduated: false, graduated_at: undefined }
+      ? { ...e, consecutive_correct: 0, graduated: false, graduated_at: undefined, updated_at: nowIso }
       : e,
   );
   saveStudyState(state);
@@ -420,6 +374,7 @@ export function reopenGraduatedMistake(questionId: string): StudyEngineState {
 export function removeMistakeEntry(questionId: string): StudyEngineState {
   const state = loadStudyState();
   state.error_log = state.error_log.filter((e) => e.question_id !== questionId);
+  state.auto_cards = state.auto_cards.filter((c) => c.card_id !== `err:${questionId}`);
   saveStudyState(state);
   return state;
 }
@@ -439,9 +394,10 @@ export function toggleBookmark(
     {
       ...input,
       created_at: nowIso,
+      updated_at: nowIso,
     },
     ...state.bookmarks,
-  ].slice(0, 500);
+  ].slice(0, BOOKMARKS_MAX_ENTRIES);
   saveStudyState(state);
   return { state, bookmarked: true };
 }
@@ -453,8 +409,9 @@ export function isQuestionBookmarked(questionId: string, state?: StudyEngineStat
 
 export function updateBookmarkNote(questionId: string, note: string): StudyEngineState {
   const state = loadStudyState();
+  const nowIso = new Date().toISOString();
   state.bookmarks = state.bookmarks.map((b) =>
-    b.question_id === questionId ? { ...b, note } : b,
+    b.question_id === questionId ? { ...b, note, updated_at: nowIso } : b,
   );
   saveStudyState(state);
   return state;
@@ -527,7 +484,6 @@ export function computeStreak(dailyLog: Record<string, DailyActivity>): number {
       streak++;
       cursor.setDate(cursor.getDate() - 1);
     } else if (i === 0) {
-      // Allow today to still be in progress without breaking yesterday's streak
       cursor.setDate(cursor.getDate() - 1);
     } else {
       break;
@@ -558,9 +514,6 @@ export interface HonestReadiness {
     wrongCount: number;
   }>;
 }
-
-export const MASTERY_ACCURACY_THRESHOLD = 0.7;
-export const MASTERY_MIN_ATTEMPTS = 3;
 
 export function computeHonestReadiness(
   examLessons: PlannerLessonRef[],
@@ -681,10 +634,4 @@ export function exportStudyStateJson(state: StudyEngineState): string {
     null,
     2,
   );
-}
-
-export function importStudyStateJson(raw: string): { ok: true; state: StudyEngineState } | { ok: false; error: string } {
-  const res = parseFullBackupJson(raw);
-  if (!res.ok) return res;
-  return { ok: true, state: res.state };
 }

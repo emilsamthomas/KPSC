@@ -4,7 +4,6 @@ import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
-import { handleApiRequest } from "../../../apps/api/src/app.ts";
 import { computePaperAnalytics, validateRepository } from "../src/index.ts";
 import type { QuestionPaper } from "../src/types.ts";
 
@@ -170,31 +169,13 @@ test("validator catches mismatched key consistency and invalid exam or source re
   }
 });
 
-test("API serves open /api/analytics/advanced/papers and public /papers HTML omits full textbook pages", async () => {
-  const publicRes = await handleApiRequest(
-    {
-      method: "GET",
-      pathname: "/api/analytics/advanced/papers",
-      searchParams: new URLSearchParams(),
-      role: "public",
-    },
-    repoRoot,
-  );
-  assert.equal(publicRes.status, 200);
-
-  const memberRes = await handleApiRequest(
-    {
-      method: "GET",
-      pathname: "/api/analytics/advanced/papers",
-      searchParams: new URLSearchParams(),
-      role: "member",
-    },
-    repoRoot,
-  );
-  assert.equal(memberRes.status, 200);
-  const totals = memberRes.body.totals as { papers_total?: number; questions_total?: number };
-  assert.ok((totals.papers_total ?? 0) >= 50);
-  assert.ok((totals.questions_total ?? 0) >= 5000);
+test("paper analytics totals verify cleanly and sharded /papers HTML & index-shell stay under 3G budgets", async () => {
+  const analytics = await computePaperAnalytics(repoRoot);
+  assert.ok(analytics.totals.papers_total >= 150);
+  assert.ok(analytics.totals.questions_total >= 14000);
+  assert.ok(analytics.totals.changed_total >= 12);
+  assert.ok(analytics.totals.cancelled_total >= 29);
+  assert.ok(analytics.top_repeated.length > 0);
 
   const distPapersHtml = path.join(repoRoot, "apps", "web", "dist", "papers", "index.html");
   const papersStat = await stat(distPapersHtml);
@@ -202,11 +183,12 @@ test("API serves open /api/analytics/advanced/papers and public /papers HTML omi
     papersStat.size < 150 * 1024,
     `Expected sharded /papers/index.html < 150 KB for 3G speed, got ${Math.round(papersStat.size / 1024)} KB`,
   );
-  const publicCatalogStat = await stat(path.join(repoRoot, "apps", "web", "public", "data", "catalog.json"));
+  const shellStat = await stat(path.join(repoRoot, "apps", "web", "public", "data", "index-shell.json"));
   assert.ok(
-    publicCatalogStat.size < 300 * 1024,
-    `Expected sharded public/data/catalog.json < 300 KB, got ${Math.round(publicCatalogStat.size / 1024)} KB`,
+    shellStat.size < 300 * 1024,
+    `Expected sharded public/data/index-shell.json < 300 KB, got ${Math.round(shellStat.size / 1024)} KB`,
   );
+  await assert.rejects(() => stat(path.join(repoRoot, "apps", "web", "public", "data", "catalog.json")));
   const html = await readFile(distPapersHtml, "utf8");
   assert.ok(html.includes("KPSC Final Answer Key"));
 });

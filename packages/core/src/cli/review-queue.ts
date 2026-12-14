@@ -1,6 +1,9 @@
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { listReviewQueue } from "../review-queue.ts";
 
-const repoRoot = process.cwd();
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const repoRoot = path.resolve(__dirname, "../../../..");
 const items = await listReviewQueue(repoRoot);
 const openCount = items.filter((i) => i.status === "open" || i.status === "in_review").length;
 const byType: Record<string, number> = {};

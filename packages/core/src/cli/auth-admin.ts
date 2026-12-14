@@ -22,11 +22,19 @@ if (command === "issue-invite") {
   const maxUsesRaw = getFlag("--max-uses");
   const daysRaw = getFlag("--days");
   const note = getFlag("--note");
+  const maxUses = maxUsesRaw ? Number(maxUsesRaw) : undefined;
+  const expiresInDays = daysRaw ? Number(daysRaw) : undefined;
+  if (maxUses !== undefined && !Number.isFinite(maxUses)) {
+    throw new Error(`Invalid --max-uses value "${maxUsesRaw}".`);
+  }
+  if (expiresInDays !== undefined && !Number.isFinite(expiresInDays)) {
+    throw new Error(`Invalid --days value "${daysRaw}".`);
+  }
   const invite = issueInviteCode(repoRoot, {
     issuedBy: getFlag("--issued-by") ?? "cli-admin",
     targetRole: role,
-    ...(maxUsesRaw ? { maxUses: Number(maxUsesRaw) } : {}),
-    ...(daysRaw ? { expiresInDays: Number(daysRaw) } : {}),
+    ...(maxUses !== undefined ? { maxUses } : {}),
+    ...(expiresInDays !== undefined ? { expiresInDays } : {}),
     ...(note ? { note } : {}),
   });
   console.log(JSON.stringify(invite, null, 2));

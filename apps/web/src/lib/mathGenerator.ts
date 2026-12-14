@@ -55,10 +55,12 @@ function packOptions(
     if (unique.length === 4) break;
   }
   let bump = 1;
-  const num = Number(correctVal.replace(/[^\d.-]/g, ""));
+  const numMatch = correctVal.match(/^([^-\d]*)(-?\d+(?:\.\d+)?)(.*)$/);
+  const num = numMatch ? Number(numMatch[2]) : NaN;
+  const prefix = numMatch?.[1] ?? "";
+  const suffix = numMatch?.[3] ?? "";
   while (unique.length < 4) {
-    const suffix = correctVal.replace(/^[\d.-]+/, "");
-    const cand = Number.isFinite(num) ? `${num + bump * 2}${suffix}` : `${correctVal} (${bump})`;
+    const cand = Number.isFinite(num) ? `${prefix}${num + bump * 2}${suffix}` : `${correctVal} (${bump})`;
     if (!unique.includes(cand)) unique.push(cand);
     bump++;
   }
@@ -218,11 +220,8 @@ export function generateMathQuestion(
 
   if (chosenCat === "ratio_ages") {
     const mult = randInt(rng, 3, 7);
-    const kAdd = randInt(rng, 4, 8);
     const aAge = 3 * mult;
     const bAge = 5 * mult;
-    // Construct clean future/ratio statement with present age of A = 3*mult
-    const bNew = bAge + mult;
     const packed = packOptions(
       `${aAge} years`,
       [`${aAge + 3} years`, `${Math.max(6, aAge - 3)} years`, `${bAge} years`, `${aAge + 6} years`],
@@ -232,13 +231,13 @@ export function generateMathQuestion(
       id,
       category: "ratio_ages",
       category_label: label,
-      stem_en: `The present ages of A and B are in the ratio 3 : 5. If the sum of their present ages is ${aAge + bAge} years, what is A's present age? (Difference of ratio units: ${kAdd - kAdd + 2})`,
+      stem_en: `The present ages of A and B are in the ratio 3 : 5. If the sum of their present ages is ${aAge + bAge} years, what is A's present age?`,
       stem_ml: `A-യുടെയും B-യുടെയും ഇപ്പോഴത്തെ വയസ്സുകളുടെ അംശബന്ധം 3 : 5 ഉം തുക ${aAge + bAge} ഉം ആണെങ്കിൽ A-യുടെ വയസ്സ് എത്ര?`,
       ...packed,
       formula: "1 Ratio Part = Total Age / Sum of Ratio Terms",
       steps: [
         `Sum of ratio terms = 3 + 5 = 8 parts`,
-        `1 part = ${aAge + bAge} / 8 = ${mult} (unused extra: ${bNew - bAge})`,
+        `1 part = ${aAge + bAge} / 8 = ${mult} years`,
         `A's age = 3 × ${mult} = ${aAge} years`,
       ],
     };
@@ -249,6 +248,7 @@ export function generateMathQuestion(
     const minute = [10, 15, 20, 30, 40][randInt(rng, 0, 4)]!;
     const raw = Math.abs(30 * hour - 5.5 * minute);
     const angle = raw > 180 ? 360 - raw : raw;
+    const angleKind = angle < 90 ? "acute" : angle === 90 ? "right" : angle === 180 ? "straight" : "smaller";
     const fmt = (v: number) => `${Number.isInteger(v) ? v : v.toFixed(1)}°`;
     const packed = packOptions(
       fmt(angle),
@@ -259,7 +259,7 @@ export function generateMathQuestion(
       id,
       category: "clock_angle",
       category_label: label,
-      stem_en: `What is the acute angle between the hour hand and minute hand of a clock at ${hour}:${String(minute).padStart(2, "0")}?`,
+      stem_en: `What is the ${angleKind} angle between the hour hand and minute hand of a clock at ${hour}:${String(minute).padStart(2, "0")}?`,
       stem_ml: `സമയം ${hour}.${String(minute).padStart(2, "0")} ആകുമ്പോൾ മണിക്കൂർ സൂചിക്കും മിനിറ്റ് സൂചിക്കും ഇടയിലുള്ള കോണളവ് എത്ര?`,
       ...packed,
       formula: "Angle = |30H − 5.5M| (use 360 − θ if > 180°)",

@@ -30,7 +30,7 @@
   }
 
   function fmtSize(bytes) {
-    if (!bytes || bytes <= 0) return "~4 MB";
+    if (!bytes || bytes <= 0) return "~5 MB";
     return (bytes / (1024 * 1024)).toFixed(1) + " MB";
   }
 
@@ -48,7 +48,7 @@
     }, 1900);
   }
 
-  function showApkUpdateModal(latestTag, apkUrl, sizeBytes) {
+  function showApkUpdateModal(latestTag, apkUrl, sizeBytes, sha256Url) {
     if (document.getElementById("kpsc-apk-update-modal")) return;
     var backdrop = document.createElement("div");
     backdrop.id = "kpsc-apk-update-modal";
@@ -64,7 +64,7 @@
     var badge = document.createElement("div");
     badge.textContent = "🆕 App Update Available";
     badge.style.cssText =
-      "display:inline-block;background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0;border-radius:999px;font-size:0.74rem;font-weight:700;padding:0.15rem 0.55rem;margin-bottom:0.45rem;";
+      "display:inline-block;background:var(--accent-soft,#d1fae5);color:var(--badge-accent-fg,#064e3b);border:1px solid var(--ok-border,#86efac);border-radius:999px;font-size:0.74rem;font-weight:700;padding:0.15rem 0.55rem;margin-bottom:0.45rem;";
     card.appendChild(badge);
 
     var title = document.createElement("h2");
@@ -108,14 +108,22 @@
     laterBtn.style.cssText =
       "min-height:44px;background:var(--surface-alt,#f1f5f9);color:var(--text,#0f172a);border:1px solid var(--border,#cbd5e1);border-radius:10px;font-weight:600;font-size:0.9rem;cursor:pointer;padding:0.5rem 0.9rem;";
 
+    var progHandle = null;
+    function cleanupProgListener() {
+      if (progHandle && typeof progHandle.remove === "function") {
+        try { void progHandle.remove(); } catch (_) {}
+      }
+      progHandle = null;
+    }
+
     laterBtn.onclick = function () {
+      cleanupProgListener();
       try {
         sessionStorage.setItem(SNOOZE_KEY, String(Date.now() + SNOOZE_MS));
       } catch (_) {}
       backdrop.remove();
     };
 
-    var progHandle = null;
     updateBtn.onclick = async function () {
       var updater = plugins.ApkUpdater;
       if (updater && typeof updater.downloadAndInstall === "function") {
@@ -131,19 +139,23 @@
               progText.textContent = "Downloading " + latestTag + "… " + pct + "%";
             });
           }
-          var res = await updater.downloadAndInstall({ url: apkUrl });
+          var opts = sha256Url ? { url: apkUrl, sha256Url: sha256Url } : { url: apkUrl };
+          var res = await updater.downloadAndInstall(opts);
           if (res && res.status === "permission_required") {
+            cleanupProgListener();
             updateBtn.disabled = false;
             updateBtn.textContent = "⬇ Retry Install Now";
             progText.textContent = "Enable 'Allow from this source' in Settings, then tap Retry Install Now.";
             return;
           }
+          cleanupProgListener();
           progFill.style.width = "100%";
           progText.textContent = "Opening Android package installer...";
           setTimeout(function () {
             if (backdrop && backdrop.parentNode) backdrop.remove();
           }, 2000);
         } catch (err) {
+          cleanupProgListener();
           updateBtn.disabled = false;
           updateBtn.textContent = "⬇ Download APK in Browser";
           progText.textContent = "Direct download fallback ready (" + (err && err.message ? err.message : "tap to open") + ").";
@@ -214,16 +226,24 @@
       var rel = await res.json();
       var assets = Array.isArray(rel && rel.assets) ? rel.assets : [];
       var apk = null;
+      var shaAsset = null;
       for (var i = 0; i < assets.length; i++) {
-        if (assets[i] && typeof assets[i].name === "string" && /\.apk$/i.test(assets[i].name)) {
+        var name = assets[i] && typeof assets[i].name === "string" ? assets[i].name : "";
+        if (!apk && /\.apk$/i.test(name)) {
           apk = assets[i];
-          break;
+        } else if (!shaAsset && /\.apk\.sha256$/i.test(name)) {
+          shaAsset = assets[i];
         }
       }
       var tag = rel && rel.tag_name ? String(rel.tag_name) : "";
       var updateAvailable = Boolean(apk && tag && cmpSemver(tag, installedVersion) > 0);
       if (updateAvailable && apk) {
-        showApkUpdateModal(tag, apk.browser_download_url, apk.size || 0);
+        showApkUpdateModal(
+          tag,
+          apk.browser_download_url,
+          apk.size || 0,
+          shaAsset ? shaAsset.browser_download_url : "",
+        );
       }
       return {
         checked: true,

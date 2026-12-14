@@ -9,17 +9,22 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: daily-ca
+  cancel-in-progress: false
+
 jobs:
   update-daily-ca:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Node.js
+      - name: Setup Node.js 24
         uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: "24"
           cache: "npm"
 
       - name: Install dependencies
@@ -28,10 +33,12 @@ jobs:
       - name: Fetch latest official PIB & Akashvani Current Affairs
         run: node pipelines/ts/update-daily-ca.mjs
 
-      - name: Rebuild catalog and validate
-        run: npm run build:catalog && npm run validate
+      - name: Rebuild static web app and validate
+        run: npm run build:web && npm run validate
 
       - name: Commit and push updated Daily CA
+        id: commit_ca
+        shell: bash
         run: |
           git config user.name "kpsc-daily-ca-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -39,6 +46,23 @@ jobs:
             git add content/current-affairs/daily.json
             git commit -m "chore(ca): daily current affairs sync $(date -u +%Y-%m-%d)"
             git push
+            echo "updated=true" >> "$GITHUB_OUTPUT"
           else
+            echo "updated=false" >> "$GITHUB_OUTPUT"
             echo "No new Daily CA changes to commit."
           fi
+
+      - name: Deploy updated Daily CA to Firebase Hosting (if service account configured)
+        if: steps.commit_ca.outputs.updated == 'true'
+        shell: bash
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [[ -z "$FIREBASE_SERVICE_ACCOUNT" ]]; then
+            echo "FIREBASE_SERVICE_ACCOUNT secret not configured; skipping auto-deploy."
+            exit 0
+          fi
+          SA_FILE="$RUNNER_TEMP/fb-sa.json"
+          trap 'rm -f "$SA_FILE"' EXIT
+          printf '%s' "$FIREBASE_SERVICE_ACCOUNT" > "$SA_FILE"
+          GOOGLE_APPLICATION_CREDENTIALS="$SA_FILE" npx -y firebase-tools deploy --only hosting --non-interactive

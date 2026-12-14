@@ -3,7 +3,8 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
-import { evaluateCitationAudit, normalizeUnicodeNfc } from "../src/citations.ts";
+import { evaluateCitationAudit } from "../src/citations.ts";
+import { normalizeMalayalamText } from "../src/text-norm.ts";
 import { verifyI18nParity } from "../src/i18n.ts";
 import type { LessonDocument, SourceDocument, SourceHierarchyConfig } from "../src/types.ts";
 
@@ -178,7 +179,7 @@ test("missing or unverified citations trigger UNVERIFIED quarantine item", async
 
 test("Unicode NFC preserves Malayalam chillu letters and i18n parity catches missing keys", () => {
   const chilluSample = "കേരളം മുൻപന്തിയിൽ നിൽക്കുന്നു";
-  assert.equal(normalizeUnicodeNfc(chilluSample), chilluSample);
+  assert.equal(normalizeMalayalamText(chilluSample), chilluSample);
 
   const parityOk = verifyI18nParity({ a: "Hi", b: { c: "Yes" } }, { a: "ഹായ്", b: { c: "അതെ" } });
   assert.equal(parityOk.ok, true);

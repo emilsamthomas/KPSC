@@ -102,11 +102,13 @@ test("Govt dossiers, Mains studio data, programmatic SEO routes, and KPSC watche
   assert.equal(topicHtmlDirs.length, 56);
 
   const sitemap = await readFile(path.join(repoRoot, "apps", "web", "public", "sitemap.xml"), "utf8");
-  assert.ok(sitemap.includes("/dossiers"));
-  assert.ok(sitemap.includes("/mains"));
-  assert.ok(sitemap.includes("/key-challenge"));
+  assert.ok(sitemap.includes("/dossiers/"));
+  assert.ok(sitemap.includes("/mains/"));
+  assert.ok(sitemap.includes("/key-challenge/"));
   assert.ok(sitemap.includes("/exams/sslc-prelims-ldc/"));
   assert.ok(sitemap.includes("/topics/kerala-renaissance-reformers/"));
+  assert.equal(sitemap.includes("/workspace"), false);
+  assert.equal(sitemap.includes("/join"), false);
 
   // Check OpenGraph preview image and rich JSON-LD structured data on exams & topics
   const ogStat = await stat(path.join(repoRoot, "apps", "web", "public", "og-card.png"));
@@ -144,8 +146,8 @@ test("Govt dossiers, Mains studio data, programmatic SEO routes, and KPSC watche
   assert.ok(shareTxt.includes("Safe Zone") && shareTxt.includes("https://kpsc-self-study.web.app"));
 
   // Check 3G payload ceilings
-  const catalogStat = await stat(path.join(repoRoot, "apps", "web", "public", "data", "catalog.json"));
-  assert.ok(catalogStat.size < 300 * 1024, `catalog.json exceeded 300 KB: ${catalogStat.size}`);
+  const shellStat = await stat(path.join(repoRoot, "apps", "web", "public", "data", "index-shell.json"));
+  assert.ok(shellStat.size < 300 * 1024, `index-shell.json exceeded 300 KB: ${shellStat.size}`);
   const papersStat = await stat(path.join(distDir, "papers", "index.html"));
   assert.ok(papersStat.size < 150 * 1024, `/papers/index.html exceeded 150 KB: ${papersStat.size}`);
 

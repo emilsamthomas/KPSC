@@ -27,7 +27,7 @@ import catalog from "../generated/catalog.json";
       exam_id: ex.exam_id,
       title_en: ex.title.en,
       title_ml: ex.title.ml,
-      module_ids: ex.module_ids,
+      module_ids: ex.referenced_module_ids ?? [],
     }))}
     lessons={catalog.lessons.map((l) => ({
       lesson_id: l.lesson_id,

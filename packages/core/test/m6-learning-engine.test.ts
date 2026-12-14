@@ -5,6 +5,7 @@ import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 import { handleApiRequest } from "../../../apps/api/src/app.ts";
+import { closeAuthDbForTests, registerPublicMember } from "../src/auth.ts";
 import {
   assembleExamMock,
   createEmptyProgressSnapshot,
@@ -249,82 +250,118 @@ test("detectWeakTopics, assembleExamMock, generateStudyPlan, and reconcileProgre
   assert.equal(merged.mock_attempts.length, 1);
 });
 
-test("API opens mocks/planner to public while gating cloud progress sync to members and building static learning pages", async () => {
-  const pubMocks = await handleApiRequest(
-    { method: "GET", pathname: "/api/mocks/list", searchParams: new URLSearchParams(), role: "public" },
-    repoRoot,
-  );
-  assert.equal(pubMocks.status, 200, "Expected 200 for public GET /api/mocks/list");
-
+test("Lean Cloud Sync API persists study-state bookmarks & sm2_snapshot without regression", async () => {
   const pubSync = await handleApiRequest(
-    { method: "POST", pathname: "/api/sync/progress", searchParams: new URLSearchParams(), role: "public", body: {} },
+    { method: "GET", pathname: "/api/sync/study-state", searchParams: new URLSearchParams(), role: "public" },
     repoRoot,
   );
-  assert.equal(pubSync.status, 403, "Expected 403 for public POST /api/sync/progress");
+  assert.equal(pubSync.status, 403, "Expected 403 for public GET /api/sync/study-state");
 
-  const mocksList = await handleApiRequest(
-    { method: "GET", pathname: "/api/mocks/list", searchParams: new URLSearchParams(), role: "member" },
-    repoRoot,
-  );
-  assert.equal(mocksList.status, 200);
-  assert.ok((mocksList.body.available_pool_size as number) >= 250);
-
-  const mockScore = await handleApiRequest(
-    {
-      method: "POST",
-      pathname: "/api/mocks/score",
-      searchParams: new URLSearchParams(),
-      role: "member",
-      body: { exam_id: "sslc-lgs", max_questions: 10, responses: [] },
-    },
-    repoRoot,
-  );
-  assert.equal(mockScore.status, 200);
-
-  const plannerRes = await handleApiRequest(
-    {
-      method: "POST",
-      pathname: "/api/planner/generate",
-      searchParams: new URLSearchParams(),
-      role: "member",
-      body: { target_exam_ids: ["sslc-lgs"], hours_per_day: 2 },
-    },
-    repoRoot,
-  );
-  assert.equal(plannerRes.status, 200);
-  assert.equal((plannerRes.body as { total_days?: number }).total_days, 7);
-
-  // Sync round-trip in isolated repo copy
   const tmpDir = await mkdtemp(path.join(os.tmpdir(), "kpsc-m6-sync-"));
   try {
     await cp(path.join(repoRoot, "config"), path.join(tmpDir, "config"), { recursive: true });
-    const snap = createEmptyProgressSnapshot("member-42", "2026-12-06T15:00:00.000Z");
-    snap.completed_lesson_ids = ["lesson-world-history-humanism-revolutions"];
+    const reg = await registerPublicMember(tmpDir, {
+      handle: "member.sync",
+      passphrase: "sync-strong-password",
+    });
+
     const syncPost = await handleApiRequest(
       {
         method: "POST",
-        pathname: "/api/sync/progress",
+        pathname: "/api/sync/study-state",
         searchParams: new URLSearchParams(),
         role: "member",
-        body: { user_id: "member-42", snapshot: snap },
+        authUser: reg.user,
+        body: {
+          state: {
+            version: 1,
+            updated_at: "2026-12-15T10:00:00.000Z",
+            profile: { selected_exams: ["sslc-prelims-ldc"], daily_hours: 3 },
+            bookmarks: [
+              {
+                question_id: "q-bm-1",
+                lesson_id: "lesson-kerala-renaissance-foundations",
+                topic_id: "kerala-renaissance-reformers",
+                module_id: "kerala-renaissance",
+                stem_en: "Bookmarked Q1?",
+                stem_ml: "",
+                correct_option: "A",
+                correct_text_en: "1888",
+                correct_text_ml: "",
+                explanation_en: "Aruvippuram",
+                explanation_ml: "",
+                saved_at: "2026-12-15T10:00:00.000Z",
+              },
+            ],
+            sm2_snapshot: {
+              version: 1,
+              updated_at: "2026-12-15T10:00:00.000Z",
+              sm2_states: {
+                "card-1": { card_id: "card-1", repetitions: 2, interval_days: 6, ease_factor: 2.5 },
+              },
+            },
+            error_log: [],
+          },
+        },
       },
       tmpDir,
     );
     assert.equal(syncPost.status, 200);
+
     const syncGet = await handleApiRequest(
       {
         method: "GET",
-        pathname: "/api/sync/progress",
-        searchParams: new URLSearchParams({ user_id: "member-42" }),
+        pathname: "/api/sync/study-state",
+        searchParams: new URLSearchParams(),
         role: "member",
+        authUser: reg.user,
       },
       tmpDir,
     );
     assert.equal(syncGet.status, 200);
-    assert.deepEqual((syncGet.body as { completed_lesson_ids?: string[] }).completed_lesson_ids, [
-      "lesson-world-history-humanism-revolutions",
-    ]);
+    const gotState = syncGet.body.state as {
+      bookmarks: Array<{ question_id: string }>;
+      sm2_snapshot?: { sm2_states?: Record<string, unknown> };
+    };
+    assert.equal(gotState.bookmarks.length, 1);
+    assert.equal(gotState.bookmarks[0]?.question_id, "q-bm-1");
+    assert.ok(gotState.sm2_snapshot?.sm2_states?.["card-1"]);
+
+    // Second sync with empty bookmarks / omitted sm2_snapshot must preserve existing server items
+    const syncPost2 = await handleApiRequest(
+      {
+        method: "POST",
+        pathname: "/api/sync/study-state",
+        searchParams: new URLSearchParams(),
+        role: "member",
+        authUser: reg.user,
+        body: {
+          state: {
+            version: 1,
+            profile: {
+              exam_id: "sslc-prelims-ldc",
+              exam_date: "2027-06-30",
+              hours_per_day: 2,
+              language: "bilingual",
+              onboarded: true,
+              updated_at: "2026-12-15T11:00:00.000Z",
+            },
+            bookmarks: [],
+            error_log: [],
+          },
+        },
+      },
+      tmpDir,
+    );
+    assert.equal(syncPost2.status, 200);
+    const mergedState = syncPost2.body.state as {
+      bookmarks: Array<{ question_id: string }>;
+      sm2_snapshot?: { sm2_states?: Record<string, unknown> };
+    };
+    assert.equal(mergedState.bookmarks.length, 1);
+    assert.ok(mergedState.sm2_snapshot?.sm2_states?.["card-1"]);
   } finally {
+    closeAuthDbForTests(tmpDir);
     await rm(tmpDir, { recursive: true, force: true });
   }
 

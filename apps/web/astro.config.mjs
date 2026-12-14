@@ -5,6 +5,6 @@ export default defineConfig({
   output: "static",
   integrations: [preact()],
   build: {
-    inlineStylesheets: "always",
+    inlineStylesheets: "never",
   },
 });
