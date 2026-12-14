@@ -451,6 +451,7 @@ footer.site-footer {
 .paper-card-ml { font-size: 0.84rem; color: var(--muted); margin-top: 0.2rem; }
 .paper-card-meta { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.35rem; }
 .paper-card-actions { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.paper-card-actions a { text-decoration: none; }
 
 .mobile-bottom-nav { display: none; }
 @media (max-width: 768px) {

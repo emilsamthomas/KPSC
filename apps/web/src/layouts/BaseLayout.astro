@@ -7,6 +7,7 @@ interface Props {
   title: string;
   description?: string;
   canonicalPath?: string;
+  ogImage?: string;
   jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
 }
 
@@ -14,6 +15,7 @@ const {
   title,
   description = "Bilingual (Malayalam + English), offline-first, source-verified Kerala PSC (KPSC) self-study platform with syllabus tracking, past papers, and 1/3 negative-marking practice.",
   canonicalPath,
+  ogImage = "/og-card.png",
   jsonLd,
 } = Astro.props;
 
@@ -21,6 +23,9 @@ const siteBase = "https://kpsc-self-study.web.app";
 const canonicalUrl = canonicalPath
   ? `${siteBase}${canonicalPath.startsWith("/") ? canonicalPath : `/${canonicalPath}`}`
   : `${siteBase}${Astro.url.pathname}`;
+const ogImageUrl = ogImage.startsWith("http")
+  ? ogImage
+  : `${siteBase}${ogImage.startsWith("/") ? ogImage : `/${ogImage}`}`;
 const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 ---
 <!doctype html>
@@ -32,10 +37,19 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <link rel="canonical" href={canonicalUrl} />
     <meta property="og:site_name" content={catalog.i18n.en.app_name} />
     <meta property="og:type" content="article" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:locale:alternate" content="ml_IN" />
     <meta property="og:title" content={`${title} — ${catalog.i18n.en.app_name}`} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={`${title} — KPSC Self-Study`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={`${title} — ${catalog.i18n.en.app_name}`} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
     <meta name="theme-color" content="#0f5132" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <link rel="manifest" href="/manifest.webmanifest" />

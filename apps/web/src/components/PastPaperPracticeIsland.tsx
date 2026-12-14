@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
 import { recordQuestionAttempt } from "../lib/studyEngine.ts";
+import ScorecardShareBar from "./ScorecardShareBar.tsx";
 
 interface OptionalBilingual {
   en?: string;
@@ -191,6 +192,49 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
     return out;
   }, [papersInYear, selectedPaperId, statusFilter, topicFilter, loadedQuestions]);
 
+  const practiceSummary = useMemo(() => {
+    let correct = 0;
+    let wrong = 0;
+    let cancelled = 0;
+    const byTopic = new Map<string, { label: string; correct: number; total: number }>();
+    for (const { q } of filteredQuestions) {
+      const picked = answers[q.question_id];
+      if (!picked) continue;
+      if (q.final_answer === "CANCELLED") {
+        cancelled++;
+        continue;
+      }
+      const tid = q.topic_ids?.[0] ?? "general-gk-world-history";
+      const row = byTopic.get(tid) ?? { label: tid, correct: 0, total: 0 };
+      row.total++;
+      if (picked === q.final_answer) {
+        correct++;
+        row.correct++;
+      } else {
+        wrong++;
+      }
+      byTopic.set(tid, row);
+    }
+    const attempted = correct + wrong;
+    const totalActive = filteredQuestions.filter((x) => x.q.final_answer !== "CANCELLED").length;
+    const skipped = Math.max(0, totalActive - attempted);
+    const penaltyLost = Number((wrong / 3).toFixed(2));
+    const net = Number((correct - wrong / 3).toFixed(2));
+    const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
+    const scaled100 = totalActive > 0 ? Number(((net / totalActive) * 100).toFixed(1)) : 0;
+    const weakTopics = Array.from(byTopic.values())
+      .map((r) => ({ label: r.label, pct: Math.round((r.correct / Math.max(1, r.total)) * 100) }))
+      .sort((a, b) => a.pct - b.pct)
+      .slice(0, 3);
+    const activePaper = selectedPaperId !== "all" ? papers.find((p) => p.paper_id === selectedPaperId) : null;
+    const title = activePaper
+      ? `KPSC ${activePaper.question_paper_code} (${activePaper.year})`
+      : selectedYear !== "all"
+        ? `KPSC ${selectedYear} Past Papers`
+        : "KPSC Past Paper Practice";
+    return { attempted, correct, wrong, cancelled, skipped, penaltyLost, net, accuracy, scaled100, totalActive, weakTopics, title };
+  }, [filteredQuestions, answers, selectedPaperId, selectedYear, papers]);
+
   if (loadingShell) {
     return (
       <section class="card">
@@ -298,6 +342,34 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
             </>
           )}
         </p>
+
+        {practiceSummary.attempted > 0 && (
+          <div style="margin-top:0.75rem; padding:0.7rem 0.85rem; border-radius:8px; background:var(--surface-alt); border:1px solid var(--border);">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.45rem; font-size:0.88rem;">
+              <span class="badge badge-ok">Right: {practiceSummary.correct}</span>
+              <span class="badge badge-warn">Wrong: {practiceSummary.wrong} (−{practiceSummary.penaltyLost})</span>
+              <span class="badge badge-accent">Net: {practiceSummary.net} / {practiceSummary.attempted}</span>
+              <span class="badge">Accuracy: {practiceSummary.accuracy}%</span>
+            </div>
+            <ScorecardShareBar
+              compact
+              payload={{
+                title: practiceSummary.title,
+                subtitle: `${practiceSummary.attempted} Attempted · +1 / −1/3 Official Key`,
+                netScore: practiceSummary.net,
+                maxScore: practiceSummary.totalActive || practiceSummary.attempted,
+                scaled100: practiceSummary.scaled100,
+                correct: practiceSummary.correct,
+                wrong: practiceSummary.wrong,
+                skipped: practiceSummary.skipped,
+                penaltyLost: practiceSummary.penaltyLost,
+                accuracy: practiceSummary.accuracy,
+                safeTarget100: 62,
+                weakTopics: practiceSummary.weakTopics,
+              }}
+            />
+          </div>
+        )}
       </div>
 
       {visible.map(({ paper, q }) => {

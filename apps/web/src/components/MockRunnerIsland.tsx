@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
 import { recordQuestionAttempt } from "../lib/studyEngine.ts";
+import ScorecardShareBar from "./ScorecardShareBar.tsx";
 
 interface ExamProp {
   exam_id: string;
@@ -1113,6 +1114,25 @@ export default function MockRunnerIsland({ exams }: Props) {
             Revise with SM-2 Flashcards →
           </a>
         </div>
+        <ScorecardShareBar
+          payload={{
+            title: mockTitle,
+            subtitle: `KPSC Official +1 / −1/3 Mock · ${questions.length} Questions`,
+            netScore: scoreSummary.net,
+            maxScore: questions.length,
+            scaled100: scoreSummary.normalized100,
+            correct: scoreSummary.correct,
+            wrong: scoreSummary.wrong,
+            skipped: scoreSummary.skipped,
+            penaltyLost: scoreSummary.penaltyLost,
+            accuracy: scoreSummary.accuracy,
+            safeTarget100: scoreSummary.safeTarget100,
+            weakTopics: scoreSummary.weakTopics.slice(0, 3).map((w) => ({
+              label: w.topic_id,
+              pct: w.pct,
+            })),
+          }}
+        />
       </div>
 
       {scoreSummary.sectionStats.length > 1 && (

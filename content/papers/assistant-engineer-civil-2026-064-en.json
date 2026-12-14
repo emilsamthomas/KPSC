@@ -413,7 +413,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-c4520c82b7"
+      "canonical_group_id": "cg-c4520c82b7",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 12 (p.182): “can define our own functions also. The biggest advantage of using a function is that if we need to execute a piece of program code more than onc…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 182): “can define our own functions also. The biggest advantage of using a function is that if we need to execute a piece of program code more than onc…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q012",
@@ -506,7 +512,13 @@
         }
       ],
       "textbook_match_excerpt": "182 BIOLOGY Figure 11.5 Plant cell plasmolysis the cell (or tissue) is placed in a solution that is hypertonic (has more solutes) to the protoplasm. Water moves out; it is first lost from th",
-      "canonical_group_id": "cg-7d0f8b238b"
+      "canonical_group_id": "cg-7d0f8b238b",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.98): “ty/guarantee for the purchased product? Always Sometimes Never 8. Do you read the statutory warnings on the wrapper of the products? Always Somet…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 98): “ty/guarantee for the purchased product? Always Sometimes Never 8. Do you read the statutory warnings on the wrapper of the products? Always Somet…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q014",
@@ -538,12 +550,20 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — 2.5. Key Concept (Civil Engineering: Building Materials, Construction & Surveying): Bricks, Masonry & Mortar: Standard modular brick: 19 × 9 × 9 cm (nominal 20 × 10 × 10 cm -> 500 bricks/m³) | 1st class water absorption ≤ 20%, crushing strength ≥ 10.5 N/mm² | English bond (strongest: alternate courses of headers & stretchers)",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 2.5. പ്രധാന ആശയം (സിവിൽ എൻജിനീയറിംഗ്: നിർമ്മാണ വസ്തുക്കൾ, നിർമ്മാണം, സർവേയിംഗ്): ഇഷ്ടികയും നിർമ്മാണവും: സ്റ്റാൻഡേർഡ് ഇഷ്ടിക: 19 × 9 × 9 സെ.മീ (1 m³-ൽ 500 ഇഷ്ടിക) | ഒന്നാം ക്ലാസ് ജലാഗിരണം ≤ 20% | ഏറ്റവും ശക്തമായ ബോണ്ട്: ഇംഗ്ലീഷ് ബോണ്ട്"
+        "en": "Official Final Key: Option C — 2.5. Key Concept (Civil Engineering: Building Materials, Construction & Surveying): Bricks, Masonry & Mortar: Standard modular brick: 19 × 9 × 9 cm (nominal 20 × 10 × 10 cm -> 500 bricks/m³) | 1st class water absorption ≤ 20%, crushing strength ≥ 10.5 N/mm² | English bond (strongest: alternate courses of headers & stretchers) Repeated KPSC Question (2x) — also asked in 10-2026 (2026).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 2.5. പ്രധാന ആശയം (സിവിൽ എൻജിനീയറിംഗ്: നിർമ്മാണ വസ്തുക്കൾ, നിർമ്മാണം, സർവേയിംഗ്): ഇഷ്ടികയും നിർമ്മാണവും: സ്റ്റാൻഡേർഡ് ഇഷ്ടിക: 19 × 9 × 9 സെ.മീ (1 m³-ൽ 500 ഇഷ്ടിക) | ഒന്നാം ക്ലാസ് ജലാഗിരണം ≤ 20% | ഏറ്റവും ശക്തമായ ബോണ്ട്: ഇംഗ്ലീഷ് ബോണ്ട് ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — 10-2026 (2026) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-2e82f93c7c"
+      "canonical_group_id": "cg-7af264d3c8",
+      "repeat_count": 2,
+      "repeated_in": [
+        {
+          "paper_id": "assistant-engineer-civil-2026-010-en",
+          "question_paper_code": "10-2026",
+          "year": 2026
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q015",
@@ -575,8 +595,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — 1.5 m. NCERT Reference: NCERT Std 11 Geography (Physical Geography) — LANDFORMS AND THEIR (p.61) — “51 LANDFORMS AND THEIR EVOLUTION Natural levees and point bars (Figure 6.5) are some of the important landforms found associated with floodplains. Natural …” Key Concept (Civil Engineering: Building Materials, Construction & Surveying): The fundamental principle of surveying is 'to work from the whole to the part' (preventing accumulation of errors); plane surveying ignores Earth's curvature for areas under ~250 km², whereas geodetic surveying accounts for it.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1.5 m. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഭൗതിക ഭൂമിശാസ്ത്രം (NCERT +1) — LANDFORMS AND THEIR (പേജ് 61) — “51 LANDFORMS AND THEIR EVOLUTION Natural levees and point bars (Figure 6.5) are some of the important landforms found associated with floodplains. Natural …” പ്രധാന ആശയം (സിവിൽ എൻജിനീയറിംഗ്: നിർമ്മാണ വസ്തുക്കൾ, നിർമ്മാണം, സർവേയിംഗ്): സർവേയിംഗിന്റെ അടിസ്ഥാന തത്വം 'സമഗ്രത്തിൽ നിന്ന് ഭാഗത്തിലേക്ക്' (Work from whole to part) എന്നതാണ്; ~250 ച.കി.മീ-ൽ താഴെയുള്ള പ്രദേശങ്ങളിൽ പ്ലെയിൻ സർവേയിംഗും വലിയ പ്രദേശങ്ങളിൽ ജിയോഡെറ്റിക് സർവേയിംഗും ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option B — 1.5 m. NCERT Reference: NCERT Std 11 Geography (Physical Geography) — LANDFORMS AND THEIR (p.61) — “51 LANDFORMS AND THEIR EVOLUTION Natural levees and point bars (Figure 6.5) are some of the important landforms found associated with floodplains. Natural …” Key Concept (Civil Engineering: Building Materials, Construction & Surveying): The fundamental principle of surveying is 'to work from the whole to the part' (preventing accumulation of errors); plane surveying ignores Earth's curvature for areas under ~250 km², whereas geodetic surveying accounts for it. Repeated KPSC Question (2x) — also asked in 10-2026 (2026).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1.5 m. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഭൗതിക ഭൂമിശാസ്ത്രം (NCERT +1) — LANDFORMS AND THEIR (പേജ് 61) — “51 LANDFORMS AND THEIR EVOLUTION Natural levees and point bars (Figure 6.5) are some of the important landforms found associated with floodplains. Natural …” പ്രധാന ആശയം (സിവിൽ എൻജിനീയറിംഗ്: നിർമ്മാണ വസ്തുക്കൾ, നിർമ്മാണം, സർവേയിംഗ്): സർവേയിംഗിന്റെ അടിസ്ഥാന തത്വം 'സമഗ്രത്തിൽ നിന്ന് ഭാഗത്തിലേക്ക്' (Work from whole to part) എന്നതാണ്; ~250 ച.കി.മീ-ൽ താഴെയുള്ള പ്രദേശങ്ങളിൽ പ്ലെയിൻ സർവേയിംഗും വലിയ പ്രദേശങ്ങളിൽ ജിയോഡെറ്റിക് സർവേയിംഗും ഉപയോഗിക്കുന്നു. ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — 10-2026 (2026) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -589,7 +609,15 @@
         }
       ],
       "textbook_match_excerpt": "51 LANDFORMS AND THEIR EVOLUTION Natural levees and point bars (Figure 6.5) are some of the important landforms found associated with floodplains. Natural levees are found along the banks of",
-      "canonical_group_id": "cg-81a0ebd14b"
+      "canonical_group_id": "cg-0cf848d7d8",
+      "repeat_count": 2,
+      "repeated_in": [
+        {
+          "paper_id": "assistant-engineer-civil-2026-010-en",
+          "question_paper_code": "10-2026",
+          "year": 2026
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q016",
@@ -621,12 +649,20 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — 8 cm. Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Mawsynram (Meghalaya) receives the highest average annual rainfall in India, while Tamil Nadu gets bulk rain from the Northeast (retreating) monsoon.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 8 cm. പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ മഴ ലഭിക്കുന്നത് മേഘാലയയിലെ മൗസിൻറാമിലാണ്; തമിഴ്‌നാട്ടിൽ പ്രധാനമായും വടക്കുകിഴക്കൻ മൺസൂൺ മഴയാണ് ലഭിക്കുന്നത്."
+        "en": "Official Final Key: Option C — 8 cm. Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Mawsynram (Meghalaya) receives the highest average annual rainfall in India, while Tamil Nadu gets bulk rain from the Northeast (retreating) monsoon. Repeated KPSC Question (2x) — also asked in 10-2026 (2026).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 8 cm. പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ മഴ ലഭിക്കുന്നത് മേഘാലയയിലെ മൗസിൻറാമിലാണ്; തമിഴ്‌നാട്ടിൽ പ്രധാനമായും വടക്കുകിഴക്കൻ മൺസൂൺ മഴയാണ് ലഭിക്കുന്നത്. ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — 10-2026 (2026) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ee7ef8fdc5"
+      "canonical_group_id": "cg-6f445986af",
+      "repeat_count": 2,
+      "repeated_in": [
+        {
+          "paper_id": "assistant-engineer-civil-2026-010-en",
+          "question_paper_code": "10-2026",
+          "year": 2026
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q017",
@@ -659,12 +695,20 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — 4 cm. Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Alluvial soil covers the largest area in India (~43%), Black (Regur) soil suits cotton in the Deccan, and Laterite soil forms by intense leaching in high-rainfall zones like Kerala.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 4 cm. പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ കാണപ്പെടുന്നത് എക്കൽ മണ്ണാണ്; കറുത്ത മണ്ണ് (റിഗർ) പരുത്തി കൃഷിക്കും ലാറ്ററൈറ്റ് മണ്ണ് കേരളത്തിലെ തോട്ടവിളകൾക്കും അനുയോജ്യമാണ്."
+        "en": "Official Final Key: Option A — 4 cm. Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Alluvial soil covers the largest area in India (~43%), Black (Regur) soil suits cotton in the Deccan, and Laterite soil forms by intense leaching in high-rainfall zones like Kerala. Repeated KPSC Question (2x) — also asked in 10-2026 (2026).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 4 cm. പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ കാണപ്പെടുന്നത് എക്കൽ മണ്ണാണ്; കറുത്ത മണ്ണ് (റിഗർ) പരുത്തി കൃഷിക്കും ലാറ്ററൈറ്റ് മണ്ണ് കേരളത്തിലെ തോട്ടവിളകൾക്കും അനുയോജ്യമാണ്. ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — 10-2026 (2026) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-6f1a9665a6"
+      "canonical_group_id": "cg-0af5ad2991",
+      "repeat_count": 2,
+      "repeated_in": [
+        {
+          "paper_id": "assistant-engineer-civil-2026-010-en",
+          "question_paper_code": "10-2026",
+          "year": 2026
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q018",
@@ -738,7 +782,21 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-8e83d0ad99"
+      "canonical_group_id": "cg-8e83d0ad99",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.32): “atures like flat valleys, ox-bow lakes, flood plains, braided channels, and deltas near the river mouth. In the Himalayan reaches, the course of…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 32): “atures like flat valleys, ox-bow lakes, flood plains, braided channels, and deltas near the river mouth. In the Himalayan reaches, the course of…”"
+        },
+        "B": {
+          "en": "NCERT Std 11 (p.59): “MS AND THEIR EVOLUTION waterfalls also, large potholes, quite deep and wide, form because of the sheer impact of water and rotation of boulders.…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 59): “MS AND THEIR EVOLUTION waterfalls also, large potholes, quite deep and wide, form because of the sheer impact of water and rotation of boulders.…”"
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.83): “ounced curve or loop in the course of a river channel. Monsoon : A complete reversal of winds over a large area leading to a change of seasons. N…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 83): “ounced curve or loop in the course of a river channel. Monsoon : A complete reversal of winds over a large area leading to a change of seasons. N…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q020",
@@ -784,7 +842,21 @@
         }
       ],
       "textbook_match_excerpt": "38 FUNDAMENTALS OF PHYSICAL GEOGRAPHY bringing about changes in the configuration of the surface of the earth are known as geomorphic processes. Diastrophism and volcanism are endogenic geom",
-      "canonical_group_id": "cg-41a2d66041"
+      "canonical_group_id": "cg-41a2d66041",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 11 (p.60): “ce. During writing, the head magnetises specific areas to store information, and during reading, it detects these magnetic patterns to retrieve t…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 60): “ce. During writing, the head magnetises specific areas to store information, and during reading, it detects these magnetic patterns to retrieve t…”"
+        },
+        "C": {
+          "en": "NCERT Std 11 (p.55): “s or only poorly developed horizons. No specific length of time in absolute terms can be fixed for soils to develop and mature. Is it necessary t…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 55): “s or only poorly developed horizons. No specific length of time in absolute terms can be fixed for soils to develop and mature. Is it necessary t…”"
+        },
+        "D": {
+          "en": "SCERT Std 11 (p.168): “by one degree celsius (or one kelvin). Specific heat, also called specific heat capacity is the quantity of heat required to raise the temperatu…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 168): “by one degree celsius (or one kelvin). Specific heat, also called specific heat capacity is the quantity of heat required to raise the temperatu…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q021",
@@ -830,7 +902,17 @@
         }
       ],
       "textbook_match_excerpt": "156 MATHEMATICS 6. A number of expressions to be factorised are of the form or can be put into the form : a2 + 2 ab + b2, a2 – 2ab + b2, a2 – b2 and x2 + (a + b) + ab. These expressions can ",
-      "canonical_group_id": "cg-a915451d77"
+      "canonical_group_id": "cg-a915451d77",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 8 (p.42): “posite angles of a parallelogram are of equal measure. TRY THESE Take two identical 30° – 60° – 90° set-squares and form a parallelogram as befor…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 42): “posite angles of a parallelogram are of equal measure. TRY THESE Take two identical 30° – 60° – 90° set-squares and form a parallelogram as befor…”"
+        },
+        "D": {
+          "en": "NCERT Std 8 (p.124): “akes length, height and width of a cube equal (Fig 9.21(i)). (b) Write the area of each of the faces. Are they equal? (c) Write the total surface…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 124): “akes length, height and width of a cube equal (Fig 9.21(i)). (b) Write the area of each of the faces. Are they equal? (c) Write the total surface…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q022",
@@ -913,7 +995,21 @@
         }
       ],
       "textbook_match_excerpt": "LET’S EXPLORE Æ Consider the map of the small city again. Identify the correct and incorrect statements in the list below: 1. The market is north of the hospital. 2. The museum is southeast ",
-      "canonical_group_id": "cg-5d99fc7344"
+      "canonical_group_id": "cg-5d99fc7344",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.58): “ases and as a consequence the hills and valleys are reduced to plains. Is complete reduction of relief of a high land mass possible? Overland flo…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 58): “ases and as a consequence the hills and valleys are reduced to plains. Is complete reduction of relief of a high land mass possible? Overland flo…”"
+        },
+        "B": {
+          "en": "NCERT Std 6 (p.155): “other texts, these two epics created a dense web of cultural interactions across India and many parts of Asia. Another example of unity in diver…”",
+          "ml": "NCERT ക്ലാസ് 6 (പേജ് 155): “other texts, these two epics created a dense web of cultural interactions across India and many parts of Asia. Another example of unity in diver…”"
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.34): “INDIA : PHYSICAL ENVIRONMENT 22 river system is the largest in India having a number of perennial and non-perennial rivers originating in the Him…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 34): “INDIA : PHYSICAL ENVIRONMENT 22 river system is the largest in India having a number of perennial and non-perennial rivers originating in the Him…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q024",
@@ -950,7 +1046,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-81bfaa9b8f"
+      "canonical_group_id": "cg-81bfaa9b8f",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 11 (p.156): “energy required to increase the surface area of the liquid by one unit is defined as surface energy. Its dimensions are J m–2. Surface tension is…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 156): “energy required to increase the surface area of the liquid by one unit is defined as surface energy. Its dimensions are J m–2. Surface tension is…”"
+        },
+        "D": {
+          "en": "NCERT Std 8 (p.66): “d Learning — Activities and Projects 1. Survey the availability of various fuels in your locality. Find out their cost per kg and prepare a tabul…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 66): “d Learning — Activities and Projects 1. Survey the availability of various fuels in your locality. Find out their cost per kg and prepare a tabul…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q025",
@@ -996,7 +1102,13 @@
         }
       ],
       "textbook_match_excerpt": "Observe the map of India and find out between which lines of latitude and longitude India is located. Now you have an idea about how the details of a geographical region can be read from map",
-      "canonical_group_id": "cg-7600d31feb"
+      "canonical_group_id": "cg-7600d31feb",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (168-2025, 2025): Answer to “In Remote Sensing, the smallest size of a feature the sensor is able to identify is called ____________ resolution.”",
+          "ml": "KPSC വസ്തുത (168-2025, 2025): “In Remote Sensing, the smallest size of a feature the sensor is able to identify is called ____________ resolution.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q026",
@@ -1033,7 +1145,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-dd7e73b818"
+      "canonical_group_id": "cg-dd7e73b818",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 7 (p.60): “amount of soil that splashes out is the maximum and least in case of the first can. The coins or caps represent the tree covers. It is clear that…”",
+          "ml": "NCERT ക്ലാസ് 7 (പേജ് 60): “amount of soil that splashes out is the maximum and least in case of the first can. The coins or caps represent the tree covers. It is clear that…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q027",
@@ -1162,7 +1280,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-0dec415b52"
+      "canonical_group_id": "cg-0dec415b52",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 12 (p.44): “ll teaching is to be carried on through concrete life situations relating to craft or to social and physical environment so that whatever the chi…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 44): “ll teaching is to be carried on through concrete life situations relating to craft or to social and physical environment so that whatever the chi…”"
+        },
+        "C": {
+          "en": "NCERT Std 12 (p.36): “ulpture. Archaeologists have to develop frames of reference. We have seen that the first Harappan seal that was found could not be understood til…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 36): “ulpture. Archaeologists have to develop frames of reference. We have seen that the first Harappan seal that was found could not be understood til…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q030",
@@ -1246,7 +1374,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-7cfeee74cd"
+      "canonical_group_id": "cg-7cfeee74cd",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.224): “ty difference between the atoms H and A increases and there is marked charge separation, cleavage of the bond becomes easier thereby increasing t…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 224): “ty difference between the atoms H and A increases and there is marked charge separation, cleavage of the bond becomes easier thereby increasing t…”"
+        },
+        "D": {
+          "en": "SCERT Std 12 (p.36): “albuminous. Nonalbuminous seeds have no residual endosperm as it is completely consumed during embryo development (e.g., pea, groundnut). Albumin…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 36): “albuminous. Nonalbuminous seeds have no residual endosperm as it is completely consumed during embryo development (e.g., pea, groundnut). Albumin…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q032",
@@ -1340,9 +1478,17 @@
       "textbook_match_excerpt": "output Y1* is Y1* F, which is greater than the value of output 0Y 1* = Y1* E1 by an amount E1F. E1F measures the amount of excess demand that emerges in the economy as a result of the increa",
       "canonical_group_id": "cg-40d6b25823",
       "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (84-26, 2026): Answer to “As the pH of water decreases, the contact time required for effective chlorination”",
+          "ml": "KPSC വസ്തുത (84-26, 2026): “As the pH of water decreases, the contact time required for effective chlorination” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "NCERT Std 6 (p.151): “e noticed that the temperature of water remains constant while it is boiling. Also, the temperature of ice remains constant while it is melting.…”",
+          "ml": "NCERT ക്ലാസ് 6 (പേജ് 151): “e noticed that the temperature of water remains constant while it is boiling. Also, the temperature of ice remains constant while it is melting.…”"
+        },
         "D": {
-          "en": "Verified PYQ fact (071/2026, 2026): Answer to “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph”",
-          "ml": "KPSC വസ്തുത (071/2026, 2026): “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Indian River Systems, Monsoon Mechanism & Soils): Answer to “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -1501,7 +1647,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-0c43c15110"
+      "canonical_group_id": "cg-0c43c15110",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 12 (p.82): “structed entirely of masonry, while the superstructure of the secular buildings was made of perishable materials. 4.1 The mahanavami dibba Some o…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 82): “structed entirely of masonry, while the superstructure of the secular buildings was made of perishable materials. 4.1 The mahanavami dibba Some o…”"
+        },
+        "D": {
+          "en": "SCERT Std 11 (p.273): “thelium of alveolar capillaries and the basement substance in between them. However, its total thickness is much less than a millimetre. Therefor…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 273): “thelium of alveolar capillaries and the basement substance in between them. However, its total thickness is much less than a millimetre. Therefor…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q038",
@@ -1529,12 +1685,12 @@
       "final_answer": "B",
       "key_status": "unchanged",
       "topic_ids": [
-        "tech-civil-surveying-materials"
+        "teaching-educational-psychology"
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — Scaffolding. NCERT Reference: NCERT Std 12 History (Themes in Indian History II) — THEMES IN INDIAN HISTORY – PART II (p.82) — “180 A House of Victory? This is what Paes had to say about the audience hall and the mahanavami dibba , which together he called the “House of Victory”: Th…” Key Concept (Civil Engineering: Building Materials, Construction & Surveying): The fundamental principle of surveying is 'to work from the whole to the part' (preventing accumulation of errors); plane surveying ignores Earth's curvature for areas under ~250 km², whereas geodetic surveying accounts for it.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Scaffolding. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യൻ ചരിത്രം ഭാഗം 2 (NCERT +2) — THEMES IN INDIAN HISTORY – PART II (പേജ് 82) — “180 A House of Victory? This is what Paes had to say about the audience hall and the mahanavami dibba , which together he called the “House of Victory”: Th…” പ്രധാന ആശയം (സിവിൽ എൻജിനീയറിംഗ്: നിർമ്മാണ വസ്തുക്കൾ, നിർമ്മാണം, സർവേയിംഗ്): സർവേയിംഗിന്റെ അടിസ്ഥാന തത്വം 'സമഗ്രത്തിൽ നിന്ന് ഭാഗത്തിലേക്ക്' (Work from whole to part) എന്നതാണ്; ~250 ച.കി.മീ-ൽ താഴെയുള്ള പ്രദേശങ്ങളിൽ പ്ലെയിൻ സർവേയിംഗും വലിയ പ്രദേശങ്ങളിൽ ജിയോഡെറ്റിക് സർവേയിംഗും ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option B — Scaffolding. NCERT Reference: NCERT Std 12 History (Themes in Indian History II) — THEMES IN INDIAN HISTORY – PART II (p.82) — “180 A House of Victory? This is what Paes had to say about the audience hall and the mahanavami dibba , which together he called the “House of Victory”: Th…” Key Concept (Educational Psychology: Learning Theories, Development & Intelligence): Lev Vygotsky's Socio-Cultural Theory centres on the Zone of Proximal Development (ZPD), More Knowledgeable Other (MKO), and Scaffolding (term coined by Wood, Bruner & Ross).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Scaffolding. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യൻ ചരിത്രം ഭാഗം 2 (NCERT +2) — THEMES IN INDIAN HISTORY – PART II (പേജ് 82) — “180 A House of Victory? This is what Paes had to say about the audience hall and the mahanavami dibba , which together he called the “House of Victory”: Th…” പ്രധാന ആശയം (വിദ്യാഭ്യാസ മനഃശാസ്ത്രം: പഠനസിദ്ധാന്തങ്ങൾ, വികാസഘട്ടങ്ങൾ, ബുദ്ധി): ലെവ് വൈഗോട്സ്കിയുടെ സാമൂഹിക ജ്ഞാനനിർമ്മിതിവാദത്തിലെ പ്രധാന ആശയങ്ങളാണ് സമീപസ്ഥ വികാസ മേഖല (ZPD), സ്കാഫോൾഡിംഗ് (താൽക്കാലിക പിന്തുണ), MKO എന്നിവ."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -1547,7 +1703,13 @@
         }
       ],
       "textbook_match_excerpt": "180 A House of Victory? This is what Paes had to say about the audience hall and the mahanavami dibba , which together he called the “House of Victory”: These buildings have two platforms on",
-      "canonical_group_id": "cg-d86474bfe5"
+      "canonical_group_id": "cg-d86474bfe5",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (155/2025, 2025): Answer to “Each correct answer carries 1 mark and for each wrong answer 1 3 mark will be deducted. No negative mark for unattended quest”",
+          "ml": "KPSC വസ്തുത (155/2025, 2025): “Each correct answer carries 1 mark and for each wrong answer 1 3 mark will be deducted. No negative mark for unattended quest” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q039",
@@ -1593,7 +1755,13 @@
         }
       ],
       "textbook_match_excerpt": "288 BIOLOGY higher, it shows hypertension. High blood pressure leads to heart diseases and also affects vital organs like brain and kidney. Coronary Artery Disease (CAD): Coronary Artery Dis",
-      "canonical_group_id": "cg-f3d72e5335"
+      "canonical_group_id": "cg-f3d72e5335",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 6 (p.19): “ondition in which bones become soft and brittle due to the decrease in density of minerals in the bones. This may lead to weakness of bones and f…”",
+          "ml": "SCERT ക്ലാസ് 6 (പേജ് 19): “ondition in which bones become soft and brittle due to the decrease in density of minerals in the bones. This may lead to weakness of bones and f…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q040",
@@ -1641,9 +1809,17 @@
       "textbook_match_excerpt": "Chhotanagpur plateau region has the maximum concentration of iron and steel industries. It is largely, because of the relative advantages this region has for the development of this industry",
       "canonical_group_id": "cg-1de8c89cd7",
       "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 10 (p.23): “Figure 1.8 (b) Iron nails and copper sulphate solutions compared before and after the experiment Why does the iron nail become brownish in colour…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 23): “Figure 1.8 (b) Iron nails and copper sulphate solutions compared before and after the experiment Why does the iron nail become brownish in colour…”"
+        },
         "B": {
-          "en": "Verified PYQ fact (161-2024, 2024): Answer to “Which of the following is a greenhouse gas that contributes to global warming ?”",
-          "ml": "KPSC വസ്തുത (161-2024, 2024): “Which of the following is a greenhouse gas that contributes to global warming ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (96-2024, 2024): Answer to “Capnophilic bacteria require –––––––––––– for growth and multiplication.”",
+          "ml": "KPSC വസ്തുത (96-2024, 2024): “Capnophilic bacteria require –––––––––––– for growth and multiplication.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "NCERT Std 10 (p.42): “roxide. The process is called the chlor-alkali process because of the products formed– chlor for chlorine and alkali for sodium hydroxide. 2NaCl(…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 42): “roxide. The process is called the chlor-alkali process because of the products formed– chlor for chlorine and alkali for sodium hydroxide. 2NaCl(…”"
         }
       }
     },
@@ -1682,7 +1858,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ab514b04c7"
+      "canonical_group_id": "cg-ab514b04c7",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 12 (p.53): “an missionaries. In such a situation of uncertainty, rumours spread with remarkable swiftness. To explore the basis of the revolt of 1857 in some…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 53): “an missionaries. In such a situation of uncertainty, rumours spread with remarkable swiftness. To explore the basis of the revolt of 1857 in some…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q042",
@@ -1719,7 +1901,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-1761a5a46f"
+      "canonical_group_id": "cg-1761a5a46f",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 6 (p.22): “in ancient civilizations that laid the foundation for our culture. We can use such reminders of the past as stepping stones for the future. Exte…”",
+          "ml": "SCERT ക്ലാസ് 6 (പേജ് 22): “in ancient civilizations that laid the foundation for our culture. We can use such reminders of the past as stepping stones for the future. Exte…”"
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.139): “ent of water pollution, and improve the quality of air and to prevent, control or abate air pollution in the country. These boards also carry out…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 139): “ent of water pollution, and improve the quality of air and to prevent, control or abate air pollution in the country. These boards also carry out…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q043",
@@ -1811,7 +2003,17 @@
         }
       ],
       "textbook_match_excerpt": "Stabilisation Function of Government Budget The government may need to correct fluctuations in income and employment. The overall level of employment and prices in the economy depends upon t",
-      "canonical_group_id": "cg-657b86a005"
+      "canonical_group_id": "cg-657b86a005",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 12 (p.52): “re. Hence, development of irrigation to increase agricultural production has been assigned a very high priority in the Five Year Plans, and multi…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 52): “re. Hence, development of irrigation to increase agricultural production has been assigned a very high priority in the Five Year Plans, and multi…”"
+        },
+        "C": {
+          "en": "SCERT Std 12 (p.123): “is campaign was launched during 1947 to increase agriculture production. Even after four years of working the system was not functioning properly…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 123): “is campaign was launched during 1947 to increase agriculture production. Even after four years of working the system was not functioning properly…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q045",
@@ -1857,7 +2059,21 @@
         }
       ],
       "textbook_match_excerpt": "Recent Developments in Indian Politics structure was built at the site of Shri Ram’s birth place in 1528, but the structure had visible display of Hindu symbols and relics in its interior as",
-      "canonical_group_id": "cg-e704f7acfd"
+      "canonical_group_id": "cg-e704f7acfd",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 8 (p.65): “decisions made by the Supreme Court are binding on all other courts in India. Sustainable Development Goal (SDG) www.in.undp.org The structure of…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 65): “decisions made by the Supreme Court are binding on all other courts in India. Sustainable Development Goal (SDG) www.in.undp.org The structure of…”"
+        },
+        "C": {
+          "en": "NCERT Std 11 (p.147): “cisions given by courts below them. 133 Advisory Jurisdiction In addition to original and appellate jurisdiction, the Supreme Court of India poss…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 147): “cisions given by courts below them. 133 Advisory Jurisdiction In addition to original and appellate jurisdiction, the Supreme Court of India poss…”"
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.140): “es and allowances of the judges are not subjected to the approval of the legislature. The actions and decisions of the judges are immune from per…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 140): “es and allowances of the judges are not subjected to the approval of the legislature. The actions and decisions of the judges are immune from per…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q046",
@@ -1903,7 +2119,17 @@
         }
       ],
       "textbook_match_excerpt": "CHAPTER 12 BIOTECHNOLOGY AND ITS APPLICATIONS 12.1 Biotechnological Applications in Agriculture 12.2 Biotechnological Applications in Medicine 12.3 Transgenic Animals 12.4 Ethical Issues Bio",
-      "canonical_group_id": "cg-cca7513216"
+      "canonical_group_id": "cg-cca7513216",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 8 (p.24): “autonomy, as other regional powers were doing at that time. Murshid Quli Khan was followed by Alivardi Khan and then Sirajuddaulah as the Nawab o…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 24): “autonomy, as other regional powers were doing at that time. Murshid Quli Khan was followed by Alivardi Khan and then Sirajuddaulah as the Nawab o…”"
+        },
+        "D": {
+          "en": "NCERT Std 12 (p.54): “circulation. Note that the term on the right hand side of the above equation, T, is a flow variable whereas money demand, MdT , is a stock conce…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 54): “circulation. Note that the term on the right hand side of the above equation, T, is a flow variable whereas money demand, MdT , is a stock conce…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q047",
@@ -1941,7 +2167,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-25590e169f"
+      "canonical_group_id": "cg-25590e169f",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (98/24, 2024): Answer to “Who is known as the father of modern theory of management ?”",
+          "ml": "KPSC വസ്തുത (98/24, 2024): “Who is known as the father of modern theory of management ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q048",
@@ -2039,7 +2271,17 @@
         }
       ],
       "textbook_match_excerpt": "On the occassion of Diwali, Harish went to a market with his parents. They purchased shoes and clothes for him. His mother purchased utensils, sugar, tea and diyas (earthen lamps). Harish ob",
-      "canonical_group_id": "cg-f46ba82955"
+      "canonical_group_id": "cg-f46ba82955",
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 11 (p.110): “o another. We know that the total money value of all such final goods and services produced in a country in a year is called its gross domestic p…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 110): “o another. We know that the total money value of all such final goods and services produced in a country in a year is called its gross domestic p…”"
+        },
+        "D": {
+          "en": "NCERT Std 10 (p.70): “many items could be made in such large quantities. His father explained that shoes, clothes, sugar etc. are manufactured by machines in large in…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 70): “many items could be made in such large quantities. His father explained that shoes, clothes, sugar etc. are manufactured by machines in large in…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q050",
@@ -2076,7 +2318,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9616a101b8"
+      "canonical_group_id": "cg-9616a101b8",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 10 (p.52): “galises the use of rupee as a medium of payment that cannot be refused in settling transactions in India. No individual in India can legally refu…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 52): “galises the use of rupee as a medium of payment that cannot be refused in settling transactions in India. No individual in India can legally refu…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q051",
@@ -2122,7 +2370,17 @@
         }
       ],
       "textbook_match_excerpt": "EXERCISES EXERCISES EXERCISES EXERCISES EXERCISES 1. Multiple choice questions. (i) Based on the information given below classify each of the situations as ‘suffering from water scarcity’ or",
-      "canonical_group_id": "cg-63da90987a"
+      "canonical_group_id": "cg-63da90987a",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 12 (p.273): “to CNG is the difficulty of laying down pipelines to deliver CNG through distribution points/ pumps and ensuring uninterrupted supply. Simultaneo…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 273): “to CNG is the difficulty of laying down pipelines to deliver CNG through distribution points/ pumps and ensuring uninterrupted supply. Simultaneo…”"
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.208): “volution. He observed that the bacteria accumulated mainly in the region of blue and red light of the split spectrum. A first action spectrum of…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 208): “volution. He observed that the bacteria accumulated mainly in the region of blue and red light of the split spectrum. A first action spectrum of…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q052",
@@ -2262,9 +2520,17 @@
       "textbook_match_excerpt": "Indian Society of deaths per 1,000 population – or the death rate – are made up by aggregating (or adding up) individual deaths, the death rate itself is a social phenomenon and must be expl",
       "canonical_group_id": "cg-a1d2e29104",
       "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (71/2025, 2025): Answer to “Which of the following method is used to forecast the population of young and rapidly increasing city?”",
+          "ml": "KPSC വസ്തുത (71/2025, 2025): “Which of the following method is used to forecast the population of young and rapidly increasing city?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
         "C": {
           "en": "Verified PYQ fact (061/2026, 2026): Answer to “The method of population forecasting that assumes ‘percentage increase in population per decade’ as constant is”",
           "ml": "KPSC വസ്തുത (061/2026, 2026): “The method of population forecasting that assumes ‘percentage increase in population per decade’ as constant is” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "SCERT Std 12 (p.59): “s and better post-natal care leading to decreased maternal and infant mortality rates, increased number of couples with small families, better de…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 59): “s and better post-natal care leading to decreased maternal and infant mortality rates, increased number of couples with small families, better de…”"
         }
       }
     },
@@ -2312,7 +2578,21 @@
         }
       ],
       "textbook_match_excerpt": "Carbon dioxide Vinegar + Baking soda Lime water Fig. 5.5 Set up to pass gas through lime water Carbon dioxide (CO2) + Lime water [Ca(OH) 2 ]  Calcium Carbonate (CaCO3) + Water (H2O) When c",
-      "canonical_group_id": "cg-24e8a36bcc"
+      "canonical_group_id": "cg-24e8a36bcc",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (80/2025, 2025): Answer to “Which of the following method is used to remove chlorides from water?”",
+          "ml": "KPSC വസ്തുത (80/2025, 2025): “Which of the following method is used to remove chlorides from water?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (163-2024, 2024): Answer to “The basic principle of column chromatography is”",
+          "ml": "KPSC വസ്തുത (163-2024, 2024): “The basic principle of column chromatography is” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "SCERT Std 6 (p.76): “t I The making of weapons and tools The exchange of commodities The expansion of agriculture The sale of commodities Fig 6.1 List the findings of…”",
+          "ml": "SCERT ക്ലാസ് 6 (പേജ് 76): “t I The making of weapons and tools The exchange of commodities The expansion of agriculture The sale of commodities Fig 6.1 List the findings of…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q056",
@@ -2358,7 +2638,13 @@
         }
       ],
       "textbook_match_excerpt": "MICROBES IN HUMAN WELFARE You can appreciate how microbes play a major role in treating millions of gallons of waste water everyday across the globe. This methodology has been practiced for ",
-      "canonical_group_id": "cg-02ebb1c8eb"
+      "canonical_group_id": "cg-02ebb1c8eb",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 10 (p.62): “ue for smelting iron in blast furnaces. Anthracite is the highest quality hard coal. In India coal occurs in rock series of two main geological a…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 62): “ue for smelting iron in blast furnaces. Anthracite is the highest quality hard coal. In India coal occurs in rock series of two main geological a…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q057",
@@ -2404,7 +2690,13 @@
         }
       ],
       "textbook_match_excerpt": "MICROBES IN HUMAN WELFARE You can appreciate how microbes play a major role in treating millions of gallons of waste water everyday across the globe. This methodology has been practiced for ",
-      "canonical_group_id": "cg-65d56108dc"
+      "canonical_group_id": "cg-65d56108dc",
+      "distractor_notes": {
+        "D": {
+          "en": "NCERT Std 7 (p.176): “bes settle at the bottom of the tank as activated sludge. The water is then removed from the top. The activated sludge is about 97% water. The wa…”",
+          "ml": "NCERT ക്ലാസ് 7 (പേജ് 176): “bes settle at the bottom of the tank as activated sludge. The water is then removed from the top. The activated sludge is about 97% water. The wa…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q058",
@@ -2443,6 +2735,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-49d7426116",
       "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (004-2026, 2026): Answer to “An irreversible reaction A → R , is carried out in a mixed flow reactor with a space time of 2 minutes and an initial concent”",
+          "ml": "KPSC വസ്തുത (004-2026, 2026): “An irreversible reaction A → R , is carried out in a mixed flow reactor with a space time of 2 minutes and an initial concent” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
         "B": {
           "en": "Verified PYQ fact (71/2024 M, 2024): Answer to “P, Q, R and S start from the same point to walk around in a circular path, in the same direction, around a garden whose circu”",
           "ml": "KPSC വസ്തുത (71/2024 M, 2024): “P, Q, R and S start from the same point to walk around in a circular path, in the same direction, around a garden whose circu” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -2532,9 +2828,13 @@
       "review_status": "verified",
       "canonical_group_id": "cg-d9eef5998d",
       "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 12 (p.56): “ism Run time polymorphism refers to the binding of a function definition with the function call during runtime. It uses the concept of pointers a…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 56): “ism Run time polymorphism refers to the binding of a function definition with the function call during runtime. It uses the concept of pointers a…”"
+        },
         "D": {
-          "en": "Verified PYQ fact (071/2026, 2026): Answer to “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph”",
-          "ml": "KPSC വസ്തുത (071/2026, 2026): “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Indian River Systems, Monsoon Mechanism & Soils): Answer to “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -2582,7 +2882,17 @@
         }
       ],
       "textbook_match_excerpt": "Constitution of India guarantees universal adult suffrage for all citizens. When they were making the Constitution, the members of the Constituent Assembly felt that the freedom struggle had",
-      "canonical_group_id": "cg-dd40e0f42e"
+      "canonical_group_id": "cg-dd40e0f42e",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 8 (p.34): “ogy changed from the 1820s, the cavalry requirements of the Company’s army declined. This is because the British empire was fighting in Burma, Af…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 34): “ogy changed from the 1820s, the cavalry requirements of the Company’s army declined. This is because the British empire was fighting in Burma, Af…”"
+        },
+        "D": {
+          "en": "NCERT Std 12 (p.88): “ula and Muzaffarabad India : People and Economy Reprint 2026-27…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 88): “ula and Muzaffarabad India : People and Economy Reprint 2026-27…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q062",
@@ -2696,7 +3006,21 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-3809947018"
+      "canonical_group_id": "cg-3809947018",
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 11 (p.83): “ar term or continue till the age of 65, whichever is earlier. The CEC can be removed before the expiry of 69 Has this now been settled? Or can th…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 83): “ar term or continue till the age of 65, whichever is earlier. The CEC can be removed before the expiry of 69 Has this now been settled? Or can th…”"
+        },
+        "C": {
+          "en": "NCERT Std 11 (p.83): “ar term or continue till the age of 65, whichever is earlier. The CEC can be removed before the expiry of 69 Has this now been settled? Or can th…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 83): “ar term or continue till the age of 65, whichever is earlier. The CEC can be removed before the expiry of 69 Has this now been settled? Or can th…”"
+        },
+        "D": {
+          "en": "NCERT Std 12 (p.89): “na – ‘Road’ to country’s infrastructure development • • The Bharatmala Pariyojna envisages development of about 26,000 km length of Economic Corr…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 89): “na – ‘Road’ to country’s infrastructure development • • The Bharatmala Pariyojna envisages development of about 26,000 km length of Economic Corr…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q066",
@@ -2733,7 +3057,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e72e8e34d4"
+      "canonical_group_id": "cg-e72e8e34d4",
+      "distractor_notes": {
+        "D": {
+          "en": "NCERT Std 10 (p.95): “your search vertically, horizontally or diagonally and reach various destinations across the country! S H E R S H A H S U R I M A R G A R T P R N…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 95): “your search vertically, horizontally or diagonally and reach various destinations across the country! S H E R S H A H S U R I M A R G A R T P R N…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q067",
@@ -2770,7 +3100,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-1c93452fd2"
+      "canonical_group_id": "cg-1c93452fd2",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 12 (p.175): “l the above examples involve sources of resistance genes that are in the same crop species, which has to be bred for disease resistance, or in a…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 175): “l the above examples involve sources of resistance genes that are in the same crop species, which has to be bred for disease resistance, or in a…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.106): “n and again. As the number of exchanges increase, the transactions in the economy also increase. My trail I am a hundred rupee note. At 9 am toda…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 106): “n and again. As the number of exchanges increase, the transactions in the economy also increase. My trail I am a hundred rupee note. At 9 am toda…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q068",
@@ -2921,7 +3261,21 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-b211422bdf"
+      "canonical_group_id": "cg-b211422bdf",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.11): “Weather and Climate Maximum – Minimum Thermometer Atmospheric temperature is measured using an instrument called Thermometer. Maximum – Minimum t…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 11): “Weather and Climate Maximum – Minimum Thermometer Atmospheric temperature is measured using an instrument called Thermometer. Maximum – Minimum t…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.11): “Weather and Climate Maximum – Minimum Thermometer Atmospheric temperature is measured using an instrument called Thermometer. Maximum – Minimum t…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 11): “Weather and Climate Maximum – Minimum Thermometer Atmospheric temperature is measured using an instrument called Thermometer. Maximum – Minimum t…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.11): “Weather and Climate Maximum – Minimum Thermometer Atmospheric temperature is measured using an instrument called Thermometer. Maximum – Minimum t…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 11): “Weather and Climate Maximum – Minimum Thermometer Atmospheric temperature is measured using an instrument called Thermometer. Maximum – Minimum t…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q072",
@@ -3005,7 +3359,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-871c3fb708"
+      "canonical_group_id": "cg-871c3fb708",
+      "distractor_notes": {
+        "D": {
+          "en": "NCERT Std 8 (p.95): “y municipalities. Manual scavengers are exposed to subhuman conditions of work and face serious health hazards. They are constantly exposed to in…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 95): “y municipalities. Manual scavengers are exposed to subhuman conditions of work and face serious health hazards. They are constantly exposed to in…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q074",
@@ -3099,7 +3459,21 @@
         }
       ],
       "textbook_match_excerpt": "188 THEMES IN INDIAN HISTORY – PART II Another shrine, the Vitthala temple, is also interesting. Here, the principal deity was Vitthala, a form of Vishnu generally worshipped in Maharashtra.",
-      "canonical_group_id": "cg-37bd18a91c"
+      "canonical_group_id": "cg-37bd18a91c",
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 10 (p.82): “were unable to cope with the stress of working on assembly lines in which they could not control the pace of work. So they quit in large numbers…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 82): “were unable to cope with the stress of working on assembly lines in which they could not control the pace of work. So they quit in large numbers…”"
+        },
+        "C": {
+          "en": "SCERT Std 7 (p.73): “able waste be disposed in the same way? Plastic products that are very thin cannot be recycled. What would be the reason for banning the producti…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 73): “able waste be disposed in the same way? Plastic products that are very thin cannot be recycled. What would be the reason for banning the producti…”"
+        },
+        "D": {
+          "en": "SCERT Std 11 (p.299): “he world. Kidney transplantation is the ultimate method in the correction of acute renal failures (kidney failure). A functioning kidney is used…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 299): “he world. Kidney transplantation is the ultimate method in the correction of acute renal failures (kidney failure). A functioning kidney is used…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q076",
@@ -3145,7 +3519,21 @@
         }
       ],
       "textbook_match_excerpt": "80 INTRODUCING SOCIOLOGY GLOSSARY Cultural Evolutionism : It is a theory of culture, which argues that just like natural species, culture also evolves through variation and natural selection",
-      "canonical_group_id": "cg-4d92d43727"
+      "canonical_group_id": "cg-4d92d43727",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 12 (p.185): “nt of sewage. You are aware that due to increasing urbanisation, sewage is being produced in much larger quantities than ever before. However the…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 185): “nt of sewage. You are aware that due to increasing urbanisation, sewage is being produced in much larger quantities than ever before. However the…”"
+        },
+        "C": {
+          "en": "NCERT Std 12 (p.67): “rs. The other two areas which have been increasing their production are Bolangir and Koraput. The patlands of Lohardaga in Jharkhand have rich de…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 67): “rs. The other two areas which have been increasing their production are Bolangir and Koraput. The patlands of Lohardaga in Jharkhand have rich de…”"
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.55): “rature acts in two ways — increasing or reducing chemical and biological activity. Chemical activity is increased in higher temperatures, reduced…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 55): “rature acts in two ways — increasing or reducing chemical and biological activity. Chemical activity is increased in higher temperatures, reduced…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q077",
@@ -3182,7 +3570,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-925b428b3c"
+      "canonical_group_id": "cg-925b428b3c",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.271): “XCHANGE OF GASES 271 sternum causing an increase in the volume of the thoracic chamber in the dorso-ventral axis. The overall increase in the tho…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 271): “XCHANGE OF GASES 271 sternum causing an increase in the volume of the thoracic chamber in the dorso-ventral axis. The overall increase in the tho…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q078",
@@ -3228,7 +3622,13 @@
         }
       ],
       "textbook_match_excerpt": "39 GEOMORPHIC PROCESSES under volcanoes in the Unit II and under igneous rocks in the preceding chapter in this unit. What do the words volcanism and volcanoes indicate? EXOGENIC PROCESSES T",
-      "canonical_group_id": "cg-fdfd71a125"
+      "canonical_group_id": "cg-fdfd71a125",
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 11 (p.165): “nd the final volume be Vf . During this compression, suppose piston moves a distance, l and is cross-sectional area of the piston is A [Fig. 6.5(…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 165): “nd the final volume be Vf . During this compression, suppose piston moves a distance, l and is cross-sectional area of the piston is A [Fig. 6.5(…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q079",
@@ -3267,6 +3667,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-137c9ad12b",
       "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.84): “given to the force that provides inward radial acceleration to a body in circular motion. We should always look for some material force like tens…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 84): “given to the force that provides inward radial acceleration to a body in circular motion. We should always look for some material force like tens…”"
+        },
         "C": {
           "en": "Verified PYQ fact (64/2026, 2026): Answer to “A fillet weld is primarily subjected to”",
           "ml": "KPSC വസ്തുത (64/2026, 2026): “A fillet weld is primarily subjected to” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -3308,7 +3712,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ffeacaf7f3"
+      "canonical_group_id": "cg-ffeacaf7f3",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.4): “xclusive events. One must remember that increase in body mass is considered as growth. Non-living objects also grow if we take increase in body m…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 4): “xclusive events. One must remember that increase in body mass is considered as growth. Non-living objects also grow if we take increase in body m…”"
+        },
+        "C": {
+          "en": "SCERT Std 5 (p.73): “on the bulletin board in your class.  reduce air pollution  prevent deforestation  reduce the use of plastic  increase the use of organic fe…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 73): “on the bulletin board in your class.  reduce air pollution  prevent deforestation  reduce the use of plastic  increase the use of organic fe…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q081",
@@ -3355,7 +3769,21 @@
         }
       ],
       "textbook_match_excerpt": "Indian Society The age structure of the population refers to the proportion of persons in different age groups relative to the total population. The age structure changes in response to chan",
-      "canonical_group_id": "cg-a0975b2264"
+      "canonical_group_id": "cg-a0975b2264",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.236): “p among metabolic pathways showing respiration mediated breakdown of different organic molecules to CO2 and H20 14.7 RESPIRATORY QUOTIENT Let us…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 236): “p among metabolic pathways showing respiration mediated breakdown of different organic molecules to CO2 and H20 14.7 RESPIRATORY QUOTIENT Let us…”"
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.271): “271 sternum causing an increase in the volume of the thoracic chamber in the dorso-ventral axis. The overall increase in the thoracic volume cau…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 271): “271 sternum causing an increase in the volume of the thoracic chamber in the dorso-ventral axis. The overall increase in the thoracic volume cau…”"
+        },
+        "D": {
+          "en": "SCERT Std 11 (p.28): “pies 22.4 L (molar volume). What is the ratio of molar volume to the atomic volume of a mole of hydrogen ? (Take the size of hydrogen molecule to…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 28): “pies 22.4 L (molar volume). What is the ratio of molar volume to the atomic volume of a mole of hydrogen ? (Take the size of hydrogen molecule to…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q083",
@@ -3493,7 +3921,21 @@
         }
       ],
       "textbook_match_excerpt": "4. Place 1 coin in the left pan (call it effort) and 1 identical coin in the right pan (call it load). Observe that the beam stays horizontal. 5. Add one more coin to the right pan, so that ",
-      "canonical_group_id": "cg-18672dafd8"
+      "canonical_group_id": "cg-18672dafd8",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.180): “ial (or concentration) to its region of lower chemical potential until equilibrium is reached. At equilibrium the two chambers should have nearly…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 180): “ial (or concentration) to its region of lower chemical potential until equilibrium is reached. At equilibrium the two chambers should have nearly…”"
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.223): “PHOTOSYNTHESIS IN HIGHER PLANTS 223 incident light beyond a point causes the breakdown of chlorophyll and a decrease in photosynthesis. 13.10.2 C…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 223): “PHOTOSYNTHESIS IN HIGHER PLANTS 223 incident light beyond a point causes the breakdown of chlorophyll and a decrease in photosynthesis. 13.10.2 C…”"
+        },
+        "D": {
+          "en": "SCERT Std 7 (p.84): “; four in the upper jaw and four in the lower jaw. To bite and tear food items. Canine Four canines adjacent to incisors on both sides; two in th…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 84): “; four in the upper jaw and four in the lower jaw. To bite and tear food items. Canine Four canines adjacent to incisors on both sides; two in th…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q086",
@@ -3615,7 +4057,17 @@
         }
       ],
       "textbook_match_excerpt": "The Changing Earth Soil Piping or Tunnel Erosion A phenomenon recently observed in hilly areas with laterite is soil piping. In regions where clayey soil is found beneath a laterite cap, wat",
-      "canonical_group_id": "cg-534a2262bb"
+      "canonical_group_id": "cg-534a2262bb",
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 10 (p.159): “over a well which is used in taking out water from the well. Look at Fig. 10.2. Here the rope on both sides of the pulley, if considered as a ray…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 159): “over a well which is used in taking out water from the well. Look at Fig. 10.2. Here the rope on both sides of the pulley, if considered as a ray…”"
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.131): “embrane while the integral proteins are partially or totally buried in Sugar Peripheral Protein Phospholipid bilayer Cholesterol Figure 8.4 Fluid…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 131): “embrane while the integral proteins are partially or totally buried in Sugar Peripheral Protein Phospholipid bilayer Cholesterol Figure 8.4 Fluid…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q089",
@@ -3689,7 +4141,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-98e3f1b7b9"
+      "canonical_group_id": "cg-98e3f1b7b9",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (168-2025, 2025): Answer to “Consider a data set, where one of the data point is zero. Its geometric mean is :”",
+          "ml": "KPSC വസ്തുത (168-2025, 2025): “Consider a data set, where one of the data point is zero. Its geometric mean is :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "SCERT Std 11 (p.69): “t instantly. He needs to provide a much greater force to stop the ball instantly, and this hurts. The conclusion is clear: force not only depends…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 69): “t instantly. He needs to provide a much greater force to stop the ball instantly, and this hurts. The conclusion is clear: force not only depends…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q091",
@@ -3849,7 +4311,17 @@
         }
       ],
       "textbook_match_excerpt": "7. Web Hosting popular CMS websites. There are also third party vendors who customise the CMS for a fee. If you are hosting on a shared web server, verify whether the web server supports the",
-      "canonical_group_id": "cg-978f26172d"
+      "canonical_group_id": "cg-978f26172d",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 10 (p.188): “hows that as the current through a wire increases, the potential difference across the wire increases linearly – this is Ohm’s law. In this Activ…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 188): “hows that as the current through a wire increases, the potential difference across the wire increases linearly – this is Ohm’s law. In this Activ…”"
+        },
+        "D": {
+          "en": "Verified PYQ fact (80/2025, 2025): Answer to “If the depth of a simply supported beam carrying a central concentrated load, is doubled, the mid-span deflection will :”",
+          "ml": "KPSC വസ്തുത (80/2025, 2025): “If the depth of a simply supported beam carrying a central concentrated load, is doubled, the mid-span deflection will :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q095",
@@ -3924,7 +4396,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-4b21e96101"
+      "canonical_group_id": "cg-4b21e96101",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 12 (p.52): “ome loans to meet the increased reserve requirements. Hence, money supply would fall. Another important tool by which the RBI also influences mon…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 52): “ome loans to meet the increased reserve requirements. Hence, money supply would fall. Another important tool by which the RBI also influences mon…”"
+        },
+        "D": {
+          "en": "NCERT Std 8 (p.111): “there any change in its speed? Does it increase or decrease? Next, place your palm in front of the moving ball. Remove your palm as soon as the…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 111): “there any change in its speed? Does it increase or decrease? Next, place your palm in front of the moving ball. Remove your palm as soon as the…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q097",
@@ -4007,7 +4489,21 @@
         }
       ],
       "textbook_match_excerpt": "Computer Science - XI of detecting and correcting these errors is called debugging. In general, there are three types of errors that can occur in a program – syntax errors, logical errors an",
-      "canonical_group_id": "cg-f4e37b9ef6"
+      "canonical_group_id": "cg-f4e37b9ef6",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.70): “ne the map given below and identify the distribution of coal deposits around the world.  Mark the distribution of coal deposits on a world outli…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 70): “ne the map given below and identify the distribution of coal deposits around the world.  Mark the distribution of coal deposits on a world outli…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.70): “ne the map given below and identify the distribution of coal deposits around the world.  Mark the distribution of coal deposits on a world outli…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 70): “ne the map given below and identify the distribution of coal deposits around the world.  Mark the distribution of coal deposits on a world outli…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.70): “ne the map given below and identify the distribution of coal deposits around the world.  Mark the distribution of coal deposits on a world outli…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 70): “ne the map given below and identify the distribution of coal deposits around the world.  Mark the distribution of coal deposits on a world outli…”"
+        }
+      }
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q099",
@@ -4076,8 +4572,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — 2600. NCERT Reference: NCERT Std 12 Geography (India: People & Economy) — Environmental Pollution (p.108) — “Smoky fog over cities called as urban smog is caused by atmospheric pollution. It proves very harmful to human health. Air pollution can also cause acid ra…” Key Concept (Light, Optics & Everyday Electricity): Ohm's law states V = I x R at constant temperature; SI unit of resistance is ohm.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 2600. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യ: ജനങ്ങളും സമ്പദ്‌വ്യവസ്ഥയും (NCERT +2) — Environmental Pollution (പേജ് 108) — “Smoky fog over cities called as urban smog is caused by atmospheric pollution. It proves very harmful to human health. Air pollution can also cause acid ra…” പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): സ്ഥിരമായ താപനിലയിൽ V = I x R എന്നതാണ് ഓം നിയമം; പ്രതിരോധത്തിന്റെ SI യൂണിറ്റ് ഓം ആണ്."
+        "en": "Official Final Key: Option C — 2600. NCERT Reference: NCERT Std 12 Geography (India: People & Economy) — Environmental Pollution (p.108) — “Smoky fog over cities called as urban smog is caused by atmospheric pollution. It proves very harmful to human health. Air pollution can also cause acid ra…” Key Concept (Light, Optics & Everyday Electricity): Ohm's law states V = I x R at constant temperature; SI unit of resistance is ohm. Repeated KPSC Question (2x) — also asked in 004-2026 (2026).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 2600. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യ: ജനങ്ങളും സമ്പദ്‌വ്യവസ്ഥയും (NCERT +2) — Environmental Pollution (പേജ് 108) — “Smoky fog over cities called as urban smog is caused by atmospheric pollution. It proves very harmful to human health. Air pollution can also cause acid ra…” പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): സ്ഥിരമായ താപനിലയിൽ V = I x R എന്നതാണ് ഓം നിയമം; പ്രതിരോധത്തിന്റെ SI യൂണിറ്റ് ഓം ആണ്. ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — 004-2026 (2026) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -4090,7 +4586,15 @@
         }
       ],
       "textbook_match_excerpt": "Smoky fog over cities called as urban smog is caused by atmospheric pollution. It proves very harmful to human health. Air pollution can also cause acid rains. Rainwater analysis of urban en",
-      "canonical_group_id": "cg-e5ba63e0c1"
+      "canonical_group_id": "cg-e5ba63e0c1",
+      "repeat_count": 2,
+      "repeated_in": [
+        {
+          "paper_id": "assistant-engineer-pcb-2026-004-en",
+          "question_paper_code": "004-2026",
+          "year": 2026
+        }
+      ]
     }
   ]
 }

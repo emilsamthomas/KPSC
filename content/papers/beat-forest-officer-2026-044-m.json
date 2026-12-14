@@ -70,6 +70,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-6bd489005d",
       "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.51): “എവറസ്റ്റ്‌ പർവതത്തിൽ വച്ച്‌ ചേർന്ന ചിത്രമാണ്‌ ഒന്നാമത്തേത്‌. സമുദ്രനിരപ്പിൽ നിന്നും വെറും ഒന്നര മീറ്റർ മാത്രം ശരാശരി ഉയരമുള്ള ദ്വീപ്‌ രാഷ്ട്രമായ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 51): “എവറസ്റ്റ്‌ പർവതത്തിൽ വച്ച്‌ ചേർന്ന ചിത്രമാണ്‌ ഒന്നാമത്തേത്‌. സമുദ്രനിരപ്പിൽ നിന്നും വെറും ഒന്നര മീറ്റർ മാത്രം ശരാശരി ഉയരമുള്ള ദ്വീപ്‌ രാഷ്ട്രമായ…”"
+        },
         "D": {
           "en": "Verified PYQ fact (44/2026 M, 2026): Answer to “ചുവടെ തന്നിരിക്കുന്നവയിൽ ശരിയായ ജോഡി/ജോഡികൾ ഏതാണ്‌ ? i. നീലദർപ്പൺ -- ദീനബന്ധു മിത്ര ii, രംഗഭൂമി - രബീന്ദ്രനാഥ്‌ ടാഗോർ iii. ആന”",
           "ml": "KPSC വസ്തുത (44/2026 M, 2026): “ചുവടെ തന്നിരിക്കുന്നവയിൽ ശരിയായ ജോഡി/ജോഡികൾ ഏതാണ്‌ ? i. നീലദർപ്പൺ -- ദീനബന്ധു മിത്ര ii, രംഗഭൂമി - രബീന്ദ്രനാഥ്‌ ടാഗോർ iii. ആന” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -157,7 +161,13 @@
         }
       ],
       "textbook_match_excerpt": "യൂണിറ്റ്‌ 7 : വ്യാവസായിക പ്രാധാന്യമുള്ള ചില സംയുക്തങ്ങൾ “Me വിലയിരുത്താം 1. ചില ലവണങ്ങളുടെ രാസസൂത്രം ചുവടെ നൽകിയിരിക്കുന്നു. KCl, (NH,),SO,, AICI,, CH,COONa ഇവയുമായി ബന്ധപ്പെട്ട്‌ നൽകിയിരിക്",
-      "canonical_group_id": "cg-be328509a1"
+      "canonical_group_id": "cg-be328509a1",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 10 (p.14): “ചോദ്യം: 1, 11 എന്നീ സംഖ്യകൾ ആദ്യ ത്തെയും മൂന്നാമത്തെയും പദങ്ങളായി ഒരു സമാന്തര ശ്രേണി ഉണ്ടാക്കാമോ ? ഇങ്ങനെയൊരു സമാന്തരശ്രേണിയുടെ പൊതുവ്യത്യാസം എങ്…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 14): “ചോദ്യം: 1, 11 എന്നീ സംഖ്യകൾ ആദ്യ ത്തെയും മൂന്നാമത്തെയും പദങ്ങളായി ഒരു സമാന്തര ശ്രേണി ഉണ്ടാക്കാമോ ? ഇങ്ങനെയൊരു സമാന്തരശ്രേണിയുടെ പൊതുവ്യത്യാസം എങ്…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q005",
@@ -237,7 +247,21 @@
       },
       "parse_confidence": 0.8375,
       "review_status": "verified",
-      "canonical_group_id": "cg-efb6ea7e9f"
+      "canonical_group_id": "cg-efb6ea7e9f",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.47): “ിരിക്കും IV. ചെറുതും നിവർന്നതുമായിരിക്കും 8) രണ്ടാമത്തെ പ്രസ്താവന മാത്രം ശരി 10) ഒന്നാമത്തെ പ്രസ്താവന മാത്രം ശരി 9) രണ്ടാമത്തെ പ്രസ്താവനയും നാലാമ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 47): “ിരിക്കും IV. ചെറുതും നിവർന്നതുമായിരിക്കും 8) രണ്ടാമത്തെ പ്രസ്താവന മാത്രം ശരി 10) ഒന്നാമത്തെ പ്രസ്താവന മാത്രം ശരി 9) രണ്ടാമത്തെ പ്രസ്താവനയും നാലാമ…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.14): “ചോദ്യം: 1, 11 എന്നീ സംഖ്യകൾ ആദ്യ ത്തെയും മൂന്നാമത്തെയും പദങ്ങളായി ഒരു സമാന്തര ശ്രേണി ഉണ്ടാക്കാമോ ? ഇങ്ങനെയൊരു സമാന്തരശ്രേണിയുടെ പൊതുവ്യത്യാസം എങ്…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 14): “ചോദ്യം: 1, 11 എന്നീ സംഖ്യകൾ ആദ്യ ത്തെയും മൂന്നാമത്തെയും പദങ്ങളായി ഒരു സമാന്തര ശ്രേണി ഉണ്ടാക്കാമോ ? ഇങ്ങനെയൊരു സമാന്തരശ്രേണിയുടെ പൊതുവ്യത്യാസം എങ്…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.47): “െ പ്രസ്താവനയും നാലാമത്തെ പ്രസ്താവനയും ശരി 4) മൂന്നാമത്തെ പ്രസ്താവന മാത്രം ശരി 5. ഒരു കോൺകേവ്‌ ലെൻസിന്റെ ഫോക്കസ്‌ ദൂരം 50 cm ആണ്‌. അതിന്റെ പവർ എത്…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 47): “െ പ്രസ്താവനയും നാലാമത്തെ പ്രസ്താവനയും ശരി 4) മൂന്നാമത്തെ പ്രസ്താവന മാത്രം ശരി 5. ഒരു കോൺകേവ്‌ ലെൻസിന്റെ ഫോക്കസ്‌ ദൂരം 50 cm ആണ്‌. അതിന്റെ പവർ എത്…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q007",
@@ -329,7 +353,17 @@
         }
       ],
       "textbook_match_excerpt": "കടൽക്കാറ്റും കരക്കാറ്റും ഭാഗം 11 തീരപ്രദേശങ്ങളിൽ പകൽ സമയങ്ങളിൽ കര വേഗം തി ചൂടുപിടിക്കുന്നു. ഇതുമൂലം കരഭാഗത്തെ വായൂ മുകളി ഉഷ്ണുവായു ത ലേക്കുയരുകയും ന്യൂനമർദം രൂപപ്പെടുകയും ചെയ്യുന്നു. ല്‌ കടൽ",
-      "canonical_group_id": "cg-fcd4af30d4"
+      "canonical_group_id": "cg-fcd4af30d4",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.23): “ആവർത്തിക്കുന്ന പ്രാദേശിക വാതങ്ങ ളായ കടൽക്കാറ്റ്‌, കരക്കാറ്റ്‌, പർവതക്കാറ്റ്‌, താഴ്വരക്കാറ്റ്‌ എന്നിവയും ഉഷ്ണ ശൈത്യകാലങ്ങളിൽ ഉണ്ടാകുന്ന മൺസൂൺൺകാറ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 23): “ആവർത്തിക്കുന്ന പ്രാദേശിക വാതങ്ങ ളായ കടൽക്കാറ്റ്‌, കരക്കാറ്റ്‌, പർവതക്കാറ്റ്‌, താഴ്വരക്കാറ്റ്‌ എന്നിവയും ഉഷ്ണ ശൈത്യകാലങ്ങളിൽ ഉണ്ടാകുന്ന മൺസൂൺൺകാറ…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.23): “്ങൾ. ദൈനംദിനം ആവർത്തിക്കുന്ന പ്രാദേശിക വാതങ്ങ ളായ കടൽക്കാറ്റ്‌, കരക്കാറ്റ്‌, പർവതക്കാറ്റ്‌, താഴ്വരക്കാറ്റ്‌ എന്നിവയും ഉഷ്ണ ശൈത്യകാലങ്ങളിൽ ഉണ്ടാകു…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 23): “്ങൾ. ദൈനംദിനം ആവർത്തിക്കുന്ന പ്രാദേശിക വാതങ്ങ ളായ കടൽക്കാറ്റ്‌, കരക്കാറ്റ്‌, പർവതക്കാറ്റ്‌, താഴ്വരക്കാറ്റ്‌ എന്നിവയും ഉഷ്ണ ശൈത്യകാലങ്ങളിൽ ഉണ്ടാകു…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q009",
@@ -368,9 +402,13 @@
       "review_status": "verified",
       "canonical_group_id": "cg-2e78f418f8",
       "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 9 (p.74): “കിലോമീറ്റർ നീളമുള്ള കിഴക്കൻ തീരസമതലം മഹാനദി, കൃഷ്ണ, ഗോദാവരി, കാവേരി തുടങ്ങിയ ഉപദ്വീപിയനദികളുടെ നിക്ഷേ പണ പ്രക്രിയയുടെ ഫലമായി രൂപപ്പെട്ടതാണ്‌. ഇത…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 74): “കിലോമീറ്റർ നീളമുള്ള കിഴക്കൻ തീരസമതലം മഹാനദി, കൃഷ്ണ, ഗോദാവരി, കാവേരി തുടങ്ങിയ ഉപദ്വീപിയനദികളുടെ നിക്ഷേ പണ പ്രക്രിയയുടെ ഫലമായി രൂപപ്പെട്ടതാണ്‌. ഇത…”"
+        },
         "C": {
-          "en": "Verified PYQ fact (054-2026 M, 2026): Answer to “Which among the following is a Peninsular river?”",
-          "ml": "KPSC വസ്തുത (054-2026 M, 2026): “താഴെ പറയുന്നവയിൽ ഏതാണ്‌ ഒരു ഉപദ്വീപ്‌ നദി?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Indian River Systems, Monsoon Mechanism & Soils): Answer to “Which among the following is a Peninsular river?”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): “താഴെ പറയുന്നവയിൽ ഏതാണ്‌ ഒരു ഉപദ്വീപ്‌ നദി?” എന്നതിന്റെ ഉത്തരം."
         },
         "D": {
           "en": "Verified PYQ fact (165-24 M, 2024): Answer to “ഇന്ദ്രാവതി ഏത്‌ നദിയുടെ പോഷക നദിയാണ്‌ ?”",
@@ -413,7 +451,13 @@
       },
       "parse_confidence": 0.8375,
       "review_status": "verified",
-      "canonical_group_id": "cg-bdcb2d8c43"
+      "canonical_group_id": "cg-bdcb2d8c43",
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 9 (p.54): “ന്നത്‌ എങ്ങനെയാണെന്ന്‌ നമുക്ക്‌ നോക്കാം. അപവഹന ഗർത്തങ്ങൾ കൂൺശിലകൾ മണൽമേടുകൾ 186 ചിത്രം 7.8 78d മരുഭൂമിയിലെ വ്യത്യസ്ത ഭൂരൂപങ്ങൾ ചിത്രത്തിൽ (7.9) ക…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 54): “ന്നത്‌ എങ്ങനെയാണെന്ന്‌ നമുക്ക്‌ നോക്കാം. അപവഹന ഗർത്തങ്ങൾ കൂൺശിലകൾ മണൽമേടുകൾ 186 ചിത്രം 7.8 78d മരുഭൂമിയിലെ വ്യത്യസ്ത ഭൂരൂപങ്ങൾ ചിത്രത്തിൽ (7.9) ക…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q011",
@@ -459,7 +503,17 @@
           "page_to": 38
         }
       ],
-      "textbook_match_excerpt": "38 | സാമൂഹ്യശാസ്ത്രം 11 ചിത്രം 2.12 ഭാബർമേഖല നദീജന്യദ്വീപുകൾ, നീർച്ചാൽ തിട്ടകൾ, മണൽ വരമ്പുകൾ സമതലങ്ങളിൽ നദിയുടെ ആഴവും താരതമ്യേന വളരെ കുറവാണ്‌. ഒഴുക്കും ആയതിനാൽ അവ ഒഴുക്കിക്കൊണ്ടു വരുന്ന അവസാ"
+      "textbook_match_excerpt": "38 | സാമൂഹ്യശാസ്ത്രം 11 ചിത്രം 2.12 ഭാബർമേഖല നദീജന്യദ്വീപുകൾ, നീർച്ചാൽ തിട്ടകൾ, മണൽ വരമ്പുകൾ സമതലങ്ങളിൽ നദിയുടെ ആഴവും താരതമ്യേന വളരെ കുറവാണ്‌. ഒഴുക്കും ആയതിനാൽ അവ ഒഴുക്കിക്കൊണ്ടു വരുന്ന അവസാ",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 9 (p.37): “ം തെക്കോട്ട്‌ മൂന്ന്‌ പ്രധാന മേഖലകളായി തിരിക്കാം. ൫ ഭാബർ ൫ ടൊറായ്‌ ൫ എക്കൽസമതലങ്ങൾ ഈ മേഖലകളോരോന്നിന്റെയും സവിശേ ഷതകൾ എന്തൊക്കെയാണെന്ന്‌ നമുക്ക്‌…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 37): “ം തെക്കോട്ട്‌ മൂന്ന്‌ പ്രധാന മേഖലകളായി തിരിക്കാം. ൫ ഭാബർ ൫ ടൊറായ്‌ ൫ എക്കൽസമതലങ്ങൾ ഈ മേഖലകളോരോന്നിന്റെയും സവിശേ ഷതകൾ എന്തൊക്കെയാണെന്ന്‌ നമുക്ക്‌…”"
+        },
+        "D": {
+          "en": "SCERT Std 9 (p.23): “താഴ്വരയിലെ ഹിമാനികൾ നിക്ഷേപിക്കുന്ന അവസാദങ്ങളാണ്‌ കരേവാസ്‌ (Karewas). നേർത്ത മണലും ജൈവാംശങ്ങളും നിറഞ്ഞ മണ്ണാണിത്‌. ഇവ കുങ്കുമപ്പൂ കൃഷിക്ക്‌ (Saff…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 23): “താഴ്വരയിലെ ഹിമാനികൾ നിക്ഷേപിക്കുന്ന അവസാദങ്ങളാണ്‌ കരേവാസ്‌ (Karewas). നേർത്ത മണലും ജൈവാംശങ്ങളും നിറഞ്ഞ മണ്ണാണിത്‌. ഇവ കുങ്കുമപ്പൂ കൃഷിക്ക്‌ (Saff…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q012",
@@ -505,7 +559,17 @@
           "page_to": 58
         }
       ],
-      "textbook_match_excerpt": "ഭാഗം 1 ഉപദ്വീപിയ ഇന്ത്യയിലെ സംസ്കാരത്തിലും ജനജീവിതത്തിലും നിർണ്ണായക സ്വാധീനമുളള ഉപദ്വീപീയ നദികളിലേറെയും പിറവികൊള്ളുന്നത്‌ പശ്ചിമ ഘട്ടനിരയിലാണ്‌. ഭൂപടം (ചിത്രം 3.2) നോക്കൂ. ഇതിൽ ജാവഡിക്കുന്നു"
+      "textbook_match_excerpt": "ഭാഗം 1 ഉപദ്വീപിയ ഇന്ത്യയിലെ സംസ്കാരത്തിലും ജനജീവിതത്തിലും നിർണ്ണായക സ്വാധീനമുളള ഉപദ്വീപീയ നദികളിലേറെയും പിറവികൊള്ളുന്നത്‌ പശ്ചിമ ഘട്ടനിരയിലാണ്‌. ഭൂപടം (ചിത്രം 3.2) നോക്കൂ. ഇതിൽ ജാവഡിക്കുന്നു",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 9 (p.57): “ുളള കൊടുമുടിയായ ആനമുടി (2695 മീറ്റർ പശ്ചിമഘട്ടത്തിലെ ആനമലയിലാണ്‌ (ചിത്രം 3.5). ആനമുടിയുടെ ശരിയായ സ്ഥാനം കണ്ടെത്തി ഭൂപടശേഖരത്തിൽ (My Own Atlas) ഉൾ…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 57): “ുളള കൊടുമുടിയായ ആനമുടി (2695 മീറ്റർ പശ്ചിമഘട്ടത്തിലെ ആനമലയിലാണ്‌ (ചിത്രം 3.5). ആനമുടിയുടെ ശരിയായ സ്ഥാനം കണ്ടെത്തി ഭൂപടശേഖരത്തിൽ (My Own Atlas) ഉൾ…”"
+        },
+        "D": {
+          "en": "SCERT Std 9 (p.58): “നോക്കൂ. ഇതിൽ ജാവഡിക്കുന്നുകൾ, പാൽകൊണ്ടമല, നല്ലമല, മഹേന്ദ്രഗിരി തുടങ്ങിയ മലകളുടെ സ്ഥാനം കണ്ടില്ലേ. പശ്ചിമ ഘട്ടത്തെ അപേക്ഷിച്ച്‌ താരതമ്യേന ഉയരം കുറ…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 58): “നോക്കൂ. ഇതിൽ ജാവഡിക്കുന്നുകൾ, പാൽകൊണ്ടമല, നല്ലമല, മഹേന്ദ്രഗിരി തുടങ്ങിയ മലകളുടെ സ്ഥാനം കണ്ടില്ലേ. പശ്ചിമ ഘട്ടത്തെ അപേക്ഷിച്ച്‌ താരതമ്യേന ഉയരം കുറ…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q013",
@@ -579,7 +643,21 @@
       },
       "parse_confidence": 0.8397,
       "review_status": "verified",
-      "canonical_group_id": "cg-4a5639c33e"
+      "canonical_group_id": "cg-4a5639c33e",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.32): “നാവാക്യമെഴുതി നൽകിയ പേര്‌ ശരിയാണോയെന്ന്‌ പരിശോധിക്കൂ. 1) ശരിയല്ലെങ്കിൽ സംയൂക്തത്തിന്റെ ശരിയായ പേരെഴുതൂ. 9) സംയുൂക്തത്തിന്റെ തന്മാത്രാസൂത്രമെഴുതുക…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 32): “നാവാക്യമെഴുതി നൽകിയ പേര്‌ ശരിയാണോയെന്ന്‌ പരിശോധിക്കൂ. 1) ശരിയല്ലെങ്കിൽ സംയൂക്തത്തിന്റെ ശരിയായ പേരെഴുതൂ. 9) സംയുൂക്തത്തിന്റെ തന്മാത്രാസൂത്രമെഴുതുക…”"
+        },
+        "B": {
+          "en": "SCERT Std 10 (p.32): “നാവാക്യമെഴുതി നൽകിയ പേര്‌ ശരിയാണോയെന്ന്‌ പരിശോധിക്കൂ. 1) ശരിയല്ലെങ്കിൽ സംയൂക്തത്തിന്റെ ശരിയായ പേരെഴുതൂ. 9) സംയുൂക്തത്തിന്റെ തന്മാത്രാസൂത്രമെഴുതുക…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 32): “നാവാക്യമെഴുതി നൽകിയ പേര്‌ ശരിയാണോയെന്ന്‌ പരിശോധിക്കൂ. 1) ശരിയല്ലെങ്കിൽ സംയൂക്തത്തിന്റെ ശരിയായ പേരെഴുതൂ. 9) സംയുൂക്തത്തിന്റെ തന്മാത്രാസൂത്രമെഴുതുക…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.32): “നാവാക്യമെഴുതി നൽകിയ പേര്‌ ശരിയാണോയെന്ന്‌ പരിശോധിക്കൂ. 1) ശരിയല്ലെങ്കിൽ സംയൂക്തത്തിന്റെ ശരിയായ പേരെഴുതൂ. 9) സംയുൂക്തത്തിന്റെ തന്മാത്രാസൂത്രമെഴുതുക…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 32): “നാവാക്യമെഴുതി നൽകിയ പേര്‌ ശരിയാണോയെന്ന്‌ പരിശോധിക്കൂ. 1) ശരിയല്ലെങ്കിൽ സംയൂക്തത്തിന്റെ ശരിയായ പേരെഴുതൂ. 9) സംയുൂക്തത്തിന്റെ തന്മാത്രാസൂത്രമെഴുതുക…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q015",
@@ -669,7 +747,21 @@
           "page_to": 118
         }
       ],
-      "textbook_match_excerpt": "സാമൂഹ്യശാസ്ത്രം 11 [8 ) KSFE കേരളത്തിലുള്ള ബാങ്കിതരധനകാര്യ കമ്പനിയാണ്‌ KSFE. കേരളത്തിലെ ജനങ്ങൾക്ക്‌ സാമ്പത്തികസേവനം നൽകാനായി 1969-ൽ സ്ഥാപിതമായി. സ്വർണ്ണപ്പണയം, വ്യക്തിഗതവായ്പ, ബിസിനസ്വായ്പ, "
+      "textbook_match_excerpt": "സാമൂഹ്യശാസ്ത്രം 11 [8 ) KSFE കേരളത്തിലുള്ള ബാങ്കിതരധനകാര്യ കമ്പനിയാണ്‌ KSFE. കേരളത്തിലെ ജനങ്ങൾക്ക്‌ സാമ്പത്തികസേവനം നൽകാനായി 1969-ൽ സ്ഥാപിതമായി. സ്വർണ്ണപ്പണയം, വ്യക്തിഗതവായ്പ, ബിസിനസ്വായ്പ, ",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.119): “നു. 2019 2020 2021 ഉറവിടം/കാലയളവ്‌ ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ ബാങ്കുകൾ 68.55 48.77 44.51 ബാങ്കിതര ധനകാര്യ ഡാപനങ്ങൾ, 6.29 218 1…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 119): “നു. 2019 2020 2021 ഉറവിടം/കാലയളവ്‌ ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ ബാങ്കുകൾ 68.55 48.77 44.51 ബാങ്കിതര ധനകാര്യ ഡാപനങ്ങൾ, 6.29 218 1…”"
+        },
+        "B": {
+          "en": "SCERT Std 10 (p.119): “നു. 2019 2020 2021 ഉറവിടം/കാലയളവ്‌ ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ ബാങ്കുകൾ 68.55 48.77 44.51 ബാങ്കിതര ധനകാര്യ ഡാപനങ്ങൾ, 6.29 218 1…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 119): “നു. 2019 2020 2021 ഉറവിടം/കാലയളവ്‌ ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ ബാങ്കുകൾ 68.55 48.77 44.51 ബാങ്കിതര ധനകാര്യ ഡാപനങ്ങൾ, 6.29 218 1…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.119): “നു. 2019 2020 2021 ഉറവിടം/കാലയളവ്‌ ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ ബാങ്കുകൾ 68.55 48.77 44.51 ബാങ്കിതര ധനകാര്യ ഡാപനങ്ങൾ, 6.29 218 1…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 119): “നു. 2019 2020 2021 ഉറവിടം/കാലയളവ്‌ ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ ബാങ്കുകൾ 68.55 48.77 44.51 ബാങ്കിതര ധനകാര്യ ഡാപനങ്ങൾ, 6.29 218 1…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q017",
@@ -709,8 +801,8 @@
       "canonical_group_id": "cg-5969001c7a",
       "distractor_notes": {
         "C": {
-          "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “താഴെപ്പറയുന്നവയിൽ ഇടുക്കി ജില്ലയിൽ ഉൾപ്പെടാത്ത വെള്ളച്ചാട്ടങ്ങൾ ഏതെല്ലാം? (1) മീൻവല്ലം, തുഷാരഗിരി, സിതാർകുണ്ട്‌ (1) ചിയപ്പാറ,”",
-          "ml": "KPSC വസ്തുത (062-2026 M, 2026): “താഴെപ്പറയുന്നവയിൽ ഇടുക്കി ജില്ലയിൽ ഉൾപ്പെടാത്ത വെള്ളച്ചാട്ടങ്ങൾ ഏതെല്ലാം? (1) മീൻവല്ലം, തുഷാരഗിരി, സിതാർകുണ്ട്‌ (1) ചിയപ്പാറ,” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Malayalam Literary Movements, Classic Works & Major Awards): Answer to “1]. കാര്യനിർവ്വഹണ വിഭാഗത്തെ നിയമ നിർമ്മാണ സഭ നിയന്ത്രിക്കുന്നു. |. രാ്ട്രത്തലവന്റെ അധികാരങ്ങൾ നാമമാത്രമായിരിക്കും. lil. ഭരണത്”",
+          "ml": "പാഠഭാഗ വസ്തുത (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): “1]. കാര്യനിർവ്വഹണ വിഭാഗത്തെ നിയമ നിർമ്മാണ സഭ നിയന്ത്രിക്കുന്നു. |. രാ്ട്രത്തലവന്റെ അധികാരങ്ങൾ നാമമാത്രമായിരിക്കും. lil. ഭരണത്” എന്നതിന്റെ ഉത്തരം."
         },
         "D": {
           "en": "Verified PYQ fact (12/2026 M, 2026): Answer to “താഴെപ്പറയുന്നവയിൽ ചട്ടമ്പി സ്വാമികളുടെ കൃതി/കൃതികൾ അല്ലാത്തത്‌ ഏത്‌ ? 1. ആത്മോപദേശശതകം Il. ആദിഭാഷ Ill. പ്രാചീന മലയാളം IV. അഭി”",
@@ -837,7 +929,21 @@
         }
       ],
       "textbook_match_excerpt": ", 74 Yo ജനാധിപത്യത്തിന്റെ വ്യാപനം ത സംസ്ഥാന തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷൻ കേന്ദ്ര തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷനെ കൂടാതെ ഓരോ സംസ്ഥാനങ്ങളിലും സംസ്ഥാനതല തിര ഞ്ഞെടുപ്പ്‌ കമ്മീഷനുകളുണ്ട്‌. 73, 74 ഭരണഘടനാഭേദഗതി",
-      "canonical_group_id": "cg-ae1b6f3265"
+      "canonical_group_id": "cg-ae1b6f3265",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.62): “9 0 Jan Feb Mar 28 18 1 Jul Aug. Sep Oct-Nov 09 [നവംബർ 373 25.2 [ഡിസംബർ 284 251 ജ്ജ വർഷണം --- ശരാശരി താപനില ഉറവിടം: സർട്ടിഫിക്കറ്റ്‌ ഫിസിക്കൽ ആറ്…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 62): “9 0 Jan Feb Mar 28 18 1 Jul Aug. Sep Oct-Nov 09 [നവംബർ 373 25.2 [ഡിസംബർ 284 251 ജ്ജ വർഷണം --- ശരാശരി താപനില ഉറവിടം: സർട്ടിഫിക്കറ്റ്‌ ഫിസിക്കൽ ആറ്…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.119): “ിക്കുന്നു. 2019 2020 2021 ഉറവിടം/കാലയളവ്‌ ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ ബാങ്കുകൾ 68.55 48.77 44.51 ബാങ്കിതര ധനകാര്യ ഡാപനങ്ങൾ, 6.2…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 119): “ിക്കുന്നു. 2019 2020 2021 ഉറവിടം/കാലയളവ്‌ ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ ബാങ്കുകൾ 68.55 48.77 44.51 ബാങ്കിതര ധനകാര്യ ഡാപനങ്ങൾ, 6.2…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.62): “9 0 Jan Feb Mar 28 18 1 Jul Aug. Sep Oct-Nov 09 [നവംബർ 373 25.2 [ഡിസംബർ 284 251 ജ്ജ വർഷണം --- ശരാശരി താപനില ഉറവിടം: സർട്ടിഫിക്കറ്റ്‌ ഫിസിക്കൽ ആറ്…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 62): “9 0 Jan Feb Mar 28 18 1 Jul Aug. Sep Oct-Nov 09 [നവംബർ 373 25.2 [ഡിസംബർ 284 251 ജ്ജ വർഷണം --- ശരാശരി താപനില ഉറവിടം: സർട്ടിഫിക്കറ്റ്‌ ഫിസിക്കൽ ആറ്…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q021",
@@ -874,7 +980,13 @@
       },
       "parse_confidence": 0.8397,
       "review_status": "verified",
-      "canonical_group_id": "cg-14c5efb8c2"
+      "canonical_group_id": "cg-14c5efb8c2",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 8 (p.73): “വാഭാവികത കൈവരിക്കാൻ കഴിയില്ല. ഡോ. ബിആർ. അംബേദ്‌കർ കോൺസ്റ്ററ്റുവന്റ്‌ അാസംബ്ലു, നവഃബ്ർ 25, 1949) ഭചിതും 5.1 നമ്മുടെ ഭരണഘടനാശില്ലിയായ ഡോ. ബി.ആർ. അം…”",
+          "ml": "SCERT ക്ലാസ് 8 (പേജ് 73): “വാഭാവികത കൈവരിക്കാൻ കഴിയില്ല. ഡോ. ബിആർ. അംബേദ്‌കർ കോൺസ്റ്ററ്റുവന്റ്‌ അാസംബ്ലു, നവഃബ്ർ 25, 1949) ഭചിതും 5.1 നമ്മുടെ ഭരണഘടനാശില്ലിയായ ഡോ. ബി.ആർ. അം…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q022",
@@ -920,7 +1032,17 @@
           "page_to": 77
         }
       ],
-      "textbook_match_excerpt": "ഇന്ത്യൻ ഭരണഘടനയിൽ മയലികാവകാശങ്ങൾ ഉൾപ്പെടുത്തുന്നതിൽ J ഭരണഘടനാനിർമ്മാതാക്കളെ സ്വാധീനിച്ച നിരവധി ഘടകങ്ങളുണ്ട്‌. [ക] ബ്രിട്ടീഷ്‌ ഭരണകാലത്ത്‌ ഇന്ത്യൻ ജനത അനുഭവിക്കേണ്ടിവന്ന അവകാശ നിഷേധങ്ങളാണ്‌ അ"
+      "textbook_match_excerpt": "ഇന്ത്യൻ ഭരണഘടനയിൽ മയലികാവകാശങ്ങൾ ഉൾപ്പെടുത്തുന്നതിൽ J ഭരണഘടനാനിർമ്മാതാക്കളെ സ്വാധീനിച്ച നിരവധി ഘടകങ്ങളുണ്ട്‌. [ക] ബ്രിട്ടീഷ്‌ ഭരണകാലത്ത്‌ ഇന്ത്യൻ ജനത അനുഭവിക്കേണ്ടിവന്ന അവകാശ നിഷേധങ്ങളാണ്‌ അ",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.119): “ിക്കുന്നു. 2019 2020 2021 ഉറവിടം/കാലയളവ്‌ ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ ബാങ്കുകൾ 68.55 48.77 44.51 ബാങ്കിതര ധനകാര്യ ഡാപനങ്ങൾ, 6.2…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 119): “ിക്കുന്നു. 2019 2020 2021 ഉറവിടം/കാലയളവ്‌ ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ ബാങ്കുകൾ 68.55 48.77 44.51 ബാങ്കിതര ധനകാര്യ ഡാപനങ്ങൾ, 6.2…”"
+        },
+        "C": {
+          "en": "SCERT Std 8 (p.56): “കരേഖ (International Date Line) 180°W 0° 180°E ഡിസംബർ 25 6am ചിത്രം 3.23 @ ഡിസംബർ 25 6pm ഡിസംബർ 26 6am…”",
+          "ml": "SCERT ക്ലാസ് 8 (പേജ് 56): “കരേഖ (International Date Line) 180°W 0° 180°E ഡിസംബർ 25 6am ചിത്രം 3.23 @ ഡിസംബർ 25 6pm ഡിസംബർ 26 6am…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q023",
@@ -1010,8 +1132,8 @@
           "ml": "KPSC വസ്തുത (094-24 M, 2024): “2024-64! ലോകപരിസ്ഥിതി ദിനാഘോഷങ്ങൾക്ക്‌ ആതിഥ്യം വഹിച്ച രാജ്യമേത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         },
         "B": {
-          "en": "Verified PYQ fact (58/2026/M, 2026): Answer to “സ്വാതന്ത്യം, സമത്വം, സാഹോദര്യം എന്നീ ആശയങ്ങൾ ഇന്ത്യൻ ഭരണഘടനയി ലേക്ക്‌ കൂട്ടിചേർത്തത്‌”",
-          "ml": "KPSC വസ്തുത (58/2026/M, 2026): “സ്വാതന്ത്യം, സമത്വം, സാഹോദര്യം എന്നീ ആശയങ്ങൾ ഇന്ത്യൻ ഭരണഘടനയി ലേക്ക്‌ കൂട്ടിചേർത്തത്‌” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Indian National Movement: Gandhian Era to Independence): Answer to “സ്വാതന്ത്യം, സമത്വം, സാഹോദര്യം എന്നീ ആശയങ്ങൾ ഇന്ത്യൻ ഭരണഘടനയി ലേക്ക്‌ കൂട്ടിചേർത്തത്‌”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): “സ്വാതന്ത്യം, സമത്വം, സാഹോദര്യം എന്നീ ആശയങ്ങൾ ഇന്ത്യൻ ഭരണഘടനയി ലേക്ക്‌ കൂട്ടിചേർത്തത്‌” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -1134,7 +1256,13 @@
       },
       "parse_confidence": 0.8746,
       "review_status": "verified",
-      "canonical_group_id": "cg-ec96f8a072"
+      "canonical_group_id": "cg-ec96f8a072",
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 8 (p.36): “വാര്യമാണെന്നുമാണ്‌ ബ്രിട്ടീഷ്‌ വൈസ്രോയി ആയിരുന്ന കഴ്‌സൺ പ്രഭു വാദിച്ചത്‌. ബംഗാൾ വിഭജനം ബംഗാളിനെ കിഴക്കൻ ബംഗാൾ, പടിഞ്ഞാറൻ ബംഗാൾ എന്നിങ്ങനെ രണ്ടായി…”",
+          "ml": "SCERT ക്ലാസ് 8 (പേജ് 36): “വാര്യമാണെന്നുമാണ്‌ ബ്രിട്ടീഷ്‌ വൈസ്രോയി ആയിരുന്ന കഴ്‌സൺ പ്രഭു വാദിച്ചത്‌. ബംഗാൾ വിഭജനം ബംഗാളിനെ കിഴക്കൻ ബംഗാൾ, പടിഞ്ഞാറൻ ബംഗാൾ എന്നിങ്ങനെ രണ്ടായി…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q028",
@@ -1364,6 +1492,10 @@
       "textbook_match_excerpt": "അധ്യായം 7 യൂണിയൻ പബ്ലിക്‌ സർവീസ്‌ കമ്മീഷൻ CuPsc) ഭാരതസർക്കാർ നിയമനങ്ങൾക്കായി സ്ഥാപി തമായ ഭരണഘടനാസ്ഥാപനമാണ്‌ യൂണിയൻ പബ്ലിക്‌ സർവീസ്‌ കമ്മീഷൻ (UPSC). ഇന്ത്യൻ ഭരണഘടനയുടെ അനുഛേദം 320 പ്രകാ രമാണ്",
       "canonical_group_id": "cg-047d8adcc0",
       "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.47): “നിവർന്നതുമായിരിക്കും 8) രണ്ടാമത്തെ പ്രസ്താവന മാത്രം ശരി 10) ഒന്നാമത്തെ പ്രസ്താവന മാത്രം ശരി 9) രണ്ടാമത്തെ പ്രസ്താവനയും നാലാമത്തെ പ്രസ്താവനയും ശരി…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 47): “നിവർന്നതുമായിരിക്കും 8) രണ്ടാമത്തെ പ്രസ്താവന മാത്രം ശരി 10) ഒന്നാമത്തെ പ്രസ്താവന മാത്രം ശരി 9) രണ്ടാമത്തെ പ്രസ്താവനയും നാലാമത്തെ പ്രസ്താവനയും ശരി…”"
+        },
         "C": {
           "en": "Verified PYQ fact (12/2026 M, 2026): Answer to “'മുക്തക'വുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവനകൾ ഏതൊക്കെ ? 1. പ്രാചീന നാടകവുമായി ബന്ധപ്പെട്ട ചടങ്ങാണ്‌ മുക്തകം. 1. സ്വയം പൂർണ്ണമ”",
           "ml": "KPSC വസ്തുത (12/2026 M, 2026): “'മുക്തക'വുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവനകൾ ഏതൊക്കെ ? 1. പ്രാചീന നാടകവുമായി ബന്ധപ്പെട്ട ചടങ്ങാണ്‌ മുക്തകം. 1. സ്വയം പൂർണ്ണമ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -1461,7 +1593,17 @@
         }
       ],
       "textbook_match_excerpt": "ജീവിതശൈലി രോഗങ്ങൾ * പ്രമേഹം * അമിതരക്ത സമ്മർദം തൊഴിൽജന്യ രോഗങ്ങൾ സിലിക്കോസിസ്‌ സ്വയം പ്രതിരോധ വൈകല്യം റൂമാറ്റോയിഡ്‌ ആർത്രൈറ്റിസ്‌ പോഷണ വൈകല്യങ്ങൾ അനീമിയ aisle മള ചരാത്ത രാഗങ്ങൾ പാരമ്പര്യരോഗങ",
-      "canonical_group_id": "cg-c1f3210fc8"
+      "canonical_group_id": "cg-c1f3210fc8",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.51): “ൂമാറ്റോയിഡ്‌ ആർത്രൈറ്റിസ്‌ പോഷണ വൈകല്യങ്ങൾ അനീമിയ aisle മള ചരാത്ത രാഗങ്ങൾ പാരമ്പര്യരോഗങ്ങൾ (Hereditary diseases) ജനിതക തകരാറുകൾ കൊണ്ടുണ്ടാകുന്ന ര…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 51): “ൂമാറ്റോയിഡ്‌ ആർത്രൈറ്റിസ്‌ പോഷണ വൈകല്യങ്ങൾ അനീമിയ aisle മള ചരാത്ത രാഗങ്ങൾ പാരമ്പര്യരോഗങ്ങൾ (Hereditary diseases) ജനിതക തകരാറുകൾ കൊണ്ടുണ്ടാകുന്ന ര…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.70): “Gene therapy). ഒരുദാഹരണം വിശകലനം ചെയ്യാം. 7 സിക്കിൾ സെൽ അനീമിയ ഒരു പാരമ്പര്യരോഗമാണെന്ന്‌ പഠിച്ചിട്ടുണ്ടല്ലോ. ഈ രോഗത്തിന്‌, മുമ്പ്‌ ഫലപ്രദമായ ചികി…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 70): “Gene therapy). ഒരുദാഹരണം വിശകലനം ചെയ്യാം. 7 സിക്കിൾ സെൽ അനീമിയ ഒരു പാരമ്പര്യരോഗമാണെന്ന്‌ പഠിച്ചിട്ടുണ്ടല്ലോ. ഈ രോഗത്തിന്‌, മുമ്പ്‌ ഫലപ്രദമായ ചികി…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q035",
@@ -1501,12 +1643,12 @@
       "canonical_group_id": "cg-1f3774c39b",
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (053/2022, 2022): Answer to “ഇന്ത്യൻ ദേശീയ പതാക തയ്യാറാക്കിയ പിംഗലി വെങ്കയ്യ ജനിച്ചത്‌ ഏത്‌ സംസ്ഥാനത്താണ്‌ ?”",
-          "ml": "KPSC വസ്തുത (053/2022, 2022): “ഇന്ത്യൻ ദേശീയ പതാക തയ്യാറാക്കിയ പിംഗലി വെങ്കയ്യ ജനിച്ചത്‌ ഏത്‌ സംസ്ഥാനത്താണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Physiography of India, Himalayas & Monsoon Dynamics): Answer to “Which state receives major rainfall from the Northeast (Retreating) Monsoon?”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയുടെ ഭൂപ്രകൃതി, ഹിമാലയം, മൺസൂൺ): “വടക്കുകിഴക്കൻ മൺസൂണിൽ നിന്ന് ഏറ്റവുമധികം മഴ ലഭിക്കുന്ന സംസ്ഥാനം?” എന്നതിന്റെ ഉത്തരം."
         },
         "B": {
-          "en": "Verified PYQ fact (135-2025 M, 2025): Answer to “ലോട്ടറി ആരംഭിച്ച ആദ്യ ഇൻഡ്യൻ സംസ്ഥാനമേത്‌ ?”",
-          "ml": "KPSC വസ്തുത (135-2025 M, 2025): “ലോട്ടറി ആരംഭിച്ച ആദ്യ ഇൻഡ്യൻ സംസ്ഥാനമേത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (73rd & 74th Constitutional Amendments and Kerala Panchayat Raj Act, 1994): Answer to “Which state launched the landmark 'People's Plan Campaign' (Janakeeyasoothranam) in 1996?”",
+          "ml": "പാഠഭാഗ വസ്തുത (73, 74 ഭരണഘടനാ ഭേദഗതികളും കേരള പഞ്ചായത്ത് രാജ് നിയമവും (1994)): “1996-ൽ 'ജനകീയാസൂത്രണ പ്രസ്ഥാനം' ആരംഭിച്ച സംസ്ഥാനം ഏത്?” എന്നതിന്റെ ഉത്തരം."
         },
         "C": {
           "en": "Verified PYQ fact (080/2022, 2022): Answer to “നേതാജി സുഭാഷ്‌ ചന്ദ്രബോസ്‌ വിമാനത്താവളം ഏത്‌ സംസ്ഥാനത്താണ്‌ ?”",
@@ -1641,7 +1783,13 @@
         }
       ],
       "textbook_match_excerpt": "രസതന്ത്രം 126 ക്ലാസ്‌ - 10 സാന്ദ്രീകരിച്ച അയിരിൽ നിന്ന്‌ ലോഹത്തെ വേർതിരിക്കൽ (Extraction of metal from concentrated ore) ലോഹങ്ങൾക്ക്‌ വ്യത്യസ്തമായ പ്രവർത്തനശേഷിയാണുള്ളതെന്ന്‌ നിങ്ങൾ മനസ്സിലാ",
-      "canonical_group_id": "cg-b815699d07"
+      "canonical_group_id": "cg-b815699d07",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.21): “ഡ്‌ ആസിഡ്‌ സെൽ. ഫ്ലാഷ്‌ ലൈറ്റുകളിൽ ഉപയോഗിക്കുന്ന നിക്കൽ - കാഡ്മിയം സെല്ലും ഒരു സെക്കൻഡറി സെല്ലാണ്‌. നമ്മുടെ ദൈനംദിന ജീവിതത്തിന്റെ അവിഭാജ്യഘടകമായി…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 21): “ഡ്‌ ആസിഡ്‌ സെൽ. ഫ്ലാഷ്‌ ലൈറ്റുകളിൽ ഉപയോഗിക്കുന്ന നിക്കൽ - കാഡ്മിയം സെല്ലും ഒരു സെക്കൻഡറി സെല്ലാണ്‌. നമ്മുടെ ദൈനംദിന ജീവിതത്തിന്റെ അവിഭാജ്യഘടകമായി…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q039",
@@ -1678,7 +1826,13 @@
       },
       "parse_confidence": 0.8423,
       "review_status": "verified",
-      "canonical_group_id": "cg-f6375463b6"
+      "canonical_group_id": "cg-f6375463b6",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.14): “ിൽ ഉണ്ടാകുന്ന ഓളങ്ങൾ © ഈ തരംഗങ്ങൾക്കെല്ലാം സഞ്ചരിക്കാൻ മാധ്യമം ആവശ്യമുണ്ടോ? പട്ടിക 1.2 അനുയോജ്യമായി പൂർത്തിയാക്കൂ. പ്രേഷണത്തിന്‌ മാധ്യമം ആവശ്യമുള…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 14): “ിൽ ഉണ്ടാകുന്ന ഓളങ്ങൾ © ഈ തരംഗങ്ങൾക്കെല്ലാം സഞ്ചരിക്കാൻ മാധ്യമം ആവശ്യമുണ്ടോ? പട്ടിക 1.2 അനുയോജ്യമായി പൂർത്തിയാക്കൂ. പ്രേഷണത്തിന്‌ മാധ്യമം ആവശ്യമുള…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q040",
@@ -1886,6 +2040,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-db64315c7f",
       "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (128/2025 M, 2025): Answer to “'എഴുത്തച്ഛൻ പുരസ്ക്കാര'വുമായി ബന്ധപ്പെട്ട തെറ്റായ പ്രസ്താവന ഏത്‌ ? 1. കേരള സർക്കാരിന്റെ ഏറ്റവും വലിയ സാഹിത്യ ബഹുമതിയാണ്‌ എഴുത”",
+          "ml": "KPSC വസ്തുത (128/2025 M, 2025): “'എഴുത്തച്ഛൻ പുരസ്ക്കാര'വുമായി ബന്ധപ്പെട്ട തെറ്റായ പ്രസ്താവന ഏത്‌ ? 1. കേരള സർക്കാരിന്റെ ഏറ്റവും വലിയ സാഹിത്യ ബഹുമതിയാണ്‌ എഴുത” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
         "D": {
           "en": "Verified PYQ fact (53-2025 M, 2025): Answer to “താഴെ പറയുന്നവയിൽ ശരിയായ പ്രസ്താവന ഏതാണ്‌ ? i. സാൽമോണെല്ല ടൈഫി പരത്തുന്ന ടൈഫോയിഡ്‌ രോഗികളിൽ രോഗം കാഠിന്യ മേറുന്ന സന്ദർഭങ്ങളിൽ ”",
           "ml": "KPSC വസ്തുത (53-2025 M, 2025): “താഴെ പറയുന്നവയിൽ ശരിയായ പ്രസ്താവന ഏതാണ്‌ ? i. സാൽമോണെല്ല ടൈഫി പരത്തുന്ന ടൈഫോയിഡ്‌ രോഗികളിൽ രോഗം കാഠിന്യ മേറുന്ന സന്ദർഭങ്ങളിൽ ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -2019,6 +2177,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-c0cf9b2c78",
       "distractor_notes": {
+        "B": {
+          "en": "Lesson Fact (Indian & Kerala Art Forms, Heritage & Sports): Answer to “National Sports Day in India is observed on 29 August to honour which legendary athlete?”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യൻ-കേരള കലാരൂപങ്ങൾ, പൈതൃകം, കായികം): “ഓഗസ്റ്റ് 29 ദേശീയ കായിക ദിനമായി ആചരിക്കുന്നത് ഏത് ഇതിഹാസ താരത്തിന്റെ ജന്മദിനത്തോടനുബന്ധിച്ചാണ്?” എന്നതിന്റെ ഉത്തരം."
+        },
         "D": {
           "en": "Verified PYQ fact (135-2025 M, 2025): Answer to “കേരളത്തിൽ നിന്നും ആദ്യമായി ഒളിമ്പിക്സിൽ പങ്കെടുത്ത വനിത”",
           "ml": "KPSC വസ്തുത (135-2025 M, 2025): “കേരളത്തിൽ നിന്നും ആദ്യമായി ഒളിമ്പിക്സിൽ പങ്കെടുത്ത വനിത” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -2514,7 +2676,21 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e946a49e16"
+      "canonical_group_id": "cg-e946a49e16",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 12 (p.98): “s to you (the gift of) nourishment, the wonderful cow. May a son be ours, offspring that continues our line … Verses such as these were composed…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 98): “s to you (the gift of) nourishment, the wonderful cow. May a son be ours, offspring that continues our line … Verses such as these were composed…”"
+        },
+        "B": {
+          "en": "NCERT Std 12 (p.98): “s to you (the gift of) nourishment, the wonderful cow. May a son be ours, offspring that continues our line … Verses such as these were composed…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 98): “s to you (the gift of) nourishment, the wonderful cow. May a son be ours, offspring that continues our line … Verses such as these were composed…”"
+        },
+        "D": {
+          "en": "NCERT Std 12 (p.98): “s to you (the gift of) nourishment, the wonderful cow. May a son be ours, offspring that continues our line … Verses such as these were composed…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 98): “s to you (the gift of) nourishment, the wonderful cow. May a son be ours, offspring that continues our line … Verses such as these were composed…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q062",
@@ -2559,7 +2735,13 @@
           "question_paper_code": "85-26 M",
           "year": 2026
         }
-      ]
+      ],
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 9 (p.17): “kram Singh, Wild Life Photographer, and Enterpreneur, Manipur, for providing photographs for Chapter 5 and Chapter 12 respectively; Pratap Raycha…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 17): “kram Singh, Wild Life Photographer, and Enterpreneur, Manipur, for providing photographs for Chapter 5 and Chapter 12 respectively; Pratap Raycha…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q063",
@@ -2688,7 +2870,17 @@
           "page_to": 70
         }
       ],
-      "textbook_match_excerpt": "58 Politics in India since Independence unease in Indo-US relations during the 1950s. The US also resented India’s growing partnership with the Soviet Union. You have studied in the last cha"
+      "textbook_match_excerpt": "58 Politics in India since Independence unease in Indo-US relations during the 1950s. The US also resented India’s growing partnership with the Soviet Union. You have studied in the last cha",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 8 (p.147): “arning sign language, such children can communicate effectively. Because speech develops as the direct result of hearing, a child with a hearing…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 147): “arning sign language, such children can communicate effectively. Because speech develops as the direct result of hearing, a child with a hearing…”"
+        },
+        "D": {
+          "en": "SCERT Std 7 (p.52): “how many days it takes for the Moon to reach the New Moon from Full Moon. 156…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 52): “how many days it takes for the Moon to reach the New Moon from Full Moon. 156…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q066",
@@ -2734,7 +2926,13 @@
           "page_to": 56
         }
       ],
-      "textbook_match_excerpt": "generate sufficiently from internal sources such as taxation. When the government was spending a large share of its income on areas which do not provide immediate returns such as the social "
+      "textbook_match_excerpt": "generate sufficiently from internal sources such as taxation. When the government was spending a large share of its income on areas which do not provide immediate returns such as the social ",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 10 (p.21): “ountry people are neither very rich nor extremely poor. On the other hand most citizens in country B are poor and one person is extremely rich. H…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 21): “ountry people are neither very rich nor extremely poor. On the other hand most citizens in country B are poor and one person is extremely rich. H…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q067",
@@ -2771,7 +2969,21 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e5e3e2a725"
+      "canonical_group_id": "cg-e5e3e2a725",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 10 (p.56): “itical organisations in India were also lukewarm in their response to the Civil Disobedience Movement. After the decline of the Non-Cooperation-K…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 56): “itical organisations in India were also lukewarm in their response to the Civil Disobedience Movement. After the decline of the Non-Cooperation-K…”"
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.52): “9.11×10–31 kg., according to Heisenberg uncertainty principle = 0.579×107 m s–1 (1J = 1 kg m2 s–2) = 5.79×106 m s–1 Problem 2.16 A golf ball has…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 52): “9.11×10–31 kg., according to Heisenberg uncertainty principle = 0.579×107 m s–1 (1J = 1 kg m2 s–2) = 5.79×106 m s–1 Problem 2.16 A golf ball has…”"
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.189): “and suppression brought about political instability. Amidst this economic crisis and political instability, the Park administration came to an en…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 189): “and suppression brought about political instability. Amidst this economic crisis and political instability, the Park administration came to an en…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q068",
@@ -2808,7 +3020,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d8ca06ba05"
+      "canonical_group_id": "cg-d8ca06ba05",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.56): “Observe the picture Does an individual meet with an accident only because of carelessness. There could be other reasons behind it. What are they…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 56): “Observe the picture Does an individual meet with an accident only because of carelessness. There could be other reasons behind it. What are they…”"
+        },
+        "C": {
+          "en": "NCERT Std 8 (p.122): “who might be injured due to industrial accidents. In response to this pressure from environmental activists and others, in the years following t…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 122): “who might be injured due to industrial accidents. In response to this pressure from environmental activists and others, in the years following t…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q069",
@@ -2854,7 +3076,17 @@
         }
       ],
       "textbook_match_excerpt": "EARLY SOCIETIES 3 10,000 years ago. As you will be informed by your teacher, prior to the adoption of agriculture, people had gathered plant produce as a source of food. Slowly, they learnt ",
-      "canonical_group_id": "cg-6147dd81eb"
+      "canonical_group_id": "cg-6147dd81eb",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 12 (p.19): “cause rather than pamper them by giving useless drugs; he will understand that if by not taking drugs, perchance the patient dies, the world will…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 19): “cause rather than pamper them by giving useless drugs; he will understand that if by not taking drugs, perchance the patient dies, the world will…”"
+        },
+        "B": {
+          "en": "NCERT Std 9 (p.214): “R C R C R C R Density λ λ Distance (b) Short wavelength Fig. 10.18: Sound waves Threads of Curiosity There are some free apps which can be used…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 214): “R C R C R C R Density λ λ Distance (b) Short wavelength Fig. 10.18: Sound waves Threads of Curiosity There are some free apps which can be used…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q070",
@@ -2928,7 +3160,17 @@
       },
       "parse_confidence": 0.8668,
       "review_status": "verified",
-      "canonical_group_id": "cg-31122f5163"
+      "canonical_group_id": "cg-31122f5163",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.50): “പരിണാമം - ഒരു തുടർ പ്രക്രിയ മിക്ക വൈറസുകളുടെയും ജനിതകവസ്തു RNA ആണ്‌. 1014 യെ അപേക്ഷിച്ച്‌ RNA ക്ക്‌ മ്യൂട്ടേഷനുകൾ സംഭവിക്കാൻ കൂടുതൽ സാധ്യതയുള്ളതി…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 50): “പരിണാമം - ഒരു തുടർ പ്രക്രിയ മിക്ക വൈറസുകളുടെയും ജനിതകവസ്തു RNA ആണ്‌. 1014 യെ അപേക്ഷിച്ച്‌ RNA ക്ക്‌ മ്യൂട്ടേഷനുകൾ സംഭവിക്കാൻ കൂടുതൽ സാധ്യതയുള്ളതി…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.47): “ഇന്ന്‌ പുൽമേടുകൾ വ്യാപകമായ രീതിയിൽ കൃഷിഭൂമികളായി പരിവർത്തനം ചെയ്യപ്പെട്ടു. വ്യാവ സായികാടിസ്ഥാനത്തിൽ യന്ത്രവൽകൃതരീതിയി കാലാവസ്ഥാമേഖലകളും കാലാവസ്ഥ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 47): “ഇന്ന്‌ പുൽമേടുകൾ വ്യാപകമായ രീതിയിൽ കൃഷിഭൂമികളായി പരിവർത്തനം ചെയ്യപ്പെട്ടു. വ്യാവ സായികാടിസ്ഥാനത്തിൽ യന്ത്രവൽകൃതരീതിയി കാലാവസ്ഥാമേഖലകളും കാലാവസ്ഥ…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q072",
@@ -2968,8 +3210,8 @@
       "canonical_group_id": "cg-96db38aed5",
       "distractor_notes": {
         "D": {
-          "en": "Verified PYQ fact (12/2026 M, 2026): Answer to “എഫ്‌. all. GI. afl. (FPTP) യുടെ പൂർണ്ണ രൂപം”",
-          "ml": "KPSC വസ്തുത (12/2026 M, 2026): “എഫ്‌. all. GI. afl. (FPTP) യുടെ പൂർണ്ണ രൂപം” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (89/2025/M, 2025): Answer to “പരസ്പരം കടന്നു പോകാൻ അസ൯കര്യമുള്ള AVENSM റോഡുകളിലും, കുത്ത നെയുള്ള റോഡുകളിലും ഒരു വാഹനം കയറി വരുമ്പോൾ ഇറക്കം ഇറങ്ങുന്ന വാഹനത്”",
+          "ml": "KPSC വസ്തുത (89/2025/M, 2025): “പരസ്പരം കടന്നു പോകാൻ അസ൯കര്യമുള്ള AVENSM റോഡുകളിലും, കുത്ത നെയുള്ള റോഡുകളിലും ഒരു വാഹനം കയറി വരുമ്പോൾ ഇറക്കം ഇറങ്ങുന്ന വാഹനത്” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
       }
     },
@@ -3054,7 +3296,13 @@
         }
       ],
       "textbook_match_excerpt": "രൂപപ്പെടുന്നതും പാകപ്പെടു ന്നതും അസ്ഥിമജ്ജയിൽ. ആന്റിജനുകൾക്ക്‌ എതിരെ പ്രവർത്തിക്കുന്ന പ്രോട്ടീനു കളായ ആന്റിബോഡികളെ ഉൽപാദിപ്പിക്കുന്നു. രൂപപ്പെടൽ നശിപ്പിക്കുന്നു. ലിംഫോസൈറ്റുകൾ പാകപ്പെടൽ ധർമ്",
-      "canonical_group_id": "cg-0abf0a0423"
+      "canonical_group_id": "cg-0abf0a0423",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.42): “സംയുക്തമാണല്ലോ എഥനോൾ. ഇത്തരം സന്ദർഭങ്ങളിൽ മദ്യമായി ദുരുപയോഗം ചെയ്യാതിരിക്കാനായി ഇതിലേക്ക്‌ വിഷവസ്തുക്കളായ മെഥനോൾ '/പിരിഡിൻ /റബ്ബർ ഡിസ്റ്റിലേറ്റ്‌…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 42): “സംയുക്തമാണല്ലോ എഥനോൾ. ഇത്തരം സന്ദർഭങ്ങളിൽ മദ്യമായി ദുരുപയോഗം ചെയ്യാതിരിക്കാനായി ഇതിലേക്ക്‌ വിഷവസ്തുക്കളായ മെഥനോൾ '/പിരിഡിൻ /റബ്ബർ ഡിസ്റ്റിലേറ്റ്‌…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q075",
@@ -3091,7 +3339,13 @@
       },
       "parse_confidence": 0.8668,
       "review_status": "verified",
-      "canonical_group_id": "cg-9c2b9e9a2a"
+      "canonical_group_id": "cg-9c2b9e9a2a",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 9 (p.18): “. ഓരോ മേഖലയുടെയും ദേശീയവരുമാനത്തിലേക്കുള്ള സംഭാവന ആ മേഖലയുടെ പ്രവർത്തന നിലവാരത്തെക്കുറിച്ചുമാത്രമല്ല മറ്റ്‌ മേഖലകളുമായുള്ള പരസ്പരാ ശ്രയത്തെക്കുറി…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 18): “. ഓരോ മേഖലയുടെയും ദേശീയവരുമാനത്തിലേക്കുള്ള സംഭാവന ആ മേഖലയുടെ പ്രവർത്തന നിലവാരത്തെക്കുറിച്ചുമാത്രമല്ല മറ്റ്‌ മേഖലകളുമായുള്ള പരസ്പരാ ശ്രയത്തെക്കുറി…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q076",
@@ -3202,7 +3456,13 @@
       },
       "parse_confidence": 0.8668,
       "review_status": "verified",
-      "canonical_group_id": "cg-704f3d9420"
+      "canonical_group_id": "cg-704f3d9420",
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 10 (p.83): “+) എന്നും 7-സൂചകസംഖ്യ 1 1 തത മുട എന്നും കിട്ടിയില്ലേ ? ബിന്ദുക്കൾ ഇങ്ങനെയായാലോ ? ആ) മ്പ A AA ട st 7 ] | 1 ട്‌ S മതത] o> ദ ¥ കട. (225 1/2) (2152)…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 83): “+) എന്നും 7-സൂചകസംഖ്യ 1 1 തത മുട എന്നും കിട്ടിയില്ലേ ? ബിന്ദുക്കൾ ഇങ്ങനെയായാലോ ? ആ) മ്പ A AA ട st 7 ] | 1 ട്‌ S മതത] o> ദ ¥ കട. (225 1/2) (2152)…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q079",
@@ -3396,7 +3656,17 @@
       },
       "parse_confidence": 0.8534,
       "review_status": "verified",
-      "canonical_group_id": "cg-3d585f2566"
+      "canonical_group_id": "cg-3d585f2566",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 9 (p.44): “ൾ ഉഷ്ണമേഖല ഇലപൊഴിയുംവനങ്ങളെ രണ്ടായി തിരിക്കാം. വരണ്ട ഇല പൊഴിയുംകാടുകൾ, ആർദ്ര ഇലപൊഴിയുംകാടുകൾ എന്നിവയാണ്‌ അവ. 70 സെന്റിമീറ്ററിനും 100 സെന്റിമീറ്ററ…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 44): “ൾ ഉഷ്ണമേഖല ഇലപൊഴിയുംവനങ്ങളെ രണ്ടായി തിരിക്കാം. വരണ്ട ഇല പൊഴിയുംകാടുകൾ, ആർദ്ര ഇലപൊഴിയുംകാടുകൾ എന്നിവയാണ്‌ അവ. 70 സെന്റിമീറ്ററിനും 100 സെന്റിമീറ്ററ…”"
+        },
+        "D": {
+          "en": "SCERT Std 9 (p.65): “പനിലയും അന്തരീക്ഷാവസ്ഥയും മനുഷ്യരുടെയും മൃഗങ്ങളുടെയും സസ്യങ്ങളുടെയും അതിജീവനം ഒരു പോലെ ദുസ്തഹമാക്കുന്നു. താപനില വേനൽക്കാലത്ത്‌ 50 ഡിഗ്രി സെൽഷ്യസ്…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 65): “പനിലയും അന്തരീക്ഷാവസ്ഥയും മനുഷ്യരുടെയും മൃഗങ്ങളുടെയും സസ്യങ്ങളുടെയും അതിജീവനം ഒരു പോലെ ദുസ്തഹമാക്കുന്നു. താപനില വേനൽക്കാലത്ത്‌ 50 ഡിഗ്രി സെൽഷ്യസ്…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q084",
@@ -3442,7 +3712,13 @@
         }
       ],
       "textbook_match_excerpt": "തന്നിരിക്കുന്ന ഭൂപടത്തിൽ നിന്നും ഇന്ത്യയിലെ + പ്രധാന ഇരുമ്പുരുക്ക്‌ വ്യവസായ സംസ്ഥാനമാണ്‌ ഒഡിഷ എന്ന്‌ തിരിച്ചറിഞ്ഞല്ലോ? ഇന്ത്യയിലെ മറ്റുള്ള സംസ്ഥാനങ്ങളെക്കാൾ കൂടുതലായി ഒഡിഷയിൽ ഇരുമ്പുരുക്കുവ്",
-      "canonical_group_id": "cg-718c284a5f"
+      "canonical_group_id": "cg-718c284a5f",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 10 (p.20): “ം. ഈ മണ്ണിടിച്ചിൽ, തീപിടിത്തം തുടങ്ങിയവ രക്ഷാപ്രവർത്തനം ശ്രമകരമാക്കുന്നു. പത്രവാർത്തകൾ പരിശോധിച്ച്‌ ഭൂകമ്പങ്ങൾ മൂലമുണ്ടായേക്കാവുന്ന ദുരന്തങ്ങൾ പട…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 20): “ം. ഈ മണ്ണിടിച്ചിൽ, തീപിടിത്തം തുടങ്ങിയവ രക്ഷാപ്രവർത്തനം ശ്രമകരമാക്കുന്നു. പത്രവാർത്തകൾ പരിശോധിച്ച്‌ ഭൂകമ്പങ്ങൾ മൂലമുണ്ടായേക്കാവുന്ന ദുരന്തങ്ങൾ പട…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q085",
@@ -3516,7 +3792,17 @@
       },
       "parse_confidence": 0.8534,
       "review_status": "verified",
-      "canonical_group_id": "cg-627b4cc441"
+      "canonical_group_id": "cg-627b4cc441",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 8 (p.66): “്പദ്വ്യവസ്ഥ (Capitalist Economy) ഉൽപാദകഘടകങ്ങളുടെ ഉടമസ്ഥാവകാശം സ്വകാര്യവ്യക്തികളിൽ കേന്ദ്രീകരിച്ചിരിക്കുന്ന സമ്പദ്വ്യവസ്ഥയാണിത്‌. പ്രത്യേകതകൾ © എ…”",
+          "ml": "SCERT ക്ലാസ് 8 (പേജ് 66): “്പദ്വ്യവസ്ഥ (Capitalist Economy) ഉൽപാദകഘടകങ്ങളുടെ ഉടമസ്ഥാവകാശം സ്വകാര്യവ്യക്തികളിൽ കേന്ദ്രീകരിച്ചിരിക്കുന്ന സമ്പദ്വ്യവസ്ഥയാണിത്‌. പ്രത്യേകതകൾ © എ…”"
+        },
+        "D": {
+          "en": "SCERT Std 9 (p.86): “്രാഫും നിരീക്ഷിച്ച്‌ ഇന്ത്യ | യി mG യിലെ ജനസംഖ്യാവളർച്ചയെക്കുറിച്ച്‌ കുറിപ്പ്‌ തയ്യാറാ I ക്കുക. | aut 118 Source: Census of India 2011 (Provision…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 86): “്രാഫും നിരീക്ഷിച്ച്‌ ഇന്ത്യ | യി mG യിലെ ജനസംഖ്യാവളർച്ചയെക്കുറിച്ച്‌ കുറിപ്പ്‌ തയ്യാറാ I ക്കുക. | aut 118 Source: Census of India 2011 (Provision…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q087",
@@ -3558,6 +3844,10 @@
         "A": {
           "en": "Verified PYQ fact (53-2025 M, 2025): Answer to “പൂജകബഹുവചനത്തിന്‌ ഉദാഹരണമേത്‌ ?”",
           "ml": "KPSC വസ്തുത (53-2025 M, 2025): “പൂജകബഹുവചനത്തിന്‌ ഉദാഹരണമേത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.52): “ങ്ങൾ, മനുഷ്യജന്യകാരണങ്ങൾ എന്നിങ്ങനെ തരം തിരിക്കൂ, €൫ വനനശീകരണം © എണ്ണ ഖനനം © വ്യവസായവൽക്കരണം © അഗ്നിപർവത സ്ഫോടനം © സമുദ്രജല പ്രവാഹങ്ങൾ ഭയമപ്രവർത്…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 52): “ങ്ങൾ, മനുഷ്യജന്യകാരണങ്ങൾ എന്നിങ്ങനെ തരം തിരിക്കൂ, €൫ വനനശീകരണം © എണ്ണ ഖനനം © വ്യവസായവൽക്കരണം © അഗ്നിപർവത സ്ഫോടനം © സമുദ്രജല പ്രവാഹങ്ങൾ ഭയമപ്രവർത്…”"
         }
       }
     },
@@ -3633,7 +3923,13 @@
       },
       "parse_confidence": 0.8461,
       "review_status": "verified",
-      "canonical_group_id": "cg-009f66ca33"
+      "canonical_group_id": "cg-009f66ca33",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 9 (p.88): “്ങിയ ഇടങ്ങളി ലേക്ക്‌ ജോലി അന്വേഷിച്ച്‌ വ്യാപകമായി പോയതും ജനസംഖ്യാടിസ്ഥാനമാക്കിയ ചലനാത്മ കതയ്ക്ക്‌ ഉദാഹരണമാണ്‌. ഇതിന്‌ ശേഷമാണ്‌ ഗൾഫ്‌ പ്രദേശങ്ങളില…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 88): “്ങിയ ഇടങ്ങളി ലേക്ക്‌ ജോലി അന്വേഷിച്ച്‌ വ്യാപകമായി പോയതും ജനസംഖ്യാടിസ്ഥാനമാക്കിയ ചലനാത്മ കതയ്ക്ക്‌ ഉദാഹരണമാണ്‌. ഇതിന്‌ ശേഷമാണ്‌ ഗൾഫ്‌ പ്രദേശങ്ങളില…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q090",
@@ -3707,7 +4003,17 @@
       },
       "parse_confidence": 0.8461,
       "review_status": "verified",
-      "canonical_group_id": "cg-6d9acf6021"
+      "canonical_group_id": "cg-6d9acf6021",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.34): “ൽ ($) രാജ്യങ്ങൾ) അഫ്ഗാനിസ്ഥാൻ, 1 താഴ്ന്ന വരുമാനം 1145 ൽ കുറവ്‌ എത്യോപിയ, ചാഡ്‌ (Chad) 2 താഴ്ന്ന ഇടത്തരം 1,146 മുതൽ 4,515 വരെ ഇന്ത്യ, ബംഗ്ലാദേശ്‌,…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 34): “ൽ ($) രാജ്യങ്ങൾ) അഫ്ഗാനിസ്ഥാൻ, 1 താഴ്ന്ന വരുമാനം 1145 ൽ കുറവ്‌ എത്യോപിയ, ചാഡ്‌ (Chad) 2 താഴ്ന്ന ഇടത്തരം 1,146 മുതൽ 4,515 വരെ ഇന്ത്യ, ബംഗ്ലാദേശ്‌,…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.48): “്ഷേപങ്ങളെ പ്രോത്സാ ഹിപ്പിക്കുകയും ചെയ്തു. വ്യാപാരം, മൂലധനനിക്ഷേപം, സാങ്കേതികവിദ്ൃയു ചിത്രം 7.11 ടെയും മനുഷ്യവിഭവങ്ങളുടെയും കൈമാറ്റം തുടങ്ങി യവയെ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 48): “്ഷേപങ്ങളെ പ്രോത്സാ ഹിപ്പിക്കുകയും ചെയ്തു. വ്യാപാരം, മൂലധനനിക്ഷേപം, സാങ്കേതികവിദ്ൃയു ചിത്രം 7.11 ടെയും മനുഷ്യവിഭവങ്ങളുടെയും കൈമാറ്റം തുടങ്ങി യവയെ…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q092",
@@ -3744,7 +4050,13 @@
       },
       "parse_confidence": 0.8461,
       "review_status": "verified",
-      "canonical_group_id": "cg-aa87b3f8dd"
+      "canonical_group_id": "cg-aa87b3f8dd",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 10 (p.20): “ുകളുടെ ദയർലഭ്യം രൂക്ഷം. ഈ മണ്ണിടിച്ചിൽ, തീപിടിത്തം തുടങ്ങിയവ രക്ഷാപ്രവർത്തനം ശ്രമകരമാക്കുന്നു. പത്രവാർത്തകൾ പരിശോധിച്ച്‌ ഭൂകമ്പങ്ങൾ മൂലമുണ്ടായേക്…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 20): “ുകളുടെ ദയർലഭ്യം രൂക്ഷം. ഈ മണ്ണിടിച്ചിൽ, തീപിടിത്തം തുടങ്ങിയവ രക്ഷാപ്രവർത്തനം ശ്രമകരമാക്കുന്നു. പത്രവാർത്തകൾ പരിശോധിച്ച്‌ ഭൂകമ്പങ്ങൾ മൂലമുണ്ടായേക്…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q093",
@@ -3781,7 +4093,13 @@
       },
       "parse_confidence": 0.8461,
       "review_status": "verified",
-      "canonical_group_id": "cg-bc44142297"
+      "canonical_group_id": "cg-bc44142297",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 8 (p.77): “െയ്യുന്ന തലമുറകളുടെ വ്യത്യാസം € സാമൂഹിക പരിസ്ഥിതി € സർക്കാർ നയങ്ങൾ € വിളകളുടെ കയറ്റുമതിയും, ഇറക്കുമതിയും € നികുതി © വായ്ക്കാലഭൃയത € സബ്സിഡി € സാങ…”",
+          "ml": "SCERT ക്ലാസ് 8 (പേജ് 77): “െയ്യുന്ന തലമുറകളുടെ വ്യത്യാസം € സാമൂഹിക പരിസ്ഥിതി € സർക്കാർ നയങ്ങൾ € വിളകളുടെ കയറ്റുമതിയും, ഇറക്കുമതിയും € നികുതി © വായ്ക്കാലഭൃയത € സബ്സിഡി € സാങ…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q094",
@@ -3818,7 +4136,21 @@
       },
       "parse_confidence": 0.8461,
       "review_status": "verified",
-      "canonical_group_id": "cg-74e7c24634"
+      "canonical_group_id": "cg-74e7c24634",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 9 (p.64): “ല്ല) ഈ ഈർജം കൂടുതലായും പ്രയോജനപ്പെ ടുത്തുന്നത്‌. വിനോദസഞ്ചാരം ഥാർ മരുഭൂമിയിൽ വിനോദസഞ്ചാരം ഒരു പ്രധാന വരുമാന സ്രോതസ്സാണ്‌. ഇവി SOOM ദേശീയോദ്യാനം ന…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 64): “ല്ല) ഈ ഈർജം കൂടുതലായും പ്രയോജനപ്പെ ടുത്തുന്നത്‌. വിനോദസഞ്ചാരം ഥാർ മരുഭൂമിയിൽ വിനോദസഞ്ചാരം ഒരു പ്രധാന വരുമാന സ്രോതസ്സാണ്‌. ഇവി SOOM ദേശീയോദ്യാനം ന…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.52): “ങ്ങൾ, മനുഷ്യജന്യകാരണങ്ങൾ എന്നിങ്ങനെ തരം തിരിക്കൂ, €൫ വനനശീകരണം © എണ്ണ ഖനനം © വ്യവസായവൽക്കരണം © അഗ്നിപർവത സ്ഫോടനം © സമുദ്രജല പ്രവാഹങ്ങൾ ഭയമപ്രവർത്…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 52): “ങ്ങൾ, മനുഷ്യജന്യകാരണങ്ങൾ എന്നിങ്ങനെ തരം തിരിക്കൂ, €൫ വനനശീകരണം © എണ്ണ ഖനനം © വ്യവസായവൽക്കരണം © അഗ്നിപർവത സ്ഫോടനം © സമുദ്രജല പ്രവാഹങ്ങൾ ഭയമപ്രവർത്…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.47): “കുന്ന സാഹചര്യങ്ങൾ ഏതെല്ലാം? © ഈ സാഹചര്യങ്ങൾ സ്പീഷീസുകളുടെ രൂപപ്പെടലിന്‌ കാരണമാ കുന്നതെങ്ങനെ? പരിണാമത്തിന്റെ തെളിവുകൾ (Evidences of Evolution) ജീവ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 47): “കുന്ന സാഹചര്യങ്ങൾ ഏതെല്ലാം? © ഈ സാഹചര്യങ്ങൾ സ്പീഷീസുകളുടെ രൂപപ്പെടലിന്‌ കാരണമാ കുന്നതെങ്ങനെ? പരിണാമത്തിന്റെ തെളിവുകൾ (Evidences of Evolution) ജീവ…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q095",
@@ -3901,7 +4233,17 @@
       },
       "parse_confidence": 0.8291,
       "review_status": "verified",
-      "canonical_group_id": "cg-feb8ebcf1f"
+      "canonical_group_id": "cg-feb8ebcf1f",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.49): “എന്തു കൊണ്ടായിരിക്കും? ഈ പൂന്തോട്ടം എത്ര മനോഹരമാണ്‌! പൂക്കളിലെല്ലാം ഒരേ പ്രകാശമാണ്‌ പതിക്കുന്നതെങ്കിലും അവ വ്യത്യസ്ത വർണ്ണങ്ങളിൽ കാണപ്പെടുന്നതിന…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 49): “എന്തു കൊണ്ടായിരിക്കും? ഈ പൂന്തോട്ടം എത്ര മനോഹരമാണ്‌! പൂക്കളിലെല്ലാം ഒരേ പ്രകാശമാണ്‌ പതിക്കുന്നതെങ്കിലും അവ വ്യത്യസ്ത വർണ്ണങ്ങളിൽ കാണപ്പെടുന്നതിന…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.37): “സമ്പദ്വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും ) സാമ്പത്തിക വികസനം കണക്കാക്കുന്നതിനും വിലയിരുത്തുന്നതിനും വിവിധ വികസന സൂചികകൾ ഉപയോഗിച്ചുവരുന്നു. സാമ്പത്തി…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 37): “സമ്പദ്വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും ) സാമ്പത്തിക വികസനം കണക്കാക്കുന്നതിനും വിലയിരുത്തുന്നതിനും വിവിധ വികസന സൂചികകൾ ഉപയോഗിച്ചുവരുന്നു. സാമ്പത്തി…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q097",
@@ -3938,7 +4280,13 @@
       },
       "parse_confidence": 0.8291,
       "review_status": "verified",
-      "canonical_group_id": "cg-60808e125f"
+      "canonical_group_id": "cg-60808e125f",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.78): “ാലാവസ്ഥാ ബലൂണുകൾ സമുദ്രനിരപ്പിൽ നിന്ന്‌ ഉയരുന്തോറും അതിന്റെ വലിപ്പം കൂടുന്നു. 1. അകേറിയത്തിന്റെ അടിത്തട്ടിൽ നിന്നുയരുന്ന കുമിളകൾ ജലോപരിതലത്തിലെത്…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 78): “ാലാവസ്ഥാ ബലൂണുകൾ സമുദ്രനിരപ്പിൽ നിന്ന്‌ ഉയരുന്തോറും അതിന്റെ വലിപ്പം കൂടുന്നു. 1. അകേറിയത്തിന്റെ അടിത്തട്ടിൽ നിന്നുയരുന്ന കുമിളകൾ ജലോപരിതലത്തിലെത്…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q098",
@@ -3976,7 +4324,17 @@
       },
       "parse_confidence": 0.8291,
       "review_status": "verified",
-      "canonical_group_id": "cg-8f771531dd"
+      "canonical_group_id": "cg-8f771531dd",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 9 (p.15): “കരിച്ചിരിക്കുന്നതെന്ന്‌ പട്ടികപ്പെടുത്തുക. € വേട്ടയാടൽ e e e ഈ ചിത്രത്തിൽനിന്ന്‌ മധ്യശിലായുഗത്തിലെ മനുഷ്യരുടെ ജീവിതരീതി കളെപ്പറ്റി നമുക്ക്‌ മനസ്സ…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 15): “കരിച്ചിരിക്കുന്നതെന്ന്‌ പട്ടികപ്പെടുത്തുക. € വേട്ടയാടൽ e e e ഈ ചിത്രത്തിൽനിന്ന്‌ മധ്യശിലായുഗത്തിലെ മനുഷ്യരുടെ ജീവിതരീതി കളെപ്പറ്റി നമുക്ക്‌ മനസ്സ…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.20): “ോധിച്ച്‌ ഭൂകമ്പങ്ങൾ മൂലമുണ്ടായേക്കാവുന്ന ദുരന്തങ്ങൾ പട്ടികപ്പെടുത്തൂ. ഭൂചലനങ്ങൾ കൃത്യതയോടെ പ്രവചിച്ച്‌ ദുരന്തങ്ങൾ ഒഴിവാക്കുക എന്നത്‌ ഏറെക്കുറെ അസ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 20): “ോധിച്ച്‌ ഭൂകമ്പങ്ങൾ മൂലമുണ്ടായേക്കാവുന്ന ദുരന്തങ്ങൾ പട്ടികപ്പെടുത്തൂ. ഭൂചലനങ്ങൾ കൃത്യതയോടെ പ്രവചിച്ച്‌ ദുരന്തങ്ങൾ ഒഴിവാക്കുക എന്നത്‌ ഏറെക്കുറെ അസ…”"
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2026-044-m-q099",

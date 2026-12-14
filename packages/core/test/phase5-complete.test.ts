@@ -6,6 +6,7 @@ import test from "node:test";
 import { fileURLToPath } from "node:url";
 import { validateRepository } from "../src/index.ts";
 import type { QuestionPaper } from "../src/types.ts";
+import { buildScorecardShareText } from "../../../apps/web/src/lib/scorecardCanvas.ts";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "../../..");
@@ -30,8 +31,8 @@ test("grounded distractor notes and reverse textbook chapter PYQ capsules are po
     }
   }
   assert.ok(
-    distractorQuestions >= 1000,
-    `Expected >=1000 PYQs with grounded distractor_notes, found ${distractorQuestions}`,
+    distractorQuestions >= 4500,
+    `Expected >=4500 PYQs with grounded distractor_notes, found ${distractorQuestions}`,
   );
 
   const tbPublicDir = path.join(repoRoot, "apps", "web", "public", "data", "textbooks");
@@ -107,15 +108,50 @@ test("Govt dossiers, Mains studio data, programmatic SEO routes, and KPSC watche
   assert.ok(sitemap.includes("/exams/sslc-prelims-ldc/"));
   assert.ok(sitemap.includes("/topics/kerala-renaissance-reformers/"));
 
+  // Check OpenGraph preview image and rich JSON-LD structured data on exams & topics
+  const ogStat = await stat(path.join(repoRoot, "apps", "web", "public", "og-card.png"));
+  assert.ok(ogStat.size > 5 * 1024 && ogStat.size < 200 * 1024, `og-card.png size ${ogStat.size} out of bounds`);
+
+  for (const seoRoute of [
+    path.join(distDir, "exams", "sslc-prelims-ldc", "index.html"),
+    path.join(distDir, "topics", "kerala-renaissance-reformers", "index.html"),
+  ]) {
+    const html = await readFile(seoRoute, "utf8");
+    assert.ok(html.includes("og-card.png"), `${seoRoute} missing og:image`);
+    assert.ok(html.includes("summary_large_image"), `${seoRoute} missing twitter:card summary_large_image`);
+    for (const schemaType of ["Course", "Quiz", "FAQPage", "BreadcrumbList"]) {
+      assert.ok(
+        new RegExp(`"@type"\\s*:\\s*"${schemaType}"`).test(html),
+        `${seoRoute} missing JSON-LD @type=${schemaType}`,
+      );
+    }
+  }
+
+  // Verify WhatsApp/Telegram bilingual scorecard text formatter
+  const shareTxt = buildScorecardShareText({
+    title: "LDC Prelims Mock 2026",
+    netScore: 68.33,
+    maxScore: 100,
+    scaled100: 68.3,
+    correct: 72,
+    wrong: 11,
+    skipped: 17,
+    penaltyLost: 3.67,
+    accuracy: 87,
+    safeTarget100: 65,
+    weakTopics: [{ label: "indian-history-ancient", pct: 40 }],
+  });
+  assert.ok(shareTxt.includes("Safe Zone") && shareTxt.includes("https://kpsc-self-study.web.app"));
+
   // Check 3G payload ceilings
   const catalogStat = await stat(path.join(repoRoot, "apps", "web", "public", "data", "catalog.json"));
   assert.ok(catalogStat.size < 300 * 1024, `catalog.json exceeded 300 KB: ${catalogStat.size}`);
   const papersStat = await stat(path.join(distDir, "papers", "index.html"));
   assert.ok(papersStat.size < 150 * 1024, `/papers/index.html exceeded 150 KB: ${papersStat.size}`);
 
-  // Run KPSC watcher self-test cleanly
+  // Run KPSC watcher self-test cleanly (including PR body builder)
   const out = execFileSync("node", [path.join(repoRoot, "pipelines", "ts", "check-kpsc-updates.mjs"), "--self-test"], {
     encoding: "utf8",
   });
-  assert.ok(out.includes("Self-test passed"));
+  assert.ok(out.includes("Self-test passed") && out.includes("PR body verified"));
 });

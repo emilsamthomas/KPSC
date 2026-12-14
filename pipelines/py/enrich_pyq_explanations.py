@@ -310,12 +310,24 @@ def _is_substantive_option(text: str) -> bool:
     return True
 
 
+_GENERIC_EN_WORDS = {
+    "from", "with", "that", "this", "have", "were", "been", "into", "only", "also", "they", "them",
+    "their", "what", "when", "where", "which", "such", "than", "then", "both", "each", "more", "most",
+    "some", "many", "very", "made", "make", "used", "using", "between", "under", "over", "after",
+    "before", "during", "about", "other", "these", "those", "first", "second", "third", "none",
+    "true", "false", "statement", "following", "correct", "wrong", "option", "question", "answer",
+}
+
+
 def _build_distractor_indexes(
+    repo_root: Path,
     lessons_by_topic: dict[str, dict[str, object]],
     all_papers: list[dict[str, object]],
 ) -> tuple[dict[str, tuple[str, str]], dict[str, tuple[str, str, str, int, str]]]:
     lesson_idx: dict[str, tuple[str, str]] = {}
     for lesson in lessons_by_topic.values():
+        l_title_en = _loc(lesson.get("title"), "en")
+        l_title_ml = _loc(lesson.get("title"), "ml") or l_title_en
         for row in lesson.get("key_facts_table") or []:  # type: ignore[union-attr]
             lbl = row.get("label") or row.get("fact") or {}
             det = row.get("detail") or row.get("value_or_detail") or {}
@@ -331,6 +343,66 @@ def _build_distractor_indexes(
                 k = _norm_opt_key(raw_k)
                 if len(k) >= 4 and _is_substantive_option(raw_k):
                     lesson_idx.setdefault(k, (note_en, note_ml))
+
+        # Index verified lesson practice MCQs (correct option -> stem fact)
+        for mcq in lesson.get("practice_mcqs") or []:  # type: ignore[union-attr]
+            ans = str(mcq.get("correct_option") or "")
+            if ans not in ("A", "B", "C", "D"):
+                continue
+            ans_obj = (mcq.get("options") or {}).get(ans) or {}
+            st_en = _loc(mcq.get("stem"), "en")
+            st_ml = _loc(mcq.get("stem"), "ml") or st_en
+            if not st_en:
+                continue
+            note_en = f"Lesson Fact ({l_title_en}): Answer to “{re.sub(r'\\s+', ' ', st_en)[:125]}”"
+            note_ml = f"പാഠഭാഗ വസ്തുത ({l_title_ml}): “{re.sub(r'\\s+', ' ', st_ml)[:125]}” എന്നതിന്റെ ഉത്തരം."
+            for lang_txt in (_loc(ans_obj, "en"), _loc(ans_obj, "ml")):
+                if not _is_substantive_option(lang_txt):
+                    continue
+                k = _norm_opt_key(lang_txt)
+                if len(k) >= 4:
+                    lesson_idx.setdefault(k, (note_en, note_ml))
+
+    # Index Primary Govt Dossiers
+    dossiers_path = repo_root / "content" / "dossiers" / "govt-dossiers.json"
+    if dossiers_path.exists():
+        dos_doc = json.loads(dossiers_path.read_text(encoding="utf-8"))
+        for d in dos_doc.get("dossiers") or []:
+            d_title = _loc(d.get("title"), "en")
+            for row in d.get("stats_table") or []:
+                ind_en = str(row.get("indicator_en") or "").strip()
+                ind_ml = str(row.get("indicator_ml") or ind_en).strip()
+                val_en = str(row.get("value_en") or "").strip()
+                val_ml = str(row.get("value_ml") or val_en).strip()
+                if ind_en and val_en:
+                    n_en = f"Govt Dossier ({d_title}): {ind_en} — {val_en}"[:185]
+                    n_ml = f"ഔദ്യോഗിക രേഖ ({d_title}): {ind_ml} — {val_ml}"[:185]
+                    for raw_k in (ind_en, val_en, ind_ml):
+                        short_k = re.sub(r"\s*\([^)]*\)", "", raw_k).strip()
+                        if _is_substantive_option(short_k):
+                            lesson_idx.setdefault(_norm_opt_key(short_k), (n_en, n_ml))
+
+    # Index Static CA 2026-27 Dossiers
+    ca_path = repo_root / "content" / "current-affairs" / "static-ca-2026.json"
+    if ca_path.exists():
+        ca_doc = json.loads(ca_path.read_text(encoding="utf-8"))
+        for top in ca_doc.get("topics") or []:
+            t_en = _loc(top.get("title"), "en")
+            cons_en = _loc(top.get("consolidated"), "en")
+            cons_ml = _loc(top.get("consolidated"), "ml") or cons_en
+            if _is_substantive_option(t_en) and cons_en:
+                lesson_idx.setdefault(
+                    _norm_opt_key(t_en),
+                    (f"CA Dossier ({t_en}): {cons_en[:145]}", f"ആനുകാലിക രേഖ ({t_en}): {cons_ml[:145]}"),
+                )
+            for sub in top.get("subtopics") or []:
+                h_en = str(sub.get("heading_en") or "").strip()
+                specs = sub.get("specifics_en") or []
+                specs_ml = sub.get("specifics_ml") or []
+                if _is_substantive_option(h_en) and specs:
+                    n_en = f"CA Dossier ({t_en}): {str(specs[0])[:145]}"
+                    n_ml = f"ആനുകാലികം ({t_en}): {str(specs_ml[0] if specs_ml else specs[0])[:145]}"
+                    lesson_idx.setdefault(_norm_opt_key(h_en), (n_en, n_ml))
 
     pyq_idx: dict[str, tuple[str, str, str, int, str]] = {}
     for doc in all_papers:
@@ -354,6 +426,26 @@ def _build_distractor_indexes(
     return lesson_idx, pyq_idx
 
 
+def _run_fts_query(fts_conn: sqlite3.Connection, terms: list[str]) -> list[tuple[object, ...]]:
+    safe_terms = [re.sub(r'["*]+', "", t).strip() for t in terms if t.strip() and t.upper() not in ("AND", "OR", "NOT", "NEAR")]
+    if not safe_terms:
+        return []
+    fts_expr = " AND ".join(f'"{t}"' for t in safe_terms)
+    try:
+        return fts_conn.execute(
+            """
+            SELECT textbook_id, page_no, text_nfc
+            FROM textbook_pages_fts
+            WHERE textbook_pages_fts MATCH ?
+            ORDER BY bm25(textbook_pages_fts)
+            LIMIT 4
+            """,
+            (fts_expr,),
+        ).fetchall()
+    except sqlite3.Error:
+        return []
+
+
 def _lookup_fts_distractor(
     fts_conn: sqlite3.Connection | None,
     textbooks_by_id: dict[str, dict[str, object]],
@@ -364,28 +456,29 @@ def _lookup_fts_distractor(
     clean_toks = [
         t
         for t in re.findall(r"[\w\u0D00-\u0D7F]+", normalize_for_search_index(opt_text))
-        if (len(t) >= 5 or ("\u0d00" <= t[0] <= "\u0d7f" and len(t) >= 3)) and t.lower() not in STOPWORDS
+        if (
+            (len(t) >= 4 and t.lower() not in _GENERIC_EN_WORDS)
+            or ("\u0d00" <= t[0] <= "\u0d7f" and len(t) >= 3)
+        )
+        and t.lower() not in STOPWORDS
+        and t.upper() not in ("AND", "OR", "NOT", "NEAR")
+        and not t.isdigit()
     ]
     if not clean_toks:
         return None
-    query_terms = clean_toks[:3]
-    fts_expr = " AND ".join(f'"{t}"' for t in query_terms)
-    try:
-        rows = fts_conn.execute(
-            """
-            SELECT p.textbook_id, p.page_no, p.text_nfc
-            FROM textbook_fts f
-            JOIN textbook_pages p ON p.id = f.rowid
-            WHERE textbook_fts MATCH ?
-            ORDER BY bm25(textbook_fts)
-            LIMIT 4
-            """,
-            (fts_expr,),
-        ).fetchall()
-    except sqlite3.Error:
-        return None
+    if len(clean_toks) == 1:
+        tok0 = clean_toks[0]
+        is_ml = "\u0d00" <= tok0[0] <= "\u0d7f"
+        if (is_ml and len(tok0) < 4) or (not is_ml and len(tok0) < 6):
+            return None
+    rows = _run_fts_query(fts_conn, clean_toks[:3])
+    probe_toks = clean_toks[:3]
+    if not rows and len(clean_toks) >= 2:
+        longest_two = sorted(clean_toks, key=len, reverse=True)[:2]
+        rows = _run_fts_query(fts_conn, longest_two)
+        probe_toks = longest_two
 
-    probe = clean_toks[0].lower()
+    probe = probe_toks[0].lower()
     for tb_id, page_no, txt in rows:
         txt_s = " ".join(str(txt).split())
         pos = normalize_for_search_index(txt_s).lower().find(probe)
@@ -493,8 +586,8 @@ def enrich_all(repo_root: Path) -> dict[str, object]:
                         }
                     )
 
-        # 3) Build zero-hallucination distractor lookup index across lessons + all 54 PYQs
-        lesson_dist_idx, pyq_dist_idx = _build_distractor_indexes(lessons_by_topic, all_papers)
+        # 3) Build zero-hallucination distractor lookup index across lessons, dossiers, CA & PYQs
+        lesson_dist_idx, pyq_dist_idx = _build_distractor_indexes(repo_root, lessons_by_topic, all_papers)
         fts_dist_cache: dict[str, tuple[str, str] | None] = {}
 
         # 4) Generate grounded bilingual explanations & distractor notes for all questions
@@ -622,12 +715,19 @@ def enrich_all(repo_root: Path) -> dict[str, object]:
                                     )
                                     break
                         if matched_note is None and fts_conn is not None:
-                            probe_txt = opt_en_v if _is_substantive_option(opt_en_v) else opt_ml_v
-                            cache_k = _norm_opt_key(probe_txt)
-                            if cache_k:
-                                if cache_k not in fts_dist_cache:
-                                    fts_dist_cache[cache_k] = _lookup_fts_distractor(fts_conn, textbooks_by_id, probe_txt)
-                                matched_note = fts_dist_cache[cache_k]
+                            for probe_txt in (
+                                opt_en_v if _is_substantive_option(opt_en_v) else "",
+                                opt_ml_v if (_is_substantive_option(opt_ml_v) and opt_ml_v != opt_en_v) else "",
+                            ):
+                                if not probe_txt:
+                                    continue
+                                cache_k = _norm_opt_key(probe_txt)
+                                if cache_k:
+                                    if cache_k not in fts_dist_cache:
+                                        fts_dist_cache[cache_k] = _lookup_fts_distractor(fts_conn, textbooks_by_id, probe_txt)
+                                    matched_note = fts_dist_cache[cache_k]
+                                    if matched_note is not None:
+                                        break
 
                         if matched_note:
                             distractors[opt_lbl] = {

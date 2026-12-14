@@ -118,8 +118,8 @@
       "canonical_group_id": "cg-26593cf53c",
       "distractor_notes": {
         "B": {
-          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “ആദിഭാഷ എന്ന കൃതി രചിച്ചത്‌ ആര്‌?”",
-          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “ആദിഭാഷ എന്ന കൃതി രചിച്ചത്‌ ആര്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Answer to “ആദിഭാഷ എന്ന കൃതി രചിച്ചത്‌ ആര്‌?”",
+          "ml": "പാഠഭാഗ വസ്തുത (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): “ആദിഭാഷ എന്ന കൃതി രചിച്ചത്‌ ആര്‌?” എന്നതിന്റെ ഉത്തരം."
         },
         "D": {
           "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “തെക്കേ ഇന്ത്യയിൽ ആദ്യത്തെ 'കണ്ണാടി പ്രതിഷ്ഠ” നടത്തിയ സാമൂഹ്യ പരിഷ്‌കർത്താവ്‌ ആര്‌?”",
@@ -163,7 +163,21 @@
       },
       "parse_confidence": 0.8461,
       "review_status": "verified",
-      "canonical_group_id": "cg-dd34361a8b"
+      "canonical_group_id": "cg-dd34361a8b",
+      "distractor_notes": {
+        "A": {
+          "en": "Lesson Fact (British Expansion, Land Revenue Systems & the Revolt of 1857): Answer to “From which cantonment did the Revolt of 1857 formally break out on 10 May 1857?”",
+          "ml": "പാഠഭാഗ വസ്തുത (ബ്രിട്ടീഷ് ആധിപത്യം, ഭൂനികുതി സമ്പ്രദായങ്ങൾ, 1857 വിപ്ലവം): “1857 മേയ് 10-ന് ഒന്നാം സ്വാതന്ത്ര്യ സമരം ഔദ്യോഗികമായി പൊട്ടിപ്പുറപ്പെട്ട സൈനിക കേന്ദ്രം ഏത്?” എന്നതിന്റെ ഉത്തരം."
+        },
+        "B": {
+          "en": "SCERT Std 9 (p.33): “ലത്തിലെ പ്രധാന ഉപ്പുതടാക ങ്ങളാണ്‌. പഞ്ചാബ്‌-ഹരിയാന സമതലം രാജസ്ഥാൻ സമതലത്തിന്റെ പ്രധാന സവിശേഷതകളെക്കുറിച്ച്‌ നിങ്ങൾ മനസ്സിലാക്കിയല്ലോ. രാജസ്ഥാൻ സമ…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 33): “ലത്തിലെ പ്രധാന ഉപ്പുതടാക ങ്ങളാണ്‌. പഞ്ചാബ്‌-ഹരിയാന സമതലം രാജസ്ഥാൻ സമതലത്തിന്റെ പ്രധാന സവിശേഷതകളെക്കുറിച്ച്‌ നിങ്ങൾ മനസ്സിലാക്കിയല്ലോ. രാജസ്ഥാൻ സമ…”"
+        },
+        "D": {
+          "en": "SCERT Std 9 (p.33): “്ഥാൻ സമതലത്തിലെ പ്രധാന ഉപ്പുതടാക ങ്ങളാണ്‌. പഞ്ചാബ്‌-ഹരിയാന സമതലം രാജസ്ഥാൻ സമതലത്തിന്റെ പ്രധാന സവിശേഷതകളെക്കുറിച്ച്‌ നിങ്ങൾ മനസ്സിലാക്കിയല്ലോ. രാജ…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 33): “്ഥാൻ സമതലത്തിലെ പ്രധാന ഉപ്പുതടാക ങ്ങളാണ്‌. പഞ്ചാബ്‌-ഹരിയാന സമതലം രാജസ്ഥാൻ സമതലത്തിന്റെ പ്രധാന സവിശേഷതകളെക്കുറിച്ച്‌ നിങ്ങൾ മനസ്സിലാക്കിയല്ലോ. രാജ…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q005",
@@ -212,8 +226,8 @@
       "canonical_group_id": "cg-870e0c524c",
       "distractor_notes": {
         "B": {
-          "en": "Verified PYQ fact (185-2024 M, 2024): Answer to “ഇന്ത്യൻ നവോത്ഥാനത്തിന്റെ പിതാവ്‌”",
-          "ml": "KPSC വസ്തുത (185-2024 M, 2024): “ഇന്ത്യൻ നവോത്ഥാനത്തിന്റെ പിതാവ്‌” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Current Affairs 2025–2026: National Appointments, Commissions & Awards): Answer to “National Youth Day on 12 January marks the birth anniversary of:”",
+          "ml": "പാഠഭാഗ വസ്തുത (ആനുകാലിക വിവരങ്ങൾ 2025–2026: പ്രധാന നിയമനങ്ങൾ, കമ്മീഷനുകൾ, പുരസ്കാരങ്ങൾ): “ജനുവരി 12 ദേശീയ യുവജന ദിനമായി ആചരിക്കുന്നത് ആരുടെ ജന്മദിനമാണ്?” എന്നതിന്റെ ഉത്തരം."
         },
         "D": {
           "en": "Verified PYQ fact (84/2025 M, 2025): Answer to “ഓരോ ശരിയുത്തരത്തിനും ഒരു മാർക്ക്‌ ലഭിക്കുകയും ഓരോ തെറ്റുത്തരത്തിനും 1/3 മാർക്ക്‌ നഷ്ടമാവുകയും ചെയ്യും. ഉത്തരം രേഖപ്പെടുത്താത്”",
@@ -351,6 +365,10 @@
       "textbook_match_excerpt": "സാമൂഹ്യശാസ്ത്രം II ഒരു നിശ്ചിതപ്രദേശത്ത്‌ ഫ്രന്വകാലയളവിൽ അനുഭവപ്പെടുന്ന താപനില, അന്തരീക്ഷമർദം, കാറ്റുകൾ, ആർദ്രത, വർഷണം തുടങ്ങിയ സാഹചര്യ ങ്ങളെയാണ്‌ ദിനാന്തരീക്ഷസ്ഥിതി (Weather) എന്ന്‌ വിശേഷിപ",
       "canonical_group_id": "cg-1ed5cd351e",
       "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 9 (p.19): “MwA ചോളനാട്ടിൽ നിന്നും ഡൽഹിയിലേക്ക്‌ വാണിജ്യ-സാംസ്മാരിക ബന്ധമുണ്ടായിരുന്നുവെന്ന്‌ മുൻക്ലാസിൽ നമ്മൾ മനസ്സിലാക്കിയല്ലോ? എന്നാൽ സി.ഇ. എട്ടാം നൂറ്റാണ…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 19): “MwA ചോളനാട്ടിൽ നിന്നും ഡൽഹിയിലേക്ക്‌ വാണിജ്യ-സാംസ്മാരിക ബന്ധമുണ്ടായിരുന്നുവെന്ന്‌ മുൻക്ലാസിൽ നമ്മൾ മനസ്സിലാക്കിയല്ലോ? എന്നാൽ സി.ഇ. എട്ടാം നൂറ്റാണ…”"
+        },
         "B": {
           "en": "Verified PYQ fact (030/2021, 2021): Answer to “സെൻട്രൽ ഇൻസ്റ്റിറ്റൂട്ട്‌ ഓഫ്‌ ഫിഷറീസ്‌ ടെക്നോളജി എവിടെയാണ്‌ ? ]”",
           "ml": "KPSC വസ്തുത (030/2021, 2021): “സെൻട്രൽ ഇൻസ്റ്റിറ്റൂട്ട്‌ ഓഫ്‌ ഫിഷറീസ്‌ ടെക്നോളജി എവിടെയാണ്‌ ? ]” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -410,6 +428,10 @@
         "C": {
           "en": "Verified PYQ fact (094-2026 M, 2026): Answer to “വടക്കേ ഇന്ത്യയിൽ വേനൽ കാലത്ത്‌ വീശുന്ന പ്രാദേശിക കാറ്റായ ലൂ ഉണ്ടാകുന്നത്‌ ഏത്‌ പ്രക്രിയയിലൂടെയാണ്‌ ?”",
           "ml": "KPSC വസ്തുത (094-2026 M, 2026): “വടക്കേ ഇന്ത്യയിൽ വേനൽ കാലത്ത്‌ വീശുന്ന പ്രാദേശിക കാറ്റായ ലൂ ഉണ്ടാകുന്നത്‌ ഏത്‌ പ്രക്രിയയിലൂടെയാണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.9): “ഈർജം സൂര്യനിൽ നിന്ന്‌ ഫ്രസ്വതരംഗങ്ങളായി വികിരണം ചെയ്യപ്പെടുന്നു. സൂര്യനിൽ നിന്നുള്ള വികിരണത്തിന്റെ ഒരു ചെറിയ ഭാഗം (ഏകദേശം 200 ദശലക്ഷത്തിൽ ഒരു ഭാ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 9): “ഈർജം സൂര്യനിൽ നിന്ന്‌ ഫ്രസ്വതരംഗങ്ങളായി വികിരണം ചെയ്യപ്പെടുന്നു. സൂര്യനിൽ നിന്നുള്ള വികിരണത്തിന്റെ ഒരു ചെറിയ ഭാഗം (ഏകദേശം 200 ദശലക്ഷത്തിൽ ഒരു ഭാ…”"
         }
       }
     },
@@ -503,7 +525,21 @@
         }
       ],
       "textbook_match_excerpt": "64 | സാമൂഹ്യശാസ്ത്രം 11 കാവേരി നദീജല തർക്കം കർണ്ണാടകം, തമിഴ്‌നാട്‌ എന്നീ ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങൾക്കിടയിൽ കാവേരി നദീജലം പങ്കി ടൂന്നതുമായി ബന്ധപ്പെട്ട്‌ ദീർഘകാലമായി തർക്കം നിലനിൽക്കുന്നു. നദ",
-      "canonical_group_id": "cg-361ca7d269"
+      "canonical_group_id": "cg-361ca7d269",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 9 (p.63): “ി ലു ആന്ധ്രാപ്രദേശ്‌ മഹാരാഷ്ട്ര മഹാരാഷ്ട്രയിലെ തുംഗഭദ്ര, ഭീമ, ay കർണ്ണാടകം, മഹാബലേശ്വർ കൊയ്തു ലം ആന്ധ്രാപ്രദേശ്‌ രി. ൾ 3 . കാവേരി ബ്രഹ്മഗിരിക്കുന…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 63): “ി ലു ആന്ധ്രാപ്രദേശ്‌ മഹാരാഷ്ട്ര മഹാരാഷ്ട്രയിലെ തുംഗഭദ്ര, ഭീമ, ay കർണ്ണാടകം, മഹാബലേശ്വർ കൊയ്തു ലം ആന്ധ്രാപ്രദേശ്‌ രി. ൾ 3 . കാവേരി ബ്രഹ്മഗിരിക്കുന…”"
+        },
+        "B": {
+          "en": "SCERT Std 9 (p.63): “രാപ്രദേശ്‌ രി. ൾ 3 . കാവേരി ബ്രഹ്മഗിരിക്കുന്നുക കബനി, ഭവാന്‌ ക ണ്ണാടകം കർണ്ണാടകം) അമരാവതി തമിഴ്‌നാട്‌, കേരളം പട്ടിക 3.1 ലക്ഷദ്വീപ്‌” . ഇന്ത്യ ഉപദ…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 63): “രാപ്രദേശ്‌ രി. ൾ 3 . കാവേരി ബ്രഹ്മഗിരിക്കുന്നുക കബനി, ഭവാന്‌ ക ണ്ണാടകം കർണ്ണാടകം) അമരാവതി തമിഴ്‌നാട്‌, കേരളം പട്ടിക 3.1 ലക്ഷദ്വീപ്‌” . ഇന്ത്യ ഉപദ…”"
+        },
+        "C": {
+          "en": "SCERT Std 9 (p.63): “ിത, മഹാരാഷ്ട ഗോദാവരി ഗം മധ്യപ്രദേശ്‌, നാസിക്‌ ഇന്ദ്രാവതി, ശബരി ലു ആന്ധ്രാപ്രദേശ്‌ മഹാരാഷ്ട്ര മഹാരാഷ്ട്രയിലെ തുംഗഭദ്ര, ഭീമ, ay കർണ്ണാടകം, മഹാബലേശ്…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 63): “ിത, മഹാരാഷ്ട ഗോദാവരി ഗം മധ്യപ്രദേശ്‌, നാസിക്‌ ഇന്ദ്രാവതി, ശബരി ലു ആന്ധ്രാപ്രദേശ്‌ മഹാരാഷ്ട്ര മഹാരാഷ്ട്രയിലെ തുംഗഭദ്ര, ഭീമ, ay കർണ്ണാടകം, മഹാബലേശ്…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q012",
@@ -552,12 +588,12 @@
       "canonical_group_id": "cg-3efb7b39be",
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (053/2022, 2022): Answer to “ഇന്ത്യൻ ദേശീയ പതാക തയ്യാറാക്കിയ പിംഗലി വെങ്കയ്യ ജനിച്ചത്‌ ഏത്‌ സംസ്ഥാനത്താണ്‌ ?”",
-          "ml": "KPSC വസ്തുത (053/2022, 2022): “ഇന്ത്യൻ ദേശീയ പതാക തയ്യാറാക്കിയ പിംഗലി വെങ്കയ്യ ജനിച്ചത്‌ ഏത്‌ സംസ്ഥാനത്താണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Physiography of India, Himalayas & Monsoon Dynamics): Answer to “Which state receives major rainfall from the Northeast (Retreating) Monsoon?”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയുടെ ഭൂപ്രകൃതി, ഹിമാലയം, മൺസൂൺ): “വടക്കുകിഴക്കൻ മൺസൂണിൽ നിന്ന് ഏറ്റവുമധികം മഴ ലഭിക്കുന്ന സംസ്ഥാനം?” എന്നതിന്റെ ഉത്തരം."
         },
         "B": {
-          "en": "Verified PYQ fact (135-2025 M, 2025): Answer to “ലോട്ടറി ആരംഭിച്ച ആദ്യ ഇൻഡ്യൻ സംസ്ഥാനമേത്‌ ?”",
-          "ml": "KPSC വസ്തുത (135-2025 M, 2025): “ലോട്ടറി ആരംഭിച്ച ആദ്യ ഇൻഡ്യൻ സംസ്ഥാനമേത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (73rd & 74th Constitutional Amendments and Kerala Panchayat Raj Act, 1994): Answer to “Which state launched the landmark 'People's Plan Campaign' (Janakeeyasoothranam) in 1996?”",
+          "ml": "പാഠഭാഗ വസ്തുത (73, 74 ഭരണഘടനാ ഭേദഗതികളും കേരള പഞ്ചായത്ത് രാജ് നിയമവും (1994)): “1996-ൽ 'ജനകീയാസൂത്രണ പ്രസ്ഥാനം' ആരംഭിച്ച സംസ്ഥാനം ഏത്?” എന്നതിന്റെ ഉത്തരം."
         },
         "D": {
           "en": "Verified PYQ fact (151-24 M, 2024): Answer to “വരയാടിനെ (നീലഗിരി താർ) സംരക്ഷിക്കാൻ “പ്രോജക്റ്റ്‌ നീലഗിരി താർ” പദ്ധതി ആരംഭിച്ച സംസ്ഥാനം ഏത്‌ ?”",
@@ -642,6 +678,14 @@
         "A": {
           "en": "Verified PYQ fact (85-26 M, 2026): Answer to “ഇന്ത്യയിലെ പണനയം (Monetary Policy) സംബന്ധിച്ച്‌ താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏത്യല്ലാം ? 1. ഇന്ത്യയിൽ പണനയം രൂപീകരിക്കു”",
           "ml": "KPSC വസ്തുത (85-26 M, 2026): “ഇന്ത്യയിലെ പണനയം (Monetary Policy) സംബന്ധിച്ച്‌ താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏത്യല്ലാം ? 1. ഇന്ത്യയിൽ പണനയം രൂപീകരിക്കു” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "SCERT Std 9 (p.54): “Gender Stereotypes) ചുവടെ നൽകിയിരിക്കുന്ന പ്രസ്താവനകൾ ശ്രദ്ധിക്കൂ. കുടുംബത്തെ മുഴുവൻ പോറ്റേണ്ടത്‌ പുരുഷ ഉത്തരവാദിത്മാണ്‌. നൽകിയിരിക്കുന്ന പ്രസ്താ…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 54): “Gender Stereotypes) ചുവടെ നൽകിയിരിക്കുന്ന പ്രസ്താവനകൾ ശ്രദ്ധിക്കൂ. കുടുംബത്തെ മുഴുവൻ പോറ്റേണ്ടത്‌ പുരുഷ ഉത്തരവാദിത്മാണ്‌. നൽകിയിരിക്കുന്ന പ്രസ്താ…”"
+        },
+        "D": {
+          "en": "SCERT Std 9 (p.54): “Gender Stereotypes) ചുവടെ നൽകിയിരിക്കുന്ന പ്രസ്താവനകൾ ശ്രദ്ധിക്കൂ. കുടുംബത്തെ മുഴുവൻ പോറ്റേണ്ടത്‌ പുരുഷ ഉത്തരവാദിത്മാണ്‌. നൽകിയിരിക്കുന്ന പ്രസ്താ…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 54): “Gender Stereotypes) ചുവടെ നൽകിയിരിക്കുന്ന പ്രസ്താവനകൾ ശ്രദ്ധിക്കൂ. കുടുംബത്തെ മുഴുവൻ പോറ്റേണ്ടത്‌ പുരുഷ ഉത്തരവാദിത്മാണ്‌. നൽകിയിരിക്കുന്ന പ്രസ്താ…”"
         }
       }
     },
@@ -695,6 +739,14 @@
         "A": {
           "en": "Verified PYQ fact (85-26 M, 2026): Answer to “ഇന്ത്യയിലെ പണനയം (Monetary Policy) സംബന്ധിച്ച്‌ താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏത്യല്ലാം ? 1. ഇന്ത്യയിൽ പണനയം രൂപീകരിക്കു”",
           "ml": "KPSC വസ്തുത (85-26 M, 2026): “ഇന്ത്യയിലെ പണനയം (Monetary Policy) സംബന്ധിച്ച്‌ താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏത്യല്ലാം ? 1. ഇന്ത്യയിൽ പണനയം രൂപീകരിക്കു” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "B": {
+          "en": "SCERT Std 10 (p.50): “ുകൾ Mors] Wood ൫ ചാൻടടിടമില്ലാക്ട പരിഹരിക്കാം. ഈ പ്രസ്താവനകൾ പൂർണ്ണമായും ശരിയാണോ എന്ന്‌ നമുക്ക്‌ വിശകലനം ചെയ്തുനോക്കാം. ൫ കാലാവസ്ഥാവ്ൃയതിയാനം സംഭ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 50): “ുകൾ Mors] Wood ൫ ചാൻടടിടമില്ലാക്ട പരിഹരിക്കാം. ഈ പ്രസ്താവനകൾ പൂർണ്ണമായും ശരിയാണോ എന്ന്‌ നമുക്ക്‌ വിശകലനം ചെയ്തുനോക്കാം. ൫ കാലാവസ്ഥാവ്ൃയതിയാനം സംഭ…”"
+        },
+        "C": {
+          "en": "SCERT Std 9 (p.54): “Gender Stereotypes) ചുവടെ നൽകിയിരിക്കുന്ന പ്രസ്താവനകൾ ശ്രദ്ധിക്കൂ. കുടുംബത്തെ മുഴുവൻ പോറ്റേണ്ടത്‌ പുരുഷ ഉത്തരവാദിത്മാണ്‌. നൽകിയിരിക്കുന്ന പ്രസ്താ…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 54): “Gender Stereotypes) ചുവടെ നൽകിയിരിക്കുന്ന പ്രസ്താവനകൾ ശ്രദ്ധിക്കൂ. കുടുംബത്തെ മുഴുവൻ പോറ്റേണ്ടത്‌ പുരുഷ ഉത്തരവാദിത്മാണ്‌. നൽകിയിരിക്കുന്ന പ്രസ്താ…”"
         }
       }
     },
@@ -817,7 +869,17 @@
       },
       "parse_confidence": 0.8464,
       "review_status": "verified",
-      "canonical_group_id": "cg-6e5cfd1936"
+      "canonical_group_id": "cg-6e5cfd1936",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.47): “. ചെറുതും നിവർന്നതുമായിരിക്കും 8) രണ്ടാമത്തെ പ്രസ്താവന മാത്രം ശരി 10) ഒന്നാമത്തെ പ്രസ്താവന മാത്രം ശരി 9) രണ്ടാമത്തെ പ്രസ്താവനയും നാലാമത്തെ പ്രസ്ത…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 47): “. ചെറുതും നിവർന്നതുമായിരിക്കും 8) രണ്ടാമത്തെ പ്രസ്താവന മാത്രം ശരി 10) ഒന്നാമത്തെ പ്രസ്താവന മാത്രം ശരി 9) രണ്ടാമത്തെ പ്രസ്താവനയും നാലാമത്തെ പ്രസ്ത…”"
+        },
+        "B": {
+          "en": "SCERT Std 10 (p.47): “. ചെറുതും നിവർന്നതുമായിരിക്കും 8) രണ്ടാമത്തെ പ്രസ്താവന മാത്രം ശരി 10) ഒന്നാമത്തെ പ്രസ്താവന മാത്രം ശരി 9) രണ്ടാമത്തെ പ്രസ്താവനയും നാലാമത്തെ പ്രസ്ത…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 47): “. ചെറുതും നിവർന്നതുമായിരിക്കും 8) രണ്ടാമത്തെ പ്രസ്താവന മാത്രം ശരി 10) ഒന്നാമത്തെ പ്രസ്താവന മാത്രം ശരി 9) രണ്ടാമത്തെ പ്രസ്താവനയും നാലാമത്തെ പ്രസ്ത…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q019",
@@ -855,7 +917,21 @@
       },
       "parse_confidence": 0.8171,
       "review_status": "verified",
-      "canonical_group_id": "cg-6111a73e11"
+      "canonical_group_id": "cg-6111a73e11",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.50): “ുകൾ Mors] Wood ൫ ചാൻടടിടമില്ലാക്ട പരിഹരിക്കാം. ഈ പ്രസ്താവനകൾ പൂർണ്ണമായും ശരിയാണോ എന്ന്‌ നമുക്ക്‌ വിശകലനം ചെയ്തുനോക്കാം. ൫ കാലാവസ്ഥാവ്ൃയതിയാനം സംഭ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 50): “ുകൾ Mors] Wood ൫ ചാൻടടിടമില്ലാക്ട പരിഹരിക്കാം. ഈ പ്രസ്താവനകൾ പൂർണ്ണമായും ശരിയാണോ എന്ന്‌ നമുക്ക്‌ വിശകലനം ചെയ്തുനോക്കാം. ൫ കാലാവസ്ഥാവ്ൃയതിയാനം സംഭ…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.50): “ുകൾ Mors] Wood ൫ ചാൻടടിടമില്ലാക്ട പരിഹരിക്കാം. ഈ പ്രസ്താവനകൾ പൂർണ്ണമായും ശരിയാണോ എന്ന്‌ നമുക്ക്‌ വിശകലനം ചെയ്തുനോക്കാം. ൫ കാലാവസ്ഥാവ്ൃയതിയാനം സംഭ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 50): “ുകൾ Mors] Wood ൫ ചാൻടടിടമില്ലാക്ട പരിഹരിക്കാം. ഈ പ്രസ്താവനകൾ പൂർണ്ണമായും ശരിയാണോ എന്ന്‌ നമുക്ക്‌ വിശകലനം ചെയ്തുനോക്കാം. ൫ കാലാവസ്ഥാവ്ൃയതിയാനം സംഭ…”"
+        },
+        "D": {
+          "en": "SCERT Std 9 (p.54): “Gender Stereotypes) ചുവടെ നൽകിയിരിക്കുന്ന പ്രസ്താവനകൾ ശ്രദ്ധിക്കൂ. കുടുംബത്തെ മുഴുവൻ പോറ്റേണ്ടത്‌ പുരുഷ ഉത്തരവാദിത്മാണ്‌. നൽകിയിരിക്കുന്ന പ്രസ്താ…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 54): “Gender Stereotypes) ചുവടെ നൽകിയിരിക്കുന്ന പ്രസ്താവനകൾ ശ്രദ്ധിക്കൂ. കുടുംബത്തെ മുഴുവൻ പോറ്റേണ്ടത്‌ പുരുഷ ഉത്തരവാദിത്മാണ്‌. നൽകിയിരിക്കുന്ന പ്രസ്താ…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q020",
@@ -1018,8 +1094,8 @@
       "canonical_group_id": "cg-57f369d550",
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (030/2021, 2021): Answer to “പരരന്മാരുടെ മലികാവകാശങ്ങളുടെ മേൽ ആവശ്യമായ നിയന്ത്രണങ്ങൾ ഏർപ്പെടുത്താനുള്ള അധികാരം ആർക്കാണ്‌ ?”",
-          "ml": "KPSC വസ്തുത (030/2021, 2021): “പരരന്മാരുടെ മലികാവകാശങ്ങളുടെ മേൽ ആവശ്യമായ നിയന്ത്രണങ്ങൾ ഏർപ്പെടുത്താനുള്ള അധികാരം ആർക്കാണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Climate Conventions, Environmental Laws & Disaster Management): Answer to “Who is the ex-officio Chairperson of the National Disaster Management Authority (NDMA) of India?”",
+          "ml": "പാഠഭാഗ വസ്തുത (കാലാവസ്ഥാ ഉടമ്പടികൾ, പരിസ്ഥിതി നിയമങ്ങൾ, ദുരന്തനിവാരണം): “ഇന്ത്യയിലെ ദേശീയ ദുരന്തനിവാരണ അതോറിറ്റിയുടെ (NDMA) അധ്യക്ഷൻ ആരാണ്?” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -1098,8 +1174,8 @@
       "canonical_group_id": "cg-be7e935c5d",
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “ഭരണഘടനാ നിർമ്മാണ സഭയുടെ പ്രഥമ സമ്മേളനത്തിൽ ലക്ഷ്യപ്രമേയം അവതരിപ്പിച്ചത്‌ ആരാണ്‌?”",
-          "ml": "KPSC വസ്തുത (062-2026 M, 2026): “ഭരണഘടനാ നിർമ്മാണ സഭയുടെ പ്രഥമ സമ്മേളനത്തിൽ ലക്ഷ്യപ്രമേയം അവതരിപ്പിച്ചത്‌ ആരാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Indian Constitution: Constituent Assembly, Preamble & Salient Features): Answer to “Who moved the Objective Resolution on 13 December 1946?”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യൻ ഭരണഘടന: ഭരണഘടനാ നിർമ്മാണ സഭ, ആമുഖം, പ്രധാന സവിശേഷതകൾ): “1946 ഡിസംബർ 13-ന് ലക്ഷ്യപ്രമേയം അവതരിപ്പിച്ചതാര്?” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -1175,7 +1251,13 @@
       },
       "parse_confidence": 0.8507,
       "review_status": "verified",
-      "canonical_group_id": "cg-6417310023"
+      "canonical_group_id": "cg-6417310023",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (89/2025/M, 2025): Answer to “ഇപ്പോഴത്തെ കേരള നിയമസഭ ഡെപ്യൂട്ടി സ്പീക്കർ ആര്‌ ?”",
+          "ml": "KPSC വസ്തുത (89/2025/M, 2025): “ഇപ്പോഴത്തെ കേരള നിയമസഭ ഡെപ്യൂട്ടി സ്പീക്കർ ആര്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q028",
@@ -1339,7 +1421,13 @@
       },
       "parse_confidence": 0.8507,
       "review_status": "verified",
-      "canonical_group_id": "cg-9840cf97b4"
+      "canonical_group_id": "cg-9840cf97b4",
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 9 (p.73): “ദേശാടന പക്ഷികളുടെ പ്രജനന കേന്ദ്രങ്ങളാണ്‌. കടലുണ്ടി, കുമരകം, പാതിരാമണൽ തുടങ്ങിയ പക്ഷിസങ്കേതങ്ങൾ ദേശാടന പക്ഷികൾക്ക്‌ സംരക്ഷണം നൽകുന്ന ഇടങ്ങളാണ്‌.…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 73): “ദേശാടന പക്ഷികളുടെ പ്രജനന കേന്ദ്രങ്ങളാണ്‌. കടലുണ്ടി, കുമരകം, പാതിരാമണൽ തുടങ്ങിയ പക്ഷിസങ്കേതങ്ങൾ ദേശാടന പക്ഷികൾക്ക്‌ സംരക്ഷണം നൽകുന്ന ഇടങ്ങളാണ്‌.…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q032",
@@ -1376,7 +1464,21 @@
       },
       "parse_confidence": 0.88,
       "review_status": "verified",
-      "canonical_group_id": "cg-78048478c6"
+      "canonical_group_id": "cg-78048478c6",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.80): “agement Bill, 2005 and establishment of National Institute of Disaster Management are some examples of the positive steps taken by the Government…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 80): “agement Bill, 2005 and establishment of National Institute of Disaster Management are some examples of the positive steps taken by the Government…”"
+        },
+        "B": {
+          "en": "NCERT Std 11 (p.66): “gation and management. Establishment of National Institute of Disaster Management, India, Earth Summit at Rio de Janeiro, Brazil, 1993 and the Wo…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 66): “gation and management. Establishment of National Institute of Disaster Management, India, Earth Summit at Rio de Janeiro, Brazil, 1993 and the Wo…”"
+        },
+        "C": {
+          "en": "NCERT Std 11 (p.80): “agement Bill, 2005 and establishment of National Institute of Disaster Management are some examples of the positive steps taken by the Government…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 80): “agement Bill, 2005 and establishment of National Institute of Disaster Management are some examples of the positive steps taken by the Government…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q033",
@@ -1423,7 +1525,13 @@
         }
       ],
       "textbook_match_excerpt": "അധ്യായം 7 യൂണിയൻ പബ്ലിക്‌ സർവീസ്‌ കമ്മീഷൻ CuPsc) ഭാരതസർക്കാർ നിയമനങ്ങൾക്കായി സ്ഥാപി തമായ ഭരണഘടനാസ്ഥാപനമാണ്‌ യൂണിയൻ പബ്ലിക്‌ സർവീസ്‌ കമ്മീഷൻ (UPSC). ഇന്ത്യൻ ഭരണഘടനയുടെ അനുഛേദം 320 പ്രകാ രമാണ്",
-      "canonical_group_id": "cg-7b389ae13c"
+      "canonical_group_id": "cg-7b389ae13c",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 9 (p.33): “ത്തിനും അനുബ ന്ധകാര്യങ്ങൾക്കുമായി ദേശീയ-സംസ്ഥാന തല ങ്ങളിൽ മനുഷ്യാവകാശ കമ്മീഷനുകളും കോട തികളും സ്ഥാപിക്കാൻ നിർദേശിച്ചുകൊണ്ട്‌ നിലവിൽ വന്ന നിയമമാണ്…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 33): “ത്തിനും അനുബ ന്ധകാര്യങ്ങൾക്കുമായി ദേശീയ-സംസ്ഥാന തല ങ്ങളിൽ മനുഷ്യാവകാശ കമ്മീഷനുകളും കോട തികളും സ്ഥാപിക്കാൻ നിർദേശിച്ചുകൊണ്ട്‌ നിലവിൽ വന്ന നിയമമാണ്…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q034",
@@ -1581,7 +1689,13 @@
       },
       "parse_confidence": 0.8272,
       "review_status": "verified",
-      "canonical_group_id": "cg-167ab40d85"
+      "canonical_group_id": "cg-167ab40d85",
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 10 (p.70): “ലോകാരോഗ്യസംഘടന എങ്ങനെ? അംഗീകാരം നൽകിക്കഴിഞ്ഞു. രോഗിയുടെ വിത്തുകോശങ്ങളിൽ (Stem Cells) ജനിതകമാറ്റം വരുത്തി ശരീരത്തിലേക്ക്‌ തിരികെ സോമാറ്റിക്‌ ജീൻ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 70): “ലോകാരോഗ്യസംഘടന എങ്ങനെ? അംഗീകാരം നൽകിക്കഴിഞ്ഞു. രോഗിയുടെ വിത്തുകോശങ്ങളിൽ (Stem Cells) ജനിതകമാറ്റം വരുത്തി ശരീരത്തിലേക്ക്‌ തിരികെ സോമാറ്റിക്‌ ജീൻ…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q038",
@@ -1618,7 +1732,13 @@
       },
       "parse_confidence": 0.8272,
       "review_status": "verified",
-      "canonical_group_id": "cg-87055efb0c"
+      "canonical_group_id": "cg-87055efb0c",
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 10 (p.55): “്‌ ഓക്സീമീറ്റർ തെർമോമീറ്റർ എൻഡോസ്കോപ്പ്‌ US സ്കാനർ, CT സ്കാനർ, MRI സ്കാനർ _ പട്ടിക 5.6. രോഗനിർണയോപകരണങ്ങൾ ഇതു പോലുള്ള മറ്റ്‌ ആധുനിക ഉപകരണങ്ങളെക്ക…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 55): “്‌ ഓക്സീമീറ്റർ തെർമോമീറ്റർ എൻഡോസ്കോപ്പ്‌ US സ്കാനർ, CT സ്കാനർ, MRI സ്കാനർ _ പട്ടിക 5.6. രോഗനിർണയോപകരണങ്ങൾ ഇതു പോലുള്ള മറ്റ്‌ ആധുനിക ഉപകരണങ്ങളെക്ക…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q039",
@@ -1655,7 +1775,13 @@
       },
       "parse_confidence": 0.8272,
       "review_status": "verified",
-      "canonical_group_id": "cg-7bda8b3dc3"
+      "canonical_group_id": "cg-7bda8b3dc3",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.45): “ിധം . രോഗം വരാതിരിക്കാനുള്ള മുൻകരുതലുകൾ നിപ്പ (Nipah) ' രോഗകാരി 1- നിപ്പ വൈറസ്‌ (Nipah virus — NiV). - പനി, തലവേദന, പേശീവേദന, ചുമ, ഛർദി എന്നിവയാണ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 45): “ിധം . രോഗം വരാതിരിക്കാനുള്ള മുൻകരുതലുകൾ നിപ്പ (Nipah) ' രോഗകാരി 1- നിപ്പ വൈറസ്‌ (Nipah virus — NiV). - പനി, തലവേദന, പേശീവേദന, ചുമ, ഛർദി എന്നിവയാണ…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q040",
@@ -1773,7 +1899,13 @@
       },
       "parse_confidence": 0.8649,
       "review_status": "verified",
-      "canonical_group_id": "cg-995a008ab7"
+      "canonical_group_id": "cg-995a008ab7",
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 10 (p.86): “ഗ്ലൂക്കോസ്‌ സ ceeeeeeseeseesesseeeees സൾഫ്യൂരിക്‌ ആസിഡ്‌ HySO, | ടം നൈട്രജൻ Ny] ceesseeesseesnteseteseneeesneeees പട്ടിക 4.8 6.022 x 10 ഓക്‌സിജൻ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 86): “ഗ്ലൂക്കോസ്‌ സ ceeeeeeseeseesesseeeees സൾഫ്യൂരിക്‌ ആസിഡ്‌ HySO, | ടം നൈട്രജൻ Ny] ceesseeesseesnteseteseneeesneeees പട്ടിക 4.8 6.022 x 10 ഓക്‌സിജൻ…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q043",
@@ -1886,7 +2018,21 @@
       },
       "parse_confidence": 0.8149,
       "review_status": "verified",
-      "canonical_group_id": "cg-6afb6cffa7"
+      "canonical_group_id": "cg-6afb6cffa7",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.69): “്വാധിനിക്കുന്നില്ല. A. (i), (ii), (iv), (Vi) ശരിയും (iii), (Vv), (vii) തെറ്റുമാണ്‌. B. (i), (iii), (vi), (vii) ശരിയും (ii), (iv), (V) തെറ്റുമാണ്‌…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 69): “്വാധിനിക്കുന്നില്ല. A. (i), (ii), (iv), (Vi) ശരിയും (iii), (Vv), (vii) തെറ്റുമാണ്‌. B. (i), (iii), (vi), (vii) ശരിയും (ii), (iv), (V) തെറ്റുമാണ്‌…”"
+        },
+        "B": {
+          "en": "SCERT Std 10 (p.69): “്വാധിനിക്കുന്നില്ല. A. (i), (ii), (iv), (Vi) ശരിയും (iii), (Vv), (vii) തെറ്റുമാണ്‌. B. (i), (iii), (vi), (vii) ശരിയും (ii), (iv), (V) തെറ്റുമാണ്‌…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 69): “്വാധിനിക്കുന്നില്ല. A. (i), (ii), (iv), (Vi) ശരിയും (iii), (Vv), (vii) തെറ്റുമാണ്‌. B. (i), (iii), (vi), (vii) ശരിയും (ii), (iv), (V) തെറ്റുമാണ്‌…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.69): “്വാധിനിക്കുന്നില്ല. A. (i), (ii), (iv), (Vi) ശരിയും (iii), (Vv), (vii) തെറ്റുമാണ്‌. B. (i), (iii), (vi), (vii) ശരിയും (ii), (iv), (V) തെറ്റുമാണ്‌…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 69): “്വാധിനിക്കുന്നില്ല. A. (i), (ii), (iv), (Vi) ശരിയും (iii), (Vv), (vii) തെറ്റുമാണ്‌. B. (i), (iii), (vi), (vii) ശരിയും (ii), (iv), (V) തെറ്റുമാണ്‌…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q046",
@@ -2192,7 +2338,13 @@
       },
       "parse_confidence": 0.8432,
       "review_status": "verified",
-      "canonical_group_id": "cg-2f956b9f36"
+      "canonical_group_id": "cg-2f956b9f36",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 10 (p.22): “രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 ലിഥിയം അയോൺ ബാറ്ററികൾ ലിഥിയം അയോൺ ബാറ്ററികളുടെ പ്രവർത്തന തത്വം ലിഥിയം അയോണുകളുടെ ചലനമാണ്‌. ലിഥിയം അയോണുകൾ പോസിറ്റീവ്…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 22): “രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 ലിഥിയം അയോൺ ബാറ്ററികൾ ലിഥിയം അയോൺ ബാറ്ററികളുടെ പ്രവർത്തന തത്വം ലിഥിയം അയോണുകളുടെ ചലനമാണ്‌. ലിഥിയം അയോണുകൾ പോസിറ്റീവ്…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q053",
@@ -2234,6 +2386,10 @@
         "A": {
           "en": "Verified PYQ fact (073/2026 M, 2026): Answer to “ചുവടെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏതൊക്കെ ? 1. ഉത്തർപ്രദേശ്‌ നേപ്പാളുമായി അതിർത്തി പങ്കിടുന്നു. ii, ഇന്ത്യയിലെ 8 സംസ”",
           "ml": "KPSC വസ്തുത (073/2026 M, 2026): “ചുവടെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏതൊക്കെ ? 1. ഉത്തർപ്രദേശ്‌ നേപ്പാളുമായി അതിർത്തി പങ്കിടുന്നു. ii, ഇന്ത്യയിലെ 8 സംസ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "B": {
+          "en": "SCERT Std 10 (p.47): “നിവർന്നതുമായിരിക്കും 8) രണ്ടാമത്തെ പ്രസ്താവന മാത്രം ശരി 10) ഒന്നാമത്തെ പ്രസ്താവന മാത്രം ശരി 9) രണ്ടാമത്തെ പ്രസ്താവനയും നാലാമത്തെ പ്രസ്താവനയും ശരി…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 47): “നിവർന്നതുമായിരിക്കും 8) രണ്ടാമത്തെ പ്രസ്താവന മാത്രം ശരി 10) ഒന്നാമത്തെ പ്രസ്താവന മാത്രം ശരി 9) രണ്ടാമത്തെ പ്രസ്താവനയും നാലാമത്തെ പ്രസ്താവനയും ശരി…”"
         }
       }
     },
@@ -2310,7 +2466,17 @@
       },
       "parse_confidence": 0.8346,
       "review_status": "verified",
-      "canonical_group_id": "cg-6f055e0f12"
+      "canonical_group_id": "cg-6f055e0f12",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 8 (p.110): “ള്ള അറിവുകൾ? € കഥകൾ € മൂല്യങ്ങൾ © ഗുണപാഠങ്ങൾ കഥകളിലൂടെയും കവിതകളിലൂടെയുമെല്ലാം സാമൂഹിക വഴക്കങ്ങളും ഗുണപാഠങ്ങളും, വിജ്ഞാനവും വിനോദവും ലഭിക്കുന്നില…”",
+          "ml": "SCERT ക്ലാസ് 8 (പേജ് 110): “ള്ള അറിവുകൾ? € കഥകൾ € മൂല്യങ്ങൾ © ഗുണപാഠങ്ങൾ കഥകളിലൂടെയും കവിതകളിലൂടെയുമെല്ലാം സാമൂഹിക വഴക്കങ്ങളും ഗുണപാഠങ്ങളും, വിജ്ഞാനവും വിനോദവും ലഭിക്കുന്നില…”"
+        },
+        "C": {
+          "en": "Lesson Fact (Indian & Kerala Art Forms, Heritage & Sports): Answer to “Which traditional Sanskrit theatre of Kerala was recognized by UNESCO as a Masterpiece of Intangible Cultural Heritage?”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യൻ-കേരള കലാരൂപങ്ങൾ, പൈതൃകം, കായികം): “യുനെസ്കോയുടെ അമൂർത്ത സാംസ്കാരിക പൈതൃക പട്ടികയിൽ ഇടം നേടിയ കേരളത്തിന്റെ സംസ്കൃത നാട്യരൂപം?” എന്നതിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q056",
@@ -2458,7 +2624,13 @@
       },
       "parse_confidence": 0.8346,
       "review_status": "verified",
-      "canonical_group_id": "cg-766fa6124c"
+      "canonical_group_id": "cg-766fa6124c",
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 8 (p.19): “ം ബഹിഷ്‌കരിച്ചു. സമരത്തിന്‌ സ്ത്രീകളുടെയും വിദ്യാർഥികളുടെയും മികച്ച പങ്കാളിത്തമുണ്ടായിരുന്നു. സി. കുഞ്ഞിരാമമേനോൻ, കെ. കേളപ്പൻ, യു. ഗോപാലമേനോൻ, കെ…”",
+          "ml": "SCERT ക്ലാസ് 8 (പേജ് 19): “ം ബഹിഷ്‌കരിച്ചു. സമരത്തിന്‌ സ്ത്രീകളുടെയും വിദ്യാർഥികളുടെയും മികച്ച പങ്കാളിത്തമുണ്ടായിരുന്നു. സി. കുഞ്ഞിരാമമേനോൻ, കെ. കേളപ്പൻ, യു. ഗോപാലമേനോൻ, കെ…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q060",
@@ -2496,7 +2668,13 @@
       },
       "parse_confidence": 0.8489,
       "review_status": "verified",
-      "canonical_group_id": "cg-4ed325929d"
+      "canonical_group_id": "cg-4ed325929d",
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 11 (p.60): “y technology. Flash memory is a type of EEPROM (Electrically Erasable Programmable Read Only Memory), optimised to store large volumes of data pe…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 60): “y technology. Flash memory is a type of EEPROM (Electrically Erasable Programmable Read Only Memory), optimised to store large volumes of data pe…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q061",
@@ -2702,7 +2880,17 @@
         }
       ],
       "textbook_match_excerpt": ", 74 Yo ജനാധിപത്യത്തിന്റെ വ്യാപനം ത സംസ്ഥാന തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷൻ കേന്ദ്ര തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷനെ കൂടാതെ ഓരോ സംസ്ഥാനങ്ങളിലും സംസ്ഥാനതല തിര ഞ്ഞെടുപ്പ്‌ കമ്മീഷനുകളുണ്ട്‌. 73, 74 ഭരണഘടനാഭേദഗതി",
-      "canonical_group_id": "cg-44a3f1193a"
+      "canonical_group_id": "cg-44a3f1193a",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 9 (p.43): “ം ദിനാവസ്ഥയെ കൂടുതൽ ദുസ്തഹമാക്കുന്നു. ഈ പ്രതി ഭാസത്തെ ഒക്ടോബർ ചൂട്‌' എന്നാണ്‌ വിശേഷിപ്പിക്കുന്നത്‌. നൽകിയിട്ടുള്ള ഭൂപടത്തിന്റെ (2.18) സഹായത്തോടെ…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 43): “ം ദിനാവസ്ഥയെ കൂടുതൽ ദുസ്തഹമാക്കുന്നു. ഈ പ്രതി ഭാസത്തെ ഒക്ടോബർ ചൂട്‌' എന്നാണ്‌ വിശേഷിപ്പിക്കുന്നത്‌. നൽകിയിട്ടുള്ള ഭൂപടത്തിന്റെ (2.18) സഹായത്തോടെ…”"
+        },
+        "C": {
+          "en": "Lesson Fact (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Answer to “On which date did the Right to Information Act, 2005 come fully into force?”",
+          "ml": "പാഠഭാഗ വസ്തുത (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): “വിവരാവകാശ നിയമം 2005 പൂർണ്ണമായി പ്രാബല്യത്തിൽ വന്ന തീയതി?” എന്നതിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q066",
@@ -2905,6 +3093,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-6de09a2dc3",
       "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.66): “ത്രം സ്റ്റാൻഡേർഡ്‌ - X € ഹ്രസ്വദൃഷ്ടി പരിഹരിക്കുന്നതെങ്ങനെ എന്ന്‌ ചിത്രം (ചിത്രം 3.28) നിരീക്ഷിച്ച്‌ കണ്ടെത്തൂ. അനുയോജ്യമായ പവറുള്ള കോൺകേവ്‌ ലെൻസ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 66): “ത്രം സ്റ്റാൻഡേർഡ്‌ - X € ഹ്രസ്വദൃഷ്ടി പരിഹരിക്കുന്നതെങ്ങനെ എന്ന്‌ ചിത്രം (ചിത്രം 3.28) നിരീക്ഷിച്ച്‌ കണ്ടെത്തൂ. അനുയോജ്യമായ പവറുള്ള കോൺകേവ്‌ ലെൻസ…”"
+        },
         "B": {
           "en": "Verified PYQ fact (85-26 M, 2026): Answer to “പതിനാറാം കേരള നിയമസഭയിലെ പട്ടികജാതി പട്ടികവർഗ്ഗ, പിന്നോക്ക വിഭാഗ ക്ഷേമ വകുപ്പ്‌ മന്ത്രി”",
           "ml": "KPSC വസ്തുത (85-26 M, 2026): “പതിനാറാം കേരള നിയമസഭയിലെ പട്ടികജാതി പട്ടികവർഗ്ഗ, പിന്നോക്ക വിഭാഗ ക്ഷേമ വകുപ്പ്‌ മന്ത്രി” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -3149,8 +3341,8 @@
       "canonical_group_id": "cg-43fb897972",
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (167-2025 M, 2025): Answer to “2024 ജനുവരി 1 തിങ്കളാഴ്ച ആണ്‌. 2124 ജനുവരി 1 ഏത്‌ ദിവസമായിരിക്കും ?”",
-          "ml": "KPSC വസ്തുത (167-2025 M, 2025): “2024 ജനുവരി 1 തിങ്കളാഴ്ച ആണ്‌. 2124 ജനുവരി 1 ഏത്‌ ദിവസമായിരിക്കും ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Clocks, Calendars & Syllogism Reasoning): Answer to “If today is Monday, what day of the week will it be after 61 days?”",
+          "ml": "പാഠഭാഗ വസ്തുത (ക്ലോക്ക്, കലണ്ടർ, സിലോജിസം (മാനസിക ശേഷി)): “ഇന്ന് തിങ്കളാഴ്ചയാണെങ്കിൽ 61 ദിവസത്തിന് ശേഷം ഏത് ദിവസമായിരിക്കും?” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -3235,7 +3427,17 @@
       },
       "parse_confidence": 0.8899,
       "review_status": "verified",
-      "canonical_group_id": "cg-ecb5bf9262"
+      "canonical_group_id": "cg-ecb5bf9262",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 9 (p.56): “നിരകൾ ഡക്കാൻപീഠഭൂമിയുടെ വടക്കേ അതിരാകുന്നു. തെക്ക്‌ എന്നർത്ഥമുള്ള 'ദക്ഷിൺ' എന്ന സംസ്കൃത പദത്തിൽനിന്നാണ്‌ ഡക്കാൻ എന്ന പേരുണ്ടായത്‌. ൫ ഡക്കാൻപിീഠഭ…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 56): “നിരകൾ ഡക്കാൻപീഠഭൂമിയുടെ വടക്കേ അതിരാകുന്നു. തെക്ക്‌ എന്നർത്ഥമുള്ള 'ദക്ഷിൺ' എന്ന സംസ്കൃത പദത്തിൽനിന്നാണ്‌ ഡക്കാൻ എന്ന പേരുണ്ടായത്‌. ൫ ഡക്കാൻപിീഠഭ…”"
+        },
+        "B": {
+          "en": "SCERT Std 8 (p.63): “ക പൂർത്തിയാക്കുക. കിഴക്ക്‌ തെക്ക്‌ എസ്റ്റോണിയ വടക്ക്‌ കിഴക്ക്‌ വടക്ക്‌ കാലാവസ്ഥയും ജനജീവിതവും ആർട്ടിക്‌ കാലാവസ്ഥയും ഉപ ആർട്ടിക്‌ കാലാവസ്ഥയു മ മാണ…”",
+          "ml": "SCERT ക്ലാസ് 8 (പേജ് 63): “ക പൂർത്തിയാക്കുക. കിഴക്ക്‌ തെക്ക്‌ എസ്റ്റോണിയ വടക്ക്‌ കിഴക്ക്‌ വടക്ക്‌ കാലാവസ്ഥയും ജനജീവിതവും ആർട്ടിക്‌ കാലാവസ്ഥയും ഉപ ആർട്ടിക്‌ കാലാവസ്ഥയു മ മാണ…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q079",
@@ -3352,6 +3554,14 @@
         "A": {
           "en": "Verified PYQ fact (088/2022, 2022): Answer to “ഒരു ഫോട്ടോയിൽ ഒരു പുരുഷനെ ചൂണ്ടി ഒരു (Yl പറഞ്ഞു, “അവന്റെ സഹോദരന്റെ അച്ഛൻ എന്റെ മുത്തച്ഛന്റെ ഏക മകനാണ്‌.'' ഫോട്ടോയിലെ പുരുഷനുമ”",
           "ml": "KPSC വസ്തുത (088/2022, 2022): “ഒരു ഫോട്ടോയിൽ ഒരു പുരുഷനെ ചൂണ്ടി ഒരു (Yl പറഞ്ഞു, “അവന്റെ സഹോദരന്റെ അച്ഛൻ എന്റെ മുത്തച്ഛന്റെ ഏക മകനാണ്‌.'' ഫോട്ടോയിലെ പുരുഷനുമ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "SCERT Std 8 (p.14): “്ന മാതൃകാസ്ഥാനമെന്ന്‌ ഈ ക്ഷേത്രത്തെ വിശേഷിപ്പിക്കുകയും ചെയ്തു. സഹോദരൻ അയ്യപ്പൻ, മഹാകവി കുമാരനാശാൻ, ഡോ. പി. പൽപ്പു. ടി.കെ. മാധവൻ തുടങ്ങിയ പരിഷ്‌കർ…”",
+          "ml": "SCERT ക്ലാസ് 8 (പേജ് 14): “്ന മാതൃകാസ്ഥാനമെന്ന്‌ ഈ ക്ഷേത്രത്തെ വിശേഷിപ്പിക്കുകയും ചെയ്തു. സഹോദരൻ അയ്യപ്പൻ, മഹാകവി കുമാരനാശാൻ, ഡോ. പി. പൽപ്പു. ടി.കെ. മാധവൻ തുടങ്ങിയ പരിഷ്‌കർ…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.103): “പണവും സമ്പദ്‌വ്യവസ്ഥയും അമ്മേ, അമ്മ തന്ന പണം അച്ഛാ, ഞാൻ ഇന്ന്‌ വാങ്ങിയ ഉപയോഗിച്ച്‌ ഞാൻ പേനയുടെ വില 10 രൂപയും എന്റെ കൂട്ടുകാരന്‌ ഒരു പെൻസിലിന്റെ വ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 103): “പണവും സമ്പദ്‌വ്യവസ്ഥയും അമ്മേ, അമ്മ തന്ന പണം അച്ഛാ, ഞാൻ ഇന്ന്‌ വാങ്ങിയ ഉപയോഗിച്ച്‌ ഞാൻ പേനയുടെ വില 10 രൂപയും എന്റെ കൂട്ടുകാരന്‌ ഒരു പെൻസിലിന്റെ വ…”"
         }
       }
     },
@@ -3381,12 +3591,12 @@
       "final_answer": "C",
       "key_status": "unchanged",
       "topic_ids": [
-        "general-gk-world-history"
+        "indian-geography-agriculture-minerals"
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — called for. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 2: Gandhian Studies (pp. 32–62) (p.62) — “The Story of My Experiments with Truth Gandhi’s autobiography, The Story of My Experiments with Truth, completed in Gujarati in 1925, marks 100 years and r…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — called for. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 2: ഗാന്ധിയൻ പഠനം (പേജ് 32–62) (പേജ് 62) — “The Story of My Experiments with Truth Gandhi’s autobiography, The Story of My Experiments with Truth, completed in Gujarati in 1925, marks 100 years and r…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option C — called for. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 2: Gandhian Studies (pp. 32–62) (p.62) — “The Story of My Experiments with Truth Gandhi’s autobiography, The Story of My Experiments with Truth, completed in Gujarati in 1925, marks 100 years and r…” Key Concept (Indian Agriculture, Minerals & Transport Network): India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — called for. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 2: ഗാന്ധിയൻ പഠനം (പേജ് 32–62) (പേജ് 62) — “The Story of My Experiments with Truth Gandhi’s autobiography, The Story of My Experiments with Truth, completed in Gujarati in 1925, marks 100 years and r…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി)."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3401,6 +3611,14 @@
       "textbook_match_excerpt": "The Story of My Experiments with Truth Gandhi’s autobiography, The Story of My Experiments with Truth, completed in Gujarati in 1925, marks 100 years and remains a classic work. It reflects ",
       "canonical_group_id": "cg-db843e1ee5",
       "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 8 (p.89): “he fusion of male and female gametes is called sexual reproduction. The reproductive organs in the female include ovaries, oviducts and uterus. T…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 89): “he fusion of male and female gametes is called sexual reproduction. The reproductive organs in the female include ovaries, oviducts and uterus. T…”"
+        },
+        "B": {
+          "en": "Verified PYQ fact (160-2024, 2024): Answer to “choose the correctly spelled word from the options below. a) leafs B) beleive c) dissipline d) receive 99. Replace the underl”",
+          "ml": "KPSC വസ്തുത (160-2024, 2024): “choose the correctly spelled word from the options below. a) leafs B) beleive c) dissipline d) receive 99. Replace the underl” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
         "D": {
           "en": "Verified PYQ fact (021/2022, 2022): Answer to “Anjana her sick friend yesterday. കൂ”",
           "ml": "KPSC വസ്തുത (021/2022, 2022): “Anjana her sick friend yesterday. കൂ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -3433,12 +3651,12 @@
       "final_answer": "C",
       "key_status": "unchanged",
       "topic_ids": [
-        "general-gk-world-history"
+        "indian-geography-agriculture-minerals"
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — oneself. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 6: Gandhian Studies (pp. 156–186) (p.172) — “appeal to that goodness appropriately it will respond positively. And by appropriate appeal Gandhi meant nonviolent appeal. Satyagraha believes in convinci…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — oneself. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 6: ഗാന്ധിയൻ പഠനം (പേജ് 156–186) (പേജ് 172) — “appeal to that goodness appropriately it will respond positively. And by appropriate appeal Gandhi meant nonviolent appeal. Satyagraha believes in convinci…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option C — oneself. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 6: Gandhian Studies (pp. 156–186) (p.172) — “appeal to that goodness appropriately it will respond positively. And by appropriate appeal Gandhi meant nonviolent appeal. Satyagraha believes in convinci…” Key Concept (Indian Agriculture, Minerals & Transport Network): India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — oneself. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 6: ഗാന്ധിയൻ പഠനം (പേജ് 156–186) (പേജ് 172) — “appeal to that goodness appropriately it will respond positively. And by appropriate appeal Gandhi meant nonviolent appeal. Satyagraha believes in convinci…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി)."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3451,7 +3669,21 @@
         }
       ],
       "textbook_match_excerpt": "appeal to that goodness appropriately it will respond positively. And by appropriate appeal Gandhi meant nonviolent appeal. Satyagraha believes in convincing and converting the opponent and ",
-      "canonical_group_id": "cg-db09562b33"
+      "canonical_group_id": "cg-db09562b33",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 12 (p.82): “e asked Yudhisthira whether he had lost himself before staking her. Two contrary opinions were expressed in response to this question. One, that…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 82): “e asked Yudhisthira whether he had lost himself before staking her. Two contrary opinions were expressed in response to this question. One, that…”"
+        },
+        "B": {
+          "en": "NCERT Std 11 (p.50): “ould get adequate opportunity to defend herself or himself. To ensure a fair trial in courts, the Constitution has provided three rights: ± no pe…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 50): “ould get adequate opportunity to defend herself or himself. To ensure a fair trial in courts, the Constitution has provided three rights: ± no pe…”"
+        },
+        "D": {
+          "en": "NCERT Std 12 (p.50): “indicates that the Kushanas considered themselves godlike. Many Kushana rulers also adopted the title devaputra, or “son of god”, possibly inspi…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 50): “indicates that the Kushanas considered themselves godlike. Many Kushana rulers also adopted the title devaputra, or “son of god”, possibly inspi…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q084",
@@ -3497,7 +3729,13 @@
         }
       ],
       "textbook_match_excerpt": "All three temperature scales, Celsius, Fahrenheit and Kelvin are named in honour of the scientists who developed these scales. We can easily convert the temperature from Celsius scale to Kel",
-      "canonical_group_id": "cg-b2e04ec004"
+      "canonical_group_id": "cg-b2e04ec004",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 11 (p.164): “ntaining peace during local tensions or crises. The volunteers also organized awareness campaigns, workshops, and peace marches to spread Gandhia…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 164): “ntaining peace during local tensions or crises. The volunteers also organized awareness campaigns, workshops, and peace marches to spread Gandhia…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q085",
@@ -3577,20 +3815,20 @@
       "final_answer": "A",
       "key_status": "unchanged",
       "topic_ids": [
-        "general-gk-world-history"
+        "indian-geography-agriculture-minerals"
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — i only. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — i only. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option A — i only. Key Concept (Indian Agriculture, Minerals & Transport Network): India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — i only. പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി)."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "canonical_group_id": "cg-447900b47f",
       "distractor_notes": {
         "D": {
-          "en": "Verified PYQ fact (91/26 - M, 2026): Answer to “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ”",
-          "ml": "KPSC വസ്തുത (91/26 - M, 2026): “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Human Physiology, Vitamins & Deficiency Diseases): Answer to “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ”",
+          "ml": "പാഠഭാഗ വസ്തുത (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -3683,7 +3921,17 @@
         }
       ],
       "textbook_match_excerpt": "Exercises 1. Write in your own words two or more sentences of what you understand by the word ‘marginalisation’. 2. List two reasons why Adivasis are becoming increasingly marginalised. 3. W",
-      "canonical_group_id": "cg-cd781abc7d"
+      "canonical_group_id": "cg-cd781abc7d",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 8 (p.28): “n: Religious freedom is provided to all citizens. Every person has the right to practise, profess and propagate the religion of their choice. 5.…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 28): “n: Religious freedom is provided to all citizens. Every person has the right to practise, profess and propagate the religion of their choice. 5.…”"
+        },
+        "D": {
+          "en": "NCERT Std 8 (p.193): “Activity 13.8 using a laser torch. Her teacher advised her not to do so. Can you explain the basis of the teacher’s advise? 12. Explain how you…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 193): “Activity 13.8 using a laser torch. Her teacher advised her not to do so. Can you explain the basis of the teacher’s advise? 12. Explain how you…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q090",
@@ -3720,7 +3968,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9099234384"
+      "canonical_group_id": "cg-9099234384",
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 8 (p.76): “n’ by your peers. So, often, you end up feeling that you are ‘not with it’ – as if what you say, feel and think and how you act are not quite rig…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 76): “n’ by your peers. So, often, you end up feeling that you are ‘not with it’ – as if what you say, feel and think and how you act are not quite rig…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q091",
@@ -3951,7 +4205,13 @@
       },
       "parse_confidence": 0.8621,
       "review_status": "verified",
-      "canonical_group_id": "cg-9834cd78c4"
+      "canonical_group_id": "cg-9834cd78c4",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.71): “ിടിത്തം വൈദ്യുത ചാലകം കാന്തസൂചിയുടെ താഴെയായി ക്രമീക മേഖലയിൽ തുടർന്നുണ്ടായ മുന്നേറ്റങ്ങൾക്ക്‌ തുടക്കം രിച്ച്‌ പരീക്ഷണം ആവർത്തിക്കുക. € കറന്റ്‌ A യ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 71): “ിടിത്തം വൈദ്യുത ചാലകം കാന്തസൂചിയുടെ താഴെയായി ക്രമീക മേഖലയിൽ തുടർന്നുണ്ടായ മുന്നേറ്റങ്ങൾക്ക്‌ തുടക്കം രിച്ച്‌ പരീക്ഷണം ആവർത്തിക്കുക. € കറന്റ്‌ A യ…”"
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q097",
@@ -4025,7 +4285,13 @@
       },
       "parse_confidence": 0.8599,
       "review_status": "verified",
-      "canonical_group_id": "cg-76c604ab50"
+      "canonical_group_id": "cg-76c604ab50",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (128/2025 M, 2025): Answer to “അയയ്ക്കുന്നയാൾ എന്നർത്ഥം വരുന്ന പദം ഏത്‌ ?”",
+          "ml": "KPSC വസ്തുത (128/2025 M, 2025): “അയയ്ക്കുന്നയാൾ എന്നർത്ഥം വരുന്ന പദം ഏത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2026-085-m-q099",
@@ -4064,9 +4330,17 @@
       "review_status": "verified",
       "canonical_group_id": "cg-f9d5a183dc",
       "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 9 (p.8): “ഇത്തരം ഉപകരണങ്ങൾ അക്കാലത്തെ മനുഷ്യർ എന്തൊക്കെ ആവശ്യങ്ങൾ ക്കായി ഉപയോഗിച്ചിട്ടുണ്ടാകും? © മൃഗങ്ങളിൽ നിന്ന്‌ രക്ഷനേടാൻ € വേട്ടയാടാൻ ൫ മേല്ലറഞ്ഞ ആവശ്…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 8): “ഇത്തരം ഉപകരണങ്ങൾ അക്കാലത്തെ മനുഷ്യർ എന്തൊക്കെ ആവശ്യങ്ങൾ ക്കായി ഉപയോഗിച്ചിട്ടുണ്ടാകും? © മൃഗങ്ങളിൽ നിന്ന്‌ രക്ഷനേടാൻ € വേട്ടയാടാൻ ൫ മേല്ലറഞ്ഞ ആവശ്…”"
+        },
         "B": {
           "en": "Verified PYQ fact (PYQ-2022 (12+ KPSC Papers), 2022): Answer to “[133/2022 · Kerala PSC Exam] അലിംഗ ബഹുവചനത്തിന് ഉദാഹരണം ഏത് ?”",
           "ml": "KPSC വസ്തുത (PYQ-2022 (12+ KPSC Papers), 2022): “[133/2022 · Kerala PSC Exam] അലിംഗ ബഹുവചനത്തിന് ഉദാഹരണം ഏത് ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.119): “പണമിടപാടുകാർ 8.04 3.65 4.43 സുഹൃത്തുക്കൾ, ബന്ധുക്കൾ 7.85 6.79 2.99 Source: Kerala Economy 2023 Vol.4 No.1 © 2019-21 കാലയളവിൽ ബാങ്കുകളിൽ നിന്നുള്…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 119): “പണമിടപാടുകാർ 8.04 3.65 4.43 സുഹൃത്തുക്കൾ, ബന്ധുക്കൾ 7.85 6.79 2.99 Source: Kerala Economy 2023 Vol.4 No.1 © 2019-21 കാലയളവിൽ ബാങ്കുകളിൽ നിന്നുള്…”"
         }
       }
     },

@@ -61,7 +61,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ebc8ea7b2a"
+      "canonical_group_id": "cg-ebc8ea7b2a",
+      "distractor_notes": {
+        "D": {
+          "en": "NCERT Std 11 (p.120): “6 Lok Sabha The Lok Sabha and the State Legislative Assemblies are directly elected by the people. For the purpose of election, the entire countr…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 120): “6 Lok Sabha The Lok Sabha and the State Legislative Assemblies are directly elected by the people. For the purpose of election, the entire countr…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q002",
@@ -110,12 +116,12 @@
       "canonical_group_id": "cg-0ea7763086",
       "distractor_notes": {
         "B": {
-          "en": "Verified PYQ fact (PYQ-2024 (12+ KPSC Papers), 2024): Answer to “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ”",
-          "ml": "KPSC വസ്തുത (PYQ-2024 (12+ KPSC Papers), 2024): “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Malayalam Grammar: Sandhi, Samasam, Vakya Shuddhi & Usage): Answer to “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ”",
+          "ml": "പാഠഭാഗ വസ്തുത (മലയാള വ്യാകരണം: സന്ധി, സമാസം, വാക്യശുദ്ധി, പദപ്രയോഗം): “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ” എന്നതിന്റെ ഉത്തരം."
         },
         "C": {
-          "en": "Verified PYQ fact (114/2025, 2025): Answer to “Consider the following statements regarding capital market conditions and capital structure : (i) Capital market conditions h”",
-          "ml": "KPSC വസ്തുത (114/2025, 2025): “Consider the following statements regarding capital market conditions and capital structure : (i) Capital market conditions h” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (78/2025, 2025): Answer to “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of”",
+          "ml": "KPSC വസ്തുത (78/2025, 2025): “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         },
         "D": {
           "en": "Verified PYQ fact (071/2026, 2026): Answer to “The sketch prepared during reconnaissance survey is known as: (i) hand sketch (ii) index sketch (iii) rough sketch (iv) key p”",
@@ -171,12 +177,16 @@
       "canonical_group_id": "cg-f293b5e7a8",
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (071/2026, 2026): Answer to “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these”",
-          "ml": "KPSC വസ്തുത (071/2026, 2026): “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Indian Agriculture, Minerals & Transport Network): Answer to “Which of the following statements is/are correct about Non-Banking Financial Companies (NBFCs) in India? (i) NBFCs cannot acc”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): “ഇന്ത്യയിലെ നോൺ-ബാങ്കിംഗ്‌ ഫിനാൻഷ്യൽ കമ്പനികളെ (NBFCs) കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? ദ) വാണിജ” എന്നതിന്റെ ഉത്തരം."
         },
         "B": {
-          "en": "Verified PYQ fact (114/2025, 2025): Answer to “Consider the following statements regarding capital market conditions and capital structure : (i) Capital market conditions h”",
-          "ml": "KPSC വസ്തുത (114/2025, 2025): “Consider the following statements regarding capital market conditions and capital structure : (i) Capital market conditions h” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (78/2025, 2025): Answer to “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of”",
+          "ml": "KPSC വസ്തുത (78/2025, 2025): “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (158-2025, 2025): Answer to “Select the correct statements from the following : (i) Wave number of MW radiation is higher than IR radiation (ii) Wave leng”",
+          "ml": "KPSC വസ്തുത (158-2025, 2025): “Select the correct statements from the following : (i) Wave number of MW radiation is higher than IR radiation (ii) Wave leng” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
       }
     },
@@ -317,7 +327,17 @@
         }
       ],
       "textbook_match_excerpt": "These two buildings of the Central Secretariat, the South Block and North Block were built during the 1930s. The photo on the left is of the South Block which houses the Prime Minister’s Off",
-      "canonical_group_id": "cg-aa2a34aeac"
+      "canonical_group_id": "cg-aa2a34aeac",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 10 (p.15): “s for balanced resource planning at the national, state, regional and local levels. Prepare a list of resources found in your state and also iden…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 15): “s for balanced resource planning at the national, state, regional and local levels. Prepare a list of resources found in your state and also iden…”"
+        },
+        "B": {
+          "en": "NCERT Std 11 (p.19): “environment is absolutely essential for sustainable development. Reprint 2026-27…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 19): “environment is absolutely essential for sustainable development. Reprint 2026-27…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q007",
@@ -418,8 +438,8 @@
       "canonical_group_id": "cg-df392fb469",
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (071/2026, 2026): Answer to “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these”",
-          "ml": "KPSC വസ്തുത (071/2026, 2026): “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Indian Agriculture, Minerals & Transport Network): Answer to “Which of the following statements is/are correct about Non-Banking Financial Companies (NBFCs) in India? (i) NBFCs cannot acc”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): “ഇന്ത്യയിലെ നോൺ-ബാങ്കിംഗ്‌ ഫിനാൻഷ്യൽ കമ്പനികളെ (NBFCs) കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? ദ) വാണിജ” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -459,7 +479,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-fc70289947"
+      "canonical_group_id": "cg-fc70289947",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 12 (p.6): “Professor Sunil Khilnani and Dr. Mahesh Rangarajan – to read an early draft of this text for accuracy and non-partisan treatment of the subject.…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 6): “Professor Sunil Khilnani and Dr. Mahesh Rangarajan – to read an early draft of this text for accuracy and non-partisan treatment of the subject.…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q010",
@@ -509,8 +535,8 @@
       "canonical_group_id": "cg-cfda920070",
       "distractor_notes": {
         "C": {
-          "en": "Verified PYQ fact (071/2026, 2026): Answer to “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these”",
-          "ml": "KPSC വസ്തുത (071/2026, 2026): “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Indian Agriculture, Minerals & Transport Network): Answer to “Which of the following statements is/are correct about Non-Banking Financial Companies (NBFCs) in India? (i) NBFCs cannot acc”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): “ഇന്ത്യയിലെ നോൺ-ബാങ്കിംഗ്‌ ഫിനാൻഷ്യൽ കമ്പനികളെ (NBFCs) കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? ദ) വാണിജ” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -562,8 +588,8 @@
       "canonical_group_id": "cg-003d15bae7",
       "distractor_notes": {
         "C": {
-          "en": "Verified PYQ fact (071/2026, 2026): Answer to “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these”",
-          "ml": "KPSC വസ്തുത (071/2026, 2026): “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Indian Agriculture, Minerals & Transport Network): Answer to “Which of the following statements is/are correct about Non-Banking Financial Companies (NBFCs) in India? (i) NBFCs cannot acc”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): “ഇന്ത്യയിലെ നോൺ-ബാങ്കിംഗ്‌ ഫിനാൻഷ്യൽ കമ്പനികളെ (NBFCs) കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? ദ) വാണിജ” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -698,8 +724,8 @@
       "canonical_group_id": "cg-6709c5d116",
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (071/2026, 2026): Answer to “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these”",
-          "ml": "KPSC വസ്തുത (071/2026, 2026): “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Indian Agriculture, Minerals & Transport Network): Answer to “Which of the following statements is/are correct about Non-Banking Financial Companies (NBFCs) in India? (i) NBFCs cannot acc”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): “ഇന്ത്യയിലെ നോൺ-ബാങ്കിംഗ്‌ ഫിനാൻഷ്യൽ കമ്പനികളെ (NBFCs) കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? ദ) വാണിജ” എന്നതിന്റെ ഉത്തരം."
         },
         "B": {
           "en": "Verified PYQ fact (41/2026, 2026): Answer to “Which of the following are causes of material usage variance? (i) Poor quality of materials (ii) Inefficient use of materials”",
@@ -754,8 +780,8 @@
       "canonical_group_id": "cg-5a583ba8d1",
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (071/2026, 2026): Answer to “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these”",
-          "ml": "KPSC വസ്തുത (071/2026, 2026): “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Indian Agriculture, Minerals & Transport Network): Answer to “Which of the following statements is/are correct about Non-Banking Financial Companies (NBFCs) in India? (i) NBFCs cannot acc”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): “ഇന്ത്യയിലെ നോൺ-ബാങ്കിംഗ്‌ ഫിനാൻഷ്യൽ കമ്പനികളെ (NBFCs) കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? ദ) വാണിജ” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -807,8 +833,8 @@
       "canonical_group_id": "cg-4cbc2b4abc",
       "distractor_notes": {
         "B": {
-          "en": "Verified PYQ fact (071/2026, 2026): Answer to “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these”",
-          "ml": "KPSC വസ്തുത (071/2026, 2026): “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Indian Agriculture, Minerals & Transport Network): Answer to “Which of the following statements is/are correct about Non-Banking Financial Companies (NBFCs) in India? (i) NBFCs cannot acc”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): “ഇന്ത്യയിലെ നോൺ-ബാങ്കിംഗ്‌ ഫിനാൻഷ്യൽ കമ്പനികളെ (NBFCs) കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? ദ) വാണിജ” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -860,12 +886,12 @@
       "canonical_group_id": "cg-f8f3b4df62",
       "distractor_notes": {
         "C": {
-          "en": "Verified PYQ fact (069/2026 M, 2026): Answer to “Which of the following statement(s) correctly reflect(s) the Goods and Services Tax (GST) structure in India? (i) The GST Cou”",
-          "ml": "KPSC വസ്തുത (069/2026 M, 2026): “ഇന്ത്യയിലെ ചരക്ക്‌ സേവന നികുതി (GST) ഘടനയെക്കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? G) GST കയൺസിലിന്‌ ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Fundamental Rights, Writs, DPSP & Fundamental Duties): Answer to “Which of the following statement(s) correctly reflect(s) the Goods and Services Tax (GST) structure in India? (i) The GST Cou”",
+          "ml": "പാഠഭാഗ വസ്തുത (മൗലികാവകാശങ്ങൾ, റിട്ടുകൾ, നിർദ്ദേശക തത്വങ്ങൾ, മൗലിക കടമകൾ): “ഇന്ത്യയിലെ ചരക്ക്‌ സേവന നികുതി (GST) ഘടനയെക്കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? G) GST കയൺസിലിന്‌ ” എന്നതിന്റെ ഉത്തരം."
         },
         "D": {
-          "en": "Verified PYQ fact (114/2025, 2025): Answer to “Consider the following statements regarding capital market conditions and capital structure : (i) Capital market conditions h”",
-          "ml": "KPSC വസ്തുത (114/2025, 2025): “Consider the following statements regarding capital market conditions and capital structure : (i) Capital market conditions h” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (78/2025, 2025): Answer to “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of”",
+          "ml": "KPSC വസ്തുത (78/2025, 2025): “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
       }
     },
@@ -1052,7 +1078,21 @@
         }
       ],
       "textbook_match_excerpt": "Other Indian Projects We have projects to study not only about the Moon but about the other celestial bodies also. Mission Objective Mangalyaan Mars expedition Aditya L1 Solar expedition Gag",
-      "canonical_group_id": "cg-18f8bb2404"
+      "canonical_group_id": "cg-18f8bb2404",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.55): “Imagination Sociology Sociology is the scientific study of society. Sociology can observe, analyse and interpret relationships, social instituti…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 55): “Imagination Sociology Sociology is the scientific study of society. Sociology can observe, analyse and interpret relationships, social instituti…”"
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.90): “, stems and leaves, it is convenient to study the transverse sections of the mature zones of these organs. 6.3.1 Dicotyledonous Root Look at Figu…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 90): “, stems and leaves, it is convenient to study the transverse sections of the mature zones of these organs. 6.3.1 Dicotyledonous Root Look at Figu…”"
+        },
+        "D": {
+          "en": "SCERT Std 7 (p.83): “m quality should be ensured. How can we detect food adulteration? Let’s examine some food items. Adulteration in Honey Which one of the following…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 83): “m quality should be ensured. How can we detect food adulteration? Let’s examine some food items. Adulteration in Honey Which one of the following…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q022",
@@ -1192,9 +1232,17 @@
       "textbook_match_excerpt": "is highly damaging to organisms, for example, it is known to cause skin cancer in human beings. Ozone at the higher levels of the atmosphere is a product of UV radiation acting on oxygen (O2",
       "canonical_group_id": "cg-b76e4fba65",
       "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.248): “AA), and to other natural and synthetic compounds having certain growth regulating properties. They are generally produced by the growing apices…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 248): “AA), and to other natural and synthetic compounds having certain growth regulating properties. They are generally produced by the growing apices…”"
+        },
         "B": {
           "en": "Verified PYQ fact (075/2021, 2021): Answer to “Isohalines are lines joining places having equal”",
           "ml": "KPSC വസ്തുത (075/2021, 2021): “Isohalines are lines joining places having equal” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.201): “L NUTRITION is available in soil. Thus, nitrogen is a limiting nutrient for both natural and agricultural eco-systems. Nitrogen exists as two nit…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 201): “L NUTRITION is available in soil. Thus, nitrogen is a limiting nutrient for both natural and agricultural eco-systems. Nitrogen exists as two nit…”"
         }
       }
     },
@@ -1235,13 +1283,17 @@
       "review_status": "verified",
       "canonical_group_id": "cg-c87137bd4f",
       "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (136-2025, 2025): Answer to “Star gazing occurs due to the deficiency of”",
+          "ml": "KPSC വസ്തുത (136-2025, 2025): “Star gazing occurs due to the deficiency of” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
         "B": {
-          "en": "Verified PYQ fact (127/24 M, 2024): Answer to “Which among the following is not a fat soluble vitamin ?”",
-          "ml": "KPSC വസ്തുത (127/24 M, 2024): “Which among the following is not a fat soluble vitamin ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (88-2024, 2024): Answer to “ഗാമാ ടോക്കോഫെറോൾ (Gamma tocopherol) എന്നറിയപ്പെടുന്ന വിറ്റാമിൻ ഏത്‌ ?”",
+          "ml": "KPSC വസ്തുത (88-2024, 2024): “ഗാമാ ടോക്കോഫെറോൾ (Gamma tocopherol) എന്നറിയപ്പെടുന്ന വിറ്റാമിൻ ഏത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         },
         "C": {
-          "en": "Verified PYQ fact (007/2025, 2025): Answer to “Calbindin formation is induced by”",
-          "ml": "KPSC വസ്തുത (007/2025, 2025): “Calbindin formation is induced by” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (101 - 2024, 2024): Answer to “Which vitamin is involved in the regulation of calcium and phosphorus homeostasis in the body?”",
+          "ml": "KPSC വസ്തുത (101 - 2024, 2024): “Which vitamin is involved in the regulation of calcium and phosphorus homeostasis in the body?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
       }
     },
@@ -1292,16 +1344,16 @@
       "canonical_group_id": "cg-2e34645efd",
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (071/2026, 2026): Answer to “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these”",
-          "ml": "KPSC വസ്തുത (071/2026, 2026): “The main object of surveying is : (i) Preparation of plan (ii) Preparation of map (iii) Both (i) and (ii) (iv) None of these” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Indian Agriculture, Minerals & Transport Network): Answer to “Which of the following statements is/are correct about Non-Banking Financial Companies (NBFCs) in India? (i) NBFCs cannot acc”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): “ഇന്ത്യയിലെ നോൺ-ബാങ്കിംഗ്‌ ഫിനാൻഷ്യൽ കമ്പനികളെ (NBFCs) കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? ദ) വാണിജ” എന്നതിന്റെ ഉത്തരം."
         },
         "C": {
-          "en": "Verified PYQ fact (114/2025, 2025): Answer to “Consider the following statements regarding capital market conditions and capital structure : (i) Capital market conditions h”",
-          "ml": "KPSC വസ്തുത (114/2025, 2025): “Consider the following statements regarding capital market conditions and capital structure : (i) Capital market conditions h” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (78/2025, 2025): Answer to “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of”",
+          "ml": "KPSC വസ്തുത (78/2025, 2025): “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         },
         "D": {
-          "en": "Verified PYQ fact (163-2025, 2025): Answer to “Consider the following statements about Fundamental Rights and Directive Principles of State Policy : (i) Both are enforceabl”",
-          "ml": "KPSC വസ്തുത (163-2025, 2025): “Consider the following statements about Fundamental Rights and Directive Principles of State Policy : (i) Both are enforceabl” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (169/2025, 2025): Answer to “Presently GIFT tilapia is being successfully produced and farmed in out country. Which of the following statements are true r”",
+          "ml": "KPSC വസ്തുത (169/2025, 2025): “Presently GIFT tilapia is being successfully produced and farmed in out country. Which of the following statements are true r” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
       }
     },
@@ -1349,7 +1401,13 @@
         }
       ],
       "textbook_match_excerpt": "Indian Society The principal reasons for the decline in the death rate after 1921 were increased levels of control over famines and epidemic diseases. The latter cause was perhaps the most i",
-      "canonical_group_id": "cg-bd4d7bfa61"
+      "canonical_group_id": "cg-bd4d7bfa61",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 7 (p.23): “that his wheat fields were spoiled by a fungus. He wants to know if fungi cause diseases also. Paheli told him that many fungi like yeast and mus…”",
+          "ml": "NCERT ക്ലാസ് 7 (പേജ് 23): “that his wheat fields were spoiled by a fungus. He wants to know if fungi cause diseases also. Paheli told him that many fungi like yeast and mus…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q028",
@@ -1395,7 +1453,21 @@
         }
       ],
       "textbook_match_excerpt": "Chapter 3 : Computer System Organisation File management: It deals with the way data and programs are stored, organised and accessed on storage devices like hard disks, SSDs or pen drives. T",
-      "canonical_group_id": "cg-b3f2e441e2"
+      "canonical_group_id": "cg-b3f2e441e2",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.69): “a high level language (HLL) is known as source code. Translation Once the source code is prepared, it should be translated using the appropriate…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 69): “a high level language (HLL) is known as source code. Translation Once the source code is prepared, it should be translated using the appropriate…”"
+        },
+        "B": {
+          "en": "SCERT Std 11 (p.66): “tput routines), to produce one complete executable program. The loader is a component of the operating system (OS) that takes the final, complete…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 66): “tput routines), to produce one complete executable program. The loader is a component of the operating system (OS) that takes the final, complete…”"
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.15): “was introduced. Assembly language uses mnemonic codes or symbolic instructions such as ADD, SUB, and MOV instead of binary numbers. This made pr…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 15): “was introduced. Assembly language uses mnemonic codes or symbolic instructions such as ADD, SUB, and MOV instead of binary numbers. This made pr…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q029",
@@ -1441,7 +1513,17 @@
         }
       ],
       "textbook_match_excerpt": "132 BIOLOGY the membrane. An improved model of the structure of cell membrane was proposed by Singer and Nicolson (1972) widely accepted as fluid mosaic model (Figure 8.4). According to this",
-      "canonical_group_id": "cg-2b782e96df"
+      "canonical_group_id": "cg-2b782e96df",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 10 (p.87): “ational economy than all other means of transport put together. However, rail transport suffers from certain problems as well. Many passengers tr…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 87): “ational economy than all other means of transport put together. However, rail transport suffers from certain problems as well. Many passengers tr…”"
+        },
+        "D": {
+          "en": "SCERT Std 12 (p.87): “valid, the browser starts an encrypted session. 87…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 87): “valid, the browser starts an encrypted session. 87…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q030",
@@ -1582,12 +1664,12 @@
       "canonical_group_id": "cg-bdee4f746b",
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (114/2025, 2025): Answer to “Consider the following statements regarding capital market conditions and capital structure : (i) Capital market conditions h”",
-          "ml": "KPSC വസ്തുത (114/2025, 2025): “Consider the following statements regarding capital market conditions and capital structure : (i) Capital market conditions h” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (78/2025, 2025): Answer to “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of”",
+          "ml": "KPSC വസ്തുത (78/2025, 2025): “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         },
         "D": {
-          "en": "Verified PYQ fact (PYQ-2024 (12+ KPSC Papers), 2024): Answer to “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ”",
-          "ml": "KPSC വസ്തുത (PYQ-2024 (12+ KPSC Papers), 2024): “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Malayalam Grammar: Sandhi, Samasam, Vakya Shuddhi & Usage): Answer to “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ”",
+          "ml": "പാഠഭാഗ വസ്തുത (മലയാള വ്യാകരണം: സന്ധി, സമാസം, വാക്യശുദ്ധി, പദപ്രയോഗം): “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -1746,16 +1828,16 @@
       "canonical_group_id": "cg-174d821dab",
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (114/2025, 2025): Answer to “Consider the following statements regarding capital market conditions and capital structure : (i) Capital market conditions h”",
-          "ml": "KPSC വസ്തുത (114/2025, 2025): “Consider the following statements regarding capital market conditions and capital structure : (i) Capital market conditions h” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (78/2025, 2025): Answer to “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of”",
+          "ml": "KPSC വസ്തുത (78/2025, 2025): “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         },
         "B": {
           "en": "Verified PYQ fact (071/2026, 2026): Answer to “Which among the following components are part of Diversion Head work? (i) Barrage (ii) Scouring sluices (iii) Silt excluder (”",
           "ml": "KPSC വസ്തുത (071/2026, 2026): “Which among the following components are part of Diversion Head work? (i) Barrage (ii) Scouring sluices (iii) Silt excluder (” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         },
         "C": {
-          "en": "Verified PYQ fact (PYQ-2024 (12+ KPSC Papers), 2024): Answer to “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ”",
-          "ml": "KPSC വസ്തുത (PYQ-2024 (12+ KPSC Papers), 2024): “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Malayalam Grammar: Sandhi, Samasam, Vakya Shuddhi & Usage): Answer to “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ”",
+          "ml": "പാഠഭാഗ വസ്തുത (മലയാള വ്യാകരണം: സന്ധി, സമാസം, വാക്യശുദ്ധി, പദപ്രയോഗം): “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -1846,7 +1928,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9a3923aec3"
+      "canonical_group_id": "cg-9a3923aec3",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.24): “PHYSICS 1.6.1 Checking the Dimensional Consistency of Equations The magnitudes of physical quantities may be added together or subtracted from o…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 24): “PHYSICS 1.6.1 Checking the Dimensional Consistency of Equations The magnitudes of physical quantities may be added together or subtracted from o…”"
+        },
+        "C": {
+          "en": "SCERT Std 12 (p.76): “the expense of the other. The object of going to court is to win a case for the client. A judicial fiat often may not provide justice to an aggri…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 76): “the expense of the other. The object of going to court is to win a case for the client. A judicial fiat often may not provide justice to an aggri…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q038",
@@ -1883,7 +1975,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-5291dd3c0a"
+      "canonical_group_id": "cg-5291dd3c0a",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 10 (p.22): “ve through economic measures. 2.3 A New Conservatism after 1815 New words Following the defeat of Napoleon in 1815, European governments were dri…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 22): “ve through economic measures. 2.3 A New Conservatism after 1815 New words Following the defeat of Napoleon in 1815, European governments were dri…”"
+        },
+        "D": {
+          "en": "SCERT Std 11 (p.24): “PHYSICS 1.6.1 Checking the Dimensional Consistency of Equations The magnitudes of physical quantities may be added together or subtracted from o…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 24): “PHYSICS 1.6.1 Checking the Dimensional Consistency of Equations The magnitudes of physical quantities may be added together or subtracted from o…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q039",
@@ -1929,7 +2031,21 @@
         }
       ],
       "textbook_match_excerpt": "PATHS TO MODERNISATION 167 He criticised Indians for being cruel to their own people and subservient to the British. Such arguments carried a powerful appeal as ordinary Chinese could see th",
-      "canonical_group_id": "cg-694365bf8e"
+      "canonical_group_id": "cg-694365bf8e",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 12 (p.141): “verty line opportunities TRYSEM Provide technical skills to Youths from families below rural youth the poverty line LLP Improve conditions the ec…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 141): “verty line opportunities TRYSEM Provide technical skills to Youths from families below rural youth the poverty line LLP Improve conditions the ec…”"
+        },
+        "C": {
+          "en": "NCERT Std 11 (p.12): “the physical environment of the earth, human activities and their interactive relationships. Therefore, a pertinent question you can ask at this…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 12): “the physical environment of the earth, human activities and their interactive relationships. Therefore, a pertinent question you can ask at this…”"
+        },
+        "D": {
+          "en": "SCERT Std 11 (p.255): “before sharing content online, protect personal information, use strong passwords, adjust privacy settings on social media, verify information b…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 255): “before sharing content online, protect personal information, use strong passwords, adjust privacy settings on social media, verify information b…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q040",
@@ -1966,7 +2082,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-06dc0be497"
+      "canonical_group_id": "cg-06dc0be497",
+      "distractor_notes": {
+        "D": {
+          "en": "NCERT Std 12 (p.54): “ction. The two-person economy described above can be looked at from another angle. You may perhaps find it surprising that the economy uses money…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 54): “ction. The two-person economy described above can be looked at from another angle. You may perhaps find it surprising that the economy uses money…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q042",
@@ -2111,7 +2233,13 @@
         }
       ],
       "textbook_match_excerpt": "Read the testimonial below… “Those days, no women acted in dramas. The society didn’t approve this. Yet, I took the decision to act in drama... We performed plays in many places of North Mal",
-      "canonical_group_id": "cg-010a88a7e7"
+      "canonical_group_id": "cg-010a88a7e7",
+      "distractor_notes": {
+        "B": {
+          "en": "Lesson Fact (Ratio, Averages, Time & Work, and Time-Speed-Distance): Answer to “A finishes a job in 12 days and B in 24 days. Working together, how many days?”",
+          "ml": "പാഠഭാഗ വസ്തുത (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): “A ഒരു ജോലി 12 ദിവസത്തിലും B 24 ദിവസത്തിലും തീർത്താൽ ഇരുവരും ചേർന്ന് എത്ര ദിവസത്തിൽ തീർക്കും?” എന്നതിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q045",
@@ -2203,7 +2331,13 @@
         }
       ],
       "textbook_match_excerpt": "and imports nearly halved between 1928 and 1934. As international prices crashed, prices in India also plunged. Between 1928 and 1934, wheat prices in India fell by 50 per cent. Peasants and",
-      "canonical_group_id": "cg-76596f4468"
+      "canonical_group_id": "cg-76596f4468",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 5 (p.22): “in the village. How about composing and singing a song at this time? Shall we compose a song titled ‘My Village’? Write a song covering the villa…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 22): “in the village. How about composing and singing a song at this time? Shall we compose a song titled ‘My Village’? Write a song covering the villa…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q047",
@@ -2240,7 +2374,21 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-44e0d2210b"
+      "canonical_group_id": "cg-44e0d2210b",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 7 (p.97): “ntion if necessary. For Further Reading Smoking and Health Issues Smoking impairs the functioning of lungs. Carbon, tar, and other toxic substanc…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 97): “ntion if necessary. For Further Reading Smoking and Health Issues Smoking impairs the functioning of lungs. Carbon, tar, and other toxic substanc…”"
+        },
+        "C": {
+          "en": "NCERT Std 11 (p.21): “guage, similar to Hebrew, became widely spoken after 1000 BCE. It is still spoken in parts of Iraq. Archaeology in Mesopotamia began in the 1840s…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 21): “guage, similar to Hebrew, became widely spoken after 1000 BCE. It is still spoken in parts of Iraq. Archaeology in Mesopotamia began in the 1840s…”"
+        },
+        "D": {
+          "en": "NCERT Std 10 (p.31): “Near them is Bismarck. This monumental work (2.7m x 2.7m) was completed and presented by the artist to Bismarck on the latter’s 70th birthday in…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 31): “Near them is Bismarck. This monumental work (2.7m x 2.7m) was completed and presented by the artist to Bismarck on the latter’s 70th birthday in…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q048",
@@ -2323,7 +2471,13 @@
         }
       ],
       "textbook_match_excerpt": "Patterns in Life: Diversity and Classification 251 (vi) If classification were based only on habitat, which organisms might be incorrectly grouped together? Explain the scientific consequenc",
-      "canonical_group_id": "cg-cb0f4b677d"
+      "canonical_group_id": "cg-cb0f4b677d",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 8 (p.74): “f Madhavji. They sit near the Tawa What would happen if we had no wood? Is there any alternative available to wood? I know that paper is one of t…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 74): “f Madhavji. They sit near the Tawa What would happen if we had no wood? Is there any alternative available to wood? I know that paper is one of t…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q050",
@@ -2370,7 +2524,17 @@
         }
       ],
       "textbook_match_excerpt": "and other household chores. Often, he helps my grandmother prepare food for us all. Exploring Society: India and Beyond Governance and Democracy Grandmother always has all sorts of interesti",
-      "canonical_group_id": "cg-5abfb70512"
+      "canonical_group_id": "cg-5abfb70512",
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 7 (p.76): “i wants to know why we yawn when we are sleepy or drowsy. day. Can you say in which activity, the rate of breathing will be the slowest and in wh…”",
+          "ml": "NCERT ക്ലാസ് 7 (പേജ് 76): “i wants to know why we yawn when we are sleepy or drowsy. day. Can you say in which activity, the rate of breathing will be the slowest and in wh…”"
+        },
+        "D": {
+          "en": "NCERT Std 7 (p.35): “A pleasant, breezy weather may make one cheerful and even plan for an outing. Weather can change dramatically from day to day. However, the avera…”",
+          "ml": "NCERT ക്ലാസ് 7 (പേജ് 35): “A pleasant, breezy weather may make one cheerful and even plan for an outing. Weather can change dramatically from day to day. However, the avera…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q051",
@@ -2418,6 +2582,14 @@
       "textbook_match_excerpt": "As the above example shows, the role of citizens is crucial in helping Parliament frame different concerns that people might have into laws. From establishing the need for a new law to its b",
       "canonical_group_id": "cg-684ed2b189",
       "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 6 (p.33): “pons and tools Fertility resulting from proximity to the Ganges Factors that and its tributaries contributed to the growth of Magadha Progress in…”",
+          "ml": "SCERT ക്ലാസ് 6 (പേജ് 33): “pons and tools Fertility resulting from proximity to the Ganges Factors that and its tributaries contributed to the growth of Magadha Progress in…”"
+        },
+        "B": {
+          "en": "SCERT Std 6 (p.32): “is known as the 'Second Magadha Rose to Prominence In the 6th century BCE, among the sixteen Magadha became a prominent force. Observe Map 2.2 an…”",
+          "ml": "SCERT ക്ലാസ് 6 (പേജ് 32): “is known as the 'Second Magadha Rose to Prominence In the 6th century BCE, among the sixteen Magadha became a prominent force. Observe Map 2.2 an…”"
+        },
         "D": {
           "en": "Verified PYQ fact (146-2024-M, 2024): Answer to “The inverted pyramid style is related to :”",
           "ml": "KPSC വസ്തുത (146-2024-M, 2024): “The inverted pyramid style is related to :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -2468,7 +2640,17 @@
         }
       ],
       "textbook_match_excerpt": "\u0018\u0013 &KDQJHV\u0003LQ\u00036KDUHV\u0003RI\u0003/DQG\u0010XVH\u0003&DWHJRULHV\u0003LQ\u0003,QGLD \u0003 \u0014 \u0018\u0013²\u0018\u0014\u0003DQG\u0003\u0015\u0013\u0014 ²\u0015\u0013 3HU\u0003FHQW\u0003RI\u0003UHSRUWLQJ\u0003DUHD \u0017\u0018 \u0017\u0013 \u0017\u0018\u0011\u0019 \u0017\u0014\u0011\u001a \u0016\u0018 \u0016\u0013 \u0015\u0018 \u0015\u0013 \u0015\u0016\u0011\u0017 \u0014\u001a \u0014\u0018 \u0014\u0016\u0011\u0017 \u0014\u0013 \u0011\u0014 \u0018 \u0013 \u0016\u0011\u0015 )RUHVWV $UHD\u0003XQGHU QRQ\u0010 DJULFX",
-      "canonical_group_id": "cg-4949d846df"
+      "canonical_group_id": "cg-4949d846df",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.19): “ENT Table 1.2 3 Some units retained for general use (Though outside SI) Note that when mole is used, the elementary entities must be specified. T…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 19): “ENT Table 1.2 3 Some units retained for general use (Though outside SI) Note that when mole is used, the elementary entities must be specified. T…”"
+        },
+        "C": {
+          "en": "SCERT Std 12 (p.54): “s speech. The purpose behind Gandhiji's advocacy of the introduction of religious studies in education can also be seen in his intention to stren…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 54): “s speech. The purpose behind Gandhiji's advocacy of the introduction of religious studies in education can also be seen in his intention to stren…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q053",
@@ -2551,7 +2733,21 @@
         }
       ],
       "textbook_match_excerpt": "117 THROUGH THE EYES OF TRAVELLERS few people in India would have read Al-Biruni before 1500, many others outside India may have done so. 1.2 The Kitab-ul- Hind Al-Biruni’s Kitab-ul-Hind, wr",
-      "canonical_group_id": "cg-106b25d33b"
+      "canonical_group_id": "cg-106b25d33b",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 7 (p.17): “of Indian Architectural style with the Persian style brought here by the Mughals. Urdu, a new language, was also formed by the fusion of Persian…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 17): “of Indian Architectural style with the Persian style brought here by the Mughals. Urdu, a new language, was also formed by the fusion of Persian…”"
+        },
+        "B": {
+          "en": "NCERT Std 11 (p.52): “but for the purposes of administration Latin and Greek were the most widely used, indeed the only languages. The upper classes of the east spoke…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 52): “but for the purposes of administration Latin and Greek were the most widely used, indeed the only languages. The upper classes of the east spoke…”"
+        },
+        "C": {
+          "en": "NCERT Std 10 (p.34): “. think that this solution favoured the English-speaking elite. Promotion of Hindi continues to be the official policy of the Government of India…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 34): “. think that this solution favoured the English-speaking elite. Promotion of Hindi continues to be the official policy of the Government of India…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q055",
@@ -2588,7 +2784,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-97443ffb18"
+      "canonical_group_id": "cg-97443ffb18",
+      "distractor_notes": {
+        "D": {
+          "en": "NCERT Std 8 (p.10): “Kumar, DTP Operator; K.T. Chitralekha, Copy Editor and Ritu Jha, Proof Reader. The contributions of APC-office, administration of DESM, Publicat…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 10): “Kumar, DTP Operator; K.T. Chitralekha, Copy Editor and Ritu Jha, Proof Reader. The contributions of APC-office, administration of DESM, Publicat…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q056",
@@ -2636,9 +2838,17 @@
       "textbook_match_excerpt": "at different We begin by looking ities. kind of economic activ There are many activities that are undertaken by directly using natural resources. Take, for Primary example, the cultivation o",
       "canonical_group_id": "cg-4c078c08c5",
       "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.25): “sounds convey certain meanings. This is verbal communication. Writing too is verbal communication – but in a different way. When we talk about wr…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 25): “sounds convey certain meanings. This is verbal communication. Writing too is verbal communication – but in a different way. When we talk about wr…”"
+        },
         "B": {
           "en": "Verified PYQ fact (146-2024-M, 2024): Answer to “Radio is a best example for which of the following Communication :”",
           "ml": "KPSC വസ്തുത (146-2024-M, 2024): “Radio is a best example for which of the following Communication :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (160-2024, 2024): Answer to “This is a permanent record of the organization and can be very useful for the future reference”",
+          "ml": "KPSC വസ്തുത (160-2024, 2024): “This is a permanent record of the organization and can be very useful for the future reference” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
       }
     },
@@ -2723,7 +2933,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-7ce58761af"
+      "canonical_group_id": "cg-7ce58761af",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 6 (p.47): “Class VI Vertebral Column Where is our vertebral column found? Check yourself and find the location of the vertebral column. Vertebra Vertebral c…”",
+          "ml": "SCERT ക്ലാസ് 6 (പേജ് 47): “Class VI Vertebral Column Where is our vertebral column found? Check yourself and find the location of the vertebral column. Vertebra Vertebral c…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q059",
@@ -2769,7 +2985,17 @@
         }
       ],
       "textbook_match_excerpt": "Role of Mahatma Gandhi in the Indian National Movement PLUS ONE  The participation of the Congress in the Round Table Conference.  The Government’s withdrawal of all ordinances to curb the",
-      "canonical_group_id": "cg-439b4ca57f"
+      "canonical_group_id": "cg-439b4ca57f",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 8 (p.42): “chines. This paper found its way to the press where ink made from chemicals was used to print the lines on the pages. The pages were then bound i…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 42): “chines. This paper found its way to the press where ink made from chemicals was used to print the lines on the pages. The pages were then bound i…”"
+        },
+        "B": {
+          "en": "NCERT Std 10 (p.41): “ical map of the world. 3. Point out one feature in the practice of federalism in India that is similar to and one feature that is different from…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 41): “ical map of the world. 3. Point out one feature in the practice of federalism in India that is similar to and one feature that is different from…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q060",
@@ -2806,7 +3032,21 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-f776b8b4f8"
+      "canonical_group_id": "cg-f776b8b4f8",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 6 (p.64): “d so on are all different components of culture. All these are human made, aren't they? That is why culture is considered to be human made. Cultu…”",
+          "ml": "SCERT ക്ലാസ് 6 (പേജ് 64): “d so on are all different components of culture. All these are human made, aren't they? That is why culture is considered to be human made. Cultu…”"
+        },
+        "B": {
+          "en": "SCERT Std 10 (p.88): “al Traditions Organic Have you heard of oral songs? The Ballads of Northern Kerala (Vadakkan Pattukal) are examples of oral songs. These songs he…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 88): “al Traditions Organic Have you heard of oral songs? The Ballads of Northern Kerala (Vadakkan Pattukal) are examples of oral songs. These songs he…”"
+        },
+        "C": {
+          "en": "NCERT Std 12 (p.125): “gressive plea that Hindi be used as the language of constitution-making. When told that not everyone in the Assembly knew the language, Dhulekar…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 125): “gressive plea that Hindi be used as the language of constitution-making. When told that not everyone in the Assembly knew the language, Dhulekar…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q061",
@@ -2880,7 +3120,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9722f561d2"
+      "canonical_group_id": "cg-9722f561d2",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 10 (p.8): “2b, 4b) Library of Congress Prints and Photography Division (III: 20; V: 40) Manuscript Mission Collection (V: 14, 15, 16) Photo Archive, Americ…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 8): “2b, 4b) Library of Congress Prints and Photography Division (III: 20; V: 40) Manuscript Mission Collection (V: 14, 15, 16) Photo Archive, Americ…”"
+        },
+        "B": {
+          "en": "SCERT Std 5 (p.23): “cripts used in different eras to convey news and messages. Image The surface used to write The writing device Stone Sharp stone Copper plate Meta…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 23): “cripts used in different eras to convey news and messages. Image The surface used to write The writing device Stone Sharp stone Copper plate Meta…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q063",
@@ -2926,7 +3176,21 @@
         }
       ],
       "textbook_match_excerpt": "Indian Society 2. ROLE OF COMMUNICATION MEDIA IN SOCIAL LIFE Communication media could include the mass media, like newspapers, television, films, internet and so on – i.e., media which conv",
-      "canonical_group_id": "cg-30e70df362"
+      "canonical_group_id": "cg-30e70df362",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 11 (p.263): “can unintentionally exclude people with visual, hearing, motor or cognitive impairments, thereby widening the digital divide. Imagine controlling…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 263): “can unintentionally exclude people with visual, hearing, motor or cognitive impairments, thereby widening the digital divide. Imagine controlling…”"
+        },
+        "C": {
+          "en": "SCERT Std 5 (p.25): “mmunication Interpersonal Communication Mass Communication Interpersonal Communication Interpersonal communication is the exchange of messages or…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 25): “mmunication Interpersonal Communication Mass Communication Interpersonal Communication Interpersonal communication is the exchange of messages or…”"
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.25): “sounds convey certain meanings. This is verbal communication. Writing too is verbal communication – but in a different way. When we talk about wr…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 25): “sounds convey certain meanings. This is verbal communication. Writing too is verbal communication – but in a different way. When we talk about wr…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q064",
@@ -2972,7 +3236,17 @@
         }
       ],
       "textbook_match_excerpt": "The Market as a Social Institution THE VIRTUAL MARKET – CONQUERING TIME AND SPACE? Nasdaq Rings from Mysore – Infy’s Remote Operation Scripts Record, Opens US Market BOX 4.3 Mysore: If you s",
-      "canonical_group_id": "cg-f5a4ed3d29"
+      "canonical_group_id": "cg-f5a4ed3d29",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 12 (p.12): “sfer of power from the British hands to Indian hands. Gandhiji's concept of Swaraj is much more than attainment of home rule. According to Gandhi…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 12): “sfer of power from the British hands to Indian hands. Gandhiji's concept of Swaraj is much more than attainment of home rule. According to Gandhi…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.30): “bove is a news report (published in The Statesman on April 15, 1947) quoted by Urvashi Butalia in her book The Other Side of Silence. At the time…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 30): “bove is a news report (published in The Statesman on April 15, 1947) quoted by Urvashi Butalia in her book The Other Side of Silence. At the time…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q065",
@@ -3018,7 +3292,17 @@
         }
       ],
       "textbook_match_excerpt": "the mouth of the funnel on your chest near the heart. Now try to listen carefully. Do you hear a regular thumping sound ? The sound is that of heart beats. How many times did your heart beat",
-      "canonical_group_id": "cg-4d8810ba24"
+      "canonical_group_id": "cg-4d8810ba24",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.43): “leon I found the crown of France in the gutter. I picked it up with the tip of my sword and cleaned it, and placed it atop my own head These are…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 43): “leon I found the crown of France in the gutter. I picked it up with the tip of my sword and cleaned it, and placed it atop my own head These are…”"
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.78): “small mantra that I give you, you shall imprint it in your heart, let every breath of yours give 78…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 78): “small mantra that I give you, you shall imprint it in your heart, let every breath of yours give 78…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q066",
@@ -3065,7 +3349,13 @@
         }
       ],
       "textbook_match_excerpt": "Transport and Communication Systems Means of Communication News and messages are exchanged mainly in two ways. Means of Communication Interpersonal Communication Mass Communication Interpers",
-      "canonical_group_id": "cg-0999bdd646"
+      "canonical_group_id": "cg-0999bdd646",
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 10 (p.13): “rity of religious dogma and domination. Aristotle Aristotle was a philosopher who lived in ancient Greece. His ideas paved the background for new…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 13): “rity of religious dogma and domination. Aristotle Aristotle was a philosopher who lived in ancient Greece. His ideas paved the background for new…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q067",
@@ -3111,7 +3401,17 @@
         }
       ],
       "textbook_match_excerpt": "Chapter 3: Election and Representation Commissioner and the other Commissioners about who had how much power. The matter had to be settled by the Supreme Court. Now there is a general consen",
-      "canonical_group_id": "cg-df82ad6a43"
+      "canonical_group_id": "cg-df82ad6a43",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.83): “cational Research and Training (NCERT), University Grants Commission (UGC) and All India Council of Technical Education (AICTE) facilitate instit…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 83): “cational Research and Training (NCERT), University Grants Commission (UGC) and All India Council of Technical Education (AICTE) facilitate instit…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.69): “s unity and integrity. The formation of public opinion based on religion and communal thinking, and the way by which political parties use it to…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 69): “s unity and integrity. The formation of public opinion based on religion and communal thinking, and the way by which political parties use it to…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q068",
@@ -3157,7 +3457,17 @@
         }
       ],
       "textbook_match_excerpt": "PRODUCTION ACROSS COUNTRIES Until the middle of the twentieth century, production was largely organised within countries. What crossed the boundaries of these countries were raw material, fo",
-      "canonical_group_id": "cg-469ab3d4af"
+      "canonical_group_id": "cg-469ab3d4af",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.100): “e class and prepare a note. To register complaints with the State Consumer Helpline, visit the website consumeraffairs. kerala.in Consumers can a…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 100): “e class and prepare a note. To register complaints with the State Consumer Helpline, visit the website consumeraffairs. kerala.in Consumers can a…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.100): “e class and prepare a note. To register complaints with the State Consumer Helpline, visit the website consumeraffairs. kerala.in Consumers can a…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 100): “e class and prepare a note. To register complaints with the State Consumer Helpline, visit the website consumeraffairs. kerala.in Consumers can a…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q069",
@@ -3212,6 +3522,10 @@
         "C": {
           "en": "Verified PYQ fact (054-2026 M, 2026): Answer to “Among the following, which country’s ambitious project was OBOR?”",
           "ml": "KPSC വസ്തുത (054-2026 M, 2026): “താഴെപ്പറയുന്നവയിൽ, ഏത്‌ രാജ്യത്തിന്റെ അഭിലാഷ പദ്ധതിയായിരുന്നു OBOR?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.187): “ing the North and the U.N. managing the South even as the nations worked to disband the Japanese forces in the region. However, this division bec…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 187): “ing the North and the U.N. managing the South even as the nations worked to disband the Japanese forces in the region. However, this division bec…”"
         }
       }
     },
@@ -3259,7 +3573,21 @@
         }
       ],
       "textbook_match_excerpt": "Computer Science - XI Keyboard Mouse Scanner Web cam Bar code reader Touchpad & Light pen Joystick Microphone Biometric sensor Smartcard reader Game controller Touchscreen Figure 3.13: Vario",
-      "canonical_group_id": "cg-06f65a0a2f"
+      "canonical_group_id": "cg-06f65a0a2f",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.220): “1, p2): This function processes the two points and calculates the distance between them using the Euclidean distance formula. It takes two tuples…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 220): “1, p2): This function processes the two points and calculates the distance between them using the Euclidean distance formula. It takes two tuples…”"
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.220): “1, p2): This function processes the two points and calculates the distance between them using the Euclidean distance formula. It takes two tuples…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 220): “1, p2): This function processes the two points and calculates the distance between them using the Euclidean distance formula. It takes two tuples…”"
+        },
+        "D": {
+          "en": "SCERT Std 11 (p.220): “1, p2): This function processes the two points and calculates the distance between them using the Euclidean distance formula. It takes two tuples…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 220): “1, p2): This function processes the two points and calculates the distance between them using the Euclidean distance formula. It takes two tuples…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q071",
@@ -3296,7 +3624,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-fb7e4e388e"
+      "canonical_group_id": "cg-fb7e4e388e",
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 10 (p.41): “; Federalism E. Banking; F. Forests; G. Communications; H. Trade; I. Marriages Exercises 6. Union List State List Concurrent List 27 Reprint 2026…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 41): “; Federalism E. Banking; F. Forests; G. Communications; H. Trade; I. Marriages Exercises 6. Union List State List Concurrent List 27 Reprint 2026…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q072",
@@ -3380,7 +3714,21 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-166acc4e71"
+      "canonical_group_id": "cg-166acc4e71",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 12 (p.86): “hi. Morarji Desai had earlier served as Chief Minister of Bombay state (today’s Maharashtra and Gujarat) and also as a Minister at the centre. In…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 86): “hi. Morarji Desai had earlier served as Chief Minister of Bombay state (today’s Maharashtra and Gujarat) and also as a Minister at the centre. In…”"
+        },
+        "B": {
+          "en": "SCERT Std 10 (p.65): “amples of the acceptance and success of public protests. The movement was started in 1990 by an organisation named the Mazdoor Kisan Shakti Sanga…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 65): “amples of the acceptance and success of public protests. The movement was started in 1990 by an organisation named the Mazdoor Kisan Shakti Sanga…”"
+        },
+        "D": {
+          "en": "NCERT Std 10 (p.74): “e a lot of information available to the public. But there is no system to check if the information given by the candidates is true. As yet we do…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 74): “e a lot of information available to the public. But there is no system to check if the information given by the candidates is true. As yet we do…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q074",
@@ -3472,7 +3820,13 @@
         }
       ],
       "textbook_match_excerpt": "In this chapter… The editorial page of ‘Nai Dunia’ of 27 June 1975 was like any other day, except that the space for editorial was left blank. The editorial was “censored” using emergency po",
-      "canonical_group_id": "cg-c51f12ae5f"
+      "canonical_group_id": "cg-c51f12ae5f",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 12 (p.104): “In this chapter… The editorial page of ‘Nai Dunia’ of 27 June 1975 was like any other day, except that the space for editorial was left blank. Th…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 104): “In this chapter… The editorial page of ‘Nai Dunia’ of 27 June 1975 was like any other day, except that the space for editorial was left blank. Th…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q076",
@@ -3518,7 +3872,17 @@
         }
       ],
       "textbook_match_excerpt": "Tribal girls using bamboo saplings in a nursery at Mukhali near Silent Valley Tribal women selling minor forest produce Leaf litter collection by women folk Fig. 2.1 Act was implemented in 1",
-      "canonical_group_id": "cg-baf9ba3b72"
+      "canonical_group_id": "cg-baf9ba3b72",
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 12 (p.7): “aglan, Reader, Department of Geography, Kurukshetra University, Kurukshetra P.K. Malik, Lecturer, Government College, Bahadurgarh, Jhajjar Suchar…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 7): “aglan, Reader, Department of Geography, Kurukshetra University, Kurukshetra P.K. Malik, Lecturer, Government College, Bahadurgarh, Jhajjar Suchar…”"
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.185): “Satyagraha PLUS ONE harmony. These efforts embodied the spirit of Satyagraha in everyday life and helped to lay the groundwork for a Sarvodaya so…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 185): “Satyagraha PLUS ONE harmony. These efforts embodied the spirit of Satyagraha in everyday life and helped to lay the groundwork for a Sarvodaya so…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q077",
@@ -3601,7 +3965,17 @@
         }
       ],
       "textbook_match_excerpt": "58 Politics in India since Independence unease in Indo-US relations during the 1950s. The US also resented India’s growing partnership with the Soviet Union. You have studied in the last cha",
-      "canonical_group_id": "cg-e1c814863e"
+      "canonical_group_id": "cg-e1c814863e",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 12 (p.14): “ution. • The internal boundaries of the country needed to be drawn afresh to meet the aspirations of the people who spoke different languages. In…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 14): “ution. • The internal boundaries of the country needed to be drawn afresh to meet the aspirations of the people who spoke different languages. In…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.29): “world with its limit. This is where the role of sustainable development becomes important. It is necessary to make democratic decisions and imple…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 29): “world with its limit. This is where the role of sustainable development becomes important. It is necessary to make democratic decisions and imple…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q079",
@@ -3721,7 +4095,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d8b3768945"
+      "canonical_group_id": "cg-d8b3768945",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 5 (p.88): “Observe the picture of the legislative assembly Vocational training centres should be established in every Panchayat of my Assembly Constituency…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 88): “Observe the picture of the legislative assembly Vocational training centres should be established in every Panchayat of my Assembly Constituency…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q092",
@@ -3767,7 +4147,21 @@
         }
       ],
       "textbook_match_excerpt": "Computer Science - XI 3.2 Hardware Components This section focuses on understanding the different hardware elements present in a computer system. 3.2.1 Processor As mentioned earlier, the Ce",
-      "canonical_group_id": "cg-1a9be757d0"
+      "canonical_group_id": "cg-1a9be757d0",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 12 (p.126): “opponents feel perhaps justly that this propaganda for Hindi cuts at the very root of the provincial languages ...” Yet, she along with many othe…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 126): “opponents feel perhaps justly that this propaganda for Hindi cuts at the very root of the provincial languages ...” Yet, she along with many othe…”"
+        },
+        "B": {
+          "en": "NCERT Std 11 (p.69): “entres) for regular monitoring and fast dissemination of information among the people in the vulnerable areas. Use of Geographical Positioning Sy…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 69): “entres) for regular monitoring and fast dissemination of information among the people in the vulnerable areas. Use of Geographical Positioning Sy…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.51): “oup, usually showing responsibility and mutual respect. But such stereotypical statements lead to a lack of trust in teenagers. Moreover it resul…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 51): “oup, usually showing responsibility and mutual respect. But such stereotypical statements lead to a lack of trust in teenagers. Moreover it resul…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q093",
@@ -3806,9 +4200,13 @@
       "review_status": "verified",
       "canonical_group_id": "cg-9a47e77a14",
       "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.39): “rms of frequency units. Problem 2.3 The Vividh Bharati station of All India Radio, Delhi, broadcasts on a frequency of 1,368 kHz (kilo hertz). Ca…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 39): “rms of frequency units. Problem 2.3 The Vividh Bharati station of All India Radio, Delhi, broadcasts on a frequency of 1,368 kHz (kilo hertz). Ca…”"
+        },
         "D": {
-          "en": "Verified PYQ fact (071/2026, 2026): Answer to “In plane table survey three point problem can be solved by:”",
-          "ml": "KPSC വസ്തുത (071/2026, 2026): “In plane table survey three point problem can be solved by:” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Matter, Periodic Table, Acids, Bases & Alloys): Answer to “In plane table survey three point problem can be solved by:”",
+          "ml": "പാഠഭാഗ വസ്തുത (പദാർത്ഥം, ആവർത്തനപ്പട്ടിക, ആസിഡുകൾ, ക്ഷാരങ്ങൾ, ലോഹസങ്കരങ്ങൾ): “In plane table survey three point problem can be solved by:” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -3857,7 +4255,17 @@
         }
       ],
       "textbook_match_excerpt": "The Meaning of Politics The term politics originates from the Greek word polis, referring to the self-governing city-states of ancient Greece. For Aristotle, who is often regarded as the fat",
-      "canonical_group_id": "cg-63750eaf8d"
+      "canonical_group_id": "cg-63750eaf8d",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.152): “ited powers of imagination and emotion! Thomas Jefferson, third President of the USA, and a contemporary of Wordsworth, spoke of the natives in w…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 152): “ited powers of imagination and emotion! Thomas Jefferson, third President of the USA, and a contemporary of Wordsworth, spoke of the natives in w…”"
+        },
+        "D": {
+          "en": "NCERT Std 12 (p.97): “f the ancient site. No wonder then that John Marshall dedicated his important volumes on Sanchi to Sultan Jehan. She funded the museum that was b…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 97): “f the ancient site. No wonder then that John Marshall dedicated his important volumes on Sanchi to Sultan Jehan. She funded the museum that was b…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q095",
@@ -3894,7 +4302,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-4858a49bcd"
+      "canonical_group_id": "cg-4858a49bcd",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.4): “his films, the great Indian film maker Satyajit Ray wondered: What should you put in your films? What can you leave out? Would you leave the cit…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 4): “his films, the great Indian film maker Satyajit Ray wondered: What should you put in your films? What can you leave out? Would you leave the cit…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q096",
@@ -3940,7 +4354,21 @@
         }
       ],
       "textbook_match_excerpt": "3 The Print Revolution and Its Impact What was the print revolution? It was not just a development, a new way of producing books; it transformed the lives of people, changing their relations",
-      "canonical_group_id": "cg-e7acabbb4f"
+      "canonical_group_id": "cg-e7acabbb4f",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 12 (p.22): “d. That is why we have not been able to entertain you lavishly – the way we recently their own country. They travelled wanted to.’ to the other s…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 22): “d. That is why we have not been able to entertain you lavishly – the way we recently their own country. They travelled wanted to.’ to the other s…”"
+        },
+        "B": {
+          "en": "SCERT Std 12 (p.215): “HIAND ENVIRONMENT Corrective Actions 1. Educate people to reduce, re-use and recycle wastes by providing containers to recycle paper, glass, tin…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 215): “HIAND ENVIRONMENT Corrective Actions 1. Educate people to reduce, re-use and recycle wastes by providing containers to recycle paper, glass, tin…”"
+        },
+        "D": {
+          "en": "SCERT Std 5 (p.15): “to other plants and creatures. What all information must be collected? What are the animals? What are the plants? Where should the information be…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 15): “to other plants and creatures. What all information must be collected? What are the animals? What are the plants? Where should the information be…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q097",
@@ -3989,8 +4417,8 @@
       "canonical_group_id": "cg-bca0ed0ff2",
       "distractor_notes": {
         "C": {
-          "en": "Verified PYQ fact (102-2026 M, 2026): Answer to “World Health Organization headquarters is located in”",
-          "ml": "KPSC വസ്തുത (102-2026 M, 2026): “ലോകാരോഗ്യ സംഘടനയുടെ ആസ്ഥാനം സ്ഥിതി ചെയ്യുന്നത്‌” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Renaissance Humanism & World Revolutions): Answer to “World Health Organization headquarters is located in”",
+          "ml": "പാഠഭാഗ വസ്തുത (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): “World Health Organization headquarters is located in” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -4084,7 +4512,17 @@
         }
       ],
       "textbook_match_excerpt": "Even more remarkable have been the developments in information and communication technology. In recent times, technology in the areas of telecommunications, computers, Internet has been chan",
-      "canonical_group_id": "cg-02b5bd8946"
+      "canonical_group_id": "cg-02b5bd8946",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.51): “nt operations. These components include electronic circuits, memory drives, keyboards, monitors, printers and other devices. Software refers to t…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 51): “nt operations. These components include electronic circuits, memory drives, keyboards, monitors, printers and other devices. Software refers to t…”"
+        },
+        "B": {
+          "en": "SCERT Std 12 (p.138): “tapes, video cassettes or in any other electronic mode or through printouts. 2018-19…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 138): “tapes, video cassettes or in any other electronic mode or through printouts. 2018-19…”"
+        }
+      }
     },
     {
       "question_id": "assistant-information-officer-2024-146-m-q100",

@@ -104,7 +104,13 @@
       },
       "parse_confidence": 0.8379,
       "review_status": "verified",
-      "canonical_group_id": "cg-5938f59fea"
+      "canonical_group_id": "cg-5938f59fea",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 10 (p.43): “ഞ്ച്‌ വിപ്ലവത്തിന്റെ അനന്തരഫലങ്ങൾ ചർച്ച ചെയ്ത്‌ കുറിപ്പെഴുതുക. നെപ്പോളിയൻ നട്‌ ¢ ഫ്രാൻസിന്റെ കിരീടം അഴുക്കുചാലിൽ കിടക്കുന്ന ഞാൻ കണ്ടു. ഞാനത്‌ വാള…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 43): “ഞ്ച്‌ വിപ്ലവത്തിന്റെ അനന്തരഫലങ്ങൾ ചർച്ച ചെയ്ത്‌ കുറിപ്പെഴുതുക. നെപ്പോളിയൻ നട്‌ ¢ ഫ്രാൻസിന്റെ കിരീടം അഴുക്കുചാലിൽ കിടക്കുന്ന ഞാൻ കണ്ടു. ഞാനത്‌ വാള…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q004",
@@ -193,6 +199,10 @@
         "A": {
           "en": "Verified PYQ fact (122-2024 M, 2024): Answer to “രചയിതാക്കളെയും രചനകളെയും ചേരുംപടി ചേർക്കുക. 1. രാമപൂരത്തു വാര്യർ A. ഴ്ടതുസംഹാരം 2. കുഞ്ചൻ നമ്പ്യാർ 0. പറുദീസാനഷ്ടം 3. സുഭാഷ്‌”",
           "ml": "KPSC വസ്തുത (122-2024 M, 2024): “രചയിതാക്കളെയും രചനകളെയും ചേരുംപടി ചേർക്കുക. 1. രാമപൂരത്തു വാര്യർ A. ഴ്ടതുസംഹാരം 2. കുഞ്ചൻ നമ്പ്യാർ 0. പറുദീസാനഷ്ടം 3. സുഭാഷ്‌” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (80/2024, 2024): Answer to “ചേരുംപടി ചേർക്കുക. 1) പ്രശ്ന പേടകത്തിലെ പൂച്ച a) നിരീക്ഷണ പഠന സിദ്ധാന്തം (Theory of Observational Learning) 2) ബോബോ പാവ പരീക്”",
+          "ml": "KPSC വസ്തുത (80/2024, 2024): “ചേരുംപടി ചേർക്കുക. 1) പ്രശ്ന പേടകത്തിലെ പൂച്ച a) നിരീക്ഷണ പഠന സിദ്ധാന്തം (Theory of Observational Learning) 2) ബോബോ പാവ പരീക്” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
       }
     },
@@ -311,7 +321,17 @@
       },
       "parse_confidence": 0.8597,
       "review_status": "verified",
-      "canonical_group_id": "cg-301e345dd3"
+      "canonical_group_id": "cg-301e345dd3",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 10 (p.55): “മായ 5 1 5 1 3 3 422 393 174 28 64.405586 പ്രസ്താവനയാണ്‌ 5 1 5 1 3 4 604 393 49 24 96.057228 ഇത്‌. 5 1 5 1 3 5 664 393 111 26 96.644524 നിങ്ങളുടെ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 55): “മായ 5 1 5 1 3 3 422 393 174 28 64.405586 പ്രസ്താവനയാണ്‌ 5 1 5 1 3 4 604 393 49 24 96.057228 ഇത്‌. 5 1 5 1 3 5 664 393 111 26 96.644524 നിങ്ങളുടെ…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.55): “മായ 5 1 5 1 3 3 422 393 174 28 64.405586 പ്രസ്താവനയാണ്‌ 5 1 5 1 3 4 604 393 49 24 96.057228 ഇത്‌. 5 1 5 1 3 5 664 393 111 26 96.644524 നിങ്ങളുടെ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 55): “മായ 5 1 5 1 3 3 422 393 174 28 64.405586 പ്രസ്താവനയാണ്‌ 5 1 5 1 3 4 604 393 49 24 96.057228 ഇത്‌. 5 1 5 1 3 5 664 393 111 26 96.644524 നിങ്ങളുടെ…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q009",
@@ -357,7 +377,17 @@
         }
       ],
       "textbook_match_excerpt": "ചിതം 12.16 © പോളിഹനസ്‌ [a വളസേചനം Fe Fertigation ജലത്തിൽ ചയിക്കുനാ വളങ്ങൾ ജലസേചരത്മിലൂടെ NGAJM രീതിയാണ്‌ വളസ്േചനം. ചിതം 12.18 © ലംബ കൃഷ? 202 |. പോളിഹയസ്‌ ഫാമിംഗ്‌ (Polyhouse Farming) ചൂട്‌, ",
-      "canonical_group_id": "cg-7b56b3c442"
+      "canonical_group_id": "cg-7b56b3c442",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.62): “ൾ വ വ ¥ ഉദാഃ | | ഉദാഃ | | ഉദാഃ | | ഉദാഃ ഇരുമ്പ്‌, മാംഗനീസ്‌, നിക്കൽ, അലൂമിനിയം, ബോക്സൈറ്റ്‌, ചെമ്പ്‌, നാകം, സ്വർണം, വെള്ളി, കൽക്കരി, പെട്രോളിയം,…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 62): “ൾ വ വ ¥ ഉദാഃ | | ഉദാഃ | | ഉദാഃ | | ഉദാഃ ഇരുമ്പ്‌, മാംഗനീസ്‌, നിക്കൽ, അലൂമിനിയം, ബോക്സൈറ്റ്‌, ചെമ്പ്‌, നാകം, സ്വർണം, വെള്ളി, കൽക്കരി, പെട്രോളിയം,…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.65): “‌? കാർബൺ, ഹൈഡ്രജൻ, ഓക്‌സിജൻ, പൊട്ടാസ്യം, ഫോസ്ഫറസ്‌, നൈട്രജൻ, കാൽസ്യം, മഗ്നീഷ്യം, സൾഫർ, സിങ്ക്‌, ബോറോൺ, മാംഗനീസ്‌, സസ്യങ്ങൾക്ക്‌ കൂടിയ അളവിൽ വേണ്ട…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 65): “‌? കാർബൺ, ഹൈഡ്രജൻ, ഓക്‌സിജൻ, പൊട്ടാസ്യം, ഫോസ്ഫറസ്‌, നൈട്രജൻ, കാൽസ്യം, മഗ്നീഷ്യം, സൾഫർ, സിങ്ക്‌, ബോറോൺ, മാംഗനീസ്‌, സസ്യങ്ങൾക്ക്‌ കൂടിയ അളവിൽ വേണ്ട…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q010",
@@ -525,6 +555,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-a0319dc829",
       "distractor_notes": {
+        "A": {
+          "en": "Lesson Fact (Human Physiology, Vitamins & Deficiency Diseases): Answer to “Which mineral is an essential component of haemoglobin in human blood?”",
+          "ml": "പാഠഭാഗ വസ്തുത (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): “മനുഷ്യരക്തത്തിലെ ഹീമോഗ്ലോബിനിൽ അടങ്ങിയിരിക്കുന്ന പ്രധാന ധാതു ഏത്?” എന്നതിന്റെ ഉത്തരം."
+        },
         "C": {
           "en": "Verified PYQ fact (044/2020, 2020): Answer to “താഴെക്കൊടുക്കുന്നവയിൽ സംക്രമണ മൂലകം ഏത്‌ ?”",
           "ml": "KPSC വസ്തുത (044/2020, 2020): “താഴെക്കൊടുക്കുന്നവയിൽ സംക്രമണ മൂലകം ഏത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -566,7 +600,13 @@
       },
       "parse_confidence": 0.8766,
       "review_status": "verified",
-      "canonical_group_id": "cg-b54a8c7842"
+      "canonical_group_id": "cg-b54a8c7842",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.108): “തുന്നതിനാലാണ്‌ ഒരു രൂപാനോട്ടും നാണയങ്ങളും അച്ചടിച്ചിറക്കുന്നത്‌. Ne ബാങ്കുകളുടെ ബാങ്കായി പ്രവർത്തിക്കുന്നു റിസർവ്‌ ബാങ്ക്‌ ഓഫ്‌ ഇന്ത്യ ബാങ്കുകളുട…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 108): “തുന്നതിനാലാണ്‌ ഒരു രൂപാനോട്ടും നാണയങ്ങളും അച്ചടിച്ചിറക്കുന്നത്‌. Ne ബാങ്കുകളുടെ ബാങ്കായി പ്രവർത്തിക്കുന്നു റിസർവ്‌ ബാങ്ക്‌ ഓഫ്‌ ഇന്ത്യ ബാങ്കുകളുട…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q015",
@@ -599,8 +639,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — സ്വയം സഹായ സംഘം. SCERT Reference: SCERT Std 8 Social Science Pt.2 — Economic Growth and New Trends (p.85) — “വിഭവങ്ങൾ പ്രയോജനപ്പെടുത്തി നമുക്കുചുറ്റും തദ്ദേശിയമായി പ്രവർത്തിക്കുന്ന ചെറുകിട-കുടിൽ വ്യവസായങ്ങൾക്ക്‌ വളരെയധികം പ്രാധാന്യമുണ്ട്‌. നിക്ഷേപം പത്ത്‌ കോടിയിൽ …” Key Concept (Kerala Welfare Schemes & Navakeralam Missions): Navakeralam Karma Padhathi coordinates four core missions: Haritha Keralam, LIFE, Aardram, and Public Education Rejuvenation.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — സ്വയം സഹായ സംഘം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — സാമ്പത്തിക വളർച്ചയും നൂതന പ്രവണതകളും (പേജ് 85) — “വിഭവങ്ങൾ പ്രയോജനപ്പെടുത്തി നമുക്കുചുറ്റും തദ്ദേശിയമായി പ്രവർത്തിക്കുന്ന ചെറുകിട-കുടിൽ വ്യവസായങ്ങൾക്ക്‌ വളരെയധികം പ്രാധാന്യമുണ്ട്‌. നിക്ഷേപം പത്ത്‌ കോടിയിൽ …” പ്രധാന ആശയം (കേരളത്തിലെ ക്ഷേമപദ്ധതികളും നവകേരളം മിഷനുകളും): ഹരിതകേരളം, ലൈഫ്, ആർദ്രം, പൊതുവിദ്യാഭ്യാസ സംരക്ഷണ യജ്ഞം എന്നിവയാണ് നാല് നവകേരളം മിഷനുകൾ."
+        "en": "Official Final Key: Option B — സ്വയം സഹായ സംഘം. SCERT Reference: SCERT Std 8 Social Science Pt.2 — Economic Growth and New Trends (p.85) — “വിഭവങ്ങൾ പ്രയോജനപ്പെടുത്തി നമുക്കുചുറ്റും തദ്ദേശിയമായി പ്രവർത്തിക്കുന്ന ചെറുകിട-കുടിൽ വ്യവസായങ്ങൾക്ക്‌ വളരെയധികം പ്രാധാന്യമുണ്ട്‌. നിക്ഷേപം പത്ത്‌ കോടിയിൽ …” Key Concept (Kerala Welfare Schemes & Navakeralam Missions): Navakeralam Karma Padhathi coordinates four core missions: Haritha Keralam, LIFE, Aardram, and Public Education Rejuvenation. Repeated KPSC Question (2x) — also asked in 89/2025/M (2025).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — സ്വയം സഹായ സംഘം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — സാമ്പത്തിക വളർച്ചയും നൂതന പ്രവണതകളും (പേജ് 85) — “വിഭവങ്ങൾ പ്രയോജനപ്പെടുത്തി നമുക്കുചുറ്റും തദ്ദേശിയമായി പ്രവർത്തിക്കുന്ന ചെറുകിട-കുടിൽ വ്യവസായങ്ങൾക്ക്‌ വളരെയധികം പ്രാധാന്യമുണ്ട്‌. നിക്ഷേപം പത്ത്‌ കോടിയിൽ …” പ്രധാന ആശയം (കേരളത്തിലെ ക്ഷേമപദ്ധതികളും നവകേരളം മിഷനുകളും): ഹരിതകേരളം, ലൈഫ്, ആർദ്രം, പൊതുവിദ്യാഭ്യാസ സംരക്ഷണ യജ്ഞം എന്നിവയാണ് നാല് നവകേരളം മിഷനുകൾ. ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — 89/2025/M (2025) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
       },
       "parse_confidence": 0.8627,
       "review_status": "verified",
@@ -613,17 +653,29 @@
         }
       ],
       "textbook_match_excerpt": "വിഭവങ്ങൾ പ്രയോജനപ്പെടുത്തി നമുക്കുചുറ്റും തദ്ദേശിയമായി പ്രവർത്തിക്കുന്ന ചെറുകിട-കുടിൽ വ്യവസായങ്ങൾക്ക്‌ വളരെയധികം പ്രാധാന്യമുണ്ട്‌. നിക്ഷേപം പത്ത്‌ കോടിയിൽ കൂടാത്തതും വാർഷിക വിറ്റുവരവ്‌ അമ്പത",
-      "canonical_group_id": "cg-374834847a",
+      "canonical_group_id": "cg-5498e936d5",
       "distractor_notes": {
         "A": {
           "en": "Verified PYQ fact (135-2025 M, 2025): Answer to “ദാരിദ്ര ലലൂകരണവും, സ്ത്രീകളുടെ സാമ്പത്തിക ഉയർച്ചയും ലക്ഷ്യമിട്ട്‌ 1998 മെയ്‌ 17-ന്‌ ആരംഭിച്ച ദാരിദ്ര നിർമ്മാർജ്ജന പദ്ധതി ഏത്‌”",
           "ml": "KPSC വസ്തുത (135-2025 M, 2025): “ദാരിദ്ര ലലൂകരണവും, സ്ത്രീകളുടെ സാമ്പത്തിക ഉയർച്ചയും ലക്ഷ്യമിട്ട്‌ 1998 മെയ്‌ 17-ന്‌ ആരംഭിച്ച ദാരിദ്ര നിർമ്മാർജ്ജന പദ്ധതി ഏത്‌” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         },
         "C": {
-          "en": "Verified PYQ fact (143 2024, 2024): Answer to ““Operation Flood” is a scheme of”",
-          "ml": "KPSC വസ്തുത (143 2024, 2024): ““Operation Flood” is a scheme of” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (89/2025/M, 2025): Answer to “കാർഷിക മേഖലാ വികസനം, ചെറുകിട-കുടിൽ വ്യവസായങ്ങളുടെ വികസനം, കൈത്തൊഴിൽ വികസനം തുടങ്ങിയവ ലക്ഷ്യമാക്കി 1982-ൽ നിലവിൽ വന്ന സ്ഥാപനം”",
+          "ml": "KPSC വസ്തുത (89/2025/M, 2025): “കാർഷിക മേഖലാ വികസനം, ചെറുകിട-കുടിൽ വ്യവസായങ്ങളുടെ വികസനം, കൈത്തൊഴിൽ വികസനം തുടങ്ങിയവ ലക്ഷ്യമാക്കി 1982-ൽ നിലവിൽ വന്ന സ്ഥാപനം” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.122): “ലാദേശിൽ പ്രൊഫ. മുഹമ്മദ്‌ യൂനസ്‌ സ്ഥാപിച്ച ഗ്രാമീൺ ബാങ്ക്‌ മൈക്രോഫിനാൻസിന്‌ മികച്ച ഉദാഹരണമാണ്‌. കേരള ത്തിൽ കുടുംബശ്രീ പ്രവർത്തിക്കുന്നത്‌ മൈക്രോ ഫ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 122): “ലാദേശിൽ പ്രൊഫ. മുഹമ്മദ്‌ യൂനസ്‌ സ്ഥാപിച്ച ഗ്രാമീൺ ബാങ്ക്‌ മൈക്രോഫിനാൻസിന്‌ മികച്ച ഉദാഹരണമാണ്‌. കേരള ത്തിൽ കുടുംബശ്രീ പ്രവർത്തിക്കുന്നത്‌ മൈക്രോ ഫ…”"
         }
-      }
+      },
+      "repeat_count": 2,
+      "repeated_in": [
+        {
+          "paper_id": "assistant-prison-driver-2025-089-m",
+          "question_paper_code": "89/2025/M",
+          "year": 2025
+        }
+      ]
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q016",
@@ -667,8 +719,8 @@
           "ml": "KPSC വസ്തുത (063/2026 M, 2026): “ദാരിദ്ര രേഖാ നിർണയവുമായി ബന്ധപ്പെട്ട ജയിൽ ജീവിത ചെലവ്‌ എന്ന ആശയം ആരുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         },
         "C": {
-          "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “ഭരണഘടനാ നിർമ്മാണ സഭയുടെ പ്രഥമ സമ്മേളനത്തിൽ ലക്ഷ്യപ്രമേയം അവതരിപ്പിച്ചത്‌ ആരാണ്‌?”",
-          "ml": "KPSC വസ്തുത (062-2026 M, 2026): “ഭരണഘടനാ നിർമ്മാണ സഭയുടെ പ്രഥമ സമ്മേളനത്തിൽ ലക്ഷ്യപ്രമേയം അവതരിപ്പിച്ചത്‌ ആരാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Indian Constitution: Constituent Assembly, Preamble & Salient Features): Answer to “Who moved the Objective Resolution on 13 December 1946?”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യൻ ഭരണഘടന: ഭരണഘടനാ നിർമ്മാണ സഭ, ആമുഖം, പ്രധാന സവിശേഷതകൾ): “1946 ഡിസംബർ 13-ന് ലക്ഷ്യപ്രമേയം അവതരിപ്പിച്ചതാര്?” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -708,7 +760,13 @@
       },
       "parse_confidence": 0.8627,
       "review_status": "verified",
-      "canonical_group_id": "cg-d1ce4dd1cb"
+      "canonical_group_id": "cg-d1ce4dd1cb",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.46): “ു ഓപ്പൺ ഫോറം സംഘടിപ്പിക്കുക. ~\\ ലൈസൻസ്‌ - വ്യവസായം തുടങ്ങുന്നതിനും നിലവിലുള്ളവ വികസിപ്പിക്കുന്നതിനും പുതിയ ഉൽപന്നങ്ങൾ നിർമ്മിക്കുന്നതിനും സർക്കാര…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 46): “ു ഓപ്പൺ ഫോറം സംഘടിപ്പിക്കുക. ~\\ ലൈസൻസ്‌ - വ്യവസായം തുടങ്ങുന്നതിനും നിലവിലുള്ളവ വികസിപ്പിക്കുന്നതിനും പുതിയ ഉൽപന്നങ്ങൾ നിർമ്മിക്കുന്നതിനും സർക്കാര…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q018",
@@ -754,7 +812,13 @@
         }
       ],
       "textbook_match_excerpt": "ഭാഗം 11 104 കാണുന്ന സാമ്പത്തികപ്രവർത്തനങ്ങൾ ഏതൊക്കെ മേഖലകളുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു എന്ന്‌ കണ്ടെത്തി എഴുതിച്ചേർക്കുമല്ലോ. €൫ കൃഷിയുമായി ബന്ധപ്പെട്ടവ €൫ വ്യവസായം, നിർമ്മാണപ്രവർത്തനങ്ങൾ തുട",
-      "canonical_group_id": "cg-ca4ab91017"
+      "canonical_group_id": "cg-ca4ab91017",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 9 (p.10): “1 തൃതീയമേഖല (Tertiary Sector) പ്രാഥമിക, ദ്വിതീയ മേഖലകളിലെ ഉല്പന്നങ്ങൾ സംഭരിക്കുക, വിപണനം ചെയ്യുക തുടങ്ങി എല്ലാ സാമ്പത്തികപ്രവർത്തനങ്ങളെയും കാര്യക…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 10): “1 തൃതീയമേഖല (Tertiary Sector) പ്രാഥമിക, ദ്വിതീയ മേഖലകളിലെ ഉല്പന്നങ്ങൾ സംഭരിക്കുക, വിപണനം ചെയ്യുക തുടങ്ങി എല്ലാ സാമ്പത്തികപ്രവർത്തനങ്ങളെയും കാര്യക…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q019",
@@ -838,7 +902,13 @@
         }
       ],
       "textbook_match_excerpt": "v റ്റ te യൂണി ഇന്ത്യൻ ഭരണഘടന: അവകാശങ്ങളും കർത്തവ്യങ്ങളും ൫൫ സമത്വത്തിന്റെ അഭാവത്തിൽ, സ്വാതന്ത്രം അനേകരുടെ മേൽ ചുരുക്കം ചിലരുടെ ആധിപത്യം സൃഷ്ടിക്കും. സ്വാതന്ത്രത്തിന്റെ അഭാവത്തിലുള്ള സമത്വം വ",
-      "canonical_group_id": "cg-6174bf2432"
+      "canonical_group_id": "cg-6174bf2432",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 10 (p.6): “ഭാരതത്തിന്റെ ഭരണഘടന ആമുഖം ഭാരതത്തിലെ ജനങ്ങളായ നാം ഭാരതത്തെ ഒരു [പരമാധികാര സ്ഥിതിസമത്വ മതേതര ജനാധിപത്യ റിപ്പബ്ലിക്കായി സംവിധാനം ചെയ്യുവാനും അതിലെ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 6): “ഭാരതത്തിന്റെ ഭരണഘടന ആമുഖം ഭാരതത്തിലെ ജനങ്ങളായ നാം ഭാരതത്തെ ഒരു [പരമാധികാര സ്ഥിതിസമത്വ മതേതര ജനാധിപത്യ റിപ്പബ്ലിക്കായി സംവിധാനം ചെയ്യുവാനും അതിലെ…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q021",
@@ -1125,6 +1195,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-ba5182cf8d",
       "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.23): “2൦ — Ni(s) സെൽ ഡയഗ്രം വരച്ച്‌ ആനോഡ്‌, കാഥോഡ്‌, ഇലക്നോണുകളുടെ പ്രവാഹദിശ എന്നിവ അടയാളപ്പെടുത്തുക. REND സോഡിയം ക്ലോറൈഡ്‌ ലായനിയെ വൈദ്യൂതവിശ്ശേഷണം ച…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 23): “2൦ — Ni(s) സെൽ ഡയഗ്രം വരച്ച്‌ ആനോഡ്‌, കാഥോഡ്‌, ഇലക്നോണുകളുടെ പ്രവാഹദിശ എന്നിവ അടയാളപ്പെടുത്തുക. REND സോഡിയം ക്ലോറൈഡ്‌ ലായനിയെ വൈദ്യൂതവിശ്ശേഷണം ച…”"
+        },
         "C": {
           "en": "Verified PYQ fact (53-2025 M, 2025): Answer to “രാജ്യസഭയുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവനകൾ ഏതെല്ലാമാണ്‌ ? 1. രാജ്യസഭയുടെ കാലാവധി 6 വർഷമാണ്‌. 2. രാജ്യസഭാംഗങ്ങളെ തെരഞ്ഞെടുക്”",
           "ml": "KPSC വസ്തുത (53-2025 M, 2025): “രാജ്യസഭയുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവനകൾ ഏതെല്ലാമാണ്‌ ? 1. രാജ്യസഭയുടെ കാലാവധി 6 വർഷമാണ്‌. 2. രാജ്യസഭാംഗങ്ങളെ തെരഞ്ഞെടുക്” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -1241,7 +1315,21 @@
       },
       "parse_confidence": 0.8164,
       "review_status": "verified",
-      "canonical_group_id": "cg-c576792794"
+      "canonical_group_id": "cg-c576792794",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.45): “ാരും കേന്ദ്രഭരണപ്രദേശങ്ങളിലെ ലെഫ്ണനന്റ്‌ ഗവർണർമാരും അംഗങ്ങൾ © പ്രധാനമന്ത്രി നിശ്ചയിക്കുന്ന ഉപാധ്യക്ഷൻ € രണ്ട്‌ പാർട്ട്‌ ടൈം അംഗങ്ങളും നാല്‌ അനദ്യ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 45): “ാരും കേന്ദ്രഭരണപ്രദേശങ്ങളിലെ ലെഫ്ണനന്റ്‌ ഗവർണർമാരും അംഗങ്ങൾ © പ്രധാനമന്ത്രി നിശ്ചയിക്കുന്ന ഉപാധ്യക്ഷൻ € രണ്ട്‌ പാർട്ട്‌ ടൈം അംഗങ്ങളും നാല്‌ അനദ്യ…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.45): “ാരും കേന്ദ്രഭരണപ്രദേശങ്ങളിലെ ലെഫ്ണനന്റ്‌ ഗവർണർമാരും അംഗങ്ങൾ © പ്രധാനമന്ത്രി നിശ്ചയിക്കുന്ന ഉപാധ്യക്ഷൻ € രണ്ട്‌ പാർട്ട്‌ ടൈം അംഗങ്ങളും നാല്‌ അനദ്യ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 45): “ാരും കേന്ദ്രഭരണപ്രദേശങ്ങളിലെ ലെഫ്ണനന്റ്‌ ഗവർണർമാരും അംഗങ്ങൾ © പ്രധാനമന്ത്രി നിശ്ചയിക്കുന്ന ഉപാധ്യക്ഷൻ € രണ്ട്‌ പാർട്ട്‌ ടൈം അംഗങ്ങളും നാല്‌ അനദ്യ…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.45): “ാരും കേന്ദ്രഭരണപ്രദേശങ്ങളിലെ ലെഫ്ണനന്റ്‌ ഗവർണർമാരും അംഗങ്ങൾ © പ്രധാനമന്ത്രി നിശ്ചയിക്കുന്ന ഉപാധ്യക്ഷൻ € രണ്ട്‌ പാർട്ട്‌ ടൈം അംഗങ്ങളും നാല്‌ അനദ്യ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 45): “ാരും കേന്ദ്രഭരണപ്രദേശങ്ങളിലെ ലെഫ്ണനന്റ്‌ ഗവർണർമാരും അംഗങ്ങൾ © പ്രധാനമന്ത്രി നിശ്ചയിക്കുന്ന ഉപാധ്യക്ഷൻ € രണ്ട്‌ പാർട്ട്‌ ടൈം അംഗങ്ങളും നാല്‌ അനദ്യ…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q031",
@@ -1278,7 +1366,21 @@
       },
       "parse_confidence": 0.8164,
       "review_status": "verified",
-      "canonical_group_id": "cg-2d79256c2a"
+      "canonical_group_id": "cg-2d79256c2a",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 9 (p.96): “ഗത്തിന്റെ കണക്ക്‌ ചുവടെ ചേർക്കുന്നു. 0-14 വയസ്സ്‌ 29 15-59 63 60 വയസ്സും അതിൽ കൂടുതലും 8 Source: Based on data from the Technical Group on Popula…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 96): “ഗത്തിന്റെ കണക്ക്‌ ചുവടെ ചേർക്കുന്നു. 0-14 വയസ്സ്‌ 29 15-59 63 60 വയസ്സും അതിൽ കൂടുതലും 8 Source: Based on data from the Technical Group on Popula…”"
+        },
+        "B": {
+          "en": "SCERT Std 9 (p.96): “ഗത്തിന്റെ കണക്ക്‌ ചുവടെ ചേർക്കുന്നു. 0-14 വയസ്സ്‌ 29 15-59 63 60 വയസ്സും അതിൽ കൂടുതലും 8 Source: Based on data from the Technical Group on Popula…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 96): “ഗത്തിന്റെ കണക്ക്‌ ചുവടെ ചേർക്കുന്നു. 0-14 വയസ്സ്‌ 29 15-59 63 60 വയസ്സും അതിൽ കൂടുതലും 8 Source: Based on data from the Technical Group on Popula…”"
+        },
+        "D": {
+          "en": "SCERT Std 9 (p.96): “ഗത്തിന്റെ കണക്ക്‌ ചുവടെ ചേർക്കുന്നു. 0-14 വയസ്സ്‌ 29 15-59 63 60 വയസ്സും അതിൽ കൂടുതലും 8 Source: Based on data from the Technical Group on Popula…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 96): “ഗത്തിന്റെ കണക്ക്‌ ചുവടെ ചേർക്കുന്നു. 0-14 വയസ്സ്‌ 29 15-59 63 60 വയസ്സും അതിൽ കൂടുതലും 8 Source: Based on data from the Technical Group on Popula…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q032",
@@ -1327,12 +1429,16 @@
       "canonical_group_id": "cg-38e06bcdc1",
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (88-2025 M, 2025): Answer to “കേരള പോലീസ്‌ ആക്ട്‌ പ്രകാരം സംസ്ഥാന സുരക്ഷാ കമ്മീഷന്റെ സെക്രട്ടറി ആരാണ്‌?”",
-          "ml": "KPSC വസ്തുത (88-2025 M, 2025): “കേരള പോലീസ്‌ ആക്ട്‌ പ്രകാരം സംസ്ഥാന സുരക്ഷാ കമ്മീഷന്റെ സെക്രട്ടറി ആരാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Kerala State Departments, Commissions & Statutory Bodies): Answer to “Who is the administrative head of the Kerala Government Secretariat?”",
+          "ml": "പാഠഭാഗ വസ്തുത (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): “കേരള ഗവൺമെന്റ് സെക്രട്ടേറിയറ്റിന്റെ ഭരണതലവൻ (Administrative Head) ആരാണ്?” എന്നതിന്റെ ഉത്തരം."
         },
         "B": {
           "en": "Verified PYQ fact (051/2026 M, 2026): Answer to “വിമുക്തി മിഷന്റെ എക്സ്‌ ഓഫിഷ്യോ ചെയർമാൻ ആരാണ്‌”",
           "ml": "KPSC വസ്തുത (051/2026 M, 2026): “വിമുക്തി മിഷന്റെ എക്സ്‌ ഓഫിഷ്യോ ചെയർമാൻ ആരാണ്‌” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.72): “a I ഈ അധികാരം അനേകം സംഘർഷങ്ങൾക്ക്‌ 356-00 വകുപ്പ്‌ വഴിവച്ചിട്ടുണ്ട്‌. നിയമസഭയിൽ വ്യക്തമായ ഭൂരി പക്ഷമുള്ള സംസ്ഥാന ഗവൺമെന്റുകളെപ്പോലും രാഷ്ട്രപതി പ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 72): “a I ഈ അധികാരം അനേകം സംഘർഷങ്ങൾക്ക്‌ 356-00 വകുപ്പ്‌ വഴിവച്ചിട്ടുണ്ട്‌. നിയമസഭയിൽ വ്യക്തമായ ഭൂരി പക്ഷമുള്ള സംസ്ഥാന ഗവൺമെന്റുകളെപ്പോലും രാഷ്ട്രപതി പ…”"
         }
       }
     },
@@ -1371,7 +1477,13 @@
       },
       "parse_confidence": 0.8164,
       "review_status": "verified",
-      "canonical_group_id": "cg-cb868d6525"
+      "canonical_group_id": "cg-cb868d6525",
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 10 (p.25): “വൃത്യാസമാണ്‌ ഉള്ളത്‌? ഈ സംയുക്തങ്ങളിലെ കാർബൺ ആറ്റങ്ങൾ മാത്രം ഉൾപ്പെടുത്തി ഘടന വരച്ചു നോക്കൂ. i) ... . 11 ൦ € ന € ഇവയുടെ തന്മാത്രാസൂത്രം ഒരുപോലെയാ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 25): “വൃത്യാസമാണ്‌ ഉള്ളത്‌? ഈ സംയുക്തങ്ങളിലെ കാർബൺ ആറ്റങ്ങൾ മാത്രം ഉൾപ്പെടുത്തി ഘടന വരച്ചു നോക്കൂ. i) ... . 11 ൦ € ന € ഇവയുടെ തന്മാത്രാസൂത്രം ഒരുപോലെയാ…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q034",
@@ -1884,7 +1996,13 @@
       },
       "parse_confidence": 0.8607,
       "review_status": "verified",
-      "canonical_group_id": "cg-1668418b4b"
+      "canonical_group_id": "cg-1668418b4b",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 10 (p.50): “നിശ്ചിതത്വ സിദ്ധാന്തവുമായി പൊരുത്തപ്പെടുന്ന ആറ്റം മാതൃക, ക്വാണ്ടം മെക്കാനിക്‌സിന്റെ (Quantum mechanics) അടിസ്ഥാനത്തിൽ രൂപപ്പെട്ടു. ക്വാണ്ടം മെക്ക…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 50): “നിശ്ചിതത്വ സിദ്ധാന്തവുമായി പൊരുത്തപ്പെടുന്ന ആറ്റം മാതൃക, ക്വാണ്ടം മെക്കാനിക്‌സിന്റെ (Quantum mechanics) അടിസ്ഥാനത്തിൽ രൂപപ്പെട്ടു. ക്വാണ്ടം മെക്ക…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q047",
@@ -2088,7 +2206,13 @@
       },
       "parse_confidence": 0.8932,
       "review_status": "verified",
-      "canonical_group_id": "cg-e5bdc73691"
+      "canonical_group_id": "cg-e5bdc73691",
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 8 (p.74): “ടാതെ എന്തെല്ലാം അവകാശങ്ങ ളാണ്‌ നിങ്ങൾ ആഗ്രഹിക്കുന്നത്‌? ശരിയാണ്‌, ഇവയൊക്കെ ചൂഷണങ്ങളിൽ രാഷ്ട്രം ഭരണഘ നിന്നും സംരക്ഷണം ടനാപരമായി ലഭിക്കാനുള്ള അവകാശ…”",
+          "ml": "SCERT ക്ലാസ് 8 (പേജ് 74): “ടാതെ എന്തെല്ലാം അവകാശങ്ങ ളാണ്‌ നിങ്ങൾ ആഗ്രഹിക്കുന്നത്‌? ശരിയാണ്‌, ഇവയൊക്കെ ചൂഷണങ്ങളിൽ രാഷ്ട്രം ഭരണഘ നിന്നും സംരക്ഷണം ടനാപരമായി ലഭിക്കാനുള്ള അവകാശ…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q052",
@@ -2403,8 +2527,8 @@
       "canonical_group_id": "cg-8b5a59744b",
       "distractor_notes": {
         "B": {
-          "en": "Verified PYQ fact (85/2025 M, 2025): Answer to “2007 ജനുവരി ഒന്ന്‌ തിങ്കളാഴ്ച ആയാൽ 2017 ജനുവരി ഒന്ന്‌ ഏത്‌ ദിവസം ആയിരിക്കും ?”",
-          "ml": "KPSC വസ്തുത (85/2025 M, 2025): “2007 ജനുവരി ഒന്ന്‌ തിങ്കളാഴ്ച ആയാൽ 2017 ജനുവരി ഒന്ന്‌ ഏത്‌ ദിവസം ആയിരിക്കും ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (89/2025/M, 2025): Answer to “2001 ജനുവരി 5 വെള്ളിയാഴ്ചയാണെങ്കിൽ 2010 ജനുവരി 5 ഏത്‌ ദിവസമായിരിക്കും ?”",
+          "ml": "KPSC വസ്തുത (89/2025/M, 2025): “2001 ജനുവരി 5 വെള്ളിയാഴ്ചയാണെങ്കിൽ 2010 ജനുവരി 5 ഏത്‌ ദിവസമായിരിക്കും ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         },
         "D": {
           "en": "Verified PYQ fact (127/2022, 2022): Answer to “1975 ഓഗസ്റ്റ്‌ 1 വെള്ളിയാഴ്ചയാണെങ്കിൽ, 1970 സെപ്റ്റംബർ 30 _____ ആയിരുന്നു.”",
@@ -2615,7 +2739,21 @@
         }
       ],
       "textbook_match_excerpt": "transport, trade, storage and the like, as we have already seen. Greater the development of the primary and secondary sectors, more would be the demand for such services. Graph 2: Share of S",
-      "canonical_group_id": "cg-103e18f484"
+      "canonical_group_id": "cg-103e18f484",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 8 (p.155): “usly more the number of workers, faster will they build the wall. So, the number of hours and number of workers vary in inverse proportion. So 48…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 155): “usly more the number of workers, faster will they build the wall. So, the number of hours and number of workers vary in inverse proportion. So 48…”"
+        },
+        "B": {
+          "en": "NCERT Std 9 (p.173): “a) and MgCl2 (magnesium chloride), what will be the combining capacities of nitrogen and magnesium respectively? These examples show how the comb…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 173): “a) and MgCl2 (magnesium chloride), what will be the combining capacities of nitrogen and magnesium respectively? These examples show how the comb…”"
+        },
+        "C": {
+          "en": "NCERT Std 8 (p.155): “usly more the number of workers, faster will they build the wall. So, the number of hours and number of workers vary in inverse proportion. So 48…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 155): “usly more the number of workers, faster will they build the wall. So, the number of hours and number of workers vary in inverse proportion. So 48…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q064",
@@ -2713,7 +2851,17 @@
         }
       ],
       "textbook_match_excerpt": "Regional Aspirations There were opposition and protest riots throughout the State. Leaders of the major tribal communities wanted to separate from Assam. They formed the Eastern India Tribal",
-      "canonical_group_id": "cg-b41734db0b"
+      "canonical_group_id": "cg-b41734db0b",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 7 (p.34): “isit. On reaching the Khanqah, the king could not see the Sheikh and became angry with Khusru. \"You were deceiving the Sultan, weren't you?\" Khus…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 34): “isit. On reaching the Khanqah, the king could not see the Sheikh and became angry with Khusru. \"You were deceiving the Sultan, weren't you?\" Khus…”"
+        },
+        "D": {
+          "en": "SCERT Std 7 (p.34): “ve the king, only my life in this world will end. But if I cheat my Sheikh, I will lose the immortal afterlife too.” Doesn't this incident tell u…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 34): “ve the king, only my life in this world will end. But if I cheat my Sheikh, I will lose the immortal afterlife too.” Doesn't this incident tell u…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q066",
@@ -2759,7 +2907,17 @@
         }
       ],
       "textbook_match_excerpt": "62 THEMES IN INDIAN HISTORY Source 7 “Proper” social roles Here is a story from the Adi Parvan of the Mahabharata: Once Drona, a Brahmana who taught archery to the Kuru princes, was approach",
-      "canonical_group_id": "cg-cd9fee692c"
+      "canonical_group_id": "cg-cd9fee692c",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 7 (p.93): “l be better to hold the Y tube so as to keep it steady.) • When the string attached to the large balloon is pulling down, the two small balloons…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 93): “l be better to hold the Y tube so as to keep it steady.) • When the string attached to the large balloon is pulling down, the two small balloons…”"
+        },
+        "D": {
+          "en": "SCERT Std 5 (p.60): “farming. Farmers adopt many measures to keep such worms and pests away. You can reduce pests if you grow Marigold in between the crops. Illustrat…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 60): “farming. Farmers adopt many measures to keep such worms and pests away. You can reduce pests if you grow Marigold in between the crops. Illustrat…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q067",
@@ -2842,7 +3000,17 @@
         }
       ],
       "textbook_match_excerpt": "GANDHIAN VISION OF PEACE Mediation is an important Lok Adalat alternative dispute resolution Lok Adalat (People's court) is a process institutionalised in system of alternative dispute India",
-      "canonical_group_id": "cg-5c8ea7967f"
+      "canonical_group_id": "cg-5c8ea7967f",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 12 (p.165): “scale and should not be taken to be an authentic depiction of India’s external boundaries. Reprint 2026-27 chap 8_PF.indd 153 19-03-2024 12:14:4…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 165): “scale and should not be taken to be an authentic depiction of India’s external boundaries. Reprint 2026-27 chap 8_PF.indd 153 19-03-2024 12:14:4…”"
+        },
+        "D": {
+          "en": "NCERT Std 12 (p.44): “eighbouring states were recognised as a legitimate means of acquiring wealth. Gradually, some states acquired standing armies and maintained regu…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 44): “eighbouring states were recognised as a legitimate means of acquiring wealth. Gradually, some states acquired standing armies and maintained regu…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q069",
@@ -2888,7 +3056,13 @@
         }
       ],
       "textbook_match_excerpt": "person closer to God, as it is essentially a spiritual act. Therefore, fasting is not merely a physical practice but an act of inner devotion and self-discipline. Gandhi also warned that fas",
-      "canonical_group_id": "cg-18fd2b72cf"
+      "canonical_group_id": "cg-18fd2b72cf",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 12 (p.73): “tructio V.K. Krishna Menon (1897-1974): Diplomat and minister; active in the Labour Party in UK between 19341947; Indian High Commissioner in UK…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 73): “tructio V.K. Krishna Menon (1897-1974): Diplomat and minister; active in the Labour Party in UK between 19341947; Indian High Commissioner in UK…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q070",
@@ -2934,7 +3108,17 @@
         }
       ],
       "textbook_match_excerpt": "9 Print and Censorship By the 1820s, the Calcutta Supreme Court passed certain regulations to control press freedom and the Company began encouraging publication of newspapers that would cel",
-      "canonical_group_id": "cg-44d805c850"
+      "canonical_group_id": "cg-44d805c850",
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 8 (p.100): “has to pay at the end of 2 years. Aslam asked the teacher whether this means that they should find the interest year by year. The teacher said ‘y…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 100): “has to pay at the end of 2 years. Aslam asked the teacher whether this means that they should find the interest year by year. The teacher said ‘y…”"
+        },
+        "D": {
+          "en": "NCERT Std 8 (p.100): “has to pay at the end of 2 years. Aslam asked the teacher whether this means that they should find the interest year by year. The teacher said ‘y…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 100): “has to pay at the end of 2 years. Aslam asked the teacher whether this means that they should find the interest year by year. The teacher said ‘y…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q071",
@@ -2971,7 +3155,21 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-fe486fe8b1"
+      "canonical_group_id": "cg-fe486fe8b1",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 6 (p.57): “M (Cash Deposit Machine) facility. UPI (Unified Payments Interface) UPI is a digital system that allows multiple bank accounts to be used through…”",
+          "ml": "SCERT ക്ലാസ് 6 (പേജ് 57): “M (Cash Deposit Machine) facility. UPI (Unified Payments Interface) UPI is a digital system that allows multiple bank accounts to be used through…”"
+        },
+        "B": {
+          "en": "SCERT Std 12 (p.174): “• Ombudsman Ombudsman is a high-powered institution consisting of judicial dignitaries formed to check malfeasance in local governments in the di…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 174): “• Ombudsman Ombudsman is a high-powered institution consisting of judicial dignitaries formed to check malfeasance in local governments in the di…”"
+        },
+        "D": {
+          "en": "NCERT Std 12 (p.42): “hat goods can also be bought for making investments and these add to the productive capacity of the investing firms. There may be different categ…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 42): “hat goods can also be bought for making investments and these add to the productive capacity of the investing firms. There may be different categ…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q072",
@@ -3119,7 +3317,13 @@
       },
       "parse_confidence": 0.8459,
       "review_status": "verified",
-      "canonical_group_id": "cg-3b3d0b88ea"
+      "canonical_group_id": "cg-3b3d0b88ea",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 10 (p.20): “ta I (a) കാക്കോരി സംഭവം ആയുധങ്ങൾ വാങ്ങാൻ പണം കണ്ടെ ത്താനായി 1925 ആഗസ്ത്‌ 9ന്‌ വിപ്ലവ കാരികൾ ഉത്തർപ്രദേശിലെ ലഖ്ന വിനടുത്തുള്ള കാക്കോരിയിൽ വച്ച്‌ 8…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 20): “ta I (a) കാക്കോരി സംഭവം ആയുധങ്ങൾ വാങ്ങാൻ പണം കണ്ടെ ത്താനായി 1925 ആഗസ്ത്‌ 9ന്‌ വിപ്ലവ കാരികൾ ഉത്തർപ്രദേശിലെ ലഖ്ന വിനടുത്തുള്ള കാക്കോരിയിൽ വച്ച്‌ 8…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q076",
@@ -3545,7 +3749,21 @@
       },
       "parse_confidence": 0.8342,
       "review_status": "verified",
-      "canonical_group_id": "cg-ea24d1c78c"
+      "canonical_group_id": "cg-ea24d1c78c",
+      "distractor_notes": {
+        "A": {
+          "en": "Lesson Fact (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Answer to “Within how many hours must RTI information concerning life or liberty be furnished?”",
+          "ml": "പാഠഭാഗ വസ്തുത (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): “വ്യക്തിയുടെ ജീവനും സ്വാതന്ത്ര്യവും സംബന്ധിച്ച വിവരം എത്ര മണിക്കൂറിനകം നൽകണം?” എന്നതിന്റെ ഉത്തരം."
+        },
+        "B": {
+          "en": "SCERT Std 10 (p.19): “= 3.6x 10°) © 60 W ഉള്ള ഒരു താപന ഉപകരണം | മണിക്കൂർ പ്രവർത്തിക്കുമ്പോൾ ഉണ്ടാകുന്ന താപോർജം എത്രയായിരിക്കും? H = Pt = 60x1%x 60x 605 = 216000 J ചുവട…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 19): “= 3.6x 10°) © 60 W ഉള്ള ഒരു താപന ഉപകരണം | മണിക്കൂർ പ്രവർത്തിക്കുമ്പോൾ ഉണ്ടാകുന്ന താപോർജം എത്രയായിരിക്കും? H = Pt = 60x1%x 60x 605 = 216000 J ചുവട…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.19): “= 3.6x 10°) © 60 W ഉള്ള ഒരു താപന ഉപകരണം | മണിക്കൂർ പ്രവർത്തിക്കുമ്പോൾ ഉണ്ടാകുന്ന താപോർജം എത്രയായിരിക്കും? H = Pt = 60x1%x 60x 605 = 216000 J ചുവട…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 19): “= 3.6x 10°) © 60 W ഉള്ള ഒരു താപന ഉപകരണം | മണിക്കൂർ പ്രവർത്തിക്കുമ്പോൾ ഉണ്ടാകുന്ന താപോർജം എത്രയായിരിക്കും? H = Pt = 60x1%x 60x 605 = 216000 J ചുവട…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q087",
@@ -3591,7 +3809,13 @@
         }
       ],
       "textbook_match_excerpt": "സ്വതന്ത്ര ഇന്ത്യയുടെ വർത്തമാനം ഭൂപരിഷ്കരണം കേരളത്തിൽ മലയപ്പുലയനാ മാടത്തിൻമുറ്റത്തു മഴ വന്ന നാളൊരു വാഴ നട്ടു. മനതാരിലാശകൾപോലതിലോരോരോ മരതകക്കുമ്പു പൊടിച്ചുവന്നു. മലയൻ നടന്നു--നടക്കുന്നു മാടത്ത",
-      "canonical_group_id": "cg-feb55766a7"
+      "canonical_group_id": "cg-feb55766a7",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.10): “ു; വീണ്ടും വീണ്ടും 0 കൂട്ടുന്നു എന്നു പറയാം. (ii) 100 ലിറ്റർ വെള്ളമുള്ള ഒരു ടാങ്കിൽ നിന്ന്‌, ഓരോ മണിക്കൂറിലും 5 ലിറ്റർ വെള്ളം പുറത്തേ ക്കൊഴുകുന്ന…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 10): “ു; വീണ്ടും വീണ്ടും 0 കൂട്ടുന്നു എന്നു പറയാം. (ii) 100 ലിറ്റർ വെള്ളമുള്ള ഒരു ടാങ്കിൽ നിന്ന്‌, ഓരോ മണിക്കൂറിലും 5 ലിറ്റർ വെള്ളം പുറത്തേ ക്കൊഴുകുന്ന…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q088",
@@ -3635,8 +3859,8 @@
           "ml": "KPSC വസ്തുത (53-2025 M, 2025): “താഴെ പറയുന്നവയിൽ ശരിയായ പ്രസ്താവന ഏതാണ്‌ ? i. സാൽമോണെല്ല ടൈഫി പരത്തുന്ന ടൈഫോയിഡ്‌ രോഗികളിൽ രോഗം കാഠിന്യ മേറുന്ന സന്ദർഭങ്ങളിൽ ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         },
         "C": {
-          "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “താഴെപ്പറയുന്നവയിൽ ഇടുക്കി ജില്ലയിൽ ഉൾപ്പെടാത്ത വെള്ളച്ചാട്ടങ്ങൾ ഏതെല്ലാം? (1) മീൻവല്ലം, തുഷാരഗിരി, സിതാർകുണ്ട്‌ (1) ചിയപ്പാറ,”",
-          "ml": "KPSC വസ്തുത (062-2026 M, 2026): “താഴെപ്പറയുന്നവയിൽ ഇടുക്കി ജില്ലയിൽ ഉൾപ്പെടാത്ത വെള്ളച്ചാട്ടങ്ങൾ ഏതെല്ലാം? (1) മീൻവല്ലം, തുഷാരഗിരി, സിതാർകുണ്ട്‌ (1) ചിയപ്പാറ,” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Malayalam Literary Movements, Classic Works & Major Awards): Answer to “1]. കാര്യനിർവ്വഹണ വിഭാഗത്തെ നിയമ നിർമ്മാണ സഭ നിയന്ത്രിക്കുന്നു. |. രാ്ട്രത്തലവന്റെ അധികാരങ്ങൾ നാമമാത്രമായിരിക്കും. lil. ഭരണത്”",
+          "ml": "പാഠഭാഗ വസ്തുത (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): “1]. കാര്യനിർവ്വഹണ വിഭാഗത്തെ നിയമ നിർമ്മാണ സഭ നിയന്ത്രിക്കുന്നു. |. രാ്ട്രത്തലവന്റെ അധികാരങ്ങൾ നാമമാത്രമായിരിക്കും. lil. ഭരണത്” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -3897,7 +4121,17 @@
       },
       "parse_confidence": 0.8537,
       "review_status": "verified",
-      "canonical_group_id": "cg-468def1961"
+      "canonical_group_id": "cg-468def1961",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.85): “്ങാം: ഒരു സമചതുരത്തിന്റെ വശങ്ങളെല്ലാം 1 മീറ്റർ കൂട്ടി വലുതാക്കിയപ്പോൾ, ചുറ്റളവ്‌ 36 മീറ്റർ ആയി. ആദ്യത്തെ സമചതുരത്തിന്റെ ഒരു വശത്തിന്റെ നീളം എത്രയ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 85): “്ങാം: ഒരു സമചതുരത്തിന്റെ വശങ്ങളെല്ലാം 1 മീറ്റർ കൂട്ടി വലുതാക്കിയപ്പോൾ, ചുറ്റളവ്‌ 36 മീറ്റർ ആയി. ആദ്യത്തെ സമചതുരത്തിന്റെ ഒരു വശത്തിന്റെ നീളം എത്രയ…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.85): “്ങാം: ഒരു സമചതുരത്തിന്റെ വശങ്ങളെല്ലാം 1 മീറ്റർ കൂട്ടി വലുതാക്കിയപ്പോൾ, ചുറ്റളവ്‌ 36 മീറ്റർ ആയി. ആദ്യത്തെ സമചതുരത്തിന്റെ ഒരു വശത്തിന്റെ നീളം എത്രയ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 85): “്ങാം: ഒരു സമചതുരത്തിന്റെ വശങ്ങളെല്ലാം 1 മീറ്റർ കൂട്ടി വലുതാക്കിയപ്പോൾ, ചുറ്റളവ്‌ 36 മീറ്റർ ആയി. ആദ്യത്തെ സമചതുരത്തിന്റെ ഒരു വശത്തിന്റെ നീളം എത്രയ…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q096",
@@ -3934,7 +4168,21 @@
       },
       "parse_confidence": 0.8537,
       "review_status": "verified",
-      "canonical_group_id": "cg-4863b0ac42"
+      "canonical_group_id": "cg-4863b0ac42",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 9 (p.96): “ഗത്തിന്റെ കണക്ക്‌ ചുവടെ ചേർക്കുന്നു. 0-14 വയസ്സ്‌ 29 15-59 63 60 വയസ്സും അതിൽ കൂടുതലും 8 Source: Based on data from the Technical Group on Popula…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 96): “ഗത്തിന്റെ കണക്ക്‌ ചുവടെ ചേർക്കുന്നു. 0-14 വയസ്സ്‌ 29 15-59 63 60 വയസ്സും അതിൽ കൂടുതലും 8 Source: Based on data from the Technical Group on Popula…”"
+        },
+        "C": {
+          "en": "SCERT Std 9 (p.96): “ഗത്തിന്റെ കണക്ക്‌ ചുവടെ ചേർക്കുന്നു. 0-14 വയസ്സ്‌ 29 15-59 63 60 വയസ്സും അതിൽ കൂടുതലും 8 Source: Based on data from the Technical Group on Popula…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 96): “ഗത്തിന്റെ കണക്ക്‌ ചുവടെ ചേർക്കുന്നു. 0-14 വയസ്സ്‌ 29 15-59 63 60 വയസ്സും അതിൽ കൂടുതലും 8 Source: Based on data from the Technical Group on Popula…”"
+        },
+        "D": {
+          "en": "SCERT Std 9 (p.96): “ഗത്തിന്റെ കണക്ക്‌ ചുവടെ ചേർക്കുന്നു. 0-14 വയസ്സ്‌ 29 15-59 63 60 വയസ്സും അതിൽ കൂടുതലും 8 Source: Based on data from the Technical Group on Popula…”",
+          "ml": "SCERT ക്ലാസ് 9 (പേജ് 96): “ഗത്തിന്റെ കണക്ക്‌ ചുവടെ ചേർക്കുന്നു. 0-14 വയസ്സ്‌ 29 15-59 63 60 വയസ്സും അതിൽ കൂടുതലും 8 Source: Based on data from the Technical Group on Popula…”"
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2025-053-m-q097",
@@ -4097,7 +4345,17 @@
       },
       "parse_confidence": 0.9044,
       "review_status": "verified",
-      "canonical_group_id": "cg-0be7d2600d"
+      "canonical_group_id": "cg-0be7d2600d",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.134): “ധ്യമമായ 42 ൽക്കൂടി കുത്തനെ ഒരു വര വരച്ചാൽ ചിത്രം രണ്ടു ഭാഗങ്ങളാകും. മധ്യമ മാർക്ക്‌ കണക്കാക്കണം. ആദ്യം കൂട്ടാൃത്തികൾ എഴുതാം: മാർക്ക്‌ കുട്ടികളുടെ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 134): “ധ്യമമായ 42 ൽക്കൂടി കുത്തനെ ഒരു വര വരച്ചാൽ ചിത്രം രണ്ടു ഭാഗങ്ങളാകും. മധ്യമ മാർക്ക്‌ കണക്കാക്കണം. ആദ്യം കൂട്ടാൃത്തികൾ എഴുതാം: മാർക്ക്‌ കുട്ടികളുടെ…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.134): “ധ്യമം കണക്കാക്കുന്നത്‌. ഈ ഉദാഹര ണം നോക്കൂ; ഒരു പരീക്ഷയെഴുതിയ കൂട്ടികളെ മാർക്കിന്റെ അടിസ്ഥാനത്തിൽ തരംതിരിച്ച പട്ടികയാണ്‌ ചുവടെ കാണിച്ചിരിക്കുന്നത്…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 134): “ധ്യമം കണക്കാക്കുന്നത്‌. ഈ ഉദാഹര ണം നോക്കൂ; ഒരു പരീക്ഷയെഴുതിയ കൂട്ടികളെ മാർക്കിന്റെ അടിസ്ഥാനത്തിൽ തരംതിരിച്ച പട്ടികയാണ്‌ ചുവടെ കാണിച്ചിരിക്കുന്നത്…”"
+        }
+      }
     }
   ]
 }

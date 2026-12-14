@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import catalog from "../../generated/catalog.json";
-import { SITE_BASE_URL, buildCourseJsonLd, buildFaqJsonLd, getPaperTitle } from "../../lib/seo";
+import { SITE_BASE_URL, buildBreadcrumbJsonLd, buildCourseJsonLd, buildFaqJsonLd, buildQuizJsonLd, getPaperTitle } from "../../lib/seo";
 
 export function getStaticPaths() {
   return catalog.coverage.exams.map((exam) => ({
@@ -48,12 +48,41 @@ const faqJsonLd = buildFaqJsonLd([
     answer: `Citations map directly to SCERT Kerala (Std 5–12) and NCERT (Std 6–12) textbooks plus primary Kerala Government Acts and Economic Review dossiers.`,
   },
 ]);
+
+const quizSample = linkedLessons
+  .flatMap((l) => l.practice_mcqs ?? [])
+  .slice(0, 5)
+  .map((q) => ({
+    stem: q.stem.en || q.stem.ml || "",
+    options: {
+      A: q.options.A.en || q.options.A.ml || "",
+      B: q.options.B.en || q.options.B.ml || "",
+      C: q.options.C.en || q.options.C.ml || "",
+      D: q.options.D.en || q.options.D.ml || "",
+    },
+    correctOption: q.correct_option,
+    explanation: q.explanation.en || q.explanation.ml || "",
+  }));
+
+const quizJsonLd = buildQuizJsonLd({
+  name: `${exam.title.en} Sample Practice Questions`,
+  description: desc,
+  url: examUrl,
+  about: exam.title.en,
+  questions: quizSample,
+});
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+  { name: "Home", url: SITE_BASE_URL },
+  { name: "Exams", url: `${SITE_BASE_URL}/coverage/` },
+  { name: exam.title.en, url: examUrl },
+]);
 ---
 <BaseLayout
   title={`${exam.title.en} Syllabus, Past Papers & Free Study Material`}
   description={desc}
   canonicalPath={examPath}
-  jsonLd={[courseJsonLd, faqJsonLd]}
+  jsonLd={[courseJsonLd, quizJsonLd, faqJsonLd, breadcrumbJsonLd]}
 >
   <section class="card card-hero">
     <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.55rem;">

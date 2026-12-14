@@ -67,6 +67,50 @@ export function loadKnownSourceUrls(repoRoot) {
   return urls;
 }
 
+export function buildWatcherPrBody(statePayload) {
+  const checkedAt = statePayload?.checked_at ?? new Date().toISOString();
+  const count = Number(statePayload?.new_official_links_count ?? 0);
+  const endpoints = Array.isArray(statePayload?.endpoints) ? statePayload.endpoints : [];
+  const links = Array.isArray(statePayload?.sample_new_links) ? statePayload.sample_new_links : [];
+
+  const rows = endpoints
+    .map(
+      (ep) =>
+        `| \`${ep.id}\` | ${ep.status ?? "err"} | ${ep.pdf_links_seen ?? 0} | ${ep.new_links ?? 0} |`,
+    )
+    .join("\n");
+
+  const linkList =
+    links.length > 0
+      ? links
+          .slice(0, 35)
+          .map((item) => `- [${item.label}](${item.url}) (\`${item.endpoint}\`)`)
+          .join("\n")
+      : "- No new PDF URLs detected in this run.";
+
+  return [
+    `## Weekly Official KPSC Release Snapshot (${checkedAt.slice(0, 10)})`,
+    "",
+    `Detected **${count}** new official PDF link(s) on \`keralapsc.gov.in\` compared against \`content/sources/*.json\`.`,
+    "",
+    "| Endpoint | HTTP | PDFs Seen | New Links |",
+    "| :--- | :---: | :---: | :---: |",
+    rows || "| (none) | — | 0 | 0 |",
+    "",
+    "### Newly Discovered Official PDFs",
+    linkList,
+    "",
+    "### Ready-to-Merge Ingestion Checklist",
+    "```bash",
+    "python pipelines/py/ingest_2014_2025_expansion.py --refresh-catalog --tier A --batch-size 12",
+    "python pipelines/py/enrich_pyq_explanations.py",
+    "npm run build:web && npm run check && python pipelines/py/gdrive_sync.py --verify-only",
+    "```",
+    "",
+    "This PR updates `config/kpsc-watcher-state.json` cleanly and can be merged after running ingestion or acknowledging the snapshot.",
+  ].join("\n");
+}
+
 function runSelfTest() {
   const fixtureHtml = `
     <html><body>
@@ -83,7 +127,15 @@ function runSelfTest() {
   assert.equal(links[0].url, "https://www.keralapsc.gov.in/sites/default/files/2026-12/ldc-105-2026-m.pdf");
   assert.equal(links[0].label, "LDC 105/2026 Question Paper");
   assert.equal(links[1].label, "LDC Final Key");
-  console.log("[kpsc-watcher] Self-test passed (2/2 PDF links extracted & deduplicated cleanly).");
+  const prMd = buildWatcherPrBody({
+    checked_at: "2026-12-14T00:00:00Z",
+    endpoints: [{ id: "kpsc_omr_key", status: 200, pdf_links_seen: 2, new_links: 1 }],
+    new_official_links_count: 1,
+    sample_new_links: [{ endpoint: "kpsc_omr_key", url: links[1].url, label: links[1].label }],
+  });
+  assert.ok(prMd.includes("ingest_2014_2025_expansion.py"), "PR body missing ingestion command");
+  assert.ok(prMd.includes(links[1].url), "PR body missing discovered URL");
+  console.log("[kpsc-watcher] Self-test passed (2/2 PDF links extracted, deduplicated, and PR body verified).");
 }
 
 async function fetchPageHtml(url) {
@@ -107,10 +159,17 @@ async function fetchPageHtml(url) {
 }
 
 async function main() {
-  const args = new Set(process.argv.slice(2));
+  const rawArgs = process.argv.slice(2);
+  const args = new Set(rawArgs);
   if (args.has("--self-test")) {
     runSelfTest();
     return;
+  }
+
+  let emitPrBodyPath = null;
+  const prIdx = rawArgs.indexOf("--emit-pr-body");
+  if (prIdx >= 0 && rawArgs[prIdx + 1]) {
+    emitPrBodyPath = path.resolve(rawArgs[prIdx + 1]);
   }
 
   const dryRun = args.has("--dry-run");
@@ -157,6 +216,9 @@ async function main() {
   if (!dryRun) {
     const outPath = path.join(repoRoot, "config", "kpsc-watcher-state.json");
     fs.writeFileSync(outPath, `${JSON.stringify(statePayload, null, 2)}\n`, "utf8");
+  }
+  if (emitPrBodyPath) {
+    fs.writeFileSync(emitPrBodyPath, `${buildWatcherPrBody(statePayload)}\n`, "utf8");
   }
   console.log(JSON.stringify(statePayload, null, 2));
 }

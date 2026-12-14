@@ -11,10 +11,10 @@ import type { QuestionPaper } from "../src/types.ts";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, "../../..");
 
-test("all 100+ KPSC papers reconcile dual keys with zero placeholders", async () => {
+test("all 150+ KPSC papers reconcile dual keys with zero placeholders", async () => {
   const analytics = await computePaperAnalytics(repoRoot);
-  assert.ok(analytics.totals.papers_total >= 100, `Expected >=100 papers, got ${analytics.totals.papers_total}`);
-  assert.ok(analytics.totals.questions_total >= 9500, `Expected >=9500 questions, got ${analytics.totals.questions_total}`);
+  assert.ok(analytics.totals.papers_total >= 150, `Expected >=150 papers, got ${analytics.totals.papers_total}`);
+  assert.ok(analytics.totals.questions_total >= 14000, `Expected >=14000 questions, got ${analytics.totals.questions_total}`);
   assert.ok(analytics.totals.changed_total >= 12);
   assert.ok(analytics.totals.cancelled_total >= 29);
   assert.ok(analytics.topic_weightage.length >= 30, `Expected >=30 active syllabus topics, got ${analytics.topic_weightage.length}`);

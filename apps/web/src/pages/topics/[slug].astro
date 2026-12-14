@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import catalog from "../../generated/catalog.json";
-import { SITE_BASE_URL, PROGRAMMATIC_EXAMS, buildFaqJsonLd, formatTextbookLabel } from "../../lib/seo";
+import { SITE_BASE_URL, PROGRAMMATIC_EXAMS, buildBreadcrumbJsonLd, buildCourseJsonLd, buildFaqJsonLd, buildQuizJsonLd, formatTextbookLabel } from "../../lib/seo";
 
 export function getStaticPaths() {
   return catalog.lessons.map((lesson) => ({
@@ -52,10 +52,13 @@ matchingPyqs.sort((a, b) => b.repeat_count - a.repeat_count || b.year - a.year);
 const samplePyqs = matchingPyqs.slice(0, 10);
 
 const desc = `${lesson.title.en} (${lesson.title.ml}) Kerala PSC Topic Guide: ${matchingPyqs.length} past paper questions, SCERT/NCERT page proofs, verified notes, and practice MCQs.`;
+const totalPapers = catalog.paper_analytics.totals.papers_total;
+const totalQuestionsFmt = catalog.paper_analytics.totals.questions_total.toLocaleString("en-IN");
+
 const faqJsonLd = buildFaqJsonLd([
   {
     question: `How important is ${lesson.title.en} in Kerala PSC exams?`,
-    answer: `Across our 54 analysed KPSC question papers (5,171 questions), ${matchingPyqs.length} questions map directly to ${lesson.title.en}${weightRow ? ` (${weightRow.share_percent}% weightage)` : ""}.`,
+    answer: `Across our ${totalPapers} analysed KPSC question papers (${totalQuestionsFmt} questions), ${matchingPyqs.length} questions map directly to ${lesson.title.en}${weightRow ? ` (${weightRow.share_percent}% weightage)` : ""}.`,
   },
   {
     question: `Which official textbooks verify ${lesson.title.en}?`,
@@ -65,12 +68,43 @@ const faqJsonLd = buildFaqJsonLd([
       .join("; "),
   },
 ]);
+
+const courseJsonLd = buildCourseJsonLd({
+  name: `${lesson.title.en} — Kerala PSC Verified Study Module`,
+  description: desc,
+  url: topicUrl,
+  courseCode: lesson.topic_id,
+});
+
+const quizJsonLd = buildQuizJsonLd({
+  name: `${lesson.title.en} — KPSC Practice Quiz`,
+  description: desc,
+  url: topicUrl,
+  about: lesson.title.en,
+  questions: (lesson.practice_mcqs ?? []).slice(0, 5).map((q) => ({
+    stem: q.stem.en || q.stem.ml || "",
+    options: {
+      A: q.options.A.en || q.options.A.ml || "",
+      B: q.options.B.en || q.options.B.ml || "",
+      C: q.options.C.en || q.options.C.ml || "",
+      D: q.options.D.en || q.options.D.ml || "",
+    },
+    correctOption: q.correct_option,
+    explanation: q.explanation.en || q.explanation.ml || "",
+  })),
+});
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+  { name: "Home", url: SITE_BASE_URL },
+  { name: "Lessons", url: `${SITE_BASE_URL}/lessons/` },
+  { name: lesson.title.en, url: topicUrl },
+]);
 ---
 <BaseLayout
   title={`${lesson.title.en} — Kerala PSC Notes & ${matchingPyqs.length} Past Questions`}
   description={desc}
   canonicalPath={topicPath}
-  jsonLd={faqJsonLd}
+  jsonLd={[courseJsonLd, quizJsonLd, faqJsonLd, breadcrumbJsonLd]}
 >
   <section class="card card-hero">
     <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.55rem;">

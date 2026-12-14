@@ -64,7 +64,21 @@
       },
       "parse_confidence": 0.841,
       "review_status": "verified",
-      "canonical_group_id": "cg-b4d9bb9863"
+      "canonical_group_id": "cg-b4d9bb9863",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.23): “2൦ — Ni(s) സെൽ ഡയഗ്രം വരച്ച്‌ ആനോഡ്‌, കാഥോഡ്‌, ഇലക്നോണുകളുടെ പ്രവാഹദിശ എന്നിവ അടയാളപ്പെടുത്തുക. REND സോഡിയം ക്ലോറൈഡ്‌ ലായനിയെ വൈദ്യൂതവിശ്ശേഷണം ച…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 23): “2൦ — Ni(s) സെൽ ഡയഗ്രം വരച്ച്‌ ആനോഡ്‌, കാഥോഡ്‌, ഇലക്നോണുകളുടെ പ്രവാഹദിശ എന്നിവ അടയാളപ്പെടുത്തുക. REND സോഡിയം ക്ലോറൈഡ്‌ ലായനിയെ വൈദ്യൂതവിശ്ശേഷണം ച…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.23): “2൦ — Ni(s) സെൽ ഡയഗ്രം വരച്ച്‌ ആനോഡ്‌, കാഥോഡ്‌, ഇലക്നോണുകളുടെ പ്രവാഹദിശ എന്നിവ അടയാളപ്പെടുത്തുക. REND സോഡിയം ക്ലോറൈഡ്‌ ലായനിയെ വൈദ്യൂതവിശ്ശേഷണം ച…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 23): “2൦ — Ni(s) സെൽ ഡയഗ്രം വരച്ച്‌ ആനോഡ്‌, കാഥോഡ്‌, ഇലക്നോണുകളുടെ പ്രവാഹദിശ എന്നിവ അടയാളപ്പെടുത്തുക. REND സോഡിയം ക്ലോറൈഡ്‌ ലായനിയെ വൈദ്യൂതവിശ്ശേഷണം ച…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.23): “2൦ — Ni(s) സെൽ ഡയഗ്രം വരച്ച്‌ ആനോഡ്‌, കാഥോഡ്‌, ഇലക്നോണുകളുടെ പ്രവാഹദിശ എന്നിവ അടയാളപ്പെടുത്തുക. REND സോഡിയം ക്ലോറൈഡ്‌ ലായനിയെ വൈദ്യൂതവിശ്ശേഷണം ച…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 23): “2൦ — Ni(s) സെൽ ഡയഗ്രം വരച്ച്‌ ആനോഡ്‌, കാഥോഡ്‌, ഇലക്നോണുകളുടെ പ്രവാഹദിശ എന്നിവ അടയാളപ്പെടുത്തുക. REND സോഡിയം ക്ലോറൈഡ്‌ ലായനിയെ വൈദ്യൂതവിശ്ശേഷണം ച…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q002",
@@ -315,7 +329,21 @@
           "page_to": 246
         }
       ],
-      "textbook_match_excerpt": "Computer Science - XI The output is shown in Figure 12.4. 12.1.3 Sorting Using Built-in Functions Sorting in a list can be performed in Python using the built-in functions sort() and sorted("
+      "textbook_match_excerpt": "Computer Science - XI The output is shown in Figure 12.4. 12.1.3 Sorting Using Built-in Functions Sorting in a list can be performed in Python using the built-in functions sort() and sorted(",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 6 (p.4): “diting U.P.S.T., V.P.A.U.P.S., Vilayil, Malappuram Smt. Smitha Aravind Sri. Manoj Kottakkal Head Master, G.M.L.P.S., Puthur, Kottakkkal, Malappur…”",
+          "ml": "SCERT ക്ലാസ് 6 (പേജ് 4): “diting U.P.S.T., V.P.A.U.P.S., Vilayil, Malappuram Smt. Smitha Aravind Sri. Manoj Kottakkal Head Master, G.M.L.P.S., Puthur, Kottakkkal, Malappur…”"
+        },
+        "B": {
+          "en": "SCERT Std 6 (p.4): “diting U.P.S.T., V.P.A.U.P.S., Vilayil, Malappuram Smt. Smitha Aravind Sri. Manoj Kottakkal Head Master, G.M.L.P.S., Puthur, Kottakkkal, Malappur…”",
+          "ml": "SCERT ക്ലാസ് 6 (പേജ് 4): “diting U.P.S.T., V.P.A.U.P.S., Vilayil, Malappuram Smt. Smitha Aravind Sri. Manoj Kottakkal Head Master, G.M.L.P.S., Puthur, Kottakkkal, Malappur…”"
+        },
+        "C": {
+          "en": "SCERT Std 7 (p.4): “van P. U.P.S.T., V.P.A.U.P.S., Vilayil, Malappuram U.P.S.T., U.P.S., Adayaman, Kilimanoor, Thiruvananthapuram Sri. Ilyas Priyambalam Sri. Suresh…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 4): “van P. U.P.S.T., V.P.A.U.P.S., Vilayil, Malappuram U.P.S.T., U.P.S., Adayaman, Kilimanoor, Thiruvananthapuram Sri. Ilyas Priyambalam Sri. Suresh…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q008",
@@ -361,7 +389,17 @@
           "page_to": 71
         }
       ],
-      "textbook_match_excerpt": "DON’T MISS OUT Many traditional communities around the world consider mountains to be sacred places and worship them. Mount Everest, the highest mountain in the world at 8,848 m, has many na"
+      "textbook_match_excerpt": "DON’T MISS OUT Many traditional communities around the world consider mountains to be sacred places and worship them. Mount Everest, the highest mountain in the world at 8,848 m, has many na",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 9 (p.165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”"
+        },
+        "B": {
+          "en": "NCERT Std 9 (p.165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q009",
@@ -401,6 +439,14 @@
       "review_status": "verified",
       "canonical_group_id": "cg-8d9a0b1a23",
       "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 6 (p.25): “the form of a book. a book. Eg. India, United States of America Eg. United Kingdom (UK), (USA) New Zealand Rigid Flexible A rigid constitution i…”",
+          "ml": "SCERT ക്ലാസ് 6 (പേജ് 25): “the form of a book. a book. Eg. India, United States of America Eg. United Kingdom (UK), (USA) New Zealand Rigid Flexible A rigid constitution i…”"
+        },
+        "B": {
+          "en": "NCERT Std 11 (p.97): “1300-25 Aztec capital at Tenochtitlan, Mexico (1325), building temples, development of irrigation systems and accounting system (quipu)* 1325-50…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 97): “1300-25 Aztec capital at Tenochtitlan, Mexico (1325), building temples, development of irrigation systems and accounting system (quipu)* 1325-50…”"
+        },
         "D": {
           "en": "Verified PYQ fact (148/2024, 2024): Answer to “Which country has the longest coastline in the world?”",
           "ml": "KPSC വസ്തുത (148/2024, 2024): “Which country has the longest coastline in the world?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -488,7 +534,21 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-dbf68c1e99"
+      "canonical_group_id": "cg-dbf68c1e99",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (75/2025, 2025): Answer to “Which of the following taxes was not subsumed under GST?”",
+          "ml": "KPSC വസ്തുത (75/2025, 2025): “Which of the following taxes was not subsumed under GST?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "B": {
+          "en": "NCERT Std 12 (p.93): “that were levied by Centre were Central Excise Duty, Service Tax, Central Sales Tax, Cesses like KKC and SBC. The major State taxes were VAT/Sale…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 93): “that were levied by Centre were Central Excise Duty, Service Tax, Central Sales Tax, Cesses like KKC and SBC. The major State taxes were VAT/Sale…”"
+        },
+        "C": {
+          "en": "NCERT Std 12 (p.28): “ers or pesticides to produce wheat. The value of these inputs will have to be deducted from the value of output of wheat. Or the bakers may be se…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 28): “ers or pesticides to produce wheat. The value of these inputs will have to be deducted from the value of output of wheat. Or the bakers may be se…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q012",
@@ -537,8 +597,8 @@
       "textbook_match_excerpt": "New seed varieties of wheat (Mexico) and rice (Philippines) known as high yielding varieties (HYVs) were available for cultivation by mid-1960s. India took advantage of this and introduced p",
       "distractor_notes": {
         "D": {
-          "en": "Verified PYQ fact (91/26 - M, 2026): Answer to “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ”",
-          "ml": "KPSC വസ്തുത (91/26 - M, 2026): “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Human Physiology, Vitamins & Deficiency Diseases): Answer to “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ”",
+          "ml": "പാഠഭാഗ വസ്തുത (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -577,7 +637,21 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-58522342ba"
+      "canonical_group_id": "cg-58522342ba",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.45): “g. NITI Aayog (National Institution for Transforming India) NITI Aayog came into existence on 1 January 2015, replacing the Planning Commission o…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 45): “g. NITI Aayog (National Institution for Transforming India) NITI Aayog came into existence on 1 January 2015, replacing the Planning Commission o…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.83): “m was based on the notion of purity and pollution. This resulted in strict maintenance of caste differences. Those considered lower castes were o…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 83): “m was based on the notion of purity and pollution. This resulted in strict maintenance of caste differences. Those considered lower castes were o…”"
+        },
+        "D": {
+          "en": "SCERT Std 7 (p.38): “direction and the time taken to reach a destination accurately. This technology is known as Global Positioning System. This is the technology tha…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 38): “direction and the time taken to reach a destination accurately. This technology is known as Global Positioning System. This is the technology tha…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q014",
@@ -624,7 +698,21 @@
           "page_to": 108
         }
       ],
-      "textbook_match_excerpt": "Indian Constitution at Work the central government). Though the Chief Minister, like the Prime Minister is the leader of the majority party in the Assembly, the Governor has more discretiona"
+      "textbook_match_excerpt": "Indian Constitution at Work the central government). Though the Chief Minister, like the Prime Minister is the leader of the majority party in the Assembly, the Governor has more discretiona",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.124): “r a very you have seen in the preceding section, long time? Scholars say that in India, the government employs people in people cannot remain com…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 124): “r a very you have seen in the preceding section, long time? Scholars say that in India, the government employs people in people cannot remain com…”"
+        },
+        "B": {
+          "en": "NCERT Std 11 (p.124): “r a very you have seen in the preceding section, long time? Scholars say that in India, the government employs people in people cannot remain com…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 124): “r a very you have seen in the preceding section, long time? Scholars say that in India, the government employs people in people cannot remain com…”"
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.124): “r a very you have seen in the preceding section, long time? Scholars say that in India, the government employs people in people cannot remain com…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 124): “r a very you have seen in the preceding section, long time? Scholars say that in India, the government employs people in people cannot remain com…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q015",
@@ -671,7 +759,21 @@
         }
       ],
       "textbook_match_excerpt": "Adequate amount of nutritious food is necessary to maintain a healthy life. Food insecurity generally affects the economically disadvantaged sections of the society. But when faced with eart",
-      "canonical_group_id": "cg-6ce57171d2"
+      "canonical_group_id": "cg-6ce57171d2",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 5 (p.4): “.P.S.T., A.U.P.S. Perumbaramba Edappal, Malappuram Ajini F. U.P.S.T., Govt. U.P. School, Ranni Pazhavangadi, Pathanamthitta Dr. Sabu Jose P.D.T,…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 4): “.P.S.T., A.U.P.S. Perumbaramba Edappal, Malappuram Ajini F. U.P.S.T., Govt. U.P. School, Ranni Pazhavangadi, Pathanamthitta Dr. Sabu Jose P.D.T,…”"
+        },
+        "B": {
+          "en": "SCERT Std 5 (p.74): “d Tamil Nadu Thrissur a ep se Ernakulam Idukki Kottayam km Index District boundary Capital District headquarters Pathanamthitta uzha State bounda…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 74): “d Tamil Nadu Thrissur a ep se Ernakulam Idukki Kottayam km Index District boundary Capital District headquarters Pathanamthitta uzha State bounda…”"
+        },
+        "C": {
+          "en": "SCERT Std 5 (p.4): “an C.K. HST (Retd.) GHSS, Kaniyampatta, Wayanad Pushpangadan U. UPST GHSS Anchal, Punalur, Kollam Margaret Lini V.P. HST Govt.V&HSS, Vellanadu, T…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 4): “an C.K. HST (Retd.) GHSS, Kaniyampatta, Wayanad Pushpangadan U. UPST GHSS Anchal, Punalur, Kollam Margaret Lini V.P. HST Govt.V&HSS, Vellanadu, T…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q016",
@@ -718,7 +820,13 @@
         }
       ],
       "textbook_match_excerpt": "Social security Schemes‍ l Subhiksha Keralam Scheme l National Social Assistance Scheme l l The project is being implemented in Kerala to achieve self-sufficiency in food. Provide pension an",
-      "canonical_group_id": "cg-5957a32017"
+      "canonical_group_id": "cg-5957a32017",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 12 (p.140): “d settlement. The Naga National Council launched an armed struggle for sovereignty of Nagas. After a period of violent insurgency a section of th…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 140): “d settlement. The Naga National Council launched an armed struggle for sovereignty of Nagas. After a period of violent insurgency a section of th…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q017",
@@ -811,7 +919,17 @@
           "page_to": 105
         }
       ],
-      "textbook_match_excerpt": "NON VIOLENT SOCIAL MOVEMENT AND SOCIAL CHANGE Silent Valley agitation A remarkable people's movement stopped a hydroelectric project across the Kunthipuzha River and saved a pristine evergre"
+      "textbook_match_excerpt": "NON VIOLENT SOCIAL MOVEMENT AND SOCIAL CHANGE Silent Valley agitation A remarkable people's movement stopped a hydroelectric project across the Kunthipuzha River and saved a pristine evergre",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 11 (p.60): “our is international in scope. Gender : Social expectations about behaviour regarded as appropriate for the members of each sex. Gender is seen a…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 60): “our is international in scope. Gender : Social expectations about behaviour regarded as appropriate for the members of each sex. Gender is seen a…”"
+        },
+        "C": {
+          "en": "NCERT Std 12 (p.76): “itates that the planners have a spatial perspective and draw the plans to reduce regional imbalance in development. This type of planning is term…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 76): “itates that the planners have a spatial perspective and draw the plans to reduce regional imbalance in development. This type of planning is term…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q019",
@@ -905,7 +1023,21 @@
           "page_to": 18
         }
       ],
-      "textbook_match_excerpt": "Basic Science Vitamin Deficiency Diseases Vitamin A Night blindness Vitamin B Glossitis (Swollen tongue and tingling of skin on tongue), Mouth Ulcer Vitamin C Bleeding gum (scurvy) Vitamin D"
+      "textbook_match_excerpt": "Basic Science Vitamin Deficiency Diseases Vitamin A Night blindness Vitamin B Glossitis (Swollen tongue and tingling of skin on tongue), Mouth Ulcer Vitamin C Bleeding gum (scurvy) Vitamin D",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (169/2025, 2025): Answer to “Select the suitable substance which can be used to reduce drip-loss in frozen products from below :”",
+          "ml": "KPSC വസ്തുത (169/2025, 2025): “Select the suitable substance which can be used to reduce drip-loss in frozen products from below :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.197): “tituent of several coenzymes, vitamins (thiamine, biotin, Coenzyme A) and ferredoxin. Iron: Plants obtain iron in the form of ferric ions (Fe3+).…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 197): “tituent of several coenzymes, vitamins (thiamine, biotin, Coenzyme A) and ferredoxin. Iron: Plants obtain iron in the form of ferric ions (Fe3+).…”"
+        },
+        "D": {
+          "en": "SCERT Std 11 (p.159): “tide (NAD) and NADP contain the vitamin niacin. A number of enzymes require metal ions for their activity which form coordination bonds with side…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 159): “tide (NAD) and NADP contain the vitamin niacin. A number of enzymes require metal ions for their activity which form coordination bonds with side…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q021",
@@ -951,7 +1083,13 @@
         }
       ],
       "textbook_match_excerpt": "Table 8.5 shows that China is moving ahead of India and Pakistan. This is true for many indicators — income indicator such as GDP per capita, or proportion of population below poverty line o",
-      "canonical_group_id": "cg-d8a204ec01"
+      "canonical_group_id": "cg-d8a204ec01",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 12 (p.80): “c goods and services like education and health, the government also extends subsidies explicitly on items such as exports, interest on loans, foo…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 80): “c goods and services like education and health, the government also extends subsidies explicitly on items such as exports, interest on loans, foo…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q022",
@@ -1036,9 +1174,17 @@
       "review_status": "verified",
       "canonical_group_id": "cg-814a0a1600",
       "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (151/2025, 2025): Answer to “Which vitamin is necessary for intestinal absorption of calcium?”",
+          "ml": "KPSC വസ്തുത (151/2025, 2025): “Which vitamin is necessary for intestinal absorption of calcium?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
         "C": {
-          "en": "Verified PYQ fact (007/2025, 2025): Answer to “Calbindin formation is induced by”",
-          "ml": "KPSC വസ്തുത (007/2025, 2025): “Calbindin formation is induced by” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (101 - 2024, 2024): Answer to “Which vitamin is involved in the regulation of calcium and phosphorus homeostasis in the body?”",
+          "ml": "KPSC വസ്തുത (101 - 2024, 2024): “Which vitamin is involved in the regulation of calcium and phosphorus homeostasis in the body?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "SCERT Std 6 (p.15): “Class VI Vitamin u Significance Vitamin A maintains the health of eyes, skin and hair Vitamin B maintains the health of brain, nerves, heart and…”",
+          "ml": "SCERT ക്ലാസ് 6 (പേജ് 15): “Class VI Vitamin u Significance Vitamin A maintains the health of eyes, skin and hair Vitamin B maintains the health of brain, nerves, heart and…”"
         }
       }
     },
@@ -1079,6 +1225,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-b473f171a5",
       "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 12 (p.149): “ion. Ascaris, the common round worm and Wuchereria, the filarial worm, are some of the helminths which are known to be pathogenic to man. Ascaris…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 149): “ion. Ascaris, the common round worm and Wuchereria, the filarial worm, are some of the helminths which are known to be pathogenic to man. Ascaris…”"
+        },
         "D": {
           "en": "Verified PYQ fact (102-2026 M, 2026): Answer to “Which organism causes whooping cough?”",
           "ml": "KPSC വസ്തുത (102-2026 M, 2026): “വില്ലൻ ചുമയ്ക്ക്‌ കാരണമാകുന്ന സൂക്ഷ്മാണു ഏതാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -1121,7 +1271,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9541efc5c5"
+      "canonical_group_id": "cg-9541efc5c5",
+      "distractor_notes": {
+        "D": {
+          "en": "NCERT Std 12 (p.91): “her satisfaction from the good without reducing that obtained by others and they are non-excludable, and there is no feasible way of excluding a…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 91): “her satisfaction from the good without reducing that obtained by others and they are non-excludable, and there is no feasible way of excluding a…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q026",
@@ -1167,7 +1323,17 @@
           "page_to": 24
         }
       ],
-      "textbook_match_excerpt": "methods wherever possible (you will see a few examples in this textbook), but its focus — human society — is, again, too diverse to allow the kind of set procedures and fixed results the sci"
+      "textbook_match_excerpt": "methods wherever possible (you will see a few examples in this textbook), but its focus — human society — is, again, too diverse to allow the kind of set procedures and fixed results the sci",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 11 (p.82): “. Human capital considers education and health as a means to increase labour productivity. Human development is based on the idea that education…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 82): “. Human capital considers education and health as a means to increase labour productivity. Human development is based on the idea that education…”"
+        },
+        "D": {
+          "en": "NCERT Std 10 (p.39): “anti-imperial movements that developed everywhere were nationalist, in the sense that they all struggled to form independent nation-states, and…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 39): “anti-imperial movements that developed everywhere were nationalist, in the sense that they all struggled to form independent nation-states, and…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q027",
@@ -1397,7 +1563,21 @@
           "page_to": 128
         }
       ],
-      "textbook_match_excerpt": "114 MATHEMATICS 22 × 7 × (7 + h) = 968 7 h = 15 cm Hence, the height of the cylinder is 15 cm. i.e., 2× EXERCISE 9.2 1. There are two cuboidal boxes as shown in the adjoining figure. Which b"
+      "textbook_match_excerpt": "114 MATHEMATICS 22 × 7 × (7 + h) = 968 7 h = 15 cm Hence, the height of the cylinder is 15 cm. i.e., 2× EXERCISE 9.2 1. There are two cuboidal boxes as shown in the adjoining figure. Which b",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 8 (p.144): “one more example. Suppose a car uses 4 litres of petrol to travel a distance of 60 km. How far will it travel using 12 litres? The answer is 180…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 144): “one more example. Suppose a car uses 4 litres of petrol to travel a distance of 60 km. How far will it travel using 12 litres? The answer is 180…”"
+        },
+        "B": {
+          "en": "NCERT Std 8 (p.144): “one more example. Suppose a car uses 4 litres of petrol to travel a distance of 60 km. How far will it travel using 12 litres? The answer is 180…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 144): “one more example. Suppose a car uses 4 litres of petrol to travel a distance of 60 km. How far will it travel using 12 litres? The answer is 180…”"
+        },
+        "D": {
+          "en": "NCERT Std 8 (p.144): “one more example. Suppose a car uses 4 litres of petrol to travel a distance of 60 km. How far will it travel using 12 litres? The answer is 180…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 144): “one more example. Suppose a car uses 4 litres of petrol to travel a distance of 60 km. How far will it travel using 12 litres? The answer is 180…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q032",
@@ -1535,7 +1715,13 @@
           "page_to": 164
         }
       ],
-      "textbook_match_excerpt": "individuals within the community have specific duties to perform. Otherwise, the community will not function smoothly. Exploring Society: India and Beyond Governance and Democracy DON’T MISS"
+      "textbook_match_excerpt": "individuals within the community have specific duties to perform. Otherwise, the community will not function smoothly. Exploring Society: India and Beyond Governance and Democracy DON’T MISS",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 11 (p.169): “homologous chromosomes separate, while sister chromatids remain associated at their centromeres (Figure 10.3). Telophase I: The nuclear membrane…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 169): “homologous chromosomes separate, while sister chromatids remain associated at their centromeres (Figure 10.3). Telophase I: The nuclear membrane…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q035",
@@ -1682,9 +1868,13 @@
       ],
       "textbook_match_excerpt": "The Story of Shravana When King Dashrath ruled Ayodhya, a boy named Shravan Kumar lived there. His parents were old and blind. He had to do all the work for them. Shravan Kumar did everythin",
       "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 12 (p.21): “However, in order to get a quantitative assessment – a measure of the total final goods and services produced in the economy – it is obvious that…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 21): “However, in order to get a quantitative assessment – a measure of the total final goods and services produced in the economy – it is obvious that…”"
+        },
         "D": {
-          "en": "Verified PYQ fact (91/26 - M, 2026): Answer to “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ”",
-          "ml": "KPSC വസ്തുത (91/26 - M, 2026): “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Human Physiology, Vitamins & Deficiency Diseases): Answer to “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ”",
+          "ml": "പാഠഭാഗ വസ്തുത (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -1732,7 +1922,17 @@
           "page_to": 66
         }
       ],
-      "textbook_match_excerpt": "50 PHYSICS 4.2 ARISTOTLE’S FALLACY The question posed above appears to be simple. However, it took ages to answer it. Indeed, the correct answer to this question given by Galileo in the seve"
+      "textbook_match_excerpt": "50 PHYSICS 4.2 ARISTOTLE’S FALLACY The question posed above appears to be simple. However, it took ages to answer it. Indeed, the correct answer to this question given by Galileo in the seve",
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 12 (p.113): “sted and detained not because they have committed any offence, but on the apprehension that they may commit an offence. Using preventive detentio…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 113): “sted and detained not because they have committed any offence, but on the apprehension that they may commit an offence. Using preventive detentio…”"
+        },
+        "C": {
+          "en": "NCERT Std 12 (p.113): “sted and detained not because they have committed any offence, but on the apprehension that they may commit an offence. Using preventive detentio…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 113): “sted and detained not because they have committed any offence, but on the apprehension that they may commit an offence. Using preventive detentio…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q039",
@@ -1769,7 +1969,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-54e2118648"
+      "canonical_group_id": "cg-54e2118648",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.286): “guration, any deviation from this shape indicates a possible abnormality or disease. Hence, it is of a great clinical significance. 18.4 DOUBLE C…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 286): “guration, any deviation from this shape indicates a possible abnormality or disease. Hence, it is of a great clinical significance. 18.4 DOUBLE C…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q040",
@@ -1816,7 +2022,21 @@
           "page_to": 59
         }
       ],
-      "textbook_match_excerpt": "UNDERSTANDING SOCIAL INSTITUTIONS 59 stratifying agent. And at the same time the inequality of educational opportunity is also a product of social stratification. In other words, we go to di"
+      "textbook_match_excerpt": "UNDERSTANDING SOCIAL INSTITUTIONS 59 stratifying agent. And at the same time the inequality of educational opportunity is also a product of social stratification. In other words, we go to di",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”"
+        },
+        "B": {
+          "en": "NCERT Std 11 (p.11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”"
+        },
+        "C": {
+          "en": "NCERT Std 11 (p.11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q041",
@@ -1862,7 +2082,17 @@
           "page_to": 124
         }
       ],
-      "textbook_match_excerpt": "Advanced countries are relocating the toxic and hazardous industries to developing countries to take advantage of the weaker laws in these countries and keep their own countries safe. South "
+      "textbook_match_excerpt": "Advanced countries are relocating the toxic and hazardous industries to developing countries to take advantage of the weaker laws in these countries and keep their own countries safe. South ",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.156): “Indian Constitution at Work “While there can be no two opinions on the need for the maintenance of judicial independence, ...it is also necessary…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 156): “Indian Constitution at Work “While there can be no two opinions on the need for the maintenance of judicial independence, ...it is also necessary…”"
+        },
+        "D": {
+          "en": "SCERT Std 5 (p.21): “vernment has advised employees to avoid private vehicles and use public transport system. Haven’t you noticed this news? Why have the employees b…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 21): “vernment has advised employees to avoid private vehicles and use public transport system. Haven’t you noticed this news? Why have the employees b…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q042",
@@ -1909,7 +2139,13 @@
           "page_to": 169
         }
       ],
-      "textbook_match_excerpt": "RURAL ADMINISTRATION base for the three- tier structure of the Panchayati Raj Institutions. To Jayaprakash Narayan, the sarvodaya thinker, Gram Sabha signifies village democracy. To him repr"
+      "textbook_match_excerpt": "RURAL ADMINISTRATION base for the three- tier structure of the Panchayati Raj Institutions. To Jayaprakash Narayan, the sarvodaya thinker, Gram Sabha signifies village democracy. To him repr",
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 10 (p.99): “for filing and attending the commission proceedings etc. In most purchases cash memos are not issued hence evidence is not easy to gather. Moreov…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 99): “for filing and attending the commission proceedings etc. In most purchases cash memos are not issued hence evidence is not easy to gather. Moreov…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q043",
@@ -1957,9 +2193,17 @@
       "textbook_match_excerpt": "Indian Constitution at Work Article 21: Protection of life and personal liberty—No person shall be deprived of his life or personal liberty except according to procedure established by law. ",
       "canonical_group_id": "cg-b3867c3b9b",
       "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 10 (p.100): “ple and quick. (vii) A consumer has the right to get compensation depending on the degree of the damage. ADDITIONAL PROJECTS / ACTIVITIES 1. Your…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 100): “ple and quick. (vii) A consumer has the right to get compensation depending on the degree of the damage. ADDITIONAL PROJECTS / ACTIVITIES 1. Your…”"
+        },
+        "C": {
+          "en": "SCERT Std 7 (p.39): “hild Helpline number. It is the child's right to get protection from all kinds of exploitations. 143…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 39): “hild Helpline number. It is the child's right to get protection from all kinds of exploitations. 143…”"
+        },
         "D": {
-          "en": "Verified PYQ fact (91/26 - M, 2026): Answer to “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ”",
-          "ml": "KPSC വസ്തുത (91/26 - M, 2026): “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Human Physiology, Vitamins & Deficiency Diseases): Answer to “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ”",
+          "ml": "പാഠഭാഗ വസ്തുത (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -2046,9 +2290,17 @@
       ],
       "textbook_match_excerpt": "54 INTRODUCING SOCIOLOGY Activity 10 Find out when women got voting rights in different countries. Why do you think that despite the right to vote and the right to stand for public office, w",
       "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”"
+        },
+        "B": {
+          "en": "NCERT Std 11 (p.11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”"
+        },
         "D": {
-          "en": "Verified PYQ fact (91/26 - M, 2026): Answer to “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ”",
-          "ml": "KPSC വസ്തുത (91/26 - M, 2026): “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Human Physiology, Vitamins & Deficiency Diseases): Answer to “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ”",
+          "ml": "പാഠഭാഗ വസ്തുത (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -2178,7 +2430,21 @@
           "question_paper_code": "109/2025/M",
           "year": 2025
         }
-      ]
+      ],
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 7 (p.66): “n. Nelson Mandela was sentenced to life imprisonment for sabotage, treason and conspiracy in 1964. He had to suffer rigorous imprisonment in the…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 66): “n. Nelson Mandela was sentenced to life imprisonment for sabotage, treason and conspiracy in 1964. He had to suffer rigorous imprisonment in the…”"
+        },
+        "C": {
+          "en": "SCERT Std 7 (p.66): “n. Nelson Mandela was sentenced to life imprisonment for sabotage, treason and conspiracy in 1964. He had to suffer rigorous imprisonment in the…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 66): “n. Nelson Mandela was sentenced to life imprisonment for sabotage, treason and conspiracy in 1964. He had to suffer rigorous imprisonment in the…”"
+        },
+        "D": {
+          "en": "SCERT Std 7 (p.66): “n. Nelson Mandela was sentenced to life imprisonment for sabotage, treason and conspiracy in 1964. He had to suffer rigorous imprisonment in the…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 66): “n. Nelson Mandela was sentenced to life imprisonment for sabotage, treason and conspiracy in 1964. He had to suffer rigorous imprisonment in the…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q049",
@@ -2225,7 +2491,17 @@
         }
       ],
       "textbook_match_excerpt": "Social Science II Demonetization The most recent demonetization was implemented in India was effected on 8 November 2016. The aim was to prevent corruption, black money, terrorism, and count",
-      "canonical_group_id": "cg-d2e73e6718"
+      "canonical_group_id": "cg-d2e73e6718",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 11 (p.257): “owner. This includes activities such as downloading or sharing movies, music, software, books, or videos without a valid license. Under Indian Co…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 257): “owner. This includes activities such as downloading or sharing movies, music, software, books, or videos without a valid license. Under Indian Co…”"
+        },
+        "D": {
+          "en": "SCERT Std 11 (p.255): “viour, we should think carefully before sharing content online, protect personal information, use strong passwords, adjust privacy settings on so…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 255): “viour, we should think carefully before sharing content online, protect personal information, use strong passwords, adjust privacy settings on so…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q050",
@@ -2271,7 +2547,13 @@
           "page_to": 94
         }
       ],
-      "textbook_match_excerpt": "94 CHEMISTRY Table 3.9 Periodic Trends in Valence of Elements as shown by the Formulas of Their Compounds Group 1 Formula LiH of hydride NaH 2 CaH2 13 14 B2H6 CH4 AlH3 KH 15 16 17 NH3 H2O HF"
+      "textbook_match_excerpt": "94 CHEMISTRY Table 3.9 Periodic Trends in Valence of Elements as shown by the Formulas of Their Compounds Group 1 Formula LiH of hydride NaH 2 CaH2 13 14 B2H6 CH4 AlH3 KH 15 16 17 NH3 H2O HF",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 12 (p.20): “e Fouzdarry Thanna (police station) for imprisonment and at the munsiff ’s (a judicial officer at the lower court) cutcherry for being dishonoure…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 20): “e Fouzdarry Thanna (police station) for imprisonment and at the munsiff ’s (a judicial officer at the lower court) cutcherry for being dishonoure…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q051",
@@ -2317,7 +2599,21 @@
         }
       ],
       "textbook_match_excerpt": "Computer Science - XII Here the line function function_name()is called the function header and the code within the braces { and } is called function body. The main difference from C++ is tha",
-      "canonical_group_id": "cg-74c8cf2523"
+      "canonical_group_id": "cg-74c8cf2523",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.118): “e given year is a leap year or not. The program shown in Figure 6.18 demonstrates how nested if...else statements allow testing of dependent cond…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 118): “e given year is a leap year or not. The program shown in Figure 6.18 demonstrates how nested if...else statements allow testing of dependent cond…”"
+        },
+        "B": {
+          "en": "SCERT Std 12 (p.48): “at of a structure. A structure includes specifications regarding data, where as a class includes specification regarding both data and functions…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 48): “at of a structure. A structure includes specifications regarding data, where as a class includes specification regarding both data and functions…”"
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.65): “Chapter 3 : Computer System Organisation File management: It deals with the way data and programs are stored, organised and accessed on storage d…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 65): “Chapter 3 : Computer System Organisation File management: It deals with the way data and programs are stored, organised and accessed on storage d…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q052",
@@ -2363,7 +2659,21 @@
           "page_to": 99
         }
       ],
-      "textbook_match_excerpt": "NON VIOLENT SOCIAL MOVEMENT AND SOCIAL CHANGE Strategies and Tactics in Social Action Strategies and tactics in social action indicate to organize social actions such as strike, boycott, per"
+      "textbook_match_excerpt": "NON VIOLENT SOCIAL MOVEMENT AND SOCIAL CHANGE Strategies and Tactics in Social Action Strategies and tactics in social action indicate to organize social actions such as strike, boycott, per",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 10 (p.12): “lore and Manish Jain, Doctoral Student, Central Institute of Education, Delhi for their suggestions in enriching the book making it nearer to lea…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 12): “lore and Manish Jain, Doctoral Student, Central Institute of Education, Delhi for their suggestions in enriching the book making it nearer to lea…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.65): “ss Council, provided within 48 hours. A Chief Information Officer and the Shuri Committee works in each institution to provide information. If ha…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 65): “ss Council, provided within 48 hours. A Chief Information Officer and the Shuri Committee works in each institution to provide information. If ha…”"
+        },
+        "D": {
+          "en": "NCERT Std 6 (p.177): “Executive (the list is not exhaustive) CENTRAL GOVERNMENT STATE GOVERNMENT Led by the President of India (nominal head and Supreme Commander of…”",
+          "ml": "NCERT ക്ലാസ് 6 (പേജ് 177): “Executive (the list is not exhaustive) CENTRAL GOVERNMENT STATE GOVERNMENT Led by the President of India (nominal head and Supreme Commander of…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q053",
@@ -2456,7 +2766,21 @@
           "page_to": 76
         }
       ],
-      "textbook_match_excerpt": "Chapter 5 Chapter 5 Government Budget and the Economy We introduced the government in chapter one as denoting the state. We stated that apart from the private sector, there is the government"
+      "textbook_match_excerpt": "Chapter 5 Chapter 5 Government Budget and the Economy We introduced the government in chapter one as denoting the state. We stated that apart from the private sector, there is the government",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 12 (p.71): “a and China in 1954, through one of its clauses about respecting each other’s territorial integrity and sovereignty, India conceded China’s claim…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 71): “a and China in 1954, through one of its clauses about respecting each other’s territorial integrity and sovereignty, India conceded China’s claim…”"
+        },
+        "B": {
+          "en": "NCERT Std 12 (p.71): “a and China in 1954, through one of its clauses about respecting each other’s territorial integrity and sovereignty, India conceded China’s claim…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 71): “a and China in 1954, through one of its clauses about respecting each other’s territorial integrity and sovereignty, India conceded China’s claim…”"
+        },
+        "C": {
+          "en": "NCERT Std 12 (p.71): “a and China in 1954, through one of its clauses about respecting each other’s territorial integrity and sovereignty, India conceded China’s claim…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 71): “a and China in 1954, through one of its clauses about respecting each other’s territorial integrity and sovereignty, India conceded China’s claim…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q055",
@@ -2502,7 +2826,21 @@
         }
       ],
       "textbook_match_excerpt": "CONSTITUTION OF INDIA Part IV A FUNDAMENTAL DUTIES OF CITIZENS ARTICLE 51 A Fundamental Duties- It shall be the duty of every citizen of India: (a) to abide by the Constitution and respect i",
-      "canonical_group_id": "cg-67f121ed83"
+      "canonical_group_id": "cg-67f121ed83",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.98): “tive power of the Union formally in the President. In reality, the President exercises these powers through the Council of Ministers headed by th…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 98): “tive power of the Union formally in the President. In reality, the President exercises these powers through the Council of Ministers headed by th…”"
+        },
+        "B": {
+          "en": "Lesson Fact (Kerala Panchayat Raj Act (1994) & Municipality Structure): Answer to “Who is the ex-officio Chairperson of the Finance Standing Committee in a Grama Panchayat in Kerala?”",
+          "ml": "പാഠഭാഗ വസ്തുത (കേരള പഞ്ചായത്ത് രാജ് നിയമവും (1994) മുനിസിപ്പാലിറ്റി സംവിധാനവും): “കേരളത്തിലെ ഗ്രാമപഞ്ചായത്തുകളിൽ ധനകാര്യ സ്റ്റാൻഡിംഗ് കമ്മിറ്റിയുടെ അധ്യക്ഷൻ ആരാണ്?” എന്നതിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.45): “s nominated by the Prime Minister  All Chief Ministers and Lieutenant Governors of Union Territories as members  Two part-time members, four no…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 45): “s nominated by the Prime Minister  All Chief Ministers and Lieutenant Governors of Union Territories as members  Two part-time members, four no…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q056",
@@ -2549,7 +2887,17 @@
         }
       ],
       "textbook_match_excerpt": "An Introduction to Constitution Dr. Rajendra Prasad was the Chairman of the Constituent Assembly. The Drafting Committee, chaired by Dr. B.R. Ambedkar, prepared the draft of the Constitution",
-      "canonical_group_id": "cg-1f31a00923"
+      "canonical_group_id": "cg-1f31a00923",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 12 (p.108): “titution Vallabhbhai Committee Patel 5. Steering Committee Rajendra Prasad 6. Drafting Committee Bhimrao Ambedkar 7. Flag Committee J. B. Kripala…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 108): “titution Vallabhbhai Committee Patel 5. Steering Committee Rajendra Prasad 6. Drafting Committee Bhimrao Ambedkar 7. Flag Committee J. B. Kripala…”"
+        },
+        "D": {
+          "en": "NCERT Std 12 (p.108): “Procedure Committee Rajendra Prasad 2. Union Power Committee Pandit Jawaharlal Nehru 3. Union Constitution Committee Pandit Jawaharlal Nehru 4.…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 108): “Procedure Committee Rajendra Prasad 2. Union Power Committee Pandit Jawaharlal Nehru 3. Union Constitution Committee Pandit Jawaharlal Nehru 4.…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q057",
@@ -2847,7 +3195,13 @@
           "page_to": 62
         }
       ],
-      "textbook_match_excerpt": "274 THEMES IN INDIAN HISTORY – PART III The proclamations expressed the widespread fear that the British were bent on destroying the caste and religions of Hindus and Muslims and converting "
+      "textbook_match_excerpt": "274 THEMES IN INDIAN HISTORY – PART III The proclamations expressed the widespread fear that the British were bent on destroying the caste and religions of Hindus and Muslims and converting ",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 11 (p.227): “ing. For example, to correct the value \"Spoofing\" (stored under the key \"Network\") to \"IP Spoofing\", we modify the item at index 2 as cyber_attac…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 227): “ing. For example, to correct the value \"Spoofing\" (stored under the key \"Network\") to \"IP Spoofing\", we modify the item at index 2 as cyber_attac…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q063",
@@ -2884,7 +3238,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-f2cdcccec4"
+      "canonical_group_id": "cg-f2cdcccec4",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 12 (p.91): “tp is the protocol, google.co.in is the domain name and 80 is the port number. Some well-known ports and the associated services are listed in Ta…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 91): “tp is the protocol, google.co.in is the domain name and 80 is the port number. Some well-known ports and the associated services are listed in Ta…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q064",
@@ -2930,7 +3290,21 @@
           "page_to": 166
         }
       ],
-      "textbook_match_excerpt": "Continue the discussion on the given reasons or conduct activities to find evidence for the reasons given to help in this discussion. Where else have you seen water droplets like this? You m"
+      "textbook_match_excerpt": "Continue the discussion on the given reasons or conduct activities to find evidence for the reasons given to help in this discussion. Where else have you seen water droplets like this? You m",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.36): “ding system, forming the core of modern data representation in computers. (b) Unicode Unicode is a modern and universal standard used to represen…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 36): “ding system, forming the core of modern data representation in computers. (b) Unicode Unicode is a modern and universal standard used to represen…”"
+        },
+        "B": {
+          "en": "SCERT Std 11 (p.36): “ding system, forming the core of modern data representation in computers. (b) Unicode Unicode is a modern and universal standard used to represen…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 36): “ding system, forming the core of modern data representation in computers. (b) Unicode Unicode is a modern and universal standard used to represen…”"
+        },
+        "C": {
+          "en": "NCERT Std 6 (p.166): “wing the steps given below. Record your data in Table 8.2.  Take a glass tumbler half-filled with water containing a few ice cubes. Cover it wi…”",
+          "ml": "NCERT ക്ലാസ് 6 (പേജ് 166): “wing the steps given below. Record your data in Table 8.2.  Take a glass tumbler half-filled with water containing a few ice cubes. Cover it wi…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q065",
@@ -2976,7 +3350,13 @@
           "page_to": 125
         }
       ],
-      "textbook_match_excerpt": "steel company increases its output, it will result in direct increase in employment in that government company. Simultaneously, private companies, which purchase steel from it, will also inc"
+      "textbook_match_excerpt": "steel company increases its output, it will result in direct increase in employment in that government company. Simultaneously, private companies, which purchase steel from it, will also inc",
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 11 (p.67): “eaner: A disk cleaner utility scans the storage device for unnecessary files such as temporary files, cache, recycle bin data and other system ju…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 67): “eaner: A disk cleaner utility scans the storage device for unnecessary files such as temporary files, cache, recycle bin data and other system ju…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q066",
@@ -3013,7 +3393,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-47e8b945f5"
+      "canonical_group_id": "cg-47e8b945f5",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (175-2025, 2025): Answer to “The Viola-Jones algorithm is primarily used to detect ––––––––––– in biometrics.:”",
+          "ml": "KPSC വസ്തുത (175-2025, 2025): “The Viola-Jones algorithm is primarily used to detect ––––––––––– in biometrics.:” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q067",
@@ -3059,7 +3445,17 @@
           "page_to": 86
         }
       ],
-      "textbook_match_excerpt": "Computer Science - XII (HTML). HTML is also known as the language of the Internet. HTML tells the browser how to display the contents on a browser window. In this chapter, we will also famil"
+      "textbook_match_excerpt": "Computer Science - XII (HTML). HTML is also known as the language of the Internet. HTML tells the browser how to display the contents on a browser window. In this chapter, we will also famil",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.224): “technique that gives each key a unique digital signature. This digital signature helps Python quickly identify and retrieve the correct value, m…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 224): “technique that gives each key a unique digital signature. This digital signature helps Python quickly identify and retrieve the correct value, m…”"
+        },
+        "B": {
+          "en": "SCERT Std 11 (p.262): “nse. MS Office, Adobe Photoshop, Norton Antivirus are some proprietary software. restrictive licensing, lack of transparency, and vendor lock. Fr…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 262): “nse. MS Office, Adobe Photoshop, Norton Antivirus are some proprietary software. restrictive licensing, lack of transparency, and vendor lock. Fr…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q068",
@@ -3105,7 +3501,17 @@
           "page_to": 224
         }
       ],
-      "textbook_match_excerpt": "Computer Science - XI For Python’s built-in types, only immutable objects, such as integers, strings, and tuples containing only immutable elements, are hashable and can therefore be used as"
+      "textbook_match_excerpt": "Computer Science - XI For Python’s built-in types, only immutable objects, such as integers, strings, and tuples containing only immutable elements, are hashable and can therefore be used as",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.79): “preter in the script mode, create a new file by executing the command sequence File → New File as shown in Figure 4.7. The same can be performed…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 79): “preter in the script mode, create a new file by executing the command sequence File → New File as shown in Figure 4.7. The same can be performed…”"
+        },
+        "D": {
+          "en": "SCERT Std 11 (p.38): “Computer Science - XI Different file formats are used to store digital images. Some use compression to reduce file size. Examples include BMP (Bi…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 38): “Computer Science - XI Different file formats are used to store digital images. Some use compression to reduce file size. Examples include BMP (Bi…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q069",
@@ -3142,7 +3548,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ce0237839e"
+      "canonical_group_id": "cg-ce0237839e",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 12 (p.75): “usively through computerised electronic communications. It allows stock brokers and investors from around the world to buy and sell shares in the…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 75): “usively through computerised electronic communications. It allows stock brokers and investors from around the world to buy and sell shares in the…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q070",
@@ -3234,7 +3646,21 @@
         }
       ],
       "textbook_match_excerpt": "Transport and Communication Systems Means of Communication News and messages are exchanged mainly in two ways. Means of Communication Interpersonal Communication Mass Communication Interpers",
-      "canonical_group_id": "cg-d484e3d8cc"
+      "canonical_group_id": "cg-d484e3d8cc",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 8 (p.79): “each row contains as many plants as the number of rows. Find the number of rows and the number of plants in each row. 9. Find the smallest square…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 79): “each row contains as many plants as the number of rows. Find the number of rows and the number of plants in each row. 9. Find the smallest square…”"
+        },
+        "C": {
+          "en": "NCERT Std 8 (p.79): “each row contains as many plants as the number of rows. Find the number of rows and the number of plants in each row. 9. Find the smallest square…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 79): “each row contains as many plants as the number of rows. Find the number of rows and the number of plants in each row. 9. Find the smallest square…”"
+        },
+        "D": {
+          "en": "NCERT Std 8 (p.79): “each row contains as many plants as the number of rows. Find the number of rows and the number of plants in each row. 9. Find the smallest square…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 79): “each row contains as many plants as the number of rows. Find the number of rows and the number of plants in each row. 9. Find the smallest square…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q072",
@@ -3271,7 +3697,21 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-a1528229f8"
+      "canonical_group_id": "cg-a1528229f8",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 9 (p.4): “g experiences, the textbook strengthens creativity, logical reasoning, and decision-making skills. It nurtures curiosity, cooperation, respect fo…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 4): “g experiences, the textbook strengthens creativity, logical reasoning, and decision-making skills. It nurtures curiosity, cooperation, respect fo…”"
+        },
+        "B": {
+          "en": "SCERT Std 12 (p.86): “iety ACTIVITY 5.2 Ø Collect examples of prejudiced behaviour Ø Ø from films or novels. Discuss the examples you and your classmates have gathered…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 86): “iety ACTIVITY 5.2 Ø Collect examples of prejudiced behaviour Ø Ø from films or novels. Discuss the examples you and your classmates have gathered…”"
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.57): “3 : Computer System Organisation 3.2.4 Memory Table 3.1: Computer memory measurements Memory is a place where we can 1 bit 0 or 1 (Binary digit)…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 57): “3 : Computer System Organisation 3.2.4 Memory Table 3.1: Computer memory measurements Memory is a place where we can 1 bit 0 or 1 (Binary digit)…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q073",
@@ -3320,8 +3760,8 @@
       "textbook_match_excerpt": "204 MATHEMATICS Probability theory had its origin in the 16th century when an Italian physician and mathematician J.Cardan wrote the first book on the subject, The Book on Games of Chance. S",
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (127/24 M, 2024): Answer to “Find out the answer from the codes given below. In Social phobia I. displacement, repression and symbolization are the major ”",
-          "ml": "KPSC വസ്തുത (127/24 M, 2024): “Find out the answer from the codes given below. In Social phobia I. displacement, repression and symbolization are the major ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (136-2025, 2025): Answer to “Which one of the following option is correct ? i. pH of albumen is alkaline. ii. Water glass method of table egg preservation”",
+          "ml": "KPSC വസ്തുത (136-2025, 2025): “Which one of the following option is correct ? i. pH of albumen is alkaline. ii. Water glass method of table egg preservation” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
       }
     },
@@ -3369,7 +3809,17 @@
           "page_to": 14
         }
       ],
-      "textbook_match_excerpt": "Computer Science - XI Third Generation (1964 – 1971) The third generation of computers was characterised by the use of integrated circuits (ICs). An IC is a small silicon chip or wafer made "
+      "textbook_match_excerpt": "Computer Science - XI Third Generation (1964 – 1971) The third generation of computers was characterised by the use of integrated circuits (ICs). An IC is a small silicon chip or wafer made ",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.29): “friends are examples of primary groups. Secondary groups are relatively large in size, maintain formal and impersonal relationships. The primary…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 29): “friends are examples of primary groups. Secondary groups are relatively large in size, maintain formal and impersonal relationships. The primary…”"
+        },
+        "B": {
+          "en": "SCERT Std 12 (p.159): “Figure 8.11 Flowering branch of Datura mental illnesses like depression and insomnia, are often abused. Morphine is a very effective sedative an…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 159): “Figure 8.11 Flowering branch of Datura mental illnesses like depression and insomnia, are often abused. Morphine is a very effective sedative an…”"
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q075",

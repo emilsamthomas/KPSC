@@ -174,12 +174,16 @@
       },
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (175/2024, 2024): Answer to “Which of the following is true about the validity period of a trademark in India?”",
-          "ml": "KPSC വസ്തുത (175/2024, 2024): “Which of the following is true about the validity period of a trademark in India?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Kerala Service Rules (KSR): Parts I, II & III Essentials): Answer to “What is the minimum qualifying service required to earn a statutory service pension under KSR Part III?”",
+          "ml": "പാഠഭാഗ വസ്തുത (കേരള സർവീസ് റൂൾസ് (KSR): പാർട്ട് I, II, III അടിസ്ഥാന നിയമങ്ങൾ): “KSR പാർട്ട് III പ്രകാരം സ്റ്റാറ്റ്യൂട്ടറി പെൻഷൻ ലഭിക്കാനുള്ള കുറഞ്ഞ യോഗ്യതാ സർവീസ് എത്ര വർഷമാണ്?” എന്നതിന്റെ ഉത്തരം."
         },
         "B": {
           "en": "Verified PYQ fact (035/2026, 2026): Answer to “The minimum wages as fixed under the Minimum Wages Act 1948 must be revised at least once in”",
           "ml": "KPSC വസ്തുത (035/2026, 2026): “The minimum wages as fixed under the Minimum Wages Act 1948 must be revised at least once in” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”"
         }
       }
     },
@@ -289,7 +293,21 @@
           "page_to": 29
         }
       ],
-      "textbook_match_excerpt": "CHAPTER DRAINAGE SYSTEM Y ou have observed water flowing through the rivers, nalas and even channels during rainy season which drain the excess water. Had these channels not been there, larg"
+      "textbook_match_excerpt": "CHAPTER DRAINAGE SYSTEM Y ou have observed water flowing through the rivers, nalas and even channels during rainy season which drain the excess water. Had these channels not been there, larg",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.29): “ions, the drainage pattern is known as ‘radial’. The rivers originating from the Amarkantak range present a good example of it. (iii) When the pr…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 29): “ions, the drainage pattern is known as ‘radial’. The rivers originating from the Amarkantak range present a good example of it. (iii) When the pr…”"
+        },
+        "C": {
+          "en": "NCERT Std 11 (p.29): “right angles, the pattern is known as ‘trellis’. (iv) When the rivers discharge their waters from all directions in a lake or depression, the pa…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 29): “right angles, the pattern is known as ‘trellis’. (iv) When the rivers discharge their waters from all directions in a lake or depression, the pa…”"
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.29): “or depression, the pattern is know as ‘centripetal’. Find out some of the patterns in the topo sheet given in Chapter 5 of Practical Work in Geo…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 29): “or depression, the pattern is know as ‘centripetal’. Find out some of the patterns in the topo sheet given in Chapter 5 of Practical Work in Geo…”"
+        }
+      }
     },
     {
       "question_id": "kat-assistant-2026-103-m-q006",
@@ -343,9 +361,17 @@
       ],
       "textbook_match_excerpt": "NATURAL VEGETATION 45 The Himalayan ranges show a succession of vegetation from the tropical to the tundra, which change in with the altitude. Deciduous forests are found in the foothills of",
       "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 6 (p.187): “adi (paternal grandparents) residing in Puducherry, located in southern India. They are excited to meet their old neighbourhood friend, Balan. Af…”",
+          "ml": "NCERT ക്ലാസ് 6 (പേജ് 187): “adi (paternal grandparents) residing in Puducherry, located in southern India. They are excited to meet their old neighbourhood friend, Balan. Af…”"
+        },
         "C": {
           "en": "Verified PYQ fact (165-24 M, 2024): Answer to “ഇന്ത്യയിലെ ഏറ്റവും ഉയരമുള്ള കൊടുമുടിയായ മാണ്ട്‌ [2 സ്ഥിതി ചെയ്യുന്നത്‌”",
           "ml": "KPSC വസ്തുത (165-24 M, 2024): “ഇന്ത്യയിലെ ഏറ്റവും ഉയരമുള്ള കൊടുമുടിയായ മാണ്ട്‌ [2 സ്ഥിതി ചെയ്യുന്നത്‌” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "SCERT Std 5 (p.27): “Kannur International Airport Kozhicode Lakshadweep Sea International Airport Kochi Index Harbour Kochi Harbour Tamil Nadu Airport Railway MC Roa…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 27): “Kannur International Airport Kozhicode Lakshadweep Sea International Airport Kochi Index Harbour Kochi Harbour Tamil Nadu Airport Railway MC Roa…”"
         }
       }
     },
@@ -389,6 +415,20 @@
       "explanation": {
         "en": "Official Final Key: Option B — 1 January 2015. Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): NITI Aayog Formation: 1 January 2015; Ex-officio Chairperson: Prime Minister",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1 ജനുവരി 2015. പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): നിതി ആയോഗ് രൂപീകരണം: 2015 ജനുവരി 1; അധ്യക്ഷൻ: പ്രധാനമന്ത്രി"
+      },
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 5 (p.91): “verification and scrutiny of nomination August 3 12 pm Date of withdrawal of nomination August 4 upto 04 pm Date of Publication of final list of…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 91): “verification and scrutiny of nomination August 3 12 pm Date of withdrawal of nomination August 4 upto 04 pm Date of Publication of final list of…”"
+        },
+        "C": {
+          "en": "NCERT Std 12 (p.2): “Reprinted February 2008, February 2009, January 2010, January 2011, January 2012, January 2013, January 2014, December 2014, December 2015, Febru…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 2): “Reprinted February 2008, February 2009, January 2010, January 2011, January 2012, January 2013, January 2014, December 2014, December 2015, Febru…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.119): “നു. 2019 2020 2021 ഉറവിടം/കാലയളവ്‌ ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ ബാങ്കുകൾ 68.55 48.77 44.51 ബാങ്കിതര ധനകാര്യ ഡാപനങ്ങൾ, 6.29 218 1…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 119): “നു. 2019 2020 2021 ഉറവിടം/കാലയളവ്‌ ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ | ജനുവരി-ഏപ്രിൽ ബാങ്കുകൾ 68.55 48.77 44.51 ബാങ്കിതര ധനകാര്യ ഡാപനങ്ങൾ, 6.29 218 1…”"
+        }
       }
     },
     {
@@ -450,6 +490,10 @@
         "C": {
           "en": "Verified PYQ fact (117-2024 M, 2024): Answer to “സർക്കാർ സംരംഭത്തിന്‌ കീഴിൽ സ്വത്തുക്കളുടെ ജിയോ ടാഗിംഗ്‌ പൂർത്തിയാക്കിയ ആദ്യത്തെ സംസ്ഥാനമെന്ന പദവി അടുത്തിടെ നേടിയ ഇന്ത്യൻ സംസ”",
           "ml": "KPSC വസ്തുത (117-2024 M, 2024): “സർക്കാർ സംരംഭത്തിന്‌ കീഴിൽ സ്വത്തുക്കളുടെ ജിയോ ടാഗിംഗ്‌ പൂർത്തിയാക്കിയ ആദ്യത്തെ സംസ്ഥാനമെന്ന പദവി അടുത്തിടെ നേടിയ ഇന്ത്യൻ സംസ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.10): “ademy for Creative Teaching, Bangalore, Karnataka Sanjay Lodha, Associate Professor, Department of Political Science, Mohan Lal Sukhadia Universi…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 10): “ademy for Creative Teaching, Bangalore, Karnataka Sanjay Lodha, Associate Professor, Department of Political Science, Mohan Lal Sukhadia Universi…”"
         }
       }
     },
@@ -502,7 +546,17 @@
           "page_to": 123
         }
       ],
-      "textbook_match_excerpt": "335 FRAMING THE CONSTITUTION As for the states, Santhanam felt that the proposed allocation of powers would cripple them. The fiscal provisions would impoverish the provinces since most taxe"
+      "textbook_match_excerpt": "335 FRAMING THE CONSTITUTION As for the states, Santhanam felt that the proposed allocation of powers would cripple them. The fiscal provisions would impoverish the provinces since most taxe",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 7 (p.56): “. It earned much wealth by trapping and exporting wild elephants to other kingdoms. When the Mughals defeated 56…”",
+          "ml": "NCERT ക്ലാസ് 7 (പേജ് 56): “. It earned much wealth by trapping and exporting wild elephants to other kingdoms. When the Mughals defeated 56…”"
+        },
+        "D": {
+          "en": "NCERT Std 6 (p.195): “at the national level State Government Local Government Rural – Panchayati Raj Institutions Zila Panchayat Panchayat Samiti Urban – Urban Local…”",
+          "ml": "NCERT ക്ലാസ് 6 (പേജ് 195): “at the national level State Government Local Government Rural – Panchayati Raj Institutions Zila Panchayat Panchayat Samiti Urban – Urban Local…”"
+        }
+      }
     },
     {
       "question_id": "kat-assistant-2026-103-m-q010",
@@ -550,9 +604,13 @@
           "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “ഉത്തരായനരേഖ കടന്നുപോകുന്ന ഇന്ത്യൻ സംസ്ഥാനം ഏത്‌?”",
           "ml": "KPSC വസ്തുത (080/2026/M, 2026): “ഉത്തരായനരേഖ കടന്നുപോകുന്ന ഇന്ത്യൻ സംസ്ഥാനം ഏത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         },
+        "B": {
+          "en": "Lesson Fact (ISRO Space Missions, Atomic Energy & Defence Technology): Answer to “Where is ISRO's Satish Dhawan Space Centre (SDSC) main launchpad located?”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യൻ ബഹിരാകാശ ദൗത്യങ്ങൾ (ISRO), ആണവോർജ്ജം, പ്രതിരോധ സാങ്കേതികവിദ്യ): “സതീഷ് ധവാൻ ബഹിരാകാശ കേന്ദ്രം (ശ്രീഹരിക്കോട്ട) ഏതു സംസ്ഥാനത്താണ്?” എന്നതിന്റെ ഉത്തരം."
+        },
         "D": {
-          "en": "Verified PYQ fact (62/2025, 2025): Answer to “By 2011 which state had a share of 13.5% of urban population ?”",
-          "ml": "KPSC വസ്തുത (62/2025, 2025): “By 2011 which state had a share of 13.5% of urban population ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Physiography of India, Himalayas & Monsoon Dynamics): Answer to “Which state receives major rainfall from the Northeast (Retreating) Monsoon?”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയുടെ ഭൂപ്രകൃതി, ഹിമാലയം, മൺസൂൺ): “വടക്കുകിഴക്കൻ മൺസൂണിൽ നിന്ന് ഏറ്റവുമധികം മഴ ലഭിക്കുന്ന സംസ്ഥാനം?” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -605,7 +663,13 @@
           "page_to": 52
         }
       ],
-      "textbook_match_excerpt": "Social Science Class V Shanti is studying in class 5. Her family consists of father, mother, sister and brother. Being in the coastal area, they live in fear when the sea gets rough. The big"
+      "textbook_match_excerpt": "Social Science Class V Shanti is studying in class 5. Her family consists of father, mother, sister and brother. Being in the coastal area, they live in fear when the sea gets rough. The big",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.53): “ing a certain amount of property was an eligibility criterion. Women had to wait longer for the vote. The third type of citizenship rights are so…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 53): “ing a certain amount of property was an eligibility criterion. Women had to wait longer for the vote. The third type of citizenship rights are so…”"
+        }
+      }
     },
     {
       "question_id": "kat-assistant-2026-103-m-q012",
@@ -708,7 +772,17 @@
           "page_to": 71
         }
       ],
-      "textbook_match_excerpt": "Wonders in the Sky and Splendours on the Earth Observe the pictures. Natural calamities occurring on the Earth due to climate change are given in the pictures. What are they? • • • Let's che"
+      "textbook_match_excerpt": "Wonders in the Sky and Splendours on the Earth Observe the pictures. Natural calamities occurring on the Earth due to climate change are given in the pictures. What are they? • • • Let's che",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.163): “the new state be called B state and its temperature, as TB. It is found that T B > T A and the change in temperature, ∆T = T B–TA. Let the intern…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 163): “the new state be called B state and its temperature, as TB. It is found that T B > T A and the change in temperature, ∆T = T B–TA. Let the intern…”"
+        },
+        "D": {
+          "en": "SCERT Std 11 (p.4): “(chlorofluorocarbons), responsible for ozone depletion in the stratosphere, have been successfully synthesised. However, many big environmental…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 4): “(chlorofluorocarbons), responsible for ozone depletion in the stratosphere, have been successfully synthesised. However, many big environmental…”"
+        }
+      }
     },
     {
       "question_id": "kat-assistant-2026-103-m-q014",
@@ -751,6 +825,12 @@
       "explanation": {
         "en": "Official Final Key: Option C — Aardram mission, through strengthening primary healthcare and transforming Primary Health Centres into Family Health Centres.. Key Concept (Kerala Welfare Schemes & Navakeralam Missions): Aardram Mission Focus: Transforming PHCs into Family Health Centres with extended OP hours",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ആർദ്രം മിഷൻ, പ്രാഥമിക ആരോഗ്യപരിചരണം ശക്തിപ്പെടുത്തുകയും പ്രാഥമികാരോഗ്യ കേന്ദ്രങ്ങളെ കുടുംബാരോഗ്യ കേന്ദ്രങ്ങളായി മാറ്റുകയും ചെയ്യുന്നതിലൂടെ.. പ്രധാന ആശയം (കേരളത്തിലെ ക്ഷേമപദ്ധതികളും നവകേരളം മിഷനുകളും): ആർദ്രം മിഷൻ: PHC-കളെ കുടുംബാരോഗ്യ കേന്ദ്രങ്ങളാക്കി (FHC) മാറ്റൽ"
+      },
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 12 (p.132): “dy by the government and term credit by financial institutions. The target group consisted of marginal farmers, agricultural labourers and rural…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 132): “dy by the government and term credit by financial institutions. The target group consisted of marginal farmers, agricultural labourers and rural…”"
+        }
       }
     },
     {
@@ -854,7 +934,21 @@
           "page_to": 159
         }
       ],
-      "textbook_match_excerpt": "GRAVITATION 7.16 7.17 7.18 7.19 7.20 7.21 143 Assuming the earth to be a sphere of uniform mass density, how much would a body weigh half way down to the centre of the earth if it weighed 25"
+      "textbook_match_excerpt": "GRAVITATION 7.16 7.17 7.18 7.19 7.20 7.21 143 Assuming the earth to be a sphere of uniform mass density, how much would a body weigh half way down to the centre of the earth if it weighed 25",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.158): “ative : (a) Acceleration due to gravity increases/decreases with increasing altitude. (b) Acceleration due to gravity increases/decreases with in…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 158): “ative : (a) Acceleration due to gravity increases/decreases with increasing altitude. (b) Acceleration due to gravity increases/decreases with in…”"
+        },
+        "B": {
+          "en": "SCERT Std 11 (p.181): “.7 (a) No, (b) No, (c) No, (d) Yes [The escape velocity is independent of mass of the body and the direction of projection. It depends upon the g…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 181): “.7 (a) No, (b) No, (c) No, (d) Yes [The escape velocity is independent of mass of the body and the direction of projection. It depends upon the g…”"
+        },
+        "D": {
+          "en": "NCERT Std 9 (p.148): “e child should not matter. Example 7.9: Escape ramps (Fig. 7.21) are inclined planes filled with sand or gravel that help stop trucks when their…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 148): “e child should not matter. Example 7.9: Escape ramps (Fig. 7.21) are inclined planes filled with sand or gravel that help stop trucks when their…”"
+        }
+      }
     },
     {
       "question_id": "kat-assistant-2026-103-m-q017",
@@ -906,6 +1000,10 @@
       ],
       "textbook_match_excerpt": "GRAVITATION 141 POINTS TO PONDER 1. In considering motion of an object under the gravitational influence of another object the following quantities are conserved: (a) Angular momentum (b) To",
       "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (158-2024, 2024): Answer to “Isotopes of an element have a different number of”",
+          "ml": "KPSC വസ്തുത (158-2024, 2024): “Isotopes of an element have a different number of” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
         "B": {
           "en": "Verified PYQ fact (003/2018, 2018): Answer to “ആറ്റത്തിലെ പോസിറ്റിവ്‌ ചാർജ്ജുള്ള കണം ഏത്‌?”",
           "ml": "KPSC വസ്തുത (003/2018, 2018): “ആറ്റത്തിലെ പോസിറ്റിവ്‌ ചാർജ്ജുള്ള കണം ഏത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -954,9 +1052,17 @@
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — മലേറിയ. പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): പ്രധാന വാഹകജന്യ രോഗങ്ങൾ: പെൺ അനോഫിലിസ്: മലേറിയ | ഈഡിസ് ഈജിപ്തി: ഡെങ്കി & ചിക്കുൻഗുനിയ | ക്യൂലക്സ്: മന്ത്"
       },
       "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 11 (p.343): “y is responsible for the following: (a) Diabetes mellitus (b) Goitre (c) Cretinism 8. Briefly mention the mechanism of action of FSH. 9. Match th…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 343): “y is responsible for the following: (a) Diabetes mellitus (b) Goitre (c) Cretinism 8. Briefly mention the mechanism of action of FSH. 9. Match th…”"
+        },
+        "C": {
+          "en": "Verified PYQ fact (30/2025, 2025): Answer to “All are signs of shock except”",
+          "ml": "KPSC വസ്തുത (30/2025, 2025): “All are signs of shock except” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
         "D": {
-          "en": "Verified PYQ fact (102-2026 M, 2026): Answer to “Nikshay Poshan Yojana provides nutritional support to patients suffering from”",
-          "ml": "KPSC വസ്തുത (102-2026 M, 2026): “നിക്ഷയ്‌ പോഷൺ യോജന ഏത്‌ രോഗം ബാധിച്ച രോഗികൾക്ക്‌ പോഷകാഹാര പിന്തുണ നൽകുന്നു” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Human Physiology, Vitamins & Deficiency Diseases): Answer to “Which of the following is a bacterial disease?”",
+          "ml": "പാഠഭാഗ വസ്തുത (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): “താഴെ പറയുന്നവയിൽ ബാക്ടീരിയ മൂലമുണ്ടാകുന്ന രോഗം ഏത്?” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -1010,7 +1116,17 @@
           "page_to": 52
         }
       ],
-      "textbook_match_excerpt": "points but gallium and caesium have very low melting points. These two metals will melt if you keep them on your palm. (ii) Iodine is a non-metal but it is lustrous. (iii) Carbon is a non-me"
+      "textbook_match_excerpt": "points but gallium and caesium have very low melting points. These two metals will melt if you keep them on your palm. (ii) Iodine is a non-metal but it is lustrous. (iii) Carbon is a non-me",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.248): “aq) Silicon Sulphur S(s), rhombic S(s), monoclinic S 2–(aq) SO2(g) SO3(g) H2SO4(l) H2SO4(aq) SO42–(aq) H2S(g) H2S(aq) SF6(g) (continued) 2018-19…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 248): “aq) Silicon Sulphur S(s), rhombic S(s), monoclinic S 2–(aq) SO2(g) SO3(g) H2SO4(l) H2SO4(aq) SO42–(aq) H2S(g) H2S(aq) SF6(g) (continued) 2018-19…”"
+        },
+        "C": {
+          "en": "SCERT Std 7 (p.59): “generated by burning wastes, including plastic, have an adverse impact on air, soil, water and living organisms. What chemical substances are pr…”",
+          "ml": "SCERT ക്ലാസ് 7 (പേജ് 59): “generated by burning wastes, including plastic, have an adverse impact on air, soil, water and living organisms. What chemical substances are pr…”"
+        }
+      }
     },
     {
       "question_id": "kat-assistant-2026-103-m-q020",
@@ -1165,6 +1281,12 @@
       "explanation": {
         "en": "Official Final Key: Option C — 225. NCERT Reference: NCERT Std 10 Mathematics — ARITHMETIC PROGRESSIONS (p.65) — “ARITHMETIC PROGRESSIONS 51 In the examples above, we observe some patterns. In some, we find that the succeeding terms are obtained by adding a fixed numbe…” Key Concept (Number System, Divisibility Rules, HCF & LCM Shortcuts): Sum of Arithmetic Progression: S_n = (n/2) x (first + last)",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 225. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ഗണിതം (NCERT Std 10) — ARITHMETIC PROGRESSIONS (പേജ് 65) — “ARITHMETIC PROGRESSIONS 51 In the examples above, we observe some patterns. In some, we find that the succeeding terms are obtained by adding a fixed numbe…” പ്രധാന ആശയം (സംഖ്യാശാസ്ത്രം, ഹരണനിയമങ്ങൾ, ഉ.സാ.ഘ (HCF), ല.സാ.ഗു (LCM)): സമാന്തരശ്രേണിയുടെ തുക: S_n = (n/2) x (ആദ്യപദം + അവസാനപദം)"
+      },
+      "distractor_notes": {
+        "D": {
+          "en": "NCERT Std 11 (p.26): “nt 70 years. In the absence of reliable data, it is difficult to specify the extent of poverty at that time but there is no doubt that extensive…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 26): “nt 70 years. In the absence of reliable data, it is difficult to specify the extent of poverty at that time but there is no doubt that extensive…”"
+        }
       }
     },
     {
@@ -1425,6 +1547,14 @@
         "B": {
           "en": "Verified PYQ fact (72/2025 M, 2025): Answer to “Opposite of 'extravagant'”",
           "ml": "KPSC വസ്തുത (72/2025 M, 2025): “Opposite of 'extravagant'” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "NCERT Std 11 (p.134): “e features of humanist thought? Write a careful account of how the world appeared different to seventeenth-century Europeans. Reprint 2026-27…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 134): “e features of humanist thought? Write a careful account of how the world appeared different to seventeenth-century Europeans. Reprint 2026-27…”"
+        },
+        "D": {
+          "en": "NCERT Std 12 (p.84): “us were respected, while those who were miserly or simply accumulated wealth for themselves were despised. One area where these values were cheri…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 84): “us were respected, while those who were miserly or simply accumulated wealth for themselves were despised. One area where these values were cheri…”"
         }
       }
     },
@@ -1472,6 +1602,12 @@
       "explanation": {
         "en": "Official Final Key: Option B — The minister is said to have been taking bribes for years.. SCERT Reference: SCERT Std 12 Gandhian Studies Pt.1 — Unit 1: Gandhian Studies (pp. 1–39) (p.13) — “HIND SWARAJ OR INDIAN HOME RULE Self control means control of senses and emotions. He further says that \"the Swaraj that I wish to picture is such that, af…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): If-Clause Type 3: If + Subject + had + V3, ... would have + V3",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — The minister is said to have been taking bribes for years.. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 1: ഗാന്ധിയൻ പഠനം (പേജ് 1–39) (പേജ് 13) — “HIND SWARAJ OR INDIAN HOME RULE Self control means control of senses and emotions. He further says that \"the Swaraj that I wish to picture is such that, af…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): കണ്ടീഷണൽ ക്ലോസ് (Type 3): If + had + V3 ... would have + V3"
+      },
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.162): “en at a meeting between the Delhi Chief Minister, Ms. Sheila Dikshit, and the Union Petroleum and Natural Gas Minister, Mr. Ram Naik. Ms. Dikshit…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 162): “en at a meeting between the Delhi Chief Minister, Ms. Sheila Dikshit, and the Union Petroleum and Natural Gas Minister, Mr. Ram Naik. Ms. Dikshit…”"
+        }
       }
     },
     {
@@ -2018,7 +2154,17 @@
           "page_to": 76
         }
       ],
-      "textbook_match_excerpt": "Liberalisation of foreign trade and foreign investment policy Let us return to the example of imports of Chinese toys in India. Suppose the Indian government puts a tax on import of toys. Wh"
+      "textbook_match_excerpt": "Liberalisation of foreign trade and foreign investment policy Let us return to the example of imports of Chinese toys in India. Suppose the Indian government puts a tax on import of toys. Wh",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.157): “er the following : (a) You can shield a charge from electrical forces by putting it inside a hollow conductor. Can you shield a body from the gra…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 157): “er the following : (a) You can shield a charge from electrical forces by putting it inside a hollow conductor. Can you shield a body from the gra…”"
+        },
+        "C": {
+          "en": "NCERT Std 8 (p.59): “t of 1870, the British had a very broad interpretation of what constituted sedition, and what this meant was that they could arrest and detain an…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 59): “t of 1870, the British had a very broad interpretation of what constituted sedition, and what this meant was that they could arrest and detain an…”"
+        }
+      }
     },
     {
       "question_id": "kat-assistant-2026-103-m-q044",
@@ -2101,7 +2247,17 @@
           "page_to": 17
         }
       ],
-      "textbook_match_excerpt": "229 COLONIALISM AND THE C OUNTRYSIDE revenue demand. If the revenue demand of the state was permanently fixed, then the Company could look forward to a regular flow of revenue, while entrepr"
+      "textbook_match_excerpt": "229 COLONIALISM AND THE C OUNTRYSIDE revenue demand. If the revenue demand of the state was permanently fixed, then the Company could look forward to a regular flow of revenue, while entrepr",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 9 (p.147): “on of mechanical energy. Grade 7 Let us conduct an activity to understand this. Do you remember Curiosity experimenting with a simple pendulum ea…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 147): “on of mechanical energy. Grade 7 Let us conduct an activity to understand this. Do you remember Curiosity experimenting with a simple pendulum ea…”"
+        },
+        "D": {
+          "en": "SCERT Std 12 (p.21): “r1 = &num; The statement, on execution, establishes a link between two memory locations as shown in Figure 1.7. We have discussed that pointer is…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 21): “r1 = &num; The statement, on execution, establishes a link between two memory locations as shown in Figure 1.7. We have discussed that pointer is…”"
+        }
+      }
     },
     {
       "question_id": "kat-assistant-2026-103-m-q046",
@@ -2515,6 +2671,12 @@
       "explanation": {
         "en": "Official Final Key: Option B — Appeals and certain applications, but not suits. Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Section 20 Penalty: Rs. 250 per day up to maximum Rs. 25,000 for unreasonable denial/delay",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Appeals and certain applications, but not suits. പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): സെക്ഷൻ 20 പിഴ: പ്രതിദിനം 250 രൂപ വീതം പരമാവധി 25,000 രൂപ വരെ പിഴ"
+      },
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 10 (p.221): “sible event. Let us answer (ii) : Since every face of a die is marked with a number less than 7, it is sure that we will always get a number less…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 221): “sible event. Let us answer (ii) : Since every face of a die is marked with a number less than 7, it is sure that we will always get a number less…”"
+        }
       }
     },
     {
@@ -2724,7 +2886,17 @@
           "page_to": 51
         }
       ],
-      "textbook_match_excerpt": "Era of One-party Dominance 39 39 Bharatiya Jana Sangh (BJS) The Bharatiya Jana Sangh was formed in 1951 with Shyama Prasad Mukherjee as its founderPresident. Its lineage however can be trace"
+      "textbook_match_excerpt": "Era of One-party Dominance 39 39 Bharatiya Jana Sangh (BJS) The Bharatiya Jana Sangh was formed in 1951 with Shyama Prasad Mukherjee as its founderPresident. Its lineage however can be trace",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 12 (p.91): “stem (DNS). A DNS server runs a special purpose networking software that contains a database of domain names and their IP addresses. The Domain N…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 91): “stem (DNS). A DNS server runs a special purpose networking software that contains a database of domain names and their IP addresses. The Domain N…”"
+        },
+        "C": {
+          "en": "SCERT Std 5 (p.25): “Transport and Communication Systems Means of Communication News and messages are exchanged mainly in two ways. Means of Communication Interperson…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 25): “Transport and Communication Systems Means of Communication News and messages are exchanged mainly in two ways. Means of Communication Interperson…”"
+        }
+      }
     },
     {
       "question_id": "kat-assistant-2026-103-m-q060",
@@ -2761,6 +2933,20 @@
       "explanation": {
         "en": "Official Final Key: Option C — (A) is true, but (R) is false. Key Concept (Renaissance Humanism & World Revolutions): French Revolution (1789): Fall of Bastille on 14 July 1789; Estates General convened under Louis XVI",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — (A) is true, but (R) is false. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): ഫ്രഞ്ച് വിപ്ലവം (1789): 1789 ജൂലൈ 14-ന് ബാസ്റ്റിൽ കോട്ട തകർക്കൽ; ലൂയി പതിനാറാമൻ"
+      },
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 9 (p.165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”"
+        },
+        "B": {
+          "en": "NCERT Std 9 (p.165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”"
+        },
+        "D": {
+          "en": "Verified PYQ fact (176-2024, 2024): Answer to “Assertion (A) : Cabana rooms are typically found in Budget hotels. Reason (R) : Cabana rooms are often located near swimming ”",
+          "ml": "KPSC വസ്തുത (176-2024, 2024): “Assertion (A) : Cabana rooms are typically found in Budget hotels. Reason (R) : Cabana rooms are often located near swimming ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
       }
     },
     {
@@ -2851,8 +3037,8 @@
           "ml": "KPSC വസ്തുത (103-2026 M, 2026): “യു.എൻ. സെക്രട്ടറി ജനറലിന്റെ സാധാരണ ഈദ്യോഗിക കാലാവധി എത്ര വർഷമാണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         },
         "D": {
-          "en": "Verified PYQ fact (175/2024, 2024): Answer to “Which of the following is true about the validity period of a trademark in India?”",
-          "ml": "KPSC വസ്തുത (175/2024, 2024): “Which of the following is true about the validity period of a trademark in India?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Kerala Service Rules (KSR): Parts I, II & III Essentials): Answer to “What is the minimum qualifying service required to earn a statutory service pension under KSR Part III?”",
+          "ml": "പാഠഭാഗ വസ്തുത (കേരള സർവീസ് റൂൾസ് (KSR): പാർട്ട് I, II, III അടിസ്ഥാന നിയമങ്ങൾ): “KSR പാർട്ട് III പ്രകാരം സ്റ്റാറ്റ്യൂട്ടറി പെൻഷൻ ലഭിക്കാനുള്ള കുറഞ്ഞ യോഗ്യതാ സർവീസ് എത്ര വർഷമാണ്?” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -2937,6 +3123,20 @@
       "explanation": {
         "en": "Official Final Key: Option C — (A) is true, but (R) is false. NCERT Reference: NCERT Std 9 Science — Think It Over (p.211) — “Sound Waves: Characteristics and Applications 191 Ready to Go Beyond Mechanical waves are of two types: Direction of particle vibration longitudinal waves …” Key Concept (Renaissance Humanism & World Revolutions): Humanism shifted focus from theological dogma to human reason, civic dignity, and vernacular literature.",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — (A) is true, but (R) is false. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 9 ശാസ്ത്രം (NCERT Std 9) — Think It Over (പേജ് 211) — “Sound Waves: Characteristics and Applications 191 Ready to Go Beyond Mechanical waves are of two types: Direction of particle vibration longitudinal waves …” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): മതകേന്ദ്രീകൃത ചിന്തയിൽ നിന്ന് മനുഷ്യയുക്തിയിലേക്കും പ്രാദേശിക ഭാഷാസാഹിത്യത്തിലേക്കും മാനവികത വഴിമാറി."
+      },
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 9 (p.165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”"
+        },
+        "B": {
+          "en": "NCERT Std 9 (p.165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”"
+        },
+        "D": {
+          "en": "Verified PYQ fact (176-2024, 2024): Answer to “Assertion (A) : Cabana rooms are typically found in Budget hotels. Reason (R) : Cabana rooms are often located near swimming ”",
+          "ml": "KPSC വസ്തുത (176-2024, 2024): “Assertion (A) : Cabana rooms are typically found in Budget hotels. Reason (R) : Cabana rooms are often located near swimming ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
       }
     },
     {
@@ -3029,6 +3229,10 @@
         "C": {
           "en": "Verified PYQ fact (035/2026, 2026): Answer to “Match the Following List I List II A. Heteronormativity 1. Recognition of transgender persons as third gender B. Homophobia 2”",
           "ml": "KPSC വസ്തുത (035/2026, 2026): “Match the Following List I List II A. Heteronormativity 1. Recognition of transgender persons as third gender B. Homophobia 2” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (134-2025, 2025): Answer to “Match the following : Column I Column II (a) Benioff Zone (1) Point where three plate boundaries meet (b) Triple Junction (2)”",
+          "ml": "KPSC വസ്തുത (134-2025, 2025): “Match the following : Column I Column II (a) Benioff Zone (1) Point where three plate boundaries meet (b) Triple Junction (2)” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
       }
     },
@@ -3067,6 +3271,12 @@
       "explanation": {
         "en": "Official Final Key: Option B — It must be signed by the informant within three days for an officer in charge of a police station to take it on record.. Key Concept (Renaissance Humanism & World Revolutions): French Revolution (1789): Fall of Bastille on 14 July 1789; Estates General convened under Louis XVI",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — It must be signed by the informant within three days for an officer in charge of a police station to take it on record.. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): ഫ്രഞ്ച് വിപ്ലവം (1789): 1789 ജൂലൈ 14-ന് ബാസ്റ്റിൽ കോട്ട തകർക്കൽ; ലൂയി പതിനാറാമൻ"
+      },
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.215): “ment of electrons, the ATP will be used immediately in the biosynthetic reaction taking place in the stroma, responsible for fixing CO2, and synt…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 215): “ment of electrons, the ATP will be used immediately in the biosynthetic reaction taking place in the stroma, responsible for fixing CO2, and synt…”"
+        }
       }
     },
     {
@@ -3104,6 +3314,16 @@
       "explanation": {
         "en": "Official Final Key: Option C — Joseph Shine vs Union of India, 2018. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Joseph Shine vs Union of India, 2018. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+      },
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 11 (p.8): “ern School, Barakhamba Road, New Delhi; Priya Vaidya, Sardar Patel Vidyalaya, Lodhi Estate, New Delhi; and Nalini Padmanabhan, DTEA Senior Second…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 8): “ern School, Barakhamba Road, New Delhi; Priya Vaidya, Sardar Patel Vidyalaya, Lodhi Estate, New Delhi; and Nalini Padmanabhan, DTEA Senior Second…”"
+        },
+        "D": {
+          "en": "NCERT Std 12 (p.127): “r with India or Pakistan but to have an independent status for his state. The Pakistani leaders thought that Kashmir region ‘belonged’ to Pakista…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 127): “r with India or Pakistan but to have an independent status for his state. The Pakistani leaders thought that Kashmir region ‘belonged’ to Pakista…”"
+        }
       }
     },
     {
@@ -3178,6 +3398,12 @@
       "explanation": {
         "en": "Official Final Key: Option C — Community Service. Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Community Service. പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
+      },
+      "distractor_notes": {
+        "D": {
+          "en": "NCERT Std 11 (p.127): “en from aristocratic families dominated public life and were the decision-makers in their families. They educated their sons to take their place…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 127): “en from aristocratic families dominated public life and were the decision-makers in their families. They educated their sons to take their place…”"
+        }
       }
     },
     {
@@ -3221,6 +3447,14 @@
         "B": {
           "en": "Verified PYQ fact (103-2026 M, 2026): Answer to “Assertion (A) : A mortgage does not ordinarily transfer complete ownership of the mortgaged property to the mortgagee. Reason”",
           "ml": "KPSC വസ്തുത (103-2026 M, 2026): “Assertion (A) : A mortgage does not ordinarily transfer complete ownership of the mortgaged property to the mortgagee. Reason” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "NCERT Std 9 (p.64): “(iv) (A) is false, but (R) is true. A. Assertion: Epithelium is well-suited for gas exchange in the lungs. Reason: It consists of multiple layer…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 64): “(iv) (A) is false, but (R) is true. A. Assertion: Epithelium is well-suited for gas exchange in the lungs. Reason: It consists of multiple layer…”"
+        },
+        "D": {
+          "en": "NCERT Std 9 (p.64): “(iv) (A) is false, but (R) is true. A. Assertion: Epithelium is well-suited for gas exchange in the lungs. Reason: It consists of multiple layer…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 64): “(iv) (A) is false, but (R) is true. A. Assertion: Epithelium is well-suited for gas exchange in the lungs. Reason: It consists of multiple layer…”"
         }
       }
     },
@@ -3264,6 +3498,14 @@
         "A": {
           "en": "Verified PYQ fact (103-2026 M, 2026): Answer to “Assertion (A) : A Transfer of property directly in favour of an unborn person is not ordinarily permissible under the general”",
           "ml": "KPSC വസ്തുത (103-2026 M, 2026): “Assertion (A) : A Transfer of property directly in favour of an unborn person is not ordinarily permissible under the general” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "NCERT Std 9 (p.64): “(iv) (A) is false, but (R) is true. A. Assertion: Epithelium is well-suited for gas exchange in the lungs. Reason: It consists of multiple layer…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 64): “(iv) (A) is false, but (R) is true. A. Assertion: Epithelium is well-suited for gas exchange in the lungs. Reason: It consists of multiple layer…”"
+        },
+        "D": {
+          "en": "NCERT Std 9 (p.64): “(iv) (A) is false, but (R) is true. A. Assertion: Epithelium is well-suited for gas exchange in the lungs. Reason: It consists of multiple layer…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 64): “(iv) (A) is false, but (R) is true. A. Assertion: Epithelium is well-suited for gas exchange in the lungs. Reason: It consists of multiple layer…”"
         }
       }
     },
@@ -3391,6 +3633,16 @@
       "explanation": {
         "en": "Official Final Key: Option D — Section 107A – Through Bolar Exemption. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Section 107A – Through Bolar Exemption. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+      },
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 11 (p.22): “, and these provisions are found in the section on Fundamental Rights. The Directive Principles of State of Policy also enjoin government to fulf…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 22): “, and these provisions are found in the section on Fundamental Rights. The Directive Principles of State of Policy also enjoin government to fulf…”"
+        },
+        "C": {
+          "en": "NCERT Std 11 (p.22): “, and these provisions are found in the section on Fundamental Rights. The Directive Principles of State of Policy also enjoin government to fulf…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 22): “, and these provisions are found in the section on Fundamental Rights. The Directive Principles of State of Policy also enjoin government to fulf…”"
+        }
       }
     },
     {
@@ -3428,6 +3680,12 @@
       "explanation": {
         "en": "Official Final Key: Option D — An enterprise reproducing a computer program to resell at a cheaper price. Key Concept (Renaissance Humanism & World Revolutions): French Revolution (1789): Fall of Bastille on 14 July 1789; Estates General convened under Louis XVI",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — An enterprise reproducing a computer program to resell at a cheaper price. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): ഫ്രഞ്ച് വിപ്ലവം (1789): 1789 ജൂലൈ 14-ന് ബാസ്റ്റിൽ കോട്ട തകർക്കൽ; ലൂയി പതിനാറാമൻ"
+      },
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 9 (p.19): “istics and Applications\b 184 Chapter 11 Reproduction: How Life Continues\b 208 Chapter 12 Patterns in Life: Diversity and Classification\b 228 Chap…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 19): “istics and Applications\b 184 Chapter 11 Reproduction: How Life Continues\b 208 Chapter 12 Patterns in Life: Diversity and Classification\b 228 Chap…”"
+        }
       }
     },
     {
@@ -3612,7 +3870,17 @@
           "page_to": 29
         }
       ],
-      "textbook_match_excerpt": "The Demographic Structure of the Indian Society TABLE 3: THE DECLINING SEX RATIO IN INDIA, 1901–2011 Year Sex ratio (all age groups) Variation over previous decade 1901 972 – 1911 964 –8 192"
+      "textbook_match_excerpt": "The Demographic Structure of the Indian Society TABLE 3: THE DECLINING SEX RATIO IN INDIA, 1901–2011 Year Sex ratio (all age groups) Variation over previous decade 1901 972 – 1911 964 –8 192",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.163): “to know if it can pass a law about the citizenship status of residents of Pakistan-occupied areas of Jammu and Kashmir. √ In order to resolve th…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 163): “to know if it can pass a law about the citizenship status of residents of Pakistan-occupied areas of Jammu and Kashmir. √ In order to resolve th…”"
+        },
+        "D": {
+          "en": "NCERT Std 8 (p.117): “0,000. The central government had asked state governments to develop plans to rescue and rehabilitate children who are working. An online portal,…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 117): “0,000. The central government had asked state governments to develop plans to rescue and rehabilitate children who are working. An online portal,…”"
+        }
+      }
     },
     {
       "question_id": "kat-assistant-2026-103-m-q081",
@@ -3705,7 +3973,17 @@
           "page_to": 147
         }
       ],
-      "textbook_match_excerpt": "Chapter 6: Judiciary in it. If the Court thinks that the law or the Constitution has a different meaning from what the lower courts understood, then the Supreme Court will change the ruling "
+      "textbook_match_excerpt": "Chapter 6: Judiciary in it. If the Court thinks that the law or the Constitution has a different meaning from what the lower courts understood, then the Supreme Court will change the ruling ",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.145): “o protect the Fundamental Rights of the individual. Special Powers Can grant special leave to an appeal from any judgement or matter passed by an…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 145): “o protect the Fundamental Rights of the individual. Special Powers Can grant special leave to an appeal from any judgement or matter passed by an…”"
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.145): “er 6: Judiciary Jurisdiction of Supreme Court The Supreme Court of India is one of the very powerful courts anywhere in the world. However, it fu…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 145): “er 6: Judiciary Jurisdiction of Supreme Court The Supreme Court of India is one of the very powerful courts anywhere in the world. However, it fu…”"
+        }
+      }
     },
     {
       "question_id": "kat-assistant-2026-103-m-q083",
@@ -3742,6 +4020,12 @@
       "explanation": {
         "en": "Official Final Key: Option C — Only i and iii. Key Concept (Renaissance Humanism & World Revolutions): French Revolution (1789): Fall of Bastille on 14 July 1789; Estates General convened under Louis XVI",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Only i and iii. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): ഫ്രഞ്ച് വിപ്ലവം (1789): 1789 ജൂലൈ 14-ന് ബാസ്റ്റിൽ കോട്ട തകർക്കൽ; ലൂയി പതിനാറാമൻ"
+      },
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 12 (p.167): “ropdown box, provides a list of various options in the form of a dropdown list, from where a user can select one or more options. Select box is h…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 167): “ropdown box, provides a list of various options in the form of a dropdown list, from where a user can select one or more options. Select box is h…”"
+        }
       }
     },
     {
@@ -3789,6 +4073,16 @@
       "explanation": {
         "en": "Official Final Key: Option C — Article 21, read in the context of Article 48A and Article 51A(g). NCERT Reference: NCERT Std 8 Polity (Social and Political Life III) — Unit Two (p.52) — “The following is an example of a question asked in Parliament. Lok Sabha Unstarred Question No: 48 Answered On: 15.12.2017 Converge of Schemes for Children…” Key Concept (Fundamental Rights, Writs, DPSP & Fundamental Duties): Abolition of Untouchability: Article 17 (absolute fundamental right)",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Article 21, read in the context of Article 48A and Article 51A(g). NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 പൗരശാസ്ത്രം (NCERT Std 8) — Unit Two (പേജ് 52) — “The following is an example of a question asked in Parliament. Lok Sabha Unstarred Question No: 48 Answered On: 15.12.2017 Converge of Schemes for Children…” പ്രധാന ആശയം (മൗലികാവകാശങ്ങൾ, റിട്ടുകൾ, നിർദ്ദേശക തത്വങ്ങൾ, മൗലിക കടമകൾ): അയിത്ത നിർമ്മാർജ്ജനം: ആർട്ടിക്കിൾ 17"
+      },
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 8 (p.28): “The Fundamental Rights in the Indian Constitution include: 1. Right to Equality: All persons are equal before the law. This means that all person…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 28): “The Fundamental Rights in the Indian Constitution include: 1. Right to Equality: All persons are equal before the law. This means that all person…”"
+        },
+        "B": {
+          "en": "NCERT Std 11 (p.57): “titution but they were not made legally enforceable: this means that if a government did not implement a particular guideline, we cannot go to th…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 57): “titution but they were not made legally enforceable: this means that if a government did not implement a particular guideline, we cannot go to th…”"
+        }
       }
     },
     {
@@ -3835,7 +4129,13 @@
           "page_to": 119
         }
       ],
-      "textbook_match_excerpt": "The disaster was not an accident. UC had deliberately ignored the essential safety measures in order to cut costs. Much before the Bhopal disaster, there had been incidents of gas leak killi"
+      "textbook_match_excerpt": "The disaster was not an accident. UC had deliberately ignored the essential safety measures in order to cut costs. Much before the Bhopal disaster, there had been incidents of gas leak killi",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 9 (p.259): “s and their medicinal uses, showing how traditional knowledge and science can work together. Different plant groups present different ways of sol…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 259): “s and their medicinal uses, showing how traditional knowledge and science can work together. Different plant groups present different ways of sol…”"
+        }
+      }
     },
     {
       "question_id": "kat-assistant-2026-103-m-q086",
@@ -3872,6 +4172,12 @@
       "explanation": {
         "en": "Official Final Key: Option B — The activity must be examined under the applicable wetland classification, the Wetlands (Conservation and Management) Rules, 2017, and other relevant environmental and land-use laws.. Key Concept (Biodiversity, Western Ghats, Kerala National Parks & Ramsar Wetlands): Ramsar Convention Date: Signed 2 Feb 1971 in Iran (World Wetlands Day); 3 sites in Kerala",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — The activity must be examined under the applicable wetland classification, the Wetlands (Conservation and Management) Rules, 2017, and other relevant environmental and land-use laws.. പ്രധാന ആശയം (ജൈവവൈവിധ്യം, പശ്ചിമഘട്ടം, കേരളത്തിലെ ദേശീയോദ്യാനങ്ങളും റാംസർ തണ്ണീർത്തടങ്ങളും): റാംസർ ഉടമ്പടി: 1971 ഫെബ്രുവരി 2 (ലോക തണ്ണീർത്തട ദിനം)"
+      },
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 12 (p.65): “ocialist principles of state ownership, regulation and control over key sectors of the economy in order to improve productivity and at the same t…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 65): “ocialist principles of state ownership, regulation and control over key sectors of the economy in order to improve productivity and at the same t…”"
+        }
       }
     },
     {
@@ -3918,7 +4224,17 @@
           "page_to": 89
         }
       ],
-      "textbook_match_excerpt": "Chapter 3: Election and Representation All these factors have earned for our election system a respect within and outside the country. The voter in India has gained confidence. The legitimac"
+      "textbook_match_excerpt": "Chapter 3: Election and Representation All these factors have earned for our election system a respect within and outside the country. The voter in India has gained confidence. The legitimac",
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 8 (p.46): “ion of people that creates a democratic government and decides about its functioning. The basic idea in this kind of democracy is that the indivi…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 46): “ion of people that creates a democratic government and decides about its functioning. The basic idea in this kind of democracy is that the indivi…”"
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.209): “Governments c. Power to call meeting of Gram Sabha. d. A Gram Panchayat receiving the report from the Block Development Officer about the progres…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 209): “Governments c. Power to call meeting of Gram Sabha. d. A Gram Panchayat receiving the report from the Block Development Officer about the progres…”"
+        }
+      }
     },
     {
       "question_id": "kat-assistant-2026-103-m-q088",
@@ -3946,7 +4262,8 @@
       "final_answer": "A",
       "key_status": "unchanged",
       "topic_ids": [
-        "constitution-key-acts-rti-rights-cyber"
+        "constitution-key-acts-rti-rights-cyber",
+        "teaching-methods-evaluation"
       ],
       "direct_from_textbook": true,
       "parse_confidence": 1.0,
@@ -3964,6 +4281,20 @@
       "explanation": {
         "en": "Official Final Key: Option A — The acquisition must comply with the applicable statutory requirements concerning Social Impact Assessment, compensation, and rehabilitation and resettlement, subject to relevant statutory exemptions.. NCERT Reference: NCERT Std 12 History (Themes in Indian History II) — EIGHT (p.115) — “213 PEASANTS, ZAMINDARS AND THE STATE revenue official of the state who was the object of their ire. Second, in a large number of agrarian uprisings which …” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Exemptions (Section 8): Sovereignty/security, cabinet papers before decision, personal privacy without public interest",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — The acquisition must comply with the applicable statutory requirements concerning Social Impact Assessment, compensation, and rehabilitation and resettlement, subject to relevant statutory exemptions.. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യൻ ചരിത്രം ഭാഗം 2 (NCERT +2) — EIGHT (പേജ് 115) — “213 PEASANTS, ZAMINDARS AND THE STATE revenue official of the state who was the object of their ire. Second, in a large number of agrarian uprisings which …” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): ഒഴിവാക്കപ്പെട്ട വിവരങ്ങൾ (സെക്ഷൻ 8): രാജ്യസുരക്ഷ, പരമാധികാരം, സ്വകാര്യത എന്നിവയുമായി ബന്ധപ്പെട്ടവ"
+      },
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 11 (p.115): “r than conscience and truth. A central concern for Gandhi was the dominance of party politics. He believed that Members of Parliament were often…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 115): “r than conscience and truth. A central concern for Gandhi was the dominance of party politics. He believed that Members of Parliament were often…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.64): “r Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act Organise a debate on “Environmental and social problems…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 64): “r Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act Organise a debate on “Environmental and social problems…”"
+        },
+        "D": {
+          "en": "SCERT Std 12 (p.99): “raction started by the colonial British government and continued by the government of independent India. From the late nineteenth century onwards…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 99): “raction started by the colonial British government and continued by the government of independent India. From the late nineteenth century onwards…”"
+        }
       }
     },
     {
@@ -4010,6 +4341,16 @@
       "explanation": {
         "en": "Official Final Key: Option B — To regulate the relations between workmen and employers.. NCERT Reference: NCERT Std 11 Geography (Physical Geography) — FUNDAMENTALS OF PHYSICAL GEOGRAPHY (p.128) — “118 FUNDAMENTALS OF PHYSICAL GEOGRAPHY Figure 14.3 : Humbodtia decurrens Bedd — highly rare endemic tree of Southern Western Ghats (India) There is an urge…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — To regulate the relations between workmen and employers.. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഭൗതിക ഭൂമിശാസ്ത്രം (NCERT +1) — FUNDAMENTALS OF PHYSICAL GEOGRAPHY (പേജ് 128) — “118 FUNDAMENTALS OF PHYSICAL GEOGRAPHY Figure 14.3 : Humbodtia decurrens Bedd — highly rare endemic tree of Southern Western Ghats (India) There is an urge…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
+      },
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 8 (p.26): “t suffrage will bring enlightenment and promote the well-being, the standard of life, the comfort, and the decent living of the common man”. Aust…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 26): “t suffrage will bring enlightenment and promote the well-being, the standard of life, the comfort, and the decent living of the common man”. Aust…”"
+        },
+        "D": {
+          "en": "NCERT Std 10 (p.79): “city, water, roads, transport, storage, recreational and educational facilities. Companies who set up production units in the SEZs do not have to…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 79): “city, water, roads, transport, storage, recreational and educational facilities. Companies who set up production units in the SEZs do not have to…”"
+        }
       }
     },
     {
@@ -4094,7 +4435,17 @@
           "page_to": 89
         }
       ],
-      "textbook_match_excerpt": "4.4 End of Bretton Woods and the Beginning of ‘Globalisation’ Despite years of stable and rapid growth, not all was well in this post-war world. From the 1960s the rising costs of its overse"
+      "textbook_match_excerpt": "4.4 End of Bretton Woods and the Beginning of ‘Globalisation’ Despite years of stable and rapid growth, not all was well in this post-war world. From the 1960s the rising costs of its overse",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.110): “the service conditions laid down by the central government? An IAS or IPS officer is assigned to a particular State, where he or she works under…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 110): “the service conditions laid down by the central government? An IAS or IPS officer is assigned to a particular State, where he or she works under…”"
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.173): “d Telegraph ± Airways ± Ports ± Foreign Trade ± Currency & Coinage Union Legislature alone can make laws on these matters. State List Includes su…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 173): “d Telegraph ± Airways ± Ports ± Foreign Trade ± Currency & Coinage Union Legislature alone can make laws on these matters. State List Includes su…”"
+        }
+      }
     },
     {
       "question_id": "kat-assistant-2026-103-m-q092",
@@ -4190,8 +4541,8 @@
       },
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (127/24 M, 2024): Answer to “Find out the answer from the codes given below. In Social phobia I. displacement, repression and symbolization are the major ”",
-          "ml": "KPSC വസ്തുത (127/24 M, 2024): “Find out the answer from the codes given below. In Social phobia I. displacement, repression and symbolization are the major ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (136-2025, 2025): Answer to “Which one of the following option is correct ? i. pH of albumen is alkaline. ii. Water glass method of table egg preservation”",
+          "ml": "KPSC വസ്തുത (136-2025, 2025): “Which one of the following option is correct ? i. pH of albumen is alkaline. ii. Water glass method of table egg preservation” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         },
         "B": {
           "en": "Verified PYQ fact (51-2025, 2025): Answer to “Which of the following statements are correct regarding break-even analysis ? i. Selling prices and pricing policies will rem”",
@@ -4250,8 +4601,8 @@
       "textbook_match_excerpt": "6.7 I N F O R M A L I S A T I O N O F I N D I A N WORKFORCE In the previous section we have found that the proportion of hired work jobs working for others has been increasing. One of the ob",
       "distractor_notes": {
         "D": {
-          "en": "Verified PYQ fact (91/26 - M, 2026): Answer to “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ”",
-          "ml": "KPSC വസ്തുത (91/26 - M, 2026): “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Human Physiology, Vitamins & Deficiency Diseases): Answer to “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ”",
+          "ml": "പാഠഭാഗ വസ്തുത (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -4299,7 +4650,17 @@
           "page_to": 54
         }
       ],
-      "textbook_match_excerpt": "October 2006 Shazia, did you read today’s newspapers? Isn’t it a great day for women? Not just women. Violence-free homes will benefit everyone. Kusum, it’s taken such a long time to get thi"
+      "textbook_match_excerpt": "October 2006 Shazia, did you read today’s newspapers? Isn’t it a great day for women? Not just women. Violence-free homes will benefit everyone. Kusum, it’s taken such a long time to get thi",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 7 (p.15): “as many similarities 12. Find out where records are kept in your village or city. Who writes these records? Is there an archive? Who manages it?…”",
+          "ml": "NCERT ക്ലാസ് 7 (പേജ് 15): “as many similarities 12. Find out where records are kept in your village or city. Who writes these records? Is there an archive? Who manages it?…”"
+        },
+        "C": {
+          "en": "NCERT Std 8 (p.189): “y aids (using the sense of hearing) and electronic aids. Visual aids, can magnify words, can provide suitable intensity of light and material at…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 189): “y aids (using the sense of hearing) and electronic aids. Visual aids, can magnify words, can provide suitable intensity of light and material at…”"
+        }
+      }
     },
     {
       "question_id": "kat-assistant-2026-103-m-q096",
@@ -4389,6 +4750,20 @@
       "explanation": {
         "en": "Official Final Key: Option C — Seventy percent of the Internal Committee members should be woman.. Key Concept (Fundamental Rights, Writs, DPSP & Fundamental Duties): Five writs exist: Habeas Corpus, Mandamus, Prohibition, Certiorari, and Quo-Warranto.",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Seventy percent of the Internal Committee members should be woman.. പ്രധാന ആശയം (മൗലികാവകാശങ്ങൾ, റിട്ടുകൾ, നിർദ്ദേശക തത്വങ്ങൾ, മൗലിക കടമകൾ): ഹേബിയസ് കോർപ്പസ്, മാൻഡമസ്, പ്രൊഹിബിഷൻ, സെർഷ്യോററി, ക്വോ-വാറന്റോ എന്നിവയാണ് അഞ്ച് റിട്ടുകൾ."
+      },
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 12 (p.115): “titution building at the village level, organization and management of men, money or any material resources should be the fourth component of rur…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 115): “titution building at the village level, organization and management of men, money or any material resources should be the fourth component of rur…”"
+        },
+        "B": {
+          "en": "NCERT Std 11 (p.137): “ted upon The bill is referred to the subcommittee – the committee makes some changes and sends it back to the house for discussion Legislative de…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 137): “ted upon The bill is referred to the subcommittee – the committee makes some changes and sends it back to the house for discussion Legislative de…”"
+        },
+        "D": {
+          "en": "NCERT Std 12 (p.134): “cts of terrorism, mounting external and internal tensions were witnessed. The President’s rule was imposed in June 2018 after BJP withdrew its su…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 134): “cts of terrorism, mounting external and internal tensions were witnessed. The President’s rule was imposed in June 2018 after BJP withdrew its su…”"
+        }
       }
     },
     {
@@ -4435,6 +4810,16 @@
       "explanation": {
         "en": "Official Final Key: Option D — The meaning of transgender person shall include persons with different sexual orientations and self-perceived sexual identities. a -28-. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.50) — “Indian Constitution at Work permission. However, if the people are aware and vigilant in regard to their rights and choose to protest against such acts of …” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Question Tag Special Cases: I am -> aren't I? | Little/Few/Seldom -> positive tag | Let's -> shall we?",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — The meaning of transgender person shall include persons with different sexual orientations and self-perceived sexual identities. a -28-. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 50) — “Indian Constitution at Work permission. However, if the people are aware and vigilant in regard to their rights and choose to protest against such acts of …” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): പ്രത്യേക ക്വസ്റ്റ്യൻ ടാഗുകൾ: I am -> aren't I? | Let's -> shall we?"
+      },
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.176): “assent of the President. This gives the central government an opportunity to delay the State legislation and also to examine such bills and veto…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 176): “assent of the President. This gives the central government an opportunity to delay the State legislation and also to examine such bills and veto…”"
+        },
+        "C": {
+          "en": "NCERT Std 12 (p.22): “on of the society into male, female and transgender is believed to be natural and biological. But, in reality, there are social constructs and ro…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 22): “on of the society into male, female and transgender is believed to be natural and biological. But, in reality, there are social constructs and ro…”"
+        }
       }
     },
     {
@@ -4518,6 +4903,16 @@
       "explanation": {
         "en": "Official Final Key: Option D — Under the said Act, the award (decision) made by the Lok Adalats is final and binding on all parties but if the parties are not satisfied with the award of the Lok Adalat, there is a provision for an appeal against such an award. a -29-. Key Concept (Renaissance Humanism & World Revolutions): French Revolution (1789): Fall of Bastille on 14 July 1789; Estates General convened under Louis XVI",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Under the said Act, the award (decision) made by the Lok Adalats is final and binding on all parties but if the parties are not satisfied with the award of the Lok Adalat, there is a provision for an appeal against such an award. a -29-. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): ഫ്രഞ്ച് വിപ്ലവം (1789): 1789 ജൂലൈ 14-ന് ബാസ്റ്റിൽ കോട്ട തകർക്കൽ; ലൂയി പതിനാറാമൻ"
+      },
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 12 (p.170): “in the conduct of a series of panchayat adalats. But select committee of the legislative council opposed the investing of judicial powers on panc…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 170): “in the conduct of a series of panchayat adalats. But select committee of the legislative council opposed the investing of judicial powers on panc…”"
+        },
+        "C": {
+          "en": "SCERT Std 12 (p.8): “tion of Indian Opinion in South Africa. Subsequently it was published as a booklet in January 1910. The Bombay Government Manuscript of Hind Swar…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 8): “tion of Indian Opinion in South Africa. Subsequently it was published as a booklet in January 1910. The Bombay Government Manuscript of Hind Swar…”"
+        }
       }
     }
   ]

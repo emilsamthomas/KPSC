@@ -45,22 +45,14 @@ const yearSpan = years.length > 0 ? `${Math.min(...years)}–${Math.max(...years
         const diffs = p.summary.changed_count + p.summary.cancelled_count;
         return (
           <div class="paper-card">
-            <div>
-              <div class="paper-card-meta">
-                <span class="badge badge-accent">{p.year}</span>
-                <span class="badge">{p.question_paper_code}</span>
-                {diffs > 0 && <span class="badge badge-pending">{diffs} Key Diffs</span>}
-              </div>
-              <a href={`/papers/${p.paper_id}/`} class="paper-card-title">{pt.en}</a>
-              <div lang="ml" class="paper-card-ml">{pt.ml}</div>
+            <div class="paper-card-meta">
+              <span class="badge badge-accent">{p.year} · {p.question_paper_code}{diffs > 0 ? ` · ${diffs} diffs` : ""}</span>
             </div>
+            <a href={`/papers/${p.paper_id}/`} class="paper-card-title">{pt.en}</a>
+            <div lang="ml" class="paper-card-ml">{pt.ml}</div>
             <div class="paper-card-actions">
-              <a href={`/papers/${p.paper_id}/`} class="badge badge-cite" style="text-decoration:none;">
-                Read Full Paper &amp; Key &rarr;
-              </a>
-              <a href={`/mocks/?paper=${encodeURIComponent(p.paper_id)}`} class="badge badge-ok" style="text-decoration:none;">
-                ⏱ Timed Mock
-              </a>
+              <a href={`/papers/${p.paper_id}/`} class="badge badge-cite">Paper &amp; Key &rarr;</a>
+              <a href={`/mocks/?paper=${encodeURIComponent(p.paper_id)}`} class="badge badge-ok">⏱ Mock</a>
             </div>
           </div>
         );

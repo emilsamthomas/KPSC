@@ -577,7 +577,13 @@
         }
       ],
       "textbook_match_excerpt": "steel company increases its output, it will result in direct increase in employment in that government company. Simultaneously, private companies, which purchase steel from it, will also inc",
-      "canonical_group_id": "cg-b68b6ce2e8"
+      "canonical_group_id": "cg-b68b6ce2e8",
+      "distractor_notes": {
+        "D": {
+          "en": "SCERT Std 12 (p.123): “ELOPMENT formation of Panchayats and Co-operatives. The long term objective was to attain self sufficiency in matters of basic needs like food, c…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 123): “ELOPMENT formation of Panchayats and Co-operatives. The long term objective was to attain self sufficiency in matters of basic needs like food, c…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q013",
@@ -964,12 +970,13 @@
       "final_answer": "A",
       "key_status": "unchanged",
       "topic_ids": [
+        "indian-geography-agriculture-minerals",
         "economy-planning-niti-banking"
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — IFFCO. NCERT Reference: NCERT Std 12 Geography (India: People & Economy) — LAND RESOURCES (p.44) — “In southern India, it is cultivated in irrigated tracts of Karnataka, Tamil Nadu, Telangana and Andhra Pradesh. India was the second largest producer of su…” Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): Kerala GSVA Dominant Sector: Tertiary (Service) sector contributes over 60% of Kerala's Gross State Value Added",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — IFFCO. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യ: ജനങ്ങളും സമ്പദ്‌വ്യവസ്ഥയും (NCERT +2) — LAND RESOURCES (പേജ് 44) — “In southern India, it is cultivated in irrigated tracts of Karnataka, Tamil Nadu, Telangana and Andhra Pradesh. India was the second largest producer of su…” പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): കേരള സമ്പദ്‌വ്യവസ്ഥയിലെ പ്രധാന മേഖല: സേവന മേഖല (Tertiary sector) ആണ് കേരളത്തിന്റെ സമ്പദ്‌വ്യവസ്ഥയിൽ ഏറ്റവും വലിയ പങ്കുവഹിക്കുന്നത്"
+        "en": "Official Final Key: Option A — IFFCO. NCERT Reference: NCERT Std 12 Geography (India: People & Economy) — LAND RESOURCES (p.44) — “In southern India, it is cultivated in irrigated tracts of Karnataka, Tamil Nadu, Telangana and Andhra Pradesh. India was the second largest producer of su…” Key Concept (Indian Agriculture, Minerals & Transport Network): India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — IFFCO. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യ: ജനങ്ങളും സമ്പദ്‌വ്യവസ്ഥയും (NCERT +2) — LAND RESOURCES (പേജ് 44) — “In southern India, it is cultivated in irrigated tracts of Karnataka, Tamil Nadu, Telangana and Andhra Pradesh. India was the second largest producer of su…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി)."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -1037,8 +1044,8 @@
       "canonical_group_id": "cg-d4263dd5c5",
       "distractor_notes": {
         "D": {
-          "en": "Verified PYQ fact (143 2024, 2024): Answer to ““Operation Flood” is a scheme of”",
-          "ml": "KPSC വസ്തുത (143 2024, 2024): ““Operation Flood” is a scheme of” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (89/2025/M, 2025): Answer to “കാർഷിക മേഖലാ വികസനം, ചെറുകിട-കുടിൽ വ്യവസായങ്ങളുടെ വികസനം, കൈത്തൊഴിൽ വികസനം തുടങ്ങിയവ ലക്ഷ്യമാക്കി 1982-ൽ നിലവിൽ വന്ന സ്ഥാപനം”",
+          "ml": "KPSC വസ്തുത (89/2025/M, 2025): “കാർഷിക മേഖലാ വികസനം, ചെറുകിട-കുടിൽ വ്യവസായങ്ങളുടെ വികസനം, കൈത്തൊഴിൽ വികസനം തുടങ്ങിയവ ലക്ഷ്യമാക്കി 1982-ൽ നിലവിൽ വന്ന സ്ഥാപനം” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
       }
     },
@@ -1600,7 +1607,21 @@
         }
       ],
       "textbook_match_excerpt": "The Crisis of Democratic Order 97 that this crisis culminated in the famous Kesavananda Bharati Case. In this case, the Court gave a decision that there are some basic features of the Consti",
-      "canonical_group_id": "cg-a84783d595"
+      "canonical_group_id": "cg-a84783d595",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 11 (p.76): “tal in the first place — in the form of competent people who have themselves been educated and trained as professors and other professionals. In…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 76): “tal in the first place — in the form of competent people who have themselves been educated and trained as professors and other professionals. In…”"
+        },
+        "B": {
+          "en": "NCERT Std 11 (p.183): “y waters. Though there is a river water tribunal to settle water disputes, this dispute has reached the Supreme Court. In another similar dispute…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 183): “y waters. Though there is a river water tribunal to settle water disputes, this dispute has reached the Supreme Court. In another similar dispute…”"
+        },
+        "D": {
+          "en": "NCERT Std 8 (p.68): “l law, the legal system also deals with civil law cases. You read in Chapter 4 of how a new civil law was passed in 2006 to protect women against…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 68): “l law, the legal system also deals with civil law cases. You read in Chapter 4 of how a new civil law was passed in 2006 to protect women against…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q036",
@@ -1685,7 +1706,21 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Revised in final KPSC key from provisional A to final D.",
-      "canonical_group_id": "cg-d3aee116ee"
+      "canonical_group_id": "cg-d3aee116ee",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 8 (p.68): “l law, the legal system also deals with civil law cases. You read in Chapter 4 of how a new civil law was passed in 2006 to protect women against…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 68): “l law, the legal system also deals with civil law cases. You read in Chapter 4 of how a new civil law was passed in 2006 to protect women against…”"
+        },
+        "B": {
+          "en": "NCERT Std 11 (p.183): “y waters. Though there is a river water tribunal to settle water disputes, this dispute has reached the Supreme Court. In another similar dispute…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 183): “y waters. Though there is a river water tribunal to settle water disputes, this dispute has reached the Supreme Court. In another similar dispute…”"
+        },
+        "C": {
+          "en": "NCERT Std 12 (p.76): “Chapter 5 Chapter 5 Government Budget and the Economy We introduced the government in chapter one as denoting the state. We stated that apart fro…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 76): “Chapter 5 Chapter 5 Government Budget and the Economy We introduced the government in chapter one as denoting the state. We stated that apart fro…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q038",
@@ -1875,7 +1910,17 @@
         }
       ],
       "textbook_match_excerpt": "Money and Economy Banks and Non-Banking Financial Institutions Banks and non-banking financial institutions are institutions that provide financial services to individuals, organizations, an",
-      "canonical_group_id": "cg-dab49fdabc"
+      "canonical_group_id": "cg-dab49fdabc",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.163): “rd Gandhian Gram Swaraj—selfsufficient, cooperative village communities based on equality and mutual trust. The first Gramdan village was Mangrot…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 163): “rd Gandhian Gram Swaraj—selfsufficient, cooperative village communities based on equality and mutual trust. The first Gramdan village was Mangrot…”"
+        },
+        "D": {
+          "en": "NCERT Std 10 (p.42): “add as per the rules laid she also gets provident fund also gets medical and down by the government. She s not go to office on other allowances.…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 42): “add as per the rules laid she also gets provident fund also gets medical and down by the government. She s not go to office on other allowances.…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q042",
@@ -1960,7 +2005,21 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-c706db0156"
+      "canonical_group_id": "cg-c706db0156",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 12 (p.82): “its total receipts excluding borrowing Gross fiscal deficit = Total expenditure – (Revenue receipts + Non-debt creating capital receipts) Non-de…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 82): “its total receipts excluding borrowing Gross fiscal deficit = Total expenditure – (Revenue receipts + Non-debt creating capital receipts) Non-de…”"
+        },
+        "B": {
+          "en": "NCERT Std 12 (p.42): “pital goods Stocks Flows Net investment Gross investment Depreciation Wage Interest Profit Circular flow of income Rent Product method of calcula…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 42): “pital goods Stocks Flows Net investment Gross investment Depreciation Wage Interest Profit Circular flow of income Rent Product method of calcula…”"
+        },
+        "D": {
+          "en": "SCERT Std 5 (p.45): “e Crop Employment Wages/Salary Business Profit Bank Deposit Interest Assets Rent/Lease Stock Investment Profit Share/Divident Organise a discussi…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 45): “e Crop Employment Wages/Salary Business Profit Bank Deposit Interest Assets Rent/Lease Stock Investment Profit Share/Divident Organise a discussi…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q044",
@@ -2007,7 +2066,21 @@
         }
       ],
       "textbook_match_excerpt": "2 Depreciation does not take into account unexpected or sudden destruction or disuse of capital as can happen with accidents, natural calamities or other such extraneous circumstances. 3 We ",
-      "canonical_group_id": "cg-684c6b1930"
+      "canonical_group_id": "cg-684c6b1930",
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 12 (p.99): “ly by international lending without any reserve movements. Alternatively, the country could use its reserves of foreign exchange in order to bala…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 99): “ly by international lending without any reserve movements. Alternatively, the country could use its reserves of foreign exchange in order to bala…”"
+        },
+        "C": {
+          "en": "NCERT Std 12 (p.57): “ists mainly of currency notes and coins issued by the monetary authority of the country. In India currency notes are issued by the Reserve Bank o…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 57): “ists mainly of currency notes and coins issued by the monetary authority of the country. In India currency notes are issued by the Reserve Bank o…”"
+        },
+        "D": {
+          "en": "NCERT Std 12 (p.22): “n disuse and is not replaced. These are called stocks. Stocks are defined at a particular point of time. However we can measure a change in stock…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 22): “n disuse and is not replaced. These are called stocks. Stocks are defined at a particular point of time. However we can measure a change in stock…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q045",
@@ -2129,7 +2202,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d4e47b6f20"
+      "canonical_group_id": "cg-d4e47b6f20",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 9 (p.165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”"
+        },
+        "D": {
+          "en": "Verified PYQ fact (78/2025, 2025): Answer to “Statement I : Yellowing of plants, vascular discoloration of stem and reddish appearance in the pith extending towards roots ”",
+          "ml": "KPSC വസ്തുത (78/2025, 2025): “Statement I : Yellowing of plants, vascular discoloration of stem and reddish appearance in the pith extending towards roots ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q048",
@@ -2261,9 +2344,13 @@
       "textbook_match_excerpt": "Money and Economy Banks and Non-Banking Financial Institutions Banks and non-banking financial institutions are institutions that provide financial services to individuals, organizations, an",
       "canonical_group_id": "cg-4eb870c9c0",
       "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 11 (p.11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”"
+        },
         "C": {
-          "en": "Verified PYQ fact (138/2025, 2025): Answer to “The following Companies Act 2013 deals with the company definition :”",
-          "ml": "KPSC വസ്തുത (138/2025, 2025): “The following Companies Act 2013 deals with the company definition :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Answer to “Which section requires public authorities to proactively disclose manuals and records (Suo Motu)?”",
+          "ml": "പാഠഭാഗ വസ്തുത (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): “പൊതുസ്ഥാപനങ്ങൾ സ്വമേധയാ വിവരങ്ങൾ പ്രസിദ്ധീകരിക്കാൻ (Suo Motu) അനുശാസിക്കുന്ന വകുപ്പ്?” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -2405,6 +2492,10 @@
       "textbook_match_excerpt": "Social Science II Uncontrolled lending by banks leads to the increase in the money supply in the economy and also inflation. This needs to be controlled. RBI uses quantitative and qualitativ",
       "canonical_group_id": "cg-8a9df38713",
       "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 9 (p.165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”"
+        },
         "C": {
           "en": "Verified PYQ fact (053/2026, 2026): Answer to “Assertion [A] : Salmonellosis is frequently caused by naturally occurring marine bacteria in fish Reason [R] : Salmonella con”",
           "ml": "KPSC വസ്തുത (053/2026, 2026): “Assertion [A] : Salmonellosis is frequently caused by naturally occurring marine bacteria in fish Reason [R] : Salmonella con” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -2505,7 +2596,21 @@
         }
       ],
       "textbook_match_excerpt": "NOTES FOR THE TEACHER CHAPTER 3 : MONEY AND CREDIT Money is a fascinating subject and full of curiosities. It is important to capture this element for the students. The history of money and ",
-      "canonical_group_id": "cg-6911a35e5c"
+      "canonical_group_id": "cg-6911a35e5c",
+      "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 11 (p.11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”"
+        },
+        "C": {
+          "en": "NCERT Std 11 (p.11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”"
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 11): “RY ________________________________ vii Section I EARLY SOCIETIES Introduction ___________________________________________ 2 Timeline I (6 MYA TO…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q057",
@@ -2551,7 +2656,21 @@
         }
       ],
       "textbook_match_excerpt": "Indian Constitution at Work Is it that a person becomes Prime Minister because he/she is powerful or is it that you become powerful once you have become the Prime Minister? 92 of the Lok Sab",
-      "canonical_group_id": "cg-0a50776c5e"
+      "canonical_group_id": "cg-0a50776c5e",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 12 (p.136): “BIOLOGY 7.7 HARDY-WEINBERG PRINCIPLE In a given population one can find out the frequency of occurrence of alleles of a gene or a locus. This fre…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 136): “BIOLOGY 7.7 HARDY-WEINBERG PRINCIPLE In a given population one can find out the frequency of occurrence of alleles of a gene or a locus. This fre…”"
+        },
+        "B": {
+          "en": "SCERT Std 12 (p.136): “BIOLOGY 7.7 HARDY-WEINBERG PRINCIPLE In a given population one can find out the frequency of occurrence of alleles of a gene or a locus. This fre…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 136): “BIOLOGY 7.7 HARDY-WEINBERG PRINCIPLE In a given population one can find out the frequency of occurrence of alleles of a gene or a locus. This fre…”"
+        },
+        "C": {
+          "en": "SCERT Std 10 (p.40): “ity, and resistance to oppression • The principle of all sovereignty resides essentially in the nation. Liberty consists in the freedom to do eve…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 40): “ity, and resistance to oppression • The principle of all sovereignty resides essentially in the nation. Liberty consists in the freedom to do eve…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q059",
@@ -2597,7 +2716,13 @@
         }
       ],
       "textbook_match_excerpt": "Let's Save for the Future Let's see what are the changes that took place in economic activities when the local financial institutions developed into banks. More people started getting loans ",
-      "canonical_group_id": "cg-50147f8911"
+      "canonical_group_id": "cg-50147f8911",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (78/2025, 2025): Answer to “Statement I : Yellowing of plants, vascular discoloration of stem and reddish appearance in the pith extending towards roots ”",
+          "ml": "KPSC വസ്തുത (78/2025, 2025): “Statement I : Yellowing of plants, vascular discoloration of stem and reddish appearance in the pith extending towards roots ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q060",
@@ -2691,6 +2816,10 @@
       "textbook_match_excerpt": "surface water sources are contaminated and unfit for human consumption. Water pollution is a source of various water- borne diseases. The diseases commonly caused due to contaminated water a",
       "canonical_group_id": "cg-166159e78b",
       "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 9 (p.165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”"
+        },
         "C": {
           "en": "Verified PYQ fact (175/2024, 2024): Answer to “Assertion [A]: Virtual meetings allow participants to vote remotely without attending the meeting physically. Reason [R]: The”",
           "ml": "KPSC വസ്തുത (175/2024, 2024): “Assertion [A]: Virtual meetings allow participants to vote remotely without attending the meeting physically. Reason [R]: The” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -2788,7 +2917,21 @@
         }
       ],
       "textbook_match_excerpt": "the electoral prospect of the ruling party etc. In the era of coalition 113 politics especially, a bill proposed by the government has to be acceptable to all the partners of the coalition. ",
-      "canonical_group_id": "cg-afee080fc5"
+      "canonical_group_id": "cg-afee080fc5",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 6 (p.55): “e the habit of saving among the people, increase investment and to protect the people from the exploitation of private money lenders. Kerala Bank…”",
+          "ml": "SCERT ക്ലാസ് 6 (പേജ് 55): “e the habit of saving among the people, increase investment and to protect the people from the exploitation of private money lenders. Kerala Bank…”"
+        },
+        "B": {
+          "en": "NCERT Std 12 (p.22): “ated time period. In fact capital goods continue to serve us through different cycles of production. The buildings or machines in a factory are t…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 22): “ated time period. In fact capital goods continue to serve us through different cycles of production. The buildings or machines in a factory are t…”"
+        },
+        "D": {
+          "en": "SCERT Std 12 (p.42): “Think and share: beautiful music\". The committee advocated Form eight groups and find out at least group and choral singing. two merits of the c…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 42): “Think and share: beautiful music\". The committee advocated Form eight groups and find out at least group and choral singing. two merits of the c…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q064",
@@ -2834,7 +2977,17 @@
         }
       ],
       "textbook_match_excerpt": "Money and Economy Co-operative Banking Systems Co-operative banks play a crucial role in activating the rural economy by providing banking facilities to villagers and ordinary farmers. They ",
-      "canonical_group_id": "cg-4975889c01"
+      "canonical_group_id": "cg-4975889c01",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 8 (p.80): “stop wasting public money in pr omoting Oriental learning, for it was of no practical use. With great energy and passion, Macaulay emphasised the…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 80): “stop wasting public money in pr omoting Oriental learning, for it was of no practical use. With great energy and passion, Macaulay emphasised the…”"
+        },
+        "B": {
+          "en": "NCERT Std 8 (p.128): “CASES Olga Tellis vs. Bombay Municipal Corporation (1985) 3 SCC 545. Paschim Banga Khet Mazdoor Samiti vs. State of West Bengal (1996) State (De…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 128): “CASES Olga Tellis vs. Bombay Municipal Corporation (1985) 3 SCC 545. Paschim Banga Khet Mazdoor Samiti vs. State of West Bengal (1996) State (De…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q065",
@@ -2881,7 +3034,17 @@
         }
       ],
       "textbook_match_excerpt": "Basic Science Find out which among the following information are present in the label of the packet you have examined. u Name of the food item u List of ingredients u Information regarding n",
-      "canonical_group_id": "cg-da87648828"
+      "canonical_group_id": "cg-da87648828",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 12 (p.129): “d income through assistance in terms of capital, physical inputs and technology ie:, through the deal of extension, training, marketing and conce…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 129): “d income through assistance in terms of capital, physical inputs and technology ie:, through the deal of extension, training, marketing and conce…”"
+        },
+        "D": {
+          "en": "NCERT Std 11 (p.47): “burst in the first week of June in the coastal areas of Kerala, Karnataka, Goa and Maharashtra while in the interior parts of the country, it ma…”",
+          "ml": "NCERT ക്ലാസ് 11 (പേജ് 47): “burst in the first week of June in the coastal areas of Kerala, Karnataka, Goa and Maharashtra while in the interior parts of the country, it ma…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q066",
@@ -3060,6 +3223,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-e31aeef1f8",
       "distractor_notes": {
+        "B": {
+          "en": "NCERT Std 9 (p.165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”",
+          "ml": "NCERT ക്ലാസ് 9 (പേജ് 165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”"
+        },
         "C": {
           "en": "Verified PYQ fact (175/2024, 2024): Answer to “Assertion [A]: Virtual meetings allow participants to vote remotely without attending the meeting physically. Reason [R]: The”",
           "ml": "KPSC വസ്തുത (175/2024, 2024): “Assertion [A]: Virtual meetings allow participants to vote remotely without attending the meeting physically. Reason [R]: The” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -3162,7 +3329,17 @@
         }
       ],
       "textbook_match_excerpt": "Computer Science - XI As mentioned above, Python has a vast collection of libraries and frameworks. Libraries are reusable collection of functions, classes, and modules designed for specific",
-      "canonical_group_id": "cg-1ab543bb17"
+      "canonical_group_id": "cg-1ab543bb17",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 10 (p.116): “r as a result of technology.  National Electronic Fund Transfer System (NEFT) This is a system introduced by the Reserve Bank of India to make b…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 116): “r as a result of technology.  National Electronic Fund Transfer System (NEFT) This is a system introduced by the Reserve Bank of India to make b…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.116): “Indian Financial System Code (IFSC).  Real Time Gross Settlement (RTGS) RTGS is a system introduced by the RBI to transfer large amounts of mon…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 116): “Indian Financial System Code (IFSC).  Real Time Gross Settlement (RTGS) RTGS is a system introduced by the RBI to transfer large amounts of mon…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q072",
@@ -3213,6 +3390,10 @@
         "A": {
           "en": "Verified PYQ fact (053/2026, 2026): Answer to “Which adjective is specifically paired with the characteristic of “Laggards”?”",
           "ml": "KPSC വസ്തുത (053/2026, 2026): “Which adjective is specifically paired with the characteristic of “Laggards”?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "SCERT Std 12 (p.15): “ns in the world. Gandhiji's critique of Modern Civilization: Let us do: Debate on merits and demerits of modern civilization. Let us analyse Gand…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 15): “ns in the world. Gandhiji's critique of Modern Civilization: Let us do: Debate on merits and demerits of modern civilization. Let us analyse Gand…”"
         }
       }
     },
@@ -3343,7 +3524,13 @@
         }
       ],
       "textbook_match_excerpt": "different kinds of advantages. Bacteria that can withstand heat will survive better in a heat wave, as we have discussed earlier. Selection of variants by environmental factors forms the bas",
-      "canonical_group_id": "cg-a3647cbb0b"
+      "canonical_group_id": "cg-a3647cbb0b",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 11 (p.78): “ged the Working Committee to reject the post-dated cheque on a failing bank. Quit India Movement “Imagine living under foreign rule for nearly 20…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 78): “ged the Working Committee to reject the post-dated cheque on a failing bank. Quit India Movement “Imagine living under foreign rule for nearly 20…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q076",
@@ -3383,8 +3570,8 @@
       "canonical_group_id": "cg-e17d03248b",
       "distractor_notes": {
         "D": {
-          "en": "Verified PYQ fact (071/2026, 2026): Answer to “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph”",
-          "ml": "KPSC വസ്തുത (071/2026, 2026): “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Indian River Systems, Monsoon Mechanism & Soils): Answer to “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -3517,7 +3704,21 @@
         }
       ],
       "textbook_match_excerpt": "The result of greater foreign investment and greater foreign trade has been greater integration of production and markets across countries. Globalisation is this process of rapid integration",
-      "canonical_group_id": "cg-495e7468ba"
+      "canonical_group_id": "cg-495e7468ba",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 10 (p.13): “ION AND THE INDIAN ECONOMY 54 Chapter 5 CONSUMER RIGHTS 74 Appendix 90 Suggested Readings 92 Reprint 2026-27…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 13): “ION AND THE INDIAN ECONOMY 54 Chapter 5 CONSUMER RIGHTS 74 Appendix 90 Suggested Readings 92 Reprint 2026-27…”"
+        },
+        "B": {
+          "en": "NCERT Std 12 (p.50): “ctory Macroeconomics 40 3.3.2 Limits to Credit Creation and Money Multiplier Suppose Mr. Mathew comes to this bank for a loan of Rs 500. Can our…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 50): “ctory Macroeconomics 40 3.3.2 Limits to Credit Creation and Money Multiplier Suppose Mr. Mathew comes to this bank for a loan of Rs 500. Can our…”"
+        },
+        "C": {
+          "en": "NCERT Std 8 (p.38): “chools and colleges. It also gives them financial aid on a nonpreferential basis. In what way is Indian secularism different from that of other d…”",
+          "ml": "NCERT ക്ലാസ് 8 (പേജ് 38): “chools and colleges. It also gives them financial aid on a nonpreferential basis. In what way is Indian secularism different from that of other d…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q080",
@@ -3602,7 +3803,21 @@
         }
       ],
       "textbook_match_excerpt": "Money and Economy The repo rates for different periods are given below June December September 2022 2022 2023 4.90% 6.25% 6.50%  Find out the trend in the repo rate.  Discuss how the repo ",
-      "canonical_group_id": "cg-803773373b"
+      "canonical_group_id": "cg-803773373b",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 12 (p.46): “in production. But Green Revolution was initially confined to irrigated areas only. This led to regional disparities in agricultural development…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 46): “in production. But Green Revolution was initially confined to irrigated areas only. This led to regional disparities in agricultural development…”"
+        },
+        "B": {
+          "en": "NCERT Std 12 (p.59): “currency in circulation had an adverse impact on the economic activities. However, things improved with time and normalcy returned. This move ha…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 59): “currency in circulation had an adverse impact on the economic activities. However, things improved with time and normalcy returned. This move ha…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.108): “ney and credit When the supply of money increases and the production of goods and services does not increase proportionately, there arises a situ…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 108): “ney and credit When the supply of money increases and the production of goods and services does not increase proportionately, there arises a situ…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q082",
@@ -3639,7 +3854,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-87b23db7ec"
+      "canonical_group_id": "cg-87b23db7ec",
+      "distractor_notes": {
+        "C": {
+          "en": "NCERT Std 12 (p.48): “s a banker to the government. It is the custodian of the foreign exchange reserves of the economy. It also acts as a bank to the banking system,…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 48): “s a banker to the government. It is the custodian of the foreign exchange reserves of the economy. It also acts as a bank to the banking system,…”"
+        },
+        "D": {
+          "en": "SCERT Std 10 (p.107): “Functions of the Reserve Bank of India Printing and Issuing Currency As per the Reserve Bank of India Act 1934, only the Reserve Bank of India h…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 107): “Functions of the Reserve Bank of India Printing and Issuing Currency As per the Reserve Bank of India Act 1934, only the Reserve Bank of India h…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q083",
@@ -3691,6 +3916,14 @@
         "A": {
           "en": "Verified PYQ fact (143 2024, 2024): Answer to “As per the provisions of the multi-State Cooperative Societies Act, 2002, ‘Area of Operation of a Society’ means which of the”",
           "ml": "KPSC വസ്തുത (143 2024, 2024): “As per the provisions of the multi-State Cooperative Societies Act, 2002, ‘Area of Operation of a Society’ means which of the” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "B": {
+          "en": "SCERT Std 12 (p.9): “He was eager to communicate them to the whole world, especially to the Indians. He wanted to tell his countrymen that British colonialism was not…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 9): “He was eager to communicate them to the whole world, especially to the Indians. He wanted to tell his countrymen that British colonialism was not…”"
+        },
+        "D": {
+          "en": "SCERT Std 5 (p.79): “India The sea to the west of India The capital of India The northernmost Union Territory of India In which part of India is Arunachal Pradesh si…”",
+          "ml": "SCERT ക്ലാസ് 5 (പേജ് 79): “India The sea to the west of India The capital of India The northernmost Union Territory of India In which part of India is Arunachal Pradesh si…”"
         }
       }
     },
@@ -3785,7 +4018,17 @@
         }
       ],
       "textbook_match_excerpt": "The Market as a Social Institution major manufacturer and exporter of handloom cloth (both ordinary cotton and luxury silks), as well as the source of many other goods (such as spices) that ",
-      "canonical_group_id": "cg-5caf21b66f"
+      "canonical_group_id": "cg-5caf21b66f",
+      "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 12 (p.57): “are called demand deposits as they are payable by the bank on demand from the account-holder. Other deposits, e.g. fixed deposits, have a fixed…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 57): “are called demand deposits as they are payable by the bank on demand from the account-holder. Other deposits, e.g. fixed deposits, have a fixed…”"
+        },
+        "B": {
+          "en": "NCERT Std 10 (p.53): “DERSTAND LET US TRY AND ENTS ARE YM HOW CHEQUE PA ED WITH IS AL RE MADE AND AN EXAMPLE. made by cheques instead of cash. For payment through cheq…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 53): “DERSTAND LET US TRY AND ENTS ARE YM HOW CHEQUE PA ED WITH IS AL RE MADE AND AN EXAMPLE. made by cheques instead of cash. For payment through cheq…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q086",
@@ -3831,7 +4074,13 @@
         }
       ],
       "textbook_match_excerpt": "306 Fig. 11.15 The death of the Mahatma, a popular print In popular representations, Mahatma Gandhi was deified, and shown as the unifying force within the national movement. Here you can se",
-      "canonical_group_id": "cg-0d4688b202"
+      "canonical_group_id": "cg-0d4688b202",
+      "distractor_notes": {
+        "B": {
+          "en": "Lesson Fact (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Answer to “How long must records requested as 'third party information' take when a third party is consulted under Sec 7(7)?”",
+          "ml": "പാഠഭാഗ വസ്തുത (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): “തേർഡ് പാർട്ടി വിവരങ്ങളാണെങ്കിൽ (Sec 11) പരമാവധി മറുപടി സമയപരിധി എത്ര?” എന്നതിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q087",
@@ -3925,6 +4174,14 @@
       "textbook_match_excerpt": "Box 5.1: The Poor Women’s Bank ‘Kudumbashree’ is a women-oriented community-based poverty reduction programme being implemented in Kerala. In 1995, a thrift and credit society was started as",
       "canonical_group_id": "cg-e1512a6d77",
       "distractor_notes": {
+        "A": {
+          "en": "NCERT Std 10 (p.62): “hence are often willing to give a loan without collateral. The borrowers can, if necessary, approach the moneylenders even without repaying U ND…”",
+          "ml": "NCERT ക്ലാസ് 10 (പേജ് 62): “hence are often willing to give a loan without collateral. The borrowers can, if necessary, approach the moneylenders even without repaying U ND…”"
+        },
+        "B": {
+          "en": "NCERT Std 12 (p.105): “ell foreign currencies in an attempt to moderate exchange rate movements whenever they feel that such actions are appropriate. Official reserve t…”",
+          "ml": "NCERT ക്ലാസ് 12 (പേജ് 105): “ell foreign currencies in an attempt to moderate exchange rate movements whenever they feel that such actions are appropriate. Official reserve t…”"
+        },
         "D": {
           "en": "Verified PYQ fact (133-2025, 2025): Answer to “When after hearing the evidence for prosecution and the accused in a trial on charge for five offences each punishable with i”",
           "ml": "KPSC വസ്തുത (133-2025, 2025): “When after hearing the evidence for prosecution and the accused in a trial on charge for five offences each punishable with i” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -3975,7 +4232,21 @@
         }
       ],
       "textbook_match_excerpt": "Money and Economy Banks and Non-Banking Financial Institutions Banks and non-banking financial institutions are institutions that provide financial services to individuals, organizations, an",
-      "canonical_group_id": "cg-49f5bdc670"
+      "canonical_group_id": "cg-49f5bdc670",
+      "distractor_notes": {
+        "A": {
+          "en": "SCERT Std 10 (p.113): “Money and Economy Banks and Non-Banking Financial Institutions Banks and non-banking financial institutions are institutions that provide financi…”",
+          "ml": "SCERT ക്ലാസ് 10 (പേജ് 113): “Money and Economy Banks and Non-Banking Financial Institutions Banks and non-banking financial institutions are institutions that provide financi…”"
+        },
+        "C": {
+          "en": "SCERT Std 12 (p.190): “provision, real estate development and finance. Though there are various plans and strategies for development they are not catering to the need…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 190): “provision, real estate development and finance. Though there are various plans and strategies for development they are not catering to the need…”"
+        },
+        "D": {
+          "en": "SCERT Std 12 (p.190): “provision, real estate development and finance. Though there are various plans and strategies for development they are not catering to the need…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 190): “provision, real estate development and finance. Though there are various plans and strategies for development they are not catering to the need…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q090",
@@ -4058,7 +4329,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-fc23679be7"
+      "canonical_group_id": "cg-fc23679be7",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 11 (p.62): “se include Liquid Crystal Display (LCD) monitors, Thin Film Transistor (TFT) monitors (a type of LCD with improved image quality), and Light Emit…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 62): “se include Liquid Crystal Display (LCD) monitors, Thin Film Transistor (TFT) monitors (a type of LCD with improved image quality), and Light Emit…”"
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.62): “se include Liquid Crystal Display (LCD) monitors, Thin Film Transistor (TFT) monitors (a type of LCD with improved image quality), and Light Emit…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 62): “se include Liquid Crystal Display (LCD) monitors, Thin Film Transistor (TFT) monitors (a type of LCD with improved image quality), and Light Emit…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q092",
@@ -4216,8 +4497,8 @@
       "canonical_group_id": "cg-b829449177",
       "distractor_notes": {
         "A": {
-          "en": "Verified PYQ fact (PYQ-2024 (12+ KPSC Papers), 2024): Answer to “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ”",
-          "ml": "KPSC വസ്തുത (PYQ-2024 (12+ KPSC Papers), 2024): “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Malayalam Grammar: Sandhi, Samasam, Vakya Shuddhi & Usage): Answer to “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ”",
+          "ml": "പാഠഭാഗ വസ്തുത (മലയാള വ്യാകരണം: സന്ധി, സമാസം, വാക്യശുദ്ധി, പദപ്രയോഗം): “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ” എന്നതിന്റെ ഉത്തരം."
         },
         "B": {
           "en": "Verified PYQ fact (071/2026, 2026): Answer to “The sketch prepared during reconnaissance survey is known as: (i) hand sketch (ii) index sketch (iii) rough sketch (iv) key p”",
@@ -4255,12 +4536,12 @@
       "final_answer": "A",
       "key_status": "unchanged",
       "topic_ids": [
-        "economy-planning-niti-banking"
+        "science-tech-ict-biotech"
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — A function accepts different types/number of arguments and behaves differently.. SCERT Reference: SCERT Std 12 Computer Science Pt.1 — Unit 2: Computer Science (pp. 39–76) (p.55) — “2. Concepts of Object Oriented Programming Fig.: 2.15 Example of Polymorphism For example, given a base class Shape, polymorphism enables the programmer to…” Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): Planning Commission (1950) executed 12 Five-Year Plans before NITI Aayog replaced it on 1 January 2015.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — A function accepts different types/number of arguments and behaves differently.. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — യൂണിറ്റ് 2: കമ്പ്യൂട്ടർ സയൻസ് (പേജ് 39–76) (പേജ് 55) — “2. Concepts of Object Oriented Programming Fig.: 2.15 Example of Polymorphism For example, given a base class Shape, polymorphism enables the programmer to…” പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): 1950-ൽ സ്ഥാപിതമായ ആസൂത്രണ കമ്മീഷന് പകരമായി 2015 ജനുവരി 1-ന് നിതി ആയോഗ് (NITI Aayog) നിലവിൽ വന്നു."
+        "en": "Official Final Key: Option A — A function accepts different types/number of arguments and behaves differently.. SCERT Reference: SCERT Std 12 Computer Science Pt.1 — Unit 2: Computer Science (pp. 39–76) (p.55) — “2. Concepts of Object Oriented Programming Fig.: 2.15 Example of Polymorphism For example, given a base class Shape, polymorphism enables the programmer to…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — A function accepts different types/number of arguments and behaves differently.. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — യൂണിറ്റ് 2: കമ്പ്യൂട്ടർ സയൻസ് (പേജ് 39–76) (പേജ് 55) — “2. Concepts of Object Oriented Programming Fig.: 2.15 Example of Polymorphism For example, given a base class Shape, polymorphism enables the programmer to…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -4273,7 +4554,21 @@
         }
       ],
       "textbook_match_excerpt": "2. Concepts of Object Oriented Programming Fig.: 2.15 Example of Polymorphism For example, given a base class Shape, polymorphism enables the programmer to define different area methods for ",
-      "canonical_group_id": "cg-ce0621f362"
+      "canonical_group_id": "cg-ce0621f362",
+      "distractor_notes": {
+        "B": {
+          "en": "SCERT Std 11 (p.145): “ts and their data types. Input argument Variable, literals, expression, or any object in Python Return type and value Data type of the argument F…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 145): “ts and their data types. Input argument Variable, literals, expression, or any object in Python Return type and value Data type of the argument F…”"
+        },
+        "C": {
+          "en": "SCERT Std 11 (p.145): “Chapter 7 : Functions and Modules Return type and value Remarks Input argument List, tuple, set, comma Return type depends on the type If the inp…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 145): “Chapter 7 : Functions and Modules Return type and value Remarks Input argument List, tuple, set, comma Return type depends on the type If the inp…”"
+        },
+        "D": {
+          "en": "SCERT Std 11 (p.156): “llows: Simple Interest is: 200.0 If the function call statement is: interest(1000, 2, 12) the output would be as follows: Simple Interest is: 240…”",
+          "ml": "SCERT ക്ലാസ് 11 (പേജ് 156): “llows: Simple Interest is: 200.0 If the function call statement is: interest(1000, 2, 12) the output would be as follows: Simple Interest is: 240…”"
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q096",
@@ -4347,12 +4642,12 @@
       "final_answer": "A",
       "key_status": "unchanged",
       "topic_ids": [
-        "economy-planning-niti-banking"
+        "science-tech-ict-biotech"
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — Only (ii) and (iv). SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Computer System Organisation (p.56) — “Computer Science - XI HDMI (High-Definition Multimedia Interface) Port: These are used to connect monitors, televisions, and projectors. It transmits both …” Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): Planning Commission (1950) executed 12 Five-Year Plans before NITI Aayog replaced it on 1 January 2015.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Only (ii) and (iv). SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Computer System Organisation (പേജ് 56) — “Computer Science - XI HDMI (High-Definition Multimedia Interface) Port: These are used to connect monitors, televisions, and projectors. It transmits both …” പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): 1950-ൽ സ്ഥാപിതമായ ആസൂത്രണ കമ്മീഷന് പകരമായി 2015 ജനുവരി 1-ന് നിതി ആയോഗ് (NITI Aayog) നിലവിൽ വന്നു."
+        "en": "Official Final Key: Option A — Only (ii) and (iv). SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Computer System Organisation (p.56) — “Computer Science - XI HDMI (High-Definition Multimedia Interface) Port: These are used to connect monitors, televisions, and projectors. It transmits both …” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Kerala Digital & IT Milestones: Technopark Thiruvananthapuram (1990 — India's first IT Park) | Akshaya Project (Nov 2002, Malappuram) | K-FON (Kerala Fibre Optic Network)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Only (ii) and (iv). SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Computer System Organisation (പേജ് 56) — “Computer Science - XI HDMI (High-Definition Multimedia Interface) Port: These are used to connect monitors, televisions, and projectors. It transmits both …” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കേരളത്തിന്റെ ഐ.ടി നാഴികക്കല്ലുകൾ: ടെക്നോപാർക്ക് (1990 — ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്ക്) | അക്ഷയ പദ്ധതി (2002, മലപ്പുറം) | കെ-ഫോൺ (K-FON)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -4368,8 +4663,8 @@
       "canonical_group_id": "cg-b9430efb91",
       "distractor_notes": {
         "C": {
-          "en": "Verified PYQ fact (069/2026 M, 2026): Answer to “Which of the following statement(s) correctly reflect(s) the Goods and Services Tax (GST) structure in India? (i) The GST Cou”",
-          "ml": "KPSC വസ്തുത (069/2026 M, 2026): “ഇന്ത്യയിലെ ചരക്ക്‌ സേവന നികുതി (GST) ഘടനയെക്കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? G) GST കയൺസിലിന്‌ ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Fundamental Rights, Writs, DPSP & Fundamental Duties): Answer to “Which of the following statement(s) correctly reflect(s) the Goods and Services Tax (GST) structure in India? (i) The GST Cou”",
+          "ml": "പാഠഭാഗ വസ്തുത (മൗലികാവകാശങ്ങൾ, റിട്ടുകൾ, നിർദ്ദേശക തത്വങ്ങൾ, മൗലിക കടമകൾ): “ഇന്ത്യയിലെ ചരക്ക്‌ സേവന നികുതി (GST) ഘടനയെക്കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? G) GST കയൺസിലിന്‌ ” എന്നതിന്റെ ഉത്തരം."
         },
         "D": {
           "en": "Verified PYQ fact (120-2024, 2024): Answer to “Which of the following tags is/are present in HTML? (i) <em> (ii) <strong> (iii) <embed> (iv) <th>”",
@@ -4421,7 +4716,13 @@
         }
       ],
       "textbook_match_excerpt": "4. Web Technology happens using SMTP (Simple Mail Transfer Protocol). Both these protocols work on top of lower level protocol called Internet Protocol. Internet Protocol provides the basics",
-      "canonical_group_id": "cg-7d2baa4628"
+      "canonical_group_id": "cg-7d2baa4628",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (002/2026, 2026): Answer to “Which remote login protocol sends data in plain text without encryption?”",
+          "ml": "KPSC വസ്തുത (002/2026, 2026): “Which remote login protocol sends data in plain text without encryption?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q099",
@@ -4505,16 +4806,22 @@
       "final_answer": "B",
       "key_status": "unchanged",
       "topic_ids": [
-        "economy-planning-niti-banking"
+        "science-tech-ict-biotech"
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — Cryptanalysis. Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): Planning Commission (1950) executed 12 Five-Year Plans before NITI Aayog replaced it on 1 January 2015.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Cryptanalysis. പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): 1950-ൽ സ്ഥാപിതമായ ആസൂത്രണ കമ്മീഷന് പകരമായി 2015 ജനുവരി 1-ന് നിതി ആയോഗ് (NITI Aayog) നിലവിൽ വന്നു."
+        "en": "Official Final Key: Option B — Cryptanalysis. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Key Internet Protocols & Cyber Law: SMTP (Send Mail) | POP3/IMAP (Receive Mail) | FTP (File Transfer) | IT Act 2000 (effective 17 Oct 2000) | Sec 66A struck down in Shreya Singhal (2015)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Cryptanalysis. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): ഇന്റർനെറ്റ് പ്രോട്ടോക്കോളുകളും സൈബർ നിയമവും: SMTP (മെയിൽ അയക്കൽ) | FTP (ഫയൽ കൈമാറ്റം) | ഐ.ടി ആക്ട് 2000 (2000 ഒക്ടോബർ 17) | സെക്ഷൻ 66A റദ്ദാക്കിയ കേസ്: ശ്രേയ സിംഗാൾ (2015)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-6b2d19e1e7"
+      "canonical_group_id": "cg-6b2d19e1e7",
+      "distractor_notes": {
+        "C": {
+          "en": "SCERT Std 12 (p.102): “India as part of the nineteenth century middle class social reform movements. The nature of these movements varied from region to region. They ar…”",
+          "ml": "SCERT ക്ലാസ് 12 (പേജ് 102): “India as part of the nineteenth century middle class social reform movements. The nature of these movements varied from region to region. They ar…”"
+        }
+      }
     }
   ]
 }
