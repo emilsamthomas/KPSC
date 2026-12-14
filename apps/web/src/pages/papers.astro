@@ -9,7 +9,6 @@ const totals = analytics.totals;
 const sortedPapers = [...catalog.papers].sort((a, b) => b.year - a.year || a.paper_id.localeCompare(b.paper_id));
 const years = sortedPapers.map((p) => p.year);
 const yearSpan = years.length > 0 ? `${Math.min(...years)}–${Math.max(...years)}` : "2016–2026";
-const paperSummaries = sortedPapers.map(({ questions: _questions, ...meta }) => meta);
 ---
 <BaseLayout
   title={`Past Question Papers & Official Final Answer Keys (${yearSpan})`}
@@ -40,24 +39,22 @@ const paperSummaries = sortedPapers.map(({ questions: _questions, ...meta }) => 
     <p style="margin-top:0; font-size:0.92rem; color:var(--muted);">
       Open any paper for full question-by-question HTML with inline final keys, provisional-vs-final diffs, and SCERT page deep-links — or launch it directly as a 75-minute timed mock.
     </p>
-    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:0.75rem;">
+    <div class="paper-grid">
       {sortedPapers.map((p) => {
         const pt = getPaperTitle(p.paper_id, p.year, p.question_paper_code);
         const diffs = p.summary.changed_count + p.summary.cancelled_count;
         return (
-          <div style="border:1px solid var(--border); border-radius:10px; padding:0.75rem 0.85rem; display:flex; flex-direction:column; justify-content:space-between; gap:0.55rem;">
+          <div class="paper-card">
             <div>
-              <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.35rem;">
+              <div class="paper-card-meta">
                 <span class="badge badge-accent">{p.year}</span>
                 <span class="badge">{p.question_paper_code}</span>
                 {diffs > 0 && <span class="badge badge-pending">{diffs} Key Diffs</span>}
               </div>
-              <a href={`/papers/${p.paper_id}/`} style="font-weight:700; color:var(--text); text-decoration:none; display:block; line-height:1.35;">
-                {pt.en}
-              </a>
-              <div lang="ml" style="font-size:0.84rem; color:var(--muted); margin-top:0.2rem;">{pt.ml}</div>
+              <a href={`/papers/${p.paper_id}/`} class="paper-card-title">{pt.en}</a>
+              <div lang="ml" class="paper-card-ml">{pt.ml}</div>
             </div>
-            <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
+            <div class="paper-card-actions">
               <a href={`/papers/${p.paper_id}/`} class="badge badge-cite" style="text-decoration:none;">
                 Read Full Paper &amp; Key &rarr;
               </a>
@@ -103,7 +100,6 @@ const paperSummaries = sortedPapers.map(({ questions: _questions, ...meta }) => 
 
   <PastPaperPracticeIsland
     client:load
-    papers={paperSummaries}
     labels={{
       key_changed: `${catalog.i18n.en.paper.key_changed} / ${catalog.i18n.ml.paper.key_changed}`,
       key_cancelled: `${catalog.i18n.en.paper.key_cancelled} / ${catalog.i18n.ml.paper.key_cancelled}`,

@@ -234,15 +234,23 @@
         "english-grammar-tenses-voice",
         "general-gk-art-culture-sports"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 2,
+          "page_from": 41,
+          "page_to": 41
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-714ad99451",
       "explanation": {
-        "en": "Official Final Key: Option D — however. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — however. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
-      }
+        "en": "Official Final Key: Option D — however. NCERT Reference: NCERT Std 9 Science — Think It Over (p.41) — “Cell: The Building Block of Life What do you observe? Do you observe the cells of the onion root tip? Are they similar in structure? Do you find any struct…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — however. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 9 ശാസ്ത്രം (NCERT Std 9) — Think It Over (പേജ് 41) — “Cell: The Building Block of Life What do you observe? Do you observe the cells of the onion root tip? Are they similar in structure? Do you find any struct…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      },
+      "textbook_match_excerpt": "Cell: The Building Block of Life What do you observe? Do you observe the cells of the onion root tip? Are they similar in structure? Do you find any structural differences in these cells? If"
     },
     {
       "question_id": "kpsc-pyq-archive-2021-q006",
@@ -281,6 +289,12 @@
       "explanation": {
         "en": "Official Final Key: Option C — വീണ. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — വീണ. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      },
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (165-24 M, 2024): Answer to “A, B യൂടെ അച്ഛനാണ്‌. C, D aos സഹോദരനാണ്‌. E, C യുടെ അമ്മയാണ്‌. B യും! യും സഹോദരന്മാരാണ്‌. E ജയ്ക്ക്‌ മ യുമായുള്ള ബന്ധം എന്ത്‌”",
+          "ml": "KPSC വസ്തുത (165-24 M, 2024): “A, B യൂടെ അച്ഛനാണ്‌. C, D aos സഹോദരനാണ്‌. E, C യുടെ അമ്മയാണ്‌. B യും! യും സഹോദരന്മാരാണ്‌. E ജയ്ക്ക്‌ മ യുമായുള്ള ബന്ധം എന്ത്‌” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
       }
     },
     {
@@ -556,6 +570,10 @@
         "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — സൂര്യൻ. പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): കേരള പി.എസ്.സി (അനുച്ഛേദം 315): രൂപീകരണം: 1956 നവംബർ 1 | ആസ്ഥാനം: പട്ടം, തിരുവനന്തപുരം | ആദ്യ ചെയർമാൻ: വി. കെ. വേലായുധൻ | കാലാവധി: 6 വർഷം അല്ലെങ്കിൽ 62 വയസ്സ്"
       },
       "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (92/2025 M, 2025): Answer to “സോമൻ, വിധു, ഇന്ദു ഇവ ഏതിന്റെ പര്യായ പദങ്ങളാണ്‌.”",
+          "ml": "KPSC വസ്തുത (92/2025 M, 2025): “സോമൻ, വിധു, ഇന്ദു ഇവ ഏതിന്റെ പര്യായ പദങ്ങളാണ്‌.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
         "C": {
           "en": "Verified PYQ fact (066/2026, 2026): Answer to “കേരളത്തിന്റെ ഈദ്യോഗിക പൂഷ്ണം”",
           "ml": "KPSC വസ്തുത (066/2026, 2026): “കേരളത്തിന്റെ ഈദ്യോഗിക പൂഷ്ണം” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."

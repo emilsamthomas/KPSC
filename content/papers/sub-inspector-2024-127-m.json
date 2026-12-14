@@ -139,7 +139,8 @@
       "final_answer": "B",
       "key_status": "unchanged",
       "topic_ids": [
-        "indian-history-british-revolt-1857"
+        "indian-history-british-revolt-1857",
+        "general-gk-art-culture-sports"
       ],
       "direct_from_textbook": false,
       "explanation": {
@@ -344,14 +345,23 @@
       "topic_ids": [
         "indian-geography-physiography"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — Statement I is incorrect but Statement II is correct. Key Concept (Physiography of India, Himalayas & Monsoon Dynamics): Black Cotton Soil (Regur): Formed from basaltic lava rocks in the Deccan Trap",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Statement I is incorrect but Statement II is correct. പ്രധാന ആശയം (ഇന്ത്യയുടെ ഭൂപ്രകൃതി, ഹിമാലയം, മൺസൂൺ): കറുത്ത മണ്ണ് (റിഗൂർ): ഡെക്കാൻ പീഠഭൂമിയിലെ ബസാൾട്ട് ശിലകളിൽ നിന്ന് രൂപപ്പെട്ടത്"
+        "en": "Official Final Key: Option D — Statement I is incorrect but Statement II is correct. NCERT Reference: NCERT Std 6 Social Science (Exploring Society) — Landforms and Life (p.71) — “DON’T MISS OUT Many traditional communities around the world consider mountains to be sacred places and worship them. Mount Everest, the highest mountain i…” Key Concept (Physiography of India, Himalayas & Monsoon Dynamics): Black Cotton Soil (Regur): Formed from basaltic lava rocks in the Deccan Trap",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Statement I is incorrect but Statement II is correct. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 6 സാമൂഹ്യശാസ്ത്രം (NCERT Std 6) — Landforms and Life (പേജ് 71) — “DON’T MISS OUT Many traditional communities around the world consider mountains to be sacred places and worship them. Mount Everest, the highest mountain i…” പ്രധാന ആശയം (ഇന്ത്യയുടെ ഭൂപ്രകൃതി, ഹിമാലയം, മൺസൂൺ): കറുത്ത മണ്ണ് (റിഗൂർ): ഡെക്കാൻ പീഠഭൂമിയിലെ ബസാൾട്ട് ശിലകളിൽ നിന്ന് രൂപപ്പെട്ടത്"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-305ce3224c"
+      "canonical_group_id": "cg-305ce3224c",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 3,
+          "page_from": 71,
+          "page_to": 71
+        }
+      ],
+      "textbook_match_excerpt": "DON’T MISS OUT Many traditional communities around the world consider mountains to be sacred places and worship them. Mount Everest, the highest mountain in the world at 8,848 m, has many na"
     },
     {
       "question_id": "sub-inspector-2024-127-m-q009",
@@ -389,7 +399,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-8d9a0b1a23"
+      "canonical_group_id": "cg-8d9a0b1a23",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (148/2024, 2024): Answer to “Which country has the longest coastline in the world?”",
+          "ml": "KPSC വസ്തുത (148/2024, 2024): “Which country has the longest coastline in the world?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q010",
@@ -1018,7 +1034,13 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-814a0a1600"
+      "canonical_group_id": "cg-814a0a1600",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (007/2025, 2025): Answer to “Calbindin formation is induced by”",
+          "ml": "KPSC വസ്തുത (007/2025, 2025): “Calbindin formation is induced by” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q024",
@@ -1089,13 +1111,13 @@
       "final_answer": "C",
       "key_status": "unchanged",
       "topic_ids": [
-        "general-science-chemistry",
-        "general-science-biology"
+        "general-science-biology",
+        "general-science-chemistry"
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — An increase in complex carbohydrate consumption. Key Concept (Matter, Periodic Table, Acids, Bases & Alloys): The Modern Periodic Table (Henry Moseley) arranges 118 elements by increasing atomic number across 18 groups and 7 periods.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — An increase in complex carbohydrate consumption. പ്രധാന ആശയം (പദാർത്ഥം, ആവർത്തനപ്പട്ടിക, ആസിഡുകൾ, ക്ഷാരങ്ങൾ, ലോഹസങ്കരങ്ങൾ): ആധുനിക ആവർത്തനപ്പട്ടിക (ഹെൻറി മോസ്ലി) ആറ്റോമിക നമ്പറിന്റെ അടിസ്ഥാനത്തിൽ 18 ഗ്രൂപ്പുകളിലും 7 പിരീഡുകളിലുമായി മൂലകങ്ങളെ ക്രമീകരിച്ചിരിക്കുന്നു."
+        "en": "Official Final Key: Option C — An increase in complex carbohydrate consumption. Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Fat vs Water-Soluble Vitamins: Fat-soluble: A, D, E, K | Water-soluble: B-complex, C",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — An increase in complex carbohydrate consumption. പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): വിറ്റാമിനുകളുടെ ലയനശേഷി: കൊഴുപ്പിൽ: A, D, E, K | ജലത്തിൽ: B-കോംപ്ലക്സ്, C"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -1131,21 +1153,21 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — Our Planet Our Health. SCERT Reference: SCERT Std 12 Biology Pt.1 — Unit 6: Biology (pp. 236–286) (p.263) — “BIODIVERSITY AND CONSERVATION community? A stable community should not show too much variation in productivity from year to year; it must be either resista…” Key Concept (Current Affairs 2025–2026: National Appointments, Commissions & Awards): Pravasi Bharatiya Divas: 9 January every year (Gandhi's 1915 return)",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Our Planet Our Health. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 6: ജീവശാസ്ത്രം (പേജ് 236–286) (പേജ് 263) — “BIODIVERSITY AND CONSERVATION community? A stable community should not show too much variation in productivity from year to year; it must be either resista…” പ്രധാന ആശയം (ആനുകാലിക വിവരങ്ങൾ 2025–2026: പ്രധാന നിയമനങ്ങൾ, കമ്മീഷനുകൾ, പുരസ്കാരങ്ങൾ): പ്രവാസി ഭാരതീയ ദിവസ്: ജനുവരി 9 (1915-ലെ ഗാന്ധിജിയുടെ മടങ്ങിവരവ്)"
+        "en": "Official Final Key: Option B — Our Planet Our Health. NCERT Reference: NCERT Std 6 Social Science (Exploring Society) — Introduction (p.24) — “methods wherever possible (you will see a few examples in this textbook), but its focus — human society — is, again, too diverse to allow the kind of set p…” Key Concept (Current Affairs 2025–2026: National Appointments, Commissions & Awards): Pravasi Bharatiya Divas: 9 January every year (Gandhi's 1915 return)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Our Planet Our Health. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 6 സാമൂഹ്യശാസ്ത്രം (NCERT Std 6) — Introduction (പേജ് 24) — “methods wherever possible (you will see a few examples in this textbook), but its focus — human society — is, again, too diverse to allow the kind of set p…” പ്രധാന ആശയം (ആനുകാലിക വിവരങ്ങൾ 2025–2026: പ്രധാന നിയമനങ്ങൾ, കമ്മീഷനുകൾ, പുരസ്കാരങ്ങൾ): പ്രവാസി ഭാരതീയ ദിവസ്: ജനുവരി 9 (1915-ലെ ഗാന്ധിജിയുടെ മടങ്ങിവരവ്)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "canonical_group_id": "cg-71dd1ae11c",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std12-biology-en",
-          "chapter_no": 6,
-          "page_from": 263,
-          "page_to": 263
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 1,
+          "page_from": 24,
+          "page_to": 24
         }
       ],
-      "textbook_match_excerpt": "BIODIVERSITY AND CONSERVATION community? A stable community should not show too much variation in productivity from year to year; it must be either resistant or resilient to occasional distu"
+      "textbook_match_excerpt": "methods wherever possible (you will see a few examples in this textbook), but its focus — human society — is, again, too diverse to allow the kind of set procedures and fixed results the sci"
     },
     {
       "question_id": "sub-inspector-2024-127-m-q027",
@@ -1499,21 +1521,21 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — Nephew. NCERT Reference: NCERT Std 12 History (Themes in Indian History I) — THREE (p.69) — “55 KINSHIP, CASTE AND CLASS 2. Kinship and Marriage Many Rules and Varied Practices 2.1 Finding out about families We often take family life for granted. H…” Key Concept (Renaissance Humanism & World Revolutions): Cradle of Renaissance: Florence (Italy), patronized by the Medici family",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Nephew. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യൻ ചരിത്രം ഭാഗം 1 (NCERT +2) — THREE (പേജ് 69) — “55 KINSHIP, CASTE AND CLASS 2. Kinship and Marriage Many Rules and Varied Practices 2.1 Finding out about families We often take family life for granted. H…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): നവോത്ഥാനത്തിന്റെ ഈറ്റില്ലം: ഫ്ലോറൻസ് (ഇറ്റലി), മെഡിചി കുടുംബത്തിന്റെ പ്രോത്സാഹനം"
+        "en": "Official Final Key: Option B — Nephew. NCERT Reference: NCERT Std 6 Social Science (Exploring Society) — Family and (p.164) — “individuals within the community have specific duties to perform. Otherwise, the community will not function smoothly. Exploring Society: India and Beyond …” Key Concept (Renaissance Humanism & World Revolutions): Cradle of Renaissance: Florence (Italy), patronized by the Medici family",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Nephew. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 6 സാമൂഹ്യശാസ്ത്രം (NCERT Std 6) — Family and (പേജ് 164) — “individuals within the community have specific duties to perform. Otherwise, the community will not function smoothly. Exploring Society: India and Beyond …” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): നവോത്ഥാനത്തിന്റെ ഈറ്റില്ലം: ഫ്ലോറൻസ് (ഇറ്റലി), മെഡിചി കുടുംബത്തിന്റെ പ്രോത്സാഹനം"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "canonical_group_id": "cg-90089d9f18",
       "textbook_refs": [
         {
-          "textbook_id": "ncert-std12-history-part1-en",
-          "chapter_no": 3,
-          "page_from": 69,
-          "page_to": 69
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 9,
+          "page_from": 164,
+          "page_to": 164
         }
       ],
-      "textbook_match_excerpt": "55 KINSHIP, CASTE AND CLASS 2. Kinship and Marriage Many Rules and Varied Practices 2.1 Finding out about families We often take family life for granted. However, you may have noticed that n"
+      "textbook_match_excerpt": "individuals within the community have specific duties to perform. Otherwise, the community will not function smoothly. Exploring Society: India and Beyond Governance and Democracy DON’T MISS"
     },
     {
       "question_id": "sub-inspector-2024-127-m-q035",
@@ -1545,21 +1567,27 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — 15 km. NCERT Reference: NCERT Std 7 History (Our Pasts II) — EIGHTEENTH-CENTURY (p.103) — “participated in the trade between Agra and Surat now expanded its hinterland to include Poona and Nagpur in the South and Lucknow and Allahabad in the East…” Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Average Speed (Equal Distance): 2uv / (u + v) (NOT (u+v)/2)",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 15 km. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 7 ഇന്ത്യൻ ചരിത്രം (NCERT Std 7) — EIGHTEENTH-CENTURY (പേജ് 103) — “participated in the trade between Agra and Surat now expanded its hinterland to include Poona and Nagpur in the South and Lucknow and Allahabad in the East…” പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): തുല്യദൂര ശരാശരി വേഗത: 2uv / (u + v)"
+        "en": "Official Final Key: Option C — 15 km. NCERT Reference: NCERT Std 6 Social Science (Exploring Society) — Introduction (p.30) — “experienced the first two while navigating the map in Fig. 1.1. Let us now define them more precisely. Have you ever wondered how a huge place can fit on a…” Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Average Speed (Equal Distance): 2uv / (u + v) (NOT (u+v)/2)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 15 km. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 6 സാമൂഹ്യശാസ്ത്രം (NCERT Std 6) — Introduction (പേജ് 30) — “experienced the first two while navigating the map in Fig. 1.1. Let us now define them more precisely. Have you ever wondered how a huge place can fit on a…” പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): തുല്യദൂര ശരാശരി വേഗത: 2uv / (u + v)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "canonical_group_id": "cg-f06a4cb9ee",
       "textbook_refs": [
         {
-          "textbook_id": "ncert-std7-history-en",
-          "chapter_no": 8,
-          "page_from": 103,
-          "page_to": 103
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 1,
+          "page_from": 30,
+          "page_to": 30
         }
       ],
-      "textbook_match_excerpt": "participated in the trade between Agra and Surat now expanded its hinterland to include Poona and Nagpur in the South and Lucknow and Allahabad in the East. The Jats Like the other states, t"
+      "textbook_match_excerpt": "experienced the first two while navigating the map in Fig. 1.1. Let us now define them more precisely. Have you ever wondered how a huge place can fit on a small piece of paper? It is all th",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (72/2025 M, 2025): Answer to “Raju moved 10 km to the east and then turned right moving 20 km. After that he turned left and moved 10 km. Finally he turned”",
+          "ml": "KPSC വസ്തുത (72/2025 M, 2025): “Raju moved 10 km to the east and then turned right moving 20 km. After that he turned left and moved 10 km. Finally he turned” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sub-inspector-2024-127-m-q036",
@@ -1686,12 +1714,12 @@
       "final_answer": "D",
       "key_status": "unchanged",
       "topic_ids": [
-        "general-gk-world-history"
+        "economy-planning-niti-banking"
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — No offence is committed by X or m. SCERT Reference: SCERT Std 11 Physics Pt.1 — Unit 3: Physics (pp. 61–90) (p.66) — “50 PHYSICS 4.2 ARISTOTLE’S FALLACY The question posed above appears to be simple. However, it took ages to answer it. Indeed, the correct answer to this qu…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — No offence is committed by X or m. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഭൗതികശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 3: ഭൗതികശാസ്ത്രം (പേജ് 61–90) (പേജ് 66) — “50 PHYSICS 4.2 ARISTOTLE’S FALLACY The question posed above appears to be simple. However, it took ages to answer it. Indeed, the correct answer to this qu…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option D — No offence is committed by X or m. SCERT Reference: SCERT Std 11 Physics Pt.1 — Unit 3: Physics (pp. 61–90) (p.66) — “50 PHYSICS 4.2 ARISTOTLE’S FALLACY The question posed above appears to be simple. However, it took ages to answer it. Indeed, the correct answer to this qu…” Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): Planning Commission (1950) executed 12 Five-Year Plans before NITI Aayog replaced it on 1 January 2015.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — No offence is committed by X or m. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഭൗതികശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 3: ഭൗതികശാസ്ത്രം (പേജ് 61–90) (പേജ് 66) — “50 PHYSICS 4.2 ARISTOTLE’S FALLACY The question posed above appears to be simple. However, it took ages to answer it. Indeed, the correct answer to this qu…” പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): 1950-ൽ സ്ഥാപിതമായ ആസൂത്രണ കമ്മീഷന് പകരമായി 2015 ജനുവരി 1-ന് നിതി ആയോഗ് (NITI Aayog) നിലവിൽ വന്നു."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -2670,6 +2698,10 @@
         "B": {
           "en": "42nd Amendment (1976): Inserted Socialist, Secular, and Integrity into the Preamble once only",
           "ml": "42-ാം ഭരണഘടനാ ഭേദഗതി (1976): ആമുഖം ആകെ ഒരു തവണ മാത്രമേ ഭേദഗതി ചെയ്തിട്ടുള്ളൂ"
+        },
+        "C": {
+          "en": "Verified PYQ fact (56-2025 M, 2025): Answer to “The amendment to Indian Constitution known as Mini Revision was”",
+          "ml": "KPSC വസ്തുത (56-2025 M, 2025): “The amendment to Indian Constitution known as Mini Revision was” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
       }
     },
@@ -2884,8 +2916,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — Any digital data that might be relevant to an investigation but not yet been authenticated or verified for its integrity, authenticity. a -20-. NCERT Reference: NCERT Std 6 Science (Curiosity) — A Journey through (p.140) — “Continue the discussion on the given reasons or conduct activities to find evidence for the reasons given to help in this discussion. Where else have you s…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Any digital data that might be relevant to an investigation but not yet been authenticated or verified for its integrity, authenticity. a -20-. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 6 ശാസ്ത്രം (NCERT Std 6) — A Journey through (പേജ് 140) — “Continue the discussion on the given reasons or conduct activities to find evidence for the reasons given to help in this discussion. Where else have you s…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option D — Any digital data that might be relevant to an investigation but not yet been authenticated or verified for its integrity, authenticity. a -20-. NCERT Reference: NCERT Std 6 Science (Curiosity) — A Journey through (p.166) — “Continue the discussion on the given reasons or conduct activities to find evidence for the reasons given to help in this discussion. Where else have you s…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Any digital data that might be relevant to an investigation but not yet been authenticated or verified for its integrity, authenticity. a -20-. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 6 ശാസ്ത്രം (NCERT Std 6) — A Journey through (പേജ് 166) — “Continue the discussion on the given reasons or conduct activities to find evidence for the reasons given to help in this discussion. Where else have you s…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -2894,8 +2926,8 @@
         {
           "textbook_id": "ncert-std6-science-en",
           "chapter_no": 8,
-          "page_from": 140,
-          "page_to": 140
+          "page_from": 166,
+          "page_to": 166
         }
       ],
       "textbook_match_excerpt": "Continue the discussion on the given reasons or conduct activities to find evidence for the reasons given to help in this discussion. Where else have you seen water droplets like this? You m"
@@ -3271,8 +3303,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — II, Ill and IV are correct. NCERT Reference: NCERT Std 10 Mathematics — MATHEMATICS (p.187) — “204 MATHEMATICS Probability theory had its origin in the 16th century when an Italian physician and mathematician J.Cardan wrote the first book on the subj…” Key Concept (Renaissance Humanism & World Revolutions): Humanism shifted focus from theological dogma to human reason, civic dignity, and vernacular literature.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — II, Ill and IV are correct. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ഗണിതം (NCERT Std 10) — MATHEMATICS (പേജ് 187) — “204 MATHEMATICS Probability theory had its origin in the 16th century when an Italian physician and mathematician J.Cardan wrote the first book on the subj…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): മതകേന്ദ്രീകൃത ചിന്തയിൽ നിന്ന് മനുഷ്യയുക്തിയിലേക്കും പ്രാദേശിക ഭാഷാസാഹിത്യത്തിലേക്കും മാനവികത വഴിമാറി."
+        "en": "Official Final Key: Option C — II, Ill and IV are correct. NCERT Reference: NCERT Std 10 Mathematics — MATHEMATICS (p.218) — “204 MATHEMATICS Probability theory had its origin in the 16th century when an Italian physician and mathematician J.Cardan wrote the first book on the subj…” Key Concept (Renaissance Humanism & World Revolutions): Humanism shifted focus from theological dogma to human reason, civic dignity, and vernacular literature.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — II, Ill and IV are correct. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ഗണിതം (NCERT Std 10) — MATHEMATICS (പേജ് 218) — “204 MATHEMATICS Probability theory had its origin in the 16th century when an Italian physician and mathematician J.Cardan wrote the first book on the subj…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): മതകേന്ദ്രീകൃത ചിന്തയിൽ നിന്ന് മനുഷ്യയുക്തിയിലേക്കും പ്രാദേശിക ഭാഷാസാഹിത്യത്തിലേക്കും മാനവികത വഴിമാറി."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3281,8 +3313,8 @@
         {
           "textbook_id": "ncert-std10-maths-en",
           "chapter_no": 14,
-          "page_from": 187,
-          "page_to": 187
+          "page_from": 218,
+          "page_to": 218
         }
       ],
       "textbook_match_excerpt": "204 MATHEMATICS Probability theory had its origin in the 16th century when an Italian physician and mathematician J.Cardan wrote the first book on the subject, The Book on Games of Chance. S",

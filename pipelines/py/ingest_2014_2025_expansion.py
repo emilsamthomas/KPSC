@@ -53,20 +53,13 @@ PACHAVELLAM_BASE = "https://www.pachavellam.com"
 
 # 18 Primary + 7 Backup Tier A KPSC Official OMR Triplets (2024-2026)
 TIER_A_CANDIDATES: list[dict[str, object]] = [
+    # Already-ingested / Flagship core items
     {
         "paper_id": "kas-prelims-2025-064-m",
         "qp_num": 64,
         "year": 2025,
         "exam_ids": ["kas-prelims-mains", "degree-prelims"],
         "title_hint": "KAS Officer Jr Time Scale Prelims Paper I",
-        "default_cats": ["001/2025", "002/2025", "003/2025"],
-    },
-    {
-        "paper_id": "kas-prelims-2025-065-m",
-        "qp_num": 65,
-        "year": 2025,
-        "exam_ids": ["kas-prelims-mains", "degree-prelims"],
-        "title_hint": "KAS Officer Jr Time Scale Prelims Paper II",
         "default_cats": ["001/2025", "002/2025", "003/2025"],
     },
     {
@@ -110,14 +103,6 @@ TIER_A_CANDIDATES: list[dict[str, object]] = [
         "default_cats": ["134/2023", "259/2023", "446/2023"],
     },
     {
-        "paper_id": "tenth-prelims-2025-017-m",
-        "qp_num": 17,
-        "year": 2025,
-        "exam_ids": ["sslc-prelims-ldc", "sslc-lgs"],
-        "title_hint": "10th Level Common Preliminary Exam Stage III",
-        "default_cats": ["134/2023", "259/2023", "446/2023"],
-    },
-    {
         "paper_id": "village-field-assistant-2025-032-m",
         "qp_num": 32,
         "year": 2025,
@@ -126,44 +111,12 @@ TIER_A_CANDIDATES: list[dict[str, object]] = [
         "default_cats": ["049/2024"],
     },
     {
-        "paper_id": "secretariat-office-attendant-2025-054-m",
-        "qp_num": 54,
-        "year": 2025,
-        "exam_ids": ["sslc-lgs", "secretariat-assistant-mains"],
-        "title_hint": "Office Attendant (Govt. Secretariat / KPSC / LFAD)",
-        "default_cats": ["587/2023"],
-    },
-    {
-        "paper_id": "sslc-lgs-duffedar-2025-117-m",
-        "qp_num": 117,
-        "year": 2025,
-        "exam_ids": ["sslc-lgs"],
-        "title_hint": "Last Grade Servants / Duffedar / Ayah",
-        "default_cats": ["117/2025"],
-    },
-    {
         "paper_id": "beat-forest-officer-2025-172-m",
         "qp_num": 172,
         "year": 2025,
         "exam_ids": ["beat-forest-officer", "plus-two-prelims"],
         "title_hint": "Beat Forest Officer (Forest Department)",
         "default_cats": ["172/2025"],
-    },
-    {
-        "paper_id": "degree-prelims-2024-038-m",
-        "qp_num": 38,
-        "year": 2024,
-        "exam_ids": ["degree-prelims", "sub-inspector-police", "civil-excise-officer"],
-        "title_hint": "Common Degree Level Preliminary 2024 Stage I",
-        "default_cats": ["038/2024"],
-    },
-    {
-        "paper_id": "degree-prelims-2024-047-m",
-        "qp_num": 47,
-        "year": 2024,
-        "exam_ids": ["degree-prelims"],
-        "title_hint": "Common Degree Level Preliminary 2024 Stage II",
-        "default_cats": ["047/2024"],
     },
     {
         "paper_id": "degree-prelims-2024-071-m",
@@ -197,23 +150,6 @@ TIER_A_CANDIDATES: list[dict[str, object]] = [
         "title_hint": "10th Level Common Preliminary Exam 2024",
         "default_cats": ["134/2023", "259/2023"],
     },
-    # Backup Official 2025-2026 Triplets
-    {
-        "paper_id": "degree-prelims-2026-043-m",
-        "qp_num": 43,
-        "year": 2026,
-        "exam_ids": ["degree-prelims", "sub-inspector-police", "civil-excise-officer"],
-        "title_hint": "Common Degree Prelims 2026 Stage I",
-        "default_cats": ["043/2026"],
-    },
-    {
-        "paper_id": "degree-prelims-2026-048-m",
-        "qp_num": 48,
-        "year": 2026,
-        "exam_ids": ["degree-prelims", "sub-inspector-police", "civil-excise-officer"],
-        "title_hint": "Common Degree Prelims 2026 Stage II",
-        "default_cats": ["048/2026"],
-    },
     {
         "paper_id": "beat-forest-officer-2026-044-m",
         "qp_num": 44,
@@ -229,14 +165,6 @@ TIER_A_CANDIDATES: list[dict[str, object]] = [
         "exam_ids": ["civil-excise-officer", "plus-two-prelims"],
         "title_hint": "Civil Excise Officer (Trainee) 2026",
         "default_cats": ["051/2026"],
-    },
-    {
-        "paper_id": "sslc-prelims-ldc-2026-072-m",
-        "qp_num": 72,
-        "year": 2026,
-        "exam_ids": ["sslc-prelims-ldc", "sslc-lgs"],
-        "title_hint": "SSLC Level Preliminary Stage I 2026",
-        "default_cats": ["423/2025", "618/2025"],
     },
     {
         "paper_id": "sslc-prelims-ldc-2026-073-m",
@@ -262,14 +190,67 @@ TIER_A_CANDIDATES: list[dict[str, object]] = [
         "title_hint": "Women Civil Excise Officer (Trainee) 2026",
         "default_cats": ["502/2023"],
     },
-    {
-        "paper_id": "woman-police-constable-2025-188-m",
-        "qp_num": 188,
-        "year": 2025,
-        "exam_ids": ["police-cpo-fire-excise", "plus-two-prelims"],
-        "title_hint": "Woman Police Constable 2025",
-        "default_cats": ["188/2025"],
-    },
+    # Completed Wave-2 Candidates (skipped instantly via existing file check)
+    {"paper_id": "assistant-engineer-civil-2026-064-en", "qp_num": 64, "year": 2026, "exam_ids": ["technical-overseer-civil"], "title_hint": "Assistant Engineer Civil 2026", "default_cats": ["064/2026"]},
+    {"paper_id": "divisional-accounts-officer-2025-050-en", "qp_num": 50, "year": 2025, "exam_ids": ["departmental-account-test", "degree-prelims"], "title_hint": "Divisional Accountant / Accounts Officer Prelims 2025", "default_cats": ["050/2025"]},
+    {"paper_id": "accountant-ld-2025-051-en", "qp_num": 51, "year": 2025, "exam_ids": ["departmental-account-test", "degree-prelims"], "title_hint": "Lower Division Accountant Small Industries 2025", "default_cats": ["051/2025"]},
+    {"paper_id": "assistant-cashier-2025-114-en", "qp_num": 114, "year": 2025, "exam_ids": ["company-corporation-board-assistant", "degree-prelims"], "title_hint": "Assistant / Cashier-cum-Accountant 2025", "default_cats": ["114/2025"]},
+    {"paper_id": "legal-assistant-2025-133-en", "qp_num": 133, "year": 2025, "exam_ids": ["secretariat-assistant-mains", "degree-prelims"], "title_hint": "Legal Assistant Gr II Law Dept Secretariat 2025", "default_cats": ["133/2025"]},
+    {"paper_id": "attender-storekeeper-2025-135-m", "qp_num": 135, "year": 2025, "exam_ids": ["sslc-lgs", "sslc-prelims-ldc"], "title_hint": "Attender Gr II / Salesman / Storekeeper 2025 (135)", "default_cats": ["135/2025"]},
+    {"paper_id": "ldc-2024-094-m", "qp_num": 94, "year": 2024, "exam_ids": ["sslc-prelims-ldc"], "title_hint": "Lower Division Clerk Various Departments 2024 (094)", "default_cats": ["094/2024"]},
+    {"paper_id": "ldc-2024-117-m", "qp_num": 117, "year": 2024, "exam_ids": ["sslc-prelims-ldc"], "title_hint": "Clerk Various PTA / TSR / KGD 2024", "default_cats": ["117/2024"]},
+    {"paper_id": "ldc-2024-122-m", "qp_num": 122, "year": 2024, "exam_ids": ["sslc-prelims-ldc"], "title_hint": "Clerk Various Alappuzha & Palakkad 2024", "default_cats": ["122/2024"]},
+    {"paper_id": "ldc-2024-140-m", "qp_num": 140, "year": 2024, "exam_ids": ["sslc-prelims-ldc"], "title_hint": "Clerk Various Idukki & Malappuram 2024", "default_cats": ["140/2024"]},
+    {"paper_id": "ldc-2024-135-m", "qp_num": 135, "year": 2024, "exam_ids": ["sslc-prelims-ldc"], "title_hint": "Clerk Various By-Transfer 2024", "default_cats": ["135/2024"]},
+    {"paper_id": "sslc-lgs-2024-151-m", "qp_num": 151, "year": 2024, "exam_ids": ["sslc-lgs"], "title_hint": "LGS Various KLM / PKD / WYD / KGD 2024", "default_cats": ["151/2024"]},
+    {"paper_id": "sslc-lgs-2024-165-m", "qp_num": 165, "year": 2024, "exam_ids": ["sslc-lgs"], "title_hint": "LGS Various PTA / IDK / MLP / KNR 2024", "default_cats": ["165/2024"]},
+    {"paper_id": "sslc-lgs-2024-170-m", "qp_num": 170, "year": 2024, "exam_ids": ["sslc-lgs"], "title_hint": "LGS Various TVM / KTM / TSR 2024", "default_cats": ["170/2024"]},
+    {"paper_id": "junior-cooperative-inspector-2024-120-en", "qp_num": 120, "year": 2024, "exam_ids": ["junior-cooperative-inspector", "degree-prelims"], "title_hint": "Junior Inspector of Co-operative Societies 2024", "default_cats": ["120/2024"]},
+    {"paper_id": "ldc-accountant-2024-097-m", "qp_num": 97, "year": 2024, "exam_ids": ["sslc-prelims-ldc", "departmental-account-test"], "title_hint": "LD Clerk / Accountant / Cashier 2024", "default_cats": ["097/2024"]},
+    # Batch 1 Completed Wave-2 Candidates
+    {"paper_id": "village-field-assistant-2026-085-m", "qp_num": 85, "year": 2026, "exam_ids": ["village-field-assistant", "sslc-prelims-ldc"], "title_hint": "Village Field Assistant Revenue Dept 2026 Stage I", "default_cats": ["085/2026"]},
+    {"paper_id": "junior-cooperative-inspector-2026-013-en", "qp_num": 13, "year": 2026, "exam_ids": ["junior-cooperative-inspector", "degree-prelims"], "title_hint": "Junior Co-operative Inspector / Assistant 2026", "default_cats": ["013/2026"]},
+    {"paper_id": "accountant-accounts-clerk-2026-041-en", "qp_num": 41, "year": 2026, "exam_ids": ["departmental-account-test", "company-corporation-board-assistant"], "title_hint": "Accountant / Junior Accountant / Accounts Clerk 2026", "default_cats": ["041/2026"]},
+    {"paper_id": "civil-excise-driver-2026-012-m", "qp_num": 12, "year": 2026, "exam_ids": ["civil-excise-officer", "plus-two-prelims"], "title_hint": "Civil Excise Officer Driver 2026", "default_cats": ["012/2026"]},
+    {"paper_id": "draftsman-civil-gr2-2026-070-en", "qp_num": 70, "year": 2026, "exam_ids": ["technical-overseer-civil"], "title_hint": "Draftsman Grade II Kerala Water Authority 2026", "default_cats": ["070/2026"]},
+    {"paper_id": "overseer-civil-gr1-2026-061-en", "qp_num": 61, "year": 2026, "exam_ids": ["technical-overseer-civil"], "title_hint": "Draftsman / Overseer Grade I Civil 2026", "default_cats": ["061/2026"]},
+    {"paper_id": "degree-prelims-2025-072-m", "qp_num": 72, "year": 2025, "exam_ids": ["degree-prelims", "sub-inspector-police"], "title_hint": "Graduate Level Preliminary Exam 2025 Stage II (072)", "default_cats": ["072/2025"]},
+    {"paper_id": "degree-prelims-2025-056-m", "qp_num": 56, "year": 2025, "exam_ids": ["degree-prelims", "sub-inspector-police"], "title_hint": "Graduate Level Preliminary Exam 2025 Stage I (056)", "default_cats": ["056/2025"]},
+    {"paper_id": "civil-excise-officer-2025-053-m", "qp_num": 53, "year": 2025, "exam_ids": ["civil-excise-officer", "plus-two-prelims"], "title_hint": "Civil Excise Officer / Women CEO Trainee 2025", "default_cats": ["053/2025"]},
+    {"paper_id": "woman-police-constable-2025-088-m", "qp_num": 88, "year": 2025, "exam_ids": ["police-cpo-fire-excise", "plus-two-prelims"], "title_hint": "Woman Police Constable 2025 (088)", "default_cats": ["088/2025"]},
+    {"paper_id": "police-constable-2025-092-m", "qp_num": 92, "year": 2025, "exam_ids": ["police-cpo-fire-excise", "plus-two-prelims"], "title_hint": "ASI Trainee / Police Constable 2025 (092)", "default_cats": ["092/2025"]},
+    {"paper_id": "assistant-gr2-2025-119-m", "qp_num": 119, "year": 2025, "exam_ids": ["company-corporation-board-assistant", "degree-prelims"], "title_hint": "Assistant Grade II / Junior Assistant 2025", "default_cats": ["119/2025"]},
+    {"paper_id": "fire-rescue-officer-2025-167-m", "qp_num": 167, "year": 2025, "exam_ids": ["police-cpo-fire-excise", "plus-two-prelims"], "title_hint": "Woman Fire and Rescue Officer Trainee 2025", "default_cats": ["167/2025"]},
+    {"paper_id": "fire-rescue-officer-2025-084-m", "qp_num": 84, "year": 2025, "exam_ids": ["police-cpo-fire-excise", "plus-two-prelims"], "title_hint": "Fireman Gr II / Woman FRO Trainee 2025", "default_cats": ["084/2025"]},
+    {"paper_id": "fire-rescue-driver-2025-085-m", "qp_num": 85, "year": 2025, "exam_ids": ["police-cpo-fire-excise", "plus-two-prelims"], "title_hint": "Fire and Rescue Officer Driver Trainee 2025", "default_cats": ["085/2025"]},
+    {"paper_id": "police-constable-driver-2025-086-m", "qp_num": 86, "year": 2025, "exam_ids": ["police-cpo-fire-excise", "plus-two-prelims"], "title_hint": "Police Constable Driver 2025", "default_cats": ["086/2025"]},
+    # Wave 3 High-Yield Official Tier A Triplets (2024-2026) — scaling 86 -> 102+ full papers
+    {"paper_id": "administrative-officer-2026-007-en", "qp_num": 7, "year": 2026, "exam_ids": ["degree-prelims", "secretariat-assistant-mains"], "title_hint": "Administrative Officer / Regional Manager 2026", "default_cats": ["007/2026"]},
+    {"paper_id": "industries-extension-officer-2025-021-en", "qp_num": 21, "year": 2025, "exam_ids": ["degree-prelims", "company-corporation-board-assistant"], "title_hint": "Industries Extension Officer (Industries and Commerce) 2025", "default_cats": ["030/2024"]},
+    {"paper_id": "district-executive-officer-2026-035-en", "qp_num": 35, "year": 2026, "exam_ids": ["degree-prelims", "kas-prelims-mains"], "title_hint": "District Executive Officer / Additional DEO 2026", "default_cats": ["035/2026"]},
+    {"paper_id": "clerk-cashier-kerala-bank-2024-063-en", "qp_num": 63, "year": 2024, "exam_ids": ["junior-cooperative-inspector", "company-corporation-board-assistant"], "title_hint": "Clerk / Cashier Kerala Bank 2024", "default_cats": ["063/2024"]},
+    {"paper_id": "accountant-kerafed-2025-024-en", "qp_num": 24, "year": 2025, "exam_ids": ["departmental-account-test", "company-corporation-board-assistant"], "title_hint": "Accountant KERAFED 2025", "default_cats": ["009/2024"]},
+    {"paper_id": "divisional-accounts-officer-kseb-2025-138-en", "qp_num": 138, "year": 2025, "exam_ids": ["departmental-account-test", "degree-prelims"], "title_hint": "Divisional Accounts Officer KSEB 2025", "default_cats": ["138/2025"]},
+    {"paper_id": "assistant-finance-manager-2025-144-en", "qp_num": 144, "year": 2025, "exam_ids": ["departmental-account-test", "company-corporation-board-assistant"], "title_hint": "Assistant Finance Manager COIRFED 2025", "default_cats": ["144/2025"]},
+    {"paper_id": "accountant-coir-corp-2024-099-en", "qp_num": 99, "year": 2024, "exam_ids": ["departmental-account-test", "company-corporation-board-assistant"], "title_hint": "Accountant Gr. III Kerala State Coir Corporation 2024", "default_cats": ["130/2023"]},
+    {"paper_id": "accountant-ksie-2024-175-en", "qp_num": 175, "year": 2024, "exam_ids": ["departmental-account-test", "company-corporation-board-assistant"], "title_hint": "Accountant Kerala State Industrial Enterprises 2024", "default_cats": ["175/2024"]},
+    {"paper_id": "inspector-legal-metrology-2026-081-en", "qp_num": 81, "year": 2026, "exam_ids": ["degree-prelims"], "title_hint": "Inspector of Legal Metrology 2026", "default_cats": ["081/2026"]},
+    {"paper_id": "tourist-information-officer-2024-148-en", "qp_num": 148, "year": 2024, "exam_ids": ["degree-prelims"], "title_hint": "Tourist Information Officer (Tourism) 2024", "default_cats": ["148/2024"]},
+    {"paper_id": "assistant-director-industries-2024-150-en", "qp_num": 150, "year": 2024, "exam_ids": ["degree-prelims", "kas-prelims-mains"], "title_hint": "Assistant Director (Industries and Commerce) 2024", "default_cats": ["150/2024"]},
+    {"paper_id": "probation-officer-2024-161-en", "qp_num": 161, "year": 2024, "exam_ids": ["degree-prelims"], "title_hint": "Probation Officer Grade II Social Justice 2024", "default_cats": ["577/2023"]},
+    {"paper_id": "welfare-officer-2025-163-en", "qp_num": 163, "year": 2025, "exam_ids": ["degree-prelims"], "title_hint": "Welfare Officer Grade II 2025", "default_cats": ["374/2024"]},
+    {"paper_id": "librarian-cultural-assistant-2025-061-en", "qp_num": 61, "year": 2025, "exam_ids": ["degree-prelims", "university-board-assistant"], "title_hint": "Librarian Grade IV and Cultural Assistant 2025", "default_cats": ["742/2024"]},
+    {"paper_id": "assistant-town-planner-2025-062-en", "qp_num": 62, "year": 2025, "exam_ids": ["technical-overseer-civil", "degree-prelims"], "title_hint": "Assistant Town Planner 2025", "default_cats": ["062/2025"]},
+    {"paper_id": "food-safety-officer-2025-007-en", "qp_num": 7, "year": 2025, "exam_ids": ["degree-prelims"], "title_hint": "Food Safety Officer 2025", "default_cats": ["007/2025"]},
+    {"paper_id": "fisheries-officer-2026-053-en", "qp_num": 53, "year": 2026, "exam_ids": ["degree-prelims"], "title_hint": "Fisheries Officer (Fisheries Department) 2026", "default_cats": ["053/2026"]},
+    {"paper_id": "office-assistant-ktdc-2025-173-m", "qp_num": 173, "year": 2025, "exam_ids": ["sslc-prelims-ldc", "company-corporation-board-assistant"], "title_hint": "Office Assistant KTDC 2025", "default_cats": ["197/2025"]},
+    {"paper_id": "watchman-peon-ayah-2025-161-m", "qp_num": 161, "year": 2025, "exam_ids": ["sslc-lgs"], "title_hint": "Watchman / Peon / Ayah 2025", "default_cats": ["021/2025"]},
+    {"paper_id": "assistant-manager-kscb-2024-149-m", "qp_num": 149, "year": 2024, "exam_ids": ["junior-cooperative-inspector", "degree-prelims"], "title_hint": "Assistant Manager KSCB Main Examination 2024", "default_cats": ["433/2023"]},
+    {"paper_id": "assistant-information-officer-2024-146-m", "qp_num": 146, "year": 2024, "exam_ids": ["degree-prelims", "secretariat-assistant-mains"], "title_hint": "Assistant Information Officer (PRD) 2024", "default_cats": ["639/2023"]},
+    {"paper_id": "ld-typist-stenographer-2025-132-m", "qp_num": 132, "year": 2025, "exam_ids": ["sslc-prelims-ldc", "university-board-assistant"], "title_hint": "LD Typist / Stenographer / Confidential Assistant 2025", "default_cats": ["019/2025"]},
+    {"paper_id": "storekeeper-main-2025-128-m", "qp_num": 128, "year": 2025, "exam_ids": ["sslc-prelims-ldc", "sslc-lgs"], "title_hint": "Store Keeper Main Examination 2025", "default_cats": ["134/2023"]},
+    {"paper_id": "assistant-prison-driver-2025-089-m", "qp_num": 89, "year": 2025, "exam_ids": ["police-cpo-fire-excise", "sslc-prelims-ldc"], "title_hint": "Assistant Prison Officer cum Driver 2025", "default_cats": ["732/2024"]},
+    {"paper_id": "woman-police-constable-2024-078-m", "qp_num": 78, "year": 2024, "exam_ids": ["police-cpo-fire-excise", "plus-two-prelims"], "title_hint": "Police Constable (Woman Police Battalion) 2024", "default_cats": ["078/2024"]},
 ]
 
 PACHAVELLAM_SUBPAGES = [
@@ -924,7 +905,7 @@ def _auto_detect_and_parse_qp(
         return True
 
     bad_qnos = [qno for qno in range(1, expected_count + 1) if not _is_clean(parsed.get(qno))]
-    if 1 <= len(bad_qnos) <= 45 and len(question_pages) <= 22:
+    if 1 <= len(bad_qnos) <= 35 and len(question_pages) <= 50:
         # Estimate pages holding missing questions (+ neighbors)
         span = max(1, len(question_pages))
         retry_pages: set[int] = set()
@@ -936,7 +917,14 @@ def _auto_detect_and_parse_qp(
                     if p not in en_pages:
                         retry_pages.add(p)
         if not retry_pages:
-            retry_pages = {p for p in question_pages if p not in en_pages} or set(question_pages)
+            # Include estimated pages even if digital extraction partially matched them
+            for qno in bad_qnos:
+                approx_idx = min(span - 1, max(0, int(((qno - 1) / max(1, expected_count)) * span)))
+                for d in (-1, 0, 1):
+                    if 0 <= approx_idx + d < span:
+                        retry_pages.add(question_pages[approx_idx + d])
+        if len(retry_pages) > 16:
+            retry_pages = set(sorted(retry_pages)[:16])
         if retry_pages:
             print(f"    Retry 300 DPI --psm 4 on {len(retry_pages)} page(s) for {len(bad_qnos)} incomplete Qs...", flush=True)
             retry_records = extract_paper_pages_hybrid(
@@ -1099,6 +1087,7 @@ def process_candidate(
     valid_topic_ids: set[str],
     textbooks_by_id: dict[str, dict[str, object]],
     fts_conn: sqlite3.Connection | None,
+    remote_folder_cache: dict[str, list[dict[str, object]]] | None = None,
 ) -> tuple[bool, int]:
     pdftotext_bin = shutil.which("pdftotext") or "pdftotext"
     with tempfile.TemporaryDirectory(prefix="kpsc-exp-") as tmp:
@@ -1192,10 +1181,14 @@ def process_candidate(
         stem = paper_id
         qp_key = f"papers/{stem}.pdf"
         fin_key = f"keys/{stem}_final.pdf"
-        time.sleep(1.5)
-        qp_up = upload_or_verify_object(repo_root, qp_key, qp_pdf, mime_type="application/pdf")
-        time.sleep(1.5)
-        fin_up = upload_or_verify_object(repo_root, fin_key, fin_pdf, mime_type="application/pdf")
+        time.sleep(1.0)
+        qp_up = upload_or_verify_object(
+            repo_root, qp_key, qp_pdf, mime_type="application/pdf", remote_folder_cache=remote_folder_cache
+        )
+        time.sleep(1.0)
+        fin_up = upload_or_verify_object(
+            repo_root, fin_key, fin_pdf, mime_type="application/pdf", remote_folder_cache=remote_folder_cache
+        )
 
         qp_sha = hashlib.sha256(qp_pdf.read_bytes()).hexdigest()
         fin_sha = hashlib.sha256(fin_pdf.read_bytes()).hexdigest()
@@ -1232,8 +1225,10 @@ def process_candidate(
             )
             if prov_url:
                 prov_key = f"keys/{stem}_provisional.pdf"
-                time.sleep(1.5)
-                prov_up = upload_or_verify_object(repo_root, prov_key, prov_pdf, mime_type="application/pdf")
+                time.sleep(1.0)
+                prov_up = upload_or_verify_object(
+                    repo_root, prov_key, prov_pdf, mime_type="application/pdf", remote_folder_cache=remote_folder_cache
+                )
                 prov_sha = hashlib.sha256(prov_pdf.read_bytes()).hexdigest()
                 _write_source_doc(
                     repo_root,
@@ -1344,6 +1339,8 @@ def main() -> None:
     fts_conn = sqlite3.connect(f"file:{fts_path.as_posix()}?mode=ro", uri=True) if fts_path.exists() else None
 
     added_this_run = 0
+    folder_cache: dict[str, list[dict[str, object]]] = {}
+    seen_pids: set[str] = set()
     try:
         # 1) Tier A Official KPSC Triplets (target ~18 first)
         if args.tier in ("all", "A"):
@@ -1354,9 +1351,12 @@ def main() -> None:
                     break
                 if args.batch_size and added_this_run >= args.batch_size:
                     break
-                if tier_a_done >= 19 and args.tier == "all":
+                if tier_a_done >= 19 and args.tier == "all" and args.target_total <= 55:
                     break
                 pid = str(cand["paper_id"])
+                if pid in seen_pids:
+                    continue
+                seen_pids.add(pid)
                 if (papers_dir / f"{pid}.json").exists() and not args.force:
                     tier_a_done += 1
                     continue
@@ -1385,6 +1385,7 @@ def main() -> None:
                         valid_topic_ids=valid_topic_ids,
                         textbooks_by_id=textbooks_by_id,
                         fts_conn=fts_conn,
+                        remote_folder_cache=folder_cache,
                     )
                     if ok:
                         added_this_run += 1
@@ -1401,6 +1402,9 @@ def main() -> None:
                 if args.batch_size and added_this_run >= args.batch_size:
                     break
                 pid = str(cand["paper_id"])
+                if pid in seen_pids:
+                    continue
+                seen_pids.add(pid)
                 if (papers_dir / f"{pid}.json").exists() and not args.force:
                     continue
                 patterns: list[str] = [p.lower() for p in cand["match"]]  # type: ignore[attr-defined]
@@ -1433,6 +1437,7 @@ def main() -> None:
                         valid_topic_ids=valid_topic_ids,
                         textbooks_by_id=textbooks_by_id,
                         fts_conn=fts_conn,
+                        remote_folder_cache=folder_cache,
                     )
                     if ok:
                         added_this_run += 1
@@ -1448,6 +1453,9 @@ def main() -> None:
                 if args.batch_size and added_this_run >= args.batch_size:
                     break
                 pid = str(cand["paper_id"])
+                if pid in seen_pids:
+                    continue
+                seen_pids.add(pid)
                 if (papers_dir / f"{pid}.json").exists():
                     continue
                 kkey = f"{int(cand['qp_num']):03d}-{int(cand['year'])}"
@@ -1474,6 +1482,7 @@ def main() -> None:
                         valid_topic_ids=valid_topic_ids,
                         textbooks_by_id=textbooks_by_id,
                         fts_conn=fts_conn,
+                        remote_folder_cache=folder_cache,
                     )
                     if ok:
                         added_this_run += 1

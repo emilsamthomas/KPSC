@@ -557,7 +557,8 @@
       "final_answer": "A",
       "key_status": "unchanged",
       "topic_ids": [
-        "science-tech-ict-biotech"
+        "science-tech-ict-biotech",
+        "economy-planning-niti-banking"
       ],
       "textbook_refs": [],
       "direct_from_textbook": false,
@@ -877,7 +878,7 @@
       "key_status": "unchanged",
       "topic_ids": [
         "science-tech-ict-biotech",
-        "economy-kerala-model-sectors"
+        "economy-planning-niti-banking"
       ],
       "textbook_refs": [
         {
@@ -1072,9 +1073,14 @@
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
-      "canonical_group_id": "cg-5b64b4d305",
-      "repeat_count": 2,
+      "canonical_group_id": "cg-b3f9075793",
+      "repeat_count": 3,
       "repeated_in": [
+        {
+          "paper_id": "accountant-ksie-2024-175-en",
+          "question_paper_code": "175/2024",
+          "year": 2024
+        },
         {
           "paper_id": "kpsc-pyq-archive-2024",
           "question_paper_code": "PYQ-2024 (12+ KPSC Papers)",
@@ -1082,8 +1088,8 @@
         }
       ],
       "explanation": {
-        "en": "Official Final Key: Option B — $A$1. SCERT Reference: SCERT Std 6 Social Science Pt.2 — Unit 4: Social Science (pp. 55–72) (p.56) — “Part II rural areas are called Rural Co-operative Banks and those operating in the urban areas are called Urban Co-operative Banks. Kerala Bank Kerala Bank…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Kerala Digital & IT Milestones: Technopark Thiruvananthapuram (1990 — India's first IT Park) | Akshaya Project (Nov 2002, Malappuram) | K-FON (Kerala Fibre Optic Network) Repeated KPSC Question (2x) — also asked in PYQ-2024 (12+ KPSC Papers) (2024).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — $A$1. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 6 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — യൂണിറ്റ് 4: സാമൂഹ്യശാസ്ത്രം (പേജ് 55–72) (പേജ് 56) — “Part II rural areas are called Rural Co-operative Banks and those operating in the urban areas are called Urban Co-operative Banks. Kerala Bank Kerala Bank…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കേരളത്തിന്റെ ഐ.ടി നാഴികക്കല്ലുകൾ: ടെക്നോപാർക്ക് (1990 — ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്ക്) | അക്ഷയ പദ്ധതി (2002, മലപ്പുറം) | കെ-ഫോൺ (K-FON) ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — PYQ-2024 (12+ KPSC Papers) (2024) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
+        "en": "Official Final Key: Option B — $A$1. SCERT Reference: SCERT Std 6 Social Science Pt.2 — Unit 4: Social Science (pp. 55–72) (p.56) — “Part II rural areas are called Rural Co-operative Banks and those operating in the urban areas are called Urban Co-operative Banks. Kerala Bank Kerala Bank…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Kerala Digital & IT Milestones: Technopark Thiruvananthapuram (1990 — India's first IT Park) | Akshaya Project (Nov 2002, Malappuram) | K-FON (Kerala Fibre Optic Network) Repeated KPSC Question (3x) — also asked in 175/2024 (2024), PYQ-2024 (12+ KPSC Papers) (2024).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — $A$1. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 6 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — യൂണിറ്റ് 4: സാമൂഹ്യശാസ്ത്രം (പേജ് 55–72) (പേജ് 56) — “Part II rural areas are called Rural Co-operative Banks and those operating in the urban areas are called Urban Co-operative Banks. Kerala Bank Kerala Bank…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കേരളത്തിന്റെ ഐ.ടി നാഴികക്കല്ലുകൾ: ടെക്നോപാർക്ക് (1990 — ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്ക്) | അക്ഷയ പദ്ധതി (2002, മലപ്പുറം) | കെ-ഫോൺ (K-FON) ആവർത്തിച്ച KPSC ചോദ്യം (3 തവണ) — 175/2024 (2024), PYQ-2024 (12+ KPSC Papers) (2024) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
       },
       "textbook_match_excerpt": "Part II rural areas are called Rural Co-operative Banks and those operating in the urban areas are called Urban Co-operative Banks. Kerala Bank Kerala Bank is a co-operative bank formed by t"
     },
@@ -4297,8 +4303,8 @@
       },
       "distractor_notes": {
         "B": {
-          "en": "Verified PYQ fact (PYQ-2025 (12+ KPSC Papers), 2025): Answer to “[167/2025 · Kerala PSC Exam] ശൗരി-ശൂരസേനന്റെ വംശത്തിൽ ജനിച്ചവൻ. സമാസം ഏത് ?”",
-          "ml": "KPSC വസ്തുത (PYQ-2025 (12+ KPSC Papers), 2025): “[167/2025 · Kerala PSC Exam] ശൗരി-ശൂരസേനന്റെ വംശത്തിൽ ജനിച്ചവൻ. സമാസം ഏത് ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (167-2025 M, 2025): Answer to “'ഐഹികം' എന്ന പദത്തിന്റെ വിപരീത പദം ഏത്‌ ? A) പാര്രതികം 8) നാഗരികം C) അജ്ഞാതം D) ശിഥിലം 98. ശരിയായ പദം ഏത്‌ ? A) അഭ്യസ്ഥവിദ്യൻ”",
+          "ml": "KPSC വസ്തുത (167-2025 M, 2025): “'ഐഹികം' എന്ന പദത്തിന്റെ വിപരീത പദം ഏത്‌ ? A) പാര്രതികം 8) നാഗരികം C) അജ്ഞാതം D) ശിഥിലം 98. ശരിയായ പദം ഏത്‌ ? A) അഭ്യസ്ഥവിദ്യൻ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
       }
     }

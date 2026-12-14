@@ -85,7 +85,79 @@ SCERT_11_12_SPECS: list[dict[str, object]] = [
 ]
 
 
+def _get_content_length(url: str) -> int | None:
+    res = subprocess.run(
+        ["curl.exe", "-k", "-sS", "-I", "-L", "--max-time", "20", "-A", HEADERS["User-Agent"], url],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    if res.returncode != 0:
+        return None
+    lengths = re.findall(r"(?im)^content-length:\s*(\d+)\s*$", res.stdout)
+    return int(lengths[-1]) if lengths else None
+
+
+def _download_with_ranges(url: str, dest: Path, chunk_bytes: int = 900_000) -> bool:
+    total = _get_content_length(url)
+    if not total or total < 2048:
+        return False
+    parts_dir = dest.parent / f".chunks_{dest.stem}"
+    parts_dir.mkdir(parents=True, exist_ok=True)
+    try:
+        offset = 0
+        idx = 0
+        slice_paths: list[Path] = []
+        while offset < total:
+            end = min(total - 1, offset + chunk_bytes - 1)
+            expected = end - offset + 1
+            sl = parts_dir / f"part_{idx:03d}.bin"
+            ok = False
+            for attempt in range(4):
+                res = subprocess.run(
+                    [
+                        "curl.exe",
+                        "-k",
+                        "-sS",
+                        "-L",
+                        "-r",
+                        f"{offset}-{end}",
+                        "--max-time",
+                        "20",
+                        "-A",
+                        HEADERS["User-Agent"],
+                        "-o",
+                        str(sl),
+                        url,
+                    ],
+                    capture_output=True,
+                    text=True,
+                    check=False,
+                )
+                if res.returncode == 0 and sl.exists() and sl.stat().st_size == expected:
+                    ok = True
+                    break
+                time.sleep(0.5 * (attempt + 1))
+            if not ok:
+                return False
+            slice_paths.append(sl)
+            offset = end + 1
+            idx += 1
+
+        with dest.open("wb") as out_fh:
+            for sl in slice_paths:
+                out_fh.write(sl.read_bytes())
+        return dest.exists() and dest.stat().st_size == total and dest.read_bytes()[:5] == b"%PDF-"
+    finally:
+        shutil.rmtree(parts_dir, ignore_errors=True)
+
+
 def _curl_download(url: str, dest: Path, timeout_sec: int = 45) -> bool:
+    if "ncert.nic.in" in url:
+        clen = _get_content_length(url)
+        if clen and clen > 1_200_000:
+            if _download_with_ranges(url, dest):
+                return True
     for attempt in range(3):
         cmd = [
             "curl.exe",
@@ -106,6 +178,8 @@ def _curl_download(url: str, dest: Path, timeout_sec: int = 45) -> bool:
         if res.returncode == 0 and dest.exists() and dest.stat().st_size > 2048 and dest.read_bytes()[:5] == b"%PDF-":
             return True
         time.sleep(1.5 * (attempt + 1))
+    if "ncert.nic.in" in url:
+        return _download_with_ranges(url, dest)
     return False
 
 
@@ -185,11 +259,18 @@ def _write_source_and_textbook(
     pdf_path: Path,
     chapters: list[dict[str, object]],
     pages: list[dict[str, object]],
+    force_update: bool = False,
 ) -> None:
     today = date.today().isoformat()
     rel_key = f"textbooks/{tb_id}.pdf"
     time.sleep(2.0)
-    uploaded = upload_or_verify_object(repo_root, rel_key, pdf_path, mime_type="application/pdf")
+    uploaded = upload_or_verify_object(
+        repo_root,
+        rel_key,
+        pdf_path,
+        mime_type="application/pdf",
+        force_update=force_update,
+    )
     sha = hashlib.sha256(pdf_path.read_bytes()).hexdigest()
 
     board_tag = "NCERT" if board == "ncert" else "SCERT Kerala"
@@ -441,10 +522,17 @@ def _extract_ncert_chapter_title(ch_pdf: Path, pdftotext_bin: str, fallback: str
     return fallback
 
 
-def ingest_ncert(repo_root: Path, pdftotext_bin: str, force: bool = False) -> int:
+def ingest_ncert(
+    repo_root: Path,
+    pdftotext_bin: str,
+    force: bool = False,
+    target_ids: set[str] | None = None,
+) -> int:
     added = 0
     for spec in NCERT_SPECS:
         tb_id = str(spec["id"])
+        if target_ids is not None and tb_id not in target_ids:
+            continue
         if (repo_root / "content" / "textbooks" / f"{tb_id}.json").exists() and not force:
             print(f"[SKIP] {tb_id} already exists.", flush=True)
             continue
@@ -530,6 +618,7 @@ def ingest_ncert(repo_root: Path, pdftotext_bin: str, force: bool = False) -> in
                 pdf_path=merged_pdf,
                 chapters=chapters_toc,
                 pages=pages,
+                force_update=force,
             )
             added += 1
             print(f"  [OK] {tb_id}: {len(pages)}p, {len(chapters_toc)} chapters merged & indexed", flush=True)
@@ -540,6 +629,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--scope", choices=["scert57", "scert1112", "ncert", "all"], default="all")
     parser.add_argument("--force", action="store_true")
+    parser.add_argument("--ids", default="", help="Comma-separated textbook IDs for NCERT targeted update")
     args = parser.parse_args()
 
     refresh_windows_path()
@@ -551,13 +641,15 @@ def main() -> None:
     session = requests.Session()
     session.headers.update(HEADERS)
 
+    target_ids = {s.strip() for s in args.ids.split(",") if s.strip()} if args.ids.strip() else None
+
     added_57 = added_1112 = added_ncert = 0
     if args.scope in ("scert57", "all"):
         added_57 = ingest_scert_5_7(repo_root, session, pdftotext_bin, force=args.force)
     if args.scope in ("scert1112", "all"):
         added_1112 = ingest_scert_11_12(repo_root, session, pdftotext_bin, force=args.force)
     if args.scope in ("ncert", "all"):
-        added_ncert = ingest_ncert(repo_root, pdftotext_bin, force=args.force)
+        added_ncert = ingest_ncert(repo_root, pdftotext_bin, force=args.force, target_ids=target_ids)
 
     total_books = len(list((repo_root / "content" / "textbooks").glob("*.json")))
     print(

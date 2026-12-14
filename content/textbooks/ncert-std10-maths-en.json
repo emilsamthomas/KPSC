@@ -13,8 +13,8 @@
   "object_storage_key": "textbooks/ncert-std10-maths-en.pdf",
   "gdrive_file_id": "1-yOVazKR_Eyu03ETiY6zFd054sSXe9HB",
   "gdrive_url": "https://drive.google.com/file/d/1-yOVazKR_Eyu03ETiY6zFd054sSXe9HB/view?usp=drivesdk",
-  "sha256": "0becdebb8192e13ed4803f40259b185b984d9ce1624e8f2366c07e019ea39b29",
-  "total_pages": 200,
+  "sha256": "c6e3faf378650bb680c2d7bd086692ae417beecd87d174d92c384953e3c66500",
+  "total_pages": 231,
   "chapters": [
     {
       "chapter_no": 1,
@@ -113,12 +113,20 @@
       "page_end": 184
     },
     {
+      "chapter_no": 13,
+      "title": {
+        "en": "STATISTICS"
+      },
+      "page_start": 185,
+      "page_end": 215
+    },
+    {
       "chapter_no": 14,
       "title": {
         "en": "MATHEMATICS"
       },
-      "page_start": 185,
-      "page_end": 200
+      "page_start": 216,
+      "page_end": 231
     }
   ],
   "pages": [
@@ -1780,6 +1788,285 @@
     },
     {
       "page_no": 185,
+      "text_nfc": "STATISTICS\n\n171\n\nSTATISTICS\n\n13\n\n13.1 Introduction\nIn Class IX, you have studied the classification of given data into ungrouped as well as\ngrouped frequency distributions. You have also learnt to represent the data pictorially\nin the form of various graphs such as bar graphs, histograms (including those of varying\nwidths) and frequency polygons. In fact, you went a step further by studying certain\nnumerical representatives of the ungrouped data, also called measures of central\ntendency, namely, mean, median and mode. In this chapter, we shall extend the study\nof these three measures, i.e., mean, median and mode from ungrouped data to that of\ngrouped data. We shall also discuss the concept of cumulative frequency, the\ncumulative frequency distribution and how to draw cumulative frequency curves, called\nogives.\n\n13.2 Mean of Grouped Data\nThe mean (or average) of observations, as we know, is the sum of the values of all the\nobservations divided by the total number of observations. From Class IX, recall that if\nx1, x2,. . ., xn are observations with respective frequencies f1, f2, . . ., fn, then this\nmeans observation x1 occurs f1 times, x2 occurs f2 times, and so on.\nNow, the sum of the values of all the observations = f1x1 + f2x2 + . . . + fnxn, and\nthe number of observations = f1 + f2 + . . . + fn.\nSo, the mean x of the data is given by\nf x  f 2 x2    f n xn\nx = 1 1\nf1  f 2    f n\nRecall that we can write this in short form by using the Greek letter  (capital\nsigma) which means summation. That is,\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 186,
+      "text_nfc": "172\n\nMATHEMATICS\nn\n\nfx\nx =\n\ni 1\nn\n\ni i\n\nf\ni 1\n\ni\n\n fi xi\nwhich, more briefly, is written as x =\n, if it is understood that i varies from\n fi\n1 to n.\nLet us apply this formula to find the mean in the following example.\nExample 1 : The marks obtained by 30 students of Class X of a certain school in a\nMathematics paper consisting of 100 marks are presented in table below. Find the\nmean of the marks obtained by the students.\nMarks obtained 10\n(x i )\nNumber of\nstudents ( fi)\n\n1\n\n20\n\n36\n\n40\n\n50\n\n56\n\n60\n\n70\n\n72\n\n80\n\n88\n\n92 95\n\n1\n\n3\n\n4\n\n3\n\n2\n\n4\n\n4\n\n1\n\n1\n\n2\n\n3\n\n1\n\nSolution: Recall that to find the mean marks, we require the product of each xi with\nthe corresponding frequency fi. So, let us put them in a column as shown in Table 13.1.\nTable 13.1\n\n.\n\nMarks obtained (xi )\n\nNumber of students ( fi )\n\nf ix i\n\n10\n20\n36\n40\n50\n56\n60\n70\n72\n80\n88\n92\n95\n\n1\n1\n3\n4\n3\n2\n4\n4\n1\n1\n2\n3\n1\n\n10\n20\n108\n160\n150\n112\n240\n280\n72\n80\n176\n276\n95\n\nTotal\n\nfi = 30\n\nfi xi = 1779\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 187,
+      "text_nfc": "STATISTICS\n\n173\n\nx\n\nNow,\n\n1779\n fi xi\n=\n= 59.3\n30\n fi\n\nTherefore, the mean marks obtained is 59.3.\nIn most of our real life situations, data is usually so large that to make a meaningful\nstudy it needs to be condensed as grouped data. So, we need to convert given ungrouped\ndata into grouped data and devise some method to find its mean.\nLet us convert the ungrouped data of Example 1 into grouped data by forming\nclass-intervals of width, say 15. Remember that, while allocating frequencies to each\nclass-interval, students falling in any upper class-limit would be considered in the next\nclass, e.g., 4 students who have obtained 40 marks would be considered in the classinterval 40-55 and not in 25-40. With this convention in our mind, let us form a grouped\nfrequency distribution table (see Table 13.2).\nTable 13.2\nClass interval\nNumber of students\n\n10 - 25\n\n25 - 40\n\n40 - 55\n\n55 - 70\n\n70 - 85\n\n85 - 100\n\n2\n\n3\n\n7\n\n6\n\n6\n\n6\n\nNow, for each class-interval, we require a point which would serve as the\nrepresentative of the whole class. It is assumed that the frequency of each classinterval is centred around its mid-point. So the mid-point (or class mark) of each\nclass can be chosen to represent the observations falling in the class. Recall that we\nfind the mid-point of a class (or its class mark) by finding the average of its upper and\nlower limits. That is,\nClass mark =\n\nUpper class limit + Lower class limit\n2\n\n10 + 25\n, i.e.,\n2\n17.5. Similarly, we can find the class marks of the remaining class intervals. We put\nthem in Table 13.3. These class marks serve as our xi’s. Now, in general, for the ith\nclass interval, we have the frequency fi corresponding to the class mark xi. We can\nnow proceed to compute the mean in the same manner as in Example 1.\nWith reference to Table 13.2, for the class 10-25, the class mark is\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 188,
+      "text_nfc": "174\n\nMATHEMATICS\n\nTable 13.3\nClass interval\n\nNumber of students ( fi )\n\nClass mark (xi )\n\nf i xi\n\n10 - 25\n\n2\n\n17.5\n\n35.0\n\n25 - 40\n\n3\n\n32.5\n\n97.5\n\n40 - 55\n\n7\n\n47.5\n\n332.5\n\n55 - 70\n\n6\n\n62.5\n\n375.0\n\n70 - 85\n\n6\n\n77.5\n\n465.0\n\n85 - 100\n\n6\n\n92.5\n\n555.0\n\nTotal\n\nΣ fi = 30\n\nΣ fi xi = 1860.0\n\nThe sum of the values in the last column gives us Σ fi xi. So, the mean x of the\ngiven data is given by\nΣfi xi 1860.0\nx =\n=\n= 62\nΣ fi\n30\nThis new method of finding the mean is known as the Direct Method.\nWe observe that Tables 13.1 and 13.3 are using the same data and employing the\nsame formula for the calculation of the mean but the results obtained are different.\nCan you think why this is so, and which one is more accurate? The difference in the\ntwo values is because of the mid-point assumption in Table 13.3, 59.3 being the exact\nmean, while 62 an approximate mean.\nSometimes when the numerical values of xi and fi are large, finding the product\nof xi and fi becomes tedious and time consuming. So, for such situations, let us think of\na method of reducing these calculations.\nWe can do nothing with the fi’s, but we can change each xi to a smaller number\nso that our calculations become easy. How do we do this? What about subtracting a\nfixed number from each of these xi’s? Let us try this method.\nThe first step is to choose one among the xi’s as the assumed mean, and denote\nit by ‘a’. Also, to further reduce our calculation work, we may take ‘a’ to be that xi\nwhich lies in the centre of x1, x2, . . ., xn. So, we can choose a = 47.5 or a = 62.5. Let\nus choose a = 47.5.\nThe next step is to find the difference di between a and each of the xi’s, that is,\nthe deviation of ‘a’ from each of the xi’s.\ni.e.,\n\ndi = xi – a = xi – 47.5\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 189,
+      "text_nfc": "STATISTICS\n\n175\n\nThe third step is to find the product of di with the corresponding fi, and take the sum\nof all the fi di’s. The calculations are shown in Table 13.4.\nTable 13.4\nClass interval\n\nNumber of\nstudents ( fi )\n\nClass mark\n(xi )\n\ndi = xi – 47.5\n\nfid i\n\n10 - 25\n25 - 40\n40 - 55\n55 - 70\n70 - 85\n85 - 100\nTotal\n\n2\n3\n7\n6\n6\n6\nΣfi = 30\n\n17.5\n32.5\n47.5\n62.5\n77.5\n92.5\n\n–30\n–15\n0\n15\n30\n45\n\n–60\n–45\n0\n90\n180\n270\nΣfidi = 435\n\nSo, from Table 13.4, the mean of the deviations, d =\n\nΣfi di\n.\nΣfi\n\nNow, let us find the relation between d and x .\nSince in obtaining di, we subtracted ‘a’ from each xi, so, in order to get the mean\nx , we need to add ‘a’ to d . This can be explained mathematically as:\n\nMean of deviations,\n\nd =\n\nSo,\n\nd =\n\nΣfi di\nΣfi\n\nΣfi ( xi − a )\nΣfi\nΣfi xi Σf i a\n−\n=\nΣf i\nΣfi\n= x −a\n\nΣfi\nΣfi\n\n= x−a\nSo,\n\nx = a+ d\n\ni.e.,\n\nx = a+\n\nΣfi di\nΣfi\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 190,
+      "text_nfc": "176\n\nMATHEMATICS\n\nSubstituting the values of a, Σfidi and Σfi from Table 13.4, we get\nx = 47.5 +\n\n435\n= 47.5 + 14.5 = 62 .\n30\n\nTherefore, the mean of the marks obtained by the students is 62.\nThe method discussed above is called the Assumed Mean Method.\nActivity 1 : From the Table 13.3 find the mean by taking each of xi (i.e., 17.5, 32.5,\nand so on) as ‘a’. What do you observe? You will find that the mean determined in\neach case is the same, i.e., 62. (Why ?)\nSo, we can say that the value of the mean obtained does not depend on the\nchoice of ‘a’.\nObserve that in Table 13.4, the values in Column 4 are all multiples of 15. So, if\nwe divide the values in the entire Column 4 by 15, we would get smaller numbers to\nmultiply with fi. (Here, 15 is the class size of each class interval.)\nSo, let ui =\n\nxi − a\n, where a is the assumed mean and h is the class size.\nh\n\nNow, we calculate ui in this way and continue as before (i.e., find fi ui and\nthen Σ fi ui). Taking h = 15, let us form Table 13.5.\nTable 13.5\nClass interval\n\nfi\n\nxi\n\ndi = xi – a\n\n10 - 25\n25 - 40\n40 - 55\n55 - 70\n70 - 85\n85 - 100\n\n2\n3\n7\n6\n6\n6\n\n17.5\n32.5\n47.5\n62.5\n77.5\n92.5\n\n–30\n–15\n0\n15\n30\n45\n\nTotal\n\nΣfi = 30\n\nLet\n\nui =\n\nxi – a\nh\n\nfi ui\n\n–2\n–1\n0\n1\n2\n3\n\n–4\n–3\n0\n6\n12\n18\nΣfiui = 29\n\nu =\n\nΣfi ui\nΣf i\n\nHere, again let us find the relation between u and x .\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 191,
+      "text_nfc": "STATISTICS\n\n177\n\nWe have,\n\nTherefore,\n\nui =\n\nu =\n\nxi  a\nh\nfi\n\n( xi  a )\n1  f x  a fi \nh\n  i i\n\nf i\nh\nfi\n\n\n=\n\nf \n1  fi xi\na i\n\nh  f i\nfi \n\n=\n\n1\n x  a\nh\n\nSo,\n\nhu = x  a\n\ni.e.,\n\nx = a + hu\n\n f u \nx = a  h i i \n fi \nNow, substituting the values of a, h, fiui and fi from Table 14.5, we get\nSo,\n\n 29 \nx = 47.5  15   \n 30 \n= 47.5 + 14.5 = 62\nSo, the mean marks obtained by a student is 62.\nThe method discussed above is called the Step-deviation method.\nWe note that :\n\n\nthe step-deviation method will be convenient to apply if all the di’s have a\ncommon factor.\n\n\n\nThe mean obtained by all the three methods is the same.\n\nThe assumed mean method and step-deviation method are just simplified\nforms of the direct method.\n The formula x = a + h u still holds if a and h are not as given above, but are\n\n\nxi  a\n.\nh\nLet us apply these methods in another example.\nany non-zero numbers such that ui =\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 192,
+      "text_nfc": "178\n\nMATHEMATICS\n\nExample 2 : The table below gives the percentage distribution of female teachers in\nthe primary schools of rural areas of various states and union territories (U.T.) of\nIndia. Find the mean percentage of female teachers by all the three methods discussed\nin this section.\nPercentage of\n15 - 25 25 - 35 35 - 45 45 - 55 55 - 65 65 - 75 75 - 85\nfemale teachers\nNumber of\nStates/U.T.\n\n6\n\n11\n\n7\n\n4\n\n4\n\n2\n\n1\n\nSource : Seventh All India School Education Survey conducted by NCERT\nSolution : Let us find the class marks, xi, of each class, and put them in a column\n(see Table 13.6):\nTable 13.6\nPercentage of female\n\nNumber of\n\nxi\n\nteachers\n\nStates /U.T. ( fi )\n\n15 - 25\n\n6\n\n20\n\n25 - 35\n\n11\n\n30\n\n35 - 45\n\n7\n\n40\n\n45 - 55\n\n4\n\n50\n\n55 - 65\n\n4\n\n60\n\n65 - 75\n\n2\n\n70\n\n75 - 85\n\n1\n\n80\nx  50\n.\n10\n\nHere we take a = 50, h = 10, then di = xi – 50 and ui  i\nWe now find di and ui and put them in Table 13.7.\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 193,
+      "text_nfc": "STATISTICS\n\n179\n\nTable 13.7\nPercentage of\nfemale\nteachers\n\nNumber of\nstates/U.T.\n( fi )\n\nxi\n\ndi = xi – 50\n\n15 - 25\n25 - 35\n35 - 45\n45 - 55\n55 - 65\n65 - 75\n75 - 85\n\n6\n11\n7\n4\n4\n2\n1\n\n20\n30\n40\n50\n60\n70\n80\n\n–30\n–20\n–10\n0\n10\n20\n30\n\nTotal\n\n35\n\nui =\n\nxi −50\n10\n\nfi xi\n\n–3\n–2\n–1\n0\n1\n2\n3\n\n120 –180 –18\n330 –220 –22\n280 –70 –7\n200\n0\n0\n240\n40\n4\n140\n40\n4\n80\n30\n3\n\nfi di\n\nfi ui\n\n1390 –360 –36\n\nFrom the table above, we obtain Σfi = 35, Σfixi = 1390,\nΣfi di = – 360,\n\nΣfiui = –36.\n\nΣfi xi 1390\n=\n= 39.71\nΣfi\n35\nUsing the assumed mean method,\nUsing the direct method, x =\n\nx = a+\n\nΣfi di\n( −360)\n= 39.71\n= 50 +\nΣfi\n35\n\nUsing the step-deviation method,\n\n Σf u \n – 36 \nx = a +  i i  × h = 50 + \n × 10 = 39.71\n 35 \n Σf i \nTherefore, the mean percentage of female teachers in the primary schools of\nrural areas is 39.71.\nRemark : The result obtained by all the three methods is the same. So the choice of\nmethod to be used depends on the numerical values of xi and fi. If xi and fi are\nsufficiently small, then the direct method is an appropriate choice. If xi and fi are\nnumerically large numbers, then we can go for the assumed mean method or\nstep-deviation method. If the class sizes are unequal, and xi are large numerically, we\ncan still apply the step-deviation method by taking h to be a suitable divisor of all the di’s.\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 194,
+      "text_nfc": "180\n\nMATHEMATICS\n\nExample 3 : The distribution below shows the number of wickets taken by bowlers in\none-day cricket matches. Find the mean number of wickets by choosing a suitable\nmethod. What does the mean signify?\nNumber of\nwickets\n\n20 - 60\n\nNumber of\nbowlers\n\n7\n\n60 - 100 100 - 150 150 - 250 250 - 350 350 - 450\n5\n\n16\n\n12\n\n2\n\n3\n\nSolution : Here, the class size varies, and the xi,s are large. Let us still apply the stepdeviation method with a = 200 and h = 20. Then, we obtain the data as in Table 13.8.\nTable 13.8\ndi\n20\n\nui fi\n\n–160\n\n–8\n\n–56\n\n80\n\n–120\n\n–6\n\n–30\n\n16\n\n125\n\n–75\n\n–3.75\n\n–60\n\n150 - 250\n\n12\n\n200\n\n0\n\n0\n\n0\n\n250 - 350\n\n2\n\n300\n\n100\n\n5\n\n10\n\n350 - 450\n\n3\n\n400\n\n200\n\n10\n\n30\n\nTotal\n\n45\n\nNumber of\nwickets\ntaken\n\nNumber of\nbowlers\n( fi )\n\nxi\n\ndi = xi – 200\n\n20 - 60\n\n7\n\n40\n\n60 - 100\n\n5\n\n100 - 150\n\nSo, u =\n\nui =\n\n–106\n\n −106 \n−106\n⋅ Therefore, x = 200 + 20 \n = 200 – 47.11 = 152.89.\n 45 \n45\n\nThis tells us that, on an average, the number of wickets taken by these 45 bowlers\nin one-day cricket is 152.89.\nNow, let us see how well you can apply the concepts discussed in this section!\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 195,
+      "text_nfc": "STATISTICS\n\n181\n\nActivity 2 :\nDivide the students of your class into three groups and ask each group to do one of the\nfollowing activities.\n1. Collect the marks obtained by all the students of your class in Mathematics in the\nlatest examination conducted by your school. Form a grouped frequency distribution\nof the data obtained.\n2. Collect the daily maximum temperatures recorded for a period of 30 days in your\ncity. Present this data as a grouped frequency table.\n3. Measure the heights of all the students of your class (in cm) and form a grouped\nfrequency distribution table of this data.\nAfter all the groups have collected the data and formed grouped frequency\ndistribution tables, the groups should find the mean in each case by the method which\nthey find appropriate.\n\nEXERCISE 13.1\n1. A survey was conducted by a group of students as a part of their environment awareness\nprogramme, in which they collected the following data regarding the number of plants in\n20 houses in a locality. Find the mean number of plants per house.\nNumber of plants\n\n0-2\n\n2-4\n\n4-6\n\n6-8\n\n8 - 10\n\n10 - 12\n\n12 - 14\n\nNumber of houses\n\n1\n\n2\n\n1\n\n5\n\n6\n\n2\n\n3\n\nWhich method did you use for finding the mean, and why?\n2. Consider the following distribution of daily wages of 50 workers of a factory.\nDaily wages (in `)\n\n500 - 520\n\n520 -540\n\n540 - 560\n\n560 - 580\n\n580 -600\n\nNumber of workers\n\n12\n\n14\n\n8\n\n6\n\n10\n\nFind the mean daily wages of the workers of the factory by using an appropriate method.\n3. The following distribution shows the daily pocket allowance of children of a locality.\nThe mean pocket allowance is Rs 18. Find the missing frequency f.\nDaily pocket\nallowance (in `)\nNumber of children\n\n11 - 13\n\n13 - 15\n\n15 - 17\n\n17 - 19\n\n19 - 21\n\n21 - 23\n\n23 - 25\n\n7\n\n6\n\n9\n\n13\n\nf\n\n5\n\n4\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 196,
+      "text_nfc": "182\n\nMATHEMATICS\n\n4. Thirty women were examined in a hospital by a doctor and the number of heartbeats per\nminute were recorded and summarised as follows. Find the mean heartbeats per minute\nfor these women, choosing a suitable method.\nNumber of heartbeats 65 - 68\nper minute\nNumber of women\n\n2\n\n68 - 71\n\n71 - 74\n\n74 - 77\n\n77 - 80\n\n80 - 83\n\n83 - 86\n\n4\n\n3\n\n8\n\n7\n\n4\n\n2\n\n5. In a retail market, fruit vendors were selling mangoes kept in packing boxes. These\nboxes contained varying number of mangoes. The following was the distribution of\nmangoes according to the number of boxes.\nNumber of mangoes\n\n50 - 52\n\n53 - 55\n\n56 - 58\n\n59 - 61\n\n62 - 64\n\n15\n\n110\n\n135\n\n115\n\n25\n\nNumber of boxes\n\nFind the mean number of mangoes kept in a packing box. Which method of finding\nthe mean did you choose?\n6. The table below shows the daily expenditure on food of 25 households in a locality.\nDaily expenditure\n(in `)\nNumber of\nhouseholds\n\n100 - 150\n\n150 - 200\n\n200 - 250\n\n250 - 300\n\n300 - 350\n\n4\n\n5\n\n12\n\n2\n\n2\n\nFind the mean daily expenditure on food by a suitable method.\n7. To find out the concentration of SO2 in the air (in parts per million, i.e., ppm), the data\nwas collected for 30 localities in a certain city and is presented below:\nConcentration of SO2 (in ppm)\n\nFrequency\n\n0.00 - 0.04\n\n4\n\n0.04 - 0.08\n\n9\n\n0.08 - 0.12\n\n9\n\n0.12 - 0.16\n\n2\n\n0.16 - 0.20\n\n4\n\n0.20 - 0.24\n\n2\n\nFind the mean concentration of SO2 in the air.\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 197,
+      "text_nfc": "STATISTICS\n\n183\n\n8. A class teacher has the following absentee record of 40 students of a class for the whole\nterm. Find the mean number of days a student was absent.\nNumber of\ndays\n\n0-6\n\nNumber of\nstudents\n\n11\n\n6 - 10 10 - 14 14 - 20 20 - 28 28 - 38 38 - 40\n10\n\n7\n\n4\n\n4\n\n3\n\n1\n\n9. The following table gives the literacy rate (in percentage) of 35 cities. Find the mean\nliteracy rate.\nLiteracy rate (in %)\n\n45 - 55\n\n55 - 65\n\n65 - 75\n\n75 - 85\n\n85 - 95\n\n3\n\n10\n\n11\n\n8\n\n3\n\nNumber of cities\n\n13.3 Mode of Grouped Data\nRecall from Class IX, a mode is that value among the observations which occurs most\noften, that is, the value of the observation having the maximum frequency. Further, we\ndiscussed finding the mode of ungrouped data. Here, we shall discuss ways of obtaining\na mode of grouped data. It is possible that more than one value may have the same\nmaximum frequency. In such situations, the data is said to be multimodal. Though\ngrouped data can also be multimodal, we shall restrict ourselves to problems having a\nsingle mode only.\nLet us first recall how we found the mode for ungrouped data through the following\nexample.\nExample 4 : The wickets taken by a bowler in 10 cricket matches are as follows:\n2\n\n6\n\n4\n\n5\n\n0\n\n2\n\n1\n\n3\n\n2\n\n3\n\nFind the mode of the data.\nSolution : Let us form the frequency distribution table of the given data as follows:\nNumber of\nwickets\n\n0\n\n1\n\n2\n\n3\n\n4\n\n5\n\n6\n\nNumber of\nmatches\n\n1\n\n1\n\n3\n\n2\n\n1\n\n1\n\n1\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 198,
+      "text_nfc": "184\n\nMATHEMATICS\n\nClearly, 2 is the number of wickets taken by the bowler in the maximum number\n(i.e., 3) of matches. So, the mode of this data is 2.\nIn a grouped frequency distribution, it is not possible to determine the mode by\nlooking at the frequencies. Here, we can only locate a class with the maximum\nfrequency, called the modal class. The mode is a value inside the modal class, and is\ngiven by the formula:\n\n\nf1  f0 \nMode = l  \nh\n 2 f1  f 0  f 2 \nwhere l = lower limit of the modal class,\nh = size of the class interval (assuming all class sizes to be equal),\nf1 = frequency of the modal class,\nf0 = frequency of the class preceding the modal class,\nf2 = frequency of the class succeeding the modal class.\nLet us consider the following examples to illustrate the use of this formula.\nExample 5 : A survey conducted on 20 households in a locality by a group of students\nresulted in the following frequency table for the number of family members in a\nhousehold:\nFamily size\n\n1-3\n\n3-5\n\n5-7\n\n7-9\n\n9 - 11\n\nNumber of\nfamilies\n\n7\n\n8\n\n2\n\n2\n\n1\n\nFind the mode of this data.\nSolution : Here the maximum class frequency is 8, and the class corresponding to this\nfrequency is 3 – 5. So, the modal class is 3 – 5.\nNow\nmodal class = 3 – 5, lower limit (l ) of modal class = 3, class size (h) = 2\nfrequency ( f1 ) of the modal class = 8,\nfrequency ( f0 ) of class preceding the modal class = 7,\nfrequency ( f2 ) of class succeeding the modal class = 2.\nNow, let us substitute these values in the formula :\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 199,
+      "text_nfc": "STATISTICS\n\n185\n\n\nf1  f0 \nMode = l  \nh\n 2 f1  f 0  f 2 \n\n\n87\n2\n= 3\n  2  3   3.286\n7\n28  7  2\nTherefore, the mode of the data above is 3.286.\nExample 6 : The marks distribution of 30 students in a mathematics examination are\ngiven in Table 13.3 of Example 1. Find the mode of this data. Also compare and\ninterpret the mode and the mean.\nSolution : Refer to Table 13.3 of Example 1. Since the maximum number of students\n(i.e., 7) have got marks in the interval 40 - 55, the modal class is 40 - 55. Therefore,\nthe lower limit ( l ) of the modal class = 40,\nthe class size ( h) = 15,\nthe frequency ( f1 ) of modal class = 7,\nthe frequency ( f0 ) of the class preceding the modal class = 3,\nthe frequency ( f2 ) of the class succeeding the modal class = 6.\nNow, using the formula:\n\n\nf1  f0 \nMode = l  \n  h,\n 2 f1  f 0  f 2 \nwe get\n\n 73 \nMode = 40  \n  15 = 52\n 14  6  3 \n\nSo, the mode marks is 52.\nNow, from Example 1, you know that the mean marks is 62.\nSo, the maximum number of students obtained 52 marks, while on an average a\nstudent obtained 62 marks.\nRemarks :\n1. In Example 6, the mode is less than the mean. But for some other problems it may\nbe equal or more than the mean also.\n2. It depends upon the demand of the situation whether we are interested in finding the\naverage marks obtained by the students or the average of the marks obtained by most\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 200,
+      "text_nfc": "186\n\nMATHEMATICS\n\nof the students. In the first situation, the mean is required and in the second situation,\nthe mode is required.\nActivity 3 : Continuing with the same groups as formed in Activity 2 and the situations\nassigned to the groups. Ask each group to find the mode of the data. They should also\ncompare this with the mean, and interpret the meaning of both.\nRemark : The mode can also be calculated for grouped data with unequal class sizes.\nHowever, we shall not be discussing it.\n\nEXERCISE 13.2\n1. The following table shows the ages of the patients admitted in a hospital during a year:\nAge (in years)\n\n5 - 15\n\n15 - 25\n\n25 - 35\n\n35 - 45\n\n45 - 55\n\n55 - 65\n\n6\n\n11\n\n21\n\n23\n\n14\n\n5\n\nNumber of patients\n\nFind the mode and the mean of the data given above. Compare and interpret the two\nmeasures of central tendency.\n2. The following data gives the information on the observed lifetimes (in hours) of 225\nelectrical components :\nLifetimes (in hours)\n\n0 - 20\n\n20 - 40\n\n40 - 60\n\n60 - 80\n\n80 - 100\n\n100 - 120\n\nFrequency\n\n10\n\n35\n\n52\n\n61\n\n38\n\n29\n\nDetermine the modal lifetimes of the components.\n3. The following data gives the distribution of total monthly household expenditure of 200\nfamilies of a village. Find the modal monthly expenditure of the families. Also, find the\nmean monthly expenditure :\nExpenditure (in `)\n\nNumber of families\n\n1000 - 1500\n1500 - 2000\n2000 - 2500\n2500 - 3000\n3000 - 3500\n3500 - 4000\n4000 - 4500\n4500 - 5000\n\n24\n40\n33\n28\n30\n22\n16\n7\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 201,
+      "text_nfc": "STATISTICS\n\n187\n\n4. The following distribution gives the state-wise teacher-student ratio in higher\nsecondary schools of India. Find the mode and mean of this data. Interpret the two\nmeasures.\nNumber of students per teacher\n\nNumber of states / U .T.\n\n15 - 20\n\n3\n\n20 - 25\n\n8\n\n25 - 30\n\n9\n\n30 - 35\n\n10\n\n35 - 40\n\n3\n\n40 - 45\n\n0\n\n45 - 50\n\n0\n\n50 - 55\n\n2\n\n5. The given distribution shows the number of runs scored by some top batsmen of the\nworld in one-day international cricket matches.\nRuns scored\n\nNumber of batsmen\n\n3000 - 4000\n\n4\n\n4000 - 5000\n\n18\n\n5000 - 6000\n\n9\n\n6000 - 7000\n\n7\n\n7000 - 8000\n\n6\n\n8000 - 9000\n\n3\n\n9000 - 10000\n\n1\n\n10000 - 11000\n\n1\n\nFind the mode of the data.\n6. A student noted the number of cars passing through a spot on a road for 100\nperiods each of 3 minutes and summarised it in the table given below. Find the mode\nof the data :\nNumber of cars\nFrequency\n\n0 - 10 10 - 20 20 - 30 30 - 40 40 - 50 50 - 60 60 - 70 70 - 80\n7\n\n14\n\n13\n\nReprint 2026-27\n\n12\n\n20\n\n11\n\n15\n\n8",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 202,
+      "text_nfc": "188\n\nMATHEMATICS\n\n13.4 Median of Grouped Data\nAs you have studied in Class IX, the median is a measure of central tendency which\ngives the value of the middle-most observation in the data. Recall that for finding the\nmedian of ungrouped data, we first arrange the data values of the observations in\n\n n  1\nascending order. Then, if n is odd, the median is the \n th observation. And, if n\n 2 \nis even, then the median will be the average of the\n\nn\nn\n\nth and the   1 th observations.\n2\n2\n\n\nSuppose, we have to find the median of the following data, which gives the\nmarks, out of 50, obtained by 100 students in a test :\nMarks obtained\n\n20\n\n29\n\n28\n\n33\n\n42\n\n38\n\n43\n\n25\n\nNumber of students\n\n6\n\n28\n\n24\n\n15\n\n2\n\n4\n\n1\n\n20\n\nFirst, we arrange the marks in ascending order and prepare a frequency table as\nfollows :\nTable 13.9\nMarks obtained\n\nNumber of students\n(Frequency)\n\n20\n\n6\n\n25\n\n20\n\n28\n\n24\n\n29\n\n28\n\n33\n\n15\n\n38\n\n4\n\n42\n\n2\n\n43\n\n1\n\nTotal\n\n100\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 203,
+      "text_nfc": "STATISTICS\n\n189\n\nHere n = 100, which is even. The median will be the average of the\n\nn th and the\n2\n\nn\n\n  1  th observations, i.e., the 50th and 51st observations. To find these\n2\n\nobservations, we proceed as follows:\nTable 13.10\nMarks obtained\n\nNumber of students\n\n20\n\n6\n\nupto 25\n\n6 + 20 = 26\n\nupto 28\n\n26 + 24 = 50\n\nupto 29\n\n50 + 28 = 78\n\nupto 33\n\n78 + 15 = 93\n\nupto 38\n\n93 + 4 = 97\n\nupto 42\n\n97 + 2 = 99\n\nupto 43\n\n99 + 1 = 100\n\nNow we add another column depicting this information to the frequency table\nabove and name it as cumulative frequency column.\nTable 13.11\nMarks obtained\n\nNumber of students\n\nCumulative frequency\n\n20\n\n6\n\n6\n\n25\n\n20\n\n26\n\n28\n\n24\n\n50\n\n29\n\n28\n\n78\n\n33\n\n15\n\n93\n\n38\n\n4\n\n97\n\n42\n\n2\n\n99\n\n43\n\n1\n\n100\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 204,
+      "text_nfc": "190\n\nMATHEMATICS\n\nFrom the table above, we see that:\n50th observaton is 28\n\n(Why?)\n\n51st observation is 29\nSo,\n\nMedian =\n\n28 + 29\n= 28.5\n2\n\nRemark : The part of Table 13.11 consisting Column 1 and Column 3 is known as\nCumulative Frequency Table. The median marks 28.5 conveys the information that\nabout 50% students obtained marks less than 28.5 and another 50% students obtained\nmarks more than 28.5.\nNow, let us see how to obtain the median of grouped data, through the following\nsituation.\nConsider a grouped frequency distribution of marks obtained, out of 100, by 53\nstudents, in a certain examination, as follows:\nTable 13.12\nMarks\n\nNumber of students\n\n0 - 10\n\n5\n\n10 - 20\n\n3\n\n20 - 30\n\n4\n\n30 - 40\n\n3\n\n40 - 50\n\n3\n\n50 - 60\n\n4\n\n60 - 70\n\n7\n\n70 - 80\n\n9\n\n80 - 90\n\n7\n\n90 - 100\n\n8\n\nFrom the table above, try to answer the following questions:\nHow many students have scored marks less than 10? The answer is clearly 5.\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 205,
+      "text_nfc": "STATISTICS\n\n191\n\nHow many students have scored less than 20 marks? Observe that the number\nof students who have scored less than 20 include the number of students who have\nscored marks from 0 - 10 as well as the number of students who have scored marks\nfrom 10 - 20. So, the total number of students with marks less than 20 is 5 + 3, i.e., 8.\nWe say that the cumulative frequency of the class 10 -20 is 8.\nSimilarly, we can compute the cumulative frequencies of the other classes, i.e.,\nthe number of students with marks less than 30, less than 40, . . ., less than 100. We\ngive them in Table 13.13 given below:\nTable 13.13\nMarks obtained\n\nNumber of students\n(Cumulative frequency)\n\nLess than 10\n\n5\n\nLess than 20\n\n5+3=8\n\nLess than 30\n\n8 + 4 = 12\n\nLess than 40\n\n12 + 3 = 15\n\nLess than 50\n\n15 + 3 = 18\n\nLess than 60\n\n18 + 4 = 22\n\nLess than 70\n\n22 + 7 = 29\n\nLess than 80\n\n29 + 9 = 38\n\nLess than 90\n\n38 + 7 = 45\n\nLess than 100\n\n45 + 8 = 53\n\nThe distribution given above is called the cumulative frequency distribution of\nthe less than type. Here 10, 20, 30, . . . 100, are the upper limits of the respective\nclass intervals.\nWe can similarly make the table for the number of students with scores, more\nthan or equal to 0, more than or equal to 10, more than or equal to 20, and so on. From\nTable 13.12, we observe that all 53 students have scored marks more than or equal to\n0. Since there are 5 students scoring marks in the interval 0 - 10, this means that there\nare 53 – 5 = 48 students getting more than or equal to 10 marks. Continuing in the\nsame manner, we get the number of students scoring 20 or above as 48 – 3 = 45, 30 or\nabove as 45 – 4 = 41, and so on, as shown in Table 13.14.\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 206,
+      "text_nfc": "192\n\nMATHEMATICS\n\nTable 13.14\nMarks obtained\n\nNumber of students\n(Cumulative frequency)\n\nMore than or equal to 0\nMore than or equal to 10\nMore than or equal to 20\nMore than or equal to 30\nMore than or equal to 40\nMore than or equal to 50\nMore than or equal to 60\nMore than or equal to 70\nMore than or equal to 80\nMore than or equal to 90\n\n53\n53 – 5 = 48\n48 – 3 = 45\n45 – 4 = 41\n41 – 3 = 38\n38 – 3 = 35\n35 – 4 = 31\n31 – 7 = 24\n24 – 9 = 15\n15 – 7 = 8\n\nThe table above is called a cumulative frequency distribution of the more\nthan type. Here 0, 10, 20, . . ., 90 give the lower limits of the respective class intervals.\nNow, to find the median of grouped data, we can make use of any of these\ncumulative frequency distributions.\nLet us combine Tables 13.12 and 13.13 to get Table 13.15 given below:\nTable 13.15\nMarks\n\nNumber of students ( f )\n\nCumulative frequency (cf )\n\n0 - 10\n10 - 20\n20 - 30\n30 - 40\n40 - 50\n50 - 60\n60 - 70\n70 - 80\n80 - 90\n90 - 100\n\n5\n3\n4\n3\n3\n4\n7\n9\n7\n8\n\n5\n8\n12\n15\n18\n22\n29\n38\n45\n53\n\nNow in a grouped data, we may not be able to find the middle observation by\nlooking at the cumulative frequencies as the middle observation will be some value in\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 207,
+      "text_nfc": "STATISTICS\n\n193\n\na class interval. It is, therefore, necessary to find the value inside a class that divides\nthe whole distribution into two halves. But which class should this be?\n\nn\n.\n2\nWe now locate the class whose cumulative frequency is greater than (and nearest to)\nn\nn\n This is called the median class. In the distribution above, n = 53. So,\n= 26.5.\n2\n2\nNow 60 – 70 is the class whose cumulative frequency 29 is greater than (and nearest\nn\nto)\n, i.e., 26.5.\n2\nTo find this class, we find the cumulative frequencies of all the classes and\n\nTherefore, 60 – 70 is the median class.\nAfter finding the median class, we use the following formula for calculating the\nmedian.\nn\n\n 2  cf \nMedian = l + \n  h,\n f \n\n\n\nwhere\n\nl = lower limit of median class,\nn = number of observations,\ncf = cumulative frequency of class preceding the median class,\nf = frequency of median class,\nh = class size (assuming class size to be equal).\n\nn\n 26.5, l = 60, cf = 22, f = 7, h = 10\n2\nin the formula above, we get\nSubstituting the values\n\n 26.5  22 \nMedian = 60  \n  10\n7\n\n\n= 60 +\n\n45\n7\n\n= 66.4\nSo, about half the students have scored marks less than 66.4, and the other half have\nscored marks more than 66.4.\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 208,
+      "text_nfc": "194\n\nMATHEMATICS\n\nExample 7 : A survey regarding the heights (in cm) of 51 girls of Class X of a school\nwas conducted and the following data was obtained:\nHeight (in cm)\n\nNumber of girls\n\nLess than 140\n\n4\n\nLess than 145\n\n11\n\nLess than 150\n\n29\n\nLess than 155\n\n40\n\nLess than 160\n\n46\n\nLess than 165\n\n51\n\nFind the median height.\nSolution : To calculate the median height, we need to find the class intervals and their\ncorresponding frequencies.\nThe given distribution being of the less than type, 140, 145, 150, . . ., 165 give the\nupper limits of the corresponding class intervals. So, the classes should be below 140,\n140 - 145, 145 - 150, . . ., 160 - 165. Observe that from the given distribution, we find\nthat there are 4 girls with height less than 140, i.e., the frequency of class interval\nbelow 140 is 4. Now, there are 11 girls with heights less than 145 and 4 girls with\nheight less than 140. Therefore, the number of girls with height in the interval\n140 - 145 is 11 – 4 = 7. Similarly, the frequency of 145 - 150 is 29 – 11 = 18, for\n150 - 155, it is 40 – 29 = 11, and so on. So, our frequency distribution table with the\ngiven cumulative frequencies becomes:\nTable 13.16\nClass intervals\n\nFrequency\n\nCumulative frequency\n\nBelow 140\n140 - 145\n145 - 150\n150 - 155\n155 - 160\n160 - 165\n\n4\n7\n18\n11\n6\n5\n\n4\n11\n29\n40\n46\n51\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 209,
+      "text_nfc": "STATISTICS\n\nNow\n\n195\n\nn = 51. So,\n\nn 51\n= = 25.5 . This observation lies in the class 145 - 150. Then,\n2 2\n\nl (the lower limit) = 145,\ncf (the cumulative frequency of the class preceding 145 - 150) = 11,\nf (the frequency of the median class 145 - 150) = 18,\nh (the class size) = 5.\nn\n\n 2 − cf \n × h , we have\nUsing the formula, Median = l + \nf\n\n\n\n\n\n 25.5 − 11 \nMedian = 145 + \n×5\n 18 \n\n72.5\n= 149.03.\n18\nSo, the median height of the girls is 149.03 cm.\n= 145 +\n\nThis means that the height of about 50% of the girls is less than this height, and\n50% are taller than this height.\nExample 8 : The median of the following data is 525. Find the values of x and y, if the\ntotal frequency is 100.\nClass intervals\n\nFrequency\n\n0 - 100\n100 - 200\n200 - 300\n300 - 400\n400 - 500\n500 - 600\n600 - 700\n700 - 800\n800 - 900\n900 - 1000\n\n2\n5\nx\n12\n17\n20\ny\n9\n7\n4\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 210,
+      "text_nfc": "196\n\nMATHEMATICS\n\nSolution :\nClass intervals\n\nFrequency\n\nCumulative frequency\n\n0 - 100\n\n2\n\n2\n\n100 - 200\n\n5\n\n7\n\n200 - 300\n\nx\n\n7+x\n\n300 - 400\n\n12\n\n19 + x\n\n400 - 500\n\n17\n\n36 + x\n\n500 - 600\n\n20\n\n56 + x\n\n600 - 700\n\ny\n\n56 + x + y\n\n700 - 800\n\n9\n\n65 + x + y\n\n800 - 900\n\n7\n\n72 + x + y\n\n900 - 1000\n\n4\n\n76 + x + y\n\nIt is given that n = 100\nSo,\n\n76 + x + y = 100,\n\ni.e.,\n\nx + y = 24\n\nThe median is 525, which lies in the class 500 – 600\nSo,\n\nl = 500,\n\nf = 20,\n\ncf = 36 + x, h = 100\n\nn\n\n 2  cf \nMedian = l  \n h, we get\n f \n\n\n\nUsing the formula :\n\n 50  36  x \n525 = 500  \n  100\n20\n\n\ni.e.,\n\n525 – 500 = (14 – x) × 5\n\ni.e.,\n\n25 = 70 – 5x\n\ni.e.,\n\n5x = 70 – 25 = 45\n\nSo,\n\nx= 9\nTherefore, from (1), we get\n\ni.e.,\n\n9 + y = 24\ny = 15\n\nReprint 2026-27\n\n(1)",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 211,
+      "text_nfc": "STATISTICS\n\n197\n\nNow, that you have studied about all the three measures of central tendency, let\nus discuss which measure would be best suited for a particular requirement.\nThe mean is the most frequently used measure of central tendency because it\ntakes into account all the observations, and lies between the extremes, i.e., the largest\nand the smallest observations of the entire data. It also enables us to compare two or\nmore distributions. For example, by comparing the average (mean) results of students\nof different schools of a particular examination, we can conclude which school has a\nbetter performance.\nHowever, extreme values in the data affect the mean. For example, the mean of\nclasses having frequencies more or less the same is a good representative of the data.\nBut, if one class has frequency, say 2, and the five others have frequency 20, 25, 20,\n21, 18, then the mean will certainly not reflect the way the data behaves. So, in such\ncases, the mean is not a good representative of the data.\nIn problems where individual observations are not important, and we wish to find\nout a ‘typical’ observation, the median is more appropriate, e.g., finding the typical\nproductivity rate of workers, average wage in a country, etc. These are situations\nwhere extreme values may be there. So, rather than the mean, we take the median as\na better measure of central tendency.\nIn situations which require establishing the most frequent value or most popular\nitem, the mode is the best choice, e.g., to find the most popular T.V. programme being\nwatched, the consumer item in greatest demand, the colour of the vehicle used by\nmost of the people, etc.\nRemarks :\n1. There is a empirical relationship between the three measures of central tendency :\n3 Median = Mode + 2 Mean\n2. The median of grouped data with unequal class sizes can also be calculated. However,\nwe shall not discuss it here.\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 212,
+      "text_nfc": "198\n\nMATHEMATICS\n\nEXERCISE 13.3\n1. The following frequency distribution gives the monthly consumption of electricity of\n68 consumers of a locality. Find the median, mean and mode of the data and compare\nthem.\nMonthly consumption (in units)\n\nNumber of consumers\n\n65 - 85\n\n4\n\n85 - 105\n\n5\n\n105 - 125\n\n13\n\n125 - 145\n\n20\n\n145 - 165\n\n14\n\n165 - 185\n\n8\n\n185 - 205\n\n4\n\n2. If the median of the distribution given below is 28.5, find the values of x and y.\nClass interval\n\nFrequency\n\n0 - 10\n\n5\n\n10 - 20\n\nx\n\n20 - 30\n\n20\n\n30 - 40\n\n15\n\n40 - 50\n\ny\n\n50 - 60\n\n5\n\nTotal\n\n60\n\n3. A life insurance agent found the following data for distribution of ages of 100 policy\nholders. Calculate the median age, if policies are given only to persons having age 18\nyears onwards but less than 60 year.\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 213,
+      "text_nfc": "STATISTICS\n\n199\nAge (in years)\n\nNumber of policy holders\n\nBelow 20\n\n2\n\nBelow 25\n\n6\n\nBelow 30\n\n24\n\nBelow 35\n\n45\n\nBelow 40\n\n78\n\nBelow 45\n\n89\n\nBelow 50\n\n92\n\nBelow 55\n\n98\n\nBelow 60\n\n100\n\n4. The lengths of 40 leaves of a plant are measured correct to the nearest millimetre, and\nthe data obtained is represented in the following table :\nLength (in mm)\n\nNumber of leaves\n\n118 - 126\n\n3\n\n127 - 135\n\n5\n\n136 - 144\n\n9\n\n145 - 153\n\n12\n\n154 - 162\n\n5\n\n163 - 171\n\n4\n\n172 - 180\n\n2\n\nFind the median length of the leaves.\n(Hint : The data needs to be converted to continuous classes for finding the median,\nsince the formula assumes continuous classes. The classes then change to\n117.5 - 126.5, 126.5 - 135.5, . . ., 171.5 - 180.5.)\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 214,
+      "text_nfc": "200\n\nMATHEMATICS\n\n5. The following table gives the distribution of the life time of 400 neon lamps :\nLife time (in hours)\n\nNumber of lamps\n\n1500 - 2000\n\n14\n\n2000 - 2500\n\n56\n\n2500 - 3000\n\n60\n\n3000 - 3500\n\n86\n\n3500 - 4000\n\n74\n\n4000 - 4500\n\n62\n\n4500 - 5000\n\n48\n\nFind the median life time of a lamp.\n6. 100 surnames were randomly picked up from a local telephone directory and the\nfrequency distribution of the number of letters in the English alphabets in the surnames\nwas obtained as follows:\nNumber of letters\n\n1-4\n\n4-7\n\n7 - 10\n\n10 - 13\n\n13 - 16\n\n16 - 19\n\nNumber of surnames\n\n6\n\n30\n\n40\n\n16\n\n4\n\n4\n\nDetermine the median number of letters in the surnames. Find the mean number of\nletters in the surnames? Also, find the modal size of the surnames.\n7. The distribution below gives the weights of 30 students of a class. Find the median\nweight of the students.\nWeight (in kg)\nNumber of students\n\n40 - 45 45 - 50 50 - 55 55 - 60 60 - 65 65 - 70 70 - 75\n2\n\n3\n\n8\n\n13.5 Summary\nIn this chapter, you have studied the following points:\n1. The mean for grouped data can be found by :\n(i) the direct method : x =\n\nΣfi xi\nΣfi\n\n(ii) the assumed mean method : x = a +\n\nΣ f i di\nΣf i\n\nReprint 2026-27\n\n6\n\n6\n\n3\n\n2",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 215,
+      "text_nfc": "STATISTICS\n\n201\n\n f u \n(iii) the step deviation method : x  a   i i   h ,\n fi \n\nwith the assumption that the frequency of a class is centred at its mid-point, called its\nclass mark.\n2. The mode for grouped data can be found by using the formula:\n\n\n\nf1  f 0\nMode = l  \nh\n 2 f1  f 0  f 2 \nwhere symbols have their usual meanings.\n3. The cumulative frequency of a class is the frequency obtained by adding the frequencies\nof all the classes preceding the given class.\n4. The median for grouped data is formed by using the formula:\n\nn\n\n 2  cf \nMedian = l  \n h,\nf\n\n\n\n\nwhere symbols have their usual meanings.\n\nA NOTE TO THE READER\nFor calculating mode and median for grouped data, it should be\nensured that the class intervals are continuous before applying the\nformulae. Same condition also apply for construction of an ogive.\nFurther, in case of ogives, the scale may not be the same on both the axes.\n\nReprint 2026-27",
+      "extraction_method": "pdf_text",
+      "legacy_font_detected": false,
+      "ocr_confidence": 1.0,
+      "review_status": "verified",
+      "chapter_no": 13
+    },
+    {
+      "page_no": 216,
       "text_nfc": "202\n\nMATHEMATICS\n\nPROBABILITY\n\n14\n\nThe theory of probabilities and the theory of errors now constitute\na formidable body of great mathematical interest and of great\npractical importance.\n– R.S. Woodward\n\n14.1 Probability — A Theoretical Approach\nLet us consider the following situation :\nSuppose a coin is tossed at random.\nWhen we speak of a coin, we assume it to be ‘fair’, that is, it is symmetrical so\nthat there is no reason for it to come down more often on one side than the other.\nWe call this property of the coin as being ‘unbiased’. By the phrase ‘random toss’,\nwe mean that the coin is allowed to fall freely without any bias or interference.\nWe know, in advance, that the coin can only land in one of two possible ways —\neither head up or tail up (we dismiss the possibility of its ‘landing’ on its edge, which\nmay be possible, for example, if it falls on sand). We can reasonably assume that each\noutcome, head or tail, is as likely to occur as the other. We refer to this by saying that\nthe outcomes head and tail, are equally likely.\nFor another example of equally likely outcomes, suppose we throw a die\nonce. For us, a die will always mean a fair die. What are the possible outcomes?\nThey are 1, 2, 3, 4, 5, 6. Each number has the same possibility of showing up. So\nthe equally likely outcomes of throwing a die are 1, 2, 3, 4, 5 and 6.\n\nReprint 2026-27",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,
@@ -1788,7 +2075,7 @@
       "chapter_no": 14
     },
     {
-      "page_no": 186,
+      "page_no": 217,
       "text_nfc": "PROBABILITY\n\n203\n\nAre the outcomes of every experiment equally likely? Let us see.\nSuppose that a bag contains 4 red balls and 1 blue ball, and you draw a ball\nwithout looking into the bag. What are the outcomes? Are the outcomes — a red ball\nand a blue ball equally likely? Since there are 4 red balls and only one blue ball, you\nwould agree that you are more likely to get a red ball than a blue ball. So, the outcomes\n(a red ball or a blue ball) are not equally likely. However, the outcome of drawing a\nball of any colour from the bag is equally likely. So, all experiments do not necessarily\nhave equally likely outcomes.\nHowever, in this chapter, from now on, we will assume that all the experiments\nhave equally likely outcomes.\nIn Class IX, we defined the experimental or empirical probability P(E) of an\nevent E as\n\nNumber of trials in which the event happened\nTotal number of trials\nThe empirical interpretation of probability can be applied to every event associated\nwith an experiment which can be repeated a large number of times. The requirement\nof repeating an experiment has some limitations, as it may be very expensive or\nunfeasible in many situations. Of course, it worked well in coin tossing or die throwing\nexperiments. But how about repeating the experiment of launching a satellite in order\nto compute the empirical probability of its failure during launching, or the repetition of\nthe phenomenon of an earthquake to compute the empirical probability of a multistoreyed building getting destroyed in an earthquake?\nP(E) =\n\nIn experiments where we are prepared to make certain assumptions, the repetition\nof an experiment can be avoided, as the assumptions help in directly calculating the\nexact (theoretical) probability. The assumption of equally likely outcomes (which is\nvalid in many experiments, as in the two examples above, of a coin and of a die) is one\nsuch assumption that leads us to the following definition of probability of an event.\nThe theoretical probability (also called classical probability) of an event E,\nwritten as P(E), is defined as\nP(E) =\n\nNumber of outcomes favourable to E\n,\nNumber of all possible outcomes of the experiment\n\nwhere we assume that the outcomes of the experiment are equally likely.\nWe will briefly refer to theoretical probability as probability.\nThis definition of probability was given by Pierre Simon Laplace in 1795.\n\nReprint 2026-27",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,
@@ -1797,7 +2084,7 @@
       "chapter_no": 14
     },
     {
-      "page_no": 187,
+      "page_no": 218,
       "text_nfc": "204\n\nMATHEMATICS\n\nProbability theory had its origin in the 16th century when\nan Italian physician and mathematician J.Cardan wrote the\nfirst book on the subject, The Book on Games of Chance.\nSince its inception, the study of probability has attracted\nthe attention of great mathematicians. James Bernoulli\n(1654 – 1705), A. de Moivre (1667 – 1754), and\nPierre Simon Laplace are among those who made significant\ncontributions to this field. Laplace’s Theorie Analytique\ndes Probabilités, 1812, is considered to be the greatest\ncontribution by a single person to the theory of probability. Pierre Simon Laplace\n(1749 – 1827)\nIn recent years, probability has been used extensively in\nmany areas such as biology, economics, genetics, physics,\nsociology etc.\nLet us find the probability for some of the events associated with experiments\nwhere the equally likely assumption holds.\nExample 1 : Find the probability of getting a head when a coin is tossed once. Also\nfind the probability of getting a tail.\nSolution : In the experiment of tossing a coin once, the number of possible outcomes\nis two — Head (H) and Tail (T). Let E be the event ‘getting a head’. The number of\noutcomes favourable to E, (i.e., of getting a head) is 1. Therefore,\nP(E) = P (head) =\n\n1\nNumber of outcomes favourable to E\n=\n2\nNumber of all possible outcomes\n\nSimilarly, if F is the event ‘getting a tail’, then\n1\n(Why ?)\nP(F) = P(tail) =\n2\nExample 2 : A bag contains a red ball, a blue ball and a yellow ball, all the balls being\nof the same size. Kritika takes out a ball from the bag without looking into it. What is\nthe probability that she takes out the\n(i) yellow ball?\n\n(ii) red ball?\n\n(iii) blue ball?\n\nSolution : Kritika takes out a ball from the bag without looking into it. So, it is equally\nlikely that she takes out any one of them.\n\nReprint 2026-27",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,
@@ -1806,7 +2093,7 @@
       "chapter_no": 14
     },
     {
-      "page_no": 188,
+      "page_no": 219,
       "text_nfc": "PROBABILITY\n\n205\n\nLet Y be the event ‘the ball taken out is yellow’, B be the event ‘the ball taken\nout is blue’, and R be the event ‘the ball taken out is red’.\nNow, the number of possible outcomes = 3.\n(i) The number of outcomes favourable to the event Y = 1.\nSo,\nSimilarly,\n\n1\n3\n1\n1\n(ii) P(R) =\nand (iii) P(B) = \n3\n3\nP(Y) =\n\nRemarks :\n1. An event having only one outcome of the experiment is called an elementary\nevent. In Example 1, both the events E and F are elementary events. Similarly, in\nExample 2, all the three events, Y, B and R are elementary events.\n2. In Example 1, we note that : P(E) + P(F) = 1\nIn Example 2, we note that : P(Y) + P(R) + P(B) = 1\nObserve that the sum of the probabilities of all the elementary events of\nan experiment is 1. This is true in general also.\nExample 3 : Suppose we throw a die once. (i) What is the probability of getting a\nnumber greater than 4 ? (ii) What is the probability of getting a number less than or\nequal to 4 ?\nSolution : (i) Here, let E be the event ‘getting a number greater than 4’. The number\nof possible outcomes is six : 1, 2, 3, 4, 5 and 6, and the outcomes favourable to E are 5\nand 6. Therefore, the number of outcomes favourable to E is 2. So,\n\n2\n1\n=\n6\n3\n(ii) Let F be the event ‘getting a number less than or equal to 4’.\nP(E) = P(number greater than 4) =\n\nNumber of possible outcomes = 6\nOutcomes favourable to the event F are 1, 2, 3, 4.\nSo, the number of outcomes favourable to F is 4.\nTherefore,\n\nP(F) =\n\n4\n2\n=\n6\n3\n\nReprint 2026-27",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,
@@ -1815,7 +2102,7 @@
       "chapter_no": 14
     },
     {
-      "page_no": 189,
+      "page_no": 220,
       "text_nfc": "206\n\nMATHEMATICS\n\nAre the events E and F in the example above elementary events? No, they are\nnot because the event E has 2 outcomes and the event F has 4 outcomes.\nRemarks : From Example 1, we note that\n\n1 1\n 1\n2 2\nwhere E is the event ‘getting a head’ and F is the event ‘getting a tail’.\nP(E) + P(F) =\n\n(1)\n\nFrom (i) and (ii) of Example 3, we also get\nP(E) + P(F) =\n\n1 2\n 1\n3 3\n\n(2)\n\nwhere E is the event ‘getting a number >4’ and F is the event ‘getting a number  4’.\nNote that getting a number not greater than 4 is same as getting a number less\nthan or equal to 4, and vice versa.\nIn (1) and (2) above, is F not the same as ‘not E’? Yes, it is. We denote the event\n‘not E’ by E .\nSo,\nP(E) + P(not E) = 1\ni.e.,\n\nP(E) + P( E ) = 1,\n\nwhich gives us P( E ) = 1 – P(E).\n\nIn general, it is true that for an event E,\nP( E ) = 1 – P(E)\nThe event E , representing ‘not E’, is called the complement of the event E.\nWe also say that E and E are complementary events.\nBefore proceeding further, let us try to find the answers to the following questions:\n(i) What is the probability of getting a number 8 in a single throw of a die?\n(ii) What is the probability of getting a number less than 7 in a single throw of a die?\nLet us answer (i) :\nWe know that there are only six possible outcomes in a single throw of a die. These\noutcomes are 1, 2, 3, 4, 5 and 6. Since no face of the die is marked 8, so there is no\noutcome favourable to 8, i.e., the number of such outcomes is zero. In other words,\ngetting 8 in a single throw of a die, is impossible.\nSo,\n\nP(getting 8) =\n\n0\n=0\n6\n\nReprint 2026-27",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,
@@ -1824,7 +2111,7 @@
       "chapter_no": 14
     },
     {
-      "page_no": 190,
+      "page_no": 221,
       "text_nfc": "PROBABILITY\n\n207\n\nThat is, the probability of an event which is impossible to occur is 0. Such an\nevent is called an impossible event.\nLet us answer (ii) :\nSince every face of a die is marked with a number less than 7, it is sure that we\nwill always get a number less than 7 when it is thrown once. So, the number of\nfavourable outcomes is the same as the number of all possible outcomes, which is 6.\nTherefore,\n\nP(E) = P(getting a number less than 7) =\n\n6\n=1\n6\n\nSo, the probability of an event which is sure (or certain) to occur is 1. Such an event\nis called a sure event or a certain event.\nNote : From the definition of the probability P(E), we see that the numerator (number\nof outcomes favourable to the event E) is always less than or equal to the denominator\n(the number of all possible outcomes). Therefore,\n0  P(E)  1\nNow, let us take an example related to playing cards. Have you seen a deck of\nplaying cards? It consists of 52 cards which are divided into 4 suits of 13 cards each—\nspades (), hearts (), diamonds () and clubs (). Clubs and spades are of black\ncolour, while hearts and diamonds are of red colour. The cards in each suit are ace,\nking, queen, jack, 10, 9, 8, 7, 6, 5, 4, 3 and 2. Kings, queens and jacks are called face\ncards.\nExample 4 : One card is drawn from a well-shuffled deck of 52 cards. Calculate the\nprobability that the card will\n(i) be an ace,\n(ii) not be an ace.\nSolution : Well-shuffling ensures equally likely outcomes.\n(i) There are 4 aces in a deck. Let E be the event ‘the card is an ace’.\nThe number of outcomes favourable to E = 4\nThe number of possible outcomes = 52\n\n(Why ?)\n\n4\n1\n\n52 13\n(ii) Let F be the event ‘card drawn is not an ace’.\nTherefore,\n\nP(E) =\n\nThe number of outcomes favourable to the event F = 52 – 4 = 48 (Why?)\n\nReprint 2026-27",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,
@@ -1833,7 +2120,7 @@
       "chapter_no": 14
     },
     {
-      "page_no": 191,
+      "page_no": 222,
       "text_nfc": "208\n\nMATHEMATICS\n\nThe number of possible outcomes = 52\nTherefore,\n\nP(F) =\n\n48 12\n\n52 13\n\nRemark : Note that F is nothing but E . Therefore, we can also calculate P(F) as\nfollows: P(F) = P( E ) = 1 – P(E) = 1 \n\n1 12\n \n13 13\n\nExample 5 : Two players, Sangeeta and Reshma, play a tennis match. It is known\nthat the probability of Sangeeta winning the match is 0.62. What is the probability of\nReshma winning the match?\nSolution : Let S and R denote the events that Sangeeta wins the match and Reshma\nwins the match, respectively.\nThe probability of Sangeeta’s winning = P(S) = 0.62 (given)\nThe probability of Reshma’s winning = P(R) = 1 – P(S)\n[As the events R and S are complementary]\n= 1 – 0.62 = 0.38\nExample 6 : Savita and Hamida are friends. What is the probability that both will\nhave (i) different birthdays? (ii) the same birthday? (ignoring a leap year).\nSolution : Out of the two friends, one girl, say, Savita’s birthday can be any day of the\nyear. Now, Hamida’s birthday can also be any day of 365 days in the year.\nWe assume that these 365 outcomes are equally likely.\n(i) If Hamida’s birthday is different from Savita’s, the number of favourable outcomes\nfor her birthday is 365 – 1 = 364\nSo, P (Hamida’s birthday is different from Savita’s birthday) =\n\n364\n365\n\n(ii) P(Savita and Hamida have the same birthday)\n= 1 – P (both have different birthdays)\n= 1\n=\n\n364\n365\n\n1\n365\n\nReprint 2026-27\n\n[Using P( E ) = 1 – P(E)]",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,
@@ -1842,7 +2129,7 @@
       "chapter_no": 14
     },
     {
-      "page_no": 192,
+      "page_no": 223,
       "text_nfc": "PROBABILITY\n\n209\n\nExample 7 : There are 40 students in Class X of a school of whom 25 are girls and 15\nare boys. The class teacher has to select one student as a class representative. She\nwrites the name of each student on a separate card, the cards being identical. Then\nshe puts cards in a bag and stirs them thoroughly. She then draws one card from the\nbag. What is the probability that the name written on the card is the name of (i) a girl?\n(ii) a boy?\nSolution : There are 40 students, and only one name card has to be chosen.\n(i) The number of all possible outcomes is 40\nThe number of outcomes favourable for a card with the name of a girl = 25 (Why?)\n\n25 5\n\n40 8\n(ii) The number of outcomes favourable for a card with the name of a boy = 15 (Why?)\nTherefore, P (card with name of a girl) = P(Girl) =\n\nTherefore, P(card with name of a boy) = P(Boy) =\n\n15 3\n\n40 8\n\nNote : We can also determine P(Boy), by taking\nP(Boy) = 1 – P(not Boy) = 1 – P(Girl) = 1 \n\n5 3\n\n8 8\n\nExample 8 : A box contains 3 blue, 2 white, and 4 red marbles. If a marble is drawn\nat random from the box, what is the probability that it will be\n(i) white?\n\n(ii) blue?\n\n(iii) red?\n\nSolution : Saying that a marble is drawn at random is a short way of saying that all the\nmarbles are equally likely to be drawn. Therefore, the\nnumber of possible outcomes = 3 +2 + 4 = 9\n\n(Why?)\n\nLet W denote the event ‘the marble is white’, B denote the event ‘the marble is blue’\nand R denote the event ‘marble is red’.\n(i) The number of outcomes favourable to the event W = 2\nSo,\nSimilarly,\n\nP(W) =\n(ii) P(B) =\n\n2\n9\n3\n1\n=\n9\n3\n\nand\n\n(iii) P(R) =\n\nNote that P(W) + P(B) + P(R) = 1.\n\nReprint 2026-27\n\n4\n9",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,
@@ -1851,7 +2138,7 @@
       "chapter_no": 14
     },
     {
-      "page_no": 193,
+      "page_no": 224,
       "text_nfc": "210\n\nMATHEMATICS\n\nExample 9 : Harpreet tosses two different coins simultaneously (say, one is of ` 1\nand other of ` 2). What is the probability that she gets at least one head?\nSolution : We write H for ‘head’ and T for ‘tail’. When two coins are tossed\nsimultaneously, the possible outcomes are (H, H), (H, T), (T, H), (T, T), which are all\nequally likely. Here (H, H) means head up on the first coin (say on ` 1) and head up\non the second coin (` 2). Similarly (H, T) means head up on the first coin and tail up on\nthe second coin and so on.\nThe outcomes favourable to the event E, ‘at least one head’ are (H, H), (H, T)\nand (T, H). (Why?)\nSo, the number of outcomes favourable to E is 3.\nTherefore,\n\nP(E) =\n\n3\n4\n\ni.e., the probability that Harpreet gets at least one head is\n\n3\n\n4\n\nNote : You can also find P(E) as follows:\n\n1\n\n1 3\n\n Since P(E) = P(no head) = \n4\n\n4 4\nDid you observe that in all the examples discussed so far, the number of possible\noutcomes in each experiment was finite? If not, check it now.\nP (E) = 1 – P(E) = 1 –\n\nThere are many experiments in which the outcome is any number between two\ngiven numbers, or in which the outcome is every point within a circle or rectangle, etc.\nCan you now count the number of all possible outcomes? As you know, this is not\npossible since there are infinitely many numbers between two given numbers, or there\nare infinitely many points within a circle. So, the definition of (theoretical) probability\nwhich you have learnt so far cannot be applied in the present form. What is the way\nout? To answer this, let us consider the following example :\nExample 10* : In a musical chair game, the person playing the music has been\nadvised to stop playing the music at any time within 2 minutes after she starts\nplaying. What is the probability that the music will stop within the first half-minute\nafter starting?\nSolution : Here the possible outcomes are all the numbers between 0 and 2. This is\nthe portion of the number line from 0 to 2 (see Fig. 14.1).\nFig. 14.1\n* Not from the examination point of view.\n\nReprint 2026-27",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,
@@ -1860,7 +2147,7 @@
       "chapter_no": 14
     },
     {
-      "page_no": 194,
+      "page_no": 225,
       "text_nfc": "PROBABILITY\n\n211\n\nLet E be the event that ‘the music is stopped within the first half-minute’.\nThe outcomes favourable to E are points on the number line from 0 to\n\n1\n.\n2\n\n1\n1\nis .\n2\n2\nSince all the outcomes are equally likely, we can argue that, of the total distance\n\nThe distance from 0 to 2 is 2, while the distance from 0 to\n\nof 2, the distance favourable to the event E is\n\nSo,\n\n1\n.\n2\n\n1\nDistance favourable to the event E\n2 1\n=\nP(E) =\n2 4\nTotal distance in which outcomes can lie\n\nCan we now extend the idea of Example 10 for finding the probability as the ratio of\nthe favourable area to the total area?\nExample 11* : A missing helicopter is reported to have crashed somewhere in the\nrectangular region shown in Fig. 14.2. What is the probability that it crashed inside the\nlake shown in the figure?\n\nFig. 14.2\nSolution : The helicopter is equally likely to crash anywhere in the region.\nArea of the entire region where the helicopter can crash\n= (4.5 × 9) km2 = 40.5 km2\n* Not from the examination point of view.\n\nReprint 2026-27",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,
@@ -1869,7 +2156,7 @@
       "chapter_no": 14
     },
     {
-      "page_no": 195,
+      "page_no": 226,
       "text_nfc": "212\n\nMATHEMATICS\n\nArea of the lake = (2.5 × 3) km2 = 7.5 km2\nTherefore, P (helicopter crashed in the lake) =\n\n7.5\n5\n\n\n\n40.5 405 27\n\nExample 12 : A carton consists of 100 shirts of which 88 are good, 8 have minor\ndefects and 4 have major defects. Jimmy, a trader, will only accept the shirts which\nare good, but Sujatha, another trader, will only reject the shirts which have major\ndefects. One shirt is drawn at random from the carton. What is the probability that\n(i) it is acceptable to Jimmy?\n(ii) it is acceptable to Sujatha?\nSolution : One shirt is drawn at random from the carton of 100 shirts. Therefore,\nthere are 100 equally likely outcomes.\n(i) The number of outcomes favourable (i.e., acceptable) to Jimmy = 88 (Why?)\nTherefore, P (shirt is acceptable to Jimmy) =\n\n88\n 0.88\n100\n\n(ii) The number of outcomes favourable to Sujatha = 88 + 8 = 96\nSo, P (shirt is acceptable to Sujatha) =\n\n(Why?)\n\n96\n 0.96\n100\n\nExample 13 : Two dice, one blue and one grey, are thrown at the same time. Write\ndown all the possible outcomes. What is the probability that the sum of the two numbers\nappearing on the top of the dice is\n(i) 8?\n\n(ii) 13?\n\n(iii) less than or equal to 12?\n\nSolution : When the blue die shows ‘1’, the grey die could show any one of the\nnumbers 1, 2, 3, 4, 5, 6. The same is true when the blue die shows ‘2’, ‘3’, ‘4’, ‘5’ or\n‘6’. The possible outcomes of the experiment are listed in the table below; the first\nnumber in each ordered pair is the number appearing on the blue die and the second\nnumber is that on the grey die.\n\nReprint 2026-27",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,
@@ -1878,7 +2165,7 @@
       "chapter_no": 14
     },
     {
-      "page_no": 196,
+      "page_no": 227,
       "text_nfc": "PROBABILITY\n\n213\n\n1\n\n2\n\n3\n\n4\n\n5\n\n6\n\n1\n\n(1, 1)\n\n(1, 2)\n\n(1, 3)\n\n(1, 4)\n\n(1, 5)\n\n(1, 6)\n\n2\n\n(2, 1)\n\n(2, 2)\n\n(2, 3)\n\n(2, 4)\n\n(2, 5)\n\n(2, 6)\n\n3\n\n(3, 1)\n\n(3, 2)\n\n(3, 3)\n\n(3, 4)\n\n(3, 5)\n\n(3, 6)\n\n4\n\n(4, 1)\n\n(4, 2)\n\n(4, 3)\n\n(4, 4)\n\n(4, 5)\n\n(4, 6)\n\n5\n\n(5, 1)\n\n(5, 2)\n\n(5, 3)\n\n(5, 4)\n\n(5, 5)\n\n(5, 6)\n\n6\n\n(6, 1)\n\n(6, 2)\n\n(6, 3)\n\n(6, 4)\n\n(6, 5)\n\n(6, 6)\n\nFig. 14.3\nNote that the pair (1, 4) is different from (4, 1). (Why?)\nSo, the number of possible outcomes = 6 × 6 = 36.\n(i) The outcomes favourable to the event ‘the sum of the two numbers is 8’ denoted\nby E, are: (2, 6), (3, 5), (4, 4), (5, 3), (6, 2) (see Fig. 14.3)\ni.e., the number of outcomes favourable to E = 5.\nHence,\n\nP(E) =\n\n5\n36\n\n(ii) As you can see from Fig. 14.3, there is no outcome favourable to the event F,\n‘the sum of two numbers is 13’.\nSo,\n\nP(F) =\n\n0\n0\n36\n\n(iii) As you can see from Fig. 14.3, all the outcomes are favourable to the event G,\n‘sum of two numbers £ 12’.\nSo,\n\nP(G) =\n\n36\n1\n36\n\nReprint 2026-27",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,
@@ -1887,7 +2174,7 @@
       "chapter_no": 14
     },
     {
-      "page_no": 197,
+      "page_no": 228,
       "text_nfc": "214\n\nMATHEMATICS\n\nEXERCISE 14.1\n1. Complete the following statements:\n.\n\n(i) Probability of an event E + Probability of the event ‘not E’ =\n(ii) The probability of an event that cannot happen is\ncalled\n.\n\n. Such an event is\n\n(iii) The probability of an event that is certain to happen is\nis called\n.\n\n. Such an event\n\n(iv) The sum of the probabilities of all the elementary events of an experiment is\n.\n(v) The probability of an event is greater than or equal to\nequal to\n.\n\nand less than or\n\n2. Which of the following experiments have equally likely outcomes? Explain.\n(i) A driver attempts to start a car. The car starts or does not start.\n(ii) A player attempts to shoot a basketball. She/he shoots or misses the shot.\n(iii) A trial is made to answer a true-false question. The answer is right or wrong.\n(iv) A baby is born. It is a boy or a girl.\n3. Why is tossing a coin considered to be a fair way of deciding which team should get the\nball at the beginning of a football game?\n4. Which of the following cannot be the probability of an event?\n(A)\n\n2\n3\n\n(B) –1.5\n\n(C) 15%\n\n(D) 0.7\n\n5. If P(E) = 0.05, what is the probability of ‘not E’?\n6. A bag contains lemon flavoured candies only. Malini takes out one candy without\nlooking into the bag. What is the probability that she takes out\n(i) an orange flavoured candy?\n(ii) a lemon flavoured candy?\n7. It is given that in a group of 3 students, the probability of 2 students not having the\nsame birthday is 0.992. What is the probability that the 2 students have the same\nbirthday?\n8. A bag contains 3 red balls and 5 black balls. A ball is drawn at random from the bag.\nWhat is the probability that the ball drawn is (i) red ? (ii) not red?\n9. A box contains 5 red marbles, 8 white marbles and 4 green marbles. One marble is taken\nout of the box at random. What is the probability that the marble taken out will be\n(i) red ? (ii) white ? (iii) not green?\n\nReprint 2026-27",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,
@@ -1896,7 +2183,7 @@
       "chapter_no": 14
     },
     {
-      "page_no": 198,
+      "page_no": 229,
       "text_nfc": "PROBABILITY\n\n215\n\n10. A piggy bank contains hundred 50p coins, fifty ` 1 coins, twenty ` 2 coins and ten ` 5\ncoins. If it is equally likely that one of the coins will fall out when the bank is turned\nupside down, what is the probability that the coin (i) will be a 50 p coin ? (ii) will not be\na ` 5 coin?\n11. Gopi buys a fish from a shop for his aquarium. The\nshopkeeper takes out one fish at random from a\ntank containing 5 male fish and 8 female fish (see\nFig. 14.4). What is the probability that the fish taken\nout is a male fish?\n12. A game of chance consists of spinning an arrow\nwhich comes to rest pointing at one of the numbers\n1, 2, 3, 4, 5, 6, 7, 8 (see Fig. 14.5 ), and these are equally\nlikely outcomes. What is the probability that it will\npoint at\n(i) 8 ?\n(ii) an odd number?\n(iii) a number greater than 2?\n(iv) a number less than 9?\n13. A die is thrown once. Find the probability of getting\n(i) a prime number;\n(ii) a number lying between 2 and 6;\n\nFig. 14.4\n\nFig. 14.5\n(iii) an odd number.\n\n14. One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting\n(i) a king of red colour\n(ii) a face card\n(iii) a red face card\n(iv) the jack of hearts\n(v) a spade\n(vi) the queen of diamonds\n15. Five cards—the ten, jack, queen, king and ace of diamonds, are well-shuffled with their\nface downwards. One card is then picked up at random.\n(i) What is the probability that the card is the queen?\n(ii) If the queen is drawn and put aside, what is the probability that the second card\npicked up is (a) an ace? (b) a queen?\n16. 12 defective pens are accidentally mixed with 132 good ones. It is not possible to just\nlook at a pen and tell whether or not it is defective. One pen is taken out at random from\nthis lot. Determine the probability that the pen taken out is a good one.\n17. (i) A lot of 20 bulbs contain 4 defective ones. One bulb is drawn at random from the lot.\nWhat is the probability that this bulb is defective?\n(ii) Suppose the bulb drawn in (i) is not defective and is not replaced. Now one bulb\nis drawn at random from the rest. What is the probability that this bulb is not\ndefective ?\n18. A box contains 90 discs which are numbered from 1 to 90. If one disc is drawn at random\nfrom the box, find the probability that it bears (i) a two-digit number (ii) a perfect\nsquare number (iii) a number divisible by 5.\n\nReprint 2026-27",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,
@@ -1905,7 +2192,7 @@
       "chapter_no": 14
     },
     {
-      "page_no": 199,
+      "page_no": 230,
       "text_nfc": "216\n\nMATHEMATICS\n\n19. A child has a die whose six faces show the letters as given below:\nA\n\nB\n\nC\n\nD\n\nE\n\nA\n\nThe die is thrown once. What is the probability of getting\n\n(i) A?\n\n(ii) D?\n\n20*. Suppose you drop a die at random on the rectangular region shown in Fig. 14.6. What is\nthe probability that it will land inside the circle with diameter 1m?\n3m\n\n2m\n\nFig. 14.6\n21. A lot consists of 144 ball pens of which 20 are defective and the others are good. Nuri\nwill buy a pen if it is good, but will not buy if it is defective. The shopkeeper draws one\npen at random and gives it to her. What is the probability that\n(i) She will buy it ?\n(ii) She will not buy it ?\n22. Refer to Example 13. (i) Complete the following table:\nEvent :\n‘Sum on 2 dice’\nProbability\n\n2\n\n3\n\n4\n\n5\n\n6\n\n1\n36\n\n7\n\n8\n\n9\n\n10\n\n5\n36\n\n11\n\n12\n1\n36\n\n(ii) A student argues that ‘there are 11 possible outcomes 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 and\n1\n12. Therefore, each of them has a probability\n. Do you agree with this argument?\n11\nJustify your answer.\n23. A game consists of tossing a one rupee coin 3 times and noting its outcome each time.\nHanif wins if all the tosses give the same result i.e., three heads or three tails, and loses\notherwise. Calculate the probability that Hanif will lose the game.\n24. A die is thrown twice. What is the probability that\n(i) 5 will not come up either time?\n(ii) 5 will come up at least once?\n[Hint : Throwing a die twice and throwing two dice simultaneously are treated as the\nsame experiment]\n* Not from the examination point of view.\n\nReprint 2026-27",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,
@@ -1914,7 +2201,7 @@
       "chapter_no": 14
     },
     {
-      "page_no": 200,
+      "page_no": 231,
       "text_nfc": "PROBABILITY\n\n217\n\n25. Which of the following arguments are correct and which are not correct? Give reasons\nfor your answer.\n(i) If two coins are tossed simultaneously there are three possible outcomes —two\nheads, two tails or one of each. Therefore, for each of these outcomes, the\n1\nprobability is \n3\n(ii) If a die is thrown, there are two possible outcomes— an odd number or an even\n1\nnumber. Therefore, the probability of getting an odd number is .\n2\n\n14.2 Summary\nIn this chapter, you have studied the following points :\n1. The theoretical (classical) probability of an event E, written as P(E), is defined as\n\nP (E) =\n\nNumber of outcomes favourable to E\nNumber of all possible outcomes of the experiment\n\nwhere we assume that the outcomes of the experiment are equally likely.\n2. The probability of a sure event (or certain event) is 1.\n3. The probability of an impossible event is 0.\n4. The probability of an event E is a number P(E) such that\n0  P (E)  1\n5. An event having only one outcome is called an elementary event. The sum of the\nprobabilities of all the elementary events of an experiment is 1.\n6. For any event E, P (E) + P ( E ) = 1, where E stands for ‘not E’. E and E are called\ncomplementary events.\n\nA NOTE TO THE READER\nThe experimental or empirical probability of an event is based on\nwhat has actually happened while the theoretical probability of the\nevent attempts to predict what will happen on the basis of certain\nassumptions. As the number of trials in an experiment, go on\nincreasing we may expect the experimental and theoretical\nprobabilities to be nearly the same.\n\nReprint 2026-27",
       "extraction_method": "pdf_text",
       "legacy_font_detected": false,

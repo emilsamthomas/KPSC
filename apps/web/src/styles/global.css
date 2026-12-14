@@ -445,6 +445,13 @@ footer.site-footer {
 .omr-pill-ans { background: #dcfce7; border-color: #16a34a; color: #166534; }
 .omr-pill-rev { background: #fef3c7; border-color: #d97706; color: #92400e; }
 
+.paper-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0.75rem; }
+.paper-card { border: 1px solid var(--border); border-radius: 10px; padding: 0.75rem 0.85rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.55rem; }
+.paper-card-title { font-weight: 700; color: var(--text); text-decoration: none; display: block; line-height: 1.35; }
+.paper-card-ml { font-size: 0.84rem; color: var(--muted); margin-top: 0.2rem; }
+.paper-card-meta { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.35rem; }
+.paper-card-actions { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+
 .mobile-bottom-nav { display: none; }
 @media (max-width: 768px) {
   body { padding-bottom: 4.5rem; }

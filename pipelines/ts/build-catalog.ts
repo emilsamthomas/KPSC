@@ -419,7 +419,10 @@ const publicShell = {
     direct_textbook_hits: catalog.paper_analytics.direct_textbook_hits.slice(0, 30),
   },
   papers: catalog.papers.map(({ questions: _qs, ...meta }) => meta),
-  coverage: catalog.coverage,
+  coverage: {
+    ...catalog.coverage,
+    exams: catalog.coverage.exams.map(({ lines: _lines, ...examMeta }) => examMeta),
+  },
   exam_calendar: catalog.exam_calendar,
   current_affairs: {
     daily: catalog.current_affairs.daily,

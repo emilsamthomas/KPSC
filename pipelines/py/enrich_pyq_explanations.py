@@ -444,7 +444,9 @@ def enrich_all(repo_root: Path) -> dict[str, object]:
                     f"{_loc(q['options'].get(lbl), 'en')} {_loc(q['options'].get(lbl), 'ml')}".strip()
                     for lbl in ("A", "B", "C", "D")
                 ).strip()
-                q["topic_ids"] = tag_question_topics(f"{stem_txt} {all_opts_txt}".strip(), valid_topic_ids)
+                q["topic_ids"] = tag_question_topics(
+                    f"{stem_txt} {all_opts_txt}".strip(), valid_topic_ids, paper_id=str(doc["paper_id"])
+                )
                 ans_lbl = str(q.get("final_answer") or "")
                 ans_txt = (
                     f"{_loc(q['options'].get(ans_lbl), 'en')} {_loc(q['options'].get(ans_lbl), 'ml')}".strip()

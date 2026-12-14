@@ -61,7 +61,7 @@ interface PublicPaper extends PublicPaperSummary {
 }
 
 interface Props {
-  papers: PublicPaperSummary[];
+  papers?: PublicPaperSummary[];
   labels: {
     key_changed: string;
     key_cancelled: string;
@@ -75,9 +75,11 @@ function renderOptText(val: OptionalBilingual): string {
   return val.ml ?? val.en ?? "";
 }
 
-export default function PastPaperPracticeIsland({ papers, labels }: Props) {
+export default function PastPaperPracticeIsland({ papers: initialPapers = [], labels }: Props) {
+  const [papers, setPapers] = useState<PublicPaperSummary[]>(initialPapers);
+  const [loadingShell, setLoadingShell] = useState<boolean>(initialPapers.length === 0);
   const [selectedYear, setSelectedYear] = useState<string>("all");
-  const [selectedPaperId, setSelectedPaperId] = useState<string>(papers[0]?.paper_id ?? "all");
+  const [selectedPaperId, setSelectedPaperId] = useState<string>(initialPapers[0]?.paper_id ?? "all");
   const [statusFilter, setStatusFilter] = useState<
     "all" | "changed" | "cancelled" | "direct_from_textbook" | "repeated"
   >("all");
@@ -86,12 +88,34 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
   const [pageSlice, setPageSlice] = useState<number>(25);
   const [loadedQuestions, setLoadedQuestions] = useState<Record<string, PublicQuestion[]>>(() => {
     const init: Record<string, PublicQuestion[]> = {};
-    for (const p of papers) {
+    for (const p of initialPapers) {
       if (p.questions && p.questions.length > 0) init[p.paper_id] = p.questions;
     }
     return init;
   });
   const [loadingCount, setLoadingCount] = useState<number>(0);
+
+  useEffect(() => {
+    if (papers.length > 0) return;
+    let cancelled = false;
+    void (async () => {
+      try {
+        const res = await fetch("/data/index-shell.json");
+        if (!res.ok) return;
+        const shell = (await res.json()) as { papers?: PublicPaperSummary[] };
+        const list = shell.papers ?? [];
+        if (!cancelled && list.length > 0) {
+          setPapers(list);
+          setSelectedPaperId(list[0].paper_id);
+        }
+      } finally {
+        if (!cancelled) setLoadingShell(false);
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [papers.length]);
 
   const availableYears = useMemo(() => {
     const yrs = new Set<number>();
@@ -166,6 +190,14 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
     }
     return out;
   }, [papersInYear, selectedPaperId, statusFilter, topicFilter, loadedQuestions]);
+
+  if (loadingShell) {
+    return (
+      <section class="card">
+        <p style="margin:0; color:var(--muted);">Loading past papers index...</p>
+      </section>
+    );
+  }
 
   if (papers.length === 0) {
     return (

@@ -133,7 +133,8 @@
       "final_answer": "C",
       "key_status": "unchanged",
       "topic_ids": [
-        "indian-geography-agriculture-minerals"
+        "indian-geography-agriculture-minerals",
+        "tech-civil-surveying-materials"
       ],
       "direct_from_textbook": false,
       "explanation": {
@@ -300,7 +301,13 @@
       },
       "parse_confidence": 0.8579,
       "review_status": "verified",
-      "canonical_group_id": "cg-20486ecbee"
+      "canonical_group_id": "cg-20486ecbee",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (53-2025 M, 2025): Answer to “1857-ലെ ഒന്നാം സ്വാതന്ത്യ സമരവുമായി ബന്ധപ്പെട്ട നേതാക്കൻമാരുടെയും അവർ സമരം നയിച്ച സ്ഥലങ്ങളും നല്ലിയിരിക്കുന്നു. ഇവയെ ശരിയായ ര”",
+          "ml": "KPSC വസ്തുത (53-2025 M, 2025): “1857-ലെ ഒന്നാം സ്വാതന്ത്യ സമരവുമായി ബന്ധപ്പെട്ട നേതാക്കൻമാരുടെയും അവർ സമരം നയിച്ച സ്ഥലങ്ങളും നല്ലിയിരിക്കുന്നു. ഇവയെ ശരിയായ ര” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2026-051-m-q015",
@@ -348,6 +355,10 @@
       ],
       "textbook_match_excerpt": "സാമൂഹ്യശാസ്ത്രം 11 പട്ടിക പരിശോധിച്ച്‌ അവ ഏതെല്ലാമെന്ന്‌ കണ്ടെത്തൂ ലോഹങ്ങൾ ഇരുമ്പ്‌ ചെമ്പ്‌ മാംഗനീസ്‌ 210080090 | പഫൈറോലു അലുമിനിയം | ക്രോമിയം ഹെമറ്റെറ്റ്‌ . 38 പൈറൈറ്റ്‌ സൈറ്റ്‌ അയിരുകൾ മാറ",
       "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (135-2025 M, 2025): Answer to “ലോകത്തിലെ ആദ്യത്തെ 6G പരീക്ഷണ ഉപഗ്രഹം വിക്ഷേപിച്ച രാജ്യം”",
+          "ml": "KPSC വസ്തുത (135-2025 M, 2025): “ലോകത്തിലെ ആദ്യത്തെ 6G പരീക്ഷണ ഉപഗ്രഹം വിക്ഷേപിച്ച രാജ്യം” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
         "D": {
           "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “കൊക്കെയ്‌ൻ ആസക്തി ചികിത്സിക്കുന്നതിനുള്ള വാക്സിൻ പുറത്തിറക്കിയ രാജ്യം”",
           "ml": "KPSC വസ്തുത (062-2026 M, 2026): “കൊക്കെയ്‌ൻ ആസക്തി ചികിത്സിക്കുന്നതിനുള്ള വാക്സിൻ പുറത്തിറക്കിയ രാജ്യം” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -389,7 +400,13 @@
       },
       "parse_confidence": 0.8579,
       "review_status": "verified",
-      "canonical_group_id": "cg-9960a4cb87"
+      "canonical_group_id": "cg-9960a4cb87",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (143 2024, 2024): Answer to ““Operation Flood” is a scheme of”",
+          "ml": "KPSC വസ്തുത (143 2024, 2024): ““Operation Flood” is a scheme of” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "civil-excise-officer-2026-051-m-q017",
@@ -1752,12 +1769,12 @@
       "final_answer": "A",
       "key_status": "unchanged",
       "topic_ids": [
-        "general-gk-world-history"
+        "tech-civil-surveying-materials"
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — 0. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 0. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option A — 0. Key Concept (Civil Engineering: Building Materials, Construction & Surveying): The fundamental principle of surveying is 'to work from the whole to the part' (preventing accumulation of errors); plane surveying ignores Earth's curvature for areas under ~250 km², whereas geodetic surveying accounts for it.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 0. പ്രധാന ആശയം (സിവിൽ എൻജിനീയറിംഗ്: നിർമ്മാണ വസ്തുക്കൾ, നിർമ്മാണം, സർവേയിംഗ്): സർവേയിംഗിന്റെ അടിസ്ഥാന തത്വം 'സമഗ്രത്തിൽ നിന്ന് ഭാഗത്തിലേക്ക്' (Work from whole to part) എന്നതാണ്; ~250 ച.കി.മീ-ൽ താഴെയുള്ള പ്രദേശങ്ങളിൽ പ്ലെയിൻ സർവേയിംഗും വലിയ പ്രദേശങ്ങളിൽ ജിയോഡെറ്റിക് സർവേയിംഗും ഉപയോഗിക്കുന്നു."
       },
       "parse_confidence": 0.8821,
       "review_status": "verified",
@@ -2034,20 +2051,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — Receive. NCERT Reference: NCERT Std 6 Science (Curiosity) — Materials Around Us (p.111) — “2. Win the ‘Word-hub’ The following words from the chapter like lustrous, non-lustrous, soluble, insoluble, hard, soft, matter, mass, transparent, opaque, …” Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): High-Yield One-Word Substitutes: Bibliophile (book lover) | Polyglot (knows many languages) | Ephemeral (short-lived) | Panacea (cure-all)",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Receive. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 6 ശാസ്ത്രം (NCERT Std 6) — Materials Around Us (പേജ് 111) — “2. Win the ‘Word-hub’ The following words from the chapter like lustrous, non-lustrous, soluble, insoluble, hard, soft, matter, mass, transparent, opaque, …” പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): പ്രധാന ഒറ്റപ്പദങ്ങൾ: Bibliophile (പുസ്തകപ്രേമി) | Polyglot (ബഹുഭാഷാ പണ്ഡിതൻ) | Ephemeral (ക്ഷണികം) | Panacea (സർവ്വരോഗസംഹാരി)"
+        "en": "Official Final Key: Option A — Receive. NCERT Reference: NCERT Std 6 Social Science (Exploring Society) — India, That Is Bharat (p.103) — “DON’T MISS OUT Xuanzang (formerly spelt Hiuen Tsang, Hsuan Tsang, etc.) travelled from China to India in the 7th century CE. He visited many parts of India…” Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): High-Yield One-Word Substitutes: Bibliophile (book lover) | Polyglot (knows many languages) | Ephemeral (short-lived) | Panacea (cure-all)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Receive. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 6 സാമൂഹ്യശാസ്ത്രം (NCERT Std 6) — India, That Is Bharat (പേജ് 103) — “DON’T MISS OUT Xuanzang (formerly spelt Hiuen Tsang, Hsuan Tsang, etc.) travelled from China to India in the 7th century CE. He visited many parts of India…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): പ്രധാന ഒറ്റപ്പദങ്ങൾ: Bibliophile (പുസ്തകപ്രേമി) | Polyglot (ബഹുഭാഷാ പണ്ഡിതൻ) | Ephemeral (ക്ഷണികം) | Panacea (സർവ്വരോഗസംഹാരി)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "ncert-std6-science-en",
-          "chapter_no": 6,
-          "page_from": 111,
-          "page_to": 111
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 5,
+          "page_from": 103,
+          "page_to": 103
         }
       ],
-      "textbook_match_excerpt": "2. Win the ‘Word-hub’ The following words from the chapter like lustrous, non-lustrous, soluble, insoluble, hard, soft, matter, mass, transparent, opaque, volume and translucent are picked u",
+      "textbook_match_excerpt": "DON’T MISS OUT Xuanzang (formerly spelt Hiuen Tsang, Hsuan Tsang, etc.) travelled from China to India in the 7th century CE. He visited many parts of India, met scholars, collected Buddhist ",
       "canonical_group_id": "cg-dd28e80802"
     },
     {
@@ -2080,20 +2097,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — rationing. NCERT Reference: NCERT Std 10 Polity (Democratic Politics II) — Overview (p.41) — “1. Locate the following States on a blank outline political map of India: Manipur, Sikkim, Chhattisgarh and Goa. 2. Identify and shade three federal countr…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Distributive Pronoun Concord: Neither of / Each of / Everyone + plural noun + SINGULAR verb",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — rationing. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ജനാധിപത്യ രാഷ്ട്രീയം (NCERT Std 10) — Overview (പേജ് 41) — “1. Locate the following States on a blank outline political map of India: Manipur, Sikkim, Chhattisgarh and Goa. 2. Identify and shade three federal countr…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): ഏകവചന ക്രിയാ നിയമം: Neither of + ബഹുവചന നാമം -> ഏകവചന ക്രിയ (was/is)"
+        "en": "Official Final Key: Option B — rationing. NCERT Reference: NCERT Std 6 Science (Curiosity) — Nature’s Treasures (p.243) — “We use many natural resources in our everyday life. Let us identify some resources that we use by performing Activity 11.6. Activity 11.6: Let us make a li…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Distributive Pronoun Concord: Neither of / Each of / Everyone + plural noun + SINGULAR verb",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — rationing. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 6 ശാസ്ത്രം (NCERT Std 6) — Nature’s Treasures (പേജ് 243) — “We use many natural resources in our everyday life. Let us identify some resources that we use by performing Activity 11.6. Activity 11.6: Let us make a li…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): ഏകവചന ക്രിയാ നിയമം: Neither of + ബഹുവചന നാമം -> ഏകവചന ക്രിയ (was/is)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "ncert-std10-polity-en",
-          "chapter_no": 2,
-          "page_from": 41,
-          "page_to": 41
+          "textbook_id": "ncert-std6-science-en",
+          "chapter_no": 11,
+          "page_from": 243,
+          "page_to": 243
         }
       ],
-      "textbook_match_excerpt": "1. Locate the following States on a blank outline political map of India: Manipur, Sikkim, Chhattisgarh and Goa. 2. Identify and shade three federal countries (other than India) on a blank o",
+      "textbook_match_excerpt": "We use many natural resources in our everyday life. Let us identify some resources that we use by performing Activity 11.6. Activity 11.6: Let us make a list of natural resources used Make a",
       "canonical_group_id": "cg-663272db19"
     },
     {
@@ -2172,8 +2189,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — Lice. NCERT Reference: NCERT Std 6 Science (Curiosity) — Temperature and (p.121) — “All three temperature scales, Celsius, Fahrenheit and Kelvin are named in honour of the scientists who developed these scales. We can easily convert the te…” Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): High-Yield One-Word Substitutes: Bibliophile (book lover) | Polyglot (knows many languages) | Ephemeral (short-lived) | Panacea (cure-all)",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Lice. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 6 ശാസ്ത്രം (NCERT Std 6) — Temperature and (പേജ് 121) — “All three temperature scales, Celsius, Fahrenheit and Kelvin are named in honour of the scientists who developed these scales. We can easily convert the te…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): പ്രധാന ഒറ്റപ്പദങ്ങൾ: Bibliophile (പുസ്തകപ്രേമി) | Polyglot (ബഹുഭാഷാ പണ്ഡിതൻ) | Ephemeral (ക്ഷണികം) | Panacea (സർവ്വരോഗസംഹാരി)"
+        "en": "Official Final Key: Option B — Lice. NCERT Reference: NCERT Std 6 Science (Curiosity) — Temperature and (p.147) — “All three temperature scales, Celsius, Fahrenheit and Kelvin are named in honour of the scientists who developed these scales. We can easily convert the te…” Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): High-Yield One-Word Substitutes: Bibliophile (book lover) | Polyglot (knows many languages) | Ephemeral (short-lived) | Panacea (cure-all)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Lice. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 6 ശാസ്ത്രം (NCERT Std 6) — Temperature and (പേജ് 147) — “All three temperature scales, Celsius, Fahrenheit and Kelvin are named in honour of the scientists who developed these scales. We can easily convert the te…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): പ്രധാന ഒറ്റപ്പദങ്ങൾ: Bibliophile (പുസ്തകപ്രേമി) | Polyglot (ബഹുഭാഷാ പണ്ഡിതൻ) | Ephemeral (ക്ഷണികം) | Panacea (സർവ്വരോഗസംഹാരി)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -2181,8 +2198,8 @@
         {
           "textbook_id": "ncert-std6-science-en",
           "chapter_no": 7,
-          "page_from": 121,
-          "page_to": 121
+          "page_from": 147,
+          "page_to": 147
         }
       ],
       "textbook_match_excerpt": "All three temperature scales, Celsius, Fahrenheit and Kelvin are named in honour of the scientists who developed these scales. We can easily convert the temperature from Celsius scale to Kel",
@@ -2368,12 +2385,12 @@
       "final_answer": "C",
       "key_status": "unchanged",
       "topic_ids": [
-        "general-gk-world-history"
+        "tech-civil-surveying-materials"
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — likes. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — likes. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option C — likes. Key Concept (Civil Engineering: Building Materials, Construction & Surveying): The fundamental principle of surveying is 'to work from the whole to the part' (preventing accumulation of errors); plane surveying ignores Earth's curvature for areas under ~250 km², whereas geodetic surveying accounts for it.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — likes. പ്രധാന ആശയം (സിവിൽ എൻജിനീയറിംഗ്: നിർമ്മാണ വസ്തുക്കൾ, നിർമ്മാണം, സർവേയിംഗ്): സർവേയിംഗിന്റെ അടിസ്ഥാന തത്വം 'സമഗ്രത്തിൽ നിന്ന് ഭാഗത്തിലേക്ക്' (Work from whole to part) എന്നതാണ്; ~250 ച.കി.മീ-ൽ താഴെയുള്ള പ്രദേശങ്ങളിൽ പ്ലെയിൻ സർവേയിംഗും വലിയ പ്രദേശങ്ങളിൽ ജിയോഡെറ്റിക് സർവേയിംഗും ഉപയോഗിക്കുന്നു."
       },
       "parse_confidence": 0.8627,
       "review_status": "verified",
