@@ -1,5 +1,5 @@
-const CACHE_VERSION = "kpsc-shell-v8";
-const RUNTIME_CACHE = "kpsc-runtime-v8";
+const CACHE_VERSION = "kpsc-shell-v9";
+const RUNTIME_CACHE = "kpsc-runtime-v9";
 
 const PRECACHE_URLS = [
   "/",
@@ -19,6 +19,7 @@ const PRECACHE_URLS = [
   "/lessons/",
   "/library/",
   "/manifest.webmanifest",
+  "/app-chrome.js",
   "/native-bridge.js",
   "/icon.svg",
   "/icon-192.png",
@@ -71,13 +72,12 @@ self.addEventListener("fetch", (event) => {
 
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
-  if (url.pathname.startsWith("/api/")) return;
+  if (url.pathname.startsWith("/api/") || url.pathname === "/version.json") return;
 
   // Cache-first for immutable-like assets: fonts, icons, lessons JSON, textbooks JSON, papers JSON
   const isCacheFirst =
     url.pathname.startsWith("/fonts/") ||
     url.pathname.startsWith("/_astro/") ||
-    url.pathname === "/native-bridge.js" ||
     url.pathname === "/icon.svg" ||
     url.pathname === "/icon-192.png" ||
     url.pathname === "/icon-512.png" ||

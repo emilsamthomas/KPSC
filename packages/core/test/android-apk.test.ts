@@ -88,24 +88,70 @@ test("Capacitor Android workspace, signing config, mipmaps, native-bridge, CI wo
   assert.ok(wf.includes("assembleRelease"));
   assert.ok(wf.includes("softprops/action-gh-release"));
 
-  // Native bridge + firebase no-cache rule + built /app page
+  // Native bridge + firebase no-cache rule + built /app & /index pages
   const bridge = await readFile(path.join(repoRoot, "apps", "web", "public", "native-bridge.js"), "utf8");
   assert.ok(bridge.includes("isNativePlatform"));
   assert.ok(bridge.includes("backButton"));
+  assert.ok(bridge.includes("appStateChange"));
+  assert.ok(bridge.includes("/version.json"));
+  assert.ok(bridge.includes("ApkUpdater"));
   assert.ok(bridge.includes("api.github.com/repos/emilsamthomas/KPSC/releases/latest"));
+
+  // Native Java ApkUpdaterPlugin & MainActivity registration
+  const updaterJava = await readFile(
+    path.join(androidRoot, "android", "app", "src", "main", "java", "com", "emilsamthomas", "kpscselfstudy", "ApkUpdaterPlugin.java"),
+    "utf8",
+  );
+  assert.ok(updaterJava.includes('@CapacitorPlugin(name = "ApkUpdater")'));
+  assert.ok(updaterJava.includes("https://github.com/emilsamthomas/KPSC/releases/download/"));
+  assert.ok(updaterJava.includes("FileProvider"));
+  assert.ok(updaterJava.includes("downloadAndInstall"));
+
+  const mainActivity = await readFile(
+    path.join(androidRoot, "android", "app", "src", "main", "java", "com", "emilsamthomas", "kpscselfstudy", "MainActivity.java"),
+    "utf8",
+  );
+  assert.ok(mainActivity.includes("registerPlugin(ApkUpdaterPlugin.class)"));
+
+  const manifestXml = await readFile(
+    path.join(androidRoot, "android", "app", "src", "main", "AndroidManifest.xml"),
+    "utf8",
+  );
+  assert.ok(manifestXml.includes("REQUEST_INSTALL_PACKAGES"));
+
+  // Web/APK adaptive chrome & Seamless Lesson Flow
+  const chromeJs = await readFile(path.join(repoRoot, "apps", "web", "public", "app-chrome.js"), "utf8");
+  assert.ok(chromeJs.includes("kpsc_theme") && chromeJs.includes("kpsc_text_size"));
+  assert.ok(chromeJs.includes("apk-topbar") && chromeJs.includes("apk-bottom-nav"));
+  assert.ok(chromeJs.includes("lesson-read-progress"));
+
+  const versionJson = JSON.parse(
+    await readFile(path.join(repoRoot, "apps", "web", "public", "version.json"), "utf8"),
+  ) as { build_id?: string; papers?: number; lessons?: number };
+  assert.ok(Boolean(versionJson.build_id));
+  assert.ok((versionJson.papers ?? 0) >= 154);
 
   const fb = JSON.parse(await readFile(path.join(repoRoot, "firebase.json"), "utf8")) as {
     hosting: { headers: Array<{ source: string; headers: Array<{ key: string; value: string }> }> };
   };
-  assert.ok(
-    fb.hosting.headers.some(
-      (h) => h.source === "/sw.js" && h.headers.some((x) => x.key === "Cache-Control" && x.value.includes("no-cache")),
-    ),
-  );
+  for (const srcPath of ["/sw.js", "/version.json"]) {
+    assert.ok(
+      fb.hosting.headers.some(
+        (h) => h.source === srcPath && h.headers.some((x) => x.key === "Cache-Control" && x.value.includes("no-cache")),
+      ),
+      `Missing no-cache header for ${srcPath}`,
+    );
+  }
 
   const appHtmlPath = path.join(repoRoot, "apps", "web", "dist", "app", "index.html");
   const appStat = await stat(appHtmlPath);
   assert.ok(appStat.size > 1000 && appStat.size < 120 * 1024);
   const appHtml = await readFile(appHtmlPath, "utf8");
-  assert.ok(appHtml.includes("Android APK") && appHtml.includes("native-bridge.js"));
+  assert.ok(appHtml.includes("Android APK") && appHtml.includes("native-bridge.js") && appHtml.includes("app-chrome.js"));
+
+  const homeHtmlPath = path.join(repoRoot, "apps", "web", "dist", "index.html");
+  const homeStat = await stat(homeHtmlPath);
+  assert.ok(homeStat.size > 1000 && homeStat.size < 150 * 1024, `/index.html size=${homeStat.size}`);
+  const homeHtml = await readFile(homeHtmlPath, "utf8");
+  assert.ok(homeHtml.includes("Select Target KPSC Exam") && homeHtml.includes("Exam-First Workspace") || homeHtml.includes("Focused Exam Workspace"));
 });

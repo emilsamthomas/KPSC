@@ -448,11 +448,20 @@ const publicShell = {
 };
 const publicShellPayload = `${JSON.stringify(publicShell)}\n`;
 const fullIcs = buildExamCalendarIcs(examCalendar.entries, `${examCalendar.curated_at}T00:00:00Z`);
+const versionManifest = `${JSON.stringify({
+  build_id: String(Date.now()),
+  built_at: new Date().toISOString(),
+  exams: matrix.totals.exams_total,
+  papers: papers.length,
+  lessons: publishedLessons.length,
+  textbooks: textbooks.length,
+})}\n`;
 await Promise.all([
   writeFile(path.join(generatedDir, "catalog.json"), payload, "utf8"),
   writeFile(path.join(publicDataDir, "catalog.json"), publicShellPayload, "utf8"),
   writeFile(path.join(publicDataDir, "index-shell.json"), publicShellPayload, "utf8"),
   writeFile(path.join(publicDataDir, "kpsc-exam-calendar.ics"), fullIcs, "utf8"),
+  writeFile(path.join(publicDir, "version.json"), versionManifest, "utf8"),
   writeFile(path.join(publicDir, "sitemap.xml"), sitemapXml, "utf8"),
   writeFile(path.join(publicDir, "robots.txt"), robotsTxt, "utf8"),
   ...papers.map((paper) =>

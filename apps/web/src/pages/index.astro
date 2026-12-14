@@ -1,7 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import ExamSelectorIsland from "../components/ExamSelectorIsland.tsx";
-import HomeMissionBanner from "../components/HomeMissionBanner.tsx";
+import ExamHomeWorkspaceIsland from "../components/ExamHomeWorkspaceIsland.tsx";
 import catalog from "../generated/catalog.json";
 
 const totals = catalog.coverage.totals;
@@ -9,178 +8,102 @@ const caStaticCount = catalog.current_affairs.static_2026.topics.length;
 const caDailyCount = catalog.current_affairs.daily.items.length;
 const papersCount = catalog.papers.length;
 const totalPaperQuestions = catalog.papers.reduce((s, p) => s + p.summary.total_questions, 0);
-const paperYears = catalog.papers.map((p) => p.year);
-const paperYearSpan = paperYears.length > 0 ? `${Math.min(...paperYears)}–${Math.max(...paperYears)}` : "2016–2026";
 const textbooksCount = catalog.library_summary.textbooks_ingested;
 const textbookPagesCount = catalog.library_summary.textbook_pages_indexed;
+
+const SAFE_TARGETS: Record<string, number> = {
+  "sslc-prelims-ldc": 66,
+  "sslc-lgs": 70,
+  "village-field-assistant": 68,
+  "plus-two-prelims": 55,
+  "police-cpo-fire-excise": 60,
+  "civil-excise-officer": 62,
+  "degree-prelims": 56,
+  "sub-inspector-police": 62,
+  "university-board-assistant": 66,
+  "secretariat-assistant-mains": 69,
+};
+
+const homeExams = catalog.coverage.exams.map((ex) => ({
+  exam_id: ex.exam_id,
+  title_en: ex.title.en,
+  title_ml: ex.title.ml,
+  level: ex.level,
+  module_ids: ex.referenced_module_ids,
+  published_lessons: ex.summary.published_lessons,
+  safe_target: SAFE_TARGETS[ex.exam_id] ?? 64,
+}));
+
+const initialLessons = catalog.lessons.slice(0, 6).map((l) => ({
+  lesson_id: l.lesson_id,
+  module_id: l.module_id,
+  topic_id: l.topic_id,
+  title_en: l.title.en,
+  title_ml: l.title.ml,
+  minutes: l.estimated_read_minutes,
+}));
+
+const initialPapers = catalog.papers.slice(0, 6).map((p) => ({
+  paper_id: p.paper_id,
+  year: p.year,
+  code: p.question_paper_code,
+  exam_ids: p.exam_ids,
+  questions_count: p.summary.total_questions,
+}));
 ---
 <BaseLayout title="All-in-One Kerala PSC Study Hub">
-  <section class="card card-hero">
-    <div style="display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.55rem;">
-      <span class="badge" style="background:rgba(255,255,255,0.22); color:#fff; border-color:rgba(255,255,255,0.4);">
-        100% Free &amp; Public · No Login Required
-      </span>
-      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
-        {totals.exams_ingested} Official Syllabi
-      </span>
-      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
-        {papersCount} Past Papers ({totalPaperQuestions} Qs)
-      </span>
-      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
-        {totals.published_verified_lessons} Lessons · {textbookPagesCount} SCERT Pages
-      </span>
-    </div>
-    <h1 style="margin: 0 0 0.35rem;">KPSC Self-Study — Everything You Need for Kerala PSC</h1>
-    <p class="hero-sub" style="margin: 0 0 0.35rem;">
-      Complete bilingual (Malayalam + English) preparation: official syllabi, consolidated-to-expanded lessons, exact-page highlighted SCERT textbook citations, daily &amp; static CA 2026, {totalPaperQuestions} past KPSC questions, timed 1/3 negative-marking mocks, flashcards, and adaptive study planner.
-    </p>
-    <p lang="ml" class="hero-sub" style="margin: 0 0 0.85rem;">
-      കേരള പി.എസ്.സി പരീക്ഷകൾക്ക് ആവശ്യമായ എല്ലാം ഒരൊറ്റ ഇടത്ത് — ലോഗിൻ ഇല്ലാതെ എല്ലാവർക്കും പൂർണ്ണമായും സൗജന്യം.
-    </p>
-    <div style="display: flex; flex-wrap: wrap; gap: 0.55rem;">
-      <a class="btn" href="/current-affairs" style="background:#ffffff; color:#0f766e; border-color:#ffffff;">
-        Current Affairs 2026 ({caDailyCount} Daily + {caStaticCount} Static) →
-      </a>
-      <a class="btn" href="/mocks" style="background:rgba(255,255,255,0.18); color:#ffffff; border-color:rgba(255,255,255,0.45);">
-        Start Timed Mock Test
-      </a>
-      <a class="btn" href="/mistakes" style="background:rgba(255,255,255,0.18); color:#ffffff; border-color:rgba(255,255,255,0.45);">
-        Mistake Vault
-      </a>
-      <a class="btn" href="/app" style="background:rgba(255,255,255,0.18); color:#ffffff; border-color:rgba(255,255,255,0.45);">
-        📲 Install App
-      </a>
-    </div>
-  </section>
-
-  <HomeMissionBanner client:load />
-
-  <section class="grid" style="margin-bottom: 1rem;">
-    <article class="card special-spotlight" style="margin-bottom: 0;">
-      <span class="badge badge-gold">Updated {catalog.current_affairs.daily.last_updated}</span>
-      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
-        <a href="/current-affairs" style="text-decoration:none; color:var(--text);">Daily &amp; Static CA 2026–27</a>
-      </h2>
-      <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
-        Daily official updates + all {caStaticCount} Static CA dossiers (Nobel 2026, Asian Games, Keralam Act, VB-G RAM G, IBCA, Cabinet &amp; more).
-      </p>
-      <a class="btn btn-primary" href="/current-affairs">Open Current Affairs →</a>
-    </article>
-
-    <article class="card" style="margin-bottom: 0;">
-      <span class="badge badge-accent">Consolidated → Expanded</span>
-      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
-        <a href="/lessons" style="text-decoration:none; color:var(--text);">Topics → Subtopics → Specifics</a>
-      </h2>
-      <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
-        {totals.published_verified_lessons} verified bilingual lessons including {totals.special_topics_count} Special Topics, 560 MCQs, and 280 SM-2 flashcards.
-      </p>
-      <a class="btn" href="/lessons">Browse Syllabus Tree →</a>
-    </article>
-
-    <article class="card" style="margin-bottom: 0; border-color: var(--cite-border); background: var(--cite-bg);">
-      <span class="badge badge-cite">Exact-Page Highlighted</span>
-      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem; color: var(--cite-text);">
-        <a href="/library" style="text-decoration:none; color:var(--cite-text);">SCERT Textbook Reader ({textbooksCount} Books)</a>
-      </h2>
-      <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
-        Click any textbook citation in Past Papers or Lessons to jump straight to the exact page ({textbookPagesCount} indexed pages) with the matching passage highlighted.
-      </p>
-      <a class="btn" href="/library">Open Textbook Reader →</a>
-    </article>
-
-    <article class="card" style="margin-bottom: 0;">
-      <span class="badge badge-ok">{papersCount} Past Papers ({paperYearSpan})</span>
-      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
-        <a href="/papers" style="text-decoration:none; color:var(--text);">Past Papers ({totalPaperQuestions} Questions)</a>
-      </h2>
-      <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
-        LDC, LGS, Degree Prelims, CPO, Fire Officer, VFA, Excise Inspector, KAT Assistant, University Assistant &amp; Overseer with official keys and exact SCERT page links.
-      </p>
-      <a class="btn" href="/papers">Solve Past Papers →</a>
-    </article>
-
-    <article class="card" style="margin-bottom: 0;">
-      <span class="badge badge-gold">1/3 Negative Marking</span>
-      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
-        <a href="/mocks" style="text-decoration:none; color:var(--text);">Timed Mock Tests &amp; Weak-Topic Audit</a>
-      </h2>
-      <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
-        Full 15 / 25 / 50 / 100-question timed mocks with official KPSC +1 / −0.333 scoring and direct lesson revision links.
-      </p>
-      <a class="btn" href="/mocks">Take Timed Mock →</a>
-    </article>
-
-    <article class="card" style="margin-bottom: 0;">
-      <span class="badge badge-accent">7-Day Roadmap</span>
-      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
-        <a href="/planner" style="text-decoration:none; color:var(--text);">Adaptive Study Planner &amp; Flashcards</a>
-      </h2>
-      <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
-        Build a personalized daily schedule balancing syllabus lessons, Current Affairs 2026, past papers, and SM-2 flashcard reviews.
-      </p>
-      <a class="btn" href="/planner">Build Study Plan →</a>
-    </article>
-
-    <article class="card" style="margin-bottom: 0;">
-      <span class="badge badge-gold">Post-2023 Pattern</span>
-      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
-        <a href="/drills" style="text-decoration:none; color:var(--text);">Statement &amp; Trap Studio</a>
-      </h2>
-      <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
-        Dedicated drills for Multi-Statement (i)–(iv), Assertion [A]/Reason [R], Match List I↔II, and Repeated KPSC PYQs.
-      </p>
-      <a class="btn" href="/drills">Drill Statement Traps →</a>
-    </article>
-
-    <article class="card" style="margin-bottom: 0;">
-      <span class="badge badge-ok">Infinite Practice + Atlas</span>
-      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
-        <a href="/trainers" style="text-decoration:none; color:var(--text);">Maths, Language &amp; Kerala Atlas</a>
-      </h2>
-      <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
-        Worked Quantitative Aptitude generator, Malayalam &amp; English drills, plus printable 14-District &amp; 12-River Mega-Atlas.
-      </p>
-      <a class="btn" href="/trainers">Open Skill Trainers →</a>
-    </article>
-
-    <article class="card" style="margin-bottom: 0;">
-      <span class="badge badge-gold">14 Districts + PST/PET</span>
-      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
-        <a href="/cutoffs" style="text-decoration:none; color:var(--text);">Cutoffs &amp; −1/3 Simulator</a>
-      </h2>
-      <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
-        Historical LDC/LGS cutoff bands across all 14 districts, safe mock targets, and CPO/Fire/Excise/BFO physical standards.
-      </p>
-      <a class="btn" href="/cutoffs">Check Cutoffs &amp; PET →</a>
-    </article>
-
-    <article class="card" style="margin-bottom: 0;">
-      <span class="badge badge-ok">2-in-a-Row Mastery</span>
-      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
-        <a href="/mistakes" style="text-decoration:none; color:var(--text);">Mistake Vault &amp; Bookmarks</a>
-      </h2>
-      <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
-        Re-drill every wrong answer &amp; saved bookmark with 4-option MCQ recall, personal notes, and 1-tap full JSON backup.
-      </p>
-      <a class="btn" href="/mistakes">Open Mistake Vault →</a>
-    </article>
-
-    <article class="card" style="margin-bottom: 0;">
-      <span class="badge badge-accent">Android · iOS · Desktop</span>
-      <h2 style="margin: 0.35rem 0 0.25rem; font-size: 1.06rem;">
-        <a href="/app" style="text-decoration:none; color:var(--text);">Install KPSC Self-Study App</a>
-      </h2>
-      <p style="margin: 0 0 0.55rem; font-size: 0.9rem; color: var(--muted);">
-        Add the free ad-free app icon to your Home Screen with launcher shortcuts to Mistakes, Timed Mocks, Past Papers &amp; Cards.
-      </p>
-      <a class="btn btn-primary" href="/app">Get the App →</a>
-    </article>
-  </section>
-
-  <ExamSelectorIsland
+  <ExamHomeWorkspaceIsland
     client:load
-    exams={catalog.coverage.exams}
-    modules={catalog.coverage.modules}
+    exams={homeExams}
+    initialLessons={initialLessons}
+    initialPapers={initialPapers}
+    totals={{
+      examsCount: totals.exams_ingested,
+      lessonsCount: totals.published_verified_lessons,
+      papersCount,
+      totalPaperQuestions,
+      textbooksCount,
+      textbookPagesCount,
+      caDailyCount,
+      caStaticCount,
+      caUpdated: catalog.current_affairs.daily.last_updated,
+    }}
   />
+
+  <details class="drill" style="margin-top:0.5rem;">
+    <summary>
+      <span>All {totals.exams_ingested} KPSC Exam Syllabus Hubs &amp; Coverage Matrix</span>
+      <span class="badge badge-accent">{totals.exams_ingested} Exams</span>
+    </summary>
+    <div class="drill-body">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.75rem;">
+        <p style="margin:0; font-size:0.9rem; color:var(--muted);">
+          Open any dedicated exam syllabus page below or inspect detailed module-by-module coverage.
+        </p>
+        <a href="/coverage/" class="btn btn-primary" style="font-size:0.84rem;">
+          Full Syllabus Matrix →
+        </a>
+      </div>
+      <div class="grid">
+        {catalog.coverage.exams.map((ex) => (
+          <a
+            href={`/exams/${encodeURIComponent(ex.exam_id)}/`}
+            class="subtopic-card"
+            style="margin-bottom:0; background:var(--surface); text-decoration:none; color:var(--text); display:block;"
+          >
+            <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.3rem;">
+              <span class="badge badge-accent">{ex.level}</span>
+              <span class="badge badge-ok">{ex.summary.published_lessons} lessons</span>
+            </div>
+            <div style="font-weight:700; font-size:0.95rem;">{ex.title.en}</div>
+            {ex.title.ml && (
+              <div lang="ml" style="font-size:0.86rem; color:var(--muted); margin-top:0.15rem;">
+                {ex.title.ml}
+              </div>
+            )}
+          </a>
+        ))}
+      </div>
+    </div>
+  </details>
 </BaseLayout>

@@ -64,6 +64,19 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     />
     <title>{title} — {catalog.i18n.en.app_name}</title>
     <style is:inline set:html={globalCss} />
+    <script is:inline>
+      (function () {
+        var r = document.documentElement;
+        try {
+          if (localStorage.getItem("kpsc_theme") === "dark") r.setAttribute("data-theme", "dark");
+          if (localStorage.getItem("kpsc_text_size") === "large") r.setAttribute("data-text-size", "large");
+          if (location.search.indexOf("source=android-apk") !== -1 || sessionStorage.getItem("kpsc_apk_shell") === "1" || (window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform())) {
+            r.classList.add("is-native-app");
+            sessionStorage.setItem("kpsc_apk_shell", "1");
+          }
+        } catch (e) {}
+      })();
+    </script>
     {jsonLdList.map((block) => (
       <script type="application/ld+json" set:html={JSON.stringify(block)} />
     ))}
@@ -166,6 +179,7 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
         window.__kpscDeferredInstallPrompt = null;
       });
     </script>
+    <script defer src="/app-chrome.js"></script>
     <script defer src="/native-bridge.js"></script>
   </body>
 </html>
