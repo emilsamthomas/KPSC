@@ -151,7 +151,7 @@ export default function AppInstallHubIsland() {
         const reg = await navigator.serviceWorker.getRegistration();
         await reg?.update().catch(() => undefined);
       }
-      const cache = await caches.open("kpsc-runtime-v6");
+      const cache = await caches.open("kpsc-runtime-v7");
       let okCount = 0;
       for (const u of APP_CORE_URLS) {
         try {

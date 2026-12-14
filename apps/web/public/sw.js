@@ -1,5 +1,5 @@
-const CACHE_VERSION = "kpsc-shell-v6";
-const RUNTIME_CACHE = "kpsc-runtime-v6";
+const CACHE_VERSION = "kpsc-shell-v7";
+const RUNTIME_CACHE = "kpsc-runtime-v7";
 
 const PRECACHE_URLS = [
   "/",
@@ -103,7 +103,34 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Stale-while-revalidate for HTML pages and core JSON data (flashcards, practice-bank, index-shell)
+  // Network-first for HTML navigations so newly deployed hashed /_astro/*.js chunks never 404
+  if (req.mode === "navigate") {
+    event.respondWith(
+      fetch(req)
+        .then((resp) => {
+          if (resp.ok) {
+            const copy = resp.clone();
+            caches.open(RUNTIME_CACHE).then((c) => c.put(req, copy));
+          }
+          return resp;
+        })
+        .catch(async () => {
+          return (
+            (await caches.match(req)) ||
+            (await caches.match("/app/")) ||
+            (await caches.match("/planner/")) ||
+            (await caches.match("/")) ||
+            new Response("Offline — open a cached lesson or flashcard deck.", {
+              status: 503,
+              headers: { "Content-Type": "text/plain" },
+            })
+          );
+        }),
+    );
+    return;
+  }
+
+  // Stale-while-revalidate for JSON data (flashcards, practice-bank, index-shell)
   event.respondWith(
     caches.match(req).then((cached) => {
       const networkPromise = fetch(req)
