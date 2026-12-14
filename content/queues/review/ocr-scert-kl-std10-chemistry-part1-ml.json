@@ -4,7 +4,7 @@
   "entity_type": "textbook_page",
   "entity_id": "scert-kl-std10-chemistry-part1-ml",
   "status": "open",
-  "reason": "3 OCR page(s) fell below 80% confidence (lowest: p.10 at 76.1%).",
+  "reason": "38 OCR page(s) fell below 80% confidence (lowest: p.67 at 70.8%).",
   "details": {
     "flagged_pages": [
       {
@@ -18,10 +18,150 @@
       {
         "page_no": 10,
         "ocr_confidence": 0.7614
+      },
+      {
+        "page_no": 13,
+        "ocr_confidence": 0.7895
+      },
+      {
+        "page_no": 14,
+        "ocr_confidence": 0.7898
+      },
+      {
+        "page_no": 15,
+        "ocr_confidence": 0.7863
+      },
+      {
+        "page_no": 16,
+        "ocr_confidence": 0.7751
+      },
+      {
+        "page_no": 18,
+        "ocr_confidence": 0.779
+      },
+      {
+        "page_no": 19,
+        "ocr_confidence": 0.7776
+      },
+      {
+        "page_no": 28,
+        "ocr_confidence": 0.7913
+      },
+      {
+        "page_no": 31,
+        "ocr_confidence": 0.7753
+      },
+      {
+        "page_no": 34,
+        "ocr_confidence": 0.7935
+      },
+      {
+        "page_no": 35,
+        "ocr_confidence": 0.7606
+      },
+      {
+        "page_no": 37,
+        "ocr_confidence": 0.7764
+      },
+      {
+        "page_no": 38,
+        "ocr_confidence": 0.7942
+      },
+      {
+        "page_no": 40,
+        "ocr_confidence": 0.7869
+      },
+      {
+        "page_no": 47,
+        "ocr_confidence": 0.7769
+      },
+      {
+        "page_no": 49,
+        "ocr_confidence": 0.7499
+      },
+      {
+        "page_no": 52,
+        "ocr_confidence": 0.7932
+      },
+      {
+        "page_no": 53,
+        "ocr_confidence": 0.7732
+      },
+      {
+        "page_no": 54,
+        "ocr_confidence": 0.7297
+      },
+      {
+        "page_no": 55,
+        "ocr_confidence": 0.7948
+      },
+      {
+        "page_no": 56,
+        "ocr_confidence": 0.7666
+      },
+      {
+        "page_no": 57,
+        "ocr_confidence": 0.7172
+      },
+      {
+        "page_no": 58,
+        "ocr_confidence": 0.7592
+      },
+      {
+        "page_no": 59,
+        "ocr_confidence": 0.7667
+      },
+      {
+        "page_no": 60,
+        "ocr_confidence": 0.7267
+      },
+      {
+        "page_no": 61,
+        "ocr_confidence": 0.7943
+      },
+      {
+        "page_no": 62,
+        "ocr_confidence": 0.7795
+      },
+      {
+        "page_no": 65,
+        "ocr_confidence": 0.7931
+      },
+      {
+        "page_no": 66,
+        "ocr_confidence": 0.7867
+      },
+      {
+        "page_no": 67,
+        "ocr_confidence": 0.7077
+      },
+      {
+        "page_no": 68,
+        "ocr_confidence": 0.7965
+      },
+      {
+        "page_no": 71,
+        "ocr_confidence": 0.7969
+      },
+      {
+        "page_no": 72,
+        "ocr_confidence": 0.773
+      },
+      {
+        "page_no": 75,
+        "ocr_confidence": 0.7736
+      },
+      {
+        "page_no": 81,
+        "ocr_confidence": 0.7609
+      },
+      {
+        "page_no": 87,
+        "ocr_confidence": 0.7264
       }
     ],
-    "lowest_confidence_page": 10,
-    "ocr_pages_processed": 12
+    "lowest_confidence_page": 67,
+    "ocr_pages_processed": 96
   },
-  "created_at": "2026-12-13T00:00:00Z"
+  "created_at": "2026-12-14T00:00:00Z"
 }

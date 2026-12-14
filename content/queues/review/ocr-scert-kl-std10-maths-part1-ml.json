@@ -4,7 +4,7 @@
   "entity_type": "textbook_page",
   "entity_id": "scert-kl-std10-maths-part1-ml",
   "status": "open",
-  "reason": "6 OCR page(s) fell below 80% confidence (lowest: p.5 at 71.6%).",
+  "reason": "81 OCR page(s) fell below 80% confidence (lowest: p.140 at 41.8%).",
   "details": {
     "flagged_pages": [
       {
@@ -30,10 +30,310 @@
       {
         "page_no": 12,
         "ocr_confidence": 0.765
+      },
+      {
+        "page_no": 13,
+        "ocr_confidence": 0.7321
+      },
+      {
+        "page_no": 15,
+        "ocr_confidence": 0.7668
+      },
+      {
+        "page_no": 21,
+        "ocr_confidence": 0.7723
+      },
+      {
+        "page_no": 22,
+        "ocr_confidence": 0.7693
+      },
+      {
+        "page_no": 23,
+        "ocr_confidence": 0.7703
+      },
+      {
+        "page_no": 32,
+        "ocr_confidence": 0.7613
+      },
+      {
+        "page_no": 34,
+        "ocr_confidence": 0.7596
+      },
+      {
+        "page_no": 35,
+        "ocr_confidence": 0.7292
+      },
+      {
+        "page_no": 37,
+        "ocr_confidence": 0.6787
+      },
+      {
+        "page_no": 39,
+        "ocr_confidence": 0.6913
+      },
+      {
+        "page_no": 40,
+        "ocr_confidence": 0.5905
+      },
+      {
+        "page_no": 42,
+        "ocr_confidence": 0.635
+      },
+      {
+        "page_no": 44,
+        "ocr_confidence": 0.6548
+      },
+      {
+        "page_no": 46,
+        "ocr_confidence": 0.7597
+      },
+      {
+        "page_no": 47,
+        "ocr_confidence": 0.7084
+      },
+      {
+        "page_no": 50,
+        "ocr_confidence": 0.7386
+      },
+      {
+        "page_no": 51,
+        "ocr_confidence": 0.7379
+      },
+      {
+        "page_no": 52,
+        "ocr_confidence": 0.7647
+      },
+      {
+        "page_no": 54,
+        "ocr_confidence": 0.7906
+      },
+      {
+        "page_no": 55,
+        "ocr_confidence": 0.7736
+      },
+      {
+        "page_no": 57,
+        "ocr_confidence": 0.6887
+      },
+      {
+        "page_no": 58,
+        "ocr_confidence": 0.6821
+      },
+      {
+        "page_no": 60,
+        "ocr_confidence": 0.7637
+      },
+      {
+        "page_no": 61,
+        "ocr_confidence": 0.7631
+      },
+      {
+        "page_no": 63,
+        "ocr_confidence": 0.7128
+      },
+      {
+        "page_no": 64,
+        "ocr_confidence": 0.6952
+      },
+      {
+        "page_no": 65,
+        "ocr_confidence": 0.7343
+      },
+      {
+        "page_no": 66,
+        "ocr_confidence": 0.7019
+      },
+      {
+        "page_no": 67,
+        "ocr_confidence": 0.7531
+      },
+      {
+        "page_no": 68,
+        "ocr_confidence": 0.7769
+      },
+      {
+        "page_no": 69,
+        "ocr_confidence": 0.7489
+      },
+      {
+        "page_no": 70,
+        "ocr_confidence": 0.679
+      },
+      {
+        "page_no": 71,
+        "ocr_confidence": 0.7649
+      },
+      {
+        "page_no": 72,
+        "ocr_confidence": 0.7433
+      },
+      {
+        "page_no": 74,
+        "ocr_confidence": 0.7964
+      },
+      {
+        "page_no": 75,
+        "ocr_confidence": 0.7861
+      },
+      {
+        "page_no": 76,
+        "ocr_confidence": 0.7868
+      },
+      {
+        "page_no": 82,
+        "ocr_confidence": 0.7815
+      },
+      {
+        "page_no": 86,
+        "ocr_confidence": 0.6772
+      },
+      {
+        "page_no": 87,
+        "ocr_confidence": 0.711
+      },
+      {
+        "page_no": 88,
+        "ocr_confidence": 0.7737
+      },
+      {
+        "page_no": 90,
+        "ocr_confidence": 0.7201
+      },
+      {
+        "page_no": 93,
+        "ocr_confidence": 0.6361
+      },
+      {
+        "page_no": 94,
+        "ocr_confidence": 0.7845
+      },
+      {
+        "page_no": 96,
+        "ocr_confidence": 0.7753
+      },
+      {
+        "page_no": 101,
+        "ocr_confidence": 0.6991
+      },
+      {
+        "page_no": 102,
+        "ocr_confidence": 0.6658
+      },
+      {
+        "page_no": 103,
+        "ocr_confidence": 0.7083
+      },
+      {
+        "page_no": 104,
+        "ocr_confidence": 0.6787
+      },
+      {
+        "page_no": 105,
+        "ocr_confidence": 0.7803
+      },
+      {
+        "page_no": 107,
+        "ocr_confidence": 0.7775
+      },
+      {
+        "page_no": 108,
+        "ocr_confidence": 0.7914
+      },
+      {
+        "page_no": 109,
+        "ocr_confidence": 0.762
+      },
+      {
+        "page_no": 111,
+        "ocr_confidence": 0.7693
+      },
+      {
+        "page_no": 113,
+        "ocr_confidence": 0.6943
+      },
+      {
+        "page_no": 114,
+        "ocr_confidence": 0.7653
+      },
+      {
+        "page_no": 117,
+        "ocr_confidence": 0.7974
+      },
+      {
+        "page_no": 122,
+        "ocr_confidence": 0.7427
+      },
+      {
+        "page_no": 123,
+        "ocr_confidence": 0.778
+      },
+      {
+        "page_no": 125,
+        "ocr_confidence": 0.7946
+      },
+      {
+        "page_no": 128,
+        "ocr_confidence": 0.6152
+      },
+      {
+        "page_no": 131,
+        "ocr_confidence": 0.7821
+      },
+      {
+        "page_no": 132,
+        "ocr_confidence": 0.7846
+      },
+      {
+        "page_no": 133,
+        "ocr_confidence": 0.6818
+      },
+      {
+        "page_no": 135,
+        "ocr_confidence": 0.7302
+      },
+      {
+        "page_no": 137,
+        "ocr_confidence": 0.746
+      },
+      {
+        "page_no": 138,
+        "ocr_confidence": 0.7156
+      },
+      {
+        "page_no": 139,
+        "ocr_confidence": 0.6436
+      },
+      {
+        "page_no": 140,
+        "ocr_confidence": 0.4175
+      },
+      {
+        "page_no": 142,
+        "ocr_confidence": 0.7942
+      },
+      {
+        "page_no": 144,
+        "ocr_confidence": 0.6302
+      },
+      {
+        "page_no": 145,
+        "ocr_confidence": 0.7636
+      },
+      {
+        "page_no": 147,
+        "ocr_confidence": 0.7191
+      },
+      {
+        "page_no": 149,
+        "ocr_confidence": 0.6686
+      },
+      {
+        "page_no": 150,
+        "ocr_confidence": 0.7225
       }
     ],
-    "lowest_confidence_page": 5,
-    "ocr_pages_processed": 12
+    "lowest_confidence_page": 140,
+    "ocr_pages_processed": 152
   },
-  "created_at": "2026-12-13T00:00:00Z"
+  "created_at": "2026-12-14T00:00:00Z"
 }

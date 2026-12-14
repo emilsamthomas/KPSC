@@ -18,3 +18,5 @@ storage/incoming/ground_truth/_drafts/
 .env
 .env.*
 !.env.example
+__pycache__/
+*.pyc

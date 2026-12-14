@@ -330,14 +330,23 @@
         "general-science-chemistry",
         "environment-climate-disaster-management"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-f449dcad3f",
       "explanation": {
-        "en": "Official Final Key: Option C — കാർബൺ ഡൈ ഓക്സൈഡ്. Key Concept (Matter, Periodic Table, Acids, Bases & Alloys): Key alloys: Brass (Cu + Zn), Bronze (Cu + Sn), Solder (Pb + Sn), and Stainless Steel (Fe + Cr + Ni + C).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — കാർബൺ ഡൈ ഓക്സൈഡ്. പ്രധാന ആശയം (പദാർത്ഥം, ആവർത്തനപ്പട്ടിക, ആസിഡുകൾ, ക്ഷാരങ്ങൾ, ലോഹസങ്കരങ്ങൾ): പിച്ചള (ചെമ്പ് + സിങ്ക്), ഓട്/വെങ്കലം (ചെമ്പ് + ടിൻ), സോൾഡർ (ലെഡ് + ടിൻ), സ്റ്റെയിൻലെസ് സ്റ്റീൽ (ഇരുമ്പ് + ക്രോമിയം + നിക്കൽ + കാർബൺ) എന്നിവ പ്രധാന ലോഹസങ്കരങ്ങളാണ്."
-      }
+        "en": "Official Final Key: Option C — കാർബൺ ഡൈ ഓക്സൈഡ്. SCERT Reference: SCERT Std 10 Chemistry Pt.1 — Gas Laws and Mole Concept (p.74) — “രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 ഖരം ഭ്രാലകം വാതകം സാധാരണ താപനിലയിൽ (20°C-25°C) വാതകാവസ്ഥയിൽ സ്ഥിതിചെയ്യുന്ന മൂലകങ്ങൾ ഏതൊക്കെയെന്ന്‌ പീരിയോഡിക്‌ ടേബിൾ ഉപയോഗിച്…” Key Concept (Matter, Periodic Table, Acids, Bases & Alloys): Key alloys: Brass (Cu + Zn), Bronze (Cu + Sn), Solder (Pb + Sn), and Stainless Steel (Fe + Cr + Ni + C).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — കാർബൺ ഡൈ ഓക്സൈഡ്. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 രസതന്ത്രം ഭാഗം 1 — വാതകനിയമങ്ങളും മോൾ സങ്കല്പനവും (പേജ് 74) — “രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 ഖരം ഭ്രാലകം വാതകം സാധാരണ താപനിലയിൽ (20°C-25°C) വാതകാവസ്ഥയിൽ സ്ഥിതിചെയ്യുന്ന മൂലകങ്ങൾ ഏതൊക്കെയെന്ന്‌ പീരിയോഡിക്‌ ടേബിൾ ഉപയോഗിച്…” പ്രധാന ആശയം (പദാർത്ഥം, ആവർത്തനപ്പട്ടിക, ആസിഡുകൾ, ക്ഷാരങ്ങൾ, ലോഹസങ്കരങ്ങൾ): പിച്ചള (ചെമ്പ് + സിങ്ക്), ഓട്/വെങ്കലം (ചെമ്പ് + ടിൻ), സോൾഡർ (ലെഡ് + ടിൻ), സ്റ്റെയിൻലെസ് സ്റ്റീൽ (ഇരുമ്പ് + ക്രോമിയം + നിക്കൽ + കാർബൺ) എന്നിവ പ്രധാന ലോഹസങ്കരങ്ങളാണ്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part1-ml",
+          "chapter_no": 4,
+          "page_from": 74,
+          "page_to": 74
+        }
+      ],
+      "textbook_match_excerpt": "രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 ഖരം ഭ്രാലകം വാതകം സാധാരണ താപനിലയിൽ (20°C-25°C) വാതകാവസ്ഥയിൽ സ്ഥിതിചെയ്യുന്ന മൂലകങ്ങൾ ഏതൊക്കെയെന്ന്‌ പീരിയോഡിക്‌ ടേബിൾ ഉപയോഗിച്ച്‌ കണ്ടെത്തി സയൻസ്‌ ഡയറിയിൽ എഴുതൂ."
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q009",
@@ -626,14 +635,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8729,
       "review_status": "pending",
       "canonical_group_id": "cg-2d2f36b00b",
       "explanation": {
-        "en": "Official Final Key: Option B — ദാദാഭായ്‌ നവറോജി. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ദാദാഭായ്‌ നവറോജി. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
-      }
+        "en": "Official Final Key: Option B — ദാദാഭായ്‌ നവറോജി. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Indian Economy: Growth and Transformation (p.36) — “സാമൂഹ്യശാസ്ത്രം 11 സാമ്പത്തിക വളർച്ച, തൊഴിലില്ലായ്മ, പ്രതിശീർഷ വരുമാന വർധന, സാമ്പത്തിക GVA തുടങ്ങിയവയെ സംബന്ധിച്ച മുകളിലെ പത്രവാർത്തകൾ ശ്രദ്ധിച്ചല്ലോ? രാജ്…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ദാദാഭായ്‌ നവറോജി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും (പേജ് 36) — “സാമൂഹ്യശാസ്ത്രം 11 സാമ്പത്തിക വളർച്ച, തൊഴിലില്ലായ്മ, പ്രതിശീർഷ വരുമാന വർധന, സാമ്പത്തിക GVA തുടങ്ങിയവയെ സംബന്ധിച്ച മുകളിലെ പത്രവാർത്തകൾ ശ്രദ്ധിച്ചല്ലോ? രാജ്…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 2,
+          "page_from": 36,
+          "page_to": 36
+        }
+      ],
+      "textbook_match_excerpt": "സാമൂഹ്യശാസ്ത്രം 11 സാമ്പത്തിക വളർച്ച, തൊഴിലില്ലായ്മ, പ്രതിശീർഷ വരുമാന വർധന, സാമ്പത്തിക GVA തുടങ്ങിയവയെ സംബന്ധിച്ച മുകളിലെ പത്രവാർത്തകൾ ശ്രദ്ധിച്ചല്ലോ? രാജ്യത്തിന്റെ? വളരുകയും പ്രതിശീർഷവരുമാന"
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q017",
@@ -663,14 +681,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8729,
       "review_status": "pending",
       "canonical_group_id": "cg-eaa0b6ab2e",
       "explanation": {
-        "en": "Official Final Key: Option C — ആഗോള വൽക്കരണം. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ആഗോള വൽക്കരണം. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
-      }
+        "en": "Official Final Key: Option C — ആഗോള വൽക്കരണം. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Indian Economy: Growth and Transformation (p.48) — “സാമൂഹ്യശാസ്ത്രം 11 ആഗോളവൽക്കരണം രാജ്യത്തിന്റെ സമ്പദ്വ്യവസ്ഥയെ ആഗോള സമ്പദ്‌ വ്യവസ്ഥയുമായി സമന്പയിപ്പിക്കലാണ്‌ ആഗോള വൽക്കരണം. ഇതിലൂടെ ഇറക്കുമതി തീരുവകൾ ഗണ്യ …” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ആഗോള വൽക്കരണം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും (പേജ് 48) — “സാമൂഹ്യശാസ്ത്രം 11 ആഗോളവൽക്കരണം രാജ്യത്തിന്റെ സമ്പദ്വ്യവസ്ഥയെ ആഗോള സമ്പദ്‌ വ്യവസ്ഥയുമായി സമന്പയിപ്പിക്കലാണ്‌ ആഗോള വൽക്കരണം. ഇതിലൂടെ ഇറക്കുമതി തീരുവകൾ ഗണ്യ …” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 2,
+          "page_from": 48,
+          "page_to": 48
+        }
+      ],
+      "textbook_match_excerpt": "സാമൂഹ്യശാസ്ത്രം 11 ആഗോളവൽക്കരണം രാജ്യത്തിന്റെ സമ്പദ്വ്യവസ്ഥയെ ആഗോള സമ്പദ്‌ വ്യവസ്ഥയുമായി സമന്പയിപ്പിക്കലാണ്‌ ആഗോള വൽക്കരണം. ഇതിലൂടെ ഇറക്കുമതി തീരുവകൾ ഗണ്യ മായി കുറക്കുകയും വിദേശ നിക്ഷേപങ്ങളെ"
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q018",
@@ -701,14 +728,23 @@
         "economy-planning-niti-banking",
         "current-affairs-india-world-monthly"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.822,
       "review_status": "pending",
       "canonical_group_id": "cg-36218e9f73",
       "explanation": {
-        "en": "Official Final Key: Option D — RBIDATA. Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): Planning Commission (1950) executed 12 Five-Year Plans before NITI Aayog replaced it on 1 January 2015.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — RBIDATA. പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): 1950-ൽ സ്ഥാപിതമായ ആസൂത്രണ കമ്മീഷന് പകരമായി 2015 ജനുവരി 1-ന് നിതി ആയോഗ് (NITI Aayog) നിലവിൽ വന്നു."
-      }
+        "en": "Official Final Key: Option D — RBIDATA. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Money and Economy (p.117) — “പണവും സമ്പദ്‌വ്യവസ്ഥയും സമയത്തിനുള്ളിൽ ഇടപാടുകൾ പൂർത്തിയാക്കാനാകും എന്നതാണ്‌ ഇതിന്റെ പ്രത്യേകത. © കോർ ബാങ്കിങ്‌ ഒരു ബാങ്കിന്റെ ഏത്‌ ശാഖയിൽ നിന്നും സാമ്പത്ത…” Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): Planning Commission (1950) executed 12 Five-Year Plans before NITI Aayog replaced it on 1 January 2015.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — RBIDATA. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — പണവും സമ്പദ്‌വ്യവസ്ഥയും (പേജ് 117) — “പണവും സമ്പദ്‌വ്യവസ്ഥയും സമയത്തിനുള്ളിൽ ഇടപാടുകൾ പൂർത്തിയാക്കാനാകും എന്നതാണ്‌ ഇതിന്റെ പ്രത്യേകത. © കോർ ബാങ്കിങ്‌ ഒരു ബാങ്കിന്റെ ഏത്‌ ശാഖയിൽ നിന്നും സാമ്പത്ത…” പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): 1950-ൽ സ്ഥാപിതമായ ആസൂത്രണ കമ്മീഷന് പകരമായി 2015 ജനുവരി 1-ന് നിതി ആയോഗ് (NITI Aayog) നിലവിൽ വന്നു."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 5,
+          "page_from": 117,
+          "page_to": 117
+        }
+      ],
+      "textbook_match_excerpt": "പണവും സമ്പദ്‌വ്യവസ്ഥയും സമയത്തിനുള്ളിൽ ഇടപാടുകൾ പൂർത്തിയാക്കാനാകും എന്നതാണ്‌ ഇതിന്റെ പ്രത്യേകത. © കോർ ബാങ്കിങ്‌ ഒരു ബാങ്കിന്റെ ഏത്‌ ശാഖയിൽ നിന്നും സാമ്പത്തിക ഇടപാടുകൾ അക്കയണ്ട്‌ ഉടമകൾക്ക്‌ സ"
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q019",
@@ -928,14 +964,23 @@
         "constitution-union-state-judiciary",
         "constitution-fundamental-rights-dpsp-duties"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.822,
       "review_status": "pending",
       "canonical_group_id": "cg-eea7b52e61",
       "explanation": {
-        "en": "Official Final Key: Option B — അനുച്ഛേദം 29 മൂതൽ 30 വരെ. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — അനുച്ഛേദം 29 മൂതൽ 30 വരെ. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
-      }
+        "en": "Official Final Key: Option B — അനുച്ഛേദം 29 മൂതൽ 30 വരെ. SCERT Reference: SCERT Std 8 Social Science Pt.1 — Constitution of India: Rights and Duties (p.81) — “ഭരണഘടനാപരമായ പരിഹാരങ്ങൾക്കുള്ള അവകാശം (Right to Constitutional Remedies) മലികാവകാശങ്ങളിൽ ഏഴ്റവും ഫ്രാധാന്യമേറിയത്‌ വ്യക്തിയുടെ രക്ഷയ്ക്കും ഭദ്രതയ്ക്കും നൽക…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — അനുച്ഛേദം 29 മൂതൽ 30 വരെ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — ഇന്ത്യൻ ഭരണഘടന: അവകാശങ്ങളും കർത്തവ്യങ്ങളും (പേജ് 81) — “ഭരണഘടനാപരമായ പരിഹാരങ്ങൾക്കുള്ള അവകാശം (Right to Constitutional Remedies) മലികാവകാശങ്ങളിൽ ഏഴ്റവും ഫ്രാധാന്യമേറിയത്‌ വ്യക്തിയുടെ രക്ഷയ്ക്കും ഭദ്രതയ്ക്കും നൽക…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 5,
+          "page_from": 81,
+          "page_to": 81
+        }
+      ],
+      "textbook_match_excerpt": "ഭരണഘടനാപരമായ പരിഹാരങ്ങൾക്കുള്ള അവകാശം (Right to Constitutional Remedies) മലികാവകാശങ്ങളിൽ ഏഴ്റവും ഫ്രാധാന്യമേറിയത്‌ വ്യക്തിയുടെ രക്ഷയ്ക്കും ഭദ്രതയ്ക്കും നൽകാവുന്ന അതിശ്രേ ഭരണരഘടനാചരമായ AYDOD "
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q025",
@@ -1003,14 +1048,23 @@
       "topic_ids": [
         "indian-geography-agriculture-minerals"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8535,
       "review_status": "pending",
       "canonical_group_id": "cg-e0b9d10728",
       "explanation": {
-        "en": "Official Final Key: Option B — (iii), (iv) എന്നിവ. Key Concept (Indian Agriculture, Minerals & Transport Network): India has 12 Major Ports overseen by the Centre (including Kochi, Deendayal/Kandla, and JNPT/Nhava Sheva) and Vizhinjam (Kerala) as India's first deep-water transshipment port.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — (iii), (iv) എന്നിവ. പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ കേന്ദ്ര നിയന്ത്രണത്തിലുള്ള 12 മേജർ തുറമുഖങ്ങളുണ്ട് (കൊച്ചി, കാണ്ട്‌ല, ജെ.എൻ.പി.ടി ഉൾപ്പെടെ); കേരളത്തിലെ വിഴിഞ്ഞം ഇന്ത്യയിലെ ആദ്യ ആഴക്കടൽ ട്രാൻസ്ഷിപ്പ്മെന്റ് തുറമുഖമാണ്."
-      }
+        "en": "Official Final Key: Option B — (iii), (iv) എന്നിവ. SCERT Reference: SCERT Std 8 Social Science Pt.1 — Basic Economic Problems and the Economy (p.70) — “= ചുവടെ നത്കിയിര്ക്കുന്ന ആശയങ്ങൾ ഏതെല്ലാം സാമ്പത്തിക ശാസ്ത്രജ്ഞരുടെ ടട ആശയങ്ങളുമായ? ബന്ധപ്പെട്ടതാണെന്ന്‌ കണ്ടെത്തുക. സ്മാർട്‌ ഫോൺ വ്യവസായങ്ങളുടെ ആവിർഭാവം ട…” Key Concept (Indian Agriculture, Minerals & Transport Network): India has 12 Major Ports overseen by the Centre (including Kochi, Deendayal/Kandla, and JNPT/Nhava Sheva) and Vizhinjam (Kerala) as India's first deep-water transshipment port.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — (iii), (iv) എന്നിവ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — അടിസ്ഥാന സാമ്പത്തിക പ്രശ്നങ്ങളും സമ്പദ്‌വ്യവസ്ഥയും (പേജ് 70) — “= ചുവടെ നത്കിയിര്ക്കുന്ന ആശയങ്ങൾ ഏതെല്ലാം സാമ്പത്തിക ശാസ്ത്രജ്ഞരുടെ ടട ആശയങ്ങളുമായ? ബന്ധപ്പെട്ടതാണെന്ന്‌ കണ്ടെത്തുക. സ്മാർട്‌ ഫോൺ വ്യവസായങ്ങളുടെ ആവിർഭാവം ട…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ കേന്ദ്ര നിയന്ത്രണത്തിലുള്ള 12 മേജർ തുറമുഖങ്ങളുണ്ട് (കൊച്ചി, കാണ്ട്‌ല, ജെ.എൻ.പി.ടി ഉൾപ്പെടെ); കേരളത്തിലെ വിഴിഞ്ഞം ഇന്ത്യയിലെ ആദ്യ ആഴക്കടൽ ട്രാൻസ്ഷിപ്പ്മെന്റ് തുറമുഖമാണ്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 4,
+          "page_from": 70,
+          "page_to": 70
+        }
+      ],
+      "textbook_match_excerpt": "= ചുവടെ നത്കിയിര്ക്കുന്ന ആശയങ്ങൾ ഏതെല്ലാം സാമ്പത്തിക ശാസ്ത്രജ്ഞരുടെ ടട ആശയങ്ങളുമായ? ബന്ധപ്പെട്ടതാണെന്ന്‌ കണ്ടെത്തുക. സ്മാർട്‌ ഫോൺ വ്യവസായങ്ങളുടെ ആവിർഭാവം ടേപ്പ്‌റെക്കോർഡർ, വിഡിയോ പ്ലെയർ, ഫില"
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q027",
@@ -1040,14 +1094,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-83eaf1877a",
       "explanation": {
-        "en": "Official Final Key: Option B — (ii) മാത്രം. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): One-word substitutions (ഒറ്റപ്പദം) condense clauses cleanly: ശത്രുക്കൾ ഇല്ലാത്തവൻ = അജാതശത്രു; ചെയ്ത ഉപകാരം മറക്കുന്നവൻ = കൃതഘ്നൻ; അല്പം മാത്രം സംസാരിക്കുന്നവൻ = മിതഭാഷി.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — (ii) മാത്രം. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): ഒറ്റപ്പദങ്ങൾ: ശത്രുക്കൾ ഇല്ലാത്തവൻ (അജാതശത്രു), ഉപകാരം മറക്കുന്നവൻ (കൃതഘ്നൻ), ഉപകാരം ഓർക്കുന്നവൻ (കൃതജ്ഞൻ), അല്പം സംസാരിക്കുന്നവൻ (മിതഭാഷി)."
-      }
+        "en": "Official Final Key: Option B — (ii) മാത്രം. SCERT Reference: SCERT Std 8 Social Science Pt.1 — Towards the Emergence of the National Movement (p.31) — “പ്രവർത്തിച്ച ഇന്ത്യയിലെ ആദ്യകാല പ്രവർത്തകരെയും അവരുടെ പ്രവർത്തനങ്ങളെയും കുറിച്ച്‌ നമുക്ക്‌ പരിശോധിക്കാം. രാജാ റാംമോഹൻ റോയ്‌ ഇന്ത്യയിലുണ്ടായ സാമൂഹികപരിഷ്കരണ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): One-word substitutions (ഒറ്റപ്പദം) condense clauses cleanly: ശത്രുക്കൾ ഇല്ലാത്തവൻ = അജാതശത്രു; ചെയ്ത ഉപകാരം മറക്കുന്നവൻ = കൃതഘ്നൻ; അല്പം മാത്രം സംസാരിക്കുന്നവൻ = മിതഭാഷി.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — (ii) മാത്രം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — ദേശീയ പ്രസ്ഥാനത്തിന്റെ ആവിർഭാവത്തിലേക്ക് (പേജ് 31) — “പ്രവർത്തിച്ച ഇന്ത്യയിലെ ആദ്യകാല പ്രവർത്തകരെയും അവരുടെ പ്രവർത്തനങ്ങളെയും കുറിച്ച്‌ നമുക്ക്‌ പരിശോധിക്കാം. രാജാ റാംമോഹൻ റോയ്‌ ഇന്ത്യയിലുണ്ടായ സാമൂഹികപരിഷ്കരണ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): ഒറ്റപ്പദങ്ങൾ: ശത്രുക്കൾ ഇല്ലാത്തവൻ (അജാതശത്രു), ഉപകാരം മറക്കുന്നവൻ (കൃതഘ്നൻ), ഉപകാരം ഓർക്കുന്നവൻ (കൃതജ്ഞൻ), അല്പം സംസാരിക്കുന്നവൻ (മിതഭാഷി)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 2,
+          "page_from": 31,
+          "page_to": 31
+        }
+      ],
+      "textbook_match_excerpt": "പ്രവർത്തിച്ച ഇന്ത്യയിലെ ആദ്യകാല പ്രവർത്തകരെയും അവരുടെ പ്രവർത്തനങ്ങളെയും കുറിച്ച്‌ നമുക്ക്‌ പരിശോധിക്കാം. രാജാ റാംമോഹൻ റോയ്‌ ഇന്ത്യയിലുണ്ടായ സാമൂഹികപരിഷ്കരണത്തിന്‌ തുടക്കം കുറി ച്ചത്‌ രാജാ റാ"
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q028",
@@ -1123,14 +1186,23 @@
       "topic_ids": [
         "environment-climate-disaster-management"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8418,
       "review_status": "pending",
       "canonical_group_id": "cg-59387168fc",
       "explanation": {
-        "en": "Official Final Key: Option D — (i) മാത്രം @. Key Concept (Climate Conventions, Environmental Laws & Disaster Management): India's Disaster Management Act (2005) establishes a 3-tier institutional framework: NDMA (chaired by Prime Minister), SDMA (chaired by Chief Minister; KSDMA in Kerala), and DDMA (chaired by District Collector).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — (i) മാത്രം @. പ്രധാന ആശയം (കാലാവസ്ഥാ ഉടമ്പടികൾ, പരിസ്ഥിതി നിയമങ്ങൾ, ദുരന്തനിവാരണം): 2005-ലെ ദുരന്തനിവാരണ നിയമപ്രകാരം NDMA (പ്രധാനമന്ത്രി അധ്യക്ഷൻ), SDMA/KSDMA (മുഖ്യമന്ത്രി അധ്യക്ഷൻ), DDMA (ജില്ലാ കളക്ടർ അധ്യക്ഷൻ) എന്ന ത്രിതല സംവിധാനമാണുള്ളത്."
-      }
+        "en": "Official Final Key: Option D — (i) മാത്രം @. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — The Changing Earth (p.29) — “മാറുന്ന ഭൂമി ) ഇവിടെയാണ്‌ സുസ്ഥിരവികസനത്തിന്റെ പങ്കിന്‌ ഏറെ പ്രാധാന്യമുണ്ടാ കുന്നത്‌. പരിസ്ഥിതിത്തകർച്ചക്ക്‌ ഇടയാക്കാത്തവിധം ജനങ്ങളുടെയും പ്രകൃതിയുടെയും നി…” Key Concept (Climate Conventions, Environmental Laws & Disaster Management): India's Disaster Management Act (2005) establishes a 3-tier institutional framework: NDMA (chaired by Prime Minister), SDMA (chaired by Chief Minister; KSDMA in Kerala), and DDMA (chaired by District Collector).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — (i) മാത്രം @. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — മാറുന്ന ഭൂമി (പേജ് 29) — “മാറുന്ന ഭൂമി ) ഇവിടെയാണ്‌ സുസ്ഥിരവികസനത്തിന്റെ പങ്കിന്‌ ഏറെ പ്രാധാന്യമുണ്ടാ കുന്നത്‌. പരിസ്ഥിതിത്തകർച്ചക്ക്‌ ഇടയാക്കാത്തവിധം ജനങ്ങളുടെയും പ്രകൃതിയുടെയും നി…” പ്രധാന ആശയം (കാലാവസ്ഥാ ഉടമ്പടികൾ, പരിസ്ഥിതി നിയമങ്ങൾ, ദുരന്തനിവാരണം): 2005-ലെ ദുരന്തനിവാരണ നിയമപ്രകാരം NDMA (പ്രധാനമന്ത്രി അധ്യക്ഷൻ), SDMA/KSDMA (മുഖ്യമന്ത്രി അധ്യക്ഷൻ), DDMA (ജില്ലാ കളക്ടർ അധ്യക്ഷൻ) എന്ന ത്രിതല സംവിധാനമാണുള്ളത്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 1,
+          "page_from": 29,
+          "page_to": 29
+        }
+      ],
+      "textbook_match_excerpt": "മാറുന്ന ഭൂമി ) ഇവിടെയാണ്‌ സുസ്ഥിരവികസനത്തിന്റെ പങ്കിന്‌ ഏറെ പ്രാധാന്യമുണ്ടാ കുന്നത്‌. പരിസ്ഥിതിത്തകർച്ചക്ക്‌ ഇടയാക്കാത്തവിധം ജനങ്ങളുടെയും പ്രകൃതിയുടെയും നിലനിൽപ്പിനായി ജനാധിപത്യപരമായി തീരുമാ"
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q030",
@@ -1419,14 +1491,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.871,
       "review_status": "pending",
       "canonical_group_id": "cg-108fe51e07",
       "explanation": {
-        "en": "Official Final Key: Option A — ആശ്വാസകിരണം. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ആശ്വാസകിരണം. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
-      }
+        "en": "Official Final Key: Option A — ആശ്വാസകിരണം. SCERT Reference: SCERT Std 8 Social Science Pt.2 — Economic Growth and New Trends (p.89) — “അഞ്ച്‌ ജില്ലാ സംഭരണ വിപണന കേന്ദ്രങ്ങളും പ്രവർത്തിക്കുന്നുണ്ട്‌. കൃഷിവകുപ്പിന്‌ കീഴിലുള്ള ഈ കേന്ദ്രങ്ങൾ കേരള സർക്കാരിന്റെ വിപണി നിയമങ്ങൾക്കനുസരിച്ചാണ്‌ പ്രവ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ആശ്വാസകിരണം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — സാമ്പത്തിക വളർച്ചയും നൂതന പ്രവണതകളും (പേജ് 89) — “അഞ്ച്‌ ജില്ലാ സംഭരണ വിപണന കേന്ദ്രങ്ങളും പ്രവർത്തിക്കുന്നുണ്ട്‌. കൃഷിവകുപ്പിന്‌ കീഴിലുള്ള ഈ കേന്ദ്രങ്ങൾ കേരള സർക്കാരിന്റെ വിപണി നിയമങ്ങൾക്കനുസരിച്ചാണ്‌ പ്രവ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "chapter_no": 5,
+          "page_from": 89,
+          "page_to": 89
+        }
+      ],
+      "textbook_match_excerpt": "അഞ്ച്‌ ജില്ലാ സംഭരണ വിപണന കേന്ദ്രങ്ങളും പ്രവർത്തിക്കുന്നുണ്ട്‌. കൃഷിവകുപ്പിന്‌ കീഴിലുള്ള ഈ കേന്ദ്രങ്ങൾ കേരള സർക്കാരിന്റെ വിപണി നിയമങ്ങൾക്കനുസരിച്ചാണ്‌ പ്രവർത്തിക്കുന്നത്‌. ഇ-നാം (E-Nam)ay കീ"
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q038",
@@ -1606,14 +1687,23 @@
       "topic_ids": [
         "general-science-chemistry"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8372,
       "review_status": "pending",
       "canonical_group_id": "cg-9f05155067",
       "explanation": {
-        "en": "Official Final Key: Option D — നൈട്രജൻ. Key Concept (Matter, Periodic Table, Acids, Bases & Alloys): The Modern Periodic Table (Henry Moseley) arranges 118 elements by increasing atomic number across 18 groups and 7 periods.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — നൈട്രജൻ. പ്രധാന ആശയം (പദാർത്ഥം, ആവർത്തനപ്പട്ടിക, ആസിഡുകൾ, ക്ഷാരങ്ങൾ, ലോഹസങ്കരങ്ങൾ): ആധുനിക ആവർത്തനപ്പട്ടിക (ഹെൻറി മോസ്ലി) ആറ്റോമിക നമ്പറിന്റെ അടിസ്ഥാനത്തിൽ 18 ഗ്രൂപ്പുകളിലും 7 പിരീഡുകളിലുമായി മൂലകങ്ങളെ ക്രമീകരിച്ചിരിക്കുന്നു."
-      }
+        "en": "Official Final Key: Option D — നൈട്രജൻ. SCERT Reference: SCERT Std 10 Chemistry Pt.1 — Gas Laws and Mole Concept (p.85) — “യൂണിറ്റ്‌ 4 : വാതകനിയമങ്ങളും മോൾ സങ്കല്ലനവും പ്രായോഗിക ആവശ്യങ്ങൾക്ക്‌ പലപ്പോഴും ഇവ പൂർണ്ണ സംഖ്യകളായി കണക്കാക്കുന്നു. മൂലകം ശരാശരി അറ്റോമിക മാസ്‌ | ആപേക്ഷിക…” Key Concept (Matter, Periodic Table, Acids, Bases & Alloys): The Modern Periodic Table (Henry Moseley) arranges 118 elements by increasing atomic number across 18 groups and 7 periods.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — നൈട്രജൻ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 രസതന്ത്രം ഭാഗം 1 — വാതകനിയമങ്ങളും മോൾ സങ്കല്പനവും (പേജ് 85) — “യൂണിറ്റ്‌ 4 : വാതകനിയമങ്ങളും മോൾ സങ്കല്ലനവും പ്രായോഗിക ആവശ്യങ്ങൾക്ക്‌ പലപ്പോഴും ഇവ പൂർണ്ണ സംഖ്യകളായി കണക്കാക്കുന്നു. മൂലകം ശരാശരി അറ്റോമിക മാസ്‌ | ആപേക്ഷിക…” പ്രധാന ആശയം (പദാർത്ഥം, ആവർത്തനപ്പട്ടിക, ആസിഡുകൾ, ക്ഷാരങ്ങൾ, ലോഹസങ്കരങ്ങൾ): ആധുനിക ആവർത്തനപ്പട്ടിക (ഹെൻറി മോസ്ലി) ആറ്റോമിക നമ്പറിന്റെ അടിസ്ഥാനത്തിൽ 18 ഗ്രൂപ്പുകളിലും 7 പിരീഡുകളിലുമായി മൂലകങ്ങളെ ക്രമീകരിച്ചിരിക്കുന്നു."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part1-ml",
+          "chapter_no": 4,
+          "page_from": 85,
+          "page_to": 85
+        }
+      ],
+      "textbook_match_excerpt": "യൂണിറ്റ്‌ 4 : വാതകനിയമങ്ങളും മോൾ സങ്കല്ലനവും പ്രായോഗിക ആവശ്യങ്ങൾക്ക്‌ പലപ്പോഴും ഇവ പൂർണ്ണ സംഖ്യകളായി കണക്കാക്കുന്നു. മൂലകം ശരാശരി അറ്റോമിക മാസ്‌ | ആപേക്ഷിക അറ്റോമിക മാസ്‌ ഹൈഡ്രജൻ 1.0079 1 ഓക"
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q043",
@@ -2091,15 +2181,24 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8821,
       "review_status": "pending",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was A).",
       "canonical_group_id": "cg-53062d7e7a",
       "explanation": {
-        "en": "Cancelled in final KPSC key (provisional Series A was A). Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: A); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
-      }
+        "en": "Cancelled in final KPSC key (provisional Series A was A). SCERT Reference: SCERT Std 10 Mathematics Pt.1 — Arithmetic Sequences and Algebra (p.68) — “ഭാഗം - I = San(n +1)+nb 77 എണ്ണം x, tx, te (മ 2a ts +na)+ (21217) 8 =a(1t+2++n)+nb ? x,=ant+b ഒരു സമാന്തരശ്രേണിയുടെ ബീജഗണിതരൂപം ആണെങ്കിൽ, അതിലെ ആദ്യത്തെ 1 …” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: A); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഗണിതം ഭാഗം 1 — സമാന്തരശ്രേണിയും ബീജഗണിതവും (പേജ് 68) — “ഭാഗം - I = San(n +1)+nb 77 എണ്ണം x, tx, te (മ 2a ts +na)+ (21217) 8 =a(1t+2++n)+nb ? x,=ant+b ഒരു സമാന്തരശ്രേണിയുടെ ബീജഗണിതരൂപം ആണെങ്കിൽ, അതിലെ ആദ്യത്തെ 1 …” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part1-ml",
+          "chapter_no": 3,
+          "page_from": 68,
+          "page_to": 68
+        }
+      ],
+      "textbook_match_excerpt": "ഭാഗം - I = San(n +1)+nb 77 എണ്ണം x, tx, te (മ 2a ts +na)+ (21217) 8 =a(1t+2++n)+nb ? x,=ant+b ഒരു സമാന്തരശ്രേണിയുടെ ബീജഗണിതരൂപം ആണെങ്കിൽ, അതിലെ ആദ്യത്തെ 1 പദങ്ങളുടെ തുക യർ ട്‌ 1)+nb ഉദാഹരണമാ"
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q056",
@@ -2351,14 +2450,23 @@
       "topic_ids": [
         "english-vocabulary-idioms-comprehension"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.9217,
       "review_status": "pending",
       "canonical_group_id": "cg-c4247f6e99",
       "explanation": {
-        "en": "Official Final Key: Option C — occurance. Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): One-word substitutes follow Greek/Latin roots: -phobia (fear), -phile (lover), -cide (killing), omni- (all), and poly- (many).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — occurance. പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): ഒറ്റപ്പദങ്ങൾ പഠിക്കാൻ മൂലപദങ്ങൾ സഹായിക്കും: -phobia (ഭയം), -phile (സ്നേഹി), -cide (കൊല), omni- (എല്ലാം)."
-      }
+        "en": "Official Final Key: Option C — occurance. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 1: Gandhian Studies (pp. 1–31) (p.24) — “The Story of Shravana When King Dashrath ruled Ayodhya, a boy named Shravan Kumar lived there. His parents were old and blind. He had to do all the work fo…” Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): One-word substitutes follow Greek/Latin roots: -phobia (fear), -phile (lover), -cide (killing), omni- (all), and poly- (many).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — occurance. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 1: ഗാന്ധിയൻ പഠനം (പേജ് 1–31) (പേജ് 24) — “The Story of Shravana When King Dashrath ruled Ayodhya, a boy named Shravan Kumar lived there. His parents were old and blind. He had to do all the work fo…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): ഒറ്റപ്പദങ്ങൾ പഠിക്കാൻ മൂലപദങ്ങൾ സഹായിക്കും: -phobia (ഭയം), -phile (സ്നേഹി), -cide (കൊല), omni- (എല്ലാം)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 1,
+          "page_from": 24,
+          "page_to": 24
+        }
+      ],
+      "textbook_match_excerpt": "The Story of Shravana When King Dashrath ruled Ayodhya, a boy named Shravan Kumar lived there. His parents were old and blind. He had to do all the work for them. Shravan Kumar did everythin"
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q063",
@@ -2439,17 +2547,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "textbook_id": "ncert-std12-macroeconomics-en",
           "chapter_no": 6,
-          "page_from": 16,
-          "page_to": 16
+          "page_from": 102,
+          "page_to": 102
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I Some of them are given below: • The Congress demanded complete independence for the first time. • It entrusted Gandhiji with the responsibility to launch a mass",
+      "textbook_match_excerpt": "increase (whether it actually increases depends on a number of factors, particularly elasticity of demand for exports and imports. 6.2.2 Determination of the Exchange Rate Different countrie",
       "canonical_group_id": "cg-4d43c533db",
       "explanation": {
-        "en": "Official Final Key: Option A — Complete freedom. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Mass Movement for Freedom (p.16) — “Standard - X Social Science I Some of them are given below: • The Congress demanded complete independence for the first time. • It entrusted Gandhiji with …” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Complete freedom. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജന പ്രസ്ഥാനം (പേജ് 16) — “Standard - X Social Science I Some of them are given below: • The Congress demanded complete independence for the first time. • It entrusted Gandhiji with …” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option A — Complete freedom. NCERT Reference: NCERT Std 12 Economics (Introductory Macroeconomics) — Open Economy (p.102) — “increase (whether it actually increases depends on a number of factors, particularly elasticity of demand for exports and imports. 6.2.2 Determination of t…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Complete freedom. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 സ്ഥൂല സാമ്പത്തികശാസ്ത്രം (NCERT +2) — Open Economy (പേജ് 102) — “increase (whether it actually increases depends on a number of factors, particularly elasticity of demand for exports and imports. 6.2.2 Determination of t…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       }
     },
     {
@@ -2522,17 +2630,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 6,
-          "page_from": 8,
-          "page_to": 8
+          "textbook_id": "ncert-std12-history-part3-en",
+          "chapter_no": 3,
+          "page_from": 79,
+          "page_to": 79
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I The Political Training Ground in South Africa It was South Africa that shaped the political leader Mahatma Gandhi. He spent twenty years in South Africa. He arr",
+      "textbook_match_excerpt": "291 MAHATMA GANDHI AND THE NATIONALIST MOVEMENT self-rule.” As a consequence of the Non-Cooperation Movement the British Raj was shaken to its foundations for the first time since the Revolt",
       "canonical_group_id": "cg-bde00525fe",
       "explanation": {
-        "en": "Official Final Key: Option A — The man asked the people at the bus stop whether they did not believe him. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Mass Movement for Freedom (p.8) — “Standard - X Social Science I The Political Training Ground in South Africa It was South Africa that shaped the political leader Mahatma Gandhi. He spent t…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Question tags reverse polarity: positive statement -> negative tag; 'Nobody/Everyone' takes 'they', 'Let us' takes 'shall we'.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — The man asked the people at the bus stop whether they did not believe him. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജന പ്രസ്ഥാനം (പേജ് 8) — “Standard - X Social Science I The Political Training Ground in South Africa It was South Africa that shaped the political leader Mahatma Gandhi. He spent t…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): പോസിറ്റീവ് വാക്യത്തിന് നെഗറ്റീവ് ക്വസ്റ്റ്യൻ ടാഗും, 'Let us' വന്നാൽ 'shall we?' എന്നും ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option A — The man asked the people at the bus stop whether they did not believe him. NCERT Reference: NCERT Std 12 History (Themes in Indian History III) — THEMES IN INDIAN HISTORY – PART III (p.79) — “291 MAHATMA GANDHI AND THE NATIONALIST MOVEMENT self-rule.” As a consequence of the Non-Cooperation Movement the British Raj was shaken to its foundations …” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Question tags reverse polarity: positive statement -> negative tag; 'Nobody/Everyone' takes 'they', 'Let us' takes 'shall we'.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — The man asked the people at the bus stop whether they did not believe him. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യൻ ചരിത്രം ഭാഗം 3 (NCERT +2) — THEMES IN INDIAN HISTORY – PART III (പേജ് 79) — “291 MAHATMA GANDHI AND THE NATIONALIST MOVEMENT self-rule.” As a consequence of the Non-Cooperation Movement the British Raj was shaken to its foundations …” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): പോസിറ്റീവ് വാക്യത്തിന് നെഗറ്റീവ് ക്വസ്റ്റ്യൻ ടാഗും, 'Let us' വന്നാൽ 'shall we?' എന്നും ഉപയോഗിക്കുന്നു."
       }
     },
     {
@@ -2563,14 +2671,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8968,
       "review_status": "pending",
       "canonical_group_id": "cg-581442e978",
       "explanation": {
-        "en": "Official Final Key: Option B — Shall we?. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Shall we?. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
-      }
+        "en": "Official Final Key: Option B — Shall we?. NCERT Reference: NCERT Std 11 Geography (Physical Geography) — LANDFORMS (p.53) — “43 GEOMORPHIC PROCESSES bedding planes that dip steeply. Rock fall is free falling of rock blocks over any steep slope keeping itself away from the slope. …” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Shall we?. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഭൗതിക ഭൂമിശാസ്ത്രം (NCERT +1) — LANDFORMS (പേജ് 53) — “43 GEOMORPHIC PROCESSES bedding planes that dip steeply. Rock fall is free falling of rock blocks over any steep slope keeping itself away from the slope. …” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-phys-en",
+          "chapter_no": 5,
+          "page_from": 53,
+          "page_to": 53
+        }
+      ],
+      "textbook_match_excerpt": "43 GEOMORPHIC PROCESSES bedding planes that dip steeply. Rock fall is free falling of rock blocks over any steep slope keeping itself away from the slope. Rock falls occur from the superfici"
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q068",
@@ -2637,14 +2754,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8968,
       "review_status": "pending",
       "canonical_group_id": "cg-f886090389",
       "explanation": {
-        "en": "Official Final Key: Option A — turned down. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — turned down. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
-      }
+        "en": "Official Final Key: Option A — turned down. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.102) — “Indian Constitution at Work a majority in the Lok Sabha. These situations demanded presidential intervention either in order to constitute governments or t…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — turned down. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 102) — “Indian Constitution at Work a majority in the Lok Sabha. These situations demanded presidential intervention either in order to constitute governments or t…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 4,
+          "page_from": 102,
+          "page_to": 102
+        }
+      ],
+      "textbook_match_excerpt": "Indian Constitution at Work a majority in the Lok Sabha. These situations demanded presidential intervention either in order to constitute governments or to grant a request for dissolution o"
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q070",
@@ -3155,14 +3281,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8385,
       "review_status": "pending",
       "canonical_group_id": "cg-32ec1c4b8a",
       "explanation": {
-        "en": "Official Final Key: Option A — 17. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 17. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
-      }
+        "en": "Official Final Key: Option A — 17. SCERT Reference: SCERT Std 10 Chemistry Pt.1 — Periodic Table and Electronic Configuration (p.71) — “10. 11. യൂണിറ്റ്‌ 3 : പീരിയോഡിക്‌ ടേബിളും ഇലക്നോൺ വിന്യാസവും ഒരാറ്റത്തിൽ അവസാന ഇലക്ലഞോൺ നിറയുന്നത്‌ 30 സബ്ഷെല്ലിലാണ്‌. ഈ സബ്ചെല്ലിൽ 7 ഇലക്ലഞോണുകൾ ഉണ്ട്‌. ഈ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 17. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 രസതന്ത്രം ഭാഗം 1 — പീരിയോഡിക് ടേബിളും ഇലക്ട്രോൺ വിന്യാസവും (പേജ് 71) — “10. 11. യൂണിറ്റ്‌ 3 : പീരിയോഡിക്‌ ടേബിളും ഇലക്നോൺ വിന്യാസവും ഒരാറ്റത്തിൽ അവസാന ഇലക്ലഞോൺ നിറയുന്നത്‌ 30 സബ്ഷെല്ലിലാണ്‌. ഈ സബ്ചെല്ലിൽ 7 ഇലക്ലഞോണുകൾ ഉണ്ട്‌. ഈ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part1-ml",
+          "chapter_no": 3,
+          "page_from": 71,
+          "page_to": 71
+        }
+      ],
+      "textbook_match_excerpt": "10. 11. യൂണിറ്റ്‌ 3 : പീരിയോഡിക്‌ ടേബിളും ഇലക്നോൺ വിന്യാസവും ഒരാറ്റത്തിൽ അവസാന ഇലക്ലഞോൺ നിറയുന്നത്‌ 30 സബ്ഷെല്ലിലാണ്‌. ഈ സബ്ചെല്ലിൽ 7 ഇലക്ലഞോണുകൾ ഉണ്ട്‌. ഈ ആറ്റത്തെ സംബന്ധിക്കുന്ന ചോദ്യങ്ങൾക"
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q084",
@@ -3275,14 +3410,23 @@
       "topic_ids": [
         "general-science-physics"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8621,
       "review_status": "pending",
       "canonical_group_id": "cg-9d34568337",
       "explanation": {
-        "en": "Official Final Key: Option A — കെൽവിൻ. Key Concept (Light, Optics & Everyday Electricity): Ohm's law states V = I x R at constant temperature; SI unit of resistance is ohm.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — കെൽവിൻ. പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): സ്ഥിരമായ താപനിലയിൽ V = I x R എന്നതാണ് ഓം നിയമം; പ്രതിരോധത്തിന്റെ SI യൂണിറ്റ് ഓം ആണ്."
-      }
+        "en": "Official Final Key: Option A — കെൽവിൻ. SCERT Reference: SCERT Std 10 Chemistry Pt.1 — Gas Laws and Mole Concept (p.76) — “രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 lm=I1mximxim = 100 cm x 100 cm x 100 cm=1000000 cm? 1 meter = 1000000 mL — 1000000 _ = 000 L[1000 mL = 1L] 1 meter 1 meter = 1…” Key Concept (Light, Optics & Everyday Electricity): Ohm's law states V = I x R at constant temperature; SI unit of resistance is ohm.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — കെൽവിൻ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 രസതന്ത്രം ഭാഗം 1 — വാതകനിയമങ്ങളും മോൾ സങ്കല്പനവും (പേജ് 76) — “രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 lm=I1mximxim = 100 cm x 100 cm x 100 cm=1000000 cm? 1 meter = 1000000 mL — 1000000 _ = 000 L[1000 mL = 1L] 1 meter 1 meter = 1…” പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): സ്ഥിരമായ താപനിലയിൽ V = I x R എന്നതാണ് ഓം നിയമം; പ്രതിരോധത്തിന്റെ SI യൂണിറ്റ് ഓം ആണ്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part1-ml",
+          "chapter_no": 4,
+          "page_from": 76,
+          "page_to": 76
+        }
+      ],
+      "textbook_match_excerpt": "രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 lm=I1mximxim = 100 cm x 100 cm x 100 cm=1000000 cm? 1 meter = 1000000 mL — 1000000 _ = 000 L[1000 mL = 1L] 1 meter 1 meter = 1000 L ചിത്രം 4.5 1 m= 1000 L ആയിരിക"
     },
     {
       "question_id": "fire-rescue-officer-2026-063-m-q087",
@@ -3798,15 +3942,24 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8764,
       "review_status": "pending",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was B).",
       "canonical_group_id": "cg-993212d648",
       "explanation": {
-        "en": "Cancelled in final KPSC key (provisional Series A was B). Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: B); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
-      }
+        "en": "Cancelled in final KPSC key (provisional Series A was B). SCERT Reference: SCERT Std 8 Social Science Pt.1 — Constitution of India: Rights and Duties (p.79) — “വിദ്യാഭ്യാസ അവകാശനിയമം (Right to Education Act 2009) 2002-ലെ 86-00 ഭരണഘടനാഭേദഗതിയിലൂടെ അനുഛേദം 21എ പ്രകാരമാണ്‌ വിദ്യാഭ്യാസം മാലികാവകാശമായി പ്രഖ്യാപിക്കപ്പെ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: B); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — ഇന്ത്യൻ ഭരണഘടന: അവകാശങ്ങളും കർത്തവ്യങ്ങളും (പേജ് 79) — “വിദ്യാഭ്യാസ അവകാശനിയമം (Right to Education Act 2009) 2002-ലെ 86-00 ഭരണഘടനാഭേദഗതിയിലൂടെ അനുഛേദം 21എ പ്രകാരമാണ്‌ വിദ്യാഭ്യാസം മാലികാവകാശമായി പ്രഖ്യാപിക്കപ്പെ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 5,
+          "page_from": 79,
+          "page_to": 79
+        }
+      ],
+      "textbook_match_excerpt": "വിദ്യാഭ്യാസ അവകാശനിയമം (Right to Education Act 2009) 2002-ലെ 86-00 ഭരണഘടനാഭേദഗതിയിലൂടെ അനുഛേദം 21എ പ്രകാരമാണ്‌ വിദ്യാഭ്യാസം മാലികാവകാശമായി പ്രഖ്യാപിക്കപ്പെട്ടത്‌. 2009-ൽ വിദ്യാഭ്യാസ അവകാശനിയ"
     }
   ]
 }

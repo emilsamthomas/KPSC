@@ -82,6 +82,8 @@ function scoreParagraph(para: string, tokens: string[]): number {
 
 export default function TextbookLibraryIsland() {
   const [books, setBooks] = useState<TextbookSummary[]>([]);
+  const [boardFilter, setBoardFilter] = useState<"all" | "scert_kerala" | "ncert">("all");
+  const [bandFilter, setBandFilter] = useState<"all" | "5-7" | "8-10" | "11-12">("all");
   const [selectedBookId, setSelectedBookId] = useState<string>("");
   const [bookData, setBookData] = useState<TextbookDetail | null>(null);
   const [activePageNo, setActivePageNo] = useState<number>(1);
@@ -233,12 +235,78 @@ export default function TextbookLibraryIsland() {
     );
   }
 
+  const filteredBooks = useMemo(() => {
+    return books.filter((b) => {
+      if (boardFilter !== "all" && b.board !== boardFilter) return false;
+      if (bandFilter === "5-7" && !(b.class_level >= 5 && b.class_level <= 7)) return false;
+      if (bandFilter === "8-10" && !(b.class_level >= 8 && b.class_level <= 10)) return false;
+      if (bandFilter === "11-12" && !(b.class_level >= 11 && b.class_level <= 12)) return false;
+      return true;
+    });
+  }, [books, boardFilter, bandFilter]);
+
+  function applyFilters(nextBoard: "all" | "scert_kerala" | "ncert", nextBand: "all" | "5-7" | "8-10" | "11-12") {
+    setBoardFilter(nextBoard);
+    setBandFilter(nextBand);
+    const nextList = books.filter((b) => {
+      if (nextBoard !== "all" && b.board !== nextBoard) return false;
+      if (nextBand === "5-7" && !(b.class_level >= 5 && b.class_level <= 7)) return false;
+      if (nextBand === "8-10" && !(b.class_level >= 8 && b.class_level <= 10)) return false;
+      if (nextBand === "11-12" && !(b.class_level >= 11 && b.class_level <= 12)) return false;
+      return true;
+    });
+    if (nextList.length > 0 && !nextList.some((b) => b.textbook_id === selectedBookId)) {
+      setSelectedBookId(nextList[0].textbook_id);
+      setActivePageNo(1);
+    }
+  }
+
   return (
     <section>
       <div class="card">
+        <div style="display:flex; flex-wrap:wrap; gap:0.55rem; align-items:center; margin-bottom:0.7rem; padding-bottom:0.6rem; border-bottom:1px solid var(--border);">
+          <div style="display:flex; flex-wrap:wrap; gap:0.35rem; align-items:center;">
+            <span style="font-size:0.84rem; color:var(--muted); font-weight:600;">Board:</span>
+            {([
+              ["all", "All Boards"],
+              ["scert_kerala", "SCERT Kerala"],
+              ["ncert", "NCERT (Std 6–12)"],
+            ] as const).map(([val, lbl]) => (
+              <button
+                type="button"
+                key={val}
+                class={`btn ${boardFilter === val ? "btn-primary" : ""}`}
+                style="padding:0.25rem 0.65rem; font-size:0.82rem;"
+                onClick={() => applyFilters(val, bandFilter)}
+              >
+                {lbl}
+              </button>
+            ))}
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:0.35rem; align-items:center; margin-left:auto;">
+            <span style="font-size:0.84rem; color:var(--muted); font-weight:600;">Class:</span>
+            {([
+              ["all", "All Classes"],
+              ["5-7", "Std 5–7"],
+              ["8-10", "Std 8–10"],
+              ["11-12", "+1 / +2"],
+            ] as const).map(([val, lbl]) => (
+              <button
+                type="button"
+                key={val}
+                class={`btn ${bandFilter === val ? "btn-primary" : ""}`}
+                style="padding:0.25rem 0.65rem; font-size:0.82rem;"
+                onClick={() => applyFilters(boardFilter, val)}
+              >
+                {lbl}
+              </button>
+            ))}
+          </div>
+        </div>
+
         <div class="controls" style="align-items:flex-end;">
           <label style="flex:1; min-width:250px; font-weight:600; font-size:0.9rem;">
-            Select SCERT Textbook ({books.length} Books)
+            Select Textbook ({filteredBooks.length} of {books.length} Books)
             <select
               value={selectedBookId}
               onChange={(e) => {
@@ -247,11 +315,14 @@ export default function TextbookLibraryIsland() {
               }}
               style="display:block; width:100%; margin-top:0.25rem;"
             >
-              {books.map((b) => (
-                <option key={b.textbook_id} value={b.textbook_id}>
-                  Std {b.class_level} · {b.subject.en ?? b.subject.ml} ({b.medium.toUpperCase()}) — {b.indexed_pages} indexed pages
-                </option>
-              ))}
+              {filteredBooks.map((b) => {
+                const tag = b.board === "ncert" ? "NCERT" : "SCERT";
+                return (
+                  <option key={b.textbook_id} value={b.textbook_id}>
+                    [{tag}] Std {b.class_level} · {b.subject.en ?? b.subject.ml} ({b.medium.toUpperCase()}) — {b.indexed_pages} indexed pages
+                  </option>
+                );
+              })}
             </select>
           </label>
 
@@ -338,7 +409,8 @@ export default function TextbookLibraryIsland() {
           <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; padding-bottom:0.75rem; border-bottom:1px solid var(--border); margin-bottom:0.9rem;">
             <div>
               <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.25rem;">
-                <span class="badge badge-cite">{bookData.textbook_id}</span>
+                <span class="badge badge-cite">{bookData.board === "ncert" ? "NCERT" : "SCERT Kerala"}</span>
+                <span class="badge">{bookData.textbook_id}</span>
                 <span class="badge badge-accent">Std {bookData.class_level} · {bookData.medium.toUpperCase()}</span>
                 <span class="badge badge-gold">Page {currentPage.page_no} of {bookData.total_pages}</span>
               </div>

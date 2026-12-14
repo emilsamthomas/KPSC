@@ -323,7 +323,8 @@ def ingest_textbooks(
             else {}
         )
         total_pages = int(meta.get("page_count") or existing_tb.get("total_pages") or 0)
-        is_selectable = str(meta.get("medium") or "") == "en"
+        medium_hint = str(meta.get("medium") or existing_tb.get("medium") or "ml")
+        is_selectable = medium_hint == "en"
 
         cache_file = cache_root / f"{textbook_id}_psm3.json"
         cached_pages: dict[int, dict[str, object]] = {}
@@ -385,8 +386,10 @@ def ingest_textbooks(
         else:
             with open_drive_object_temp(repo_root, rel_key) as pdf_path:
                 clf = classify_pdf(pdf_path, "textbook")
-                total_pages = int(meta.get("page_count") or clf.page_count)
-                is_selectable = clf.encoding_type == "selectable_unicode"
+                total_pages = int(meta.get("page_count") or existing_tb.get("total_pages") or clf.page_count)
+                is_selectable = clf.encoding_type == "selectable_unicode" or (
+                    medium_hint == "en" and not clf.cmap_corrupted
+                )
                 if is_selectable:
                     for pno in range(1, total_pages + 1):
                         gt_file = gt_dir / f"{textbook_id}_page_{pno}.txt"
@@ -498,16 +501,28 @@ def ingest_textbooks(
                                 }
                             )
 
-        medium = str(meta.get("medium") or "ml")
-        part_num = int(meta.get("part") or 1)
-        class_level = int(meta.get("class") or 10)
-        subject_en = str(meta.get("subject_en") or textbook_id)
-        subject_ml = str(meta.get("subject_ml") or textbook_id)
-        edition_year = int(meta.get("edition_year") or 2025)
+        medium = str(meta.get("medium") or existing_tb.get("medium") or "ml")
+        part_num = int(meta.get("part") or existing_tb.get("part") or 1)
+        raw_cls = meta.get("class") or existing_tb.get("class_level") or 10
+        class_level = int(raw_cls) if isinstance(raw_cls, int) or str(raw_cls).isdigit() else raw_cls
+        subj_existing = existing_tb.get("subject") if isinstance(existing_tb.get("subject"), dict) else {}
+        subject_en = str(meta.get("subject_en") or subj_existing.get("en") or textbook_id)
+        subject_ml = str(meta.get("subject_ml") or subj_existing.get("ml") or textbook_id)
+        edition_year = int(meta.get("edition_year") or existing_tb.get("edition_year") or 2025)
+        board = str(
+            meta.get("board")
+            or existing_tb.get("board")
+            or ("ncert" if textbook_id.startswith("ncert-") else "scert_kerala")
+        )
         part1_pages = part1_pages_by_key.get((meta.get("class"), meta.get("subject_en"), medium), 0)
 
+        existing_chapters = list(existing_tb.get("chapters") or [])
         raw_toc = extract_raw_toc_entries(pages)
-        chapters = normalize_chapters(raw_toc, medium, total_pages, part_num, part1_pages, subject_en, subject_ml)
+        parsed_chapters = normalize_chapters(raw_toc, medium, total_pages, part_num, part1_pages, subject_en, subject_ml)
+        if len(existing_chapters) >= 3 and (board == "ncert" or len(parsed_chapters) < 3 or len(existing_chapters) >= len(parsed_chapters)):
+            chapters = existing_chapters
+        else:
+            chapters = parsed_chapters
 
         # Assign chapter_no per page based on chapter start..end
         for pg in pages:
@@ -521,8 +536,8 @@ def ingest_textbooks(
 
         textbook_doc = {
             "textbook_id": textbook_id,
-            "source_id": textbook_id,
-            "board": "scert_kerala",
+            "source_id": str(existing_tb.get("source_id") or textbook_id),
+            "board": board,
             "class_level": class_level,
             "subject": {"en": subject_en, "ml": subject_ml},
             "part": str(part_num),

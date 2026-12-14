@@ -1,21 +1,25 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import TextbookLibraryIsland from "../components/TextbookLibraryIsland.tsx";
+import catalog from "../generated/catalog.json";
+
+const tbCount = catalog.library_summary.textbooks_ingested;
+const pageCount = catalog.library_summary.textbook_pages_indexed;
 ---
 <BaseLayout
-  title="SCERT Textbook Reader (Exact-Page Citations)"
-  description="Public interactive SCERT Kerala textbook reader with 624 indexed Malayalam and English pages and automatic line/paragraph highlighting for KPSC citations."
+  title="SCERT & NCERT Textbook Reader (Exact-Page Citations)"
+  description={`Public interactive SCERT Kerala (Std 5–12) & NCERT (Std 6–12) textbook reader with ${tbCount} books and ${pageCount} indexed Malayalam and English pages with automatic line/paragraph highlighting for KPSC citations.`}
 >
   <section class="card card-hero">
     <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff; border-color:rgba(255,255,255,0.4);">
-      100% Free &amp; Public · Exact-Page Citation Highlighting
+      100% Free &amp; Public · {tbCount} Books · {pageCount} Indexed Pages
     </span>
-    <h1 style="margin:0.35rem 0;">SCERT Kerala Textbook Reader &amp; Search</h1>
+    <h1 style="margin:0.35rem 0;">SCERT &amp; NCERT Textbook Reader &amp; Search</h1>
     <p class="hero-sub" style="margin:0 0 0.35rem;">
-      Open exact cited textbook pages directly from any past paper question or lesson — with the matching line or paragraph automatically highlighted and scrolled into view.
+      Open exact cited SCERT Kerala (Std 5–12) and NCERT (Std 6–12) textbook pages directly from any past paper question or lesson — with the matching line or paragraph automatically highlighted and scrolled into view.
     </p>
     <p lang="ml" class="hero-sub" style="margin:0;">
-      SCERT കേരള പാഠപുസ്തകങ്ങളിലെ 624 പേജുകൾ വായിക്കാനും തിരയാനും ചോദ്യങ്ങളുമായി ബന്ധപ്പെട്ട കൃത്യമായ വരി/ഖണ്ഡിക ഹൈലൈറ്റ് ചെയ്ത് കാണാനും സാധിക്കും.
+      SCERT കേരള (ക്ലാസ് 5–12), NCERT (ക്ലാസ് 6–12) പാഠപുസ്തകങ്ങളിലെ {pageCount} പേജുകൾ വായിക്കാനും തിരയാനും ചോദ്യങ്ങളുമായി ബന്ധപ്പെട്ട വരി/ഖണ്ഡിക ഹൈലൈറ്റ് ചെയ്ത് കാണാനും സാധിക്കും.
     </p>
   </section>
 

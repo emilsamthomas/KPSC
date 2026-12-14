@@ -58,10 +58,10 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — Rayarambilla. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice. Repeated KPSC Question (3x) — also asked in 123/2025 M (2025), 047/2023 (2023).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Rayarambilla. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്. ആവർത്തിച്ച KPSC ചോദ്യം (3 തവണ) — 123/2025 M (2025), 047/2023 (2023) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
+        "en": "Official Final Key: Option A — Rayarambilla. NCERT Reference: NCERT Std 12 Economics (Introductory Macroeconomics) — National Income Accounting (p.28) — “Introductory Macroeconomics 18 Here all the variables are expressed in terms of money. We can think of the market prices of the goods being used to evaluat…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice. Repeated KPSC Question (3x) — also asked in 123/2025 M (2025), 047/2023 (2023).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Rayarambilla. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 സ്ഥൂല സാമ്പത്തികശാസ്ത്രം (NCERT +2) — National Income Accounting (പേജ് 28) — “Introductory Macroeconomics 18 Here all the variables are expressed in terms of money. We can think of the market prices of the goods being used to evaluat…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്. ആവർത്തിച്ച KPSC ചോദ്യം (3 തവണ) — 123/2025 M (2025), 047/2023 (2023) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -78,7 +78,16 @@
           "question_paper_code": "047/2023",
           "year": 2023
         }
-      ]
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-macroeconomics-en",
+          "chapter_no": 2,
+          "page_from": 28,
+          "page_to": 28
+        }
+      ],
+      "textbook_match_excerpt": "Introductory Macroeconomics 18 Here all the variables are expressed in terms of money. We can think of the market prices of the goods being used to evaluate the different variables listed he"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q003",
@@ -108,14 +117,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Bhan Daji. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Bhan Daji. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option C — Bhan Daji. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 3: Gandhian Studies (pp. 63–93) (p.76) — “Although the conferences did not result in immediate major reforms, Gandhi’s presence highlighted the moral and political authority of the Congress and str…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Bhan Daji. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 3: ഗാന്ധിയൻ പഠനം (പേജ് 63–93) (പേജ് 76) — “Although the conferences did not result in immediate major reforms, Gandhi’s presence highlighted the moral and political authority of the Congress and str…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ef346500e4"
+      "canonical_group_id": "cg-ef346500e4",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 3,
+          "page_from": 76,
+          "page_to": 76
+        }
+      ],
+      "textbook_match_excerpt": "Although the conferences did not result in immediate major reforms, Gandhi’s presence highlighted the moral and political authority of the Congress and strengthened India’s demand for self-r"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q004",
@@ -145,14 +163,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — Workers of the world. Key Concept (Renaissance Humanism & World Revolutions): The 1789 French Revolution dismantled Estates privileges under the motto Liberty, Equality, Fraternity.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Workers of the world. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 1789-ലെ ഫ്രഞ്ച് വിപ്ലവം സ്വാതന്ത്ര്യം, സമത്വം, സാഹോദര്യം എന്നീ ആശയങ്ങൾ ഉയർത്തി ഫ്യൂഡൽ ആനുകൂല്യങ്ങൾ അവസാനിപ്പിച്ചു."
+        "en": "Official Final Key: Option B — Workers of the world. SCERT Reference: SCERT Std 5 Social Science Pt.2 — Unit 3: Social Science (pp. 45–66) (p.66) — “Social Science Class V Do you experience all of these seasons in your area? What are the sights around you during different seasons? Discuss in class and c…” Key Concept (Renaissance Humanism & World Revolutions): The 1789 French Revolution dismantled Estates privileges under the motto Liberty, Equality, Fraternity.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Workers of the world. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 5 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — യൂണിറ്റ് 3: സാമൂഹ്യശാസ്ത്രം (പേജ് 45–66) (പേജ് 66) — “Social Science Class V Do you experience all of these seasons in your area? What are the sights around you during different seasons? Discuss in class and c…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 1789-ലെ ഫ്രഞ്ച് വിപ്ലവം സ്വാതന്ത്ര്യം, സമത്വം, സാഹോദര്യം എന്നീ ആശയങ്ങൾ ഉയർത്തി ഫ്യൂഡൽ ആനുകൂല്യങ്ങൾ അവസാനിപ്പിച്ചു."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-fc057fa406"
+      "canonical_group_id": "cg-fc057fa406",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std5-social-part2-en",
+          "chapter_no": 3,
+          "page_from": 66,
+          "page_to": 66
+        }
+      ],
+      "textbook_match_excerpt": "Social Science Class V Do you experience all of these seasons in your area? What are the sights around you during different seasons? Discuss in class and complete the list given below. Summe"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q005",
@@ -265,15 +292,24 @@
       "topic_ids": [
         "indian-geography-rivers-climate"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Cancelled in final KPSC key (provisional Series A was C). Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Himalayan rivers (Indus, Ganga, Brahmaputra) are perennial, fed by glaciers and rainfall; Peninsular rivers are largely seasonal and rain-fed.",
-        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: C); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ഹിമാലയൻ നദികൾ (സിന്ധു, ഗംഗ, ബ്രഹ്മപുത്ര) മഞ്ഞുരുകലും മഴയും മൂലം വറ്റാത്തവയാണ്; ഉപദ്വീപീയ നദികൾ പ്രധാനമായും മഴയെ ആശ്രയിക്കുന്നവയാണ്."
+        "en": "Cancelled in final KPSC key (provisional Series A was C). NCERT Reference: NCERT Std 11 Geography (India: Physical Environment) — DRAINAGE SYSTEM (p.31) — “DRAINAGE SYSTEM 19 is called a drainage basin. The boundary line separating one drainage basin from the other is known as the watershed. The catchments of …” Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Himalayan rivers (Indus, Ganga, Brahmaputra) are perennial, fed by glaciers and rainfall; Peninsular rivers are largely seasonal and rain-fed.",
+        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: C); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭൂമിശാസ്ത്രം (NCERT +1) — DRAINAGE SYSTEM (പേജ് 31) — “DRAINAGE SYSTEM 19 is called a drainage basin. The boundary line separating one drainage basin from the other is known as the watershed. The catchments of …” പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ഹിമാലയൻ നദികൾ (സിന്ധു, ഗംഗ, ബ്രഹ്മപുത്ര) മഞ്ഞുരുകലും മഴയും മൂലം വറ്റാത്തവയാണ്; ഉപദ്വീപീയ നദികൾ പ്രധാനമായും മഴയെ ആശ്രയിക്കുന്നവയാണ്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was C).",
-      "canonical_group_id": "cg-9159de8c86"
+      "canonical_group_id": "cg-9159de8c86",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-india-en",
+          "chapter_no": 3,
+          "page_from": 31,
+          "page_to": 31
+        }
+      ],
+      "textbook_match_excerpt": "DRAINAGE SYSTEM 19 is called a drainage basin. The boundary line separating one drainage basin from the other is known as the watershed. The catchments of large rivers are called river basin"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q008",
@@ -306,20 +342,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Peechi irrigation project. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.62) — “Standard - X Social Science I Fishermen's Movement Indian fishermen are the second largest fishing community in the world. Fishing is the livelihood of cro…” Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Kerala divides east-to-west into Highland (>75 m), Midland (7.5–75 m), and Lowland (<7.5 m coastal belt).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Peechi irrigation project. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 62) — “Standard - X Social Science I Fishermen's Movement Indian fishermen are the second largest fishing community in the world. Fishing is the livelihood of cro…” പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): ഭൂപ്രകൃതി അനുസരിച്ച് കേരളത്തെ മലനാട് (>75 മീ), ഇടനാട് (7.5–75 മീ), തീരപ്രദേശം (<7.5 മീ) എന്നിങ്ങനെ മൂന്നായി തിരിക്കുന്നു."
+        "en": "Official Final Key: Option C — Peechi irrigation project. NCERT Reference: NCERT Std 12 Geography (India: People & Economy) — WATER RESOURCES (p.52) — “in India is estimated to be 1,869 cubic km. However, due to topographical, hydrological and other constraints, only about 690 cubic km (32 per cent) of the…” Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Kerala divides east-to-west into Highland (>75 m), Midland (7.5–75 m), and Lowland (<7.5 m coastal belt).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Peechi irrigation project. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യ: ജനങ്ങളും സമ്പദ്‌വ്യവസ്ഥയും (NCERT +2) — WATER RESOURCES (പേജ് 52) — “in India is estimated to be 1,869 cubic km. However, due to topographical, hydrological and other constraints, only about 690 cubic km (32 per cent) of the…” പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): ഭൂപ്രകൃതി അനുസരിച്ച് കേരളത്തെ മലനാട് (>75 മീ), ഇടനാട് (7.5–75 മീ), തീരപ്രദേശം (<7.5 മീ) എന്നിങ്ങനെ മൂന്നായി തിരിക്കുന്നു."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 62,
-          "page_to": 62
+          "textbook_id": "ncert-std12-geography-india-en",
+          "chapter_no": 4,
+          "page_from": 52,
+          "page_to": 52
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I Fishermen's Movement Indian fishermen are the second largest fishing community in the world. Fishing is the livelihood of crores of people living in the western",
+      "textbook_match_excerpt": "in India is estimated to be 1,869 cubic km. However, due to topographical, hydrological and other constraints, only about 690 cubic km (32 per cent) of the available surface water can be uti",
       "canonical_group_id": "cg-465b1f4698"
     },
     {
@@ -389,20 +425,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — Eighth Plan — Economic reforms and stabilization. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — The Glimpses of Free India (p.36) — “Standard - X Social Science I Milestones of Indian Planning • National Planning Committee appointed in 1938 • Bombay Plan prepared in 1944 • M. N. Roy's Pe…” Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): Planning Commission (1950) executed 12 Five-Year Plans before NITI Aayog replaced it on 1 January 2015.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Eighth Plan — Economic reforms and stabilization. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വതന്ത്ര ഇന്ത്യയുടെ ദൃശ്യങ്ങൾ (പേജ് 36) — “Standard - X Social Science I Milestones of Indian Planning • National Planning Committee appointed in 1938 • Bombay Plan prepared in 1944 • M. N. Roy's Pe…” പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): 1950-ൽ സ്ഥാപിതമായ ആസൂത്രണ കമ്മീഷന് പകരമായി 2015 ജനുവരി 1-ന് നിതി ആയോഗ് (NITI Aayog) നിലവിൽ വന്നു."
+        "en": "Official Final Key: Option B — Eighth Plan — Economic reforms and stabilization. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — INDIAN ECONOMY (p.33) — “The central objective of Planning in India... is to initiate a process of development which will raise the living standards and open out to the people new …” Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): Planning Commission (1950) executed 12 Five-Year Plans before NITI Aayog replaced it on 1 January 2015.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Eighth Plan — Economic reforms and stabilization. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — INDIAN ECONOMY (പേജ് 33) — “The central objective of Planning in India... is to initiate a process of development which will raise the living standards and open out to the people new …” പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): 1950-ൽ സ്ഥാപിതമായ ആസൂത്രണ കമ്മീഷന് പകരമായി 2015 ജനുവരി 1-ന് നിതി ആയോഗ് (NITI Aayog) നിലവിൽ വന്നു."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 7,
-          "page_from": 36,
-          "page_to": 36
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 2,
+          "page_from": 33,
+          "page_to": 33
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I Milestones of Indian Planning • National Planning Committee appointed in 1938 • Bombay Plan prepared in 1944 • M. N. Roy's People's Plan, which put forward visi",
+      "textbook_match_excerpt": "The central objective of Planning in India... is to initiate a process of development which will raise the living standards and open out to the people new opportunities for a richer and more",
       "canonical_group_id": "cg-342416328c"
     },
     {
@@ -436,21 +472,21 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Cancelled in final KPSC key (provisional Series A was D). SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Indian Economy: Growth and Transformation (p.46) — “Social Science II Organize an open forum on the role of the Planning Commission and NITI Aayog in India's economic growth. License – The permit from the go…” Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): Planning Commission (1950) executed 12 Five-Year Plans before NITI Aayog replaced it on 1 January 2015.",
-        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: D); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും (പേജ് 46) — “Social Science II Organize an open forum on the role of the Planning Commission and NITI Aayog in India's economic growth. License – The permit from the go…” പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): 1950-ൽ സ്ഥാപിതമായ ആസൂത്രണ കമ്മീഷന് പകരമായി 2015 ജനുവരി 1-ന് നിതി ആയോഗ് (NITI Aayog) നിലവിൽ വന്നു."
+        "en": "Cancelled in final KPSC key (provisional Series A was D). NCERT Reference: NCERT Std 12 Polity (Politics Since Independence) — Stamps like these, (p.60) — “Politics in India since Independence Credit:Ninan 48 Planning Commission I wonder if the Planning Commission has actually followed these objectives in prac…” Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): Planning Commission (1950) executed 12 Five-Year Plans before NITI Aayog replaced it on 1 January 2015.",
+        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: D); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 സ്വതന്ത്ര ഇന്ത്യയിലെ രാഷ്ട്രീയം (NCERT +2) — Stamps like these, (പേജ് 60) — “Politics in India since Independence Credit:Ninan 48 Planning Commission I wonder if the Planning Commission has actually followed these objectives in prac…” പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): 1950-ൽ സ്ഥാപിതമായ ആസൂത്രണ കമ്മീഷന് പകരമായി 2015 ജനുവരി 1-ന് നിതി ആയോഗ് (NITI Aayog) നിലവിൽ വന്നു."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was D).",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 7,
-          "page_from": 46,
-          "page_to": 46
+          "textbook_id": "ncert-std12-polity-india-en",
+          "chapter_no": 3,
+          "page_from": 60,
+          "page_to": 60
         }
       ],
-      "textbook_match_excerpt": "Social Science II Organize an open forum on the role of the Planning Commission and NITI Aayog in India's economic growth. License – The permit from the government to start a business, devel",
+      "textbook_match_excerpt": "Politics in India since Independence Credit:Ninan 48 Planning Commission I wonder if the Planning Commission has actually followed these objectives in practice. Fast Forward Niti Aayog The G",
       "canonical_group_id": "cg-376d0b9fda"
     },
     {
@@ -483,20 +519,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — 5%. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Consumer: Rights and Protection (p.88) — “Social Science II Consumer goods Consumer goods are the final goods used by the consumers to satisfy their wants. They are bought and sold for a price and …” Key Concept (Public Finance, Union Budget, GST & Finance Commissions): Goods and Services Tax (GST) came into effect on 1 July 2017 via the 101st Constitutional Amendment Act (2016) as a destination-based indirect tax.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 5%. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഉപഭോക്താവ്: അവകാശങ്ങളും സംരക്ഷണവും (പേജ് 88) — “Social Science II Consumer goods Consumer goods are the final goods used by the consumers to satisfy their wants. They are bought and sold for a price and …” പ്രധാന ആശയം (പൊതുധനകാര്യം, ബജറ്റ്, ജി.എസ്.ടി, ധനകാര്യ കമ്മീഷനുകൾ): 101-ാം ഭരണഘടനാ ഭേദഗതിയിലൂടെ 2017 ജൂലൈ 1-ന് നിലവിൽ വന്ന ജി.എസ്.ടി ഉപഭോഗാധിഷ്ഠിത പരോക്ഷ നികുതിയാണ്."
+        "en": "Official Final Key: Option B — 5%. NCERT Reference: NCERT Std 12 Economics (Introductory Macroeconomics) — Introduction (p.18) — “Summary Rate of interest Profits Great Depression Four factors of production Inputs Labour Entrepreneurship Wage labour economy Firms Output Government Exp…” Key Concept (Public Finance, Union Budget, GST & Finance Commissions): Goods and Services Tax (GST) came into effect on 1 July 2017 via the 101st Constitutional Amendment Act (2016) as a destination-based indirect tax.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 5%. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 സ്ഥൂല സാമ്പത്തികശാസ്ത്രം (NCERT +2) — Introduction (പേജ് 18) — “Summary Rate of interest Profits Great Depression Four factors of production Inputs Labour Entrepreneurship Wage labour economy Firms Output Government Exp…” പ്രധാന ആശയം (പൊതുധനകാര്യം, ബജറ്റ്, ജി.എസ്.ടി, ധനകാര്യ കമ്മീഷനുകൾ): 101-ാം ഭരണഘടനാ ഭേദഗതിയിലൂടെ 2017 ജൂലൈ 1-ന് നിലവിൽ വന്ന ജി.എസ്.ടി ഉപഭോഗാധിഷ്ഠിത പരോക്ഷ നികുതിയാണ്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part1-en",
-          "chapter_no": 4,
-          "page_from": 88,
-          "page_to": 88
+          "textbook_id": "ncert-std12-macroeconomics-en",
+          "chapter_no": 1,
+          "page_from": 18,
+          "page_to": 18
         }
       ],
-      "textbook_match_excerpt": "Social Science II Consumer goods Consumer goods are the final goods used by the consumers to satisfy their wants. They are bought and sold for a price and are not subjected to production pro",
+      "textbook_match_excerpt": "Summary Rate of interest Profits Great Depression Four factors of production Inputs Labour Entrepreneurship Wage labour economy Firms Output Government Exports Exercises Introductory Macroec",
       "canonical_group_id": "cg-1a8fa177d4"
     },
     {
@@ -529,20 +565,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — Bihar and Odisha. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — The Glimpses of Free India (p.32) — “Standard - X Social Science I Steps to Constitution The foundation for the making of modern India was laid through the drafting of the Constitution. The fu…” Key Concept (Indian Agriculture, Minerals & Transport Network): The Green Revolution (1960s, M. S. Swaminathan in India) boosted wheat and rice yields using HYV seeds; Operation Flood (Verghese Kurien) drove the White Revolution in milk.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Bihar and Odisha. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വതന്ത്ര ഇന്ത്യയുടെ ദൃശ്യങ്ങൾ (പേജ് 32) — “Standard - X Social Science I Steps to Constitution The foundation for the making of modern India was laid through the drafting of the Constitution. The fu…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഹരിതവിപ്ലവം (എം. എസ്. സ്വാമിനാഥൻ) ഗോതമ്പ്-നെല്ല് ഉൽപ്പാദനം വർധിപ്പിച്ചു; ധവളവിപ്ലവം (വർഗീസ് കുര്യൻ, ഓപ്പറേഷൻ ഫ്ലഡ്) പാലുൽപ്പാദനത്തിൽ വൻ കുതിപ്പുണ്ടാക്കി."
+        "en": "Official Final Key: Option A — Bihar and Odisha. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — INDIAN ECONOMY (p.40) — “continued to own large areas of land by making use of some loopholes in the legislation; there were cases where tenants were evicted and the landowners cla…” Key Concept (Indian Agriculture, Minerals & Transport Network): The Green Revolution (1960s, M. S. Swaminathan in India) boosted wheat and rice yields using HYV seeds; Operation Flood (Verghese Kurien) drove the White Revolution in milk.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Bihar and Odisha. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — INDIAN ECONOMY (പേജ് 40) — “continued to own large areas of land by making use of some loopholes in the legislation; there were cases where tenants were evicted and the landowners cla…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഹരിതവിപ്ലവം (എം. എസ്. സ്വാമിനാഥൻ) ഗോതമ്പ്-നെല്ല് ഉൽപ്പാദനം വർധിപ്പിച്ചു; ധവളവിപ്ലവം (വർഗീസ് കുര്യൻ, ഓപ്പറേഷൻ ഫ്ലഡ്) പാലുൽപ്പാദനത്തിൽ വൻ കുതിപ്പുണ്ടാക്കി."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 7,
-          "page_from": 32,
-          "page_to": 32
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 2,
+          "page_from": 40,
+          "page_to": 40
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I Steps to Constitution The foundation for the making of modern India was laid through the drafting of the Constitution. The functioning of the Constituent Assemb",
+      "textbook_match_excerpt": "continued to own large areas of land by making use of some loopholes in the legislation; there were cases where tenants were evicted and the landowners claimed to be selfcultivators (the act",
       "canonical_group_id": "cg-e5daecbb94"
     },
     {
@@ -573,15 +609,24 @@
       "topic_ids": [
         "constitution-union-state-judiciary"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Cancelled in final KPSC key (provisional Series A was B). Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The Prime Minister and Council of Ministers (Art 74–75) are collectively responsible to the Lok Sabha; similarly, State Councils of Ministers (Art 163–164) are responsible to the State Legislative Assembly.",
-        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: B); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): പ്രധാനമന്ത്രിയും കേന്ദ്ര മന്ത്രിസഭയും ലോക്‌സഭയോട് കൂട്ടായി ഉത്തരവാദികളാണ് (ആർട്ടിക്കിൾ 75); സംസ്ഥാന മന്ത്രിസഭ നിയമസഭയോട് ഉത്തരവാദിയാണ് (ആർട്ടിക്കിൾ 164)."
+        "en": "Cancelled in final KPSC key (provisional Series A was B). NCERT Reference: NCERT Std 12 History (Themes in Indian History III) — TWELVE (p.121) — “333 FRAMING THE CONSTITUTION permanently segregate them from the rest of society. How could the Constituent Assembly resolve this opposition? What kinds of…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The Prime Minister and Council of Ministers (Art 74–75) are collectively responsible to the Lok Sabha; similarly, State Councils of Ministers (Art 163–164) are responsible to the State Legislative Assembly.",
+        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: B); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യൻ ചരിത്രം ഭാഗം 3 (NCERT +2) — TWELVE (പേജ് 121) — “333 FRAMING THE CONSTITUTION permanently segregate them from the rest of society. How could the Constituent Assembly resolve this opposition? What kinds of…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): പ്രധാനമന്ത്രിയും കേന്ദ്ര മന്ത്രിസഭയും ലോക്‌സഭയോട് കൂട്ടായി ഉത്തരവാദികളാണ് (ആർട്ടിക്കിൾ 75); സംസ്ഥാന മന്ത്രിസഭ നിയമസഭയോട് ഉത്തരവാദിയാണ് (ആർട്ടിക്കിൾ 164)."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was B).",
-      "canonical_group_id": "cg-6c9fc5a951"
+      "canonical_group_id": "cg-6c9fc5a951",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part3-en",
+          "chapter_no": 4,
+          "page_from": 121,
+          "page_to": 121
+        }
+      ],
+      "textbook_match_excerpt": "333 FRAMING THE CONSTITUTION permanently segregate them from the rest of society. How could the Constituent Assembly resolve this opposition? What kinds of protection were the Depressed Cast"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q015",
@@ -649,14 +694,23 @@
       "topic_ids": [
         "indian-geography-agriculture-minerals"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — The Land Reforms were legally weak and lacked proper enforcement mechanisms.. Key Concept (Indian Agriculture, Minerals & Transport Network): India has 12 Major Ports overseen by the Centre (including Kochi, Deendayal/Kandla, and JNPT/Nhava Sheva) and Vizhinjam (Kerala) as India's first deep-water transshipment port.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — The Land Reforms were legally weak and lacked proper enforcement mechanisms.. പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ കേന്ദ്ര നിയന്ത്രണത്തിലുള്ള 12 മേജർ തുറമുഖങ്ങളുണ്ട് (കൊച്ചി, കാണ്ട്‌ല, ജെ.എൻ.പി.ടി ഉൾപ്പെടെ); കേരളത്തിലെ വിഴിഞ്ഞം ഇന്ത്യയിലെ ആദ്യ ആഴക്കടൽ ട്രാൻസ്ഷിപ്പ്മെന്റ് തുറമുഖമാണ്."
+        "en": "Official Final Key: Option A — The Land Reforms were legally weak and lacked proper enforcement mechanisms.. NCERT Reference: NCERT Std 10 Geography (Contemporary India II) — India is an agriculturally important country. (p.50) — “India is an important producer of pea, cauliflower, onion, cabbage, tomato, brinjal and potato. Maharashtra, Gujarat, Madhya Pradesh, Karnataka, Andhra Pra…” Key Concept (Indian Agriculture, Minerals & Transport Network): India has 12 Major Ports overseen by the Centre (including Kochi, Deendayal/Kandla, and JNPT/Nhava Sheva) and Vizhinjam (Kerala) as India's first deep-water transshipment port.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — The Land Reforms were legally weak and lacked proper enforcement mechanisms.. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ഇന്ത്യൻ ഭൂമിശാസ്ത്രം (NCERT Std 10) — India is an agriculturally important country. (പേജ് 50) — “India is an important producer of pea, cauliflower, onion, cabbage, tomato, brinjal and potato. Maharashtra, Gujarat, Madhya Pradesh, Karnataka, Andhra Pra…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ കേന്ദ്ര നിയന്ത്രണത്തിലുള്ള 12 മേജർ തുറമുഖങ്ങളുണ്ട് (കൊച്ചി, കാണ്ട്‌ല, ജെ.എൻ.പി.ടി ഉൾപ്പെടെ); കേരളത്തിലെ വിഴിഞ്ഞം ഇന്ത്യയിലെ ആദ്യ ആഴക്കടൽ ട്രാൻസ്ഷിപ്പ്മെന്റ് തുറമുഖമാണ്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9a8dc98825"
+      "canonical_group_id": "cg-9a8dc98825",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-geography-en",
+          "chapter_no": 4,
+          "page_from": 50,
+          "page_to": 50
+        }
+      ],
+      "textbook_match_excerpt": "India is an important producer of pea, cauliflower, onion, cabbage, tomato, brinjal and potato. Maharashtra, Gujarat, Madhya Pradesh, Karnataka, Andhra Pradesh, Telangana, Tamil Nadu, Punjab"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q017",
@@ -689,20 +743,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — 2 and 3 only. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.72) — “Standard - X Social Science I Article 356 Article 356 empowers the President to dismiss democratically elected governments in states or to assume the rule …” Key Concept (Kerala State Departments, Commissions & Statutory Bodies): The Kerala State Planning Board (est. 1967, non-statutory advisory body) is chaired ex-officio by the Chief Minister and publishes the annual Economic Review.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 2 and 3 only. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 72) — “Standard - X Social Science I Article 356 Article 356 empowers the President to dismiss democratically elected governments in states or to assume the rule …” പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): 1967-ൽ രൂപീകരിച്ച കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡിന്റെ എക്സ്-ഒഫീഷ്യോ ചെയർമാൻ മുഖ്യമന്ത്രിയാണ്; വാർഷിക സാമ്പത്തിക അവലോകന റിപ്പോർട്ട് പ്രസിദ്ധീകരിക്കുന്നത് ആസൂത്രണ ബോർഡാണ്."
+        "en": "Official Final Key: Option A — 2 and 3 only. SCERT Reference: SCERT Std 12 Computer Science Pt.1 — Unit 2: Computer Science (pp. 39–76) (p.45) — “2. Concepts of Object Oriented Programming For example, in our school software, we have student data and functions that access it. Similarly, assume that t…” Key Concept (Kerala State Departments, Commissions & Statutory Bodies): The Kerala State Planning Board (est. 1967, non-statutory advisory body) is chaired ex-officio by the Chief Minister and publishes the annual Economic Review.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 2 and 3 only. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — യൂണിറ്റ് 2: കമ്പ്യൂട്ടർ സയൻസ് (പേജ് 39–76) (പേജ് 45) — “2. Concepts of Object Oriented Programming For example, in our school software, we have student data and functions that access it. Similarly, assume that t…” പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): 1967-ൽ രൂപീകരിച്ച കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡിന്റെ എക്സ്-ഒഫീഷ്യോ ചെയർമാൻ മുഖ്യമന്ത്രിയാണ്; വാർഷിക സാമ്പത്തിക അവലോകന റിപ്പോർട്ട് പ്രസിദ്ധീകരിക്കുന്നത് ആസൂത്രണ ബോർഡാണ്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 72,
-          "page_to": 72
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 2,
+          "page_from": 45,
+          "page_to": 45
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I Article 356 Article 356 empowers the President to dismiss democratically elected governments in states or to assume the rule of the state. Presidential rule is ",
+      "textbook_match_excerpt": "2. Concepts of Object Oriented Programming For example, in our school software, we have student data and functions that access it. Similarly, assume that the software also maintains teacher ",
       "canonical_group_id": "cg-e8bf0779cc"
     },
     {
@@ -781,14 +835,23 @@
         "lsg-kerala-panchayati-raj-act",
         "economy-planning-niti-banking"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — 1, 2 and 4 only. Key Concept (Kerala Panchayat Raj Act (1994) & Municipality Structure): Kerala has 1,200 Local Self-Government Institutions (LSGIs): 941 Grama Panchayats, 152 Block Panchayats, 14 District Panchayats (rural 3-tier), plus 87 Municipalities and 6 Municipal Corporations (urban).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 1, 2 and 4 only. പ്രധാന ആശയം (കേരള പഞ്ചായത്ത് രാജ് നിയമവും (1994) മുനിസിപ്പാലിറ്റി സംവിധാനവും): കേരളത്തിൽ ആകെ 1,200 തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങളുണ്ട്: 941 ഗ്രാമപഞ്ചായത്തുകൾ, 152 ബ്ലോക്ക് പഞ്ചായത്തുകൾ, 14 ജില്ലാ പഞ്ചായത്തുകൾ, 87 മുനിസിപ്പാലിറ്റികൾ, 6 കോർപ്പറേഷനുകൾ."
+        "en": "Official Final Key: Option A — 1, 2 and 4 only. SCERT Reference: SCERT Std 12 Gandhian Studies Pt.1 — Unit 4: Gandhian Studies (pp. 118–156) (p.147) — “RURAL DEVELOPMENT Khadi and Village Industries Commission (KVIC) Khadi and Village Industries Commission (KVIC), is a statutory organization engaged in pro…” Key Concept (Kerala Panchayat Raj Act (1994) & Municipality Structure): Kerala has 1,200 Local Self-Government Institutions (LSGIs): 941 Grama Panchayats, 152 Block Panchayats, 14 District Panchayats (rural 3-tier), plus 87 Municipalities and 6 Municipal Corporations (urban).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 1, 2 and 4 only. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 4: ഗാന്ധിയൻ പഠനം (പേജ് 118–156) (പേജ് 147) — “RURAL DEVELOPMENT Khadi and Village Industries Commission (KVIC) Khadi and Village Industries Commission (KVIC), is a statutory organization engaged in pro…” പ്രധാന ആശയം (കേരള പഞ്ചായത്ത് രാജ് നിയമവും (1994) മുനിസിപ്പാലിറ്റി സംവിധാനവും): കേരളത്തിൽ ആകെ 1,200 തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങളുണ്ട്: 941 ഗ്രാമപഞ്ചായത്തുകൾ, 152 ബ്ലോക്ക് പഞ്ചായത്തുകൾ, 14 ജില്ലാ പഞ്ചായത്തുകൾ, 87 മുനിസിപ്പാലിറ്റികൾ, 6 കോർപ്പറേഷനുകൾ."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-4b62d83ebe"
+      "canonical_group_id": "cg-4b62d83ebe",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 4,
+          "page_from": 147,
+          "page_to": 147
+        }
+      ],
+      "textbook_match_excerpt": "RURAL DEVELOPMENT Khadi and Village Industries Commission (KVIC) Khadi and Village Industries Commission (KVIC), is a statutory organization engaged in promoting and developing Khadi and Vil"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q020",
@@ -864,14 +927,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — 1, 3 and 4. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 1, 3 and 4. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option A — 1, 3 and 4. SCERT Reference: SCERT Std 11 Biology Pt.1 — Unit 6: Biology (pp. 286–346) (p.304) — “304 BIOLOGY As the name suggests, Cardiac muscles are the muscles of heart. Many cardiac muscle cells assemble in a branching pattern to form a cardiac mus…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 1, 3 and 4. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 6: ജീവശാസ്ത്രം (പേജ് 286–346) (പേജ് 304) — “304 BIOLOGY As the name suggests, Cardiac muscles are the muscles of heart. Many cardiac muscle cells assemble in a branching pattern to form a cardiac mus…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-c3e7540d03"
+      "canonical_group_id": "cg-c3e7540d03",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 6,
+          "page_from": 304,
+          "page_to": 304
+        }
+      ],
+      "textbook_match_excerpt": "304 BIOLOGY As the name suggests, Cardiac muscles are the muscles of heart. Many cardiac muscle cells assemble in a branching pattern to form a cardiac muscle. Based on appearance, cardiac m"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q022",
@@ -903,20 +975,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — (i)-(5), (ii)-(2), (iii)-(3), (iv)-(1), (v)-(4). SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Towards Sustainability (p.64) — “Social Science II Observe the table and identify them. Metals Iron Hematite Ores Magnetite Limonite Metals Ores Lead Gelina Copper Manganese Chalcopyrite P…” Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Fat-soluble vitamins are A, D, E, and K (stored in liver/adipose tissue); water-soluble vitamins are B-complex and C.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — (i)-(5), (ii)-(2), (iii)-(3), (iv)-(1), (v)-(4). SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — സുസ്ഥിരതയിലേയ്ക്ക് (പേജ് 64) — “Social Science II Observe the table and identify them. Metals Iron Hematite Ores Magnetite Limonite Metals Ores Lead Gelina Copper Manganese Chalcopyrite P…” പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): കൊഴുപ്പിൽ ലയിക്കുന്ന വിറ്റാമിനുകൾ A, D, E, K എന്നിവയും ജലത്തിൽ ലയിക്കുന്നവ B-കോംപ്ലക്സും C-യും ആണ്."
+        "en": "Official Final Key: Option B — (i)-(5), (ii)-(2), (iii)-(3), (iv)-(1), (v)-(4). SCERT Reference: SCERT Std 6 Basic Science Pt.1 — Food for Health (p.14) — “Basic Science Fat obtained from plants Fat obtained from animals Coconut oil Fish oil ..................................................... ...............…” Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Fat-soluble vitamins are A, D, E, and K (stored in liver/adipose tissue); water-soluble vitamins are B-complex and C.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — (i)-(5), (ii)-(2), (iii)-(3), (iv)-(1), (v)-(4). SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 6 അടിസ്ഥാന ശാസ്ത്രം ഭാഗം 1 — Food for Health (പേജ് 14) — “Basic Science Fat obtained from plants Fat obtained from animals Coconut oil Fish oil ..................................................... ...............…” പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): കൊഴുപ്പിൽ ലയിക്കുന്ന വിറ്റാമിനുകൾ A, D, E, K എന്നിവയും ജലത്തിൽ ലയിക്കുന്നവ B-കോംപ്ലക്സും C-യും ആണ്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 8,
-          "page_from": 64,
-          "page_to": 64
+          "textbook_id": "scert-kl-std6-basicscience-part1-en",
+          "chapter_no": 1,
+          "page_from": 14,
+          "page_to": 14
         }
       ],
-      "textbook_match_excerpt": "Social Science II Observe the table and identify them. Metals Iron Hematite Ores Magnetite Limonite Metals Ores Lead Gelina Copper Manganese Chalcopyrite Pyrolusite Native Copper Psilomelane",
+      "textbook_match_excerpt": "Basic Science Fat obtained from plants Fat obtained from animals Coconut oil Fish oil ..................................................... ................................................. ",
       "canonical_group_id": "cg-65d7449561"
     },
     {
@@ -947,14 +1019,23 @@
       "topic_ids": [
         "general-science-chemistry"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — I only. Key Concept (Matter, Periodic Table, Acids, Bases & Alloys): pH scale ranges 0–14: below 7 is acidic (turns blue litmus red), 7 is neutral, and above 7 is basic (turns red litmus blue).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — I only. പ്രധാന ആശയം (പദാർത്ഥം, ആവർത്തനപ്പട്ടിക, ആസിഡുകൾ, ക്ഷാരങ്ങൾ, ലോഹസങ്കരങ്ങൾ): pH മൂല്യം 7-ൽ താഴെ ആസിഡും (നീല ലിറ്റ്മസ് ചുവപ്പാക്കുന്നു), 7 നിർവീര്യവും, 7-ന് മുകളിൽ ക്ഷാരവും (ചുവപ്പ് ലിറ്റ്മസ് നീലയാക്കുന്നു) ആണ്."
+        "en": "Official Final Key: Option A — I only. SCERT Reference: SCERT Std 12 Biology Pt.1 — Unit 3: Biology (pp. 95–141) (p.113) — “MOLECULAR BASIS OF INHERITANCE Now try the opposite. Following is the sequence of amino acids coded by an mRNA. Predict the nucleotide sequence in the RNA:…” Key Concept (Matter, Periodic Table, Acids, Bases & Alloys): pH scale ranges 0–14: below 7 is acidic (turns blue litmus red), 7 is neutral, and above 7 is basic (turns red litmus blue).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — I only. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 3: ജീവശാസ്ത്രം (പേജ് 95–141) (പേജ് 113) — “MOLECULAR BASIS OF INHERITANCE Now try the opposite. Following is the sequence of amino acids coded by an mRNA. Predict the nucleotide sequence in the RNA:…” പ്രധാന ആശയം (പദാർത്ഥം, ആവർത്തനപ്പട്ടിക, ആസിഡുകൾ, ക്ഷാരങ്ങൾ, ലോഹസങ്കരങ്ങൾ): pH മൂല്യം 7-ൽ താഴെ ആസിഡും (നീല ലിറ്റ്മസ് ചുവപ്പാക്കുന്നു), 7 നിർവീര്യവും, 7-ന് മുകളിൽ ക്ഷാരവും (ചുവപ്പ് ലിറ്റ്മസ് നീലയാക്കുന്നു) ആണ്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-a5833630c6"
+      "canonical_group_id": "cg-a5833630c6",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 3,
+          "page_from": 113,
+          "page_to": 113
+        }
+      ],
+      "textbook_match_excerpt": "MOLECULAR BASIS OF INHERITANCE Now try the opposite. Following is the sequence of amino acids coded by an mRNA. Predict the nucleotide sequence in the RNA: Met-Phe-Phe-Phe-Phe-Phe-Phe Do you"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q024",
@@ -984,14 +1065,23 @@
       "topic_ids": [
         "general-science-biology"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — 1, 2, and 3. Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Normal human blood pH is 7.35–7.45, normal resting blood pressure is 120/80 mmHg, and red blood cells live about 120 days.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 1, 2, and 3. പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): മനുഷ്യരക്തത്തിന്റെ സാധാരണ pH 7.35–7.45 ഉം രക്തസമ്മർദ്ദം 120/80 mmHg ഉം ആണ്; അരുണരക്താണുക്കളുടെ ആയുസ്സ് ഏകദേശം 120 ദിവസമാണ്."
+        "en": "Official Final Key: Option D — 1, 2, and 3. SCERT Reference: SCERT Std 11 Biology Pt.1 — Unit 6: Biology (pp. 286–346) (p.338) — “338 BIOLOGY uptake and utilisation. As a result, there is a rapid movement of glucose from blood to hepatocytes and adipocytes resulting in decreased blood…” Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Normal human blood pH is 7.35–7.45, normal resting blood pressure is 120/80 mmHg, and red blood cells live about 120 days.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 1, 2, and 3. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 6: ജീവശാസ്ത്രം (പേജ് 286–346) (പേജ് 338) — “338 BIOLOGY uptake and utilisation. As a result, there is a rapid movement of glucose from blood to hepatocytes and adipocytes resulting in decreased blood…” പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): മനുഷ്യരക്തത്തിന്റെ സാധാരണ pH 7.35–7.45 ഉം രക്തസമ്മർദ്ദം 120/80 mmHg ഉം ആണ്; അരുണരക്താണുക്കളുടെ ആയുസ്സ് ഏകദേശം 120 ദിവസമാണ്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-aaa7525224"
+      "canonical_group_id": "cg-aaa7525224",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 6,
+          "page_from": 338,
+          "page_to": 338
+        }
+      ],
+      "textbook_match_excerpt": "338 BIOLOGY uptake and utilisation. As a result, there is a rapid movement of glucose from blood to hepatocytes and adipocytes resulting in decreased blood glucose levels (hypoglycemia). Ins"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q025",
@@ -1021,14 +1111,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — Leishmania donovani. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Leishmania donovani. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option D — Leishmania donovani. NCERT Reference: NCERT Std 10 Science — How do Organisms (p.127) — “7.2 MODES OF REPRODUCTION USED BY SINGLE ORGANISMS Activity 7.1 n n n n n Dissolve about 10 gm of sugar in 100 mL of water. Take 20 mL of this solution in …” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Leishmania donovani. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ശാസ്ത്രം (NCERT Std 10) — How do Organisms (പേജ് 127) — “7.2 MODES OF REPRODUCTION USED BY SINGLE ORGANISMS Activity 7.1 n n n n n Dissolve about 10 gm of sugar in 100 mL of water. Take 20 mL of this solution in …” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-67fb293dd0"
+      "canonical_group_id": "cg-67fb293dd0",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 7,
+          "page_from": 127,
+          "page_to": 127
+        }
+      ],
+      "textbook_match_excerpt": "7.2 MODES OF REPRODUCTION USED BY SINGLE ORGANISMS Activity 7.1 n n n n n Dissolve about 10 gm of sugar in 100 mL of water. Take 20 mL of this solution in a test tube and add a pinch of yeas"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q026",
@@ -1058,14 +1157,23 @@
       "topic_ids": [
         "general-science-biology"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — I and III only. Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Bacterial diseases include TB, cholera, and typhoid; viral diseases include dengue, rabies, polio, and hepatitis.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — I and III only. പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): ക്ഷയം, കോളറ, ടൈഫോയ്ഡ് എന്നിവ ബാക്ടീരിയ രോഗങ്ങളും ഡെങ്കി, പേവിഷബാധ, പോളിയോ, ഹെപ്പറ്റൈറ്റിസ് എന്നിവ വൈറസ് രോഗങ്ങളുമാണ്."
+        "en": "Official Final Key: Option C — I and III only. NCERT Reference: NCERT Std 12 Economics (Introductory Macroeconomics) — Money and Banking (p.59) — “Exchange of commodities without the mediation of money is called Barter Exchange. It suffers from lack of double coincidence of wants. Money facilitates ex…” Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Bacterial diseases include TB, cholera, and typhoid; viral diseases include dengue, rabies, polio, and hepatitis.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — I and III only. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 സ്ഥൂല സാമ്പത്തികശാസ്ത്രം (NCERT +2) — Money and Banking (പേജ് 59) — “Exchange of commodities without the mediation of money is called Barter Exchange. It suffers from lack of double coincidence of wants. Money facilitates ex…” പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): ക്ഷയം, കോളറ, ടൈഫോയ്ഡ് എന്നിവ ബാക്ടീരിയ രോഗങ്ങളും ഡെങ്കി, പേവിഷബാധ, പോളിയോ, ഹെപ്പറ്റൈറ്റിസ് എന്നിവ വൈറസ് രോഗങ്ങളുമാണ്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-04cc88483c"
+      "canonical_group_id": "cg-04cc88483c",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-macroeconomics-en",
+          "chapter_no": 3,
+          "page_from": 59,
+          "page_to": 59
+        }
+      ],
+      "textbook_match_excerpt": "Exchange of commodities without the mediation of money is called Barter Exchange. It suffers from lack of double coincidence of wants. Money facilitates exchanges by acting as a commonly acc"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q027",
@@ -1095,14 +1203,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — No such number exist. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — No such number exist. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option D — No such number exist. NCERT Reference: NCERT Std 9 Science — Think It Over (p.161) — “Atomic Foundations of Matter 181 Revise, Reflect, Refine 1. A particular element (A) has one electron in its third shell. There is another element (B) with…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — No such number exist. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 9 ശാസ്ത്രം (NCERT Std 9) — Think It Over (പേജ് 161) — “Atomic Foundations of Matter 181 Revise, Reflect, Refine 1. A particular element (A) has one electron in its third shell. There is another element (B) with…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-f38b5d48e1"
+      "canonical_group_id": "cg-f38b5d48e1",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 9,
+          "page_from": 161,
+          "page_to": 161
+        }
+      ],
+      "textbook_match_excerpt": "Atomic Foundations of Matter 181 Revise, Reflect, Refine 1. A particular element (A) has one electron in its third shell. There is another element (B) with six electrons in its second shell."
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q028",
@@ -1132,14 +1249,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — 4. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 4. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option A — 4. SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Sorting and Searching (p.251) — “Chapter 12 : Sorting and Searching 12.2.2 Searching Using Built-in Functions Searching in a list can be performed in Python using in operator and using bui…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 4. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Sorting and Searching (പേജ് 251) — “Chapter 12 : Sorting and Searching 12.2.2 Searching Using Built-in Functions Searching in a list can be performed in Python using in operator and using bui…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-0e5646202b"
+      "canonical_group_id": "cg-0e5646202b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 12,
+          "page_from": 251,
+          "page_to": 251
+        }
+      ],
+      "textbook_match_excerpt": "Chapter 12 : Sorting and Searching 12.2.2 Searching Using Built-in Functions Searching in a list can be performed in Python using in operator and using built-in function index(). Let us disc"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q029",
@@ -1171,20 +1297,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — 9 sec. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.61) — “Democracy An Indian Experience Teacher, What are the ill effects of using drugs? Drugs are a great threat to the society. Short-term effects of drugs inclu…” Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Average speed over equal distances at speeds u and v is the harmonic mean: 2uv / (u + v).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 9 sec. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 61) — “Democracy An Indian Experience Teacher, What are the ill effects of using drugs? Drugs are a great threat to the society. Short-term effects of drugs inclu…” പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): തുല്യ ദൂരങ്ങൾ u, v വേഗതയിൽ സഞ്ചരിച്ചാൽ ശരാശരി വേഗത = 2uv / (u + v)."
+        "en": "Official Final Key: Option B — 9 sec. NCERT Reference: NCERT Std 7 Science — Motion and Time (p.121) — “Exercises 1. Classify the following as motion along a straight line, circular or oscillatory motion: (i) Motion of your hands while running. (ii) Motion of…” Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Average speed over equal distances at speeds u and v is the harmonic mean: 2uv / (u + v).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 9 sec. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 7 ശാസ്ത്രം (NCERT Std 7) — Motion and Time (പേജ് 121) — “Exercises 1. Classify the following as motion along a straight line, circular or oscillatory motion: (i) Motion of your hands while running. (ii) Motion of…” പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): തുല്യ ദൂരങ്ങൾ u, v വേഗതയിൽ സഞ്ചരിച്ചാൽ ശരാശരി വേഗത = 2uv / (u + v)."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 61,
-          "page_to": 61
+          "textbook_id": "ncert-std7-science-en",
+          "chapter_no": 9,
+          "page_from": 121,
+          "page_to": 121
         }
       ],
-      "textbook_match_excerpt": "Democracy An Indian Experience Teacher, What are the ill effects of using drugs? Drugs are a great threat to the society. Short-term effects of drugs include visual and hearing impairment, l",
+      "textbook_match_excerpt": "Exercises 1. Classify the following as motion along a straight line, circular or oscillatory motion: (i) Motion of your hands while running. (ii) Motion of a horse pulling a cart on a straig",
       "canonical_group_id": "cg-79de90d923"
     },
     {
@@ -1215,14 +1341,23 @@
       "topic_ids": [
         "quant-ratio-time-work-distance"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — 85 min. Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): If A finishes a work in x days and B in y days, together they finish in (xy) / (x + y) days.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 85 min. പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): A ഒരു ജോലി x ദിവസത്തിലും B y ദിവസത്തിലും പൂർത്തിയാക്കിയാൽ ഇരുവരും ചേർന്ന് (xy)/(x+y) ദിവസം കൊണ്ട് പൂർത്തിയാക്കും."
+        "en": "Official Final Key: Option D — 85 min. NCERT Reference: NCERT Std 9 Science — How Forces Affect (p.83) — “How Forces Affect Motion 103 6. Read the time when you released the cart and when it reached the end of the table by seeing the slow-motion video, and reco…” Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): If A finishes a work in x days and B in y days, together they finish in (xy) / (x + y) days.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 85 min. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 9 ശാസ്ത്രം (NCERT Std 9) — How Forces Affect (പേജ് 83) — “How Forces Affect Motion 103 6. Read the time when you released the cart and when it reached the end of the table by seeing the slow-motion video, and reco…” പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): A ഒരു ജോലി x ദിവസത്തിലും B y ദിവസത്തിലും പൂർത്തിയാക്കിയാൽ ഇരുവരും ചേർന്ന് (xy)/(x+y) ദിവസം കൊണ്ട് പൂർത്തിയാക്കും."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-cb5543fbdc"
+      "canonical_group_id": "cg-cb5543fbdc",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 6,
+          "page_from": 83,
+          "page_to": 83
+        }
+      ],
+      "textbook_match_excerpt": "How Forces Affect Motion 103 6. Read the time when you released the cart and when it reached the end of the table by seeing the slow-motion video, and record the difference as time T1. 7. No"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q031",
@@ -1253,15 +1388,24 @@
         "quant-ratio-time-work-distance",
         "quant-number-system-simplification"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Cancelled in final KPSC key (provisional Series A was B). Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): If A finishes a work in x days and B in y days, together they finish in (xy) / (x + y) days.",
-        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: B); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): A ഒരു ജോലി x ദിവസത്തിലും B y ദിവസത്തിലും പൂർത്തിയാക്കിയാൽ ഇരുവരും ചേർന്ന് (xy)/(x+y) ദിവസം കൊണ്ട് പൂർത്തിയാക്കും."
+        "en": "Cancelled in final KPSC key (provisional Series A was B). SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 6: Gandhian Studies (pp. 156–186) (p.182) — “justice, love, and understanding, and that lasting social change comes from converting opponents with truth and compassion, not from destroying them. Gandh…” Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): If A finishes a work in x days and B in y days, together they finish in (xy) / (x + y) days.",
+        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: B); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 6: ഗാന്ധിയൻ പഠനം (പേജ് 156–186) (പേജ് 182) — “justice, love, and understanding, and that lasting social change comes from converting opponents with truth and compassion, not from destroying them. Gandh…” പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): A ഒരു ജോലി x ദിവസത്തിലും B y ദിവസത്തിലും പൂർത്തിയാക്കിയാൽ ഇരുവരും ചേർന്ന് (xy)/(x+y) ദിവസം കൊണ്ട് പൂർത്തിയാക്കും."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was B).",
-      "canonical_group_id": "cg-478348b389"
+      "canonical_group_id": "cg-478348b389",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 6,
+          "page_from": 182,
+          "page_to": 182
+        }
+      ],
+      "textbook_match_excerpt": "justice, love, and understanding, and that lasting social change comes from converting opponents with truth and compassion, not from destroying them. Gandhi proved that non-violence, practic"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q032",
@@ -1535,14 +1679,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — Use of threats. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Use of threats. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option D — Use of threats. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.49) — “Chapter 2: Rights in the Indian Constitution has ruled that this right also includes right to live with human dignity, free from exploitation. The court ha…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Use of threats. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 49) — “Chapter 2: Rights in the Indian Constitution has ruled that this right also includes right to live with human dignity, free from exploitation. The court ha…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-928155a596"
+      "canonical_group_id": "cg-928155a596",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 2,
+          "page_from": 49,
+          "page_to": 49
+        }
+      ],
+      "textbook_match_excerpt": "Chapter 2: Rights in the Indian Constitution has ruled that this right also includes right to live with human dignity, free from exploitation. The court has held that right to shelter and li"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q039",
@@ -1572,14 +1725,23 @@
       "topic_ids": [
         "english-grammar-tenses-voice"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — that what he is doing is contrary to law. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — that what he is doing is contrary to law. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option C — that what he is doing is contrary to law. NCERT Reference: NCERT Std 12 Polity (Politics Since Independence) — In the first chapter of this book we studied the (p.120) — “Politics in India since Independence Credit : Times of India 128 a difference. Laldenga came back from exile in Pakistan and started negotiations with the …” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — that what he is doing is contrary to law. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 സ്വതന്ത്ര ഇന്ത്യയിലെ രാഷ്ട്രീയം (NCERT +2) — In the first chapter of this book we studied the (പേജ് 120) — “Politics in India since Independence Credit : Times of India 128 a difference. Laldenga came back from exile in Pakistan and started negotiations with the …” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d7c91906f7"
+      "canonical_group_id": "cg-d7c91906f7",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-polity-india-en",
+          "chapter_no": 7,
+          "page_from": 120,
+          "page_to": 120
+        }
+      ],
+      "textbook_match_excerpt": "Politics in India since Independence Credit : Times of India 128 a difference. Laldenga came back from exile in Pakistan and started negotiations with the Indian government. Rajiv Gandhi ste"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q040",
@@ -1646,14 +1808,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Both (i) and (iii) are correct. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Both (i) and (iii) are correct. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option C — Both (i) and (iii) are correct. NCERT Reference: NCERT Std 12 Economics (Introductory Macroeconomics) — Government Budget (p.77) — “5.1.1 Objectives of Government Budget The government plays a very important role in increasing the welfare of the people. In order to do that the governmen…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Both (i) and (iii) are correct. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 സ്ഥൂല സാമ്പത്തികശാസ്ത്രം (NCERT +2) — Government Budget (പേജ് 77) — “5.1.1 Objectives of Government Budget The government plays a very important role in increasing the welfare of the people. In order to do that the governmen…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-514aabf63b"
+      "canonical_group_id": "cg-514aabf63b",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-macroeconomics-en",
+          "chapter_no": 5,
+          "page_from": 77,
+          "page_to": 77
+        }
+      ],
+      "textbook_match_excerpt": "5.1.1 Objectives of Government Budget The government plays a very important role in increasing the welfare of the people. In order to do that the government intervenes in the economy in the "
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q042",
@@ -1720,14 +1891,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Offence punishable with imprisonment exceeding seven years. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Offence punishable with imprisonment exceeding seven years. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option C — Offence punishable with imprisonment exceeding seven years. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.49) — “Chapter 2: Rights in the Indian Constitution has ruled that this right also includes right to live with human dignity, free from exploitation. The court ha…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Offence punishable with imprisonment exceeding seven years. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 49) — “Chapter 2: Rights in the Indian Constitution has ruled that this right also includes right to live with human dignity, free from exploitation. The court ha…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-16c06fae6a"
+      "canonical_group_id": "cg-16c06fae6a",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 2,
+          "page_from": 49,
+          "page_to": 49
+        }
+      ],
+      "textbook_match_excerpt": "Chapter 2: Rights in the Indian Constitution has ruled that this right also includes right to live with human dignity, free from exploitation. The court has held that right to shelter and li"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q044",
@@ -1757,14 +1937,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — It must be given orally or in writing or by electronic means. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — It must be given orally or in writing or by electronic means. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option B — It must be given orally or in writing or by electronic means. NCERT Reference: NCERT Std 9 Science — Think It Over (p.162) — “– 7. Which of the following, in Fig. 9.18, correctly represents Cl ion (Atomic number of chlorine = 17). (i) (ii) (iii) (iv) Fig. 9.18 8. Determine the for…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — It must be given orally or in writing or by electronic means. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 9 ശാസ്ത്രം (NCERT Std 9) — Think It Over (പേജ് 162) — “– 7. Which of the following, in Fig. 9.18, correctly represents Cl ion (Atomic number of chlorine = 17). (i) (ii) (iii) (iv) Fig. 9.18 8. Determine the for…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-0574e44ee0"
+      "canonical_group_id": "cg-0574e44ee0",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 9,
+          "page_from": 162,
+          "page_to": 162
+        }
+      ],
+      "textbook_match_excerpt": "– 7. Which of the following, in Fig. 9.18, correctly represents Cl ion (Atomic number of chlorine = 17). (i) (ii) (iii) (iv) Fig. 9.18 8. Determine the formula unit mass of the following sub"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q045",
@@ -1796,20 +1985,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — Summons. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.65) — “Democracy An Indian Experience Prepare a note including more farmer movements and agricultural laws. Right to Information Movement The Right to Information…” Key Concept (Renaissance Humanism & World Revolutions): The 1789 French Revolution dismantled Estates privileges under the motto Liberty, Equality, Fraternity.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Summons. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 65) — “Democracy An Indian Experience Prepare a note including more farmer movements and agricultural laws. Right to Information Movement The Right to Information…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 1789-ലെ ഫ്രഞ്ച് വിപ്ലവം സ്വാതന്ത്ര്യം, സമത്വം, സാഹോദര്യം എന്നീ ആശയങ്ങൾ ഉയർത്തി ഫ്യൂഡൽ ആനുകൂല്യങ്ങൾ അവസാനിപ്പിച്ചു."
+        "en": "Official Final Key: Option D — Summons. NCERT Reference: NCERT Std 11 History (Themes in World History) — early societies (p.37) — “WRITING AND CITY LIFE 25 Cities in Mesopotamian Culture Mesopotamians valued city life in which people of many communities and cultures lived side by side.…” Key Concept (Renaissance Humanism & World Revolutions): The 1789 French Revolution dismantled Estates privileges under the motto Liberty, Equality, Fraternity.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Summons. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ലോകചരിത്രം (NCERT +1) — early societies (പേജ് 37) — “WRITING AND CITY LIFE 25 Cities in Mesopotamian Culture Mesopotamians valued city life in which people of many communities and cultures lived side by side.…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 1789-ലെ ഫ്രഞ്ച് വിപ്ലവം സ്വാതന്ത്ര്യം, സമത്വം, സാഹോദര്യം എന്നീ ആശയങ്ങൾ ഉയർത്തി ഫ്യൂഡൽ ആനുകൂല്യങ്ങൾ അവസാനിപ്പിച്ചു."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 65,
-          "page_to": 65
+          "textbook_id": "ncert-std11-history-world-en",
+          "chapter_no": 1,
+          "page_from": 37,
+          "page_to": 37
         }
       ],
-      "textbook_match_excerpt": "Democracy An Indian Experience Prepare a note including more farmer movements and agricultural laws. Right to Information Movement The Right to Information (RTI) Movement and the subsequent ",
+      "textbook_match_excerpt": "WRITING AND CITY LIFE 25 Cities in Mesopotamian Culture Mesopotamians valued city life in which people of many communities and cultures lived side by side. After cities were destroyed in war",
       "canonical_group_id": "cg-2cc08201cd"
     },
     {
@@ -1840,14 +2029,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Wrongful Restraint. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Wrongful Restraint. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option C — Wrongful Restraint. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.55) — “Chapter 2: Rights in the Indian Constitution Right to constitutional remedies is the means through which this is to be achieved. Dr. Ambedkar considered th…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Wrongful Restraint. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 55) — “Chapter 2: Rights in the Indian Constitution Right to constitutional remedies is the means through which this is to be achieved. Dr. Ambedkar considered th…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-efdf390bca"
+      "canonical_group_id": "cg-efdf390bca",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 2,
+          "page_from": 55,
+          "page_to": 55
+        }
+      ],
+      "textbook_match_excerpt": "Chapter 2: Rights in the Indian Constitution Right to constitutional remedies is the means through which this is to be achieved. Dr. Ambedkar considered the right to constitutional remedies "
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q047",
@@ -2071,14 +2269,23 @@
       "topic_ids": [
         "constitution-key-acts-rti-rights-cyber"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Section 11. Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Section 11. പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
+        "en": "Official Final Key: Option C — Section 11. NCERT Reference: NCERT Std 12 History (Themes in Indian History I) — THEMES IN INDIAN HISTORY (p.55) — “41 KINGS, F ARMERS AND TOWNS by making grants of land. They also feel that kings tried to project themselves as supermen (as we saw in the previous section…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Section 11. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യൻ ചരിത്രം ഭാഗം 1 (NCERT +2) — THEMES IN INDIAN HISTORY (പേജ് 55) — “41 KINGS, F ARMERS AND TOWNS by making grants of land. They also feel that kings tried to project themselves as supermen (as we saw in the previous section…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ddb1c12c23"
+      "canonical_group_id": "cg-ddb1c12c23",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part1-en",
+          "chapter_no": 2,
+          "page_from": 55,
+          "page_to": 55
+        }
+      ],
+      "textbook_match_excerpt": "41 KINGS, F ARMERS AND TOWNS by making grants of land. They also feel that kings tried to project themselves as supermen (as we saw in the previous section) because they were losing control:"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q053",
@@ -2109,14 +2316,23 @@
         "constitution-union-state-judiciary",
         "constitution-key-acts-rti-rights-cyber"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — It infringes copyright. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — It infringes copyright. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
+        "en": "Official Final Key: Option C — It infringes copyright. SCERT Reference: SCERT Std 12 Sociology I (Indian Society) Pt.1 — Unit 6: Sociology I (Indian Society) (pp. 126–152) (p.138) — “Indian Society example, a newspaper may be run like a purely commercial enterprise, or an NGO may be supported by government funds. The Indian people had a…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — It infringes copyright. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 സോഷ്യോളജി ഭാഗം 1 ഭാഗം 1 — യൂണിറ്റ് 6: സോഷ്യോളജി ഭാഗം 1 (പേജ് 126–152) (പേജ് 138) — “Indian Society example, a newspaper may be run like a purely commercial enterprise, or an NGO may be supported by government funds. The Indian people had a…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-8ce196c5aa"
+      "canonical_group_id": "cg-8ce196c5aa",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-sociology-part1-en",
+          "chapter_no": 6,
+          "page_from": 138,
+          "page_to": 138
+        }
+      ],
+      "textbook_match_excerpt": "Indian Society example, a newspaper may be run like a purely commercial enterprise, or an NGO may be supported by government funds. The Indian people had a brief experience of authoritarian "
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q054",
@@ -2148,20 +2364,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — Suo moto disclosure. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Humanism (p.11) — “Humanism new, commercial middle class. When traditional medicines failed to fight the plague, people began to explore the medical sciences of ancient Greec…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Suo moto disclosure. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — മാനവികത (പേജ് 11) — “Humanism new, commercial middle class. When traditional medicines failed to fight the plague, people began to explore the medical sciences of ancient Greec…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
+        "en": "Official Final Key: Option D — Suo moto disclosure. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — DEVELOPMENT POLICIES AND EXPERIENCE (p.30) — “1. EXERCISES What was the focus of the economic policies pursued by the colonial government in India? What were the impacts of these policies? 2. Name some…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Suo moto disclosure. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — DEVELOPMENT POLICIES AND EXPERIENCE (പേജ് 30) — “1. EXERCISES What was the focus of the economic policies pursued by the colonial government in India? What were the impacts of these policies? 2. Name some…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "textbook_id": "ncert-std11-economics-india-en",
           "chapter_no": 1,
-          "page_from": 11,
-          "page_to": 11
+          "page_from": 30,
+          "page_to": 30
         }
       ],
-      "textbook_match_excerpt": "Humanism new, commercial middle class. When traditional medicines failed to fight the plague, people began to explore the medical sciences of ancient Greece and Rome. The terrors of the plag",
+      "textbook_match_excerpt": "1. EXERCISES What was the focus of the economic policies pursued by the colonial government in India? What were the impacts of these policies? 2. Name some notable economists who estimated I",
       "canonical_group_id": "cg-007e230e28"
     },
     {
@@ -2194,20 +2410,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — Article 97. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.75) — “Democracy An Indian Experience Have you analysed the news headlines? These are the news headlines about the Supreme Court's cancellation of electoral bonds…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): Parliament comprises the President, Rajya Sabha (permanent house, 1/3rd retire every 2 years), and Lok Sabha (5-year term); joint sittings (Art 108) are presided over by the Lok Sabha Speaker.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Article 97. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 75) — “Democracy An Indian Experience Have you analysed the news headlines? These are the news headlines about the Supreme Court's cancellation of electoral bonds…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): രാഷ്ട്രപതി, രാജ്യസഭ (സ്ഥിരം സഭ), ലോക്‌സഭ എന്നിവ ചേർന്നതാണ് പാർലമെന്റ്; സംയുക്ത സമ്മേളനത്തിൽ (ആർട്ടിക്കിൾ 108) അധ്യക്ഷത വഹിക്കുന്നത് ലോക്‌സഭാ സ്പീക്കറാണ്."
+        "en": "Official Final Key: Option B — Article 97. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.246) — “Indian Constitution at Work “The Assembly has adopted the principle of adult franchise with an abundant faith in the common man and the ultimate success of…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): Parliament comprises the President, Rajya Sabha (permanent house, 1/3rd retire every 2 years), and Lok Sabha (5-year term); joint sittings (Art 108) are presided over by the Lok Sabha Speaker.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Article 97. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 246) — “Indian Constitution at Work “The Assembly has adopted the principle of adult franchise with an abundant faith in the common man and the ultimate success of…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): രാഷ്ട്രപതി, രാജ്യസഭ (സ്ഥിരം സഭ), ലോക്‌സഭ എന്നിവ ചേർന്നതാണ് പാർലമെന്റ്; സംയുക്ത സമ്മേളനത്തിൽ (ആർട്ടിക്കിൾ 108) അധ്യക്ഷത വഹിക്കുന്നത് ലോക്‌സഭാ സ്പീക്കറാണ്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 75,
-          "page_to": 75
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 10,
+          "page_from": 246,
+          "page_to": 246
         }
       ],
-      "textbook_match_excerpt": "Democracy An Indian Experience Have you analysed the news headlines? These are the news headlines about the Supreme Court's cancellation of electoral bonds. What is an electoral bond? Let us",
+      "textbook_match_excerpt": "Indian Constitution at Work “The Assembly has adopted the principle of adult franchise with an abundant faith in the common man and the ultimate success of democratic rule and in the full be",
       "canonical_group_id": "cg-2d979e5c15"
     },
     {
@@ -2240,20 +2456,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — 90 Days. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.76) — “Standard - X Social Science I Defection Another trend that emerged in Indian politics after the 1967 elections was defection. Defection refers to an electe…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 90 Days. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 76) — “Standard - X Social Science I Defection Another trend that emerged in Indian politics after the 1967 elections was defection. Defection refers to an electe…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
+        "en": "Official Final Key: Option C — 90 Days. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Chapter 3: Election and Representation (p.82) — “Indian Constitution at Work creation of an independent Election Commission to ‘supervise and conduct’ elections. Do you know that in many countries, there …” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 90 Days. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Chapter 3: Election and Representation (പേജ് 82) — “Indian Constitution at Work creation of an independent Election Commission to ‘supervise and conduct’ elections. Do you know that in many countries, there …” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 76,
-          "page_to": 76
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 3,
+          "page_from": 82,
+          "page_to": 82
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I Defection Another trend that emerged in Indian politics after the 1967 elections was defection. Defection refers to an elected representative, who contested and",
+      "textbook_match_excerpt": "Indian Constitution at Work creation of an independent Election Commission to ‘supervise and conduct’ elections. Do you know that in many countries, there is an absence of an independent mec",
       "canonical_group_id": "cg-67a5c764f4"
     },
     {
@@ -2381,20 +2597,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — 52nd Amendment. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.56) — “Standard - X Social Science I A State of internal emergency was declared in the country on June 25, 1975. Violations of democratic rights such as freezing …” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 52nd Amendment. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 56) — “Standard - X Social Science I A State of internal emergency was declared in the country on June 25, 1975. Violations of democratic rights such as freezing …” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
+        "en": "Official Final Key: Option C — 52nd Amendment. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.224) — “Indian Constitution at Work So, it is all about politics! Didn’t I say that this entire thing about constitutions and amendments is linked to politics rath…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 52nd Amendment. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 224) — “Indian Constitution at Work So, it is all about politics! Didn’t I say that this entire thing about constitutions and amendments is linked to politics rath…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 56,
-          "page_to": 56
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 9,
+          "page_from": 224,
+          "page_to": 224
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I A State of internal emergency was declared in the country on June 25, 1975. Violations of democratic rights such as freezing of fundamental rights and denial of",
+      "textbook_match_excerpt": "Indian Constitution at Work So, it is all about politics! Didn’t I say that this entire thing about constitutions and amendments is linked to politics rather than law? 210 as attempts by the",
       "canonical_group_id": "cg-c48407ae78"
     },
     {
@@ -2426,14 +2642,23 @@
         "constitution-union-state-judiciary",
         "economy-public-finance-gst"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Parliament by law. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The Supreme Court (Art 124) is the highest appellate court and guardian of the Constitution; High Courts (Art 214) issue writs under Art 226 with wider jurisdiction than Art 32.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Parliament by law. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി (ആർട്ടിക്കിൾ 124) പരമോന്നത നീതിപീഠമാണ്; ഹൈക്കോടതികൾക്ക് ആർട്ടിക്കിൾ 226 പ്രകാരം വിപുലമായ റിട്ട് അധികാരമുണ്ട്."
+        "en": "Official Final Key: Option C — Parliament by law. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.157) — “Chapter 6: Judiciary and this also helped in changing the nature of the relationship between these two organs of government. Some issues still remain a bon…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The Supreme Court (Art 124) is the highest appellate court and guardian of the Constitution; High Courts (Art 214) issue writs under Art 226 with wider jurisdiction than Art 32.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Parliament by law. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 157) — “Chapter 6: Judiciary and this also helped in changing the nature of the relationship between these two organs of government. Some issues still remain a bon…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി (ആർട്ടിക്കിൾ 124) പരമോന്നത നീതിപീഠമാണ്; ഹൈക്കോടതികൾക്ക് ആർട്ടിക്കിൾ 226 പ്രകാരം വിപുലമായ റിട്ട് അധികാരമുണ്ട്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-94ffd3adae"
+      "canonical_group_id": "cg-94ffd3adae",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 6,
+          "page_from": 157,
+          "page_to": 157
+        }
+      ],
+      "textbook_match_excerpt": "Chapter 6: Judiciary and this also helped in changing the nature of the relationship between these two organs of government. Some issues still remain a bone of contention between the two — c"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q061",
@@ -2501,14 +2726,23 @@
         "constitution-union-state-judiciary",
         "constitution-key-acts-rti-rights-cyber"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — Professional bodies or associations as it may deem fit. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The Supreme Court (Art 124) is the highest appellate court and guardian of the Constitution; High Courts (Art 214) issue writs under Art 226 with wider jurisdiction than Art 32.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Professional bodies or associations as it may deem fit. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി (ആർട്ടിക്കിൾ 124) പരമോന്നത നീതിപീഠമാണ്; ഹൈക്കോടതികൾക്ക് ആർട്ടിക്കിൾ 226 പ്രകാരം വിപുലമായ റിട്ട് അധികാരമുണ്ട്."
+        "en": "Official Final Key: Option A — Professional bodies or associations as it may deem fit. SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Computers and Society (p.254) — “Computer Science - XI of activities like data privacy, online security, digital communication and the responsible use of technology. Just like in the physi…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The Supreme Court (Art 124) is the highest appellate court and guardian of the Constitution; High Courts (Art 214) issue writs under Art 226 with wider jurisdiction than Art 32.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Professional bodies or associations as it may deem fit. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Computers and Society (പേജ് 254) — “Computer Science - XI of activities like data privacy, online security, digital communication and the responsible use of technology. Just like in the physi…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി (ആർട്ടിക്കിൾ 124) പരമോന്നത നീതിപീഠമാണ്; ഹൈക്കോടതികൾക്ക് ആർട്ടിക്കിൾ 226 പ്രകാരം വിപുലമായ റിട്ട് അധികാരമുണ്ട്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-a234884197"
+      "canonical_group_id": "cg-a234884197",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 13,
+          "page_from": 254,
+          "page_to": 254
+        }
+      ],
+      "textbook_match_excerpt": "Computer Science - XI of activities like data privacy, online security, digital communication and the responsible use of technology. Just like in the physical world, actions in the online wo"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q063",
@@ -2540,20 +2774,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — I-a; II-b; III-c; IV-d. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Indian Economy: Growth and Transformation (p.50) — “Social Science II 1784   Steam engine Mechanization 1870   Electricity Assembly line 1969   Electronics Automation 2000    Cyber Systems IoT Digit…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — I-a; II-b; III-c; IV-d. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും (പേജ് 50) — “Social Science II 1784   Steam engine Mechanization 1870   Electricity Assembly line 1969   Electronics Automation 2000    Cyber Systems IoT Digit…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
+        "en": "Official Final Key: Option B — I-a; II-b; III-c; IV-d. SCERT Reference: SCERT Std 12 Computer Science Pt.1 — Unit 1: Computer Science (pp. 1–38) (p.3) — “Dear students, Computer Science, a subject belonging to the discipline of Science and of utmost contemporary relevance, needs continuous updating. The High…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — I-a; II-b; III-c; IV-d. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — യൂണിറ്റ് 1: കമ്പ്യൂട്ടർ സയൻസ് (പേജ് 1–38) (പേജ് 3) — “Dear students, Computer Science, a subject belonging to the discipline of Science and of utmost contemporary relevance, needs continuous updating. The High…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 7,
-          "page_from": 50,
-          "page_to": 50
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 1,
+          "page_from": 3,
+          "page_to": 3
         }
       ],
-      "textbook_match_excerpt": "Social Science II 1784   Steam engine Mechanization 1870   Electricity Assembly line 1969   Electronics Automation 2000    Cyber Systems IoT Digitalization 2020    Robotics AI Ge",
+      "textbook_match_excerpt": "Dear students, Computer Science, a subject belonging to the discipline of Science and of utmost contemporary relevance, needs continuous updating. The Higher Secondary Computer Science sylla",
       "canonical_group_id": "cg-0441466869"
     },
     {
@@ -2631,20 +2865,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — Crypto Rupee. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — The Glimpses of Free India (p.34) — “Standard - X Diu Social Science I Chandranagar Daman Dadra and Nagar Haveli Goa Mahe Yanam Pondicherry Karaikal Territories under the Portuguese Territorie…” Key Concept (Renaissance Humanism & World Revolutions): The 1776 American Declaration drafted by Thomas Jefferson established republican self-government.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Crypto Rupee. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വതന്ത്ര ഇന്ത്യയുടെ ദൃശ്യങ്ങൾ (പേജ് 34) — “Standard - X Diu Social Science I Chandranagar Daman Dadra and Nagar Haveli Goa Mahe Yanam Pondicherry Karaikal Territories under the Portuguese Territorie…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 1776-ലെ അമേരിക്കൻ സ്വാതന്ത്ര്യ പ്രഖ്യാപനം (തോമസ് ജെഫേഴ്സൺ) റിപ്പബ്ലിക്കൻ ഭരണം സ്ഥാപിച്ചു."
+        "en": "Official Final Key: Option B — Crypto Rupee. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — DEVELOPMENT POLICIES AND EXPERIENCE (p.30) — “1. EXERCISES What was the focus of the economic policies pursued by the colonial government in India? What were the impacts of these policies? 2. Name some…” Key Concept (Renaissance Humanism & World Revolutions): The 1776 American Declaration drafted by Thomas Jefferson established republican self-government.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Crypto Rupee. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — DEVELOPMENT POLICIES AND EXPERIENCE (പേജ് 30) — “1. EXERCISES What was the focus of the economic policies pursued by the colonial government in India? What were the impacts of these policies? 2. Name some…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 1776-ലെ അമേരിക്കൻ സ്വാതന്ത്ര്യ പ്രഖ്യാപനം (തോമസ് ജെഫേഴ്സൺ) റിപ്പബ്ലിക്കൻ ഭരണം സ്ഥാപിച്ചു."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 7,
-          "page_from": 34,
-          "page_to": 34
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 1,
+          "page_from": 30,
+          "page_to": 30
         }
       ],
-      "textbook_match_excerpt": "Standard - X Diu Social Science I Chandranagar Daman Dadra and Nagar Haveli Goa Mahe Yanam Pondicherry Karaikal Territories under the Portuguese Territories under the French Map 7.2 Map not ",
+      "textbook_match_excerpt": "1. EXERCISES What was the focus of the economic policies pursued by the colonial government in India? What were the impacts of these policies? 2. Name some notable economists who estimated I",
       "canonical_group_id": "cg-cfda765d11"
     },
     {
@@ -2675,14 +2909,23 @@
       "topic_ids": [
         "constitution-key-acts-rti-rights-cyber"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Third Schedule. Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Third Schedule. പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
+        "en": "Official Final Key: Option C — Third Schedule. NCERT Reference: NCERT Std 10 Geography (Contemporary India II) — On the occassion of Diwali, Harish went to (p.80) — “of coal in factories. Machinery and equipment can be used and generators should be fitted with silencers. Almost all machinery can be redesigned to increas…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Third Schedule. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ഇന്ത്യൻ ഭൂമിശാസ്ത്രം (NCERT Std 10) — On the occassion of Diwali, Harish went to (പേജ് 80) — “of coal in factories. Machinery and equipment can be used and generators should be fitted with silencers. Almost all machinery can be redesigned to increas…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-1817c273a8"
+      "canonical_group_id": "cg-1817c273a8",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-geography-en",
+          "chapter_no": 6,
+          "page_from": 80,
+          "page_to": 80
+        }
+      ],
+      "textbook_match_excerpt": "of coal in factories. Machinery and equipment can be used and generators should be fitted with silencers. Almost all machinery can be redesigned to increase energy efficiency and reduce nois"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q067",
@@ -2712,14 +2955,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — 10 digits. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 10 digits. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option A — 10 digits. SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Strings in Python (p.178) — “Computer Science - XI The program shown in Figure 8.20(a), defines a function that counts the number of vowels in a given sentence. Inside the function, it…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 10 digits. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Strings in Python (പേജ് 178) — “Computer Science - XI The program shown in Figure 8.20(a), defines a function that counts the number of vowels in a given sentence. Inside the function, it…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-23e714cc4c"
+      "canonical_group_id": "cg-23e714cc4c",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 8,
+          "page_from": 178,
+          "page_to": 178
+        }
+      ],
+      "textbook_match_excerpt": "Computer Science - XI The program shown in Figure 8.20(a), defines a function that counts the number of vowels in a given sentence. Inside the function, it first lists all vowels (both lower"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q068",
@@ -2751,20 +3003,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — Global Positioning System. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Know the Indian Social System (p.94) — “Standard - X Social Science I studies in a school that has big classrooms with internet facilities and an extensive library. Even though the city has all t…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Global Positioning System. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ഇന്ത്യൻ സാമൂഹിക വ്യവസ്ഥയെ അറിയുക (പേജ് 94) — “Standard - X Social Science I studies in a school that has big classrooms with internet facilities and an extensive library. Even though the city has all t…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option A — Global Positioning System. SCERT Reference: SCERT Std 12 Sociology I (Indian Society) Pt.1 — Unit 6: Sociology I (Indian Society) (pp. 126–152) (p.146) — “Indian Society 2. ROLE OF COMMUNICATION MEDIA IN SOCIAL LIFE Communication media could include the mass media, like newspapers, television, films, internet…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Global Positioning System. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 സോഷ്യോളജി ഭാഗം 1 ഭാഗം 1 — യൂണിറ്റ് 6: സോഷ്യോളജി ഭാഗം 1 (പേജ് 126–152) (പേജ് 146) — “Indian Society 2. ROLE OF COMMUNICATION MEDIA IN SOCIAL LIFE Communication media could include the mass media, like newspapers, television, films, internet…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 9,
-          "page_from": 94,
-          "page_to": 94
+          "textbook_id": "scert-kl-std12-sociology-part1-en",
+          "chapter_no": 6,
+          "page_from": 146,
+          "page_to": 146
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I studies in a school that has big classrooms with internet facilities and an extensive library. Even though the city has all these amenities, there is less socia",
+      "textbook_match_excerpt": "Indian Society 2. ROLE OF COMMUNICATION MEDIA IN SOCIAL LIFE Communication media could include the mass media, like newspapers, television, films, internet and so on – i.e., media which conv",
       "canonical_group_id": "cg-a7ae1a11d0"
     },
     {
@@ -2832,14 +3084,23 @@
       "topic_ids": [
         "constitution-key-acts-rti-rights-cyber"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — Section 63. Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Section 63. പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
+        "en": "Official Final Key: Option A — Section 63. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — ENVIRONMENT AND (p.132) — “The environment, left to itself, can continue to support life for millions of years. The single most unstable and potentially disruptive element in the sch…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Section 63. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — ENVIRONMENT AND (പേജ് 132) — “The environment, left to itself, can continue to support life for millions of years. The single most unstable and potentially disruptive element in the sch…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9b75c5f4d4"
+      "canonical_group_id": "cg-9b75c5f4d4",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 7,
+          "page_from": 132,
+          "page_to": 132
+        }
+      ],
+      "textbook_match_excerpt": "The environment, left to itself, can continue to support life for millions of years. The single most unstable and potentially disruptive element in the scheme is the human species. Human bei"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q071",
@@ -2869,14 +3130,23 @@
       "topic_ids": [
         "constitution-union-state-judiciary"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Grworoot Systems Pvt. Ltd. v. The Commissioner of Commercial Taxes. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The Supreme Court (Art 124) is the highest appellate court and guardian of the Constitution; High Courts (Art 214) issue writs under Art 226 with wider jurisdiction than Art 32.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Grworoot Systems Pvt. Ltd. v. The Commissioner of Commercial Taxes. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി (ആർട്ടിക്കിൾ 124) പരമോന്നത നീതിപീഠമാണ്; ഹൈക്കോടതികൾക്ക് ആർട്ടിക്കിൾ 226 പ്രകാരം വിപുലമായ റിട്ട് അധികാരമുണ്ട്."
+        "en": "Official Final Key: Option C — Grworoot Systems Pvt. Ltd. v. The Commissioner of Commercial Taxes. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.146) — “Indian Constitution at Work Original Jurisdiction Original jurisdiction means cases that can be directly considered by the Supreme Court without going to t…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The Supreme Court (Art 124) is the highest appellate court and guardian of the Constitution; High Courts (Art 214) issue writs under Art 226 with wider jurisdiction than Art 32.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Grworoot Systems Pvt. Ltd. v. The Commissioner of Commercial Taxes. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 146) — “Indian Constitution at Work Original Jurisdiction Original jurisdiction means cases that can be directly considered by the Supreme Court without going to t…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി (ആർട്ടിക്കിൾ 124) പരമോന്നത നീതിപീഠമാണ്; ഹൈക്കോടതികൾക്ക് ആർട്ടിക്കിൾ 226 പ്രകാരം വിപുലമായ റിട്ട് അധികാരമുണ്ട്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-0fc504ed1d"
+      "canonical_group_id": "cg-0fc504ed1d",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 6,
+          "page_from": 146,
+          "page_to": 146
+        }
+      ],
+      "textbook_match_excerpt": "Indian Constitution at Work Original Jurisdiction Original jurisdiction means cases that can be directly considered by the Supreme Court without going to the lower courts before that. From t"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q072",
@@ -3102,14 +3372,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — Cognitive appraisal. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Cognitive appraisal. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option B — Cognitive appraisal. SCERT Reference: SCERT Std 11 Sociology I (Introducing Sociology) Pt.1 — Unit 2: Sociology I (Introducing Sociology) (pp. 21–40) (p.33) — “TERMS, CONCEPTS AND THEIR USE IN SOCIOLOGY requirements faced by a society of placing and motivating individuals in the social structure. Social inequality…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Cognitive appraisal. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 സോഷ്യോളജി ഭാഗം 1 ഭാഗം 1 — യൂണിറ്റ് 2: സോഷ്യോളജി ഭാഗം 1 (പേജ് 21–40) (പേജ് 33) — “TERMS, CONCEPTS AND THEIR USE IN SOCIOLOGY requirements faced by a society of placing and motivating individuals in the social structure. Social inequality…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ea1a02b9d6"
+      "canonical_group_id": "cg-ea1a02b9d6",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-sociology-part1-en",
+          "chapter_no": 2,
+          "page_from": 33,
+          "page_to": 33
+        }
+      ],
+      "textbook_match_excerpt": "TERMS, CONCEPTS AND THEIR USE IN SOCIOLOGY requirements faced by a society of placing and motivating individuals in the social structure. Social inequality or stratification is thus an uncon"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q078",
@@ -3176,14 +3455,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — Self-fulfilling prophecy. Key Concept (Renaissance Humanism & World Revolutions): Humanism shifted focus from theological dogma to human reason, civic dignity, and vernacular literature.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Self-fulfilling prophecy. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): മതകേന്ദ്രീകൃത ചിന്തയിൽ നിന്ന് മനുഷ്യയുക്തിയിലേക്കും പ്രാദേശിക ഭാഷാസാഹിത്യത്തിലേക്കും മാനവികത വഴിമാറി."
+        "en": "Official Final Key: Option A — Self-fulfilling prophecy. NCERT Reference: NCERT Std 8 Polity (Social and Political Life III) — Unit Two (p.43) — “Parliament and the Making of Laws Teacher’s Note This is a continuation of the theme of government that has already been dealt with in the Class VI and VII…” Key Concept (Renaissance Humanism & World Revolutions): Humanism shifted focus from theological dogma to human reason, civic dignity, and vernacular literature.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Self-fulfilling prophecy. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 പൗരശാസ്ത്രം (NCERT Std 8) — Unit Two (പേജ് 43) — “Parliament and the Making of Laws Teacher’s Note This is a continuation of the theme of government that has already been dealt with in the Class VI and VII…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): മതകേന്ദ്രീകൃത ചിന്തയിൽ നിന്ന് മനുഷ്യയുക്തിയിലേക്കും പ്രാദേശിക ഭാഷാസാഹിത്യത്തിലേക്കും മാനവികത വഴിമാറി."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-eb73cffa09"
+      "canonical_group_id": "cg-eb73cffa09",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-polity-en",
+          "chapter_no": 3,
+          "page_from": 43,
+          "page_to": 43
+        }
+      ],
+      "textbook_match_excerpt": "Parliament and the Making of Laws Teacher’s Note This is a continuation of the theme of government that has already been dealt with in the Class VI and VII textbooks. Hence, a recap of ideas"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q080",
@@ -3213,14 +3501,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — Guilt. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Guilt. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option D — Guilt. SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Computers and Society (p.254) — “Computer Science - XI of activities like data privacy, online security, digital communication and the responsible use of technology. Just like in the physi…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Guilt. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Computers and Society (പേജ് 254) — “Computer Science - XI of activities like data privacy, online security, digital communication and the responsible use of technology. Just like in the physi…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-c6df480a13"
+      "canonical_group_id": "cg-c6df480a13",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 13,
+          "page_from": 254,
+          "page_to": 254
+        }
+      ],
+      "textbook_match_excerpt": "Computer Science - XI of activities like data privacy, online security, digital communication and the responsible use of technology. Just like in the physical world, actions in the online wo"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q081",
@@ -3287,10 +3584,10 @@
       "topic_ids": [
         "english-grammar-tenses-voice"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Conjunction. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely). Repeated KPSC Question (2x) — also asked in PYQ-2025 (12+ KPSC Papers) (2025).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Conjunction. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു. ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — PYQ-2025 (12+ KPSC Papers) (2025) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
+        "en": "Official Final Key: Option C — Conjunction. NCERT Reference: NCERT Std 12 History (Themes in Indian History III) — THEMES IN INDIAN HISTORY – PART III (p.79) — “291 MAHATMA GANDHI AND THE NATIONALIST MOVEMENT self-rule.” As a consequence of the Non-Cooperation Movement the British Raj was shaken to its foundations …” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely). Repeated KPSC Question (2x) — also asked in PYQ-2025 (12+ KPSC Papers) (2025).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Conjunction. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യൻ ചരിത്രം ഭാഗം 3 (NCERT +2) — THEMES IN INDIAN HISTORY – PART III (പേജ് 79) — “291 MAHATMA GANDHI AND THE NATIONALIST MOVEMENT self-rule.” As a consequence of the Non-Cooperation Movement the British Raj was shaken to its foundations …” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു. ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — PYQ-2025 (12+ KPSC Papers) (2025) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3302,7 +3599,16 @@
           "question_paper_code": "PYQ-2025 (12+ KPSC Papers)",
           "year": 2025
         }
-      ]
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part3-en",
+          "chapter_no": 3,
+          "page_from": 79,
+          "page_to": 79
+        }
+      ],
+      "textbook_match_excerpt": "291 MAHATMA GANDHI AND THE NATIONALIST MOVEMENT self-rule.” As a consequence of the Non-Cooperation Movement the British Raj was shaken to its foundations for the first time since the Revolt"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q083",
@@ -3332,14 +3638,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — Had requested. Key Concept (Renaissance Humanism & World Revolutions): Humanism shifted focus from theological dogma to human reason, civic dignity, and vernacular literature.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Had requested. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): മതകേന്ദ്രീകൃത ചിന്തയിൽ നിന്ന് മനുഷ്യയുക്തിയിലേക്കും പ്രാദേശിക ഭാഷാസാഹിത്യത്തിലേക്കും മാനവികത വഴിമാറി."
+        "en": "Official Final Key: Option D — Had requested. SCERT Reference: SCERT Std 12 Computer Science Pt.1 — Unit 6: Computer Science (pp. 191–233) (p.222) — “Computer Science - XII in the school, facilities available, contact address, etc. and link them using a menu to form an attractive website. After developin…” Key Concept (Renaissance Humanism & World Revolutions): Humanism shifted focus from theological dogma to human reason, civic dignity, and vernacular literature.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Had requested. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — യൂണിറ്റ് 6: കമ്പ്യൂട്ടർ സയൻസ് (പേജ് 191–233) (പേജ് 222) — “Computer Science - XII in the school, facilities available, contact address, etc. and link them using a menu to form an attractive website. After developin…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): മതകേന്ദ്രീകൃത ചിന്തയിൽ നിന്ന് മനുഷ്യയുക്തിയിലേക്കും പ്രാദേശിക ഭാഷാസാഹിത്യത്തിലേക്കും മാനവികത വഴിമാറി."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e17f38873d"
+      "canonical_group_id": "cg-e17f38873d",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 6,
+          "page_from": 222,
+          "page_to": 222
+        }
+      ],
+      "textbook_match_excerpt": "Computer Science - XII in the school, facilities available, contact address, etc. and link them using a menu to form an attractive website. After developing the school website in our compute"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q084",
@@ -3370,10 +3685,10 @@
         "english-grammar-tenses-voice",
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — I saw her when I was returning from the college.. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely). Repeated KPSC Question (2x) — also asked in PYQ-2025 (12+ KPSC Papers) (2025).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — I saw her when I was returning from the college.. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു. ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — PYQ-2025 (12+ KPSC Papers) (2025) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
+        "en": "Official Final Key: Option A — I saw her when I was returning from the college.. SCERT Reference: SCERT Std 11 Biology Pt.1 — Unit 3: Biology (pp. 115–171) (p.144) — “BIOLOGY 144 types. The R group in these proteinaceous amino acids could be a hydrogen (the amino acid is called glycine), a methyl group (alanine), hydroxy…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely). Repeated KPSC Question (2x) — also asked in PYQ-2025 (12+ KPSC Papers) (2025).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — I saw her when I was returning from the college.. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 3: ജീവശാസ്ത്രം (പേജ് 115–171) (പേജ് 144) — “BIOLOGY 144 types. The R group in these proteinaceous amino acids could be a hydrogen (the amino acid is called glycine), a methyl group (alanine), hydroxy…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു. ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — PYQ-2025 (12+ KPSC Papers) (2025) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3385,7 +3700,16 @@
           "question_paper_code": "PYQ-2025 (12+ KPSC Papers)",
           "year": 2025
         }
-      ]
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 3,
+          "page_from": 144,
+          "page_to": 144
+        }
+      ],
+      "textbook_match_excerpt": "BIOLOGY 144 types. The R group in these proteinaceous amino acids could be a hydrogen (the amino acid is called glycine), a methyl group (alanine), hydroxy methyl (serine), etc. Three of the"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q085",
@@ -3417,20 +3741,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — If you study you will be passed. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Mass Movement for Freedom (p.7) — “6 MASS MOVEMENT FOR FREEDOM The Great Trial Government Circuit House at Ahmedabad, on 18 March 1922, before Mr. Justice C. N. Broomfield, District and Sess…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — If you study you will be passed. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജന പ്രസ്ഥാനം (പേജ് 7) — “6 MASS MOVEMENT FOR FREEDOM The Great Trial Government Circuit House at Ahmedabad, on 18 March 1922, before Mr. Justice C. N. Broomfield, District and Sess…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option C — If you study you will be passed. NCERT Reference: NCERT Std 10 Science — “Facts are not science — as the dictionary is not literature.” (p.14) — “You must have observed that magnesium ribbon burns with a dazzling white flame and changes into a white powder. This powder is magnesium oxide. It is forme…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — If you study you will be passed. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ശാസ്ത്രം (NCERT Std 10) — “Facts are not science — as the dictionary is not literature.” (പേജ് 14) — “You must have observed that magnesium ribbon burns with a dazzling white flame and changes into a white powder. This powder is magnesium oxide. It is forme…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 6,
-          "page_from": 7,
-          "page_to": 7
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 1,
+          "page_from": 14,
+          "page_to": 14
         }
       ],
-      "textbook_match_excerpt": "6 MASS MOVEMENT FOR FREEDOM The Great Trial Government Circuit House at Ahmedabad, on 18 March 1922, before Mr. Justice C. N. Broomfield, District and Sessions Judge. Prosecutor Sir J. T. St",
+      "textbook_match_excerpt": "You must have observed that magnesium ribbon burns with a dazzling white flame and changes into a white powder. This powder is magnesium oxide. It is formed due to the reaction between magne",
       "canonical_group_id": "cg-e87f919508"
     },
     {
@@ -3461,14 +3785,23 @@
       "topic_ids": [
         "english-grammar-tenses-voice"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — in. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — in. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option D — in. NCERT Reference: NCERT Std 6 Science (Curiosity) — Exploring Magnets (p.67) — “3. Column I shows different positions in which one pole of a magnet is placed near that of the other. Column II indicates the resulting interaction between…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — in. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 6 ശാസ്ത്രം (NCERT Std 6) — Exploring Magnets (പേജ് 67) — “3. Column I shows different positions in which one pole of a magnet is placed near that of the other. Column II indicates the resulting interaction between…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-87c03cf2c8"
+      "canonical_group_id": "cg-87c03cf2c8",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-science-en",
+          "chapter_no": 4,
+          "page_from": 67,
+          "page_to": 67
+        }
+      ],
+      "textbook_match_excerpt": "3. Column I shows different positions in which one pole of a magnet is placed near that of the other. Column II indicates the resulting interaction between them for different situations. Fil"
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q087",
@@ -3545,14 +3878,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — One. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — One. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option D — One. NCERT Reference: NCERT Std 11 Geography (India: Physical Environment) — CLIMATE AND VEGETATION (p.53) — “CLIMATE 2. 41 Answer the following questions in about 30 words. (i) (ii) (iii) 3. What is the Inter-Tropical Convergene Zone? What is meant by ‘bursting of…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — One. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭൂമിശാസ്ത്രം (NCERT +1) — CLIMATE AND VEGETATION (പേജ് 53) — “CLIMATE 2. 41 Answer the following questions in about 30 words. (i) (ii) (iii) 3. What is the Inter-Tropical Convergene Zone? What is meant by ‘bursting of…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-c8ce26cae4"
+      "canonical_group_id": "cg-c8ce26cae4",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-india-en",
+          "chapter_no": 4,
+          "page_from": 53,
+          "page_to": 53
+        }
+      ],
+      "textbook_match_excerpt": "CLIMATE 2. 41 Answer the following questions in about 30 words. (i) (ii) (iii) 3. What is the Inter-Tropical Convergene Zone? What is meant by ‘bursting of monsoon’? Name the place of India "
     },
     {
       "question_id": "sub-inspector-mains-2025-109-m-q089",
@@ -3584,20 +3926,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — Unpleasant situation. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Towards Sustainability (p.61) — “Towards Sustainability Have you ever thought about how much influence natural resources have on your daily life? Natural resources such as mineral resource…” Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): High-frequency KPSC phrasal verbs: put off (postpone), put out (extinguish), put up with (tolerate), call off (cancel), and look into (investigate).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Unpleasant situation. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — സുസ്ഥിരതയിലേയ്ക്ക് (പേജ് 61) — “Towards Sustainability Have you ever thought about how much influence natural resources have on your daily life? Natural resources such as mineral resource…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): കെ.പി.എസ്.സി പരീക്ഷകളിൽ ആവർത്തിക്കുന്ന ഫ്രേസൽ വെർബുകൾ: put off (മാറ്റിവെക്കുക), put out (കെടുത്തുക), put up with (സഹിക്കുക), call off (റദ്ദാക്കുക), look into (അന്വേഷിക്കുക)."
+        "en": "Official Final Key: Option A — Unpleasant situation. NCERT Reference: NCERT Std 8 Science — SOUND (p.140) — “Activity 10.5 Take 6-8 bowls or tumblers. Fill them with water up to different levels, increasing gradually from one end to the other. Now take a pencil an…” Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): High-frequency KPSC phrasal verbs: put off (postpone), put out (extinguish), put up with (tolerate), call off (cancel), and look into (investigate).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Unpleasant situation. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 ശാസ്ത്രം (NCERT Std 8) — SOUND (പേജ് 140) — “Activity 10.5 Take 6-8 bowls or tumblers. Fill them with water up to different levels, increasing gradually from one end to the other. Now take a pencil an…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): കെ.പി.എസ്.സി പരീക്ഷകളിൽ ആവർത്തിക്കുന്ന ഫ്രേസൽ വെർബുകൾ: put off (മാറ്റിവെക്കുക), put out (കെടുത്തുക), put up with (സഹിക്കുക), call off (റദ്ദാക്കുക), look into (അന്വേഷിക്കുക)."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 8,
-          "page_from": 61,
-          "page_to": 61
+          "textbook_id": "ncert-std8-science-en",
+          "chapter_no": 10,
+          "page_from": 140,
+          "page_to": 140
         }
       ],
-      "textbook_match_excerpt": "Towards Sustainability Have you ever thought about how much influence natural resources have on your daily life? Natural resources such as mineral resources and energy resources are indispen",
+      "textbook_match_excerpt": "Activity 10.5 Take 6-8 bowls or tumblers. Fill them with water up to different levels, increasing gradually from one end to the other. Now take a pencil and strike the bowls gently. Strike a",
       "canonical_group_id": "cg-cc69218192"
     },
     {
@@ -3628,14 +3970,23 @@
       "topic_ids": [
         "english-vocabulary-idioms-comprehension"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Acquaintance. Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): One-word substitutes follow Greek/Latin roots: -phobia (fear), -phile (lover), -cide (killing), omni- (all), and poly- (many).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Acquaintance. പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): ഒറ്റപ്പദങ്ങൾ പഠിക്കാൻ മൂലപദങ്ങൾ സഹായിക്കും: -phobia (ഭയം), -phile (സ്നേഹി), -cide (കൊല), omni- (എല്ലാം)."
+        "en": "Official Final Key: Option C — Acquaintance. NCERT Reference: NCERT Std 6 Science (Curiosity) — Materials Around Us (p.111) — “2. Win the ‘Word-hub’ The following words from the chapter like lustrous, non-lustrous, soluble, insoluble, hard, soft, matter, mass, transparent, opaque, …” Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): One-word substitutes follow Greek/Latin roots: -phobia (fear), -phile (lover), -cide (killing), omni- (all), and poly- (many).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Acquaintance. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 6 ശാസ്ത്രം (NCERT Std 6) — Materials Around Us (പേജ് 111) — “2. Win the ‘Word-hub’ The following words from the chapter like lustrous, non-lustrous, soluble, insoluble, hard, soft, matter, mass, transparent, opaque, …” പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): ഒറ്റപ്പദങ്ങൾ പഠിക്കാൻ മൂലപദങ്ങൾ സഹായിക്കും: -phobia (ഭയം), -phile (സ്നേഹി), -cide (കൊല), omni- (എല്ലാം)."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-4bb1af8ffc"
+      "canonical_group_id": "cg-4bb1af8ffc",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-science-en",
+          "chapter_no": 6,
+          "page_from": 111,
+          "page_to": 111
+        }
+      ],
+      "textbook_match_excerpt": "2. Win the ‘Word-hub’ The following words from the chapter like lustrous, non-lustrous, soluble, insoluble, hard, soft, matter, mass, transparent, opaque, volume and translucent are picked u"
     }
   ]
 }

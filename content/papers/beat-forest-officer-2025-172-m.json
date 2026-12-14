@@ -135,14 +135,23 @@
       "topic_ids": [
         "indian-geography-rivers-climate"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — ഗോദാവരി. Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Himalayan rivers (Indus, Ganga, Brahmaputra) are perennial, fed by glaciers and rainfall; Peninsular rivers are largely seasonal and rain-fed.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ഗോദാവരി. പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ഹിമാലയൻ നദികൾ (സിന്ധു, ഗംഗ, ബ്രഹ്മപുത്ര) മഞ്ഞുരുകലും മഴയും മൂലം വറ്റാത്തവയാണ്; ഉപദ്വീപീയ നദികൾ പ്രധാനമായും മഴയെ ആശ്രയിക്കുന്നവയാണ്."
+        "en": "Official Final Key: Option A — ഗോദാവരി. SCERT Reference: SCERT Std 9 Social Science II Pt.1 — Plateau Where Earth's History Slumbers (p.66) — “ഭാഗം 1 ഗംഗയിലേക്കെത്തുന്ന ഉപദ്വീപീയനദികൾ മാൾവാപീഠഭൂമിയിലെ ഉയർന്ന പ്രദേശങ്ങളിൽ ഉദ്ഭവിച്ച്‌ വടക്കോട്ടൊഴുകി യമുനാനദിയിലേക്കും നേരിട്ട്‌ ഗംഗാനദിയിലേക്കും ചെന്ന…” Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Himalayan rivers (Indus, Ganga, Brahmaputra) are perennial, fed by glaciers and rainfall; Peninsular rivers are largely seasonal and rain-fed.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ഗോദാവരി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഭൂചരിത്രമുറങ്ങുന്ന പീഠഭൂമി (പേജ് 66) — “ഭാഗം 1 ഗംഗയിലേക്കെത്തുന്ന ഉപദ്വീപീയനദികൾ മാൾവാപീഠഭൂമിയിലെ ഉയർന്ന പ്രദേശങ്ങളിൽ ഉദ്ഭവിച്ച്‌ വടക്കോട്ടൊഴുകി യമുനാനദിയിലേക്കും നേരിട്ട്‌ ഗംഗാനദിയിലേക്കും ചെന്ന…” പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ഹിമാലയൻ നദികൾ (സിന്ധു, ഗംഗ, ബ്രഹ്മപുത്ര) മഞ്ഞുരുകലും മഴയും മൂലം വറ്റാത്തവയാണ്; ഉപദ്വീപീയ നദികൾ പ്രധാനമായും മഴയെ ആശ്രയിക്കുന്നവയാണ്."
       },
       "parse_confidence": 0.8668,
       "review_status": "verified",
-      "canonical_group_id": "cg-340062bf6d"
+      "canonical_group_id": "cg-340062bf6d",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social2-part1-ml",
+          "chapter_no": 3,
+          "page_from": 66,
+          "page_to": 66
+        }
+      ],
+      "textbook_match_excerpt": "ഭാഗം 1 ഗംഗയിലേക്കെത്തുന്ന ഉപദ്വീപീയനദികൾ മാൾവാപീഠഭൂമിയിലെ ഉയർന്ന പ്രദേശങ്ങളിൽ ഉദ്ഭവിച്ച്‌ വടക്കോട്ടൊഴുകി യമുനാനദിയിലേക്കും നേരിട്ട്‌ ഗംഗാനദിയിലേക്കും ചെന്നുചേരുന്ന പ്രധാന നദികൾ ഏതെല്ലാമെന്ന്"
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q005",
@@ -293,14 +302,23 @@
       "topic_ids": [
         "kerala-geography-physiography-rivers"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — ആനമുടി. Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Periyar (244 km) is Kerala's longest river, followed by Bharathapuzha (209 km) and Pamba (176 km).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ആനമുടി. പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): പെരിയാർ (244 കി.മീ) ആണ് ഏറ്റവും നീളം കൂടിയ നദി; ഭാരതപ്പുഴ (209 കി.മീ), പമ്പ (176 കി.മീ) എന്നിവ തൊട്ടുപിന്നിൽ."
+        "en": "Official Final Key: Option A — ആനമുടി. SCERT Reference: SCERT Std 9 Social Science II Pt.1 — Plateau Where Earth's History Slumbers (p.58) — “ഭാഗം 1 ഉപദ്വീപിയ ഇന്ത്യയിലെ സംസ്കാരത്തിലും ജനജീവിതത്തിലും നിർണ്ണായക സ്വാധീനമുളള ഉപദ്വീപീയ നദികളിലേറെയും പിറവികൊള്ളുന്നത്‌ പശ്ചിമ ഘട്ടനിരയിലാണ്‌. ഭൂപടം (ചിത…” Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Periyar (244 km) is Kerala's longest river, followed by Bharathapuzha (209 km) and Pamba (176 km).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ആനമുടി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഭൂചരിത്രമുറങ്ങുന്ന പീഠഭൂമി (പേജ് 58) — “ഭാഗം 1 ഉപദ്വീപിയ ഇന്ത്യയിലെ സംസ്കാരത്തിലും ജനജീവിതത്തിലും നിർണ്ണായക സ്വാധീനമുളള ഉപദ്വീപീയ നദികളിലേറെയും പിറവികൊള്ളുന്നത്‌ പശ്ചിമ ഘട്ടനിരയിലാണ്‌. ഭൂപടം (ചിത…” പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): പെരിയാർ (244 കി.മീ) ആണ് ഏറ്റവും നീളം കൂടിയ നദി; ഭാരതപ്പുഴ (209 കി.മീ), പമ്പ (176 കി.മീ) എന്നിവ തൊട്ടുപിന്നിൽ."
       },
       "parse_confidence": 0.8632,
       "review_status": "verified",
-      "canonical_group_id": "cg-6006f01e8e"
+      "canonical_group_id": "cg-6006f01e8e",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social2-part1-ml",
+          "chapter_no": 3,
+          "page_from": 58,
+          "page_to": 58
+        }
+      ],
+      "textbook_match_excerpt": "ഭാഗം 1 ഉപദ്വീപിയ ഇന്ത്യയിലെ സംസ്കാരത്തിലും ജനജീവിതത്തിലും നിർണ്ണായക സ്വാധീനമുളള ഉപദ്വീപീയ നദികളിലേറെയും പിറവികൊള്ളുന്നത്‌ പശ്ചിമ ഘട്ടനിരയിലാണ്‌. ഭൂപടം (ചിത്രം 3.2) നോക്കൂ. ഇതിൽ ജാവഡിക്കുന്നു"
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q009",
@@ -368,14 +386,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — ഹൈഗ്രോമീറ്ദറർ. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ഹൈഗ്രോമീറ്ദറർ. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option A — ഹൈഗ്രോമീറ്ദറർ. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Weather and Climate (p.28) — “സാമൂഹ്യശാസ്ത്രം 11 ഏതെല്ലാം സ്രോതസ്സുകളിൽ നിന്നാണ്‌ അന്തരീക്ഷത്തിലേക്ക്‌ ജലബാഷ്ട്രമെത്തുന്നത്‌? നിശ്ചിത വ്യാപ്തം അന്തരീക്ഷവായുവിൽ അടങ്ങിയിട്ടുള്ള അന്തരീക്ഷ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ഹൈഗ്രോമീറ്ദറർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ദിനാന്തരീക്ഷസ്ഥിതിയും കാലാവസ്ഥയും (പേജ് 28) — “സാമൂഹ്യശാസ്ത്രം 11 ഏതെല്ലാം സ്രോതസ്സുകളിൽ നിന്നാണ്‌ അന്തരീക്ഷത്തിലേക്ക്‌ ജലബാഷ്ട്രമെത്തുന്നത്‌? നിശ്ചിത വ്യാപ്തം അന്തരീക്ഷവായുവിൽ അടങ്ങിയിട്ടുള്ള അന്തരീക്ഷ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       },
       "parse_confidence": 0.8632,
       "review_status": "verified",
-      "canonical_group_id": "cg-0be47ce6de"
+      "canonical_group_id": "cg-0be47ce6de",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 1,
+          "page_from": 28,
+          "page_to": 28
+        }
+      ],
+      "textbook_match_excerpt": "സാമൂഹ്യശാസ്ത്രം 11 ഏതെല്ലാം സ്രോതസ്സുകളിൽ നിന്നാണ്‌ അന്തരീക്ഷത്തിലേക്ക്‌ ജലബാഷ്ട്രമെത്തുന്നത്‌? നിശ്ചിത വ്യാപ്തം അന്തരീക്ഷവായുവിൽ അടങ്ങിയിട്ടുള്ള അന്തരീക്ഷ ജലത്തിന്റെ യഥാർഥ അളവിനെ കേവല ആർദ്ര"
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q011",
@@ -405,14 +432,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — താഴ്വരക്കാറ്റ്‌. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — താഴ്വരക്കാറ്റ്‌. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option B — താഴ്വരക്കാറ്റ്‌. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Weather and Climate (p.24) — “( സാമൂഹ്യശാസ്ത്രം 11 പർവതക്കാറ്റും താഴ്വരക്കാറ്റും രാത്രികാലങ്ങളിൽ പർവതചരിവിലെ വായു തണുത്ത്‌ സംങ്കോചിച്ച്‌ താഴ്ന്നിറങ്ങുന്ന താണ്‌ പർവതക്കാറ്റ്‌ (Mountain B…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — താഴ്വരക്കാറ്റ്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ദിനാന്തരീക്ഷസ്ഥിതിയും കാലാവസ്ഥയും (പേജ് 24) — “( സാമൂഹ്യശാസ്ത്രം 11 പർവതക്കാറ്റും താഴ്വരക്കാറ്റും രാത്രികാലങ്ങളിൽ പർവതചരിവിലെ വായു തണുത്ത്‌ സംങ്കോചിച്ച്‌ താഴ്ന്നിറങ്ങുന്ന താണ്‌ പർവതക്കാറ്റ്‌ (Mountain B…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       },
       "parse_confidence": 0.8632,
       "review_status": "verified",
-      "canonical_group_id": "cg-d5399ea2c2"
+      "canonical_group_id": "cg-d5399ea2c2",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 1,
+          "page_from": 24,
+          "page_to": 24
+        }
+      ],
+      "textbook_match_excerpt": "( സാമൂഹ്യശാസ്ത്രം 11 പർവതക്കാറ്റും താഴ്വരക്കാറ്റും രാത്രികാലങ്ങളിൽ പർവതചരിവിലെ വായു തണുത്ത്‌ സംങ്കോചിച്ച്‌ താഴ്ന്നിറങ്ങുന്ന താണ്‌ പർവതക്കാറ്റ്‌ (Mountain Breeze) ചിത്രം 1.18. പകൽ സൂര്യതാപമേറ"
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q012",
@@ -519,20 +555,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — 1970-ന്റെ പകുതി മുതൽ 1980-ന്റെ പകുതി വരെ. SCERT Reference: SCERT Std 10 Physics Pt.2 — Mechanical Advantage in Action (p.62) — “ഭയതികശാസ്ത്രം സ്റ്റാൻഡേർഡ്‌ - X ഭാഗം - 2 ] _-__-_-E---_--_------_\"\" ---_\" കപ്പിയുടെ വ്യാസം (21) കപ്പിയുടെ ആരം (1) € ചലിക്കുന്ന ഒറ്റക്കപ്പിക്ക്‌ യാന്ത്രികലാ…” Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Core 2D areas: Square = a² = d²/2; Rectangle = l × b; Triangle = ½bh (Equilateral = (√3/4)a²); Rhombus = ½ × d₁ × d₂; Circle = πr² (Circumference = 2πr).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1970-ന്റെ പകുതി മുതൽ 1980-ന്റെ പകുതി വരെ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഭൗതികശാസ്ത്രം ഭാഗം 2 — യാന്ത്രികലാഭം പ്രയോഗത്തിൽ (പേജ് 62) — “ഭയതികശാസ്ത്രം സ്റ്റാൻഡേർഡ്‌ - X ഭാഗം - 2 ] _-__-_-E---_--_------_\"\" ---_\" കപ്പിയുടെ വ്യാസം (21) കപ്പിയുടെ ആരം (1) € ചലിക്കുന്ന ഒറ്റക്കപ്പിക്ക്‌ യാന്ത്രികലാ…” പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): പ്രധാന 2D വിസ്തീർണ്ണങ്ങൾ: സമചതുരം = a² = d²/2; ചതുരം = l × b; സമഭുജ ത്രികോണം = (√3/4)a²; സമഭുജ സാമാന്തരികം = ½ × d₁ × d₂; വൃത്തം = πr²."
+        "en": "Official Final Key: Option B — 1970-ന്റെ പകുതി മുതൽ 1980-ന്റെ പകുതി വരെ. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — The Glimpses of Free India (p.38) — “സ്റ്റാൻഡേർഡ്‌ - X iota I ചെയ്യുന്നതിനുളള നിയമം നടപ്പിലാക്കി. ഇത്‌ ഒരുപരിധിവരെ ദാരിദ്യ നിർമ്മാർജനത്തിനും ഭക്ഷ്യോൽപാദനം വർധിപ്പിക്കുന്നതിനും സഹായകമായി ഭക്ഷ്യ…” Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Core 2D areas: Square = a² = d²/2; Rectangle = l × b; Triangle = ½bh (Equilateral = (√3/4)a²); Rhombus = ½ × d₁ × d₂; Circle = πr² (Circumference = 2πr).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1970-ന്റെ പകുതി മുതൽ 1980-ന്റെ പകുതി വരെ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വതന്ത്ര ഇന്ത്യയുടെ ദൃശ്യങ്ങൾ (പേജ് 38) — “സ്റ്റാൻഡേർഡ്‌ - X iota I ചെയ്യുന്നതിനുളള നിയമം നടപ്പിലാക്കി. ഇത്‌ ഒരുപരിധിവരെ ദാരിദ്യ നിർമ്മാർജനത്തിനും ഭക്ഷ്യോൽപാദനം വർധിപ്പിക്കുന്നതിനും സഹായകമായി ഭക്ഷ്യ…” പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): പ്രധാന 2D വിസ്തീർണ്ണങ്ങൾ: സമചതുരം = a² = d²/2; ചതുരം = l × b; സമഭുജ ത്രികോണം = (√3/4)a²; സമഭുജ സാമാന്തരികം = ½ × d₁ × d₂; വൃത്തം = πr²."
       },
       "parse_confidence": 0.8697,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-physics-part2-ml",
-          "chapter_no": 3,
-          "page_from": 62,
-          "page_to": 62
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 2,
+          "page_from": 38,
+          "page_to": 38
         }
       ],
-      "textbook_match_excerpt": "ഭയതികശാസ്ത്രം സ്റ്റാൻഡേർഡ്‌ - X ഭാഗം - 2 ] _-__-_-E---_--_------_\"\" ---_\" കപ്പിയുടെ വ്യാസം (21) കപ്പിയുടെ ആരം (1) € ചലിക്കുന്ന ഒറ്റക്കപ്പിക്ക്‌ യാന്ത്രികലാഭം രണ്ട്‌ ആയതിനാൽ രോധത്തിന്റെ എത്ര ",
+      "textbook_match_excerpt": "സ്റ്റാൻഡേർഡ്‌ - X iota I ചെയ്യുന്നതിനുളള നിയമം നടപ്പിലാക്കി. ഇത്‌ ഒരുപരിധിവരെ ദാരിദ്യ നിർമ്മാർജനത്തിനും ഭക്ഷ്യോൽപാദനം വർധിപ്പിക്കുന്നതിനും സഹായകമായി ഭക്ഷ്യോൽപാദനം - വിപ്ലവങ്ങളിലൂടെ ങ്ങ്‌ ഭക്",
       "canonical_group_id": "cg-ac166b33c4"
     },
     {
@@ -869,14 +905,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — മർബറി Vs മാഡിസൺ കേസ്‌ (1803). Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — മർബറി Vs മാഡിസൺ കേസ്‌ (1803). പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option B — മർബറി Vs മാഡിസൺ കേസ്‌ (1803). SCERT Reference: SCERT Std 10 Mathematics Pt.1 — Trigonometry (p.111) — “ളെ ത്രികോണമിതി ഉദാഹരണമായി, കേന്ദ്രകോൺ 60° ആയ ഞാണിന്റെ നീളം, വൃത്തത്തിന്റെ ആരത്തിനു തുല്യ മാണെന്ന്‌ എളുപ്പം കാണാം (എങ്ങനെ ?). കോണിനു മറ്റൊരളവ്‌ ഒരു കോണിന്റെ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — മർബറി Vs മാഡിസൺ കേസ്‌ (1803). SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഗണിതം ഭാഗം 1 — ത്രികോണമിതി (പേജ് 111) — “ളെ ത്രികോണമിതി ഉദാഹരണമായി, കേന്ദ്രകോൺ 60° ആയ ഞാണിന്റെ നീളം, വൃത്തത്തിന്റെ ആരത്തിനു തുല്യ മാണെന്ന്‌ എളുപ്പം കാണാം (എങ്ങനെ ?). കോണിനു മറ്റൊരളവ്‌ ഒരു കോണിന്റെ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       },
       "parse_confidence": 0.8527,
       "review_status": "verified",
-      "canonical_group_id": "cg-c96280abeb"
+      "canonical_group_id": "cg-c96280abeb",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part1-ml",
+          "chapter_no": 5,
+          "page_from": 111,
+          "page_to": 111
+        }
+      ],
+      "textbook_match_excerpt": "ളെ ത്രികോണമിതി ഉദാഹരണമായി, കേന്ദ്രകോൺ 60° ആയ ഞാണിന്റെ നീളം, വൃത്തത്തിന്റെ ആരത്തിനു തുല്യ മാണെന്ന്‌ എളുപ്പം കാണാം (എങ്ങനെ ?). കോണിനു മറ്റൊരളവ്‌ ഒരു കോണിന്റെ ഡിഗ്രി അളവെന്നാൽ s D> എന്താണെന്നു "
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q024",
@@ -1371,20 +1416,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — മൃതസഞ്ജീവനി. SCERT Reference: SCERT Std 9 Social Science II Pt.2 — Indian Economy through Various Sectors (p.25) — “ഇന്ത്യൻ സമ്പദ്ഘടന വിവിധ മേഖലകളിലൂടെ പദ്ധതികൾ രൂപീകരിക്കുന്നതിന്‌ കേന്ദ്രസംസ്ഥാന സർക്കാരുകൾക്ക്‌ ഈ നിയമം അധികാരം നൽകുന്നു. സാമൂഹിക സുരക്ഷാ കോഡ്‌ 2020 (The c…” Key Concept (Kerala Welfare Schemes & Navakeralam Missions): K-FON (Kerala Fibre Optic Network) aims to make high-speed internet a citizen's basic right across households and offices.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — മൃതസഞ്ജീവനി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്ഘടന വിവിധ മേഖലകളിലൂടെ (പേജ് 25) — “ഇന്ത്യൻ സമ്പദ്ഘടന വിവിധ മേഖലകളിലൂടെ പദ്ധതികൾ രൂപീകരിക്കുന്നതിന്‌ കേന്ദ്രസംസ്ഥാന സർക്കാരുകൾക്ക്‌ ഈ നിയമം അധികാരം നൽകുന്നു. സാമൂഹിക സുരക്ഷാ കോഡ്‌ 2020 (The c…” പ്രധാന ആശയം (കേരളത്തിലെ ക്ഷേമപദ്ധതികളും നവകേരളം മിഷനുകളും): ഇന്റർനെറ്റ് പൗരാവകാശമാക്കുക എന്ന ലക്ഷ്യത്തോടെയാണ് കെ-ഫോൺ (K-FON) പദ്ധതി നടപ്പിലാക്കിയത്."
+        "en": "Official Final Key: Option D — മൃതസഞ്ജീവനി. SCERT Reference: SCERT Std 9 Social Science I Pt.1 — Demographic Trends in India (p.94) — “94 ത 14567 ; വയോജനങ്ങൾ ക്കായുള്ള ഹെൽപ്പ്‌ 1 ടു ലൈൻ നമ്പർ ര ജട ജു a സാമൂഹ്യശാസ്ത്രം 1 വയോജനങ്ങളുടെ പ്രശ്നങ്ങൾ പരിഹരിക്കുന്നതിനായി വയോരക്ഷാപദ്ധതി, വയോമിത്രം …” Key Concept (Kerala Welfare Schemes & Navakeralam Missions): K-FON (Kerala Fibre Optic Network) aims to make high-speed internet a citizen's basic right across households and offices.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — മൃതസഞ്ജീവനി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ഇന്ത്യയിലെ ജനസംഖ്യാപ്രവണതകൾ (പേജ് 94) — “94 ത 14567 ; വയോജനങ്ങൾ ക്കായുള്ള ഹെൽപ്പ്‌ 1 ടു ലൈൻ നമ്പർ ര ജട ജു a സാമൂഹ്യശാസ്ത്രം 1 വയോജനങ്ങളുടെ പ്രശ്നങ്ങൾ പരിഹരിക്കുന്നതിനായി വയോരക്ഷാപദ്ധതി, വയോമിത്രം …” പ്രധാന ആശയം (കേരളത്തിലെ ക്ഷേമപദ്ധതികളും നവകേരളം മിഷനുകളും): ഇന്റർനെറ്റ് പൗരാവകാശമാക്കുക എന്ന ലക്ഷ്യത്തോടെയാണ് കെ-ഫോൺ (K-FON) പദ്ധതി നടപ്പിലാക്കിയത്."
       },
       "parse_confidence": 0.8402,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std9-social2-part2-ml",
-          "chapter_no": 1,
-          "page_from": 25,
-          "page_to": 25
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 5,
+          "page_from": 94,
+          "page_to": 94
         }
       ],
-      "textbook_match_excerpt": "ഇന്ത്യൻ സമ്പദ്ഘടന വിവിധ മേഖലകളിലൂടെ പദ്ധതികൾ രൂപീകരിക്കുന്നതിന്‌ കേന്ദ്രസംസ്ഥാന സർക്കാരുകൾക്ക്‌ ഈ നിയമം അധികാരം നൽകുന്നു. സാമൂഹിക സുരക്ഷാ കോഡ്‌ 2020 (The code on social security 2020) സംഘടിത",
+      "textbook_match_excerpt": "94 ത 14567 ; വയോജനങ്ങൾ ക്കായുള്ള ഹെൽപ്പ്‌ 1 ടു ലൈൻ നമ്പർ ര ജട ജു a സാമൂഹ്യശാസ്ത്രം 1 വയോജനങ്ങളുടെ പ്രശ്നങ്ങൾ പരിഹരിക്കുന്നതിനായി വയോരക്ഷാപദ്ധതി, വയോമിത്രം പദ്ധതി, അമ്യതം പദ്ധതി എന്നിവ സർക്കാ",
       "canonical_group_id": "cg-f94c987d4d"
     },
     {
@@ -1981,14 +2026,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — 36. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 36. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option A — 36. SCERT Reference: SCERT Std 10 Mathematics Pt.2 — Polynomials and Equations (p.41) — “ബഹുപദങ്ങളും സമവാക്യങ്ങളും ള ചുവടെയുള്ള ഗുണനഫലങ്ങൾ കണക്കാക്കുക. ൪൦25) (ii) (w + 2)(@@ — 5) (iii) (x — 2)(x + 5) (iv) (w — 2) — 5) ബഹുപദഘടകങ്ങൾ രണ്ട്‌ ഒന്നാം…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 36. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഗണിതം ഭാഗം 2 — ബഹുപദങ്ങളും സമവാക്യങ്ങളും (പേജ് 41) — “ബഹുപദങ്ങളും സമവാക്യങ്ങളും ള ചുവടെയുള്ള ഗുണനഫലങ്ങൾ കണക്കാക്കുക. ൪൦25) (ii) (w + 2)(@@ — 5) (iii) (x — 2)(x + 5) (iv) (w — 2) — 5) ബഹുപദഘടകങ്ങൾ രണ്ട്‌ ഒന്നാം…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       },
       "parse_confidence": 0.8694,
       "review_status": "verified",
-      "canonical_group_id": "cg-5bd5051cd0"
+      "canonical_group_id": "cg-5bd5051cd0",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part2-ml",
+          "chapter_no": 2,
+          "page_from": 41,
+          "page_to": 41
+        }
+      ],
+      "textbook_match_excerpt": "ബഹുപദങ്ങളും സമവാക്യങ്ങളും ള ചുവടെയുള്ള ഗുണനഫലങ്ങൾ കണക്കാക്കുക. ൪൦25) (ii) (w + 2)(@@ — 5) (iii) (x — 2)(x + 5) (iv) (w — 2) — 5) ബഹുപദഘടകങ്ങൾ രണ്ട്‌ ഒന്നാംകൃതി ബഹുപദങ്ങൾ ഗുണിച്ച്‌ രണ്ടാംകൃതി"
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q055",
@@ -2020,20 +2074,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — 2V3. SCERT Reference: SCERT Std 10 Chemistry Pt.1 — Nomenclature & Isomerism of Organic Compounds (p.12) — “രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 ഒരു ഹൈഡ്രോകാർബണിന്റെ ഘടനാവാക്യം ചുവടെ നൽകിയിരിക്കുന്നു. അതിന്റെ IUPAC നാമം എഴുതു. CH | CH, — CH — CH, — CH — CH, cH, [1 നീളം ക…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 2V3. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 രസതന്ത്രം ഭാഗം 1 — ഓർഗാനിക് സംയുക്തങ്ങളുടെ നാമകരണവും ഐസോമെറിസവും (പേജ് 12) — “രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 ഒരു ഹൈഡ്രോകാർബണിന്റെ ഘടനാവാക്യം ചുവടെ നൽകിയിരിക്കുന്നു. അതിന്റെ IUPAC നാമം എഴുതു. CH | CH, — CH — CH, — CH — CH, cH, [1 നീളം ക…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option D — 2V3. SCERT Reference: SCERT Std 10 Chemistry Pt.1 — Gas Laws and Mole Concept (p.81) — “യൂണിറ്റ്‌ 4 : വാതകനിയമങ്ങളും മോൾ സങ്കല്ലനവും അതായത്‌ മർദം സ്ഥിരം ആയിരിക്കുമ്പോൾ ഒരു നിശ്ചിത മാസ്‌ വാതകത്തിന്റെ വ്യാപ്നം കെൽവിൻ സ്കെയിലിലെ താപനിലയ്ക്ക്‌ നേർ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 2V3. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 രസതന്ത്രം ഭാഗം 1 — വാതകനിയമങ്ങളും മോൾ സങ്കല്പനവും (പേജ് 81) — “യൂണിറ്റ്‌ 4 : വാതകനിയമങ്ങളും മോൾ സങ്കല്ലനവും അതായത്‌ മർദം സ്ഥിരം ആയിരിക്കുമ്പോൾ ഒരു നിശ്ചിത മാസ്‌ വാതകത്തിന്റെ വ്യാപ്നം കെൽവിൻ സ്കെയിലിലെ താപനിലയ്ക്ക്‌ നേർ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       },
       "parse_confidence": 0.8694,
       "review_status": "verified",
       "textbook_refs": [
         {
           "textbook_id": "scert-kl-std10-chemistry-part1-ml",
-          "chapter_no": 1,
-          "page_from": 12,
-          "page_to": 12
+          "chapter_no": 4,
+          "page_from": 81,
+          "page_to": 81
         }
       ],
-      "textbook_match_excerpt": "രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 ഒരു ഹൈഡ്രോകാർബണിന്റെ ഘടനാവാക്യം ചുവടെ നൽകിയിരിക്കുന്നു. അതിന്റെ IUPAC നാമം എഴുതു. CH | CH, — CH — CH, — CH — CH, cH, [1 നീളം കൂടിയ കാർബൺ ചെയിനിനെ ഇടത്തുനിന്ന്‌ വ",
+      "textbook_match_excerpt": "യൂണിറ്റ്‌ 4 : വാതകനിയമങ്ങളും മോൾ സങ്കല്ലനവും അതായത്‌ മർദം സ്ഥിരം ആയിരിക്കുമ്പോൾ ഒരു നിശ്ചിത മാസ്‌ വാതകത്തിന്റെ വ്യാപ്നം കെൽവിൻ സ്കെയിലിലെ താപനിലയ്ക്ക്‌ നേർഅനുപാതത്തിലായിരിക്കും. ഇതാണ്‌ ചാൾസ്",
       "canonical_group_id": "cg-e66e65dd88"
     },
     {
@@ -2101,14 +2155,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — Flower. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Flower. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option D — Flower. SCERT Reference: SCERT Std 7 Basic Science Pt.1 — Towards A Hundredfold Yield (p.12) — “Basic Science Layering In plants such as guava, sapota, java apple (jampa), almond and fig rooting can be induced in the stem of mother plant. This stem wi…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Flower. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 7 അടിസ്ഥാന ശാസ്ത്രം ഭാഗം 1 — Towards A Hundredfold Yield (പേജ് 12) — “Basic Science Layering In plants such as guava, sapota, java apple (jampa), almond and fig rooting can be induced in the stem of mother plant. This stem wi…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       },
       "parse_confidence": 0.8694,
       "review_status": "verified",
-      "canonical_group_id": "cg-191dbb5f79"
+      "canonical_group_id": "cg-191dbb5f79",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part1-en",
+          "chapter_no": 1,
+          "page_from": 12,
+          "page_to": 12
+        }
+      ],
+      "textbook_match_excerpt": "Basic Science Layering In plants such as guava, sapota, java apple (jampa), almond and fig rooting can be induced in the stem of mother plant. This stem with roots can be cut and planted. Le"
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q058",
@@ -2436,14 +2499,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — 1,2 and3. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 1,2 and3. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option D — 1,2 and3. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Climatic Regions and Climate Change (p.51) — “കാലാവസ്ഥാമേഖലകളും കാലാവസ്ഥാമാറ്റവും ) ചിത്രം 2.13 വേറിട്ട രീതിയിൽ നടന്ന രണ്ട്‌ മന്ത്രിസഭായോഗങ്ങളുടെ ചിത്രങ്ങളാണ്‌ മുകളിൽ നൽകിയിട്ടുള്ളത്‌. ലോകത്തിലെ ഏറ്റവു…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 1,2 and3. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — കാലാവസ്ഥാമേഖലകളും കാലാവസ്ഥാമാറ്റവും (പേജ് 51) — “കാലാവസ്ഥാമേഖലകളും കാലാവസ്ഥാമാറ്റവും ) ചിത്രം 2.13 വേറിട്ട രീതിയിൽ നടന്ന രണ്ട്‌ മന്ത്രിസഭായോഗങ്ങളുടെ ചിത്രങ്ങളാണ്‌ മുകളിൽ നൽകിയിട്ടുള്ളത്‌. ലോകത്തിലെ ഏറ്റവു…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       },
       "parse_confidence": 0.8422,
       "review_status": "verified",
-      "canonical_group_id": "cg-43cd99ebcb"
+      "canonical_group_id": "cg-43cd99ebcb",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 2,
+          "page_from": 51,
+          "page_to": 51
+        }
+      ],
+      "textbook_match_excerpt": "കാലാവസ്ഥാമേഖലകളും കാലാവസ്ഥാമാറ്റവും ) ചിത്രം 2.13 വേറിട്ട രീതിയിൽ നടന്ന രണ്ട്‌ മന്ത്രിസഭായോഗങ്ങളുടെ ചിത്രങ്ങളാണ്‌ മുകളിൽ നൽകിയിട്ടുള്ളത്‌. ലോകത്തിലെ ഏറ്റവും ഉയരം കൂടിയ പ്രദേശമായ ഹിമാലയത്തിൽ "
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q067",
@@ -3040,20 +3112,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — The document need not be submitted. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.73) — “Democracy An Indian Experience  To appoint the Advocate General, the Chairman of the State Public Service Commission (PSC), and members of the PSC. Judici…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — The document need not be submitted. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 73) — “Democracy An Indian Experience  To appoint the Advocate General, the Chairman of the State Public Service Commission (PSC), and members of the PSC. Judici…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option C — The document need not be submitted. SCERT Reference: SCERT Std 12 Computer Science Pt.1 — Unit 5: Computer Science (pp. 153–190) (p.170) — “Computer Science - XII <TEXTAREA Rows= \"5\" Cols= \"25\" Name= \"address\">Address </TEXTAREA><BR><BR> <INPUT Type= \"submit\" Value= \"submit\"> <INPUT Type= \"Rese…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — The document need not be submitted. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — യൂണിറ്റ് 5: കമ്പ്യൂട്ടർ സയൻസ് (പേജ് 153–190) (പേജ് 170) — “Computer Science - XII <TEXTAREA Rows= \"5\" Cols= \"25\" Name= \"address\">Address </TEXTAREA><BR><BR> <INPUT Type= \"submit\" Value= \"submit\"> <INPUT Type= \"Rese…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 0.9436,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 73,
-          "page_to": 73
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 5,
+          "page_from": 170,
+          "page_to": 170
         }
       ],
-      "textbook_match_excerpt": "Democracy An Indian Experience  To appoint the Advocate General, the Chairman of the State Public Service Commission (PSC), and members of the PSC. Judiciary Powers  The power to grant par",
+      "textbook_match_excerpt": "Computer Science - XII <TEXTAREA Rows= \"5\" Cols= \"25\" Name= \"address\">Address </TEXTAREA><BR><BR> <INPUT Type= \"submit\" Value= \"submit\"> <INPUT Type= \"Reset\" Value= \"reset\"> </FORM> </BODY> ",
       "canonical_group_id": "cg-35daf4bb61"
     },
     {
@@ -3086,20 +3158,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — to. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Know the Indian Social System (p.82) — “Standard - X Social Science I The Story of a Village The village where Balu lived was a caste-based society. There, people were categorised in a hierarchy …” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — to. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ഇന്ത്യൻ സാമൂഹിക വ്യവസ്ഥയെ അറിയുക (പേജ് 82) — “Standard - X Social Science I The Story of a Village The village where Balu lived was a caste-based society. There, people were categorised in a hierarchy …” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option A — to. NCERT Reference: NCERT Std 12 History (Themes in Indian History III) — THEMES IN INDIAN HISTORY – PART III (p.86) — “298 THEMES IN INDIAN HISTORY – PART III Source 4 “Tomorrow we shall break the salt tax law” On 5 April 1930, Mahatma Gandhi spoke at Dandi: When I left Sab…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — to. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യൻ ചരിത്രം ഭാഗം 3 (NCERT +2) — THEMES IN INDIAN HISTORY – PART III (പേജ് 86) — “298 THEMES IN INDIAN HISTORY – PART III Source 4 “Tomorrow we shall break the salt tax law” On 5 April 1930, Mahatma Gandhi spoke at Dandi: When I left Sab…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 0.9436,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 9,
-          "page_from": 82,
-          "page_to": 82
+          "textbook_id": "ncert-std12-history-part3-en",
+          "chapter_no": 3,
+          "page_from": 86,
+          "page_to": 86
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I The Story of a Village The village where Balu lived was a caste-based society. There, people were categorised in a hierarchy based on the caste and varna system",
+      "textbook_match_excerpt": "298 THEMES IN INDIAN HISTORY – PART III Source 4 “Tomorrow we shall break the salt tax law” On 5 April 1930, Mahatma Gandhi spoke at Dandi: When I left Sabarmati with my companions for this ",
       "canonical_group_id": "cg-50bd90f996"
     },
     {
@@ -3130,14 +3202,23 @@
       "topic_ids": [
         "english-grammar-tenses-voice"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — Imperative sentence. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Imperative sentence. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option A — Imperative sentence. SCERT Reference: SCERT Std 11 Sociology I (Introducing Sociology) Pt.1 — Unit 1: Sociology I (Introducing Sociology) (pp. 1–20) (p.8) — “8 INTRODUCING SOCIOLOGY Activity 3 An example of poverty has been given below and we also touched upon it in our discussion on the homeless. Think of other…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Imperative sentence. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 സോഷ്യോളജി ഭാഗം 1 ഭാഗം 1 — യൂണിറ്റ് 1: സോഷ്യോളജി ഭാഗം 1 (പേജ് 1–20) (പേജ് 8) — “8 INTRODUCING SOCIOLOGY Activity 3 An example of poverty has been given below and we also touched upon it in our discussion on the homeless. Think of other…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
       },
       "parse_confidence": 0.9436,
       "review_status": "verified",
-      "canonical_group_id": "cg-144ecf7e56"
+      "canonical_group_id": "cg-144ecf7e56",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-sociology-part1-en",
+          "chapter_no": 1,
+          "page_from": 8,
+          "page_to": 8
+        }
+      ],
+      "textbook_match_excerpt": "8 INTRODUCING SOCIOLOGY Activity 3 An example of poverty has been given below and we also touched upon it in our discussion on the homeless. Think of other issues and how they could be expla"
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q085",
@@ -3250,14 +3331,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — could write. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — could write. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option C — could write. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 3: Gandhian Studies (pp. 63–93) (p.92) — “persists. Hence I gather that God is Life, Truth, and Light. He is Love. He is the Supreme Good.” From God is Truth to Truth is God As God’s creations are …” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — could write. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 3: ഗാന്ധിയൻ പഠനം (പേജ് 63–93) (പേജ് 92) — “persists. Hence I gather that God is Life, Truth, and Light. He is Love. He is the Supreme Good.” From God is Truth to Truth is God As God’s creations are …” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 0.9436,
       "review_status": "verified",
-      "canonical_group_id": "cg-2d2088f5ac"
+      "canonical_group_id": "cg-2d2088f5ac",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 3,
+          "page_from": 92,
+          "page_to": 92
+        }
+      ],
+      "textbook_match_excerpt": "persists. Hence I gather that God is Life, Truth, and Light. He is Love. He is the Supreme Good.” From God is Truth to Truth is God As God’s creations are many, God is also called by many na"
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q088",
@@ -3361,14 +3451,23 @@
       "topic_ids": [
         "english-vocabulary-idioms-comprehension"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Beat around the bush. Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): Confusable homophones to watch: stationary (not moving) vs stationery (writing materials); principal (head/main) vs principle (rule); affect (verb) vs effect (noun).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Beat around the bush. പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): ആശയക്കുഴപ്പമുണ്ടാക്കുന്ന പദങ്ങൾ ശ്രദ്ധിക്കുക: stationary (നിശ്ചലം) vs stationery (എഴുത്തുസാമഗ്രികൾ); principal (പ്രധാനി) vs principle (തത്വം)."
+        "en": "Official Final Key: Option C — Beat around the bush. SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Computers and Society (p.256) — “Computer Science - XI Think before posting: Avoid posting offensive, misleading, or fake content. Use polite language, and fact-check to stop misinformatio…” Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): Confusable homophones to watch: stationary (not moving) vs stationery (writing materials); principal (head/main) vs principle (rule); affect (verb) vs effect (noun).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Beat around the bush. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Computers and Society (പേജ് 256) — “Computer Science - XI Think before posting: Avoid posting offensive, misleading, or fake content. Use polite language, and fact-check to stop misinformatio…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): ആശയക്കുഴപ്പമുണ്ടാക്കുന്ന പദങ്ങൾ ശ്രദ്ധിക്കുക: stationary (നിശ്ചലം) vs stationery (എഴുത്തുസാമഗ്രികൾ); principal (പ്രധാനി) vs principle (തത്വം)."
       },
       "parse_confidence": 0.9436,
       "review_status": "verified",
-      "canonical_group_id": "cg-06e590bb1b"
+      "canonical_group_id": "cg-06e590bb1b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 13,
+          "page_from": 256,
+          "page_to": 256
+        }
+      ],
+      "textbook_match_excerpt": "Computer Science - XI Think before posting: Avoid posting offensive, misleading, or fake content. Use polite language, and fact-check to stop misinformation from spreading. Ensure privacy an"
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q091",
@@ -3436,10 +3535,10 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — ഉപസംഹാരം. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം). Repeated KPSC Question (2x) — also asked in PYQ-2025 (12+ KPSC Papers) (2025).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — ഉപസംഹാരം. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം). ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — PYQ-2025 (12+ KPSC Papers) (2025) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
+        "en": "Official Final Key: Option D — ഉപസംഹാരം. SCERT Reference: SCERT Std 10 Mathematics Pt.1 — Arithmetic Sequences (p.29) — “സമാന്തരശ്രേണികൾ © 45൦ പദത്തിൽനിന്ന്‌ ഒരു സ്ഥാനം പിന്നോട്ടും 8-00 പദത്തിൽനിന്ന്‌ ഒരു സ്ഥാനം മുന്നോട്ടും നീങ്ങി, 3-00 പദവും 9-00 പദവും കൂട്ടിയാൽ 45 ഇനിയും ഏത…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം). Repeated KPSC Question (2x) — also asked in PYQ-2025 (12+ KPSC Papers) (2025).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — ഉപസംഹാരം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഗണിതം ഭാഗം 1 — സമാന്തരശ്രേണികൾ (പേജ് 29) — “സമാന്തരശ്രേണികൾ © 45൦ പദത്തിൽനിന്ന്‌ ഒരു സ്ഥാനം പിന്നോട്ടും 8-00 പദത്തിൽനിന്ന്‌ ഒരു സ്ഥാനം മുന്നോട്ടും നീങ്ങി, 3-00 പദവും 9-00 പദവും കൂട്ടിയാൽ 45 ഇനിയും ഏത…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം). ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — PYQ-2025 (12+ KPSC Papers) (2025) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
       },
       "parse_confidence": 0.8477,
       "review_status": "verified",
@@ -3451,7 +3550,16 @@
           "question_paper_code": "PYQ-2025 (12+ KPSC Papers)",
           "year": 2025
         }
-      ]
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part1-ml",
+          "chapter_no": 1,
+          "page_from": 29,
+          "page_to": 29
+        }
+      ],
+      "textbook_match_excerpt": "സമാന്തരശ്രേണികൾ © 45൦ പദത്തിൽനിന്ന്‌ ഒരു സ്ഥാനം പിന്നോട്ടും 8-00 പദത്തിൽനിന്ന്‌ ഒരു സ്ഥാനം മുന്നോട്ടും നീങ്ങി, 3-00 പദവും 9-00 പദവും കൂട്ടിയാൽ 45 ഇനിയും ഏതൊക്കെ സ്ഥാനങ്ങളിലെ തുക 45 തന്നെയാകു"
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q093",

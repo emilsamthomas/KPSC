@@ -373,14 +373,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-7cdda5b8e4",
       "explanation": {
-        "en": "Official Final Key: Option C — Intrusive igneous rock – Gabbro, Sedimentary rock – Travertine, Extrusive igneous rock – Basalt, Metamorphic rock – Quartzite. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — അന്തർവേധ ആഗ്നേയ ശില - ഗാബ്രോ, അവസാദ ശില - ട്രാവെർട്ടൈൻ, ബഹിർവേധ ആഗ്നേയ ശില -- ബസാൾട്ട്‌, കായാന്തരിത ശില — ക്വാർട്ട്‌സൈറ്റ്‌. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
-      }
+        "en": "Official Final Key: Option C — Intrusive igneous rock – Gabbro, Sedimentary rock – Travertine, Extrusive igneous rock – Basalt, Metamorphic rock – Quartzite. NCERT Reference: NCERT Std 7 Geography (Our Environment) — Inside Our Earth (p.20) — “Do you know? • The crust forms only 1 per cent of the volume of the earth, 84 per cent consists of the mantle and 15 per cent makes the core. • The radius …” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — അന്തർവേധ ആഗ്നേയ ശില - ഗാബ്രോ, അവസാദ ശില - ട്രാവെർട്ടൈൻ, ബഹിർവേധ ആഗ്നേയ ശില -- ബസാൾട്ട്‌, കായാന്തരിത ശില — ക്വാർട്ട്‌സൈറ്റ്‌. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 7 ഭൂമിശാസ്ത്രം (NCERT Std 7) — Inside Our Earth (പേജ് 20) — “Do you know? • The crust forms only 1 per cent of the volume of the earth, 84 per cent consists of the mantle and 15 per cent makes the core. • The radius …” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std7-geography-en",
+          "chapter_no": 2,
+          "page_from": 20,
+          "page_to": 20
+        }
+      ],
+      "textbook_match_excerpt": "Do you know? • The crust forms only 1 per cent of the volume of the earth, 84 per cent consists of the mantle and 15 per cent makes the core. • The radius of the earth is 6371 km. The innerm"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q009",
@@ -412,14 +421,23 @@
       "topic_ids": [
         "indian-geography-physiography"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-e89f41c6b5",
       "explanation": {
-        "en": "Official Final Key: Option A — (i)-(d), (ii)-(c), (iii)-(a), (iv)-(b). Key Concept (Physiography of India, Himalayas & Monsoon Dynamics): Peninsular Plateau is the oldest landmass, bordered by the Western Ghats (Sahyadri) and Eastern Ghats.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — (i)-(d), (ii)-(c), (iii)-(a), (iv)-(b). പ്രധാന ആശയം (ഇന്ത്യയുടെ ഭൂപ്രകൃതി, ഹിമാലയം, മൺസൂൺ): ഇന്ത്യയിലെ ഏറ്റവും പഴക്കമേറിയ ഭൂഭാഗമാണ് ഉപദ്വീപീയ പീഠഭൂമി; ഇതിനെ പശ്ചിമഘട്ടവും പൂർവ്വഘട്ടവും അതിർത്തി തിരിക്കുന്നു."
-      }
+        "en": "Official Final Key: Option A — (i)-(d), (ii)-(c), (iii)-(a), (iv)-(b). NCERT Reference: NCERT Std 11 Geography (India: Physical Environment) — PHYSIOGRAPHY (p.25) — “STRUCTURE AND PHYSIOGRAPHY 13 comparatively higher in elevation and more continuous than the Eastern Ghats. Their average elevation is about 1,500 m with t…” Key Concept (Physiography of India, Himalayas & Monsoon Dynamics): Peninsular Plateau is the oldest landmass, bordered by the Western Ghats (Sahyadri) and Eastern Ghats.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — (i)-(d), (ii)-(c), (iii)-(a), (iv)-(b). NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭൂമിശാസ്ത്രം (NCERT +1) — PHYSIOGRAPHY (പേജ് 25) — “STRUCTURE AND PHYSIOGRAPHY 13 comparatively higher in elevation and more continuous than the Eastern Ghats. Their average elevation is about 1,500 m with t…” പ്രധാന ആശയം (ഇന്ത്യയുടെ ഭൂപ്രകൃതി, ഹിമാലയം, മൺസൂൺ): ഇന്ത്യയിലെ ഏറ്റവും പഴക്കമേറിയ ഭൂഭാഗമാണ് ഉപദ്വീപീയ പീഠഭൂമി; ഇതിനെ പശ്ചിമഘട്ടവും പൂർവ്വഘട്ടവും അതിർത്തി തിരിക്കുന്നു."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-india-en",
+          "chapter_no": 2,
+          "page_from": 25,
+          "page_to": 25
+        }
+      ],
+      "textbook_match_excerpt": "STRUCTURE AND PHYSIOGRAPHY 13 comparatively higher in elevation and more continuous than the Eastern Ghats. Their average elevation is about 1,500 m with the height increasing from north to "
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q010",
@@ -497,14 +515,23 @@
         "environment-biodiversity-kerala-parks",
         "indian-geography-physiography"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-7cc6650dcf",
       "explanation": {
-        "en": "Official Final Key: Option B — Statement I & III is correct and Statement II & IV is incorrect. Key Concept (Biodiversity, Western Ghats, Kerala National Parks & Ramsar Wetlands): The Western Ghats (UNESCO World Heritage Site, 2012) form a global biodiversity hotspot harboring endemic Nilgiri Tahr and Lion-tailed Macaque.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — പ്രസ്താവന I, 111 എന്നിവ ശരിയും 1], IV എന്നിവ തെറ്റും. പ്രധാന ആശയം (ജൈവവൈവിധ്യം, പശ്ചിമഘട്ടം, കേരളത്തിലെ ദേശീയോദ്യാനങ്ങളും റാംസർ തണ്ണീർത്തടങ്ങളും): 2012-ൽ യുനെസ്കോ ലോകപൈതൃക പട്ടികയിൽ ഇടംനേടിയ പശ്ചിമഘട്ടം ആഗോള ജൈവവൈവിധ്യ ഹോട്ട്‌സ്‌പോട്ടാണ്."
-      }
+        "en": "Official Final Key: Option B — Statement I & III is correct and Statement II & IV is incorrect. NCERT Reference: NCERT Std 7 Geography (Our Environment) — Renuka was excited. Shrikant Uncle was home after a (p.58) — “Do you know? To acceletrate the efforts to achieve universal sanitation coverage and to put fours on sanitation, the Prime Minister of India launched the “…” Key Concept (Biodiversity, Western Ghats, Kerala National Parks & Ramsar Wetlands): The Western Ghats (UNESCO World Heritage Site, 2012) form a global biodiversity hotspot harboring endemic Nilgiri Tahr and Lion-tailed Macaque.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — പ്രസ്താവന I, 111 എന്നിവ ശരിയും 1], IV എന്നിവ തെറ്റും. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 7 ഭൂമിശാസ്ത്രം (NCERT Std 7) — Renuka was excited. Shrikant Uncle was home after a (പേജ് 58) — “Do you know? To acceletrate the efforts to achieve universal sanitation coverage and to put fours on sanitation, the Prime Minister of India launched the “…” പ്രധാന ആശയം (ജൈവവൈവിധ്യം, പശ്ചിമഘട്ടം, കേരളത്തിലെ ദേശീയോദ്യാനങ്ങളും റാംസർ തണ്ണീർത്തടങ്ങളും): 2012-ൽ യുനെസ്കോ ലോകപൈതൃക പട്ടികയിൽ ഇടംനേടിയ പശ്ചിമഘട്ടം ആഗോള ജൈവവൈവിധ്യ ഹോട്ട്‌സ്‌പോട്ടാണ്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std7-geography-en",
+          "chapter_no": 6,
+          "page_from": 58,
+          "page_to": 58
+        }
+      ],
+      "textbook_match_excerpt": "Do you know? To acceletrate the efforts to achieve universal sanitation coverage and to put fours on sanitation, the Prime Minister of India launched the “Swachh Bharat Mission” on 02nd Octo"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q012",
@@ -539,14 +566,23 @@
       "topic_ids": [
         "current-affairs-india-world-monthly"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-c4ab03e3cc",
       "explanation": {
-        "en": "Official Final Key: Option C — Maharashtra. Key Concept (Current Affairs 2025–2026: National Appointments, Commissions & Awards): National Space Day (23 August) became an annual commemoration following Chandrayaan-3's historic 2023 lunar south-pole landing.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — മഹാരാഷ്ട്ര. പ്രധാന ആശയം (ആനുകാലിക വിവരങ്ങൾ 2025–2026: പ്രധാന നിയമനങ്ങൾ, കമ്മീഷനുകൾ, പുരസ്കാരങ്ങൾ): ചന്ദ്രയാൻ-3 വിജയത്തിന്റെ സ്മരണയ്ക്കായി ആഗസ്റ്റ് 23 ദേശീയ ബഹിരാകാശ ദിനമായി ആചരിക്കുന്നു."
-      }
+        "en": "Official Final Key: Option C — Maharashtra. NCERT Reference: NCERT Std 8 History (Our Pasts III) — The Making of the National (p.105) — “The March to Dandi Purna Swaraj would never come on its own. It had to be fought for. In 1930, Gandhiji declared that he would lead a march to break the sa…” Key Concept (Current Affairs 2025–2026: National Appointments, Commissions & Awards): National Space Day (23 August) became an annual commemoration following Chandrayaan-3's historic 2023 lunar south-pole landing.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — മഹാരാഷ്ട്ര. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 ആധുനിക ഇന്ത്യൻ ചരിത്രം (NCERT Std 8) — The Making of the National (പേജ് 105) — “The March to Dandi Purna Swaraj would never come on its own. It had to be fought for. In 1930, Gandhiji declared that he would lead a march to break the sa…” പ്രധാന ആശയം (ആനുകാലിക വിവരങ്ങൾ 2025–2026: പ്രധാന നിയമനങ്ങൾ, കമ്മീഷനുകൾ, പുരസ്കാരങ്ങൾ): ചന്ദ്രയാൻ-3 വിജയത്തിന്റെ സ്മരണയ്ക്കായി ആഗസ്റ്റ് 23 ദേശീയ ബഹിരാകാശ ദിനമായി ആചരിക്കുന്നു."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-history-en",
+          "chapter_no": 8,
+          "page_from": 105,
+          "page_to": 105
+        }
+      ],
+      "textbook_match_excerpt": "The March to Dandi Purna Swaraj would never come on its own. It had to be fought for. In 1930, Gandhiji declared that he would lead a march to break the salt law. According to this law, the "
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q013",
@@ -690,17 +726,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 1,
-          "page_from": 25,
-          "page_to": 25
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 3,
+          "page_from": 24,
+          "page_to": 24
         }
       ],
-      "textbook_match_excerpt": "Humanism The influence of humanism became the reason for Reformation, justify this statement. The Reformation, that originated in Germany, soon spread to other European kingdoms. Huldrych Zw",
+      "textbook_match_excerpt": "Revise, Reflect, Refine 1. Meristematic tissues divide repeatedly. What property of their cells allows them to do this? (i) They have thick walls for protection. (ii) They contain large vacu",
       "canonical_group_id": "cg-fb369994b1",
       "explanation": {
-        "en": "Official Final Key: Option A — Both [A] and [R] are correct and [R] is the correct explanation of [A]. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Humanism (p.25) — “Humanism The influence of humanism became the reason for Reformation, justify this statement. The Reformation, that originated in Germany, soon spread to o…” Key Concept (Indian Agriculture, Minerals & Transport Network): The Green Revolution (1960s, M. S. Swaminathan in India) boosted wheat and rice yields using HYV seeds; Operation Flood (Verghese Kurien) drove the White Revolution in milk.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — [A], [RI] എന്നിവ ശരിയാണ്‌, [18] എന്നത്‌ [4]-യുടെ ശരിയായ വിശദീകരണമാണ്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — മാനവികത (പേജ് 25) — “Humanism The influence of humanism became the reason for Reformation, justify this statement. The Reformation, that originated in Germany, soon spread to o…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഹരിതവിപ്ലവം (എം. എസ്. സ്വാമിനാഥൻ) ഗോതമ്പ്-നെല്ല് ഉൽപ്പാദനം വർധിപ്പിച്ചു; ധവളവിപ്ലവം (വർഗീസ് കുര്യൻ, ഓപ്പറേഷൻ ഫ്ലഡ്) പാലുൽപ്പാദനത്തിൽ വൻ കുതിപ്പുണ്ടാക്കി."
+        "en": "Official Final Key: Option A — Both [A] and [R] are correct and [R] is the correct explanation of [A]. NCERT Reference: NCERT Std 9 Science — Think It Over (p.24) — “Revise, Reflect, Refine 1. Meristematic tissues divide repeatedly. What property of their cells allows them to do this? (i) They have thick walls for prote…” Key Concept (Indian Agriculture, Minerals & Transport Network): The Green Revolution (1960s, M. S. Swaminathan in India) boosted wheat and rice yields using HYV seeds; Operation Flood (Verghese Kurien) drove the White Revolution in milk.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — [A], [RI] എന്നിവ ശരിയാണ്‌, [18] എന്നത്‌ [4]-യുടെ ശരിയായ വിശദീകരണമാണ്‌. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 9 ശാസ്ത്രം (NCERT Std 9) — Think It Over (പേജ് 24) — “Revise, Reflect, Refine 1. Meristematic tissues divide repeatedly. What property of their cells allows them to do this? (i) They have thick walls for prote…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഹരിതവിപ്ലവം (എം. എസ്. സ്വാമിനാഥൻ) ഗോതമ്പ്-നെല്ല് ഉൽപ്പാദനം വർധിപ്പിച്ചു; ധവളവിപ്ലവം (വർഗീസ് കുര്യൻ, ഓപ്പറേഷൻ ഫ്ലഡ്) പാലുൽപ്പാദനത്തിൽ വൻ കുതിപ്പുണ്ടാക്കി."
       }
     },
     {
@@ -742,17 +778,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part1-en",
-          "chapter_no": 5,
-          "page_from": 116,
-          "page_to": 116
+          "textbook_id": "ncert-std12-geography-india-en",
+          "chapter_no": 3,
+          "page_from": 50,
+          "page_to": 50
         }
       ],
-      "textbook_match_excerpt": "Social Science II Visit three banks in your area and find out the rates they charge as interest for various loans and complete the table. Item Home Loan Bank Name Bank Name Bank Name .......",
+      "textbook_match_excerpt": "2. 3. 40 Answer the following questions in about 30 words. (i) Differentiate between barren and wasteland and culturable wasteland. (ii) How would you distinguish between net sown area and g",
       "canonical_group_id": "cg-5a14465d7f",
       "explanation": {
-        "en": "Official Final Key: Option C — Sown with crops regardless of the number of times they are sown in a year. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Money and Economy (p.116) — “Social Science II Visit three banks in your area and find out the rates they charge as interest for various loans and complete the table. Item Home Loan Ba…” Key Concept (Indian Agriculture, Minerals & Transport Network): India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ഒരു വർഷത്തിൽ എത്ര തവണ വിതച്ചാലും, വിളകൾ വിതയ്ക്കുന്ന. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — പണവും സമ്പദ്‌വ്യവസ്ഥയും (പേജ് 116) — “Social Science II Visit three banks in your area and find out the rates they charge as interest for various loans and complete the table. Item Home Loan Ba…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി)."
+        "en": "Official Final Key: Option C — Sown with crops regardless of the number of times they are sown in a year. NCERT Reference: NCERT Std 12 Geography (India: People & Economy) — LAND RESOURCES (p.50) — “2. 3. 40 Answer the following questions in about 30 words. (i) Differentiate between barren and wasteland and culturable wasteland. (ii) How would you dist…” Key Concept (Indian Agriculture, Minerals & Transport Network): India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ഒരു വർഷത്തിൽ എത്ര തവണ വിതച്ചാലും, വിളകൾ വിതയ്ക്കുന്ന. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യ: ജനങ്ങളും സമ്പദ്‌വ്യവസ്ഥയും (NCERT +2) — LAND RESOURCES (പേജ് 50) — “2. 3. 40 Answer the following questions in about 30 words. (i) Differentiate between barren and wasteland and culturable wasteland. (ii) How would you dist…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി)."
       }
     },
     {
@@ -831,14 +867,23 @@
       "topic_ids": [
         "economy-public-finance-gst"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-f19a455123",
       "explanation": {
-        "en": "Official Final Key: Option B — To facilitate its auction and exploration for domestic use in EV battery manufacturing. Key Concept (Public Finance, Union Budget, GST & Finance Commissions): Fiscal Deficit equals Total Expenditure minus Total Receipts excluding borrowings; Primary Deficit equals Fiscal Deficit minus Interest Payments.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — EV. ബാറ്ററി നിർമ്മാണത്തിൽ ആഭ്യന്തര ഉപയോഗത്തിനായി അതിന്റെ ലേലവും പര്യവേഷണവും സുഗമമാക്കുന്നതിന്‌. പ്രധാന ആശയം (പൊതുധനകാര്യം, ബജറ്റ്, ജി.എസ്.ടി, ധനകാര്യ കമ്മീഷനുകൾ): ധനക്കമ്മി (Fiscal Deficit) എന്നാൽ കടമെടുപ്പ് ഒഴികെയുള്ള വരവും ആകെ ചെലവും തമ്മിലുള്ള വ്യത്യാസമാണ്; പ്രാഥമിക കമ്മി = ധനക്കമ്മി − പലിശ തിരിച്ചടവ്."
-      }
+        "en": "Official Final Key: Option B — To facilitate its auction and exploration for domestic use in EV battery manufacturing. NCERT Reference: NCERT Std 11 Geography (India: Physical Environment) — NATURAL HAZARDS AND DISASTERS (p.68) — “INDIA : PHYSICAL ENVIRONMENT 56 Yokohama Strategy and International Decade for Natural Disaster Reduction (IDNDR) Yokohama Strategy and Plan of Action for …” Key Concept (Public Finance, Union Budget, GST & Finance Commissions): Fiscal Deficit equals Total Expenditure minus Total Receipts excluding borrowings; Primary Deficit equals Fiscal Deficit minus Interest Payments.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — EV. ബാറ്ററി നിർമ്മാണത്തിൽ ആഭ്യന്തര ഉപയോഗത്തിനായി അതിന്റെ ലേലവും പര്യവേഷണവും സുഗമമാക്കുന്നതിന്‌. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭൂമിശാസ്ത്രം (NCERT +1) — NATURAL HAZARDS AND DISASTERS (പേജ് 68) — “INDIA : PHYSICAL ENVIRONMENT 56 Yokohama Strategy and International Decade for Natural Disaster Reduction (IDNDR) Yokohama Strategy and Plan of Action for …” പ്രധാന ആശയം (പൊതുധനകാര്യം, ബജറ്റ്, ജി.എസ്.ടി, ധനകാര്യ കമ്മീഷനുകൾ): ധനക്കമ്മി (Fiscal Deficit) എന്നാൽ കടമെടുപ്പ് ഒഴികെയുള്ള വരവും ആകെ ചെലവും തമ്മിലുള്ള വ്യത്യാസമാണ്; പ്രാഥമിക കമ്മി = ധനക്കമ്മി − പലിശ തിരിച്ചടവ്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-india-en",
+          "chapter_no": 6,
+          "page_from": 68,
+          "page_to": 68
+        }
+      ],
+      "textbook_match_excerpt": "INDIA : PHYSICAL ENVIRONMENT 56 Yokohama Strategy and International Decade for Natural Disaster Reduction (IDNDR) Yokohama Strategy and Plan of Action for a Safer World All the member states"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q019",
@@ -979,17 +1024,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 6,
-          "page_from": 25,
-          "page_to": 25
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 5,
+          "page_from": 123,
+          "page_to": 123
         }
       ],
-      "textbook_match_excerpt": "Mass Movement for Freedom The country witnessed widespread protests against the trial of Colonel Prem Sahgal, Colonel G. S. Dhillon and Shah Nawaz Khan. During the trial, Congress leaders, i",
+      "textbook_match_excerpt": "Chapter 5: Legislature Constituent Function: The Parliament has the power of discussing and enacting changes to the Constitution. The constituent powers of both the houses are similar. All c",
       "canonical_group_id": "cg-b5b15b9fdd",
       "explanation": {
-        "en": "Official Final Key: Option C — (3) & (4). SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Mass Movement for Freedom (p.25) — “Mass Movement for Freedom The country witnessed widespread protests against the trial of Colonel Prem Sahgal, Colonel G. S. Dhillon and Shah Nawaz Khan. Du…” Key Concept (Indian Constitution: Constituent Assembly, Preamble & Salient Features): Supreme Court in Kesavananda Bharati (1973) held that the Preamble is part of the Constitution and Basic Structure cannot be destroyed.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — (3) & (4). SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജന പ്രസ്ഥാനം (പേജ് 25) — “Mass Movement for Freedom The country witnessed widespread protests against the trial of Colonel Prem Sahgal, Colonel G. S. Dhillon and Shah Nawaz Khan. Du…” പ്രധാന ആശയം (ഇന്ത്യൻ ഭരണഘടന: ഭരണഘടനാ നിർമ്മാണ സഭ, ആമുഖം, പ്രധാന സവിശേഷതകൾ): കേശവാനന്ദ ഭാരതി കേസിൽ (1973) ആമുഖം ഭരണഘടനയുടെ ഭാഗമാണെന്നും അടിസ്ഥാന ഘടന മാറ്റാനാകില്ലെന്നും സുപ്രീം കോടതി വിധിച്ചു."
+        "en": "Official Final Key: Option C — (3) & (4). NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.123) — “Chapter 5: Legislature Constituent Function: The Parliament has the power of discussing and enacting changes to the Constitution. The constituent powers of…” Key Concept (Indian Constitution: Constituent Assembly, Preamble & Salient Features): Supreme Court in Kesavananda Bharati (1973) held that the Preamble is part of the Constitution and Basic Structure cannot be destroyed.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — (3) & (4). NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 123) — “Chapter 5: Legislature Constituent Function: The Parliament has the power of discussing and enacting changes to the Constitution. The constituent powers of…” പ്രധാന ആശയം (ഇന്ത്യൻ ഭരണഘടന: ഭരണഘടനാ നിർമ്മാണ സഭ, ആമുഖം, പ്രധാന സവിശേഷതകൾ): കേശവാനന്ദ ഭാരതി കേസിൽ (1973) ആമുഖം ഭരണഘടനയുടെ ഭാഗമാണെന്നും അടിസ്ഥാന ഘടന മാറ്റാനാകില്ലെന്നും സുപ്രീം കോടതി വിധിച്ചു."
       }
     },
     {
@@ -1031,17 +1076,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 56,
-          "page_to": 56
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 2,
+          "page_from": 50,
+          "page_to": 50
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I A State of internal emergency was declared in the country on June 25, 1975. Violations of democratic rights such as freezing of fundamental rights and denial of",
+      "textbook_match_excerpt": "Indian Constitution at Work permission. However, if the people are aware and vigilant in regard to their rights and choose to protest against such acts of administration such misuse becomes ",
       "canonical_group_id": "cg-f4f6bb8a93",
       "explanation": {
-        "en": "Official Final Key: Option B — Fundamental rights are granted to everyone residing in India. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.56) — “Standard - X Social Science I A State of internal emergency was declared in the country on June 25, 1975. Violations of democratic rights such as freezing …” Key Concept (Fundamental Rights, Writs, DPSP & Fundamental Duties): Part III (Articles 12–35) guarantees six Fundamental Rights; Right to Property was moved to Article 300A by the 44th Amendment (1978).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ഇന്ത്യയിൽ താമസിക്കുന്ന എല്ലാവർക്കും മയലികാവകാശങ്ങൾ നൽകിയിട്ടുണ്ട്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 56) — “Standard - X Social Science I A State of internal emergency was declared in the country on June 25, 1975. Violations of democratic rights such as freezing …” പ്രധാന ആശയം (മൗലികാവകാശങ്ങൾ, റിട്ടുകൾ, നിർദ്ദേശക തത്വങ്ങൾ, മൗലിക കടമകൾ): ഭാഗം 3 (ആർട്ടിക്കിൾ 12–35) ആറ് മൗലികാവകാശങ്ങൾ ഉറപ്പാക്കുന്നു; സ്വത്തവകാശം 1978-ലെ 44-ാം ഭേദഗതിയിലൂടെ 300A-യിലേക്ക് മാറ്റി."
+        "en": "Official Final Key: Option B — Fundamental rights are granted to everyone residing in India. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.50) — “Indian Constitution at Work permission. However, if the people are aware and vigilant in regard to their rights and choose to protest against such acts of …” Key Concept (Fundamental Rights, Writs, DPSP & Fundamental Duties): Part III (Articles 12–35) guarantees six Fundamental Rights; Right to Property was moved to Article 300A by the 44th Amendment (1978).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ഇന്ത്യയിൽ താമസിക്കുന്ന എല്ലാവർക്കും മയലികാവകാശങ്ങൾ നൽകിയിട്ടുണ്ട്‌. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 50) — “Indian Constitution at Work permission. However, if the people are aware and vigilant in regard to their rights and choose to protest against such acts of …” പ്രധാന ആശയം (മൗലികാവകാശങ്ങൾ, റിട്ടുകൾ, നിർദ്ദേശക തത്വങ്ങൾ, മൗലിക കടമകൾ): ഭാഗം 3 (ആർട്ടിക്കിൾ 12–35) ആറ് മൗലികാവകാശങ്ങൾ ഉറപ്പാക്കുന്നു; സ്വത്തവകാശം 1978-ലെ 44-ാം ഭേദഗതിയിലൂടെ 300A-യിലേക്ക് മാറ്റി."
       }
     },
     {
@@ -1120,14 +1165,23 @@
         "economy-public-finance-gst",
         "constitution-union-state-judiciary"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-4aa4ac5372",
       "explanation": {
-        "en": "Official Final Key: Option C — 16th Finance Commission. Key Concept (Public Finance, Union Budget, GST & Finance Commissions): The Union Finance Commission (Article 280) recommends vertical and horizontal tax devolution every five years; the 16th FC is chaired by Dr. Arvind Panagariya.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 16-ആം ധനകാര്യ കമ്മീഷൻ. പ്രധാന ആശയം (പൊതുധനകാര്യം, ബജറ്റ്, ജി.എസ്.ടി, ധനകാര്യ കമ്മീഷനുകൾ): ആർട്ടിക്കിൾ 280 പ്രകാരമുള്ള ധനകാര്യ കമ്മീഷൻ അഞ്ച് വർഷത്തിലൊരിക്കൽ നികുതി വിഭജനം ശുപാർശ ചെയ്യുന്നു; 16-ാം കമ്മീഷൻ അധ്യക്ഷൻ ഡോ. അരവിന്ദ് പനഗരിയയാണ്."
-      }
+        "en": "Official Final Key: Option C — 16th Finance Commission. SCERT Reference: SCERT Std 12 Gandhian Studies Pt.1 — Unit 5: Gandhian Studies (pp. 157–195) (p.174) — “Gandhian Studies • State Election Commission Apart from the conduct of Local body elections, the State Election Commission has been empowered to delimit th…” Key Concept (Public Finance, Union Budget, GST & Finance Commissions): The Union Finance Commission (Article 280) recommends vertical and horizontal tax devolution every five years; the 16th FC is chaired by Dr. Arvind Panagariya.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 16-ആം ധനകാര്യ കമ്മീഷൻ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 5: ഗാന്ധിയൻ പഠനം (പേജ് 157–195) (പേജ് 174) — “Gandhian Studies • State Election Commission Apart from the conduct of Local body elections, the State Election Commission has been empowered to delimit th…” പ്രധാന ആശയം (പൊതുധനകാര്യം, ബജറ്റ്, ജി.എസ്.ടി, ധനകാര്യ കമ്മീഷനുകൾ): ആർട്ടിക്കിൾ 280 പ്രകാരമുള്ള ധനകാര്യ കമ്മീഷൻ അഞ്ച് വർഷത്തിലൊരിക്കൽ നികുതി വിഭജനം ശുപാർശ ചെയ്യുന്നു; 16-ാം കമ്മീഷൻ അധ്യക്ഷൻ ഡോ. അരവിന്ദ് പനഗരിയയാണ്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 5,
+          "page_from": 174,
+          "page_to": 174
+        }
+      ],
+      "textbook_match_excerpt": "Gandhian Studies • State Election Commission Apart from the conduct of Local body elections, the State Election Commission has been empowered to delimit the wards of PRIs for elections and t"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q025",
@@ -1163,14 +1217,23 @@
         "kerala-geography-physiography-rivers",
         "environment-biodiversity-kerala-parks"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-07966657d3",
       "explanation": {
-        "en": "Official Final Key: Option C — Kovalam, Kumarakom, Munnar and Fort Kochi. Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Vembanad Lake is Kerala's largest brackish backwater and Ashtamudi Lake has an 8-armed Ramsar estuary.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — കോവളം, കുമരകം, മൂന്നാർ, ഫോർട്ട്‌ കൊച്ചി. പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): കേരളത്തിലെ ഏറ്റവും വലിയ കായലാണ് വേമ്പനാട്ട് കായൽ; അഷ്ടമുടി, ശാസ്താംകോട്ട എന്നിവ പ്രധാന റാംസർ തണ്ണീർത്തടങ്ങളാണ്."
-      }
+        "en": "Official Final Key: Option C — Kovalam, Kumarakom, Munnar and Fort Kochi. SCERT Reference: SCERT Std 5 Social Science Pt.1 — Let’s Draw and Read (p.83) — “Let’s Draw and Read Maps have great significance in human life. Different types of maps are used in fields such as geographical studies, defence, tourism, …” Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Vembanad Lake is Kerala's largest brackish backwater and Ashtamudi Lake has an 8-armed Ramsar estuary.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — കോവളം, കുമരകം, മൂന്നാർ, ഫോർട്ട്‌ കൊച്ചി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 5 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — Let’s Draw and Read (പേജ് 83) — “Let’s Draw and Read Maps have great significance in human life. Different types of maps are used in fields such as geographical studies, defence, tourism, …” പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): കേരളത്തിലെ ഏറ്റവും വലിയ കായലാണ് വേമ്പനാട്ട് കായൽ; അഷ്ടമുടി, ശാസ്താംകോട്ട എന്നിവ പ്രധാന റാംസർ തണ്ണീർത്തടങ്ങളാണ്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std5-social-part1-en",
+          "chapter_no": 5,
+          "page_from": 83,
+          "page_to": 83
+        }
+      ],
+      "textbook_match_excerpt": "Let’s Draw and Read Maps have great significance in human life. Different types of maps are used in fields such as geographical studies, defence, tourism, administration and transport. When "
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q026",
@@ -1202,14 +1265,23 @@
         "malayalam-literature-awards",
         "reasoning-series-analogy-odd-one"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-2fb300bb88",
       "explanation": {
-        "en": "Official Final Key: Option A — (2), (3), (1), (4). Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): The Modern Poetic Triumvirate (ആധുനിക കവിത്രയം) of Malayalam comprises Kumaran Asan (Veena Poovu), Ulloor S. Parameswara Iyer (Umakeralam), and Vallathol Narayana Menon (founder of Kerala Kalamandalam).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — (2), (3), (1), (4). പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): കുമാരനാശാൻ (വീണപൂവ്), ഉള്ളൂർ എസ്. പരമേശ്വരയ്യർ (ഉമാകേരളം), വള്ളത്തോൾ നാരായണമേനോൻ (കേരള കലാമണ്ഡലം സ്ഥാപകൻ) എന്നിവരാണ് ആധുനിക കവിത്രയം."
-      }
+        "en": "Official Final Key: Option A — (2), (3), (1), (4). SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 6: Gandhian Studies (pp. 156–186) (p.160) — “to people to contribute to the Harijan Fund, which was meant to finance programmes for their social, educational, and economic welfare. The amount collecte…” Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): The Modern Poetic Triumvirate (ആധുനിക കവിത്രയം) of Malayalam comprises Kumaran Asan (Veena Poovu), Ulloor S. Parameswara Iyer (Umakeralam), and Vallathol Narayana Menon (founder of Kerala Kalamandalam).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — (2), (3), (1), (4). SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 6: ഗാന്ധിയൻ പഠനം (പേജ് 156–186) (പേജ് 160) — “to people to contribute to the Harijan Fund, which was meant to finance programmes for their social, educational, and economic welfare. The amount collecte…” പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): കുമാരനാശാൻ (വീണപൂവ്), ഉള്ളൂർ എസ്. പരമേശ്വരയ്യർ (ഉമാകേരളം), വള്ളത്തോൾ നാരായണമേനോൻ (കേരള കലാമണ്ഡലം സ്ഥാപകൻ) എന്നിവരാണ് ആധുനിക കവിത്രയം."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 6,
+          "page_from": 160,
+          "page_to": 160
+        }
+      ],
+      "textbook_match_excerpt": "to people to contribute to the Harijan Fund, which was meant to finance programmes for their social, educational, and economic welfare. The amount collected through the fund was later utilis"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q027",
@@ -1250,17 +1322,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 7,
-          "page_from": 49,
-          "page_to": 49
+          "textbook_id": "ncert-std10-geography-en",
+          "chapter_no": 3,
+          "page_from": 33,
+          "page_to": 33
         }
       ],
-      "textbook_match_excerpt": "Indian Economy: Growth and Transformation The globalization made possible the widespread exchange of goods, services and capital among countries. Along with the flow of foreign capital, mult",
+      "textbook_match_excerpt": "own wells and tube-wells in their farms for irrigation to increase their produce. But have you ever wondered what this could result in? That it may lead to falling groundwater levels, advers",
       "canonical_group_id": "cg-9f53e65680",
       "explanation": {
-        "en": "Official Final Key: Option C — Centralized Management of State Electricity Grid. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Indian Economy: Growth and Transformation (p.49) — “Indian Economy: Growth and Transformation The globalization made possible the widespread exchange of goods, services and capital among countries. Along wit…” Key Concept (Kerala Welfare Schemes & Navakeralam Missions): Aardram Mission upgrades Primary Health Centres into people-friendly Family Health Centres (FHCs).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — സംസ്ഥാന വൈദ്യുതി ഗ്രിഡിന്റെ കേന്ദ്രീകൃത മാനേജ്മെന്റ്‌ (Centralized Management of State Electricity Grid). SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും (പേജ് 49) — “Indian Economy: Growth and Transformation The globalization made possible the widespread exchange of goods, services and capital among countries. Along wit…” പ്രധാന ആശയം (കേരളത്തിലെ ക്ഷേമപദ്ധതികളും നവകേരളം മിഷനുകളും): പ്രാഥമികാരോഗ്യ കേന്ദ്രങ്ങളെ കുടുംബാരോഗ്യ കേന്ദ്രങ്ങളായി (FHC) ഉയർത്തുന്ന പദ്ധതിയാണ് ആർദ്രം മിഷൻ."
+        "en": "Official Final Key: Option C — Centralized Management of State Electricity Grid. NCERT Reference: NCERT Std 10 Geography (Contemporary India II) — You already know that three-fourth of the (p.33) — “own wells and tube-wells in their farms for irrigation to increase their produce. But have you ever wondered what this could result in? That it may lead to…” Key Concept (Kerala Welfare Schemes & Navakeralam Missions): Aardram Mission upgrades Primary Health Centres into people-friendly Family Health Centres (FHCs).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — സംസ്ഥാന വൈദ്യുതി ഗ്രിഡിന്റെ കേന്ദ്രീകൃത മാനേജ്മെന്റ്‌ (Centralized Management of State Electricity Grid). NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ഇന്ത്യൻ ഭൂമിശാസ്ത്രം (NCERT Std 10) — You already know that three-fourth of the (പേജ് 33) — “own wells and tube-wells in their farms for irrigation to increase their produce. But have you ever wondered what this could result in? That it may lead to…” പ്രധാന ആശയം (കേരളത്തിലെ ക്ഷേമപദ്ധതികളും നവകേരളം മിഷനുകളും): പ്രാഥമികാരോഗ്യ കേന്ദ്രങ്ങളെ കുടുംബാരോഗ്യ കേന്ദ്രങ്ങളായി (FHC) ഉയർത്തുന്ന പദ്ധതിയാണ് ആർദ്രം മിഷൻ."
       }
     },
     {
@@ -1303,17 +1375,17 @@
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was B).",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 57,
-          "page_to": 57
+          "textbook_id": "scert-kl-std7-social-part2-en",
+          "chapter_no": 1,
+          "page_from": 14,
+          "page_to": 14
         }
       ],
-      "textbook_match_excerpt": "Democracy An Indian Experience lost the election, and the Janata Party formed the government, with Morarji Desai as the Prime Minister. The major developments during the emergency highlight ",
+      "textbook_match_excerpt": "Constitutional Amendment The delay in executing the recommendations of various committees regarding the decentralisation of power throughout the country became an obstacle to the strengtheni",
       "canonical_group_id": "cg-da6c1702d6",
       "explanation": {
-        "en": "Cancelled in final KPSC key (provisional Series A was B). SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.57) — “Democracy An Indian Experience lost the election, and the Janata Party formed the government, with Morarji Desai as the Prime Minister. The major developme…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Kerala ICT milestones: Technopark (Thiruvananthapuram, 1990) was India's first IT park, and Akshaya (launched in Malappuram in 2002) made Malappuram India's first e-literate district.",
-        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: B); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 57) — “Democracy An Indian Experience lost the election, and the Janata Party formed the government, with Morarji Desai as the Prime Minister. The major developme…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കേരള ഐ.ടി നാഴികക്കല്ലുകൾ: ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്കായ ടെക്നോപാർക്ക് (1990, തിരുവനന്തപുരം), 2002-ൽ മലപ്പുറത്ത് ആരംഭിച്ച അക്ഷയ പദ്ധതി."
+        "en": "Cancelled in final KPSC key (provisional Series A was B). SCERT Reference: SCERT Std 7 Social Science Pt.2 — Unit 1: Social Science (pp. 1–22) (p.14) — “Constitutional Amendment The delay in executing the recommendations of various committees regarding the decentralisation of power throughout the country be…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Kerala ICT milestones: Technopark (Thiruvananthapuram, 1990) was India's first IT park, and Akshaya (launched in Malappuram in 2002) made Malappuram India's first e-literate district.",
+        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: B); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 7 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — യൂണിറ്റ് 1: സാമൂഹ്യശാസ്ത്രം (പേജ് 1–22) (പേജ് 14) — “Constitutional Amendment The delay in executing the recommendations of various committees regarding the decentralisation of power throughout the country be…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കേരള ഐ.ടി നാഴികക്കല്ലുകൾ: ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്കായ ടെക്നോപാർക്ക് (1990, തിരുവനന്തപുരം), 2002-ൽ മലപ്പുറത്ത് ആരംഭിച്ച അക്ഷയ പദ്ധതി."
       }
     },
     {
@@ -1399,17 +1471,17 @@
       "key_change_note": "Revised in final KPSC key from provisional B to final A.",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 7,
-          "page_from": 39,
-          "page_to": 39
+          "textbook_id": "ncert-std11-geography-india-en",
+          "chapter_no": 5,
+          "page_from": 57,
+          "page_to": 57
         }
       ],
-      "textbook_match_excerpt": "Indian Economy: Growth and Transformation Basic Literacy Index (BLI) Infant Mortality Index (IMI) Life Expectancy Index (LEI) Basic literacy is the percentage of the population that can read",
+      "textbook_match_excerpt": "NATURAL VEGETATION 45 The Himalayan ranges show a succession of vegetation from the tropical to the tundra, which change in with the altitude. Deciduous forests are found in the foothills of",
       "canonical_group_id": "cg-938113aae0",
       "explanation": {
-        "en": "Revised in KPSC Final Answer Key: Option A ((I) and (III) only) replaced provisional Option B. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Indian Economy: Growth and Transformation (p.39) — “Indian Economy: Growth and Transformation Basic Literacy Index (BLI) Infant Mortality Index (IMI) Life Expectancy Index (LEI) Basic literacy is the percent…” Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Vembanad Lake is Kerala's largest brackish backwater and Ashtamudi Lake has an 8-armed Ramsar estuary.",
-        "ml": "അന്തിമ ഉത്തരസൂചികയിൽ തിരുത്തിയ ഉത്തരം: ഓപ്ഷൻ A ((I) and (III) only) — താൽക്കാലിക ഉത്തരസൂചികയിൽ B ആയിരുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും (പേജ് 39) — “Indian Economy: Growth and Transformation Basic Literacy Index (BLI) Infant Mortality Index (IMI) Life Expectancy Index (LEI) Basic literacy is the percent…” പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): കേരളത്തിലെ ഏറ്റവും വലിയ കായലാണ് വേമ്പനാട്ട് കായൽ; അഷ്ടമുടി, ശാസ്താംകോട്ട എന്നിവ പ്രധാന റാംസർ തണ്ണീർത്തടങ്ങളാണ്."
+        "en": "Revised in KPSC Final Answer Key: Option A ((I) and (III) only) replaced provisional Option B. NCERT Reference: NCERT Std 11 Geography (India: Physical Environment) — NATURAL VEGETATION (p.57) — “NATURAL VEGETATION 45 The Himalayan ranges show a succession of vegetation from the tropical to the tundra, which change in with the altitude. Deciduous fo…” Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Vembanad Lake is Kerala's largest brackish backwater and Ashtamudi Lake has an 8-armed Ramsar estuary.",
+        "ml": "അന്തിമ ഉത്തരസൂചികയിൽ തിരുത്തിയ ഉത്തരം: ഓപ്ഷൻ A ((I) and (III) only) — താൽക്കാലിക ഉത്തരസൂചികയിൽ B ആയിരുന്നു. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭൂമിശാസ്ത്രം (NCERT +1) — NATURAL VEGETATION (പേജ് 57) — “NATURAL VEGETATION 45 The Himalayan ranges show a succession of vegetation from the tropical to the tundra, which change in with the altitude. Deciduous fo…” പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): കേരളത്തിലെ ഏറ്റവും വലിയ കായലാണ് വേമ്പനാട്ട് കായൽ; അഷ്ടമുടി, ശാസ്താംകോട്ട എന്നിവ പ്രധാന റാംസർ തണ്ണീർത്തടങ്ങളാണ്."
       }
     },
     {
@@ -1449,17 +1521,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "textbook_id": "ncert-std11-geography-india-en",
           "chapter_no": 6,
-          "page_from": 21,
-          "page_to": 21
+          "page_from": 80,
+          "page_to": 80
         }
       ],
-      "textbook_match_excerpt": "The Changing Earth The gigantic waves that rushed violently to the shores on 26th December 2004 devastated coastal areas within seconds, leaving around two lakh thirty thousand people dead a",
+      "textbook_match_excerpt": "INDIA : PHYSICAL ENVIRONMENT 68 Disaster Management Bill, 2005 The Disaster Management Bill, 2005, defines disaster as a catastrophe, mishap, calamity or grave occurrence affecting any area,",
       "canonical_group_id": "cg-26fbe825f8",
       "explanation": {
-        "en": "Official Final Key: Option C — (2) and (4) only. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — The Changing Earth (p.21) — “The Changing Earth The gigantic waves that rushed violently to the shores on 26th December 2004 devastated coastal areas within seconds, leaving around two…” Key Concept (Climate Conventions, Environmental Laws & Disaster Management): The Sendai Framework for Disaster Risk Reduction (2015–2030) replaced the Hyogo Framework (2005–2015) as the global disaster-resilience roadmap.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ഉം (3) ഉം മാത്രം (C). SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — മാറുന്ന ഭൂമി (പേജ് 21) — “The Changing Earth The gigantic waves that rushed violently to the shores on 26th December 2004 devastated coastal areas within seconds, leaving around two…” പ്രധാന ആശയം (കാലാവസ്ഥാ ഉടമ്പടികൾ, പരിസ്ഥിതി നിയമങ്ങൾ, ദുരന്തനിവാരണം): ദുരന്തസാധ്യത കുറയ്ക്കാനുള്ള അന്താരാഷ്ട്ര ചട്ടക്കൂടാണ് സെൻഡായ് ഫ്രെയിംവർക്ക് (Sendai Framework, 2015–2030)."
+        "en": "Official Final Key: Option C — (2) and (4) only. NCERT Reference: NCERT Std 11 Geography (India: Physical Environment) — NATURAL HAZARDS AND DISASTERS (p.80) — “INDIA : PHYSICAL ENVIRONMENT 68 Disaster Management Bill, 2005 The Disaster Management Bill, 2005, defines disaster as a catastrophe, mishap, calamity or g…” Key Concept (Climate Conventions, Environmental Laws & Disaster Management): The Sendai Framework for Disaster Risk Reduction (2015–2030) replaced the Hyogo Framework (2005–2015) as the global disaster-resilience roadmap.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ഉം (3) ഉം മാത്രം (C). NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭൂമിശാസ്ത്രം (NCERT +1) — NATURAL HAZARDS AND DISASTERS (പേജ് 80) — “INDIA : PHYSICAL ENVIRONMENT 68 Disaster Management Bill, 2005 The Disaster Management Bill, 2005, defines disaster as a catastrophe, mishap, calamity or g…” പ്രധാന ആശയം (കാലാവസ്ഥാ ഉടമ്പടികൾ, പരിസ്ഥിതി നിയമങ്ങൾ, ദുരന്തനിവാരണം): ദുരന്തസാധ്യത കുറയ്ക്കാനുള്ള അന്താരാഷ്ട്ര ചട്ടക്കൂടാണ് സെൻഡായ് ഫ്രെയിംവർക്ക് (Sendai Framework, 2015–2030)."
       }
     },
     {
@@ -1595,17 +1667,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 7,
-          "page_from": 43,
-          "page_to": 43
+          "textbook_id": "scert-kl-std7-social-part2-en",
+          "chapter_no": 1,
+          "page_from": 14,
+          "page_to": 14
         }
       ],
-      "textbook_match_excerpt": "The Glimpses of Free India • Mutual respect for each other's territorial integrity and sovereignty • Mutual non-aggression • Mutual non-interference in each other's internal affairs • Observ",
+      "textbook_match_excerpt": "Constitutional Amendment The delay in executing the recommendations of various committees regarding the decentralisation of power throughout the country became an obstacle to the strengtheni",
       "canonical_group_id": "cg-ec189667af",
       "explanation": {
-        "en": "Official Final Key: Option A — Both [A] and [R] are true, and [R] is the correct explanation of [A]. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — The Glimpses of Free India (p.43) — “The Glimpses of Free India • Mutual respect for each other's territorial integrity and sovereignty • Mutual non-aggression • Mutual non-interference in eac…” Key Concept (Kerala State Departments, Commissions & Statutory Bodies): The Kerala State Human Rights Commission (KSHRC, est. 11 December 1998) and Kerala Lok Ayukta (est. 1999) are statutory bodies; the Kerala State Information Commission (KSIC, est. December 2005) enforces the RTI Act 2005.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — [A], [18] എന്നിവ ശരിയാണ്‌, [18] എന്നത്‌ [4]-യുടെ ശരിയായ വിശദീകരണമാണ്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വതന്ത്ര ഇന്ത്യയുടെ ദൃശ്യങ്ങൾ (പേജ് 43) — “The Glimpses of Free India • Mutual respect for each other's territorial integrity and sovereignty • Mutual non-aggression • Mutual non-interference in eac…” പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): കേരള സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ (1998 ഡിസംബർ 11), കേരള ലോകായുക്ത (1999), വിവരാവകാശ കമ്മീഷൻ (2005 ഡിസംബർ) എന്നിവ പ്രധാന നിയമാനുസൃത (Statutory) സ്ഥാപനങ്ങളാണ്."
+        "en": "Official Final Key: Option A — Both [A] and [R] are true, and [R] is the correct explanation of [A]. SCERT Reference: SCERT Std 7 Social Science Pt.2 — Unit 1: Social Science (pp. 1–22) (p.14) — “Constitutional Amendment The delay in executing the recommendations of various committees regarding the decentralisation of power throughout the country be…” Key Concept (Kerala State Departments, Commissions & Statutory Bodies): The Kerala State Human Rights Commission (KSHRC, est. 11 December 1998) and Kerala Lok Ayukta (est. 1999) are statutory bodies; the Kerala State Information Commission (KSIC, est. December 2005) enforces the RTI Act 2005.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — [A], [18] എന്നിവ ശരിയാണ്‌, [18] എന്നത്‌ [4]-യുടെ ശരിയായ വിശദീകരണമാണ്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 7 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — യൂണിറ്റ് 1: സാമൂഹ്യശാസ്ത്രം (പേജ് 1–22) (പേജ് 14) — “Constitutional Amendment The delay in executing the recommendations of various committees regarding the decentralisation of power throughout the country be…” പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): കേരള സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ (1998 ഡിസംബർ 11), കേരള ലോകായുക്ത (1999), വിവരാവകാശ കമ്മീഷൻ (2005 ഡിസംബർ) എന്നിവ പ്രധാന നിയമാനുസൃത (Statutory) സ്ഥാപനങ്ങളാണ്."
       }
     },
     {
@@ -1642,14 +1714,23 @@
         "kerala-governance-departments-bodies",
         "economy-planning-niti-banking"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-8a86eae8f5",
       "explanation": {
-        "en": "Official Final Key: Option A — Both [A] and [R] are true, and [R] correctly explains [A]. Key Concept (Kerala State Departments, Commissions & Statutory Bodies): The Kerala State Planning Board (est. 1967, non-statutory advisory body) is chaired ex-officio by the Chief Minister and publishes the annual Economic Review.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — [A], [8] എന്നിവ ശരിയാണ്‌, [18] എന്നത്‌ [4]-യെ ശരിയായി വിശദീകരിക്കുന്നു. പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): 1967-ൽ രൂപീകരിച്ച കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡിന്റെ എക്സ്-ഒഫീഷ്യോ ചെയർമാൻ മുഖ്യമന്ത്രിയാണ്; വാർഷിക സാമ്പത്തിക അവലോകന റിപ്പോർട്ട് പ്രസിദ്ധീകരിക്കുന്നത് ആസൂത്രണ ബോർഡാണ്."
-      }
+        "en": "Official Final Key: Option A — Both [A] and [R] are true, and [R] correctly explains [A]. SCERT Reference: SCERT Std 12 Gandhian Studies Pt.1 — Unit 4: Gandhian Studies (pp. 118–156) (p.134) — “Gandhian Studies provide organizational support in terms of receiving a system for assisting women so that they could become effective recipients of goods …” Key Concept (Kerala State Departments, Commissions & Statutory Bodies): The Kerala State Planning Board (est. 1967, non-statutory advisory body) is chaired ex-officio by the Chief Minister and publishes the annual Economic Review.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — [A], [8] എന്നിവ ശരിയാണ്‌, [18] എന്നത്‌ [4]-യെ ശരിയായി വിശദീകരിക്കുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 4: ഗാന്ധിയൻ പഠനം (പേജ് 118–156) (പേജ് 134) — “Gandhian Studies provide organizational support in terms of receiving a system for assisting women so that they could become effective recipients of goods …” പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): 1967-ൽ രൂപീകരിച്ച കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡിന്റെ എക്സ്-ഒഫീഷ്യോ ചെയർമാൻ മുഖ്യമന്ത്രിയാണ്; വാർഷിക സാമ്പത്തിക അവലോകന റിപ്പോർട്ട് പ്രസിദ്ധീകരിക്കുന്നത് ആസൂത്രണ ബോർഡാണ്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 4,
+          "page_from": 134,
+          "page_to": 134
+        }
+      ],
+      "textbook_match_excerpt": "Gandhian Studies provide organizational support in terms of receiving a system for assisting women so that they could become effective recipients of goods and services available in that area"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q036",
@@ -1685,14 +1766,23 @@
         "kerala-governance-departments-bodies",
         "lsg-grama-sabha-decentralization"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-1ae70bcae3",
       "explanation": {
-        "en": "Official Final Key: Option B — One of the Board’s functions is to coordinate decentralised planning through a dedicated Decentralisation Cell. Key Concept (Kerala State Departments, Commissions & Statutory Bodies): The Kerala State Planning Board (est. 1967, non-statutory advisory body) is chaired ex-officio by the Chief Minister and publishes the annual Economic Review.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ഒരു പ്രത്യേക 'വികേന്ദ്രീകരണ ave’ (Decentralisation Cell) വഴി വികേന്ദ്രീകൃത ആസൂത്രണം ഏകോപിപ്പിക്കുക എന്നത്‌ ബോർഡിന്റെ പ്രവർത്തനങ്ങളിൽ ഒന്നാണ്‌. പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): 1967-ൽ രൂപീകരിച്ച കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡിന്റെ എക്സ്-ഒഫീഷ്യോ ചെയർമാൻ മുഖ്യമന്ത്രിയാണ്; വാർഷിക സാമ്പത്തിക അവലോകന റിപ്പോർട്ട് പ്രസിദ്ധീകരിക്കുന്നത് ആസൂത്രണ ബോർഡാണ്."
-      }
+        "en": "Official Final Key: Option B — One of the Board’s functions is to coordinate decentralised planning through a dedicated Decentralisation Cell. SCERT Reference: SCERT Std 12 Gandhian Studies Pt.1 — Unit 3: Gandhian Studies (pp. 79–117) (p.105) — “NON VIOLENT SOCIAL MOVEMENT AND SOCIAL CHANGE Silent Valley agitation A remarkable people's movement stopped a hydroelectric project across the Kunthipuzha…” Key Concept (Kerala State Departments, Commissions & Statutory Bodies): The Kerala State Planning Board (est. 1967, non-statutory advisory body) is chaired ex-officio by the Chief Minister and publishes the annual Economic Review.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ഒരു പ്രത്യേക 'വികേന്ദ്രീകരണ ave’ (Decentralisation Cell) വഴി വികേന്ദ്രീകൃത ആസൂത്രണം ഏകോപിപ്പിക്കുക എന്നത്‌ ബോർഡിന്റെ പ്രവർത്തനങ്ങളിൽ ഒന്നാണ്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 3: ഗാന്ധിയൻ പഠനം (പേജ് 79–117) (പേജ് 105) — “NON VIOLENT SOCIAL MOVEMENT AND SOCIAL CHANGE Silent Valley agitation A remarkable people's movement stopped a hydroelectric project across the Kunthipuzha…” പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): 1967-ൽ രൂപീകരിച്ച കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡിന്റെ എക്സ്-ഒഫീഷ്യോ ചെയർമാൻ മുഖ്യമന്ത്രിയാണ്; വാർഷിക സാമ്പത്തിക അവലോകന റിപ്പോർട്ട് പ്രസിദ്ധീകരിക്കുന്നത് ആസൂത്രണ ബോർഡാണ്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 3,
+          "page_from": 105,
+          "page_to": 105
+        }
+      ],
+      "textbook_match_excerpt": "NON VIOLENT SOCIAL MOVEMENT AND SOCIAL CHANGE Silent Valley agitation A remarkable people's movement stopped a hydroelectric project across the Kunthipuzha River and saved a pristine evergre"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q037",
@@ -1727,14 +1817,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-d1104b8f91",
       "explanation": {
-        "en": "Official Final Key: Option A — Sodium (Na+). Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — സോഡിയം വലീ. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
-      }
+        "en": "Official Final Key: Option A — Sodium (Na+). SCERT Reference: SCERT Std 11 Biology Pt.1 — Unit 3: Biology (pp. 115–171) (p.159) — “BIOMOLECULES 159 Isomerases: Includes all enzymes catalysing inter-conversion of optical, geometric or positional isomers. Ligases: Enzymes catalysing the …” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — സോഡിയം വലീ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 3: ജീവശാസ്ത്രം (പേജ് 115–171) (പേജ് 159) — “BIOMOLECULES 159 Isomerases: Includes all enzymes catalysing inter-conversion of optical, geometric or positional isomers. Ligases: Enzymes catalysing the …” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 3,
+          "page_from": 159,
+          "page_to": 159
+        }
+      ],
+      "textbook_match_excerpt": "BIOMOLECULES 159 Isomerases: Includes all enzymes catalysing inter-conversion of optical, geometric or positional isomers. Ligases: Enzymes catalysing the linking together of 2 compounds, e."
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q038",
@@ -1765,14 +1864,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-37cb5c9025",
       "explanation": {
-        "en": "Official Final Key: Option B — 400–600 mL. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 400–600 mL. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
-      }
+        "en": "Official Final Key: Option B — 400–600 mL. SCERT Reference: SCERT Std 11 Biology Pt.1 — Unit 5: Biology (pp. 229–285) (p.277) — “BREATHING AND EXCHANGE OF GASES 277 EXERCISES 1. Define vital capacity. What is its significance? 2. State the volume of air remaining in the lungs after a…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 400–600 mL. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 5: ജീവശാസ്ത്രം (പേജ് 229–285) (പേജ് 277) — “BREATHING AND EXCHANGE OF GASES 277 EXERCISES 1. Define vital capacity. What is its significance? 2. State the volume of air remaining in the lungs after a…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 5,
+          "page_from": 277,
+          "page_to": 277
+        }
+      ],
+      "textbook_match_excerpt": "BREATHING AND EXCHANGE OF GASES 277 EXERCISES 1. Define vital capacity. What is its significance? 2. State the volume of air remaining in the lungs after a normal breathing. 3. Diffusion of "
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q039",
@@ -1812,17 +1920,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 61,
-          "page_to": 61
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 4,
+          "page_from": 146,
+          "page_to": 146
         }
       ],
-      "textbook_match_excerpt": "Democracy An Indian Experience Teacher, What are the ill effects of using drugs? Drugs are a great threat to the society. Short-term effects of drugs include visual and hearing impairment, l",
+      "textbook_match_excerpt": "BIOLOGY The term health is very frequently used by everybody. How do we define it? Health does not simply mean ‘absence of disease’ or ‘physical fitness’. It could be defined as a state of c",
       "canonical_group_id": "cg-998c130993",
       "explanation": {
-        "en": "Official Final Key: Option A — Syphilis. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.61) — “Democracy An Indian Experience Teacher, What are the ill effects of using drugs? Drugs are a great threat to the society. Short-term effects of drugs inclu…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — സിഫിലിസ്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 61) — “Democracy An Indian Experience Teacher, What are the ill effects of using drugs? Drugs are a great threat to the society. Short-term effects of drugs inclu…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option A — Syphilis. SCERT Reference: SCERT Std 12 Biology Pt.1 — Unit 4: Biology (pp. 142–188) (p.146) — “BIOLOGY The term health is very frequently used by everybody. How do we define it? Health does not simply mean ‘absence of disease’ or ‘physical fitness’. …” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — സിഫിലിസ്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 4: ജീവശാസ്ത്രം (പേജ് 142–188) (പേജ് 146) — “BIOLOGY The term health is very frequently used by everybody. How do we define it? Health does not simply mean ‘absence of disease’ or ‘physical fitness’. …” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       }
     },
     {
@@ -1949,14 +2057,23 @@
         "general-science-biology",
         "general-science-chemistry"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-73d270527f",
       "explanation": {
-        "en": "Official Final Key: Option C — Retinol. Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Fat-soluble vitamins are A, D, E, and K (stored in liver/adipose tissue); water-soluble vitamins are B-complex and C.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — റെറ്റിനോൾ. പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): കൊഴുപ്പിൽ ലയിക്കുന്ന വിറ്റാമിനുകൾ A, D, E, K എന്നിവയും ജലത്തിൽ ലയിക്കുന്നവ B-കോംപ്ലക്സും C-യും ആണ്."
-      }
+        "en": "Official Final Key: Option C — Retinol. SCERT Reference: SCERT Std 6 Basic Science Pt.1 — Food for Health (p.18) — “Basic Science Vitamin Deficiency Diseases Vitamin A Night blindness Vitamin B Glossitis (Swollen tongue and tingling of skin on tongue), Mouth Ulcer Vitami…” Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Fat-soluble vitamins are A, D, E, and K (stored in liver/adipose tissue); water-soluble vitamins are B-complex and C.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — റെറ്റിനോൾ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 6 അടിസ്ഥാന ശാസ്ത്രം ഭാഗം 1 — Food for Health (പേജ് 18) — “Basic Science Vitamin Deficiency Diseases Vitamin A Night blindness Vitamin B Glossitis (Swollen tongue and tingling of skin on tongue), Mouth Ulcer Vitami…” പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): കൊഴുപ്പിൽ ലയിക്കുന്ന വിറ്റാമിനുകൾ A, D, E, K എന്നിവയും ജലത്തിൽ ലയിക്കുന്നവ B-കോംപ്ലക്സും C-യും ആണ്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-basicscience-part1-en",
+          "chapter_no": 1,
+          "page_from": 18,
+          "page_to": 18
+        }
+      ],
+      "textbook_match_excerpt": "Basic Science Vitamin Deficiency Diseases Vitamin A Night blindness Vitamin B Glossitis (Swollen tongue and tingling of skin on tongue), Mouth Ulcer Vitamin C Bleeding gum (scurvy) Vitamin D"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q043",
@@ -2086,14 +2203,23 @@
         "general-science-physics",
         "quant-ratio-time-work-distance"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-7112cdfa6d",
       "explanation": {
-        "en": "Official Final Key: Option A — It is equal to time taken by light to travel one year in vacuum. Key Concept (Light, Optics & Everyday Electricity): Concave mirrors form real or magnified erect images and are used in headlights and shaving mirrors.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ശൂന്യതയിലൂടെ ഒരു വർഷം കൊണ്ട്‌ പ്രകാശം സഞ്ചരിക്കുന്ന ദൂരത്തിന്‌ തുല്യമാണിത്‌. പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): കോൺകേവ് ദർപ്പണങ്ങൾ വലുതാക്കിയതോ യഥാർത്ഥമായതോ ആയ പ്രതിബിംബം നൽകുന്നതിനാൽ ഹെഡ്‌ലൈറ്റുകളിലും ഷേവിംഗ് കണ്ണാടികളിലും ഉപയോഗിക്കുന്നു."
-      }
+        "en": "Official Final Key: Option A — It is equal to time taken by light to travel one year in vacuum. NCERT Reference: NCERT Std 11 Geography (Physical Geography) — FUNDAMENTALS OF PHYSICAL GEOGRAPHY (p.24) — “14 FUNDAMENTALS OF PHYSICAL GEOGRAPHY at any point of time. However, with greater evidence becoming available about the expanding universe, scientific comm…” Key Concept (Light, Optics & Everyday Electricity): Concave mirrors form real or magnified erect images and are used in headlights and shaving mirrors.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ശൂന്യതയിലൂടെ ഒരു വർഷം കൊണ്ട്‌ പ്രകാശം സഞ്ചരിക്കുന്ന ദൂരത്തിന്‌ തുല്യമാണിത്‌. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഭൗതിക ഭൂമിശാസ്ത്രം (NCERT +1) — FUNDAMENTALS OF PHYSICAL GEOGRAPHY (പേജ് 24) — “14 FUNDAMENTALS OF PHYSICAL GEOGRAPHY at any point of time. However, with greater evidence becoming available about the expanding universe, scientific comm…” പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): കോൺകേവ് ദർപ്പണങ്ങൾ വലുതാക്കിയതോ യഥാർത്ഥമായതോ ആയ പ്രതിബിംബം നൽകുന്നതിനാൽ ഹെഡ്‌ലൈറ്റുകളിലും ഷേവിംഗ് കണ്ണാടികളിലും ഉപയോഗിക്കുന്നു."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-phys-en",
+          "chapter_no": 2,
+          "page_from": 24,
+          "page_to": 24
+        }
+      ],
+      "textbook_match_excerpt": "14 FUNDAMENTALS OF PHYSICAL GEOGRAPHY at any point of time. However, with greater evidence becoming available about the expanding universe, scientific community at present favours argument o"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q046",
@@ -2129,17 +2255,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 6,
-          "page_from": 15,
-          "page_to": 15
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 5,
+          "page_from": 56,
+          "page_to": 56
         }
       ],
-      "textbook_match_excerpt": "The Changing Earth Volcanoes and Human life Let's discuss how volcanic activities affect human life. Volcanic explosions near human settlements cause loss of lives and destruct properties. T",
+      "textbook_match_excerpt": "Threads of Curiosity A saline drip in hospitals is usually 0.9 % m/v sodium chloride (common salt) in water. That means 0.9 g of salt in 100 mL of solution (Fig. 5.5). 0.9% saline solution i",
       "canonical_group_id": "cg-ea9d3bc99f",
       "explanation": {
-        "en": "Official Final Key: Option C — 10 N. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — The Changing Earth (p.15) — “The Changing Earth Volcanoes and Human life Let's discuss how volcanic activities affect human life. Volcanic explosions near human settlements cause loss …” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 10 N. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — മാറുന്ന ഭൂമി (പേജ് 15) — “The Changing Earth Volcanoes and Human life Let's discuss how volcanic activities affect human life. Volcanic explosions near human settlements cause loss …” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option C — 10 N. NCERT Reference: NCERT Std 9 Science — Think It Over (p.56) — “Threads of Curiosity A saline drip in hospitals is usually 0.9 % m/v sodium chloride (common salt) in water. That means 0.9 g of salt in 100 mL of solution…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 10 N. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 9 ശാസ്ത്രം (NCERT Std 9) — Think It Over (പേജ് 56) — “Threads of Curiosity A saline drip in hospitals is usually 0.9 % m/v sodium chloride (common salt) in water. That means 0.9 g of salt in 100 mL of solution…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       }
     },
     {
@@ -2172,14 +2298,23 @@
         "general-science-physics",
         "malayalam-literature-awards"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-c3f24f7fb8",
       "explanation": {
-        "en": "Official Final Key: Option A — 3000 Kg/m3. Key Concept (Light, Optics & Everyday Electricity): Concave mirrors form real or magnified erect images and are used in headlights and shaving mirrors.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 3000 Kg/m3. പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): കോൺകേവ് ദർപ്പണങ്ങൾ വലുതാക്കിയതോ യഥാർത്ഥമായതോ ആയ പ്രതിബിംബം നൽകുന്നതിനാൽ ഹെഡ്‌ലൈറ്റുകളിലും ഷേവിംഗ് കണ്ണാടികളിലും ഉപയോഗിക്കുന്നു."
-      }
+        "en": "Official Final Key: Option A — 3000 Kg/m3. NCERT Reference: NCERT Std 9 Science — Think It Over (p.178) — “11. Two friends are standing along a steel fence at a distance of 340 m from each other (Fig. 10.23). Gunjan places her ear over the fence and her friend k…” Key Concept (Light, Optics & Everyday Electricity): Concave mirrors form real or magnified erect images and are used in headlights and shaving mirrors.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 3000 Kg/m3. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 9 ശാസ്ത്രം (NCERT Std 9) — Think It Over (പേജ് 178) — “11. Two friends are standing along a steel fence at a distance of 340 m from each other (Fig. 10.23). Gunjan places her ear over the fence and her friend k…” പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): കോൺകേവ് ദർപ്പണങ്ങൾ വലുതാക്കിയതോ യഥാർത്ഥമായതോ ആയ പ്രതിബിംബം നൽകുന്നതിനാൽ ഹെഡ്‌ലൈറ്റുകളിലും ഷേവിംഗ് കണ്ണാടികളിലും ഉപയോഗിക്കുന്നു."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 10,
+          "page_from": 178,
+          "page_to": 178
+        }
+      ],
+      "textbook_match_excerpt": "11. Two friends are standing along a steel fence at a distance of 340 m from each other (Fig. 10.23). Gunjan places her ear over the fence and her friend knocks the fence with a metal object"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q048",
@@ -2215,14 +2350,23 @@
         "science-tech-space-atomic-defence",
         "indian-geography-rivers-climate"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-e67627da84",
       "explanation": {
-        "en": "Official Final Key: Option C — Vyommitra. Key Concept (ISRO Space Missions, Atomic Energy & Defence Technology): Vikram Sarabhai is the Father of the Indian Space Programme; Homi J. Bhabha pioneered India's Atomic Energy programme.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — വ്വോമമിത്ര. പ്രധാന ആശയം (ഇന്ത്യൻ ബഹിരാകാശ ദൗത്യങ്ങൾ (ISRO), ആണവോർജ്ജം, പ്രതിരോധ സാങ്കേതികവിദ്യ): ഇന്ത്യൻ ബഹിരാകാശ പദ്ധതിയുടെ പിതാവ് വിക്രം സാരാഭായിയും ആണവോർജ്ജ പദ്ധതിയുടെ പിതാവ് ഹോമി ജെ. ഭാഭയുമാണ്."
-      }
+        "en": "Official Final Key: Option C — Vyommitra. SCERT Reference: SCERT Std 12 Biology Pt.1 — Unit 4: Biology (pp. 142–188) (p.142) — “BIOLOGY SUMMARY The origin of life on earth can be understood only against the background of origin of universe especially earth. Most scientists believe c…” Key Concept (ISRO Space Missions, Atomic Energy & Defence Technology): Vikram Sarabhai is the Father of the Indian Space Programme; Homi J. Bhabha pioneered India's Atomic Energy programme.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — വ്വോമമിത്ര. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 4: ജീവശാസ്ത്രം (പേജ് 142–188) (പേജ് 142) — “BIOLOGY SUMMARY The origin of life on earth can be understood only against the background of origin of universe especially earth. Most scientists believe c…” പ്രധാന ആശയം (ഇന്ത്യൻ ബഹിരാകാശ ദൗത്യങ്ങൾ (ISRO), ആണവോർജ്ജം, പ്രതിരോധ സാങ്കേതികവിദ്യ): ഇന്ത്യൻ ബഹിരാകാശ പദ്ധതിയുടെ പിതാവ് വിക്രം സാരാഭായിയും ആണവോർജ്ജ പദ്ധതിയുടെ പിതാവ് ഹോമി ജെ. ഭാഭയുമാണ്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 4,
+          "page_from": 142,
+          "page_to": 142
+        }
+      ],
+      "textbook_match_excerpt": "BIOLOGY SUMMARY The origin of life on earth can be understood only against the background of origin of universe especially earth. Most scientists believe chemical evolution, i.e., formation "
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q049",
@@ -2258,14 +2402,23 @@
         "general-science-physics",
         "quant-mensuration-shortcuts"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-80082ba6ea",
       "explanation": {
-        "en": "Official Final Key: Option D — P ∝ 1 / V (at constant temperature). Key Concept (Light, Optics & Everyday Electricity): Ohm's law states V = I x R at constant temperature; SI unit of resistance is ohm.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Pe«1/V ഡ്ഥിരമായ താപനിലയിൽ). പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): സ്ഥിരമായ താപനിലയിൽ V = I x R എന്നതാണ് ഓം നിയമം; പ്രതിരോധത്തിന്റെ SI യൂണിറ്റ് ഓം ആണ്."
-      }
+        "en": "Official Final Key: Option D — P ∝ 1 / V (at constant temperature). SCERT Reference: SCERT Std 11 Chemistry Pt.1 — Unit 4: Chemistry (pp. 130–172) (p.141) — “STATES OF MATTER 141 Figure 5.5 shows two conventional ways of graphically presenting Boyle’s law. Fig. 5.5 (a) is the graph of equation (5.3) at different…” Key Concept (Light, Optics & Everyday Electricity): Ohm's law states V = I x R at constant temperature; SI unit of resistance is ohm.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Pe«1/V ഡ്ഥിരമായ താപനിലയിൽ). SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 രസതന്ത്രം ഭാഗം 1 — യൂണിറ്റ് 4: രസതന്ത്രം (പേജ് 130–172) (പേജ് 141) — “STATES OF MATTER 141 Figure 5.5 shows two conventional ways of graphically presenting Boyle’s law. Fig. 5.5 (a) is the graph of equation (5.3) at different…” പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): സ്ഥിരമായ താപനിലയിൽ V = I x R എന്നതാണ് ഓം നിയമം; പ്രതിരോധത്തിന്റെ SI യൂണിറ്റ് ഓം ആണ്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 4,
+          "page_from": 141,
+          "page_to": 141
+        }
+      ],
+      "textbook_match_excerpt": "STATES OF MATTER 141 Figure 5.5 shows two conventional ways of graphically presenting Boyle’s law. Fig. 5.5 (a) is the graph of equation (5.3) at different temperatures. The value of k1 for "
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q050",
@@ -2721,14 +2874,23 @@
       "topic_ids": [
         "science-tech-ict-biotech"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-ea054a4b9b",
       "explanation": {
-        "en": "Official Final Key: Option C — RAM. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — റാം. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option C — RAM. SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Computer System Organisation (p.59) — “Chapter 3 : Computer System Organisation Cache memory temporarily stores frequently accessed data, instructions, and intermediate results so that the CPU c…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — റാം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Computer System Organisation (പേജ് 59) — “Chapter 3 : Computer System Organisation Cache memory temporarily stores frequently accessed data, instructions, and intermediate results so that the CPU c…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 3,
+          "page_from": 59,
+          "page_to": 59
+        }
+      ],
+      "textbook_match_excerpt": "Chapter 3 : Computer System Organisation Cache memory temporarily stores frequently accessed data, instructions, and intermediate results so that the CPU can access them quickly. When the pr"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q061",
@@ -2763,14 +2925,23 @@
       "topic_ids": [
         "science-tech-ict-biotech"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-115ef95b50",
       "explanation": {
-        "en": "Official Final Key: Option B — Router. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — റൂട്ടർ. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option B — Router. SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Computer System Organisation (p.56) — “Computer Science - XI HDMI (High-Definition Multimedia Interface) Port: These are used to connect monitors, televisions, and projectors. It transmits both …” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — റൂട്ടർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Computer System Organisation (പേജ് 56) — “Computer Science - XI HDMI (High-Definition Multimedia Interface) Port: These are used to connect monitors, televisions, and projectors. It transmits both …” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 3,
+          "page_from": 56,
+          "page_to": 56
+        }
+      ],
+      "textbook_match_excerpt": "Computer Science - XI HDMI (High-Definition Multimedia Interface) Port: These are used to connect monitors, televisions, and projectors. It transmits both high-quality video and audio signal"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q062",
@@ -2805,14 +2976,23 @@
       "topic_ids": [
         "science-tech-ict-biotech"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-de2073fd57",
       "explanation": {
-        "en": "Official Final Key: Option C — Operating System. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ഓപ്പറേറ്റിംഗ്‌ സിസ്റ്റം. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option C — Operating System. SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Computer System Organisation (p.64) — “Computer Science - XI 3.3.1 System Software System software is a set of programs which aids in the execution of a normal user's computational requirements.…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ഓപ്പറേറ്റിംഗ്‌ സിസ്റ്റം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Computer System Organisation (പേജ് 64) — “Computer Science - XI 3.3.1 System Software System software is a set of programs which aids in the execution of a normal user's computational requirements.…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 3,
+          "page_from": 64,
+          "page_to": 64
+        }
+      ],
+      "textbook_match_excerpt": "Computer Science - XI 3.3.1 System Software System software is a set of programs which aids in the execution of a normal user's computational requirements. The following are some of the majo"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q063",
@@ -2852,17 +3032,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 4,
-          "page_from": 70,
-          "page_to": 70
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 3,
+          "page_from": 67,
+          "page_to": 67
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I The following are some other important expeditions during this period. Explorers Expeditions Pedro Álvares Cabral Brazil Ferdinand Magellan First to circumnavig",
+      "textbook_match_excerpt": "Chapter 3 : Computer System Organisation memory (RAM), copies the program's machine instructions and data from the executable file on the disk and loads them into the allocated memory. Final",
       "canonical_group_id": "cg-51a4a2fce7",
       "explanation": {
-        "en": "Official Final Key: Option C — Artificial Intelligence and Machine Learning. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Wealth and the World (p.70) — “Standard - X Social Science I The following are some other important expeditions during this period. Explorers Expeditions Pedro Álvares Cabral Brazil Ferd…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Cyber Law: The Information Technology Act, 2000 (amended 2008) is India's primary cyber law; CERT-In is the national cybersecurity nodal agency; Section 66A was struck down by the Supreme Court in Shreya Singhal v. Union of India (2015).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ്‌, മെഷീൻ ലേണിംഗ്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — സമ്പത്തും ലോകവും (പേജ് 70) — “Standard - X Social Science I The following are some other important expeditions during this period. Explorers Expeditions Pedro Álvares Cabral Brazil Ferd…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): സൈബർ നിയമം: 2000-ലെ ഐ.ടി. ആക്ട് ആണ് ഇന്ത്യയിലെ പ്രധാന സൈബർ നിയമം; CERT-In ദേശീയ സൈബർ സുരക്ഷാ ഏജൻസിയാണ്; ശ്രേയ സിംഗാൾ കേസിൽ (2015) സുപ്രീം കോടതി സെക്ഷൻ 66A റദ്ദാക്കി."
+        "en": "Official Final Key: Option C — Artificial Intelligence and Machine Learning. SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Computer System Organisation (p.67) — “Chapter 3 : Computer System Organisation memory (RAM), copies the program's machine instructions and data from the executable file on the disk and loads th…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Cyber Law: The Information Technology Act, 2000 (amended 2008) is India's primary cyber law; CERT-In is the national cybersecurity nodal agency; Section 66A was struck down by the Supreme Court in Shreya Singhal v. Union of India (2015).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ്‌, മെഷീൻ ലേണിംഗ്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Computer System Organisation (പേജ് 67) — “Chapter 3 : Computer System Organisation memory (RAM), copies the program's machine instructions and data from the executable file on the disk and loads th…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): സൈബർ നിയമം: 2000-ലെ ഐ.ടി. ആക്ട് ആണ് ഇന്ത്യയിലെ പ്രധാന സൈബർ നിയമം; CERT-In ദേശീയ സൈബർ സുരക്ഷാ ഏജൻസിയാണ്; ശ്രേയ സിംഗാൾ കേസിൽ (2015) സുപ്രീം കോടതി സെക്ഷൻ 66A റദ്ദാക്കി."
       }
     },
     {
@@ -2898,14 +3078,23 @@
       "topic_ids": [
         "science-tech-ict-biotech"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-9b6e43a66c",
       "explanation": {
-        "en": "Official Final Key: Option C — Protect personal digital data and privacy rights. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Cyber Law: The Information Technology Act, 2000 (amended 2008) is India's primary cyber law; CERT-In is the national cybersecurity nodal agency; Section 66A was struck down by the Supreme Court in Shreya Singhal v. Union of India (2015).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — വ്യക്തിഗത ഡിജിറ്റൽ ഡാറ്റയും സ്വകാര്യ അവകാശങ്ങളും സംരക്ഷിക്കുക. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): സൈബർ നിയമം: 2000-ലെ ഐ.ടി. ആക്ട് ആണ് ഇന്ത്യയിലെ പ്രധാന സൈബർ നിയമം; CERT-In ദേശീയ സൈബർ സുരക്ഷാ ഏജൻസിയാണ്; ശ്രേയ സിംഗാൾ കേസിൽ (2015) സുപ്രീം കോടതി സെക്ഷൻ 66A റദ്ദാക്കി."
-      }
+        "en": "Official Final Key: Option C — Protect personal digital data and privacy rights. SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Computers and Society (p.258) — “Computer Science - XI made in Aranmula can be called ‘Aranmula Kannadi,’ protecting the craft from imitation and preserving this cultural heritage. Protect…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Cyber Law: The Information Technology Act, 2000 (amended 2008) is India's primary cyber law; CERT-In is the national cybersecurity nodal agency; Section 66A was struck down by the Supreme Court in Shreya Singhal v. Union of India (2015).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — വ്യക്തിഗത ഡിജിറ്റൽ ഡാറ്റയും സ്വകാര്യ അവകാശങ്ങളും സംരക്ഷിക്കുക. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Computers and Society (പേജ് 258) — “Computer Science - XI made in Aranmula can be called ‘Aranmula Kannadi,’ protecting the craft from imitation and preserving this cultural heritage. Protect…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): സൈബർ നിയമം: 2000-ലെ ഐ.ടി. ആക്ട് ആണ് ഇന്ത്യയിലെ പ്രധാന സൈബർ നിയമം; CERT-In ദേശീയ സൈബർ സുരക്ഷാ ഏജൻസിയാണ്; ശ്രേയ സിംഗാൾ കേസിൽ (2015) സുപ്രീം കോടതി സെക്ഷൻ 66A റദ്ദാക്കി."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 13,
+          "page_from": 258,
+          "page_to": 258
+        }
+      ],
+      "textbook_match_excerpt": "Computer Science - XI made in Aranmula can be called ‘Aranmula Kannadi,’ protecting the craft from imitation and preserving this cultural heritage. Protection lasts indefinitely if renewed, "
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q065",
@@ -2937,14 +3126,23 @@
         "constitution-key-acts-rti-rights-cyber",
         "quant-ratio-time-work-distance"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-0c6182f5e6",
       "explanation": {
-        "en": "Official Final Key: Option C — All the above ((I), (II), (III) & (IV)). Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — All the above ((I), (II), (III) & (IV)). പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
-      }
+        "en": "Official Final Key: Option C — All the above ((I), (II), (III) & (IV)). SCERT Reference: SCERT Std 12 Computer Science Pt.1 — Unit 2: Computer Science (pp. 39–76) (p.51) — “2. Concepts of Object Oriented Programming protected are visible to its derived class also (explained in Section 2.2.6) , but not outside the class. In Stu…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — All the above ((I), (II), (III) & (IV)). SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — യൂണിറ്റ് 2: കമ്പ്യൂട്ടർ സയൻസ് (പേജ് 39–76) (പേജ് 51) — “2. Concepts of Object Oriented Programming protected are visible to its derived class also (explained in Section 2.2.6) , but not outside the class. In Stu…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 2,
+          "page_from": 51,
+          "page_to": 51
+        }
+      ],
+      "textbook_match_excerpt": "2. Concepts of Object Oriented Programming protected are visible to its derived class also (explained in Section 2.2.6) , but not outside the class. In Student class of our school software, "
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q066",
@@ -3027,17 +3225,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 61,
-          "page_to": 61
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 6,
+          "page_from": 173,
+          "page_to": 173
         }
       ],
-      "textbook_match_excerpt": "Democracy An Indian Experience Teacher, What are the ill effects of using drugs? Drugs are a great threat to the society. Short-term effects of drugs include visual and hearing impairment, l",
+      "textbook_match_excerpt": "Satyagraha PLUS ONE Rules for Satyagrahi Satyagraha is basically a way of life that guides the political activism methods used by Satyagrahis. On a personal level, it involves committing to ",
       "canonical_group_id": "cg-3b15df194f",
       "explanation": {
-        "en": "Official Final Key: Option A — Imprisonment of either description for a term which shall not be less than one year, but which may extend to five years, and shall also be liable to fine.. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.61) — “Democracy An Indian Experience Teacher, What are the ill effects of using drugs? Drugs are a great threat to the society. Short-term effects of drugs inclu…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ഒരു വർഷത്തിൽ കുറയാത്തതും എന്നാൽ അഞ്ച്‌ വർഷം വരെ നീളാവുന്നതുമായ ഏതെങ്കിലും തരത്തിലുള്ള തടവും ഒപ്പം പിഴയും. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 61) — “Democracy An Indian Experience Teacher, What are the ill effects of using drugs? Drugs are a great threat to the society. Short-term effects of drugs inclu…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option A — Imprisonment of either description for a term which shall not be less than one year, but which may extend to five years, and shall also be liable to fine.. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 6: Gandhian Studies (pp. 156–186) (p.173) — “Satyagraha PLUS ONE Rules for Satyagrahi Satyagraha is basically a way of life that guides the political activism methods used by Satyagrahis. On a persona…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ഒരു വർഷത്തിൽ കുറയാത്തതും എന്നാൽ അഞ്ച്‌ വർഷം വരെ നീളാവുന്നതുമായ ഏതെങ്കിലും തരത്തിലുള്ള തടവും ഒപ്പം പിഴയും. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 6: ഗാന്ധിയൻ പഠനം (പേജ് 156–186) (പേജ് 173) — “Satyagraha PLUS ONE Rules for Satyagrahi Satyagraha is basically a way of life that guides the political activism methods used by Satyagrahis. On a persona…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
       }
     },
     {
@@ -3078,17 +3276,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 70,
-          "page_to": 70
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 6,
+          "page_from": 142,
+          "page_to": 142
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I Tensions in Centre-State Relations ence d r e h d a n on ofhnoould be checke i t c a s ’ r o Govetrinme schedule s to the e y f i t a r shoutlhde legislatuhrin ",
+      "textbook_match_excerpt": "Indian Constitution at Work But I think, finally the Council of Ministers would have greater say in appointing judges. Or is it that the judiciary is a selfappointing body? 128 The other Jud",
       "canonical_group_id": "cg-c2fca81831",
       "explanation": {
-        "en": "Official Final Key: Option A — Within a period of one year from the date of taking cognizance of the offence. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.70) — “Standard - X Social Science I Tensions in Centre-State Relations ence d r e h d a n on ofhnoould be checke i t c a s ’ r o Govetrinme schedule s to the e y…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Public Information Officer (PIO) must reply within 30 days (48 hours if life or liberty is involved).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — കുറ്റകൃത്യം കോടതിയുടെ പരിഗണനയിൽ വരുന്ന തീയതി മുതൽ ഒരു വർഷത്തിനുള്ളിൽ.. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 70) — “Standard - X Social Science I Tensions in Centre-State Relations ence d r e h d a n on ofhnoould be checke i t c a s ’ r o Govetrinme schedule s to the e y…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): പബ്ലിക് ഇൻഫർമേഷൻ ഓഫീസർ (PIO) 30 ദിവസത്തിനുള്ളിലും ജീവനും സ്വാതന്ത്ര്യവും സംബന്ധിച്ചവ 48 മണിക്കൂറിനുള്ളിലും മറുപടി നൽകണം."
+        "en": "Official Final Key: Option A — Within a period of one year from the date of taking cognizance of the offence. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.142) — “Indian Constitution at Work But I think, finally the Council of Ministers would have greater say in appointing judges. Or is it that the judiciary is a sel…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Public Information Officer (PIO) must reply within 30 days (48 hours if life or liberty is involved).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — കുറ്റകൃത്യം കോടതിയുടെ പരിഗണനയിൽ വരുന്ന തീയതി മുതൽ ഒരു വർഷത്തിനുള്ളിൽ.. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 142) — “Indian Constitution at Work But I think, finally the Council of Ministers would have greater say in appointing judges. Or is it that the judiciary is a sel…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): പബ്ലിക് ഇൻഫർമേഷൻ ഓഫീസർ (PIO) 30 ദിവസത്തിനുള്ളിലും ജീവനും സ്വാതന്ത്ര്യവും സംബന്ധിച്ചവ 48 മണിക്കൂറിനുള്ളിലും മറുപടി നൽകണം."
       }
     },
     {
@@ -3130,17 +3328,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 56,
-          "page_to": 56
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 6,
+          "page_from": 145,
+          "page_to": 145
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I A State of internal emergency was declared in the country on June 25, 1975. Violations of democratic rights such as freezing of fundamental rights and denial of",
+      "textbook_match_excerpt": "Chapter 6: Judiciary Jurisdiction of Supreme Court The Supreme Court of India is one of the very powerful courts anywhere in the world. However, it functions within the limitations imposed b",
       "canonical_group_id": "cg-cf26273bbe",
       "explanation": {
-        "en": "Official Final Key: Option A — Vishakha v. State of Rajasthan. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.56) — “Standard - X Social Science I A State of internal emergency was declared in the country on June 25, 1975. Violations of democratic rights such as freezing …” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The Supreme Court (Art 124) is the highest appellate court and guardian of the Constitution; High Courts (Art 214) issue writs under Art 226 with wider jurisdiction than Art 32.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — വിശാഖ v. രാജസ്ഥാൻ സംസ്ഥാനം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 56) — “Standard - X Social Science I A State of internal emergency was declared in the country on June 25, 1975. Violations of democratic rights such as freezing …” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി (ആർട്ടിക്കിൾ 124) പരമോന്നത നീതിപീഠമാണ്; ഹൈക്കോടതികൾക്ക് ആർട്ടിക്കിൾ 226 പ്രകാരം വിപുലമായ റിട്ട് അധികാരമുണ്ട്."
+        "en": "Official Final Key: Option A — Vishakha v. State of Rajasthan. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.145) — “Chapter 6: Judiciary Jurisdiction of Supreme Court The Supreme Court of India is one of the very powerful courts anywhere in the world. However, it functio…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The Supreme Court (Art 124) is the highest appellate court and guardian of the Constitution; High Courts (Art 214) issue writs under Art 226 with wider jurisdiction than Art 32.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — വിശാഖ v. രാജസ്ഥാൻ സംസ്ഥാനം. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 145) — “Chapter 6: Judiciary Jurisdiction of Supreme Court The Supreme Court of India is one of the very powerful courts anywhere in the world. However, it functio…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി (ആർട്ടിക്കിൾ 124) പരമോന്നത നീതിപീഠമാണ്; ഹൈക്കോടതികൾക്ക് ആർട്ടിക്കിൾ 226 പ്രകാരം വിപുലമായ റിട്ട് അധികാരമുണ്ട്."
       }
     },
     {
@@ -3176,15 +3374,24 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was A).",
       "canonical_group_id": "cg-016e5010b3",
       "explanation": {
-        "en": "Cancelled in final KPSC key (provisional Series A was A). Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: A); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
-      }
+        "en": "Cancelled in final KPSC key (provisional Series A was A). NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Chapter 3: Election and Representation (p.83) — “Chapter 3: Election and Representation Commissioner and the other Commissioners about who had how much power. The matter had to be settled by the Supreme C…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: A); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Chapter 3: Election and Representation (പേജ് 83) — “Chapter 3: Election and Representation Commissioner and the other Commissioners about who had how much power. The matter had to be settled by the Supreme C…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 3,
+          "page_from": 83,
+          "page_to": 83
+        }
+      ],
+      "textbook_match_excerpt": "Chapter 3: Election and Representation Commissioner and the other Commissioners about who had how much power. The matter had to be settled by the Supreme Court. Now there is a general consen"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q071",
@@ -3317,14 +3524,23 @@
       "topic_ids": [
         "quant-percentage-profit-interest"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-3c6a471b1f",
       "explanation": {
-        "en": "Official Final Key: Option A — Rs. 2,860. Key Concept (Percentage, Profit & Loss, Simple and Compound Interest): Selling two articles at the same SP with equal +x% profit and -x% loss always gives a net loss of (x/10)^2%.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 2,860 രൂപ. പ്രധാന ആശയം (ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും): ഒരേ വിലയ്ക്ക് വിറ്റ രണ്ട് സാധനങ്ങളിൽ ഒന്നിൽ x% ലാഭവും മറ്റൊന്നിൽ x% നഷ്ടവും വന്നാൽ ആകെ നഷ്ടം (x/10)^2% ആയിരിക്കും."
-      }
+        "en": "Official Final Key: Option A — Rs. 2,860. NCERT Reference: NCERT Std 10 Economics (Economic Development) — NOTES FOR THE TEACHER (p.58) — “Variety of Credit Arrangements Example of a Village Rohit and Ranjan had finished reading about the terms of credit in class. They were eager to know the v…” Key Concept (Percentage, Profit & Loss, Simple and Compound Interest): Selling two articles at the same SP with equal +x% profit and -x% loss always gives a net loss of (x/10)^2%.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 2,860 രൂപ. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 സാമ്പത്തികശാസ്ത്രം (NCERT Std 10) — NOTES FOR THE TEACHER (പേജ് 58) — “Variety of Credit Arrangements Example of a Village Rohit and Ranjan had finished reading about the terms of credit in class. They were eager to know the v…” പ്രധാന ആശയം (ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും): ഒരേ വിലയ്ക്ക് വിറ്റ രണ്ട് സാധനങ്ങളിൽ ഒന്നിൽ x% ലാഭവും മറ്റൊന്നിൽ x% നഷ്ടവും വന്നാൽ ആകെ നഷ്ടം (x/10)^2% ആയിരിക്കും."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-economics-en",
+          "chapter_no": 3,
+          "page_from": 58,
+          "page_to": 58
+        }
+      ],
+      "textbook_match_excerpt": "Variety of Credit Arrangements Example of a Village Rohit and Ranjan had finished reading about the terms of credit in class. They were eager to know the various credit arrangements that exi"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q074",
@@ -3355,14 +3571,23 @@
       "topic_ids": [
         "quant-percentage-profit-interest"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-6ae034b870",
       "explanation": {
-        "en": "Official Final Key: Option D — 2. Key Concept (Percentage, Profit & Loss, Simple and Compound Interest): Simple Interest SI = (P x R x T) / 100; Compound Amount A = P(1 + R/100)^n.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 2. പ്രധാന ആശയം (ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും): സാധാരണ പലിശ SI = (PNR)/100; കൂട്ടുപലിശ തുക A = P(1 + R/100)^n."
-      }
+        "en": "Official Final Key: Option D — 2. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — RURAL (p.93) — “activities such as food processing. Enabling them better and more affordable access to healthcare, sanitation facilities at workplaces and homes and educat…” Key Concept (Percentage, Profit & Loss, Simple and Compound Interest): Simple Interest SI = (P x R x T) / 100; Compound Amount A = P(1 + R/100)^n.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 2. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — RURAL (പേജ് 93) — “activities such as food processing. Enabling them better and more affordable access to healthcare, sanitation facilities at workplaces and homes and educat…” പ്രധാന ആശയം (ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും): സാധാരണ പലിശ SI = (PNR)/100; കൂട്ടുപലിശ തുക A = P(1 + R/100)^n."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 5,
+          "page_from": 93,
+          "page_to": 93
+        }
+      ],
+      "textbook_match_excerpt": "activities such as food processing. Enabling them better and more affordable access to healthcare, sanitation facilities at workplaces and homes and education for all would also need to be g"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q075",
@@ -3398,17 +3623,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 9,
-          "page_from": 79,
-          "page_to": 79
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 2,
+          "page_from": 62,
+          "page_to": 62
         }
       ],
-      "textbook_match_excerpt": "Know the Indian Social System Similarly, each social institution has various parts and distinct functions of its own. They are interrelated and complementary. Think about a financial institu",
+      "textbook_match_excerpt": "The Story of My Experiments with Truth Gandhi’s autobiography, The Story of My Experiments with Truth, completed in Gujarati in 1925, marks 100 years and remains a classic work. It reflects ",
       "canonical_group_id": "cg-fe505e6c1b",
       "explanation": {
-        "en": "Official Final Key: Option C — 26. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Know the Indian Social System (p.79) — “Know the Indian Social System Similarly, each social institution has various parts and distinct functions of its own. They are interrelated and complementa…” Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): If A finishes a work in x days and B in y days, together they finish in (xy) / (x + y) days.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 26. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ഇന്ത്യൻ സാമൂഹിക വ്യവസ്ഥയെ അറിയുക (പേജ് 79) — “Know the Indian Social System Similarly, each social institution has various parts and distinct functions of its own. They are interrelated and complementa…” പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): A ഒരു ജോലി x ദിവസത്തിലും B y ദിവസത്തിലും പൂർത്തിയാക്കിയാൽ ഇരുവരും ചേർന്ന് (xy)/(x+y) ദിവസം കൊണ്ട് പൂർത്തിയാക്കും."
+        "en": "Official Final Key: Option C — 26. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 2: Gandhian Studies (pp. 32–62) (p.62) — “The Story of My Experiments with Truth Gandhi’s autobiography, The Story of My Experiments with Truth, completed in Gujarati in 1925, marks 100 years and r…” Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): If A finishes a work in x days and B in y days, together they finish in (xy) / (x + y) days.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 26. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 2: ഗാന്ധിയൻ പഠനം (പേജ് 32–62) (പേജ് 62) — “The Story of My Experiments with Truth Gandhi’s autobiography, The Story of My Experiments with Truth, completed in Gujarati in 1925, marks 100 years and r…” പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): A ഒരു ജോലി x ദിവസത്തിലും B y ദിവസത്തിലും പൂർത്തിയാക്കിയാൽ ഇരുവരും ചേർന്ന് (xy)/(x+y) ദിവസം കൊണ്ട് പൂർത്തിയാക്കും."
       }
     },
     {
@@ -3441,14 +3666,23 @@
       "topic_ids": [
         "quant-ratio-time-work-distance"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-4895d92a32",
       "explanation": {
-        "en": "Official Final Key: Option D — (18, 42). Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): If A finishes a work in x days and B in y days, together they finish in (xy) / (x + y) days.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — (18, 42). പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): A ഒരു ജോലി x ദിവസത്തിലും B y ദിവസത്തിലും പൂർത്തിയാക്കിയാൽ ഇരുവരും ചേർന്ന് (xy)/(x+y) ദിവസം കൊണ്ട് പൂർത്തിയാക്കും."
-      }
+        "en": "Official Final Key: Option D — (18, 42). SCERT Reference: SCERT Std 11 Chemistry Pt.1 — Unit 1: Chemistry (pp. 1–43) (p.20) — “20 CHEMISTRY available from the balanced chemical equation of a given reaction. Let us consider the combustion of methane. A balanced equation for this rea…” Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): If A finishes a work in x days and B in y days, together they finish in (xy) / (x + y) days.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — (18, 42). SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 രസതന്ത്രം ഭാഗം 1 — യൂണിറ്റ് 1: രസതന്ത്രം (പേജ് 1–43) (പേജ് 20) — “20 CHEMISTRY available from the balanced chemical equation of a given reaction. Let us consider the combustion of methane. A balanced equation for this rea…” പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): A ഒരു ജോലി x ദിവസത്തിലും B y ദിവസത്തിലും പൂർത്തിയാക്കിയാൽ ഇരുവരും ചേർന്ന് (xy)/(x+y) ദിവസം കൊണ്ട് പൂർത്തിയാക്കും."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 1,
+          "page_from": 20,
+          "page_to": 20
+        }
+      ],
+      "textbook_match_excerpt": "20 CHEMISTRY available from the balanced chemical equation of a given reaction. Let us consider the combustion of methane. A balanced equation for this reaction is as given below: CH4 (g) + "
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q077",
@@ -3527,17 +3761,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part1-en",
-          "chapter_no": 1,
-          "page_from": 27,
-          "page_to": 27
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 12,
+          "page_from": 207,
+          "page_to": 207
         }
       ],
-      "textbook_match_excerpt": "Weather and Climate Compare the tropical cyclones with temperate cyclones and prepare a note. Anticyclones Anticyclones are high pressure system from which winds whirl outwards. Generally an",
+      "textbook_match_excerpt": "We know that the magnetic field produced by a current-carrying wire at a given point depends directly on the current passing through it. Therefore, if there is a circular coil having n turns",
       "canonical_group_id": "cg-cae3932d4b",
       "explanation": {
-        "en": "Official Final Key: Option A — South. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Weather and Climate (p.27) — “Weather and Climate Compare the tropical cyclones with temperate cyclones and prepare a note. Anticyclones Anticyclones are high pressure system from which…” Key Concept (Mental Ability: Coding-Decoding, Blood Relations & Direction Sense): Right turn = +90 degrees clockwise; Left turn = -90 degrees anticlockwise (cancel equal L+R pairs before solving).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — തെക്ക്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ദിനാന്തരീക്ഷസ്ഥിതിയും കാലാവസ്ഥയും (പേജ് 27) — “Weather and Climate Compare the tropical cyclones with temperate cyclones and prepare a note. Anticyclones Anticyclones are high pressure system from which…” പ്രധാന ആശയം (മാനസിക ശേഷി: കോഡിംഗ്-ഡീകോഡിംഗ്, രക്തബന്ധങ്ങൾ, ദിശാനിർണ്ണയം): വലത്തോട്ട് തിരിയുന്നത് 90° ഘടികാരദിശയിലും ഇടത്തോട്ട് തിരിയുന്നത് എതിർദിശയിലുമാണ്; തുല്യമായ ഇടത്-വലത് തിരിവുകൾ വെട്ടിക്കളയാം."
+        "en": "Official Final Key: Option A — South. NCERT Reference: NCERT Std 10 Science — Magnetic Effects of (p.207) — “We know that the magnetic field produced by a current-carrying wire at a given point depends directly on the current passing through it. Therefore, if ther…” Key Concept (Mental Ability: Coding-Decoding, Blood Relations & Direction Sense): Right turn = +90 degrees clockwise; Left turn = -90 degrees anticlockwise (cancel equal L+R pairs before solving).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — തെക്ക്‌. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ശാസ്ത്രം (NCERT Std 10) — Magnetic Effects of (പേജ് 207) — “We know that the magnetic field produced by a current-carrying wire at a given point depends directly on the current passing through it. Therefore, if ther…” പ്രധാന ആശയം (മാനസിക ശേഷി: കോഡിംഗ്-ഡീകോഡിംഗ്, രക്തബന്ധങ്ങൾ, ദിശാനിർണ്ണയം): വലത്തോട്ട് തിരിയുന്നത് 90° ഘടികാരദിശയിലും ഇടത്തോട്ട് തിരിയുന്നത് എതിർദിശയിലുമാണ്; തുല്യമായ ഇടത്-വലത് തിരിവുകൾ വെട്ടിക്കളയാം."
       }
     },
     {
@@ -3616,17 +3850,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part1-en",
-          "chapter_no": 4,
-          "page_from": 104,
-          "page_to": 104
+          "textbook_id": "scert-kl-std10-physics-part2-ml",
+          "chapter_no": 1,
+          "page_from": 13,
+          "page_to": 13
         }
       ],
-      "textbook_match_excerpt": "Social Science II store the value of savings and assets, and lend and borrow money. What were the transactions of goods and services using money in your household in the past month? Prepare ",
+      "textbook_match_excerpt": "8 വൈദ്യുതോർജം : ഉപഭോഗവും സംരക്ഷണവും കുറന്റ്‌ ഇരട്ടിയാക്കിയപ്പോൾ ചാലകത്തിൽ ഉൽപാദിപ്പിക്കുന്ന താപം 4 മടങ്ങ്‌ ആയല്ലോ. അങ്ങനെയെങ്കിൽ കറന്റ്‌ പകുതിയായി കുറഞ്ഞാൽ ഉൽപാദിപ്പി ക്കുന്ന താപമോ? (പകുതിയാ",
       "canonical_group_id": "cg-06c9670488",
       "explanation": {
-        "en": "Official Final Key: Option D — 12. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Consumer: Rights and Protection (p.104) — “Social Science II store the value of savings and assets, and lend and borrow money. What were the transactions of goods and services using money in your ho…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 12. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഉപഭോക്താവ്: അവകാശങ്ങളും സംരക്ഷണവും (പേജ് 104) — “Social Science II store the value of savings and assets, and lend and borrow money. What were the transactions of goods and services using money in your ho…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option D — 12. SCERT Reference: SCERT Std 10 Physics Pt.2 — Electric Energy: Consumption and Conservation (p.13) — “8 വൈദ്യുതോർജം : ഉപഭോഗവും സംരക്ഷണവും കുറന്റ്‌ ഇരട്ടിയാക്കിയപ്പോൾ ചാലകത്തിൽ ഉൽപാദിപ്പിക്കുന്ന താപം 4 മടങ്ങ്‌ ആയല്ലോ. അങ്ങനെയെങ്കിൽ കറന്റ്‌ പകുതിയായി കുറഞ്ഞാൽ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 12. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഭൗതികശാസ്ത്രം ഭാഗം 2 — വൈദ്യുതോർജ്ജം: ഉപഭോഗവും സംരക്ഷണവും (പേജ് 13) — “8 വൈദ്യുതോർജം : ഉപഭോഗവും സംരക്ഷണവും കുറന്റ്‌ ഇരട്ടിയാക്കിയപ്പോൾ ചാലകത്തിൽ ഉൽപാദിപ്പിക്കുന്ന താപം 4 മടങ്ങ്‌ ആയല്ലോ. അങ്ങനെയെങ്കിൽ കറന്റ്‌ പകുതിയായി കുറഞ്ഞാൽ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       }
     },
     {
@@ -3658,14 +3892,23 @@
         "english-grammar-tenses-voice",
         "english-vocabulary-idioms-comprehension"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-ceab3fe604",
       "explanation": {
-        "en": "Official Final Key: Option B — give up. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — give up. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
-      }
+        "en": "Official Final Key: Option B — give up. NCERT Reference: NCERT Std 10 Polity (Democratic Politics II) — Overview (p.41) — “1. Locate the following States on a blank outline political map of India: Manipur, Sikkim, Chhattisgarh and Goa. 2. Identify and shade three federal countr…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — give up. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ജനാധിപത്യ രാഷ്ട്രീയം (NCERT Std 10) — Overview (പേജ് 41) — “1. Locate the following States on a blank outline political map of India: Manipur, Sikkim, Chhattisgarh and Goa. 2. Identify and shade three federal countr…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-polity-en",
+          "chapter_no": 2,
+          "page_from": 41,
+          "page_to": 41
+        }
+      ],
+      "textbook_match_excerpt": "1. Locate the following States on a blank outline political map of India: Manipur, Sikkim, Chhattisgarh and Goa. 2. Identify and shade three federal countries (other than India) on a blank o"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q082",
@@ -3695,14 +3938,23 @@
       "topic_ids": [
         "english-vocabulary-idioms-comprehension"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-eeab144ae2",
       "explanation": {
-        "en": "Official Final Key: Option C — Omelette. Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): High-frequency KPSC phrasal verbs: put off (postpone), put out (extinguish), put up with (tolerate), call off (cancel), and look into (investigate).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Omelette. പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): കെ.പി.എസ്.സി പരീക്ഷകളിൽ ആവർത്തിക്കുന്ന ഫ്രേസൽ വെർബുകൾ: put off (മാറ്റിവെക്കുക), put out (കെടുത്തുക), put up with (സഹിക്കുക), call off (റദ്ദാക്കുക), look into (അന്വേഷിക്കുക)."
-      }
+        "en": "Official Final Key: Option C — Omelette. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 1: Gandhian Studies (pp. 1–31) (p.24) — “The Story of Shravana When King Dashrath ruled Ayodhya, a boy named Shravan Kumar lived there. His parents were old and blind. He had to do all the work fo…” Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): High-frequency KPSC phrasal verbs: put off (postpone), put out (extinguish), put up with (tolerate), call off (cancel), and look into (investigate).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Omelette. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 1: ഗാന്ധിയൻ പഠനം (പേജ് 1–31) (പേജ് 24) — “The Story of Shravana When King Dashrath ruled Ayodhya, a boy named Shravan Kumar lived there. His parents were old and blind. He had to do all the work fo…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): കെ.പി.എസ്.സി പരീക്ഷകളിൽ ആവർത്തിക്കുന്ന ഫ്രേസൽ വെർബുകൾ: put off (മാറ്റിവെക്കുക), put out (കെടുത്തുക), put up with (സഹിക്കുക), call off (റദ്ദാക്കുക), look into (അന്വേഷിക്കുക)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 1,
+          "page_from": 24,
+          "page_to": 24
+        }
+      ],
+      "textbook_match_excerpt": "The Story of Shravana When King Dashrath ruled Ayodhya, a boy named Shravan Kumar lived there. His parents were old and blind. He had to do all the work for them. Shravan Kumar did everythin"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q083",
@@ -3733,14 +3985,23 @@
         "english-grammar-tenses-voice",
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-791cac931c",
       "explanation": {
-        "en": "Official Final Key: Option A — the. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — the. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
-      }
+        "en": "Official Final Key: Option A — the. NCERT Reference: NCERT Std 8 Science — REACHING THE AGE OF ADOLESCENCE (p.106) — “10. The table below shows the data on likely heights of boys and girls as they grow in age. Draw graphs showing height and age for both boys and girls on t…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — the. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 ശാസ്ത്രം (NCERT Std 8) — REACHING THE AGE OF ADOLESCENCE (പേജ് 106) — “10. The table below shows the data on likely heights of boys and girls as they grow in age. Draw graphs showing height and age for both boys and girls on t…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-science-en",
+          "chapter_no": 7,
+          "page_from": 106,
+          "page_to": 106
+        }
+      ],
+      "textbook_match_excerpt": "10. The table below shows the data on likely heights of boys and girls as they grow in age. Draw graphs showing height and age for both boys and girls on the same graph paper. What conclusio"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q084",
@@ -3775,17 +4036,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 8,
-          "page_from": 61,
-          "page_to": 61
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 11,
+          "page_from": 240,
+          "page_to": 240
         }
       ],
-      "textbook_match_excerpt": "Towards Sustainability Have you ever thought about how much influence natural resources have on your daily life? Natural resources such as mineral resources and energy resources are indispen",
+      "textbook_match_excerpt": "Computer Science - XI Let us do 1. Write a Python program to check whether a user-entered password is valid. The program should be structured using functional decomposition by defining separ",
       "canonical_group_id": "cg-d981de361c",
       "explanation": {
-        "en": "Official Final Key: Option D — to. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Towards Sustainability (p.61) — “Towards Sustainability Have you ever thought about how much influence natural resources have on your daily life? Natural resources such as mineral resource…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Passive voice shifts object to subject with auxiliary 'be' + past participle (V3) preserving original tense.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — to. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — സുസ്ഥിരതയിലേയ്ക്ക് (പേജ് 61) — “Towards Sustainability Have you ever thought about how much influence natural resources have on your daily life? Natural resources such as mineral resource…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): പാസ്സീവ് വോയ്സിൽ കാലം മാറാതെ തന്നെ 'be + V3' രൂപം ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option D — to. SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Dictionaries and Sets (p.240) — “Computer Science - XI Let us do 1. Write a Python program to check whether a user-entered password is valid. The program should be structured using functio…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Passive voice shifts object to subject with auxiliary 'be' + past participle (V3) preserving original tense.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — to. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Dictionaries and Sets (പേജ് 240) — “Computer Science - XI Let us do 1. Write a Python program to check whether a user-entered password is valid. The program should be structured using functio…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): പാസ്സീവ് വോയ്സിൽ കാലം മാറാതെ തന്നെ 'be + V3' രൂപം ഉപയോഗിക്കുന്നു."
       }
     },
     {
@@ -3816,14 +4077,23 @@
       "topic_ids": [
         "english-grammar-tenses-voice"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-48557a6e40",
       "explanation": {
-        "en": "Official Final Key: Option B — has. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — has. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
-      }
+        "en": "Official Final Key: Option B — has. NCERT Reference: NCERT Std 10 Polity (Democratic Politics II) — Overview (p.41) — “1. Locate the following States on a blank outline political map of India: Manipur, Sikkim, Chhattisgarh and Goa. 2. Identify and shade three federal countr…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — has. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ജനാധിപത്യ രാഷ്ട്രീയം (NCERT Std 10) — Overview (പേജ് 41) — “1. Locate the following States on a blank outline political map of India: Manipur, Sikkim, Chhattisgarh and Goa. 2. Identify and shade three federal countr…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-polity-en",
+          "chapter_no": 2,
+          "page_from": 41,
+          "page_to": 41
+        }
+      ],
+      "textbook_match_excerpt": "1. Locate the following States on a blank outline political map of India: Manipur, Sikkim, Chhattisgarh and Goa. 2. Identify and shade three federal countries (other than India) on a blank o"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q086",
@@ -3858,17 +4128,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 4,
-          "page_from": 83,
-          "page_to": 83
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 1,
+          "page_from": 17,
+          "page_to": 17
         }
       ],
-      "textbook_match_excerpt": "Wealth and the World Totalitarianism was a threat to civil liberties and world peace. Discuss and make notes. Back to War Dear Mum, Of all people I know you are the one that will feel it mos",
+      "textbook_match_excerpt": "HIND SWARAJ OR INDIAN HOME RULE Indian civilization Western/ Modern civilization • Elevates the moral being • Propagates immorality • Based on spirituality • Based on materialism • • • • The",
       "canonical_group_id": "cg-a6ff72ef92",
       "explanation": {
-        "en": "Official Final Key: Option A — wet. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Wealth and the World (p.83) — “Wealth and the World Totalitarianism was a threat to civil liberties and world peace. Discuss and make notes. Back to War Dear Mum, Of all people I know yo…” Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): One-word substitutes follow Greek/Latin roots: -phobia (fear), -phile (lover), -cide (killing), omni- (all), and poly- (many).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — wet. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — സമ്പത്തും ലോകവും (പേജ് 83) — “Wealth and the World Totalitarianism was a threat to civil liberties and world peace. Discuss and make notes. Back to War Dear Mum, Of all people I know yo…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): ഒറ്റപ്പദങ്ങൾ പഠിക്കാൻ മൂലപദങ്ങൾ സഹായിക്കും: -phobia (ഭയം), -phile (സ്നേഹി), -cide (കൊല), omni- (എല്ലാം)."
+        "en": "Official Final Key: Option A — wet. SCERT Reference: SCERT Std 12 Gandhian Studies Pt.1 — Unit 1: Gandhian Studies (pp. 1–39) (p.17) — “HIND SWARAJ OR INDIAN HOME RULE Indian civilization Western/ Modern civilization • Elevates the moral being • Propagates immorality • Based on spirituality…” Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): One-word substitutes follow Greek/Latin roots: -phobia (fear), -phile (lover), -cide (killing), omni- (all), and poly- (many).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — wet. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 1: ഗാന്ധിയൻ പഠനം (പേജ് 1–39) (പേജ് 17) — “HIND SWARAJ OR INDIAN HOME RULE Indian civilization Western/ Modern civilization • Elevates the moral being • Propagates immorality • Based on spirituality…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): ഒറ്റപ്പദങ്ങൾ പഠിക്കാൻ മൂലപദങ്ങൾ സഹായിക്കും: -phobia (ഭയം), -phile (സ്നേഹി), -cide (കൊല), omni- (എല്ലാം)."
       }
     },
     {
@@ -3936,14 +4206,23 @@
       "topic_ids": [
         "english-grammar-tenses-voice"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-e1e41b6be2",
       "explanation": {
-        "en": "Official Final Key: Option C — isn’t it?. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Question tags reverse polarity: positive statement -> negative tag; 'Nobody/Everyone' takes 'they', 'Let us' takes 'shall we'.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — isn’t it?. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): പോസിറ്റീവ് വാക്യത്തിന് നെഗറ്റീവ് ക്വസ്റ്റ്യൻ ടാഗും, 'Let us' വന്നാൽ 'shall we?' എന്നും ഉപയോഗിക്കുന്നു."
-      }
+        "en": "Official Final Key: Option C — isn’t it?. SCERT Reference: SCERT Std 11 Biology Pt.1 — Unit 1: Biology (pp. 1–57) (p.7) — “THE LIVING WORLD 7 providing scientific names better. The scientific name of mango is written as Mangifera indica. Let us see how it is a binomial name. In…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Question tags reverse polarity: positive statement -> negative tag; 'Nobody/Everyone' takes 'they', 'Let us' takes 'shall we'.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — isn’t it?. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 1: ജീവശാസ്ത്രം (പേജ് 1–57) (പേജ് 7) — “THE LIVING WORLD 7 providing scientific names better. The scientific name of mango is written as Mangifera indica. Let us see how it is a binomial name. In…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): പോസിറ്റീവ് വാക്യത്തിന് നെഗറ്റീവ് ക്വസ്റ്റ്യൻ ടാഗും, 'Let us' വന്നാൽ 'shall we?' എന്നും ഉപയോഗിക്കുന്നു."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 1,
+          "page_from": 7,
+          "page_to": 7
+        }
+      ],
+      "textbook_match_excerpt": "THE LIVING WORLD 7 providing scientific names better. The scientific name of mango is written as Mangifera indica. Let us see how it is a binomial name. In this name Mangifera represents the"
     },
     {
       "question_id": "ldc-assistant-sergeant-2026-069-m-q089",
@@ -3979,17 +4258,17 @@
       "key_change_note": "Revised in final KPSC key from provisional C to final D.",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 7,
-          "page_from": 46,
-          "page_to": 46
+          "textbook_id": "ncert-std8-polity-en",
+          "chapter_no": 3,
+          "page_from": 55,
+          "page_to": 55
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I Spread and Exchange of Knowledge in Kerala No lessons, no work in paddy fields... \"If our children are not allowed to study, weeds will grow in your fields.\" Ma",
+      "textbook_match_excerpt": "Meetings were held with different organisations. The women’s movement want a new law on Domestic Violence. The Government should introduce it in parliament soon. Finally, the Bill was introd",
       "canonical_group_id": "cg-72ffe4c243",
       "explanation": {
-        "en": "Revised in KPSC Final Answer Key: Option D (None of the above) replaced provisional Option C. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — The Glimpses of Free India (p.46) — “Standard - X Social Science I Spread and Exchange of Knowledge in Kerala No lessons, no work in paddy fields... \"If our children are not allowed to study, …” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "അന്തിമ ഉത്തരസൂചികയിൽ തിരുത്തിയ ഉത്തരം: ഓപ്ഷൻ D (None of the above) — താൽക്കാലിക ഉത്തരസൂചികയിൽ C ആയിരുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വതന്ത്ര ഇന്ത്യയുടെ ദൃശ്യങ്ങൾ (പേജ് 46) — “Standard - X Social Science I Spread and Exchange of Knowledge in Kerala No lessons, no work in paddy fields... \"If our children are not allowed to study, …” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+        "en": "Revised in KPSC Final Answer Key: Option D (None of the above) replaced provisional Option C. NCERT Reference: NCERT Std 8 Polity (Social and Political Life III) — Unit Two (p.55) — “Meetings were held with different organisations. The women’s movement want a new law on Domestic Violence. The Government should introduce it in parliament…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "അന്തിമ ഉത്തരസൂചികയിൽ തിരുത്തിയ ഉത്തരം: ഓപ്ഷൻ D (None of the above) — താൽക്കാലിക ഉത്തരസൂചികയിൽ C ആയിരുന്നു. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 പൗരശാസ്ത്രം (NCERT Std 8) — Unit Two (പേജ് 55) — “Meetings were held with different organisations. The women’s movement want a new law on Domestic Violence. The Government should introduce it in parliament…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
       }
     },
     {

@@ -4,7 +4,7 @@
   "entity_type": "textbook_page",
   "entity_id": "scert-kl-std9-social1-part1-ml",
   "status": "open",
-  "reason": "3 OCR page(s) fell below 80% confidence (lowest: p.7 at 54.5%).",
+  "reason": "24 OCR page(s) fell below 80% confidence (lowest: p.43 at 0.0%).",
   "details": {
     "flagged_pages": [
       {
@@ -18,10 +18,94 @@
       {
         "page_no": 10,
         "ocr_confidence": 0.7735
+      },
+      {
+        "page_no": 14,
+        "ocr_confidence": 0.7635
+      },
+      {
+        "page_no": 19,
+        "ocr_confidence": 0.7688
+      },
+      {
+        "page_no": 21,
+        "ocr_confidence": 0.7122
+      },
+      {
+        "page_no": 25,
+        "ocr_confidence": 0.7202
+      },
+      {
+        "page_no": 27,
+        "ocr_confidence": 0.745
+      },
+      {
+        "page_no": 30,
+        "ocr_confidence": 0.7963
+      },
+      {
+        "page_no": 34,
+        "ocr_confidence": 0.7961
+      },
+      {
+        "page_no": 36,
+        "ocr_confidence": 0.7724
+      },
+      {
+        "page_no": 37,
+        "ocr_confidence": 0.6708
+      },
+      {
+        "page_no": 43,
+        "ocr_confidence": 0.0
+      },
+      {
+        "page_no": 46,
+        "ocr_confidence": 0.6087
+      },
+      {
+        "page_no": 47,
+        "ocr_confidence": 0.7086
+      },
+      {
+        "page_no": 49,
+        "ocr_confidence": 0.7533
+      },
+      {
+        "page_no": 51,
+        "ocr_confidence": 0.7952
+      },
+      {
+        "page_no": 54,
+        "ocr_confidence": 0.7952
+      },
+      {
+        "page_no": 63,
+        "ocr_confidence": 0.6233
+      },
+      {
+        "page_no": 67,
+        "ocr_confidence": 0.7977
+      },
+      {
+        "page_no": 68,
+        "ocr_confidence": 0.6087
+      },
+      {
+        "page_no": 86,
+        "ocr_confidence": 0.7479
+      },
+      {
+        "page_no": 87,
+        "ocr_confidence": 0.7554
+      },
+      {
+        "page_no": 100,
+        "ocr_confidence": 0.7814
       }
     ],
-    "lowest_confidence_page": 7,
-    "ocr_pages_processed": 12
+    "lowest_confidence_page": 43,
+    "ocr_pages_processed": 103
   },
-  "created_at": "2026-12-13T00:00:00Z"
+  "created_at": "2026-12-14T00:00:00Z"
 }

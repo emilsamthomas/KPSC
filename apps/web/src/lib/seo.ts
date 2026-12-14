@@ -145,6 +145,14 @@ export function getPaperTitle(paperId: string, year: number, code: string): { en
 }
 
 export function formatTextbookLabel(tbId: string): string {
+  const mNcert = /^ncert-std(\d+)-([a-z0-9-]+?)(?:-part(\d+))?-(en|ml)$/i.exec(tbId);
+  if (mNcert) {
+    const std = mNcert[1] ?? "";
+    const slug = (mNcert[2] ?? "").split("-").map((w) => (w[0] ?? "").toUpperCase() + w.slice(1)).join(" ");
+    const part = mNcert[3] ? ` Part ${mNcert[3]}` : "";
+    const lang = (mNcert[4] ?? "en").toUpperCase();
+    return `NCERT Std ${std} ${slug}${part} (${lang})`;
+  }
   const m = /^scert-kl-std(\d+)-([a-z0-9]+)(?:-part(\d+))?-(en|ml)$/i.exec(tbId);
   if (!m) return tbId;
   const std = m[1] ?? "";
@@ -155,10 +163,18 @@ export function formatTextbookLabel(tbId: string): string {
     social: "Social Science",
     social1: "Social Science I",
     social2: "Social Science II",
+    basicscience: "Basic Science",
     biology: "Biology",
     chemistry: "Chemistry",
     physics: "Physics",
     maths: "Mathematics",
+    gandhian: "Gandhian Studies",
+    computer: "Computer Science",
+    sociology: "Sociology",
+    history: "History",
+    geography: "Geography",
+    economics: "Economics",
+    political: "Political Science",
   };
   const label = subjMap[subj.toLowerCase()] ?? subj;
   const partStr = part ? ` Part ${part}` : "";

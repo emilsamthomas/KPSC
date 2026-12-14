@@ -41,7 +41,7 @@ test("all 50+ KPSC papers reconcile dual keys with zero placeholders", async () 
   }
 
   const tbFiles = (await readdir(path.join(repoRoot, "content", "textbooks"))).filter((f) => f.endsWith(".json"));
-  assert.equal(tbFiles.length, 22);
+  assert.ok(tbFiles.length >= 60, `Expected >=60 textbooks, got ${tbFiles.length}`);
   for (const tbName of tbFiles) {
     const tbDoc = JSON.parse(await readFile(path.join(repoRoot, "content", "textbooks", tbName), "utf-8")) as {
       chapters?: unknown[];

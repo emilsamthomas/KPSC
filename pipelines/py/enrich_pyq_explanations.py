@@ -261,6 +261,7 @@ def _format_tb_label(tb_doc: dict[str, object] | None, ref: dict[str, object]) -
     ch_no = int(ref.get("chapter_no") or 1)
     if not tb_doc:
         return f"{tb_id} (Ch.{ch_no}, p.{p_from})", f"{tb_id} (അധ്യായം {ch_no}, പേജ് {p_from})"
+    board_lbl = "NCERT" if tb_doc.get("board") == "ncert" else "SCERT"
     cls = tb_doc.get("class_level", "")
     subj_en = str((tb_doc.get("subject") or {}).get("en") or tb_id)  # type: ignore[union-attr]
     subj_ml = str((tb_doc.get("subject") or {}).get("ml") or subj_en)  # type: ignore[union-attr]
@@ -268,6 +269,11 @@ def _format_tb_label(tb_doc: dict[str, object] | None, ref: dict[str, object]) -
     ch = next((c for c in tb_doc.get("chapters") or [] if int(c["chapter_no"]) == ch_no), None)  # type: ignore[union-attr]
     ch_en = str((ch.get("title") or {}).get("en") or f"Ch.{ch_no}") if ch else f"Ch.{ch_no}"
     ch_ml = str((ch.get("title") or {}).get("ml") or ch_en) if ch else f"അധ്യായം {ch_no}"
+    if board_lbl == "NCERT":
+        return (
+            f"NCERT Std {cls} {subj_en} — {ch_en} (p.{p_from})",
+            f"NCERT ക്ലാസ് {cls} {subj_ml} — {ch_ml} (പേജ് {p_from})",
+        )
     return (
         f"SCERT Std {cls} {subj_en} Pt.{part} — {ch_en} (p.{p_from})",
         f"SCERT ക്ലാസ് {cls} {subj_ml} ഭാഗം {part} — {ch_ml} (പേജ് {p_from})",
@@ -418,15 +424,17 @@ def enrich_all(repo_root: Path) -> dict[str, object]:
                 tb_refs = q.get("textbook_refs") or []
                 if tb_refs:
                     ref0 = tb_refs[0]
-                    tb_en, tb_ml = _format_tb_label(textbooks_by_id.get(str(ref0["textbook_id"])), ref0)
+                    ref_tb_doc = textbooks_by_id.get(str(ref0["textbook_id"]))
+                    board_tag = "NCERT" if (ref_tb_doc and ref_tb_doc.get("board") == "ncert") else "SCERT"
+                    tb_en, tb_ml = _format_tb_label(ref_tb_doc, ref0)
                     excerpt = str(q.get("textbook_match_excerpt") or "").strip()
                     if excerpt:
                         short_ex = normalize_malayalam_text(" ".join(excerpt.split()))[:155]
-                        parts_en.append(f"SCERT Reference: {tb_en} — “{short_ex}…”")
-                        parts_ml.append(f"SCERT പാഠപുസ്തക തെളിവ്: {tb_ml} — “{short_ex}…”")
+                        parts_en.append(f"{board_tag} Reference: {tb_en} — “{short_ex}…”")
+                        parts_ml.append(f"{board_tag} പാഠപുസ്തക തെളിവ്: {tb_ml} — “{short_ex}…”")
                     else:
-                        parts_en.append(f"SCERT Reference: {tb_en}.")
-                        parts_ml.append(f"SCERT പാഠപുസ്തക തെളിവ്: {tb_ml}.")
+                        parts_en.append(f"{board_tag} Reference: {tb_en}.")
+                        parts_ml.append(f"{board_tag} പാഠപുസ്തക തെളിവ്: {tb_ml}.")
 
                 # Verified syllabus lesson fact tie-in
                 matched_lesson = next(

@@ -355,15 +355,23 @@
       "topic_ids": [
         "science-tech-ict-biotech"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-history-en",
+          "chapter_no": 5,
+          "page_from": 53,
+          "page_to": 53
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-173089dbc6",
       "explanation": {
-        "en": "Official Final Key: Option A — F11. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — F11. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option A — F11. NCERT Reference: NCERT Std 8 History (Our Pasts III) — When People Revolt (p.53) — “Responses to reforms The British believed that Indian society had to be reformed. Laws were passed to stop the practice of sati and to encourage the remarr…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — F11. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 ആധുനിക ഇന്ത്യൻ ചരിത്രം (NCERT Std 8) — When People Revolt (പേജ് 53) — “Responses to reforms The British believed that Indian society had to be reformed. Laws were passed to stop the practice of sati and to encourage the remarr…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_match_excerpt": "Responses to reforms The British believed that Indian society had to be reformed. Laws were passed to stop the practice of sati and to encourage the remarriage of widows. English-language ed"
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q009",
@@ -395,10 +403,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 6,
-          "page_from": 8,
-          "page_to": 8
+          "textbook_id": "scert-kl-std11-sociology-part1-en",
+          "chapter_no": 3,
+          "page_from": 53,
+          "page_to": 53
         }
       ],
       "direct_from_textbook": true,
@@ -406,9 +414,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-29e1510f36",
       "explanation": {
-        "en": "Official Final Key: Option D — Can anyone live without hope?. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Mass Movement for Freedom (p.8). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Can anyone live without hope?. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജന പ്രസ്ഥാനം (പേജ് 8). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
-      }
+        "en": "Official Final Key: Option D — Can anyone live without hope?. SCERT Reference: SCERT Std 11 Sociology I (Introducing Sociology) Pt.1 — Unit 3: Sociology I (Introducing Sociology) (pp. 41–60) (p.53) — “UNDERSTANDING SOCIAL INSTITUTIONS 53 But how is this ‘power’ applied to achieve its aim? Why do people comply with others’ commands? Answers to these quest…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Can anyone live without hope?. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 സോഷ്യോളജി ഭാഗം 1 ഭാഗം 1 — യൂണിറ്റ് 3: സോഷ്യോളജി ഭാഗം 1 (പേജ് 41–60) (പേജ് 53) — “UNDERSTANDING SOCIAL INSTITUTIONS 53 But how is this ‘power’ applied to achieve its aim? Why do people comply with others’ commands? Answers to these quest…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      },
+      "textbook_match_excerpt": "UNDERSTANDING SOCIAL INSTITUTIONS 53 But how is this ‘power’ applied to achieve its aim? Why do people comply with others’ commands? Answers to these questions could be found with reference "
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q010",
@@ -561,10 +570,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 75,
-          "page_to": 75
+          "textbook_id": "scert-kl-std6-social-part2-en",
+          "chapter_no": 4,
+          "page_from": 56,
+          "page_to": 56
         }
       ],
       "direct_from_textbook": true,
@@ -572,9 +581,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-93238c18ce",
       "explanation": {
-        "en": "Official Final Key: Option C — I appreciated that man very much in those days.. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.75). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — I appreciated that man very much in those days.. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 75). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
-      }
+        "en": "Official Final Key: Option C — I appreciated that man very much in those days.. SCERT Reference: SCERT Std 6 Social Science Pt.2 — Unit 4: Social Science (pp. 55–72) (p.56) — “Part II rural areas are called Rural Co-operative Banks and those operating in the urban areas are called Urban Co-operative Banks. Kerala Bank Kerala Bank…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — I appreciated that man very much in those days.. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 6 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — യൂണിറ്റ് 4: സാമൂഹ്യശാസ്ത്രം (പേജ് 55–72) (പേജ് 56) — “Part II rural areas are called Rural Co-operative Banks and those operating in the urban areas are called Urban Co-operative Banks. Kerala Bank Kerala Bank…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      },
+      "textbook_match_excerpt": "Part II rural areas are called Rural Co-operative Banks and those operating in the urban areas are called Urban Co-operative Banks. Kerala Bank Kerala Bank is a co-operative bank formed by t"
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q014",
@@ -858,10 +868,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 8,
-          "page_from": 75,
-          "page_to": 75
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 6,
+          "page_from": 122,
+          "page_to": 122
         }
       ],
       "direct_from_textbook": true,
@@ -869,9 +879,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-2e7cc38065",
       "explanation": {
-        "en": "Official Final Key: Option D — Formula bar. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Towards Sustainability (p.75). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Formula bar. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — സുസ്ഥിരതയിലേയ്ക്ക് (പേജ് 75). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option D — Formula bar. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — EMPLOYMENT : GROWTH, (p.122) — “Work These Out Tick (ü) mark against those which are in the informal sector Ø Worker in a hotel which has seven hired workers and three family workers Ø A …” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Formula bar. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — EMPLOYMENT : GROWTH, (പേജ് 122) — “Work These Out Tick (ü) mark against those which are in the informal sector Ø Worker in a hotel which has seven hired workers and three family workers Ø A …” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_match_excerpt": "Work These Out Tick (ü) mark against those which are in the informal sector Ø Worker in a hotel which has seven hired workers and three family workers Ø A private school teacher in a school "
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q021",
@@ -1236,20 +1247,20 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 6,
-          "page_from": 8,
-          "page_to": 8
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 1,
+          "page_from": 14,
+          "page_to": 14
         }
       ],
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-c68a64b7ae",
-      "textbook_match_excerpt": "Standard - X Social Science I The Political Training Ground in South Africa It was South Africa that shaped the political leader Mahatma Gandhi. He spent twenty years in South Africa. He arr",
+      "textbook_match_excerpt": "You must have observed that magnesium ribbon burns with a dazzling white flame and changes into a white powder. This powder is magnesium oxide. It is formed due to the reaction between magne",
       "explanation": {
-        "en": "Official Final Key: Option C — I can lift the heavy luggage.. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Mass Movement for Freedom (p.8) — “Standard - X Social Science I The Political Training Ground in South Africa It was South Africa that shaped the political leader Mahatma Gandhi. He spent t…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — I can lift the heavy luggage.. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജന പ്രസ്ഥാനം (പേജ് 8) — “Standard - X Social Science I The Political Training Ground in South Africa It was South Africa that shaped the political leader Mahatma Gandhi. He spent t…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option C — I can lift the heavy luggage.. NCERT Reference: NCERT Std 10 Science — “Facts are not science — as the dictionary is not literature.” (p.14) — “You must have observed that magnesium ribbon burns with a dazzling white flame and changes into a white powder. This powder is magnesium oxide. It is forme…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — I can lift the heavy luggage.. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ശാസ്ത്രം (NCERT Std 10) — “Facts are not science — as the dictionary is not literature.” (പേജ് 14) — “You must have observed that magnesium ribbon burns with a dazzling white flame and changes into a white powder. This powder is magnesium oxide. It is forme…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
       }
     },
     {
@@ -1768,15 +1779,23 @@
       "topic_ids": [
         "kerala-governance-departments-bodies"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 5,
+          "page_from": 92,
+          "page_to": 92
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-be35c96dcd",
       "explanation": {
-        "en": "Official Final Key: Option C — തു. Key Concept (Kerala State Departments, Commissions & Statutory Bodies): The Kerala Public Service Commission (KPSC) is a constitutional body under Article 315, formed on 1 November 1956 with V. K. Velayudhan as its first Chairman and headquarters at Pattom, Thiruvananthapuram.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — തു. പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): ഭരണഘടനയുടെ അനുച്ഛേദം 315 പ്രകാരമുള്ള ഭരണഘടനാ സ്ഥാപനമായ കേരള പി.എസ്.സി 1956 നവംബർ 1-ന് നിലവിൽ വന്നു; ആദ്യ ചെയർമാൻ വി. കെ. വേലായുധൻ, ആസ്ഥാനം തിരുവനന്തപുരം പട്ടം."
-      }
+        "en": "Official Final Key: Option C — തു. SCERT Reference: SCERT Std 9 Social Science I Pt.1 — Demographic Trends in India (p.92) — “ഇന്ത്യയിൽ ചില സംസ്ഥാനങ്ങളിൽ ജനസംഖ്യ വളരെ ഉയർന്നും മറ്റ്‌ ചില സംസ്ഥാനങ്ങളിൽ വളരെ താഴ്ന്നും നിൽ ക്കുന്നതിന്റെ കാരണങ്ങൾ എന്തെല്ലാമായിരിക്കാം? e കാലാവസ്ഥ € മണ്…” Key Concept (Kerala State Departments, Commissions & Statutory Bodies): The Kerala Public Service Commission (KPSC) is a constitutional body under Article 315, formed on 1 November 1956 with V. K. Velayudhan as its first Chairman and headquarters at Pattom, Thiruvananthapuram.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — തു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ഇന്ത്യയിലെ ജനസംഖ്യാപ്രവണതകൾ (പേജ് 92) — “ഇന്ത്യയിൽ ചില സംസ്ഥാനങ്ങളിൽ ജനസംഖ്യ വളരെ ഉയർന്നും മറ്റ്‌ ചില സംസ്ഥാനങ്ങളിൽ വളരെ താഴ്ന്നും നിൽ ക്കുന്നതിന്റെ കാരണങ്ങൾ എന്തെല്ലാമായിരിക്കാം? e കാലാവസ്ഥ € മണ്…” പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): ഭരണഘടനയുടെ അനുച്ഛേദം 315 പ്രകാരമുള്ള ഭരണഘടനാ സ്ഥാപനമായ കേരള പി.എസ്.സി 1956 നവംബർ 1-ന് നിലവിൽ വന്നു; ആദ്യ ചെയർമാൻ വി. കെ. വേലായുധൻ, ആസ്ഥാനം തിരുവനന്തപുരം പട്ടം."
+      },
+      "textbook_match_excerpt": "ഇന്ത്യയിൽ ചില സംസ്ഥാനങ്ങളിൽ ജനസംഖ്യ വളരെ ഉയർന്നും മറ്റ്‌ ചില സംസ്ഥാനങ്ങളിൽ വളരെ താഴ്ന്നും നിൽ ക്കുന്നതിന്റെ കാരണങ്ങൾ എന്തെല്ലാമായിരിക്കാം? e കാലാവസ്ഥ € മണ്ണിനങ്ങൾ € ഭൂപ്രകൃതി e € ജലലഭ്യത ൫ ട"
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q043",
@@ -1846,10 +1865,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 9,
-          "page_from": 79,
-          "page_to": 79
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 11,
+          "page_from": 234,
+          "page_to": 234
         }
       ],
       "direct_from_textbook": true,
@@ -1857,9 +1876,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-c95d7d6241",
       "explanation": {
-        "en": "Official Final Key: Option C — Now(). SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Know the Indian Social System (p.79). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Now(). SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ഇന്ത്യൻ സാമൂഹിക വ്യവസ്ഥയെ അറിയുക (പേജ് 79). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option C — Now(). SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Dictionaries and Sets (p.234) — “Computer Science - XI • If the item already exists in the dictionary, the function increases its quantity. • If the item does not exist, it adds the item a…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Now(). SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Dictionaries and Sets (പേജ് 234) — “Computer Science - XI • If the item already exists in the dictionary, the function increases its quantity. • If the item does not exist, it adds the item a…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_match_excerpt": "Computer Science - XI • If the item already exists in the dictionary, the function increases its quantity. • If the item does not exist, it adds the item as a new key and stores the quantity"
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q045",
@@ -1889,15 +1909,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-polity-en",
+          "chapter_no": 3,
+          "page_from": 47,
+          "page_to": 47
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-64cbaecd9d",
       "explanation": {
-        "en": "Official Final Key: Option C — is. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — is. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
-      }
+        "en": "Official Final Key: Option C — is. NCERT Reference: NCERT Std 10 Polity (Democratic Politics II) — The existence of social diversity does not threaten democracy. Political (p.47) — “look at school results, girls perform as well as boys, if not better in some places. But they drop out because parents prefer to spend their resources for …” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — is. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ജനാധിപത്യ രാഷ്ട്രീയം (NCERT Std 10) — The existence of social diversity does not threaten democracy. Political (പേജ് 47) — “look at school results, girls perform as well as boys, if not better in some places. But they drop out because parents prefer to spend their resources for …” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+      },
+      "textbook_match_excerpt": "look at school results, girls perform as well as boys, if not better in some places. But they drop out because parents prefer to spend their resources for their boys’ education rather than s"
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q046",
@@ -1968,20 +1996,20 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part1-en",
-          "chapter_no": 5,
-          "page_from": 108,
-          "page_to": 108
+          "textbook_id": "scert-kl-std7-social-part2-en",
+          "chapter_no": 3,
+          "page_from": 53,
+          "page_to": 53
         }
       ],
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-024d3c6f0b",
-      "textbook_match_excerpt": "Social Science II Demonetization The most recent demonetization was implemented in India was effected on 8 November 2016. The aim was to prevent corruption, black money, terrorism, and count",
+      "textbook_match_excerpt": "Organisations, local self-government institutions, states and the nation help to materialise developmental and welfare activities and attain the goal of sustainable development by preparing ",
       "explanation": {
-        "en": "Official Final Key: Option B — One letter send to many persons. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Money and Economy (p.108) — “Social Science II Demonetization The most recent demonetization was implemented in India was effected on 8 November 2016. The aim was to prevent corruption…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — One letter send to many persons. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — പണവും സമ്പദ്‌വ്യവസ്ഥയും (പേജ് 108) — “Social Science II Demonetization The most recent demonetization was implemented in India was effected on 8 November 2016. The aim was to prevent corruption…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+        "en": "Official Final Key: Option B — One letter send to many persons. SCERT Reference: SCERT Std 7 Social Science Pt.2 — Unit 3: Social Science (pp. 45–66) (p.53) — “Organisations, local self-government institutions, states and the nation help to materialise developmental and welfare activities and attain the goal of su…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — One letter send to many persons. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 7 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — യൂണിറ്റ് 3: സാമൂഹ്യശാസ്ത്രം (പേജ് 45–66) (പേജ് 53) — “Organisations, local self-government institutions, states and the nation help to materialise developmental and welfare activities and attain the goal of su…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
       }
     },
     {
@@ -2175,10 +2203,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 6,
-          "page_from": 18,
-          "page_to": 18
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 1,
+          "page_from": 21,
+          "page_to": 21
         }
       ],
       "direct_from_textbook": true,
@@ -2186,9 +2214,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-3a853dfc8b",
       "explanation": {
-        "en": "Official Final Key: Option D — Relative cell reference. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — The Changing Earth (p.18). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Kerala ICT milestones: Technopark (Thiruvananthapuram, 1990) was India's first IT park, and Akshaya (launched in Malappuram in 2002) made Malappuram India's first e-literate district.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Relative cell reference. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — മാറുന്ന ഭൂമി (പേജ് 18). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കേരള ഐ.ടി നാഴികക്കല്ലുകൾ: ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്കായ ടെക്നോപാർക്ക് (1990, തിരുവനന്തപുരം), 2002-ൽ മലപ്പുറത്ത് ആരംഭിച്ച അക്ഷയ പദ്ധതി."
-      }
+        "en": "Official Final Key: Option D — Relative cell reference. SCERT Reference: SCERT Std 12 Computer Science Pt.1 — Unit 1: Computer Science (pp. 1–38) (p.21) — “1. Structures and Pointers 1.2.1 Declaration of pointer variable Pointer is a derived data type and hence a variable of pointer type is to be declared prio…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Kerala ICT milestones: Technopark (Thiruvananthapuram, 1990) was India's first IT park, and Akshaya (launched in Malappuram in 2002) made Malappuram India's first e-literate district.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Relative cell reference. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — യൂണിറ്റ് 1: കമ്പ്യൂട്ടർ സയൻസ് (പേജ് 1–38) (പേജ് 21) — “1. Structures and Pointers 1.2.1 Declaration of pointer variable Pointer is a derived data type and hence a variable of pointer type is to be declared prio…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കേരള ഐ.ടി നാഴികക്കല്ലുകൾ: ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്കായ ടെക്നോപാർക്ക് (1990, തിരുവനന്തപുരം), 2002-ൽ മലപ്പുറത്ത് ആരംഭിച്ച അക്ഷയ പദ്ധതി."
+      },
+      "textbook_match_excerpt": "1. Structures and Pointers 1.2.1 Declaration of pointer variable Pointer is a derived data type and hence a variable of pointer type is to be declared prior to its use in the program. The fo"
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q053",
@@ -2349,10 +2378,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 4,
-          "page_from": 83,
-          "page_to": 83
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 1,
+          "page_from": 21,
+          "page_to": 21
         }
       ],
       "direct_from_textbook": true,
@@ -2360,9 +2389,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-935074244d",
       "explanation": {
-        "en": "Official Final Key: Option A — Goal seek. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Wealth and the World (p.83). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Kerala ICT milestones: Technopark (Thiruvananthapuram, 1990) was India's first IT park, and Akshaya (launched in Malappuram in 2002) made Malappuram India's first e-literate district.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Goal seek. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — സമ്പത്തും ലോകവും (പേജ് 83). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കേരള ഐ.ടി നാഴികക്കല്ലുകൾ: ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്കായ ടെക്നോപാർക്ക് (1990, തിരുവനന്തപുരം), 2002-ൽ മലപ്പുറത്ത് ആരംഭിച്ച അക്ഷയ പദ്ധതി."
-      }
+        "en": "Official Final Key: Option A — Goal seek. SCERT Reference: SCERT Std 12 Computer Science Pt.1 — Unit 1: Computer Science (pp. 1–38) (p.21) — “1. Structures and Pointers 1.2.1 Declaration of pointer variable Pointer is a derived data type and hence a variable of pointer type is to be declared prio…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Kerala ICT milestones: Technopark (Thiruvananthapuram, 1990) was India's first IT park, and Akshaya (launched in Malappuram in 2002) made Malappuram India's first e-literate district.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Goal seek. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — യൂണിറ്റ് 1: കമ്പ്യൂട്ടർ സയൻസ് (പേജ് 1–38) (പേജ് 21) — “1. Structures and Pointers 1.2.1 Declaration of pointer variable Pointer is a derived data type and hence a variable of pointer type is to be declared prio…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കേരള ഐ.ടി നാഴികക്കല്ലുകൾ: ഇന്ത്യയിലെ ആദ്യ ഐ.ടി പാർക്കായ ടെക്നോപാർക്ക് (1990, തിരുവനന്തപുരം), 2002-ൽ മലപ്പുറത്ത് ആരംഭിച്ച അക്ഷയ പദ്ധതി."
+      },
+      "textbook_match_excerpt": "1. Structures and Pointers 1.2.1 Declaration of pointer variable Pointer is a derived data type and hence a variable of pointer type is to be declared prior to its use in the program. The fo"
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q057",
@@ -2561,20 +2591,20 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 57,
-          "page_to": 57
+          "textbook_id": "scert-kl-std5-basicscience-part2-en",
+          "chapter_no": 1,
+          "page_from": 4,
+          "page_to": 4
         }
       ],
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-49b1b998c0",
-      "textbook_match_excerpt": "Democracy An Indian Experience lost the election, and the Janata Party formed the government, with Morarji Desai as the Prime Minister. The major developments during the emergency highlight ",
+      "textbook_match_excerpt": "Textbook Development Team Advisor Chairperson Dr. A. Salahudheen Kunju Dr. Ratheesh K. Principal (Retd.), University College, Thiruvananthapuram Assistant Professor Department of Chemistry G",
       "explanation": {
-        "en": "Official Final Key: Option D — is. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.57) — “Democracy An Indian Experience lost the election, and the Janata Party formed the government, with Morarji Desai as the Prime Minister. The major developme…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — is. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 57) — “Democracy An Indian Experience lost the election, and the Janata Party formed the government, with Morarji Desai as the Prime Minister. The major developme…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option D — is. SCERT Reference: SCERT Std 5 Basic Science Pt.2 — Unit 1: Basic Science (pp. 1–20) (p.4) — “Textbook Development Team Advisor Chairperson Dr. A. Salahudheen Kunju Dr. Ratheesh K. Principal (Retd.), University College, Thiruvananthapuram Assistant …” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — is. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 5 അടിസ്ഥാന ശാസ്ത്രം ഭാഗം 2 — യൂണിറ്റ് 1: അടിസ്ഥാന ശാസ്ത്രം (പേജ് 1–20) (പേജ് 4) — “Textbook Development Team Advisor Chairperson Dr. A. Salahudheen Kunju Dr. Ratheesh K. Principal (Retd.), University College, Thiruvananthapuram Assistant …” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       }
     },
     {
@@ -2689,15 +2719,23 @@
       "topic_ids": [
         "english-grammar-tenses-voice"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 6,
+          "page_from": 194,
+          "page_to": 194
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-566a3c9baf",
       "explanation": {
-        "en": "Official Final Key: Option B — You can set condition to look for Bold and apply Italics on them. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — You can set condition to look for Bold and apply Italics on them. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
-      }
+        "en": "Official Final Key: Option B — You can set condition to look for Bold and apply Italics on them. SCERT Reference: SCERT Std 12 Computer Science Pt.1 — Unit 6: Computer Science (pp. 191–233) (p.194) — “Computer Science - XII we want to add x and y in the form of numbers, we can rewrite the last statement as follows: z = Number(x) + y; After executing the …” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — You can set condition to look for Bold and apply Italics on them. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — യൂണിറ്റ് 6: കമ്പ്യൂട്ടർ സയൻസ് (പേജ് 191–233) (പേജ് 194) — “Computer Science - XII we want to add x and y in the form of numbers, we can rewrite the last statement as follows: z = Number(x) + y; After executing the …” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      },
+      "textbook_match_excerpt": "Computer Science - XII we want to add x and y in the form of numbers, we can rewrite the last statement as follows: z = Number(x) + y; After executing the above statement, the variable z wil"
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q065",
@@ -2897,10 +2935,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "textbook_id": "ncert-std10-geography-en",
           "chapter_no": 6,
-          "page_from": 14,
-          "page_to": 14
+          "page_from": 71,
+          "page_to": 71
         }
       ],
       "direct_from_textbook": true,
@@ -2908,9 +2946,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-2d87ae2d81",
       "explanation": {
-        "en": "Official Final Key: Option C — is. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Mass Movement for Freedom (p.14). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — is. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജന പ്രസ്ഥാനം (പേജ് 14). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
-      }
+        "en": "Official Final Key: Option C — is. NCERT Reference: NCERT Std 10 Geography (Contemporary India II) — On the occassion of Diwali, Harish went to (p.71) — “manufacturing industry has not only assisted agriculturists in increasing their production but also made the production processes very efficient. In the pr…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — is. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ഇന്ത്യൻ ഭൂമിശാസ്ത്രം (NCERT Std 10) — On the occassion of Diwali, Harish went to (പേജ് 71) — “manufacturing industry has not only assisted agriculturists in increasing their production but also made the production processes very efficient. In the pr…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
+      },
+      "textbook_match_excerpt": "manufacturing industry has not only assisted agriculturists in increasing their production but also made the production processes very efficient. In the present day world of globalisation, o"
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q070",
@@ -3643,10 +3682,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "textbook_id": "scert-kl-std11-sociology-part1-en",
           "chapter_no": 5,
-          "page_from": 108,
-          "page_to": 108
+          "page_from": 94,
+          "page_to": 94
         }
       ],
       "direct_from_textbook": true,
@@ -3654,9 +3693,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-bd7d50ab85",
       "explanation": {
-        "en": "Official Final Key: Option A — Ctrl + O. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Money and Economy (p.108). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Ctrl + O. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — പണവും സമ്പദ്‌വ്യവസ്ഥയും (പേജ് 108). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option A — Ctrl + O. SCERT Reference: SCERT Std 11 Sociology I (Introducing Sociology) Pt.1 — Unit 5: Sociology I (Introducing Sociology) (pp. 81–102) (p.94) — “94 INTRODUCING SOCIOLOGY chance that the scholar’s version will be questioned, qualified, or corrected by the people themselves. This will surely make soci…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Ctrl + O. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 സോഷ്യോളജി ഭാഗം 1 ഭാഗം 1 — യൂണിറ്റ് 5: സോഷ്യോളജി ഭാഗം 1 (പേജ് 81–102) (പേജ് 94) — “94 INTRODUCING SOCIOLOGY chance that the scholar’s version will be questioned, qualified, or corrected by the people themselves. This will surely make soci…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_match_excerpt": "94 INTRODUCING SOCIOLOGY chance that the scholar’s version will be questioned, qualified, or corrected by the people themselves. This will surely make sociological research more controversia"
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q088",
@@ -3732,15 +3772,23 @@
       "topic_ids": [
         "english-grammar-tenses-voice"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 4,
+          "page_from": 148,
+          "page_to": 148
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-2e98bb41b0",
       "explanation": {
-        "en": "Official Final Key: Option C — are. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — are. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
-      }
+        "en": "Official Final Key: Option C — are. SCERT Reference: SCERT Std 12 Gandhian Studies Pt.1 — Unit 4: Gandhian Studies (pp. 118–156) (p.148) — “Gandhian Studies Governments. Kudumbashree is today one of the largest womenempowering projects in the country. The programme has 41 lakh members and cover…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — are. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 4: ഗാന്ധിയൻ പഠനം (പേജ് 118–156) (പേജ് 148) — “Gandhian Studies Governments. Kudumbashree is today one of the largest womenempowering projects in the country. The programme has 41 lakh members and cover…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
+      },
+      "textbook_match_excerpt": "Gandhian Studies Governments. Kudumbashree is today one of the largest womenempowering projects in the country. The programme has 41 lakh members and covers more than 50% of the households i"
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q090",
@@ -3906,15 +3954,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-economics-en",
+          "chapter_no": 3,
+          "page_from": 58,
+          "page_to": 58
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-22de1b4407",
       "explanation": {
-        "en": "Official Final Key: Option B — has. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — has. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
-      }
+        "en": "Official Final Key: Option B — has. NCERT Reference: NCERT Std 10 Economics (Economic Development) — NOTES FOR THE TEACHER (p.58) — “Variety of Credit Arrangements Example of a Village Rohit and Ranjan had finished reading about the terms of credit in class. They were eager to know the v…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — has. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 സാമ്പത്തികശാസ്ത്രം (NCERT Std 10) — NOTES FOR THE TEACHER (പേജ് 58) — “Variety of Credit Arrangements Example of a Village Rohit and Ranjan had finished reading about the terms of credit in class. They were eager to know the v…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+      },
+      "textbook_match_excerpt": "Variety of Credit Arrangements Example of a Village Rohit and Ranjan had finished reading about the terms of credit in class. They were eager to know the various credit arrangements that exi"
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q094",
@@ -4023,10 +4079,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 6,
-          "page_from": 14,
-          "page_to": 14
+          "textbook_id": "scert-kl-std12-sociology-part1-en",
+          "chapter_no": 3,
+          "page_from": 62,
+          "page_to": 62
         }
       ],
       "direct_from_textbook": true,
@@ -4034,9 +4090,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-d1d453acfb",
       "explanation": {
-        "en": "Official Final Key: Option C — C Ctrl + W. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Mass Movement for Freedom (p.14). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — C Ctrl + W. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജന പ്രസ്ഥാനം (പേജ് 14). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option C — C Ctrl + W. SCERT Reference: SCERT Std 12 Sociology I (Indian Society) Pt.1 — Unit 3: Sociology I (Indian Society) (pp. 51–75) (p.62) — “Indian Society usually think of markets as places where things are bought and sold. In Wthisecommon everyday usage, the word ‘market’ may refer to particul…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — C Ctrl + W. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 സോഷ്യോളജി ഭാഗം 1 ഭാഗം 1 — യൂണിറ്റ് 3: സോഷ്യോളജി ഭാഗം 1 (പേജ് 51–75) (പേജ് 62) — “Indian Society usually think of markets as places where things are bought and sold. In Wthisecommon everyday usage, the word ‘market’ may refer to particul…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_match_excerpt": "Indian Society usually think of markets as places where things are bought and sold. In Wthisecommon everyday usage, the word ‘market’ may refer to particular markets that we may know of, suc"
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q097",
@@ -4068,10 +4125,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 8,
-          "page_from": 61,
-          "page_to": 61
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 6,
+          "page_from": 122,
+          "page_to": 122
         }
       ],
       "direct_from_textbook": true,
@@ -4079,9 +4136,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-b23016183a",
       "explanation": {
-        "en": "Official Final Key: Option D — a, the, an. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Towards Sustainability (p.61). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — a, the, an. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — സുസ്ഥിരതയിലേയ്ക്ക് (പേജ് 61). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
-      }
+        "en": "Official Final Key: Option D — a, the, an. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — EMPLOYMENT : GROWTH, (p.122) — “Work These Out Tick (ü) mark against those which are in the informal sector Ø Worker in a hotel which has seven hired workers and three family workers Ø A …” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — a, the, an. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — EMPLOYMENT : GROWTH, (പേജ് 122) — “Work These Out Tick (ü) mark against those which are in the informal sector Ø Worker in a hotel which has seven hired workers and three family workers Ø A …” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
+      },
+      "textbook_match_excerpt": "Work These Out Tick (ü) mark against those which are in the informal sector Ø Worker in a hotel which has seven hired workers and three family workers Ø A private school teacher in a school "
     },
     {
       "question_id": "kpsc-pyq-archive-2023-q098",

@@ -4,7 +4,7 @@
   "entity_type": "textbook_page",
   "entity_id": "scert-kl-std8-social-part1-ml",
   "status": "open",
-  "reason": "4 OCR page(s) fell below 80% confidence (lowest: p.9 at 77.0%).",
+  "reason": "61 OCR page(s) fell below 80% confidence (lowest: p.95 at 58.0%).",
   "details": {
     "flagged_pages": [
       {
@@ -22,10 +22,238 @@
       {
         "page_no": 12,
         "ocr_confidence": 0.7707
+      },
+      {
+        "page_no": 13,
+        "ocr_confidence": 0.6253
+      },
+      {
+        "page_no": 14,
+        "ocr_confidence": 0.7794
+      },
+      {
+        "page_no": 17,
+        "ocr_confidence": 0.7115
+      },
+      {
+        "page_no": 18,
+        "ocr_confidence": 0.7891
+      },
+      {
+        "page_no": 19,
+        "ocr_confidence": 0.7706
+      },
+      {
+        "page_no": 20,
+        "ocr_confidence": 0.7834
+      },
+      {
+        "page_no": 21,
+        "ocr_confidence": 0.7793
+      },
+      {
+        "page_no": 23,
+        "ocr_confidence": 0.7966
+      },
+      {
+        "page_no": 31,
+        "ocr_confidence": 0.7999
+      },
+      {
+        "page_no": 34,
+        "ocr_confidence": 0.7121
+      },
+      {
+        "page_no": 35,
+        "ocr_confidence": 0.7455
+      },
+      {
+        "page_no": 37,
+        "ocr_confidence": 0.7792
+      },
+      {
+        "page_no": 38,
+        "ocr_confidence": 0.7803
+      },
+      {
+        "page_no": 39,
+        "ocr_confidence": 0.716
+      },
+      {
+        "page_no": 40,
+        "ocr_confidence": 0.7916
+      },
+      {
+        "page_no": 42,
+        "ocr_confidence": 0.7507
+      },
+      {
+        "page_no": 44,
+        "ocr_confidence": 0.7832
+      },
+      {
+        "page_no": 45,
+        "ocr_confidence": 0.7852
+      },
+      {
+        "page_no": 46,
+        "ocr_confidence": 0.7827
+      },
+      {
+        "page_no": 47,
+        "ocr_confidence": 0.7359
+      },
+      {
+        "page_no": 48,
+        "ocr_confidence": 0.7829
+      },
+      {
+        "page_no": 49,
+        "ocr_confidence": 0.7751
+      },
+      {
+        "page_no": 52,
+        "ocr_confidence": 0.724
+      },
+      {
+        "page_no": 55,
+        "ocr_confidence": 0.7705
+      },
+      {
+        "page_no": 56,
+        "ocr_confidence": 0.7355
+      },
+      {
+        "page_no": 59,
+        "ocr_confidence": 0.7627
+      },
+      {
+        "page_no": 62,
+        "ocr_confidence": 0.7901
+      },
+      {
+        "page_no": 68,
+        "ocr_confidence": 0.7858
+      },
+      {
+        "page_no": 70,
+        "ocr_confidence": 0.7799
+      },
+      {
+        "page_no": 73,
+        "ocr_confidence": 0.784
+      },
+      {
+        "page_no": 74,
+        "ocr_confidence": 0.7518
+      },
+      {
+        "page_no": 75,
+        "ocr_confidence": 0.7541
+      },
+      {
+        "page_no": 76,
+        "ocr_confidence": 0.7449
+      },
+      {
+        "page_no": 77,
+        "ocr_confidence": 0.7435
+      },
+      {
+        "page_no": 78,
+        "ocr_confidence": 0.7875
+      },
+      {
+        "page_no": 79,
+        "ocr_confidence": 0.7973
+      },
+      {
+        "page_no": 81,
+        "ocr_confidence": 0.795
+      },
+      {
+        "page_no": 82,
+        "ocr_confidence": 0.7205
+      },
+      {
+        "page_no": 83,
+        "ocr_confidence": 0.6535
+      },
+      {
+        "page_no": 84,
+        "ocr_confidence": 0.7036
+      },
+      {
+        "page_no": 85,
+        "ocr_confidence": 0.7961
+      },
+      {
+        "page_no": 86,
+        "ocr_confidence": 0.7033
+      },
+      {
+        "page_no": 90,
+        "ocr_confidence": 0.7155
+      },
+      {
+        "page_no": 91,
+        "ocr_confidence": 0.7557
+      },
+      {
+        "page_no": 92,
+        "ocr_confidence": 0.7099
+      },
+      {
+        "page_no": 94,
+        "ocr_confidence": 0.678
+      },
+      {
+        "page_no": 95,
+        "ocr_confidence": 0.5798
+      },
+      {
+        "page_no": 96,
+        "ocr_confidence": 0.7654
+      },
+      {
+        "page_no": 97,
+        "ocr_confidence": 0.7509
+      },
+      {
+        "page_no": 99,
+        "ocr_confidence": 0.7234
+      },
+      {
+        "page_no": 106,
+        "ocr_confidence": 0.7691
+      },
+      {
+        "page_no": 108,
+        "ocr_confidence": 0.7099
+      },
+      {
+        "page_no": 112,
+        "ocr_confidence": 0.7488
+      },
+      {
+        "page_no": 113,
+        "ocr_confidence": 0.7619
+      },
+      {
+        "page_no": 114,
+        "ocr_confidence": 0.7429
+      },
+      {
+        "page_no": 116,
+        "ocr_confidence": 0.6223
+      },
+      {
+        "page_no": 118,
+        "ocr_confidence": 0.7211
       }
     ],
-    "lowest_confidence_page": 9,
-    "ocr_pages_processed": 12
+    "lowest_confidence_page": 95,
+    "ocr_pages_processed": 120
   },
-  "created_at": "2026-12-13T00:00:00Z"
+  "created_at": "2026-12-14T00:00:00Z"
 }

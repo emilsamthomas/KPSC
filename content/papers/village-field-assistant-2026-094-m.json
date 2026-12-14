@@ -168,14 +168,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8355,
       "review_status": "pending",
       "canonical_group_id": "cg-a483035319",
       "explanation": {
-        "en": "Official Final Key: Option D — മാണ്ട്‌ ബാറ്റൺ പദ്ധതി. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — മാണ്ട്‌ ബാറ്റൺ പദ്ധതി. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
-      }
+        "en": "Official Final Key: Option D — മാണ്ട്‌ ബാറ്റൺ പദ്ധതി. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Mass Movement for Freedom (p.25) — “സ്വാതന്ത്യത്തിനായുള്ള ബഹുജനമുന്നേറ്റം ജി.എസ്‌. ധില്ലൻ, ഷാനവാസ്ഖാൻ തുടങ്ങിയവരെ വിചാരണ ചെയ്യുന്നതി നെതിരെ വലിയ പ്രക്ഷോഭങ്ങൾക്ക്‌ രാജ്യം സാക്ഷ്യം വഹിച്ചു. ജവഹ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — മാണ്ട്‌ ബാറ്റൺ പദ്ധതി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജന പ്രസ്ഥാനം (പേജ് 25) — “സ്വാതന്ത്യത്തിനായുള്ള ബഹുജനമുന്നേറ്റം ജി.എസ്‌. ധില്ലൻ, ഷാനവാസ്ഖാൻ തുടങ്ങിയവരെ വിചാരണ ചെയ്യുന്നതി നെതിരെ വലിയ പ്രക്ഷോഭങ്ങൾക്ക്‌ രാജ്യം സാക്ഷ്യം വഹിച്ചു. ജവഹ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 1,
+          "page_from": 25,
+          "page_to": 25
+        }
+      ],
+      "textbook_match_excerpt": "സ്വാതന്ത്യത്തിനായുള്ള ബഹുജനമുന്നേറ്റം ജി.എസ്‌. ധില്ലൻ, ഷാനവാസ്ഖാൻ തുടങ്ങിയവരെ വിചാരണ ചെയ്യുന്നതി നെതിരെ വലിയ പ്രക്ഷോഭങ്ങൾക്ക്‌ രാജ്യം സാക്ഷ്യം വഹിച്ചു. ജവഹർലാൽ നെഹ്റു ഉൾപ്പെടെയുള്ള കോൺഗ്രസ്‌"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q005",
@@ -316,14 +325,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8355,
       "review_status": "pending",
       "canonical_group_id": "cg-179a0c90bf",
       "explanation": {
-        "en": "Official Final Key: Option B — കാർബൺൺഡൈളഓക്ലൈഡ്‌. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Malayalam idioms (ശൈലികൾ) carry figurative meanings tested in LDC/University Assistant exams: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), കല്ലുകടി (അപസ്വരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ നശിപ്പിക്കുക), അജഗജാന്തരം (വലിയ വ്യത്യാസം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — കാർബൺൺഡൈളഓക്ലൈഡ്‌. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ശൈലികൾ: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), അജഗജാന്തരം (വലിയ വ്യത്യാസം), കല്ലുകടി (അലോസരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ ഇല്ലാതാക്കുക)."
-      }
+        "en": "Official Final Key: Option B — കാർബൺൺഡൈളഓക്ലൈഡ്‌. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Climatic Regions and Climate Change (p.43) — “കാലാവസ്ഥാമേഖലകളും കാലാവസ്ഥാമാറ്റവും ) ഭൂമുഖത്തെ ഏറ്റവും ചൂടേറിയ പ്രദേശങ്ങളാണ്‌ ഉഷ്ണമരുഭൂമികൾ. ശരാശരി വാർഷിക താപനില 30°C ആണ്‌. സഹാറാമരുഭൂമിയിലെ അൽഅസീസിയയിൽ …” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Malayalam idioms (ശൈലികൾ) carry figurative meanings tested in LDC/University Assistant exams: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), കല്ലുകടി (അപസ്വരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ നശിപ്പിക്കുക), അജഗജാന്തരം (വലിയ വ്യത്യാസം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — കാർബൺൺഡൈളഓക്ലൈഡ്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — കാലാവസ്ഥാമേഖലകളും കാലാവസ്ഥാമാറ്റവും (പേജ് 43) — “കാലാവസ്ഥാമേഖലകളും കാലാവസ്ഥാമാറ്റവും ) ഭൂമുഖത്തെ ഏറ്റവും ചൂടേറിയ പ്രദേശങ്ങളാണ്‌ ഉഷ്ണമരുഭൂമികൾ. ശരാശരി വാർഷിക താപനില 30°C ആണ്‌. സഹാറാമരുഭൂമിയിലെ അൽഅസീസിയയിൽ …” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ശൈലികൾ: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), അജഗജാന്തരം (വലിയ വ്യത്യാസം), കല്ലുകടി (അലോസരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ ഇല്ലാതാക്കുക)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 2,
+          "page_from": 43,
+          "page_to": 43
+        }
+      ],
+      "textbook_match_excerpt": "കാലാവസ്ഥാമേഖലകളും കാലാവസ്ഥാമാറ്റവും ) ഭൂമുഖത്തെ ഏറ്റവും ചൂടേറിയ പ്രദേശങ്ങളാണ്‌ ഉഷ്ണമരുഭൂമികൾ. ശരാശരി വാർഷിക താപനില 30°C ആണ്‌. സഹാറാമരുഭൂമിയിലെ അൽഅസീസിയയിൽ രേഖപ്പെടുത്തിയ ഉയർന്ന താപനില 58°C ആ"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q009",
@@ -390,13 +408,13 @@
       "topic_ids": [
         "indian-geography-physiography"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.862,
       "review_status": "pending",
       "canonical_group_id": "cg-7b38451ac6",
       "explanation": {
-        "en": "Official Final Key: Option D — ഉത്തരാഖണ്ഡ്‌ ഹിമാലയം. Key Concept (Physiography of India, Himalayas & Monsoon Dynamics): India spans five physiographic divisions: Northern Mountains, Great Plains, Peninsular Plateau, Coastal Plains, and Islands. Repeated KPSC Question (2x) — also asked in 066/2026 (2026).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — ഉത്തരാഖണ്ഡ്‌ ഹിമാലയം. പ്രധാന ആശയം (ഇന്ത്യയുടെ ഭൂപ്രകൃതി, ഹിമാലയം, മൺസൂൺ): ഇന്ത്യയെ അഞ്ച് ഭൂപ്രകൃതി വിഭാഗങ്ങളായി തിരിക്കുന്നു: ഉത്തരപർവ്വത മേഖല, ഉത്തരമഹാസമതലം, ഉപദ്വീപീയ പീഠഭൂമി, തീരസമതലങ്ങൾ, ദ്വീപുകൾ. ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — 066/2026 (2026) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
+        "en": "Official Final Key: Option D — ഉത്തരാഖണ്ഡ്‌ ഹിമാലയം. SCERT Reference: SCERT Std 9 Social Science II Pt.1 — On the Roof of the World (Himalayas) (p.14) — “ഭാഗം 1 ഹിമാലയത്തിന്റെ മൂന്ന്‌ പ്രാദേശികമേഖലകളും അവയെ വേർതിരിക്കുന്ന നദികളുമാണ്‌ ചുവടെ നൽകിയിട്ടുള്ള പട്ടികയിൽ ഉൾപ്പെടുത്തിയിട്ടുള്ളത്‌. ഭൂപടം (ചിത്രം 1.6) …” Key Concept (Physiography of India, Himalayas & Monsoon Dynamics): India spans five physiographic divisions: Northern Mountains, Great Plains, Peninsular Plateau, Coastal Plains, and Islands. Repeated KPSC Question (2x) — also asked in 066/2026 (2026).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — ഉത്തരാഖണ്ഡ്‌ ഹിമാലയം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ലോകത്തിന്റെ നെറുകയിൽ (പേജ് 14) — “ഭാഗം 1 ഹിമാലയത്തിന്റെ മൂന്ന്‌ പ്രാദേശികമേഖലകളും അവയെ വേർതിരിക്കുന്ന നദികളുമാണ്‌ ചുവടെ നൽകിയിട്ടുള്ള പട്ടികയിൽ ഉൾപ്പെടുത്തിയിട്ടുള്ളത്‌. ഭൂപടം (ചിത്രം 1.6) …” പ്രധാന ആശയം (ഇന്ത്യയുടെ ഭൂപ്രകൃതി, ഹിമാലയം, മൺസൂൺ): ഇന്ത്യയെ അഞ്ച് ഭൂപ്രകൃതി വിഭാഗങ്ങളായി തിരിക്കുന്നു: ഉത്തരപർവ്വത മേഖല, ഉത്തരമഹാസമതലം, ഉപദ്വീപീയ പീഠഭൂമി, തീരസമതലങ്ങൾ, ദ്വീപുകൾ. ആവർത്തിച്ച KPSC ചോദ്യം (2 തവണ) — 066/2026 (2026) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
       },
       "repeat_count": 2,
       "repeated_in": [
@@ -405,7 +423,16 @@
           "question_paper_code": "066/2026",
           "year": 2026
         }
-      ]
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social2-part1-ml",
+          "chapter_no": 1,
+          "page_from": 14,
+          "page_to": 14
+        }
+      ],
+      "textbook_match_excerpt": "ഭാഗം 1 ഹിമാലയത്തിന്റെ മൂന്ന്‌ പ്രാദേശികമേഖലകളും അവയെ വേർതിരിക്കുന്ന നദികളുമാണ്‌ ചുവടെ നൽകിയിട്ടുള്ള പട്ടികയിൽ ഉൾപ്പെടുത്തിയിട്ടുള്ളത്‌. ഭൂപടം (ചിത്രം 1.6) നിരീക്ഷിച്ച്‌ മൂന്ന്‌ പ്രാദേശിക മേഖ"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q011",
@@ -584,14 +611,23 @@
       "topic_ids": [
         "economy-planning-niti-banking"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.862,
       "review_status": "pending",
       "canonical_group_id": "cg-f7fa6b3e69",
       "explanation": {
-        "en": "Official Final Key: Option A — വളർച്ച, ആധുനികവൽക്കരണം, സ്വാശ്രയത്വം, നീതി. Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): Planning Commission (1950) executed 12 Five-Year Plans before NITI Aayog replaced it on 1 January 2015.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — വളർച്ച, ആധുനികവൽക്കരണം, സ്വാശ്രയത്വം, നീതി. പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): 1950-ൽ സ്ഥാപിതമായ ആസൂത്രണ കമ്മീഷന് പകരമായി 2015 ജനുവരി 1-ന് നിതി ആയോഗ് (NITI Aayog) നിലവിൽ വന്നു."
-      }
+        "en": "Official Final Key: Option A — വളർച്ച, ആധുനികവൽക്കരണം, സ്വാശ്രയത്വം, നീതി. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Indian Economy: Growth and Transformation (p.44) — “( സാമൂഹ്യശാസ്ത്രം 11 എം. വിശ്വേശരയ്യയെ ഇന്ത്യൻ സാമ്പത്തികാസൂത്രണത്തിന്റെ പിതാവായി കണക്കാക്കുന്നു. ഇന്ത്യയിലെ ആസൂത്രണത്തിലേയ്ക്ക്‌ നയിച്ച നാൾവഴികളെക്കുറിച്ച…” Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): Planning Commission (1950) executed 12 Five-Year Plans before NITI Aayog replaced it on 1 January 2015.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — വളർച്ച, ആധുനികവൽക്കരണം, സ്വാശ്രയത്വം, നീതി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും (പേജ് 44) — “( സാമൂഹ്യശാസ്ത്രം 11 എം. വിശ്വേശരയ്യയെ ഇന്ത്യൻ സാമ്പത്തികാസൂത്രണത്തിന്റെ പിതാവായി കണക്കാക്കുന്നു. ഇന്ത്യയിലെ ആസൂത്രണത്തിലേയ്ക്ക്‌ നയിച്ച നാൾവഴികളെക്കുറിച്ച…” പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): 1950-ൽ സ്ഥാപിതമായ ആസൂത്രണ കമ്മീഷന് പകരമായി 2015 ജനുവരി 1-ന് നിതി ആയോഗ് (NITI Aayog) നിലവിൽ വന്നു."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 2,
+          "page_from": 44,
+          "page_to": 44
+        }
+      ],
+      "textbook_match_excerpt": "( സാമൂഹ്യശാസ്ത്രം 11 എം. വിശ്വേശരയ്യയെ ഇന്ത്യൻ സാമ്പത്തികാസൂത്രണത്തിന്റെ പിതാവായി കണക്കാക്കുന്നു. ഇന്ത്യയിലെ ആസൂത്രണത്തിലേയ്ക്ക്‌ നയിച്ച നാൾവഴികളെക്കുറിച്ച്‌ കൂടുതൽ വിവരങ്ങൾ ശേഖരിച്ച്‌ ഒരു പ"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q016",
@@ -621,14 +657,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.862,
       "review_status": "pending",
       "canonical_group_id": "cg-b74a3ca42a",
       "explanation": {
-        "en": "Official Final Key: Option D — അമർത്യാസെൻ. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — അമർത്യാസെൻ. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
-      }
+        "en": "Official Final Key: Option D — അമർത്യാസെൻ. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Indian Economy: Growth and Transformation (p.48) — “സാമൂഹ്യശാസ്ത്രം 11 ആഗോളവൽക്കരണം രാജ്യത്തിന്റെ സമ്പദ്വ്യവസ്ഥയെ ആഗോള സമ്പദ്‌ വ്യവസ്ഥയുമായി സമന്പയിപ്പിക്കലാണ്‌ ആഗോള വൽക്കരണം. ഇതിലൂടെ ഇറക്കുമതി തീരുവകൾ ഗണ്യ …” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — അമർത്യാസെൻ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും (പേജ് 48) — “സാമൂഹ്യശാസ്ത്രം 11 ആഗോളവൽക്കരണം രാജ്യത്തിന്റെ സമ്പദ്വ്യവസ്ഥയെ ആഗോള സമ്പദ്‌ വ്യവസ്ഥയുമായി സമന്പയിപ്പിക്കലാണ്‌ ആഗോള വൽക്കരണം. ഇതിലൂടെ ഇറക്കുമതി തീരുവകൾ ഗണ്യ …” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 2,
+          "page_from": 48,
+          "page_to": 48
+        }
+      ],
+      "textbook_match_excerpt": "സാമൂഹ്യശാസ്ത്രം 11 ആഗോളവൽക്കരണം രാജ്യത്തിന്റെ സമ്പദ്വ്യവസ്ഥയെ ആഗോള സമ്പദ്‌ വ്യവസ്ഥയുമായി സമന്പയിപ്പിക്കലാണ്‌ ആഗോള വൽക്കരണം. ഇതിലൂടെ ഇറക്കുമതി തീരുവകൾ ഗണ്യ മായി കുറക്കുകയും വിദേശ നിക്ഷേപങ്ങളെ"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q017",
@@ -658,14 +703,23 @@
       "topic_ids": [
         "indian-geography-agriculture-minerals"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.865,
       "review_status": "pending",
       "canonical_group_id": "cg-16ba79d667",
       "explanation": {
-        "en": "Official Final Key: Option B — പ്രതിശീർഷ വരുമാനം. Key Concept (Indian Agriculture, Minerals & Transport Network): India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — പ്രതിശീർഷ വരുമാനം. പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി)."
-      }
+        "en": "Official Final Key: Option B — പ്രതിശീർഷ വരുമാനം. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Indian Economy: Growth and Transformation (p.37) — “ഇന്ത്യൻ സമ്പദ്വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും ) സാമ്പത്തിക വികസനം കണക്കാക്കുന്നതിനും വിലയിരുത്തുന്നതിനും വിവിധ വികസന സൂചികകൾ ഉപയോഗിച്ചുവരുന്നു. സാമ്പത്തിക …” Key Concept (Indian Agriculture, Minerals & Transport Network): India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — പ്രതിശീർഷ വരുമാനം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും (പേജ് 37) — “ഇന്ത്യൻ സമ്പദ്വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും ) സാമ്പത്തിക വികസനം കണക്കാക്കുന്നതിനും വിലയിരുത്തുന്നതിനും വിവിധ വികസന സൂചികകൾ ഉപയോഗിച്ചുവരുന്നു. സാമ്പത്തിക …” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 2,
+          "page_from": 37,
+          "page_to": 37
+        }
+      ],
+      "textbook_match_excerpt": "ഇന്ത്യൻ സമ്പദ്വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും ) സാമ്പത്തിക വികസനം കണക്കാക്കുന്നതിനും വിലയിരുത്തുന്നതിനും വിവിധ വികസന സൂചികകൾ ഉപയോഗിച്ചുവരുന്നു. സാമ്പത്തിക വികസന സൂചികകൾ വികസനത്തെക്കുറിച്ച്‌ "
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q018",
@@ -695,14 +749,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8798,
       "review_status": "pending",
       "canonical_group_id": "cg-3d52bc3eca",
       "explanation": {
-        "en": "Official Final Key: Option D — നിക്ഷേപം സ്വീകരിക്കൽ. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — നിക്ഷേപം സ്വീകരിക്കൽ. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
-      }
+        "en": "Official Final Key: Option D — നിക്ഷേപം സ്വീകരിക്കൽ. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Money and Economy (p.114) — “സാമൂഹ്യശാസ്ത്രം 11 വാണിജ്യബാങ്കുകളുടെ ധർമ്മങ്ങൾ പൊതുജനങ്ങളിൽ നിന്ന്‌ നിക്ഷേപങ്ങൾ സ്വീകരിക്കുക, വായ്മകൾ നൽകുക എന്നതാണ്‌ വാണിജ്യബാങ്കുകളുടെ പ്രധാന ധർമ്മങ്ങൾ.…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — നിക്ഷേപം സ്വീകരിക്കൽ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — പണവും സമ്പദ്‌വ്യവസ്ഥയും (പേജ് 114) — “സാമൂഹ്യശാസ്ത്രം 11 വാണിജ്യബാങ്കുകളുടെ ധർമ്മങ്ങൾ പൊതുജനങ്ങളിൽ നിന്ന്‌ നിക്ഷേപങ്ങൾ സ്വീകരിക്കുക, വായ്മകൾ നൽകുക എന്നതാണ്‌ വാണിജ്യബാങ്കുകളുടെ പ്രധാന ധർമ്മങ്ങൾ.…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 5,
+          "page_from": 114,
+          "page_to": 114
+        }
+      ],
+      "textbook_match_excerpt": "സാമൂഹ്യശാസ്ത്രം 11 വാണിജ്യബാങ്കുകളുടെ ധർമ്മങ്ങൾ പൊതുജനങ്ങളിൽ നിന്ന്‌ നിക്ഷേപങ്ങൾ സ്വീകരിക്കുക, വായ്മകൾ നൽകുക എന്നതാണ്‌ വാണിജ്യബാങ്കുകളുടെ പ്രധാന ധർമ്മങ്ങൾ. സമ്പാദ്യങ്ങളുടെ സുരക്ഷിത ഇടമായി ബാ"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q019",
@@ -770,14 +833,23 @@
         "constitution-union-state-judiciary",
         "malayalam-literature-awards"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8798,
       "review_status": "pending",
       "canonical_group_id": "cg-29daa2d9e7",
       "explanation": {
-        "en": "Official Final Key: Option C — നിയമപരമായ അവകാശം. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — നിയമപരമായ അവകാശം. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
-      }
+        "en": "Official Final Key: Option C — നിയമപരമായ അവകാശം. SCERT Reference: SCERT Std 8 Social Science Pt.2 — Democracy: Meaning and Scope (p.35) — “നാം ആഗ്രഹിക്കുന്നതും താൽപര്യപ്പെടുന്നതുമായ എല്ലാം അവകാശമല്ല. അത്‌ കേവലം അവകാശവാദം മാത്രമാണ്‌. നിയമപരമായി അംഗീകാരമുള്ള അവകാശവാദങ്ങളെയാണ്‌ അവകാശമായി കണക്കാക്…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — നിയമപരമായ അവകാശം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — ജനാധിപത്യം: അർഥവും വ്യാപ്തിയും (പേജ് 35) — “നാം ആഗ്രഹിക്കുന്നതും താൽപര്യപ്പെടുന്നതുമായ എല്ലാം അവകാശമല്ല. അത്‌ കേവലം അവകാശവാദം മാത്രമാണ്‌. നിയമപരമായി അംഗീകാരമുള്ള അവകാശവാദങ്ങളെയാണ്‌ അവകാശമായി കണക്കാക്…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "chapter_no": 2,
+          "page_from": 35,
+          "page_to": 35
+        }
+      ],
+      "textbook_match_excerpt": "നാം ആഗ്രഹിക്കുന്നതും താൽപര്യപ്പെടുന്നതുമായ എല്ലാം അവകാശമല്ല. അത്‌ കേവലം അവകാശവാദം മാത്രമാണ്‌. നിയമപരമായി അംഗീകാരമുള്ള അവകാശവാദങ്ങളെയാണ്‌ അവകാശമായി കണക്കാക്കുന്നത്‌. പല പ്രമുഖരാഷ്ട്രീയ ചിന്തക"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q021",
@@ -845,14 +917,23 @@
       "topic_ids": [
         "constitution-union-state-judiciary"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8798,
       "review_status": "pending",
       "canonical_group_id": "cg-f7eab3a193",
       "explanation": {
-        "en": "Official Final Key: Option B — സോഷ്യലിസം, മതേതരത്വം, അഖണ്ഡത. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — സോഷ്യലിസം, മതേതരത്വം, അഖണ്ഡത. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
-      }
+        "en": "Official Final Key: Option B — സോഷ്യലിസം, മതേതരത്വം, അഖണ്ഡത. SCERT Reference: SCERT Std 8 Social Science Pt.1 — Constitution of India: Rights and Duties (p.79) — “വിദ്യാഭ്യാസ അവകാശനിയമം (Right to Education Act 2009) 2002-ലെ 86-00 ഭരണഘടനാഭേദഗതിയിലൂടെ അനുഛേദം 21എ പ്രകാരമാണ്‌ വിദ്യാഭ്യാസം മാലികാവകാശമായി പ്രഖ്യാപിക്കപ്പെ…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — സോഷ്യലിസം, മതേതരത്വം, അഖണ്ഡത. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — ഇന്ത്യൻ ഭരണഘടന: അവകാശങ്ങളും കർത്തവ്യങ്ങളും (പേജ് 79) — “വിദ്യാഭ്യാസ അവകാശനിയമം (Right to Education Act 2009) 2002-ലെ 86-00 ഭരണഘടനാഭേദഗതിയിലൂടെ അനുഛേദം 21എ പ്രകാരമാണ്‌ വിദ്യാഭ്യാസം മാലികാവകാശമായി പ്രഖ്യാപിക്കപ്പെ…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 5,
+          "page_from": 79,
+          "page_to": 79
+        }
+      ],
+      "textbook_match_excerpt": "വിദ്യാഭ്യാസ അവകാശനിയമം (Right to Education Act 2009) 2002-ലെ 86-00 ഭരണഘടനാഭേദഗതിയിലൂടെ അനുഛേദം 21എ പ്രകാരമാണ്‌ വിദ്യാഭ്യാസം മാലികാവകാശമായി പ്രഖ്യാപിക്കപ്പെട്ടത്‌. 2009-ൽ വിദ്യാഭ്യാസ അവകാശനിയ"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q023",
@@ -882,14 +963,23 @@
       "topic_ids": [
         "constitution-union-state-judiciary"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8718,
       "review_status": "pending",
       "canonical_group_id": "cg-e8231f3071",
       "explanation": {
-        "en": "Official Final Key: Option D — 32 A -5- 94/26-M. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 32 A -5- 94/26-M. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
-      }
+        "en": "Official Final Key: Option D — 32 A -5- 94/26-M. SCERT Reference: SCERT Std 9 Social Science I Pt.1 — Distribution of Power in Indian Constitution (p.81) — “, 24 ഇന്ത്യൻ ഭരണഘടനയിലെ അധികാരവിന്യാസം സുപ്രീംകോടതി (Supreme Court) നമ്മുടെ പരമോന്നത നീതിപീഠമായ സുപ്രീംകോടതി നിലവിൽ വന്നത്‌ 1950 ജനുവരി 28നാണ്‌. ന്യൂഡൽഹിയാ…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 32 A -5- 94/26-M. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ഇന്ത്യൻ ഭരണഘടനയിലെ അധികാരവിന്യാസം (പേജ് 81) — “, 24 ഇന്ത്യൻ ഭരണഘടനയിലെ അധികാരവിന്യാസം സുപ്രീംകോടതി (Supreme Court) നമ്മുടെ പരമോന്നത നീതിപീഠമായ സുപ്രീംകോടതി നിലവിൽ വന്നത്‌ 1950 ജനുവരി 28നാണ്‌. ന്യൂഡൽഹിയാ…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 4,
+          "page_from": 81,
+          "page_to": 81
+        }
+      ],
+      "textbook_match_excerpt": ", 24 ഇന്ത്യൻ ഭരണഘടനയിലെ അധികാരവിന്യാസം സുപ്രീംകോടതി (Supreme Court) നമ്മുടെ പരമോന്നത നീതിപീഠമായ സുപ്രീംകോടതി നിലവിൽ വന്നത്‌ 1950 ജനുവരി 28നാണ്‌. ന്യൂഡൽഹിയാണ്‌ ആസ്ഥാനം. സുപ്രീംകോടതി ജഡ്ജി മാര"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q024",
@@ -1067,14 +1157,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8398,
       "review_status": "pending",
       "canonical_group_id": "cg-5ff4fc97fe",
       "explanation": {
-        "en": "Official Final Key: Option C — മുഖ്യമന്ത്രി. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — മുഖ്യമന്ത്രി. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
-      }
+        "en": "Official Final Key: Option C — മുഖ്യമന്ത്രി. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — The Changing Earth (p.29) — “മാറുന്ന ഭൂമി ) ഇവിടെയാണ്‌ സുസ്ഥിരവികസനത്തിന്റെ പങ്കിന്‌ ഏറെ പ്രാധാന്യമുണ്ടാ കുന്നത്‌. പരിസ്ഥിതിത്തകർച്ചക്ക്‌ ഇടയാക്കാത്തവിധം ജനങ്ങളുടെയും പ്രകൃതിയുടെയും നി…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — മുഖ്യമന്ത്രി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — മാറുന്ന ഭൂമി (പേജ് 29) — “മാറുന്ന ഭൂമി ) ഇവിടെയാണ്‌ സുസ്ഥിരവികസനത്തിന്റെ പങ്കിന്‌ ഏറെ പ്രാധാന്യമുണ്ടാ കുന്നത്‌. പരിസ്ഥിതിത്തകർച്ചക്ക്‌ ഇടയാക്കാത്തവിധം ജനങ്ങളുടെയും പ്രകൃതിയുടെയും നി…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 1,
+          "page_from": 29,
+          "page_to": 29
+        }
+      ],
+      "textbook_match_excerpt": "മാറുന്ന ഭൂമി ) ഇവിടെയാണ്‌ സുസ്ഥിരവികസനത്തിന്റെ പങ്കിന്‌ ഏറെ പ്രാധാന്യമുണ്ടാ കുന്നത്‌. പരിസ്ഥിതിത്തകർച്ചക്ക്‌ ഇടയാക്കാത്തവിധം ജനങ്ങളുടെയും പ്രകൃതിയുടെയും നിലനിൽപ്പിനായി ജനാധിപത്യപരമായി തീരുമാ"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q029",
@@ -1188,14 +1287,23 @@
       "topic_ids": [
         "indian-geography-agriculture-minerals"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8473,
       "review_status": "pending",
       "canonical_group_id": "cg-97815ffdf3",
       "explanation": {
-        "en": "Official Final Key: Option C — കൃഷി, പോലീസ്‌, ജയിൽ, പൊതുജനാരോഗ്യം. Key Concept (Indian Agriculture, Minerals & Transport Network): India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — കൃഷി, പോലീസ്‌, ജയിൽ, പൊതുജനാരോഗ്യം. പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി)."
-      }
+        "en": "Official Final Key: Option C — കൃഷി, പോലീസ്‌, ജയിൽ, പൊതുജനാരോഗ്യം. SCERT Reference: SCERT Std 9 Social Science I Pt.1 — Distribution of Power in Indian Constitution (p.71) — “ഇന്ത്യൻ ഭരണഘടനയിലെ അധികാരവിന്യാസം മുകളിൽ കൊടുത്തിരിക്കുന്ന വാർത്താതലക്കെട്ടുകൾ ശ്രദ്ധിച്ചുവല്ലോ. ഇവ ഏത്‌ പട്ടികയിൽ ഉൾപ്പെടുന്നുവെന്ന്‌ രേഖപ്പെടുത്തുക. യൂണി…” Key Concept (Indian Agriculture, Minerals & Transport Network): India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — കൃഷി, പോലീസ്‌, ജയിൽ, പൊതുജനാരോഗ്യം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ഇന്ത്യൻ ഭരണഘടനയിലെ അധികാരവിന്യാസം (പേജ് 71) — “ഇന്ത്യൻ ഭരണഘടനയിലെ അധികാരവിന്യാസം മുകളിൽ കൊടുത്തിരിക്കുന്ന വാർത്താതലക്കെട്ടുകൾ ശ്രദ്ധിച്ചുവല്ലോ. ഇവ ഏത്‌ പട്ടികയിൽ ഉൾപ്പെടുന്നുവെന്ന്‌ രേഖപ്പെടുത്തുക. യൂണി…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 4,
+          "page_from": 71,
+          "page_to": 71
+        }
+      ],
+      "textbook_match_excerpt": "ഇന്ത്യൻ ഭരണഘടനയിലെ അധികാരവിന്യാസം മുകളിൽ കൊടുത്തിരിക്കുന്ന വാർത്താതലക്കെട്ടുകൾ ശ്രദ്ധിച്ചുവല്ലോ. ഇവ ഏത്‌ പട്ടികയിൽ ഉൾപ്പെടുന്നുവെന്ന്‌ രേഖപ്പെടുത്തുക. യൂണിയൻ ലിസ്റ്റ്‌ സംസ്ഥാന ലിസ്റ്‌ സമവർത്"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q032",
@@ -1837,15 +1945,15 @@
         {
           "textbook_id": "scert-kl-std10-chemistry-part2-ml",
           "chapter_no": 2,
-          "page_from": 27,
-          "page_to": 27
+          "page_from": 37,
+          "page_to": 37
         }
       ],
-      "textbook_match_excerpt": "യൂണിറ്റ്‌ 6 : ലോഹങ്ങൾ പ്രകൃതിദത്തമായി കാണപ്പെടുന്ന ലോഹങ്ങളെയോ മൂലകസംയുക്ത ങ്ങളെയോ പൊതുവെ ധാതുക്കൾ ഡ്ധാലേലട)എന്നുവിളിക്കുന്നു. ഇവയിൽ ലോഹസംയുക്തങ്ങളും അലോഹസംയുക്തങ്ങളും ഉൾപ്പെടുന്നു. ഒരേ ലോഹം ",
+      "textbook_match_excerpt": "മിശ്രിതം ഇട്ടുകൊടുക്കുന്നു. ചൂളയ്ക്കുള്ളിലെ ഉയർന്ന താപനിലയിൽ കോക്ക്‌, സിങ്ക്‌ ഓക്സൈഡിനെ നിരോക്സീകരിച്ച്‌ സിങ്ക്‌ ആക്കി മാറ്റുന്നു. 2065) +C(s) താപം; 205) + 60) സിങ്കിന്‌ താരതമ്യേന താഴ്ന്ന തി",
       "canonical_group_id": "cg-c187d830dd",
       "explanation": {
-        "en": "Official Final Key: Option A — കോപ്പർ, സിങ്ക്‌. SCERT Reference: SCERT Std 10 Chemistry Pt.2 — Metals (p.27) — “യൂണിറ്റ്‌ 6 : ലോഹങ്ങൾ പ്രകൃതിദത്തമായി കാണപ്പെടുന്ന ലോഹങ്ങളെയോ മൂലകസംയുക്ത ങ്ങളെയോ പൊതുവെ ധാതുക്കൾ ഡ്ധാലേലട)എന്നുവിളിക്കുന്നു. ഇവയിൽ ലോഹസംയുക്തങ്ങളും അലോഹസം…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — കോപ്പർ, സിങ്ക്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 രസതന്ത്രം ഭാഗം 2 — ലോഹങ്ങൾ (പേജ് 27) — “യൂണിറ്റ്‌ 6 : ലോഹങ്ങൾ പ്രകൃതിദത്തമായി കാണപ്പെടുന്ന ലോഹങ്ങളെയോ മൂലകസംയുക്ത ങ്ങളെയോ പൊതുവെ ധാതുക്കൾ ഡ്ധാലേലട)എന്നുവിളിക്കുന്നു. ഇവയിൽ ലോഹസംയുക്തങ്ങളും അലോഹസം…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option A — കോപ്പർ, സിങ്ക്‌. SCERT Reference: SCERT Std 10 Chemistry Pt.2 — Metals (p.37) — “മിശ്രിതം ഇട്ടുകൊടുക്കുന്നു. ചൂളയ്ക്കുള്ളിലെ ഉയർന്ന താപനിലയിൽ കോക്ക്‌, സിങ്ക്‌ ഓക്സൈഡിനെ നിരോക്സീകരിച്ച്‌ സിങ്ക്‌ ആക്കി മാറ്റുന്നു. 2065) +C(s) താപം; 205) +…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — കോപ്പർ, സിങ്ക്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 രസതന്ത്രം ഭാഗം 2 — ലോഹങ്ങൾ (പേജ് 37) — “മിശ്രിതം ഇട്ടുകൊടുക്കുന്നു. ചൂളയ്ക്കുള്ളിലെ ഉയർന്ന താപനിലയിൽ കോക്ക്‌, സിങ്ക്‌ ഓക്സൈഡിനെ നിരോക്സീകരിച്ച്‌ സിങ്ക്‌ ആക്കി മാറ്റുന്നു. 2065) +C(s) താപം; 205) +…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       }
     },
     {
@@ -2778,14 +2886,23 @@
       "topic_ids": [
         "quant-mensuration-shortcuts"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 0.8632,
       "review_status": "pending",
       "canonical_group_id": "cg-fe02c56007",
       "explanation": {
-        "en": "Official Final Key: Option C — 64ഘ. സെ.മീ.. Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Scaling shortcut: when every linear dimension scales by k, perimeter scales by k, area scales by k², and volume scales by k³.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 64ഘ. സെ.മീ.. പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): അളവ് മാറ്റ കുറുക്കുവഴി: വശം അല്ലെങ്കിൽ ആരം k മടങ്ങായാൽ ചുറ്റളവ് k മടങ്ങും, വിസ്തീർണ്ണം k² മടങ്ങും, വ്യാപ്തം k³ മടങ്ങും ആകും."
-      }
+        "en": "Official Final Key: Option C — 64ഘ. സെ.മീ.. SCERT Reference: SCERT Std 10 Mathematics Pt.1 — Mathematics of Chance (p.90) — “ume x | ഗണിതം ഭാഗം - I ah , ന മറ്റൊരു കണക്ക്‌: so * ഒരു മട്ടരരികോണത്തിന്റെ ലംബവശങ്ങളിൽ ഒന്നിന്റെ നീളം, മറ്റേ വശത്തിന്റെ നീളത്തേക്കാൾ i: യ 5 സെന്റിമീറ്റർ കൂ…” Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Scaling shortcut: when every linear dimension scales by k, perimeter scales by k, area scales by k², and volume scales by k³.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 64ഘ. സെ.മീ.. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഗണിതം ഭാഗം 1 — സാധ്യതകളുടെ ഗണിതം (പേജ് 90) — “ume x | ഗണിതം ഭാഗം - I ah , ന മറ്റൊരു കണക്ക്‌: so * ഒരു മട്ടരരികോണത്തിന്റെ ലംബവശങ്ങളിൽ ഒന്നിന്റെ നീളം, മറ്റേ വശത്തിന്റെ നീളത്തേക്കാൾ i: യ 5 സെന്റിമീറ്റർ കൂ…” പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): അളവ് മാറ്റ കുറുക്കുവഴി: വശം അല്ലെങ്കിൽ ആരം k മടങ്ങായാൽ ചുറ്റളവ് k മടങ്ങും, വിസ്തീർണ്ണം k² മടങ്ങും, വ്യാപ്തം k³ മടങ്ങും ആകും."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part1-ml",
+          "chapter_no": 4,
+          "page_from": 90,
+          "page_to": 90
+        }
+      ],
+      "textbook_match_excerpt": "ume x | ഗണിതം ഭാഗം - I ah , ന മറ്റൊരു കണക്ക്‌: so * ഒരു മട്ടരരികോണത്തിന്റെ ലംബവശങ്ങളിൽ ഒന്നിന്റെ നീളം, മറ്റേ വശത്തിന്റെ നീളത്തേക്കാൾ i: യ 5 സെന്റിമീറ്റർ കൂടുതലാണ്‌. ത്രികോണത്തിന്റെ പരപ്പളവ്‌"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q074",
@@ -2860,14 +2977,14 @@
         {
           "textbook_id": "scert-kl-std10-maths-part1-ml",
           "chapter_no": 1,
-          "page_from": 9,
-          "page_to": 9
+          "page_from": 27,
+          "page_to": 27
         }
       ],
-      "textbook_match_excerpt": "(3) (4) (5) i yee TOO as a 8 4p സമാന്തരശ്രേണികൾ 3, 4,5, 6, ... വശങ്ങളുടെ എണ്ണം അകക്കോണുകളുടെ തുക പുറംകോണുകളുടെ തുക ഒരു അകക്കോണിന്റെ അളവ്‌ ഒരു പുറംകോണിന്റെ അളവ്‌ 3 കൊണ്ടു ഹരിച്ചാൽ 1 ശിഷ്ടം വര",
+      "textbook_match_excerpt": "സമാന്തരശ്രേണികൾ ®” ആദ്യത്തെ 7 പദങ്ങളുടെ തുക 70 ആകുന്ന മൂന്നു സമാന്തരശ്രേണികൾ എഴുതുക. (2) ഒരു സമാന്തരശ്രേണിയിലെ ആദ്യത്തെ 3 പദങ്ങളുടെ തുക 30 ഉം ആദ്യത്തെ 7 പദങ്ങ ളുടെ തുക 140 ഉം ആണ്‌. (i) ശ്രേണ",
       "explanation": {
-        "en": "Official Final Key: Option B — 366. SCERT Reference: SCERT Std 10 Mathematics Pt.1 — Arithmetic Sequences (p.9) — “(3) (4) (5) i yee TOO as a 8 4p സമാന്തരശ്രേണികൾ 3, 4,5, 6, ... വശങ്ങളുടെ എണ്ണം അകക്കോണുകളുടെ തുക പുറംകോണുകളുടെ തുക ഒരു അകക്കോണിന്റെ അളവ്‌ ഒരു പുറംകോണിന്റെ …” Key Concept (Number & Letter Series, Analogy & Odd One Out): In verbal analogies, define the exact relationship (capital-country, instrument-measurement, study-subject, cause-effect) in one sentence before scanning options.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 366. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഗണിതം ഭാഗം 1 — സമാന്തരശ്രേണികൾ (പേജ് 9) — “(3) (4) (5) i yee TOO as a 8 4p സമാന്തരശ്രേണികൾ 3, 4,5, 6, ... വശങ്ങളുടെ എണ്ണം അകക്കോണുകളുടെ തുക പുറംകോണുകളുടെ തുക ഒരു അകക്കോണിന്റെ അളവ്‌ ഒരു പുറംകോണിന്റെ …” പ്രധാന ആശയം (സംഖ്യാ-അക്ഷര ശ്രേണികൾ, സാദൃശ്യം, ഒറ്റയാനെ കണ്ടെത്തൽ): സാദൃശ്യ ചോദ്യങ്ങളിൽ (Analogy) ആദ്യ ജോഡിയിലെ കൃത്യമായ ബന്ധം (ഉദാ: ഉപകരണം-അളവ്, ശാസ്ത്രശാഖ-പഠനവിഷയം) കണ്ടെത്തുക."
+        "en": "Official Final Key: Option B — 366. SCERT Reference: SCERT Std 10 Mathematics Pt.1 — Arithmetic Sequences (p.27) — “സമാന്തരശ്രേണികൾ ®” ആദ്യത്തെ 7 പദങ്ങളുടെ തുക 70 ആകുന്ന മൂന്നു സമാന്തരശ്രേണികൾ എഴുതുക. (2) ഒരു സമാന്തരശ്രേണിയിലെ ആദ്യത്തെ 3 പദങ്ങളുടെ തുക 30 ഉം ആദ്യത്തെ 7 പദ…” Key Concept (Number & Letter Series, Analogy & Odd One Out): In verbal analogies, define the exact relationship (capital-country, instrument-measurement, study-subject, cause-effect) in one sentence before scanning options.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 366. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഗണിതം ഭാഗം 1 — സമാന്തരശ്രേണികൾ (പേജ് 27) — “സമാന്തരശ്രേണികൾ ®” ആദ്യത്തെ 7 പദങ്ങളുടെ തുക 70 ആകുന്ന മൂന്നു സമാന്തരശ്രേണികൾ എഴുതുക. (2) ഒരു സമാന്തരശ്രേണിയിലെ ആദ്യത്തെ 3 പദങ്ങളുടെ തുക 30 ഉം ആദ്യത്തെ 7 പദ…” പ്രധാന ആശയം (സംഖ്യാ-അക്ഷര ശ്രേണികൾ, സാദൃശ്യം, ഒറ്റയാനെ കണ്ടെത്തൽ): സാദൃശ്യ ചോദ്യങ്ങളിൽ (Analogy) ആദ്യ ജോഡിയിലെ കൃത്യമായ ബന്ധം (ഉദാ: ഉപകരണം-അളവ്, ശാസ്ത്രശാഖ-പഠനവിഷയം) കണ്ടെത്തുക."
       }
     },
     {
@@ -3083,14 +3200,23 @@
       "topic_ids": [
         "english-vocabulary-idioms-comprehension"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-5c079f6302",
       "explanation": {
-        "en": "Official Final Key: Option C — Capituleite. Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): One-word substitutes follow Greek/Latin roots: -phobia (fear), -phile (lover), -cide (killing), omni- (all), and poly- (many).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Capituleite. പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): ഒറ്റപ്പദങ്ങൾ പഠിക്കാൻ മൂലപദങ്ങൾ സഹായിക്കും: -phobia (ഭയം), -phile (സ്നേഹി), -cide (കൊല), omni- (എല്ലാം)."
-      }
+        "en": "Official Final Key: Option C — Capituleite. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 1: Gandhian Studies (pp. 1–31) (p.24) — “The Story of Shravana When King Dashrath ruled Ayodhya, a boy named Shravan Kumar lived there. His parents were old and blind. He had to do all the work fo…” Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): One-word substitutes follow Greek/Latin roots: -phobia (fear), -phile (lover), -cide (killing), omni- (all), and poly- (many).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Capituleite. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 1: ഗാന്ധിയൻ പഠനം (പേജ് 1–31) (പേജ് 24) — “The Story of Shravana When King Dashrath ruled Ayodhya, a boy named Shravan Kumar lived there. His parents were old and blind. He had to do all the work fo…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): ഒറ്റപ്പദങ്ങൾ പഠിക്കാൻ മൂലപദങ്ങൾ സഹായിക്കും: -phobia (ഭയം), -phile (സ്നേഹി), -cide (കൊല), omni- (എല്ലാം)."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 1,
+          "page_from": 24,
+          "page_to": 24
+        }
+      ],
+      "textbook_match_excerpt": "The Story of Shravana When King Dashrath ruled Ayodhya, a boy named Shravan Kumar lived there. His parents were old and blind. He had to do all the work for them. Shravan Kumar did everythin"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q082",
@@ -3120,14 +3246,23 @@
       "topic_ids": [
         "english-grammar-tenses-voice"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-45daba5c28",
       "explanation": {
-        "en": "Official Final Key: Option B — were. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — were. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
-      }
+        "en": "Official Final Key: Option B — were. NCERT Reference: NCERT Std 10 Polity (Democratic Politics II) — Overview (p.41) — “1. Locate the following States on a blank outline political map of India: Manipur, Sikkim, Chhattisgarh and Goa. 2. Identify and shade three federal countr…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — were. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ജനാധിപത്യ രാഷ്ട്രീയം (NCERT Std 10) — Overview (പേജ് 41) — “1. Locate the following States on a blank outline political map of India: Manipur, Sikkim, Chhattisgarh and Goa. 2. Identify and shade three federal countr…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-polity-en",
+          "chapter_no": 2,
+          "page_from": 41,
+          "page_to": 41
+        }
+      ],
+      "textbook_match_excerpt": "1. Locate the following States on a blank outline political map of India: Manipur, Sikkim, Chhattisgarh and Goa. 2. Identify and shade three federal countries (other than India) on a blank o"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q083",
@@ -3231,14 +3366,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-7b0fe50a43",
       "explanation": {
-        "en": "Official Final Key: Option B — does he ?. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — does he ?. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
-      }
+        "en": "Official Final Key: Option B — does he ?. NCERT Reference: NCERT Std 6 Science (Curiosity) — Materials Around Us (p.112) — “3. The containers which are used to store materials in shops and at home are usually transparent. Give your reasons for this. 4. State whether the statemen…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — does he ?. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 6 ശാസ്ത്രം (NCERT Std 6) — Materials Around Us (പേജ് 112) — “3. The containers which are used to store materials in shops and at home are usually transparent. Give your reasons for this. 4. State whether the statemen…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-science-en",
+          "chapter_no": 6,
+          "page_from": 112,
+          "page_to": 112
+        }
+      ],
+      "textbook_match_excerpt": "3. The containers which are used to store materials in shops and at home are usually transparent. Give your reasons for this. 4. State whether the statements given below are True [T] or Fals"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q086",
@@ -3343,14 +3487,23 @@
       "topic_ids": [
         "english-grammar-tenses-voice"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "parse_confidence": 1.0,
       "review_status": "pending",
       "canonical_group_id": "cg-b5318879ef",
       "explanation": {
-        "en": "Official Final Key: Option A — The tourist asked how long it took to get to Banglore by bus.. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — The tourist asked how long it took to get to Banglore by bus.. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
-      }
+        "en": "Official Final Key: Option A — The tourist asked how long it took to get to Banglore by bus.. NCERT Reference: NCERT Std 11 History (Themes in World History) — empires (p.84) — “72 THEMES IN WORLD HISTORY ACTIVITY 3 Ghazan Khan’s Speech Why was there a conflict of interests between pastoralists and peasants? Would Genghis Khan have…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — The tourist asked how long it took to get to Banglore by bus.. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ലോകചരിത്രം (NCERT +1) — empires (പേജ് 84) — “72 THEMES IN WORLD HISTORY ACTIVITY 3 Ghazan Khan’s Speech Why was there a conflict of interests between pastoralists and peasants? Would Genghis Khan have…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-history-world-en",
+          "chapter_no": 2,
+          "page_from": 84,
+          "page_to": 84
+        }
+      ],
+      "textbook_match_excerpt": "72 THEMES IN WORLD HISTORY ACTIVITY 3 Ghazan Khan’s Speech Why was there a conflict of interests between pastoralists and peasants? Would Genghis Khan have expressed sentiments of this natur"
     },
     {
       "question_id": "village-field-assistant-2026-094-m-q089",
@@ -3431,17 +3584,17 @@
       "review_status": "pending",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 8,
-          "page_from": 68,
-          "page_to": 68
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 2,
+          "page_from": 52,
+          "page_to": 52
         }
       ],
-      "textbook_match_excerpt": "Standard - X Social Science I Khalistan Movement The Khalistan movement emerged in Punjab with the demand for a separate nation called Khalistan for the Sikh people. This movement was led by",
+      "textbook_match_excerpt": "Gandhi paid tribute to Tolstoy in the following words.ʻTolstoy was the greatest apostle of nonviolence that the present age has produced. No one in the West, before or since, has written and",
       "canonical_group_id": "cg-a63c05bc83",
       "explanation": {
-        "en": "Official Final Key: Option D — Will the work be completed by them before evening ? A -14- 94/26-M. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.68) — “Standard - X Social Science I Khalistan Movement The Khalistan movement emerged in Punjab with the demand for a separate nation called Khalistan for the Si…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Will the work be completed by them before evening ? A -14- 94/26-M. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 68) — “Standard - X Social Science I Khalistan Movement The Khalistan movement emerged in Punjab with the demand for a separate nation called Khalistan for the Si…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option D — Will the work be completed by them before evening ? A -14- 94/26-M. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 2: Gandhian Studies (pp. 32–62) (p.52) — “Gandhi paid tribute to Tolstoy in the following words.ʻTolstoy was the greatest apostle of nonviolence that the present age has produced. No one in the Wes…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Will the work be completed by them before evening ? A -14- 94/26-M. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 2: ഗാന്ധിയൻ പഠനം (പേജ് 32–62) (പേജ് 52) — “Gandhi paid tribute to Tolstoy in the following words.ʻTolstoy was the greatest apostle of nonviolence that the present age has produced. No one in the Wes…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       }
     },
     {

@@ -4,7 +4,7 @@
   "entity_type": "textbook_page",
   "entity_id": "scert-kl-std10-biology-part1-ml",
   "status": "open",
-  "reason": "4 OCR page(s) fell below 80% confidence (lowest: p.9 at 78.2%).",
+  "reason": "15 OCR page(s) fell below 80% confidence (lowest: p.35 at 0.0%).",
   "details": {
     "flagged_pages": [
       {
@@ -22,10 +22,54 @@
       {
         "page_no": 12,
         "ocr_confidence": 0.7839
+      },
+      {
+        "page_no": 13,
+        "ocr_confidence": 0.7809
+      },
+      {
+        "page_no": 18,
+        "ocr_confidence": 0.7807
+      },
+      {
+        "page_no": 24,
+        "ocr_confidence": 0.7245
+      },
+      {
+        "page_no": 26,
+        "ocr_confidence": 0.7976
+      },
+      {
+        "page_no": 31,
+        "ocr_confidence": 0.7461
+      },
+      {
+        "page_no": 35,
+        "ocr_confidence": 0.0
+      },
+      {
+        "page_no": 51,
+        "ocr_confidence": 0.7613
+      },
+      {
+        "page_no": 55,
+        "ocr_confidence": 0.7907
+      },
+      {
+        "page_no": 71,
+        "ocr_confidence": 0.5169
+      },
+      {
+        "page_no": 96,
+        "ocr_confidence": 0.7623
+      },
+      {
+        "page_no": 98,
+        "ocr_confidence": 0.7838
       }
     ],
-    "lowest_confidence_page": 9,
-    "ocr_pages_processed": 12
+    "lowest_confidence_page": 35,
+    "ocr_pages_processed": 103
   },
-  "created_at": "2026-12-13T00:00:00Z"
+  "created_at": "2026-12-14T00:00:00Z"
 }

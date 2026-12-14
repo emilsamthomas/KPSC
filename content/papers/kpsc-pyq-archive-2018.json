@@ -152,15 +152,23 @@
       "topic_ids": [
         "science-tech-ict-biotech"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 6,
+          "page_from": 114,
+          "page_to": 114
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-bb24ea3b9f",
       "explanation": {
-        "en": "Official Final Key: Option D — Paper size. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Paper size. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option D — Paper size. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — EMPLOYMENT : GROWTH, (p.114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Paper size. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — EMPLOYMENT : GROWTH, (പേജ് 114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_match_excerpt": "salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and women is very less. When we compare th"
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q004",
@@ -307,10 +315,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part2-en",
-          "chapter_no": 7,
-          "page_from": 47,
-          "page_to": 47
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 6,
+          "page_from": 114,
+          "page_to": 114
         }
       ],
       "direct_from_textbook": true,
@@ -318,9 +326,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-003044f99f",
       "explanation": {
-        "en": "Official Final Key: Option A — All capital letters. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Indian Economy: Growth and Transformation (p.47). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — All capital letters. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും (പേജ് 47). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option A — All capital letters. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — EMPLOYMENT : GROWTH, (p.114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — All capital letters. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — EMPLOYMENT : GROWTH, (പേജ് 114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_match_excerpt": "salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and women is very less. When we compare th"
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q008",
@@ -390,20 +399,20 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 3,
-          "page_from": 58,
-          "page_to": 58
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 4,
+          "page_from": 142,
+          "page_to": 142
         }
       ],
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-3f7451aaf5",
-      "textbook_match_excerpt": "Standard - X Social Science I Some societies expect ‘men’ to be responsible for providing for the entire family, while ‘women’ are to remain at home as the caretaker of the family. This is a",
+      "textbook_match_excerpt": "Computer Science - XII <P>Now this will create a hyperlink to the website of Higher Secondary Department.<BR> Kindly click on the words <A Href= \"http://www.dhsekerala.gov.in\">Higher Seconda",
       "explanation": {
-        "en": "Official Final Key: Option A — Adjective. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Social Analysis: Through Sociological Imagination (p.58) — “Standard - X Social Science I Some societies expect ‘men’ to be responsible for providing for the entire family, while ‘women’ are to remain at home as the…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Adjective. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — സാമൂഹിക വിശകലനം (പേജ് 58) — “Standard - X Social Science I Some societies expect ‘men’ to be responsible for providing for the entire family, while ‘women’ are to remain at home as the…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option A — Adjective. SCERT Reference: SCERT Std 12 Computer Science Pt.1 — Unit 4: Computer Science (pp. 115–152) (p.142) — “Computer Science - XII <P>Now this will create a hyperlink to the website of Higher Secondary Department.<BR> Kindly click on the words <A Href= \"http://ww…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Adjective. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — യൂണിറ്റ് 4: കമ്പ്യൂട്ടർ സയൻസ് (പേജ് 115–152) (പേജ് 142) — “Computer Science - XII <P>Now this will create a hyperlink to the website of Higher Secondary Department.<BR> Kindly click on the words <A Href= \"http://ww…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
       }
     },
     {
@@ -475,10 +484,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 4,
-          "page_from": 82,
-          "page_to": 82
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 6,
+          "page_from": 114,
+          "page_to": 114
         }
       ],
       "direct_from_textbook": true,
@@ -486,9 +495,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-625fcc8d28",
       "explanation": {
-        "en": "Official Final Key: Option A — Ctrl + left/right arrow keys. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Wealth and the World (p.82). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Ctrl + left/right arrow keys. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — സമ്പത്തും ലോകവും (പേജ് 82). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option A — Ctrl + left/right arrow keys. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — EMPLOYMENT : GROWTH, (p.114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Ctrl + left/right arrow keys. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — EMPLOYMENT : GROWTH, (പേജ് 114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_match_excerpt": "salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and women is very less. When we compare th"
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q012",
@@ -647,15 +657,23 @@
       "topic_ids": [
         "science-tech-ict-biotech"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 70,
+          "page_to": 70
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-7eb6d4fe1e",
       "explanation": {
-        "en": "Official Final Key: Option C — Window. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Window. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option C — Window. SCERT Reference: SCERT Std 6 Social Science Pt.1 — From Agriculture to Industry (p.70) — “Part I Cultural Changes Haven't you noticed that culture is dynamic? Every society has culture. Culture is the guide for the members of society. From time …” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Window. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 6 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — From Agriculture to Industry (പേജ് 70) — “Part I Cultural Changes Haven't you noticed that culture is dynamic? Every society has culture. Culture is the guide for the members of society. From time …” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_match_excerpt": "Part I Cultural Changes Haven't you noticed that culture is dynamic? Every society has culture. Culture is the guide for the members of society. From time to time, elements of culture underg"
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q016",
@@ -889,15 +907,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 2,
+          "page_from": 64,
+          "page_to": 64
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-969177251c",
       "explanation": {
-        "en": "Official Final Key: Option B — is. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — is. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
-      }
+        "en": "Official Final Key: Option B — is. SCERT Reference: SCERT Std 12 Biology Pt.1 — Unit 2: Biology (pp. 48–94) (p.64) — “BIOLOGY 64 sexual co-habitation. The reasons for this could be many–physical, congenital, diseases, drugs, immunological or even psychological. In India, o…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — is. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 2: ജീവശാസ്ത്രം (പേജ് 48–94) (പേജ് 64) — “BIOLOGY 64 sexual co-habitation. The reasons for this could be many–physical, congenital, diseases, drugs, immunological or even psychological. In India, o…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+      },
+      "textbook_match_excerpt": "BIOLOGY 64 sexual co-habitation. The reasons for this could be many–physical, congenital, diseases, drugs, immunological or even psychological. In India, often the female is blamed for the c"
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q022",
@@ -1120,10 +1146,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part1-en",
-          "chapter_no": 4,
-          "page_from": 86,
-          "page_to": 86
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 10,
+          "page_from": 184,
+          "page_to": 184
         }
       ],
       "direct_from_textbook": true,
@@ -1131,9 +1157,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-5323f3bc03",
       "explanation": {
-        "en": "Official Final Key: Option C — 63. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Consumer: Rights and Protection (p.86). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 63. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഉപഭോക്താവ്: അവകാശങ്ങളും സംരക്ഷണവും (പേജ് 86). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option C — 63. NCERT Reference: NCERT Std 9 Science — Think It Over (p.184) — “At a Glance y Sound is produced by vibrating objects. y Sound is a longitudinal mechanical wave that needs a medium to travel. y Sound can propagate throug…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 63. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 9 ശാസ്ത്രം (NCERT Std 9) — Think It Over (പേജ് 184) — “At a Glance y Sound is produced by vibrating objects. y Sound is a longitudinal mechanical wave that needs a medium to travel. y Sound can propagate throug…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_match_excerpt": "At a Glance y Sound is produced by vibrating objects. y Sound is a longitudinal mechanical wave that needs a medium to travel. y Sound can propagate through solids, liquids and gases. y In s"
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q028",
@@ -1479,10 +1506,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 5,
-          "page_from": 96,
-          "page_to": 96
+          "textbook_id": "ncert-std6-science-en",
+          "chapter_no": 8,
+          "page_from": 146,
+          "page_to": 146
         }
       ],
       "direct_from_textbook": true,
@@ -1490,9 +1517,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-17bd7aac7e",
       "explanation": {
-        "en": "Official Final Key: Option A — Move one cell left. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Public Opinion in Democracy (p.96). Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Move one cell left. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ജനാധിപത്യത്തിലെ പൊതുജനാഭിപ്രായം (പേജ് 96). പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
-      }
+        "en": "Official Final Key: Option A — Move one cell left. NCERT Reference: NCERT Std 6 Science (Curiosity) — A Journey through (p.146) — “Reflect on what you did really well in this activity. ? Table 8.4: Findings of the investigation Exposed area of water Time taken for complete evaporation …” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Move one cell left. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 6 ശാസ്ത്രം (NCERT Std 6) — A Journey through (പേജ് 146) — “Reflect on what you did really well in this activity. ? Table 8.4: Findings of the investigation Exposed area of water Time taken for complete evaporation …” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+      },
+      "textbook_match_excerpt": "Reflect on what you did really well in this activity. ? Table 8.4: Findings of the investigation Exposed area of water Time taken for complete evaporation Less (bottle cap) More (plate) What"
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q037",
@@ -1522,15 +1550,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 4,
+          "page_from": 115,
+          "page_to": 115
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-2e39a0d16d",
       "explanation": {
-        "en": "Official Final Key: Option B — is. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — is. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
-      }
+        "en": "Official Final Key: Option B — is. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 4: Gandhian Studies (pp. 94–124) (p.115) — “Political Thoughts of Mahatma Gandhi PLUS ONE that, in his view, produced laws without moral purpose and allowed itself to be swayed by party interests, pr…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — is. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 4: ഗാന്ധിയൻ പഠനം (പേജ് 94–124) (പേജ് 115) — “Political Thoughts of Mahatma Gandhi PLUS ONE that, in his view, produced laws without moral purpose and allowed itself to be swayed by party interests, pr…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+      },
+      "textbook_match_excerpt": "Political Thoughts of Mahatma Gandhi PLUS ONE that, in his view, produced laws without moral purpose and allowed itself to be swayed by party interests, pressure groups, and fluctuating publ"
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q038",
@@ -1678,20 +1714,20 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 9,
-          "page_from": 104,
-          "page_to": 104
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 6,
+          "page_from": 122,
+          "page_to": 122
         }
       ],
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-dae647ff4d",
-      "textbook_match_excerpt": "CHILDREN'S RIGHTS Dear Children, Wouldn’t you like to know about your rights? Awareness about your rights will inspire and motivate you to ensure your protection and participation, thereby m",
+      "textbook_match_excerpt": "Work These Out Tick (ü) mark against those which are in the informal sector Ø Worker in a hotel which has seven hired workers and three family workers Ø A private school teacher in a school ",
       "explanation": {
-        "en": "Official Final Key: Option A — go. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Know the Indian Social System (p.104) — “CHILDREN'S RIGHTS Dear Children, Wouldn’t you like to know about your rights? Awareness about your rights will inspire and motivate you to ensure your prot…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — go. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ഇന്ത്യൻ സാമൂഹിക വ്യവസ്ഥയെ അറിയുക (പേജ് 104) — “CHILDREN'S RIGHTS Dear Children, Wouldn’t you like to know about your rights? Awareness about your rights will inspire and motivate you to ensure your prot…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option A — go. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — EMPLOYMENT : GROWTH, (p.122) — “Work These Out Tick (ü) mark against those which are in the informal sector Ø Worker in a hotel which has seven hired workers and three family workers Ø A …” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — go. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — EMPLOYMENT : GROWTH, (പേജ് 122) — “Work These Out Tick (ü) mark against those which are in the informal sector Ø Worker in a hotel which has seven hired workers and three family workers Ø A …” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       }
     },
     {
@@ -2010,15 +2046,23 @@
       "topic_ids": [
         "science-tech-ict-biotech"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 6,
+          "page_from": 114,
+          "page_to": 114
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-18311edd10",
       "explanation": {
-        "en": "Official Final Key: Option B — C6. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — C6. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option B — C6. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — EMPLOYMENT : GROWTH, (p.114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — C6. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — EMPLOYMENT : GROWTH, (പേജ് 114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_match_excerpt": "salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and women is very less. When we compare th"
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q050",
@@ -2096,10 +2140,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "textbook_id": "scert-kl-std12-computer-part1-en",
           "chapter_no": 3,
-          "page_from": 76,
-          "page_to": 76
+          "page_from": 104,
+          "page_to": 104
         }
       ],
       "direct_from_textbook": true,
@@ -2107,9 +2151,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-ff013fa54f",
       "explanation": {
-        "en": "Official Final Key: Option D — Title Bar. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — From the Rainy Forests to the Land of Permafrost (p.76). Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Title Bar. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — മഴക്കാടുകളിൽ നിന്നും മഞ്ഞുരുകാത്ത നാട്ടിലേക്ക് (പേജ് 76). പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
-      }
+        "en": "Official Final Key: Option D — Title Bar. SCERT Reference: SCERT Std 12 Computer Science Pt.1 — Unit 3: Computer Science (pp. 77–114) (p.104) — “Computer Science - XII 4.7.1 Basic structure of an HTML document The basic structure of an HTML document is shown in Example 4.1. Example 4.1: A sample HTM…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Title Bar. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — യൂണിറ്റ് 3: കമ്പ്യൂട്ടർ സയൻസ് (പേജ് 77–114) (പേജ് 104) — “Computer Science - XII 4.7.1 Basic structure of an HTML document The basic structure of an HTML document is shown in Example 4.1. Example 4.1: A sample HTM…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+      },
+      "textbook_match_excerpt": "Computer Science - XII 4.7.1 Basic structure of an HTML document The basic structure of an HTML document is shown in Example 4.1. Example 4.1: A sample HTML document to illustrate the struct"
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q052",
@@ -2139,15 +2184,23 @@
       "topic_ids": [
         "science-tech-ict-biotech"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 6,
+          "page_from": 114,
+          "page_to": 114
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-bc022a4069",
       "explanation": {
-        "en": "Official Final Key: Option B — Formula bar. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Formula bar. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option B — Formula bar. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — EMPLOYMENT : GROWTH, (p.114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Formula bar. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — EMPLOYMENT : GROWTH, (പേജ് 114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_match_excerpt": "salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and women is very less. When we compare th"
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q053",
@@ -2395,15 +2448,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 6,
+          "page_from": 114,
+          "page_to": 114
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-6b0bc74ead",
       "explanation": {
-        "en": "Official Final Key: Option A — the cursor to reach the top. Key Concept (Renaissance Humanism & World Revolutions): Humanism shifted focus from theological dogma to human reason, civic dignity, and vernacular literature.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — the cursor to reach the top. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): മതകേന്ദ്രീകൃത ചിന്തയിൽ നിന്ന് മനുഷ്യയുക്തിയിലേക്കും പ്രാദേശിക ഭാഷാസാഹിത്യത്തിലേക്കും മാനവികത വഴിമാറി."
-      }
+        "en": "Official Final Key: Option A — the cursor to reach the top. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — EMPLOYMENT : GROWTH, (p.114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” Key Concept (Renaissance Humanism & World Revolutions): Humanism shifted focus from theological dogma to human reason, civic dignity, and vernacular literature.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — the cursor to reach the top. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — EMPLOYMENT : GROWTH, (പേജ് 114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): മതകേന്ദ്രീകൃത ചിന്തയിൽ നിന്ന് മനുഷ്യയുക്തിയിലേക്കും പ്രാദേശിക ഭാഷാസാഹിത്യത്തിലേക്കും മാനവികത വഴിമാറി."
+      },
+      "textbook_match_excerpt": "salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and women is very less. When we compare th"
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q059",
@@ -2473,10 +2534,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 9,
-          "page_from": 85,
-          "page_to": 85
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 6,
+          "page_from": 114,
+          "page_to": 114
         }
       ],
       "direct_from_textbook": true,
@@ -2484,9 +2545,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-221b5aa069",
       "explanation": {
-        "en": "Official Final Key: Option C — Header. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Know the Indian Social System (p.85). Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Header. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ഇന്ത്യൻ സാമൂഹിക വ്യവസ്ഥയെ അറിയുക (പേജ് 85). പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
-      }
+        "en": "Official Final Key: Option C — Header. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — EMPLOYMENT : GROWTH, (p.114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Computer fundamentals: CPU comprises ALU + Control Unit + Registers; RAM is volatile primary memory, ROM is non-volatile; 1 Byte = 8 bits, 1 KB = 1,024 Bytes.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Header. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — EMPLOYMENT : GROWTH, (പേജ് 114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): കമ്പ്യൂട്ടർ അടിസ്ഥാനം: CPU-വിൽ ALU, കൺട്രോൾ യൂണിറ്റ്, രജിസ്റ്ററുകൾ എന്നിവയുണ്ട്; RAM അസ്ഥിര (Volatile) മെമ്മറിയും ROM സ്ഥിര മെമ്മറിയുമാണ്; 1 ബൈറ്റ് = 8 ബിറ്റ്."
+      },
+      "textbook_match_excerpt": "salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and women is very less. When we compare th"
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q061",
@@ -2554,15 +2616,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 6,
+          "page_from": 114,
+          "page_to": 114
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-3fe4375c34",
       "explanation": {
-        "en": "Official Final Key: Option D — Format. Key Concept (Renaissance Humanism & World Revolutions): Humanism shifted focus from theological dogma to human reason, civic dignity, and vernacular literature.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Format. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): മതകേന്ദ്രീകൃത ചിന്തയിൽ നിന്ന് മനുഷ്യയുക്തിയിലേക്കും പ്രാദേശിക ഭാഷാസാഹിത്യത്തിലേക്കും മാനവികത വഴിമാറി."
-      }
+        "en": "Official Final Key: Option D — Format. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — EMPLOYMENT : GROWTH, (p.114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” Key Concept (Renaissance Humanism & World Revolutions): Humanism shifted focus from theological dogma to human reason, civic dignity, and vernacular literature.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Format. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — EMPLOYMENT : GROWTH, (പേജ് 114) — “salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and wom…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): മതകേന്ദ്രീകൃത ചിന്തയിൽ നിന്ന് മനുഷ്യയുക്തിയിലേക്കും പ്രാദേശിക ഭാഷാസാഹിത്യത്തിലേക്കും മാനവികത വഴിമാറി."
+      },
+      "textbook_match_excerpt": "salaried employment, men are found to be so engaged in greater proportion. Men form 21 per cent whereas women form 16 per cent. The gap between men and women is very less. When we compare th"
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q063",
@@ -2594,10 +2664,10 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 9,
-          "page_from": 94,
-          "page_to": 94
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 6,
+          "page_from": 314,
+          "page_to": 314
         }
       ],
       "direct_from_textbook": true,
@@ -2605,9 +2675,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-99b54e4016",
       "explanation": {
-        "en": "Official Final Key: Option C — the, the. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Know the Indian Social System (p.94). Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — the, the. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ഇന്ത്യൻ സാമൂഹിക വ്യവസ്ഥയെ അറിയുക (പേജ് 94). പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
-      }
+        "en": "Official Final Key: Option C — the, the. SCERT Reference: SCERT Std 11 Biology Pt.1 — Unit 6: Biology (pp. 286–346) (p.314) — “314 BIOLOGY 4. Write true or false. If false change the statement so that it is true. (a) Actin is present in thin filament (b) H-zone of striated muscle f…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — the, the. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 6: ജീവശാസ്ത്രം (പേജ് 286–346) (പേജ് 314) — “314 BIOLOGY 4. Write true or false. If false change the statement so that it is true. (a) Actin is present in thin filament (b) H-zone of striated muscle f…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
+      },
+      "textbook_match_excerpt": "314 BIOLOGY 4. Write true or false. If false change the statement so that it is true. (a) Actin is present in thin filament (b) H-zone of striated muscle fibre represents both thick and thin"
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q064",
@@ -2677,20 +2748,20 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part2-en",
-          "chapter_no": 6,
-          "page_from": 17,
-          "page_to": 17
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 4,
+          "page_from": 110,
+          "page_to": 110
         }
       ],
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-8473318c8e",
-      "textbook_match_excerpt": "Mass Movement for Freedom advised the people gathered along the route on the importance of cleanliness, the need to wear khadi, and fostering social harmony. On April 6, 1930, Gandhiji initi",
+      "textbook_match_excerpt": "Indian Constitution at Work 96 Persons selected by the UPSC for Indian Administrative Service and Indian Police Service constitute the backbone of the higher level bureaucracy in the States.",
       "explanation": {
-        "en": "Official Final Key: Option B — The. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Mass Movement for Freedom (p.17) — “Mass Movement for Freedom advised the people gathered along the route on the importance of cleanliness, the need to wear khadi, and fostering social harmon…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — The. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജന പ്രസ്ഥാനം (പേജ് 17) — “Mass Movement for Freedom advised the people gathered along the route on the importance of cleanliness, the need to wear khadi, and fostering social harmon…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option B — The. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.110) — “Indian Constitution at Work 96 Persons selected by the UPSC for Indian Administrative Service and Indian Police Service constitute the backbone of the high…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — The. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 110) — “Indian Constitution at Work 96 Persons selected by the UPSC for Indian Administrative Service and Indian Police Service constitute the backbone of the high…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       }
     },
     {
@@ -2926,15 +2997,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 4,
+          "page_from": 110,
+          "page_to": 110
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-ae9f574174",
       "explanation": {
-        "en": "Official Final Key: Option B — Can. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Can. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
-      }
+        "en": "Official Final Key: Option B — Can. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.110) — “Indian Constitution at Work 96 Persons selected by the UPSC for Indian Administrative Service and Indian Police Service constitute the backbone of the high…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Can. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 110) — “Indian Constitution at Work 96 Persons selected by the UPSC for Indian Administrative Service and Indian Police Service constitute the backbone of the high…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+      },
+      "textbook_match_excerpt": "Indian Constitution at Work 96 Persons selected by the UPSC for Indian Administrative Service and Indian Police Service constitute the backbone of the higher level bureaucracy in the States."
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q072",
@@ -3078,15 +3157,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "textbook_refs": [],
-      "direct_from_textbook": false,
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part3-en",
+          "chapter_no": 2,
+          "page_from": 63,
+          "page_to": 63
+        }
+      ],
+      "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-53bba21db5",
       "explanation": {
-        "en": "Official Final Key: Option C — shall we. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — shall we. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
-      }
+        "en": "Official Final Key: Option C — shall we. NCERT Reference: NCERT Std 12 History (Themes in Indian History III) — THEMES IN INDIAN HISTORY – PART III (p.63) — “275 REBELS AND THE RAJ Source 7 4. Repression It is clear from all accounts that we have of 1857 that the British did not have an easy time in putting down…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — shall we. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യൻ ചരിത്രം ഭാഗം 3 (NCERT +2) — THEMES IN INDIAN HISTORY – PART III (പേജ് 63) — “275 REBELS AND THE RAJ Source 7 4. Repression It is clear from all accounts that we have of 1857 that the British did not have an easy time in putting down…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+      },
+      "textbook_match_excerpt": "275 REBELS AND THE RAJ Source 7 4. Repression It is clear from all accounts that we have of 1857 that the British did not have an easy time in putting down the rebellion. Before sending out "
     },
     {
       "question_id": "kpsc-pyq-archive-2018-q076",
@@ -3476,20 +3563,20 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 3,
-          "page_from": 57,
-          "page_to": 57
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 4,
+          "page_from": 86,
+          "page_to": 86
         }
       ],
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-2aa69f1d19",
-      "textbook_match_excerpt": "Social Analysis: Through Sociological Imagination Suicide Rate and Society Emile Durkheim, one among the founders of Sociology, studied the social causes behind suicide at a time when suicid",
+      "textbook_match_excerpt": "TABLE 4.2 Educational Attainment in India Sl.No. Particulars 1. 2. 3. Adult Literacy Rate (per cent of people aged 15+) 1.1 Male 1.2 Female Primary completion rate (per cent of relevant age ",
       "explanation": {
-        "en": "Official Final Key: Option B — the inauguration had already been started. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Social Analysis: Through Sociological Imagination (p.57) — “Social Analysis: Through Sociological Imagination Suicide Rate and Society Emile Durkheim, one among the founders of Sociology, studied the social causes b…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — the inauguration had already been started. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — സാമൂഹിക വിശകലനം (പേജ് 57) — “Social Analysis: Through Sociological Imagination Suicide Rate and Society Emile Durkheim, one among the founders of Sociology, studied the social causes b…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option B — the inauguration had already been started. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — CURRENT CHALLENGES FACING THE (p.86) — “TABLE 4.2 Educational Attainment in India Sl.No. Particulars 1. 2. 3. Adult Literacy Rate (per cent of people aged 15+) 1.1 Male 1.2 Female Primary complet…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — the inauguration had already been started. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — CURRENT CHALLENGES FACING THE (പേജ് 86) — “TABLE 4.2 Educational Attainment in India Sl.No. Particulars 1. 2. 3. Adult Literacy Rate (per cent of people aged 15+) 1.1 Male 1.2 Female Primary complet…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       }
     },
     {
@@ -3810,20 +3897,20 @@
       ],
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std10-social1-part1-en",
-          "chapter_no": 5,
-          "page_from": 94,
-          "page_to": 94
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 2,
+          "page_from": 46,
+          "page_to": 46
         }
       ],
       "direct_from_textbook": true,
       "parse_confidence": 0.94,
       "review_status": "verified",
       "canonical_group_id": "cg-56928787ac",
-      "textbook_match_excerpt": "Standard - X Social Science I influence each other on the policies of the government, various social issues and political parties. Such peer group discussions are helpful in eliciting common",
+      "textbook_match_excerpt": "Gandhi as a Journalist Fig. 3:07 The Cover of Young India Mahatma Gandhi used journalism as a powerful tool to support India’s freedom struggle and spread his ideas. In 1919, he began Navaji",
       "explanation": {
-        "en": "Official Final Key: Option C — I would help you. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Public Opinion in Democracy (p.94) — “Standard - X Social Science I influence each other on the policies of the government, various social issues and political parties. Such peer group discussi…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — I would help you. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ജനാധിപത്യത്തിലെ പൊതുജനാഭിപ്രായം (പേജ് 94) — “Standard - X Social Science I influence each other on the policies of the government, various social issues and political parties. Such peer group discussi…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option C — I would help you. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 2: Gandhian Studies (pp. 32–62) (p.46) — “Gandhi as a Journalist Fig. 3:07 The Cover of Young India Mahatma Gandhi used journalism as a powerful tool to support India’s freedom struggle and spread …” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — I would help you. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 2: ഗാന്ധിയൻ പഠനം (പേജ് 32–62) (പേജ് 46) — “Gandhi as a Journalist Fig. 3:07 The Cover of Young India Mahatma Gandhi used journalism as a powerful tool to support India’s freedom struggle and spread …” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       }
     },
     {

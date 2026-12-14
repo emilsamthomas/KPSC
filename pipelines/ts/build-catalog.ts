@@ -196,11 +196,10 @@ const textbookIndex = textbooks
       edition_year: tb.edition_year,
       total_pages: tb.total_pages,
       indexed_pages: nonEmptyPages.length,
-      page_numbers: nonEmptyPages.map((p) => p.page_no),
       gdrive_url: (tb as unknown as { gdrive_url?: string }).gdrive_url ?? null,
     };
   })
-  .sort((a, b) => Number(a.class_level) - Number(b.class_level) || a.textbook_id.localeCompare(b.textbook_id));
+  .sort((a, b) => a.board.localeCompare(b.board) || Number(a.class_level) - Number(b.class_level) || a.textbook_id.localeCompare(b.textbook_id));
 
 const explicitFlashcards = publishedLessons.flatMap((lesson) =>
   (lesson.flashcards ?? []).map((fc) => ({
@@ -371,6 +370,7 @@ const publicShell = {
   paper_analytics: {
     ...catalog.paper_analytics,
     top_repeated: catalog.paper_analytics.top_repeated.slice(0, 15),
+    direct_textbook_hits: catalog.paper_analytics.direct_textbook_hits.slice(0, 30),
   },
   papers: catalog.papers.map(({ questions: _qs, ...meta }) => meta),
   coverage: catalog.coverage,

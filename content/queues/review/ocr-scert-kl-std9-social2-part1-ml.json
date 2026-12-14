@@ -4,7 +4,7 @@
   "entity_type": "textbook_page",
   "entity_id": "scert-kl-std9-social2-part1-ml",
   "status": "open",
-  "reason": "2 OCR page(s) fell below 80% confidence (lowest: p.8 at 71.9%).",
+  "reason": "12 OCR page(s) fell below 80% confidence (lowest: p.49 at 55.2%).",
   "details": {
     "flagged_pages": [
       {
@@ -14,10 +14,50 @@
       {
         "page_no": 8,
         "ocr_confidence": 0.7189
+      },
+      {
+        "page_no": 13,
+        "ocr_confidence": 0.7468
+      },
+      {
+        "page_no": 22,
+        "ocr_confidence": 0.7316
+      },
+      {
+        "page_no": 47,
+        "ocr_confidence": 0.7457
+      },
+      {
+        "page_no": 49,
+        "ocr_confidence": 0.5518
+      },
+      {
+        "page_no": 55,
+        "ocr_confidence": 0.7271
+      },
+      {
+        "page_no": 63,
+        "ocr_confidence": 0.701
+      },
+      {
+        "page_no": 74,
+        "ocr_confidence": 0.7021
+      },
+      {
+        "page_no": 83,
+        "ocr_confidence": 0.7318
+      },
+      {
+        "page_no": 85,
+        "ocr_confidence": 0.7985
+      },
+      {
+        "page_no": 94,
+        "ocr_confidence": 0.6599
       }
     ],
-    "lowest_confidence_page": 8,
-    "ocr_pages_processed": 12
+    "lowest_confidence_page": 49,
+    "ocr_pages_processed": 96
   },
   "created_at": "2026-12-14T00:00:00Z"
 }

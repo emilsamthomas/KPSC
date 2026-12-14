@@ -207,14 +207,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — ഉത്തർ പ്രദേശ്‌. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ഉത്തർ പ്രദേശ്‌. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option A — ഉത്തർ പ്രദേശ്‌. SCERT Reference: SCERT Std 9 Social Science II Pt.1 — Plateau Where Earth's History Slumbers (p.71) — “ഭയമചരിത്രമുറങ്ങുന്ന പീഠഭൂമി തേയില : പീഠഭൂമിയിൽ തേയിലക്കഷി പ്രധാ നമായും തമിഴ്‌നാട്‌, കർണ്ണാടകം, കേരളം എന്നീ സംസ്ഥാനങ്ങളിലായി വ്യാപിച്ചുകിടക്കുന്ന നീലഗിരിക്ക…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ഉത്തർ പ്രദേശ്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഭൂചരിത്രമുറങ്ങുന്ന പീഠഭൂമി (പേജ് 71) — “ഭയമചരിത്രമുറങ്ങുന്ന പീഠഭൂമി തേയില : പീഠഭൂമിയിൽ തേയിലക്കഷി പ്രധാ നമായും തമിഴ്‌നാട്‌, കർണ്ണാടകം, കേരളം എന്നീ സംസ്ഥാനങ്ങളിലായി വ്യാപിച്ചുകിടക്കുന്ന നീലഗിരിക്ക…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       },
       "parse_confidence": 0.8575,
       "review_status": "verified",
-      "canonical_group_id": "cg-2fc3a3f724"
+      "canonical_group_id": "cg-2fc3a3f724",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social2-part1-ml",
+          "chapter_no": 3,
+          "page_from": 71,
+          "page_to": 71
+        }
+      ],
+      "textbook_match_excerpt": "ഭയമചരിത്രമുറങ്ങുന്ന പീഠഭൂമി തേയില : പീഠഭൂമിയിൽ തേയിലക്കഷി പ്രധാ നമായും തമിഴ്‌നാട്‌, കർണ്ണാടകം, കേരളം എന്നീ സംസ്ഥാനങ്ങളിലായി വ്യാപിച്ചുകിടക്കുന്ന നീലഗിരിക്കുന്നുകളിലും പശ്ചിമഘട്ടനിരയിലു മാണ്‌"
     },
     {
       "question_id": "sslc-lgs-2018-003-m-q009",
@@ -469,14 +478,23 @@
         "indian-geography-rivers-climate",
         "quant-mensuration-shortcuts"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — മറാത്താ. Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Himalayan rivers (Indus, Ganga, Brahmaputra) are perennial, fed by glaciers and rainfall; Peninsular rivers are largely seasonal and rain-fed.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — മറാത്താ. പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ഹിമാലയൻ നദികൾ (സിന്ധു, ഗംഗ, ബ്രഹ്മപുത്ര) മഞ്ഞുരുകലും മഴയും മൂലം വറ്റാത്തവയാണ്; ഉപദ്വീപീയ നദികൾ പ്രധാനമായും മഴയെ ആശ്രയിക്കുന്നവയാണ്."
+        "en": "Official Final Key: Option B — മറാത്താ. SCERT Reference: SCERT Std 8 Social Science Pt.1 — Towards the Emergence of the National Movement (p.40) — “ടൂ “ഭിനാപ്പച്ചു ഭരിക്കുക” എനാ ബ്രിട്ടീഷ്‌ നയത്മിനുദാഹരണങ്ങളാണ്‌ ബംഗാൾ ത - വിഭജനവും മിന്റോ-മോർല? പരിഷ്‌കാരവും. DO പ്രസ്മാവനയോടുള്ള നങ്ങളുടെ പ്രതികരണം രേഖപ്പ…” Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Himalayan rivers (Indus, Ganga, Brahmaputra) are perennial, fed by glaciers and rainfall; Peninsular rivers are largely seasonal and rain-fed.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — മറാത്താ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — ദേശീയ പ്രസ്ഥാനത്തിന്റെ ആവിർഭാവത്തിലേക്ക് (പേജ് 40) — “ടൂ “ഭിനാപ്പച്ചു ഭരിക്കുക” എനാ ബ്രിട്ടീഷ്‌ നയത്മിനുദാഹരണങ്ങളാണ്‌ ബംഗാൾ ത - വിഭജനവും മിന്റോ-മോർല? പരിഷ്‌കാരവും. DO പ്രസ്മാവനയോടുള്ള നങ്ങളുടെ പ്രതികരണം രേഖപ്പ…” പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ഹിമാലയൻ നദികൾ (സിന്ധു, ഗംഗ, ബ്രഹ്മപുത്ര) മഞ്ഞുരുകലും മഴയും മൂലം വറ്റാത്തവയാണ്; ഉപദ്വീപീയ നദികൾ പ്രധാനമായും മഴയെ ആശ്രയിക്കുന്നവയാണ്."
       },
       "parse_confidence": 0.8025,
       "review_status": "verified",
-      "canonical_group_id": "cg-1167501826"
+      "canonical_group_id": "cg-1167501826",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 2,
+          "page_from": 40,
+          "page_to": 40
+        }
+      ],
+      "textbook_match_excerpt": "ടൂ “ഭിനാപ്പച്ചു ഭരിക്കുക” എനാ ബ്രിട്ടീഷ്‌ നയത്മിനുദാഹരണങ്ങളാണ്‌ ബംഗാൾ ത - വിഭജനവും മിന്റോ-മോർല? പരിഷ്‌കാരവും. DO പ്രസ്മാവനയോടുള്ള നങ്ങളുടെ പ്രതികരണം രേഖപ്പെടുത്മുക. ഹോംറൂൾ ലീഗ്‌ 1914-ൽ ആരംഭി"
     },
     {
       "question_id": "sslc-lgs-2018-003-m-q016",
@@ -506,14 +524,23 @@
       "topic_ids": [
         "indian-history-freedom-movement"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — ലാലാ ഹർദയാൽ. Key Concept (Indian National Movement: Gandhian Era to Independence): Mahatma Gandhi returned to India on 9 January 1915 and led early satyagrahas at Champaran, Ahmedabad, and Kheda.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ലാലാ ഹർദയാൽ. പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): 1915 ജനുവരി 9-ന് മഹാത്മാഗാന്ധി ഇന്ത്യയിൽ തിരിച്ചെത്തി; ചമ്പാരൻ, അഹമ്മദാബാദ്, ഖേദ സമരങ്ങൾക്ക് നേതൃത്വം നൽകി."
+        "en": "Official Final Key: Option B — ലാലാ ഹർദയാൽ. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Mass Movement for Freedom (p.20) — “സ്റ്റാൻഡേർഡ്‌ - X iota I (a) കാക്കോരി സംഭവം ആയുധങ്ങൾ വാങ്ങാൻ പണം കണ്ടെ ത്താനായി 1925 ആഗസ്ത്‌ 9ന്‌ വിപ്ലവ കാരികൾ ഉത്തർപ്രദേശിലെ ലഖ്ന വിനടുത്തുള്ള കാക്കോരിയി…” Key Concept (Indian National Movement: Gandhian Era to Independence): Mahatma Gandhi returned to India on 9 January 1915 and led early satyagrahas at Champaran, Ahmedabad, and Kheda.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ലാലാ ഹർദയാൽ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വാതന്ത്ര്യത്തിനായുള്ള ബഹുജന പ്രസ്ഥാനം (പേജ് 20) — “സ്റ്റാൻഡേർഡ്‌ - X iota I (a) കാക്കോരി സംഭവം ആയുധങ്ങൾ വാങ്ങാൻ പണം കണ്ടെ ത്താനായി 1925 ആഗസ്ത്‌ 9ന്‌ വിപ്ലവ കാരികൾ ഉത്തർപ്രദേശിലെ ലഖ്ന വിനടുത്തുള്ള കാക്കോരിയി…” പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): 1915 ജനുവരി 9-ന് മഹാത്മാഗാന്ധി ഇന്ത്യയിൽ തിരിച്ചെത്തി; ചമ്പാരൻ, അഹമ്മദാബാദ്, ഖേദ സമരങ്ങൾക്ക് നേതൃത്വം നൽകി."
       },
       "parse_confidence": 0.8025,
       "review_status": "verified",
-      "canonical_group_id": "cg-0d90732ca1"
+      "canonical_group_id": "cg-0d90732ca1",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 1,
+          "page_from": 20,
+          "page_to": 20
+        }
+      ],
+      "textbook_match_excerpt": "സ്റ്റാൻഡേർഡ്‌ - X iota I (a) കാക്കോരി സംഭവം ആയുധങ്ങൾ വാങ്ങാൻ പണം കണ്ടെ ത്താനായി 1925 ആഗസ്ത്‌ 9ന്‌ വിപ്ലവ കാരികൾ ഉത്തർപ്രദേശിലെ ലഖ്ന വിനടുത്തുള്ള കാക്കോരിയിൽ വച്ച്‌ 8 ഡ൯ൺ തീവണ്ടി (8 down trai"
     },
     {
       "question_id": "sslc-lgs-2018-003-m-q017",
@@ -617,14 +644,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — 1957. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1957. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option B — 1957. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — The Glimpses of Free India (p.35) — “സ്വതന്ത്ര ഇന്ത്യയുടെ വർത്തമാനം പട്ടാഭി സീതാരാമയ്യ ജനങ്ങളെ കൂടുതൽ അടുപ്പിക്കുന്നതിനായി ഇന്ത്യൻ നാഷണൽ കോൺ ഗ്രസ്‌ മാതൃഭാഷയ്ക്ക്‌ ഈന്നൽ നൽകിയാണ്‌ ആശയങ്ങൾ പ്രചര…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1957. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വതന്ത്ര ഇന്ത്യയുടെ ദൃശ്യങ്ങൾ (പേജ് 35) — “സ്വതന്ത്ര ഇന്ത്യയുടെ വർത്തമാനം പട്ടാഭി സീതാരാമയ്യ ജനങ്ങളെ കൂടുതൽ അടുപ്പിക്കുന്നതിനായി ഇന്ത്യൻ നാഷണൽ കോൺ ഗ്രസ്‌ മാതൃഭാഷയ്ക്ക്‌ ഈന്നൽ നൽകിയാണ്‌ ആശയങ്ങൾ പ്രചര…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       },
       "parse_confidence": 0.8546,
       "review_status": "verified",
-      "canonical_group_id": "cg-ef31203c5f"
+      "canonical_group_id": "cg-ef31203c5f",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 2,
+          "page_from": 35,
+          "page_to": 35
+        }
+      ],
+      "textbook_match_excerpt": "സ്വതന്ത്ര ഇന്ത്യയുടെ വർത്തമാനം പട്ടാഭി സീതാരാമയ്യ ജനങ്ങളെ കൂടുതൽ അടുപ്പിക്കുന്നതിനായി ഇന്ത്യൻ നാഷണൽ കോൺ ഗ്രസ്‌ മാതൃഭാഷയ്ക്ക്‌ ഈന്നൽ നൽകിയാണ്‌ ആശയങ്ങൾ പ്രചരിപ്പിച്ചിരുന്നത്‌. 1920ലെ നാഗ്പൂർ ക"
     },
     {
       "question_id": "sslc-lgs-2018-003-m-q021",
@@ -655,14 +691,23 @@
         "indian-geography-agriculture-minerals",
         "economy-planning-niti-banking"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — ആരോഗ്യം. Key Concept (Indian Agriculture, Minerals & Transport Network): India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ആരോഗ്യം. പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി)."
+        "en": "Official Final Key: Option C — ആരോഗ്യം. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — The Glimpses of Free India (p.36) — “ഇന്ത്യൻ ആസൂത്രണത്തിന്റെ നാൾവഴികൾ 1938 ൽ നിയോഗിച്ച ദേശീയ ആസൂത്രണ കമ്മിറ്റി (National Planning Committee) 1944 ൽ തയ്യാറാക്കിയ ബോംബെ പ്ലാൻ ഇന്ത്യയുടെ ഭാവി സമ്…” Key Concept (Indian Agriculture, Minerals & Transport Network): India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ആരോഗ്യം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വതന്ത്ര ഇന്ത്യയുടെ ദൃശ്യങ്ങൾ (പേജ് 36) — “ഇന്ത്യൻ ആസൂത്രണത്തിന്റെ നാൾവഴികൾ 1938 ൽ നിയോഗിച്ച ദേശീയ ആസൂത്രണ കമ്മിറ്റി (National Planning Committee) 1944 ൽ തയ്യാറാക്കിയ ബോംബെ പ്ലാൻ ഇന്ത്യയുടെ ഭാവി സമ്…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി)."
       },
       "parse_confidence": 0.8546,
       "review_status": "verified",
-      "canonical_group_id": "cg-f19077dc2d"
+      "canonical_group_id": "cg-f19077dc2d",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 2,
+          "page_from": 36,
+          "page_to": 36
+        }
+      ],
+      "textbook_match_excerpt": "ഇന്ത്യൻ ആസൂത്രണത്തിന്റെ നാൾവഴികൾ 1938 ൽ നിയോഗിച്ച ദേശീയ ആസൂത്രണ കമ്മിറ്റി (National Planning Committee) 1944 ൽ തയ്യാറാക്കിയ ബോംബെ പ്ലാൻ ഇന്ത്യയുടെ ഭാവി സമ്പദ്വ്യവസ്ഥയെക്കു ച്ചുള്ള കാഴ്ചപ്പാട"
     },
     {
       "question_id": "sslc-lgs-2018-003-m-q022",
@@ -806,20 +851,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — കണ്ണൂർ. SCERT Reference: SCERT Std 9 Social Science II Pt.2 — Along the Coasts (p.74) — “170 ഭൂപടം 8.2 നിരീക്ഷിച്ച്‌ കിഴക്കൻ തീരസമതലത്തിന്റെ രണ്ട്‌ വിഭാഗങ്ങൾ ഏതെല്ലാമെന്ന്‌ കണ്ടെത്തി പട്ടികപ്പെടുത്തൂ. അവയുടെ സ്ഥാനം തിരിച്ച റിഞ്ഞ്‌ എന്റെ ഭൂപടശേഖ…” Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Kerala divides east-to-west into Highland (>75 m), Midland (7.5–75 m), and Lowland (<7.5 m coastal belt).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — കണ്ണൂർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — തീരങ്ങളിലൂടെ (പേജ് 74) — “170 ഭൂപടം 8.2 നിരീക്ഷിച്ച്‌ കിഴക്കൻ തീരസമതലത്തിന്റെ രണ്ട്‌ വിഭാഗങ്ങൾ ഏതെല്ലാമെന്ന്‌ കണ്ടെത്തി പട്ടികപ്പെടുത്തൂ. അവയുടെ സ്ഥാനം തിരിച്ച റിഞ്ഞ്‌ എന്റെ ഭൂപടശേഖ…” പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): ഭൂപ്രകൃതി അനുസരിച്ച് കേരളത്തെ മലനാട് (>75 മീ), ഇടനാട് (7.5–75 മീ), തീരപ്രദേശം (<7.5 മീ) എന്നിങ്ങനെ മൂന്നായി തിരിക്കുന്നു."
+        "en": "Official Final Key: Option B — കണ്ണൂർ. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — The Changing Earth (p.27) — “മാറുന്ന ഭൂമി ) 7 കുഴലീകൃത മണ്ണൊലിപ്പ്‌ (Soil Piping or Tunnel Erosion) Fe ചെങ്കല്ല്‌ നിറഞ്ഞ മലയോര പ്രദേശങ്ങളിൽ അടുത്തിടെ വ്യാപകമായി കാണപ്പെടുന്ന ഒരു പ്രതിഭ…” Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Kerala divides east-to-west into Highland (>75 m), Midland (7.5–75 m), and Lowland (<7.5 m coastal belt).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — കണ്ണൂർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — മാറുന്ന ഭൂമി (പേജ് 27) — “മാറുന്ന ഭൂമി ) 7 കുഴലീകൃത മണ്ണൊലിപ്പ്‌ (Soil Piping or Tunnel Erosion) Fe ചെങ്കല്ല്‌ നിറഞ്ഞ മലയോര പ്രദേശങ്ങളിൽ അടുത്തിടെ വ്യാപകമായി കാണപ്പെടുന്ന ഒരു പ്രതിഭ…” പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): ഭൂപ്രകൃതി അനുസരിച്ച് കേരളത്തെ മലനാട് (>75 മീ), ഇടനാട് (7.5–75 മീ), തീരപ്രദേശം (<7.5 മീ) എന്നിങ്ങനെ മൂന്നായി തിരിക്കുന്നു."
       },
       "parse_confidence": 0.8546,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std9-social2-part2-ml",
-          "chapter_no": 4,
-          "page_from": 74,
-          "page_to": 74
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 1,
+          "page_from": 27,
+          "page_to": 27
         }
       ],
-      "textbook_match_excerpt": "170 ഭൂപടം 8.2 നിരീക്ഷിച്ച്‌ കിഴക്കൻ തീരസമതലത്തിന്റെ രണ്ട്‌ വിഭാഗങ്ങൾ ഏതെല്ലാമെന്ന്‌ കണ്ടെത്തി പട്ടികപ്പെടുത്തൂ. അവയുടെ സ്ഥാനം തിരിച്ച റിഞ്ഞ്‌ എന്റെ ഭൂപടശേഖരത്തിൽ ഉൾപ്പെടുത്തൂ. ഭാഗം 11 കിഴക്ക",
+      "textbook_match_excerpt": "മാറുന്ന ഭൂമി ) 7 കുഴലീകൃത മണ്ണൊലിപ്പ്‌ (Soil Piping or Tunnel Erosion) Fe ചെങ്കല്ല്‌ നിറഞ്ഞ മലയോര പ്രദേശങ്ങളിൽ അടുത്തിടെ വ്യാപകമായി കാണപ്പെടുന്ന ഒരു പ്രതിഭാസമാണ്‌ കുഴലികൃത മണ്ണൊലിപ്പ്‌. കളിമ",
       "canonical_group_id": "cg-125872d082"
     },
     {
@@ -850,14 +895,23 @@
       "topic_ids": [
         "kerala-geography-physiography-rivers"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — പാലക്കാട്‌. Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Palakkad Gap (32 km wide) is the largest pass through the Western Ghats, moderating central Kerala climate.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — പാലക്കാട്‌. പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): പശ്ചിമഘട്ടത്തിലെ ഏറ്റവും വലിയ ചുരമാണ് പാലക്കാട് ചുരം (32 കി.മീ വീതി)."
+        "en": "Official Final Key: Option A — പാലക്കാട്‌. SCERT Reference: SCERT Std 10 Mathematics Pt.2 — Statistics (p.127) — “സ്ഥിതിവിവരക്കണക്ക്‌ അതിലൊരു കുടുംബത്തിന്റെ മാസവരുമാനം 21000 രൂപ എന്നുമാത്രം പറഞ്ഞാൽ, ഇവയിലെ al} തിയിലേറെ കുടുംബങ്ങളേക്കാൾ വരുമാനം ഇപ്പറഞ്ഞ കുടുംബത്തിനുണ്ടെ…” Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Palakkad Gap (32 km wide) is the largest pass through the Western Ghats, moderating central Kerala climate.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — പാലക്കാട്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഗണിതം ഭാഗം 2 — സ്ഥിതിവിവരക്കണക്ക് (പേജ് 127) — “സ്ഥിതിവിവരക്കണക്ക്‌ അതിലൊരു കുടുംബത്തിന്റെ മാസവരുമാനം 21000 രൂപ എന്നുമാത്രം പറഞ്ഞാൽ, ഇവയിലെ al} തിയിലേറെ കുടുംബങ്ങളേക്കാൾ വരുമാനം ഇപ്പറഞ്ഞ കുടുംബത്തിനുണ്ടെ…” പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): പശ്ചിമഘട്ടത്തിലെ ഏറ്റവും വലിയ ചുരമാണ് പാലക്കാട് ചുരം (32 കി.മീ വീതി)."
       },
       "parse_confidence": 0.8546,
       "review_status": "verified",
-      "canonical_group_id": "cg-3d8dce20a4"
+      "canonical_group_id": "cg-3d8dce20a4",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part2-ml",
+          "chapter_no": 6,
+          "page_from": 127,
+          "page_to": 127
+        }
+      ],
+      "textbook_match_excerpt": "സ്ഥിതിവിവരക്കണക്ക്‌ അതിലൊരു കുടുംബത്തിന്റെ മാസവരുമാനം 21000 രൂപ എന്നുമാത്രം പറഞ്ഞാൽ, ഇവയിലെ al} തിയിലേറെ കുടുംബങ്ങളേക്കാൾ വരുമാനം ഇപ്പറഞ്ഞ കുടുംബത്തിനുണ്ടെന്നും മനസ്സിലാക്കാം. ?) (1) ലോങ്ജമ്"
     },
     {
       "question_id": "sslc-lgs-2018-003-m-q027",
@@ -1335,14 +1389,23 @@
       "topic_ids": [
         "quant-mensuration-shortcuts"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — കെ.പി.കേശവമേനോൻ. Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Core 2D areas: Square = a² = d²/2; Rectangle = l × b; Triangle = ½bh (Equilateral = (√3/4)a²); Rhombus = ½ × d₁ × d₂; Circle = πr² (Circumference = 2πr).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — കെ.പി.കേശവമേനോൻ. പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): പ്രധാന 2D വിസ്തീർണ്ണങ്ങൾ: സമചതുരം = a² = d²/2; ചതുരം = l × b; സമഭുജ ത്രികോണം = (√3/4)a²; സമഭുജ സാമാന്തരികം = ½ × d₁ × d₂; വൃത്തം = πr²."
+        "en": "Official Final Key: Option A — കെ.പി.കേശവമേനോൻ. SCERT Reference: SCERT Std 8 Social Science Pt.2 — National Movement and Kerala (p.19) — “ദേശീയബോധത്തിന്റെ സമരജ്ജ്വാല “വരിക വരിക സഹജരേ, സഹന സമര സമയമായ്‌ കരളുറച്ച്‌ കമകൾകോർത്ത്‌ കാത്നടയ്ക്ക്‌ പോക നാം. ബ്രിട്ടനെ വിരട്ടുവിൻ ചട്ടമൊക്കെ മാറ്റുവിൻ ദുഷ…” Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Core 2D areas: Square = a² = d²/2; Rectangle = l × b; Triangle = ½bh (Equilateral = (√3/4)a²); Rhombus = ½ × d₁ × d₂; Circle = πr² (Circumference = 2πr).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — കെ.പി.കേശവമേനോൻ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — ദേശീയ പ്രസ്ഥാനവും കേരളവും (പേജ് 19) — “ദേശീയബോധത്തിന്റെ സമരജ്ജ്വാല “വരിക വരിക സഹജരേ, സഹന സമര സമയമായ്‌ കരളുറച്ച്‌ കമകൾകോർത്ത്‌ കാത്നടയ്ക്ക്‌ പോക നാം. ബ്രിട്ടനെ വിരട്ടുവിൻ ചട്ടമൊക്കെ മാറ്റുവിൻ ദുഷ…” പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): പ്രധാന 2D വിസ്തീർണ്ണങ്ങൾ: സമചതുരം = a² = d²/2; ചതുരം = l × b; സമഭുജ ത്രികോണം = (√3/4)a²; സമഭുജ സാമാന്തരികം = ½ × d₁ × d₂; വൃത്തം = πr²."
       },
       "parse_confidence": 0.8266,
       "review_status": "verified",
-      "canonical_group_id": "cg-c25950187b"
+      "canonical_group_id": "cg-c25950187b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "chapter_no": 1,
+          "page_from": 19,
+          "page_to": 19
+        }
+      ],
+      "textbook_match_excerpt": "ദേശീയബോധത്തിന്റെ സമരജ്ജ്വാല “വരിക വരിക സഹജരേ, സഹന സമര സമയമായ്‌ കരളുറച്ച്‌ കമകൾകോർത്ത്‌ കാത്നടയ്ക്ക്‌ പോക നാം. ബ്രിട്ടനെ വിരട്ടുവിൻ ചട്ടമൊക്കെ മാറ്റുവിൻ ദുഷ്ടനിത? വിഷ്ടപത്തിലൊട്ടുമേ നിലച്ചിടാ"
     },
     {
       "question_id": "sslc-lgs-2018-003-m-q040",
@@ -1456,14 +1519,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — 2006 ജനുവരി 26. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 2006 ജനുവരി 26. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option B — 2006 ജനുവരി 26. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — The Glimpses of Free India (p.32) — “സ്റ്റാൻഡേർഡ്‌ - X | സാമൂഹ്യശാസ്ത്രം 1 ( O ഭരണഘടനയിലേക്കുള്ള പടവുകൾ ആധുനിക ഇന്ത്യയുടെ നിർമ്മാണത്തിന്‌ അടിത്തറ പാകിയത്‌ ഭരണ ഘടനാരൂപികരണത്തിലൂടെയായിരുന്നു. 19…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 2006 ജനുവരി 26. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വതന്ത്ര ഇന്ത്യയുടെ ദൃശ്യങ്ങൾ (പേജ് 32) — “സ്റ്റാൻഡേർഡ്‌ - X | സാമൂഹ്യശാസ്ത്രം 1 ( O ഭരണഘടനയിലേക്കുള്ള പടവുകൾ ആധുനിക ഇന്ത്യയുടെ നിർമ്മാണത്തിന്‌ അടിത്തറ പാകിയത്‌ ഭരണ ഘടനാരൂപികരണത്തിലൂടെയായിരുന്നു. 19…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       },
       "parse_confidence": 0.8266,
       "review_status": "verified",
-      "canonical_group_id": "cg-833d97ea1d"
+      "canonical_group_id": "cg-833d97ea1d",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 2,
+          "page_from": 32,
+          "page_to": 32
+        }
+      ],
+      "textbook_match_excerpt": "സ്റ്റാൻഡേർഡ്‌ - X | സാമൂഹ്യശാസ്ത്രം 1 ( O ഭരണഘടനയിലേക്കുള്ള പടവുകൾ ആധുനിക ഇന്ത്യയുടെ നിർമ്മാണത്തിന്‌ അടിത്തറ പാകിയത്‌ ഭരണ ഘടനാരൂപികരണത്തിലൂടെയായിരുന്നു. 1946 ഡിസംബർ 13ന്‌ ഭരണ ഘടനാനിർമ്മാണസഭയ"
     },
     {
       "question_id": "sslc-lgs-2018-003-m-q043",
@@ -1530,14 +1602,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — 1951 ജനുവരി 26. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1951 ജനുവരി 26. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option B — 1951 ജനുവരി 26. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — The Glimpses of Free India (p.32) — “സ്റ്റാൻഡേർഡ്‌ - X | സാമൂഹ്യശാസ്ത്രം 1 ( O ഭരണഘടനയിലേക്കുള്ള പടവുകൾ ആധുനിക ഇന്ത്യയുടെ നിർമ്മാണത്തിന്‌ അടിത്തറ പാകിയത്‌ ഭരണ ഘടനാരൂപികരണത്തിലൂടെയായിരുന്നു. 19…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1951 ജനുവരി 26. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വതന്ത്ര ഇന്ത്യയുടെ ദൃശ്യങ്ങൾ (പേജ് 32) — “സ്റ്റാൻഡേർഡ്‌ - X | സാമൂഹ്യശാസ്ത്രം 1 ( O ഭരണഘടനയിലേക്കുള്ള പടവുകൾ ആധുനിക ഇന്ത്യയുടെ നിർമ്മാണത്തിന്‌ അടിത്തറ പാകിയത്‌ ഭരണ ഘടനാരൂപികരണത്തിലൂടെയായിരുന്നു. 19…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       },
       "parse_confidence": 0.8266,
       "review_status": "verified",
-      "canonical_group_id": "cg-63feba27a2"
+      "canonical_group_id": "cg-63feba27a2",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 2,
+          "page_from": 32,
+          "page_to": 32
+        }
+      ],
+      "textbook_match_excerpt": "സ്റ്റാൻഡേർഡ്‌ - X | സാമൂഹ്യശാസ്ത്രം 1 ( O ഭരണഘടനയിലേക്കുള്ള പടവുകൾ ആധുനിക ഇന്ത്യയുടെ നിർമ്മാണത്തിന്‌ അടിത്തറ പാകിയത്‌ ഭരണ ഘടനാരൂപികരണത്തിലൂടെയായിരുന്നു. 1946 ഡിസംബർ 13ന്‌ ഭരണ ഘടനാനിർമ്മാണസഭയ"
     },
     {
       "question_id": "sslc-lgs-2018-003-m-q045",
@@ -1606,20 +1687,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — 44- ഭേദഗതി. SCERT Reference: SCERT Std 9 Social Science I Pt.2 — Expansion of Democracy through Institutions (p.31) — “, 74 Yo ജനാധിപത്യത്തിന്റെ വ്യാപനം ത സംസ്ഥാന തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷൻ കേന്ദ്ര തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷനെ കൂടാതെ ഓരോ സംസ്ഥാനങ്ങളിലും സംസ്ഥാനതല തിര ഞ്ഞെടുപ്പ്‌ കമ്…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 44- ഭേദഗതി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യത്തിന്റെ വ്യാപനം സ്ഥാപനങ്ങളിലൂടെ (പേജ് 31) — “, 74 Yo ജനാധിപത്യത്തിന്റെ വ്യാപനം ത സംസ്ഥാന തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷൻ കേന്ദ്ര തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷനെ കൂടാതെ ഓരോ സംസ്ഥാനങ്ങളിലും സംസ്ഥാനതല തിര ഞ്ഞെടുപ്പ്‌ കമ്…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
+        "en": "Official Final Key: Option A — 44- ഭേദഗതി. SCERT Reference: SCERT Std 9 Social Science I Pt.1 — Distribution of Power in Indian Constitution (p.67) — “y ഇന്ത്യൻ ഭരണഘടനയിലെ അധികാരവിന്യാസം ചില വ്യവസ്ഥകൾ ഭേദഗതി ചെയ്യാൻ പ്രത്യേക നടപടിക്രമങ്ങൾ പാലിക്കേണ്ടതുണ്ട്‌. എന്നാൽ മറ്റു ചിലത്‌ സാധാരണ നിയമനിർമ്മാണ L വ oe …” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 44- ഭേദഗതി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ഇന്ത്യൻ ഭരണഘടനയിലെ അധികാരവിന്യാസം (പേജ് 67) — “y ഇന്ത്യൻ ഭരണഘടനയിലെ അധികാരവിന്യാസം ചില വ്യവസ്ഥകൾ ഭേദഗതി ചെയ്യാൻ പ്രത്യേക നടപടിക്രമങ്ങൾ പാലിക്കേണ്ടതുണ്ട്‌. എന്നാൽ മറ്റു ചിലത്‌ സാധാരണ നിയമനിർമ്മാണ L വ oe …” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
       },
       "parse_confidence": 0.8434,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std9-social1-part2-ml",
-          "chapter_no": 2,
-          "page_from": 31,
-          "page_to": 31
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 4,
+          "page_from": 67,
+          "page_to": 67
         }
       ],
-      "textbook_match_excerpt": ", 74 Yo ജനാധിപത്യത്തിന്റെ വ്യാപനം ത സംസ്ഥാന തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷൻ കേന്ദ്ര തിരഞ്ഞെടുപ്പ്‌ കമ്മീഷനെ കൂടാതെ ഓരോ സംസ്ഥാനങ്ങളിലും സംസ്ഥാനതല തിര ഞ്ഞെടുപ്പ്‌ കമ്മീഷനുകളുണ്ട്‌. 73, 74 ഭരണഘടനാഭേദഗതി",
+      "textbook_match_excerpt": "y ഇന്ത്യൻ ഭരണഘടനയിലെ അധികാരവിന്യാസം ചില വ്യവസ്ഥകൾ ഭേദഗതി ചെയ്യാൻ പ്രത്യേക നടപടിക്രമങ്ങൾ പാലിക്കേണ്ടതുണ്ട്‌. എന്നാൽ മറ്റു ചിലത്‌ സാധാരണ നിയമനിർമ്മാണ L വ oe ae രീതിയിൽ ഭേദഗതി ചെയ്യാവുന്നതാണ്‌.",
       "canonical_group_id": "cg-fcfad99991"
     },
     {
@@ -2104,14 +2185,23 @@
       "topic_ids": [
         "kerala-schemes-welfare-missions"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — ആർദ്രം. Key Concept (Kerala Welfare Schemes & Navakeralam Missions): Navakeralam Karma Padhathi coordinates four core missions: Haritha Keralam, LIFE, Aardram, and Public Education Rejuvenation.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ആർദ്രം. പ്രധാന ആശയം (കേരളത്തിലെ ക്ഷേമപദ്ധതികളും നവകേരളം മിഷനുകളും): ഹരിതകേരളം, ലൈഫ്, ആർദ്രം, പൊതുവിദ്യാഭ്യാസ സംരക്ഷണ യജ്ഞം എന്നിവയാണ് നാല് നവകേരളം മിഷനുകൾ."
+        "en": "Official Final Key: Option C — ആർദ്രം. SCERT Reference: SCERT Std 9 Social Science I Pt.1 — Demographic Trends in India (p.94) — “94 ത 14567 ; വയോജനങ്ങൾ ക്കായുള്ള ഹെൽപ്പ്‌ 1 ടു ലൈൻ നമ്പർ ര ജട ജു a സാമൂഹ്യശാസ്ത്രം 1 വയോജനങ്ങളുടെ പ്രശ്നങ്ങൾ പരിഹരിക്കുന്നതിനായി വയോരക്ഷാപദ്ധതി, വയോമിത്രം …” Key Concept (Kerala Welfare Schemes & Navakeralam Missions): Navakeralam Karma Padhathi coordinates four core missions: Haritha Keralam, LIFE, Aardram, and Public Education Rejuvenation.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ആർദ്രം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ഇന്ത്യയിലെ ജനസംഖ്യാപ്രവണതകൾ (പേജ് 94) — “94 ത 14567 ; വയോജനങ്ങൾ ക്കായുള്ള ഹെൽപ്പ്‌ 1 ടു ലൈൻ നമ്പർ ര ജട ജു a സാമൂഹ്യശാസ്ത്രം 1 വയോജനങ്ങളുടെ പ്രശ്നങ്ങൾ പരിഹരിക്കുന്നതിനായി വയോരക്ഷാപദ്ധതി, വയോമിത്രം …” പ്രധാന ആശയം (കേരളത്തിലെ ക്ഷേമപദ്ധതികളും നവകേരളം മിഷനുകളും): ഹരിതകേരളം, ലൈഫ്, ആർദ്രം, പൊതുവിദ്യാഭ്യാസ സംരക്ഷണ യജ്ഞം എന്നിവയാണ് നാല് നവകേരളം മിഷനുകൾ."
       },
       "parse_confidence": 0.7951,
       "review_status": "verified",
-      "canonical_group_id": "cg-089d0fe329"
+      "canonical_group_id": "cg-089d0fe329",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 5,
+          "page_from": 94,
+          "page_to": 94
+        }
+      ],
+      "textbook_match_excerpt": "94 ത 14567 ; വയോജനങ്ങൾ ക്കായുള്ള ഹെൽപ്പ്‌ 1 ടു ലൈൻ നമ്പർ ര ജട ജു a സാമൂഹ്യശാസ്ത്രം 1 വയോജനങ്ങളുടെ പ്രശ്നങ്ങൾ പരിഹരിക്കുന്നതിനായി വയോരക്ഷാപദ്ധതി, വയോമിത്രം പദ്ധതി, അമ്യതം പദ്ധതി എന്നിവ സർക്കാ"
     },
     {
       "question_id": "sslc-lgs-2018-003-m-q061",
@@ -2696,14 +2786,23 @@
       "topic_ids": [
         "quant-ratio-time-work-distance"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — 340 m/s. Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): If A finishes a work in x days and B in y days, together they finish in (xy) / (x + y) days.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 340 m/s. പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): A ഒരു ജോലി x ദിവസത്തിലും B y ദിവസത്തിലും പൂർത്തിയാക്കിയാൽ ഇരുവരും ചേർന്ന് (xy)/(x+y) ദിവസം കൊണ്ട് പൂർത്തിയാക്കും."
+        "en": "Official Final Key: Option C — 340 m/s. SCERT Reference: SCERT Std 10 Physics Pt.1 — Sound Waves (p.23) — “ശബ്ദതരംഗങ്ങൾ സിനിമാതീയേറ്റർ പോലുള്ള വലിയ ഹാളുകളുടെ ചുമരുകൾ പരുക്കൻ ആക്കിയി രിക്കുന്നത്‌ എന്തിനാണ്‌? കേശ്വിശക്തിയുക്ളൂ ഒരാൾക്ക്‌ എല്ലാ ശബ്ദവും കേൾക്കാൻ സാധി…” Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): If A finishes a work in x days and B in y days, together they finish in (xy) / (x + y) days.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 340 m/s. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഭൗതികശാസ്ത്രം ഭാഗം 1 — ശബ്ദതരംഗങ്ങൾ (പേജ് 23) — “ശബ്ദതരംഗങ്ങൾ സിനിമാതീയേറ്റർ പോലുള്ള വലിയ ഹാളുകളുടെ ചുമരുകൾ പരുക്കൻ ആക്കിയി രിക്കുന്നത്‌ എന്തിനാണ്‌? കേശ്വിശക്തിയുക്ളൂ ഒരാൾക്ക്‌ എല്ലാ ശബ്ദവും കേൾക്കാൻ സാധി…” പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): A ഒരു ജോലി x ദിവസത്തിലും B y ദിവസത്തിലും പൂർത്തിയാക്കിയാൽ ഇരുവരും ചേർന്ന് (xy)/(x+y) ദിവസം കൊണ്ട് പൂർത്തിയാക്കും."
       },
       "parse_confidence": 0.82,
       "review_status": "verified",
-      "canonical_group_id": "cg-97217d0220"
+      "canonical_group_id": "cg-97217d0220",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part1-ml",
+          "chapter_no": 1,
+          "page_from": 23,
+          "page_to": 23
+        }
+      ],
+      "textbook_match_excerpt": "ശബ്ദതരംഗങ്ങൾ സിനിമാതീയേറ്റർ പോലുള്ള വലിയ ഹാളുകളുടെ ചുമരുകൾ പരുക്കൻ ആക്കിയി രിക്കുന്നത്‌ എന്തിനാണ്‌? കേശ്വിശക്തിയുക്ളൂ ഒരാൾക്ക്‌ എല്ലാ ശബ്ദവും കേൾക്കാൻ സാധിക്കുമോ? ശ്രവണ പരിധി (Limits of audi"
     },
     {
       "question_id": "sslc-lgs-2018-003-m-q079",
@@ -3001,14 +3100,23 @@
       "topic_ids": [
         "malayalam-vocabulary-proverbs"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — 10. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 10. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option D — 10. SCERT Reference: SCERT Std 10 Mathematics Pt.1 — Mathematics of Chance (p.76) — “ume x | ഗണിതം ഭാഗം - I uv c oe ര = അതായത്‌, 1, 2, 3, .. 1000 എന്നീ എണ്ണൽസംഖ്യകളിൽ, 16 എണ്ണമാണ്‌ 1000 ത്തിന്റെ ഘടകങ്ങൾ. Sr ദർ വ അപ്പോൾ 1, 2, 3, ... 1000 എന്…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 10. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഗണിതം ഭാഗം 1 — സാധ്യതകളുടെ ഗണിതം (പേജ് 76) — “ume x | ഗണിതം ഭാഗം - I uv c oe ര = അതായത്‌, 1, 2, 3, .. 1000 എന്നീ എണ്ണൽസംഖ്യകളിൽ, 16 എണ്ണമാണ്‌ 1000 ത്തിന്റെ ഘടകങ്ങൾ. Sr ദർ വ അപ്പോൾ 1, 2, 3, ... 1000 എന്…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
       },
       "parse_confidence": 0.8818,
       "review_status": "verified",
-      "canonical_group_id": "cg-26a911e637"
+      "canonical_group_id": "cg-26a911e637",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part1-ml",
+          "chapter_no": 4,
+          "page_from": 76,
+          "page_to": 76
+        }
+      ],
+      "textbook_match_excerpt": "ume x | ഗണിതം ഭാഗം - I uv c oe ര = അതായത്‌, 1, 2, 3, .. 1000 എന്നീ എണ്ണൽസംഖ്യകളിൽ, 16 എണ്ണമാണ്‌ 1000 ത്തിന്റെ ഘടകങ്ങൾ. Sr ദർ വ അപ്പോൾ 1, 2, 3, ... 1000 എന്നീ എണ്ണൽസംഖ്യകളിൽ നിന്ന്‌ ഒരെണ്ണം എ"
     },
     {
       "question_id": "sslc-lgs-2018-003-m-q087",

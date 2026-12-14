@@ -19,20 +19,25 @@ test("buildSafeFtsMatchQuery sanitizes punctuation and boolean injection safely"
   assert.equal(buildSafeFtsMatchQuery("ചട്ടമ്പിസ്വാമിക\u0D33\u0D4D\u200D"), '"ചട്ടമ്പിസ്വാമികൾ"');
 });
 
-test("all 22 SCERT textbooks + KPSC assets exist in Google Drive manifest and FTS5 returns ranked bilingual hits", async () => {
+test("all SCERT & NCERT textbooks + KPSC assets exist in Google Drive manifest and FTS5 returns ranked bilingual hits", async () => {
   const adapter = new GoogleDriveStorageAdapter({
     manifestPath: path.join(repoRoot, "config", "gdrive-manifest.json"),
   });
   const tbDir = path.join(repoRoot, "content", "textbooks");
   const tbFiles = (await readdir(tbDir)).filter((f) => f.endsWith(".json"));
-  assert.equal(tbFiles.length, 22);
+  assert.ok(tbFiles.length >= 60, `Expected >=60 SCERT+NCERT textbooks, got ${tbFiles.length}`);
 
+  const seenBoards = new Set<string>();
   for (const file of tbFiles) {
     const doc = JSON.parse(await readFile(path.join(tbDir, file), "utf8")) as {
+      board: string;
       object_storage_key: string;
     };
+    seenBoards.add(doc.board);
     assert.equal(await adapter.hasObject(doc.object_storage_key), true, `Missing in Drive manifest: ${doc.object_storage_key}`);
   }
+  assert.ok(seenBoards.has("scert_kerala"), "Expected scert_kerala textbooks in content/textbooks");
+  assert.ok(seenBoards.has("ncert"), "Expected ncert textbooks in content/textbooks");
 
   // Verify live ephemeral stream from Google Drive for a verified KPSC final answer key (~54 KB)
   const keyKey = "keys/sslc-lgs_2026_062-2026-m_final.pdf";
@@ -51,6 +56,9 @@ test("all 22 SCERT textbooks + KPSC assets exist in Google Drive manifest and FT
 
   const mlHits = searchTextbooksFts(dbPath, "നവോത്ഥാനം", { medium: "ml" });
   assert.ok(mlHits.length > 0);
+
+  const ncertHits = searchTextbooksFts(dbPath, "Constitution Constituent Assembly", { medium: "en" });
+  assert.ok(ncertHits.some((h) => h.textbook_id.startsWith("ncert-")), "Expected NCERT hits in unified FTS5 index");
 
   // Adverse inputs never throw
   assert.deepEqual(searchTextbooksFts(dbPath, ""), []);
