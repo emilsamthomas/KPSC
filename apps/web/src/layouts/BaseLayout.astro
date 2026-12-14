@@ -1,5 +1,5 @@
 ---
-import "../styles/global.css";
+import globalCssUrl from "../styles/global.css?url";
 import catalog from "../generated/catalog.json";
 import GlobalSearchIsland from "../components/GlobalSearchIsland.tsx";
 
@@ -63,6 +63,7 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
       crossorigin
     />
     <title>{title} — {catalog.i18n.en.app_name}</title>
+    <link rel="stylesheet" href={globalCssUrl} />
     <script is:inline>
       (function () {
         var r = document.documentElement;
