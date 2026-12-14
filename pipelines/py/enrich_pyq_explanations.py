@@ -225,10 +225,10 @@ def _best_lesson_fact(lesson: dict[str, object] | None, q_tokens: set[str]) -> t
     best_en = ""
     best_ml = ""
     for row in lesson.get("key_facts_table") or []:  # type: ignore[union-attr]
-        fact_en = str((row.get("fact") or {}).get("en") or "")
-        fact_ml = str((row.get("fact") or {}).get("ml") or "")
-        val_en = str((row.get("value_or_detail") or {}).get("en") or "")
-        val_ml = str((row.get("value_or_detail") or {}).get("ml") or "")
+        fact_en = str(((row.get("label") or row.get("fact") or {})).get("en") or "")
+        fact_ml = str(((row.get("label") or row.get("fact") or {})).get("ml") or "")
+        val_en = str(((row.get("detail") or row.get("value_or_detail") or {})).get("en") or "")
+        val_ml = str(((row.get("detail") or row.get("value_or_detail") or {})).get("ml") or "")
         row_toks = _extract_key_tokens(f"{fact_en} {val_en} {fact_ml} {val_ml}")
         overlap = len(q_tokens & row_toks)
         if overlap > best_score:
@@ -278,6 +278,128 @@ def _format_tb_label(tb_doc: dict[str, object] | None, ref: dict[str, object]) -
         f"SCERT Std {cls} {subj_en} Pt.{part} — {ch_en} (p.{p_from})",
         f"SCERT ക്ലാസ് {cls} {subj_ml} ഭാഗം {part} — {ch_ml} (പേജ് {p_from})",
     )
+
+
+_TRIVIAL_OPT_RE = re.compile(
+    r"^(?:all\s+of\s+the\s+above|none\s+of\s+the\s+above|both\s*\(?[ab]\)?\s*and\s*\(?[bc]\)?|"
+    r"neither\s+.*|only\s*(?:\([ivx1-4]+\)|[ivx1-4]+)|[ivx1-4\s,&andonly]+|true|false|yes|no|"
+    r"മുകളിൽ\s*പറഞ്ഞവയെല്ലാം|ഇവയൊന്നുമല്ല|എല്ലാം\s*ശരിയാണ്|ഒന്നും\s*ശരിയല്ല)$",
+    re.I,
+)
+
+
+def _norm_opt_key(text: str) -> str:
+    s = re.sub(r"^\s*\([A-Da-d1-4]\)\s*", "", text or "")
+    s = re.sub(r"\s+", " ", s).strip()
+    return normalize_for_search_index(s).lower()
+
+
+def _is_substantive_option(text: str) -> bool:
+    s = re.sub(r"\s+", " ", text or "").strip()
+    if len(s) < 4:
+        return False
+    if re.fullmatch(r"[\d.,%₹/+\-:;\s()A-Za-z]{1,4}", s):
+        return False
+    if re.fullmatch(r"[\d.,%₹/+\-:;\s]+", s):
+        return False
+    if _TRIVIAL_OPT_RE.match(s):
+        return False
+    # Skip multi-statement option combinations like "(i) and (ii) only" or "(A) 2 (B) 3..."
+    if re.search(r"^\(?[ivx]+\)?\s*(?:,|&|and|only)", s, re.I) or re.match(r"^\(\s*[a-d1-4]\s*\)\s*-\s*\(", s, re.I):
+        return False
+    return True
+
+
+def _build_distractor_indexes(
+    lessons_by_topic: dict[str, dict[str, object]],
+    all_papers: list[dict[str, object]],
+) -> tuple[dict[str, tuple[str, str]], dict[str, tuple[str, str, str, int, str]]]:
+    lesson_idx: dict[str, tuple[str, str]] = {}
+    for lesson in lessons_by_topic.values():
+        for row in lesson.get("key_facts_table") or []:  # type: ignore[union-attr]
+            lbl = row.get("label") or row.get("fact") or {}
+            det = row.get("detail") or row.get("value_or_detail") or {}
+            lbl_en = str(lbl.get("en") or "").strip()
+            lbl_ml = str(lbl.get("ml") or "").strip()
+            det_en = str(det.get("en") or "").strip()
+            det_ml = str(det.get("ml") or "").strip()
+            if not (lbl_en and det_en):
+                continue
+            note_en = f"{lbl_en}: {det_en}"[:185]
+            note_ml = f"{lbl_ml or lbl_en}: {det_ml or det_en}"[:185]
+            for raw_k in (lbl_en, re.sub(r"\s*\([^)]*\)", "", lbl_en).strip(), lbl_ml):
+                k = _norm_opt_key(raw_k)
+                if len(k) >= 4 and _is_substantive_option(raw_k):
+                    lesson_idx.setdefault(k, (note_en, note_ml))
+
+    pyq_idx: dict[str, tuple[str, str, str, int, str]] = {}
+    for doc in all_papers:
+        qp_code = str(doc.get("question_paper_code") or doc["paper_id"])
+        year = int(doc.get("year") or 0)
+        for q in doc.get("questions") or []:  # type: ignore[union-attr]
+            ans = str(q.get("final_answer") or "")
+            if ans not in ("A", "B", "C", "D") or q.get("key_status") == "cancelled":
+                continue
+            opt_obj = (q.get("options") or {}).get(ans) or {}
+            stem_en = _loc(q.get("stem"), "en")
+            stem_ml = _loc(q.get("stem"), "ml")
+            if not stem_en and not stem_ml:
+                continue
+            for lang_txt in (_loc(opt_obj, "en"), _loc(opt_obj, "ml")):
+                if not _is_substantive_option(lang_txt):
+                    continue
+                k = _norm_opt_key(lang_txt)
+                if len(k) >= 4 and k not in pyq_idx:
+                    pyq_idx[k] = (stem_en, stem_ml, qp_code, year, str(q["question_id"]))
+    return lesson_idx, pyq_idx
+
+
+def _lookup_fts_distractor(
+    fts_conn: sqlite3.Connection | None,
+    textbooks_by_id: dict[str, dict[str, object]],
+    opt_text: str,
+) -> tuple[str, str] | None:
+    if fts_conn is None or not _is_substantive_option(opt_text):
+        return None
+    clean_toks = [
+        t
+        for t in re.findall(r"[\w\u0D00-\u0D7F]+", normalize_for_search_index(opt_text))
+        if (len(t) >= 5 or ("\u0d00" <= t[0] <= "\u0d7f" and len(t) >= 3)) and t.lower() not in STOPWORDS
+    ]
+    if not clean_toks:
+        return None
+    query_terms = clean_toks[:3]
+    fts_expr = " AND ".join(f'"{t}"' for t in query_terms)
+    try:
+        rows = fts_conn.execute(
+            """
+            SELECT p.textbook_id, p.page_no, p.text_nfc
+            FROM textbook_fts f
+            JOIN textbook_pages p ON p.id = f.rowid
+            WHERE textbook_fts MATCH ?
+            ORDER BY bm25(textbook_fts)
+            LIMIT 4
+            """,
+            (fts_expr,),
+        ).fetchall()
+    except sqlite3.Error:
+        return None
+
+    probe = clean_toks[0].lower()
+    for tb_id, page_no, txt in rows:
+        txt_s = " ".join(str(txt).split())
+        pos = normalize_for_search_index(txt_s).lower().find(probe)
+        if pos < 0:
+            continue
+        start = max(0, pos - 40)
+        snippet = normalize_malayalam_text(txt_s[start : start + 145].strip())
+        tb_doc = textbooks_by_id.get(str(tb_id))
+        board = "NCERT" if (tb_doc and tb_doc.get("board") == "ncert") else "SCERT"
+        cls = tb_doc.get("class_level", "") if tb_doc else ""
+        en_note = f"{board} Std {cls} (p.{page_no}): “{snippet}…”"
+        ml_note = f"{board} ക്ലാസ് {cls} (പേജ് {page_no}): “{snippet}…”"
+        return en_note, ml_note
+    return None
 
 
 def enrich_all(repo_root: Path) -> dict[str, object]:
@@ -369,9 +491,14 @@ def enrich_all(repo_root: Path) -> dict[str, object]:
                         }
                     )
 
-        # 3) Generate grounded bilingual explanations for all 2,200 questions
+        # 3) Build zero-hallucination distractor lookup index across lessons + all 54 PYQs
+        lesson_dist_idx, pyq_dist_idx = _build_distractor_indexes(lessons_by_topic, all_papers)
+        fts_dist_cache: dict[str, tuple[str, str] | None] = {}
+
+        # 4) Generate grounded bilingual explanations & distractor notes for all questions
         explained_count = 0
         repeated_q_count = 0
+        distractor_q_count = 0
         for doc in all_papers:
             pid = str(doc["paper_id"])
             for q in doc["questions"]:
@@ -463,6 +590,55 @@ def enrich_all(repo_root: Path) -> dict[str, object]:
                 }
                 explained_count += 1
 
+                # Grounded distractor notes for wrong options A/B/C/D
+                distractors: dict[str, dict[str, str]] = {}
+                if final_key in ("A", "B", "C", "D") and key_status != "cancelled":
+                    for opt_lbl in ("A", "B", "C", "D"):
+                        if opt_lbl == final_key:
+                            continue
+                        opt_obj = (q.get("options") or {}).get(opt_lbl) or {}
+                        opt_en_v = _loc(opt_obj, "en")
+                        opt_ml_v = _loc(opt_obj, "ml")
+                        matched_note: tuple[str, str] | None = None
+
+                        for cand in (opt_en_v, opt_ml_v):
+                            k = _norm_opt_key(cand)
+                            if k in lesson_dist_idx:
+                                matched_note = lesson_dist_idx[k]
+                                break
+                        if matched_note is None:
+                            for cand in (opt_en_v, opt_ml_v):
+                                k = _norm_opt_key(cand)
+                                pyq_hit = pyq_dist_idx.get(k)
+                                if pyq_hit and pyq_hit[4] != str(q["question_id"]):
+                                    s_en, s_ml, p_code, p_yr, _ = pyq_hit
+                                    short_en = re.sub(r"\s+", " ", s_en or s_ml)[:125]
+                                    short_ml = re.sub(r"\s+", " ", s_ml or s_en)[:125]
+                                    matched_note = (
+                                        f"Verified PYQ fact ({p_code}, {p_yr}): Answer to “{short_en}”",
+                                        f"KPSC വസ്തുത ({p_code}, {p_yr}): “{short_ml}” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം.",
+                                    )
+                                    break
+                        if matched_note is None and fts_conn is not None:
+                            probe_txt = opt_en_v if _is_substantive_option(opt_en_v) else opt_ml_v
+                            cache_k = _norm_opt_key(probe_txt)
+                            if cache_k:
+                                if cache_k not in fts_dist_cache:
+                                    fts_dist_cache[cache_k] = _lookup_fts_distractor(fts_conn, textbooks_by_id, probe_txt)
+                                matched_note = fts_dist_cache[cache_k]
+
+                        if matched_note:
+                            distractors[opt_lbl] = {
+                                "en": normalize_malayalam_text(matched_note[0]),
+                                "ml": normalize_malayalam_text(matched_note[1]),
+                            }
+
+                if distractors:
+                    q["distractor_notes"] = distractors
+                    distractor_q_count += 1
+                else:
+                    q.pop("distractor_notes", None)
+
             out_path = papers_dir / f"{pid}.json"
             out_path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
@@ -470,6 +646,7 @@ def enrich_all(repo_root: Path) -> dict[str, object]:
             "textbooks_toc_updated": tb_updated,
             "papers_enriched": len(all_papers),
             "questions_explained": explained_count,
+            "questions_with_distractors": distractor_q_count,
             "direct_from_textbook_total": new_direct_hits,
             "repeated_canonical_groups": repeated_groups,
             "repeated_questions_tagged": repeated_q_count,

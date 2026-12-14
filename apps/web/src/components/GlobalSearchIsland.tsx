@@ -37,6 +37,27 @@ const STATIC_STUDIO_HITS: SearchHit[] = [
     href: "/planner/",
     haystack: "planner today mission readiness mistake notebook error log backup sync",
   },
+  {
+    kind: "Studio",
+    title: "Provisional Key Objection Helper",
+    subtitle: "Generate formatted KPSC Thulasi complaint packet with SCERT/NCERT page proof",
+    href: "/key-challenge/",
+    haystack: "key challenge objection provisional thulasi complaint scert ncert proof",
+  },
+  {
+    kind: "Studio",
+    title: "Primary Government Source Dossiers",
+    subtitle: "Census 2011, Panchayati Raj/RTI/DM/CPA/IT Acts, Economic Review, Budgets & Missions",
+    href: "/dossiers/",
+    haystack: "dossier census 2011 economic review budget rti panchayati raj act kudumbashree ksmart",
+  },
+  {
+    kind: "Studio",
+    title: "KAS & Degree Mains Descriptive Corner",
+    subtitle: "50/100/150-word model answers with 10-mark rubrics, translation & precis lab",
+    href: "/mains/",
+    haystack: "kas mains degree mains secretariat descriptive translation precis essay rubric",
+  },
 ];
 
 function norm(s: string): string {
@@ -111,7 +132,7 @@ export default function GlobalSearchIsland() {
               kind: "Exam",
               title: en,
               subtitle: `${ex.level}${ml ? ` · ${ml}` : ""}`,
-              href: `/mocks/?exam=${encodeURIComponent(ex.exam_id)}`,
+              href: `/exams/${encodeURIComponent(ex.exam_id)}/`,
               haystack: norm(`${ex.exam_id} ${en} ${ml} ${ex.level}`),
             });
           }
@@ -129,10 +150,11 @@ export default function GlobalSearchIsland() {
         }
         if (tbRes && tbRes.ok) {
           const tbJson = (await tbRes.json()) as {
-            textbooks?: Array<{ textbook_id: string; class_level: number; subject: { en?: string; ml?: string }; medium: string; indexed_pages: number }>;
+            textbooks?: Array<{ textbook_id: string; board?: string; class_level: number; subject: { en?: string; ml?: string }; medium: string; indexed_pages: number }>;
           };
           for (const tb of tbJson.textbooks ?? []) {
-            const title = `SCERT Std ${tb.class_level} ${tb.subject.en ?? tb.textbook_id} (${tb.medium.toUpperCase()})`;
+            const bTag = tb.board === "ncert" ? "NCERT" : "SCERT";
+            const title = `${bTag} Std ${tb.class_level} ${tb.subject.en ?? tb.textbook_id} (${tb.medium.toUpperCase()})`;
             built.push({
               kind: "SCERT",
               title,
@@ -186,7 +208,7 @@ export default function GlobalSearchIsland() {
                 type="search"
                 value={query}
                 onInput={(e) => setQuery((e.target as HTMLInputElement).value)}
-                placeholder="Search Lessons, 22 Papers, SCERT Books, Cutoffs, Trainers (EN / മലയാളം)…"
+                placeholder="Search Lessons, 54 Papers, SCERT & NCERT Books, Dossiers, Mains (EN / മലയാളം)…"
                 style="flex:1; font-size:0.98rem; padding:0.55rem 0.75rem;"
               />
               <button type="button" class="btn" onClick={() => setOpen(false)}>

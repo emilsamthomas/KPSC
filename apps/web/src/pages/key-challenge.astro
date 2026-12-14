@@ -1,0 +1,26 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import KeyChallengeIsland from "../components/KeyChallengeIsland.tsx";
+---
+<BaseLayout
+  title="Provisional Key Objection Helper"
+  description="Generate a verified KPSC Thulasi provisional answer key objection packet with SCERT and NCERT exact textbook edition, chapter, and page proof."
+  canonicalPath="/key-challenge/"
+>
+  <section class="card card-hero">
+    <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.55rem;">
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        5-Day Objection Window Tool
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        Tier A/B Verified SCERT &amp; NCERT Proof
+      </span>
+    </div>
+    <h1 style="margin:0 0 0.3rem;">KPSC Provisional Key Objection Helper</h1>
+    <p lang="ml" class="hero-sub" style="margin:0; font-size:1rem;">
+      താൽക്കാലിക ഉത്തരസൂചികയിലെ തെറ്റുകൾക്കെതിരെ ഔദ്യോഗിക SCERT / NCERT പേജ് തെളിവോടെ KPSC തുളസി വഴി പരാതി സമർപ്പിക്കാനുള്ള ഫോർമാറ്റ് നിമിഷങ്ങൾക്കകം തയ്യാറാക്കാം.
+    </p>
+  </section>
+
+  <KeyChallengeIsland client:load />
+</BaseLayout>

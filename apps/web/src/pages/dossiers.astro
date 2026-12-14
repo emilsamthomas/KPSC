@@ -1,0 +1,26 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import DossiersExplorerIsland from "../components/DossiersExplorerIsland.tsx";
+---
+<BaseLayout
+  title="Primary Government Source Dossiers (Census, Acts, Economic Review)"
+  description="Structured bilingual KPSC exam digests from Tier C/D/E primary sources: Census 2011 Kerala & India, Panchayati Raj/RTI/DM/CPA/IT Acts, Kerala Economic Review, Budgets, and Nava Kerala Missions."
+  canonicalPath="/dossiers/"
+>
+  <section class="card card-hero">
+    <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.55rem;">
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        Tier C · D · E Primary Documents
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        🔊 Commute Audio Included
+      </span>
+    </div>
+    <h1 style="margin:0 0 0.3rem;">Primary Government Source Dossiers</h1>
+    <p lang="ml" class="hero-sub" style="margin:0; font-size:1rem;">
+      കേരള സാമ്പത്തിക അവലോകനം, ബജറ്റ്, സെൻസസ് 2011, പഞ്ചായത്തീരാജ്-RTI-ദുരന്തനിവാരണ നിയമങ്ങൾ, നവകേരളം പദ്ധതികൾ എന്നിവയുടെ ഔദ്യോഗിക KPSC സംഗ്രഹങ്ങൾ.
+    </p>
+  </section>
+
+  <DossiersExplorerIsland client:load />
+</BaseLayout>

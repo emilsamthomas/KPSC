@@ -54,8 +54,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — കർണം മല്ലേശ്വരി. Key Concept (Indian & Kerala Art Forms, Heritage & Sports): India's highest sporting honour is the Major Dhyan Chand Khel Ratna Award; National Sports Day is celebrated on 29 August (Major Dhyan Chand's birthday).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — കർണം മല്ലേശ്വരി. പ്രധാന ആശയം (ഇന്ത്യൻ-കേരള കലാരൂപങ്ങൾ, പൈതൃകം, കായികം): ഇന്ത്യയിലെ പരമോന്നത കായിക പുരസ്കാരമാണ് മേജർ ധ്യാൻചന്ദ് ഖേൽ രത്ന പുരസ്കാരം; ഓഗസ്റ്റ് 29 ദേശീയ കായിക ദിനമായി ആചരിക്കുന്നു."
+        "en": "Official Final Key: Option B — കർണം മല്ലേശ്വരി. Key Concept (Indian & Kerala Art Forms, Heritage & Sports): National Sports Awards: Major Dhyan Chand Khel Ratna (highest) | Arjuna Award (players) | Dronacharya Award (coaches)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — കർണം മല്ലേശ്വരി. പ്രധാന ആശയം (ഇന്ത്യൻ-കേരള കലാരൂപങ്ങൾ, പൈതൃകം, കായികം): ദേശീയ കായിക പുരസ്കാരങ്ങൾ: ഖേൽ രത്ന (പരമോന്നതം) | അർജുന (താരങ്ങൾ) | ദ്രോണാചാര്യ (പരിശീലകർ)"
       },
       "parse_confidence": 0.8389,
       "review_status": "verified",
@@ -128,8 +128,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — എം. മുകുന്ദൻ. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): Thunchaththu Ramanujan Ezhuthachan is revered as the Father of Modern Malayalam for his Kilippattu epics (Adhyatma Ramayanam, Mahabharatam); Cherusseri wrote Krishnagatha and Kunchan Nambiar pioneered Ottanthullal.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — എം. മുകുന്ദൻ. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): തുഞ്ചത്ത് രാമാനുജൻ എഴുത്തച്ഛൻ 'ആധുനിക മലയാളത്തിന്റെ പിതാവ്' എന്നറിയപ്പെടുന്നു (അധ്യാത്മരാമായണം കിളിപ്പാട്ട്); ചെറുശ്ശേരി കൃഷ്ണഗാഥയും കുഞ്ചൻ നമ്പ്യാർ തുള്ളൽ പ്രസ്ഥാനവും സൃഷ്ടിച്ചു."
+        "en": "Official Final Key: Option C — എം. മുകുന്ദൻ. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): Classical & Medieval Pillars: Ramacharitam (Cheeraman — earliest extant Pattu) | Cherusseri (Krishnagatha) | Ezhuthachan (Kilippattu) | Poonthanam (Jnanappana) | Kunchan Nambiar (Ottanthullal)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — എം. മുകുന്ദൻ. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): പ്രാചീന–മധ്യകാല കവികൾ: രാമചരിതം (ചീരാമൻ) | ചെറുശ്ശേരി (കൃഷ്ണഗാഥ) | എഴുത്തച്ഛൻ (കിളിപ്പാട്ട്) | പൂന്താനം (ജ്ഞാനപ്പാന) | കുഞ്ചൻ നമ്പ്യാർ (ഓട്ടൻതുള്ളൽ)"
       },
       "parse_confidence": 0.8473,
       "review_status": "verified",
@@ -366,7 +366,17 @@
       },
       "parse_confidence": 0.8594,
       "review_status": "verified",
-      "canonical_group_id": "cg-e21c059df6"
+      "canonical_group_id": "cg-e21c059df6",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (053/2022, 2022): Answer to “1996-ൽ ഇല്രക്ടിസിറ്റിസമരം സംഘടിപ്പിക്കപ്പെട്ട സ്ഥലം.”",
+          "ml": "KPSC വസ്തുത (053/2022, 2022): “1996-ൽ ഇല്രക്ടിസിറ്റിസമരം സംഘടിപ്പിക്കപ്പെട്ട സ്ഥലം.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (012/2019, 2019): Answer to “ബേക്കൽ കോട്ട ഏത്‌ ജില്ലയിലാണ്‌ ?”",
+          "ml": "KPSC വസ്തുത (012/2019, 2019): “ബേക്കൽ കോട്ട ഏത്‌ ജില്ലയിലാണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q011",
@@ -435,12 +445,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — തീരസമതലങ്ങൾ. Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): Planning Commission (1950) executed 12 Five-Year Plans before NITI Aayog replaced it on 1 January 2015.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — തീരസമതലങ്ങൾ. പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): 1950-ൽ സ്ഥാപിതമായ ആസൂത്രണ കമ്മീഷന് പകരമായി 2015 ജനുവരി 1-ന് നിതി ആയോഗ് (NITI Aayog) നിലവിൽ വന്നു."
+        "en": "Official Final Key: Option C — തീരസമതലങ്ങൾ. Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): RBI Establishment & HQ: 1 April 1935 (First Governor: Sir Osborne Smith; 1st Indian: C.D. Deshmukh); HQ Mumbai",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — തീരസമതലങ്ങൾ. പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): RBI സ്ഥാപനവും ആസ്ഥാനവും: 1935 ഏപ്രിൽ 1 (ആദ്യ ഇന്ത്യൻ ഗവർണർ: സി.ഡി. ദേശ്മുഖ്); ആസ്ഥാനം: മുംബൈ"
       },
       "parse_confidence": 0.8594,
       "review_status": "verified",
-      "canonical_group_id": "cg-79147b6471"
+      "canonical_group_id": "cg-79147b6471",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (018/2020, 2020): Answer to “ഇന്ത്യയുടെ ധാന്യപ്പുര എന്നറിയപ്പെടുന്ന ഭൂപ്രകൃതി വിഭാഗം :”",
+          "ml": "KPSC വസ്തുത (018/2020, 2020): “ഇന്ത്യയുടെ ധാന്യപ്പുര എന്നറിയപ്പെടുന്ന ഭൂപ്രകൃതി വിഭാഗം :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q013",
@@ -477,7 +493,13 @@
       },
       "parse_confidence": 0.8594,
       "review_status": "verified",
-      "canonical_group_id": "cg-75a4160d16"
+      "canonical_group_id": "cg-75a4160d16",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “വിന്ധ്യ-സത്പുര മലനിരകൾക്കിടയിലൂടെ ഒഴുകുന്ന നദിയേത്‌?”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “വിന്ധ്യ-സത്പുര മലനിരകൾക്കിടയിലൂടെ ഒഴുകുന്ന നദിയേത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q014",
@@ -509,8 +531,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — റബർ. SCERT Reference: SCERT Std 9 Social Science II Pt.1 — Plateau Where Earth's History Slumbers (p.56) — “ഭാഗം 1 പടിഞ്ഞാറ്‌ പശ്ചിമഘട്ടവും കിഴക്ക്‌ പൂർവഘട്ടവും അരികുകളായുളള ഉപദ്വീപീയപീഠഭൂമി ഉത്തരേന്ത്യൻസമതലത്തിന്‌ തെക്കായി സ്ഥിതി ചെയ്യുന്നു. 16 ലക്ഷം ചതുരശ്രകിലോ…” Key Concept (Indian Agriculture, Minerals & Transport Network): The Chota Nagpur Plateau (Jharkhand–Odisha–West Bengal) is India's mineral heartland, rich in coal, iron ore, and mica; Digboi (Assam) is India's oldest oilfield.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — റബർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഭൂചരിത്രമുറങ്ങുന്ന പീഠഭൂമി (പേജ് 56) — “ഭാഗം 1 പടിഞ്ഞാറ്‌ പശ്ചിമഘട്ടവും കിഴക്ക്‌ പൂർവഘട്ടവും അരികുകളായുളള ഉപദ്വീപീയപീഠഭൂമി ഉത്തരേന്ത്യൻസമതലത്തിന്‌ തെക്കായി സ്ഥിതി ചെയ്യുന്നു. 16 ലക്ഷം ചതുരശ്രകിലോ…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഛോട്ടാനാഗ്പൂർ പീഠഭൂമി ഇന്ത്യയുടെ ധാതുഹൃദയമാണ് (കൽക്കരി, ഇരുമ്പയിര്, അഭ്രം); അസമിലെ ദിഗ്ബോയ് ഇന്ത്യയിലെ ഏറ്റവും പഴയ എണ്ണപ്പാടമാണ്."
+        "en": "Official Final Key: Option A — റബർ. SCERT Reference: SCERT Std 9 Social Science II Pt.1 — Plateau Where Earth's History Slumbers (p.56) — “ഭാഗം 1 പടിഞ്ഞാറ്‌ പശ്ചിമഘട്ടവും കിഴക്ക്‌ പൂർവഘട്ടവും അരികുകളായുളള ഉപദ്വീപീയപീഠഭൂമി ഉത്തരേന്ത്യൻസമതലത്തിന്‌ തെക്കായി സ്ഥിതി ചെയ്യുന്നു. 16 ലക്ഷം ചതുരശ്രകിലോ…” Key Concept (Indian Agriculture, Minerals & Transport Network): Petroleum & Energy: Digboi (Assam — oldest, 1901) | Mumbai High (Arabian Sea offshore — largest oilfield) | Ankleshwar (Gujarat)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — റബർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഭൂചരിത്രമുറങ്ങുന്ന പീഠഭൂമി (പേജ് 56) — “ഭാഗം 1 പടിഞ്ഞാറ്‌ പശ്ചിമഘട്ടവും കിഴക്ക്‌ പൂർവഘട്ടവും അരികുകളായുളള ഉപദ്വീപീയപീഠഭൂമി ഉത്തരേന്ത്യൻസമതലത്തിന്‌ തെക്കായി സ്ഥിതി ചെയ്യുന്നു. 16 ലക്ഷം ചതുരശ്രകിലോ…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): പെട്രോളിയം കേന്ദ്രങ്ങൾ: ദിഗ്ബോയ് (അസം — ഏറ്റവും പഴയത്) | മുംബൈ ഹൈ (അറബിക്കടൽ — ഏറ്റവും വലിയത്) | അങ്കലേശ്വർ (ഗുജറാത്ത്)"
       },
       "parse_confidence": 0.8594,
       "review_status": "verified",
@@ -555,8 +577,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — മണിപ്പൂർ. SCERT Reference: SCERT Std 9 Social Science II Pt.1 — On the Roof of the World (Himalayas) (p.19) — “ലോകത്തിന്റെ നെറുകയിൽ കുതിച്ചൊഴുകുന്ന ടീസ്മനദിയും അതിന്റെ നദീതീരത്തട്ടുകളും സിക്കിം ഹിമാലയത്തിന്റെ സവിശേഷതകളാണ്‌. ഈ പ്രദേശത്തിന്റെ ഭൂമിശാസ്ത്രപരമായ അനുകൂലസാ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — മണിപ്പൂർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ലോകത്തിന്റെ നെറുകയിൽ (പേജ് 19) — “ലോകത്തിന്റെ നെറുകയിൽ കുതിച്ചൊഴുകുന്ന ടീസ്മനദിയും അതിന്റെ നദീതീരത്തട്ടുകളും സിക്കിം ഹിമാലയത്തിന്റെ സവിശേഷതകളാണ്‌. ഈ പ്രദേശത്തിന്റെ ഭൂമിശാസ്ത്രപരമായ അനുകൂലസാ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option D — മണിപ്പൂർ. SCERT Reference: SCERT Std 9 Social Science II Pt.1 — On the Roof of the World (Himalayas) (p.19) — “ലോകത്തിന്റെ നെറുകയിൽ കുതിച്ചൊഴുകുന്ന ടീസ്മനദിയും അതിന്റെ നദീതീരത്തട്ടുകളും സിക്കിം ഹിമാലയത്തിന്റെ സവിശേഷതകളാണ്‌. ഈ പ്രദേശത്തിന്റെ ഭൂമിശാസ്ത്രപരമായ അനുകൂലസാ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Key Idioms (ശൈലികൾ): അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — മണിപ്പൂർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ലോകത്തിന്റെ നെറുകയിൽ (പേജ് 19) — “ലോകത്തിന്റെ നെറുകയിൽ കുതിച്ചൊഴുകുന്ന ടീസ്മനദിയും അതിന്റെ നദീതീരത്തട്ടുകളും സിക്കിം ഹിമാലയത്തിന്റെ സവിശേഷതകളാണ്‌. ഈ പ്രദേശത്തിന്റെ ഭൂമിശാസ്ത്രപരമായ അനുകൂലസാ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ശൈലികൾ: അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ"
       },
       "parse_confidence": 0.8594,
       "review_status": "verified",
@@ -569,7 +591,13 @@
           "page_to": 19
         }
       ],
-      "textbook_match_excerpt": "ലോകത്തിന്റെ നെറുകയിൽ കുതിച്ചൊഴുകുന്ന ടീസ്മനദിയും അതിന്റെ നദീതീരത്തട്ടുകളും സിക്കിം ഹിമാലയത്തിന്റെ സവിശേഷതകളാണ്‌. ഈ പ്രദേശത്തിന്റെ ഭൂമിശാസ്ത്രപരമായ അനുകൂലസാഹചര്യങ്ങൾ തിരി ച്ചറിഞ്ഞ ബ്രിട്ടീഷുക"
+      "textbook_match_excerpt": "ലോകത്തിന്റെ നെറുകയിൽ കുതിച്ചൊഴുകുന്ന ടീസ്മനദിയും അതിന്റെ നദീതീരത്തട്ടുകളും സിക്കിം ഹിമാലയത്തിന്റെ സവിശേഷതകളാണ്‌. ഈ പ്രദേശത്തിന്റെ ഭൂമിശാസ്ത്രപരമായ അനുകൂലസാഹചര്യങ്ങൾ തിരി ച്ചറിഞ്ഞ ബ്രിട്ടീഷുക",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (066/2026, 2026): Answer to “രാഷ്ട്രചതി ദ്രാപതി മൂർമു ഏതു സംസ്ഥാനത്തു നിന്നുള്ള വ്യക്തിയാണ്‌ ?”",
+          "ml": "KPSC വസ്തുത (066/2026, 2026): “രാഷ്ട്രചതി ദ്രാപതി മൂർമു ഏതു സംസ്ഥാനത്തു നിന്നുള്ള വ്യക്തിയാണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q016",
@@ -601,8 +629,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — ജൂൺ 16. Key Concept (Climate Conventions, Environmental Laws & Disaster Management): Key global treaties: Montreal Protocol (1987, ozone depletion), Rio Earth Summit / UNFCCC (1992), Kyoto Protocol (1997, binding GHG cuts), and Paris Agreement (2015, limit warming well below 2°C, pursue 1.5°C).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ജൂൺ 16. പ്രധാന ആശയം (കാലാവസ്ഥാ ഉടമ്പടികൾ, പരിസ്ഥിതി നിയമങ്ങൾ, ദുരന്തനിവാരണം): പ്രധാന അന്താരാഷ്ട്ര പരിസ്ഥിതി ഉടമ്പടികൾ: മോൺട്രിയൽ പ്രോട്ടോക്കോൾ (1987, ഓസോൺ സംരക്ഷണം), റിയോ ഭൗമ ഉച്ചകോടി (1992), ക്യോട്ടോ പ്രോട്ടോക്കോൾ (1997), പാരിസ് ഉടമ്പടി (2015)."
+        "en": "Official Final Key: Option A — ജൂൺ 16. Key Concept (Climate Conventions, Environmental Laws & Disaster Management): Montreal Protocol (1987): Signed 16 Sept 1987 (World Ozone Day) to phase out CFCs and ozone-depleting substances; Kigali Amendment (2016) covers HFCs",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ജൂൺ 16. പ്രധാന ആശയം (കാലാവസ്ഥാ ഉടമ്പടികൾ, പരിസ്ഥിതി നിയമങ്ങൾ, ദുരന്തനിവാരണം): മോൺട്രിയൽ പ്രോട്ടോക്കോൾ (1987): 1987 സെപ്റ്റംബർ 16 (ലോക ഓസോൺ ദിനം) — ഓസോൺ പാളി സംരക്ഷിക്കാനുള്ള ഉടമ്പടി"
       },
       "parse_confidence": 0.8594,
       "review_status": "verified",
@@ -698,7 +726,13 @@
           "page_to": 99
         }
       ],
-      "textbook_match_excerpt": "ഇന്ത്യയിലെ ജനസംഖ്യാ പ്രവണതകൾ ജ്‌ www.censusindia.gov.in എന്ന വെബ്സൈറ്റ്‌ സന്ദർശിച്ച്‌ ജനസംഖ്യയുമായി ബന്ധപ്പെട്ട കൂടുതൽ വിവരങ്ങൾ ശേഖരിക്കുക. കേരളത്തിൽ രാജ്യാന്തരകൂടിയേറ്റം മൂലം മനുഷ്യവിഭവശോഷണ"
+      "textbook_match_excerpt": "ഇന്ത്യയിലെ ജനസംഖ്യാ പ്രവണതകൾ ജ്‌ www.censusindia.gov.in എന്ന വെബ്സൈറ്റ്‌ സന്ദർശിച്ച്‌ ജനസംഖ്യയുമായി ബന്ധപ്പെട്ട കൂടുതൽ വിവരങ്ങൾ ശേഖരിക്കുക. കേരളത്തിൽ രാജ്യാന്തരകൂടിയേറ്റം മൂലം മനുഷ്യവിഭവശോഷണ",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (030/2021, 2021): Answer to “ജിം കോർബറ്റ്‌ ദേശീയോദ്യാനം ഏതു സംസ്ഥാനത്താണ്‌ ?”",
+          "ml": "KPSC വസ്തുത (030/2021, 2021): “ജിം കോർബറ്റ്‌ ദേശീയോദ്യാനം ഏതു സംസ്ഥാനത്താണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q019",
@@ -767,8 +801,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — റാബി. SCERT Reference: SCERT Std 9 Social Science II Pt.1 — In the Expansive Northern Plains (p.51) — “വിശാലസമതലഭൂവിൽ ഖാരിഫ്‌, റാബി, സായ്ദ്‌ എന്നിങ്ങനെ മൂന്ന്‌ വൃത്യസ്ത കാർഷിക കാലങ്ങളിലായാണ്‌ ഉത്തരേന്ത്യൻ സമതലങ്ങളിൽ വിവിധയിനം വിളകൾ കൃഷിചെയ്യുന്നത്‌. തെക്കുപട…” Key Concept (Indian Agriculture, Minerals & Transport Network): India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — റാബി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — വിശാലമായ വടക്കൻ സമതലത്തിൽ (പേജ് 51) — “വിശാലസമതലഭൂവിൽ ഖാരിഫ്‌, റാബി, സായ്ദ്‌ എന്നിങ്ങനെ മൂന്ന്‌ വൃത്യസ്ത കാർഷിക കാലങ്ങളിലായാണ്‌ ഉത്തരേന്ത്യൻ സമതലങ്ങളിൽ വിവിധയിനം വിളകൾ കൃഷിചെയ്യുന്നത്‌. തെക്കുപട…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി)."
+        "en": "Official Final Key: Option B — റാബി. SCERT Reference: SCERT Std 9 Social Science II Pt.1 — In the Expansive Northern Plains (p.51) — “വിശാലസമതലഭൂവിൽ ഖാരിഫ്‌, റാബി, സായ്ദ്‌ എന്നിങ്ങനെ മൂന്ന്‌ വൃത്യസ്ത കാർഷിക കാലങ്ങളിലായാണ്‌ ഉത്തരേന്ത്യൻ സമതലങ്ങളിൽ വിവിധയിനം വിളകൾ കൃഷിചെയ്യുന്നത്‌. തെക്കുപട…” Key Concept (Indian Agriculture, Minerals & Transport Network): Cropping Seasons: Kharif (June–Oct: Rice, Cotton, Jute) | Rabi (Oct–Mar: Wheat, Barley, Mustard) | Zaid (Mar–June: Melons, Fodder)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — റാബി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — വിശാലമായ വടക്കൻ സമതലത്തിൽ (പേജ് 51) — “വിശാലസമതലഭൂവിൽ ഖാരിഫ്‌, റാബി, സായ്ദ്‌ എന്നിങ്ങനെ മൂന്ന്‌ വൃത്യസ്ത കാർഷിക കാലങ്ങളിലായാണ്‌ ഉത്തരേന്ത്യൻ സമതലങ്ങളിൽ വിവിധയിനം വിളകൾ കൃഷിചെയ്യുന്നത്‌. തെക്കുപട…” പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): കൃഷിക്കാലങ്ങൾ: ഖാരിഫ് (ജൂൺ–ഒക്ടോബർ: നെല്ല്, പരുത്തി) | റാബി (ഒക്ടോബർ–മാർച്ച്: ഗോതമ്പ്, കടുക്) | സൈദ് (മാർച്ച്–ജൂൺ: തണ്ണിമത്തൻ)"
       },
       "parse_confidence": 0.8793,
       "review_status": "verified",
@@ -813,8 +847,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — NW3. Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Himalayan rivers (Indus, Ganga, Brahmaputra) are perennial, fed by glaciers and rainfall; Peninsular rivers are largely seasonal and rain-fed.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — NW3. പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ഹിമാലയൻ നദികൾ (സിന്ധു, ഗംഗ, ബ്രഹ്മപുത്ര) മഞ്ഞുരുകലും മഴയും മൂലം വറ്റാത്തവയാണ്; ഉപദ്വീപീയ നദികൾ പ്രധാനമായും മഴയെ ആശ്രയിക്കുന്നവയാണ്."
+        "en": "Official Final Key: Option C — NW3. Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Brahmaputra Names: Tsangpo (Tibet) -> Dihang/Siang (Arunachal) -> Brahmaputra (Assam) -> Jamuna (Bangladesh)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — NW3. പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ബ്രഹ്മപുത്രയുടെ വിവിധ പേരുകൾ: സാങ്പോ (തിബറ്റ്) -> ദിഹാംഗ് (അരുണാചൽ) -> ബ്രഹ്മപുത്ര (അസം) -> ജമുന (ബംഗ്ലാദേശ്)"
       },
       "parse_confidence": 0.8793,
       "review_status": "verified",
@@ -851,12 +885,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — 1949 ഡിസംബർ 9. Key Concept (Indian Constitution: Constituent Assembly, Preamble & Salient Features): The Constituent Assembly met on 9 December 1946 with Dr. Sachchidananda Sinha as temporary and Dr. Rajendra Prasad as permanent President.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1949 ഡിസംബർ 9. പ്രധാന ആശയം (ഇന്ത്യൻ ഭരണഘടന: ഭരണഘടനാ നിർമ്മാണ സഭ, ആമുഖം, പ്രധാന സവിശേഷതകൾ): ഭരണഘടനാ നിർമ്മാണ സഭയുടെ ആദ്യ സമ്മേളനം 1946 ഡിസംബർ 9-ന് ചേർന്നു; സ്ഥിരം അധ്യക്ഷൻ ഡോ. രാജേന്ദ്ര പ്രസാദായിരുന്നു."
+        "en": "Official Final Key: Option B — 1949 ഡിസംബർ 9. Key Concept (Indian Constitution: Constituent Assembly, Preamble & Salient Features): Time Taken to Frame: 2 years, 11 months, 18 days (11 sessions, 165 days)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1949 ഡിസംബർ 9. പ്രധാന ആശയം (ഇന്ത്യൻ ഭരണഘടന: ഭരണഘടനാ നിർമ്മാണ സഭ, ആമുഖം, പ്രധാന സവിശേഷതകൾ): ഭരണഘടനാ നിർമ്മാണ സമയം: 2 വർഷം 11 മാസം 18 ദിവസം"
       },
       "parse_confidence": 0.8793,
       "review_status": "verified",
-      "canonical_group_id": "cg-46649126f8"
+      "canonical_group_id": "cg-46649126f8",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (44/2026 M, 2026): Answer to “ഇന്ത്യൻ ഭരണഘടന ഓഈദ്യോഗികമായി നിലവിൽ വന്നത്‌”",
+          "ml": "KPSC വസ്തുത (44/2026 M, 2026): “ഇന്ത്യൻ ഭരണഘടന ഓഈദ്യോഗികമായി നിലവിൽ വന്നത്‌” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q023",
@@ -889,8 +929,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — പ്രസ്താവന ഒന്നും രണ്ടും A 5.. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — പ്രസ്താവന ഒന്നും രണ്ടും A 5.. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
+        "en": "Official Final Key: Option D — പ്രസ്താവന ഒന്നും രണ്ടും A 5.. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): Election Commission & PSCs: ECI: Art 324 (6 yrs or age 65) | UPSC: Art 315 (6 yrs/65) | State PSC: Art 315 (6 yrs/62)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — പ്രസ്താവന ഒന്നും രണ്ടും A 5.. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): തിരഞ്ഞെടുപ്പ് കമ്മീഷനും പി.എസ്.സിയും: ഇ.സി.ഐ: 324 (6 വർഷം/65 വയസ്സ്) | യു.പി.എസ്.സി: 315 (6/65) | സംസ്ഥാന പി.എസ്.സി: 315 (6/62)"
       },
       "parse_confidence": 0.8793,
       "review_status": "verified",
@@ -968,7 +1008,21 @@
       },
       "parse_confidence": 0.8699,
       "review_status": "verified",
-      "canonical_group_id": "cg-a30fde2440"
+      "canonical_group_id": "cg-a30fde2440",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (030/2021, 2021): Answer to “ജിം കോർബറ്റ്‌ ദേശീയോദ്യാനം ഏതു സംസ്ഥാനത്താണ്‌ ?”",
+          "ml": "KPSC വസ്തുത (030/2021, 2021): “ജിം കോർബറ്റ്‌ ദേശീയോദ്യാനം ഏതു സംസ്ഥാനത്താണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "B": {
+          "en": "Verified PYQ fact (103-2026 M, 2026): Answer to “Which State recorded the highest number of mines reporting mCdR returns in India during 2023-24 ?”",
+          "ml": "KPSC വസ്തുത (103-2026 M, 2026): “2023-24 സാമ്പത്തിക വർഷത്തിൽ ഇന്ത്യയിൽ aQQaijo കൂടുതൽ MCDR റിട്ടേജുകൾ റിപ്പോർട്ട്‌ ചെയ്ത ഖനികൾ രേഖപ്പെടുത്തിയ സംസ്ഥാനം ഏതാണ്‌ ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (053/2022, 2022): Answer to “ഇന്ത്യയിൽ ഭാഷാടിസ്ഥാനത്തിൽ രൂപീകരിക്കപ്പെട്ട ആദ്യ സംസ്ഥാനം.”",
+          "ml": "KPSC വസ്തുത (053/2022, 2022): “ഇന്ത്യയിൽ ഭാഷാടിസ്ഥാനത്തിൽ രൂപീകരിക്കപ്പെട്ട ആദ്യ സംസ്ഥാനം.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q026",
@@ -1122,8 +1176,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — മതസ്വാത്ന്ത്രയം. SCERT Reference: SCERT Std 8 Social Science Pt.1 — Basic Economic Problems and the Economy (p.70) — “= ചുവടെ നത്കിയിര്ക്കുന്ന ആശയങ്ങൾ ഏതെല്ലാം സാമ്പത്തിക ശാസ്ത്രജ്ഞരുടെ ടട ആശയങ്ങളുമായ? ബന്ധപ്പെട്ടതാണെന്ന്‌ കണ്ടെത്തുക. സ്മാർട്‌ ഫോൺ വ്യവസായങ്ങളുടെ ആവിർഭാവം ട…” Key Concept (Indian National Movement: Gandhian Era to Independence): Mahatma Gandhi returned to India on 9 January 1915 and led early satyagrahas at Champaran, Ahmedabad, and Kheda.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — മതസ്വാത്ന്ത്രയം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — അടിസ്ഥാന സാമ്പത്തിക പ്രശ്നങ്ങളും സമ്പദ്‌വ്യവസ്ഥയും (പേജ് 70) — “= ചുവടെ നത്കിയിര്ക്കുന്ന ആശയങ്ങൾ ഏതെല്ലാം സാമ്പത്തിക ശാസ്ത്രജ്ഞരുടെ ടട ആശയങ്ങളുമായ? ബന്ധപ്പെട്ടതാണെന്ന്‌ കണ്ടെത്തുക. സ്മാർട്‌ ഫോൺ വ്യവസായങ്ങളുടെ ആവിർഭാവം ട…” പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): 1915 ജനുവരി 9-ന് മഹാത്മാഗാന്ധി ഇന്ത്യയിൽ തിരിച്ചെത്തി; ചമ്പാരൻ, അഹമ്മദാബാദ്, ഖേദ സമരങ്ങൾക്ക് നേതൃത്വം നൽകി."
+        "en": "Official Final Key: Option A — മതസ്വാത്ന്ത്രയം. SCERT Reference: SCERT Std 8 Social Science Pt.1 — Basic Economic Problems and the Economy (p.70) — “= ചുവടെ നത്കിയിര്ക്കുന്ന ആശയങ്ങൾ ഏതെല്ലാം സാമ്പത്തിക ശാസ്ത്രജ്ഞരുടെ ടട ആശയങ്ങളുമായ? ബന്ധപ്പെട്ടതാണെന്ന്‌ കണ്ടെത്തുക. സ്മാർട്‌ ഫോൺ വ്യവസായങ്ങളുടെ ആവിർഭാവം ട…” Key Concept (Indian National Movement: Gandhian Era to Independence): Payyanur Salt Satyagraha (1930): Led by K. Kelappan ('Kerala Gandhi')",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — മതസ്വാത്ന്ത്രയം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — അടിസ്ഥാന സാമ്പത്തിക പ്രശ്നങ്ങളും സമ്പദ്‌വ്യവസ്ഥയും (പേജ് 70) — “= ചുവടെ നത്കിയിര്ക്കുന്ന ആശയങ്ങൾ ഏതെല്ലാം സാമ്പത്തിക ശാസ്ത്രജ്ഞരുടെ ടട ആശയങ്ങളുമായ? ബന്ധപ്പെട്ടതാണെന്ന്‌ കണ്ടെത്തുക. സ്മാർട്‌ ഫോൺ വ്യവസായങ്ങളുടെ ആവിർഭാവം ട…” പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): പയ്യന്നൂർ ഉപ്പുസത്യാഗ്രഹം (1930): കെ. കേളപ്പൻ ('കേരള ഗാന്ധി') നേതൃത്വം നൽകി"
       },
       "parse_confidence": 0.8699,
       "review_status": "verified",
@@ -1136,7 +1190,13 @@
           "page_to": 70
         }
       ],
-      "textbook_match_excerpt": "= ചുവടെ നത്കിയിര്ക്കുന്ന ആശയങ്ങൾ ഏതെല്ലാം സാമ്പത്തിക ശാസ്ത്രജ്ഞരുടെ ടട ആശയങ്ങളുമായ? ബന്ധപ്പെട്ടതാണെന്ന്‌ കണ്ടെത്തുക. സ്മാർട്‌ ഫോൺ വ്യവസായങ്ങളുടെ ആവിർഭാവം ടേപ്പ്‌റെക്കോർഡർ, വിഡിയോ പ്ലെയർ, ഫില"
+      "textbook_match_excerpt": "= ചുവടെ നത്കിയിര്ക്കുന്ന ആശയങ്ങൾ ഏതെല്ലാം സാമ്പത്തിക ശാസ്ത്രജ്ഞരുടെ ടട ആശയങ്ങളുമായ? ബന്ധപ്പെട്ടതാണെന്ന്‌ കണ്ടെത്തുക. സ്മാർട്‌ ഫോൺ വ്യവസായങ്ങളുടെ ആവിർഭാവം ടേപ്പ്‌റെക്കോർഡർ, വിഡിയോ പ്ലെയർ, ഫില",
+      "distractor_notes": {
+        "B": {
+          "en": "Abolition of Untouchability: Article 17 (absolute fundamental right)",
+          "ml": "അയിത്ത നിർമ്മാർജ്ജനം: ആർട്ടിക്കിൾ 17"
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q030",
@@ -1261,12 +1321,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — കുമാരനാശാൻ. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): The Modern Poetic Triumvirate (ആധുനിക കവിത്രയം) of Malayalam comprises Kumaran Asan (Veena Poovu), Ulloor S. Parameswara Iyer (Umakeralam), and Vallathol Narayana Menon (founder of Kerala Kalamandalam).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — കുമാരനാശാൻ. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): കുമാരനാശാൻ (വീണപൂവ്), ഉള്ളൂർ എസ്. പരമേശ്വരയ്യർ (ഉമാകേരളം), വള്ളത്തോൾ നാരായണമേനോൻ (കേരള കലാമണ്ഡലം സ്ഥാപകൻ) എന്നിവരാണ് ആധുനിക കവിത്രയം."
+        "en": "Official Final Key: Option C — കുമാരനാശാൻ. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): Modern Poetic Triumvirate (ആധുനിക കവിത്രയം): Kumaran Asan (Veena Poovu, 1907 — 'Sneha Gayakan') | Ulloor (Umakeralam, Kerala Sahitya Charitram) | Vallathol (Sahitya Manjari, Kerala Kalamandalam 1930)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — കുമാരനാശാൻ. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): ആധുനിക കവിത്രയം: കുമാരനാശാൻ (വീണപൂവ്, 1907) | ഉള്ളൂർ (ഉമാകേരളം, കേരള സാഹിത്യ ചരിത്രം) | വള്ളത്തോൾ (സാഹിത്യമഞ്ജരി, കലാമണ്ഡലം)"
       },
       "parse_confidence": 0.8498,
       "review_status": "verified",
-      "canonical_group_id": "cg-0521c7c092"
+      "canonical_group_id": "cg-0521c7c092",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (063/2026 M, 2026): Answer to “*ശിവയോഗവിലാസം” എന്നമാസിക ആരംഭിച്ചത്‌ താഴെ പറയുന്നതിൽ ആരാണ്‌.”",
+          "ml": "KPSC വസ്തുത (063/2026 M, 2026): “*ശിവയോഗവിലാസം” എന്നമാസിക ആരംഭിച്ചത്‌ താഴെ പറയുന്നതിൽ ആരാണ്‌.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q033",
@@ -1299,12 +1365,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — ശ്രീനാരായണ 1303. Key Concept (Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal): Sree Narayana Guru founded SNDP Yogam (1903), consecrated Aruvippuram (1888), and penned Daiva Dasakam and Atmopadesa Satakam.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ശ്രീനാരായണ 1303. പ്രധാന ആശയം (കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ): ശ്രീനാരായണ ഗുരു 1903-ൽ എസ്.എൻ.ഡി.പി യോഗം സ്ഥാപിക്കുകയും ദൈവദശകം, ആത്മോപദേശ ശതകം എന്നിവ രചിക്കുകയും ചെയ്തു."
+        "en": "Official Final Key: Option A — ശ്രീനാരായണ 1303. Key Concept (Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal): Daiva Dasakam (1914): Universal prayer of 10 verses composed by Sree Narayana Guru",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ശ്രീനാരായണ 1303. പ്രധാന ആശയം (കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ): ദൈവദശകം (1914): ശ്രീനാരായണ ഗുരു രചിച്ച 10 ശ്ലോകങ്ങളുള്ള വിശ്വപ്രാർത്ഥന"
       },
       "parse_confidence": 0.8498,
       "review_status": "verified",
-      "canonical_group_id": "cg-7ed4a12925"
+      "canonical_group_id": "cg-7ed4a12925",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “വില്ലുവണ്ടി സമരത്തിനു നേതൃത്വം നൽകിയ സാമൂഹികപരിഷ്കർത്താവാര്‌?”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “വില്ലുവണ്ടി സമരത്തിനു നേതൃത്വം നൽകിയ സാമൂഹികപരിഷ്കർത്താവാര്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q034",
@@ -1341,7 +1413,21 @@
       },
       "parse_confidence": 0.8498,
       "review_status": "verified",
-      "canonical_group_id": "cg-cf1963226f"
+      "canonical_group_id": "cg-cf1963226f",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (003/2018, 2018): Answer to “പെന്തുരുണി വന്യജിവി സങ്കേതം സ്ഥിതി പെയ്യുന്ന ജില്ല ഏത്‌?”",
+          "ml": "KPSC വസ്തുത (003/2018, 2018): “പെന്തുരുണി വന്യജിവി സങ്കേതം സ്ഥിതി പെയ്യുന്ന ജില്ല ഏത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “പേപ്പാറ വന്യ ജീവി സങ്കേതം സ്ഥിതി ചെയ്യുന്ന ജില്ല?”",
+          "ml": "KPSC വസ്തുത (062-2026 M, 2026): “പേപ്പാറ വന്യ ജീവി സങ്കേതം സ്ഥിതി ചെയ്യുന്ന ജില്ല?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (11-2025, 2025): Answer to “കേരളത്തിലെ ആദ്യ വനിത സമ്മേളനം നടന്ന സ്ഥലം?”",
+          "ml": "KPSC വസ്തുത (11-2025, 2025): “കേരളത്തിലെ ആദ്യ വനിത സമ്മേളനം നടന്ന സ്ഥലം?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q035",
@@ -1374,12 +1460,22 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — ചെമ്പഴന്തി. Key Concept (Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal): Sree Narayana Guru founded SNDP Yogam (1903), consecrated Aruvippuram (1888), and penned Daiva Dasakam and Atmopadesa Satakam.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ചെമ്പഴന്തി. പ്രധാന ആശയം (കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ): ശ്രീനാരായണ ഗുരു 1903-ൽ എസ്.എൻ.ഡി.പി യോഗം സ്ഥാപിക്കുകയും ദൈവദശകം, ആത്മോപദേശ ശതകം എന്നിവ രചിക്കുകയും ചെയ്തു."
+        "en": "Official Final Key: Option C — ചെമ്പഴന്തി. Key Concept (Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal): Daiva Dasakam (1914): Universal prayer of 10 verses composed by Sree Narayana Guru",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ചെമ്പഴന്തി. പ്രധാന ആശയം (കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ): ദൈവദശകം (1914): ശ്രീനാരായണ ഗുരു രചിച്ച 10 ശ്ലോകങ്ങളുള്ള വിശ്വപ്രാർത്ഥന"
       },
       "parse_confidence": 0.8498,
       "review_status": "verified",
-      "canonical_group_id": "cg-42c3cd3092"
+      "canonical_group_id": "cg-42c3cd3092",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (185-2024 M, 2024): Answer to “1859-ൽ ജെയിംസ്‌ ഡാറ കയർ ഫാക്ടറി സ്ഥാപിച്ച സ്ഥലം ഏത്‌ ?”",
+          "ml": "KPSC വസ്തുത (185-2024 M, 2024): “1859-ൽ ജെയിംസ്‌ ഡാറ കയർ ഫാക്ടറി സ്ഥാപിച്ച സ്ഥലം ഏത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “നാഷണൽ ഇൻസ്റ്റിറ്റൂട്ട്‌ ഓഫ്‌ ഫിഷറീസ്‌ അഡ്മിനിസ്ട്രേഷൻ (നിഫാം) സ്ഥിതിചെയ്യുന്നത്‌ കേരളത്തിലെ ഏത്‌ പട്ടണത്തിലാണ്‌?”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “നാഷണൽ ഇൻസ്റ്റിറ്റൂട്ട്‌ ഓഫ്‌ ഫിഷറീസ്‌ അഡ്മിനിസ്ട്രേഷൻ (നിഫാം) സ്ഥിതിചെയ്യുന്നത്‌ കേരളത്തിലെ ഏത്‌ പട്ടണത്തിലാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q036",
@@ -1411,12 +1507,26 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — തിരുവിതാംകൂർ. Key Concept (European Advent, Resistance & Formation of Kerala): Vasco da Gama landed at Kappad near Kozhikode on 20 May 1498, opening direct European sea trade with Kerala.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — തിരുവിതാംകൂർ. പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): 1498 മേയ് 20-ന് വാസ്കോ ഡ ഗാമ കോഴിക്കോടിന് സമീപമുള്ള കാപ്പാട് ഇറങ്ങിയതോടെ കേരളത്തിൽ യൂറോപ്യൻ സമുദ്രവ്യാപാര യുഗം ആരംഭിച്ചു."
+        "en": "Official Final Key: Option A — തിരുവിതാംകൂർ. Key Concept (European Advent, Resistance & Formation of Kerala): Attingal Revolt (1721): First organized popular uprising against the British East India Company in Kerala",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — തിരുവിതാംകൂർ. പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): ആറ്റിങ്ങൽ കലാപം (1721): കേരളത്തിൽ ബ്രിട്ടീഷുകാർക്കെതിരെ നടന്ന ആദ്യ സംഘടിത ജനകീയ കലാപം"
       },
       "parse_confidence": 0.8498,
       "review_status": "verified",
-      "canonical_group_id": "cg-07e9c6afc5"
+      "canonical_group_id": "cg-07e9c6afc5",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (11-2025, 2025): Answer to “കേരളത്തിലെ ആദ്യ വനിത സമ്മേളനം നടന്ന സ്ഥലം?”",
+          "ml": "KPSC വസ്തുത (11-2025, 2025): “കേരളത്തിലെ ആദ്യ വനിത സമ്മേളനം നടന്ന സ്ഥലം?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (58/2026/M, 2026): Answer to “കേരളത്തിൽ ബ്രിട്ടിഷുകാരുടെ പ്രത്യക്ഷഭരണത്തിലൂണ്ടായിരുന്ന മേഖല”",
+          "ml": "KPSC വസ്തുത (58/2026/M, 2026): “കേരളത്തിൽ ബ്രിട്ടിഷുകാരുടെ പ്രത്യക്ഷഭരണത്തിലൂണ്ടായിരുന്ന മേഖല” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (05-2025, 2025): Answer to “താപെപ്പറയുന്നവരിൽ ഇന്ത്യയുടെ ഭരണഘടന നിർമ്മാണ സഭയിൽ അംഗങ്ങളായി ട്ടുള്ള വനിതകൾ ആരെല്ലാം ? 1. അമ്മു സ്വാമിനാഥൻ ii, ദാക്ഷായണി വേല”",
+          "ml": "KPSC വസ്തുത (05-2025, 2025): “താപെപ്പറയുന്നവരിൽ ഇന്ത്യയുടെ ഭരണഘടന നിർമ്മാണ സഭയിൽ അംഗങ്ങളായി ട്ടുള്ള വനിതകൾ ആരെല്ലാം ? 1. അമ്മു സ്വാമിനാഥൻ ii, ദാക്ഷായണി വേല” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q037",
@@ -1491,7 +1601,13 @@
       },
       "parse_confidence": 0.8498,
       "review_status": "verified",
-      "canonical_group_id": "cg-10b5f6af70"
+      "canonical_group_id": "cg-10b5f6af70",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “കേരളത്തിൽ ഉപ്പു സത്യാഗ്രഹത്തിന് നേതൃത്വം നൽകിയത് ഇവരിൽ ആരാണ്?”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “കേരളത്തിൽ ഉപ്പു സത്യാഗ്രഹത്തിന് നേതൃത്വം നൽകിയത് ഇവരിൽ ആരാണ്?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q039",
@@ -1654,8 +1770,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — ശബരിഗിരി. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Indian Economy: Growth and Transformation (p.42) — “സാമൂഹ്യശാസ്ത്രം 11 © 2023-24 ലെ 5001 റാങ്കിംഗിൽ ഏറ്റവും മുന്നിലും പിറകിലുമുള്ള 5 സംസ്ഥാനങ്ങളെ കണ്ടെത്തുക. €൫ 2018-19 ലെ റാങ്കിംഗിൽ 0-49, 50-64, 65-99, 100 …” Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Vembanad Lake is Kerala's largest brackish backwater and Ashtamudi Lake has an 8-armed Ramsar estuary.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ശബരിഗിരി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും (പേജ് 42) — “സാമൂഹ്യശാസ്ത്രം 11 © 2023-24 ലെ 5001 റാങ്കിംഗിൽ ഏറ്റവും മുന്നിലും പിറകിലുമുള്ള 5 സംസ്ഥാനങ്ങളെ കണ്ടെത്തുക. €൫ 2018-19 ലെ റാങ്കിംഗിൽ 0-49, 50-64, 65-99, 100 …” പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): കേരളത്തിലെ ഏറ്റവും വലിയ കായലാണ് വേമ്പനാട്ട് കായൽ; അഷ്ടമുടി, ശാസ്താംകോട്ട എന്നിവ പ്രധാന റാംസർ തണ്ണീർത്തടങ്ങളാണ്."
+        "en": "Official Final Key: Option B — ശബരിഗിരി. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Indian Economy: Growth and Transformation (p.42) — “സാമൂഹ്യശാസ്ത്രം 11 © 2023-24 ലെ 5001 റാങ്കിംഗിൽ ഏറ്റവും മുന്നിലും പിറകിലുമുള്ള 5 സംസ്ഥാനങ്ങളെ കണ്ടെത്തുക. €൫ 2018-19 ലെ റാങ്കിംഗിൽ 0-49, 50-64, 65-99, 100 …” Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Largest Freshwater Lake: Sasthamcotta Lake (Kollam district, Ramsar wetland)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ശബരിഗിരി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും (പേജ് 42) — “സാമൂഹ്യശാസ്ത്രം 11 © 2023-24 ലെ 5001 റാങ്കിംഗിൽ ഏറ്റവും മുന്നിലും പിറകിലുമുള്ള 5 സംസ്ഥാനങ്ങളെ കണ്ടെത്തുക. €൫ 2018-19 ലെ റാങ്കിംഗിൽ 0-49, 50-64, 65-99, 100 …” പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): ഏറ്റവും വലിയ ശുദ്ധജല തടാകം: ശാസ്താംകോട്ട കായൽ (കൊല്ലം ജില്ല)"
       },
       "parse_confidence": 0.878,
       "review_status": "verified",
@@ -1668,7 +1784,17 @@
         }
       ],
       "textbook_match_excerpt": "സാമൂഹ്യശാസ്ത്രം 11 © 2023-24 ലെ 5001 റാങ്കിംഗിൽ ഏറ്റവും മുന്നിലും പിറകിലുമുള്ള 5 സംസ്ഥാനങ്ങളെ കണ്ടെത്തുക. €൫ 2018-19 ലെ റാങ്കിംഗിൽ 0-49, 50-64, 65-99, 100 എന്നീ സ്കോറുകൾ ഉൾപ്പെടുന്ന സംസ്ഥാനങ",
-      "canonical_group_id": "cg-1632e1e008"
+      "canonical_group_id": "cg-1632e1e008",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (066/2026, 2026): Answer to “കേരളത്തിലെ ആദ്യ ജലവൈദ്യുത പദ്ധതി”",
+          "ml": "KPSC വസ്തുത (066/2026, 2026): “കേരളത്തിലെ ആദ്യ ജലവൈദ്യുത പദ്ധതി” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “കാനഡ ഗവണ്മെന്റിന്റെ സാമ്പത്തിക, സാങ്കേതിക സഹകരണത്തോടെ കേരള ത്തിൽ നിർമ്മിച്ച ജല വൈദ്യുത പദ്ധതി ഏതാണ്‌?”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “കാനഡ ഗവണ്മെന്റിന്റെ സാമ്പത്തിക, സാങ്കേതിക സഹകരണത്തോടെ കേരള ത്തിൽ നിർമ്മിച്ച ജല വൈദ്യുത പദ്ധതി ഏതാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q044",
@@ -1701,12 +1827,22 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — നെയ്യാർ. Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Vembanad Lake is Kerala's largest brackish backwater and Ashtamudi Lake has an 8-armed Ramsar estuary.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — നെയ്യാർ. പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): കേരളത്തിലെ ഏറ്റവും വലിയ കായലാണ് വേമ്പനാട്ട് കായൽ; അഷ്ടമുടി, ശാസ്താംകോട്ട എന്നിവ പ്രധാന റാംസർ തണ്ണീർത്തടങ്ങളാണ്."
+        "en": "Official Final Key: Option D — നെയ്യാർ. Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): East-Flowing Rivers (3): Kabini (Wayanad), Bhavani (Palakkad), Pambar (Idukki) — Kaveri tributaries",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — നെയ്യാർ. പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): കിഴക്കോട്ടൊഴുകുന്ന നദികൾ (3): കബനി, ഭവാനി, പാമ്പാർ (കാവേരിയുടെ പോഷകനദികൾ)"
       },
       "parse_confidence": 0.878,
       "review_status": "verified",
-      "canonical_group_id": "cg-7a8fbff976"
+      "canonical_group_id": "cg-7a8fbff976",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (05-2025, 2025): Answer to “കേരളത്തിന്റെ വടക്കേ അറ്റത്തുള്ള നദി”",
+          "ml": "KPSC വസ്തുത (05-2025, 2025): “കേരളത്തിന്റെ വടക്കേ അറ്റത്തുള്ള നദി” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (012/2019, 2019): Answer to “ഓരോ ശരിയുത്തരത്തിനും ഒരു മാർക്ക്‌ ലഭിക്കുകയും ഓരോ തെറ്റുത്തരത്തിനും 1/3 മാർക്ക്‌ നഷ്ടമാവുകയും ചെയ്യും. ഉത്തരം രേഖപ്പെടുത്താത്”",
+          "ml": "KPSC വസ്തുത (012/2019, 2019): “ഓരോ ശരിയുത്തരത്തിനും ഒരു മാർക്ക്‌ ലഭിക്കുകയും ഓരോ തെറ്റുത്തരത്തിനും 1/3 മാർക്ക്‌ നഷ്ടമാവുകയും ചെയ്യും. ഉത്തരം രേഖപ്പെടുത്താത്” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q045",
@@ -1743,7 +1879,13 @@
       },
       "parse_confidence": 0.878,
       "review_status": "verified",
-      "canonical_group_id": "cg-93322ae1e0"
+      "canonical_group_id": "cg-93322ae1e0",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (030/2021, 2021): Answer to “പക്ഷി നിരീക്ഷകനായ ഡോ. സലിം അലിയുടെ പേരിൽ അറിയപ്പെടുന്ന കേരളത്തിലെ പക്ഷി സങ്കേതം ?”",
+          "ml": "KPSC വസ്തുത (030/2021, 2021): “പക്ഷി നിരീക്ഷകനായ ഡോ. സലിം അലിയുടെ പേരിൽ അറിയപ്പെടുന്ന കേരളത്തിലെ പക്ഷി സങ്കേതം ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q046",
@@ -1812,8 +1954,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — അഞ്ജു ബോബി ജോർജ്‌. Key Concept (Indian & Kerala Art Forms, Heritage & Sports): India's highest sporting honour is the Major Dhyan Chand Khel Ratna Award; National Sports Day is celebrated on 29 August (Major Dhyan Chand's birthday).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — അഞ്ജു ബോബി ജോർജ്‌. പ്രധാന ആശയം (ഇന്ത്യൻ-കേരള കലാരൂപങ്ങൾ, പൈതൃകം, കായികം): ഇന്ത്യയിലെ പരമോന്നത കായിക പുരസ്കാരമാണ് മേജർ ധ്യാൻചന്ദ് ഖേൽ രത്ന പുരസ്കാരം; ഓഗസ്റ്റ് 29 ദേശീയ കായിക ദിനമായി ആചരിക്കുന്നു."
+        "en": "Official Final Key: Option B — അഞ്ജു ബോബി ജോർജ്‌. Key Concept (Indian & Kerala Art Forms, Heritage & Sports): Olympic & Kerala Icons: P.T. Usha (IOA first woman President) | Anju Bobby George (World Athletics medal) | P.R. Sreejesh (2x Olympic Hockey bronze)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — അഞ്ജു ബോബി ജോർജ്‌. പ്രധാന ആശയം (ഇന്ത്യൻ-കേരള കലാരൂപങ്ങൾ, പൈതൃകം, കായികം): കേരളീയ കായിക താരങ്ങൾ: പി.ടി. ഉഷ (IOA ആദ്യ വനിതാ അധ്യക്ഷ) | അഞ്ജു ബോബി ജോർജ് | പി.ആർ. ശ്രീജേഷ് (2 ഒളിമ്പിക് ഹോക്കി മെഡൽ)"
       },
       "parse_confidence": 0.8735,
       "review_status": "verified",
@@ -1863,7 +2005,21 @@
         }
       ],
       "textbook_match_excerpt": "തീരങ്ങളിലൂടെ സ്തംഭങ്ങൾ, ബീച്ചുകൾ, അഴിമുഖങ്ങൾ, പൊഴി കൾ തുടങ്ങി നിരവധി തീരഭൂരൂപങ്ങൾ മലബാർതീരത്തും കാണാം. ഇവിടത്തെ മറ്റൊരു സവിശേഷതയാണ്‌ കായലുകൾ. വേമ്പനാട്ടു കായൽ ഇതിൽ പ്രധാനമാണ്‌. ഇവിടെ കായ ലുക",
-      "canonical_group_id": "cg-8104a8b498"
+      "canonical_group_id": "cg-8104a8b498",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “പേപ്പാറ വന്യ ജീവി സങ്കേതം സ്ഥിതി ചെയ്യുന്ന ജില്ല?”",
+          "ml": "KPSC വസ്തുത (062-2026 M, 2026): “പേപ്പാറ വന്യ ജീവി സങ്കേതം സ്ഥിതി ചെയ്യുന്ന ജില്ല?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "B": {
+          "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “കടൽത്തീരത്തിന്റെ നീളം ഏറ്റവും കുറവുള്ള കേരളത്തിലെ ജില്ല ഏതാണ്‌?”",
+          "ml": "KPSC വസ്തുത (062-2026 M, 2026): “കടൽത്തീരത്തിന്റെ നീളം ഏറ്റവും കുറവുള്ള കേരളത്തിലെ ജില്ല ഏതാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (053/2022, 2022): Answer to “കേരളത്തിലെ അന്താരാഷ്ട്ര വൈറോളജി ഇൻസ്റ്റിറ്റൂട്ട്‌ ഏതു ജില്ലയിലാണ്‌ ?”",
+          "ml": "KPSC വസ്തുത (053/2022, 2022): “കേരളത്തിലെ അന്താരാഷ്ട്ര വൈറോളജി ഇൻസ്റ്റിറ്റൂട്ട്‌ ഏതു ജില്ലയിലാണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q049",
@@ -1895,12 +2051,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — പാമ്പാടും ചോല. Key Concept (Biodiversity, Western Ghats, Kerala National Parks & Ramsar Wetlands): Kerala hosts 3 Ramsar wetlands: Vembanad-Kol, Ashtamudi Lake, and Sasthamcotta Lake.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — പാമ്പാടും ചോല. പ്രധാന ആശയം (ജൈവവൈവിധ്യം, പശ്ചിമഘട്ടം, കേരളത്തിലെ ദേശീയോദ്യാനങ്ങളും റാംസർ തണ്ണീർത്തടങ്ങളും): വേമ്പനാട്ട്-കോൾ, അഷ്ടമുടി, ശാസ്താംകോട്ട എന്നിവയാണ് കേരളത്തിലെ മൂന്ന് റാംസർ തണ്ണീർത്തടങ്ങൾ."
+        "en": "Official Final Key: Option B — പാമ്പാടും ചോല. Key Concept (Biodiversity, Western Ghats, Kerala National Parks & Ramsar Wetlands): First National Park in Kerala: Eravikulam National Park (1978, Idukki) — home to Nilgiri Tahr & Neelakurinji",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — പാമ്പാടും ചോല. പ്രധാന ആശയം (ജൈവവൈവിധ്യം, പശ്ചിമഘട്ടം, കേരളത്തിലെ ദേശീയോദ്യാനങ്ങളും റാംസർ തണ്ണീർത്തടങ്ങളും): കേരളത്തിലെ ആദ്യ ദേശീയോദ്യാനം: ഇരവികുളം (1978, ഇടുക്കി) — വരയാടുകളുടെയും നീലക്കുറിഞ്ഞിയുടെയും ആവാസകേന്ദ്രം"
       },
       "parse_confidence": 0.8735,
       "review_status": "verified",
-      "canonical_group_id": "cg-80b55e3dc0"
+      "canonical_group_id": "cg-80b55e3dc0",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (11-2025, 2025): Answer to “താഴെ പറയുന്നവയിൽ വന്യജീവി സങ്കേതത്തിന്‌ ഉദാഹരണമേത്‌?”",
+          "ml": "KPSC വസ്തുത (11-2025, 2025): “താഴെ പറയുന്നവയിൽ വന്യജീവി സങ്കേതത്തിന്‌ ഉദാഹരണമേത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q050",
@@ -1933,8 +2095,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — വെള്ളായണി കായൽ. SCERT Reference: SCERT Std 8 Social Science Pt.1 — Invasion and Resistance (p.12) — “] cote sah ഹോർത്തൂസ്‌ മലബാറിക്കൂസ്‌ mae _ ഡച്ചുകാരുമായുള്ള ബന്ധത്തിന്റെ ഏറ്റവും വലിയ സംഭാവന ആധുനിക സസ്യശാസ്ത്ര വ്യാഖ്യാനസഹിതം ന '_ “ഹോർത്തൂസ്‌ മലബാറിക്കൂസ്…” Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Vembanad Lake is Kerala's largest brackish backwater and Ashtamudi Lake has an 8-armed Ramsar estuary.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — വെള്ളായണി കായൽ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — അധിനിവേശവും ചെറുത്തുനിൽപ്പും (പേജ് 12) — “] cote sah ഹോർത്തൂസ്‌ മലബാറിക്കൂസ്‌ mae _ ഡച്ചുകാരുമായുള്ള ബന്ധത്തിന്റെ ഏറ്റവും വലിയ സംഭാവന ആധുനിക സസ്യശാസ്ത്ര വ്യാഖ്യാനസഹിതം ന '_ “ഹോർത്തൂസ്‌ മലബാറിക്കൂസ്…” പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): കേരളത്തിലെ ഏറ്റവും വലിയ കായലാണ് വേമ്പനാട്ട് കായൽ; അഷ്ടമുടി, ശാസ്താംകോട്ട എന്നിവ പ്രധാന റാംസർ തണ്ണീർത്തടങ്ങളാണ്."
+        "en": "Official Final Key: Option D — വെള്ളായണി കായൽ. SCERT Reference: SCERT Std 8 Social Science Pt.1 — Invasion and Resistance (p.12) — “] cote sah ഹോർത്തൂസ്‌ മലബാറിക്കൂസ്‌ mae _ ഡച്ചുകാരുമായുള്ള ബന്ധത്തിന്റെ ഏറ്റവും വലിയ സംഭാവന ആധുനിക സസ്യശാസ്ത്ര വ്യാഖ്യാനസഹിതം ന '_ “ഹോർത്തൂസ്‌ മലബാറിക്കൂസ്…” Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Largest Freshwater Lake: Sasthamcotta Lake (Kollam district, Ramsar wetland)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — വെള്ളായണി കായൽ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — അധിനിവേശവും ചെറുത്തുനിൽപ്പും (പേജ് 12) — “] cote sah ഹോർത്തൂസ്‌ മലബാറിക്കൂസ്‌ mae _ ഡച്ചുകാരുമായുള്ള ബന്ധത്തിന്റെ ഏറ്റവും വലിയ സംഭാവന ആധുനിക സസ്യശാസ്ത്ര വ്യാഖ്യാനസഹിതം ന '_ “ഹോർത്തൂസ്‌ മലബാറിക്കൂസ്…” പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): ഏറ്റവും വലിയ ശുദ്ധജല തടാകം: ശാസ്താംകോട്ട കായൽ (കൊല്ലം ജില്ല)"
       },
       "parse_confidence": 0.8735,
       "review_status": "verified",
@@ -1947,7 +2109,13 @@
         }
       ],
       "textbook_match_excerpt": "] cote sah ഹോർത്തൂസ്‌ മലബാറിക്കൂസ്‌ mae _ ഡച്ചുകാരുമായുള്ള ബന്ധത്തിന്റെ ഏറ്റവും വലിയ സംഭാവന ആധുനിക സസ്യശാസ്ത്ര വ്യാഖ്യാനസഹിതം ന '_ “ഹോർത്തൂസ്‌ മലബാറിക്കൂസ്‌” എന്ന കൃതിയാണ്‌. കേരളത്തിലെ വാല്യ",
-      "canonical_group_id": "cg-1461afdba4"
+      "canonical_group_id": "cg-1461afdba4",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “കേരളത്തിലെ പ്രസിദ്ധ തീർത്ഥാടന കേന്ദ്രമായ വൈക്കം ക്ഷേത്രം ഏത്‌ കായൽ തീരത്താണ്‌ സ്ഥിതിചെയ്യുന്നത്‌?”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “കേരളത്തിലെ പ്രസിദ്ധ തീർത്ഥാടന കേന്ദ്രമായ വൈക്കം ക്ഷേത്രം ഏത്‌ കായൽ തീരത്താണ്‌ സ്ഥിതിചെയ്യുന്നത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q051",
@@ -2021,7 +2189,13 @@
       },
       "parse_confidence": 0.8735,
       "review_status": "verified",
-      "canonical_group_id": "cg-56e70aede0"
+      "canonical_group_id": "cg-56e70aede0",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (084/2022, 2022): Answer to “മഹാത്മാഗാന്ധിയുടെ രാഷ്ട്രീയ ആചാര്യൻ ആരായിരുന്നു?”",
+          "ml": "KPSC വസ്തുത (084/2022, 2022): “മഹാത്മാഗാന്ധിയുടെ രാഷ്ട്രീയ ആചാര്യൻ ആരായിരുന്നു?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q053",
@@ -2058,7 +2232,13 @@
       },
       "parse_confidence": 0.8735,
       "review_status": "verified",
-      "canonical_group_id": "cg-38b6bda55f"
+      "canonical_group_id": "cg-38b6bda55f",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (066/2026, 2026): Answer to “ഇന്ത്യയിലെ ആദ്യത്തെ ദേശിയ ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ്‌ & ഡിജിറ്റൽ വാട്ടർ ഉച്ചകോടി-2026 നടന്നതെവിടെ ?”",
+          "ml": "KPSC വസ്തുത (066/2026, 2026): “ഇന്ത്യയിലെ ആദ്യത്തെ ദേശിയ ആർട്ടിഫിഷ്യൽ ഇന്റലിജൻസ്‌ & ഡിജിറ്റൽ വാട്ടർ ഉച്ചകോടി-2026 നടന്നതെവിടെ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q054",
@@ -2104,7 +2284,13 @@
           "page_to": 24
         }
       ],
-      "textbook_match_excerpt": "സ്റ്റാൻഡേർഡ്‌ - X iota I സ്വാതന്ത്യമെന്നത്‌ അടിയന്തര ലക്ഷ്യമാക്കി മാറ്റി എന്നതാണ്‌ ക്വിറ്റ്‌ ഇന്ത്യ സമരത്തിന്റെ പ്രാധാന്യം. അധികാരക്കൈമാറ്റം അനിവാര്യമായി. തുടർന്നുള്ള സംഭവവികാസങ്ങൾ ഇക്കാര്യം"
+      "textbook_match_excerpt": "സ്റ്റാൻഡേർഡ്‌ - X iota I സ്വാതന്ത്യമെന്നത്‌ അടിയന്തര ലക്ഷ്യമാക്കി മാറ്റി എന്നതാണ്‌ ക്വിറ്റ്‌ ഇന്ത്യ സമരത്തിന്റെ പ്രാധാന്യം. അധികാരക്കൈമാറ്റം അനിവാര്യമായി. തുടർന്നുള്ള സംഭവവികാസങ്ങൾ ഇക്കാര്യം",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (030/2021, 2021): Answer to “ഇന്ത്യൻ നവോത്ഥാനത്തിന്റെ പിതാവ്‌ ആര്‌ ?”",
+          "ml": "KPSC വസ്തുത (030/2021, 2021): “ഇന്ത്യൻ നവോത്ഥാനത്തിന്റെ പിതാവ്‌ ആര്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q055",
@@ -2141,7 +2327,21 @@
       },
       "parse_confidence": 0.8618,
       "review_status": "verified",
-      "canonical_group_id": "cg-c96ba2df5e"
+      "canonical_group_id": "cg-c96ba2df5e",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (185-2024 M, 2024): Answer to “തേഭാഗ കർഷക തൊഴിലാളി സമരം നടന്നത്‌ എവിടെയാണ്‌ ?”",
+          "ml": "KPSC വസ്തുത (185-2024 M, 2024): “തേഭാഗ കർഷക തൊഴിലാളി സമരം നടന്നത്‌ എവിടെയാണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “ഉത്തരായനരേഖ കടന്നുപോകുന്ന ഇന്ത്യൻ സംസ്ഥാനം ഏത്‌?”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “ഉത്തരായനരേഖ കടന്നുപോകുന്ന ഇന്ത്യൻ സംസ്ഥാനം ഏത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (066/2026, 2026): Answer to “അസ്ലാമിൽ നടന്ന 79-90 സന്തോഷ്‌ ട്രോഫി കിരീടം നേടിയത്‌”",
+          "ml": "KPSC വസ്തുത (066/2026, 2026): “അസ്ലാമിൽ നടന്ന 79-90 സന്തോഷ്‌ ട്രോഫി കിരീടം നേടിയത്‌” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q056",
@@ -2178,7 +2378,13 @@
       },
       "parse_confidence": 0.8618,
       "review_status": "verified",
-      "canonical_group_id": "cg-e213d75830"
+      "canonical_group_id": "cg-e213d75830",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (003/2018, 2018): Answer to “ഏതു ഭാഷയിലാണ വന്ദേമാതരം രചിക്കപ്പെട്ടിരിക്കുന്നത ?”",
+          "ml": "KPSC വസ്തുത (003/2018, 2018): “ഏതു ഭാഷയിലാണ വന്ദേമാതരം രചിക്കപ്പെട്ടിരിക്കുന്നത ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q057",
@@ -2211,8 +2417,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — 1924-ലെ ബൽഗാം സമ്മേളനം. Key Concept (Indian National Movement: Gandhian Era to Independence): Lahore Congress (1929) declared Poorna Swaraj, followed by Dandi Salt March (12 March 1930).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 1924-ലെ ബൽഗാം സമ്മേളനം. പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): 1929-ലെ ലാഹോർ സമ്മേളനം പൂർണ്ണ സ്വരാജ് പ്രഖ്യാപിക്കുകയും 1930 മാർച്ച് 12-ന് ദണ്ഡിയാത്ര ആരംഭിക്കുകയും ചെയ്തു."
+        "en": "Official Final Key: Option D — 1924-ലെ ബൽഗാം സമ്മേളനം. Key Concept (Indian National Movement: Gandhian Era to Independence): Poorna Swaraj Resolution (1929): Passed at Lahore Session presided by Jawaharlal Nehru",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 1924-ലെ ബൽഗാം സമ്മേളനം. പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): പൂർണ്ണ സ്വരാജ് പ്രമേയം (1929): ജവഹർലാൽ നെഹ്റു അധ്യക്ഷനായ ലാഹോർ സമ്മേളനം"
       },
       "parse_confidence": 0.8618,
       "review_status": "verified",
@@ -2248,8 +2454,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — വി. പി. മേനോൻ. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Malayalam idioms (ശൈലികൾ) carry figurative meanings tested in LDC/University Assistant exams: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), കല്ലുകടി (അപസ്വരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ നശിപ്പിക്കുക), അജഗജാന്തരം (വലിയ വ്യത്യാസം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — വി. പി. മേനോൻ. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ശൈലികൾ: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), അജഗജാന്തരം (വലിയ വ്യത്യാസം), കല്ലുകടി (അലോസരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ ഇല്ലാതാക്കുക)."
+        "en": "Official Final Key: Option D — വി. പി. മേനോൻ. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): High-Yield Synonyms (പര്യായപദങ്ങൾ): സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, രവി, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, അംബു, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — വി. പി. മേനോൻ. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന പര്യായപദങ്ങൾ: സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ"
       },
       "parse_confidence": 0.8618,
       "review_status": "verified",
@@ -2286,12 +2492,22 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — സർദാർ വല്ലഭായ്‌ പട്ടേൽ. Key Concept (Indian Constitution: Constituent Assembly, Preamble & Salient Features): The Constituent Assembly met on 9 December 1946 with Dr. Sachchidananda Sinha as temporary and Dr. Rajendra Prasad as permanent President.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — സർദാർ വല്ലഭായ്‌ പട്ടേൽ. പ്രധാന ആശയം (ഇന്ത്യൻ ഭരണഘടന: ഭരണഘടനാ നിർമ്മാണ സഭ, ആമുഖം, പ്രധാന സവിശേഷതകൾ): ഭരണഘടനാ നിർമ്മാണ സഭയുടെ ആദ്യ സമ്മേളനം 1946 ഡിസംബർ 9-ന് ചേർന്നു; സ്ഥിരം അധ്യക്ഷൻ ഡോ. രാജേന്ദ്ര പ്രസാദായിരുന്നു."
+        "en": "Official Final Key: Option B — സർദാർ വല്ലഭായ്‌ പട്ടേൽ. Key Concept (Indian Constitution: Constituent Assembly, Preamble & Salient Features): Time Taken to Frame: 2 years, 11 months, 18 days (11 sessions, 165 days)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — സർദാർ വല്ലഭായ്‌ പട്ടേൽ. പ്രധാന ആശയം (ഇന്ത്യൻ ഭരണഘടന: ഭരണഘടനാ നിർമ്മാണ സഭ, ആമുഖം, പ്രധാന സവിശേഷതകൾ): ഭരണഘടനാ നിർമ്മാണ സമയം: 2 വർഷം 11 മാസം 18 ദിവസം"
       },
       "parse_confidence": 0.8618,
       "review_status": "verified",
-      "canonical_group_id": "cg-576c5c174f"
+      "canonical_group_id": "cg-576c5c174f",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (066/2026, 2026): Answer to “താഴെപ്പറയുന്നവരിൽ കേന്ദ്രീകൃത ആസൂത്രണത്തിന്റെ വിമർശകനായിരുന്ന വ്യക്തിയാര്‌ ?”",
+          "ml": "KPSC വസ്തുത (066/2026, 2026): “താഴെപ്പറയുന്നവരിൽ കേന്ദ്രീകൃത ആസൂത്രണത്തിന്റെ വിമർശകനായിരുന്ന വ്യക്തിയാര്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (44/2026 M, 2026): Answer to “ഭരണഘടനാ നിർമ്മാണസഭയുടെ ചെയർമാൻ”",
+          "ml": "KPSC വസ്തുത (44/2026 M, 2026): “ഭരണഘടനാ നിർമ്മാണസഭയുടെ ചെയർമാൻ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q060",
@@ -2337,7 +2553,17 @@
           "page_to": 35
         }
       ],
-      "textbook_match_excerpt": "സ്വതന്ത്ര ഇന്ത്യയുടെ വർത്തമാനം പട്ടാഭി സീതാരാമയ്യ ജനങ്ങളെ കൂടുതൽ അടുപ്പിക്കുന്നതിനായി ഇന്ത്യൻ നാഷണൽ കോൺ ഗ്രസ്‌ മാതൃഭാഷയ്ക്ക്‌ ഈന്നൽ നൽകിയാണ്‌ ആശയങ്ങൾ പ്രചരിപ്പിച്ചിരുന്നത്‌. 1920ലെ നാഗ്പൂർ ക"
+      "textbook_match_excerpt": "സ്വതന്ത്ര ഇന്ത്യയുടെ വർത്തമാനം പട്ടാഭി സീതാരാമയ്യ ജനങ്ങളെ കൂടുതൽ അടുപ്പിക്കുന്നതിനായി ഇന്ത്യൻ നാഷണൽ കോൺ ഗ്രസ്‌ മാതൃഭാഷയ്ക്ക്‌ ഈന്നൽ നൽകിയാണ്‌ ആശയങ്ങൾ പ്രചരിപ്പിച്ചിരുന്നത്‌. 1920ലെ നാഗ്പൂർ ക",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “ഉത്തരായനരേഖ കടന്നുപോകുന്ന ഇന്ത്യൻ സംസ്ഥാനം ഏത്‌?”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “ഉത്തരായനരേഖ കടന്നുപോകുന്ന ഇന്ത്യൻ സംസ്ഥാനം ഏത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (103-2026 M, 2026): Answer to “Which State recorded the highest number of mines reporting mCdR returns in India during 2023-24 ?”",
+          "ml": "KPSC വസ്തുത (103-2026 M, 2026): “2023-24 സാമ്പത്തിക വർഷത്തിൽ ഇന്ത്യയിൽ aQQaijo കൂടുതൽ MCDR റിട്ടേജുകൾ റിപ്പോർട്ട്‌ ചെയ്ത ഖനികൾ രേഖപ്പെടുത്തിയ സംസ്ഥാനം ഏതാണ്‌ ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q061",
@@ -2369,12 +2595,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — ബങ്കിംചന്ദ്ര ചാറ്റർജി. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): Thunchaththu Ramanujan Ezhuthachan is revered as the Father of Modern Malayalam for his Kilippattu epics (Adhyatma Ramayanam, Mahabharatam); Cherusseri wrote Krishnagatha and Kunchan Nambiar pioneered Ottanthullal.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ബങ്കിംചന്ദ്ര ചാറ്റർജി. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): തുഞ്ചത്ത് രാമാനുജൻ എഴുത്തച്ഛൻ 'ആധുനിക മലയാളത്തിന്റെ പിതാവ്' എന്നറിയപ്പെടുന്നു (അധ്യാത്മരാമായണം കിളിപ്പാട്ട്); ചെറുശ്ശേരി കൃഷ്ണഗാഥയും കുഞ്ചൻ നമ്പ്യാർ തുള്ളൽ പ്രസ്ഥാനവും സൃഷ്ടിച്ചു."
+        "en": "Official Final Key: Option B — ബങ്കിംചന്ദ്ര ചാറ്റർജി. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): Early Malayalam Novels & Landmarks: Kundalatha (Appu Nedungadi, 1887 — first Malayalam novel) | Indulekha (O. Chandu Menon, 1889 — first major social novel) | Marthandavarma (C. V. Raman Pillai, 1891)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ബങ്കിംചന്ദ്ര ചാറ്റർജി. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): ആദ്യകാല മലയാള നോവലുകൾ: കുന്ദലത (അപ്പു നെടുങ്ങാടി, 1887 — ആദ്യ നോവൽ) | ഇന്ദുലേഖ (ചന്തുമേനോൻ, 1889) | മാർത്താണ്ഡവർമ്മ (സി. വി. രാമൻപിള്ള, 1891)"
       },
       "parse_confidence": 0.8618,
       "review_status": "verified",
-      "canonical_group_id": "cg-f736900e37"
+      "canonical_group_id": "cg-f736900e37",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “ഇന്ത്യയുടെ ദേശീയഗാനമായ 'ജനഗണമന' രചിച്ചതാരാണ്‌?”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “ഇന്ത്യയുടെ ദേശീയഗാനമായ 'ജനഗണമന' രചിച്ചതാരാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q062",
@@ -2480,8 +2712,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — വിറ്ദാമിൻ A. SCERT Reference: SCERT Std 10 Biology Pt.2 — Immunity and Healthcare (p.38) — “_ 'ജീവശാസ്തം-1' ജയ 8 സൂചകങ്ങൾ € രക്തം കട്ടപിടിക്കാൻ സഹായിക്കുന്ന ഘടകങ്ങൾ € രക്തം കുട്ടപിടിക്കലിൽ ഉൾപ്പെട്ട പ്രകിയകൾ € രക്തം കട്ടപിടിക്കൽ - പ്രതിരോധപ്രവർത്ത…” Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Fat-soluble vitamins are A, D, E, and K (stored in liver/adipose tissue); water-soluble vitamins are B-complex and C.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — വിറ്ദാമിൻ A. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ജീവശാസ്ത്രം ഭാഗം 2 — പ്രതിരോധവും ആരോഗ്യസംരക്ഷണവും (പേജ് 38) — “_ 'ജീവശാസ്തം-1' ജയ 8 സൂചകങ്ങൾ € രക്തം കട്ടപിടിക്കാൻ സഹായിക്കുന്ന ഘടകങ്ങൾ € രക്തം കുട്ടപിടിക്കലിൽ ഉൾപ്പെട്ട പ്രകിയകൾ € രക്തം കട്ടപിടിക്കൽ - പ്രതിരോധപ്രവർത്ത…” പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): കൊഴുപ്പിൽ ലയിക്കുന്ന വിറ്റാമിനുകൾ A, D, E, K എന്നിവയും ജലത്തിൽ ലയിക്കുന്നവ B-കോംപ്ലക്സും C-യും ആണ്."
+        "en": "Official Final Key: Option B — വിറ്ദാമിൻ A. SCERT Reference: SCERT Std 10 Biology Pt.2 — Immunity and Healthcare (p.38) — “_ 'ജീവശാസ്തം-1' ജയ 8 സൂചകങ്ങൾ € രക്തം കട്ടപിടിക്കാൻ സഹായിക്കുന്ന ഘടകങ്ങൾ € രക്തം കുട്ടപിടിക്കലിൽ ഉൾപ്പെട്ട പ്രകിയകൾ € രക്തം കട്ടപിടിക്കൽ - പ്രതിരോധപ്രവർത്ത…” Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Vitamin Deficiencies: A: Night blindness | B1: Beriberi | C: Scurvy | D: Rickets | K: Clotting delay",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — വിറ്ദാമിൻ A. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ജീവശാസ്ത്രം ഭാഗം 2 — പ്രതിരോധവും ആരോഗ്യസംരക്ഷണവും (പേജ് 38) — “_ 'ജീവശാസ്തം-1' ജയ 8 സൂചകങ്ങൾ € രക്തം കട്ടപിടിക്കാൻ സഹായിക്കുന്ന ഘടകങ്ങൾ € രക്തം കുട്ടപിടിക്കലിൽ ഉൾപ്പെട്ട പ്രകിയകൾ € രക്തം കട്ടപിടിക്കൽ - പ്രതിരോധപ്രവർത്ത…” പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): വിറ്റാമിൻ അപര്യാപ്തതാ രോഗങ്ങൾ: A: നിശാന്ധത | B1: ബെറിബെറി | C: സ്കർവി | D: റിക്കറ്റ്സ് | K: രക്തം കട്ടപിടിക്കാതിരിക്കൽ"
       },
       "parse_confidence": 0.855,
       "review_status": "verified",
@@ -2494,7 +2726,13 @@
         }
       ],
       "textbook_match_excerpt": "_ 'ജീവശാസ്തം-1' ജയ 8 സൂചകങ്ങൾ € രക്തം കട്ടപിടിക്കാൻ സഹായിക്കുന്ന ഘടകങ്ങൾ € രക്തം കുട്ടപിടിക്കലിൽ ഉൾപ്പെട്ട പ്രകിയകൾ € രക്തം കട്ടപിടിക്കൽ - പ്രതിരോധപ്രവർത്തനം മുറിവുണങ്ങൽ (Wound healing) മുറി",
-      "canonical_group_id": "cg-48cf34a630"
+      "canonical_group_id": "cg-48cf34a630",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (003/2018, 2018): Answer to “വെള്ളത്തിൽ ലയിക്കുന്ന വിറ്റാമിൻ”",
+          "ml": "KPSC വസ്തുത (003/2018, 2018): “വെള്ളത്തിൽ ലയിക്കുന്ന വിറ്റാമിൻ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q065",
@@ -2540,7 +2778,13 @@
         }
       ],
       "textbook_match_excerpt": "_ 'ജീവശാസ്തം-1' ജയ ആരോഗ്യത്തെ അപകടപ്പെടുത്തുന്ന ഏറ്റവും വലിയ വിപത്തുക ളിൽ ഒന്നാണ്‌ ലഹരിയുടെ ഉപയോഗം എന്ന്‌ തിരിച്ചറിഞ്ഞല്ലോ. ആരോഗ്യം എന്നതുകൊണ്ട്‌ ഉദ്ദേശിക്കുന്നത്‌ എന്താണ്‌? ലോകാരോഗ്യസംഘടന ആ",
-      "canonical_group_id": "cg-c8a1804abc"
+      "canonical_group_id": "cg-c8a1804abc",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (172-2025 M, 2025): Answer to “താഴെ പറയുന്നവയിൽ പൂർണ്ണമായും ജീവിതശൈലി രോഗം അല്ലാത്തത്‌ ഏതാണ്‌ ?”",
+          "ml": "KPSC വസ്തുത (172-2025 M, 2025): “താഴെ പറയുന്നവയിൽ പൂർണ്ണമായും ജീവിതശൈലി രോഗം അല്ലാത്തത്‌ ഏതാണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q066",
@@ -2577,7 +2821,17 @@
       },
       "parse_confidence": 0.855,
       "review_status": "verified",
-      "canonical_group_id": "cg-2390e99f57"
+      "canonical_group_id": "cg-2390e99f57",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “പരിശീലനം സിദ്ധിച്ച കുടുംബ്രരീ വോളണ്ടിയർമാർ വീടുകൾ സന്ദർശിച്ച്‌ ജീവിതശൈലി രോഗങ്ങളായ പ്രമേഹം, രക്തസമ്മർദ്ദം, കൊളസ്ട്രോൾ തുടങ്ങി”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “പരിശീലനം സിദ്ധിച്ച കുടുംബ്രരീ വോളണ്ടിയർമാർ വീടുകൾ സന്ദർശിച്ച്‌ ജീവിതശൈലി രോഗങ്ങളായ പ്രമേഹം, രക്തസമ്മർദ്ദം, കൊളസ്ട്രോൾ തുടങ്ങി” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “അവയവദാനത്തെ പ്രോത്സാഹിപ്പിക്കുന്നതിനായുള്ള കേരള സർക്കാരിന്റെ പദ്ധതി ഏതാണ്‌?”",
+          "ml": "KPSC വസ്തുത (062-2026 M, 2026): “അവയവദാനത്തെ പ്രോത്സാഹിപ്പിക്കുന്നതിനായുള്ള കേരള സർക്കാരിന്റെ പദ്ധതി ഏതാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q067",
@@ -2660,7 +2914,13 @@
         }
       ],
       "textbook_match_excerpt": "വൈദ്യുതിയുടെ കാന്തികഫലം € സത്ത്‌ പോളിന്‌ മുന്നിലെത്തുന്ന AB എന്ന വശത്ത്‌ കുറന്റിന്റെ ദിശരയോഃ © നോർത്ത്പോളിന്‌ മുന്നിൽ AB, CD എന്നീ വശങ്ങൾ എത്തുമ്പോൾ കുറന്റിന്റെ ദിശ എപ്പോഴും ഉള്ളിലേക്ക്‌ /പു",
-      "canonical_group_id": "cg-188cea91d5"
+      "canonical_group_id": "cg-188cea91d5",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (003/2018, 2018): Answer to “2015-16 വർഷത്തെ മികച്ച ജില്ലാപഞ്ചായത്തിനുള്ള സ്വരാജ ട്രോഫി നേടിയ ജില്ലാ പഞ്ചായത്ത ഏതാണ്‌?”",
+          "ml": "KPSC വസ്തുത (003/2018, 2018): “2015-16 വർഷത്തെ മികച്ച ജില്ലാപഞ്ചായത്തിനുള്ള സ്വരാജ ട്രോഫി നേടിയ ജില്ലാ പഞ്ചായത്ത ഏതാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q069",
@@ -2826,7 +3086,17 @@
       },
       "parse_confidence": 0.8399,
       "review_status": "verified",
-      "canonical_group_id": "cg-52ef896b3e"
+      "canonical_group_id": "cg-52ef896b3e",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (018/2020, 2020): Answer to “താഴെ പറയുന്നവയിൽ ഹരിതഗ്യഹവാതകം അല്ലാത്തത്‌ ഏത്‌?”",
+          "ml": "KPSC വസ്തുത (018/2020, 2020): “താഴെ പറയുന്നവയിൽ ഹരിതഗ്യഹവാതകം അല്ലാത്തത്‌ ഏത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “പക്ഷി : ആകാശം : : മത്സ്യം :”",
+          "ml": "KPSC വസ്തുത (062-2026 M, 2026): “പക്ഷി : ആകാശം : : മത്സ്യം :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q073",
@@ -2932,8 +3202,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — സൾഫർ. SCERT Reference: SCERT Std 10 Chemistry Pt.2 — Electrochemistry (p.14) — “രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 ചുവടെ നൽകിയിരിക്കുന്ന പ്രവർത്തനത്തിലെ ഓക്സീകാരി, നിരോക്സികാരി എന്നിവയെ തിരിച്ചറിഞ്ഞെഴുതുക. 2AgNO, +Cu— Cu(NO,), + 2Ag 80210120…” Key Concept (Matter, Periodic Table, Acids, Bases & Alloys): Key alloys: Brass (Cu + Zn), Bronze (Cu + Sn), Solder (Pb + Sn), and Stainless Steel (Fe + Cr + Ni + C).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — സൾഫർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 രസതന്ത്രം ഭാഗം 2 — വൈദ്യുതരസതന്ത്രം (പേജ് 14) — “രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 ചുവടെ നൽകിയിരിക്കുന്ന പ്രവർത്തനത്തിലെ ഓക്സീകാരി, നിരോക്സികാരി എന്നിവയെ തിരിച്ചറിഞ്ഞെഴുതുക. 2AgNO, +Cu— Cu(NO,), + 2Ag 80210120…” പ്രധാന ആശയം (പദാർത്ഥം, ആവർത്തനപ്പട്ടിക, ആസിഡുകൾ, ക്ഷാരങ്ങൾ, ലോഹസങ്കരങ്ങൾ): പിച്ചള (ചെമ്പ് + സിങ്ക്), ഓട്/വെങ്കലം (ചെമ്പ് + ടിൻ), സോൾഡർ (ലെഡ് + ടിൻ), സ്റ്റെയിൻലെസ് സ്റ്റീൽ (ഇരുമ്പ് + ക്രോമിയം + നിക്കൽ + കാർബൺ) എന്നിവ പ്രധാന ലോഹസങ്കരങ്ങളാണ്."
+        "en": "Official Final Key: Option B — സൾഫർ. SCERT Reference: SCERT Std 10 Chemistry Pt.2 — Electrochemistry (p.14) — “രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 ചുവടെ നൽകിയിരിക്കുന്ന പ്രവർത്തനത്തിലെ ഓക്സീകാരി, നിരോക്സികാരി എന്നിവയെ തിരിച്ചറിഞ്ഞെഴുതുക. 2AgNO, +Cu— Cu(NO,), + 2Ag 80210120…” Key Concept (Matter, Periodic Table, Acids, Bases & Alloys): Brass vs Bronze: Brass = Copper + Zinc (Cu + Zn) | Bronze = Copper + Tin (Cu + Sn)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — സൾഫർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 രസതന്ത്രം ഭാഗം 2 — വൈദ്യുതരസതന്ത്രം (പേജ് 14) — “രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 ചുവടെ നൽകിയിരിക്കുന്ന പ്രവർത്തനത്തിലെ ഓക്സീകാരി, നിരോക്സികാരി എന്നിവയെ തിരിച്ചറിഞ്ഞെഴുതുക. 2AgNO, +Cu— Cu(NO,), + 2Ag 80210120…” പ്രധാന ആശയം (പദാർത്ഥം, ആവർത്തനപ്പട്ടിക, ആസിഡുകൾ, ക്ഷാരങ്ങൾ, ലോഹസങ്കരങ്ങൾ): പിച്ചളയും വെങ്കലവും: പിച്ചള = ചെമ്പ് + സിങ്ക് | വെങ്കലം = ചെമ്പ് + ടിൻ"
       },
       "parse_confidence": 0.8399,
       "review_status": "verified",
@@ -2946,7 +3216,17 @@
         }
       ],
       "textbook_match_excerpt": "രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 ചുവടെ നൽകിയിരിക്കുന്ന പ്രവർത്തനത്തിലെ ഓക്സീകാരി, നിരോക്സികാരി എന്നിവയെ തിരിച്ചറിഞ്ഞെഴുതുക. 2AgNO, +Cu— Cu(NO,), + 2Ag 8021012001 നിരോക്സികാരി 5 | റിഡോക്സ്‌ പ്രവർ",
-      "canonical_group_id": "cg-1be728bb4d"
+      "canonical_group_id": "cg-1be728bb4d",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (44/2026 M, 2026): Answer to “ഒരു ആസിഡ്‌ ലോഹവുമായി രാസപ്രവർത്തനത്തിൽ ഏർപ്പെടുമ്പോൾ ഉൽപ്പാദി പ്ലിക്കപ്പെടുന്ന വാതകമേത്‌ ?”",
+          "ml": "KPSC വസ്തുത (44/2026 M, 2026): “ഒരു ആസിഡ്‌ ലോഹവുമായി രാസപ്രവർത്തനത്തിൽ ഏർപ്പെടുമ്പോൾ ഉൽപ്പാദി പ്ലിക്കപ്പെടുന്ന വാതകമേത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (051/2026 M, 2026): Answer to “നേർപ്പിച്ച ഹൈഡ്രോക്ലോറിക്‌ ആസിഡുമായി സിങ്ക്‌ രാസ്പ്രവർത്തനത്തിൽ ഏർപ്പെട്ടാൽ ഉണ്ടാവുന്ന വാതകം ഏത്‌?”",
+          "ml": "KPSC വസ്തുത (051/2026 M, 2026): “നേർപ്പിച്ച ഹൈഡ്രോക്ലോറിക്‌ ആസിഡുമായി സിങ്ക്‌ രാസ്പ്രവർത്തനത്തിൽ ഏർപ്പെട്ടാൽ ഉണ്ടാവുന്ന വാതകം ഏത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q076",
@@ -3052,12 +3332,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — ശനി. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — ശനി. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option D — ശനി. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): One-Word Substitutions (ഒറ്റപ്പദം): അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — ശനി. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ഒറ്റപ്പദങ്ങൾ: അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)"
       },
       "parse_confidence": 0.8567,
       "review_status": "verified",
-      "canonical_group_id": "cg-29dd407bb6"
+      "canonical_group_id": "cg-29dd407bb6",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (012/2019, 2019): Answer to “2017 ജനുവരി 26 വ്യാഴാഴ്ച ആയാൽ 2018 ജനുവരി 26 ഏതു ദിവസമാണ്‌ ?”",
+          "ml": "KPSC വസ്തുത (012/2019, 2019): “2017 ജനുവരി 26 വ്യാഴാഴ്ച ആയാൽ 2018 ജനുവരി 26 ഏതു ദിവസമാണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q079",
@@ -3847,7 +4133,13 @@
       },
       "parse_confidence": 0.9044,
       "review_status": "verified",
-      "canonical_group_id": "cg-cee8127c0a"
+      "canonical_group_id": "cg-cee8127c0a",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (080/2022, 2022): Answer to “ഒരു ടാങ്കിൽ വെള്ളം വരുന്ന രണ്ട്‌ പൈപ്പുകൾ ഉണ്ട്‌. അവയിൽ ഒരു പൈപ്പ്‌ തുറന്നാൽ 5 മണിക്കൂർ കൊണ്ട്‌ ടാങ്ക്‌ നിറയും. മറ്റേതു തുറന്”",
+          "ml": "KPSC വസ്തുത (080/2022, 2022): “ഒരു ടാങ്കിൽ വെള്ളം വരുന്ന രണ്ട്‌ പൈപ്പുകൾ ഉണ്ട്‌. അവയിൽ ഒരു പൈപ്പ്‌ തുറന്നാൽ 5 മണിക്കൂർ കൊണ്ട്‌ ടാങ്ക്‌ നിറയും. മറ്റേതു തുറന്” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "tenth-prelims-2022-053-m-q100",

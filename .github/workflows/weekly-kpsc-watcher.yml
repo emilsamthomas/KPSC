@@ -1,0 +1,44 @@
+name: Weekly KPSC Official Release Watcher
+
+on:
+  schedule:
+    # Runs every Sunday at 02:00 UTC (07:30 IST)
+    - cron: "0 2 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check-kpsc-releases:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run self-test & check keralapsc.gov.in PDF endpoints
+        run: |
+          node pipelines/ts/check-kpsc-updates.mjs --self-test
+          node pipelines/ts/check-kpsc-updates.mjs | tee watcher-report.json
+
+      - name: Publish summary & commit watcher state if updated
+        run: |
+          echo "### Weekly KPSC Official Release Check" >> "$GITHUB_STEP_SUMMARY"
+          echo '```json' >> "$GITHUB_STEP_SUMMARY"
+          cat watcher-report.json >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          rm -f watcher-report.json
+          git config user.name "kpsc-watcher-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if ! git diff --quiet config/kpsc-watcher-state.json; then
+            git add config/kpsc-watcher-state.json
+            git commit -m "chore(watcher): weekly keralapsc.gov.in release snapshot $(date -u +%Y-%m-%d)"
+            git push
+          else
+            echo "No new watcher state changes."
+          fi

@@ -189,7 +189,13 @@
       },
       "parse_confidence": 0.8317,
       "review_status": "verified",
-      "canonical_group_id": "cg-5a2aff75ae"
+      "canonical_group_id": "cg-5a2aff75ae",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (030/2021, 2021): Answer to “ഉത്തരേന്ത്യൻ സമതലത്തിൽ മേയ്‌ ജൂൺ മാസങ്ങളിൽ വീശുന്ന വരണ്ട ഉഷ്ണകാറ്റ്‌,”",
+          "ml": "KPSC വസ്തുത (030/2021, 2021): “ഉത്തരേന്ത്യൻ സമതലത്തിൽ മേയ്‌ ജൂൺ മാസങ്ങളിൽ വീശുന്ന വരണ്ട ഉഷ്ണകാറ്റ്‌,” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "plus-two-prelims-2022-stage3-m-q005",
@@ -260,8 +266,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — ചാകര. Key Concept (Indian River Systems, Monsoon Mechanism & Soils): The Southwest Monsoon hits the Kerala coast around 1 June, splitting into the Arabian Sea branch and the Bay of Bengal branch.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ചാകര. പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): തെക്കുപടിഞ്ഞാറൻ മൺസൂൺ ജൂൺ 1-ഓടെ കേരളതീരത്ത് പ്രവേശിച്ച് അറബിക്കടൽ ശാഖയായും ബംഗാൾ ഉൾക്കടൽ ശാഖയായും പിരിയുന്നു."
+        "en": "Official Final Key: Option C — ചാകര. Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Southwest vs Northeast Monsoon: SW Monsoon (June–Sept): ~75% of India's rainfall | NE Monsoon (Oct–Dec): Coromandel/Tamil Nadu rain",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ചാകര. പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): മൺസൂൺ കാലങ്ങൾ: തെക്കുപടിഞ്ഞാറൻ മൺസൂൺ (ജൂൺ–സെപ്റ്റംബർ) | വടക്കുകിഴക്കൻ മൺസൂൺ (ഒക്ടോബർ–ഡിസംബർ)"
       },
       "parse_confidence": 0.8237,
       "review_status": "verified",
@@ -348,7 +354,13 @@
       },
       "parse_confidence": 0.8142,
       "review_status": "verified",
-      "canonical_group_id": "cg-5a2aff75ae"
+      "canonical_group_id": "cg-5a2aff75ae",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (030/2021, 2021): Answer to “ഉത്തരേന്ത്യൻ സമതലത്തിൽ മേയ്‌ ജൂൺ മാസങ്ങളിൽ വീശുന്ന വരണ്ട ഉഷ്ണകാറ്റ്‌,”",
+          "ml": "KPSC വസ്തുത (030/2021, 2021): “ഉത്തരേന്ത്യൻ സമതലത്തിൽ മേയ്‌ ജൂൺ മാസങ്ങളിൽ വീശുന്ന വരണ്ട ഉഷ്ണകാറ്റ്‌,” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "plus-two-prelims-2022-stage3-m-q009",
@@ -459,7 +471,13 @@
       },
       "parse_confidence": 0.8142,
       "review_status": "verified",
-      "canonical_group_id": "cg-b1c59a31e9"
+      "canonical_group_id": "cg-b1c59a31e9",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (102-2026 M, 2026): Answer to “Which of the following correctly describes the concurrent list? 1. Both Parliament and State Legislatures may legislate, but ”",
+          "ml": "KPSC വസ്തുത (102-2026 M, 2026): “താഴെ പറയുന്നവയിൽ കൺകറന്റ്‌ ലിസ്റ്റിനെ ശരിയായി വിവരിക്കുന്നത്‌ ഏതാണ്‌? ജു 1. പാർലമെന്റിനും സംസ്ഥാന നിയമസഭകൾക്കും നിയമനിർമ്മാണം” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "plus-two-prelims-2022-stage3-m-q012",
@@ -574,8 +592,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — 2&4. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 2&4. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
+        "en": "Official Final Key: Option D — 2&4. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): President vs Governor Ordinance: President: Article 123 | Governor: Article 213 (valid max 6 weeks after legislature reassembles)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 2&4. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ഓർഡിനൻസ് അധികാരം: രാഷ്ട്രപതി: ആർട്ടിക്കിൾ 123 | ഗവർണർ: ആർട്ടിക്കിൾ 213"
       },
       "parse_confidence": 0.8518,
       "review_status": "verified",
@@ -657,8 +675,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — 2&3 2008 8) 20100 C) 2003 D) 2007. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The Supreme Court (Art 124) is the highest appellate court and guardian of the Constitution; High Courts (Art 214) issue writs under Art 226 with wider jurisdiction than Art 32.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 2&3 2008 8) 20100 C) 2003 D) 2007. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി (ആർട്ടിക്കിൾ 124) പരമോന്നത നീതിപീഠമാണ്; ഹൈക്കോടതികൾക്ക് ആർട്ടിക്കിൾ 226 പ്രകാരം വിപുലമായ റിട്ട് അധികാരമുണ്ട്."
+        "en": "Official Final Key: Option D — 2&3 2008 8) 20100 C) 2003 D) 2007. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): Supreme Court & High Court Writs: Supreme Court: Art 32 (Fundamental Rights only) | High Court: Art 226 (FR + other legal rights)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 2&3 2008 8) 20100 C) 2003 D) 2007. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി & ഹൈക്കോടതി റിട്ടുകൾ: സുപ്രീം കോടതി: ആർട്ടിക്കിൾ 32 | ഹൈക്കോടതി: ആർട്ടിക്കിൾ 226"
       },
       "parse_confidence": 0.8518,
       "review_status": "verified",
@@ -694,8 +712,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — പ്രത്യക്ഷ നികുതി. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Consumer: Rights and Protection (p.89) — “© ഉപയോഗിക്കാൻ കഴിയുന്ന പരമാവധി കാലയളവ്‌/തീയതി ൫ ൫ ഉല്പന്നങ്ങളുമായി ബന്ധപ്പെട്ട വിഷയങ്ങളായ വില, ഗുണനിലവാരം, വാറന്റി, സുരക്ഷാമാന ദണ്ഡങ്ങൾ തുടങ്ങിയവയെക്കുറിച്…” Key Concept (Public Finance, Union Budget, GST & Finance Commissions): The Union Finance Commission (Article 280) recommends vertical and horizontal tax devolution every five years; the 16th FC is chaired by Dr. Arvind Panagariya.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — പ്രത്യക്ഷ നികുതി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഉപഭോക്താവ്: അവകാശങ്ങളും സംരക്ഷണവും (പേജ് 89) — “© ഉപയോഗിക്കാൻ കഴിയുന്ന പരമാവധി കാലയളവ്‌/തീയതി ൫ ൫ ഉല്പന്നങ്ങളുമായി ബന്ധപ്പെട്ട വിഷയങ്ങളായ വില, ഗുണനിലവാരം, വാറന്റി, സുരക്ഷാമാന ദണ്ഡങ്ങൾ തുടങ്ങിയവയെക്കുറിച്…” പ്രധാന ആശയം (പൊതുധനകാര്യം, ബജറ്റ്, ജി.എസ്.ടി, ധനകാര്യ കമ്മീഷനുകൾ): ആർട്ടിക്കിൾ 280 പ്രകാരമുള്ള ധനകാര്യ കമ്മീഷൻ അഞ്ച് വർഷത്തിലൊരിക്കൽ നികുതി വിഭജനം ശുപാർശ ചെയ്യുന്നു; 16-ാം കമ്മീഷൻ അധ്യക്ഷൻ ഡോ. അരവിന്ദ് പനഗരിയയാണ്."
+        "en": "Official Final Key: Option A — പ്രത്യക്ഷ നികുതി. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Consumer: Rights and Protection (p.89) — “© ഉപയോഗിക്കാൻ കഴിയുന്ന പരമാവധി കാലയളവ്‌/തീയതി ൫ ൫ ഉല്പന്നങ്ങളുമായി ബന്ധപ്പെട്ട വിഷയങ്ങളായ വില, ഗുണനിലവാരം, വാറന്റി, സുരക്ഷാമാന ദണ്ഡങ്ങൾ തുടങ്ങിയവയെക്കുറിച്…” Key Concept (Public Finance, Union Budget, GST & Finance Commissions): Direct vs Indirect Taxes: Direct: Income Tax, Corporate Tax | Indirect: GST, Customs Duty",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — പ്രത്യക്ഷ നികുതി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഉപഭോക്താവ്: അവകാശങ്ങളും സംരക്ഷണവും (പേജ് 89) — “© ഉപയോഗിക്കാൻ കഴിയുന്ന പരമാവധി കാലയളവ്‌/തീയതി ൫ ൫ ഉല്പന്നങ്ങളുമായി ബന്ധപ്പെട്ട വിഷയങ്ങളായ വില, ഗുണനിലവാരം, വാറന്റി, സുരക്ഷാമാന ദണ്ഡങ്ങൾ തുടങ്ങിയവയെക്കുറിച്…” പ്രധാന ആശയം (പൊതുധനകാര്യം, ബജറ്റ്, ജി.എസ്.ടി, ധനകാര്യ കമ്മീഷനുകൾ): പ്രത്യക്ഷവും പരോക്ഷവുമായ നികുതികൾ: പ്രത്യക്ഷ നികുതി: ആദായനികുതി, കോർപ്പറേറ്റ് നികുതി | പരോക്ഷ നികുതി: ജി.എസ്.ടി, കസ്റ്റംസ് തീരുവ"
       },
       "parse_confidence": 0.8829,
       "review_status": "verified",
@@ -741,8 +759,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — 1,2,4. Key Concept (Indian Constitution: Constituent Assembly, Preamble & Salient Features): The Constituent Assembly met on 9 December 1946 with Dr. Sachchidananda Sinha as temporary and Dr. Rajendra Prasad as permanent President.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1,2,4. പ്രധാന ആശയം (ഇന്ത്യൻ ഭരണഘടന: ഭരണഘടനാ നിർമ്മാണ സഭ, ആമുഖം, പ്രധാന സവിശേഷതകൾ): ഭരണഘടനാ നിർമ്മാണ സഭയുടെ ആദ്യ സമ്മേളനം 1946 ഡിസംബർ 9-ന് ചേർന്നു; സ്ഥിരം അധ്യക്ഷൻ ഡോ. രാജേന്ദ്ര പ്രസാദായിരുന്നു."
+        "en": "Official Final Key: Option B — 1,2,4. Key Concept (Indian Constitution: Constituent Assembly, Preamble & Salient Features): Time Taken to Frame: 2 years, 11 months, 18 days (11 sessions, 165 days)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1,2,4. പ്രധാന ആശയം (ഇന്ത്യൻ ഭരണഘടന: ഭരണഘടനാ നിർമ്മാണ സഭ, ആമുഖം, പ്രധാന സവിശേഷതകൾ): ഭരണഘടനാ നിർമ്മാണ സമയം: 2 വർഷം 11 മാസം 18 ദിവസം"
       },
       "parse_confidence": 0.8518,
       "review_status": "verified",
@@ -779,8 +797,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — 1a. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.65) — “ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം കൂടുതൽ കർഷകപ്രസ്ഥാനങ്ങളും കാർഷികനിയമങ്ങളും ഉൾപ്പെടുത്തി കുറിപ്പ്‌ തയ്യാറാക്കുക. വിവരാവകാശത്തിനുവേണ്ടിയുള്ള പ്രസ്ഥാനം വിവരാവകാ…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 1a. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 65) — “ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം കൂടുതൽ കർഷകപ്രസ്ഥാനങ്ങളും കാർഷികനിയമങ്ങളും ഉൾപ്പെടുത്തി കുറിപ്പ്‌ തയ്യാറാക്കുക. വിവരാവകാശത്തിനുവേണ്ടിയുള്ള പ്രസ്ഥാനം വിവരാവകാ…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
+        "en": "Official Final Key: Option C — 1a. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.65) — “ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം കൂടുതൽ കർഷകപ്രസ്ഥാനങ്ങളും കാർഷികനിയമങ്ങളും ഉൾപ്പെടുത്തി കുറിപ്പ്‌ തയ്യാറാക്കുക. വിവരാവകാശത്തിനുവേണ്ടിയുള്ള പ്രസ്ഥാനം വിവരാവകാ…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): President vs Governor Ordinance: President: Article 123 | Governor: Article 213 (valid max 6 weeks after legislature reassembles)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 1a. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 65) — “ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം കൂടുതൽ കർഷകപ്രസ്ഥാനങ്ങളും കാർഷികനിയമങ്ങളും ഉൾപ്പെടുത്തി കുറിപ്പ്‌ തയ്യാറാക്കുക. വിവരാവകാശത്തിനുവേണ്ടിയുള്ള പ്രസ്ഥാനം വിവരാവകാ…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ഓർഡിനൻസ് അധികാരം: രാഷ്ട്രപതി: ആർട്ടിക്കിൾ 123 | ഗവർണർ: ആർട്ടിക്കിൾ 213"
       },
       "parse_confidence": 0.8746,
       "review_status": "verified",
@@ -954,8 +972,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Cancelled in final KPSC key. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Consumer: Rights and Protection (p.89) — “© ഉപയോഗിക്കാൻ കഴിയുന്ന പരമാവധി കാലയളവ്‌/തീയതി ൫ ൫ ഉല്പന്നങ്ങളുമായി ബന്ധപ്പെട്ട വിഷയങ്ങളായ വില, ഗുണനിലവാരം, വാറന്റി, സുരക്ഷാമാന ദണ്ഡങ്ങൾ തുടങ്ങിയവയെക്കുറിച്…” Key Concept (Public Finance, Union Budget, GST & Finance Commissions): The Union Finance Commission (Article 280) recommends vertical and horizontal tax devolution every five years; the 16th FC is chaired by Dr. Arvind Panagariya.",
-        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: N/A); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഉപഭോക്താവ്: അവകാശങ്ങളും സംരക്ഷണവും (പേജ് 89) — “© ഉപയോഗിക്കാൻ കഴിയുന്ന പരമാവധി കാലയളവ്‌/തീയതി ൫ ൫ ഉല്പന്നങ്ങളുമായി ബന്ധപ്പെട്ട വിഷയങ്ങളായ വില, ഗുണനിലവാരം, വാറന്റി, സുരക്ഷാമാന ദണ്ഡങ്ങൾ തുടങ്ങിയവയെക്കുറിച്…” പ്രധാന ആശയം (പൊതുധനകാര്യം, ബജറ്റ്, ജി.എസ്.ടി, ധനകാര്യ കമ്മീഷനുകൾ): ആർട്ടിക്കിൾ 280 പ്രകാരമുള്ള ധനകാര്യ കമ്മീഷൻ അഞ്ച് വർഷത്തിലൊരിക്കൽ നികുതി വിഭജനം ശുപാർശ ചെയ്യുന്നു; 16-ാം കമ്മീഷൻ അധ്യക്ഷൻ ഡോ. അരവിന്ദ് പനഗരിയയാണ്."
+        "en": "Cancelled in final KPSC key. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Consumer: Rights and Protection (p.89) — “© ഉപയോഗിക്കാൻ കഴിയുന്ന പരമാവധി കാലയളവ്‌/തീയതി ൫ ൫ ഉല്പന്നങ്ങളുമായി ബന്ധപ്പെട്ട വിഷയങ്ങളായ വില, ഗുണനിലവാരം, വാറന്റി, സുരക്ഷാമാന ദണ്ഡങ്ങൾ തുടങ്ങിയവയെക്കുറിച്…” Key Concept (Public Finance, Union Budget, GST & Finance Commissions): Direct vs Indirect Taxes: Direct: Income Tax, Corporate Tax | Indirect: GST, Customs Duty",
+        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: N/A); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഉപഭോക്താവ്: അവകാശങ്ങളും സംരക്ഷണവും (പേജ് 89) — “© ഉപയോഗിക്കാൻ കഴിയുന്ന പരമാവധി കാലയളവ്‌/തീയതി ൫ ൫ ഉല്പന്നങ്ങളുമായി ബന്ധപ്പെട്ട വിഷയങ്ങളായ വില, ഗുണനിലവാരം, വാറന്റി, സുരക്ഷാമാന ദണ്ഡങ്ങൾ തുടങ്ങിയവയെക്കുറിച്…” പ്രധാന ആശയം (പൊതുധനകാര്യം, ബജറ്റ്, ജി.എസ്.ടി, ധനകാര്യ കമ്മീഷനുകൾ): പ്രത്യക്ഷവും പരോക്ഷവുമായ നികുതികൾ: പ്രത്യക്ഷ നികുതി: ആദായനികുതി, കോർപ്പറേറ്റ് നികുതി | പരോക്ഷ നികുതി: ജി.എസ്.ടി, കസ്റ്റംസ് തീരുവ"
       },
       "parse_confidence": 0.8746,
       "review_status": "verified",
@@ -1048,8 +1066,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — നീതി ആയോഗ്‌. Key Concept (Kerala State Departments, Commissions & Statutory Bodies): The Kerala State Women's Commission was constituted in March 1996 under the Kerala Women's Commission Act 1990, with poet-activist Sugathakumari as its first Chairperson.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — നീതി ആയോഗ്‌. പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): 1990-ലെ നിയമപ്രകാരം 1996 മാർച്ചിൽ നിലവിൽ വന്ന കേരള വനിതാ കമ്മീഷന്റെ ആദ്യ അധ്യക്ഷ കവയിത്രി സുഗതകുമാരിയായിരുന്നു."
+        "en": "Official Final Key: Option C — നീതി ആയോഗ്‌. Key Concept (Kerala State Departments, Commissions & Statutory Bodies): State Planning Board & Lok Ayukta: Planning Board (1967, non-statutory): CM is Chairman, publishes Economic Review | Lok Ayukta (1999, statutory): First Lok Ayukta Justice P. C. Balakrishna Menon | Chief Secretary heads Kerala Secretariat",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — നീതി ആയോഗ്‌. പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): ആസൂത്രണ ബോർഡും ലോകായുക്തയും: ആസൂത്രണ ബോർഡ് (1967): മുഖ്യമന്ത്രി ചെയർമാൻ | ലോകായുക്ത (1999): ആദ്യ ലോകായുക്ത ജസ്റ്റിസ് പി. സി. ബാലകൃഷ്ണ മേനോൻ | സെക്രട്ടേറിയറ്റ് തലവൻ: ചീഫ് സെക്രട്ടറി"
       },
       "parse_confidence": 0.8498,
       "review_status": "verified",
@@ -1136,7 +1154,13 @@
         }
       ],
       "textbook_match_excerpt": "സ്റ്റാൻഡേർഡ്‌ - x | സാമൂഹ്യശാസ്ത്രം I മംഗലംകളി ഗോത്രകലകൾ 3. സുസ്ഥിരജീവിതം ഗോത്രസമൂഹങ്ങൾ പ്രകൃതിയുമായി ഇണങ്ങി ജീവിക്കുകയും വനം, വെള്ളം, തുടങ്ങി ഭൂമിയിലുള്ള പ്രകൃതിവിഭവങ്ങളെ പരിസ്ഥിതിസഹൃദമായി ",
-      "canonical_group_id": "cg-f4120d392b"
+      "canonical_group_id": "cg-f4120d392b",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (003/2018, 2018): Answer to “കേന്ദ്ര തോട്ടവിള ഗവേഷണ കേന്ദ്രം എവിടെ സ്ഥിതി ചെയ്യുന്നു ?”",
+          "ml": "KPSC വസ്തുത (003/2018, 2018): “കേന്ദ്ര തോട്ടവിള ഗവേഷണ കേന്ദ്രം എവിടെ സ്ഥിതി ചെയ്യുന്നു ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "plus-two-prelims-2022-stage3-m-q029",
@@ -1279,8 +1303,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — ബാൽമർ ശ്രേണി. Key Concept (Number & Letter Series, Analogy & Odd One Out): Always check first differences and second differences in number series before testing multiplication, squares (n^2), cubes (n^3), or prime patterns.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ബാൽമർ ശ്രേണി. പ്രധാന ആശയം (സംഖ്യാ-അക്ഷര ശ്രേണികൾ, സാദൃശ്യം, ഒറ്റയാനെ കണ്ടെത്തൽ): സംഖ്യാ ശ്രേണികളിൽ ആദ്യം അടുത്തടുത്ത സംഖ്യകൾ തമ്മിലുള്ള വ്യത്യാസം (difference) പരിശോധിക്കുക; തുടർന്ന് ഗുണനം, വർഗ്ഗം (n^2), ഘനം (n^3), അഭാജ്യ സംഖ്യകൾ എന്നിവ നോക്കുക."
+        "en": "Official Final Key: Option B — ബാൽമർ ശ്രേണി. Key Concept (Number & Letter Series, Analogy & Odd One Out): Common Number Series Patterns: Prime numbers (2,3,5,7,11,13) | Squares (n^2) | Cubes (n^3) | Fibonacci (sum of previous two) | Alternating",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ബാൽമർ ശ്രേണി. പ്രധാന ആശയം (സംഖ്യാ-അക്ഷര ശ്രേണികൾ, സാദൃശ്യം, ഒറ്റയാനെ കണ്ടെത്തൽ): പ്രധാന സംഖ്യാ ശ്രേണി രീതികൾ: അഭാജ്യ സംഖ്യകൾ | വർഗ്ഗങ്ങൾ | ഘനങ്ങൾ | ഫിബൊനാച്ചി | ഇടവിട്ടുള്ള ശ്രേണികൾ"
       },
       "parse_confidence": 0.8398,
       "review_status": "verified",
@@ -1367,7 +1391,17 @@
       },
       "parse_confidence": 0.8398,
       "review_status": "verified",
-      "canonical_group_id": "cg-9d718758a3"
+      "canonical_group_id": "cg-9d718758a3",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (003/2018, 2018): Answer to “ശരിരത്തിൽ ആവശ്യമായ ജലം നിലനിർത്തുന്നതിന സഹായിക്കുന്ന ധാതു ലവണം”",
+          "ml": "KPSC വസ്തുത (003/2018, 2018): “ശരിരത്തിൽ ആവശ്യമായ ജലം നിലനിർത്തുന്നതിന സഹായിക്കുന്ന ധാതു ലവണം” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "B": {
+          "en": "Verified PYQ fact (066/2026, 2026): Answer to “കലാമിൻ ഏതു ലോഹത്തിന്റെ അയിര്‌ ആണ്‌ ?”",
+          "ml": "KPSC വസ്തുത (066/2026, 2026): “കലാമിൻ ഏതു ലോഹത്തിന്റെ അയിര്‌ ആണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "plus-two-prelims-2022-stage3-m-q035",
@@ -1473,8 +1507,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — വൈഡ്‌ ഏരിയ നെറ്റ്‌വർക്ക്‌. Key Concept (Indian Agriculture, Minerals & Transport Network): India has three cropping seasons: Kharif (monsoon: rice, cotton, maize), Rabi (winter: wheat, mustard, gram), and Zaid (short summer: watermelon, cucumber).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — വൈഡ്‌ ഏരിയ നെറ്റ്‌വർക്ക്‌. പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ഇന്ത്യയിൽ മൂന്ന് കൃഷിക്കാലങ്ങളുണ്ട്: ഖാരിഫ് (മൺസൂൺ: നെല്ല്, പരുത്തി), റാബി (ശൈത്യകാലം: ഗോതമ്പ്, കടുക്), സൈദ് (വേനൽക്കാലം: തണ്ണിമത്തൻ, വെള്ളരി)."
+        "en": "Official Final Key: Option C — വൈഡ്‌ ഏരിയ നെറ്റ്‌വർക്ക്‌. Key Concept (Indian Agriculture, Minerals & Transport Network): Highways, Rail & Ports: NH-44 (Longest NH, Srinagar–Kanyakumari) | First Indian Train: Mumbai–Thane (16 April 1853, 34 km) | NW-1: Prayagraj–Haldia (Ganga)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — വൈഡ്‌ ഏരിയ നെറ്റ്‌വർക്ക്‌. പ്രധാന ആശയം (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): ദേശീയപാത, റെയിൽവേ, തുറമുഖങ്ങൾ: NH-44 (ഏറ്റവും നീളമുള്ള ദേശീയപാത) | ആദ്യ ട്രെയിൻ: മുംബൈ–താനെ (1853 ഏപ്രിൽ 16) | NW-1: പ്രയാഗ്‌രാജ്–ഹാൽദിയ (ഗംഗ)"
       },
       "parse_confidence": 0.8398,
       "review_status": "verified",
@@ -1697,8 +1731,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — 4. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): O. Chandu Menon's 'Indulekha' (1889) is regarded as the first major modern social novel in Malayalam, while C. V. Raman Pillai authored the historical trilogy (Marthandavarma, Dharmaraja, Ramaraja Bahadur).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 4. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): ഒ. ചന്തുമേനോന്റെ 'ഇന്ദുലേഖ' (1889) മലയാളത്തിലെ ആദ്യ ലക്ഷണമൊത്ത സാമൂഹിക നോവലായി കണക്കാക്കപ്പെടുന്നു; സി. വി. രാമൻപിള്ള മാർത്താണ്ഡവർമ്മ, ധർമ്മരാജ, രാമരാജബഹദൂർ എന്നീ ചരിത്രനോവലുകൾ രചിച്ചു."
+        "en": "Official Final Key: Option A — 4. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): Major Kerala Literary Honours: Ezhuthachan Puraskaram (1993 — first: Sooranad Kunjan Pillai) | Vayalar Award (1977 — first: Lalithambika Antharjanam for Agnisakshi) | First Kendra Sahitya Akademi Malayalam winner: R. Narayana Panicker (1955)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 4. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): പ്രധാന മലയാള സാഹിത്യ പുരസ്കാരങ്ങൾ: എഴുത്തച്ഛൻ പുരസ്കാരം (1993, ആദ്യം: ശൂരനാട് കുഞ്ഞൻപിള്ള) | വയലാർ അവാർഡ് (1977, ആദ്യം: ലളിതാംബിക അന്തർജ്ജനം — അഗ്നിസാക്ഷി) | ആദ്യ കേന്ദ്ര സാഹിത്യ അക്കാദമി: ആർ. നാരായണപ്പണിക്കർ (1955)"
       },
       "parse_confidence": 0.859,
       "review_status": "verified",
@@ -1771,8 +1805,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — warm. Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): One-word substitutes follow Greek/Latin roots: -phobia (fear), -phile (lover), -cide (killing), omni- (all), and poly- (many).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — warm. പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): ഒറ്റപ്പദങ്ങൾ പഠിക്കാൻ മൂലപദങ്ങൾ സഹായിക്കും: -phobia (ഭയം), -phile (സ്നേഹി), -cide (കൊല), omni- (എല്ലാം)."
+        "en": "Official Final Key: Option D — warm. Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): High-Yield One-Word Substitutes: Bibliophile (book lover) | Polyglot (knows many languages) | Ephemeral (short-lived) | Panacea (cure-all)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — warm. പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): പ്രധാന ഒറ്റപ്പദങ്ങൾ: Bibliophile (പുസ്തകപ്രേമി) | Polyglot (ബഹുഭാഷാ പണ്ഡിതൻ) | Ephemeral (ക്ഷണികം) | Panacea (സർവ്വരോഗസംഹാരി)"
       },
       "parse_confidence": 0.9336,
       "review_status": "verified",
@@ -1813,7 +1847,13 @@
       },
       "parse_confidence": 0.9336,
       "review_status": "verified",
-      "canonical_group_id": "cg-8c4d7ed12b"
+      "canonical_group_id": "cg-8c4d7ed12b",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (054-2026 M, 2026): Answer to “Fill up the blank with the correct phrasal verb. The meeting was _______ due to the Manager’s illness.”",
+          "ml": "KPSC വസ്തുത (054-2026 M, 2026): “Fill up the blank with the correct phrasal verb. The meeting was _______ due to the Manager’s illness.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "plus-two-prelims-2022-stage3-m-q047",
@@ -1933,7 +1973,13 @@
         }
       ],
       "textbook_match_excerpt": "List I List II A person who believes in equal rights and opportunities for women and men A. Communalist 2. A person who says that religion is the principal basis of community B. Feminist 3. ",
-      "canonical_group_id": "cg-2f5d1c3bc0"
+      "canonical_group_id": "cg-2f5d1c3bc0",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (122/2025 M, 2025): Answer to ““Shut the door!” (What is the passive voice of this sentence?) (A) Let the door be shut (B) Someone has to shut the door (C) ”",
+          "ml": "KPSC വസ്തുത (122/2025 M, 2025): ““Shut the door!” (What is the passive voice of this sentence?) (A) Let the door be shut (B) Someone has to shut the door (C) ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "plus-two-prelims-2022-stage3-m-q050",
@@ -2076,8 +2122,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — 8. SCERT Reference: SCERT Std 9 Social Science II Pt.2 — Price and Market (p.43) — “വിലയും വിപണിയും | വിപണിയിൽ ചോദനവും പ്രദാനവും തുല്യമല്ലാത്ത അവസ്ഥയെ അസന്തുലിതാവസ്ഥ | (Disequilibrium) എന്നുപറയുന്നു. ഇത്തരത്തിലുള്ള അസന്തുലിതാവസ്ഥ വിപണിയിൽ …” Key Concept (Percentage, Profit & Loss, Simple and Compound Interest): Profit or Loss percentage is always computed on Cost Price (CP), while Discount percentage is computed on Marked Price (MP).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 8. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — വിലയും വിപണിയും (പേജ് 43) — “വിലയും വിപണിയും | വിപണിയിൽ ചോദനവും പ്രദാനവും തുല്യമല്ലാത്ത അവസ്ഥയെ അസന്തുലിതാവസ്ഥ | (Disequilibrium) എന്നുപറയുന്നു. ഇത്തരത്തിലുള്ള അസന്തുലിതാവസ്ഥ വിപണിയിൽ …” പ്രധാന ആശയം (ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും): ലാഭശതമാനവും നഷ്ടശതമാനവും എപ്പോഴും വാങ്ങിയ വിലയെ (CP) അടിസ്ഥാനമാക്കിയും ഡിസ്കൗണ്ട് പരസ്യവിലയെ (MP) അടിസ്ഥാനമാക്കിയും കണക്കാക്കുന്നു."
+        "en": "Official Final Key: Option A — 8. SCERT Reference: SCERT Std 9 Social Science II Pt.2 — Price and Market (p.43) — “വിലയും വിപണിയും | വിപണിയിൽ ചോദനവും പ്രദാനവും തുല്യമല്ലാത്ത അവസ്ഥയെ അസന്തുലിതാവസ്ഥ | (Disequilibrium) എന്നുപറയുന്നു. ഇത്തരത്തിലുള്ള അസന്തുലിതാവസ്ഥ വിപണിയിൽ …” Key Concept (Percentage, Profit & Loss, Simple and Compound Interest): Selling Price Formula: SP = CP x (100 + Gain%) / 100",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 8. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — വിലയും വിപണിയും (പേജ് 43) — “വിലയും വിപണിയും | വിപണിയിൽ ചോദനവും പ്രദാനവും തുല്യമല്ലാത്ത അവസ്ഥയെ അസന്തുലിതാവസ്ഥ | (Disequilibrium) എന്നുപറയുന്നു. ഇത്തരത്തിലുള്ള അസന്തുലിതാവസ്ഥ വിപണിയിൽ …” പ്രധാന ആശയം (ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും): വിറ്റവില സൂത്രവാക്യം: വിറ്റവില = CP x (100 + ലാഭം%) / 100"
       },
       "parse_confidence": 0.8806,
       "review_status": "verified",
@@ -2206,8 +2252,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Cancelled in final KPSC key. Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Average speed over equal distances at speeds u and v is the harmonic mean: 2uv / (u + v).",
-        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: N/A); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): തുല്യ ദൂരങ്ങൾ u, v വേഗതയിൽ സഞ്ചരിച്ചാൽ ശരാശരി വേഗത = 2uv / (u + v)."
+        "en": "Cancelled in final KPSC key. Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Average Speed (Equal Distance): 2uv / (u + v) (NOT (u+v)/2)",
+        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: N/A); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): തുല്യദൂര ശരാശരി വേഗത: 2uv / (u + v)"
       },
       "parse_confidence": 0.8806,
       "review_status": "verified",
@@ -2320,8 +2366,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — 80. SCERT Reference: SCERT Std 10 Mathematics Pt.1 — Arithmetic Sequences (p.14) — “സ്ഥാനവും പദവും 1, 11 എന്നീ സംഖ്യകൾ ആദ്യത്തെയും രണ്ടാമത്തെയും പദങ്ങളായി ഒരു സമാന്തരശ്രേണി ഉണ്ടാക്കാമോ ? എളുപ്പമല്ലേ? 1ൽ നിന്ന്‌ 11 ൽ എത്താൻ 10 കൂട്ടണം. തുടർ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Malayalam idioms (ശൈലികൾ) carry figurative meanings tested in LDC/University Assistant exams: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), കല്ലുകടി (അപസ്വരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ നശിപ്പിക്കുക), അജഗജാന്തരം (വലിയ വ്യത്യാസം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 80. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഗണിതം ഭാഗം 1 — സമാന്തരശ്രേണികൾ (പേജ് 14) — “സ്ഥാനവും പദവും 1, 11 എന്നീ സംഖ്യകൾ ആദ്യത്തെയും രണ്ടാമത്തെയും പദങ്ങളായി ഒരു സമാന്തരശ്രേണി ഉണ്ടാക്കാമോ ? എളുപ്പമല്ലേ? 1ൽ നിന്ന്‌ 11 ൽ എത്താൻ 10 കൂട്ടണം. തുടർ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ശൈലികൾ: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), അജഗജാന്തരം (വലിയ വ്യത്യാസം), കല്ലുകടി (അലോസരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ ഇല്ലാതാക്കുക)."
+        "en": "Official Final Key: Option B — 80. SCERT Reference: SCERT Std 10 Mathematics Pt.1 — Arithmetic Sequences (p.14) — “സ്ഥാനവും പദവും 1, 11 എന്നീ സംഖ്യകൾ ആദ്യത്തെയും രണ്ടാമത്തെയും പദങ്ങളായി ഒരു സമാന്തരശ്രേണി ഉണ്ടാക്കാമോ ? എളുപ്പമല്ലേ? 1ൽ നിന്ന്‌ 11 ൽ എത്താൻ 10 കൂട്ടണം. തുടർ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Key Idioms (ശൈലികൾ): അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 80. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഗണിതം ഭാഗം 1 — സമാന്തരശ്രേണികൾ (പേജ് 14) — “സ്ഥാനവും പദവും 1, 11 എന്നീ സംഖ്യകൾ ആദ്യത്തെയും രണ്ടാമത്തെയും പദങ്ങളായി ഒരു സമാന്തരശ്രേണി ഉണ്ടാക്കാമോ ? എളുപ്പമല്ലേ? 1ൽ നിന്ന്‌ 11 ൽ എത്താൻ 10 കൂട്ടണം. തുടർ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ശൈലികൾ: അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ"
       },
       "parse_confidence": 0.8806,
       "review_status": "verified",
@@ -2589,8 +2635,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — 10. Key Concept (Mental Ability: Coding-Decoding, Blood Relations & Direction Sense): Right turn = +90 degrees clockwise; Left turn = -90 degrees anticlockwise (cancel equal L+R pairs before solving).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 10. പ്രധാന ആശയം (മാനസിക ശേഷി: കോഡിംഗ്-ഡീകോഡിംഗ്, രക്തബന്ധങ്ങൾ, ദിശാനിർണ്ണയം): വലത്തോട്ട് തിരിയുന്നത് 90° ഘടികാരദിശയിലും ഇടത്തോട്ട് തിരിയുന്നത് എതിർദിശയിലുമാണ്; തുല്യമായ ഇടത്-വലത് തിരിവുകൾ വെട്ടിക്കളയാം."
+        "en": "Official Final Key: Option A — 10. Key Concept (Mental Ability: Coding-Decoding, Blood Relations & Direction Sense): Two Consecutive Turns: Two Rights (or two Lefts) reverse direction (180 degrees)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 10. പ്രധാന ആശയം (മാനസിക ശേഷി: കോഡിംഗ്-ഡീകോഡിംഗ്, രക്തബന്ധങ്ങൾ, ദിശാനിർണ്ണയം): തുടർച്ചയായ 2 വലത്/ഇടത്: തുടർച്ചയായി രണ്ട് വലത്തോട്ട് തിരിഞ്ഞാൽ എതിർദിശയിലാകും (180°)"
       },
       "parse_confidence": 0.8888,
       "review_status": "verified",
@@ -2663,8 +2709,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — പടക്കു കിഴക്ക്‌. Key Concept (Mental Ability: Coding-Decoding, Blood Relations & Direction Sense): Opposite letter pairs always sum to 27 (A=1 & Z=26 -> 27; B=2 & Y=25 -> 27).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — പടക്കു കിഴക്ക്‌. പ്രധാന ആശയം (മാനസിക ശേഷി: കോഡിംഗ്-ഡീകോഡിംഗ്, രക്തബന്ധങ്ങൾ, ദിശാനിർണ്ണയം): വിപരീത അക്ഷരജോഡികളുടെ (ഉദാ: A-Z, B-Y) സ്ഥാനസംഖ്യകളുടെ തുക എപ്പോഴും 27 ആയിരിക്കും."
+        "en": "Official Final Key: Option C — പടക്കു കിഴക്ക്‌. Key Concept (Mental Ability: Coding-Decoding, Blood Relations & Direction Sense): Shadow Direction Rule: Sunrise: shadow falls West | Sunset: shadow falls East",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — പടക്കു കിഴക്ക്‌. പ്രധാന ആശയം (മാനസിക ശേഷി: കോഡിംഗ്-ഡീകോഡിംഗ്, രക്തബന്ധങ്ങൾ, ദിശാനിർണ്ണയം): നിഴൽ നിയമം: സൂര്യോദയം: നിഴൽ പടിഞ്ഞാറ് | സൂര്യാസ്തമയം: നിഴൽ കിഴക്ക്"
       },
       "parse_confidence": 0.8888,
       "review_status": "verified",
@@ -2835,7 +2881,13 @@
       },
       "parse_confidence": 0.9083,
       "review_status": "verified",
-      "canonical_group_id": "cg-26ee602c5a"
+      "canonical_group_id": "cg-26ee602c5a",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (PYQ-2016 (12+ KPSC Papers), 2016): Answer to “[037/2016 · Store Issuer Gr II - Nca - Ksrtc/Store Keeper - …] Add proper question tag : Hema : ‘Close the door, ______?””",
+          "ml": "KPSC വസ്തുത (PYQ-2016 (12+ KPSC Papers), 2016): “[037/2016 · Store Issuer Gr II - Nca - Ksrtc/Store Keeper - …] Add proper question tag : Hema : ‘Close the door, ______?”” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "plus-two-prelims-2022-stage3-m-q075",
@@ -3010,7 +3062,13 @@
           "page_to": 24
         }
       ],
-      "textbook_match_excerpt": "The Story of Shravana When King Dashrath ruled Ayodhya, a boy named Shravan Kumar lived there. His parents were old and blind. He had to do all the work for them. Shravan Kumar did everythin"
+      "textbook_match_excerpt": "The Story of Shravana When King Dashrath ruled Ayodhya, a boy named Shravan Kumar lived there. His parents were old and blind. He had to do all the work for them. Shravan Kumar did everythin",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (32/2025/M, 2025): Answer to “Do you remember the passenger ________ travelled yesterday without a ticket. Choose the suitable relative pronoun from the op”",
+          "ml": "KPSC വസ്തുത (32/2025/M, 2025): “Do you remember the passenger ________ travelled yesterday without a ticket. Choose the suitable relative pronoun from the op” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "plus-two-prelims-2022-stage3-m-q080",
@@ -3116,8 +3174,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — tremble. Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): One-word substitutes follow Greek/Latin roots: -phobia (fear), -phile (lover), -cide (killing), omni- (all), and poly- (many).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — tremble. പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): ഒറ്റപ്പദങ്ങൾ പഠിക്കാൻ മൂലപദങ്ങൾ സഹായിക്കും: -phobia (ഭയം), -phile (സ്നേഹി), -cide (കൊല), omni- (എല്ലാം)."
+        "en": "Official Final Key: Option C — tremble. Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): High-Yield One-Word Substitutes: Bibliophile (book lover) | Polyglot (knows many languages) | Ephemeral (short-lived) | Panacea (cure-all)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — tremble. പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): പ്രധാന ഒറ്റപ്പദങ്ങൾ: Bibliophile (പുസ്തകപ്രേമി) | Polyglot (ബഹുഭാഷാ പണ്ഡിതൻ) | Ephemeral (ക്ഷണികം) | Panacea (സർവ്വരോഗസംഹാരി)"
       },
       "parse_confidence": 0.9093,
       "review_status": "verified",
@@ -3190,12 +3248,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — put off. Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): One-word substitutes follow Greek/Latin roots: -phobia (fear), -phile (lover), -cide (killing), omni- (all), and poly- (many).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — put off. പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): ഒറ്റപ്പദങ്ങൾ പഠിക്കാൻ മൂലപദങ്ങൾ സഹായിക്കും: -phobia (ഭയം), -phile (സ്നേഹി), -cide (കൊല), omni- (എല്ലാം)."
+        "en": "Official Final Key: Option A — put off. Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): High-Yield One-Word Substitutes: Bibliophile (book lover) | Polyglot (knows many languages) | Ephemeral (short-lived) | Panacea (cure-all)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — put off. പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): പ്രധാന ഒറ്റപ്പദങ്ങൾ: Bibliophile (പുസ്തകപ്രേമി) | Polyglot (ബഹുഭാഷാ പണ്ഡിതൻ) | Ephemeral (ക്ഷണികം) | Panacea (സർവ്വരോഗസംഹാരി)"
       },
       "parse_confidence": 0.9093,
       "review_status": "verified",
-      "canonical_group_id": "cg-43aa1ee42f"
+      "canonical_group_id": "cg-43aa1ee42f",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (088/2022, 2022): Answer to “Leena new ideas about new year celebration.”",
+          "ml": "KPSC വസ്തുത (088/2022, 2022): “Leena new ideas about new year celebration.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "plus-two-prelims-2022-stage3-m-q087",
@@ -3315,7 +3379,13 @@
         }
       ],
       "textbook_match_excerpt": "List I List II A person who believes in equal rights and opportunities for women and men A. Communalist 2. A person who says that religion is the principal basis of community B. Feminist 3. ",
-      "canonical_group_id": "cg-2f5d1c3bc0"
+      "canonical_group_id": "cg-2f5d1c3bc0",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (122/2025 M, 2025): Answer to ““Shut the door!” (What is the passive voice of this sentence?) (A) Let the door be shut (B) Someone has to shut the door (C) ”",
+          "ml": "KPSC വസ്തുത (122/2025 M, 2025): ““Shut the door!” (What is the passive voice of this sentence?) (A) Let the door be shut (B) Someone has to shut the door (C) ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "plus-two-prelims-2022-stage3-m-q090",

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import LessonPracticeIsland from "../../components/LessonPracticeIsland.tsx";
+import LessonStudyToolbarIsland from "../../components/LessonStudyToolbarIsland.tsx";
 import catalog from "../../generated/catalog.json";
 import {
   SITE_BASE_URL,
@@ -20,6 +21,32 @@ const { lesson } = Astro.props;
 const labels = catalog.i18n.en.lesson;
 const labelsMl = catalog.i18n.ml.lesson;
 const isVerified = Boolean(lesson.verified_by && lesson.verified_at);
+
+const seenQids = new Set(lesson.asked_before_refs.map((r) => r.question_id));
+const dynamicAskedPyqs: Array<{
+  paper_id: string;
+  code: string;
+  year: number;
+  qno: number;
+  stem: string;
+  final_answer: string;
+}> = [];
+for (const p of catalog.papers) {
+  for (const [idx, q] of p.questions.entries()) {
+    if (!q.topic_ids?.includes(lesson.topic_id)) continue;
+    if (seenQids.has(q.question_id)) continue;
+    dynamicAskedPyqs.push({
+      paper_id: p.paper_id,
+      code: p.question_paper_code,
+      year: p.year,
+      qno: q.number_by_series?.A ?? idx + 1,
+      stem: (q.stem.en ?? q.stem.ml ?? "").slice(0, 110),
+      final_answer: q.final_answer,
+    });
+    if (dynamicAskedPyqs.length >= 5) break;
+  }
+  if (dynamicAskedPyqs.length >= 5) break;
+}
 
 const lessonPath = `/lessons/${lesson.lesson_id}/`;
 const lessonUrl = `${SITE_BASE_URL}${lessonPath}`;
@@ -117,6 +144,9 @@ const lessonFaqJsonLd = buildFaqJsonLd([
     </div>
   </section>
 
+  <div id="lesson-study-root" data-study-mode="deep">
+  <LessonStudyToolbarIsland client:load lessonTitleEn={lesson.title.en} />
+
   <!-- Prominent Top Citation Highlight Bar -->
   <section class="citation-bar" aria-label="Primary verified sources">
     <div class="citation-bar-title">
@@ -125,7 +155,7 @@ const lessonFaqJsonLd = buildFaqJsonLd([
     </div>
     <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
       {lesson.citations.map((cit) => {
-        const hasLocalBook = Boolean(cit.location.textbook_id && cit.location.textbook_id !== "ncert-official-textbooks");
+        const hasLocalBook = Boolean(cit.location.textbook_id);
         const href = hasLocalBook
           ? `/library/?book=${encodeURIComponent(cit.location.textbook_id!)}&page=${cit.location.page_from ?? 1}&q=${encodeURIComponent(lesson.title.en)}&from=${encodeURIComponent(lesson.title.en)}`
           : cit.url;
@@ -149,7 +179,7 @@ const lessonFaqJsonLd = buildFaqJsonLd([
   </section>
 
   <!-- Section 1: Consolidated 5-Line Must Know -->
-  <section class="card">
+  <section id="lesson-must-know" class="card">
     <span class="badge badge-accent" style="margin-bottom:0.35rem;">Step 1 · Consolidated Overview</span>
     <h2 style="margin-top: 0;">1. {labels.must_know} <span lang="ml">({labelsMl.must_know})</span></h2>
     <ul>
@@ -163,7 +193,7 @@ const lessonFaqJsonLd = buildFaqJsonLd([
   </section>
 
   <!-- Section 2: Expanded PSC Specifics Table -->
-  <section class="card">
+  <section id="lesson-key-facts" class="card">
     <span class="badge badge-gold" style="margin-bottom:0.35rem;">Step 2 · Expanded PSC Specifics</span>
     <h2 style="margin-top: 0;">2. {labels.key_facts} <span lang="ml">({labelsMl.key_facts})</span></h2>
     <div class="table-scroll">
@@ -215,10 +245,21 @@ const lessonFaqJsonLd = buildFaqJsonLd([
     </div>
   </section>
 
+  <!-- Deep Study Mode Navigation -->
+  <section class="card deep-only" style="border-left:4px solid var(--accent); padding:0.85rem 1rem;">
+    <span class="badge badge-accent" style="margin-bottom:0.3rem;">Deep Study Mode · Extended Practice</span>
+    <p style="margin:0; font-size:0.92rem; color:var(--muted);">
+      Exploring full fact table &amp; historical KPSC links. Switch to <strong>⚡ 5-Min Cram Mode</strong> anytime for last-week speed revision, or dive into{" "}
+      <a href={`/topics/${lesson.topic_id}/`} style="font-weight:700;">Topic PYQ Hub</a> ·{" "}
+      <a href="/drills/" style="font-weight:700;">Statement Traps</a> ·{" "}
+      <a href="/mains/" style="font-weight:700;">Mains Studio</a>.
+    </p>
+  </section>
+
   <!-- Section 4: Asked Before in KPSC -->
-  <section class="card">
+  <section class="card deep-only">
     <h2 style="margin-top: 0;">4. {labels.asked_before} <span lang="ml">({labelsMl.asked_before})</span></h2>
-    {lesson.asked_before_refs.length === 0 ? (
+    {lesson.asked_before_refs.length === 0 && dynamicAskedPyqs.length === 0 ? (
       <p style="margin: 0; color: var(--muted);">No direct topic matches logged yet in current ingested papers; practice MCQs below follow KPSC pattern.</p>
     ) : (
       <ul>
@@ -226,6 +267,13 @@ const lessonFaqJsonLd = buildFaqJsonLd([
           <li>
             <code>{ref.question_id}</code> ({ref.exam_id}, {ref.year}) — Final Key: <strong>{ref.final_answer}</strong>
             {ref.key_status !== "unchanged" && <span class="badge badge-pending" style="margin-left: 0.4rem;">{ref.key_status}</span>}
+          </li>
+        ))}
+        {dynamicAskedPyqs.map((pyq) => (
+          <li>
+            <a href={`/papers/${pyq.paper_id}/`} style="font-weight:700;">{pyq.code} ({pyq.year}) Q.{pyq.qno}</a>
+            {" — "}{pyq.stem}{pyq.stem.length >= 110 ? "…" : ""}{" "}
+            <span class="badge badge-ok">Key: {pyq.final_answer}</span>
           </li>
         ))}
       </ul>
@@ -244,7 +292,7 @@ const lessonFaqJsonLd = buildFaqJsonLd([
   />
 
   <!-- Section 6: Verified Sources & Citations Registry -->
-  <section id="citations" class="citation-bar">
+  <section id="citations" class="citation-bar deep-only">
     <div class="citation-bar-title">
       <h2 style="margin: 0; font-size: 1.15rem; color: var(--cite-text);">6. {labels.sources} <span lang="ml">({labelsMl.sources})</span></h2>
     </div>
@@ -262,17 +310,15 @@ const lessonFaqJsonLd = buildFaqJsonLd([
             {cit.location.textbook_id && (
               <span>
                 {" · "}<code>{cit.location.textbook_id}</code> Ch.{cit.location.chapter_no} (p.{cit.location.page_from}–{cit.location.page_to})
-                {cit.location.textbook_id !== "ncert-official-textbooks" && (
-                  <>
-                    {" · "}
-                    <a
-                      href={`/library/?book=${encodeURIComponent(cit.location.textbook_id)}&page=${cit.location.page_from ?? 1}&q=${encodeURIComponent(lesson.title.en)}&from=${encodeURIComponent(lesson.title.en)}`}
-                      style="font-weight:700;"
-                    >
-                      📖 Open Exact Page (Highlighted) →
-                    </a>
-                  </>
-                )}
+                <>
+                  {" · "}
+                  <a
+                    href={`/library/?book=${encodeURIComponent(cit.location.textbook_id)}&page=${cit.location.page_from ?? 1}&q=${encodeURIComponent(lesson.title.en)}&from=${encodeURIComponent(lesson.title.en)}`}
+                    style="font-weight:700;"
+                  >
+                    📖 Open Exact Page (Highlighted) →
+                  </a>
+                </>
               </span>
             )}
             {cit.location.article_or_clause && <span> · {cit.location.article_or_clause}</span>}
@@ -284,4 +330,5 @@ const lessonFaqJsonLd = buildFaqJsonLd([
       ))}
     </ul>
   </section>
+  </div>
 </BaseLayout>

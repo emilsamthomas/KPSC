@@ -1,0 +1,179 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import catalog from "../../generated/catalog.json";
+import { SITE_BASE_URL, PROGRAMMATIC_EXAMS, buildFaqJsonLd, formatTextbookLabel } from "../../lib/seo";
+
+export function getStaticPaths() {
+  return catalog.lessons.map((lesson) => ({
+    params: { slug: lesson.topic_id },
+    props: { lesson },
+  }));
+}
+
+const { lesson } = Astro.props;
+const topicPath = `/topics/${lesson.topic_id}/`;
+const topicUrl = `${SITE_BASE_URL}${topicPath}`;
+
+const weightRow = catalog.paper_analytics.topic_weightage.find((w) => w.topic_id === lesson.topic_id);
+const matchingPyqs: Array<{
+  paper_id: string;
+  code: string;
+  year: number;
+  qno: number;
+  stem_en: string;
+  stem_ml: string;
+  final_answer: string;
+  ans_text: string;
+  repeat_count: number;
+  tb_ref?: { textbook_id: string; chapter_no: number; page_from: number };
+}> = [];
+
+for (const paper of catalog.papers) {
+  for (const [idx, q] of paper.questions.entries()) {
+    if (!q.topic_ids?.includes(lesson.topic_id)) continue;
+    const ans = q.final_answer;
+    const ansObj = ans === "A" || ans === "B" || ans === "C" || ans === "D" ? q.options[ans] : null;
+    matchingPyqs.push({
+      paper_id: paper.paper_id,
+      code: paper.question_paper_code,
+      year: paper.year,
+      qno: q.number_by_series?.A ?? idx + 1,
+      stem_en: q.stem.en ?? q.stem.ml ?? "",
+      stem_ml: q.stem.ml ?? "",
+      final_answer: ans,
+      ans_text: ansObj ? (ansObj.ml ?? ansObj.en ?? ans) : ans,
+      repeat_count: q.repeat_count ?? 1,
+      tb_ref: q.textbook_refs?.[0],
+    });
+  }
+}
+
+matchingPyqs.sort((a, b) => b.repeat_count - a.repeat_count || b.year - a.year);
+const samplePyqs = matchingPyqs.slice(0, 10);
+
+const desc = `${lesson.title.en} (${lesson.title.ml}) Kerala PSC Topic Guide: ${matchingPyqs.length} past paper questions, SCERT/NCERT page proofs, verified notes, and practice MCQs.`;
+const faqJsonLd = buildFaqJsonLd([
+  {
+    question: `How important is ${lesson.title.en} in Kerala PSC exams?`,
+    answer: `Across our 54 analysed KPSC question papers (5,171 questions), ${matchingPyqs.length} questions map directly to ${lesson.title.en}${weightRow ? ` (${weightRow.share_percent}% weightage)` : ""}.`,
+  },
+  {
+    question: `Which official textbooks verify ${lesson.title.en}?`,
+    answer: lesson.citations
+      .slice(0, 4)
+      .map((c) => `${c.source_title_en}${c.location?.page_from ? ` (p.${c.location.page_from})` : ""}`)
+      .join("; "),
+  },
+]);
+---
+<BaseLayout
+  title={`${lesson.title.en} — Kerala PSC Notes & ${matchingPyqs.length} Past Questions`}
+  description={desc}
+  canonicalPath={topicPath}
+  jsonLd={faqJsonLd}
+>
+  <section class="card card-hero">
+    <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.55rem;">
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        Topic Hub · {lesson.module_id}
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        {matchingPyqs.length} PYQs Tagged{weightRow ? ` · ${weightRow.share_percent}% Weightage` : ""}
+      </span>
+    </div>
+    <h1 style="margin:0 0 0.3rem;">{lesson.title.en}</h1>
+    <p lang="ml" class="hero-sub" style="margin:0 0 0.75rem; font-size:1rem;">{lesson.title.ml}</p>
+    <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+      <a class="btn" href={`/lessons/${lesson.lesson_id}/`} style="background:#ffffff; color:#0f766e; border-color:#ffffff;">
+        📘 Open Full Study Lesson ({lesson.practice_mcqs.length} MCQs) →
+      </a>
+      {PROGRAMMATIC_EXAMS.map((ex) => (
+        <a
+          class="btn"
+          href={`/practice/${ex.slug}/${lesson.topic_id}/`}
+          style="background:rgba(255,255,255,0.15); color:#ffffff; border-color:rgba(255,255,255,0.4);"
+        >
+          {ex.short_en} 20-MCQ Practice
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0;">High-Yield Must-Know Summary</h2>
+    <ul>
+      {lesson.must_know_summary.en.map((line, i) => (
+        <li style="margin-bottom:0.45rem;">
+          <div>{line}</div>
+          <div lang="ml" style="color:var(--muted); font-size:0.93rem;">{lesson.must_know_summary.ml[i]}</div>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0;">Official Textbook &amp; Source Proofs ({lesson.citations.length})</h2>
+    <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
+      {lesson.citations.map((cit) => {
+        const tbId = cit.location?.textbook_id;
+        const href = tbId
+          ? `/library/?book=${encodeURIComponent(tbId)}&page=${cit.location.page_from ?? 1}&q=${encodeURIComponent(lesson.title.en)}`
+          : cit.url;
+        return (
+          <a
+            href={href}
+            target={tbId ? undefined : "_blank"}
+            rel={tbId ? undefined : "noopener noreferrer"}
+            class="btn"
+            style="font-size:0.85rem;"
+          >
+            {tbId ? `📖 ${formatTextbookLabel(tbId)} p.${cit.location.page_from ?? 1}` : `🔗 ${cit.source_title_en}`} ↗
+          </a>
+        );
+      })}
+    </div>
+  </section>
+
+  <section class="card">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.45rem; margin-bottom:0.65rem;">
+      <h2 style="margin:0;">Repeated &amp; Past KPSC Questions on This Topic ({matchingPyqs.length})</h2>
+      <a class="btn btn-primary" href="/drills/" style="font-size:0.84rem; padding:0.32rem 0.7rem;">
+        🎯 Practice Statement Traps →
+      </a>
+    </div>
+    {samplePyqs.length === 0 ? (
+      <p style="margin:0; color:var(--muted);">Attempt the 10 verified topic MCQs inside the full lesson above.</p>
+    ) : (
+      <div style="display:grid; gap:0.65rem;">
+        {samplePyqs.map((pq) => (
+          <article class="subtopic-card" style="margin-bottom:0;">
+            <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.25rem;">
+              <span class="badge badge-cite">{pq.code} ({pq.year}) Q.{pq.qno}</span>
+              {pq.repeat_count >= 2 && <span class="badge badge-gold">🔥 Repeated {pq.repeat_count}x</span>}
+              <span class="badge badge-ok">Key: {pq.final_answer}</span>
+            </div>
+            <div style="font-weight:600; font-size:0.95rem;">{pq.stem_en}</div>
+            {pq.stem_ml && pq.stem_ml !== pq.stem_en && (
+              <div lang="ml" style="font-size:0.9rem; color:var(--muted); margin-top:0.2rem;">{pq.stem_ml}</div>
+            )}
+            <div style="font-size:0.86rem; color:var(--ok-text); margin-top:0.35rem;">
+              <strong>Answer ({pq.final_answer}):</strong> {pq.ans_text}
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-top:0.4rem; font-size:0.82rem;">
+              <a href={`/papers/${pq.paper_id}/`} class="badge" style="text-decoration:none;">Open Full Paper →</a>
+              {pq.tb_ref && (
+                <a
+                  href={`/library/?book=${encodeURIComponent(pq.tb_ref.textbook_id)}&page=${pq.tb_ref.page_from}&q=${encodeURIComponent(pq.stem_en.slice(0, 90))}`}
+                  class="badge badge-cite"
+                  style="text-decoration:none;"
+                >
+                  📖 Verify p.{pq.tb_ref.page_from} in {formatTextbookLabel(pq.tb_ref.textbook_id)} →
+                </a>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
+    )}
+  </section>
+</BaseLayout>

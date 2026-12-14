@@ -116,6 +116,16 @@
           "direct_from_textbook": { "type": "boolean" },
           "textbook_match_excerpt": { "type": "string" },
           "explanation": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/OptionalBilingualText" },
+          "distractor_notes": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "A": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/OptionalBilingualText" },
+              "B": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/OptionalBilingualText" },
+              "C": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/OptionalBilingualText" },
+              "D": { "$ref": "https://kpsc-self-study.local/schemas/common.schema.json#/$defs/OptionalBilingualText" }
+            }
+          },
           "repeat_count": { "type": "integer", "minimum": 1 },
           "repeated_in": {
             "type": "array",

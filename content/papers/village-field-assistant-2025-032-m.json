@@ -60,7 +60,13 @@
       },
       "parse_confidence": 0.8429,
       "review_status": "verified",
-      "canonical_group_id": "cg-7c763e533a"
+      "canonical_group_id": "cg-7c763e533a",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (044/2020, 2020): Answer to “പഴശ്ശിരാജയെ കേരളസിംഹം എന്നു വിശേഷിപ്പിച്ചതാര്‌ ?”",
+          "ml": "KPSC വസ്തുത (044/2020, 2020): “പഴശ്ശിരാജയെ കേരളസിംഹം എന്നു വിശേഷിപ്പിച്ചതാര്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q003",
@@ -175,8 +181,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — alain. SCERT Reference: SCERT Std 8 Social Science Pt.1 — Towards the Emergence of the National Movement (p.25) — “ബ്രിട്ടീഷ്‌ സൈനികനെ ആക്രമിച്ചതിന്‌ മംഗൽ പാണ്ഡെയെ 1857 ഏപ്രിൽ 8-ന്‌ ബ്രിട്ടീഷുകാർ തൂക്കിലേറ്റി. 1857-ലെ കലാപം ആരംഭിച്ചത്‌ ഉത്തർപ്രദേശിലെ മീററ്റിലായിരുന്നു. …” Key Concept (British Expansion, Land Revenue Systems & the Revolt of 1857): The Revolt of 1857 erupted at Meerut on 10 May 1857 (after Mangal Pandey's defiance at Barrackpore on 29 March 1857) over greased Enfield rifle cartridges, proclaiming Bahadur Shah II as Emperor.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — alain. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — ദേശീയ പ്രസ്ഥാനത്തിന്റെ ആവിർഭാവത്തിലേക്ക് (പേജ് 25) — “ബ്രിട്ടീഷ്‌ സൈനികനെ ആക്രമിച്ചതിന്‌ മംഗൽ പാണ്ഡെയെ 1857 ഏപ്രിൽ 8-ന്‌ ബ്രിട്ടീഷുകാർ തൂക്കിലേറ്റി. 1857-ലെ കലാപം ആരംഭിച്ചത്‌ ഉത്തർപ്രദേശിലെ മീററ്റിലായിരുന്നു. …” പ്രധാന ആശയം (ബ്രിട്ടീഷ് ആധിപത്യം, ഭൂനികുതി സമ്പ്രദായങ്ങൾ, 1857 വിപ്ലവം): ബാരക്ക്പൂരിൽ മംഗൾ പാണ്ഡെയുടെ ചെറുത്തുനിൽപ്പിനു ശേഷം 1857 മേയ് 10-ന് മീററ്റിൽ ഒന്നാം സ്വാതന്ത്ര്യ സമരം പൊട്ടിപ്പുറപ്പെട്ടു; ബഹദൂർ ഷാ രണ്ടാമനെ ചക്രവർത്തിയായി പ്രഖ്യാപിച്ചു."
+        "en": "Official Final Key: Option B — alain. SCERT Reference: SCERT Std 8 Social Science Pt.1 — Towards the Emergence of the National Movement (p.25) — “ബ്രിട്ടീഷ്‌ സൈനികനെ ആക്രമിച്ചതിന്‌ മംഗൽ പാണ്ഡെയെ 1857 ഏപ്രിൽ 8-ന്‌ ബ്രിട്ടീഷുകാർ തൂക്കിലേറ്റി. 1857-ലെ കലാപം ആരംഭിച്ചത്‌ ഉത്തർപ്രദേശിലെ മീററ്റിലായിരുന്നു. …” Key Concept (British Expansion, Land Revenue Systems & the Revolt of 1857): 1857 Revolt Centres & Leaders: Delhi: Bahadur Shah II & Bakht Khan | Kanpur: Nana Saheb & Tantia Tope | Lucknow: Begum Hazrat Mahal | Jhansi: Rani Lakshmibai | Bihar (Arrah): Kunwar Singh",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — alain. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — ദേശീയ പ്രസ്ഥാനത്തിന്റെ ആവിർഭാവത്തിലേക്ക് (പേജ് 25) — “ബ്രിട്ടീഷ്‌ സൈനികനെ ആക്രമിച്ചതിന്‌ മംഗൽ പാണ്ഡെയെ 1857 ഏപ്രിൽ 8-ന്‌ ബ്രിട്ടീഷുകാർ തൂക്കിലേറ്റി. 1857-ലെ കലാപം ആരംഭിച്ചത്‌ ഉത്തർപ്രദേശിലെ മീററ്റിലായിരുന്നു. …” പ്രധാന ആശയം (ബ്രിട്ടീഷ് ആധിപത്യം, ഭൂനികുതി സമ്പ്രദായങ്ങൾ, 1857 വിപ്ലവം): 1857 വിപ്ലവ കേന്ദ്രങ്ങളും നേതാക്കളും: ഡൽഹി: ബഹദൂർ ഷാ II | കാൺപൂർ: നാനാ സാഹിബ്, താന്തിയാ തോപ്പി | ലക്നൗ: ബീഗം ഹസ്രത്ത് മഹൽ | ഝാൻസി: റാണി ലക്ഷ്മിഭായ് | ബിഹാർ: കൻവർ സിംഗ്"
       },
       "parse_confidence": 0.8426,
       "review_status": "verified",
@@ -300,7 +306,13 @@
       },
       "parse_confidence": 0.8426,
       "review_status": "verified",
-      "canonical_group_id": "cg-333570c339"
+      "canonical_group_id": "cg-333570c339",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (030/2021, 2021): Answer to “ഉത്തരേന്ത്യൻ സമതലത്തിൽ മേയ്‌ ജൂൺ മാസങ്ങളിൽ വീശുന്ന വരണ്ട ഉഷ്ണകാറ്റ്‌,”",
+          "ml": "KPSC വസ്തുത (030/2021, 2021): “ഉത്തരേന്ത്യൻ സമതലത്തിൽ മേയ്‌ ജൂൺ മാസങ്ങളിൽ വീശുന്ന വരണ്ട ഉഷ്ണകാറ്റ്‌,” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q009",
@@ -487,7 +499,17 @@
       },
       "parse_confidence": 0.8425,
       "review_status": "verified",
-      "canonical_group_id": "cg-9dba1dd2cf"
+      "canonical_group_id": "cg-9dba1dd2cf",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (003/2018, 2018): Answer to “അഖിലേന്ത്യാ മുസ്ലിം ലിഗ രൂപികരിച്ചത എവിടെ ?”",
+          "ml": "KPSC വസ്തുത (003/2018, 2018): “അഖിലേന്ത്യാ മുസ്ലിം ലിഗ രൂപികരിച്ചത എവിടെ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (084/2022, 2022): Answer to “റിസർവ്വ്‌ ബാങ്ക്‌ ഓഫ്‌ ഇന്ത്യയുടെ ആസ്ഥാനം :”",
+          "ml": "KPSC വസ്തുത (084/2022, 2022): “റിസർവ്വ്‌ ബാങ്ക്‌ ഓഫ്‌ ഇന്ത്യയുടെ ആസ്ഥാനം :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q014",
@@ -557,8 +579,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — i, ii and iii. SCERT Reference: SCERT Std 8 Social Science Pt.1 — Basic Economic Problems and the Economy (p.70) — “= ചുവടെ നത്കിയിര്ക്കുന്ന ആശയങ്ങൾ ഏതെല്ലാം സാമ്പത്തിക ശാസ്ത്രജ്ഞരുടെ ടട ആശയങ്ങളുമായ? ബന്ധപ്പെട്ടതാണെന്ന്‌ കണ്ടെത്തുക. സ്മാർട്‌ ഫോൺ വ്യവസായങ്ങളുടെ ആവിർഭാവം ട…” Key Concept (Indian National Movement: Gandhian Era to Independence): Mahatma Gandhi returned to India on 9 January 1915 and led early satyagrahas at Champaran, Ahmedabad, and Kheda.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — i, ii and iii. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — അടിസ്ഥാന സാമ്പത്തിക പ്രശ്നങ്ങളും സമ്പദ്‌വ്യവസ്ഥയും (പേജ് 70) — “= ചുവടെ നത്കിയിര്ക്കുന്ന ആശയങ്ങൾ ഏതെല്ലാം സാമ്പത്തിക ശാസ്ത്രജ്ഞരുടെ ടട ആശയങ്ങളുമായ? ബന്ധപ്പെട്ടതാണെന്ന്‌ കണ്ടെത്തുക. സ്മാർട്‌ ഫോൺ വ്യവസായങ്ങളുടെ ആവിർഭാവം ട…” പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): 1915 ജനുവരി 9-ന് മഹാത്മാഗാന്ധി ഇന്ത്യയിൽ തിരിച്ചെത്തി; ചമ്പാരൻ, അഹമ്മദാബാദ്, ഖേദ സമരങ്ങൾക്ക് നേതൃത്വം നൽകി."
+        "en": "Official Final Key: Option D — i, ii and iii. SCERT Reference: SCERT Std 8 Social Science Pt.1 — Basic Economic Problems and the Economy (p.70) — “= ചുവടെ നത്കിയിര്ക്കുന്ന ആശയങ്ങൾ ഏതെല്ലാം സാമ്പത്തിക ശാസ്ത്രജ്ഞരുടെ ടട ആശയങ്ങളുമായ? ബന്ധപ്പെട്ടതാണെന്ന്‌ കണ്ടെത്തുക. സ്മാർട്‌ ഫോൺ വ്യവസായങ്ങളുടെ ആവിർഭാവം ട…” Key Concept (Indian National Movement: Gandhian Era to Independence): First Gandhian Satyagraha in India: Champaran (1917, Bihar) against Indigo planters (Tinkathia)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — i, ii and iii. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — അടിസ്ഥാന സാമ്പത്തിക പ്രശ്നങ്ങളും സമ്പദ്‌വ്യവസ്ഥയും (പേജ് 70) — “= ചുവടെ നത്കിയിര്ക്കുന്ന ആശയങ്ങൾ ഏതെല്ലാം സാമ്പത്തിക ശാസ്ത്രജ്ഞരുടെ ടട ആശയങ്ങളുമായ? ബന്ധപ്പെട്ടതാണെന്ന്‌ കണ്ടെത്തുക. സ്മാർട്‌ ഫോൺ വ്യവസായങ്ങളുടെ ആവിർഭാവം ട…” പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): ഇന്ത്യയിലെ ഗാന്ധിജിയുടെ ആദ്യ സത്യാഗ്രഹം: ചമ്പാരൻ സമരം (1917) — നീലം കർഷകർക്കായി"
       },
       "parse_confidence": 0.8425,
       "review_status": "verified",
@@ -1001,7 +1023,13 @@
           "page_to": 70
         }
       ],
-      "textbook_match_excerpt": "70 ഇന്ത്യൻ ഭരണഘടന ഉയർത്തിപ്പിടിക്കുന്ന ജനാധിപത്യപ്രതിബദ്ധതയുടെ മറ്റൊരു സവിശേഷതയാണ്‌ ഇന്ത്യയുടെ ഫെഡറൽ ഘടന. രാഷ്ട്രത്തിന്റെ അധികാരങ്ങൾ ഒരു തലത്തിൽമാത്രം കേന്ദ്രീകരിക്കാതെ അവ കേന്ദ്രസർക്കാ രിനു"
+      "textbook_match_excerpt": "70 ഇന്ത്യൻ ഭരണഘടന ഉയർത്തിപ്പിടിക്കുന്ന ജനാധിപത്യപ്രതിബദ്ധതയുടെ മറ്റൊരു സവിശേഷതയാണ്‌ ഇന്ത്യയുടെ ഫെഡറൽ ഘടന. രാഷ്ട്രത്തിന്റെ അധികാരങ്ങൾ ഒരു തലത്തിൽമാത്രം കേന്ദ്രീകരിക്കാതെ അവ കേന്ദ്രസർക്കാ രിനു",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “താഴെപ്പറയുന്നവയിൽ 100 കി.മീ.യിൽ കൂടുതൽ നീളമുള്ള നദികൾ ഏതെല്ലാം? (1) ഭാരതപ്പുഴ (Il) കടലൂണ്ടി (Ill) വളപട്ടണം (IV) ചാലിയാർ”",
+          "ml": "KPSC വസ്തുത (062-2026 M, 2026): “താഴെപ്പറയുന്നവയിൽ 100 കി.മീ.യിൽ കൂടുതൽ നീളമുള്ള നദികൾ ഏതെല്ലാം? (1) ഭാരതപ്പുഴ (Il) കടലൂണ്ടി (Ill) വളപട്ടണം (IV) ചാലിയാർ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q027",
@@ -1080,8 +1108,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — എല്ലാം ശരിയാണ്‌ A -6-. SCERT Reference: SCERT Std 9 Social Science I Pt.2 — Expansion of Democracy through Institutions (p.34) — “അധ്യായം 7 138 സാമൂഹ്യശാസ്ത്രം 1 സ സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ ശീയ മനുഷ്യാവകാശ കമ്മീഷന്‌ സമാനമായി സംസ്ഥാനങ്ങളിലും മനുഷ്യാവകാശ കമ്മീഷനു കൾ നിലവിലുണ്ട്‌. 1998…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The Prime Minister and Council of Ministers (Art 74–75) are collectively responsible to the Lok Sabha; similarly, State Councils of Ministers (Art 163–164) are responsible to the State Legislative Assembly.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — എല്ലാം ശരിയാണ്‌ A -6-. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യത്തിന്റെ വ്യാപനം സ്ഥാപനങ്ങളിലൂടെ (പേജ് 34) — “അധ്യായം 7 138 സാമൂഹ്യശാസ്ത്രം 1 സ സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ ശീയ മനുഷ്യാവകാശ കമ്മീഷന്‌ സമാനമായി സംസ്ഥാനങ്ങളിലും മനുഷ്യാവകാശ കമ്മീഷനു കൾ നിലവിലുണ്ട്‌. 1998…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): പ്രധാനമന്ത്രിയും കേന്ദ്ര മന്ത്രിസഭയും ലോക്‌സഭയോട് കൂട്ടായി ഉത്തരവാദികളാണ് (ആർട്ടിക്കിൾ 75); സംസ്ഥാന മന്ത്രിസഭ നിയമസഭയോട് ഉത്തരവാദിയാണ് (ആർട്ടിക്കിൾ 164)."
+        "en": "Official Final Key: Option D — എല്ലാം ശരിയാണ്‌ A -6-. SCERT Reference: SCERT Std 9 Social Science I Pt.2 — Expansion of Democracy through Institutions (p.34) — “അധ്യായം 7 138 സാമൂഹ്യശാസ്ത്രം 1 സ സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ ശീയ മനുഷ്യാവകാശ കമ്മീഷന്‌ സമാനമായി സംസ്ഥാനങ്ങളിലും മനുഷ്യാവകാശ കമ്മീഷനു കൾ നിലവിലുണ്ട്‌. 1998…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): Supreme Court & High Court Writs: Supreme Court: Art 32 (Fundamental Rights only) | High Court: Art 226 (FR + other legal rights)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — എല്ലാം ശരിയാണ്‌ A -6-. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യത്തിന്റെ വ്യാപനം സ്ഥാപനങ്ങളിലൂടെ (പേജ് 34) — “അധ്യായം 7 138 സാമൂഹ്യശാസ്ത്രം 1 സ സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ ശീയ മനുഷ്യാവകാശ കമ്മീഷന്‌ സമാനമായി സംസ്ഥാനങ്ങളിലും മനുഷ്യാവകാശ കമ്മീഷനു കൾ നിലവിലുണ്ട്‌. 1998…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി & ഹൈക്കോടതി റിട്ടുകൾ: സുപ്രീം കോടതി: ആർട്ടിക്കിൾ 32 | ഹൈക്കോടതി: ആർട്ടിക്കിൾ 226"
       },
       "parse_confidence": 0.849,
       "review_status": "verified",
@@ -1131,7 +1159,13 @@
       },
       "parse_confidence": 0.8644,
       "review_status": "verified",
-      "canonical_group_id": "cg-3ca77ab2b1"
+      "canonical_group_id": "cg-3ca77ab2b1",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “താഴെപ്പറയുന്നവയിൽ 100 കി.മീ.യിൽ കൂടുതൽ നീളമുള്ള നദികൾ ഏതെല്ലാം? (1) ഭാരതപ്പുഴ (Il) കടലൂണ്ടി (Ill) വളപട്ടണം (IV) ചാലിയാർ”",
+          "ml": "KPSC വസ്തുത (062-2026 M, 2026): “താഴെപ്പറയുന്നവയിൽ 100 കി.മീ.യിൽ കൂടുതൽ നീളമുള്ള നദികൾ ഏതെല്ലാം? (1) ഭാരതപ്പുഴ (Il) കടലൂണ്ടി (Ill) വളപട്ടണം (IV) ചാലിയാർ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q030",
@@ -1168,7 +1202,13 @@
       },
       "parse_confidence": 0.8644,
       "review_status": "verified",
-      "canonical_group_id": "cg-b93c66416a"
+      "canonical_group_id": "cg-b93c66416a",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (018/2020, 2020): Answer to “ലോക തണ്ണീർതട ദിനം :”",
+          "ml": "KPSC വസ്തുത (018/2020, 2020): “ലോക തണ്ണീർതട ദിനം :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q031",
@@ -1246,8 +1286,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — 11. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): Parliament comprises the President, Rajya Sabha (permanent house, 1/3rd retire every 2 years), and Lok Sabha (5-year term); joint sittings (Art 108) are presided over by the Lok Sabha Speaker. Repeated KPSC Question (3x) — also asked in 11-2025 (2025), 185-2024 M (2024).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 11. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): രാഷ്ട്രപതി, രാജ്യസഭ (സ്ഥിരം സഭ), ലോക്‌സഭ എന്നിവ ചേർന്നതാണ് പാർലമെന്റ്; സംയുക്ത സമ്മേളനത്തിൽ (ആർട്ടിക്കിൾ 108) അധ്യക്ഷത വഹിക്കുന്നത് ലോക്‌സഭാ സ്പീക്കറാണ്. ആവർത്തിച്ച KPSC ചോദ്യം (3 തവണ) — 11-2025 (2025), 185-2024 M (2024) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
+        "en": "Official Final Key: Option C — 11. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): Minimum Age Requirements: President/Vice-President/Governor: 35 yrs | Rajya Sabha/MLC: 30 yrs | Lok Sabha/MLA: 25 yrs Repeated KPSC Question (3x) — also asked in 11-2025 (2025), 185-2024 M (2024).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 11. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): കുറഞ്ഞ പ്രായപരിധി: രാഷ്ട്രപതി/ഉപരാഷ്ട്രപതി/ഗവർണർ: 35 | രാജ്യസഭ: 30 | ലോക്‌സഭ/എം.എൽ.എ: 25 ആവർത്തിച്ച KPSC ചോദ്യം (3 തവണ) — 11-2025 (2025), 185-2024 M (2024) പരീക്ഷകളിലും ചോദിച്ചിട്ടുണ്ട്."
       },
       "parse_confidence": 0.8644,
       "review_status": "verified",
@@ -1296,8 +1336,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — പി.എസ്‌. ശ്രീധരൻ പിള്ള. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — പി.എസ്‌. ശ്രീധരൻ പിള്ള. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
+        "en": "Official Final Key: Option B — പി.എസ്‌. ശ്രീധരൻ പിള്ള. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): President vs Governor Ordinance: President: Article 123 | Governor: Article 213 (valid max 6 weeks after legislature reassembles)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — പി.എസ്‌. ശ്രീധരൻ പിള്ള. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ഓർഡിനൻസ് അധികാരം: രാഷ്ട്രപതി: ആർട്ടിക്കിൾ 123 | ഗവർണർ: ആർട്ടിക്കിൾ 213"
       },
       "parse_confidence": 0.8644,
       "review_status": "verified",
@@ -1334,12 +1374,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — എൻ. എസ്‌. മാധവൻ. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): Thunchaththu Ramanujan Ezhuthachan is revered as the Father of Modern Malayalam for his Kilippattu epics (Adhyatma Ramayanam, Mahabharatam); Cherusseri wrote Krishnagatha and Kunchan Nambiar pioneered Ottanthullal.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — എൻ. എസ്‌. മാധവൻ. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): തുഞ്ചത്ത് രാമാനുജൻ എഴുത്തച്ഛൻ 'ആധുനിക മലയാളത്തിന്റെ പിതാവ്' എന്നറിയപ്പെടുന്നു (അധ്യാത്മരാമായണം കിളിപ്പാട്ട്); ചെറുശ്ശേരി കൃഷ്ണഗാഥയും കുഞ്ചൻ നമ്പ്യാർ തുള്ളൽ പ്രസ്ഥാനവും സൃഷ്ടിച്ചു."
+        "en": "Official Final Key: Option B — എൻ. എസ്‌. മാധവൻ. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): Classical & Medieval Pillars: Ramacharitam (Cheeraman — earliest extant Pattu) | Cherusseri (Krishnagatha) | Ezhuthachan (Kilippattu) | Poonthanam (Jnanappana) | Kunchan Nambiar (Ottanthullal)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — എൻ. എസ്‌. മാധവൻ. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): പ്രാചീന–മധ്യകാല കവികൾ: രാമചരിതം (ചീരാമൻ) | ചെറുശ്ശേരി (കൃഷ്ണഗാഥ) | എഴുത്തച്ഛൻ (കിളിപ്പാട്ട്) | പൂന്താനം (ജ്ഞാനപ്പാന) | കുഞ്ചൻ നമ്പ്യാർ (ഓട്ടൻതുള്ളൽ)"
       },
       "parse_confidence": 0.8644,
       "review_status": "verified",
-      "canonical_group_id": "cg-2832a9b64a"
+      "canonical_group_id": "cg-2832a9b64a",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (073/2026 M, 2026): Answer to “താഴെ പറയുന്നവരിൽ 2026-ലെ പത്മ പുരസ്കാര ജേതാക്കളിൽ ഉൾപ്പെടാത്ത മലയാളി ആരാണ്‌ ?”",
+          "ml": "KPSC വസ്തുത (073/2026 M, 2026): “താഴെ പറയുന്നവരിൽ 2026-ലെ പത്മ പുരസ്കാര ജേതാക്കളിൽ ഉൾപ്പെടാത്ത മലയാളി ആരാണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q035",
@@ -1371,12 +1417,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — [ശരി ॥ തെറ്റ്‌. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — [ശരി ॥ തെറ്റ്‌. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option C — [ശരി ॥ തെറ്റ്‌. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Key Idioms (ശൈലികൾ): അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — [ശരി ॥ തെറ്റ്‌. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ശൈലികൾ: അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ"
       },
       "parse_confidence": 0.8644,
       "review_status": "verified",
-      "canonical_group_id": "cg-cecdf32fca"
+      "canonical_group_id": "cg-cecdf32fca",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (32/2025/M, 2025): Answer to “സൂര്യപ്രകാശത്തിന്റെ ലഭ്യതയ്ക്ക്‌ അനുസരിച്ച്‌ സമുദ്രത്തെ മൂന്ന്‌ മേഖലകളായി തിരിച്ചിട്ടുണ്ട്‌ 1. ഉപരിതലം മുതൽ 200 മീറ്റർവരെ ആഴത”",
+          "ml": "KPSC വസ്തുത (32/2025/M, 2025): “സൂര്യപ്രകാശത്തിന്റെ ലഭ്യതയ്ക്ക്‌ അനുസരിച്ച്‌ സമുദ്രത്തെ മൂന്ന്‌ മേഖലകളായി തിരിച്ചിട്ടുണ്ട്‌ 1. ഉപരിതലം മുതൽ 200 മീറ്റർവരെ ആഴത” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q036",
@@ -1413,7 +1465,13 @@
       },
       "parse_confidence": 0.8644,
       "review_status": "verified",
-      "canonical_group_id": "cg-adf36a408d"
+      "canonical_group_id": "cg-adf36a408d",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (172-2025 M, 2025): Answer to “'സൺഷൈ്ൈൻ goad’ എന്നറിയപ്പെടുന്ന ജീവകം”",
+          "ml": "KPSC വസ്തുത (172-2025 M, 2025): “'സൺഷൈ്ൈൻ goad’ എന്നറിയപ്പെടുന്ന ജീവകം” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q037",
@@ -1534,7 +1592,13 @@
         }
       ],
       "textbook_match_excerpt": "ജീവിതശൈലി രോഗങ്ങൾ * പ്രമേഹം * അമിതരക്ത സമ്മർദം തൊഴിൽജന്യ രോഗങ്ങൾ സിലിക്കോസിസ്‌ സ്വയം പ്രതിരോധ വൈകല്യം റൂമാറ്റോയിഡ്‌ ആർത്രൈറ്റിസ്‌ പോഷണ വൈകല്യങ്ങൾ അനീമിയ aisle മള ചരാത്ത രാഗങ്ങൾ പാരമ്പര്യരോഗങ",
-      "canonical_group_id": "cg-cbf8fe7c2f"
+      "canonical_group_id": "cg-cbf8fe7c2f",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (32/2025/M, 2025): Answer to “ജീവിതശൈലി രോഗങ്ങൾ നിയന്ത്രിക്കുന്നതിനായി സംസ്ഥാന സർക്കാർ ആരംഭിച്ച ജീവിതശൈലീ രോഗനിയന്ത്രണ പദ്ധതി ഏതാണ്‌ ? 1. ധ്വനി ii. അമൃതം ആ”",
+          "ml": "KPSC വസ്തുത (32/2025/M, 2025): “ജീവിതശൈലി രോഗങ്ങൾ നിയന്ത്രിക്കുന്നതിനായി സംസ്ഥാന സർക്കാർ ആരംഭിച്ച ജീവിതശൈലീ രോഗനിയന്ത്രണ പദ്ധതി ഏതാണ്‌ ? 1. ധ്വനി ii. അമൃതം ആ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q040",
@@ -1571,7 +1635,13 @@
       },
       "parse_confidence": 0.8503,
       "review_status": "verified",
-      "canonical_group_id": "cg-40282af8d4"
+      "canonical_group_id": "cg-40282af8d4",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (073/2026 M, 2026): Answer to “ചുവടെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏതൊക്കെ ? 1. ഉത്തർപ്രദേശ്‌ നേപ്പാളുമായി അതിർത്തി പങ്കിടുന്നു. ii, ഇന്ത്യയിലെ 8 സംസ”",
+          "ml": "KPSC വസ്തുത (073/2026 M, 2026): “ചുവടെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏതൊക്കെ ? 1. ഉത്തർപ്രദേശ്‌ നേപ്പാളുമായി അതിർത്തി പങ്കിടുന്നു. ii, ഇന്ത്യയിലെ 8 സംസ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q041",
@@ -1677,12 +1747,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — വിസരണം. Key Concept (Light, Optics & Everyday Electricity): Snell's law governs refraction; total internal reflection powers optical fibers and causes mirages.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — വിസരണം. പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): പൂർണ്ണ ആന്തരിക പ്രതിഫലനം ഒപ്റ്റിക്കൽ ഫൈബറുകളിലും മരീചികയിലും പ്രവർത്തിക്കുന്നു."
+        "en": "Official Final Key: Option C — വിസരണം. Key Concept (Light, Optics & Everyday Electricity): Blue Colour of Sky: Rayleigh scattering of shorter blue wavelengths",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — വിസരണം. പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): ആകാശത്തിന്റെ നീലനിറം: തരംഗദൈർഘ്യം കുറഞ്ഞ നീല നിറത്തിന്റെ വിസരണം (Scattering)"
       },
       "parse_confidence": 0.8657,
       "review_status": "verified",
-      "canonical_group_id": "cg-3179778fb0"
+      "canonical_group_id": "cg-3179778fb0",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (174/2024 M, 2024): Answer to “ധവള പ്രകാശം അതിന്റെ ഘടക വർണ്ണങ്ങളായി മാറുന്ന പ്രവർത്തനം ഏത്‌ ?”",
+          "ml": "KPSC വസ്തുത (174/2024 M, 2024): “ധവള പ്രകാശം അതിന്റെ ഘടക വർണ്ണങ്ങളായി മാറുന്ന പ്രവർത്തനം ഏത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q044",
@@ -1719,7 +1795,13 @@
       },
       "parse_confidence": 0.8657,
       "review_status": "verified",
-      "canonical_group_id": "cg-6608a8c185"
+      "canonical_group_id": "cg-6608a8c185",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (030/2021, 2021): Answer to “സ്ഥാനാന്തരത്തിന്റെ യൂണിറ്റ്‌. ]”",
+          "ml": "KPSC വസ്തുത (030/2021, 2021): “സ്ഥാനാന്തരത്തിന്റെ യൂണിറ്റ്‌. ]” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q045",
@@ -1798,12 +1880,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — കൽക്കത്ത. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — കൽക്കത്ത. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option B — കൽക്കത്ത. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Key Idioms (ശൈലികൾ): അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — കൽക്കത്ത. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ശൈലികൾ: അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ"
       },
       "parse_confidence": 0.8657,
       "review_status": "verified",
-      "canonical_group_id": "cg-2c79d4aaf3"
+      "canonical_group_id": "cg-2c79d4aaf3",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (084/2022, 2022): Answer to “റിസർവ്വ്‌ ബാങ്ക്‌ ഓഫ്‌ ഇന്ത്യയുടെ ആസ്ഥാനം :”",
+          "ml": "KPSC വസ്തുത (084/2022, 2022): “റിസർവ്വ്‌ ബാങ്ക്‌ ഓഫ്‌ ഇന്ത്യയുടെ ആസ്ഥാനം :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q047",
@@ -1840,7 +1928,13 @@
       },
       "parse_confidence": 0.8657,
       "review_status": "verified",
-      "canonical_group_id": "cg-2ff3a8578a"
+      "canonical_group_id": "cg-2ff3a8578a",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “2026-ലെ ഏഷ്യൻ ഗെയിംസിന്‌ വേദിയാകുന്ന രാജ്യം :”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “2026-ലെ ഏഷ്യൻ ഗെയിംസിന്‌ വേദിയാകുന്ന രാജ്യം :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q048",
@@ -2042,7 +2136,13 @@
       },
       "parse_confidence": 0.8657,
       "review_status": "verified",
-      "canonical_group_id": "cg-c6e3814e8e"
+      "canonical_group_id": "cg-c6e3814e8e",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (58/2026/M, 2026): Answer to “സ്ഥിരോഷ്ടയാവിൽ ഒരു നിശ്ചിത മാസ്സ്‌ വാതകത്തിന്റെ മർദ്ദവും വ്യാപ്ലവും സൂചി പ്പിക്കുന്ന ഒരു പട്ടികയാണ്‌ താഴെ കൊടുത്തിരിക്കുന്നത്”",
+          "ml": "KPSC വസ്തുത (58/2026/M, 2026): “സ്ഥിരോഷ്ടയാവിൽ ഒരു നിശ്ചിത മാസ്സ്‌ വാതകത്തിന്റെ മർദ്ദവും വ്യാപ്ലവും സൂചി പ്പിക്കുന്ന ഒരു പട്ടികയാണ്‌ താഴെ കൊടുത്തിരിക്കുന്നത്” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q053",
@@ -2079,7 +2179,13 @@
       },
       "parse_confidence": 0.8657,
       "review_status": "verified",
-      "canonical_group_id": "cg-5e40425030"
+      "canonical_group_id": "cg-5e40425030",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (127/2022, 2022): Answer to “ISRO യൂടെ നാഷണൽ റിമോട്ട്‌ സെൻസിംഗ്‌ സെന്റ (NRSC) സ്ഥിതി ചെയ്യുന്നത്‌”",
+          "ml": "KPSC വസ്തുത (127/2022, 2022): “ISRO യൂടെ നാഷണൽ റിമോട്ട്‌ സെൻസിംഗ്‌ സെന്റ (NRSC) സ്ഥിതി ചെയ്യുന്നത്‌” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q054",
@@ -2153,7 +2259,13 @@
       },
       "parse_confidence": 0.8539,
       "review_status": "verified",
-      "canonical_group_id": "cg-1a9ce31a70"
+      "canonical_group_id": "cg-1a9ce31a70",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (073/2026 M, 2026): Answer to “ചുവടെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏതൊക്കെ ? 1. ഉത്തർപ്രദേശ്‌ നേപ്പാളുമായി അതിർത്തി പങ്കിടുന്നു. ii, ഇന്ത്യയിലെ 8 സംസ”",
+          "ml": "KPSC വസ്തുത (073/2026 M, 2026): “ചുവടെ തന്നിരിക്കുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏതൊക്കെ ? 1. ഉത്തർപ്രദേശ്‌ നേപ്പാളുമായി അതിർത്തി പങ്കിടുന്നു. ii, ഇന്ത്യയിലെ 8 സംസ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q056",
@@ -2185,8 +2297,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — ഇ. വി. രാമകൃഷ്ണൻ. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): Thunchaththu Ramanujan Ezhuthachan is revered as the Father of Modern Malayalam for his Kilippattu epics (Adhyatma Ramayanam, Mahabharatam); Cherusseri wrote Krishnagatha and Kunchan Nambiar pioneered Ottanthullal.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ഇ. വി. രാമകൃഷ്ണൻ. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): തുഞ്ചത്ത് രാമാനുജൻ എഴുത്തച്ഛൻ 'ആധുനിക മലയാളത്തിന്റെ പിതാവ്' എന്നറിയപ്പെടുന്നു (അധ്യാത്മരാമായണം കിളിപ്പാട്ട്); ചെറുശ്ശേരി കൃഷ്ണഗാഥയും കുഞ്ചൻ നമ്പ്യാർ തുള്ളൽ പ്രസ്ഥാനവും സൃഷ്ടിച്ചു."
+        "en": "Official Final Key: Option B — ഇ. വി. രാമകൃഷ്ണൻ. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): Major Kerala Literary Honours: Ezhuthachan Puraskaram (1993 — first: Sooranad Kunjan Pillai) | Vayalar Award (1977 — first: Lalithambika Antharjanam for Agnisakshi) | First Kendra Sahitya Akademi Malayalam winner: R. Narayana Panicker (1955)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ഇ. വി. രാമകൃഷ്ണൻ. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): പ്രധാന മലയാള സാഹിത്യ പുരസ്കാരങ്ങൾ: എഴുത്തച്ഛൻ പുരസ്കാരം (1993, ആദ്യം: ശൂരനാട് കുഞ്ഞൻപിള്ള) | വയലാർ അവാർഡ് (1977, ആദ്യം: ലളിതാംബിക അന്തർജ്ജനം — അഗ്നിസാക്ഷി) | ആദ്യ കേന്ദ്ര സാഹിത്യ അക്കാദമി: ആർ. നാരായണപ്പണിക്കർ (1955)"
       },
       "parse_confidence": 0.8539,
       "review_status": "verified",
@@ -2227,7 +2339,13 @@
       },
       "parse_confidence": 0.8539,
       "review_status": "verified",
-      "canonical_group_id": "cg-a2a932c77f"
+      "canonical_group_id": "cg-a2a932c77f",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (44/2026 M, 2026): Answer to “തണ്ണീർതട സംരക്ഷണവുമായി ബന്ധപ്പെട്ട താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏതെല്ലാം ? 1. സംസ്ഥാന തണ്ണീർത്തട അതോറിറ്റിയുടെ ചെയർമാൻ ”",
+          "ml": "KPSC വസ്തുത (44/2026 M, 2026): “തണ്ണീർതട സംരക്ഷണവുമായി ബന്ധപ്പെട്ട താഴെ പറയുന്ന പ്രസ്താവനകളിൽ ശരിയായവ ഏതെല്ലാം ? 1. സംസ്ഥാന തണ്ണീർത്തട അതോറിറ്റിയുടെ ചെയർമാൻ ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q058",
@@ -2296,8 +2414,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — മുഹമ്മദ്‌ ഷാഹിദ്‌. Key Concept (Indian & Kerala Art Forms, Heritage & Sports): Sangeet Natak Akademi recognizes 8 classical Indian dances: Bharatanatyam (TN), Kathak (North India), Kathakali & Mohiniyattam (Kerala), Kuchipudi (AP), Odissi (Odisha), Manipuri (Manipur), and Sattriya (Assam).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — മുഹമ്മദ്‌ ഷാഹിദ്‌. പ്രധാന ആശയം (ഇന്ത്യൻ-കേരള കലാരൂപങ്ങൾ, പൈതൃകം, കായികം): സംഗീത നാടക അക്കാദമി അംഗീകരിച്ച 8 ശാസ്ത്രീയ നൃത്തങ്ങളാണ് ഭരതനാട്യം, കഥക്, കഥകളി, മോഹിനിയാട്ടം, കുച്ചിപ്പുടി, ഒഡീസി, മണിപ്പൂരി, സത്രിയ എന്നിവ."
+        "en": "Official Final Key: Option C — മുഹമ്മദ്‌ ഷാഹിദ്‌. Key Concept (Indian & Kerala Art Forms, Heritage & Sports): Olympic & Kerala Icons: P.T. Usha (IOA first woman President) | Anju Bobby George (World Athletics medal) | P.R. Sreejesh (2x Olympic Hockey bronze)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — മുഹമ്മദ്‌ ഷാഹിദ്‌. പ്രധാന ആശയം (ഇന്ത്യൻ-കേരള കലാരൂപങ്ങൾ, പൈതൃകം, കായികം): കേരളീയ കായിക താരങ്ങൾ: പി.ടി. ഉഷ (IOA ആദ്യ വനിതാ അധ്യക്ഷ) | അഞ്ജു ബോബി ജോർജ് | പി.ആർ. ശ്രീജേഷ് (2 ഒളിമ്പിക് ഹോക്കി മെഡൽ)"
       },
       "parse_confidence": 0.8539,
       "review_status": "verified",
@@ -2444,8 +2562,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — നീതി ആയോഗ്‌. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Cyber Law: The Information Technology Act, 2000 (amended 2008) is India's primary cyber law; CERT-In is the national cybersecurity nodal agency; Section 66A was struck down by the Supreme Court in Shreya Singhal v. Union of India (2015).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — നീതി ആയോഗ്‌. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): സൈബർ നിയമം: 2000-ലെ ഐ.ടി. ആക്ട് ആണ് ഇന്ത്യയിലെ പ്രധാന സൈബർ നിയമം; CERT-In ദേശീയ സൈബർ സുരക്ഷാ ഏജൻസിയാണ്; ശ്രേയ സിംഗാൾ കേസിൽ (2015) സുപ്രീം കോടതി സെക്ഷൻ 66A റദ്ദാക്കി."
+        "en": "Official Final Key: Option D — നീതി ആയോഗ്‌. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Key Internet Protocols & Cyber Law: SMTP (Send Mail) | POP3/IMAP (Receive Mail) | FTP (File Transfer) | IT Act 2000 (effective 17 Oct 2000) | Sec 66A struck down in Shreya Singhal (2015)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — നീതി ആയോഗ്‌. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): ഇന്റർനെറ്റ് പ്രോട്ടോക്കോളുകളും സൈബർ നിയമവും: SMTP (മെയിൽ അയക്കൽ) | FTP (ഫയൽ കൈമാറ്റം) | ഐ.ടി ആക്ട് 2000 (2000 ഒക്ടോബർ 17) | സെക്ഷൻ 66A റദ്ദാക്കിയ കേസ്: ശ്രേയ സിംഗാൾ (2015)"
       },
       "parse_confidence": 0.8674,
       "review_status": "verified",
@@ -2486,7 +2604,13 @@
       },
       "parse_confidence": 0.8674,
       "review_status": "verified",
-      "canonical_group_id": "cg-993b91c03d"
+      "canonical_group_id": "cg-993b91c03d",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (084/2022, 2022): Answer to “കൂട്ടത്തിൽ ഒറ്റപ്പെട്ടത്‌ ഏത്‌?”",
+          "ml": "KPSC വസ്തുത (084/2022, 2022): “കൂട്ടത്തിൽ ഒറ്റപ്പെട്ടത്‌ ഏത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q065",
@@ -2684,8 +2808,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — കേന്ദ്ര-സംസ്ഥാന സർക്കാരുകൾ ഗാർഹിക പീഡന നിരോധന നിയമത്തെ കുറിച്ച്‌ കാലാകാലങ്ങളിൽ പൊതു മാധ്യമങ്ങൾ വഴി പരസ്യം നൽകണം.. SCERT Reference: SCERT Std 9 Social Science I Pt.2 — Expansion of Democracy through Institutions (p.36) — “അധ്യായം 7 ചുമതലകൾ v0 വീകളുടെ അവകാശങ്ങൾ രേക്ഷിക്കുന്നതിനായുള്ള അജു ൫ നിയമനിർമ്മാണങ്ങൾക്ക്‌ € ക്കു കൃ നിർദേശങ്ങൾ 7 സമർപ്പിക്കുക. | സ്രീകൾ നേരിടുന്ന ൽ വിവിധ പ…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — കേന്ദ്ര-സംസ്ഥാന സർക്കാരുകൾ ഗാർഹിക പീഡന നിരോധന നിയമത്തെ കുറിച്ച്‌ കാലാകാലങ്ങളിൽ പൊതു മാധ്യമങ്ങൾ വഴി പരസ്യം നൽകണം.. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യത്തിന്റെ വ്യാപനം സ്ഥാപനങ്ങളിലൂടെ (പേജ് 36) — “അധ്യായം 7 ചുമതലകൾ v0 വീകളുടെ അവകാശങ്ങൾ രേക്ഷിക്കുന്നതിനായുള്ള അജു ൫ നിയമനിർമ്മാണങ്ങൾക്ക്‌ € ക്കു കൃ നിർദേശങ്ങൾ 7 സമർപ്പിക്കുക. | സ്രീകൾ നേരിടുന്ന ൽ വിവിധ പ…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
+        "en": "Official Final Key: Option B — കേന്ദ്ര-സംസ്ഥാന സർക്കാരുകൾ ഗാർഹിക പീഡന നിരോധന നിയമത്തെ കുറിച്ച്‌ കാലാകാലങ്ങളിൽ പൊതു മാധ്യമങ്ങൾ വഴി പരസ്യം നൽകണം.. SCERT Reference: SCERT Std 9 Social Science I Pt.2 — Expansion of Democracy through Institutions (p.36) — “അധ്യായം 7 ചുമതലകൾ v0 വീകളുടെ അവകാശങ്ങൾ രേക്ഷിക്കുന്നതിനായുള്ള അജു ൫ നിയമനിർമ്മാണങ്ങൾക്ക്‌ € ക്കു കൃ നിർദേശങ്ങൾ 7 സമർപ്പിക്കുക. | സ്രീകൾ നേരിടുന്ന ൽ വിവിധ പ…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): RTI Act 2005 Enforcement: 12 October 2005 (Assent: 15 June 2005)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — കേന്ദ്ര-സംസ്ഥാന സർക്കാരുകൾ ഗാർഹിക പീഡന നിരോധന നിയമത്തെ കുറിച്ച്‌ കാലാകാലങ്ങളിൽ പൊതു മാധ്യമങ്ങൾ വഴി പരസ്യം നൽകണം.. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യത്തിന്റെ വ്യാപനം സ്ഥാപനങ്ങളിലൂടെ (പേജ് 36) — “അധ്യായം 7 ചുമതലകൾ v0 വീകളുടെ അവകാശങ്ങൾ രേക്ഷിക്കുന്നതിനായുള്ള അജു ൫ നിയമനിർമ്മാണങ്ങൾക്ക്‌ € ക്കു കൃ നിർദേശങ്ങൾ 7 സമർപ്പിക്കുക. | സ്രീകൾ നേരിടുന്ന ൽ വിവിധ പ…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): RTI നിയമം പ്രാബല്യം: 2005 ഒക്ടോബർ 12 (അനുമതി: 2005 ജൂൺ 15)"
       },
       "parse_confidence": 0.8674,
       "review_status": "verified",
@@ -3210,8 +3334,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — To stay away from a confidential discussion. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 5: Gandhian Studies (pp. 125–155) (p.145) — “Economic Ideas of Mahatma Gandhi PLUS ONE l Environmental Sustainability Inspired by the philosophy of “Small is Beautiful,” Schumacher insisted that techn…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — To stay away from a confidential discussion. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 5: ഗാന്ധിയൻ പഠനം (പേജ് 125–155) (പേജ് 145) — “Economic Ideas of Mahatma Gandhi PLUS ONE l Environmental Sustainability Inspired by the philosophy of “Small is Beautiful,” Schumacher insisted that techn…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option B — To stay away from a confidential discussion. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 5: Gandhian Studies (pp. 125–155) (p.145) — “Economic Ideas of Mahatma Gandhi PLUS ONE l Environmental Sustainability Inspired by the philosophy of “Small is Beautiful,” Schumacher insisted that techn…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Correlative Pairs: Hardly/Scarcely -> when | No sooner -> than | Lest -> should",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — To stay away from a confidential discussion. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 5: ഗാന്ധിയൻ പഠനം (പേജ് 125–155) (പേജ് 145) — “Economic Ideas of Mahatma Gandhi PLUS ONE l Environmental Sustainability Inspired by the philosophy of “Small is Beautiful,” Schumacher insisted that techn…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): ജോഡി പദങ്ങൾ: Hardly/Scarcely -> when | No sooner -> than"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3257,8 +3381,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — which. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — which. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
+        "en": "Official Final Key: Option D — which. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Distributive Pronoun Concord: Neither of / Each of / Everyone + plural noun + SINGULAR verb",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — which. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): ഏകവചന ക്രിയാ നിയമം: Neither of + ബഹുവചന നാമം -> ഏകവചന ക്രിയ (was/is)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3294,8 +3418,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — lest. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — lest. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option C — lest. Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Correlative Pairs: Hardly/Scarcely -> when | No sooner -> than | Lest -> should",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — lest. പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): ജോഡി പദങ്ങൾ: Hardly/Scarcely -> when | No sooner -> than"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3368,8 +3492,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — Dryclean. SCERT Reference: SCERT Std 11 Sociology I (Introducing Sociology) Pt.1 — Unit 4: Sociology I (Introducing Sociology) (pp. 61–80) (p.64) — “64 INTRODUCING SOCIOLOGY others in families, groups and communities. We learn the use of tools and techniques as well as the nonmaterial signs and symbols …” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Neither of / Either of / Each of' + plural noun always takes a singular verb ('Neither of the two candidates was suitable').",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Dryclean. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 സോഷ്യോളജി ഭാഗം 1 ഭാഗം 1 — യൂണിറ്റ് 4: സോഷ്യോളജി ഭാഗം 1 (പേജ് 61–80) (പേജ് 64) — “64 INTRODUCING SOCIOLOGY others in families, groups and communities. We learn the use of tools and techniques as well as the nonmaterial signs and symbols …” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Neither of / Either of / Each of + plural noun' വന്നാൽ ഏകവചന ക്രിയ (singular verb — was/is) ആണ് ഉപയോഗിക്കേണ്ടത്."
+        "en": "Official Final Key: Option B — Dryclean. SCERT Reference: SCERT Std 11 Sociology I (Introducing Sociology) Pt.1 — Unit 4: Sociology I (Introducing Sociology) (pp. 61–80) (p.64) — “64 INTRODUCING SOCIOLOGY others in families, groups and communities. We learn the use of tools and techniques as well as the nonmaterial signs and symbols …” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Distributive Pronoun Concord: Neither of / Each of / Everyone + plural noun + SINGULAR verb",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Dryclean. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 സോഷ്യോളജി ഭാഗം 1 ഭാഗം 1 — യൂണിറ്റ് 4: സോഷ്യോളജി ഭാഗം 1 (പേജ് 61–80) (പേജ് 64) — “64 INTRODUCING SOCIOLOGY others in families, groups and communities. We learn the use of tools and techniques as well as the nonmaterial signs and symbols …” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): ഏകവചന ക്രിയാ നിയമം: Neither of + ബഹുവചന നാമം -> ഏകവചന ക്രിയ (was/is)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3414,8 +3538,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — descendents. NCERT Reference: NCERT Std 8 History (Our Pasts III) — Introduction (p.17) — “Source 1 How do We Know? What sources do historians use in writing about the last 250 years of Indian history? Reports to the Home Department Administratio…” Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): One-word substitutes follow Greek/Latin roots: -phobia (fear), -phile (lover), -cide (killing), omni- (all), and poly- (many).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — descendents. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 ആധുനിക ഇന്ത്യൻ ചരിത്രം (NCERT Std 8) — Introduction (പേജ് 17) — “Source 1 How do We Know? What sources do historians use in writing about the last 250 years of Indian history? Reports to the Home Department Administratio…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): ഒറ്റപ്പദങ്ങൾ പഠിക്കാൻ മൂലപദങ്ങൾ സഹായിക്കും: -phobia (ഭയം), -phile (സ്നേഹി), -cide (കൊല), omni- (എല്ലാം)."
+        "en": "Official Final Key: Option D — descendents. NCERT Reference: NCERT Std 8 History (Our Pasts III) — Introduction (p.17) — “Source 1 How do We Know? What sources do historians use in writing about the last 250 years of Indian history? Reports to the Home Department Administratio…” Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): High-Yield One-Word Substitutes: Bibliophile (book lover) | Polyglot (knows many languages) | Ephemeral (short-lived) | Panacea (cure-all)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — descendents. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 ആധുനിക ഇന്ത്യൻ ചരിത്രം (NCERT Std 8) — Introduction (പേജ് 17) — “Source 1 How do We Know? What sources do historians use in writing about the last 250 years of Indian history? Reports to the Home Department Administratio…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): പ്രധാന ഒറ്റപ്പദങ്ങൾ: Bibliophile (പുസ്തകപ്രേമി) | Polyglot (ബഹുഭാഷാ പണ്ഡിതൻ) | Ephemeral (ക്ഷണികം) | Panacea (സർവ്വരോഗസംഹാരി)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3460,8 +3584,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — didn’t it. SCERT Reference: SCERT Std 7 Social Science Pt.2 — Unit 4: Social Science (pp. 67–88) (p.79) — “Some foreign travellers who mentioned about Kerala Traveller Megasthenes Sulaiman Abdur Razzaq Region/Country Greece Persia Marco Polo Venice Ibn Battuta M…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — didn’t it. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 7 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — യൂണിറ്റ് 4: സാമൂഹ്യശാസ്ത്രം (പേജ് 67–88) (പേജ് 79) — “Some foreign travellers who mentioned about Kerala Traveller Megasthenes Sulaiman Abdur Razzaq Region/Country Greece Persia Marco Polo Venice Ibn Battuta M…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option D — didn’t it. SCERT Reference: SCERT Std 7 Social Science Pt.2 — Unit 4: Social Science (pp. 67–88) (p.79) — “Some foreign travellers who mentioned about Kerala Traveller Megasthenes Sulaiman Abdur Razzaq Region/Country Greece Persia Marco Polo Venice Ibn Battuta M…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Correlative Pairs: Hardly/Scarcely -> when | No sooner -> than | Lest -> should",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — didn’t it. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 7 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — യൂണിറ്റ് 4: സാമൂഹ്യശാസ്ത്രം (പേജ് 67–88) (പേജ് 79) — “Some foreign travellers who mentioned about Kerala Traveller Megasthenes Sulaiman Abdur Razzaq Region/Country Greece Persia Marco Polo Venice Ibn Battuta M…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): ജോഡി പദങ്ങൾ: Hardly/Scarcely -> when | No sooner -> than"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3627,12 +3751,22 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — ലോപസന്ധി. Key Concept (Malayalam Grammar: Sandhi, Samasam, Vakya Shuddhi & Usage): Sandhi combines two words cleanly via four Malayalam processes: Lopa (elision), Agama (insertion), Dwitwa (gemination), and Adesa (substitution).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — ലോപസന്ധി. പ്രധാന ആശയം (മലയാള വ്യാകരണം: സന്ധി, സമാസം, വാക്യശുദ്ധി, പദപ്രയോഗം): മലയാളത്തിലെ പ്രധാന സന്ധികൾ നാലാണ്: ലോപസന്ധി, ആഗമസന്ധി, ആദേശസന്ധി, ദ്വിത്വസന്ധി."
+        "en": "Official Final Key: Option D — ലോപസന്ധി. Key Concept (Malayalam Grammar: Sandhi, Samasam, Vakya Shuddhi & Usage): Lopa Sandhi (ലോപസന്ധി): One sound drops on joining: തണുപ്പ് + ഉണ്ട് = തണുപ്പുണ്ട്",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — ലോപസന്ധി. പ്രധാന ആശയം (മലയാള വ്യാകരണം: സന്ധി, സമാസം, വാക്യശുദ്ധി, പദപ്രയോഗം): ലോപസന്ധി: തണുപ്പ് + ഉണ്ട് = തണുപ്പുണ്ട് (സംവൃതോകാരം ലോപിക്കുന്നു)"
       },
       "parse_confidence": 0.8605,
       "review_status": "verified",
-      "canonical_group_id": "cg-1e31ba7c7d"
+      "canonical_group_id": "cg-1e31ba7c7d",
+      "distractor_notes": {
+        "A": {
+          "en": "Agama Sandhi (ആഗമസന്ധി): Glide y/v inserted between vowels: തിരു + ഓണം = തിരുവോണം",
+          "ml": "ആഗമസന്ധി: തിരു + ഓണം = തിരുവോണം ('വ്' ആഗമിക്കുന്നു)"
+        },
+        "B": {
+          "en": "Verified PYQ fact (PYQ-2022 (12+ KPSC Papers), 2022): Answer to “[133/2022 · Kerala PSC Exam] സന്ധി നിർണ്ണയിക്കുക – തൊണ്ണൂറ്”",
+          "ml": "KPSC വസ്തുത (PYQ-2022 (12+ KPSC Papers), 2022): “[133/2022 · Kerala PSC Exam] സന്ധി നിർണ്ണയിക്കുക – തൊണ്ണൂറ്” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q093",
@@ -3891,7 +4025,13 @@
       },
       "parse_confidence": 0.8605,
       "review_status": "verified",
-      "canonical_group_id": "cg-86def73125"
+      "canonical_group_id": "cg-86def73125",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (172-2025 M, 2025): Answer to “'കുടിക്കാൻ ആഗ്രഹിക്കുന്നവൻ ' എന്നതിന്റെ ഒറ്റപ്പദം ഏത്‌ ?”",
+          "ml": "KPSC വസ്തുത (172-2025 M, 2025): “'കുടിക്കാൻ ആഗ്രഹിക്കുന്നവൻ ' എന്നതിന്റെ ഒറ്റപ്പദം ഏത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q100",
@@ -3923,8 +4063,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — തെങ്ങ്‌ A -15-. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — തെങ്ങ്‌ A -15-. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option D — തെങ്ങ്‌ A -15-. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): High-Yield Synonyms (പര്യായപദങ്ങൾ): സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, രവി, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, അംബു, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — തെങ്ങ്‌ A -15-. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന പര്യായപദങ്ങൾ: സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ"
       },
       "parse_confidence": 0.8605,
       "review_status": "verified",

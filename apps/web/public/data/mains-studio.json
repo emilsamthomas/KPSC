@@ -1,0 +1,420 @@
+{
+  "version": "1.0.0",
+  "last_verified": "2026-12-14",
+  "title": {
+    "en": "KAS & Degree Mains Descriptive, Translation & Essay Studio",
+    "ml": "കെ.എ.എസ് & ഡിഗ്രി മെയിൻസ് — വിവരണം, പരിഭാഷ & പ്രബന്ധ പരിശീലന കേന്ദ്രം"
+  },
+  "model_answers": [
+    {
+      "id": "ans-renaissance-vaikom-guruvayur",
+      "exam_focus": "KAS Mains Paper I / Secretariat Assistant Mains",
+      "word_limit": 100,
+      "topic_tag": "kerala-renaissance",
+      "prompt_en": "Analyze the historical significance of Vaikom Satyagraha (1924–25) and Guruvayur Satyagraha (1931–32) in shaping Kerala's Temple Entry Proclamation (1936).",
+      "prompt_ml": "1936-ലെ ക്ഷേത്രപ്രവേശന വിളംബരത്തിലേക്ക് നയിച്ച വൈക്കം സത്യാഗ്രഹം (1924–25), ഗുരുവായൂർ സത്യാഗ്രഹം (1931–32) എന്നിവയുടെ ചരിത്രപ്രാധാന്യം വിലയിരുത്തുക.",
+      "model_answer_en": "Intro: Vaikom (1924–25) and Guruvayur (1931–32) transformed temple-road and temple-entry agitations in Kerala into organized mass civil rights movements. Core Points: Initiated on 30 March 1924 by T.K. Madhavan, K. Kelappan, and K.P. Kesava Menon, Vaikom saw Savarna Jatha by Mannathu Padmanabhan and Periyar's participation, lasting 603 days to win approach-road access. Guruvayur (1 Nov 1931), led by K. Kelappan and A.K. Gopalan with P. Krishna Pillai, shifted focus directly to sanctum entry and culminated in K. Kelappan's fast and a Savarna referendum (~70% favour). Conclusion: Together, they built irresistible public consensus that compelled Chithira Thirunal Balarama Varma to issue the Travancore Temple Entry Proclamation on 12 November 1936.",
+      "model_answer_ml": "ആമുഖം: കേരളത്തിലെ അയിത്തോച്ചാടന പോരാട്ടങ്ങളെ സംഘടിത പൗരാവകാശ പ്രസ്ഥാനങ്ങളാക്കി മാറ്റിയ സമരങ്ങളാണ് വൈക്കവും ഗുരുവായൂരും. പ്രധാന വസ്തുതകൾ: ടി.കെ. മാധവൻ, കെ. കേളപ്പൻ, കെ.പി. കേശവമേനോൻ എന്നിവർ നേതൃത്വം നൽകിയ വൈക്കം സത്യാഗ്രഹം (1924 മാർച്ച് 30, 603 ദിവസം) മന്നത്തു പത്മനാഭന്റെ സവർണ്ണജാഥയിലൂടെ പൊതുപിന്തുണ നേടി. തുടർന്ന് 1931 നവംബർ 1-ന് ആരംഭിച്ച ഗുരുവായൂർ സത്യാഗ്രഹം (കെ. കേളപ്പൻ, എ.കെ. ഗോപാലൻ, പി. കൃഷ്ണപിള്ള) ക്ഷേത്രപ്രവേശനത്തിനായുള്ള ഹിതപരിശോധനയിലൂടെ സവർണ്ണ പിന്തുണ തെളിയിച്ചു. ഉപസംഹാരം: ഈ രണ്ട് സമരങ്ങളും സൃഷ്ടിച്ച ജനകീയ സമ്മർദ്ദമാണ് 1936 നവംബർ 12-ലെ തിരുവിതാംകൂർ ക്ഷേത്രപ്രവേശന വിളംബരത്തിന് വഴിയൊരുക്കിയത്.",
+      "citation": "SCERT Std 10 Social Science I / KPSC Official Gazette History Archives",
+      "rubric": [
+        "Clear context/intro linking both agitations to civil rights (2 marks)",
+        "Exact dates & leaders: T.K. Madhavan, K. Kelappan, Mannathu Padmanabhan, AKG (2 marks)",
+        "Key turning points: 603 days, Savarna Jatha, Kelappan fast & referendum (2 marks)",
+        "Direct causal link to 12 Nov 1936 Temple Entry Proclamation (2 marks)",
+        "Discipline within ~100-word limit & crisp Intro-Body-Conclusion structure (2 marks)"
+      ]
+    },
+    {
+      "id": "ans-peoples-plan-lsg-kerala",
+      "exam_focus": "KAS Mains Paper II / LSG Secretary Mains",
+      "word_limit": 150,
+      "topic_tag": "decentralization-lsg",
+      "prompt_en": "Examine how Kerala's People's Plan Campaign (1996) operationalized the 73rd and 74th Constitutional Amendments differently from other Indian states.",
+      "prompt_ml": "73, 74 ഭരണഘടനാ ഭേദഗതികളുടെ ലക്ഷ്യങ്ങൾ കേരളത്തിലെ ജനകീയാസൂത്രണ പ്രസ്ഥാനം (1996) എങ്ങനെയാണ് മറ്റ് സംസ്ഥാനങ്ങളിൽ നിന്ന് വ്യത്യസ്തമായി നടപ്പാക്കിയതെന്ന് പരിശോധിക്കുക.",
+      "model_answer_en": "Intro: While the 73rd and 74th Amendments (1992) mandated three-tier Panchayati Raj and Municipalities nationwide, Kerala converted constitutional decentralization into substantive fiscal and planning power via the People's Plan Campaign (Janakeeyasoothranam, August 1996). Core Points: First, unlike states following incremental delegation, Kerala adopted a 'big bang' approach, devolving nearly 35–40% of State Plan funds directly to Local Self-Governments as untied grants. Second, the Kerala Panchayati Raj Act (1994) vested Grama Sabhas with participatory budgeting, social audit, and beneficiary selection roles. Third, institutional capacity was anchored through KILA training, Kudumbashree convergence (1998), and the OMBUDSMAN for LSGs (Sec 271G). Fourth, the State reserved 50% of LSG seats for women (2009) and digitized workflows via IKM/K-SMART. Way Forward: Bridging own-source revenue gaps and strengthening ward-level climate resilience plans remain vital for second-generation decentralization.",
+      "model_answer_ml": "ആമുഖം: 73, 74 ഭരണഘടനാ ഭേദഗതികൾ (1992) പ്രാദേശിക ഭരണകൂടങ്ങൾക്ക് ഭരണഘടനാപരമായ പദവി നൽകിയപ്പോൾ, 1996-ലെ ജനകീയാസൂത്രണത്തിലൂടെ കേരളം അവയ്ക്ക് യഥാർത്ഥ സാമ്പത്തിക-ആസൂത്രണ അധികാരം നൽകി. പ്രധാന വസ്തുതകൾ: 1) സംസ്ഥാന പദ്ധതി വിഹിതത്തിന്റെ 35–40% തദ്ദേശ സ്ഥാപനങ്ങൾക്ക് നേരിട്ട് കൈമാറി. 2) 1994-ലെ കേരള പഞ്ചായത്തീരാജ് നിയമപ്രകാരം ഗ്രാമസഭകൾക്ക് ഗുണഭോക്തൃ തിരഞ്ഞെടുപ്പും സോഷ്യൽ ഓഡിറ്റും ഉറപ്പാക്കി. 3) KILA പരിശീലനം, കുടുംബശ്രീ (1998) സംയോജനം, LSG ഓംബുഡ്‌സ്മാൻ എന്നിവ സുതാര്യത വർദ്ധിപ്പിച്ചു. 4) 2009-ൽ 50% വനിതാ സംവരണവും തുടർന്ന് IKM/K-SMART ഡിജിറ്റൽ സേവനങ്ങളും നടപ്പിലാക്കി. ഉപസംഹാരം: തനത് വരുമാന വർദ്ധനവും കാലാവസ്ഥാ പ്രതിരോധ പ്രാദേശിക പദ്ധതികളും രണ്ടാം ഘട്ട വികേന്ദ്രീകരണത്തിന് അനിവാര്യമാണ്.",
+      "citation": "Kerala Panchayati Raj Act, 1994 & State Planning Board Evaluation Reports",
+      "rubric": [
+        "Mention of 73rd/74th Amendments (1992) & August 1996 launch (2 marks)",
+        "Fiscal devolution highlight (~35–40% untied State Plan funds) (2 marks)",
+        "Institutional mechanisms: Grama Sabha, KILA, Ombudsman, Kudumbashree, 50% women quota (2 marks)",
+        "Modern digital integration (IKM / K-SMART) & Kerala Act 1994 citation (2 marks)",
+        "Balanced Way Forward & adherence to ~150 words (2 marks)"
+      ]
+    },
+    {
+      "id": "ans-western-ghats-landslide",
+      "exam_focus": "KAS Mains Paper III / Degree Mains",
+      "word_limit": 100,
+      "topic_tag": "environment-disaster",
+      "prompt_en": "Outline three structural and non-structural strategies to mitigate extreme-rainfall landslides along Kerala's Western Ghats under the Disaster Management Act, 2005.",
+      "prompt_ml": "2005-ലെ ദുരന്തനിവാരണ നിയമത്തിന്റെ അടിസ്ഥാനത്തിൽ പശ്ചിമഘട്ടത്തിലെ ഉരുൾപൊട്ടൽ ലഘൂകരിക്കുന്നതിനുള്ള മൂന്ന് ഘടനാപരവും അല്ലാത്തതുമായ മാർഗ്ഗങ്ങൾ വിവരിക്കുക.",
+      "model_answer_en": "Intro: Steep slope gradients, saturated lateritic soils, and cloudburst-like rainfall events make Kerala's Western Ghats districts acutely vulnerable to debris flows. Structural Measures: 1) Slope-stabilizing bio-engineering using deep-rooted vetiver, bamboo, and sub-surface drainage channels; 2) Banning unscientific toe-cutting, quarrying, and multi-storey construction in Red-zoned hazard corridors. Non-Structural Measures: 1) Real-time automated rain-gauge networks linked to SDMA/DDMA (Sec 14 & 25, DM Act 2005) early-warning sirens; 2) Landslide Susceptibility Zonation (GSI/NCESS) integration into LSG Master Plans alongside community 'Aapda Mitra' evacuation drills. Conclusion: Integrating ecological zoning with grassroots KSDMA readiness is key to zero-casualty resilience.",
+      "model_answer_ml": "ആമുഖം: ചെങ്കുത്തായ ഭൂപ്രകൃതിയും തീവ്രമഴയും പശ്ചിമഘട്ട മേഖലകളിൽ ഉരുൾപൊട്ടൽ ഭീഷണി വർദ്ധിപ്പിക്കുന്നു. ഘടനാപരമായ മാർഗ്ഗങ്ങൾ: 1) രാമച്ചം, മുള തുടങ്ങിയ ജൈവ-എൻജിനീയറിംഗ് രീതികളും ശാസ്ത്രീയ ഭൂഗർഭ ഡ്രെയിനേജും നടപ്പാക്കുക. 2) അതീവ അപകട മേഖലകളിലെ അശാസ്ത്രീയ ഖനനവും കുന്നിടിക്കലും നിയന്ത്രിക്കുക. ഘടനാപരമല്ലാത്ത മാർഗ്ഗങ്ങൾ: 1) ദുരന്തനിവാരണ നിയമം (2005) അനുസരിച്ച് SDMA/DDMA വഴി തത്സമയ മഴമാപിനികളും മുന്നറിയിപ്പ് സംവിധാനങ്ങളും ശക്തിപ്പെടുത്തുക. 2) GSI/NCESS അപകട ഭൂപടങ്ങൾ തദ്ദേശ സ്ഥാപനങ്ങളുടെ മാസ്റ്റർ പ്ലാനിൽ ഉൾപ്പെടുത്തുകയും സമൂഹാധിഷ്ഠിത രക്ഷാപ്രവർത്തന പരിശീലനം നൽകുകയും ചെയ്യുക.",
+      "citation": "Disaster Management Act, 2005 (Sec 14, 25) & KSDMA Hazard Guidelines",
+      "rubric": [
+        "Clear distinction between Structural and Non-Structural measures (2 marks)",
+        "Cites DM Act 2005 institutions (SDMA / DDMA) accurately (2 marks)",
+        "Kerala-specific technical measures (vetiver/drainage, LSI/NCESS zonation) (2 marks)",
+        "LSG / community evacuation integration (2 marks)",
+        "Crisp phrasing within ~100-word budget (2 marks)"
+      ]
+    },
+    {
+      "id": "ans-fiscal-federalism-gst",
+      "exam_focus": "KAS Mains Paper II",
+      "word_limit": 100,
+      "topic_tag": "economy-public-finance",
+      "prompt_en": "Explain the concept of Primary Deficit and briefly highlight two post-GST challenges in Centre–State fiscal federalism.",
+      "prompt_ml": "പ്രാഥമിക കമ്മി (Primary Deficit) എന്നാൽ എന്താണെന്ന് വ്യക്തമാക്കുകയും, GST-ക്ക് ശേഷമുള്ള കേന്ദ്ര-സംസ്ഥാന ധനകാര്യ ഫെഡറലിസത്തിലെ രണ്ട് വെല്ലുവിളികൾ ചൂണ്ടിക്കാണിക്കുകയും ചെയ്യുക.",
+      "model_answer_en": "Definition: Primary Deficit equals Fiscal Deficit minus Interest Payments on past borrowings; it measures the government's current borrowing requirement excluding legacy debt-servicing obligations. Zero primary deficit indicates fresh borrowing goes solely toward servicing old interest. Post-GST Fiscal Challenges: 1) Expiry of 5-year GST Compensation Guarantee (June 2022) heightened revenue pressure on consumption-oriented and welfare-heavy states like Kerala; 2) Rising Union reliance on cesses and surcharges—which are excluded from the divisible tax pool under Art. 270—shrinks effective vertical devolution despite Finance Commission recommendations (41%). Conclusion: Enhancing GST rate stability and reviewing cess exclusions uphold cooperative federalism.",
+      "model_answer_ml": "നിർവ്വചനം: ധനക്കമ്മിയിൽ (Fiscal Deficit) നിന്ന് മുൻകാല കടങ്ങളുടെ പലിശ ചെലവ് കുറയ്ക്കുമ്പോൾ ലഭിക്കുന്നതാണ് പ്രാഥമിക കമ്മി (Primary Deficit). നിലവിലെ വർഷത്തെ യഥാർത്ഥ കടമെടുപ്പ് ആവശ്യകത ഇത് വ്യക്തമാക്കുന്നു. GST-ക്ക് ശേഷമുള്ള വെല്ലുവിളികൾ: 1) അഞ്ച് വർഷത്തെ GST നഷ്ടപരിഹാര കാലാവധി (ജൂൺ 2022) അവസാനിച്ചത് കേരളം പോലുള്ള ഉപഭോക്തൃ സംസ്ഥാനങ്ങളുടെ വരുമാനത്തെ ബാധിച്ചു. 2) അനുച്ഛേദം 270 പ്രകാരം സംസ്ഥാനങ്ങളുമായി പങ്കിടേണ്ടതില്ലാത്ത സെസ്സുകളും സർചാർജുകളും കേന്ദ്രം വർദ്ധിപ്പിക്കുന്നത് ഫലത്തിൽ 41% നികുതി വിഹിതം കുറയ്ക്കുന്നു.",
+      "citation": "NCERT Std 12 Introductory Macroeconomics & Art. 270/279A/280 Constitution of India",
+      "rubric": [
+        "Exact formula: Primary Deficit = Fiscal Deficit − Interest Payments (2 marks)",
+        "Economic interpretation of Primary Deficit (2 marks)",
+        "GST Compensation expiry impact on states (2 marks)",
+        "Divisible pool shrinkage due to cesses/surcharges (Art. 270) (2 marks)",
+        "Concise wording & structure (~100 words) (2 marks)"
+      ]
+    },
+    {
+      "id": "ans-art32-art226-writs",
+      "exam_focus": "Degree Mains / Secretariat Assistant",
+      "word_limit": 50,
+      "topic_tag": "constitution-fundamental-rights",
+      "prompt_en": "Distinguish between the writ jurisdictions of the Supreme Court (Art. 32) and High Courts (Art. 226) in India.",
+      "prompt_ml": "ഇന്ത്യൻ ഭരണഘടനയിലെ അനുച്ഛേദം 32 (സുപ്രീം കോടതി), അനുച്ഛേദം 226 (ഹൈക്കോടതി) എന്നിവ പ്രകാരമുള്ള റിട്ട് അധികാരങ്ങൾ തമ്മിലുള്ള വ്യത്യാസം വ്യക്തമാക്കുക.",
+      "model_answer_en": "Article 32 empowers the Supreme Court to issue writs solely for enforcing Fundamental Rights and is itself a Fundamental Right (cannot be refused). Conversely, Article 226 gives High Courts wider subject-matter jurisdiction—covering both Fundamental Rights and ordinary legal rights—though its exercise is discretionary and limited to territorial nexus.",
+      "model_answer_ml": "അനുച്ഛേദം 32 പ്രകാരം സുപ്രീം കോടതിക്ക് മൗലികാവകാശങ്ങൾ സംരക്ഷിക്കാൻ മാത്രമേ റിട്ടുകൾ പുറപ്പെടുവിക്കാനാകൂ; ഇത് സ്വയം ഒരു മൗലികാവകാശമാണ്. എന്നാൽ അനുച്ഛേദം 226 പ്രകാരം ഹൈക്കോടതിക്ക് മൗലികാവകാശങ്ങൾക്കും സാധാരണ നിയമപരമായ അവകാശങ്ങൾക്കും മേൽ കൂടുതൽ വിപുലമായ റിട്ട് അധികാരമുണ്ട്.",
+      "citation": "NCERT Std 11 Indian Constitution at Work & Constitution of India Art. 32, 226",
+      "rubric": [
+        "Art. 32 restricted to Fundamental Rights & is itself an FR (2 marks)",
+        "Art. 226 covers both FRs and 'any other purpose' (legal rights) (2 marks)",
+        "Correct mention of wider scope of HC vs territorial/discretionary nature (2 marks)",
+        "Zero factual inaccuracies (2 marks)",
+        "Tightly within ~50 words (2 marks)"
+      ]
+    },
+    {
+      "id": "ans-aardram-kerala-health",
+      "exam_focus": "KAS Mains / LSG / Degree Mains",
+      "word_limit": 100,
+      "topic_tag": "kerala-welfare-missions",
+      "prompt_en": "How did Kerala's Aardram Mission transform Primary Health Centres (PHCs), and what challenges emerge from Kerala's epidemiological transition?",
+      "prompt_ml": "കേരളത്തിലെ ആർദ്രം മിഷൻ പ്രാഥമികാരോഗ്യ കേന്ദ്രങ്ങളെ (PHC) എങ്ങനെ പരിവർത്തനം ചെയ്തു? കേരളം നേരിടുന്ന പുതിയ ആരോഗ്യ വെല്ലുവിളികൾ എന്തെല്ലാം?",
+      "model_answer_en": "Intro: Launched under Nava Kerala Mission (2017), Aardram re-engineered Primary Health Centres (PHCs) into patient-friendly Family Health Centres (FHCs). Transformation Highlights: Extended OPD timings (till evening), e-Health electronic medical records, dedicated Non-Communicable Disease (NCD) screening clinics, depression care ('Ashwasam'), and standardized diagnostic labs shifted care closer to households. Epidemiological Challenges: Kerala faces a high dual burden of lifestyle NCDs (diabetes, hypertension, cardiovascular disease), an ageing population (~16%+ 60+ share), rising out-of-pocket private expenditure, and climate-linked vector/zoonotic outbreaks (dengue, leptospirosis, Nipah). Way Forward: Strengthening Geriatric-Palliative integration and One Health surveillance at FHC level is essential.",
+      "model_answer_ml": "ആമുഖം: നവകേരളം പദ്ധതിക്ക് കീഴിൽ ആർദ്രം മിഷൻ (2017) പ്രാഥമികാരോഗ്യ കേന്ദ്രങ്ങളെ (PHC) ജനസൗഹൃദ കുടുംബാരോഗ്യ കേന്ദ്രങ്ങളാക്കി (FHC) മാറ്റി. മാറ്റങ്ങൾ: ഉച്ചയ്ക്കു ശേഷമുള്ള ഒ.പി, ഇ-ഹെൽത്ത് ഡിജിറ്റൽ രേഖകൾ, ജീവിതശൈലീ രോഗ ക്ലിനിക്കുകൾ, ആശ്വാസം മാനസികാരോഗ്യ പദ്ധതി, ലാബ് സൗകര്യങ്ങൾ എന്നിവ ലഭ്യമാക്കി. വെല്ലുവിളികൾ: പ്രമേഹം-രക്തസമ്മർദ്ദം തുടങ്ങിയ പകർച്ചേതര രോഗങ്ങൾ, വർദ്ധിച്ചുവരുന്ന വയോജന ജനസംഖ്യ, പകർച്ചവ്യാധികൾ (ഡെങ്കിപ്പനി, എലിപ്പനി, നിപ) എന്നിവ വെല്ലുവിളിയാണ്. പരിഹാരം: വൺ ഹെൽത്ത് (One Health) നിരീക്ഷണവും വയോജന പരിചരണവും FHC-കളിൽ ശക്തിപ്പെടുത്തണം.",
+      "citation": "PRD Kerala Aardram Dossier & Kerala Economic Review Health Chapter",
+      "rubric": [
+        "PHC → Family Health Centre (FHC) transformation explained (2 marks)",
+        "Specific features: evening OP, e-Health, NCD screening, Ashwasam (2 marks)",
+        "Epidemiological transition: NCDs + ageing + Nipah/vector outbreaks (2 marks)",
+        "Constructive Way Forward (One Health / geriatric-palliative link) (2 marks)",
+        "Clean structure within ~100 words (2 marks)"
+      ]
+    },
+    {
+      "id": "ans-kudumbashree-women",
+      "exam_focus": "Degree Mains / Secretariat Assistant",
+      "word_limit": 100,
+      "topic_tag": "kerala-welfare-missions",
+      "prompt_en": "Describe the three-tier community architecture of Kudumbashree and evaluate its role in grassroots governance and women empowerment.",
+      "prompt_ml": "കുടുംബശ്രീയുടെ ത്രിതല സംഘടനാ സംവിധാനം വിവരിക്കുകയും പ്രാദേശിക ഭരണത്തിലും സ്ത്രീ ശാക്തീകരണത്തിലും അതിന്റെ പങ്ക് വിലയിരുത്തുകയും ചെയ്യുക.",
+      "model_answer_en": "Intro: Launched on 17 May 1998 at Malappuram as Kerala's State Poverty Eradication Mission, Kudumbashree embeds women's thrift and enterprise inside local governance. Three-Tier Architecture: 1) Neighbourhood Groups (NHGs / അയൽക്കൂട്ടം) at grassroots (10–20 women families); 2) Area Development Societies (ADS) federating NHGs at ward level; 3) Community Development Societies (CDS) registered at Grama Panchayat/Municipality/Corporation level, working in formal synergy with LSGs. Impact: Beyond collateral-free linkage banking and micro-enterprises (Janakeeya Hotels, Haritha Karma Sena, Balasabhas), Kudumbashree created leadership pipelines where thousands of CDS/NHG women serve as elected LSG representatives. Conclusion: Scaling digital literacy and value-added marketing strengthens long-term economic sustainability.",
+      "model_answer_ml": "ആമുഖം: 1998 മെയ് 17-ന് മലപ്പുറത്ത് ഉദ്ഘാടനം ചെയ്ത കുടുംബശ്രീ ലോകത്തിലെ ഏറ്റവും വലിയ സ്ത്രീ ശാക്തീകരണ-ദാരിദ്ര്യ നിർമ്മാർജ്ജന ശൃംഖലകളിലൊന്നാണ്. ത്രിതല ഘടന: 1) അയൽക്കൂട്ടം (NHG): അടിസ്ഥാന ഘടകം; 2) ഏരിയ ഡെവലപ്‌മെന്റ് സൊസൈറ്റി (ADS): വാർഡ് തല ഫെഡറേഷൻ; 3) കമ്മ്യൂണിറ്റി ഡെവലപ്‌മെന്റ് സൊസൈറ്റി (CDS): പഞ്ചായത്ത്/നഗരസഭാ തലം. പ്രാധാന്യം: സൂക്ഷ്മസംരംഭങ്ങൾ, ജനകീയ ഹോട്ടലുകൾ, ഹരിത കർമ്മസേന, ബാലസഭകൾ എന്നിവയിലൂടെ സാമ്പത്തിക സ്വാതന്ത്ര്യവും തദ്ദേശ ഭരണസമിതികളിലേക്ക് നിരവധി വനിതാ ജനപ്രതിനിധികളെയും നൽകി.",
+      "citation": "PRD Kerala & Kudumbashree Official Governance Charter",
+      "rubric": [
+        "17 May 1998 Malappuram origin accurately stated (2 marks)",
+        "Exact 3 tiers: NHG → ADS (ward) → CDS (LSG) (2 marks)",
+        "Linkage to LSGs, Haritha Karma Sena, micro-enterprises, Balasabhas (2 marks)",
+        "Political empowerment / elected women LSG representatives aspect (2 marks)",
+        "Cohesive ~100-word response (2 marks)"
+      ]
+    },
+    {
+      "id": "ans-digital-governance-ksmart",
+      "exam_focus": "Secretariat Assistant Mains / KAS",
+      "word_limit": 50,
+      "topic_tag": "kerala-governance",
+      "prompt_en": "What is K-SMART, and how does it improve service delivery in Kerala's Local Self-Government Institutions?",
+      "prompt_ml": "എന്താണ് കെ-സ്മാർട്ട് (K-SMART)? കേരളത്തിലെ തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങളുടെ സേവന വിതരണത്തിൽ ഇത് എന്ത് മാറ്റങ്ങളാണ് കൊണ്ടുവരുന്നത്?",
+      "model_answer_en": "K-SMART (Kerala Solutions for Managing Administrative Reformation and Transformation), developed by Information Kerala Mission (IKM) and launched in January 2024, integrates civil registration, building permits, property tax, and trade licences on a single cloud platform—enabling paperless e-KYC, video-KYC marriage registration, instant digital certificates, and GIS-linked transparency.",
+      "model_answer_ml": "ഇൻഫർമേഷൻ കേരള മിഷൻ (IKM) വികസിപ്പിച്ച് 2024 ജനുവരിയിൽ ആരംഭിച്ച K-SMART, ജനന-മരണ-വിവാഹ രജിസ്ട്രേഷൻ, കെട്ടിട നിർമ്മാണ അനുമതി, നികുതികൾ എന്നിവ ഒരൊറ്റ ഓൺലൈൻ പ്ലാറ്റ്‌ഫോമിലേക്ക് ഏകോപിപ്പിക്കുന്നു. വീഡിയോ-KYC വിവാഹ രജിസ്ട്രേഷൻ, വേഗത്തിലുള്ള ഡിജിറ്റൽ സർട്ടിഫിക്കറ്റുകൾ, പേപ്പർരഹിത ഫയൽ നീക്കം എന്നിവ ഇതിന്റെ നേട്ടങ്ങളാണ്.",
+      "citation": "Information Kerala Mission (IKM) & PRD Kerala Releases",
+      "rubric": [
+        "Full expansion & IKM / Jan 2024 launch accurately stated (2 marks)",
+        "Core integrated services listed (civil reg, building permits, tax) (2 marks)",
+        "Citizens benefits: video-KYC, instant certificates, paperless speed (2 marks)",
+        "Clarity and precision (2 marks)",
+        "Within ~50 words (2 marks)"
+      ]
+    },
+    {
+      "id": "ans-rti-accountability",
+      "exam_focus": "Secretariat Assistant / Degree Mains",
+      "word_limit": 100,
+      "topic_tag": "constitution-key-acts",
+      "prompt_en": "Evaluate how Section 4 (proactive disclosure) and Section 20 (penalties) of the RTI Act, 2005 strengthen administrative accountability.",
+      "prompt_ml": "വിവരാവകാശ നിയമത്തിലെ (2005) വകുപ്പ് 4 (സ്വമേധയായുള്ള വെളിപ്പെടുത്തൽ), വകുപ്പ് 20 (ശിക്ഷാനടപടികൾ) എന്നിവ ഭരണനിർവ്വഹണത്തിലെ സുതാര്യത എങ്ങനെ വർദ്ധിപ്പിക്കുന്നു?",
+      "model_answer_en": "Intro: Enacted on 15 June 2005 (effective 12 October 2005), the Right to Information Act converts administrative secrecy into citizen-enforceable transparency. Section 4 (Suo Motu Disclosure): Mandates public authorities to catalog records and proactively publish organizational norms, budgets, subsidies, and recipient lists—minimizing the very need for citizens to file applications. Section 20 (Penal Accountability): Empowers Information Commissions to impose ₹250/day penalties (capped at ₹25,000) and recommend disciplinary action against Public Information Officers (PIOs) for mala fide refusal, unreasonable delay beyond 30 days (48 hrs for life/liberty), or false information. Conclusion: Combining preventive disclosure (Sec 4) with personal PIO deterrence (Sec 20) operationalizes Article 19(1)(a) freedom of information.",
+      "model_answer_ml": "ആമുഖം: 2005 ഒക്ടോബർ 12-ന് പ്രാബല്യത്തിൽ വന്ന വിവരാവകാശ നിയമം ഭരണകൂട സുതാര്യത പൗരന്റെ അവകാശമാക്കി മാറ്റി. വകുപ്പ് 4: പൊതുസ്ഥാപനങ്ങൾ ബജറ്റ്, ചട്ടങ്ങൾ, ആനുകൂല്യ ഗുണഭോക്താക്കൾ തുടങ്ങിയവ അപേക്ഷ കൂടാതെ സ്വമേധയാ പ്രസിദ്ധീകരിക്കണമെന്ന് നിഷ്കർഷിക്കുന്നു. വകുപ്പ് 20: 30 ദിവസത്തെ സമയപരിധിക്കുള്ളിൽ (ജീവൻ/സ്വാതന്ത്ര്യം 48 മണിക്കൂർ) മതിയായ കാരണമില്ലാതെ വിവരം നൽകാത്ത പബ്ലിക് ഇൻഫർമേഷൻ ഓഫീസർമാർക്ക് (PIO) പ്രതിദിനം ₹250 വീതം (പരമാവധി ₹25,000) പിഴയും അച്ചടക്ക നടപടിയും ചുമത്താൻ വിവരാവകാശ കമ്മീഷന് അധികാരം നൽകുന്നു.",
+      "citation": "RTI Act, 2005 (Act 22 of 2005) — India Code",
+      "rubric": [
+        "Sec 4 proactive / suo motu disclosure explained clearly (2 marks)",
+        "Sec 20 penalty figures (₹250/day, max ₹25,000) & disciplinary action (2 marks)",
+        "Statutory timelines (30 days / 48 hours) mentioned accurately (2 marks)",
+        "Constitutional link to Art. 19(1)(a) / transparency principle (2 marks)",
+        "Concise ~100-word presentation (2 marks)"
+      ]
+    },
+    {
+      "id": "ans-demographic-ageing-kerala",
+      "exam_focus": "KAS Mains Paper I / III",
+      "word_limit": 150,
+      "topic_tag": "economy-kerala-model",
+      "prompt_en": "Kerala has achieved low fertility and high life expectancy ahead of the rest of India. Discuss three socioeconomic consequences of this demographic transition and suggest policy responses.",
+      "prompt_ml": "ഇന്ത്യയിലെ മറ്റ് സംസ്ഥാനങ്ങളെക്കാൾ മുന്നേ കേരളം ജനസംഖ്യാ പരിവർത്തന ഘട്ടത്തിലെത്തി. ഇതിന്റെ മൂന്ന് സാമൂഹിക-സാമ്പത്തിക പ്രത്യാഘാതങ്ങളും നയപരമായ പരിഹാരങ്ങളും ചർച്ച ചെയ്യുക.",
+      "model_answer_en": "Intro: With Total Fertility Rate (TFR ~1.8) below replacement level and life expectancy (~75 years) nearing developed-world norms, Kerala is India's fastest-ageing major state. Three Consequences: 1) Rising Old-Age Dependency & Care Deficit: Out-migration of youth leaves 'empty-nest' elderly households needing long-term geriatric and palliative support; 2) Mounting Fiscal Pension Burden: Growing State committed expenditure on service and social-security pensions narrows capital-investment headroom; 3) Shrinking Local Working-Age Labour Pool: High reservation wages and demographic plateau necessitate over 25–30 lakh interstate migrant workers ('Guest Workers') in construction and services. Policy Responses: Expand 'Vayomithram' and community palliative networks via LSGs; re-skill senior citizens for flexible silver-economy roles; and formalize Guest Worker welfare registries (Awaz/Athidhi) with portable social security.",
+      "model_answer_ml": "ആമുഖം: കുറഞ്ഞ പ്രത്യുൽപ്പാദന നിരക്കും (TFR ~1.8) ഉയർന്ന ആയുർദൈർഘ്യവും (~75 വർഷം) കേരളത്തെ ഇന്ത്യയിൽ ഏറ്റവും വേഗത്തിൽ പ്രായമാകുന്ന സംസ്ഥാനമാക്കി മാറ്റി. പ്രത്യാഘാതങ്ങൾ: 1) യുവജന കുടിയേറ്റം മൂലം ഒറ്റപ്പെട്ടുപോകുന്ന വയോജനങ്ങളുടെ പരിചരണ പ്രതിസന്ധി. 2) സർവീസ്-സാമൂഹിക സുരക്ഷാ പെൻഷൻ ബാധ്യത സർക്കാരിന്റെ മൂലധന ചെലവിനെ പരിമിതപ്പെടുത്തുന്നു. 3) പ്രാദേശിക തൊഴിൽ ശക്തിയിലുണ്ടായ കുറവ് നിർമ്മാണ-സേവന മേഖലകളിൽ അതിഥി തൊഴിലാളികളെ ആശ്രയിക്കുന്നതിലേക്ക് നയിച്ചു. പരിഹാരങ്ങൾ: തദ്ദേശ സ്ഥാപനങ്ങൾ വഴി വയോമിത്രം-പാലിയേറ്റീവ് ശൃംഖല ശക്തിപ്പെടുത്തുക, സിൽവർ ഇക്കണോമി തൊഴിൽ നൈപുണ്യം വളർത്തുക, അതിഥി തൊഴിലാളി രജിസ്ട്രേഷൻ (അതിഥി/ആവാസ്) ഏകോപിപ്പിക്കുക.",
+      "citation": "Census 2011 Kerala Tables & Kerala State Planning Board Demographic Profile",
+      "rubric": [
+        "Accurate demographic drivers (below-replacement TFR, ~75 yr life expectancy) (2 marks)",
+        "Three distinct consequences (care deficit, pension burden, guest-worker dependency) (2 marks)",
+        "Specific Kerala schemes mentioned (Vayomithram, Palliative care, Athidhi/Awaz) (2 marks)",
+        "Practical, actionable policy synthesis (2 marks)",
+        "Structured ~150-word execution (2 marks)"
+      ]
+    },
+    {
+      "id": "ans-revolt-1857-kerala",
+      "exam_focus": "Degree Mains / HSA Social Science",
+      "word_limit": 100,
+      "topic_tag": "indian-history-1857",
+      "prompt_en": "Why did early anti-British resistances in Kerala (Pazhassi Raja, Velu Thampi Dalawa, Kurichiya Revolt) occur decades before the 1857 Revolt, and why were they localized?",
+      "prompt_ml": "1857-ലെ ഒന്നാം സ്വാതന്ത്ര്യസമരത്തിന് പതിറ്റാണ്ടുകൾക്ക് മുൻപ് കേരളത്തിൽ നടന്ന ബ്രിട്ടീഷ് വിരുദ്ധ സമരങ്ങളുടെ (പഴശ്ശിരാജ, വേലുത്തമ്പി, കുറിച്യ ലഹള) കാരണങ്ങളും പരിമിതികളും വിശകലനം ചെയ്യുക.",
+      "model_answer_en": "Intro: Kerala witnessed fierce anti-colonial resistance well before 1857, led by Pazhassi Raja (1793–1805), Velu Thampi Dalawa & Paliath Achan (1809), and the tribal Kurichiya Revolt (1812). Causes: Aggressive East India Company revenue assessments in Malabar, interference in Travancore–Cochin succession and trade monopolies (pepper), the Kundara Proclamation (11 Jan 1809) rallying against tribute burden, and direct taxation of Wayanad's Kurichiya cultivators in cash rather than kind. Reasons for Localization: Absence of pan-Indian coordination, fragmented princely rivalries, superior British artillery and Subsidiary Alliance networks, and elite/regional boundaries limited territorial spread despite heroic guerrilla warfare.",
+      "model_answer_ml": "ആമുഖം: 1857-ന് അരനൂറ്റാണ്ട് മുൻപേ കേരളം പഴശ്ശിരാജ (1793–1805), വേലുത്തമ്പി ദളവ (1809), കുറിച്യ ലഹള (1812) എന്നിവയിലൂടെ ശക്തമായ ബ്രിട്ടീഷ് വിരുദ്ധ പോരാട്ടങ്ങൾ കണ്ടു. കാരണങ്ങൾ: മലബാറിലെ കനത്ത നികുതി പിരിവും കുരുമുളക് കുത്തകയും, തിരുവിതാംകൂർ-കൊച്ചി ആഭ്യന്തര കാര്യങ്ങളിലെ ബ്രിട്ടീഷ് ഇടപെടലും കുണ്ടറ വിളംബരവും (1809 ജനുവരി 11), വയനാട്ടിലെ കുറിച്യരിൽ പണമായി നികുതി ചുമത്തിയതും സമരങ്ങൾക്ക് തിരികൊളുത്തി. പരിമിതികൾ: പ്രാദേശികമായ ഏകോപനക്കുറവ്, നാട്ടുരാജാക്കന്മാർക്കിടയിലെ അനൈക്യം, ബ്രിട്ടീഷ് സൈനിക മേധാവിത്വം എന്നിവ സമരങ്ങളെ ഒറ്റപ്പെട്ട പ്രദേശങ്ങളിലൊതുക്കി.",
+      "citation": "SCERT Std 8/10 Social Science & NCERT Std 8 Our Pasts III",
+      "rubric": [
+        "Accurate chronology of Pazhassi (1793–1805), Velu Thampi (1809), Kurichiya (1812) (2 marks)",
+        "Economic triggers: Malabar pepper/revenue & cash tax on Kurichiyas (2 marks)",
+        "Kundara Proclamation (11 Jan 1809) cited accurately (2 marks)",
+        "Analytical reasons for localization (lack of coordination, Company treaties/arms) (2 marks)",
+        "Concise ~100-word structure (2 marks)"
+      ]
+    },
+    {
+      "id": "ans-consumer-act-2019",
+      "exam_focus": "Secretariat Assistant / Junior Co-operative Inspector",
+      "word_limit": 50,
+      "topic_tag": "constitution-key-acts",
+      "prompt_en": "State three key innovations introduced by the Consumer Protection Act, 2019 over the earlier 1986 Act.",
+      "prompt_ml": "1986-ലെ നിയമത്തെ അപേക്ഷിച്ച് 2019-ലെ ഉപഭോക്തൃ സംരക്ഷണ നിയമം കൊണ്ടുവന്ന മൂന്ന് പ്രധാന മാറ്റങ്ങൾ എന്തെല്ലാം?",
+      "model_answer_en": "Effective 20 July 2020, CPA 2019 replaced CPA 1986 with three breakthroughs: 1) Creation of the Central Consumer Protection Authority (CCPA) to penalize misleading ads and unsafe products; 2) Explicit coverage of e-commerce platforms and product liability actions; and 3) E-Daakhil online filing anywhere plus mediation cells at every Commission tier.",
+      "model_answer_ml": "2020 ജൂലൈ 20-ന് നിലവിൽ വന്ന CPA 2019 മൂന്ന് പ്രധാന മാറ്റങ്ങൾ കൊണ്ടുവന്നു: 1) തെറ്റിദ്ധരിപ്പിക്കുന്ന പരസ്യങ്ങൾ തടയാൻ കേന്ദ്ര ഉപഭോക്തൃ സംരക്ഷണ അതോറിറ്റി (CCPA) രൂപീകരിച്ചു; 2) ഇ-കൊമേഴ്സ് സ്ഥാപനങ്ങളെയും ഉൽപ്പന്ന ബാധ്യതയെയും (Product Liability) നിയമപരിധിയിലാക്കി; 3) ഓൺലൈൻ പരാതി സമർപ്പണവും (E-Daakhil) മധ്യസ്ഥ സെല്ലുകളും ഏർപ്പെടുത്തി.",
+      "citation": "Consumer Protection Act, 2019 — India Code",
+      "rubric": [
+        "Accurate effective date (20 July 2020) & CCPA regulator mentioned (2 marks)",
+        "E-commerce & Product Liability inclusion noted (2 marks)",
+        "Anywhere / E-Daakhil filing & Mediation mechanism included (2 marks)",
+        "Sharp contrast with CPA 1986 (2 marks)",
+        "Concise ~50 words (2 marks)"
+      ]
+    }
+  ],
+  "translation_precis_drills": [
+    {
+      "id": "tr-1-ml-to-en-secretariat",
+      "mode": "Malayalam → English Official Translation",
+      "source_lang": "ml",
+      "target_words": 55,
+      "title_en": "Government Circular on e-Office & Disposal Timelines",
+      "title_ml": "സർക്കാർ ഉത്തരവ് / സർക്കുലർ: ഇ-ഓഫീസ് ഫയൽ തീർപ്പാക്കൽ",
+      "source_text": "സംസ്ഥാനത്തെ എല്ലാ സർക്കാർ ഓഫീസുകളിലും പൊതുജനങ്ങളിൽ നിന്നും ലഭിക്കുന്ന അപേക്ഷകൾ ഇ-ഓഫീസ് സംവിധാനം വഴി കാലതാമസം കൂടാതെ തീർപ്പാക്കേണ്ടതാണ്. സേവനാവകാശ നിയമപ്രകാരം നിശ്ചയിച്ചിട്ടുള്ള സമയപരിധി പാലിക്കാത്ത ഉദ്യോഗസ്ഥർക്കെതിരെ വകുപ്പുതല അച്ചടക്ക നടപടി സ്വീകരിക്കുന്നതായിരിക്കും. പരാതി പരിഹാര പുരോഗതി എല്ലാ മാസവും ജില്ലാ കളക്ടർമാർ അവലോകനം ചെയ്യേണ്ടതാണ്.",
+      "glossary": [
+        "ഇ-ഓഫീസ് സംവിധാനം = e-Office system",
+        "കാലതാമസം കൂടാതെ = without undue delay",
+        "സേവനാവകാശ നിയമം = Right to Service Act",
+        "വകുപ്പുതല അച്ചടക്ക നടപടി = departmental disciplinary action"
+      ],
+      "model_output": "Applications received from the public across all Government offices in the State shall be disposed of without undue delay through the e-Office system. Departmental disciplinary action shall be initiated against officials failing to adhere to the timelines stipulated under the Right to Service Act. District Collectors shall review grievance redressal progress every month."
+    },
+    {
+      "id": "tr-2-en-to-ml-gazette",
+      "mode": "English → Malayalam Official Translation",
+      "source_lang": "en",
+      "target_words": 55,
+      "title_en": "Kerala Disaster Alert & Relief Advisory",
+      "title_ml": "ദുരന്തനിവാരണ മുന്നറിയിപ്പും ദുരിതാശ്വാസ നിർദ്ദേശവും",
+      "source_text": "In view of the heavy monsoon forecast issued by the India Meteorological Department, District Disaster Management Authorities are directed to open 24x7 control rooms and evacuate residents from landslide-prone zones to relief camps immediately. Sufficient stock of essential medicines and potable water must be ensured at all shelters.",
+      "glossary": [
+        "District Disaster Management Authority = ജില്ലാ ദുരന്തനിവാരണ അതോറിറ്റി",
+        "landslide-prone zones = ഉരുൾപൊട്ടൽ സാധ്യതാ മേഖലകൾ",
+        "relief camps = ദുരിതാശ്വാസ ക്യാമ്പുകൾ",
+        "potable water = ശുദ്ധജലം"
+      ],
+      "model_output": "ഇന്ത്യൻ കാലാവസ്ഥാ വകുപ്പ് ശക്തമായ മഴ മുന്നറിയിപ്പ് നൽകിയ സാഹചര്യത്തിൽ, ജില്ലാ ദുരന്തനിവാരണ അതോറിറ്റികൾ 24 മണിക്കൂറും പ്രവർത്തിക്കുന്ന കൺട്രോൾ റൂമുകൾ തുറക്കാനും ഉരുൾപൊട്ടൽ സാധ്യതാ മേഖലകളിലെ താമസക്കാരെ അടിയന്തരമായി ദുരിതാശ്വാസ ക്യാമ്പുകളിലേക്ക് മാറ്റിപ്പാർപ്പിക്കാനും നിർദ്ദേശിക്കുന്നു. എല്ലാ ക്യാമ്പുകളിലും അവശ്യ മരുന്നുകളുടെയും ശുദ്ധജലത്തിന്റെയും ലഭ്യത ഉറപ്പുവരുത്തേണ്ടതാണ്."
+    },
+    {
+      "id": "tr-3-ml-to-en-panchayat",
+      "mode": "Malayalam → English Administrative Note",
+      "source_lang": "ml",
+      "target_words": 55,
+      "title_en": "Grama Sabha Resolution on Plastic Waste Processing",
+      "title_ml": "ഗ്രാമസഭാ പ്രമേയം: ഹരിത കർമ്മസേന & മാലിന്യ സംസ്കരണം",
+      "source_text": "ഗ്രാമപഞ്ചായത്തിലെ എല്ലാ വാർഡുകളിലും ഹരിത കർമ്മസേന വഴി അജൈവ മാലിന്യ ശേഖരണം നൂറു ശതമാനം പൂർത്തിയാക്കാൻ ഈ ഗ്രാമസഭ തീരുമാനിച്ചു. പൊതുനിരത്തുകളിൽ മാലിന്യം വലിച്ചെറിയുന്നവർക്കെതിരെ കേരള പഞ്ചായത്തീരാജ് നിയമം അനുസരിച്ച് പിഴ ചുമത്തുന്നതിനും സി.സി.ടി.വി നിരീക്ഷണം ഏർപ്പെടുത്തുന്നതിനും പഞ്ചായത്ത് സെക്രട്ടറിയെ ചുമതലപ്പെടുത്തി.",
+      "glossary": [
+        "അജൈവ മാലിന്യ ശേഖരണം = inorganic / non-biodegradable waste collection",
+        "ഗ്രാമസഭാ പ്രമേയം = Grama Sabha resolution",
+        "പിഴ ചുമത്തുക = levy / impose fine",
+        "ചുമതലപ്പെടുത്തി = authorized / entrusted"
+      ],
+      "model_output": "This Grama Sabha resolved to achieve 100 percent inorganic waste collection across all wards of the Grama Panchayat through the Haritha Karma Sena. The Panchayat Secretary has been authorized to impose fines under the Kerala Panchayati Raj Act against littering in public places and to install CCTV surveillance."
+    },
+    {
+      "id": "tr-4-en-to-ml-budget",
+      "mode": "English → Malayalam Economic Review Excerpt",
+      "source_lang": "en",
+      "target_words": 50,
+      "title_en": "Knowledge Economy & Skill Development Statement",
+      "title_ml": "വിജ്ഞാന സമ്പദ്‌വ്യവസ്ഥയും നൈപുണ്യ വികസനവും",
+      "source_text": "Transitioning Kerala into a knowledge-driven economy requires aligning higher education curricula with emerging sectors such as artificial intelligence, biotechnology, and green hydrogen. Strengthening industry-academia linkages will expand high-value employment opportunities for educated youth within the State.",
+      "glossary": [
+        "knowledge-driven economy = വിജ്ഞാനാധിഷ്ഠിത സമ്പദ്‌വ്യവസ്ഥ",
+        "higher education curricula = ഉന്നത വിദ്യാഭ്യാസ പാഠ്യപദ്ധതി",
+        "industry-academia linkages = വ്യവസായ-അക്കാദമിക് സഹകരണം"
+      ],
+      "model_output": "കേരളത്തെ ഒരു വിജ്ഞാനാധിഷ്ഠിത സമ്പദ്‌വ്യവസ്ഥയിലേക്ക് നയിക്കുന്നതിന് നിർമ്മിത ബുദ്ധി, ബയോടെക്നോളജി, ഗ്രീൻ ഹൈഡ്രജൻ തുടങ്ങിയ നൂതന മേഖലകളുമായി ഉന്നത വിദ്യാഭ്യാസ പാഠ്യപദ്ധതി ഏകോപിപ്പിക്കേണ്ടതുണ്ട്. വ്യവസായ-അക്കാദമിക് സഹകരണം ശക്തിപ്പെടുത്തുന്നത് സംസ്ഥാനത്തെ അഭ്യസ്തവിദ്യരായ യുവജനങ്ങൾക്ക് ഉയർന്ന തൊഴിലവസരങ്ങൾ സൃഷ്ടിക്കും."
+    },
+    {
+      "id": "tr-5-precis-en-rti",
+      "mode": "English Précis (1/3 Compression — Target ~55 Words)",
+      "source_lang": "en",
+      "target_words": 55,
+      "title_en": "Digital Public Infrastructure & Citizen Empowerment",
+      "title_ml": "ഡിജിറ്റൽ പൊതു അടിസ്ഥാന സൗകര്യവും പൗര ശാക്തീകരണവും (സംഗ്രഹം)",
+      "source_text": "Over the past decade, Digital Public Infrastructure (DPI) has reshaped welfare governance across India by creating open, interoperable rails for identity verification, instant payments, and paperless document wallets. Before these platforms matured, marginalized citizens often lost days of daily wages travelling to district offices merely to prove identity or collect small entitlements, while intermediaries siphoned significant portions of subsidies. Today, Direct Benefit Transfers linked to bank accounts verify eligibility transparently, cut administrative leakage sharply, and preserve audit trails. However, true inclusion demands more than mobile apps: rural broadband reliability, regional-language voice interfaces, and assisted facilitation centres like Akshaya remain indispensable so elderly and low-literacy citizens are never excluded from essential public entitlements simply for lacking smartphone fluency.",
+      "glossary": [
+        "Précis Rule 1: Compress ~130 words into ~45–55 words (1/3rd rule)",
+        "Précis Rule 2: Keep third-person reported form; omit examples & redundancy",
+        "DPI = Digital Public Infrastructure · DBT = Direct Benefit Transfer"
+      ],
+      "model_output": "Title: Inclusive Digital Welfare Governance.\nDigital Public Infrastructure has streamlined welfare delivery by curbing subsidy leakages, speeding up Direct Benefit Transfers, and saving citizens travel time and wages. Yet universal inclusion requires pairing online rails with reliable rural connectivity, local-language access, and assisted service centres so non-digital citizens are never excluded."
+    },
+    {
+      "id": "tr-6-precis-ml-library",
+      "mode": "Malayalam Précis / സംഗ്രഹം (1/3 Target ~45 Words)",
+      "source_lang": "ml",
+      "target_words": 45,
+      "title_en": "Kerala Public Library Movement & Renaissance",
+      "title_ml": "കേരളത്തിലെ ഗ്രന്ഥശാലാ പ്രസ്ഥാനവും നവോത്ഥാനവും",
+      "source_text": "കേരളത്തിന്റെ സാംസ്കാരിക ചരിത്രത്തിൽ ഗ്രന്ഥശാലാ പ്രസ്ഥാനത്തിന് സമാനതകളില്ലാത്ത സ്ഥാനമാണുള്ളത്. പി.എൻ. പണിക്കരുടെ നേതൃത്വത്തിൽ 1945-ൽ അഖില തിരുവിതാംകൂർ ഗ്രന്ഥശാലാ സംഘം രൂപീകൃതമായതോടെ വായനശാലകൾ ഗ്രാമീണ ജനാധിപത്യത്തിന്റെയും സാക്ഷരതയുടെയും കേന്ദ്രങ്ങളായി വളർന്നു. അക്ഷരജ്ഞാനമില്ലാത്ത സാധാരണക്കാർക്ക് പത്രവായനയിലൂടെയും ചർച്ചകളിലൂടെയും ലോകവിവരം ലഭിക്കാൻ ഗ്രാമീണ ലൈബ്രറികൾ വഴിയൊരുക്കി. ഇന്ന് ഡിജിറ്റൽ യുഗത്തിലും തെറ്റായ വാർത്തകളെ പ്രതിരോധിക്കാനും ശാസ്ത്രബോധം വളർത്താനും പൊതുഗ്രന്ഥശാലകൾ ആധുനിക വിജ്ഞാന കേന്ദ്രങ്ങളായി മാറേണ്ടതുണ്ട്.",
+      "glossary": [
+        "സംഗ്രഹ നിയമം: മൂലപാഠത്തിന്റെ മൂന്നിലൊന്നായി ചുരുക്കുക (~40–45 വാക്കുകൾ)",
+        "ശീർഷകം നിർബന്ധം",
+        "നേതൃത്വം: പി.എൻ. പണിക്കർ (1945)"
+      ],
+      "model_output": "ശീർഷകം: ഗ്രന്ഥശാലാ പ്രസ്ഥാനത്തിന്റെ പ്രസക്തി.\n1945-ൽ പി.എൻ. പണിക്കർ തുടക്കമിട്ട ഗ്രന്ഥശാലാ പ്രസ്ഥാനം ഗ്രാമീണ സാക്ഷരതയും ജനാധിപത്യബോധവും വളർത്തി. വായനയിലൂടെ സാധാരണക്കാരെ ശാക്തീകരിച്ച പൊതുഗ്രന്ഥശാലകൾ, ഡിജിറ്റൽ കാലത്തും ശാസ്ത്രബോധവും വിവരസാക്ഷരതയും വളർത്തുന്ന വിജ്ഞാന കേന്ദ്രങ്ങളായി തുടരേണ്ടതുണ്ട്."
+    },
+    {
+      "id": "tr-7-en-to-ml-constitutional",
+      "mode": "English → Malayalam Constitutional Translation",
+      "source_lang": "en",
+      "target_words": 45,
+      "title_en": "Directive Principles & Free Legal Aid (Art. 39A)",
+      "title_ml": "നിർദ്ദേശക തത്വങ്ങളും സൗജന്യ നിയമസഹായവും (അനുച്ഛേദം 39A)",
+      "source_text": "The State shall secure that the operation of the legal system promotes justice on a basis of equal opportunity, and shall, in particular, provide free legal aid, by suitable legislation or schemes, to ensure that opportunities for securing justice are not denied to any citizen by reason of economic or other disabilities.",
+      "glossary": [
+        "equal opportunity = തുല്യ അവസരം",
+        "free legal aid = സൗജന്യ നിയമസഹായം",
+        "disabilities = അശക്തതകൾ / പരിമിതികൾ"
+      ],
+      "model_output": "തുല്യ അവസരത്തിന്റെ അടിസ്ഥാനത്തിൽ നീതി ഉറപ്പാക്കുന്ന വിധത്തിൽ നിയമസംവിധാനം പ്രവർത്തിക്കുന്നുണ്ടെന്ന് രാഷ്ട്രം ഉറപ്പുവരുത്തേണ്ടതും, സാമ്പത്തികമോ മറ്റോ ആയ പരിമിതികൾ കാരണം ഒരു പൗരനും നീതി നിഷേധിക്കപ്പെടുന്നില്ലെന്ന് ഉറപ്പാക്കാൻ അനുയോജ്യമായ നിയമനിർമ്മാണങ്ങളിലൂടെയോ പദ്ധതികളിലൂടെയോ സൗജന്യ നിയമസഹായം നൽകേണ്ടതുമാണ്."
+    },
+    {
+      "id": "tr-8-ml-to-en-notification",
+      "mode": "Malayalam → English PSC / Recruitment Notification",
+      "source_lang": "ml",
+      "target_words": 50,
+      "title_en": "KPSC One-Time Verification & Document Instructions",
+      "title_ml": "ഒറ്റത്തവണ വെരിഫിക്കേഷൻ നിർദ്ദേശങ്ങൾ",
+      "source_text": "ചുരുക്കപ്പട്ടികയിൽ ഉൾപ്പെട്ടിട്ടുള്ള ഉദ്യോഗാർത്ഥികൾ നിശ്ചിത തീയതിക്കകം പ്രൊഫൈലിൽ അപ്‌ലോഡ് ചെയ്ത അസ്സൽ പ്രമാണങ്ങളുമായി ഒറ്റത്തവണ വെരിഫിക്കേഷന് നേരിട്ട് ഹാജരാകേണ്ടതാണ്. നിശ്ചിത യോഗ്യത തെളിയിക്കുന്ന സർട്ടിഫിക്കറ്റുകൾ ഹാജരാക്കാൻ കഴിയാത്തവരെ റാങ്ക് പട്ടികയിൽ നിന്നും മുൻകൂർ അറിയിപ്പില്ലാതെ ഒഴിവാക്കുന്നതായിരിക്കും.",
+      "glossary": [
+        "ചുരുക്കപ്പട്ടിക = shortlist",
+        "അസ്സൽ പ്രമാണങ്ങൾ = original documents",
+        "ഒറ്റത്തവണ വെരിഫിക്കേഷൻ = One-Time Verification (OTV)",
+        "മുൻകൂർ അറിയിപ്പില്ലാതെ = without prior notice"
+      ],
+      "model_output": "Candidates included in the shortlist must appear in person for One-Time Verification on or before the stipulated date along with the original documents uploaded in their profile. Those unable to produce certificates proving the prescribed qualifications shall be excluded from the rank list without prior notice."
+    }
+  ],
+  "essay_blueprints": [
+    {
+      "id": "essay-kerala-human-capital-to-jobs",
+      "title_en": "Converting Kerala's Human Capital Advantage into Knowledge-Economy Employment",
+      "title_ml": "കേരളത്തിന്റെ മാനവ വിഭവശേഷി വിജ്ഞാന സമ്പദ്‌വ്യവസ്ഥയിലെ തൊഴിലവസരങ്ങളാക്കി മാറ്റൽ",
+      "dimensions": [
+        "Thesis: Kerala leads India in literacy (94.0%), health/IMR, and higher-education enrolment, yet faces educated youth unemployment and outward brain drain.",
+        "Data Anchors: 94.0% literacy (Census 2011), ~60%+ Services GSVA share, Technopark (1990) / Infopark / Digital University Kerala.",
+        "Policy Levers: Industry-aligned FYUGP, K-DISC / KKEM skilling, agro-processing & coastal maritime logistics (Vizhinjam), and gig-economy social protection.",
+        "Balanced Conclusion: Retaining global talent requires matching world-class social indicators with innovative local R&D and enterprise ecosystems."
+      ]
+    },
+    {
+      "id": "essay-climate-resilient-kerala",
+      "title_en": "Balancing Infrastructure Growth and Ecological Fragility in the Western Ghats",
+      "title_ml": "പശ്ചിമഘട്ടത്തിലെ പാരിസ്ഥിതിക സുരക്ഷയും അടിസ്ഥാന സൗകര്യ വികസനവും",
+      "dimensions": [
+        "Thesis: Extreme precipitation post-2018 floods & landslides demonstrates that climate resilience is inseparable from economic planning.",
+        "Legal & Institutional Core: Disaster Management Act (2005), Gadgil/Kasturirangan ESA debates, NCESS landslide susceptibility mapping, Wetland Act.",
+        "Grassroots Role: Grama Sabha-approved local Disaster Management Plans, Haritha Keralam water rejuvenation, and green building codes.",
+        "Balanced Conclusion: Sustainable development replaces binary 'ecology vs growth' debates with risk-informed infrastructure siting."
+      ]
+    },
+    {
+      "id": "essay-cooperative-federalism-india",
+      "title_en": "Cooperative and Competitive Federalism in 21st-Century India",
+      "title_ml": "21-ാം നൂറ്റാണ്ടിലെ ഇന്ത്യയിലെ സഹകരണ-മത്സര ഫെഡറലിസം",
+      "dimensions": [
+        "Constitutional Architecture: Seventh Schedule, Art. 263 Inter-State Council, Art. 279A GST Council, Art. 280 Finance Commission.",
+        "Successes: GST unified market, NITI Aayog competitive SDG indices, joint Centre-State disaster response.",
+        "Friction Points: Divisible-pool vs cesses/surcharges, Centrally Sponsored Schemes conditionalities, Governor-Legislature assent timelines.",
+        "Balanced Conclusion: Periodic Inter-State Council summits and transparent fiscal formulas preserve 'Unity with Diversity'."
+      ]
+    },
+    {
+      "id": "essay-digital-inclusion-ai",
+      "title_en": "Digital Public Infrastructure, AI Governance, and Bridging the Last-Mile Divide",
+      "title_ml": "ഡിജിറ്റൽ പൊതു അടിസ്ഥാന സൗകര്യം, നിർമ്മിത ബുദ്ധി, ഡിജിറ്റൽ അന്തരം",
+      "dimensions": [
+        "Thesis: DPI and AI can slash service friction (K-SMART, UPI, DigiLocker) only if privacy, algorithmic fairness, and rural access are guaranteed.",
+        "Constitutional Core: Justice K.S. Puttaswamy judgment (2017 — Privacy under Art. 21), Digital Personal Data Protection (DPDP) Act 2023.",
+        "Kerala Model Anchors: Akshaya (2002), K-FON universal broadband, Malayalam NLP & voice tools for senior citizens.",
+        "Balanced Conclusion: Human-assisted digital centers ensure technology remains an equalizer, not a gatekeeper."
+      ]
+    },
+    {
+      "id": "essay-lsg-women-empowerment",
+      "title_en": "From Statutory Quotas to Substantive Agency: Women in Kerala's Local Governance",
+      "title_ml": "നിയമപരമായ സംവരണത്തിൽ നിന്ന് യഥാർത്ഥ നേതൃത്വത്തിലേക്ക്: തദ്ദേശ ഭരണത്തിലെ വനിതാ പങ്കാളിത്തം",
+      "dimensions": [
+        "Milestones: 73rd/74th Amendments (33% minimum) → Kerala's 2009 expansion to 50% LSG reservation; Kudumbashree (1998) feeder network.",
+        "Achievements: Women's Component Plan (~10% LSG plan outlay), Gender Budgets, Haritha Karma Sena green jobs.",
+        "Persistent Gaps: Lower female Labour Force Participation Rate (LFPR), unpaid care work, and safety in public transport/night spaces.",
+        "Balanced Conclusion: Pairing political seats with formal childcare, skill credit, and safe mobility unlocks genuine gender parity."
+      ]
+    },
+    {
+      "id": "essay-india-constitutional-morality",
+      "title_en": "Constitutional Morality vs. Social Orthodoxy: India's Reform Trajectory",
+      "title_ml": "ഭരണഘടനാ ധാർമ്മികതയും സാമൂഹിക നവോത്ഥാനവും ഇന്ത്യയിൽ",
+      "dimensions": [
+        "Conceptual Core: Dr. B.R. Ambedkar's Constituent Assembly framing of Constitutional Morality ('cultivation of respect for constitutional methods & equality').",
+        "Historical Roots: Kerala Renaissance (Sree Narayana Guru, Ayyankali, Vaikom Satyagraha) feeding into Arts. 14, 15, 17, 21 & Fundamental Duties Art. 51A(h).",
+        "Judicial Milestones: Kesavananda Bharati (1973 Basic Structure), Maneka Gandhi (Art. 21 due process), Navtej Johar (2018).",
+        "Balanced Conclusion: Active civic education and scientific temper keep constitutional values alive beyond courtroom judgments."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "version": "1.0.0",
+  "last_verified": "2026-12-14",
+  "title": {
+    "en": "Primary Government Source Dossiers (Kerala & India)",
+    "ml": "ഔദ്യോഗിക സർക്കാർ രേഖാ സംഗ്രഹങ്ങൾ (കേരളം & ഇന്ത്യ)"
+  },
+  "dossiers": [
+    {
+      "dossier_id": "census-2011-kerala-india",
+      "category": "Census & Demography",
+      "source_tier": "E_central_govt",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "url": "https://censusindia.gov.in/",
+      "last_verified": "2026-12-14",
+      "title": {
+        "en": "Census 2011: High-Yield Kerala & India Tables",
+        "ml": "സെൻസസ് 2011: കേരളവും ഇന്ത്യയും — പ്രധാന KPSC പട്ടികകൾ"
+      },
+      "summary": {
+        "en": "Official Census 2011 final population, literacy, sex ratio, density, decadal growth, and district extremes frequently lifted verbatim into LDC, LGS, CPO, and Degree Prelims questions.",
+        "ml": "LDC, LGS, CPO, ഡിഗ്രി പ്രിലിംസ് പരീക്ഷകളിൽ ആവർത്തിച്ച് ചോദിക്കുന്ന 2011 സെൻസസ് അന്തിമ കണക്കുകൾ (ജനസംഖ്യ, സാക്ഷരത, ലിംഗാനുപാതം, ജനസാന്ദ്രത, ജില്ലാ മുന്നേറ്റങ്ങൾ)."
+      },
+      "stats_table": [
+        {
+          "indicator_en": "Kerala Total Population",
+          "indicator_ml": "കേരളത്തിലെ ആകെ ജനസംഖ്യ",
+          "value_en": "3,34,06,061 (2.76% of India; Rank 13 in India)",
+          "value_ml": "3,34,06,061 (ഇന്ത്യയുടെ 2.76%; ഇന്ത്യയിൽ 13-ാം സ്ഥാനം)"
+        },
+        {
+          "indicator_en": "Kerala Sex Ratio (Females per 1000 Males)",
+          "indicator_ml": "കേരളത്തിലെ ലിംഗാനുപാതം",
+          "value_en": "1,084 (Highest among Indian States; Child Sex Ratio 0–6 yrs: 964)",
+          "value_ml": "1,084 (ഇന്ത്യയിൽ ഒന്നാമത്; ശിശു ലിംഗാനുപാതം 0–6 വയസ്സ്: 964)"
+        },
+        {
+          "indicator_en": "Kerala Literacy Rate",
+          "indicator_ml": "കേരളത്തിലെ സാക്ഷരതാ നിരക്ക്",
+          "value_en": "94.00% overall (Male: 96.11%, Female: 92.07%; Rank 1 in India)",
+          "value_ml": "94.00% (പുരുഷന്മാർ: 96.11%, സ്ത്രീകൾ: 92.07%; ഇന്ത്യയിൽ ഒന്നാമത്)"
+        },
+        {
+          "indicator_en": "Population Density & Decadal Growth (2001–11)",
+          "indicator_ml": "ജനസാന്ദ്രതയും ദശവാർഷിക വളർച്ചയും",
+          "value_en": "860 persons/sq.km (India: 382) · Decadal growth: 4.91% (India: 17.7%)",
+          "value_ml": "860 / ച.കി.മീ (ഇന്ത്യ: 382) · ദശവാർഷിക വളർച്ച: 4.91% (ഇന്ത്യ: 17.7%)"
+        },
+        {
+          "indicator_en": "District Extremes: Population & Density",
+          "indicator_ml": "ജില്ലാ കണക്കുകൾ: ജനസംഖ്യ & ജനസാന്ദ്രത",
+          "value_en": "Highest Pop: Malappuram (41.12L) · Lowest Pop: Wayanad (8.17L) · Highest Density: Thiruvananthapuram (1,508) · Lowest Density: Idukki (255)",
+          "value_ml": "കൂടുതൽ ജനസംഖ്യ: മലപ്പുറം · കുറവ്: വയനാട് · കൂടുതൽ ജനസാന്ദ്രത: തിരുവനന്തപുരം (1,508) · കുറവ്: ഇടുക്കി (255)"
+        },
+        {
+          "indicator_en": "District Extremes: Sex Ratio & Literacy",
+          "indicator_ml": "ജില്ലാ കണക്കുകൾ: ലിംഗാനുപാതം & സാക്ഷരത",
+          "value_en": "Highest Sex Ratio: Kannur (1,136) · Lowest: Idukki (1,006) · Highest Literacy: Pathanamthitta (96.55%) · Lowest Literacy: Palakkad (89.31%)",
+          "value_ml": "കൂടുതൽ ലിംഗാനുപാതം: കണ്ണൂർ (1,136) · കുറവ്: ഇടുക്കി (1,006) · കൂടുതൽ സാക്ഷരത: പത്തനംതിട്ട (96.55%) · കുറവ്: പാലക്കാട് (89.31%)"
+        },
+        {
+          "indicator_en": "SC / ST & Urbanization in Kerala",
+          "indicator_ml": "SC / ST & നഗരവൽക്കരണം",
+          "value_en": "SC Pop: 9.10% (Highest in Palakkad) · ST Pop: 1.45% (Highest in Wayanad) · Urban Pop: 47.70% (Highest Urban %: Ernakulam)",
+          "value_ml": "പട്ടികജാതി: 9.10% (കൂടുതൽ: പാലക്കാട്) · പട്ടികവർഗ്ഗം: 1.45% (കൂടുതൽ: വയനാട്) · നഗര ജനസംഖ്യ: 47.70%"
+        },
+        {
+          "indicator_en": "India Census 2011 Reference Benchmarks",
+          "indicator_ml": "ഇന്ത്യ സെൻസസ് 2011 പ്രധാന കണക്കുകൾ",
+          "value_en": "India Pop: 121.08 Crore · Overall Literacy: 74.04% (M: 82.14%, F: 65.46%) · Sex Ratio: 943 · Lowest Literacy State: Bihar (61.8%)",
+          "value_ml": "ഇന്ത്യൻ ജനസംഖ്യ: 121.08 കോടി · സാക്ഷരത: 74.04% · ലിംഗാനുപാതം: 943 · കുറഞ്ഞ സാക്ഷരത: ബീഹാർ"
+        }
+      ],
+      "key_bullets_en": [
+        "15th Indian Census (2011, 7th post-independence) — Motto: 'Our Census, Our Future'; Census Commissioner: C. Chandramouli.",
+        "Idukki (−1.78%) and Pathanamthitta (−2.97%) recorded negative decadal population growth rates during 2001–2011.",
+        "Malappuram recorded the highest decadal growth rate (+13.45%) in Kerala between 2001 and 2011.",
+        "Kottayam holds the highest male literacy (97.97%) while Pathanamthitta leads overall and female literacy in Kerala."
+      ],
+      "key_bullets_ml": [
+        "15-ാമത് സെൻസസ് (2011) മുദ്രാവാക്യം: 'നമ്മുടെ സെൻസസ്, നമ്മുടെ ഭാവി'; കമ്മീഷണർ: സി. ചന്ദ്രമൗലി.",
+        "2001–2011 കാലയളവിൽ ഇടുക്കി (−1.78%), പത്തനംതിട്ട (−2.97%) ജില്ലകളിൽ നെഗറ്റീവ് ജനസംഖ്യാ വളർച്ച രേഖപ്പെടുത്തി.",
+        "കേരളത്തിൽ ഏറ്റവും ഉയർന്ന ദശവാർഷിക ജനസംഖ്യാ വളർച്ച മലപ്പുറത്ത് (+13.45%) ആണ്.",
+        "കോട്ടയം പുരുഷ സാക്ഷരതയിലും പത്തനംതിട്ട ആകെ സാക്ഷരതയിലും ഒന്നാമതാണ്."
+      ]
+    },
+    {
+      "dossier_id": "statutory-acts-kerala-india",
+      "category": "Statutes & Acts",
+      "source_tier": "D_statute",
+      "publisher": "India Code & Kerala Niyamasabha Digital Archive",
+      "url": "https://www.indiacode.nic.in/",
+      "last_verified": "2026-12-14",
+      "title": {
+        "en": "Must-Know Kerala & Central Statutory Acts (Panchayati Raj, RTI, DM, CPA, IT, KSR)",
+        "ml": "പ്രധാന നിയമങ്ങളും ചട്ടങ്ങളും (പഞ്ചായത്തീരാജ്, RTI, ദുരന്തനിവാരണം, ഉപഭോക്തൃസംരക്ഷണം, IT, KSR)"
+      },
+      "summary": {
+        "en": "Verified statutory sections, commencement dates, authorities, timelines, and pecuniary limits across six core Acts prescribed in KPSC Degree, LDC, LSG Secretary, and Secretariat Assistant syllabi.",
+        "ml": "ഡിഗ്രി, LDC, സെക്രട്ടേറിയറ്റ് അസിസ്റ്റന്റ്, LSG പരീക്ഷകളിൽ നിർബന്ധമായും ചോദിക്കുന്ന ആറ് പ്രധാന നിയമങ്ങളിലെ വകുപ്പുകൾ, സമയപരിധികൾ, അതോറിറ്റികൾ."
+      },
+      "stats_table": [
+        {
+          "indicator_en": "Kerala Panchayati Raj Act, 1994 (Act 13 of 1994)",
+          "indicator_ml": "കേരള പഞ്ചായത്തീരാജ് ആക്ട്, 1994",
+          "value_en": "Came into force: 23 April 1994 · Grama Sabha Quorum: 10% of voters (Sec 3) · Meets >=4 times/yr · 50% Women Reservation (2009 amendment) · Ombudsman for LSGs (Sec 271G).",
+          "value_ml": "നിലവിൽ വന്നത്: 1994 ഏപ്രിൽ 23 · ഗ്രാമസഭാ ക്വാറം: 10% (വകുപ്പ് 3) · വർഷത്തിൽ കുറഞ്ഞത് 4 യോഗം · 50% വനിതാ സംവരണം · LSG ഓംബുഡ്‌സ്മാൻ (Sec 271G)."
+        },
+        {
+          "indicator_en": "Right to Information (RTI) Act, 2005",
+          "indicator_ml": "വിവരാവകാശ നിയമം, 2005",
+          "value_en": "Assented: 15 June 2005; Effective nationwide: 12 Oct 2005 · Normal reply: 30 days (Sec 7(1)) · Life/Liberty: 48 hours · 3rd party: 40 days · Penalty: ₹250/day up to ₹25,000 (Sec 20).",
+          "value_ml": "നിലവിൽ വന്നത്: 2005 ഒക്ടോബർ 12 · സാധാരണ സമയപരിധി: 30 ദിവസം · ജീവനും സ്വാതന്ത്ര്യവും: 48 മണിക്കൂർ · പിഴ: പ്രതിദിനം ₹250 (പരമാവധി ₹25,000)."
+        },
+        {
+          "indicator_en": "Disaster Management Act, 2005",
+          "indicator_ml": "ദുരന്തനിവാരണ നിയമം, 2005",
+          "value_en": "Enacted: 23 Dec 2005 · NDMA Chair: Prime Minister (Sec 3) · SDMA Chair: Chief Minister (Sec 14) · DDMA Chair: District Collector (Sec 25) · NDRF raised under Sec 44.",
+          "value_ml": "2005 ഡിസംബർ 23 · NDMA അധ്യക്ഷൻ: പ്രധാനമന്ത്രി · SDMA അധ്യക്ഷൻ: മുഖ്യമന്ത്രി · DDMA അധ്യക്ഷൻ: ജില്ലാ കളക്ടർ · NDRF രൂപീകരണം: വകുപ്പ് 44."
+        },
+        {
+          "indicator_en": "Consumer Protection Act, 2019 (Replaced CPA 1986)",
+          "indicator_ml": "ഉപഭോക്തൃ സംരക്ഷണ നിയമം, 2019",
+          "value_en": "Effective: 20 July 2020 · Established CCPA (Sec 10) · Revised Pecuniary Rules (2021): District <= ₹50L, State > ₹50L–₹2Cr, National > ₹2Cr.",
+          "value_ml": "നിലവിൽ വന്നത്: 2020 ജൂലൈ 20 · CCPA രൂപീകരണം · തർക്കപരിഹാര പരിധി (2021 ചട്ടം): ജില്ല <= ₹50 ലക്ഷം, സംസ്ഥാനം ₹50L–₹2 കോടി, ദേശീയം > ₹2 കോടി."
+        },
+        {
+          "indicator_en": "Information Technology (IT) Act, 2000",
+          "indicator_ml": "വിവരസാങ്കേതിക വിദ്യാ നിയമം, 2000",
+          "value_en": "Effective: 17 Oct 2000 · Sec 43/66: Computer offences · Sec 66A struck down in Shreya Singhal vs Union of India (2015) · Sec 66F: Cyber Terrorism · Sec 67: Obscene content.",
+          "value_ml": "നിലവിൽ വന്നത്: 2000 ഒക്ടോബർ 17 · Sec 66A റദ്ദാക്കിയ വിധി: ശ്രേയാ സിംഗാൾ കേസ് (2015) · Sec 66F: സൈബർ ഭീകരവാദം."
+        },
+        {
+          "indicator_en": "Kerala Service Rules (KSR) & Kerala Financial Code (KFC)",
+          "indicator_ml": "കേരള സർവീസ് റൂൾസ് (KSR) & ഫിനാൻഷ്യൽ കോഡ് (KFC)",
+          "value_en": "KSR effective: 1 Nov 1959 (Part I: General Pay/Leave, Part II: TA Rules, Part III: Pension) · Article 266/267 Treasury & Budget execution governed under KFC Vol I & Kerala Treasury Code.",
+          "value_ml": "KSR നിലവിൽ വന്നത്: 1959 നവംബർ 1 (ഭാഗം I: പൊതുവ്യവസ്ഥകൾ, ഭാഗം II: യാത്രാബത്ത, ഭാഗം III: പെൻഷൻ) · പൊതുഖജനാവും ബജറ്റ് വിനിയോഗവും KFC / KTC പ്രകാരം."
+        }
+      ],
+      "key_bullets_en": [
+        "Under the RTI Act 2005, Sec 8 enumerates 10 categories exempt from disclosure, while Sec 24 excludes specified security & intelligence agencies unless corruption or human rights violations are involved.",
+        "Kerala Lok Ayukta Act 1999 & Kerala State Election Commission (Art. 243K) operate alongside the LSG Ombudsman to enforce grassroots accountability.",
+        "First RTI application in India was filed by Shahid Raza Burney in Pune (12 Oct 2005)."
+      ],
+      "key_bullets_ml": [
+        "RTI നിയമം വകുപ്പ് 8 വെളിപ്പെടുത്തലിൽ നിന്ന് ഒഴിവാക്കിയ 10 വിവരങ്ങൾ പ്രതിപാദിക്കുന്നു; വകുപ്പ് 24 സുരക്ഷാ ഏജൻസികൾക്ക് ബാധകമാണ്.",
+        "പ്രാദേശിക സർക്കാരുകളിലെ സുതാര്യതയ്ക്ക് LSG ഓംബുഡ്‌സ്മാനും സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷനും (അനുച്ഛേദം 243K) പ്രവർത്തിക്കുന്നു.",
+        "ഇന്ത്യയിലെ ആദ്യ RTI അപേക്ഷ 2005 ഒക്ടോബർ 12-ന് ഷാഹിദ് റാസ ബർണി സമർപ്പിച്ചു."
+      ]
+    },
+    {
+      "dossier_id": "kerala-economic-review",
+      "category": "Kerala Economy",
+      "source_tier": "C_kerala_govt",
+      "publisher": "Kerala State Planning Board (SPB)",
+      "url": "https://spb.kerala.gov.in/",
+      "last_verified": "2026-12-14",
+      "title": {
+        "en": "Kerala Economic Review (State Planning Board) Structural Digest",
+        "ml": "കേരള സാമ്പത്തിക അവലോകനം (സംസ്ഥാന ആസൂത്രണ ബോർഡ്)"
+      },
+      "summary": {
+        "en": "Structural profile of Kerala's economy from SPB Economic Reviews: sectoral GSVA composition, remittance-linked consumption, human development indicators, IT Technopark/Infopark architecture, and People's Plan decentralization.",
+        "ml": "സംസ്ഥാന ആസൂത്രണ ബോർഡിന്റെ സാമ്പത്തിക അവലോകനം അടിസ്ഥാനമാക്കിയുള്ള കേരളത്തിന്റെ മേഖലാ ഘടന, പ്രവാസി പണം, മാനവ വികസന സൂചിക, വികേന്ദ്രീകൃത ആസൂത്രണം."
+      },
+      "stats_table": [
+        {
+          "indicator_en": "Kerala GSVA Sectoral Leadership",
+          "indicator_ml": "GSVA മേഖലാ വിഹിതം",
+          "value_en": "Tertiary (Services) Sector is the largest contributor (~60%+ of GSVA), followed by Secondary (~26–28%) and Primary (~9–10% share).",
+          "value_ml": "തൃതീയ (സേവന) മേഖലയാണ് കേരളത്തിന്റെ GSVA-യിൽ ഏറ്റവും വലിയ പങ്കുവഹിക്കുന്നത് (60%+)."
+        },
+        {
+          "indicator_en": "Kerala Human Development Indicators",
+          "indicator_ml": "കേരളത്തിന്റെ മാനവ വികസന സൂചകങ്ങൾ",
+          "value_en": "Consistently ranks #1 among Indian states on NITI Aayog SDG India Index, lowest Infant Mortality Rate (IMR ~5–6/1000), and highest life expectancy (~75 years).",
+          "value_ml": "NITI ആയോഗ് SDG ഇന്ത്യ സൂചികയിൽ കേരളം തുടർച്ചയായി ഒന്നാമത്; ശിശുമരണനിരക്ക് ഏറ്റവും കുറവും ആയുർദൈർഘ്യം ഏറ്റവും കൂടുതലും."
+        },
+        {
+          "indicator_en": "State Planning Board & Decentralization",
+          "indicator_ml": "സംസ്ഥാന ആസൂത്രണ ബോർഡും ജനകീയാസൂത്രണവും",
+          "value_en": "Kerala SPB constituted Sept 1967 (Chair: Chief Minister) · People's Plan Campaign (ജനകീയാസൂത്രണം) launched 17 Aug 1996 devolving ~35–40% of State Plan funds to LSGs.",
+          "value_ml": "ആസൂത്രണ ബോർഡ് രൂപീകരണം: 1967 സെപ്റ്റംബർ (അധ്യക്ഷൻ: മുഖ്യമന്ത്രി) · ജനകീയാസൂത്രണം ആരംഭം: 1996 ആഗസ്റ്റ് 17."
+        },
+        {
+          "indicator_en": "Agriculture & Plantation Core",
+          "indicator_ml": "കാർഷിക-തോട്ടവിള മേഖല",
+          "value_en": "Leads India in Natural Rubber (~75%+ national share), Black Pepper, Cardamom, and Coconut productivity; Kuttanad & Kole wetlands recognized under GIAHS/Ramsar.",
+          "value_ml": "പ്രകൃതിദത്ത റബ്ബർ, കുരുമുളക്, ഏലം എന്നിവയിൽ ഇന്ത്യയിൽ മുൻനിരയിൽ; കുട്ടനാട് കൃഷിരീതി FAO-യുടെ GIAHS പദവി നേടി."
+        }
+      ],
+      "key_bullets_en": [
+        "Kerala's IT ecosystem rests on three flagship hubs: Technopark (Thiruvananthapuram, 1990 — India's first IT Park), Infopark (Kochi), and Cyberpark (Kozhikode).",
+        "Vizhinjam International Seaport (Thiruvananthapuram) serves as India's first automated deep-water container transshipment port.",
+        "NRI remittances form a critical cushion for Kerala's Net State Domestic Product (NSDP) and commercial bank deposits."
+      ],
+      "key_bullets_ml": [
+        "കേരളത്തിലെ മൂന്ന് പ്രധാന IT ഹബ്ബുകൾ: ടെക്നോപാർക്ക് (1990, ഇന്ത്യയിലെ ആദ്യ IT പാർക്ക്), ഇൻഫോപാർക്ക് (കൊച്ചി), സൈബർപാർക്ക് (കോഴിക്കോട്).",
+        "വിഴിഞ്ഞം അന്താരാഷ്ട്ര തുറമുഖം ഇന്ത്യയിലെ ആദ്യ ഓട്ടോമേറ്റഡ് ഡീപ്-വാട്ടർ ട്രാൻസ്ഷിപ്പ്മെന്റ് കണ്ടെയ്നർ തുറമുഖമാണ്.",
+        "പ്രവാസി വരുമാനം (NRI Remittances) കേരളത്തിന്റെ ഉപഭോഗ സമ്പദ്‌വ്യവസ്ഥയുടെ നട്ടെല്ലാണ്."
+      ]
+    },
+    {
+      "dossier_id": "kerala-union-budget-fiscal",
+      "category": "Budgets & Public Finance",
+      "source_tier": "C_kerala_govt",
+      "publisher": "Kerala Finance Department & Union Ministry of Finance",
+      "url": "https://finance.kerala.gov.in/",
+      "last_verified": "2026-12-14",
+      "title": {
+        "en": "Kerala State Budget, Union Budget & Fiscal Federalism Reference",
+        "ml": "കേരള ബജറ്റ്, കേന്ദ്ര ബജറ്റ് & ധനകാര്യ ഫെഡറലിസം"
+      },
+      "summary": {
+        "en": "Constitutional articles, FRBM deficit definitions, GST Council rules, Finance Commission criteria, and KIIFB off-budget infrastructure architecture tested across Secretariat Assistant and Degree Mains.",
+        "ml": "ബജറ്റിലെ ഭരണഘടനാ അനുച്ഛേദങ്ങൾ, ധനക്കമ്മി, FRBM, GST കൗൺസിൽ, ധനകാര്യ കമ്മീഷൻ മാനദണ്ഡങ്ങൾ, കിഫ്ബി (KIIFB)."
+      },
+      "stats_table": [
+        {
+          "indicator_en": "Constitutional Budget Articles (Centre & States)",
+          "indicator_ml": "ബജറ്റ് ഭരണഘടനാ അനുച്ഛേദങ്ങൾ",
+          "value_en": "Union Annual Financial Statement: Art. 112 · State AFS: Art. 202 · Consolidated Fund: Art. 266(1) · Contingency Fund: Art. 267 · Finance Commission: Art. 280.",
+          "value_ml": "കേന്ദ്ര ബജറ്റ്: അനുച്ഛേദം 112 · സംസ്ഥാന ബജറ്റ്: അനുച്ഛേദം 202 · സഞ്ചിത നിധി: 266(1) · അടിയന്തര നിധി: 267 · ധനകാര്യ കമ്മീഷൻ: 280."
+        },
+        {
+          "indicator_en": "Key Deficit Definitions (FRBM Framework)",
+          "indicator_ml": "കമ്മി നിർവ്വചനങ്ങൾ (FRBM)",
+          "value_en": "Revenue Deficit = Revenue Exp − Revenue Receipts · Fiscal Deficit = Total Exp − Total Non-Debt Receipts · Primary Deficit = Fiscal Deficit − Interest Payments.",
+          "value_ml": "റവന്യൂ കമ്മി = റവന്യൂ ചെലവ് − വരവ് · ധനക്കമ്മി = ആകെ ചെലവ് − കടമൊഴികെയുള്ള വരവ് · പ്രാഥമിക കമ്മി = ധനക്കമ്മി − പലിശ ചെലവ്."
+        },
+        {
+          "indicator_en": "16th Finance Commission & Devolution",
+          "indicator_ml": "16-ാം ധനകാര്യ കമ്മീഷൻ & നികുതി വിഹിതം",
+          "value_en": "16th FC Chair: Dr. Arvind Panagariya (period 2026–31) · 15th FC Chair: N.K. Singh (41% vertical devolution to states).",
+          "value_ml": "16-ാം ധനകാര്യ കമ്മീഷൻ അധ്യക്ഷൻ: ഡോ. അരവിന്ദ് പനഗരിയ (2026–31) · 15-ാം കമ്മീഷൻ: എൻ.കെ. സിംഗ് (41% സംസ്ഥാന വിഹിതം)."
+        },
+        {
+          "indicator_en": "GST & KIIFB Institutional Milestones",
+          "indicator_ml": "GST കൗൺസിലും കിഫ്ബിയും (KIIFB)",
+          "value_en": "GST implemented: 1 July 2017 (101st Constitutional Amendment; Art. 279A GST Council) · KIIFB established 1999 (reconstituted 2016 as infrastructure SPV).",
+          "value_ml": "GST നിലവിൽ വന്നത്: 2017 ജൂലൈ 1 (101-ാം ഭേദഗതി; Art. 279A) · കിഫ്ബി (KIIFB): 1999 (പുനഃസംഘടന 2016)."
+        }
+      ],
+      "key_bullets_en": [
+        "India's Railway Budget was merged back into the Union General Budget starting FY 2017–18 (recommended by Bibek Debroy Committee).",
+        "Money Bills are defined under Art. 110 (Union) and Art. 199 (States), certificated finally by the Speaker of Lok Sabha / Legislative Assembly.",
+        "Kerala's first Finance Minister to present the budget (1957) was C. Achutha Menon; K.M. Mani presented the most Kerala budgets (13)."
+      ],
+      "key_bullets_ml": [
+        "2017–18 മുതൽ റെയിൽവേ ബജറ്റ് കേന്ദ്ര പൊതുബജറ്റിൽ ലയിപ്പിച്ചു (ബിബേക് ദെബ്രോയ് സമിതി ശുപാർശ).",
+        "ധനബിൽ (Money Bill) നിർവ്വചിക്കുന്നത് കേന്ദ്രത്തിൽ Art. 110-ഉം സംസ്ഥാനങ്ങളിൽ Art. 199-ഉം ആണ്; അന്തിമ തീരുമാനം സ്പീക്കറുടേതാണ്.",
+        "കേരളത്തിൽ ഏറ്റവും കൂടുതൽ തവണ ബജറ്റ് അവതരിപ്പിച്ചത് കെ.എം. മാണി (13 തവണ); ആദ്യ ധനമന്ത്രി സി. അച്യുതമേനോൻ."
+      ]
+    },
+    {
+      "dossier_id": "prd-pib-governance-missions",
+      "category": "Kerala Missions & Governance",
+      "source_tier": "C_kerala_govt",
+      "publisher": "Information & Public Relations Dept (PRD Kerala) & PIB",
+      "url": "https://prd.kerala.gov.in/",
+      "last_verified": "2026-12-14",
+      "title": {
+        "en": "Nava Kerala Missions, Kudumbashree & e-Governance Dossier",
+        "ml": "നവകേരള മിഷനുകൾ, കുടുംബശ്രീ & ഇ-ഗവേണൻസ് സംഗ്രഹം"
+      },
+      "summary": {
+        "en": "Verified launch dates, administrative tiers, and objectives of Kerala's flagship welfare missions and digital governance initiatives documented by PRD Kerala and PIB.",
+        "ml": "PRD കേരളയും PIB-യും രേഖപ്പെടുത്തിയ നവകേരളം പദ്ധതികൾ, കുടുംബശ്രീ ത്രിതല ഘടന, ഇ-ഗവേണൻസ് സംരംഭങ്ങൾ."
+      },
+      "stats_table": [
+        {
+          "indicator_en": "Nava Kerala Missions (Launched 2016–17)",
+          "indicator_ml": "നവകേരളം മിഷനുകൾ",
+          "value_en": "Four foundational pillars: LIFE Mission (housing), Aardram (public health PHC→FHC transformation), Haritha Keralam (waste/water/organic farming), Vidyakiranam/Pothuvidyabhyasa Samrakshana Yajnam (public education).",
+          "value_ml": "നാലു തൂണുകൾ: ലൈഫ് മിഷൻ (ഭവന നിർമ്മാണം), ആർദ്രം (ആരോഗ്യം), ഹരിതകേരളം (മാലിന്യ-ജല-കൃഷി), വിദ്യാകിരണം (പൊതുവിദ്യാഭ്യാസം)."
+        },
+        {
+          "indicator_en": "Kudumbashree State Poverty Eradication Mission",
+          "indicator_ml": "കുടുംബശ്രീ ദാരിദ്ര്യ നിർമ്മാർജ്ജന മിഷൻ",
+          "value_en": "Inaugurated 17 May 1998 at Malappuram (AB Vajpayee) · 3-tier women community structure: NHG (അയൽക്കൂട്ടം) → ADS (വാർഡ്) → CDS (പഞ്ചായത്ത്/നഗരസഭ).",
+          "value_ml": "ഉദ്ഘാടനം: 1998 മെയ് 17, മലപ്പുറം · ത്രിതല ഘടന: NHG (അയൽക്കൂട്ടം) → ADS → CDS."
+        },
+        {
+          "indicator_en": "Digital Kerala Milestones (IKM, K-SMART, K-FON)",
+          "indicator_ml": "ഡിജിറ്റൽ കേരള പദ്ധതികൾ (K-SMART, K-FON)",
+          "value_en": "Akshaya launched 18 Nov 2002 (Malappuram first e-literate district) · K-SMART launched Jan 2024 (unified LSG online services) · K-FON aims universal broadband access.",
+          "value_ml": "അക്ഷയ: 2002 നവംബർ 18 (മലപ്പുറം ആദ്യ ഇ-സാക്ഷരതാ ജില്ല) · കെ-സ്മാർട്ട് (K-SMART): 2024 ജനുവരി · കെ-ഫോൺ (K-FON) ഫൈബർ നെറ്റ്‌വർക്ക്."
+        }
+      ],
+      "key_bullets_en": [
+        "Information Kerala Mission (IKM) handles municipal/panchayat computerization including Sulekha, Sevana (civil registration), and Sanchaya software suites.",
+        "Kerala declared India's first 'Total Digital Banking State' in 2023 and hosts India's first Digital University (Digital University Kerala, Technocity, Thiruvananthapuram).",
+        "National & State Flagship Sync: PM-KISAN, Jal Jeevan Mission, and Swachh Bharat are co-mapped on PIB & PRD dashboards."
+      ],
+      "key_bullets_ml": [
+        "തദ്ദേശ സ്ഥാപനങ്ങളിലെ സുലേഖ, സേവന, സഞ്ചയ സോഫ്റ്റ്‌വെയറുകൾ വികസിപ്പിച്ചത് ഇൻഫർമേഷൻ കേരള മിഷൻ (IKM) ആണ്.",
+        "ഇന്ത്യയിലെ ആദ്യ സമ്പൂർണ്ണ ഡിജിറ്റൽ ബാങ്കിംഗ് സംസ്ഥാനവും ആദ്യ ഡിജിറ്റൽ സർവ്വകലാശാലയും (തിരുവനന്തപുരം) കേരളത്തിലാണ്.",
+        "ദേശീയ പദ്ധതികളായ PM-KISAN, ജൽ ജീവൻ മിഷൻ എന്നിവയുടെ കേരളത്തിലെ ഏകോപനം PRD/PIB രേഖകളിൽ ഉൾപ്പെടുന്നു."
+      ]
+    }
+  ]
+}

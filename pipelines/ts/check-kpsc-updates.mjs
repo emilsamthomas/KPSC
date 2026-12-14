@@ -1,0 +1,171 @@
+#!/usr/bin/env node
+/**
+ * Weekly Official Kerala PSC Watcher
+ * Checks official keralapsc.gov.in Question Paper, Provisional Key, Final Key,
+ * and Syllabus listing pages against registered URLs in content/sources/*.json,
+ * updating config/kpsc-watcher-state.json with any newly discovered PDF links.
+ *
+ * Modes:
+ *   node pipelines/ts/check-kpsc-updates.mjs --self-test
+ *   node pipelines/ts/check-kpsc-updates.mjs --dry-run
+ *   node pipelines/ts/check-kpsc-updates.mjs
+ */
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const WATCH_ENDPOINTS = [
+  { id: "kpsc_qp", label: "KPSC Previous Question Papers", url: "https://www.keralapsc.gov.in/previous-question-papers" },
+  { id: "kpsc_omr_key", label: "KPSC Answer Keys (OMR Exams)", url: "https://www.keralapsc.gov.in/answerkey_omrexams" },
+  { id: "kpsc_syllabus", label: "KPSC Postwise Syllabus", url: "https://www.keralapsc.gov.in/syllabus1" },
+  { id: "kpsc_dept_syllabus", label: "KPSC Departmental Syllabus", url: "https://www.keralapsc.gov.in/dept-syllabus" },
+];
+
+export function extractKpscPdfLinks(html, baseUrl) {
+  const out = [];
+  const seen = new Set();
+  const anchorRe = /<a\b[^>]*href\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+  let match;
+  while ((match = anchorRe.exec(String(html || ""))) !== null) {
+    const rawHref = match[1].trim();
+    const rawText = match[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    if (!rawHref) continue;
+    let absUrl;
+    try {
+      absUrl = new URL(rawHref, baseUrl).toString();
+    } catch {
+      continue;
+    }
+    const lower = absUrl.toLowerCase();
+    if (!lower.endsWith(".pdf") && !lower.includes("/sites/default/files/")) continue;
+    if (seen.has(absUrl)) continue;
+    seen.add(absUrl);
+    out.push({
+      url: absUrl,
+      label: rawText || path.basename(new URL(absUrl).pathname),
+    });
+  }
+  return out;
+}
+
+export function loadKnownSourceUrls(repoRoot) {
+  const srcDir = path.join(repoRoot, "content", "sources");
+  const urls = new Set();
+  if (!fs.existsSync(srcDir)) return urls;
+  for (const name of fs.readdirSync(srcDir)) {
+    if (!name.endsWith(".json")) continue;
+    try {
+      const doc = JSON.parse(fs.readFileSync(path.join(srcDir, name), "utf8"));
+      if (typeof doc.url === "string" && doc.url.trim()) {
+        urls.add(doc.url.trim().toLowerCase());
+      }
+    } catch {
+      // Ignore malformed file in watcher helper; validate.ts handles schema checks
+    }
+  }
+  return urls;
+}
+
+function runSelfTest() {
+  const fixtureHtml = `
+    <html><body>
+      <ul>
+        <li><a href="/sites/default/files/2026-12/ldc-105-2026-m.pdf">LDC 105/2026 Question Paper</a></li>
+        <li><a href="https://www.keralapsc.gov.in/sites/default/files/2026-12/ldc-105-2026-final.pdf"><span>LDC Final Key</span></a></li>
+        <li><a href="/sites/default/files/2026-12/ldc-105-2026-m.pdf">Duplicate Link</a></li>
+        <li><a href="/about-us">About KPSC</a></li>
+      </ul>
+    </body></html>
+  `;
+  const links = extractKpscPdfLinks(fixtureHtml, "https://www.keralapsc.gov.in/question-papers");
+  assert.equal(links.length, 2, "Expected deduplication to 2 PDF links");
+  assert.equal(links[0].url, "https://www.keralapsc.gov.in/sites/default/files/2026-12/ldc-105-2026-m.pdf");
+  assert.equal(links[0].label, "LDC 105/2026 Question Paper");
+  assert.equal(links[1].label, "LDC Final Key");
+  console.log("[kpsc-watcher] Self-test passed (2/2 PDF links extracted & deduplicated cleanly).");
+}
+
+async function fetchPageHtml(url) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 15000);
+  try {
+    const res = await fetch(url, {
+      signal: controller.signal,
+      headers: {
+        "User-Agent": "KPSC-Self-Study-Watcher/1.0 (+https://kpsc-self-study.web.app)",
+        Accept: "text/html,application/xhtml+xml",
+      },
+    });
+    if (!res.ok) return { ok: false, status: res.status, html: "" };
+    return { ok: true, status: res.status, html: await res.text() };
+  } catch (err) {
+    return { ok: false, status: 0, html: "", error: err instanceof Error ? err.message : String(err) };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function main() {
+  const args = new Set(process.argv.slice(2));
+  if (args.has("--self-test")) {
+    runSelfTest();
+    return;
+  }
+
+  const dryRun = args.has("--dry-run");
+  const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
+  const knownUrls = loadKnownSourceUrls(repoRoot);
+  const endpointsSummary = [];
+  const newlyDiscovered = [];
+
+  for (const ep of WATCH_ENDPOINTS) {
+    const resp = await fetchPageHtml(ep.url);
+    if (!resp.ok) {
+      endpointsSummary.push({
+        id: ep.id,
+        url: ep.url,
+        status: resp.status,
+        error: resp.error ?? `HTTP ${resp.status}`,
+        pdf_links_seen: 0,
+        new_links: 0,
+      });
+      continue;
+    }
+    const links = extractKpscPdfLinks(resp.html, ep.url);
+    const fresh = links.filter((l) => !knownUrls.has(l.url.toLowerCase()));
+    for (const item of fresh.slice(0, 25)) {
+      newlyDiscovered.push({ endpoint: ep.id, url: item.url, label: item.label });
+    }
+    endpointsSummary.push({
+      id: ep.id,
+      url: ep.url,
+      status: resp.status,
+      pdf_links_seen: links.length,
+      new_links: fresh.length,
+    });
+  }
+
+  const statePayload = {
+    checked_at: new Date().toISOString(),
+    known_sources_count: knownUrls.size,
+    endpoints: endpointsSummary,
+    new_official_links_count: newlyDiscovered.length,
+    sample_new_links: newlyDiscovered.slice(0, 50),
+  };
+
+  if (!dryRun) {
+    const outPath = path.join(repoRoot, "config", "kpsc-watcher-state.json");
+    fs.writeFileSync(outPath, `${JSON.stringify(statePayload, null, 2)}\n`, "utf8");
+  }
+  console.log(JSON.stringify(statePayload, null, 2));
+}
+
+const invokedDirectly =
+  Boolean(process.argv[1]) &&
+  fs.realpathSync(fileURLToPath(import.meta.url)).toLowerCase() ===
+    fs.realpathSync(path.resolve(process.argv[1])).toLowerCase();
+
+if (invokedDirectly) {
+  await main();
+}

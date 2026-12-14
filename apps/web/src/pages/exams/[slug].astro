@@ -1,0 +1,144 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import catalog from "../../generated/catalog.json";
+import { SITE_BASE_URL, buildCourseJsonLd, buildFaqJsonLd, getPaperTitle } from "../../lib/seo";
+
+export function getStaticPaths() {
+  return catalog.coverage.exams.map((exam) => ({
+    params: { slug: exam.exam_id },
+    props: { exam },
+  }));
+}
+
+const { exam } = Astro.props;
+const examPath = `/exams/${exam.exam_id}/`;
+const examUrl = `${SITE_BASE_URL}${examPath}`;
+
+const lessonByTopic = new Map(catalog.lessons.map((l) => [l.topic_id, l]));
+const uniqueTopicIds = Array.from(new Set(exam.lines.flatMap((ln) => ln.topic_ids)));
+const linkedLessons = uniqueTopicIds
+  .map((tid) => lessonByTopic.get(tid))
+  .filter((l): l is (typeof catalog.lessons)[number] => Boolean(l));
+
+const linkedPapers = catalog.papers.filter((p) => p.exam_ids.includes(exam.exam_id));
+const durationMins = exam.scoring_rule?.duration_minutes ?? 75;
+const negLabel = exam.scoring_rule?.penalty_label ?? "−1/3";
+const marksPerQ = exam.scoring_rule?.marks_per_question ?? 1;
+
+const desc = `Free bilingual syllabus tracker, ${linkedLessons.length} SCERT/NCERT-verified lessons, ${linkedPapers.length} solved past papers, cutoffs, and timed mocks for Kerala PSC ${exam.title.en} (${exam.level}).`;
+
+const courseJsonLd = buildCourseJsonLd({
+  name: `${exam.title.en} — Complete Free Kerala PSC Preparation`,
+  description: desc,
+  url: examUrl,
+  courseCode: exam.category_numbers[0] ?? exam.exam_id,
+});
+
+const faqJsonLd = buildFaqJsonLd([
+  {
+    question: `What is the marking scheme and duration for Kerala PSC ${exam.title.en}?`,
+    answer: `KPSC ${exam.title.en} awards +${marksPerQ} mark per correct answer with ${negLabel} negative marking per wrong response over ${durationMins} minutes.`,
+  },
+  {
+    question: `How many verified lessons and past papers are included for ${exam.title.en}?`,
+    answer: `All ${linkedLessons.length} syllabus topics (${exam.summary.content_ready_pct}% ready) and ${linkedPapers.length} directly linked past question papers are freely available without login.`,
+  },
+  {
+    question: `Which official textbooks are covered for ${exam.title.en}?`,
+    answer: `Citations map directly to SCERT Kerala (Std 5–12) and NCERT (Std 6–12) textbooks plus primary Kerala Government Acts and Economic Review dossiers.`,
+  },
+]);
+---
+<BaseLayout
+  title={`${exam.title.en} Syllabus, Past Papers & Free Study Material`}
+  description={desc}
+  canonicalPath={examPath}
+  jsonLd={[courseJsonLd, faqJsonLd]}
+>
+  <section class="card card-hero">
+    <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.55rem;">
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        {exam.level} Level
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        Scoring: +{marksPerQ} / {negLabel} · {durationMins} min
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        {exam.summary.content_ready_pct}% Content Ready
+      </span>
+    </div>
+    <h1 style="margin:0 0 0.3rem;">{exam.title.en}</h1>
+    <p lang="ml" class="hero-sub" style="margin:0 0 0.75rem; font-size:1rem;">{exam.title.ml}</p>
+    <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+      <a class="btn" href={`/mocks/?exam=${encodeURIComponent(exam.exam_id)}`} style="background:#ffffff; color:#0f766e; border-color:#ffffff;">
+        ⏱ Start Timed 100-Q Mock →
+      </a>
+      <a class="btn" href="/cutoffs/" style="background:rgba(255,255,255,0.15); color:#ffffff; border-color:rgba(255,255,255,0.4);">
+        📊 Historical Cutoffs
+      </a>
+      <a class="btn" href="/planner/" style="background:rgba(255,255,255,0.15); color:#ffffff; border-color:rgba(255,255,255,0.4);">
+        🧭 Open Study Planner
+      </a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0;">Exam Overview &amp; Official Notification Codes</h2>
+    <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.6rem;">
+      {exam.category_numbers.map((cat) => (
+        <span class="badge badge-cite">Cat No: {cat}</span>
+      ))}
+      {exam.stages.map((st) => (
+        <span class="badge badge-accent">Stage: {st}</span>
+      ))}
+    </div>
+    <p style="margin:0; font-size:0.93rem; color:var(--muted);">
+      Covers <strong>{exam.summary.total_lines}</strong> official syllabus lines mapped across{" "}
+      <strong>{linkedLessons.length}</strong> verified bilingual lessons and{" "}
+      <strong>{linkedPapers.length}</strong> directly tagged past KPSC papers.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0;">Syllabus Units &amp; Verified Lessons ({linkedLessons.length})</h2>
+    <div class="grid-2">
+      {linkedLessons.map((lesson) => (
+        <article class="subtopic-card" style="margin-bottom:0;">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.4rem; margin-bottom:0.25rem;">
+            <span class="badge badge-accent">{lesson.module_id}</span>
+            <span class="badge badge-ok">{lesson.practice_mcqs.length} MCQs</span>
+          </div>
+          <h3 style="margin:0.15rem 0; font-size:1rem;">
+            <a href={`/lessons/${lesson.lesson_id}/`} style="text-decoration:none;">{lesson.title.en}</a>
+          </h3>
+          <div lang="ml" style="font-size:0.88rem; color:var(--muted); margin-bottom:0.45rem;">{lesson.title.ml}</div>
+          <div style="display:flex; flex-wrap:wrap; gap:0.35rem;">
+            <a href={`/lessons/${lesson.lesson_id}/`} class="badge badge-cite" style="text-decoration:none;">Read Lesson →</a>
+            <a href={`/topics/${lesson.topic_id}/`} class="badge" style="text-decoration:none;">Topic PYQs →</a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  {linkedPapers.length > 0 && (
+    <section class="card">
+      <h2 style="margin-top:0;">Directly Linked KPSC Past Papers ({linkedPapers.length})</h2>
+      <div class="grid-2">
+        {linkedPapers.map((p) => {
+          const t = getPaperTitle(p.paper_id, p.year, p.question_paper_code);
+          return (
+            <div class="subtopic-card" style="margin-bottom:0;">
+              <div style="display:flex; justify-content:space-between; gap:0.4rem; margin-bottom:0.25rem;">
+                <span class="badge badge-gold">{p.year}</span>
+                <span class="badge badge-ok">{p.summary.total_questions} Qs</span>
+              </div>
+              <a href={`/papers/${p.paper_id}/`} style="font-weight:700; text-decoration:none;">{t.en}</a>
+              <div lang="ml" style="font-size:0.86rem; color:var(--muted); margin-top:0.2rem;">{t.ml}</div>
+            </div>
+          );
+        })}
+      </div>
+    </section>
+  )}
+</BaseLayout>

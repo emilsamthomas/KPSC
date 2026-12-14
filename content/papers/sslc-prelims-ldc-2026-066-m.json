@@ -71,7 +71,21 @@
           "question_paper_code": "080/2022",
           "year": 2022
         }
-      ]
+      ],
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (11-2025, 2025): Answer to “കേരളത്തിലെ ആദ്യ വനിത സമ്മേളനം നടന്ന സ്ഥലം?”",
+          "ml": "KPSC വസ്തുത (11-2025, 2025): “കേരളത്തിലെ ആദ്യ വനിത സമ്മേളനം നടന്ന സ്ഥലം?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "B": {
+          "en": "Verified PYQ fact (003/2018, 2018): Answer to “അഖിലേന്ത്യാ മുസ്ലിം ലിഗ രൂപികരിച്ചത എവിടെ ?”",
+          "ml": "KPSC വസ്തുത (003/2018, 2018): “അഖിലേന്ത്യാ മുസ്ലിം ലിഗ രൂപികരിച്ചത എവിടെ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (012/2019, 2019): Answer to “ഇന്ത്യയിലെ ഏറ്റവും വലിയ പരുത്തി ഉല്പാദന കേന്ദ്രം ?”",
+          "ml": "KPSC വസ്തുത (012/2019, 2019): “ഇന്ത്യയിലെ ഏറ്റവും വലിയ പരുത്തി ഉല്പാദന കേന്ദ്രം ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q003",
@@ -108,7 +122,13 @@
       },
       "parse_confidence": 0.8537,
       "review_status": "verified",
-      "canonical_group_id": "cg-f564b4d790"
+      "canonical_group_id": "cg-f564b4d790",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “ആധുനിക തിരുവിതാംകൂറിന്റെ സ്ഥാപകൻ :”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “ആധുനിക തിരുവിതാംകൂറിന്റെ സ്ഥാപകൻ :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q004",
@@ -145,7 +165,13 @@
       },
       "parse_confidence": 0.8537,
       "review_status": "verified",
-      "canonical_group_id": "cg-9dacd0fd09"
+      "canonical_group_id": "cg-9dacd0fd09",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (127/2022, 2022): Answer to “1975 ഓഗസ്റ്റ്‌ 1 വെള്ളിയാഴ്ചയാണെങ്കിൽ, 1970 സെപ്റ്റംബർ 30 _____ ആയിരുന്നു.”",
+          "ml": "KPSC വസ്തുത (127/2022, 2022): “1975 ഓഗസ്റ്റ്‌ 1 വെള്ളിയാഴ്ചയാണെങ്കിൽ, 1970 സെപ്റ്റംബർ 30 _____ ആയിരുന്നു.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q005",
@@ -177,8 +203,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — അഹമ്മദാബാദ്‌. Key Concept (Current Affairs 2025–2026: National Appointments, Commissions & Awards): The 16th Finance Commission (constituted under Art 280) is chaired by Dr. Arvind Panagariya for the 2026–2031 award period.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — അഹമ്മദാബാദ്‌. പ്രധാന ആശയം (ആനുകാലിക വിവരങ്ങൾ 2025–2026: പ്രധാന നിയമനങ്ങൾ, കമ്മീഷനുകൾ, പുരസ്കാരങ്ങൾ): 2026–2031 കാലയളവിലേക്കുള്ള 16-ാം ധനകാര്യ കമ്മീഷൻ അധ്യക്ഷൻ ഡോ. അരവിന്ദ് പനഗരിയയാണ്."
+        "en": "Official Final Key: Option D — അഹമ്മദാബാദ്‌. Key Concept (Current Affairs 2025–2026: National Appointments, Commissions & Awards): 16th Finance Commission Award Period: 1 April 2026 to 31 March 2031 (Chair: Dr. Arvind Panagariya)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — അഹമ്മദാബാദ്‌. പ്രധാന ആശയം (ആനുകാലിക വിവരങ്ങൾ 2025–2026: പ്രധാന നിയമനങ്ങൾ, കമ്മീഷനുകൾ, പുരസ്കാരങ്ങൾ): 16-ാം ധനകാര്യ കമ്മീഷൻ കാലയളവ്: 2026 ഏപ്രിൽ 1 മുതൽ 2031 മാർച്ച് 31 വരെ (ചെയർമാൻ: ഡോ. അരവിന്ദ് പനഗരിയ)"
       },
       "parse_confidence": 0.8537,
       "review_status": "verified",
@@ -290,8 +316,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — 2026 ഏപ്രിൽ 11. SCERT Reference: SCERT Std 8 Social Science Pt.2 — National Movement and Kerala (p.26) — “കൊച്ച?-തുരുവിതാംകൂർ വാട്ടു ay രാജ്യങ്ങളുടെ GROIGAMIO103 സ്ഥാപിക്കപ്പെട്ടുരിക്കുന്ന കല്ലുകളാണ്‌ കൊതുക്കല്ല്‌ എന്നാറിയപ്പെടുന്നത്‌. കൊ” എറാത്‌ കൊച്ചിയെയും OT…” Key Concept (Current Affairs 2025–2026: National Appointments, Commissions & Awards): The 16th Finance Commission (constituted under Art 280) is chaired by Dr. Arvind Panagariya for the 2026–2031 award period.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 2026 ഏപ്രിൽ 11. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — ദേശീയ പ്രസ്ഥാനവും കേരളവും (പേജ് 26) — “കൊച്ച?-തുരുവിതാംകൂർ വാട്ടു ay രാജ്യങ്ങളുടെ GROIGAMIO103 സ്ഥാപിക്കപ്പെട്ടുരിക്കുന്ന കല്ലുകളാണ്‌ കൊതുക്കല്ല്‌ എന്നാറിയപ്പെടുന്നത്‌. കൊ” എറാത്‌ കൊച്ചിയെയും OT…” പ്രധാന ആശയം (ആനുകാലിക വിവരങ്ങൾ 2025–2026: പ്രധാന നിയമനങ്ങൾ, കമ്മീഷനുകൾ, പുരസ്കാരങ്ങൾ): 2026–2031 കാലയളവിലേക്കുള്ള 16-ാം ധനകാര്യ കമ്മീഷൻ അധ്യക്ഷൻ ഡോ. അരവിന്ദ് പനഗരിയയാണ്."
+        "en": "Official Final Key: Option D — 2026 ഏപ്രിൽ 11. SCERT Reference: SCERT Std 8 Social Science Pt.2 — National Movement and Kerala (p.26) — “കൊച്ച?-തുരുവിതാംകൂർ വാട്ടു ay രാജ്യങ്ങളുടെ GROIGAMIO103 സ്ഥാപിക്കപ്പെട്ടുരിക്കുന്ന കല്ലുകളാണ്‌ കൊതുക്കല്ല്‌ എന്നാറിയപ്പെടുന്നത്‌. കൊ” എറാത്‌ കൊച്ചിയെയും OT…” Key Concept (Current Affairs 2025–2026: National Appointments, Commissions & Awards): 16th Finance Commission Award Period: 1 April 2026 to 31 March 2031 (Chair: Dr. Arvind Panagariya)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 2026 ഏപ്രിൽ 11. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — ദേശീയ പ്രസ്ഥാനവും കേരളവും (പേജ് 26) — “കൊച്ച?-തുരുവിതാംകൂർ വാട്ടു ay രാജ്യങ്ങളുടെ GROIGAMIO103 സ്ഥാപിക്കപ്പെട്ടുരിക്കുന്ന കല്ലുകളാണ്‌ കൊതുക്കല്ല്‌ എന്നാറിയപ്പെടുന്നത്‌. കൊ” എറാത്‌ കൊച്ചിയെയും OT…” പ്രധാന ആശയം (ആനുകാലിക വിവരങ്ങൾ 2025–2026: പ്രധാന നിയമനങ്ങൾ, കമ്മീഷനുകൾ, പുരസ്കാരങ്ങൾ): 16-ാം ധനകാര്യ കമ്മീഷൻ കാലയളവ്: 2026 ഏപ്രിൽ 1 മുതൽ 2031 മാർച്ച് 31 വരെ (ചെയർമാൻ: ഡോ. അരവിന്ദ് പനഗരിയ)"
       },
       "parse_confidence": 0.8537,
       "review_status": "verified",
@@ -337,12 +363,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — അയ്യങ്കാളി. Key Concept (Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal): Ayyankali staged the Villuvandi Strike (1893) and founded Sadhu Jana Paripalana Sangham (SJPS, 1907) for land and schooling rights.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — അയ്യങ്കാളി. പ്രധാന ആശയം (കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ): അയ്യങ്കാളി 1893-ൽ വില്ലുവണ്ടി സമരം നടത്തുകയും 1907-ൽ സാധുജന പരിപാലന സംഘം (SJPS) സ്ഥാപിക്കുകയും ചെയ്തു."
+        "en": "Official Final Key: Option A — അയ്യങ്കാളി. Key Concept (Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal): Villuvandi Strike (1893): Led by Ayyankali at Venganoor asserting public road freedom",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — അയ്യങ്കാളി. പ്രധാന ആശയം (കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ): വില്ലുവണ്ടി സമരം (1893): സഞ്ചാരസ്വാതന്ത്ര്യത്തിനായി അയ്യങ്കാളി വെങ്ങാനൂരിൽ നടത്തിയ സമരം"
       },
       "parse_confidence": 0.8537,
       "review_status": "verified",
-      "canonical_group_id": "cg-439e8e07bd"
+      "canonical_group_id": "cg-439e8e07bd",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (044/2020, 2020): Answer to “കേരള നവോത്ഥാനത്തിന്റെ വഴിത്തിരിവായ 'അരുവിപ്പുറം പ്രതിഷ്ഠ' നടത്തിയ സാമൂഹ്യ പരിഷ്‌കർത്താവ്‌”",
+          "ml": "KPSC വസ്തുത (044/2020, 2020): “കേരള നവോത്ഥാനത്തിന്റെ വഴിത്തിരിവായ 'അരുവിപ്പുറം പ്രതിഷ്ഠ' നടത്തിയ സാമൂഹ്യ പരിഷ്‌കർത്താവ്‌” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q010",
@@ -374,12 +406,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — മലയാറ്റൂർ രാമകൃഷ്ണൻ A -3-. Key Concept (Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal): Chattampi Swamikal authored Pracheena Malayalam and Vedadhikara Nirupanam challenging priestly scriptural monopoly.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — മലയാറ്റൂർ രാമകൃഷ്ണൻ A -3-. പ്രധാന ആശയം (കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ): ചട്ടമ്പിസ്വാമികൾ 'പ്രാചീന മലയാളം', 'വേദാധികാര നിരൂപണം' എന്നീ കൃതികളിലൂടെ ജാതീയതയെ ചോദ്യം ചെയ്തു."
+        "en": "Official Final Key: Option D — മലയാറ്റൂർ രാമകൃഷ്ണൻ A -3-. Key Concept (Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal): Chattampi Swamikal Works: Vedadhikara Nirupanam, Pracheena Malayalam, Christumatha Chedanam",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — മലയാറ്റൂർ രാമകൃഷ്ണൻ A -3-. പ്രധാന ആശയം (കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ): ചട്ടമ്പിസ്വാമികളുടെ കൃതികൾ: വേദാധികാര നിരൂപണം, പ്രാചീന മലയാളം, ക്രിസ്തുമത ഛേദനം"
       },
       "parse_confidence": 0.8537,
       "review_status": "verified",
-      "canonical_group_id": "cg-bc1ad58c23"
+      "canonical_group_id": "cg-bc1ad58c23",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (185-2024 M, 2024): Answer to “ഇന്ത്യൻ നവോത്ഥാനത്തിന്റെ പിതാവ്‌”",
+          "ml": "KPSC വസ്തുത (185-2024 M, 2024): “ഇന്ത്യൻ നവോത്ഥാനത്തിന്റെ പിതാവ്‌” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q011",
@@ -416,7 +454,13 @@
       },
       "parse_confidence": 0.8393,
       "review_status": "verified",
-      "canonical_group_id": "cg-5cb1cfe447"
+      "canonical_group_id": "cg-5cb1cfe447",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (053/2022, 2022): Answer to “ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ മഴ ലഭിക്കുന്ന പ്രദേശമായ മാസിൻറം ഏത്‌ സംസ്ഥാനത്തിലാണ്‌ ?”",
+          "ml": "KPSC വസ്തുത (053/2022, 2022): “ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ മഴ ലഭിക്കുന്ന പ്രദേശമായ മാസിൻറം ഏത്‌ സംസ്ഥാനത്തിലാണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q012",
@@ -486,8 +530,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — കൊങ്കൺ പാത. SCERT Reference: SCERT Std 9 Social Science I Pt.1 — Demographic Trends in India (p.83) — “ഇന്ത്യയിലെ ജനസംഖ്യാപ്രവണതകൾ ഇന്ത്യയിലെ അമിതജനസംഖ്യ 5 ജനസംഖ്യയും ഭക്ഷ്യോൽപാദന ശേഷിയും നേർക്കുനേർ ഇന്ത്യയിലെ കുതിച്ചു യരുന്ന ജനസംഖ്യ വർധിച്ചുവരുന്ന ദാരിദ്യവു…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Malayalam idioms (ശൈലികൾ) carry figurative meanings tested in LDC/University Assistant exams: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), കല്ലുകടി (അപസ്വരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ നശിപ്പിക്കുക), അജഗജാന്തരം (വലിയ വ്യത്യാസം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — കൊങ്കൺ പാത. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ഇന്ത്യയിലെ ജനസംഖ്യാപ്രവണതകൾ (പേജ് 83) — “ഇന്ത്യയിലെ ജനസംഖ്യാപ്രവണതകൾ ഇന്ത്യയിലെ അമിതജനസംഖ്യ 5 ജനസംഖ്യയും ഭക്ഷ്യോൽപാദന ശേഷിയും നേർക്കുനേർ ഇന്ത്യയിലെ കുതിച്ചു യരുന്ന ജനസംഖ്യ വർധിച്ചുവരുന്ന ദാരിദ്യവു…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ശൈലികൾ: അരങ്ങേറ്റം (ആദ്യപ്രകടനം), അജഗജാന്തരം (വലിയ വ്യത്യാസം), കല്ലുകടി (അലോസരം/തടസ്സം), മുളയിലേ നുള്ളുക (തുടക്കത്തിലേ ഇല്ലാതാക്കുക)."
+        "en": "Official Final Key: Option A — കൊങ്കൺ പാത. SCERT Reference: SCERT Std 9 Social Science I Pt.1 — Demographic Trends in India (p.83) — “ഇന്ത്യയിലെ ജനസംഖ്യാപ്രവണതകൾ ഇന്ത്യയിലെ അമിതജനസംഖ്യ 5 ജനസംഖ്യയും ഭക്ഷ്യോൽപാദന ശേഷിയും നേർക്കുനേർ ഇന്ത്യയിലെ കുതിച്ചു യരുന്ന ജനസംഖ്യ വർധിച്ചുവരുന്ന ദാരിദ്യവു…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Key Idioms (ശൈലികൾ): അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — കൊങ്കൺ പാത. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ഇന്ത്യയിലെ ജനസംഖ്യാപ്രവണതകൾ (പേജ് 83) — “ഇന്ത്യയിലെ ജനസംഖ്യാപ്രവണതകൾ ഇന്ത്യയിലെ അമിതജനസംഖ്യ 5 ജനസംഖ്യയും ഭക്ഷ്യോൽപാദന ശേഷിയും നേർക്കുനേർ ഇന്ത്യയിലെ കുതിച്ചു യരുന്ന ജനസംഖ്യ വർധിച്ചുവരുന്ന ദാരിദ്യവു…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ശൈലികൾ: അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ"
       },
       "parse_confidence": 0.8393,
       "review_status": "verified",
@@ -606,8 +650,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — മുഗൾ പാത. Key Concept (Medieval India: Delhi Sultanate, Vijayanagara, Mughals & Bhakti–Sufi): Babur founded the Mughal Empire by defeating Ibrahim Lodi in the First Battle of Panipat (1526); Akbar instituted the Mansabdari system, abolished Jizya (1564), and founded Ibadat Khana.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — മുഗൾ പാത. പ്രധാന ആശയം (മധ്യകാല ഇന്ത്യ: ഡൽഹി സുൽത്താനേറ്റ്, വിജയനഗരം, മുഗളന്മാർ, ഭക്തി–സൂഫി പ്രസ്ഥാനങ്ങൾ): 1526-ലെ ഒന്നാം പാനിപ്പത്ത് യുദ്ധത്തിൽ ഇബ്രാഹിം ലോദിയെ തോൽപ്പിച്ച് ബാബർ മുഗൾ സാമ്രാജ്യം സ്ഥാപിച്ചു; അക്ബർ മൻസബ്ദാരി സമ്പ്രദായം നടപ്പാക്കുകയും ജിസിയ നിർത്തലാക്കുകയും (1564) ചെയ്തു."
+        "en": "Official Final Key: Option B — മുഗൾ പാത. Key Concept (Medieval India: Delhi Sultanate, Vijayanagara, Mughals & Bhakti–Sufi): Mughal Administration & Architecture: Akbar: Mansabdari, Todar Mal's Zabti/Dahsala land revenue, Fatehpur Sikri | Shah Jahan: Taj Mahal, Red Fort | Sher Shah Suri: Grand Trunk Road & Rupiya",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — മുഗൾ പാത. പ്രധാന ആശയം (മധ്യകാല ഇന്ത്യ: ഡൽഹി സുൽത്താനേറ്റ്, വിജയനഗരം, മുഗളന്മാർ, ഭക്തി–സൂഫി പ്രസ്ഥാനങ്ങൾ): മുഗൾ ഭരണവും വാസ്തുവിദ്യയും: അക്ബർ: മൻസബ്ദാരി, തോഡർമാലിന്റെ ദഹ്സാല നികുതി | ഷാജഹാൻ: താജ്മഹൽ, ചെങ്കോട്ട | ഷേർഷാ സൂരി: ഗ്രാൻഡ് ട്രങ്ക് റോഡ്, റുപ്പിയ"
       },
       "parse_confidence": 0.8393,
       "review_status": "verified",
@@ -777,7 +821,13 @@
           "page_to": 14
         }
       ],
-      "textbook_match_excerpt": "ഭാഗം 1 ഹിമാലയത്തിന്റെ മൂന്ന്‌ പ്രാദേശികമേഖലകളും അവയെ വേർതിരിക്കുന്ന നദികളുമാണ്‌ ചുവടെ നൽകിയിട്ടുള്ള പട്ടികയിൽ ഉൾപ്പെടുത്തിയിട്ടുള്ളത്‌. ഭൂപടം (ചിത്രം 1.6) നിരീക്ഷിച്ച്‌ മൂന്ന്‌ പ്രാദേശിക മേഖ"
+      "textbook_match_excerpt": "ഭാഗം 1 ഹിമാലയത്തിന്റെ മൂന്ന്‌ പ്രാദേശികമേഖലകളും അവയെ വേർതിരിക്കുന്ന നദികളുമാണ്‌ ചുവടെ നൽകിയിട്ടുള്ള പട്ടികയിൽ ഉൾപ്പെടുത്തിയിട്ടുള്ളത്‌. ഭൂപടം (ചിത്രം 1.6) നിരീക്ഷിച്ച്‌ മൂന്ന്‌ പ്രാദേശിക മേഖ",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (094-2026 M, 2026): Answer to “പഞ്ചപ്രയാഗ്‌ സ്ഥിതി ചെയ്യുന്നത്‌”",
+          "ml": "KPSC വസ്തുത (094-2026 M, 2026): “പഞ്ചപ്രയാഗ്‌ സ്ഥിതി ചെയ്യുന്നത്‌” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q021",
@@ -855,12 +905,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — ഖേദ സത്യാഗ്രഹം. Key Concept (Indian National Movement: Gandhian Era to Independence): Mahatma Gandhi returned to India on 9 January 1915 and led early satyagrahas at Champaran, Ahmedabad, and Kheda.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ഖേദ സത്യാഗ്രഹം. പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): 1915 ജനുവരി 9-ന് മഹാത്മാഗാന്ധി ഇന്ത്യയിൽ തിരിച്ചെത്തി; ചമ്പാരൻ, അഹമ്മദാബാദ്, ഖേദ സമരങ്ങൾക്ക് നേതൃത്വം നൽകി."
+        "en": "Official Final Key: Option B — ഖേദ സത്യാഗ്രഹം. Key Concept (Indian National Movement: Gandhian Era to Independence): First Gandhian Satyagraha in India: Champaran (1917, Bihar) against Indigo planters (Tinkathia)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ഖേദ സത്യാഗ്രഹം. പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): ഇന്ത്യയിലെ ഗാന്ധിജിയുടെ ആദ്യ സത്യാഗ്രഹം: ചമ്പാരൻ സമരം (1917) — നീലം കർഷകർക്കായി"
       },
       "parse_confidence": 0.839,
       "review_status": "verified",
-      "canonical_group_id": "cg-6e003ceefa"
+      "canonical_group_id": "cg-6e003ceefa",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (029/2021, 2021): Answer to “ഗാന്ധിജി ഇന്ത്യയിൽ നടത്തിയ ആദ്യ സത്യാഗ്രഹം:”",
+          "ml": "KPSC വസ്തുത (029/2021, 2021): “ഗാന്ധിജി ഇന്ത്യയിൽ നടത്തിയ ആദ്യ സത്യാഗ്രഹം:” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q023",
@@ -898,7 +954,13 @@
       },
       "parse_confidence": 0.839,
       "review_status": "verified",
-      "canonical_group_id": "cg-b71eb91560"
+      "canonical_group_id": "cg-b71eb91560",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (11-2025, 2025): Answer to “ബാരിസ്റ്റർ ജി. പി. പിള്ള താഴെ പറയുന്ന ഏത്‌ സംഭവവുമായി ബന്ധപ്പെട്ട നേതാവാണ്‌?”",
+          "ml": "KPSC വസ്തുത (11-2025, 2025): “ബാരിസ്റ്റർ ജി. പി. പിള്ള താഴെ പറയുന്ന ഏത്‌ സംഭവവുമായി ബന്ധപ്പെട്ട നേതാവാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q024",
@@ -930,8 +992,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — ii, iv. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): Key constitutional bodies: Election Commission (Art 324), UPSC & State PSCs (Art 315), CAG (Art 148), Attorney General (Art 76), and Advocate General (Art 165).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ii, iv. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ (324), യു.പി.എസ്.സി & പി.എസ്.സി (315), സി.എ.ജി (148), അറ്റോർണി ജനറൽ (76), അഡ്വക്കേറ്റ് ജനറൽ (165) എന്നിവ പ്രധാന ഭരണഘടനാ സ്ഥാപനങ്ങളാണ്."
+        "en": "Official Final Key: Option B — ii, iv. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): President vs Governor Ordinance: President: Article 123 | Governor: Article 213 (valid max 6 weeks after legislature reassembles)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ii, iv. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ഓർഡിനൻസ് അധികാരം: രാഷ്ട്രപതി: ആർട്ടിക്കിൾ 123 | ഗവർണർ: ആർട്ടിക്കിൾ 213"
       },
       "parse_confidence": 0.839,
       "review_status": "verified",
@@ -1212,7 +1274,13 @@
       },
       "parse_confidence": 0.8554,
       "review_status": "verified",
-      "canonical_group_id": "cg-1a263c91b3"
+      "canonical_group_id": "cg-1a263c91b3",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “ഭരണഘടനാ നിർമ്മാണ സഭയുടെ പ്രഥമ സമ്മേളനത്തിൽ ലക്ഷ്യപ്രമേയം അവതരിപ്പിച്ചത്‌ ആരാണ്‌?”",
+          "ml": "KPSC വസ്തുത (062-2026 M, 2026): “ഭരണഘടനാ നിർമ്മാണ സഭയുടെ പ്രഥമ സമ്മേളനത്തിൽ ലക്ഷ്യപ്രമേയം അവതരിപ്പിച്ചത്‌ ആരാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q032",
@@ -1327,8 +1395,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — ii. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ii. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
+        "en": "Official Final Key: Option C — ii. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): Supreme Court & High Court Writs: Supreme Court: Art 32 (Fundamental Rights only) | High Court: Art 226 (FR + other legal rights)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ii. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി & ഹൈക്കോടതി റിട്ടുകൾ: സുപ്രീം കോടതി: ആർട്ടിക്കിൾ 32 | ഹൈക്കോടതി: ആർട്ടിക്കിൾ 226"
       },
       "parse_confidence": 0.8432,
       "review_status": "verified",
@@ -1365,12 +1433,22 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — വൈക്കം. Key Concept (Reform Organizations & Temple-Entry Agitations in Kerala): Vaikom Satyagraha (30 March 1924 – 23 November 1925, 603 days) demanded temple-road access led by T.K. Madhavan and K. Kelappan.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — വൈക്കം. പ്രധാന ആശയം (കേരളത്തിലെ നവോത്ഥാന സംഘടനകളും ക്ഷേത്രപ്രവേശന സമരങ്ങളും): 1924 മാർച്ച് 30-ന് ആരംഭിച്ച വൈക്കം സത്യാഗ്രഹം (603 ദിവസം) ടി.കെ. മാധവന്റെയും കെ. കേളപ്പന്റെയും നേതൃത്വത്തിൽ നടന്നു."
+        "en": "Official Final Key: Option D — വൈക്കം. Key Concept (Reform Organizations & Temple-Entry Agitations in Kerala): Vaikom Satyagraha (1924-25): 603 days; Savarna Jatha from Vaikom to Thiruvananthapuram led by Mannathu Padmanabhan",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — വൈക്കം. പ്രധാന ആശയം (കേരളത്തിലെ നവോത്ഥാന സംഘടനകളും ക്ഷേത്രപ്രവേശന സമരങ്ങളും): വൈക്കം സത്യാഗ്രഹം (1924-25): 603 ദിവസം നീണ്ടു; സവർണ്ണ ജാഥ നയിച്ചത് മന്നത്ത് പത്മനാഭൻ"
       },
       "parse_confidence": 0.8432,
       "review_status": "verified",
-      "canonical_group_id": "cg-a0afea293b"
+      "canonical_group_id": "cg-a0afea293b",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (185-2024 M, 2024): Answer to “1859-ൽ ജെയിംസ്‌ ഡാറ കയർ ഫാക്ടറി സ്ഥാപിച്ച സ്ഥലം ഏത്‌ ?”",
+          "ml": "KPSC വസ്തുത (185-2024 M, 2024): “1859-ൽ ജെയിംസ്‌ ഡാറ കയർ ഫാക്ടറി സ്ഥാപിച്ച സ്ഥലം ഏത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “നാഷണൽ ഇൻസ്റ്റിറ്റൂട്ട്‌ ഓഫ്‌ ഫിഷറീസ്‌ അഡ്മിനിസ്ട്രേഷൻ (നിഫാം) സ്ഥിതിചെയ്യുന്നത്‌ കേരളത്തിലെ ഏത്‌ പട്ടണത്തിലാണ്‌?”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “നാഷണൽ ഇൻസ്റ്റിറ്റൂട്ട്‌ ഓഫ്‌ ഫിഷറീസ്‌ അഡ്മിനിസ്ട്രേഷൻ (നിഫാം) സ്ഥിതിചെയ്യുന്നത്‌ കേരളത്തിലെ ഏത്‌ പട്ടണത്തിലാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q036",
@@ -1407,7 +1485,13 @@
       },
       "parse_confidence": 0.8432,
       "review_status": "verified",
-      "canonical_group_id": "cg-6c23d79adb"
+      "canonical_group_id": "cg-6c23d79adb",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (063/2026 M, 2026): Answer to “*ശിവയോഗവിലാസം” എന്നമാസിക ആരംഭിച്ചത്‌ താഴെ പറയുന്നതിൽ ആരാണ്‌.”",
+          "ml": "KPSC വസ്തുത (063/2026 M, 2026): “*ശിവയോഗവിലാസം” എന്നമാസിക ആരംഭിച്ചത്‌ താഴെ പറയുന്നതിൽ ആരാണ്‌.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q037",
@@ -1485,8 +1569,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — i, ii, iii, iv. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.65) — “ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം കൂടുതൽ കർഷകപ്രസ്ഥാനങ്ങളും കാർഷികനിയമങ്ങളും ഉൾപ്പെടുത്തി കുറിപ്പ്‌ തയ്യാറാക്കുക. വിവരാവകാശത്തിനുവേണ്ടിയുള്ള പ്രസ്ഥാനം വിവരാവകാ…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): The Right to Information Act, 2005 replaced the 2002 Act and came into full force on 12 October 2005.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — i, ii, iii, iv. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 65) — “ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം കൂടുതൽ കർഷകപ്രസ്ഥാനങ്ങളും കാർഷികനിയമങ്ങളും ഉൾപ്പെടുത്തി കുറിപ്പ്‌ തയ്യാറാക്കുക. വിവരാവകാശത്തിനുവേണ്ടിയുള്ള പ്രസ്ഥാനം വിവരാവകാ…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): വിവരാവകാശ നിയമം (RTI Act 2005) 2005 ഒക്ടോബർ 12-ന് രാജ്യവ്യാപകമായി പ്രാബല്യത്തിൽ വന്നു."
+        "en": "Official Final Key: Option D — i, ii, iii, iv. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.65) — “ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം കൂടുതൽ കർഷകപ്രസ്ഥാനങ്ങളും കാർഷികനിയമങ്ങളും ഉൾപ്പെടുത്തി കുറിപ്പ്‌ തയ്യാറാക്കുക. വിവരാവകാശത്തിനുവേണ്ടിയുള്ള പ്രസ്ഥാനം വിവരാവകാ…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Standard vs Life/Liberty SLA: 30 days normal; 48 hours for life or liberty; 35 days if via APIO",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — i, ii, iii, iv. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 65) — “ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം കൂടുതൽ കർഷകപ്രസ്ഥാനങ്ങളും കാർഷികനിയമങ്ങളും ഉൾപ്പെടുത്തി കുറിപ്പ്‌ തയ്യാറാക്കുക. വിവരാവകാശത്തിനുവേണ്ടിയുള്ള പ്രസ്ഥാനം വിവരാവകാ…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): മറുപടി സമയപരിധി: സാധാരണ 30 ദിവസം; ജീവനും സ്വാതന്ത്ര്യവും 48 മണിക്കൂർ"
       },
       "parse_confidence": 0.8608,
       "review_status": "verified",
@@ -1532,8 +1616,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — i, iii. Key Concept (Kerala State Departments, Commissions & Statutory Bodies): The Kerala State Human Rights Commission (KSHRC, est. 11 December 1998) and Kerala Lok Ayukta (est. 1999) are statutory bodies; the Kerala State Information Commission (KSIC, est. December 2005) enforces the RTI Act 2005.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — i, iii. പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): കേരള സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ (1998 ഡിസംബർ 11), കേരള ലോകായുക്ത (1999), വിവരാവകാശ കമ്മീഷൻ (2005 ഡിസംബർ) എന്നിവ പ്രധാന നിയമാനുസൃത (Statutory) സ്ഥാപനങ്ങളാണ്."
+        "en": "Official Final Key: Option C — i, iii. Key Concept (Kerala State Departments, Commissions & Statutory Bodies): Kerala State Human Rights Commission (KSHRC): Statutory body under Protection of Human Rights Act 1993 | Formed: 11 Dec 1998 | First Chairman: Justice M. M. Pareed Pillay | Term: 3 years or age 70 (2019 amendment)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — i, iii. പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): സംസ്ഥാന മനുഷ്യാവകാശ കമ്മീഷൻ: രൂപീകരണം: 1998 ഡിസംബർ 11 | ആദ്യ ചെയർമാൻ: ജസ്റ്റിസ് എം. എം. പരീത് പിള്ള | കാലാവധി: 3 വർഷം അല്ലെങ്കിൽ 70 വയസ്സ്"
       },
       "parse_confidence": 0.8608,
       "review_status": "verified",
@@ -1666,7 +1750,13 @@
       },
       "parse_confidence": 0.8608,
       "review_status": "verified",
-      "canonical_group_id": "cg-988877709f"
+      "canonical_group_id": "cg-988877709f",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (172-2025 M, 2025): Answer to “ഉപദ്വീപിയ പീഠഭൂമിയിലെ ഏറ്റവും ഉയരം കൂടിയ കൊടുമുടി ഏത്‌ ?”",
+          "ml": "KPSC വസ്തുത (172-2025 M, 2025): “ഉപദ്വീപിയ പീഠഭൂമിയിലെ ഏറ്റവും ഉയരം കൂടിയ കൊടുമുടി ഏത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q043",
@@ -1703,7 +1793,17 @@
       },
       "parse_confidence": 0.8608,
       "review_status": "verified",
-      "canonical_group_id": "cg-5d6c9cc9d3"
+      "canonical_group_id": "cg-5d6c9cc9d3",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “കാനഡ ഗവണ്മെന്റിന്റെ സാമ്പത്തിക, സാങ്കേതിക സഹകരണത്തോടെ കേരള ത്തിൽ നിർമ്മിച്ച ജല വൈദ്യുത പദ്ധതി ഏതാണ്‌?”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “കാനഡ ഗവണ്മെന്റിന്റെ സാമ്പത്തിക, സാങ്കേതിക സഹകരണത്തോടെ കേരള ത്തിൽ നിർമ്മിച്ച ജല വൈദ്യുത പദ്ധതി ഏതാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “കടൽത്തീരത്തിന്റെ നീളം ഏറ്റവും കുറവുള്ള കേരളത്തിലെ ജില്ല ഏതാണ്‌?”",
+          "ml": "KPSC വസ്തുത (062-2026 M, 2026): “കടൽത്തീരത്തിന്റെ നീളം ഏറ്റവും കുറവുള്ള കേരളത്തിലെ ജില്ല ഏതാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q044",
@@ -1749,7 +1849,17 @@
         }
       ],
       "textbook_match_excerpt": "_രസതന്തും സ്റ്റാൻഡേർഡ്‌ - 10 ഹൈഡ്രോകാർബൺ 1-ന്റെ ഘടനാവാക്യം നിങ്ങൾക്ക്‌ പരിചിതമാണല്ലോ? € ഈ ചെയിനിലെ കാർബൺ ആറ്റങ്ങളുടെ എണ്ണം എത്ര ................ € ഇതിന്റെ പദമൂലം എന്ത്‌? ...............-.--ം",
-      "canonical_group_id": "cg-bd9e87fbbf"
+      "canonical_group_id": "cg-bd9e87fbbf",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (05-2025, 2025): Answer to “കേരളത്തിന്റെ വടക്കേ അറ്റത്തുള്ള നദി”",
+          "ml": "KPSC വസ്തുത (05-2025, 2025): “കേരളത്തിന്റെ വടക്കേ അറ്റത്തുള്ള നദി” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "B": {
+          "en": "Verified PYQ fact (012/2019, 2019): Answer to “ഓരോ ശരിയുത്തരത്തിനും ഒരു മാർക്ക്‌ ലഭിക്കുകയും ഓരോ തെറ്റുത്തരത്തിനും 1/3 മാർക്ക്‌ നഷ്ടമാവുകയും ചെയ്യും. ഉത്തരം രേഖപ്പെടുത്താത്”",
+          "ml": "KPSC വസ്തുത (012/2019, 2019): “ഓരോ ശരിയുത്തരത്തിനും ഒരു മാർക്ക്‌ ലഭിക്കുകയും ഓരോ തെറ്റുത്തരത്തിനും 1/3 മാർക്ക്‌ നഷ്ടമാവുകയും ചെയ്യും. ഉത്തരം രേഖപ്പെടുത്താത്” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q045",
@@ -1832,7 +1942,13 @@
           "page_to": 19
         }
       ],
-      "textbook_match_excerpt": "ദേശീയബോധത്തിന്റെ സമരജ്ജ്വാല “വരിക വരിക സഹജരേ, സഹന സമര സമയമായ്‌ കരളുറച്ച്‌ കമകൾകോർത്ത്‌ കാത്നടയ്ക്ക്‌ പോക നാം. ബ്രിട്ടനെ വിരട്ടുവിൻ ചട്ടമൊക്കെ മാറ്റുവിൻ ദുഷ്ടനിത? വിഷ്ടപത്തിലൊട്ടുമേ നിലച്ചിടാ"
+      "textbook_match_excerpt": "ദേശീയബോധത്തിന്റെ സമരജ്ജ്വാല “വരിക വരിക സഹജരേ, സഹന സമര സമയമായ്‌ കരളുറച്ച്‌ കമകൾകോർത്ത്‌ കാത്നടയ്ക്ക്‌ പോക നാം. ബ്രിട്ടനെ വിരട്ടുവിൻ ചട്ടമൊക്കെ മാറ്റുവിൻ ദുഷ്ടനിത? വിഷ്ടപത്തിലൊട്ടുമേ നിലച്ചിടാ",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (44/2026 M, 2026): Answer to “മലയാളത്തിൽ ആദ്യമായി ദാദാസാഹിബ്‌ ഫാൽക്കേ പുരസ്കാരം ലഭിച്ചത്‌ ?”",
+          "ml": "KPSC വസ്തുത (44/2026 M, 2026): “മലയാളത്തിൽ ആദ്യമായി ദാദാസാഹിബ്‌ ഫാൽക്കേ പുരസ്കാരം ലഭിച്ചത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q047",
@@ -1907,7 +2023,13 @@
       },
       "parse_confidence": 0.8679,
       "review_status": "verified",
-      "canonical_group_id": "cg-b601d274aa"
+      "canonical_group_id": "cg-b601d274aa",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (185-2024 M, 2024): Answer to “1859-ൽ ജെയിംസ്‌ ഡാറ കയർ ഫാക്ടറി സ്ഥാപിച്ച സ്ഥലം ഏത്‌ ?”",
+          "ml": "KPSC വസ്തുത (185-2024 M, 2024): “1859-ൽ ജെയിംസ്‌ ഡാറ കയർ ഫാക്ടറി സ്ഥാപിച്ച സ്ഥലം ഏത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q049",
@@ -1944,7 +2066,13 @@
       },
       "parse_confidence": 0.8679,
       "review_status": "verified",
-      "canonical_group_id": "cg-b0b969284f"
+      "canonical_group_id": "cg-b0b969284f",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (003/2018, 2018): Answer to “പെന്തുരുണി വന്യജിവി സങ്കേതം സ്ഥിതി പെയ്യുന്ന ജില്ല ഏത്‌?”",
+          "ml": "KPSC വസ്തുത (003/2018, 2018): “പെന്തുരുണി വന്യജിവി സങ്കേതം സ്ഥിതി പെയ്യുന്ന ജില്ല ഏത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q050",
@@ -1981,7 +2109,13 @@
       },
       "parse_confidence": 0.8679,
       "review_status": "verified",
-      "canonical_group_id": "cg-94ae029dd9"
+      "canonical_group_id": "cg-94ae029dd9",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (012/2019, 2019): Answer to “ഭാഷാടിസ്ഥാനത്തിൽ രൂപീകൃതമായ ആദ്യ സംസ്ഥാനം ?”",
+          "ml": "KPSC വസ്തുത (012/2019, 2019): “ഭാഷാടിസ്ഥാനത്തിൽ രൂപീകൃതമായ ആദ്യ സംസ്ഥാനം ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q051",
@@ -2027,7 +2161,13 @@
         }
       ],
       "textbook_match_excerpt": "സാമൂഹ്യശാസ്ത്രം 11 ഉരുൾപൊട്ടൽ എങ്ങനെ നേരിടാം ദുരന്തസമയത്ത്‌ ദുരന്തത്തിന്‌ ശേഷം €൫ പരിഭ്രാന്തരാകാതെ സംയമനം © ആംബുലൻസിനും മറ്റ്‌ വാഹനങ്ങൾക്കും പാലിക്കുക. സുഗമമായി കടന്നുപോകാനുള്ള സാഹചര്യം ഒരുക",
-      "canonical_group_id": "cg-a0a9674a8f"
+      "canonical_group_id": "cg-a0a9674a8f",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “കാനഡ ഗവണ്മെന്റിന്റെ സാമ്പത്തിക, സാങ്കേതിക സഹകരണത്തോടെ കേരള ത്തിൽ നിർമ്മിച്ച ജല വൈദ്യുത പദ്ധതി ഏതാണ്‌?”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “കാനഡ ഗവണ്മെന്റിന്റെ സാമ്പത്തിക, സാങ്കേതിക സഹകരണത്തോടെ കേരള ത്തിൽ നിർമ്മിച്ച ജല വൈദ്യുത പദ്ധതി ഏതാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q052",
@@ -2060,12 +2200,26 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — ടി. കെ. മാധവൻ. Key Concept (Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal): Ayyankali staged the Villuvandi Strike (1893) and founded Sadhu Jana Paripalana Sangham (SJPS, 1907) for land and schooling rights.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ടി. കെ. മാധവൻ. പ്രധാന ആശയം (കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ): അയ്യങ്കാളി 1893-ൽ വില്ലുവണ്ടി സമരം നടത്തുകയും 1907-ൽ സാധുജന പരിപാലന സംഘം (SJPS) സ്ഥാപിക്കുകയും ചെയ്തു."
+        "en": "Official Final Key: Option B — ടി. കെ. മാധവൻ. Key Concept (Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal): Sadhu Jana Paripalana Sangham: Founded by Ayyankali in 1907 (also led Kallumala Agitation 1915)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ടി. കെ. മാധവൻ. പ്രധാന ആശയം (കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ): സാധുജന പരിപാലന സംഘം: 1907-ൽ അയ്യങ്കാളി സ്ഥാപിച്ചു; 1915-ൽ കല്ലുമാല സമരത്തിനും നേതൃത്വം നൽകി"
       },
       "parse_confidence": 0.8679,
       "review_status": "verified",
-      "canonical_group_id": "cg-ac7af0c407"
+      "canonical_group_id": "cg-ac7af0c407",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “തെക്കേ ഇന്ത്യയിൽ ആദ്യത്തെ 'കണ്ണാടി പ്രതിഷ്ഠ” നടത്തിയ സാമൂഹ്യ പരിഷ്‌കർത്താവ്‌ ആര്‌?”",
+          "ml": "KPSC വസ്തുത (062-2026 M, 2026): “തെക്കേ ഇന്ത്യയിൽ ആദ്യത്തെ 'കണ്ണാടി പ്രതിഷ്ഠ” നടത്തിയ സാമൂഹ്യ പരിഷ്‌കർത്താവ്‌ ആര്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “വില്ലുവണ്ടി സമരത്തിനു നേതൃത്വം നൽകിയ സാമൂഹികപരിഷ്കർത്താവാര്‌?”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “വില്ലുവണ്ടി സമരത്തിനു നേതൃത്വം നൽകിയ സാമൂഹികപരിഷ്കർത്താവാര്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “കേരളത്തിൽ ഉപ്പു സത്യാഗ്രഹത്തിന് നേതൃത്വം നൽകിയത് ഇവരിൽ ആരാണ്?”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “കേരളത്തിൽ ഉപ്പു സത്യാഗ്രഹത്തിന് നേതൃത്വം നൽകിയത് ഇവരിൽ ആരാണ്?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q053",
@@ -2263,8 +2417,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — പഴശ്ശിരാജ. Key Concept (European Advent, Resistance & Formation of Kerala): Marthanda Varma defeated the Dutch East India Company at the Battle of Colachel (1741), ending Dutch political ambitions in Kerala.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — പഴശ്ശിരാജ. പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): 1741-ലെ കുളച്ചൽ യുദ്ധത്തിൽ മാർത്താണ്ഡവർമ്മ ഡച്ചുകാരെ പരാജയപ്പെടുത്തിയത് കേരളത്തിലെ ഡച്ച് രാഷ്ട്രീയ ആധിപത്യത്തിന് അന്ത്യം കുറിച്ചു."
+        "en": "Official Final Key: Option B — പഴശ്ശിരാജ. Key Concept (European Advent, Resistance & Formation of Kerala): Battle of Colachel (1741): 10 August 1741 — Marthanda Varma defeated Dutch Commander Eustachius De Lannoy",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — പഴശ്ശിരാജ. പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): കുളച്ചൽ യുദ്ധം (1741): 1741 ഓഗസ്റ്റ് 10 — മാർത്താണ്ഡവർമ്മ ഡച്ച് കമാൻഡർ ഡി ലനോയിയെ പരാജയപ്പെടുത്തി"
       },
       "parse_confidence": 0.8693,
       "review_status": "verified",
@@ -2393,8 +2547,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — iii, iv. Key Concept (European Advent, Resistance & Formation of Kerala): Early anti-British resistances included the Attingal Revolt (1721), Pazhassi Raja's guerrilla wars in Wayanad (1793–1805), and Velu Thampi Dalawa's Kundara Proclamation (11 January 1809).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — iii, iv. പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): ആറ്റിങ്ങൽ കലാപം (1721), പഴശ്ശിരാജയുടെ വയനാട് ചെറുത്തുനിൽപ്പുകൾ (1793–1805), വേലുത്തമ്പി ദളവയുടെ കുണ്ടറ വിളംബരം (1809 ജനുവരി 11) എന്നിവ ആദ്യകാല ബ്രിട്ടീഷ് വിരുദ്ധ സമരങ്ങളായിരുന്നു."
+        "en": "Official Final Key: Option B — iii, iv. Key Concept (European Advent, Resistance & Formation of Kerala): Kundara Proclamation: 11 January 1809 — Velu Thampi Dalawa's call to arms against British rule",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — iii, iv. പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): കുണ്ടറ വിളംബരം: 1809 ജനുവരി 11 — ബ്രിട്ടീഷ് ഭരണത്തിനെതിരെ വേലുത്തമ്പി ദളവ പുറപ്പെടുവിച്ച വിളംബരം"
       },
       "parse_confidence": 0.8494,
       "review_status": "verified",
@@ -2431,8 +2585,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — ii, iv, iii, i. Key Concept (European Advent, Resistance & Formation of Kerala): Early anti-British resistances included the Attingal Revolt (1721), Pazhassi Raja's guerrilla wars in Wayanad (1793–1805), and Velu Thampi Dalawa's Kundara Proclamation (11 January 1809).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ii, iv, iii, i. പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): ആറ്റിങ്ങൽ കലാപം (1721), പഴശ്ശിരാജയുടെ വയനാട് ചെറുത്തുനിൽപ്പുകൾ (1793–1805), വേലുത്തമ്പി ദളവയുടെ കുണ്ടറ വിളംബരം (1809 ജനുവരി 11) എന്നിവ ആദ്യകാല ബ്രിട്ടീഷ് വിരുദ്ധ സമരങ്ങളായിരുന്നു."
+        "en": "Official Final Key: Option B — ii, iv, iii, i. Key Concept (European Advent, Resistance & Formation of Kerala): Kundara Proclamation: 11 January 1809 — Velu Thampi Dalawa's call to arms against British rule",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ii, iv, iii, i. പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): കുണ്ടറ വിളംബരം: 1809 ജനുവരി 11 — ബ്രിട്ടീഷ് ഭരണത്തിനെതിരെ വേലുത്തമ്പി ദളവ പുറപ്പെടുവിച്ച വിളംബരം"
       },
       "parse_confidence": 0.8494,
       "review_status": "verified",
@@ -2635,8 +2789,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — ബയോ വെന്റിംഗ്‌. SCERT Reference: SCERT Std 10 Biology Pt.2 — Biology and Technology (p.75) — “ജീവശാസ്ത്രപാനത്തിൽ AI യുടെ കൂടുതൽ സാധ്യതകൾ കണ്ടെത്തി ഒരു പ്രസന്റേഷൻ തയ്യാറാക്കൂ. പരിസ്ഥിതിസംരക്ഷണത്തിന്‌ സാങ്കേതികവിദ്യ സാധ്യതകൾ ആവാസവ്യവസ്ഥയുടെയും ജൈവവൈവി…” Key Concept (Indian River Systems, Monsoon Mechanism & Soils): The Ganga originates as Bhagirathi from Gangotri glacier and meets Alaknanda at Devprayag; its longest tributary is the Yamuna.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ബയോ വെന്റിംഗ്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ജീവശാസ്ത്രം ഭാഗം 2 — ജീവശാസ്ത്രവും സാങ്കേതികവിദ്യയും (പേജ് 75) — “ജീവശാസ്ത്രപാനത്തിൽ AI യുടെ കൂടുതൽ സാധ്യതകൾ കണ്ടെത്തി ഒരു പ്രസന്റേഷൻ തയ്യാറാക്കൂ. പരിസ്ഥിതിസംരക്ഷണത്തിന്‌ സാങ്കേതികവിദ്യ സാധ്യതകൾ ആവാസവ്യവസ്ഥയുടെയും ജൈവവൈവി…” പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ഗംഗോത്രി ഹിമാനിയിൽ നിന്ന് ഭാഗീരഥിയായി ഉത്ഭവിക്കുന്ന ഗംഗ ദേവപ്രയാഗിൽ അളകനന്ദയുമായി ചേരുന്നു; യമുനയാണ് ഗംഗയുടെ ഏറ്റവും നീളമുള്ള പോഷകനദി."
+        "en": "Official Final Key: Option B — ബയോ വെന്റിംഗ്‌. SCERT Reference: SCERT Std 10 Biology Pt.2 — Biology and Technology (p.75) — “ജീവശാസ്ത്രപാനത്തിൽ AI യുടെ കൂടുതൽ സാധ്യതകൾ കണ്ടെത്തി ഒരു പ്രസന്റേഷൻ തയ്യാറാക്കൂ. പരിസ്ഥിതിസംരക്ഷണത്തിന്‌ സാങ്കേതികവിദ്യ സാധ്യതകൾ ആവാസവ്യവസ്ഥയുടെയും ജൈവവൈവി…” Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Laterite Soil Leaching: Formed by intense leaching under high temperature & heavy rainfall; rich in iron/aluminium; ideal for tea, coffee, cashew",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ബയോ വെന്റിംഗ്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ജീവശാസ്ത്രം ഭാഗം 2 — ജീവശാസ്ത്രവും സാങ്കേതികവിദ്യയും (പേജ് 75) — “ജീവശാസ്ത്രപാനത്തിൽ AI യുടെ കൂടുതൽ സാധ്യതകൾ കണ്ടെത്തി ഒരു പ്രസന്റേഷൻ തയ്യാറാക്കൂ. പരിസ്ഥിതിസംരക്ഷണത്തിന്‌ സാങ്കേതികവിദ്യ സാധ്യതകൾ ആവാസവ്യവസ്ഥയുടെയും ജൈവവൈവി…” പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ലാറ്ററൈറ്റ് (ചെങ്കൽ) മണ്ണ്: കനത്ത മഴയും ചൂടും മൂലമുള്ള ലീച്ചിംഗ് വഴി രൂപപ്പെടുന്നു; തേയില, കാപ്പി, കശുമാവ് കൃഷിക്ക് അനുയോജ്യം"
       },
       "parse_confidence": 0.8494,
       "review_status": "verified",
@@ -2793,8 +2947,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — 0 യും യോം ശരിയാണ്‌. Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Fat-soluble vitamins are A, D, E, and K (stored in liver/adipose tissue); water-soluble vitamins are B-complex and C.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 0 യും യോം ശരിയാണ്‌. പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): കൊഴുപ്പിൽ ലയിക്കുന്ന വിറ്റാമിനുകൾ A, D, E, K എന്നിവയും ജലത്തിൽ ലയിക്കുന്നവ B-കോംപ്ലക്സും C-യും ആണ്."
+        "en": "Official Final Key: Option B — 0 യും യോം ശരിയാണ്‌. Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Vitamin Deficiencies: A: Night blindness | B1: Beriberi | C: Scurvy | D: Rickets | K: Clotting delay",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 0 യും യോം ശരിയാണ്‌. പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): വിറ്റാമിൻ അപര്യാപ്തതാ രോഗങ്ങൾ: A: നിശാന്ധത | B1: ബെറിബെറി | C: സ്കർവി | D: റിക്കറ്റ്സ് | K: രക്തം കട്ടപിടിക്കാതിരിക്കൽ"
       },
       "parse_confidence": 0.8195,
       "review_status": "verified",
@@ -2830,8 +2984,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — വിറ്റാമിൻ D. SCERT Reference: SCERT Std 10 Biology Pt.2 — Biology and Technology (p.73) — “യ ജീവശാസ്ത്രം ചുവടെ കൊടുത്തിരിക്കുന്ന ലേഖനഭാഗം സൂചകങ്ങളുടെ അടിസ്ഥാനത്തിൽ വിശകലനം ചെയ്ത്‌ ആശയങ്ങൾ ക്രോഡീകരിക്കാം. ഹ്യൂമൻ മൈക്രോബയോം പ്രോജക്ട്‌ (HMP) (Human …” Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Fat-soluble vitamins are A, D, E, and K (stored in liver/adipose tissue); water-soluble vitamins are B-complex and C.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — വിറ്റാമിൻ D. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ജീവശാസ്ത്രം ഭാഗം 2 — ജീവശാസ്ത്രവും സാങ്കേതികവിദ്യയും (പേജ് 73) — “യ ജീവശാസ്ത്രം ചുവടെ കൊടുത്തിരിക്കുന്ന ലേഖനഭാഗം സൂചകങ്ങളുടെ അടിസ്ഥാനത്തിൽ വിശകലനം ചെയ്ത്‌ ആശയങ്ങൾ ക്രോഡീകരിക്കാം. ഹ്യൂമൻ മൈക്രോബയോം പ്രോജക്ട്‌ (HMP) (Human …” പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): കൊഴുപ്പിൽ ലയിക്കുന്ന വിറ്റാമിനുകൾ A, D, E, K എന്നിവയും ജലത്തിൽ ലയിക്കുന്നവ B-കോംപ്ലക്സും C-യും ആണ്."
+        "en": "Official Final Key: Option B — വിറ്റാമിൻ D. SCERT Reference: SCERT Std 10 Biology Pt.2 — Biology and Technology (p.73) — “യ ജീവശാസ്ത്രം ചുവടെ കൊടുത്തിരിക്കുന്ന ലേഖനഭാഗം സൂചകങ്ങളുടെ അടിസ്ഥാനത്തിൽ വിശകലനം ചെയ്ത്‌ ആശയങ്ങൾ ക്രോഡീകരിക്കാം. ഹ്യൂമൻ മൈക്രോബയോം പ്രോജക്ട്‌ (HMP) (Human …” Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Vitamin Deficiencies: A: Night blindness | B1: Beriberi | C: Scurvy | D: Rickets | K: Clotting delay",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — വിറ്റാമിൻ D. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ജീവശാസ്ത്രം ഭാഗം 2 — ജീവശാസ്ത്രവും സാങ്കേതികവിദ്യയും (പേജ് 73) — “യ ജീവശാസ്ത്രം ചുവടെ കൊടുത്തിരിക്കുന്ന ലേഖനഭാഗം സൂചകങ്ങളുടെ അടിസ്ഥാനത്തിൽ വിശകലനം ചെയ്ത്‌ ആശയങ്ങൾ ക്രോഡീകരിക്കാം. ഹ്യൂമൻ മൈക്രോബയോം പ്രോജക്ട്‌ (HMP) (Human …” പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): വിറ്റാമിൻ അപര്യാപ്തതാ രോഗങ്ങൾ: A: നിശാന്ധത | B1: ബെറിബെറി | C: സ്കർവി | D: റിക്കറ്റ്സ് | K: രക്തം കട്ടപിടിക്കാതിരിക്കൽ"
       },
       "parse_confidence": 0.8195,
       "review_status": "verified",
@@ -2876,8 +3030,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — 746. Key Concept (Light, Optics & Everyday Electricity): Ohm's law states V = I x R at constant temperature; SI unit of resistance is ohm.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 746. പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): സ്ഥിരമായ താപനിലയിൽ V = I x R എന്നതാണ് ഓം നിയമം; പ്രതിരോധത്തിന്റെ SI യൂണിറ്റ് ഓം ആണ്."
+        "en": "Official Final Key: Option B — 746. Key Concept (Light, Optics & Everyday Electricity): Lens Power Formula: P = 1 / f (metres), SI unit: Dioptre (D)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 746. പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): ലെൻസിന്റെ പവർ: P = 1 / f (മീറ്ററിൽ), SI യൂണിറ്റ്: ഡയോപ്റ്റർ (D)"
       },
       "parse_confidence": 0.8614,
       "review_status": "verified",
@@ -2964,7 +3118,13 @@
       },
       "parse_confidence": 0.8614,
       "review_status": "verified",
-      "canonical_group_id": "cg-565551f3e6"
+      "canonical_group_id": "cg-565551f3e6",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (053/2022, 2022): Answer to “അസെറ്റോബാക്ടർ ബാക്ടിരിയ അന്തരീക്ഷത്തിലെ ഏത്‌ വാതകവുമായി പ്രവർത്തിച്ചാണ്‌ നൈട്രേറ്റ്‌ ഉണ്ടാക്കുന്നത്‌ ?”",
+          "ml": "KPSC വസ്തുത (053/2022, 2022): “അസെറ്റോബാക്ടർ ബാക്ടിരിയ അന്തരീക്ഷത്തിലെ ഏത്‌ വാതകവുമായി പ്രവർത്തിച്ചാണ്‌ നൈട്രേറ്റ്‌ ഉണ്ടാക്കുന്നത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q075",
@@ -3010,7 +3170,13 @@
         }
       ],
       "textbook_match_excerpt": "യൂണിറ്റ്‌ 6 : ലോഹങ്ങൾ പ്രകൃതിദത്തമായി കാണപ്പെടുന്ന ലോഹങ്ങളെയോ മൂലകസംയുക്ത ങ്ങളെയോ പൊതുവെ ധാതുക്കൾ ഡ്ധാലേലട)എന്നുവിളിക്കുന്നു. ഇവയിൽ ലോഹസംയുക്തങ്ങളും അലോഹസംയുക്തങ്ങളും ഉൾപ്പെടുന്നു. ഒരേ ലോഹം ",
-      "canonical_group_id": "cg-0847af3393"
+      "canonical_group_id": "cg-0847af3393",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (044/2020, 2020): Answer to “'കലാമിൻ' എന്നത്‌ ഏത്‌ ലോഹത്തിന്റെ അയിര്‌ ആണ്‌ ? |”",
+          "ml": "KPSC വസ്തുത (044/2020, 2020): “'കലാമിൻ' എന്നത്‌ ഏത്‌ ലോഹത്തിന്റെ അയിര്‌ ആണ്‌ ? |” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q076",
@@ -3132,7 +3298,13 @@
       },
       "parse_confidence": 0.8614,
       "review_status": "verified",
-      "canonical_group_id": "cg-1a2e76e6f7"
+      "canonical_group_id": "cg-1a2e76e6f7",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (029/2021, 2021): Answer to “ചുറ്റുപാടുകളെ അപേക്ഷിച്ച്‌ ഒരു വസ്തുവിനുണ്ടാകുന്ന സ്ഥാനമാറ്റം:”",
+          "ml": "KPSC വസ്തുത (029/2021, 2021): “ചുറ്റുപാടുകളെ അപേക്ഷിച്ച്‌ ഒരു വസ്തുവിനുണ്ടാകുന്ന സ്ഥാനമാറ്റം:” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q079",
@@ -3178,7 +3350,13 @@
           "page_to": 80
         }
       ],
-      "textbook_match_excerpt": "_ രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 പതിനെട്ടാം നൂറ്റാണ്ടിലെ അവസാന വർഷങ്ങളിൽ ഫ്രഞ്ച്‌ ശാസ്ത്രജ്ഞ നായ RAIN അലക്‌സാൺഡ്രെ സീസർ ചാൾസ്‌ (Jacques Alexandre Cesar Charles) ആണ്‌ താപനിലയ്ക്കുനുസരിച്ച്‌ വാത"
+      "textbook_match_excerpt": "_ രസതന്ത്രം സ്റ്റാൻഡേർഡ്‌ - 10 പതിനെട്ടാം നൂറ്റാണ്ടിലെ അവസാന വർഷങ്ങളിൽ ഫ്രഞ്ച്‌ ശാസ്ത്രജ്ഞ നായ RAIN അലക്‌സാൺഡ്രെ സീസർ ചാൾസ്‌ (Jacques Alexandre Cesar Charles) ആണ്‌ താപനിലയ്ക്കുനുസരിച്ച്‌ വാത",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (063/2026 M, 2026): Answer to “ജലത്തിന്റെ തിളനില _ _____ ആണ്‌.”",
+          "ml": "KPSC വസ്തുത (063/2026 M, 2026): “ജലത്തിന്റെ തിളനില _ _____ ആണ്‌.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q080",
@@ -3252,7 +3430,13 @@
       },
       "parse_confidence": 0.8614,
       "review_status": "verified",
-      "canonical_group_id": "cg-5d729655b5"
+      "canonical_group_id": "cg-5d729655b5",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (063/2026 M, 2026): Answer to “ഒരു ഖരപദാർത്ഥം ചൂടാകുമ്പോൾ ദ്രാവകമാകാതെ നേരിട്ട്‌ വാതകമായി മാറുന്ന പ്രക്രിയയ്ക്ക്‌ ______ എന്നു പറയുന്നു.”",
+          "ml": "KPSC വസ്തുത (063/2026 M, 2026): “ഒരു ഖരപദാർത്ഥം ചൂടാകുമ്പോൾ ദ്രാവകമാകാതെ നേരിട്ട്‌ വാതകമായി മാറുന്ന പ്രക്രിയയ്ക്ക്‌ ______ എന്നു പറയുന്നു.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q082",
@@ -3284,8 +3468,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — 1—. SCERT Reference: SCERT Std 10 Mathematics Pt.1 — Arithmetic Sequences (p.12) — “eee x | ഗണിതം ഭാഗം - I gt റ ഇനി 10 ൽ നിന്നു തുടങ്ങി, 3 വീതം കുറച്ചാലോ ? ca ശ്രേണീ നിയമം ളം വ iss ൾ 10, 7,4, 1, -2,.. 3,5, 7, a എന്ന ശ്രേണിയിലെ അടുത്ത പദം ഹ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 1—. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഗണിതം ഭാഗം 1 — സമാന്തരശ്രേണികൾ (പേജ് 12) — “eee x | ഗണിതം ഭാഗം - I gt റ ഇനി 10 ൽ നിന്നു തുടങ്ങി, 3 വീതം കുറച്ചാലോ ? ca ശ്രേണീ നിയമം ളം വ iss ൾ 10, 7,4, 1, -2,.. 3,5, 7, a എന്ന ശ്രേണിയിലെ അടുത്ത പദം ഹ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option A — 1—. SCERT Reference: SCERT Std 10 Mathematics Pt.1 — Arithmetic Sequences (p.12) — “eee x | ഗണിതം ഭാഗം - I gt റ ഇനി 10 ൽ നിന്നു തുടങ്ങി, 3 വീതം കുറച്ചാലോ ? ca ശ്രേണീ നിയമം ളം വ iss ൾ 10, 7,4, 1, -2,.. 3,5, 7, a എന്ന ശ്രേണിയിലെ അടുത്ത പദം ഹ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Key Idioms (ശൈലികൾ): അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 1—. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഗണിതം ഭാഗം 1 — സമാന്തരശ്രേണികൾ (പേജ് 12) — “eee x | ഗണിതം ഭാഗം - I gt റ ഇനി 10 ൽ നിന്നു തുടങ്ങി, 3 വീതം കുറച്ചാലോ ? ca ശ്രേണീ നിയമം ളം വ iss ൾ 10, 7,4, 1, -2,.. 3,5, 7, a എന്ന ശ്രേണിയിലെ അടുത്ത പദം ഹ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ശൈലികൾ: അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ"
       },
       "parse_confidence": 0.8792,
       "review_status": "verified",
@@ -3367,8 +3551,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — 39. Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Average speed over equal distances at speeds u and v is the harmonic mean: 2uv / (u + v).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 39. പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): തുല്യ ദൂരങ്ങൾ u, v വേഗതയിൽ സഞ്ചരിച്ചാൽ ശരാശരി വേഗത = 2uv / (u + v)."
+        "en": "Official Final Key: Option C — 39. Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Average Speed (Equal Distance): 2uv / (u + v) (NOT (u+v)/2)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 39. പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): തുല്യദൂര ശരാശരി വേഗത: 2uv / (u + v)"
       },
       "parse_confidence": 0.8792,
       "review_status": "verified",
@@ -3598,8 +3782,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — 20%. Key Concept (Percentage, Profit & Loss, Simple and Compound Interest): Profit or Loss percentage is always computed on Cost Price (CP), while Discount percentage is computed on Marked Price (MP).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 20%. പ്രധാന ആശയം (ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും): ലാഭശതമാനവും നഷ്ടശതമാനവും എപ്പോഴും വാങ്ങിയ വിലയെ (CP) അടിസ്ഥാനമാക്കിയും ഡിസ്കൗണ്ട് പരസ്യവിലയെ (MP) അടിസ്ഥാനമാക്കിയും കണക്കാക്കുന്നു."
+        "en": "Official Final Key: Option B — 20%. Key Concept (Percentage, Profit & Loss, Simple and Compound Interest): Selling Price Formula: SP = CP x (100 + Gain%) / 100",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 20%. പ്രധാന ആശയം (ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും): വിറ്റവില സൂത്രവാക്യം: വിറ്റവില = CP x (100 + ലാഭം%) / 100"
       },
       "parse_confidence": 0.8792,
       "review_status": "verified",
@@ -3863,7 +4047,17 @@
       },
       "parse_confidence": 0.8792,
       "review_status": "verified",
-      "canonical_group_id": "cg-1507079ceb"
+      "canonical_group_id": "cg-1507079ceb",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (172-2025 M, 2025): Answer to “ഒരു ക്ലോക്കിലെ 5 മണിയിലേക്ക്‌ ചൂണ്ടുന്ന സൂചികൾക്കിടയിലുള്ള കോണളവ്‌ എത്ര ?”",
+          "ml": "KPSC വസ്തുത (172-2025 M, 2025): “ഒരു ക്ലോക്കിലെ 5 മണിയിലേക്ക്‌ ചൂണ്ടുന്ന സൂചികൾക്കിടയിലുള്ള കോണളവ്‌ എത്ര ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (012/2019, 2019): Answer to “കൃത്യം 8.20 ന്‌ ക്ലോക്കിലെ മണിക്കൂർ സൂപിക്കും മിനിറ്റ്‌ സൂപിക്കും ഇടയിലുള്ള കോണളവ്‌ എത്ര?”",
+          "ml": "KPSC വസ്തുത (012/2019, 2019): “കൃത്യം 8.20 ന്‌ ക്ലോക്കിലെ മണിക്കൂർ സൂപിക്കും മിനിറ്റ്‌ സൂപിക്കും ഇടയിലുള്ള കോണളവ്‌ എത്ര?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "sslc-prelims-ldc-2026-066-m-q098",

@@ -1,10 +1,17 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import AudioBriefingPlayer from "../components/AudioBriefingPlayer.tsx";
 import catalog from "../generated/catalog.json";
 
 const daily = catalog.current_affairs.daily;
 const staticCa = catalog.current_affairs.static_2026;
 const categories = Array.from(new Set(staticCa.topics.map((t) => t.category))).sort();
+const caAudioItems = daily.items.slice(0, 20).map((it) => ({
+  id: it.id,
+  label: `${it.date} · ${it.category}`,
+  text_en: `${it.title_en}. ${it.summary_en} PSC angle: ${it.psc_angle_en}`,
+  text_ml: `${it.title_ml}. ${it.summary_ml} ${it.psc_angle_ml}`,
+}));
 ---
 <BaseLayout
   title="Current Affairs 2026–27 (Daily & Static CA)"
@@ -30,6 +37,10 @@ const categories = Array.from(new Set(staticCa.topics.map((t) => t.category))).s
       <a class="btn" href="#daily-ca" style="background:#ffffff; color:#0f766e; border-color:#ffffff;">Daily Current Affairs ({daily.items.length})</a>
       <a class="btn" href="#static-ca" style="background:rgba(255,255,255,0.15); color:#ffffff; border-color:rgba(255,255,255,0.4);">29 Static CA 2026 Topics</a>
     </div>
+  </section>
+
+  <section class="card" style="padding:0.75rem 1rem;">
+    <AudioBriefingPlayer client:idle title="Daily Current Affairs Commute Audio" items={caAudioItems} compact />
   </section>
 
   <section id="daily-ca" class="card">

@@ -258,3 +258,26 @@ export function buildFaqJsonLd(items: Array<{ question: string; answer: string }
     })),
   };
 }
+
+export function buildCourseJsonLd(opts: {
+  name: string;
+  description: string;
+  url: string;
+  courseCode?: string;
+}): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    name: opts.name,
+    description: opts.description,
+    url: opts.url,
+    ...(opts.courseCode ? { courseCode: opts.courseCode } : {}),
+    inLanguage: ["en", "ml"],
+    isAccessibleForFree: true,
+    provider: {
+      "@type": "Organization",
+      name: "KPSC Self-Study",
+      url: SITE_BASE_URL,
+    },
+  };
+}

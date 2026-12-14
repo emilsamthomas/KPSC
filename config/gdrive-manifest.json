@@ -27,7 +27,7 @@
       "web_view_link": "https://drive.google.com/drive/folders/17pbpSfVlc4kgtNLfb8oNlrp8eRNCGfM9"
     }
   },
-  "updated_at": "2026-12-14T04:09:11.573526+00:00",
+  "updated_at": "2026-12-14T04:28:57.993563+00:00",
   "objects": {
     "textbooks/scert-kl-std10-biology-part1-ml.pdf": {
       "key": "textbooks/scert-kl-std10-biology-part1-ml.pdf",
@@ -2512,6 +2512,30 @@
       "size_bytes": 11665937,
       "sha256": "863c01be162cf71a5ddb79f2f46ca104415020f88dcc6d69979ba7f68f1cea07",
       "uploaded_at": "2026-12-14T04:10:32.702Z"
+    },
+    "textbooks/ncert-std8-maths-en.pdf": {
+      "key": "textbooks/ncert-std8-maths-en.pdf",
+      "name": "ncert-std8-maths-en.pdf",
+      "folder_key": "textbooks",
+      "parent_folder_id": "1vBFfS9946V7_auS1I-qEYRAm3qM531Qc",
+      "gdrive_file_id": "1rOXDRVds7w5Uu19ye0JfWEhteqOxa9Dq",
+      "gdrive_url": "https://drive.google.com/file/d/1rOXDRVds7w5Uu19ye0JfWEhteqOxa9Dq/view?usp=drivesdk",
+      "mime_type": "application/pdf",
+      "size_bytes": 19093623,
+      "sha256": "372b13512dbd108148f9c1bd70974d6530c05e3dfaae71de5a3d0934d15e3524",
+      "uploaded_at": "2026-12-14T04:27:10.883Z"
+    },
+    "textbooks/ncert-std10-maths-en.pdf": {
+      "key": "textbooks/ncert-std10-maths-en.pdf",
+      "name": "ncert-std10-maths-en.pdf",
+      "folder_key": "textbooks",
+      "parent_folder_id": "1vBFfS9946V7_auS1I-qEYRAm3qM531Qc",
+      "gdrive_file_id": "1-yOVazKR_Eyu03ETiY6zFd054sSXe9HB",
+      "gdrive_url": "https://drive.google.com/file/d/1-yOVazKR_Eyu03ETiY6zFd054sSXe9HB/view?usp=drivesdk",
+      "mime_type": "application/pdf",
+      "size_bytes": 26069451,
+      "sha256": "0becdebb8192e13ed4803f40259b185b984d9ce1624e8f2366c07e019ea39b29",
+      "uploaded_at": "2026-12-14T04:30:19.196Z"
     }
   }
 }

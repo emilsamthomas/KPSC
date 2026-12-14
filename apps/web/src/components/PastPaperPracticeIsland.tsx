@@ -32,6 +32,7 @@ interface PublicQuestion {
   textbook_refs: TextbookRef[];
   direct_from_textbook: boolean;
   explanation?: OptionalBilingual;
+  distractor_notes?: Partial<Record<"A" | "B" | "C" | "D", OptionalBilingual>>;
   repeat_count?: number;
   repeated_in?: Array<{ paper_id: string; question_paper_code: string; year: number }>;
   parse_confidence: number;
@@ -392,23 +393,52 @@ export default function PastPaperPracticeIsland({ papers, labels }: Props) {
                     )}
                   </div>
                 )}
-                {q.textbook_refs.length > 0 && (
-                  <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-top:0.5rem;">
-                    {q.textbook_refs.map((ref) => {
-                      const readerUrl = `/library/?book=${encodeURIComponent(ref.textbook_id)}&page=${ref.page_from}&q=${encodeURIComponent(renderOptText(q.stem).slice(0, 140))}&from=${encodeURIComponent(`${paper.question_paper_code} Q${qno}`)}`;
-                      return (
-                        <a
-                          key={`${ref.textbook_id}-${ref.page_from}`}
-                          href={readerUrl}
-                          class="btn"
-                          style="background:#eff6ff; border-color:#93c5fd; color:#1e3a8a; font-size:0.84rem; padding:0.32rem 0.65rem;"
-                        >
-                          📖 Open Exact Page (Highlighted): {ref.textbook_id} · Ch.{ref.chapter_no} p.{ref.page_from} ↗
-                        </a>
-                      );
-                    })}
-                  </div>
+                {picked && q.distractor_notes && Object.keys(q.distractor_notes).length > 0 && (
+                  <details style="margin-top:0.45rem; background:#fffdf7; border:1px solid #fde68a; border-radius:6px; padding:0.45rem 0.7rem;">
+                    <summary style="cursor:pointer; font-weight:700; font-size:0.84rem; color:#92400e;">
+                      Why the other options matter (Distractor Notes · {Object.keys(q.distractor_notes).length})
+                    </summary>
+                    <ul style="margin:0.4rem 0 0; padding-left:1.1rem; font-size:0.84rem; color:var(--text);">
+                      {(["A", "B", "C", "D"] as const).map((optL) => {
+                        const dn = q.distractor_notes?.[optL];
+                        if (!dn || (!dn.en && !dn.ml)) return null;
+                        return (
+                          <li key={optL} style="margin-bottom:0.35rem;">
+                            <strong>({optL}) {renderOptText(q.options[optL])}:</strong>{" "}
+                            <span>{dn.en ?? dn.ml}</span>
+                            {dn.ml && dn.ml !== dn.en && (
+                              <div lang="ml" style="color:var(--muted); font-size:0.82rem;">{dn.ml}</div>
+                            )}
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </details>
                 )}
+                <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-top:0.5rem;">
+                  {q.textbook_refs.map((ref) => {
+                    const readerUrl = `/library/?book=${encodeURIComponent(ref.textbook_id)}&page=${ref.page_from}&q=${encodeURIComponent(renderOptText(q.stem).slice(0, 140))}&from=${encodeURIComponent(`${paper.question_paper_code} Q${qno}`)}`;
+                    return (
+                      <a
+                        key={`${ref.textbook_id}-${ref.page_from}`}
+                        href={readerUrl}
+                        class="btn"
+                        style="background:#eff6ff; border-color:#93c5fd; color:#1e3a8a; font-size:0.84rem; padding:0.32rem 0.65rem;"
+                      >
+                        📖 Open Exact Page (Highlighted): {ref.textbook_id} · Ch.{ref.chapter_no} p.{ref.page_from} ↗
+                      </a>
+                    );
+                  })}
+                  {picked && (
+                    <a
+                      href={`/key-challenge/?paper=${encodeURIComponent(paper.paper_id)}&qno=${qno}`}
+                      class="btn"
+                      style="font-size:0.82rem; padding:0.32rem 0.65rem;"
+                    >
+                      ⚖️ Draft Key Objection
+                    </a>
+                  )}
+                </div>
               </div>
             )}
           </article>

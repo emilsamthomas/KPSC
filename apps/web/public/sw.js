@@ -1,5 +1,5 @@
-const CACHE_VERSION = "kpsc-shell-v4";
-const RUNTIME_CACHE = "kpsc-runtime-v4";
+const CACHE_VERSION = "kpsc-shell-v5";
+const RUNTIME_CACHE = "kpsc-runtime-v5";
 const OFFLINE_PACK_CACHE = "kpsc-offline-pack-v1";
 
 const PRECACHE_URLS = [
@@ -12,6 +12,9 @@ const PRECACHE_URLS = [
   "/drills/",
   "/trainers/",
   "/cutoffs/",
+  "/dossiers/",
+  "/mains/",
+  "/key-challenge/",
   "/lessons/",
   "/library/",
   "/manifest.webmanifest",
@@ -63,7 +66,9 @@ self.addEventListener("fetch", (event) => {
     url.pathname === "/icon.svg" ||
     url.pathname.startsWith("/data/lessons/") ||
     url.pathname.startsWith("/data/textbooks/") ||
-    url.pathname.startsWith("/data/papers/");
+    url.pathname.startsWith("/data/papers/") ||
+    url.pathname === "/data/dossiers.json" ||
+    url.pathname === "/data/mains-studio.json";
 
   if (isCacheFirst) {
     event.respondWith(

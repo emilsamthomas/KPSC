@@ -108,7 +108,17 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-6206da971e"
+      "canonical_group_id": "cg-6206da971e",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (064-2025 M, 2025): Answer to “With reference to the principle of Rule of law, consider the following statements : i. It is the supreme manifestation of hum”",
+          "ml": "KPSC വസ്തുത (064-2025 M, 2025): “With reference to the principle of Rule of law, consider the following statements : i. It is the supreme manifestation of hum” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (91/26 - M, 2026): Answer to “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ”",
+          "ml": "KPSC വസ്തുത (91/26 - M, 2026): “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "kas-prelims-2025-064-m-q003",
@@ -232,12 +242,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — Only (iv) a -2-. Key Concept (Medieval India: Delhi Sultanate, Vijayanagara, Mughals & Bhakti–Sufi): Babur founded the Mughal Empire by defeating Ibrahim Lodi in the First Battle of Panipat (1526); Akbar instituted the Mansabdari system, abolished Jizya (1564), and founded Ibadat Khana.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Only (iv) a -2-. പ്രധാന ആശയം (മധ്യകാല ഇന്ത്യ: ഡൽഹി സുൽത്താനേറ്റ്, വിജയനഗരം, മുഗളന്മാർ, ഭക്തി–സൂഫി പ്രസ്ഥാനങ്ങൾ): 1526-ലെ ഒന്നാം പാനിപ്പത്ത് യുദ്ധത്തിൽ ഇബ്രാഹിം ലോദിയെ തോൽപ്പിച്ച് ബാബർ മുഗൾ സാമ്രാജ്യം സ്ഥാപിച്ചു; അക്ബർ മൻസബ്ദാരി സമ്പ്രദായം നടപ്പാക്കുകയും ജിസിയ നിർത്തലാക്കുകയും (1564) ചെയ്തു."
+        "en": "Official Final Key: Option D — Only (iv) a -2-. Key Concept (Medieval India: Delhi Sultanate, Vijayanagara, Mughals & Bhakti–Sufi): Mughal Administration & Architecture: Akbar: Mansabdari, Todar Mal's Zabti/Dahsala land revenue, Fatehpur Sikri | Shah Jahan: Taj Mahal, Red Fort | Sher Shah Suri: Grand Trunk Road & Rupiya",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Only (iv) a -2-. പ്രധാന ആശയം (മധ്യകാല ഇന്ത്യ: ഡൽഹി സുൽത്താനേറ്റ്, വിജയനഗരം, മുഗളന്മാർ, ഭക്തി–സൂഫി പ്രസ്ഥാനങ്ങൾ): മുഗൾ ഭരണവും വാസ്തുവിദ്യയും: അക്ബർ: മൻസബ്ദാരി, തോഡർമാലിന്റെ ദഹ്സാല നികുതി | ഷാജഹാൻ: താജ്മഹൽ, ചെങ്കോട്ട | ഷേർഷാ സൂരി: ഗ്രാൻഡ് ട്രങ്ക് റോഡ്, റുപ്പിയ"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9295b28529"
+      "canonical_group_id": "cg-9295b28529",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (064-2025 M, 2025): Answer to “Which of the following is/are not correctly matched ? i. Bal Gangadhar Tilak : Tenets of the New Party ii. lala Harkishan lal”",
+          "ml": "KPSC വസ്തുത (064-2025 M, 2025): “Which of the following is/are not correctly matched ? i. Bal Gangadhar Tilak : Tenets of the New Party ii. lala Harkishan lal” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "kas-prelims-2025-064-m-q006",
@@ -269,8 +285,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — Only (iii and iv). Key Concept (Indian National Movement: Gandhian Era to Independence): Mahatma Gandhi returned to India on 9 January 1915 and led early satyagrahas at Champaran, Ahmedabad, and Kheda.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Only (iii and iv). പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): 1915 ജനുവരി 9-ന് മഹാത്മാഗാന്ധി ഇന്ത്യയിൽ തിരിച്ചെത്തി; ചമ്പാരൻ, അഹമ്മദാബാദ്, ഖേദ സമരങ്ങൾക്ക് നേതൃത്വം നൽകി."
+        "en": "Official Final Key: Option C — Only (iii and iv). Key Concept (Indian National Movement: Gandhian Era to Independence): Swaraj Party (1923): Founded by C.R. Das and Motilal Nehru",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Only (iii and iv). പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): സ്വരാജ് പാർട്ടി (1923): സി.ആർ. ദാസും മോത്തിലാൽ നെഹ്റുവും ചേർന്ന് രൂപീകരിച്ചു"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -353,8 +369,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — Both Statement I and Statement II are correct and Statement II explains Statement I. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 2: Gandhian Studies (pp. 32–62) (p.59) — “Role of Mahatma Gandhi in the Indian National Movement PLUS ONE Mahatma Gandhi’s rise to prominence in Indian politics through local struggles For the next…” Key Concept (Indian National Movement: Gandhian Era to Independence): Mahatma Gandhi returned to India on 9 January 1915 and led early satyagrahas at Champaran, Ahmedabad, and Kheda.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Both Statement I and Statement II are correct and Statement II explains Statement I. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 2: ഗാന്ധിയൻ പഠനം (പേജ് 32–62) (പേജ് 59) — “Role of Mahatma Gandhi in the Indian National Movement PLUS ONE Mahatma Gandhi’s rise to prominence in Indian politics through local struggles For the next…” പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): 1915 ജനുവരി 9-ന് മഹാത്മാഗാന്ധി ഇന്ത്യയിൽ തിരിച്ചെത്തി; ചമ്പാരൻ, അഹമ്മദാബാദ്, ഖേദ സമരങ്ങൾക്ക് നേതൃത്വം നൽകി."
+        "en": "Official Final Key: Option A — Both Statement I and Statement II are correct and Statement II explains Statement I. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 2: Gandhian Studies (pp. 32–62) (p.59) — “Role of Mahatma Gandhi in the Indian National Movement PLUS ONE Mahatma Gandhi’s rise to prominence in Indian politics through local struggles For the next…” Key Concept (Indian National Movement: Gandhian Era to Independence): First Gandhian Satyagraha in India: Champaran (1917, Bihar) against Indigo planters (Tinkathia)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Both Statement I and Statement II are correct and Statement II explains Statement I. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 2: ഗാന്ധിയൻ പഠനം (പേജ് 32–62) (പേജ് 59) — “Role of Mahatma Gandhi in the Indian National Movement PLUS ONE Mahatma Gandhi’s rise to prominence in Indian politics through local struggles For the next…” പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): ഇന്ത്യയിലെ ഗാന്ധിജിയുടെ ആദ്യ സത്യാഗ്രഹം: ചമ്പാരൻ സമരം (1917) — നീലം കർഷകർക്കായി"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -367,7 +383,13 @@
         }
       ],
       "textbook_match_excerpt": "Role of Mahatma Gandhi in the Indian National Movement PLUS ONE Mahatma Gandhi’s rise to prominence in Indian politics through local struggles For the next few years, Gandhi became involved ",
-      "canonical_group_id": "cg-8efd4a9937"
+      "canonical_group_id": "cg-8efd4a9937",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (127/24 M, 2024): Answer to “Consider the following statements. Statement I : The deccan Plateau is primarily composed of metamorphised rocks. Statement I”",
+          "ml": "KPSC വസ്തുത (127/24 M, 2024): “Consider the following statements. Statement I : The deccan Plateau is primarily composed of metamorphised rocks. Statement I” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "kas-prelims-2025-064-m-q009",
@@ -400,8 +422,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — 1 and 5. Key Concept (European Advent, Resistance & Formation of Kerala): Early anti-British resistances included the Attingal Revolt (1721), Pazhassi Raja's guerrilla wars in Wayanad (1793–1805), and Velu Thampi Dalawa's Kundara Proclamation (11 January 1809).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1 and 5. പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): ആറ്റിങ്ങൽ കലാപം (1721), പഴശ്ശിരാജയുടെ വയനാട് ചെറുത്തുനിൽപ്പുകൾ (1793–1805), വേലുത്തമ്പി ദളവയുടെ കുണ്ടറ വിളംബരം (1809 ജനുവരി 11) എന്നിവ ആദ്യകാല ബ്രിട്ടീഷ് വിരുദ്ധ സമരങ്ങളായിരുന്നു."
+        "en": "Official Final Key: Option B — 1 and 5. Key Concept (European Advent, Resistance & Formation of Kerala): Kundara Proclamation: 11 January 1809 — Velu Thampi Dalawa's call to arms against British rule",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1 and 5. പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): കുണ്ടറ വിളംബരം: 1809 ജനുവരി 11 — ബ്രിട്ടീഷ് ഭരണത്തിനെതിരെ വേലുത്തമ്പി ദളവ പുറപ്പെടുവിച്ച വിളംബരം"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -486,8 +508,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — The States Reorganisation Act of 1956. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — The Glimpses of Free India (p.44) — “Standard - X Social Science I The Experiences of Kerala's Development That Captured World Attention India's policy makers needed to learn lessons (from Ker…” Key Concept (European Advent, Resistance & Formation of Kerala): Modern Kerala state was formed on 1 November 1956 under the States Reorganisation Act by uniting Travancore-Cochin (minus 4 southern taluks) with Malabar and Kasaragod.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — The States Reorganisation Act of 1956. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വതന്ത്ര ഇന്ത്യയുടെ ദൃശ്യങ്ങൾ (പേജ് 44) — “Standard - X Social Science I The Experiences of Kerala's Development That Captured World Attention India's policy makers needed to learn lessons (from Ker…” പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): സംസ്ഥാന പുനഃസംഘടനാ നിയമപ്രകാരം 1956 നവംബർ 1-ന് തിരു-കൊച്ചിയും മലബാറും കാസർകോടും ചേർത്ത് ഐക്യകേരളം രൂപീകരിച്ചു."
+        "en": "Official Final Key: Option B — The States Reorganisation Act of 1956. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — The Glimpses of Free India (p.44) — “Standard - X Social Science I The Experiences of Kerala's Development That Captured World Attention India's policy makers needed to learn lessons (from Ker…” Key Concept (European Advent, Resistance & Formation of Kerala): Aikya Kerala Formation: 1 November 1956 (First CM: E.M.S. Namboodiripad sworn in 5 April 1957; First Governor: B. Ramakrishna Rao)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — The States Reorganisation Act of 1956. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — സ്വതന്ത്ര ഇന്ത്യയുടെ ദൃശ്യങ്ങൾ (പേജ് 44) — “Standard - X Social Science I The Experiences of Kerala's Development That Captured World Attention India's policy makers needed to learn lessons (from Ker…” പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): ഐക്യകേരള രൂപീകരണം: 1956 നവംബർ 1 (ആദ്യ മുഖ്യമന്ത്രി: ഇ.എം.എസ് നമ്പൂതിരിപ്പാട് 1957 ഏപ്രിൽ 5; ആദ്യ ഗവർണർ: ബി. രാമകൃഷ്ണറാവു)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -578,12 +600,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — Ayyankali. Key Concept (Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal): Ayyankali staged the Villuvandi Strike (1893) and founded Sadhu Jana Paripalana Sangham (SJPS, 1907) for land and schooling rights.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Ayyankali. പ്രധാന ആശയം (കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ): അയ്യങ്കാളി 1893-ൽ വില്ലുവണ്ടി സമരം നടത്തുകയും 1907-ൽ സാധുജന പരിപാലന സംഘം (SJPS) സ്ഥാപിക്കുകയും ചെയ്തു."
+        "en": "Official Final Key: Option B — Ayyankali. Key Concept (Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal): Sadhu Jana Paripalana Sangham: Founded by Ayyankali in 1907 (also led Kallumala Agitation 1915)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Ayyankali. പ്രധാന ആശയം (കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ): സാധുജന പരിപാലന സംഘം: 1907-ൽ അയ്യങ്കാളി സ്ഥാപിച്ചു; 1915-ൽ കല്ലുമാല സമരത്തിനും നേതൃത്വം നൽകി"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d564d21270"
+      "canonical_group_id": "cg-d564d21270",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (054-2026 M, 2026): Answer to “Which of these people has the most written Biography in Malayalam?”",
+          "ml": "KPSC വസ്തുത (054-2026 M, 2026): “മലയാളത്തിൽ ഏറ്റവും കൂടുതൽ ജീവചരിത്രം എഴുതപ്പെട്ടത്‌ ഇവരിൽ ആരുടേതാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "kas-prelims-2025-064-m-q014",
@@ -616,8 +644,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — Chithira Thirunal Balarama Varma. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 6: Gandhian Studies (pp. 156–186) (p.178) — “Gandhian Satyagraha in Kerala Kerala Gandhi K. Kelappan (1889–1971) was a prominent freedom fighter and social reformer from Kerala, widely known as the “K…” Key Concept (European Advent, Resistance & Formation of Kerala): Marthanda Varma defeated the Dutch East India Company at the Battle of Colachel (1741), ending Dutch political ambitions in Kerala.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Chithira Thirunal Balarama Varma. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 6: ഗാന്ധിയൻ പഠനം (പേജ് 156–186) (പേജ് 178) — “Gandhian Satyagraha in Kerala Kerala Gandhi K. Kelappan (1889–1971) was a prominent freedom fighter and social reformer from Kerala, widely known as the “K…” പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): 1741-ലെ കുളച്ചൽ യുദ്ധത്തിൽ മാർത്താണ്ഡവർമ്മ ഡച്ചുകാരെ പരാജയപ്പെടുത്തിയത് കേരളത്തിലെ ഡച്ച് രാഷ്ട്രീയ ആധിപത്യത്തിന് അന്ത്യം കുറിച്ചു."
+        "en": "Official Final Key: Option A — Chithira Thirunal Balarama Varma. SCERT Reference: SCERT Std 11 Gandhian Studies Pt.1 — Unit 6: Gandhian Studies (pp. 156–186) (p.178) — “Gandhian Satyagraha in Kerala Kerala Gandhi K. Kelappan (1889–1971) was a prominent freedom fighter and social reformer from Kerala, widely known as the “K…” Key Concept (European Advent, Resistance & Formation of Kerala): Battle of Colachel (1741): 10 August 1741 — Marthanda Varma defeated Dutch Commander Eustachius De Lannoy",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Chithira Thirunal Balarama Varma. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഗാന്ധിയൻ പഠനം ഭാഗം 1 — യൂണിറ്റ് 6: ഗാന്ധിയൻ പഠനം (പേജ് 156–186) (പേജ് 178) — “Gandhian Satyagraha in Kerala Kerala Gandhi K. Kelappan (1889–1971) was a prominent freedom fighter and social reformer from Kerala, widely known as the “K…” പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): കുളച്ചൽ യുദ്ധം (1741): 1741 ഓഗസ്റ്റ് 10 — മാർത്താണ്ഡവർമ്മ ഡച്ച് കമാൻഡർ ഡി ലനോയിയെ പരാജയപ്പെടുത്തി"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -663,8 +691,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Cancelled in final KPSC key (provisional Series A was C). SCERT Reference: SCERT Std 6 Social Science Pt.2 — Unit 2: Social Science (pp. 19–36) (p.28) — “Part II Have you gone through the President's oath? It explains the importance of our constitution. India has the largest written constitution in the world…” Key Concept (European Advent, Resistance & Formation of Kerala): Marthanda Varma defeated the Dutch East India Company at the Battle of Colachel (1741), ending Dutch political ambitions in Kerala.",
-        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: C); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 6 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — യൂണിറ്റ് 2: സാമൂഹ്യശാസ്ത്രം (പേജ് 19–36) (പേജ് 28) — “Part II Have you gone through the President's oath? It explains the importance of our constitution. India has the largest written constitution in the world…” പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): 1741-ലെ കുളച്ചൽ യുദ്ധത്തിൽ മാർത്താണ്ഡവർമ്മ ഡച്ചുകാരെ പരാജയപ്പെടുത്തിയത് കേരളത്തിലെ ഡച്ച് രാഷ്ട്രീയ ആധിപത്യത്തിന് അന്ത്യം കുറിച്ചു."
+        "en": "Cancelled in final KPSC key (provisional Series A was C). SCERT Reference: SCERT Std 6 Social Science Pt.2 — Unit 2: Social Science (pp. 19–36) (p.28) — “Part II Have you gone through the President's oath? It explains the importance of our constitution. India has the largest written constitution in the world…” Key Concept (European Advent, Resistance & Formation of Kerala): Attingal Revolt (1721): First organized popular uprising against the British East India Company in Kerala",
+        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: C); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 6 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — യൂണിറ്റ് 2: സാമൂഹ്യശാസ്ത്രം (പേജ് 19–36) (പേജ് 28) — “Part II Have you gone through the President's oath? It explains the importance of our constitution. India has the largest written constitution in the world…” പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): ആറ്റിങ്ങൽ കലാപം (1721): കേരളത്തിൽ ബ്രിട്ടീഷുകാർക്കെതിരെ നടന്ന ആദ്യ സംഘടിത ജനകീയ കലാപം"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -757,8 +785,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Cancelled in final KPSC key (provisional Series A was A). NCERT Reference: NCERT Std 8 History (Our Pasts III) — From Trade to Territory (p.33) — “Setting up a New Administration Warren Hastings (Governor-General from 1773 to 1785) was one of the many important figures who played a significant role in…” Key Concept (Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal): Sree Narayana Guru founded SNDP Yogam (1903), consecrated Aruvippuram (1888), and penned Daiva Dasakam and Atmopadesa Satakam.",
-        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: A); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 ആധുനിക ഇന്ത്യൻ ചരിത്രം (NCERT Std 8) — From Trade to Territory (പേജ് 33) — “Setting up a New Administration Warren Hastings (Governor-General from 1773 to 1785) was one of the many important figures who played a significant role in…” പ്രധാന ആശയം (കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ): ശ്രീനാരായണ ഗുരു 1903-ൽ എസ്.എൻ.ഡി.പി യോഗം സ്ഥാപിക്കുകയും ദൈവദശകം, ആത്മോപദേശ ശതകം എന്നിവ രചിക്കുകയും ചെയ്തു."
+        "en": "Cancelled in final KPSC key (provisional Series A was A). NCERT Reference: NCERT Std 8 History (Our Pasts III) — From Trade to Territory (p.33) — “Setting up a New Administration Warren Hastings (Governor-General from 1773 to 1785) was one of the many important figures who played a significant role in…” Key Concept (Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal): All-Religions Conference (Aluva): 1924 at Aluva Advaita Ashram ('Not to argue and win, but to know and let know')",
+        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: A); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 ആധുനിക ഇന്ത്യൻ ചരിത്രം (NCERT Std 8) — From Trade to Territory (പേജ് 33) — “Setting up a New Administration Warren Hastings (Governor-General from 1773 to 1785) was one of the many important figures who played a significant role in…” പ്രധാന ആശയം (കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ): സർവ്വമത സമ്മേളനം (ആലുവ): 1924-ൽ ആലുവ അദ്വൈതാശ്രമത്തിൽ ഗുരു സംഘടിപ്പിച്ചു"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -843,8 +871,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — The Portuguese-Calicut Trade Accord (1513). NCERT Reference: NCERT Std 8 History (Our Pasts III) — From Trade to Territory (p.35) — “Fig. 16 – A sawar of Bengal in the service of the Company, painted by an unknown Indian artist, 1780 After the battles with the Marathas and the Mysore rul…” Key Concept (European Advent, Resistance & Formation of Kerala): Marthanda Varma defeated the Dutch East India Company at the Battle of Colachel (1741), ending Dutch political ambitions in Kerala.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — The Portuguese-Calicut Trade Accord (1513). NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 ആധുനിക ഇന്ത്യൻ ചരിത്രം (NCERT Std 8) — From Trade to Territory (പേജ് 35) — “Fig. 16 – A sawar of Bengal in the service of the Company, painted by an unknown Indian artist, 1780 After the battles with the Marathas and the Mysore rul…” പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): 1741-ലെ കുളച്ചൽ യുദ്ധത്തിൽ മാർത്താണ്ഡവർമ്മ ഡച്ചുകാരെ പരാജയപ്പെടുത്തിയത് കേരളത്തിലെ ഡച്ച് രാഷ്ട്രീയ ആധിപത്യത്തിന് അന്ത്യം കുറിച്ചു."
+        "en": "Official Final Key: Option C — The Portuguese-Calicut Trade Accord (1513). NCERT Reference: NCERT Std 8 History (Our Pasts III) — From Trade to Territory (p.35) — “Fig. 16 – A sawar of Bengal in the service of the Company, painted by an unknown Indian artist, 1780 After the battles with the Marathas and the Mysore rul…” Key Concept (European Advent, Resistance & Formation of Kerala): Attingal Revolt (1721): First organized popular uprising against the British East India Company in Kerala",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — The Portuguese-Calicut Trade Accord (1513). NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 ആധുനിക ഇന്ത്യൻ ചരിത്രം (NCERT Std 8) — From Trade to Territory (പേജ് 35) — “Fig. 16 – A sawar of Bengal in the service of the Company, painted by an unknown Indian artist, 1780 After the battles with the Marathas and the Mysore rul…” പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): ആറ്റിങ്ങൽ കലാപം (1721): കേരളത്തിൽ ബ്രിട്ടീഷുകാർക്കെതിരെ നടന്ന ആദ്യ സംഘടിത ജനകീയ കലാപം"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -890,8 +918,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — The Kakinada session of the Indian National Congress in 1923. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — ENVIRONMENT AND (p.140) — “Control Board) has identified seventeen categories of industries (large and medium scale) as significantly polluting (See Box 7.4). Work This Out Ø You can…” Key Concept (Indian National Movement: Gandhian Era to Independence): Mahatma Gandhi returned to India on 9 January 1915 and led early satyagrahas at Champaran, Ahmedabad, and Kheda.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — The Kakinada session of the Indian National Congress in 1923. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — ENVIRONMENT AND (പേജ് 140) — “Control Board) has identified seventeen categories of industries (large and medium scale) as significantly polluting (See Box 7.4). Work This Out Ø You can…” പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): 1915 ജനുവരി 9-ന് മഹാത്മാഗാന്ധി ഇന്ത്യയിൽ തിരിച്ചെത്തി; ചമ്പാരൻ, അഹമ്മദാബാദ്, ഖേദ സമരങ്ങൾക്ക് നേതൃത്വം നൽകി."
+        "en": "Official Final Key: Option D — The Kakinada session of the Indian National Congress in 1923. NCERT Reference: NCERT Std 11 Economics (Indian Economic Development) — ENVIRONMENT AND (p.140) — “Control Board) has identified seventeen categories of industries (large and medium scale) as significantly polluting (See Box 7.4). Work This Out Ø You can…” Key Concept (Indian National Movement: Gandhian Era to Independence): Payyanur Salt Satyagraha (1930): Led by K. Kelappan ('Kerala Gandhi')",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — The Kakinada session of the Indian National Congress in 1923. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ (NCERT +1) — ENVIRONMENT AND (പേജ് 140) — “Control Board) has identified seventeen categories of industries (large and medium scale) as significantly polluting (See Box 7.4). Work This Out Ø You can…” പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): പയ്യന്നൂർ ഉപ്പുസത്യാഗ്രഹം (1930): കെ. കേളപ്പൻ ('കേരള ഗാന്ധി') നേതൃത്വം നൽകി"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -1177,8 +1205,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — Siam was a French colony in the late 19th century. NCERT Reference: NCERT Std 11 History (Themes in World History) — TOWARDS Modernisation (p.148) — “136 THEMES IN WORLD H ISTORY European Imperialism The American empires of Spain and Portugal (see Theme 8) did not expand after the seventeenth century. Fr…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Siam was a French colony in the late 19th century. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ലോകചരിത്രം (NCERT +1) — TOWARDS Modernisation (പേജ് 148) — “136 THEMES IN WORLD H ISTORY European Imperialism The American empires of Spain and Portugal (see Theme 8) did not expand after the seventeenth century. Fr…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option B — Siam was a French colony in the late 19th century. NCERT Reference: NCERT Std 11 History (Themes in World History) — TOWARDS Modernisation (p.148) — “136 THEMES IN WORLD H ISTORY European Imperialism The American empires of Spain and Portugal (see Theme 8) did not expand after the seventeenth century. Fr…” Key Concept (Renaissance Humanism & World Revolutions): French Revolution (1789): Fall of Bastille on 14 July 1789; Estates General convened under Louis XVI",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Siam was a French colony in the late 19th century. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ലോകചരിത്രം (NCERT +1) — TOWARDS Modernisation (പേജ് 148) — “136 THEMES IN WORLD H ISTORY European Imperialism The American empires of Spain and Portugal (see Theme 8) did not expand after the seventeenth century. Fr…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): ഫ്രഞ്ച് വിപ്ലവം (1789): 1789 ജൂലൈ 14-ന് ബാസ്റ്റിൽ കോട്ട തകർക്കൽ; ലൂയി പതിനാറാമൻ"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -1269,8 +1297,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — ii, i, iv, iii. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ii, i, iv, iii. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option C — ii, i, iv, iii. Key Concept (Renaissance Humanism & World Revolutions): Cradle of Renaissance: Florence (Italy), patronized by the Medici family",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ii, i, iv, iii. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): നവോത്ഥാനത്തിന്റെ ഈറ്റില്ലം: ഫ്ലോറൻസ് (ഇറ്റലി), മെഡിചി കുടുംബത്തിന്റെ പ്രോത്സാഹനം"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -1306,8 +1334,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — i-b, ii-a, iii-d, iv-c. Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): If A finishes a work in x days and B in y days, together they finish in (xy) / (x + y) days.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — i-b, ii-a, iii-d, iv-c. പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): A ഒരു ജോലി x ദിവസത്തിലും B y ദിവസത്തിലും പൂർത്തിയാക്കിയാൽ ഇരുവരും ചേർന്ന് (xy)/(x+y) ദിവസം കൊണ്ട് പൂർത്തിയാക്കും."
+        "en": "Official Final Key: Option A — i-b, ii-a, iii-d, iv-c. Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Average Speed (Equal Distance): 2uv / (u + v) (NOT (u+v)/2)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — i-b, ii-a, iii-d, iv-c. പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): തുല്യദൂര ശരാശരി വേഗത: 2uv / (u + v)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -1343,8 +1371,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — i – Dhanvanthari, ii – Vajrasoochi, iii – Vivekodayam, iv – Paropakari. SCERT Reference: SCERT Std 11 Biology Pt.1 — Unit 1: Biology (pp. 1–57) (p.8) — “8 BIOLOGY process and ecological information of organisms are essential and form the basis of modern taxonomic studies. Hence, characterisation, identifica…” Key Concept (Kerala Renaissance Journalism & Social Reform Literature): Reform periodicals accelerated social awakening: Vivekodayam (1904, Kumaran Asan — 'Ezhava Gazette'), Mitavadi (1907, C. Krishnan — 'Bible of the Depressed Classes'), Sahodaran (1917, Sahodaran Ayyappan), and Al-Ameen (1924, Mohammed Abdur Rahiman).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — i – Dhanvanthari, ii – Vajrasoochi, iii – Vivekodayam, iv – Paropakari. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 1: ജീവശാസ്ത്രം (പേജ് 1–57) (പേജ് 8) — “8 BIOLOGY process and ecological information of organisms are essential and form the basis of modern taxonomic studies. Hence, characterisation, identifica…” പ്രധാന ആശയം (കേരള നവോത്ഥാന പത്രപ്രവർത്തനവും സാമൂഹിക പരിഷ്കരണ സാഹിത്യവും): നവോത്ഥാന മാസികകൾ: വിവേകോദയം (1904, കുമാരനാശാൻ), മിതവാദി (സി. കൃഷ്ണൻ — 'അധഃസ്ഥിതരുടെ ബൈബിൾ'), സഹോദരൻ (സഹോദരൻ അയ്യപ്പൻ), അൽ-അമീൻ (മുഹമ്മദ് അബ്ദുറഹ്മാൻ)."
+        "en": "Official Final Key: Option C — i – Dhanvanthari, ii – Vajrasoochi, iii – Vivekodayam, iv – Paropakari. SCERT Reference: SCERT Std 11 Biology Pt.1 — Unit 1: Biology (pp. 1–57) (p.8) — “8 BIOLOGY process and ecological information of organisms are essential and form the basis of modern taxonomic studies. Hence, characterisation, identifica…” Key Concept (Kerala Renaissance Journalism & Social Reform Literature): Swadeshabhimani & Reform Press: Swadeshabhimani (1905: Vakkom Moulavi founder, K. Ramakrishna Pillai editor, deported 26 Sept 1910) | Vivekodayam (1904: Kumaran Asan) | Mitavadi (C. Krishnan) | Sahodaran (Sahodaran Ayyappan)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — i – Dhanvanthari, ii – Vajrasoochi, iii – Vivekodayam, iv – Paropakari. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 1: ജീവശാസ്ത്രം (പേജ് 1–57) (പേജ് 8) — “8 BIOLOGY process and ecological information of organisms are essential and form the basis of modern taxonomic studies. Hence, characterisation, identifica…” പ്രധാന ആശയം (കേരള നവോത്ഥാന പത്രപ്രവർത്തനവും സാമൂഹിക പരിഷ്കരണ സാഹിത്യവും): സ്വദേശാഭിമാനിയും നവോത്ഥാന പത്രങ്ങളും: സ്വദേശാഭിമാനി (1905: വക്കം മൗലവി, കെ. രാമകൃഷ്ണപിള്ള) | വിവേകോദയം (കുമാരനാശാൻ) | മിതവാദി (സി. കൃഷ്ണൻ) | സഹോദരൻ (സഹോദരൻ അയ്യപ്പൻ)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -1639,8 +1667,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Fawcett. SCERT Reference: SCERT Std 7 Social Science Pt.2 — Unit 4: Social Science (pp. 67–88) (p.72) — “The remains of these lithic monuments were found at Marayoor in Idukki district, Chiramanangad in Thrissur and Thavanur in Malappuram Fig. 12.2 district. T…” Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Kerala divides east-to-west into Highland (>75 m), Midland (7.5–75 m), and Lowland (<7.5 m coastal belt).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Fawcett. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 7 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — യൂണിറ്റ് 4: സാമൂഹ്യശാസ്ത്രം (പേജ് 67–88) (പേജ് 72) — “The remains of these lithic monuments were found at Marayoor in Idukki district, Chiramanangad in Thrissur and Thavanur in Malappuram Fig. 12.2 district. T…” പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): ഭൂപ്രകൃതി അനുസരിച്ച് കേരളത്തെ മലനാട് (>75 മീ), ഇടനാട് (7.5–75 മീ), തീരപ്രദേശം (<7.5 മീ) എന്നിങ്ങനെ മൂന്നായി തിരിക്കുന്നു."
+        "en": "Official Final Key: Option C — Fawcett. SCERT Reference: SCERT Std 7 Social Science Pt.2 — Unit 4: Social Science (pp. 67–88) (p.72) — “The remains of these lithic monuments were found at Marayoor in Idukki district, Chiramanangad in Thrissur and Thavanur in Malappuram Fig. 12.2 district. T…” Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): East-Flowing Rivers (3): Kabini (Wayanad), Bhavani (Palakkad), Pambar (Idukki) — Kaveri tributaries",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Fawcett. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 7 സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 — യൂണിറ്റ് 4: സാമൂഹ്യശാസ്ത്രം (പേജ് 67–88) (പേജ് 72) — “The remains of these lithic monuments were found at Marayoor in Idukki district, Chiramanangad in Thrissur and Thavanur in Malappuram Fig. 12.2 district. T…” പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): കിഴക്കോട്ടൊഴുകുന്ന നദികൾ (3): കബനി, ഭവാനി, പാമ്പാർ (കാവേരിയുടെ പോഷകനദികൾ)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -1782,7 +1810,13 @@
           "page_to": 29
         }
       ],
-      "textbook_match_excerpt": "Chapter 1: Constitution: Why and How? 9 December1946 and reassembled as Constituent Assembly for divided India on 14 August 1947. Its members were chosen by indirect election by the members "
+      "textbook_match_excerpt": "Chapter 1: Constitution: Why and How? 9 December1946 and reassembled as Constituent Assembly for divided India on 14 August 1947. Its members were chosen by indirect election by the members ",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (71/2024 M, 2024): Answer to “Which State in India offered 50% reservation for women in local bodies for the first time ?”",
+          "ml": "KPSC വസ്തുത (71/2024 M, 2024): “Which State in India offered 50% reservation for women in local bodies for the first time ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "kas-prelims-2025-064-m-q042",
@@ -1815,8 +1849,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — Economic and Social Planning a -14-. NCERT Reference: NCERT Std 12 History (Themes in Indian History III) — TWELVE (p.122) — “334 THEMES IN INDIAN HISTORY – PART III 4. The Powers of the State One of the topics most vigorously debated in the Constituent Assembly was the respective…” Key Concept (Indian Constitution: Constituent Assembly, Preamble & Salient Features): Adopted on 26 November 1949 (Constitution Day) and commenced on 26 January 1950 (Republic Day).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Economic and Social Planning a -14-. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യൻ ചരിത്രം ഭാഗം 3 (NCERT +2) — TWELVE (പേജ് 122) — “334 THEMES IN INDIAN HISTORY – PART III 4. The Powers of the State One of the topics most vigorously debated in the Constituent Assembly was the respective…” പ്രധാന ആശയം (ഇന്ത്യൻ ഭരണഘടന: ഭരണഘടനാ നിർമ്മാണ സഭ, ആമുഖം, പ്രധാന സവിശേഷതകൾ): 1949 നവംബർ 26-ന് ഭരണഘടന അംഗീകരിക്കുകയും 1950 ജനുവരി 26-ന് നിലവിൽ വരുകയും ചെയ്തു."
+        "en": "Official Final Key: Option D — Economic and Social Planning a -14-. NCERT Reference: NCERT Std 12 History (Themes in Indian History III) — TWELVE (p.122) — “334 THEMES IN INDIAN HISTORY – PART III 4. The Powers of the State One of the topics most vigorously debated in the Constituent Assembly was the respective…” Key Concept (Indian Constitution: Constituent Assembly, Preamble & Salient Features): Borrowed Features Highlights: Fundamental Rights (USA), DPSP (Ireland), Parliamentary system (UK), Concurrent List (Australia)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Economic and Social Planning a -14-. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 12 ഇന്ത്യൻ ചരിത്രം ഭാഗം 3 (NCERT +2) — TWELVE (പേജ് 122) — “334 THEMES IN INDIAN HISTORY – PART III 4. The Powers of the State One of the topics most vigorously debated in the Constituent Assembly was the respective…” പ്രധാന ആശയം (ഇന്ത്യൻ ഭരണഘടന: ഭരണഘടനാ നിർമ്മാണ സഭ, ആമുഖം, പ്രധാന സവിശേഷതകൾ): കടമെടുത്ത സവിശേഷതകൾ: മൗലികാവകാശം (USA), നിർദ്ദേശക തത്വം (അയർലൻഡ്), പാർലമെന്ററി രീതി (UK)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -1908,8 +1942,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — Attorney General of India. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Consumer: Rights and Protection (p.93) — “Consumer : Rights and Protection Rights to seek Redressal Right to seek redressal from unfair trade practices and consumer exploitation. Right to Consumer …” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): Key constitutional bodies: Election Commission (Art 324), UPSC & State PSCs (Art 315), CAG (Art 148), Attorney General (Art 76), and Advocate General (Art 165).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Attorney General of India. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഉപഭോക്താവ്: അവകാശങ്ങളും സംരക്ഷണവും (പേജ് 93) — “Consumer : Rights and Protection Rights to seek Redressal Right to seek redressal from unfair trade practices and consumer exploitation. Right to Consumer …” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ (324), യു.പി.എസ്.സി & പി.എസ്.സി (315), സി.എ.ജി (148), അറ്റോർണി ജനറൽ (76), അഡ്വക്കേറ്റ് ജനറൽ (165) എന്നിവ പ്രധാന ഭരണഘടനാ സ്ഥാപനങ്ങളാണ്."
+        "en": "Official Final Key: Option B — Attorney General of India. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Consumer: Rights and Protection (p.93) — “Consumer : Rights and Protection Rights to seek Redressal Right to seek redressal from unfair trade practices and consumer exploitation. Right to Consumer …” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): Attorney General vs Advocate General: Attorney General of India: Art 76 (Union's highest law officer) | Advocate General: Art 165 (State)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Attorney General of India. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഉപഭോക്താവ്: അവകാശങ്ങളും സംരക്ഷണവും (പേജ് 93) — “Consumer : Rights and Protection Rights to seek Redressal Right to seek redressal from unfair trade practices and consumer exploitation. Right to Consumer …” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): അറ്റോർണി ജനറലും അഡ്വക്കേറ്റ് ജനറലും: അറ്റോർണി ജനറൽ: ആർട്ടിക്കിൾ 76 (കേന്ദ്രം) | അഡ്വക്കേറ്റ് ജനറൽ: ആർട്ടിക്കിൾ 165 (സംസ്ഥാനം)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -1954,8 +1988,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — 1 and 3. SCERT Reference: SCERT Std 5 Social Science Pt.1 — Clothing through the Ages (p.60) — “Social Science Class V This is a proclamation issued by Uthram Tirunal Marthandavarma, the then king of Travancore in 1859, granting the right to women of …” Key Concept (Fundamental Rights, Writs, DPSP & Fundamental Duties): Part III (Articles 12–35) guarantees six Fundamental Rights; Right to Property was moved to Article 300A by the 44th Amendment (1978).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1 and 3. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 5 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — Clothing through the Ages (പേജ് 60) — “Social Science Class V This is a proclamation issued by Uthram Tirunal Marthandavarma, the then king of Travancore in 1859, granting the right to women of …” പ്രധാന ആശയം (മൗലികാവകാശങ്ങൾ, റിട്ടുകൾ, നിർദ്ദേശക തത്വങ്ങൾ, മൗലിക കടമകൾ): ഭാഗം 3 (ആർട്ടിക്കിൾ 12–35) ആറ് മൗലികാവകാശങ്ങൾ ഉറപ്പാക്കുന്നു; സ്വത്തവകാശം 1978-ലെ 44-ാം ഭേദഗതിയിലൂടെ 300A-യിലേക്ക് മാറ്റി."
+        "en": "Official Final Key: Option B — 1 and 3. SCERT Reference: SCERT Std 5 Social Science Pt.1 — Clothing through the Ages (p.60) — “Social Science Class V This is a proclamation issued by Uthram Tirunal Marthandavarma, the then king of Travancore in 1859, granting the right to women of …” Key Concept (Fundamental Rights, Writs, DPSP & Fundamental Duties): Abolition of Untouchability: Article 17 (absolute fundamental right)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 1 and 3. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 5 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — Clothing through the Ages (പേജ് 60) — “Social Science Class V This is a proclamation issued by Uthram Tirunal Marthandavarma, the then king of Travancore in 1859, granting the right to women of …” പ്രധാന ആശയം (മൗലികാവകാശങ്ങൾ, റിട്ടുകൾ, നിർദ്ദേശക തത്വങ്ങൾ, മൗലിക കടമകൾ): അയിത്ത നിർമ്മാർജ്ജനം: ആർട്ടിക്കിൾ 17"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -2000,8 +2034,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Above 20 lakhs. SCERT Reference: SCERT Std 12 Sociology I (Indian Society) Pt.1 — Unit 6: Sociology I (Indian Society) (pp. 126–152) (p.131) — “The Challenges of Cultural Diversity BOX 6.6 As is well known, Hindus constitute an overwhelming majority in India: they number about 828 millions and acco…” Key Concept (Kerala Panchayat Raj Act (1994) & Municipality Structure): The Kerala Panchayat Raj Act, 1994 (Act 13 of 1994, effective 23 April 1994) and Kerala Municipality Act, 1994 (effective 30 May 1994) operationalize the 73rd and 74th Constitutional Amendments in Kerala.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Above 20 lakhs. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 സോഷ്യോളജി ഭാഗം 1 ഭാഗം 1 — യൂണിറ്റ് 6: സോഷ്യോളജി ഭാഗം 1 (പേജ് 126–152) (പേജ് 131) — “The Challenges of Cultural Diversity BOX 6.6 As is well known, Hindus constitute an overwhelming majority in India: they number about 828 millions and acco…” പ്രധാന ആശയം (കേരള പഞ്ചായത്ത് രാജ് നിയമവും (1994) മുനിസിപ്പാലിറ്റി സംവിധാനവും): 73, 74 ഭരണഘടനാ ഭേദഗതികൾ നടപ്പാക്കാൻ കേരളത്തിൽ 1994-ലെ കേരള പഞ്ചായത്ത് രാജ് ആക്ട് (1994 ഏപ്രിൽ 23-ന് പ്രാബല്യത്തിൽ) ഉം കേരള മുനിസിപ്പാലിറ്റി ആക്ടും (1994 മേയ് 30) നിലവിൽ വന്നു."
+        "en": "Official Final Key: Option C — Above 20 lakhs. SCERT Reference: SCERT Std 12 Sociology I (Indian Society) Pt.1 — Unit 6: Sociology I (Indian Society) (pp. 126–152) (p.131) — “The Challenges of Cultural Diversity BOX 6.6 As is well known, Hindus constitute an overwhelming majority in India: they number about 828 millions and acco…” Key Concept (Kerala Panchayat Raj Act (1994) & Municipality Structure): Key Dates & Statutory Amendments: Kerala Panchayat Raj Act came into force: 23 April 1994 | Kerala Municipality Act: 30 May 1994 | 50% Women Reservation enacted: 2009 (first applied in 2010 polls)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Above 20 lakhs. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 സോഷ്യോളജി ഭാഗം 1 ഭാഗം 1 — യൂണിറ്റ് 6: സോഷ്യോളജി ഭാഗം 1 (പേജ് 126–152) (പേജ് 131) — “The Challenges of Cultural Diversity BOX 6.6 As is well known, Hindus constitute an overwhelming majority in India: they number about 828 millions and acco…” പ്രധാന ആശയം (കേരള പഞ്ചായത്ത് രാജ് നിയമവും (1994) മുനിസിപ്പാലിറ്റി സംവിധാനവും): പ്രധാന തീയതികളും ഭേദഗതികളും: പഞ്ചായത്ത് രാജ് ആക്ട് പ്രാബല്യത്തിൽ: 1994 ഏപ്രിൽ 23 | മുനിസിപ്പാലിറ്റി ആക്ട്: 1994 മേയ് 30 | 50% വനിതാ സംവരണം: 2009 ഭേദഗതി"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -2047,8 +2081,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — Prime Minister or a Minister, who is a member of Rajya Sabha nominated by the Prime minister. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.104) — “R K Laxman in The T imes of India. Indian Constitution at Work No discussion of government or politics in India, would normally take place without mentioni…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The Prime Minister and Council of Ministers (Art 74–75) are collectively responsible to the Lok Sabha; similarly, State Councils of Ministers (Art 163–164) are responsible to the State Legislative Assembly.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Prime Minister or a Minister, who is a member of Rajya Sabha nominated by the Prime minister. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 104) — “R K Laxman in The T imes of India. Indian Constitution at Work No discussion of government or politics in India, would normally take place without mentioni…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): പ്രധാനമന്ത്രിയും കേന്ദ്ര മന്ത്രിസഭയും ലോക്‌സഭയോട് കൂട്ടായി ഉത്തരവാദികളാണ് (ആർട്ടിക്കിൾ 75); സംസ്ഥാന മന്ത്രിസഭ നിയമസഭയോട് ഉത്തരവാദിയാണ് (ആർട്ടിക്കിൾ 164)."
+        "en": "Official Final Key: Option B — Prime Minister or a Minister, who is a member of Rajya Sabha nominated by the Prime minister. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.104) — “R K Laxman in The T imes of India. Indian Constitution at Work No discussion of government or politics in India, would normally take place without mentioni…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): Minimum Age Requirements: President/Vice-President/Governor: 35 yrs | Rajya Sabha/MLC: 30 yrs | Lok Sabha/MLA: 25 yrs",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Prime Minister or a Minister, who is a member of Rajya Sabha nominated by the Prime minister. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 104) — “R K Laxman in The T imes of India. Indian Constitution at Work No discussion of government or politics in India, would normally take place without mentioni…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): കുറഞ്ഞ പ്രായപരിധി: രാഷ്ട്രപതി/ഉപരാഷ്ട്രപതി/ഗവർണർ: 35 | രാജ്യസഭ: 30 | ലോക്‌സഭ/എം.എൽ.എ: 25"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -2093,8 +2127,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — The President of India. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.104) — “R K Laxman in The T imes of India. Indian Constitution at Work No discussion of government or politics in India, would normally take place without mentioni…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — The President of India. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 104) — “R K Laxman in The T imes of India. Indian Constitution at Work No discussion of government or politics in India, would normally take place without mentioni…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
+        "en": "Official Final Key: Option A — The President of India. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.104) — “R K Laxman in The T imes of India. Indian Constitution at Work No discussion of government or politics in India, would normally take place without mentioni…” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): Attorney General vs Advocate General: Attorney General of India: Art 76 (Union's highest law officer) | Advocate General: Art 165 (State)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — The President of India. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 104) — “R K Laxman in The T imes of India. Indian Constitution at Work No discussion of government or politics in India, would normally take place without mentioni…” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): അറ്റോർണി ജനറലും അഡ്വക്കേറ്റ് ജനറലും: അറ്റോർണി ജനറൽ: ആർട്ടിക്കിൾ 76 (കേന്ദ്രം) | അഡ്വക്കേറ്റ് ജനറൽ: ആർട്ടിക്കിൾ 165 (സംസ്ഥാനം)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -2107,7 +2141,13 @@
         }
       ],
       "textbook_match_excerpt": "R K Laxman in The T imes of India. Indian Constitution at Work No discussion of government or politics in India, would normally take place without mentioning one office: the Prime Minister o",
-      "canonical_group_id": "cg-0429dbd229"
+      "canonical_group_id": "cg-0429dbd229",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (123/2025 M, 2025): Answer to “To whom does the President of India address his/her resignation letter?”",
+          "ml": "KPSC വസ്തുത (123/2025 M, 2025): “To whom does the President of India address his/her resignation letter?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "kas-prelims-2025-064-m-q049",
@@ -2186,8 +2226,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — 48 hours. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Humanism (p.11) — “Humanism new, commercial middle class. When traditional medicines failed to fight the plague, people began to explore the medical sciences of ancient Greec…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Public Information Officer (PIO) must reply within 30 days (48 hours if life or liberty is involved).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 48 hours. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — മാനവികത (പേജ് 11) — “Humanism new, commercial middle class. When traditional medicines failed to fight the plague, people began to explore the medical sciences of ancient Greec…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): പബ്ലിക് ഇൻഫർമേഷൻ ഓഫീസർ (PIO) 30 ദിവസത്തിനുള്ളിലും ജീവനും സ്വാതന്ത്ര്യവും സംബന്ധിച്ചവ 48 മണിക്കൂറിനുള്ളിലും മറുപടി നൽകണം."
+        "en": "Official Final Key: Option D — 48 hours. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Humanism (p.11) — “Humanism new, commercial middle class. When traditional medicines failed to fight the plague, people began to explore the medical sciences of ancient Greec…” Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Standard vs Life/Liberty SLA: 30 days normal; 48 hours for life or liberty; 35 days if via APIO",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 48 hours. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — മാനവികത (പേജ് 11) — “Humanism new, commercial middle class. When traditional medicines failed to fight the plague, people began to explore the medical sciences of ancient Greec…” പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): മറുപടി സമയപരിധി: സാധാരണ 30 ദിവസം; ജീവനും സ്വാതന്ത്ര്യവും 48 മണിക്കൂർ"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -2200,7 +2240,13 @@
         }
       ],
       "textbook_match_excerpt": "Humanism new, commercial middle class. When traditional medicines failed to fight the plague, people began to explore the medical sciences of ancient Greece and Rome. The terrors of the plag",
-      "canonical_group_id": "cg-36fc444086"
+      "canonical_group_id": "cg-36fc444086",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (127/2022, 2022): Answer to “Awork can be completed by 8 men or 12 women in 25 days. 10 men and 5 women will complete the same work in”",
+          "ml": "KPSC വസ്തുത (127/2022, 2022): “Awork can be completed by 8 men or 12 women in 25 days. 10 men and 5 women will complete the same work in” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "kas-prelims-2025-064-m-q051",
@@ -2293,7 +2339,13 @@
         }
       ],
       "textbook_match_excerpt": "Box 5.2: Tamil Nadu Women in Agriculture (TANWA) Tamil Nadu Women in Agriculture (TANWA) was a project initiated in the late 1980s in Tamil Nadu to train women in latest agricultural techniq",
-      "canonical_group_id": "cg-921ae14a6d"
+      "canonical_group_id": "cg-921ae14a6d",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (064-2025 M, 2025): Answer to “match list – I with list – II and choose the correct answer from the given options. List – I List – II (Arms Control Group/Co”",
+          "ml": "KPSC വസ്തുത (064-2025 M, 2025): “match list – I with list – II and choose the correct answer from the given options. List – I List – II (Arms Control Group/Co” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "kas-prelims-2025-064-m-q053",
@@ -2371,8 +2423,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — 2, 3, 4, 1. Key Concept (Current Affairs 2025–2026: National Appointments, Commissions & Awards): Current affairs facts are time-sensitive and automatically flagged for periodic review every 90–180 days.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 2, 3, 4, 1. പ്രധാന ആശയം (ആനുകാലിക വിവരങ്ങൾ 2025–2026: പ്രധാന നിയമനങ്ങൾ, കമ്മീഷനുകൾ, പുരസ്കാരങ്ങൾ): ആനുകാലിക വിവരങ്ങൾ കാലബന്ധിതമായതിനാൽ ഓരോ 90–180 ദിവസത്തിലും ഔദ്യോഗിക രേഖകളുമായി ഒത്തുനോക്കി പുതുക്കേണ്ടതാണ്."
+        "en": "Official Final Key: Option A — 2, 3, 4, 1. Key Concept (Current Affairs 2025–2026: National Appointments, Commissions & Awards): Ezhuthachan Puraskaram First Recipient: Sooranad Kunjan Pillai (1993)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 2, 3, 4, 1. പ്രധാന ആശയം (ആനുകാലിക വിവരങ്ങൾ 2025–2026: പ്രധാന നിയമനങ്ങൾ, കമ്മീഷനുകൾ, പുരസ്കാരങ്ങൾ): ആദ്യ എഴുത്തച്ഛൻ പുരസ്കാര ജേതാവ്: ശൂരനാട് കുഞ്ഞൻപിള്ള (1993)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -2752,8 +2804,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Public interest litigation could be filed by any person irrespective of his interest in it. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.154) — “Indian Constitution at Work Did you know that the practice of public interest litigation is now becoming more and more acceptable in many other countries? …” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The Supreme Court (Art 124) is the highest appellate court and guardian of the Constitution; High Courts (Art 214) issue writs under Art 226 with wider jurisdiction than Art 32.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Public interest litigation could be filed by any person irrespective of his interest in it. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 154) — “Indian Constitution at Work Did you know that the practice of public interest litigation is now becoming more and more acceptable in many other countries? …” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി (ആർട്ടിക്കിൾ 124) പരമോന്നത നീതിപീഠമാണ്; ഹൈക്കോടതികൾക്ക് ആർട്ടിക്കിൾ 226 പ്രകാരം വിപുലമായ റിട്ട് അധികാരമുണ്ട്."
+        "en": "Official Final Key: Option C — Public interest litigation could be filed by any person irrespective of his interest in it. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.154) — “Indian Constitution at Work Did you know that the practice of public interest litigation is now becoming more and more acceptable in many other countries? …” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): Supreme Court & High Court Writs: Supreme Court: Art 32 (Fundamental Rights only) | High Court: Art 226 (FR + other legal rights)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Public interest litigation could be filed by any person irrespective of his interest in it. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 154) — “Indian Constitution at Work Did you know that the practice of public interest litigation is now becoming more and more acceptable in many other countries? …” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി & ഹൈക്കോടതി റിട്ടുകൾ: സുപ്രീം കോടതി: ആർട്ടിക്കിൾ 32 | ഹൈക്കോടതി: ആർട്ടിക്കിൾ 226"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -2799,8 +2851,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — during emergency, there is suspension of right to Constitutional Remedies with respect to enforcement of all fundamental rights.. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Chapter 1: Constitution: Why and How? (p.20) — “Indian Constitution at Work Ah! So you first create a monster and then start worrying about saving yourself from it! I would say, why create this monster c…” Key Concept (Fundamental Rights, Writs, DPSP & Fundamental Duties): Part III (Articles 12–35) guarantees six Fundamental Rights; Right to Property was moved to Article 300A by the 44th Amendment (1978).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — during emergency, there is suspension of right to Constitutional Remedies with respect to enforcement of all fundamental rights.. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Chapter 1: Constitution: Why and How? (പേജ് 20) — “Indian Constitution at Work Ah! So you first create a monster and then start worrying about saving yourself from it! I would say, why create this monster c…” പ്രധാന ആശയം (മൗലികാവകാശങ്ങൾ, റിട്ടുകൾ, നിർദ്ദേശക തത്വങ്ങൾ, മൗലിക കടമകൾ): ഭാഗം 3 (ആർട്ടിക്കിൾ 12–35) ആറ് മൗലികാവകാശങ്ങൾ ഉറപ്പാക്കുന്നു; സ്വത്തവകാശം 1978-ലെ 44-ാം ഭേദഗതിയിലൂടെ 300A-യിലേക്ക് മാറ്റി."
+        "en": "Official Final Key: Option B — during emergency, there is suspension of right to Constitutional Remedies with respect to enforcement of all fundamental rights.. NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Chapter 1: Constitution: Why and How? (p.20) — “Indian Constitution at Work Ah! So you first create a monster and then start worrying about saving yourself from it! I would say, why create this monster c…” Key Concept (Fundamental Rights, Writs, DPSP & Fundamental Duties): Abolition of Untouchability: Article 17 (absolute fundamental right)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — during emergency, there is suspension of right to Constitutional Remedies with respect to enforcement of all fundamental rights.. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Chapter 1: Constitution: Why and How? (പേജ് 20) — “Indian Constitution at Work Ah! So you first create a monster and then start worrying about saving yourself from it! I would say, why create this monster c…” പ്രധാന ആശയം (മൗലികാവകാശങ്ങൾ, റിട്ടുകൾ, നിർദ്ദേശക തത്വങ്ങൾ, മൗലിക കടമകൾ): അയിത്ത നിർമ്മാർജ്ജനം: ആർട്ടിക്കിൾ 17"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -2846,8 +2898,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — Only (ii, iii and v). NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.50) — “Indian Constitution at Work permission. However, if the people are aware and vigilant in regard to their rights and choose to protest against such acts of …” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The Supreme Court (Art 124) is the highest appellate court and guardian of the Constitution; High Courts (Art 214) issue writs under Art 226 with wider jurisdiction than Art 32.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Only (ii, iii and v). NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 50) — “Indian Constitution at Work permission. However, if the people are aware and vigilant in regard to their rights and choose to protest against such acts of …” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി (ആർട്ടിക്കിൾ 124) പരമോന്നത നീതിപീഠമാണ്; ഹൈക്കോടതികൾക്ക് ആർട്ടിക്കിൾ 226 പ്രകാരം വിപുലമായ റിട്ട് അധികാരമുണ്ട്."
+        "en": "Official Final Key: Option C — Only (ii, iii and v). NCERT Reference: NCERT Std 11 Polity (Indian Constitution at Work) — Indian Constitution at Work (p.50) — “Indian Constitution at Work permission. However, if the people are aware and vigilant in regard to their rights and choose to protest against such acts of …” Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): Supreme Court & High Court Writs: Supreme Court: Art 32 (Fundamental Rights only) | High Court: Art 226 (FR + other legal rights)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Only (ii, iii and v). NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഇന്ത്യൻ ഭരണഘടന (NCERT +1) — Indian Constitution at Work (പേജ് 50) — “Indian Constitution at Work permission. However, if the people are aware and vigilant in regard to their rights and choose to protest against such acts of …” പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): സുപ്രീം കോടതി & ഹൈക്കോടതി റിട്ടുകൾ: സുപ്രീം കോടതി: ആർട്ടിക്കിൾ 32 | ഹൈക്കോടതി: ആർട്ടിക്കിൾ 226"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -2952,7 +3004,13 @@
           "page_to": 53
         }
       ],
-      "textbook_match_excerpt": "UNDERSTANDING SOCIAL INSTITUTIONS 53 But how is this ‘power’ applied to achieve its aim? Why do people comply with others’ commands? Answers to these questions could be found with reference "
+      "textbook_match_excerpt": "UNDERSTANDING SOCIAL INSTITUTIONS 53 But how is this ‘power’ applied to achieve its aim? Why do people comply with others’ commands? Answers to these questions could be found with reference ",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (051/2026 M, 2026): Answer to “ഇന്ത്യൻ ഭരണ ഘടനയുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവന ഏത്‌? (i) ഭരണ ഘടനാ നിർമ്മാണ സഭയാണ്‌ ഭരണഘടന നിർമ്മിച്ചത്‌ (ii) കാബിനറ്റ്‌ മ”",
+          "ml": "KPSC വസ്തുത (051/2026 M, 2026): “ഇന്ത്യൻ ഭരണ ഘടനയുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവന ഏത്‌? (i) ഭരണ ഘടനാ നിർമ്മാണ സഭയാണ്‌ ഭരണഘടന നിർമ്മിച്ചത്‌ (ii) കാബിനറ്റ്‌ മ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "kas-prelims-2025-064-m-q071",
@@ -2998,7 +3056,13 @@
         }
       ],
       "textbook_match_excerpt": "Map 1 Military campaigns under Akbar and Aurangzeb. Mughal Traditions of Succession The Mughals did not believe in the rule of primogeniture, where the eldest son inherited his father’s esta",
-      "canonical_group_id": "cg-30e058cbcb"
+      "canonical_group_id": "cg-30e058cbcb",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (096-2026 M, 2026): Answer to “What is the minimum age prescribed by law for purchasing and consuming alcohol in Kerala?”",
+          "ml": "KPSC വസ്തുത (096-2026 M, 2026): “കേരളത്തിൽ മദ്യം വാങ്ങുന്നതിനും ഉപയോഗിക്കുന്നതിനും നിയമപ്രകാരം നിശ്ചയിച്ചിട്ടുള്ള കുറഞ്ഞ പ്രായം എത്രയാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "kas-prelims-2025-064-m-q072",
@@ -3030,8 +3094,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — 25. NCERT Reference: NCERT Std 10 History (India and Contemporary World II) — SECTION I (p.23) — “drew up the Treaty of Vienna of 1815 with the object of undoing most of the changes that had come about in Europe during the Napoleonic wars. The Bourbon d…” Key Concept (Indian & Kerala Art Forms, Heritage & Sports): India's highest sporting honour is the Major Dhyan Chand Khel Ratna Award; National Sports Day is celebrated on 29 August (Major Dhyan Chand's birthday).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 25. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ചരിത്രം (NCERT Std 10) — SECTION I (പേജ് 23) — “drew up the Treaty of Vienna of 1815 with the object of undoing most of the changes that had come about in Europe during the Napoleonic wars. The Bourbon d…” പ്രധാന ആശയം (ഇന്ത്യൻ-കേരള കലാരൂപങ്ങൾ, പൈതൃകം, കായികം): ഇന്ത്യയിലെ പരമോന്നത കായിക പുരസ്കാരമാണ് മേജർ ധ്യാൻചന്ദ് ഖേൽ രത്ന പുരസ്കാരം; ഓഗസ്റ്റ് 29 ദേശീയ കായിക ദിനമായി ആചരിക്കുന്നു."
+        "en": "Official Final Key: Option A — 25. NCERT Reference: NCERT Std 10 History (India and Contemporary World II) — SECTION I (p.23) — “drew up the Treaty of Vienna of 1815 with the object of undoing most of the changes that had come about in Europe during the Napoleonic wars. The Bourbon d…” Key Concept (Indian & Kerala Art Forms, Heritage & Sports): National Sports Awards: Major Dhyan Chand Khel Ratna (highest) | Arjuna Award (players) | Dronacharya Award (coaches)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 25. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ചരിത്രം (NCERT Std 10) — SECTION I (പേജ് 23) — “drew up the Treaty of Vienna of 1815 with the object of undoing most of the changes that had come about in Europe during the Napoleonic wars. The Bourbon d…” പ്രധാന ആശയം (ഇന്ത്യൻ-കേരള കലാരൂപങ്ങൾ, പൈതൃകം, കായികം): ദേശീയ കായിക പുരസ്കാരങ്ങൾ: ഖേൽ രത്ന (പരമോന്നതം) | അർജുന (താരങ്ങൾ) | ദ്രോണാചാര്യ (പരിശീലകർ)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3076,8 +3140,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — PQKVEGU. SCERT Reference: SCERT Std 12 Computer Science Pt.1 — Unit 2: Computer Science (pp. 39–76) (p.50) — “Computer Science - XII Let us take a real life example of a television which we can turn on and off, change the channel, adjust the volume, and add externa…” Key Concept (Mental Ability: Coding-Decoding, Blood Relations & Direction Sense): Alphabet EJOTY anchor positions (E=5, J=10, O=15, T=20, Y=25) speed up letter shifting and opposite-pair coding.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — PQKVEGU. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — യൂണിറ്റ് 2: കമ്പ്യൂട്ടർ സയൻസ് (പേജ് 39–76) (പേജ് 50) — “Computer Science - XII Let us take a real life example of a television which we can turn on and off, change the channel, adjust the volume, and add externa…” പ്രധാന ആശയം (മാനസിക ശേഷി: കോഡിംഗ്-ഡീകോഡിംഗ്, രക്തബന്ധങ്ങൾ, ദിശാനിർണ്ണയം): ഇംഗ്ലീഷ് അക്ഷരങ്ങളുടെ സ്ഥാനം വേഗത്തിൽ കണ്ടെത്താൻ EJOTY (E=5, J=10, O=15, T=20, Y=25) ഉപയോഗിക്കാം."
+        "en": "Official Final Key: Option D — PQKVEGU. SCERT Reference: SCERT Std 12 Computer Science Pt.1 — Unit 2: Computer Science (pp. 39–76) (p.50) — “Computer Science - XII Let us take a real life example of a television which we can turn on and off, change the channel, adjust the volume, and add externa…” Key Concept (Mental Ability: Coding-Decoding, Blood Relations & Direction Sense): EJOTY Anchor Code: E(5), J(10), O(15), T(20), Y(25) + Opposite Pair Sum = 27",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — PQKVEGU. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — യൂണിറ്റ് 2: കമ്പ്യൂട്ടർ സയൻസ് (പേജ് 39–76) (പേജ് 50) — “Computer Science - XII Let us take a real life example of a television which we can turn on and off, change the channel, adjust the volume, and add externa…” പ്രധാന ആശയം (മാനസിക ശേഷി: കോഡിംഗ്-ഡീകോഡിംഗ്, രക്തബന്ധങ്ങൾ, ദിശാനിർണ്ണയം): EJOTY അക്ഷരസ്ഥാനം: E(5), J(10), O(15), T(20), Y(25); വിപരീത ജോഡികളുടെ തുക = 27"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3122,8 +3186,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — P is the sister of T. SCERT Reference: SCERT Std 12 Biology Pt.1 — Unit 2: Biology (pp. 48–94) (p.90) — “BIOLOGY the gene has a 50 per cent chance of being colour blind. The mother is not herself colour blind because the gene is recessive. That means that its …” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — P is the sister of T. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 2: ജീവശാസ്ത്രം (പേജ് 48–94) (പേജ് 90) — “BIOLOGY the gene has a 50 per cent chance of being colour blind. The mother is not herself colour blind because the gene is recessive. That means that its …” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option B — P is the sister of T. SCERT Reference: SCERT Std 12 Biology Pt.1 — Unit 2: Biology (pp. 48–94) (p.90) — “BIOLOGY the gene has a 50 per cent chance of being colour blind. The mother is not herself colour blind because the gene is recessive. That means that its …” Key Concept (Renaissance Humanism & World Revolutions): Father of Humanism: Petrarch (Francis Petrarch)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — P is the sister of T. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 12 ജീവശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 2: ജീവശാസ്ത്രം (പേജ് 48–94) (പേജ് 90) — “BIOLOGY the gene has a 50 per cent chance of being colour blind. The mother is not herself colour blind because the gene is recessive. That means that its …” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): മാനവികതയുടെ പിതാവ്: പെട്രാർക്ക്"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3168,8 +3232,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — 1. SCERT Reference: SCERT Std 11 Physics Pt.1 — Unit 1: Physics (pp. 1–30) (p.21) — “UNITS AND MEASUREMENT 5 or 2.0000 as required. Similarly, in T = t , n is n an exact number. 1.3.1 Rules for Arithmetic Operations with Significant Figures…” Key Concept (Number System, Divisibility Rules, HCF & LCM Shortcuts): Divisibility by 11 holds iff (sum of odd-place digits) - (sum of even-place digits) is 0 or a multiple of 11.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 1. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഭൗതികശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 1: ഭൗതികശാസ്ത്രം (പേജ് 1–30) (പേജ് 21) — “UNITS AND MEASUREMENT 5 or 2.0000 as required. Similarly, in T = t , n is n an exact number. 1.3.1 Rules for Arithmetic Operations with Significant Figures…” പ്രധാന ആശയം (സംഖ്യാശാസ്ത്രം, ഹരണനിയമങ്ങൾ, ഉ.സാ.ഘ (HCF), ല.സാ.ഗു (LCM)): ഒന്നിടവിട്ട അക്കങ്ങളുടെ തുകകൾ തമ്മിലുള്ള വ്യത്യാസം 0 അഥവാ 11-ന്റെ ഗുണിതമായാൽ സംഖ്യ 11 കൊണ്ട് ഹരിക്കപ്പെടും."
+        "en": "Official Final Key: Option C — 1. SCERT Reference: SCERT Std 11 Physics Pt.1 — Unit 1: Physics (pp. 1–30) (p.21) — “UNITS AND MEASUREMENT 5 or 2.0000 as required. Similarly, in T = t , n is n an exact number. 1.3.1 Rules for Arithmetic Operations with Significant Figures…” Key Concept (Number System, Divisibility Rules, HCF & LCM Shortcuts): HCF-LCM Product Rule: First Number x Second Number = HCF x LCM",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 1. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 ഭൗതികശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 1: ഭൗതികശാസ്ത്രം (പേജ് 1–30) (പേജ് 21) — “UNITS AND MEASUREMENT 5 or 2.0000 as required. Similarly, in T = t , n is n an exact number. 1.3.1 Rules for Arithmetic Operations with Significant Figures…” പ്രധാന ആശയം (സംഖ്യാശാസ്ത്രം, ഹരണനിയമങ്ങൾ, ഉ.സാ.ഘ (HCF), ല.സാ.ഗു (LCM)): HCF-LCM നിയമം: ഒന്നാം സംഖ്യ x രണ്ടാം സംഖ്യ = HCF x LCM"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3214,8 +3278,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — 95 m. NCERT Reference: NCERT Std 9 Science — Think It Over (p.31) — “Describing Motion Around Us only the numerical value (with units) is required, not the direction of motion. The SI unit for both is the metre (m). For exam…” Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): If A finishes a work in x days and B in y days, together they finish in (xy) / (x + y) days.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 95 m. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 9 ശാസ്ത്രം (NCERT Std 9) — Think It Over (പേജ് 31) — “Describing Motion Around Us only the numerical value (with units) is required, not the direction of motion. The SI unit for both is the metre (m). For exam…” പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): A ഒരു ജോലി x ദിവസത്തിലും B y ദിവസത്തിലും പൂർത്തിയാക്കിയാൽ ഇരുവരും ചേർന്ന് (xy)/(x+y) ദിവസം കൊണ്ട് പൂർത്തിയാക്കും."
+        "en": "Official Final Key: Option C — 95 m. NCERT Reference: NCERT Std 9 Science — Think It Over (p.31) — “Describing Motion Around Us only the numerical value (with units) is required, not the direction of motion. The SI unit for both is the metre (m). For exam…” Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Relative Speed: Opposite directions: u + v | Same direction: |u - v|",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 95 m. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 9 ശാസ്ത്രം (NCERT Std 9) — Think It Over (പേജ് 31) — “Describing Motion Around Us only the numerical value (with units) is required, not the direction of motion. The SI unit for both is the metre (m). For exam…” പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): ആപേക്ഷിക വേഗത: എതിർദിശ: u + v | ഒരേ ദിശ: |u - v|"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3334,20 +3398,20 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — 102.73 cm2. SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Getting Started with Python (p.80) — “Computer Science - XI Let us do 1. Open any online Python interpreter and write the following instructions and execute (run) them. (i) print (\"Welcome to P…” Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Core 2D areas: Square = a² = d²/2; Rectangle = l × b; Triangle = ½bh (Equilateral = (√3/4)a²); Rhombus = ½ × d₁ × d₂; Circle = πr² (Circumference = 2πr).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 102.73 cm2. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Getting Started with Python (പേജ് 80) — “Computer Science - XI Let us do 1. Open any online Python interpreter and write the following instructions and execute (run) them. (i) print (\"Welcome to P…” പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): പ്രധാന 2D വിസ്തീർണ്ണങ്ങൾ: സമചതുരം = a² = d²/2; ചതുരം = l × b; സമഭുജ ത്രികോണം = (√3/4)a²; സമഭുജ സാമാന്തരികം = ½ × d₁ × d₂; വൃത്തം = πr²."
+        "en": "Official Final Key: Option B — 102.73 cm2. NCERT Reference: NCERT Std 10 Mathematics — MATHEMATICS (p.173) — “AREAS RELATED TO CIRCLES 159 (i) the area of that part of the field in which the horse can graze. (ii) the increase in the grazing area if the rope were 10…” Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): 2D Polygons & Circle: Square: a² or d²/2 | Equilateral Triangle: (√3/4)a² | Rhombus: ½ d₁d₂ | Trapezium: ½(a+b)h | Circle: πr², C = 2πr",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 102.73 cm2. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ഗണിതം (NCERT Std 10) — MATHEMATICS (പേജ് 173) — “AREAS RELATED TO CIRCLES 159 (i) the area of that part of the field in which the horse can graze. (ii) the increase in the grazing area if the rope were 10…” പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): 2D രൂപങ്ങളുടെ വിസ്തീർണ്ണം: സമചതുരം: a² അല്ലെങ്കിൽ d²/2 | സമഭുജ ത്രികോണം: (√3/4)a² | സമഭുജ സാമാന്തരികം: ½ d₁d₂ | വൃത്തം: πr²"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std11-computer-en",
-          "chapter_no": 4,
-          "page_from": 80,
-          "page_to": 80
+          "textbook_id": "ncert-std10-maths-en",
+          "chapter_no": 11,
+          "page_from": 173,
+          "page_to": 173
         }
       ],
-      "textbook_match_excerpt": "Computer Science - XI Let us do 1. Open any online Python interpreter and write the following instructions and execute (run) them. (i) print (\"Welcome to Python programming\") (ii) print (25 ",
+      "textbook_match_excerpt": "AREAS RELATED TO CIRCLES 159 (i) the area of that part of the field in which the horse can graze. (ii) the increase in the grazing area if the rope were 10 m long instead of 5 m. (Use  = 3.",
       "canonical_group_id": "cg-4c4e186482"
     },
     {
@@ -3415,14 +3479,23 @@
       "topic_ids": [
         "general-gk-world-history"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — 597. Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 597. പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
+        "en": "Official Final Key: Option B — 597. NCERT Reference: NCERT Std 10 Mathematics — ARITHMETIC PROGRESSIONS (p.76) — “62 MATHEMATICS 2. Choose the correct choice in the following and justify : (i) 30th term of the AP: 10, 7, 4, . . . , is (A) 97 (B) 77 (C) –77 (D) – 87 1 (…” Key Concept (Renaissance Humanism & World Revolutions): European Renaissance began in 14th-century Italian cities led by Florence and Venice.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 597. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 ഗണിതം (NCERT Std 10) — ARITHMETIC PROGRESSIONS (പേജ് 76) — “62 MATHEMATICS 2. Choose the correct choice in the following and justify : (i) 30th term of the AP: 10, 7, 4, . . . , is (A) 97 (B) 77 (C) –77 (D) – 87 1 (…” പ്രധാന ആശയം (നവോത്ഥാന മാനവികതയും ലോക വിപ്ലവങ്ങളും): 14-ാം നൂറ്റാണ്ടിൽ ഫ്ലോറൻസ്, വെനീസ് തുടങ്ങിയ ഇറ്റാലിയൻ നഗരങ്ങളിലാണ് യൂറോപ്യൻ നവോത്ഥാനം ആരംഭിച്ചത്."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-db3e948320"
+      "canonical_group_id": "cg-db3e948320",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-maths-en",
+          "chapter_no": 5,
+          "page_from": 76,
+          "page_to": 76
+        }
+      ],
+      "textbook_match_excerpt": "62 MATHEMATICS 2. Choose the correct choice in the following and justify : (i) 30th term of the AP: 10, 7, 4, . . . , is (A) 97 (B) 77 (C) –77 (D) – 87 1 (ii) 11th term of the AP: – 3,  , 2"
     },
     {
       "question_id": "kas-prelims-2025-064-m-q082",
@@ -3501,21 +3574,31 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — 245°. NCERT Reference: NCERT Std 7 Science — Motion and Time (p.110) — “a constant speed or not during that hour. The speed calculated here is actually the average speed of the car. In this book we shall use the term speed for …” Key Concept (Clocks, Calendars & Syllogism Reasoning): The angle between the hour hand and minute hand at H:M is θ = |30H − 5.5M| (take 360° − θ if the reflex angle exceeds 180°).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 245°. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 7 ശാസ്ത്രം (NCERT Std 7) — Motion and Time (പേജ് 110) — “a constant speed or not during that hour. The speed calculated here is actually the average speed of the car. In this book we shall use the term speed for …” പ്രധാന ആശയം (ക്ലോക്ക്, കലണ്ടർ, സിലോജിസം (മാനസിക ശേഷി)): H:M എന്ന സമയത്ത് ക്ലോക്കിലെ മണിക്കൂർ സൂചിയും മിനിറ്റ് സൂചിയും തമ്മിലുള്ള കോൺ കണ്ടെത്താനുള്ള സൂത്രവാക്യം θ = |30H − 5.5M| ആണ്."
+        "en": "Official Final Key: Option C — 245°. NCERT Reference: NCERT Std 8 Mathematics — Introduction (p.145) — “  Think of a few more examples for direct proportion. Check whether Mohan [in the initial example] will 1 take 750 mL of …” Key Concept (Clocks, Calendars & Syllogism Reasoning): Clock Angle & Hand Speeds: Minute hand: 6°/min | Hour hand: 0.5°/min | Relative speed: 5.5°/min | Angle formula: |30H − 5.5M|",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 245°. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 ഗണിതം (NCERT Std 8) — Introduction (പേജ് 145) — “  Think of a few more examples for direct proportion. Check whether Mohan [in the initial example] will 1 take 750 mL of …” പ്രധാന ആശയം (ക്ലോക്ക്, കലണ്ടർ, സിലോജിസം (മാനസിക ശേഷി)): ക്ലോക്ക് സൂചികളുടെ വേഗതയും കോണും: മിനിറ്റ് സൂചി: 6°/മിനിറ്റ് | മണിക്കൂർ സൂചി: 0.5°/മിനിറ്റ് | ആപേക്ഷിക വേഗത: 5.5°/മിനിറ്റ് | കോൺ: |30H − 5.5M|"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "canonical_group_id": "cg-a01f110427",
       "textbook_refs": [
         {
-          "textbook_id": "ncert-std7-science-en",
-          "chapter_no": 9,
-          "page_from": 110,
-          "page_to": 110
+          "textbook_id": "ncert-std8-maths-en",
+          "chapter_no": 11,
+          "page_from": 145,
+          "page_to": 145
         }
       ],
-      "textbook_match_excerpt": "a constant speed or not during that hour. The speed calculated here is actually the average speed of the car. In this book we shall use the term speed for average speed. So, for us the speed"
+      "textbook_match_excerpt": "  Think of a few more examples for direct proportion. Check whether Mohan [in the initial example] will 1 take 750 mL of water, 5 spoons of sugar, 2 spoons ",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (012/2019, 2019): Answer to “കൃത്യം 8.20 ന്‌ ക്ലോക്കിലെ മണിക്കൂർ സൂപിക്കും മിനിറ്റ്‌ സൂപിക്കും ഇടയിലുള്ള കോണളവ്‌ എത്ര?”",
+          "ml": "KPSC വസ്തുത (012/2019, 2019): “കൃത്യം 8.20 ന്‌ ക്ലോക്കിലെ മണിക്കൂർ സൂപിക്കും മിനിറ്റ്‌ സൂപിക്കും ഇടയിലുള്ള കോണളവ്‌ എത്ര?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (066/2026, 2026): Answer to “ഒരു ക്ലോക്കിൽ സമയം 4 മണിയാകുമ്പോൾ മിനിട്ടു സൂചിക്കും മണിക്കൂർ സൂചിക്കും ഇടയിലുള്ള കോൺ എത്രയായിരിക്കും ?”",
+          "ml": "KPSC വസ്തുത (066/2026, 2026): “ഒരു ക്ലോക്കിൽ സമയം 4 മണിയാകുമ്പോൾ മിനിട്ടു സൂചിക്കും മണിക്കൂർ സൂചിക്കും ഇടയിലുള്ള കോൺ എത്രയായിരിക്കും ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "kas-prelims-2025-064-m-q084",
@@ -3547,21 +3630,21 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Cancelled in final KPSC key (provisional Series A was D). SCERT Reference: SCERT Std 11 Computer Science Pt.1 — Functions and Modules (p.154) — “Computer Science - XI Let us now consider another program to find the factorial of a number as shown in Figure 7.23(a). If value 5 is given to the function…” Key Concept (Percentage, Profit & Loss, Simple and Compound Interest): Simple Interest SI = (P x R x T) / 100; Compound Amount A = P(1 + R/100)^n.",
-        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: D); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 കമ്പ്യൂട്ടർ സയൻസ് ഭാഗം 1 — Functions and Modules (പേജ് 154) — “Computer Science - XI Let us now consider another program to find the factorial of a number as shown in Figure 7.23(a). If value 5 is given to the function…” പ്രധാന ആശയം (ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും): സാധാരണ പലിശ SI = (PNR)/100; കൂട്ടുപലിശ തുക A = P(1 + R/100)^n."
+        "en": "Cancelled in final KPSC key (provisional Series A was D). NCERT Reference: NCERT Std 8 Mathematics — Recalling Ratios and Percentages (p.101) — “  Under Simple Interest First year Second year Principal  100.00  100.00 Interest at 10%  10.00  10.00 Year-end amount  110.00…” Key Concept (Percentage, Profit & Loss, Simple and Compound Interest): Simple Interest SI = (P x R x T) / 100; Compound Amount A = P(1 + R/100)^n.",
+        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: D); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 ഗണിതം (NCERT Std 8) — Recalling Ratios and Percentages (പേജ് 101) — “  Under Simple Interest First year Second year Principal  100.00  100.00 Interest at 10%  10.00  10.00 Year-end amount  110.00…” പ്രധാന ആശയം (ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും): സാധാരണ പലിശ SI = (PNR)/100; കൂട്ടുപലിശ തുക A = P(1 + R/100)^n."
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was D).",
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std11-computer-en",
+          "textbook_id": "ncert-std8-maths-en",
           "chapter_no": 7,
-          "page_from": 154,
-          "page_to": 154
+          "page_from": 101,
+          "page_to": 101
         }
       ],
-      "textbook_match_excerpt": "Computer Science - XI Let us now consider another program to find the factorial of a number as shown in Figure 7.23(a). If value 5 is given to the function, the output will be as shown in Fi",
+      "textbook_match_excerpt": "  Under Simple Interest First year Second year Principal  100.00  100.00 Interest at 10%  10.00  10.00 Year-end amount  110.00  110.00 Principal  100.00  110.",
       "canonical_group_id": "cg-53fa40ec60"
     },
     {
@@ -3594,21 +3677,21 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — Rs. 500. NCERT Reference: NCERT Std 10 Economics (Economic Development) — NOTES FOR THE TEACHER (p.101) — “Always Sometimes Never For each question, tick one. A B C ” ” ” ” ” ” ” ” ” 4. Have you been able to convince him or her that you’ve been cheated? ” ” ” 5.…” Key Concept (Percentage, Profit & Loss, Simple and Compound Interest): Profit or Loss percentage is always computed on Cost Price (CP), while Discount percentage is computed on Marked Price (MP).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Rs. 500. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 10 സാമ്പത്തികശാസ്ത്രം (NCERT Std 10) — NOTES FOR THE TEACHER (പേജ് 101) — “Always Sometimes Never For each question, tick one. A B C ” ” ” ” ” ” ” ” ” 4. Have you been able to convince him or her that you’ve been cheated? ” ” ” 5.…” പ്രധാന ആശയം (ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും): ലാഭശതമാനവും നഷ്ടശതമാനവും എപ്പോഴും വാങ്ങിയ വിലയെ (CP) അടിസ്ഥാനമാക്കിയും ഡിസ്കൗണ്ട് പരസ്യവിലയെ (MP) അടിസ്ഥാനമാക്കിയും കണക്കാക്കുന്നു."
+        "en": "Official Final Key: Option A — Rs. 500. NCERT Reference: NCERT Std 8 Mathematics — Recalling Ratios and Percentages (p.98) — “  Sales tax (ST) is charged by the government on the sale of an item. It is collected by the shopkeeper from the customer and given to the g…” Key Concept (Percentage, Profit & Loss, Simple and Compound Interest): Equal Profit & Loss Trick: Always Loss = (x^2 / 100)% when two items sell at same SP",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — Rs. 500. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 8 ഗണിതം (NCERT Std 8) — Recalling Ratios and Percentages (പേജ് 98) — “  Sales tax (ST) is charged by the government on the sale of an item. It is collected by the shopkeeper from the customer and given to the g…” പ്രധാന ആശയം (ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും): തുല്യ ലാഭ-നഷ്ട സൂത്രവാക്യം: ഒരേ വിറ്റവിലയിൽ എപ്പോഴും നഷ്ടം = (x/10)^2%"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
       "canonical_group_id": "cg-434c8d61ad",
       "textbook_refs": [
         {
-          "textbook_id": "ncert-std10-economics-en",
-          "chapter_no": 5,
-          "page_from": 101,
-          "page_to": 101
+          "textbook_id": "ncert-std8-maths-en",
+          "chapter_no": 7,
+          "page_from": 98,
+          "page_to": 98
         }
       ],
-      "textbook_match_excerpt": "Always Sometimes Never For each question, tick one. A B C ” ” ” ” ” ” ” ” ” 4. Have you been able to convince him or her that you’ve been cheated? ” ” ” 5. Do you simply grumble to yourself "
+      "textbook_match_excerpt": "  Sales tax (ST) is charged by the government on the sale of an item. It is collected by the shopkeeper from the customer and given to the government. This is, therefore, alwa"
     },
     {
       "question_id": "kas-prelims-2025-064-m-q086",
@@ -3700,7 +3783,13 @@
         }
       ],
       "textbook_match_excerpt": "Wonders in the Sky and Splendours on the Earth Meteors Meteors are pieces of rock that enter the Earth's atmosphere at a high speed from asteroids and the like. At night they are seen as fas",
-      "canonical_group_id": "cg-f1a1d2ccec"
+      "canonical_group_id": "cg-f1a1d2ccec",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (051/2026 M, 2026): Answer to “ഇന്ത്യൻ ഭരണ ഘടനയുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവന ഏത്‌? (i) ഭരണ ഘടനാ നിർമ്മാണ സഭയാണ്‌ ഭരണഘടന നിർമ്മിച്ചത്‌ (ii) കാബിനറ്റ്‌ മ”",
+          "ml": "KPSC വസ്തുത (051/2026 M, 2026): “ഇന്ത്യൻ ഭരണ ഘടനയുമായി ബന്ധപ്പെട്ട ശരിയായ പ്രസ്താവന ഏത്‌? (i) ഭരണ ഘടനാ നിർമ്മാണ സഭയാണ്‌ ഭരണഘടന നിർമ്മിച്ചത്‌ (ii) കാബിനറ്റ്‌ മ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "kas-prelims-2025-064-m-q088",
@@ -3778,8 +3867,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — i-a, ii-b, iii-c. SCERT Reference: SCERT Std 11 Chemistry Pt.1 — Unit 2: Chemistry (pp. 44–86) (p.65) — “65 STRUCTURE OF ATOM Causes of Stability of Completely Filled and Half-filled Subshells The completely filled and completely half-filled subshells are stab…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): 'Scarcely / Hardly ... when' and 'No sooner ... than' require past perfect/simple past inversion (Wait: never use 'than' after Scarcely).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — i-a, ii-b, iii-c. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 രസതന്ത്രം ഭാഗം 1 — യൂണിറ്റ് 2: രസതന്ത്രം (പേജ് 44–86) (പേജ് 65) — “65 STRUCTURE OF ATOM Causes of Stability of Completely Filled and Half-filled Subshells The completely filled and completely half-filled subshells are stab…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): 'Scarcely / Hardly' എന്നതിനൊപ്പം 'when'-ഉം 'No sooner' എന്നതിനൊപ്പം 'than'-ഉം ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option A — i-a, ii-b, iii-c. SCERT Reference: SCERT Std 11 Chemistry Pt.1 — Unit 2: Chemistry (pp. 44–86) (p.65) — “65 STRUCTURE OF ATOM Causes of Stability of Completely Filled and Half-filled Subshells The completely filled and completely half-filled subshells are stab…” Key Concept (English Grammar Essentials: Tenses, Concord, Inversion, Voice & Tags): Correlative Pairs: Hardly/Scarcely -> when | No sooner -> than | Lest -> should",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — i-a, ii-b, iii-c. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 11 രസതന്ത്രം ഭാഗം 1 — യൂണിറ്റ് 2: രസതന്ത്രം (പേജ് 44–86) (പേജ് 65) — “65 STRUCTURE OF ATOM Causes of Stability of Completely Filled and Half-filled Subshells The completely filled and completely half-filled subshells are stab…” പ്രധാന ആശയം (ഇംഗ്ലീഷ് വ്യാകരണം: ടെൻസ്, ആക്ടീവ്/പാസ്സീവ് വോയ്സ്, ക്വസ്റ്റ്യൻ ടാഗ്): ജോഡി പദങ്ങൾ: Hardly/Scarcely -> when | No sooner -> than"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3792,7 +3881,13 @@
         }
       ],
       "textbook_match_excerpt": "65 STRUCTURE OF ATOM Causes of Stability of Completely Filled and Half-filled Subshells The completely filled and completely half-filled subshells are stable due to the following reasons: 1.",
-      "canonical_group_id": "cg-fff296c649"
+      "canonical_group_id": "cg-fff296c649",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (064-2025 M, 2025): Answer to “match the volcanic component with the function. Component Function i. magma chamber a. Pathway for magma to rise ii. Conduit ”",
+          "ml": "KPSC വസ്തുത (064-2025 M, 2025): “match the volcanic component with the function. Component Function i. magma chamber a. Pathway for magma to rise ii. Conduit ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "kas-prelims-2025-064-m-q090",
@@ -3824,8 +3919,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — 2, 1, 4, 3. Key Concept (Light, Optics & Everyday Electricity): Ohm's law states V = I x R at constant temperature; SI unit of resistance is ohm.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 2, 1, 4, 3. പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): സ്ഥിരമായ താപനിലയിൽ V = I x R എന്നതാണ് ഓം നിയമം; പ്രതിരോധത്തിന്റെ SI യൂണിറ്റ് ഓം ആണ്."
+        "en": "Official Final Key: Option C — 2, 1, 4, 3. Key Concept (Light, Optics & Everyday Electricity): Blue Colour of Sky: Rayleigh scattering of shorter blue wavelengths",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — 2, 1, 4, 3. പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): ആകാശത്തിന്റെ നീലനിറം: തരംഗദൈർഘ്യം കുറഞ്ഞ നീല നിറത്തിന്റെ വിസരണം (Scattering)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -3875,7 +3970,13 @@
         }
       ],
       "textbook_match_excerpt": "24 FUNDAMENTALS OF PHYSICAL GEOGRAPHY examples. These volcanoes are mostly made up of basalt, a type of lava that is very fluid when erupted. For this reason, these volcanoes are not steep. ",
-      "canonical_group_id": "cg-3f06d15b35"
+      "canonical_group_id": "cg-3f06d15b35",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (064-2025 M, 2025): Answer to “match the term with its description regarding air mass stability. Term Description i. Stable air mass a. Air that resists ver”",
+          "ml": "KPSC വസ്തുത (064-2025 M, 2025): “match the term with its description regarding air mass stability. Term Description i. Stable air mass a. Air that resists ver” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "kas-prelims-2025-064-m-q093",
@@ -3907,8 +4008,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — circulate counter clockwise and converge. NCERT Reference: NCERT Std 11 Geography (Physical Geography) — ATMOSPHERIC CIRCULATION (p.89) — “79 ATMOSPHERIC CIRCULATION AND WEATHER SYSTEMS to the left in the southern hemisphere. The deflection is more when the wind velocity is high. The Coriolis …” Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Core 3D volumes: Cube = a³; Cuboid = lbh; Cylinder = πr²h; Cone = (1/3)πr²h; Sphere = (4/3)πr³; Hemisphere = (2/3)πr³.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — circulate counter clockwise and converge. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഭൗതിക ഭൂമിശാസ്ത്രം (NCERT +1) — ATMOSPHERIC CIRCULATION (പേജ് 89) — “79 ATMOSPHERIC CIRCULATION AND WEATHER SYSTEMS to the left in the southern hemisphere. The deflection is more when the wind velocity is high. The Coriolis …” പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): പ്രധാന 3D വ്യാപ്തങ്ങൾ: സമചതുരക്കട്ട (Cube) = a³; സിലിണ്ടർ = πr²h; സ്തൂപിക (Cone) = (1/3)πr²h; ഗോളം (Sphere) = (4/3)πr³."
+        "en": "Official Final Key: Option B — circulate counter clockwise and converge. NCERT Reference: NCERT Std 11 Geography (Physical Geography) — ATMOSPHERIC CIRCULATION (p.89) — “79 ATMOSPHERIC CIRCULATION AND WEATHER SYSTEMS to the left in the southern hemisphere. The deflection is more when the wind velocity is high. The Coriolis …” Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Sphere & Hemisphere: Sphere: Vol = (4/3)πr³, Surface Area = 4πr² | Hemisphere: Vol = (2/3)πr³, CSA = 2πr², TSA = 3πr²",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — circulate counter clockwise and converge. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഭൗതിക ഭൂമിശാസ്ത്രം (NCERT +1) — ATMOSPHERIC CIRCULATION (പേജ് 89) — “79 ATMOSPHERIC CIRCULATION AND WEATHER SYSTEMS to the left in the southern hemisphere. The deflection is more when the wind velocity is high. The Coriolis …” പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): ഗോളവും അർദ്ധഗോളവും: ഗോളം: വ്യാപ്തം = (4/3)πr³, വിസ്തീർണ്ണം = 4πr² | അർദ്ധഗോളം: വ്യാപ്തം = (2/3)πr³, ആകെ ഉപരിതല വിസ്തീർണ്ണം = 3πr²"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -4000,8 +4101,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — It is a rapid, fluid like movement of a mixture of water, rock, soil and organic debris. NCERT Reference: NCERT Std 11 Geography (Physical Geography) — LANDFORMS (p.52) — “42 FUNDAMENTALS OF PHYSICAL GEOGRAPHY ice do not carry debris with them from place to place but on the other hand the debris may carry with it air, water o…” Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): If A finishes a work in x days and B in y days, together they finish in (xy) / (x + y) days.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — It is a rapid, fluid like movement of a mixture of water, rock, soil and organic debris. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഭൗതിക ഭൂമിശാസ്ത്രം (NCERT +1) — LANDFORMS (പേജ് 52) — “42 FUNDAMENTALS OF PHYSICAL GEOGRAPHY ice do not carry debris with them from place to place but on the other hand the debris may carry with it air, water o…” പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): A ഒരു ജോലി x ദിവസത്തിലും B y ദിവസത്തിലും പൂർത്തിയാക്കിയാൽ ഇരുവരും ചേർന്ന് (xy)/(x+y) ദിവസം കൊണ്ട് പൂർത്തിയാക്കും."
+        "en": "Official Final Key: Option C — It is a rapid, fluid like movement of a mixture of water, rock, soil and organic debris. NCERT Reference: NCERT Std 11 Geography (Physical Geography) — LANDFORMS (p.52) — “42 FUNDAMENTALS OF PHYSICAL GEOGRAPHY ice do not carry debris with them from place to place but on the other hand the debris may carry with it air, water o…” Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Boat & Stream Speeds: Still water = (Down + Up)/2; Stream = (Down - Up)/2",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — It is a rapid, fluid like movement of a mixture of water, rock, soil and organic debris. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഭൗതിക ഭൂമിശാസ്ത്രം (NCERT +1) — LANDFORMS (പേജ് 52) — “42 FUNDAMENTALS OF PHYSICAL GEOGRAPHY ice do not carry debris with them from place to place but on the other hand the debris may carry with it air, water o…” പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): ബോട്ടും ഒഴുക്കും: നിശ്ചലജലം = (D+U)/2; ഒഴുക്ക് = (D-U)/2"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -4185,8 +4286,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option C — laps rate. SCERT Reference: SCERT Std 7 Social Science Pt.1 — Unit 5: Social Science (pp. 73–90) (p.78) — “Layers of Atmosphere l Troposphere l l l l Have you identified and listed the layers of the atmosphere? Now let’s understand the features of each of them. …” Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Himalayan rivers (Indus, Ganga, Brahmaputra) are perennial, fed by glaciers and rainfall; Peninsular rivers are largely seasonal and rain-fed.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — laps rate. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 7 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 5: സാമൂഹ്യശാസ്ത്രം (പേജ് 73–90) (പേജ് 78) — “Layers of Atmosphere l Troposphere l l l l Have you identified and listed the layers of the atmosphere? Now let’s understand the features of each of them. …” പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ഹിമാലയൻ നദികൾ (സിന്ധു, ഗംഗ, ബ്രഹ്മപുത്ര) മഞ്ഞുരുകലും മഴയും മൂലം വറ്റാത്തവയാണ്; ഉപദ്വീപീയ നദികൾ പ്രധാനമായും മഴയെ ആശ്രയിക്കുന്നവയാണ്."
+        "en": "Official Final Key: Option C — laps rate. SCERT Reference: SCERT Std 7 Social Science Pt.1 — Unit 5: Social Science (pp. 73–90) (p.78) — “Layers of Atmosphere l Troposphere l l l l Have you identified and listed the layers of the atmosphere? Now let’s understand the features of each of them. …” Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Laterite Soil Leaching: Formed by intense leaching under high temperature & heavy rainfall; rich in iron/aluminium; ideal for tea, coffee, cashew",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — laps rate. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 7 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — യൂണിറ്റ് 5: സാമൂഹ്യശാസ്ത്രം (പേജ് 73–90) (പേജ് 78) — “Layers of Atmosphere l Troposphere l l l l Have you identified and listed the layers of the atmosphere? Now let’s understand the features of each of them. …” പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ലാറ്ററൈറ്റ് (ചെങ്കൽ) മണ്ണ്: കനത്ത മഴയും ചൂടും മൂലമുള്ള ലീച്ചിംഗ് വഴി രൂപപ്പെടുന്നു; തേയില, കാപ്പി, കശുമാവ് കൃഷിക്ക് അനുയോജ്യം"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
@@ -4231,8 +4332,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — Trade winds a -36-. NCERT Reference: NCERT Std 11 Geography (Physical Geography) — MOVEMENTS OF OCEAN WATER (p.122) — “112 FUNDAMENTALS OF PHYSICAL GEOGRAPHY Fig.13.3 : Major currents in the Pacific, Atlantic and Indian oceans where the wind flow is mostly cyclonic, the oce…” Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Himalayan rivers (Indus, Ganga, Brahmaputra) are perennial, fed by glaciers and rainfall; Peninsular rivers are largely seasonal and rain-fed.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Trade winds a -36-. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഭൗതിക ഭൂമിശാസ്ത്രം (NCERT +1) — MOVEMENTS OF OCEAN WATER (പേജ് 122) — “112 FUNDAMENTALS OF PHYSICAL GEOGRAPHY Fig.13.3 : Major currents in the Pacific, Atlantic and Indian oceans where the wind flow is mostly cyclonic, the oce…” പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): ഹിമാലയൻ നദികൾ (സിന്ധു, ഗംഗ, ബ്രഹ്മപുത്ര) മഞ്ഞുരുകലും മഴയും മൂലം വറ്റാത്തവയാണ്; ഉപദ്വീപീയ നദികൾ പ്രധാനമായും മഴയെ ആശ്രയിക്കുന്നവയാണ്."
+        "en": "Official Final Key: Option D — Trade winds a -36-. NCERT Reference: NCERT Std 11 Geography (Physical Geography) — MOVEMENTS OF OCEAN WATER (p.122) — “112 FUNDAMENTALS OF PHYSICAL GEOGRAPHY Fig.13.3 : Major currents in the Pacific, Atlantic and Indian oceans where the wind flow is mostly cyclonic, the oce…” Key Concept (Indian River Systems, Monsoon Mechanism & Soils): Local Pre-Monsoon Winds: Loo (North India hot dry wind) | Kalbaisakhi (West Bengal/Assam) | Mango Showers (Kerala/Karnataka)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — Trade winds a -36-. NCERT പാഠപുസ്തക തെളിവ്: NCERT ക്ലാസ് 11 ഭൗതിക ഭൂമിശാസ്ത്രം (NCERT +1) — MOVEMENTS OF OCEAN WATER (പേജ് 122) — “112 FUNDAMENTALS OF PHYSICAL GEOGRAPHY Fig.13.3 : Major currents in the Pacific, Atlantic and Indian oceans where the wind flow is mostly cyclonic, the oce…” പ്രധാന ആശയം (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): പ്രാദേശിക ഉഷ്ണക്കാറ്റുകളും മഴയും: ലൂ (ഉത്തരേന്ത്യ) | കാൽബൈശാഖി (ബംഗാൾ) | മാംഗോ ഷവേഴ്സ് (കേരളം/കർണാടക)"
       },
       "parse_confidence": 1.0,
       "review_status": "verified",

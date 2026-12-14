@@ -183,6 +183,44 @@ await mkdir(publicDataDir, { recursive: true });
 await mkdir(publicLessonsDir, { recursive: true });
 await mkdir(publicTextbooksDir, { recursive: true });
 
+const textbookChapterPyqs = new Map<string, Map<string, Array<Record<string, unknown>>>>();
+const tbPyqCountByBook = new Map<string, number>();
+for (const paper of papers) {
+  for (const [idx, q] of paper.questions.entries()) {
+    const refs = q.textbook_refs ?? [];
+    if (refs.length === 0 || q.final_answer === "CANCELLED") continue;
+    const seenBookChap = new Set<string>();
+    for (const ref of refs) {
+      const bKey = ref.textbook_id;
+      const cKey = String(ref.chapter_no);
+      const dedup = `${bKey}:${cKey}`;
+      if (seenBookChap.has(dedup)) continue;
+      seenBookChap.add(dedup);
+      let chMap = textbookChapterPyqs.get(bKey);
+      if (!chMap) {
+        chMap = new Map();
+        textbookChapterPyqs.set(bKey, chMap);
+      }
+      const list = chMap.get(cKey) ?? [];
+      list.push({
+        question_id: q.question_id,
+        paper_id: paper.paper_id,
+        question_paper_code: paper.question_paper_code,
+        year: paper.year,
+        qno: q.number_by_series?.A ?? idx + 1,
+        stem: q.stem,
+        options: q.options,
+        final_answer: q.final_answer,
+        page_from: ref.page_from,
+        ...(q.repeat_count && q.repeat_count >= 2 ? { repeat_count: q.repeat_count } : {}),
+        ...(q.explanation ? { explanation: q.explanation } : {}),
+      });
+      chMap.set(cKey, list);
+      tbPyqCountByBook.set(bKey, (tbPyqCountByBook.get(bKey) ?? 0) + 1);
+    }
+  }
+}
+
 const textbookIndex = textbooks
   .map((tb) => {
     const nonEmptyPages = (tb.pages ?? []).filter((p) => p.text_nfc.trim().length > 0);
@@ -196,6 +234,7 @@ const textbookIndex = textbooks
       edition_year: tb.edition_year,
       total_pages: tb.total_pages,
       indexed_pages: nonEmptyPages.length,
+      linked_pyq_count: tbPyqCountByBook.get(tb.textbook_id) ?? 0,
       gdrive_url: (tb as unknown as { gdrive_url?: string }).gdrive_url ?? null,
     };
   })
@@ -246,15 +285,20 @@ const staticRoutes = [
   "/coverage",
   "/current-affairs",
   "/cutoffs",
+  "/dossiers",
   "/drills",
+  "/key-challenge",
   "/lessons",
   "/library",
+  "/mains",
   "/practice",
   "/flashcards",
   "/papers",
   "/mocks",
   "/planner",
   "/trainers",
+  ...matrix.exams.map((e) => `/exams/${e.exam_id}/`),
+  ...publishedLessons.map((l) => `/topics/${l.topic_id}/`),
   ...publishedLessons.map((l) => `/lessons/${l.lesson_id}/`),
   ...papers.map((p) => `/papers/${p.paper_id}/`),
   ...programmaticExamSlugs.flatMap((slug) =>
@@ -361,6 +405,8 @@ for (const d of statementDrills) {
   }
 }
 const cutoffsRaw = await readFile(path.join(repoRoot, "content", "cutoffs", "kpsc-cutoffs.json"), "utf8").catch(() => null);
+const dossiersRaw = await readFile(path.join(repoRoot, "content", "dossiers", "govt-dossiers.json"), "utf8").catch(() => null);
+const mainsRaw = await readFile(path.join(repoRoot, "content", "mains", "mains-studio.json"), "utf8").catch(() => null);
 
 const payload = `${JSON.stringify(catalog, null, 2)}\n`;
 const publicShell = {
@@ -439,6 +485,9 @@ await Promise.all([
             direct_from_textbook: q.direct_from_textbook,
             ...(q.textbook_match_excerpt ? { textbook_match_excerpt: q.textbook_match_excerpt } : {}),
             ...(q.explanation ? { explanation: q.explanation } : {}),
+            ...((q as unknown as { distractor_notes?: Record<string, unknown> }).distractor_notes
+              ? { distractor_notes: (q as unknown as { distractor_notes?: Record<string, unknown> }).distractor_notes }
+              : {}),
             ...(q.repeat_count && q.repeat_count >= 2 ? { repeat_count: q.repeat_count } : {}),
             ...(q.repeated_in && q.repeated_in.length > 0 ? { repeated_in: q.repeated_in } : {}),
             parse_confidence: q.parse_confidence,
@@ -468,6 +517,7 @@ await Promise.all([
         total_pages: tb.total_pages,
         gdrive_url: (tb as unknown as { gdrive_url?: string }).gdrive_url ?? null,
         chapters: tb.chapters ?? [],
+        chapter_pyqs: Object.fromEntries(textbookChapterPyqs.get(tb.textbook_id) ?? []),
         pages: (tb.pages ?? [])
           .filter((p) => p.text_nfc.trim().length > 0)
           .map((p) => ({ page_no: p.page_no, text_nfc: p.text_nfc })),
@@ -492,6 +542,12 @@ await Promise.all([
   ),
   ...(cutoffsRaw
     ? [writeFile(path.join(publicDataDir, "cutoffs.json"), `${cutoffsRaw.trim()}\n`, "utf8")]
+    : []),
+  ...(dossiersRaw
+    ? [writeFile(path.join(publicDataDir, "dossiers.json"), `${dossiersRaw.trim()}\n`, "utf8")]
+    : []),
+  ...(mainsRaw
+    ? [writeFile(path.join(publicDataDir, "mains-studio.json"), `${mainsRaw.trim()}\n`, "utf8")]
     : []),
   ...publishedLessons.map((lesson) =>
     writeFile(

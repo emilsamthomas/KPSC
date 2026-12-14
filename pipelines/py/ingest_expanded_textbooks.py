@@ -65,6 +65,8 @@ NCERT_SPECS: list[dict[str, object]] = [
     {"id": "ncert-std12-geography-india-en", "code": "legy2", "chapters": 9, "cls": 12, "sub_en": "Geography (India: People & Economy)", "sub_ml": "ഇന്ത്യ: ജനങ്ങളും സമ്പദ്‌വ്യവസ്ഥയും (NCERT +2)", "year": 2025},
     {"id": "ncert-std12-polity-india-en", "code": "leps2", "chapters": 8, "cls": 12, "sub_en": "Polity (Politics Since Independence)", "sub_ml": "സ്വതന്ത്ര ഇന്ത്യയിലെ രാഷ്ട്രീയം (NCERT +2)", "year": 2025},
     {"id": "ncert-std12-macroeconomics-en", "code": "leec1", "chapters": 6, "cls": 12, "sub_en": "Economics (Introductory Macroeconomics)", "sub_ml": "സ്ഥൂല സാമ്പത്തികശാസ്ത്രം (NCERT +2)", "year": 2025},
+    {"id": "ncert-std8-maths-en", "code": "hemh1", "chapters": 13, "cls": 8, "sub_en": "Mathematics", "sub_ml": "ഗണിതം (NCERT Std 8)", "year": 2025},
+    {"id": "ncert-std10-maths-en", "code": "jemh1", "chapters": 14, "cls": 10, "sub_en": "Mathematics", "sub_ml": "ഗണിതം (NCERT Std 10)", "year": 2025},
 ]
 
 # High-yield SCERT +1/+2 English-Medium Books (complementing NCERT without duplicating)

@@ -151,7 +151,13 @@
           "page_to": 66
         }
       ],
-      "textbook_match_excerpt": "ഭാഗം 1 ഗംഗയിലേക്കെത്തുന്ന ഉപദ്വീപീയനദികൾ മാൾവാപീഠഭൂമിയിലെ ഉയർന്ന പ്രദേശങ്ങളിൽ ഉദ്ഭവിച്ച്‌ വടക്കോട്ടൊഴുകി യമുനാനദിയിലേക്കും നേരിട്ട്‌ ഗംഗാനദിയിലേക്കും ചെന്നുചേരുന്ന പ്രധാന നദികൾ ഏതെല്ലാമെന്ന്"
+      "textbook_match_excerpt": "ഭാഗം 1 ഗംഗയിലേക്കെത്തുന്ന ഉപദ്വീപീയനദികൾ മാൾവാപീഠഭൂമിയിലെ ഉയർന്ന പ്രദേശങ്ങളിൽ ഉദ്ഭവിച്ച്‌ വടക്കോട്ടൊഴുകി യമുനാനദിയിലേക്കും നേരിട്ട്‌ ഗംഗാനദിയിലേക്കും ചെന്നുചേരുന്ന പ്രധാന നദികൾ ഏതെല്ലാമെന്ന്",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “വിന്ധ്യ-സത്പുര മലനിരകൾക്കിടയിലൂടെ ഒഴുകുന്ന നദിയേത്‌?”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “വിന്ധ്യ-സത്പുര മലനിരകൾക്കിടയിലൂടെ ഒഴുകുന്ന നദിയേത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q005",
@@ -226,7 +232,13 @@
       },
       "parse_confidence": 0.8668,
       "review_status": "verified",
-      "canonical_group_id": "cg-25f539419e"
+      "canonical_group_id": "cg-25f539419e",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (44/2026 M, 2026): Answer to “ഓരോ ശരിയുത്തരത്തിനും ഒരു മാർക്ക്‌ ലഭിക്കുകയും ഓരോ തെറ്റുത്തരത്തിനും 1/3 മാർക്ക്‌ നഷ്ടമാവുകയും ചെയ്യും. ഉത്തരം രേഖപ്പെടുത്താത്”",
+          "ml": "KPSC വസ്തുത (44/2026 M, 2026): “ഓരോ ശരിയുത്തരത്തിനും ഒരു മാർക്ക്‌ ലഭിക്കുകയും ഓരോ തെറ്റുത്തരത്തിനും 1/3 മാർക്ക്‌ നഷ്ടമാവുകയും ചെയ്യും. ഉത്തരം രേഖപ്പെടുത്താത്” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q007",
@@ -258,8 +270,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option A — വാവുൂവേലി. SCERT Reference: SCERT Std 10 Chemistry Pt.2 — Compounds of Industrial Importance (p.67) — “യൂണിറ്റ്‌ 7 : വ്യാവസായിക പ്രാധാന്യമുള്ള ചില സംയുക്തങ്ങൾ “Me വിലയിരുത്താം 1. ചില ലവണങ്ങളുടെ രാസസൂത്രം ചുവടെ നൽകിയിരിക്കുന്നു. KCl, (NH,),SO,, AICI,, CH,COON…” Key Concept (Indian National Movement: Gandhian Era to Independence): Quit India (8 August 1942) and INA under Subhas Chandra Bose accelerated India's freedom in 1947.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — വാവുൂവേലി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 രസതന്ത്രം ഭാഗം 2 — വ്യാവസായിക പ്രാധാന്യമുള്ള ചില സംയുക്തങ്ങൾ (പേജ് 67) — “യൂണിറ്റ്‌ 7 : വ്യാവസായിക പ്രാധാന്യമുള്ള ചില സംയുക്തങ്ങൾ “Me വിലയിരുത്താം 1. ചില ലവണങ്ങളുടെ രാസസൂത്രം ചുവടെ നൽകിയിരിക്കുന്നു. KCl, (NH,),SO,, AICI,, CH,COON…” പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): 1942 ആഗസ്റ്റ് 8-ലെ ക്വിറ്റ് ഇന്ത്യാ പ്രക്ഷോഭവും സുഭാഷ് ചന്ദ്രബോസിന്റെ ഐ.എൻ.എ പോരാട്ടവും 1947-ൽ സ്വാതന്ത്ര്യത്തിലേക്ക് നയിച്ചു."
+        "en": "Official Final Key: Option A — വാവുൂവേലി. SCERT Reference: SCERT Std 10 Chemistry Pt.2 — Compounds of Industrial Importance (p.67) — “യൂണിറ്റ്‌ 7 : വ്യാവസായിക പ്രാധാന്യമുള്ള ചില സംയുക്തങ്ങൾ “Me വിലയിരുത്താം 1. ചില ലവണങ്ങളുടെ രാസസൂത്രം ചുവടെ നൽകിയിരിക്കുന്നു. KCl, (NH,),SO,, AICI,, CH,COON…” Key Concept (Indian National Movement: Gandhian Era to Independence): First Gandhian Satyagraha in India: Champaran (1917, Bihar) against Indigo planters (Tinkathia)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — വാവുൂവേലി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 രസതന്ത്രം ഭാഗം 2 — വ്യാവസായിക പ്രാധാന്യമുള്ള ചില സംയുക്തങ്ങൾ (പേജ് 67) — “യൂണിറ്റ്‌ 7 : വ്യാവസായിക പ്രാധാന്യമുള്ള ചില സംയുക്തങ്ങൾ “Me വിലയിരുത്താം 1. ചില ലവണങ്ങളുടെ രാസസൂത്രം ചുവടെ നൽകിയിരിക്കുന്നു. KCl, (NH,),SO,, AICI,, CH,COON…” പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): ഇന്ത്യയിലെ ഗാന്ധിജിയുടെ ആദ്യ സത്യാഗ്രഹം: ചമ്പാരൻ സമരം (1917) — നീലം കർഷകർക്കായി"
       },
       "parse_confidence": 0.8632,
       "review_status": "verified",
@@ -351,12 +363,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — Driving. Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Fat-soluble vitamins are A, D, E, and K (stored in liver/adipose tissue); water-soluble vitamins are B-complex and C.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Driving. പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): കൊഴുപ്പിൽ ലയിക്കുന്ന വിറ്റാമിനുകൾ A, D, E, K എന്നിവയും ജലത്തിൽ ലയിക്കുന്നവ B-കോംപ്ലക്സും C-യും ആണ്."
+        "en": "Official Final Key: Option B — Driving. Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Major Vector-Borne Diseases: Female Anopheles: Malaria | Aedes aegypti: Dengue & Chikungunya | Culex: Filariasis",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — Driving. പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): പ്രധാന വാഹകജന്യ രോഗങ്ങൾ: പെൺ അനോഫിലിസ്: മലേറിയ | ഈഡിസ് ഈജിപ്തി: ഡെങ്കി & ചിക്കുൻഗുനിയ | ക്യൂലക്സ്: മന്ത്"
       },
       "parse_confidence": 0.8352,
       "review_status": "verified",
-      "canonical_group_id": "cg-e82bb10da6"
+      "canonical_group_id": "cg-e82bb10da6",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (PYQ-2020 (8+ KPSC Papers), 2020): Answer to “[035/2020 · Stenographer-Kerala State Industrial Development…] Find out the GERUND in the following sentence : Swimming is he”",
+          "ml": "KPSC വസ്തുത (PYQ-2020 (8+ KPSC Papers), 2020): “[035/2020 · Stenographer-Kerala State Industrial Development…] Find out the GERUND in the following sentence : Swimming is he” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q010",
@@ -481,8 +499,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — ഇ. സന്തോഷ്‌ കുമാർ. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): The Ezhuthachan Puraskaram (instituted in 1993) is the highest literary honour of the Government of Kerala; Sooranad Kunjan Pillai was its first recipient.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ഇ. സന്തോഷ്‌ കുമാർ. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): കേരള സർക്കാരിന്റെ പരമോന്നത സാഹിത്യ ബഹുമതിയായ എഴുത്തച്ഛൻ പുരസ്കാരം 1993-ൽ ഏർപ്പെടുത്തി; ആദ്യ ജേതാവ് ശൂരനാട് കുഞ്ഞൻപിള്ള."
+        "en": "Official Final Key: Option A — ഇ. സന്തോഷ്‌ കുമാർ. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): Major Kerala Literary Honours: Ezhuthachan Puraskaram (1993 — first: Sooranad Kunjan Pillai) | Vayalar Award (1977 — first: Lalithambika Antharjanam for Agnisakshi) | First Kendra Sahitya Akademi Malayalam winner: R. Narayana Panicker (1955)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ഇ. സന്തോഷ്‌ കുമാർ. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): പ്രധാന മലയാള സാഹിത്യ പുരസ്കാരങ്ങൾ: എഴുത്തച്ഛൻ പുരസ്കാരം (1993, ആദ്യം: ശൂരനാട് കുഞ്ഞൻപിള്ള) | വയലാർ അവാർഡ് (1977, ആദ്യം: ലളിതാംബിക അന്തർജ്ജനം — അഗ്നിസാക്ഷി) | ആദ്യ കേന്ദ്ര സാഹിത്യ അക്കാദമി: ആർ. നാരായണപ്പണിക്കർ (1955)"
       },
       "parse_confidence": 0.8632,
       "review_status": "verified",
@@ -518,8 +536,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — പ്രസ്താവന - 1, 3 ശരി. Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): RBI Monetary Policy tools include Repo, Reverse Repo, CRR, SLR, and Bank Rate; MPC sets the policy repo rate.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — പ്രസ്താവന - 1, 3 ശരി. പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): റീപ്പോ നിരക്ക്, റിവേഴ്സ് റീപ്പോ, CRR, SLR എന്നിവയാണ് RBI-യുടെ പ്രധാന പണനയ ഉപകരണങ്ങൾ."
+        "en": "Official Final Key: Option C — പ്രസ്താവന - 1, 3 ശരി. Key Concept (Economic Planning, NITI Aayog, RBI & Kerala Model of Development): Kerala GSVA Dominant Sector: Tertiary (Service) sector contributes over 60% of Kerala's Gross State Value Added",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — പ്രസ്താവന - 1, 3 ശരി. പ്രധാന ആശയം (സാമ്പത്തികാസൂത്രണം, നിതി ആയോഗ്, റിസർവ് ബാങ്ക്, കേരള വികസന മാതൃക): കേരള സമ്പദ്‌വ്യവസ്ഥയിലെ പ്രധാന മേഖല: സേവന മേഖല (Tertiary sector) ആണ് കേരളത്തിന്റെ സമ്പദ്‌വ്യവസ്ഥയിൽ ഏറ്റവും വലിയ പങ്കുവഹിക്കുന്നത്"
       },
       "parse_confidence": 0.8632,
       "review_status": "verified",
@@ -569,7 +587,13 @@
         }
       ],
       "textbook_match_excerpt": "സ്റ്റാൻഡേർഡ്‌ - X iota I ചെയ്യുന്നതിനുളള നിയമം നടപ്പിലാക്കി. ഇത്‌ ഒരുപരിധിവരെ ദാരിദ്യ നിർമ്മാർജനത്തിനും ഭക്ഷ്യോൽപാദനം വർധിപ്പിക്കുന്നതിനും സഹായകമായി ഭക്ഷ്യോൽപാദനം - വിപ്ലവങ്ങളിലൂടെ ങ്ങ്‌ ഭക്",
-      "canonical_group_id": "cg-ac166b33c4"
+      "canonical_group_id": "cg-ac166b33c4",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (030/2021, 2021): Answer to “സമ്മതിദാന അവകാശം വിനിയോഗിക്കൽ ഭരണഘടനയനുസരിച്ച്‌ ആണ്‌.”",
+          "ml": "KPSC വസ്തുത (030/2021, 2021): “സമ്മതിദാന അവകാശം വിനിയോഗിക്കൽ ഭരണഘടനയനുസരിച്ച്‌ ആണ്‌.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q015",
@@ -713,8 +737,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option B — ഒരു ഭൂമി, ഒരു കുടുംബം, ഒരു ഭാവി. SCERT Reference: SCERT Std 9 Social Science II Pt.2 — Through the Sandy Expanse (Thar Desert) (p.49) — “മണലാരണ്യത്തിലൂടെ ഉഷ്ണുമരുഭൂമികളിൽ ദൈനിക താപാന്തരം (Diurnal Range of Temperature) വളരെ കൂടുതലാണ്‌. കാരണം അന്വേഷിച്ചറിയൂ. ടി ലോകത്തിലെ പ്രധാന ഉഷ്ണമരുഭൂമികൾ ഒ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ഒരു ഭൂമി, ഒരു കുടുംബം, ഒരു ഭാവി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — മണലാരണ്യത്തിലൂടെ (പേജ് 49) — “മണലാരണ്യത്തിലൂടെ ഉഷ്ണുമരുഭൂമികളിൽ ദൈനിക താപാന്തരം (Diurnal Range of Temperature) വളരെ കൂടുതലാണ്‌. കാരണം അന്വേഷിച്ചറിയൂ. ടി ലോകത്തിലെ പ്രധാന ഉഷ്ണമരുഭൂമികൾ ഒ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option B — ഒരു ഭൂമി, ഒരു കുടുംബം, ഒരു ഭാവി. SCERT Reference: SCERT Std 9 Social Science II Pt.2 — Through the Sandy Expanse (Thar Desert) (p.49) — “മണലാരണ്യത്തിലൂടെ ഉഷ്ണുമരുഭൂമികളിൽ ദൈനിക താപാന്തരം (Diurnal Range of Temperature) വളരെ കൂടുതലാണ്‌. കാരണം അന്വേഷിച്ചറിയൂ. ടി ലോകത്തിലെ പ്രധാന ഉഷ്ണമരുഭൂമികൾ ഒ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Animals & Nature Synonyms: ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ഒരു ഭൂമി, ഒരു കുടുംബം, ഒരു ഭാവി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — മണലാരണ്യത്തിലൂടെ (പേജ് 49) — “മണലാരണ്യത്തിലൂടെ ഉഷ്ണുമരുഭൂമികളിൽ ദൈനിക താപാന്തരം (Diurnal Range of Temperature) വളരെ കൂടുതലാണ്‌. കാരണം അന്വേഷിച്ചറിയൂ. ടി ലോകത്തിലെ പ്രധാന ഉഷ്ണമരുഭൂമികൾ ഒ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): ജീവികളും പ്രകൃതിയും — പര്യായങ്ങൾ: ആന: കരി, ഗജം, മാതംഗം, കുഞ്ജരം | കുതിര: അശ്വം, ഹയം, തുരഗം | പാമ്പ്: സർപ്പം, ഭുജംഗം, ഉരഗം | ഭൂമി: ധരണി, വസുധ, ക്ഷിതി"
       },
       "parse_confidence": 0.8697,
       "review_status": "verified",
@@ -727,7 +751,13 @@
         }
       ],
       "textbook_match_excerpt": "മണലാരണ്യത്തിലൂടെ ഉഷ്ണുമരുഭൂമികളിൽ ദൈനിക താപാന്തരം (Diurnal Range of Temperature) വളരെ കൂടുതലാണ്‌. കാരണം അന്വേഷിച്ചറിയൂ. ടി ലോകത്തിലെ പ്രധാന ഉഷ്ണമരുഭൂമികൾ ഒരു അറ്റ്‌ലസിന്റെ സഹായത്തോടെ | ൭ കണ്",
-      "canonical_group_id": "cg-49e1670f1a"
+      "canonical_group_id": "cg-49e1670f1a",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (030/2021, 2021): Answer to “സമ്മതിദാന അവകാശം വിനിയോഗിക്കൽ ഭരണഘടനയനുസരിച്ച്‌ ആണ്‌.”",
+          "ml": "KPSC വസ്തുത (030/2021, 2021): “സമ്മതിദാന അവകാശം വിനിയോഗിക്കൽ ഭരണഘടനയനുസരിച്ച്‌ ആണ്‌.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q019",
@@ -1041,7 +1071,13 @@
       },
       "parse_confidence": 0.8527,
       "review_status": "verified",
-      "canonical_group_id": "cg-a3bf893506"
+      "canonical_group_id": "cg-a3bf893506",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (030/2021, 2021): Answer to “സമ്മതിദാന അവകാശം വിനിയോഗിക്കൽ ഭരണഘടനയനുസരിച്ച്‌ ആണ്‌.”",
+          "ml": "KPSC വസ്തുത (030/2021, 2021): “സമ്മതിദാന അവകാശം വിനിയോഗിക്കൽ ഭരണഘടനയനുസരിച്ച്‌ ആണ്‌.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q027",
@@ -1156,8 +1192,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — ശ്രീമതി കെ. സി. റോസക്കുട്ടി A -6-. Key Concept (Kerala State Departments, Commissions & Statutory Bodies): The Kerala State Women's Commission was constituted in March 1996 under the Kerala Women's Commission Act 1990, with poet-activist Sugathakumari as its first Chairperson.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — ശ്രീമതി കെ. സി. റോസക്കുട്ടി A -6-. പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): 1990-ലെ നിയമപ്രകാരം 1996 മാർച്ചിൽ നിലവിൽ വന്ന കേരള വനിതാ കമ്മീഷന്റെ ആദ്യ അധ്യക്ഷ കവയിത്രി സുഗതകുമാരിയായിരുന്നു."
+        "en": "Official Final Key: Option D — ശ്രീമതി കെ. സി. റോസക്കുട്ടി A -6-. Key Concept (Kerala State Departments, Commissions & Statutory Bodies): Kerala Women's Commission & Information Commission: Women's Commission: est. 14 Mar 1996, first Chairperson Sugathakumari | Information Commission (KSIC): est. 19 Dec 2005 (RTI Act 2005), first SIC Palat Mohandas",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — ശ്രീമതി കെ. സി. റോസക്കുട്ടി A -6-. പ്രധാന ആശയം (കേരള സംസ്ഥാന വകുപ്പുകൾ, കമ്മീഷനുകൾ, നിയമാനുസൃത സ്ഥാപനങ്ങൾ): വനിതാ കമ്മീഷനും വിവരാവകാശ കമ്മീഷനും: വനിതാ കമ്മീഷൻ: 1996 മാർച്ച് 14 (ആദ്യ അധ്യക്ഷ സുഗതകുമാരി) | വിവരാവകാശ കമ്മീഷൻ: 2005 ഡിസംബർ 19 (ആദ്യ മുഖ്യ വിവരാവകാശ കമ്മീഷണർ പാലാട്ട് മോഹൻദാസ്)"
       },
       "parse_confidence": 0.8527,
       "review_status": "verified",
@@ -1198,7 +1234,13 @@
       },
       "parse_confidence": 0.8402,
       "review_status": "verified",
-      "canonical_group_id": "cg-dc89431cf6"
+      "canonical_group_id": "cg-dc89431cf6",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (053/2022, 2022): Answer to “കേരളസർക്കാരിന്റെ സമ്പൂർണ്ണ അവയവദാന പദ്ധതി.”",
+          "ml": "KPSC വസ്തുത (053/2022, 2022): “കേരളസർക്കാരിന്റെ സമ്പൂർണ്ണ അവയവദാന പദ്ധതി.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q031",
@@ -1267,12 +1309,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — 6230800993800 കാർബൺ. Key Concept (Climate Conventions, Environmental Laws & Disaster Management): Key global treaties: Montreal Protocol (1987, ozone depletion), Rio Earth Summit / UNFCCC (1992), Kyoto Protocol (1997, binding GHG cuts), and Paris Agreement (2015, limit warming well below 2°C, pursue 1.5°C).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 6230800993800 കാർബൺ. പ്രധാന ആശയം (കാലാവസ്ഥാ ഉടമ്പടികൾ, പരിസ്ഥിതി നിയമങ്ങൾ, ദുരന്തനിവാരണം): പ്രധാന അന്താരാഷ്ട്ര പരിസ്ഥിതി ഉടമ്പടികൾ: മോൺട്രിയൽ പ്രോട്ടോക്കോൾ (1987, ഓസോൺ സംരക്ഷണം), റിയോ ഭൗമ ഉച്ചകോടി (1992), ക്യോട്ടോ പ്രോട്ടോക്കോൾ (1997), പാരിസ് ഉടമ്പടി (2015)."
+        "en": "Official Final Key: Option D — 6230800993800 കാർബൺ. Key Concept (Climate Conventions, Environmental Laws & Disaster Management): India's Net-Zero Target: India pledged Net-Zero emissions by 2070 (Panchamrit pledge at COP26, Glasgow 2021)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 6230800993800 കാർബൺ. പ്രധാന ആശയം (കാലാവസ്ഥാ ഉടമ്പടികൾ, പരിസ്ഥിതി നിയമങ്ങൾ, ദുരന്തനിവാരണം): ഇന്ത്യയുടെ നെറ്റ്-സീറോ ലക്ഷ്യം: 2070-ഓടെ നെറ്റ്-സീറോ കാർബൺ ബഹിർഗമനം (COP26 ഗ്ലാസ്ഗോ ഉച്ചകോടി)"
       },
       "parse_confidence": 0.8402,
       "review_status": "verified",
-      "canonical_group_id": "cg-82b0cd4c01"
+      "canonical_group_id": "cg-82b0cd4c01",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (44/2026 M, 2026): Answer to “ഒരു ആസിഡ്‌ ലോഹവുമായി രാസപ്രവർത്തനത്തിൽ ഏർപ്പെടുമ്പോൾ ഉൽപ്പാദി പ്ലിക്കപ്പെടുന്ന വാതകമേത്‌ ?”",
+          "ml": "KPSC വസ്തുത (44/2026 M, 2026): “ഒരു ആസിഡ്‌ ലോഹവുമായി രാസപ്രവർത്തനത്തിൽ ഏർപ്പെടുമ്പോൾ ഉൽപ്പാദി പ്ലിക്കപ്പെടുന്ന വാതകമേത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q033",
@@ -1305,8 +1353,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — മലേറിയ. Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Fat-soluble vitamins are A, D, E, and K (stored in liver/adipose tissue); water-soluble vitamins are B-complex and C.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — മലേറിയ. പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): കൊഴുപ്പിൽ ലയിക്കുന്ന വിറ്റാമിനുകൾ A, D, E, K എന്നിവയും ജലത്തിൽ ലയിക്കുന്നവ B-കോംപ്ലക്സും C-യും ആണ്."
+        "en": "Official Final Key: Option B — മലേറിയ. Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Major Vector-Borne Diseases: Female Anopheles: Malaria | Aedes aegypti: Dengue & Chikungunya | Culex: Filariasis",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — മലേറിയ. പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): പ്രധാന വാഹകജന്യ രോഗങ്ങൾ: പെൺ അനോഫിലിസ്: മലേറിയ | ഈഡിസ് ഈജിപ്തി: ഡെങ്കി & ചിക്കുൻഗുനിയ | ക്യൂലക്സ്: മന്ത്"
       },
       "parse_confidence": 0.8402,
       "review_status": "verified",
@@ -1347,7 +1395,17 @@
       },
       "parse_confidence": 0.8402,
       "review_status": "verified",
-      "canonical_group_id": "cg-af7338b947"
+      "canonical_group_id": "cg-af7338b947",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (003/2018, 2018): Answer to “ദഹന വ്യവസ്ഥയുടെ ഏതു ഭാഗത്തുവെച്ചാണ ആഹാരത്തിന്റെ ദഹന പ്രക്രിയ പൂർത്തിയാകുന്നത്‌ ?”",
+          "ml": "KPSC വസ്തുത (003/2018, 2018): “ദഹന വ്യവസ്ഥയുടെ ഏതു ഭാഗത്തുവെച്ചാണ ആഹാരത്തിന്റെ ദഹന പ്രക്രിയ പൂർത്തിയാകുന്നത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "D": {
+          "en": "Verified PYQ fact (053/2022, 2022): Answer to “മനുഷ്യ ശരീരത്തിലെ ഏറ്റവും വലിയ ഗ്രന്ഥി.”",
+          "ml": "KPSC വസ്തുത (053/2022, 2022): “മനുഷ്യ ശരീരത്തിലെ ഏറ്റവും വലിയ ഗ്രന്ഥി.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q035",
@@ -1384,7 +1442,13 @@
       },
       "parse_confidence": 0.8402,
       "review_status": "verified",
-      "canonical_group_id": "cg-501c5f6784"
+      "canonical_group_id": "cg-501c5f6784",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (32/2025/M, 2025): Answer to “ചുവടെ കൊടുത്തിരിക്കുന്നവയിൽ 'ആന്റിസ്റ്റെറിലിറ്റി ജീവകം' എന്നറിയപ്പെടുന്നത്‌ ഏതാണ്‌ ?”",
+          "ml": "KPSC വസ്തുത (32/2025/M, 2025): “ചുവടെ കൊടുത്തിരിക്കുന്നവയിൽ 'ആന്റിസ്റ്റെറിലിറ്റി ജീവകം' എന്നറിയപ്പെടുന്നത്‌ ഏതാണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q037",
@@ -1416,8 +1480,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — മൃതസഞ്ജീവനി. SCERT Reference: SCERT Std 9 Social Science I Pt.1 — Demographic Trends in India (p.94) — “94 ത 14567 ; വയോജനങ്ങൾ ക്കായുള്ള ഹെൽപ്പ്‌ 1 ടു ലൈൻ നമ്പർ ര ജട ജു a സാമൂഹ്യശാസ്ത്രം 1 വയോജനങ്ങളുടെ പ്രശ്നങ്ങൾ പരിഹരിക്കുന്നതിനായി വയോരക്ഷാപദ്ധതി, വയോമിത്രം …” Key Concept (Kerala Welfare Schemes & Navakeralam Missions): K-FON (Kerala Fibre Optic Network) aims to make high-speed internet a citizen's basic right across households and offices.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — മൃതസഞ്ജീവനി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ഇന്ത്യയിലെ ജനസംഖ്യാപ്രവണതകൾ (പേജ് 94) — “94 ത 14567 ; വയോജനങ്ങൾ ക്കായുള്ള ഹെൽപ്പ്‌ 1 ടു ലൈൻ നമ്പർ ര ജട ജു a സാമൂഹ്യശാസ്ത്രം 1 വയോജനങ്ങളുടെ പ്രശ്നങ്ങൾ പരിഹരിക്കുന്നതിനായി വയോരക്ഷാപദ്ധതി, വയോമിത്രം …” പ്രധാന ആശയം (കേരളത്തിലെ ക്ഷേമപദ്ധതികളും നവകേരളം മിഷനുകളും): ഇന്റർനെറ്റ് പൗരാവകാശമാക്കുക എന്ന ലക്ഷ്യത്തോടെയാണ് കെ-ഫോൺ (K-FON) പദ്ധതി നടപ്പിലാക്കിയത്."
+        "en": "Official Final Key: Option D — മൃതസഞ്ജീവനി. SCERT Reference: SCERT Std 9 Social Science I Pt.1 — Demographic Trends in India (p.94) — “94 ത 14567 ; വയോജനങ്ങൾ ക്കായുള്ള ഹെൽപ്പ്‌ 1 ടു ലൈൻ നമ്പർ ര ജട ജു a സാമൂഹ്യശാസ്ത്രം 1 വയോജനങ്ങളുടെ പ്രശ്നങ്ങൾ പരിഹരിക്കുന്നതിനായി വയോരക്ഷാപദ്ധതി, വയോമിത്രം …” Key Concept (Kerala Welfare Schemes & Navakeralam Missions): Karunya Health Scheme (KASP): Provides Rs. 5 lakh/family/year inpatient health cover",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — മൃതസഞ്ജീവനി. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — ഇന്ത്യയിലെ ജനസംഖ്യാപ്രവണതകൾ (പേജ് 94) — “94 ത 14567 ; വയോജനങ്ങൾ ക്കായുള്ള ഹെൽപ്പ്‌ 1 ടു ലൈൻ നമ്പർ ര ജട ജു a സാമൂഹ്യശാസ്ത്രം 1 വയോജനങ്ങളുടെ പ്രശ്നങ്ങൾ പരിഹരിക്കുന്നതിനായി വയോരക്ഷാപദ്ധതി, വയോമിത്രം …” പ്രധാന ആശയം (കേരളത്തിലെ ക്ഷേമപദ്ധതികളും നവകേരളം മിഷനുകളും): കാരുണ്യ ആരോഗ്യ സുരക്ഷാ പദ്ധതി: കുടുംബത്തിന് പ്രതിവർഷം 5 ലക്ഷം രൂപയുടെ ചികിത്സാ പരിരക്ഷ"
       },
       "parse_confidence": 0.8402,
       "review_status": "verified",
@@ -1462,8 +1526,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — ഇവയിലെല്ലാം. Key Concept (Light, Optics & Everyday Electricity): Ohm's law states V = I x R at constant temperature; SI unit of resistance is ohm.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — ഇവയിലെല്ലാം. പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): സ്ഥിരമായ താപനിലയിൽ V = I x R എന്നതാണ് ഓം നിയമം; പ്രതിരോധത്തിന്റെ SI യൂണിറ്റ് ഓം ആണ്."
+        "en": "Official Final Key: Option D — ഇവയിലെല്ലാം. Key Concept (Light, Optics & Everyday Electricity): Joule Heating Law: H = I^2 R t (heating element: Nichrome)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — ഇവയിലെല്ലാം. പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): ജൂൾ നിയമം: H = I^2 R t (താപന കോയിൽ: നിക്രോം)"
       },
       "parse_confidence": 0.8402,
       "review_status": "verified",
@@ -1500,12 +1564,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — iand ii. Key Concept (Light, Optics & Everyday Electricity): Concave mirrors form real or magnified erect images and are used in headlights and shaving mirrors.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — iand ii. പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): കോൺകേവ് ദർപ്പണങ്ങൾ വലുതാക്കിയതോ യഥാർത്ഥമായതോ ആയ പ്രതിബിംബം നൽകുന്നതിനാൽ ഹെഡ്‌ലൈറ്റുകളിലും ഷേവിംഗ് കണ്ണാടികളിലും ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option D — iand ii. Key Concept (Light, Optics & Everyday Electricity): Myopia Correction: Corrected using a concave lens (diverging)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — iand ii. പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): ഹ്രസ്വദൃഷ്ടി പരിഹാരം: കോൺകേവ് ലെൻസ് ഉപയോഗിക്കുന്നു"
       },
       "parse_confidence": 0.8402,
       "review_status": "verified",
-      "canonical_group_id": "cg-1944dce7cc"
+      "canonical_group_id": "cg-1944dce7cc",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (185-2024 M, 2024): Answer to “താഴെ കൊടുത്തിരിക്കുന്നവയിൽ തെറ്റായ ജോടി കണ്ടെത്തുക. 1. എഴുത്തച്ഛൻ പുരസ്ക്കാരം -- എൻ.എസ്‌. മാധവൻ ii, വയലാർ അവാർഡ്‌ - അശോകൻ ചരു”",
+          "ml": "KPSC വസ്തുത (185-2024 M, 2024): “താഴെ കൊടുത്തിരിക്കുന്നവയിൽ തെറ്റായ ജോടി കണ്ടെത്തുക. 1. എഴുത്തച്ഛൻ പുരസ്ക്കാരം -- എൻ.എസ്‌. മാധവൻ ii, വയലാർ അവാർഡ്‌ - അശോകൻ ചരു” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q040",
@@ -1580,7 +1650,13 @@
       },
       "parse_confidence": 0.7878,
       "review_status": "verified",
-      "canonical_group_id": "cg-9bd1e887db"
+      "canonical_group_id": "cg-9bd1e887db",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (062-2026 M, 2026): Answer to “താഴെപ്പറയുന്നവയിൽ 100 കി.മീ.യിൽ കൂടുതൽ നീളമുള്ള നദികൾ ഏതെല്ലാം? (1) ഭാരതപ്പുഴ (Il) കടലൂണ്ടി (Ill) വളപട്ടണം (IV) ചാലിയാർ”",
+          "ml": "KPSC വസ്തുത (062-2026 M, 2026): “താഴെപ്പറയുന്നവയിൽ 100 കി.മീ.യിൽ കൂടുതൽ നീളമുള്ള നദികൾ ഏതെല്ലാം? (1) ഭാരതപ്പുഴ (Il) കടലൂണ്ടി (Ill) വളപട്ടണം (IV) ചാലിയാർ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q042",
@@ -1806,12 +1882,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — വിഗതകുമാരൻ. Key Concept (European Advent, Resistance & Formation of Kerala): Vasco da Gama landed at Kappad near Kozhikode on 20 May 1498, opening direct European sea trade with Kerala.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — വിഗതകുമാരൻ. പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): 1498 മേയ് 20-ന് വാസ്കോ ഡ ഗാമ കോഴിക്കോടിന് സമീപമുള്ള കാപ്പാട് ഇറങ്ങിയതോടെ കേരളത്തിൽ യൂറോപ്യൻ സമുദ്രവ്യാപാര യുഗം ആരംഭിച്ചു."
+        "en": "Official Final Key: Option A — വിഗതകുമാരൻ. Key Concept (European Advent, Resistance & Formation of Kerala): Attingal Revolt (1721): First organized popular uprising against the British East India Company in Kerala",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — വിഗതകുമാരൻ. പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): ആറ്റിങ്ങൽ കലാപം (1721): കേരളത്തിൽ ബ്രിട്ടീഷുകാർക്കെതിരെ നടന്ന ആദ്യ സംഘടിത ജനകീയ കലാപം"
       },
       "parse_confidence": 0.7878,
       "review_status": "verified",
-      "canonical_group_id": "cg-4b3f71aa14"
+      "canonical_group_id": "cg-4b3f71aa14",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “ആധുനിക തിരുവിതാംകൂറിന്റെ സ്ഥാപകൻ :”",
+          "ml": "KPSC വസ്തുത (080/2026/M, 2026): “ആധുനിക തിരുവിതാംകൂറിന്റെ സ്ഥാപകൻ :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q048",
@@ -1917,8 +1999,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — വന്ദന. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): Thunchaththu Ramanujan Ezhuthachan is revered as the Father of Modern Malayalam for his Kilippattu epics (Adhyatma Ramayanam, Mahabharatam); Cherusseri wrote Krishnagatha and Kunchan Nambiar pioneered Ottanthullal.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — വന്ദന. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): തുഞ്ചത്ത് രാമാനുജൻ എഴുത്തച്ഛൻ 'ആധുനിക മലയാളത്തിന്റെ പിതാവ്' എന്നറിയപ്പെടുന്നു (അധ്യാത്മരാമായണം കിളിപ്പാട്ട്); ചെറുശ്ശേരി കൃഷ്ണഗാഥയും കുഞ്ചൻ നമ്പ്യാർ തുള്ളൽ പ്രസ്ഥാനവും സൃഷ്ടിച്ചു."
+        "en": "Official Final Key: Option B — വന്ദന. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): Early Malayalam Novels & Landmarks: Kundalatha (Appu Nedungadi, 1887 — first Malayalam novel) | Indulekha (O. Chandu Menon, 1889 — first major social novel) | Marthandavarma (C. V. Raman Pillai, 1891)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — വന്ദന. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): ആദ്യകാല മലയാള നോവലുകൾ: കുന്ദലത (അപ്പു നെടുങ്ങാടി, 1887 — ആദ്യ നോവൽ) | ഇന്ദുലേഖ (ചന്തുമേനോൻ, 1889) | മാർത്താണ്ഡവർമ്മ (സി. വി. രാമൻപിള്ള, 1891)"
       },
       "parse_confidence": 0.8694,
       "review_status": "verified",
@@ -1991,8 +2073,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — 10. Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Average speed over equal distances at speeds u and v is the harmonic mean: 2uv / (u + v).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 10. പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): തുല്യ ദൂരങ്ങൾ u, v വേഗതയിൽ സഞ്ചരിച്ചാൽ ശരാശരി വേഗത = 2uv / (u + v)."
+        "en": "Official Final Key: Option D — 10. Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Average Speed (Equal Distance): 2uv / (u + v) (NOT (u+v)/2)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 10. പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): തുല്യദൂര ശരാശരി വേഗത: 2uv / (u + v)"
       },
       "parse_confidence": 0.8694,
       "review_status": "verified",
@@ -2074,8 +2156,8 @@
       ],
       "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — 2V3. SCERT Reference: SCERT Std 10 Chemistry Pt.1 — Gas Laws and Mole Concept (p.81) — “യൂണിറ്റ്‌ 4 : വാതകനിയമങ്ങളും മോൾ സങ്കല്ലനവും അതായത്‌ മർദം സ്ഥിരം ആയിരിക്കുമ്പോൾ ഒരു നിശ്ചിത മാസ്‌ വാതകത്തിന്റെ വ്യാപ്നം കെൽവിൻ സ്കെയിലിലെ താപനിലയ്ക്ക്‌ നേർ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 2V3. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 രസതന്ത്രം ഭാഗം 1 — വാതകനിയമങ്ങളും മോൾ സങ്കല്പനവും (പേജ് 81) — “യൂണിറ്റ്‌ 4 : വാതകനിയമങ്ങളും മോൾ സങ്കല്ലനവും അതായത്‌ മർദം സ്ഥിരം ആയിരിക്കുമ്പോൾ ഒരു നിശ്ചിത മാസ്‌ വാതകത്തിന്റെ വ്യാപ്നം കെൽവിൻ സ്കെയിലിലെ താപനിലയ്ക്ക്‌ നേർ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option D — 2V3. SCERT Reference: SCERT Std 10 Chemistry Pt.1 — Gas Laws and Mole Concept (p.81) — “യൂണിറ്റ്‌ 4 : വാതകനിയമങ്ങളും മോൾ സങ്കല്ലനവും അതായത്‌ മർദം സ്ഥിരം ആയിരിക്കുമ്പോൾ ഒരു നിശ്ചിത മാസ്‌ വാതകത്തിന്റെ വ്യാപ്നം കെൽവിൻ സ്കെയിലിലെ താപനിലയ്ക്ക്‌ നേർ…” Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Key Idioms (ശൈലികൾ): അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 2V3. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 രസതന്ത്രം ഭാഗം 1 — വാതകനിയമങ്ങളും മോൾ സങ്കല്പനവും (പേജ് 81) — “യൂണിറ്റ്‌ 4 : വാതകനിയമങ്ങളും മോൾ സങ്കല്ലനവും അതായത്‌ മർദം സ്ഥിരം ആയിരിക്കുമ്പോൾ ഒരു നിശ്ചിത മാസ്‌ വാതകത്തിന്റെ വ്യാപ്നം കെൽവിൻ സ്കെയിലിലെ താപനിലയ്ക്ക്‌ നേർ…” പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ശൈലികൾ: അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ"
       },
       "parse_confidence": 0.8694,
       "review_status": "verified",
@@ -2208,7 +2290,13 @@
       },
       "parse_confidence": 0.8694,
       "review_status": "verified",
-      "canonical_group_id": "cg-0b3f2b7e29"
+      "canonical_group_id": "cg-0b3f2b7e29",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (PYQ-2020 (8+ KPSC Papers), 2020): Answer to “[035/2020 · Stenographer-Kerala State Industrial Development…] Find out the GERUND in the following sentence : Swimming is he”",
+          "ml": "KPSC വസ്തുത (PYQ-2020 (8+ KPSC Papers), 2020): “[035/2020 · Stenographer-Kerala State Industrial Development…] Find out the GERUND in the following sentence : Swimming is he” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q059",
@@ -2245,7 +2333,13 @@
       },
       "parse_confidence": 0.8911,
       "review_status": "verified",
-      "canonical_group_id": "cg-2600c123e5"
+      "canonical_group_id": "cg-2600c123e5",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (066/2026, 2026): Answer to “ഒരു ക്ലോക്കിൽ സമയം 4 മണിയാകുമ്പോൾ മിനിട്ടു സൂചിക്കും മണിക്കൂർ സൂചിക്കും ഇടയിലുള്ള കോൺ എത്രയായിരിക്കും ?”",
+          "ml": "KPSC വസ്തുത (066/2026, 2026): “ഒരു ക്ലോക്കിൽ സമയം 4 മണിയാകുമ്പോൾ മിനിട്ടു സൂചിക്കും മണിക്കൂർ സൂചിക്കും ഇടയിലുള്ള കോൺ എത്രയായിരിക്കും ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q060",
@@ -2389,8 +2483,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Cancelled in final KPSC key (provisional Series A was A). Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Palakkad Gap (32 km wide) is the largest pass through the Western Ghats, moderating central Kerala climate.",
-        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: A); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): പശ്ചിമഘട്ടത്തിലെ ഏറ്റവും വലിയ ചുരമാണ് പാലക്കാട് ചുരം (32 കി.മീ വീതി)."
+        "en": "Cancelled in final KPSC key (provisional Series A was A). Key Concept (Physiography, Rivers, Backwaters & Districts of Kerala): Most & Least Rivers by District: Kasaragod: 12 rivers | District with longest coastline: Kannur",
+        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: A); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. പ്രധാന ആശയം (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): ഏറ്റവും കൂടുതൽ/കുറവ് നദികളുള്ള ജില്ല: കാസർഗോഡ്: 12 നദികൾ | കൂടുതൽ കടൽത്തീരം: കണ്ണൂർ"
       },
       "parse_confidence": 0.8911,
       "review_status": "verified",
@@ -2427,8 +2521,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — നീലഗിരി. Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Core 3D volumes: Cube = a³; Cuboid = lbh; Cylinder = πr²h; Cone = (1/3)πr²h; Sphere = (4/3)πr³; Hemisphere = (2/3)πr³.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — നീലഗിരി. പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): പ്രധാന 3D വ്യാപ്തങ്ങൾ: സമചതുരക്കട്ട (Cube) = a³; സിലിണ്ടർ = πr²h; സ്തൂപിക (Cone) = (1/3)πr²h; ഗോളം (Sphere) = (4/3)πr³."
+        "en": "Official Final Key: Option A — നീലഗിരി. Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Sphere & Hemisphere: Sphere: Vol = (4/3)πr³, Surface Area = 4πr² | Hemisphere: Vol = (2/3)πr³, CSA = 2πr², TSA = 3πr²",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — നീലഗിരി. പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): ഗോളവും അർദ്ധഗോളവും: ഗോളം: വ്യാപ്തം = (4/3)πr³, വിസ്തീർണ്ണം = 4πr² | അർദ്ധഗോളം: വ്യാപ്തം = (2/3)πr³, ആകെ ഉപരിതല വിസ്തീർണ്ണം = 3πr²"
       },
       "parse_confidence": 0.8911,
       "review_status": "verified",
@@ -2464,12 +2558,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — മദ്ധ്യപദേശ്‌. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Synonyms (പര്യായപദങ്ങൾ) in KPSC frequently test classical Sanskrit-derived equivalents for nature words: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, മിത്രൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, തിങ്കൾ), വെള്ളം (തോയം, സലിലം, ഉദകം), ആന (കരി, ഗജം, മാതംഗം).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — മദ്ധ്യപദേശ്‌. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പര്യായപദങ്ങളിൽ പ്രകൃതിയുമായി ബന്ധപ്പെട്ട പദങ്ങളാണ് പി.എസ്.സിയിൽ ആവർത്തിക്കുന്നത്: സൂര്യൻ (ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ), ചന്ദ്രൻ (ശശി, ഇന്ദു, സോമൻ), വെള്ളം (തോയം, സലിലം, അംബു), ആന (കരി, മാതംഗം, കുഞ്ജരം)."
+        "en": "Official Final Key: Option A — മദ്ധ്യപദേശ്‌. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): Key Idioms (ശൈലികൾ): അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — മദ്ധ്യപദേശ്‌. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ശൈലികൾ: അജഗജാന്തരം = വലിയ വ്യത്യാസം | അരങ്ങേറ്റം = ആദ്യപ്രകടനം | കല്ലുകടി = തടസ്സം/അപസ്വരം | മുളയിലേ നുള്ളുക = തുടക്കത്തിലേ നശിപ്പിക്കുക | ഉടവാൾ = ഏറ്റവും വിശ്വസ്തൻ"
       },
       "parse_confidence": 0.8911,
       "review_status": "verified",
-      "canonical_group_id": "cg-a2bd2291da"
+      "canonical_group_id": "cg-a2bd2291da",
+      "distractor_notes": {
+        "C": {
+          "en": "Verified PYQ fact (018/2020, 2020): Answer to “പാരദീപ്‌ തുറമുഖം ഏത്‌ സംസ്ഥാനത്ത്‌ സ്ഥിതിചെയ്യുന്നു?”",
+          "ml": "KPSC വസ്തുത (018/2020, 2020): “പാരദീപ്‌ തുറമുഖം ഏത്‌ സംസ്ഥാനത്ത്‌ സ്ഥിതിചെയ്യുന്നു?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q066",
@@ -2622,8 +2722,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — 1 Only. Key Concept (Physiography of India, Himalayas & Monsoon Dynamics): India spans five physiographic divisions: Northern Mountains, Great Plains, Peninsular Plateau, Coastal Plains, and Islands.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 1 Only. പ്രധാന ആശയം (ഇന്ത്യയുടെ ഭൂപ്രകൃതി, ഹിമാലയം, മൺസൂൺ): ഇന്ത്യയെ അഞ്ച് ഭൂപ്രകൃതി വിഭാഗങ്ങളായി തിരിക്കുന്നു: ഉത്തരപർവ്വത മേഖല, ഉത്തരമഹാസമതലം, ഉപദ്വീപീയ പീഠഭൂമി, തീരസമതലങ്ങൾ, ദ്വീപുകൾ."
+        "en": "Official Final Key: Option A — 1 Only. Key Concept (Physiography of India, Himalayas & Monsoon Dynamics): Western & Eastern Ghats Junction: Nilgiri Hills",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 1 Only. പ്രധാന ആശയം (ഇന്ത്യയുടെ ഭൂപ്രകൃതി, ഹിമാലയം, മൺസൂൺ): പശ്ചിമ-പൂർവ്വ ഘട്ടങ്ങൾ സംഗമിക്കുന്നത്: നീലഗിരി കുന്നുകൾ"
       },
       "parse_confidence": 0.8422,
       "review_status": "verified",
@@ -2659,8 +2759,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — 1,2 and3 A -115. Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Scaling shortcut: when every linear dimension scales by k, perimeter scales by k, area scales by k², and volume scales by k³.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 1,2 and3 A -115. പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): അളവ് മാറ്റ കുറുക്കുവഴി: വശം അല്ലെങ്കിൽ ആരം k മടങ്ങായാൽ ചുറ്റളവ് k മടങ്ങും, വിസ്തീർണ്ണം k² മടങ്ങും, വ്യാപ്തം k³ മടങ്ങും ആകും."
+        "en": "Official Final Key: Option D — 1,2 and3 A -115. Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): 2D Polygons & Circle: Square: a² or d²/2 | Equilateral Triangle: (√3/4)a² | Rhombus: ½ d₁d₂ | Trapezium: ½(a+b)h | Circle: πr², C = 2πr",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — 1,2 and3 A -115. പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): 2D രൂപങ്ങളുടെ വിസ്തീർണ്ണം: സമചതുരം: a² അല്ലെങ്കിൽ d²/2 | സമഭുജ ത്രികോണം: (√3/4)a² | സമഭുജ സാമാന്തരികം: ½ d₁d₂ | വൃത്തം: πr²"
       },
       "parse_confidence": 0.8422,
       "review_status": "verified",
@@ -2696,12 +2796,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — i-b, ii-d, iii-a, iv-c. Key Concept (Climate Conventions, Environmental Laws & Disaster Management): Key global treaties: Montreal Protocol (1987, ozone depletion), Rio Earth Summit / UNFCCC (1992), Kyoto Protocol (1997, binding GHG cuts), and Paris Agreement (2015, limit warming well below 2°C, pursue 1.5°C).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — i-b, ii-d, iii-a, iv-c. പ്രധാന ആശയം (കാലാവസ്ഥാ ഉടമ്പടികൾ, പരിസ്ഥിതി നിയമങ്ങൾ, ദുരന്തനിവാരണം): പ്രധാന അന്താരാഷ്ട്ര പരിസ്ഥിതി ഉടമ്പടികൾ: മോൺട്രിയൽ പ്രോട്ടോക്കോൾ (1987, ഓസോൺ സംരക്ഷണം), റിയോ ഭൗമ ഉച്ചകോടി (1992), ക്യോട്ടോ പ്രോട്ടോക്കോൾ (1997), പാരിസ് ഉടമ്പടി (2015)."
+        "en": "Official Final Key: Option B — i-b, ii-d, iii-a, iv-c. Key Concept (Climate Conventions, Environmental Laws & Disaster Management): Important Environmental Days: World Environment Day: June 5 | World Ozone Day: Sept 16 | World Water Day: March 22 | Earth Day: April 22",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — i-b, ii-d, iii-a, iv-c. പ്രധാന ആശയം (കാലാവസ്ഥാ ഉടമ്പടികൾ, പരിസ്ഥിതി നിയമങ്ങൾ, ദുരന്തനിവാരണം): പ്രധാന പരിസ്ഥിതി ദിനങ്ങൾ: പരിസ്ഥിതി ദിനം: ജൂൺ 5 | ഓസോൺ ദിനം: സെപ്റ്റംബർ 16 | ജലദിനം: മാർച്ച് 22 | ഭൗമദിനം: ഏപ്രിൽ 22"
       },
       "parse_confidence": 0.8658,
       "review_status": "verified",
-      "canonical_group_id": "cg-27fbf93210"
+      "canonical_group_id": "cg-27fbf93210",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (064-2025 M, 2025): Answer to “match the following with using correct answer code. Incorporated Fundamental Propounded in Rights in Art. 21 i. Right of elde”",
+          "ml": "KPSC വസ്തുത (064-2025 M, 2025): “match the following with using correct answer code. Incorporated Fundamental Propounded in Rights in Art. 21 i. Right of elde” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q072",
@@ -2775,7 +2881,13 @@
       },
       "parse_confidence": 0.8658,
       "review_status": "verified",
-      "canonical_group_id": "cg-85746abe2d"
+      "canonical_group_id": "cg-85746abe2d",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (012/2019, 2019): Answer to “ഓരോ ശരിയുത്തരത്തിനും ഒരു മാർക്ക്‌ ലഭിക്കുകയും ഓരോ തെറ്റുത്തരത്തിനും 1/3 മാർക്ക്‌ നഷ്ടമാവുകയും ചെയ്യും. ഉത്തരം രേഖപ്പെടുത്താത്”",
+          "ml": "KPSC വസ്തുത (012/2019, 2019): “ഓരോ ശരിയുത്തരത്തിനും ഒരു മാർക്ക്‌ ലഭിക്കുകയും ഓരോ തെറ്റുത്തരത്തിനും 1/3 മാർക്ക്‌ നഷ്ടമാവുകയും ചെയ്യും. ഉത്തരം രേഖപ്പെടുത്താത്” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q074",
@@ -2961,7 +3073,21 @@
       },
       "parse_confidence": 0.8677,
       "review_status": "verified",
-      "canonical_group_id": "cg-425b001c30"
+      "canonical_group_id": "cg-425b001c30",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (012/2019, 2019): Answer to “ഇന്ത്യയിലെ ഏറ്റവും വലിയ പരുത്തി ഉല്പാദന കേന്ദ്രം ?”",
+          "ml": "KPSC വസ്തുത (012/2019, 2019): “ഇന്ത്യയിലെ ഏറ്റവും വലിയ പരുത്തി ഉല്പാദന കേന്ദ്രം ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "B": {
+          "en": "Verified PYQ fact (003/2018, 2018): Answer to “അഖിലേന്ത്യാ മുസ്ലിം ലിഗ രൂപികരിച്ചത എവിടെ ?”",
+          "ml": "KPSC വസ്തുത (003/2018, 2018): “അഖിലേന്ത്യാ മുസ്ലിം ലിഗ രൂപികരിച്ചത എവിടെ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (084/2022, 2022): Answer to “റിസർവ്വ്‌ ബാങ്ക്‌ ഓഫ്‌ ഇന്ത്യയുടെ ആസ്ഥാനം :”",
+          "ml": "KPSC വസ്തുത (084/2022, 2022): “റിസർവ്വ്‌ ബാങ്ക്‌ ഓഫ്‌ ഇന്ത്യയുടെ ആസ്ഥാനം :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q079",
@@ -2993,8 +3119,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — അതെ. സെക്ഷൻ 43 എ ഇൻഫർമേഷൻ ടെക്‌നോളജി ആക്ട്‌ പ്രകാരം May പരിഹാരം നൽകാൻ ബോഡി കോർപ്പറ്റേ്‌ ബാധ്യസ്ഥമാണ്‌.. Key Concept (Percentage, Profit & Loss, Simple and Compound Interest): Selling two articles at the same SP with equal +x% profit and -x% loss always gives a net loss of (x/10)^2%.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — അതെ. സെക്ഷൻ 43 എ ഇൻഫർമേഷൻ ടെക്‌നോളജി ആക്ട്‌ പ്രകാരം May പരിഹാരം നൽകാൻ ബോഡി കോർപ്പറ്റേ്‌ ബാധ്യസ്ഥമാണ്‌.. പ്രധാന ആശയം (ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും): ഒരേ വിലയ്ക്ക് വിറ്റ രണ്ട് സാധനങ്ങളിൽ ഒന്നിൽ x% ലാഭവും മറ്റൊന്നിൽ x% നഷ്ടവും വന്നാൽ ആകെ നഷ്ടം (x/10)^2% ആയിരിക്കും."
+        "en": "Official Final Key: Option C — അതെ. സെക്ഷൻ 43 എ ഇൻഫർമേഷൻ ടെക്‌നോളജി ആക്ട്‌ പ്രകാരം May പരിഹാരം നൽകാൻ ബോഡി കോർപ്പറ്റേ്‌ ബാധ്യസ്ഥമാണ്‌.. Key Concept (Percentage, Profit & Loss, Simple and Compound Interest): Equal Profit & Loss Trick: Always Loss = (x^2 / 100)% when two items sell at same SP",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — അതെ. സെക്ഷൻ 43 എ ഇൻഫർമേഷൻ ടെക്‌നോളജി ആക്ട്‌ പ്രകാരം May പരിഹാരം നൽകാൻ ബോഡി കോർപ്പറ്റേ്‌ ബാധ്യസ്ഥമാണ്‌.. പ്രധാന ആശയം (ശതമാനം, ലാഭവും നഷ്ടവും, സാധാരണ പലിശയും കൂട്ടുപലിശയും): തുല്യ ലാഭ-നഷ്ട സൂത്രവാക്യം: ഒരേ വിറ്റവിലയിൽ എപ്പോഴും നഷ്ടം = (x/10)^2%"
       },
       "parse_confidence": 0.8677,
       "review_status": "verified",
@@ -3030,8 +3156,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — 1-i, 2-iii, 3-ii. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Cyber Law: The Information Technology Act, 2000 (amended 2008) is India's primary cyber law; CERT-In is the national cybersecurity nodal agency; Section 66A was struck down by the Supreme Court in Shreya Singhal v. Union of India (2015).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 1-i, 2-iii, 3-ii. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): സൈബർ നിയമം: 2000-ലെ ഐ.ടി. ആക്ട് ആണ് ഇന്ത്യയിലെ പ്രധാന സൈബർ നിയമം; CERT-In ദേശീയ സൈബർ സുരക്ഷാ ഏജൻസിയാണ്; ശ്രേയ സിംഗാൾ കേസിൽ (2015) സുപ്രീം കോടതി സെക്ഷൻ 66A റദ്ദാക്കി."
+        "en": "Official Final Key: Option A — 1-i, 2-iii, 3-ii. Key Concept (ICT, Computer Basics, Cyber Law & Biotechnology): Key Internet Protocols & Cyber Law: SMTP (Send Mail) | POP3/IMAP (Receive Mail) | FTP (File Transfer) | IT Act 2000 (effective 17 Oct 2000) | Sec 66A struck down in Shreya Singhal (2015)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 1-i, 2-iii, 3-ii. പ്രധാന ആശയം (വിവരസാങ്കേതികവിദ്യ (ICT), കമ്പ്യൂട്ടർ, സൈബർ നിയമം, ബയോടെക്നോളജി): ഇന്റർനെറ്റ് പ്രോട്ടോക്കോളുകളും സൈബർ നിയമവും: SMTP (മെയിൽ അയക്കൽ) | FTP (ഫയൽ കൈമാറ്റം) | ഐ.ടി ആക്ട് 2000 (2000 ഒക്ടോബർ 17) | സെക്ഷൻ 66A റദ്ദാക്കിയ കേസ്: ശ്രേയ സിംഗാൾ (2015)"
       },
       "parse_confidence": 0.8677,
       "review_status": "verified",
@@ -3218,7 +3344,17 @@
           "page_to": 8
         }
       ],
-      "textbook_match_excerpt": "8 INTRODUCING SOCIOLOGY Activity 3 An example of poverty has been given below and we also touched upon it in our discussion on the homeless. Think of other issues and how they could be expla"
+      "textbook_match_excerpt": "8 INTRODUCING SOCIOLOGY Activity 3 An example of poverty has been given below and we also touched upon it in our discussion on the homeless. Think of other issues and how they could be expla",
+      "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (71/2024 M, 2024): Answer to “Identify the type of sentence. What a super show !”",
+          "ml": "KPSC വസ്തുത (71/2024 M, 2024): “Identify the type of sentence. What a super show !” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
+        "C": {
+          "en": "Verified PYQ fact (PYQ-2020 (8+ KPSC Papers), 2020): Answer to “[035/2020 · Stenographer-Kerala State Industrial Development…] “What is your occupation?” The sentence is”",
+          "ml": "KPSC വസ്തുത (PYQ-2020 (8+ KPSC Papers), 2020): “[035/2020 · Stenographer-Kerala State Industrial Development…] “What is your occupation?” The sentence is” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q085",
@@ -3296,8 +3432,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — Manoeuvre. Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): One-word substitutes follow Greek/Latin roots: -phobia (fear), -phile (lover), -cide (killing), omni- (all), and poly- (many).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Manoeuvre. പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): ഒറ്റപ്പദങ്ങൾ പഠിക്കാൻ മൂലപദങ്ങൾ സഹായിക്കും: -phobia (ഭയം), -phile (സ്നേഹി), -cide (കൊല), omni- (എല്ലാം)."
+        "en": "Official Final Key: Option C — Manoeuvre. Key Concept (English Vocabulary, Phrasal Verbs, Idioms & One-Word Substitutes): High-Yield One-Word Substitutes: Bibliophile (book lover) | Polyglot (knows many languages) | Ephemeral (short-lived) | Panacea (cure-all)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Manoeuvre. പ്രധാന ആശയം (ഇംഗ്ലീഷ് പദസമ്പത്ത്, ഫ്രേസൽ വെർബുകൾ, ശൈലികൾ, ഒറ്റപ്പദങ്ങൾ): പ്രധാന ഒറ്റപ്പദങ്ങൾ: Bibliophile (പുസ്തകപ്രേമി) | Polyglot (ബഹുഭാഷാ പണ്ഡിതൻ) | Ephemeral (ക്ഷണികം) | Panacea (സർവ്വരോഗസംഹാരി)"
       },
       "parse_confidence": 0.9436,
       "review_status": "verified",
@@ -3347,7 +3483,13 @@
           "page_to": 92
         }
       ],
-      "textbook_match_excerpt": "persists. Hence I gather that God is Life, Truth, and Light. He is Love. He is the Supreme Good.” From God is Truth to Truth is God As God’s creations are many, God is also called by many na"
+      "textbook_match_excerpt": "persists. Hence I gather that God is Life, Truth, and Light. He is Love. He is the Supreme Good.” From God is Truth to Truth is God As God’s creations are many, God is also called by many na",
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (PYQ-2016 (12+ KPSC Papers), 2016): Answer to “[104/2016 · Confidential Assistant Gr II - Various/ Govt Own…] Sita ______ the letter yesterday.”",
+          "ml": "KPSC വസ്തുത (PYQ-2016 (12+ KPSC Papers), 2016): “[104/2016 · Confidential Assistant Gr II - Various/ Govt Own…] Sita ______ the letter yesterday.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q088",
@@ -3379,12 +3521,18 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — Both i and ii. Key Concept (British Expansion, Land Revenue Systems & the Revolt of 1857): The Revolt of 1857 erupted at Meerut on 10 May 1857 (after Mangal Pandey's defiance at Barrackpore on 29 March 1857) over greased Enfield rifle cartridges, proclaiming Bahadur Shah II as Emperor.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Both i and ii. പ്രധാന ആശയം (ബ്രിട്ടീഷ് ആധിപത്യം, ഭൂനികുതി സമ്പ്രദായങ്ങൾ, 1857 വിപ്ലവം): ബാരക്ക്പൂരിൽ മംഗൾ പാണ്ഡെയുടെ ചെറുത്തുനിൽപ്പിനു ശേഷം 1857 മേയ് 10-ന് മീററ്റിൽ ഒന്നാം സ്വാതന്ത്ര്യ സമരം പൊട്ടിപ്പുറപ്പെട്ടു; ബഹദൂർ ഷാ രണ്ടാമനെ ചക്രവർത്തിയായി പ്രഖ്യാപിച്ചു."
+        "en": "Official Final Key: Option C — Both i and ii. Key Concept (British Expansion, Land Revenue Systems & the Revolt of 1857): 1857 Revolt Centres & Leaders: Delhi: Bahadur Shah II & Bakht Khan | Kanpur: Nana Saheb & Tantia Tope | Lucknow: Begum Hazrat Mahal | Jhansi: Rani Lakshmibai | Bihar (Arrah): Kunwar Singh",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — Both i and ii. പ്രധാന ആശയം (ബ്രിട്ടീഷ് ആധിപത്യം, ഭൂനികുതി സമ്പ്രദായങ്ങൾ, 1857 വിപ്ലവം): 1857 വിപ്ലവ കേന്ദ്രങ്ങളും നേതാക്കളും: ഡൽഹി: ബഹദൂർ ഷാ II | കാൺപൂർ: നാനാ സാഹിബ്, താന്തിയാ തോപ്പി | ലക്നൗ: ബീഗം ഹസ്രത്ത് മഹൽ | ഝാൻസി: റാണി ലക്ഷ്മിഭായ് | ബിഹാർ: കൻവർ സിംഗ്"
       },
       "parse_confidence": 0.9436,
       "review_status": "verified",
-      "canonical_group_id": "cg-d66ab1cabf"
+      "canonical_group_id": "cg-d66ab1cabf",
+      "distractor_notes": {
+        "D": {
+          "en": "Verified PYQ fact (91/26 - M, 2026): Answer to “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ”",
+          "ml": "KPSC വസ്തുത (91/26 - M, 2026): “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q089",
@@ -3739,7 +3887,13 @@
           "question_paper_code": "PYQ-2025 (12+ KPSC Papers)",
           "year": 2025
         }
-      ]
+      ],
+      "distractor_notes": {
+        "A": {
+          "en": "Verified PYQ fact (084/2022, 2022): Answer to “ഏകവചന രൂപമേത്‌?”",
+          "ml": "KPSC വസ്തുത (084/2022, 2022): “ഏകവചന രൂപമേത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        }
+      }
     },
     {
       "question_id": "beat-forest-officer-2025-172-m-q097",
@@ -3816,8 +3970,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — പിപാസു. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): One-word substitutions (ഒറ്റപ്പദം) condense clauses cleanly: ശത്രുക്കൾ ഇല്ലാത്തവൻ = അജാതശത്രു; ചെയ്ത ഉപകാരം മറക്കുന്നവൻ = കൃതഘ്നൻ; അല്പം മാത്രം സംസാരിക്കുന്നവൻ = മിതഭാഷി.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — പിപാസു. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): ഒറ്റപ്പദങ്ങൾ: ശത്രുക്കൾ ഇല്ലാത്തവൻ (അജാതശത്രു), ഉപകാരം മറക്കുന്നവൻ (കൃതഘ്നൻ), ഉപകാരം ഓർക്കുന്നവൻ (കൃതജ്ഞൻ), അല്പം സംസാരിക്കുന്നവൻ (മിതഭാഷി)."
+        "en": "Official Final Key: Option A — പിപാസു. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): One-Word Substitutions (ഒറ്റപ്പദം): അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — പിപാസു. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന ഒറ്റപ്പദങ്ങൾ: അജാതശത്രു (ശത്രുക്കളില്ലാത്തവൻ) | കൃതഘ്നൻ (ഉപകാരം മറക്കുന്നവൻ) | മിതഭാഷി (അല്പം സംസാരിക്കുന്നവൻ) | അദൃശ്യം (കാണാൻ കഴിയാത്തത്)"
       },
       "parse_confidence": 0.8477,
       "review_status": "verified",

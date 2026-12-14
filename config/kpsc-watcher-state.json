@@ -1,0 +1,287 @@
+{
+  "checked_at": "2026-12-14T04:32:14.874Z",
+  "known_sources_count": 216,
+  "endpoints": [
+    {
+      "id": "kpsc_qp",
+      "url": "https://www.keralapsc.gov.in/previous-question-papers",
+      "status": 200,
+      "pdf_links_seen": 11,
+      "new_links": 11
+    },
+    {
+      "id": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/answerkey_omrexams",
+      "status": 200,
+      "pdf_links_seen": 71,
+      "new_links": 62
+    },
+    {
+      "id": "kpsc_syllabus",
+      "url": "https://www.keralapsc.gov.in/syllabus1",
+      "status": 200,
+      "pdf_links_seen": 151,
+      "new_links": 151
+    },
+    {
+      "id": "kpsc_dept_syllabus",
+      "url": "https://www.keralapsc.gov.in/dept-syllabus",
+      "status": 200,
+      "pdf_links_seen": 21,
+      "new_links": 21
+    }
+  ],
+  "new_official_links_count": 82,
+  "sample_new_links": [
+    {
+      "endpoint": "kpsc_qp",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/inline-files/authorised-signatory-1.pdf",
+      "label": "Authorised Signatory"
+    },
+    {
+      "endpoint": "kpsc_qp",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_qp",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2018-08/174-2016.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_qp",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2018-08/173-2016.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_qp",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2018-08/172-2016.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_qp",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2018-08/171-2016.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_qp",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2018-08/170-2016.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_qp",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2018-08/169-2016.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_qp",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2018-08/168-2016.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_qp",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2018-08/167-2016.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_qp",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2018-08/166-2016.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/inline-files/authorised-signatory-1.pdf",
+      "label": "Authorised Signatory"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/104-26.pdf",
+      "label": "Questions"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/104-26AK.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/103-26-T%20%28A%29.pdf",
+      "label": "Questions"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/103-26-K%20%28Set-A%29.pdf",
+      "label": "Questions"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/AnswerKeysFromJumpled-T.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/AnswerKeysFromJumpled-K.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/102-2026-T_A.pdf",
+      "label": "Questions"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/102-2026-K_A.pdf",
+      "label": "Questions"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/102-26%20AK%20T.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/102-26%20AK%20K.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/finalkey.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/101-2026-M_A.pdf",
+      "label": "Questions"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/101-2026-T_A.pdf",
+      "label": "Questions"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/101-2026-K_A.pdf",
+      "label": "Questions"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/AnswerKeys-M_0.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/AnswerKeys%20T.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-12/AnswerKey-K%20.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-11/100-2026_A.pdf",
+      "label": "Questions"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-11/AnswerKeysFromJumpled_0.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-11/099-26M.pdf",
+      "label": "Questions"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-11/099-26T.pdf",
+      "label": "Questions"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-11/099-26K.pdf",
+      "label": "Questions"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-11/099-26MAK.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_omr_key",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/2026-11/099-26TAK.pdf",
+      "label": "Download"
+    },
+    {
+      "endpoint": "kpsc_syllabus",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/inline-files/authorised-signatory-1.pdf",
+      "label": "Authorised Signatory"
+    },
+    {
+      "endpoint": "kpsc_syllabus",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2025-07/work-supdt-revised.pdf",
+      "label": "WORK SUPERINTENDENT - SOIL SURVEY AND SOIL CONSERVATION (CATE.NO.385/2024) - REVISED"
+    },
+    {
+      "endpoint": "kpsc_syllabus",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2025-08/overseer_grade_iii.pdf",
+      "label": "OVERSEER GRADE III IN KERALA WATER AUTHORITY, DRAFTSMAN GRADE II IN GROUND WATER DEPARTMENT"
+    },
+    {
+      "endpoint": "kpsc_syllabus",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2025-01/AGRICULTURAL%20OFFICER.pdf",
+      "label": "AGRICULTURAL OFFICER"
+    },
+    {
+      "endpoint": "kpsc_syllabus",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2025-01/ASSISTANT%20SALESMAN.pdf",
+      "label": "ASSISTANT SALESMAN"
+    },
+    {
+      "endpoint": "kpsc_syllabus",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2025-01/auxiliary_nurse_mid_wife_jphn.pdf",
+      "label": "JUNIOR PUBLIC HEALTH NURSE GR.II &amp; AUXILIARY NURSE MIDWIFE GR.II"
+    },
+    {
+      "endpoint": "kpsc_syllabus",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2025-01/Ayurveda_therapist.pdf",
+      "label": "AYURVEDA THERAPIST"
+    },
+    {
+      "endpoint": "kpsc_syllabus",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2025-01/Beat%20Forest%20Officer.pdf",
+      "label": "BEAT FOREST OFFICER"
+    },
+    {
+      "endpoint": "kpsc_syllabus",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2025-01/Civil%20Excise%20Officer%20.pdf",
+      "label": "CIVIL EXCISE OFFICER"
+    },
+    {
+      "endpoint": "kpsc_syllabus",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2025-01/Degree__level__LDC.pdf",
+      "label": "LD CLERK [KWA], COMPUTER PROGRAMMER -CUM-OPERATOR, TIME KEEPER, SECURITY OFFICER"
+    },
+    {
+      "endpoint": "kpsc_syllabus",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2025-01/degree_level_preliminary_revised_latest_.pdf",
+      "label": "DEGREE LEVEL COMMON PRELIMINARY EXAMINATION 2025"
+    },
+    {
+      "endpoint": "kpsc_syllabus",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2025-01/Dental%20surgeon.pdf",
+      "label": "DENTAL ASSISTANT SURGEON"
+    },
+    {
+      "endpoint": "kpsc_syllabus",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2025-01/Dialysis%20Technician.pdf",
+      "label": "DIALYSIS TECHNICIAN GR II"
+    },
+    {
+      "endpoint": "kpsc_syllabus",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2025-01/Fire%20%26%20Rescue%20Driver%20Trainee.pdf",
+      "label": "FIRE AND RESCUE OFFICER (DRIVER)"
+    }
+  ]
+}

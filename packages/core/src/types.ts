@@ -343,6 +343,7 @@ export interface QuestionPaper {
     direct_from_textbook: boolean;
     textbook_match_excerpt?: string;
     explanation?: OptionalBilingualText;
+    distractor_notes?: Partial<Record<"A" | "B" | "C" | "D", OptionalBilingualText>>;
     repeat_count?: number;
     repeated_in?: Array<{
       paper_id: string;
