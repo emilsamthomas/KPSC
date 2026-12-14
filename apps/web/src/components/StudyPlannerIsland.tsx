@@ -1,13 +1,14 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
+import { loadLocalProgress, saveLocalProgress } from "../lib/idb-progress.ts";
 import {
   computeDailyTargets,
   computeHonestReadiness,
   computeStreak,
   createDefaultStudyState,
-  exportStudyStateJson,
-  importStudyStateJson,
+  exportFullBackupJson,
   loadStudyState,
   markLessonRevisitCleared,
+  parseFullBackupJson,
   saveStudyState,
   todayDateStr,
   type PlannerLessonRef,
@@ -27,8 +28,6 @@ interface Props {
   lessons: PlannerLessonRef[];
 }
 
-const OFFLINE_CACHE_NAME = "kpsc-offline-pack-v1";
-
 export default function StudyPlannerIsland({ exams, lessons }: Props) {
   const [state, setState] = useState<StudyEngineState>(() => createDefaultStudyState());
   const [hydrated, setHydrated] = useState(false);
@@ -42,10 +41,6 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
 
   // Backup import/export feedback
   const [backupMsg, setBackupMsg] = useState<string | null>(null);
-
-  // Offline pack caching state
-  const [offlineStatus, setOfflineStatus] = useState<string | null>(null);
-  const [cachingOffline, setCachingOffline] = useState(false);
   const [isOnline, setIsOnline] = useState(true);
 
   // Optional Cloud Run account sync state
@@ -206,8 +201,9 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
     setState(next);
   }
 
-  function handleExportJson() {
-    const json = exportStudyStateJson(state);
+  async function handleExportJson() {
+    const sm2Snap = await loadLocalProgress().catch(() => undefined);
+    const json = exportFullBackupJson(state, { sm2_snapshot: sm2Snap });
     const blob = new Blob([json], { type: "application/json" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
@@ -215,7 +211,7 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
     a.download = `kpsc-study-backup-${todayDateStr()}.json`;
     a.click();
     URL.revokeObjectURL(url);
-    setBackupMsg("Backup JSON downloaded. Keep it safe or import it on another phone.");
+    setBackupMsg("Full backup JSON downloaded (includes streaks, mistakes, bookmarks & SM-2 cards).");
   }
 
   function handleImportJson(e: Event) {
@@ -224,62 +220,25 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
     if (!file) return;
     const reader = new FileReader();
     reader.onload = () => {
-      const res = importStudyStateJson(String(reader.result ?? ""));
-      if (res.ok) {
-        setState(res.state);
-        setExamId(res.state.profile.exam_id);
-        setExamDate(res.state.profile.exam_date);
-        setHoursPerDay(res.state.profile.hours_per_day);
-        setLanguage(res.state.profile.language);
-        setEditingProfile(!res.state.profile.onboarded);
-        setBackupMsg("Progress restored from backup JSON!");
-      } else {
-        setBackupMsg(`Import failed: ${res.error}`);
-      }
+      void (async () => {
+        const res = parseFullBackupJson(String(reader.result ?? ""));
+        if (res.ok) {
+          if (res.extras.sm2_snapshot) {
+            await saveLocalProgress(res.extras.sm2_snapshot as Parameters<typeof saveLocalProgress>[0]);
+          }
+          setState(res.state);
+          setExamId(res.state.profile.exam_id);
+          setExamDate(res.state.profile.exam_date);
+          setHoursPerDay(res.state.profile.hours_per_day);
+          setLanguage(res.state.profile.language);
+          setEditingProfile(!res.state.profile.onboarded);
+          setBackupMsg("Progress restored from backup JSON!");
+        } else {
+          setBackupMsg(`Import failed: ${res.error}`);
+        }
+      })();
     };
     reader.readAsText(file);
-  }
-
-  async function handleDownloadOfflinePack() {
-    if (typeof caches === "undefined") {
-      setOfflineStatus("Offline Cache API not supported in this browser.");
-      return;
-    }
-    setCachingOffline(true);
-    setOfflineStatus("Downloading exam lessons, flashcards & practice bank for offline use...");
-    try {
-      const cache = await caches.open(OFFLINE_CACHE_NAME);
-      const urls = [
-        "/",
-        "/planner/",
-        "/flashcards/",
-        "/practice/",
-        "/mocks/",
-        "/papers/",
-        "/lessons/",
-        "/data/flashcards.json",
-        "/data/practice-bank.json",
-        ...examLessons.map((l) => `/lessons/${l.lesson_id}/`),
-        ...examLessons.map((l) => `/data/lessons/${l.lesson_id}.json`),
-      ];
-      let cached = 0;
-      for (const url of urls) {
-        try {
-          const resp = await fetch(url);
-          if (resp.ok) {
-            await cache.put(url, resp.clone());
-            cached++;
-          }
-        } catch {
-          // Continue caching remaining items even on flaky 3G
-        }
-      }
-      setOfflineStatus(`Offline Ready: cached ${cached} / ${urls.length} files for ${activeExam?.title_en ?? "your exam"}. Works with zero internet.`);
-    } catch {
-      setOfflineStatus("Could not finish offline caching. Check storage space and try again.");
-    } finally {
-      setCachingOffline(false);
-    }
   }
 
   async function handleCloudAuth(e: Event) {
@@ -635,7 +594,12 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
       {/* 4. Recent Error Log */}
       {state.error_log.length > 0 && (
         <section class="card">
-          <h2 style="margin-top:0;">Recent Error Log ({state.error_log.length} auto-converted to review cards)</h2>
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.55rem;">
+            <h2 style="margin:0;">Recent Error Log ({state.error_log.filter((e) => !e.graduated).length} active)</h2>
+            <a href="/mistakes/" class="btn btn-primary" style="font-size:0.84rem;">
+              🎯 Open Mistake Vault &amp; Re-Drill →
+            </a>
+          </div>
           <div style="display:grid; gap:0.5rem;">
             {state.error_log.slice(0, 5).map((err) => (
               <div
@@ -652,24 +616,23 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
         </section>
       )}
 
-      {/* 5. Offline Pack & LocalStorage Export/Import */}
+      {/* 5. Installable App & LocalStorage Export/Import */}
       <section class="card">
-        <h2 style="margin-top:0;">Offline Study Pack (3G / No-Signal) &amp; Progress Backup</h2>
+        <h2 style="margin-top:0;">KPSC Self-Study App &amp; Full Progress Backup</h2>
         <p style="margin-top:0; font-size:0.9rem; color:var(--muted);">
-          Your entire study progress lives locally on this device in <code>localStorage</code> with zero login required. Cache your exam pack on Wi-Fi and study completely offline.
+          Your study progress, streaks, SM-2 cards, bookmarks, and Mistake Vault live locally on your device with zero login required. Install KPSC Self-Study as a standalone app or export a 1-tap JSON backup.
         </p>
 
         <div style="display:flex; flex-wrap:wrap; gap:0.6rem; align-items:center;">
-          <button
-            type="button"
-            class="btn btn-primary"
-            disabled={cachingOffline}
-            onClick={handleDownloadOfflinePack}
-          >
-            {cachingOffline ? "Caching Exam Pack..." : `Download ${activeExam?.title_en ?? "Exam"} for Offline Use`}
-          </button>
+          <a href="/app/" class="btn btn-primary">
+            📲 Install KPSC Self-Study App
+          </a>
 
-          <button type="button" class="btn" onClick={handleExportJson}>
+          <a href="/mistakes/" class="btn">
+            🎯 Mistake Vault &amp; Bookmarks
+          </a>
+
+          <button type="button" class="btn" onClick={() => void handleExportJson()}>
             Export Progress JSON
           </button>
 
@@ -684,13 +647,8 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
           </label>
         </div>
 
-        {offlineStatus && (
-          <p style="margin:0.6rem 0 0; font-size:0.88rem; color:var(--accent); font-weight:600;">
-            {offlineStatus}
-          </p>
-        )}
         {backupMsg && (
-          <p style="margin:0.45rem 0 0; font-size:0.88rem; color:#15803d; font-weight:600;">
+          <p style="margin:0.55rem 0 0; font-size:0.88rem; color:#15803d; font-weight:600;">
             {backupMsg}
           </p>
         )}

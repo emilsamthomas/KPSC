@@ -1,9 +1,10 @@
-const CACHE_VERSION = "kpsc-shell-v5";
-const RUNTIME_CACHE = "kpsc-runtime-v5";
-const OFFLINE_PACK_CACHE = "kpsc-offline-pack-v1";
+const CACHE_VERSION = "kpsc-shell-v6";
+const RUNTIME_CACHE = "kpsc-runtime-v6";
 
 const PRECACHE_URLS = [
   "/",
+  "/app/",
+  "/mistakes/",
   "/planner/",
   "/flashcards/",
   "/practice/",
@@ -19,9 +20,15 @@ const PRECACHE_URLS = [
   "/library/",
   "/manifest.webmanifest",
   "/icon.svg",
+  "/icon-192.png",
+  "/icon-512.png",
+  "/icon-512-maskable.png",
   "/fonts/noto-sans-malayalam-400.woff2",
+  "/data/index-shell.json",
   "/data/flashcards.json",
   "/data/practice-bank.json",
+  "/data/dossiers.json",
+  "/data/mains-studio.json",
 ];
 
 self.addEventListener("install", (event) => {
@@ -42,13 +49,19 @@ self.addEventListener("install", (event) => {
 });
 
 self.addEventListener("activate", (event) => {
-  const keep = new Set([CACHE_VERSION, RUNTIME_CACHE, OFFLINE_PACK_CACHE]);
+  const keep = new Set([CACHE_VERSION, RUNTIME_CACHE]);
   event.waitUntil(
     caches
       .keys()
       .then((keys) => Promise.all(keys.filter((k) => !keep.has(k)).map((k) => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
+});
+
+self.addEventListener("message", (event) => {
+  if (event.data && event.data.type === "SKIP_WAITING") {
+    self.skipWaiting();
+  }
 });
 
 self.addEventListener("fetch", (event) => {
@@ -64,6 +77,10 @@ self.addEventListener("fetch", (event) => {
     url.pathname.startsWith("/fonts/") ||
     url.pathname.startsWith("/_astro/") ||
     url.pathname === "/icon.svg" ||
+    url.pathname === "/icon-192.png" ||
+    url.pathname === "/icon-512.png" ||
+    url.pathname === "/icon-512-maskable.png" ||
+    url.pathname === "/og-card.png" ||
     url.pathname.startsWith("/data/lessons/") ||
     url.pathname.startsWith("/data/textbooks/") ||
     url.pathname.startsWith("/data/papers/") ||
@@ -86,7 +103,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Stale-while-revalidate for HTML pages and core JSON data (flashcards, practice-bank, catalog)
+  // Stale-while-revalidate for HTML pages and core JSON data (flashcards, practice-bank, index-shell)
   event.respondWith(
     caches.match(req).then((cached) => {
       const networkPromise = fetch(req)
@@ -107,7 +124,15 @@ self.addEventListener("fetch", (event) => {
       return networkPromise.then(async (resp) => {
         if (resp) return resp;
         if (req.mode === "navigate") {
-          return (await caches.match("/planner/")) || (await caches.match("/")) || new Response("Offline — open a cached lesson or flashcard deck.", { status: 503, headers: { "Content-Type": "text/plain" } });
+          return (
+            (await caches.match("/app/")) ||
+            (await caches.match("/planner/")) ||
+            (await caches.match("/")) ||
+            new Response("Offline — open a cached lesson or flashcard deck.", {
+              status: 503,
+              headers: { "Content-Type": "text/plain" },
+            })
+          );
         }
         return new Response("Offline", { status: 503 });
       });

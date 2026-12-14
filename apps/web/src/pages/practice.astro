@@ -20,6 +20,11 @@ const totalMcqs = catalog.lessons.reduce((sum, l) => sum + (l.practice_mcqs?.len
     <p lang="ml">
       ലോഗിൻ ഇല്ലാതെ തന്നെ വിഷയാടിസ്ഥാനത്തിലുള്ള ചോദ്യങ്ങൾ പരിശീലിക്കാനും നിങ്ങളുടെ പഠനപുരോഗതി ഫോണിൽ സൂക്ഷിക്കാനും സാധിക്കും.
     </p>
+    <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+      <a href="/mistakes/" class="btn btn-primary" style="font-size:0.88rem;">
+        🎯 Open Personal Mistake Vault &amp; Saved Bookmarks →
+      </a>
+    </div>
   </section>
 
   <TopicPracticeIsland client:load />

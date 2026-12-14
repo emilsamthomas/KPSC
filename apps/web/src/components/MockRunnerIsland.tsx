@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
-import { recordQuestionAttempt } from "../lib/studyEngine.ts";
+import { loadStudyState, recordQuestionAttempt, toggleBookmark } from "../lib/studyEngine.ts";
 import ScorecardShareBar from "./ScorecardShareBar.tsx";
 
 interface ExamProp {
@@ -406,8 +406,15 @@ export default function MockRunnerIsland({ exams }: Props) {
   const [markedReview, setMarkedReview] = useState<Record<string, boolean>>({});
   const [riskyGuesses, setRiskyGuesses] = useState<Record<string, boolean>>({});
   const [showOmrPalette, setShowOmrPalette] = useState<boolean>(false);
+  const [bookmarked, setBookmarked] = useState<Record<string, boolean>>({});
   const [secondsLeft, setSecondsLeft] = useState(0);
   const [autoSubmitted, setAutoSubmitted] = useState(false);
+
+  useEffect(() => {
+    const map: Record<string, boolean> = {};
+    for (const b of loadStudyState().bookmarks) map[b.question_id] = true;
+    setBookmarked(map);
+  }, []);
 
   useEffect(() => {
     void (async () => {
@@ -551,14 +558,16 @@ export default function MockRunnerIsland({ exams }: Props) {
         lesson_id: q.lesson_id,
         topic_id: q.topic_id,
         module_id: q.module_id,
-        stem_en: q.stem.en,
-        stem_ml: q.stem.ml,
+        source_label: `${mockTitle} · Q${q.exam_qno}`,
+        stem_en: q.stem.en ?? q.stem.ml ?? "",
+        stem_ml: q.stem.ml ?? q.stem.en ?? "",
+        options: q.options,
         chosen_option: chosen,
         correct_option: q.correct_option,
-        correct_text_en: q.options[q.correct_option].en,
-        correct_text_ml: q.options[q.correct_option].ml,
-        explanation_en: q.explanation.en,
-        explanation_ml: q.explanation.ml,
+        correct_text_en: q.options[q.correct_option].en ?? q.options[q.correct_option].ml ?? "",
+        correct_text_ml: q.options[q.correct_option].ml ?? q.options[q.correct_option].en ?? "",
+        explanation_en: q.explanation.en ?? "",
+        explanation_ml: q.explanation.ml ?? q.explanation.en ?? "",
         citation_ids: q.citation_ids,
       });
     }
@@ -1110,6 +1119,9 @@ export default function MockRunnerIsland({ exams }: Props) {
           <button type="button" class="btn btn-primary" onClick={() => setPhase("setup")}>
             Take Another Mock
           </button>
+          <a class="btn" href="/mistakes/">
+            🎯 Drill Wrong Questions in Mistake Vault →
+          </a>
           <a class="btn btn-secondary" href="/flashcards/">
             Revise with SM-2 Flashcards →
           </a>
@@ -1200,11 +1212,38 @@ export default function MockRunnerIsland({ exams }: Props) {
           const ok = picked === q.correct_option;
           return (
             <div key={q.question_id} style="border-bottom:1px solid var(--border); padding:0.65rem 0;">
-              <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:0.25rem;">
+              <div style="display:flex; gap:0.4rem; flex-wrap:wrap; align-items:center; margin-bottom:0.25rem;">
                 <span class={`badge ${ok ? "badge-ok" : picked ? "badge-warn" : ""}`}>
                   Q{q.exam_qno}: {ok ? "Correct" : picked ? `Wrong (${picked})` : "Skipped"} · Key: {q.correct_option}
                 </span>
                 {q.last_appeared_year && <span class="badge badge-primary">KPSC {q.last_appeared_year}</span>}
+                <button
+                  type="button"
+                  class="badge"
+                  style="cursor:pointer; margin-left:auto;"
+                  onClick={() => {
+                    const cor = q.options[q.correct_option];
+                    const res = toggleBookmark({
+                      question_id: q.question_id,
+                      lesson_id: q.lesson_id,
+                      topic_id: q.topic_id,
+                      module_id: q.module_id,
+                      source_label: `${mockTitle} · Q${q.exam_qno}`,
+                      stem_en: q.stem.en ?? q.stem.ml ?? "",
+                      stem_ml: q.stem.ml ?? q.stem.en ?? "",
+                      options: q.options,
+                      correct_option: q.correct_option,
+                      correct_text_en: cor?.en ?? cor?.ml ?? "",
+                      correct_text_ml: cor?.ml ?? cor?.en ?? "",
+                      explanation_en: q.explanation.en ?? "",
+                      explanation_ml: q.explanation.ml ?? q.explanation.en ?? "",
+                      citation_ids: q.citation_ids,
+                    });
+                    setBookmarked((prev) => ({ ...prev, [q.question_id]: res.bookmarked }));
+                  }}
+                >
+                  {bookmarked[q.question_id] ? "🔖 Saved" : "🔖 Save"}
+                </button>
               </div>
               <p style="margin:0.2rem 0; font-weight:600; font-size:0.92rem;">{q.stem.ml || q.stem.en}</p>
               <p style="margin:0.2rem 0 0; font-size:0.84rem; color:var(--muted);">

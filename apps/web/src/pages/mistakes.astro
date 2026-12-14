@@ -1,0 +1,40 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import MistakeVaultIsland from "../components/MistakeVaultIsland.tsx";
+---
+<BaseLayout
+  title="Personal Mistake Vault, Bookmarks & Progress Backup"
+  description="Re-drill every wrong KPSC answer across 154 past papers, timed mocks, and lessons until mastered twice in a row. Manage saved bookmarks and 1-tap JSON backups."
+  canonicalPath="/mistakes/"
+>
+  <section class="card card-hero">
+    <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.55rem;">
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        2-in-a-Row Mastery Graduation
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        Saved Bookmarks + Personal Notes
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        1-Tap Full JSON Backup
+      </span>
+    </div>
+    <h1 style="margin:0 0 0.3rem;">Personal Mistake Vault &amp; Bookmarks</h1>
+    <p lang="ml" class="hero-sub" style="margin:0 0 0.85rem;">
+      തെറ്റിയ ചോദ്യങ്ങളും ബുക്ക്മാർക്ക് ചെയ്ത പ്രധാന ചോദ്യങ്ങളും ഒരിടത്ത് — തുടർച്ചയായി 2 തവണ ശരിയുത്തരം നൽകുമ്പോൾ അവ സ്വയം മാസ്റ്റർ ചെയ്തതായി രേഖപ്പെടുത്തും.
+    </p>
+    <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+      <a href="/papers/" class="btn" style="background:#ffffff; color:var(--accent-dark); border-color:#ffffff;">
+        Practice Past Papers →
+      </a>
+      <a href="/flashcards/" class="btn" style="background:rgba(255,255,255,0.16); color:#ffffff; border-color:rgba(255,255,255,0.45);">
+        SM-2 Flashcards
+      </a>
+      <a href="/app/" class="btn" style="background:rgba(255,255,255,0.16); color:#ffffff; border-color:rgba(255,255,255,0.45);">
+        📲 Install App
+      </a>
+    </div>
+  </section>
+
+  <MistakeVaultIsland client:load />
+</BaseLayout>

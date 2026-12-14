@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
-import { recordQuestionAttempt } from "../lib/studyEngine.ts";
+import { loadStudyState, recordQuestionAttempt, toggleBookmark } from "../lib/studyEngine.ts";
 
 interface OptText {
   en?: string;
@@ -41,10 +41,14 @@ export default function StatementDrillIsland() {
   const [trapFilter, setTrapFilter] = useState<string>("all");
   const [moduleFilter, setModuleFilter] = useState<string>("all");
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
+  const [bookmarked, setBookmarked] = useState<Record<string, boolean>>({});
   const [limit, setLimit] = useState<number>(20);
   const [shuffleSeed, setShuffleSeed] = useState<number>(0);
 
   useEffect(() => {
+    const map: Record<string, boolean> = {};
+    for (const b of loadStudyState().bookmarks) map[b.question_id] = true;
+    setBookmarked(map);
     void (async () => {
       try {
         const res = await fetch("/data/statement-drills.json");
@@ -105,8 +109,10 @@ export default function StatementDrillIsland() {
         lesson_id: q.lesson_id,
         topic_id: q.topic_id,
         module_id: q.module_id,
+        source_label: q.source_label,
         stem_en: q.stem.en ?? q.stem.ml ?? "",
         stem_ml: q.stem.ml ?? q.stem.en ?? "",
+        options: q.options,
         chosen_option: opt,
         correct_option: q.correct_option,
         correct_text_en: cOpt?.en ?? cOpt?.ml ?? "",
@@ -174,7 +180,7 @@ export default function StatementDrillIsland() {
           </button>
         </div>
         <p style="margin:0; font-size:0.86rem; color:var(--muted);">
-          Every wrong answer automatically enters your <a href="/planner/">Mistake Notebook &amp; SM-2 Review Queue</a>.
+          Every wrong answer automatically enters your <a href="/mistakes/">Personal Mistake Vault</a> &amp; <a href="/planner/">Study Planner</a>.
         </p>
       </div>
 
@@ -190,6 +196,33 @@ export default function StatementDrillIsland() {
               {q.repeat_count && q.repeat_count >= 2 && (
                 <span class="badge badge-accent">🔁 {q.repeat_count}x KPSC</span>
               )}
+              <button
+                type="button"
+                class="badge"
+                style="cursor:pointer; margin-left:auto;"
+                onClick={() => {
+                  const qid = `drill:${q.question_id}`;
+                  const cOpt = q.options[q.correct_option];
+                  const res = toggleBookmark({
+                    question_id: qid,
+                    lesson_id: q.lesson_id,
+                    topic_id: q.topic_id,
+                    module_id: q.module_id,
+                    source_label: q.source_label,
+                    stem_en: q.stem.en ?? q.stem.ml ?? "",
+                    stem_ml: q.stem.ml ?? q.stem.en ?? "",
+                    options: q.options,
+                    correct_option: q.correct_option,
+                    correct_text_en: cOpt?.en ?? cOpt?.ml ?? "",
+                    correct_text_ml: cOpt?.ml ?? cOpt?.en ?? "",
+                    explanation_en: q.explanation?.en ?? "",
+                    explanation_ml: q.explanation?.ml ?? q.explanation?.en ?? "",
+                  });
+                  setBookmarked((prev) => ({ ...prev, [qid]: res.bookmarked }));
+                }}
+              >
+                {bookmarked[`drill:${q.question_id}`] ? "🔖 Saved" : "🔖 Save"}
+              </button>
             </div>
 
             <p style="margin:0.25rem 0 0.7rem; font-weight:600; white-space:pre-line;">

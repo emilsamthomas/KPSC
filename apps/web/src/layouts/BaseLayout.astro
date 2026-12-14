@@ -53,6 +53,7 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <meta name="theme-color" content="#0f5132" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
     <link
       rel="preload"
@@ -95,9 +96,11 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
           <a href="/cutoffs">Cutoffs</a>
           <a href="/key-challenge">Key Objection</a>
           <a href="/practice">Practice</a>
+          <a href="/mistakes">Mistakes</a>
           <a href="/flashcards">Flashcards</a>
           <a href="/planner">Planner</a>
           <a href="/calendar">Calendar</a>
+          <a href="/app" class="nav-highlight">App</a>
         </nav>
         <GlobalSearchIsland client:idle />
       </div>
@@ -117,9 +120,10 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
         </div>
         <p style="margin:0.35rem 0;">{catalog.disclaimer.text_en}</p>
         <p lang="ml" style="margin:0.35rem 0;">{catalog.disclaimer.text_ml}</p>
-        <div style="margin-top:0.5rem;">
-          <button id="pwa-install-btn" type="button" class="btn btn-primary" style="display:none; font-size:0.84rem;">
-            📲 Install KPSC Self-Study App (Works Offline)
+        <div style="margin-top:0.5rem; display:flex; flex-wrap:wrap; gap:0.5rem;">
+          <a href="/app" class="btn btn-primary" style="font-size:0.84rem;">📲 Get KPSC App</a>
+          <button id="pwa-install-btn" type="button" class="btn" style="display:none; font-size:0.84rem;">
+            ⬇ Install Now
           </button>
         </div>
       </div>
@@ -141,6 +145,8 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
       window.addEventListener("beforeinstallprompt", function (e) {
         e.preventDefault();
         deferredPwaPrompt = e;
+        window.__kpscDeferredInstallPrompt = e;
+        window.dispatchEvent(new CustomEvent("kpsc:install-ready"));
         var btn = document.getElementById("pwa-install-btn");
         if (btn) {
           btn.style.display = "inline-flex";
@@ -149,10 +155,15 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
             deferredPwaPrompt.prompt();
             deferredPwaPrompt.userChoice.then(function () {
               deferredPwaPrompt = null;
+              window.__kpscDeferredInstallPrompt = null;
               btn.style.display = "none";
             });
           };
         }
+      });
+      window.addEventListener("appinstalled", function () {
+        deferredPwaPrompt = null;
+        window.__kpscDeferredInstallPrompt = null;
       });
     </script>
   </body>

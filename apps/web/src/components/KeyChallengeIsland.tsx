@@ -264,7 +264,7 @@ export default function KeyChallengeIsland() {
                 <input type="text" value={qpCode} onInput={(e) => setQpCode((e.target as HTMLInputElement).value)} placeholder="e.g. 080/2026-M" style="width:100%; margin-top:0.2rem; padding:0.4rem 0.6rem; border:1px solid #cbd5e1; border-radius:6px;" />
               </label>
             </div>
-            <div style="display:grid; grid-template-columns:1fr 1fr 1fr 1fr; gap:0.45rem;">
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(110px, 1fr)); gap:0.45rem;">
               <label style="font-size:0.84rem; font-weight:600;">
                 Alpha Code
                 <select value={alphaCode} onChange={(e) => setAlphaCode((e.target as HTMLSelectElement).value)} style="width:100%; margin-top:0.2rem;">
@@ -340,7 +340,7 @@ export default function KeyChallengeIsland() {
                 </div>
               </div>
             )}
-            <div style="display:grid; grid-template-columns:2fr 1fr; gap:0.45rem;">
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(130px, 1fr)); gap:0.45rem;">
               <label style="font-size:0.84rem; font-weight:600;">
                 Textbook Title
                 <input type="text" value={proofBookTitle} onInput={(e) => setProofBookTitle((e.target as HTMLInputElement).value)} style="width:100%; margin-top:0.2rem; padding:0.4rem; border:1px solid #cbd5e1; border-radius:6px;" />
@@ -350,7 +350,7 @@ export default function KeyChallengeIsland() {
                 <input type="text" value={proofEditionYear} onInput={(e) => setProofEditionYear((e.target as HTMLInputElement).value)} style="width:100%; margin-top:0.2rem; padding:0.4rem; border:1px solid #cbd5e1; border-radius:6px;" />
               </label>
             </div>
-            <div style="display:grid; grid-template-columns:2fr 1fr; gap:0.45rem;">
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(130px, 1fr)); gap:0.45rem;">
               <label style="font-size:0.84rem; font-weight:600;">
                 Chapter No / Title
                 <input type="text" value={proofChapter} onInput={(e) => setProofChapter((e.target as HTMLInputElement).value)} style="width:100%; margin-top:0.2rem; padding:0.4rem; border:1px solid #cbd5e1; border-radius:6px;" />
@@ -379,7 +379,7 @@ export default function KeyChallengeIsland() {
             <button type="button" class="btn" onClick={() => window.print()}>🖨 Print / Save PDF</button>
           </div>
         </div>
-        <pre style="white-space:pre-wrap; background:#f8fafc; border:1px solid var(--border); border-radius:8px; padding:1rem; font-size:0.86rem; line-height:1.55; margin:0;">
+        <pre style="white-space:pre-wrap; overflow-wrap:anywhere; word-break:break-word; max-width:100%; overflow-x:auto; background:#f8fafc; border:1px solid var(--border); border-radius:8px; padding:1rem; font-size:0.86rem; line-height:1.55; margin:0;">
           {formattedPacket}
         </pre>
       </article>

@@ -1,0 +1,29 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import AppInstallHubIsland from "../components/AppInstallHubIsland.tsx";
+---
+<BaseLayout
+  title="Install KPSC Self-Study App (Android, iOS & Desktop)"
+  description="Install the free, ad-free KPSC Self-Study app on Android, iOS, or Desktop with quick shortcuts to Mistake Vault, Timed Mocks, 154 Past Papers, and SM-2 Flashcards."
+  canonicalPath="/app/"
+>
+  <section class="card card-hero">
+    <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.55rem;">
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        Official Installable App (PWA)
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        Zero Ads · Zero Paywall
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        Launcher Shortcuts Included
+      </span>
+    </div>
+    <h1 style="margin:0 0 0.3rem;">Get the KPSC Self-Study App</h1>
+    <p lang="ml" class="hero-sub" style="margin:0 0 0.45rem;">
+      പരസ്യങ്ങളോ ഫീസോ ഇല്ലാതെ നിങ്ങളുടെ ഫോണിലും കമ്പ്യൂട്ടറിലും KPSC Self-Study ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യാം — 154 മുൻവർഷ ചോദ്യപേപ്പറുകളും 72 പാഠപുസ്തകങ്ങളും Mistake Vault-ഉം ഒരൊറ്റ ആപ്പിൽ.
+    </p>
+  </section>
+
+  <AppInstallHubIsland client:load />
+</BaseLayout>

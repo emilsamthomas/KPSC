@@ -2,7 +2,7 @@ import { detectWeakTopics } from "@kpsc/core/mock-engine";
 import { createEmptyProgressSnapshot, type UserProgressSnapshot } from "@kpsc/core/progress-sync";
 import { useEffect, useMemo, useState } from "preact/hooks";
 import { loadLocalProgress, saveLocalProgress } from "../lib/idb-progress.ts";
-import { recordQuestionAttempt } from "../lib/studyEngine.ts";
+import { loadStudyState, recordQuestionAttempt, toggleBookmark } from "../lib/studyEngine.ts";
 
 interface BilingualText {
   en: string;
@@ -38,10 +38,14 @@ export default function TopicPracticeIsland() {
   const [includeUnverifiedPreview, setIncludeUnverifiedPreview] = useState(false);
   const [draftPicks, setDraftPicks] = useState<Record<string, "A" | "B" | "C" | "D">>({});
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
+  const [bookmarked, setBookmarked] = useState<Record<string, boolean>>({});
   const [snapshot, setSnapshot] = useState<UserProgressSnapshot>(() => createEmptyProgressSnapshot());
   const [visibleCap, setVisibleCap] = useState(20);
 
   useEffect(() => {
+    const map: Record<string, boolean> = {};
+    for (const b of loadStudyState().bookmarks) map[b.question_id] = true;
+    setBookmarked(map);
     void loadLocalProgress().then(setSnapshot);
     fetch("/data/practice-bank.json")
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
@@ -147,8 +151,10 @@ export default function TopicPracticeIsland() {
       lesson_id: q.lesson_id,
       topic_id: q.topic_id,
       module_id: q.module_id,
+      source_label: `Practice (${q.topic_id})`,
       stem_en: q.stem.en,
       stem_ml: q.stem.ml,
+      options: q.options,
       chosen_option: opt,
       correct_option: q.correct_option,
       correct_text_en: q.options[q.correct_option].en,
@@ -275,6 +281,32 @@ export default function TopicPracticeIsland() {
               <a class="badge" href={`/lessons/${q.lesson_id}`}>
                 Lesson &rarr;
               </a>
+              <button
+                type="button"
+                class="badge"
+                style="cursor: pointer; margin-left: auto;"
+                onClick={() => {
+                  const res = toggleBookmark({
+                    question_id: q.question_id,
+                    lesson_id: q.lesson_id,
+                    topic_id: q.topic_id,
+                    module_id: q.module_id,
+                    source_label: `Practice (${q.topic_id})`,
+                    stem_en: q.stem.en,
+                    stem_ml: q.stem.ml,
+                    options: q.options,
+                    correct_option: q.correct_option,
+                    correct_text_en: q.options[q.correct_option].en,
+                    correct_text_ml: q.options[q.correct_option].ml,
+                    explanation_en: q.explanation.en,
+                    explanation_ml: q.explanation.ml,
+                    citation_ids: q.citation_ids,
+                  });
+                  setBookmarked((prev) => ({ ...prev, [q.question_id]: res.bookmarked }));
+                }}
+              >
+                {bookmarked[q.question_id] ? "🔖 Saved" : "🔖 Save"}
+              </button>
             </div>
             <p style="margin: 0 0 0.25rem; font-weight: 600;">
               {idx + 1}. {q.stem.en}

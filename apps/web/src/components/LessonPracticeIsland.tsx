@@ -1,5 +1,5 @@
 import { useEffect, useState } from "preact/hooks";
-import { recordQuestionAttempt } from "../lib/studyEngine.ts";
+import { loadStudyState, recordQuestionAttempt, toggleBookmark } from "../lib/studyEngine.ts";
 
 interface BilingualText {
   en: string;
@@ -36,11 +36,15 @@ export default function LessonPracticeIsland({ lessonId, moduleId, topicId, mcqs
   const [mcqs, setMcqs] = useState<PracticeMcq[]>([]);
   const [loading, setLoading] = useState(true);
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
+  const [bookmarked, setBookmarked] = useState<Record<string, boolean>>({});
   const [showReport, setShowReport] = useState(false);
   const [reason, setReason] = useState("");
   const [reportStatus, setReportStatus] = useState<string | null>(null);
 
   useEffect(() => {
+    const map: Record<string, boolean> = {};
+    for (const b of loadStudyState().bookmarks) map[b.question_id] = true;
+    setBookmarked(map);
     let active = true;
     fetch(mcqsUrl)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
@@ -105,9 +109,38 @@ export default function LessonPracticeIsland({ lessonId, moduleId, topicId, mcqs
         const picked = answers[q.mcq_id];
         return (
           <article key={q.mcq_id} style="padding-top: 0.9rem; border-top: 1px solid var(--border); margin-top: 0.9rem;">
-            <p style="margin: 0 0 0.25rem; font-weight: 600;">
-              {idx + 1}. {q.stem.en}
-            </p>
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem;">
+              <p style="margin: 0 0 0.25rem; font-weight: 600;">
+                {idx + 1}. {q.stem.en}
+              </p>
+              <button
+                type="button"
+                class="badge"
+                style="cursor: pointer; flex-shrink: 0;"
+                onClick={() => {
+                  const qid = `${lessonId}:${q.mcq_id}`;
+                  const res = toggleBookmark({
+                    question_id: qid,
+                    lesson_id: lessonId,
+                    topic_id: topicId || lessonId,
+                    module_id: moduleId || "general-gk-civics",
+                    source_label: `Lesson MCQ #${idx + 1}`,
+                    stem_en: q.stem.en,
+                    stem_ml: q.stem.ml,
+                    options: q.options,
+                    correct_option: q.correct_option,
+                    correct_text_en: q.options[q.correct_option].en,
+                    correct_text_ml: q.options[q.correct_option].ml,
+                    explanation_en: q.explanation.en,
+                    explanation_ml: q.explanation.ml,
+                    citation_ids: q.citation_ids,
+                  });
+                  setBookmarked((prev) => ({ ...prev, [qid]: res.bookmarked }));
+                }}
+              >
+                {bookmarked[`${lessonId}:${q.mcq_id}`] ? "🔖 Saved" : "🔖 Save"}
+              </button>
+            </div>
             <p lang="ml" style="margin: 0 0 0.5rem; color: var(--muted);">
               {q.stem.ml}
             </p>
@@ -143,8 +176,10 @@ export default function LessonPracticeIsland({ lessonId, moduleId, topicId, mcqs
                           lesson_id: lessonId,
                           topic_id: topicId || lessonId,
                           module_id: moduleId || "general-gk-civics",
+                          source_label: `Lesson MCQ #${idx + 1}`,
                           stem_en: q.stem.en,
                           stem_ml: q.stem.ml,
+                          options: q.options,
                           chosen_option: opt,
                           correct_option: q.correct_option,
                           correct_text_en: q.options[q.correct_option].en,

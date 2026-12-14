@@ -32,8 +32,22 @@ const STATIC_STUDIO_HITS: SearchHit[] = [
   },
   {
     kind: "Studio",
-    title: "Today's Adaptive Mission & Mistake Notebook",
-    subtitle: "Error-driven daily queue, 70% readiness score, auto review cards & JSON backup",
+    title: "Personal Mistake Vault, Bookmarks & Progress Backup",
+    subtitle: "Re-drill wrong answers with 2-in-a-row mastery graduation & 1-tap JSON backup",
+    href: "/mistakes/",
+    haystack: "mistake vault bookmark error log re-drill graduation backup restore json export import",
+  },
+  {
+    kind: "Studio",
+    title: "Install KPSC Self-Study App (PWA)",
+    subtitle: "Install free Android/Desktop app icon & check offline readiness cache",
+    href: "/app/",
+    haystack: "install app pwa android ios home screen offline cache icon apk",
+  },
+  {
+    kind: "Studio",
+    title: "Today's Adaptive Mission & Study Planner",
+    subtitle: "Error-driven daily queue, 70% readiness score, auto review cards & sync",
     href: "/planner/",
     haystack: "planner today mission readiness mistake notebook error log backup sync",
   },
@@ -208,15 +222,15 @@ export default function GlobalSearchIsland() {
                 type="search"
                 value={query}
                 onInput={(e) => setQuery((e.target as HTMLInputElement).value)}
-                placeholder="Search Lessons, 54 Papers, SCERT & NCERT Books, Dossiers, Mains (EN / മലയാളം)…"
-                style="flex:1; font-size:0.98rem; padding:0.55rem 0.75rem;"
+                placeholder="Search Lessons, 150+ Papers, SCERT & NCERT Books, Mistake Vault (EN / മലയാളം)…"
+                style="flex:1; min-width:0; font-size:0.98rem; padding:0.55rem 0.75rem;"
               />
-              <button type="button" class="btn" onClick={() => setOpen(false)}>
+              <button type="button" class="btn" style="flex-shrink:0;" onClick={() => setOpen(false)}>
                 Esc
               </button>
             </div>
 
-            <div style="max-height:60vh; overflow-y:auto; margin-top:0.65rem; display:grid; gap:0.4rem;">
+            <div style="max-height:60vh; overflow-y:auto; overflow-x:hidden; margin-top:0.65rem; display:grid; grid-template-columns:minmax(0, 1fr); gap:0.4rem;">
               {loading && (
                 <p style="margin:0.5rem 0; color:var(--muted); font-size:0.88rem;">Indexing platform catalog…</p>
               )}
@@ -247,12 +261,12 @@ export default function GlobalSearchIsland() {
                     {hit.kind}
                   </span>
                   <div style="min-width:0; flex:1;">
-                    <div style="font-weight:700; color:var(--text); font-size:0.92rem;">{hit.title}</div>
+                    <div style="font-weight:700; color:var(--text); font-size:0.92rem; overflow-wrap:anywhere;">{hit.title}</div>
                     <div style="font-size:0.82rem; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
                       {hit.subtitle}
                     </div>
                   </div>
-                  <span style="color:var(--accent); font-weight:700;">→</span>
+                  <span style="color:var(--accent); font-weight:700; flex-shrink:0;">→</span>
                 </a>
               ))}
             </div>

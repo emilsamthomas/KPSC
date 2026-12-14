@@ -364,7 +364,7 @@ const relatedPapers = catalog.papers
             </div>
 
             <div style="font-size:0.88rem; background:var(--bg); border-radius:8px; padding:0.55rem 0.7rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem; align-items:flex-start;">
-              <div style="flex:1; min-width:240px;">
+              <div style="flex:1; min-width:min(240px, 100%);">
                 <div><strong>Explanation:</strong> {meta.explanationEn}</div>
                 {meta.explanationMl && meta.explanationMl !== meta.explanationEn && (
                   <div lang="ml" style="font-size:0.85rem; color:var(--muted); margin-top:0.25rem; line-height:1.5;">
@@ -376,7 +376,7 @@ const relatedPapers = catalog.papers
                 <a
                   href={meta.libraryHref}
                   class="badge badge-cite"
-                  style="text-decoration:none; white-space:nowrap;"
+                  style="text-decoration:none; max-width:100%;"
                 >
                   📖 Open {meta.tbLabel} p.{meta.tbPage}
                 </a>

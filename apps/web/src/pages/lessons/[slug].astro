@@ -57,7 +57,7 @@ const lessonQuizJsonLd = buildQuizJsonLd({
   description: lessonMetaDesc,
   url: lessonUrl,
   about: lesson.title.en,
-  questions: lesson.practice_mcqs.slice(0, 15).map((m) => ({
+  questions: lesson.practice_mcqs.slice(0, 5).map((m) => ({
     stem: m.stem.en,
     options: {
       A: m.options.A.en,
@@ -165,7 +165,7 @@ const lessonFaqJsonLd = buildFaqJsonLd([
             target={hasLocalBook ? undefined : "_blank"}
             rel={hasLocalBook ? undefined : "noopener noreferrer"}
             class="citation-item"
-            style="text-decoration:none; display:inline-flex; align-items:center; gap:0.35rem; padding:0.35rem 0.65rem;"
+            style="text-decoration:none; display:inline-flex; flex-wrap:wrap; max-width:100%; align-items:center; gap:0.35rem; padding:0.35rem 0.65rem;"
           >
             <span class="badge badge-cite">{cit.citation_id}</span>
             <span style="color:var(--text); font-weight:600;">

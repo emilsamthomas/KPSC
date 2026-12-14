@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
-import { recordQuestionAttempt } from "../lib/studyEngine.ts";
+import { loadStudyState, recordQuestionAttempt, toggleBookmark } from "../lib/studyEngine.ts";
 import ScorecardShareBar from "./ScorecardShareBar.tsx";
 
 interface OptionalBilingual {
@@ -86,6 +86,7 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
   >("all");
   const [topicFilter, setTopicFilter] = useState<string>("all");
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
+  const [bookmarked, setBookmarked] = useState<Record<string, boolean>>({});
   const [pageSlice, setPageSlice] = useState<number>(25);
   const [loadedQuestions, setLoadedQuestions] = useState<Record<string, PublicQuestion[]>>(() => {
     const init: Record<string, PublicQuestion[]> = {};
@@ -95,6 +96,12 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
     return init;
   });
   const [loadingCount, setLoadingCount] = useState<number>(0);
+
+  useEffect(() => {
+    const map: Record<string, boolean> = {};
+    for (const b of loadStudyState().bookmarks) map[b.question_id] = true;
+    setBookmarked(map);
+  }, []);
 
   useEffect(() => {
     if (papers.length > 0) return;
@@ -350,6 +357,7 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
               <span class="badge badge-warn">Wrong: {practiceSummary.wrong} (−{practiceSummary.penaltyLost})</span>
               <span class="badge badge-accent">Net: {practiceSummary.net} / {practiceSummary.attempted}</span>
               <span class="badge">Accuracy: {practiceSummary.accuracy}%</span>
+              <a href="/mistakes/" class="badge badge-cite" style="text-decoration:none;">Mistake Vault →</a>
             </div>
             <ScorecardShareBar
               compact
@@ -407,6 +415,33 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
                   {tid}
                 </span>
               ))}
+              <button
+                type="button"
+                class="badge"
+                style="cursor:pointer; margin-left:auto;"
+                onClick={() => {
+                  const corOpt = q.final_answer === "CANCELLED" ? "A" : q.final_answer;
+                  const cor = q.options[corOpt];
+                  const res = toggleBookmark({
+                    question_id: q.question_id,
+                    lesson_id: (q as { lesson_id?: string }).lesson_id ?? "lesson-kerala-renaissance-foundations",
+                    topic_id: q.topic_ids?.[0] ?? "general-gk-world-history",
+                    module_id: (q as { module_id?: string }).module_id ?? "general-gk-civics",
+                    source_label: `${paper.question_paper_code} Q${qno}`,
+                    stem_en: q.stem.en ?? q.stem.ml ?? "",
+                    stem_ml: q.stem.ml ?? q.stem.en ?? "",
+                    options: q.options,
+                    correct_option: q.final_answer,
+                    correct_text_en: q.final_answer === "CANCELLED" ? "Cancelled" : (cor?.en ?? cor?.ml ?? ""),
+                    correct_text_ml: q.final_answer === "CANCELLED" ? "റദ്ദാക്കി" : (cor?.ml ?? cor?.en ?? ""),
+                    explanation_en: q.explanation?.en ?? q.key_change_note ?? "",
+                    explanation_ml: q.explanation?.ml ?? q.explanation?.en ?? "",
+                  });
+                  setBookmarked((prev) => ({ ...prev, [q.question_id]: res.bookmarked }));
+                }}
+              >
+                {bookmarked[q.question_id] ? "🔖 Saved" : "🔖 Save"}
+              </button>
             </div>
 
             <p lang={isMl ? "ml" : "en"} style="margin-top: 0.25rem; font-weight: 600;">
@@ -448,8 +483,10 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
                           lesson_id: (q as { lesson_id?: string }).lesson_id ?? "lesson-kerala-renaissance-foundations",
                           topic_id: q.topic_ids?.[0] ?? "general-gk-world-history",
                           module_id: (q as { module_id?: string }).module_id ?? "general-gk-civics",
+                          source_label: `${paper.question_paper_code} Q${qno}`,
                           stem_en: q.stem.en ?? q.stem.ml ?? "",
                           stem_ml: q.stem.ml ?? q.stem.en ?? "",
+                          options: q.options,
                           chosen_option: opt,
                           correct_option: q.final_answer,
                           correct_text_en: cor?.en ?? cor?.ml ?? "",

@@ -291,6 +291,8 @@ const staticRoutes = [
   "/lessons",
   "/library",
   "/mains",
+  "/mistakes",
+  "/app",
   "/practice",
   "/flashcards",
   "/papers",
