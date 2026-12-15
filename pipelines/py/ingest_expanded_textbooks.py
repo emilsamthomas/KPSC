@@ -49,6 +49,10 @@ NCERT_SPECS: list[dict[str, object]] = [
     {"id": "ncert-std8-geography-en", "code": "hess4", "chapters": 5, "cls": 8, "sub_en": "Geography (Resources and Development)", "sub_ml": "ഭൂമിശാസ്ത്രം (NCERT Std 8)", "year": 2024},
     {"id": "ncert-std8-science-en", "code": "hesc1", "chapters": 13, "cls": 8, "sub_en": "Science", "sub_ml": "ശാസ്ത്രം (NCERT Std 8)", "year": 2024},
     {"id": "ncert-std9-science-en", "code": "iesc1", "chapters": 12, "cls": 9, "sub_en": "Science", "sub_ml": "ശാസ്ത്രം (NCERT Std 9)", "year": 2025},
+    {"id": "ncert-std9-social-part1-en", "code": "iest1", "chapters": 9, "cls": 9, "sub_en": "Social Science Part 1 (Exploring Society)", "sub_ml": "സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 (NCERT Std 9)", "year": 2026},
+    {"id": "ncert-std9-social-part2-en", "code": "iest2", "chapters": 6, "cls": 9, "sub_en": "Social Science Part 2 (Exploring Society)", "sub_ml": "സാമൂഹ്യശാസ്ത്രം ഭാഗം 2 (NCERT Std 9)", "year": 2026},
+    {"id": "ncert-std9-maths-part1-en", "code": "iemh1", "chapters": 8, "cls": 9, "sub_en": "Mathematics Part 1", "sub_ml": "ഗണിതം ഭാഗം 1 (NCERT Std 9)", "year": 2026},
+    {"id": "ncert-std9-maths-part2-en", "code": "iemh2", "chapters": 6, "cls": 9, "sub_en": "Mathematics Part 2", "sub_ml": "ഗണിതം ഭാഗം 2 (NCERT Std 9)", "year": 2026},
     {"id": "ncert-std10-geography-en", "code": "jess1", "chapters": 7, "cls": 10, "sub_en": "Geography (Contemporary India II)", "sub_ml": "ഇന്ത്യൻ ഭൂമിശാസ്ത്രം (NCERT Std 10)", "year": 2025},
     {"id": "ncert-std10-economics-en", "code": "jess2", "chapters": 5, "cls": 10, "sub_en": "Economics (Economic Development)", "sub_ml": "സാമ്പത്തികശാസ്ത്രം (NCERT Std 10)", "year": 2025},
     {"id": "ncert-std10-history-en", "code": "jess3", "chapters": 5, "cls": 10, "sub_en": "History (India and Contemporary World II)", "sub_ml": "ചരിത്രം (NCERT Std 10)", "year": 2025},
@@ -77,11 +81,15 @@ SCERT_11_12_SPECS: list[dict[str, object]] = [
     {"id": "scert-kl-std11-physics-part1-en", "cls": 11, "sub_match": "physics", "url_match": "physics_", "part": 1, "sub_en": "Physics", "sub_ml": "ഭൗതികശാസ്ത്രം"},
     {"id": "scert-kl-std11-chemistry-part1-en", "cls": 11, "sub_match": "chemistry", "url_match": "chemistry_1", "part": 1, "sub_en": "Chemistry", "sub_ml": "രസതന്ത്രം"},
     {"id": "scert-kl-std11-biology-en", "cls": 11, "sub_match": "biology", "url_match": "biology", "part": 1, "sub_en": "Biology", "sub_ml": "ജീവശാസ്ത്രം"},
+    {"id": "scert-kl-std11-polity-theory-en", "cls": 11, "sub_match": "political science", "url_match": "politicaltheory", "part": 1, "sub_en": "Political Science (Political Theory)", "sub_ml": "പൊളിറ്റിക്കൽ തിയറി"},
+    {"id": "scert-kl-std11-economics-stats-en", "cls": 11, "sub_match": "economics", "url_match": "staticsforeconomics", "part": 1, "sub_en": "Economics (Statistics for Economics)", "sub_ml": "സാമ്പത്തികശാസ്ത്ര സ്ഥിതിവിവരക്കണക്ക്"},
     {"id": "scert-kl-std12-gandhian-en", "cls": 12, "sub_match": "gandhian", "url_match": "gandhian", "part": 1, "sub_en": "Gandhian Studies", "sub_ml": "ഗാന്ധിയൻ പഠനം"},
     {"id": "scert-kl-std12-computer-part1-en", "cls": 12, "sub_match": "computer science", "url_match": "computersciencepart1", "part": 1, "sub_en": "Computer Science", "sub_ml": "കമ്പ്യൂട്ടർ സയൻസ്"},
     {"id": "scert-kl-std12-computer-part2-en", "cls": 12, "sub_match": "computer science", "url_match": "computersciencepart2", "part": 2, "sub_en": "Computer Science", "sub_ml": "കമ്പ്യൂട്ടർ സയൻസ്"},
     {"id": "scert-kl-std12-sociology-part1-en", "cls": 12, "sub_match": "sociology", "url_match": "sociology_1", "part": 1, "sub_en": "Sociology I (Indian Society)", "sub_ml": "സോഷ്യോളജി ഭാഗം 1"},
     {"id": "scert-kl-std12-biology-en", "cls": 12, "sub_match": "biology", "url_match": "biology", "part": 1, "sub_en": "Biology", "sub_ml": "ജീവശാസ്ത്രം"},
+    {"id": "scert-kl-std12-economics-part1-en", "cls": 12, "sub_match": "economics", "url_match": "1781158220334", "part": 1, "sub_en": "Economics Part 1 (Microeconomics)", "sub_ml": "സൂക്ഷ്മ സാമ്പത്തികശാസ്ത്രം (SCERT +2)"},
+    {"id": "scert-kl-std12-economics-part2-en", "cls": 12, "sub_match": "economics", "url_match": "1781159167164", "part": 2, "sub_en": "Economics Part 2 (Macroeconomics)", "sub_ml": "സ്ഥൂല സാമ്പത്തികശാസ്ത്രം (SCERT +2)"},
 ]
 
 
@@ -263,14 +271,17 @@ def _write_source_and_textbook(
 ) -> None:
     today = date.today().isoformat()
     rel_key = f"textbooks/{tb_id}.pdf"
-    time.sleep(2.0)
-    uploaded = upload_or_verify_object(
-        repo_root,
-        rel_key,
-        pdf_path,
-        mime_type="application/pdf",
-        force_update=force_update,
-    )
+    uploaded: dict[str, object] | None = None
+    try:
+        uploaded = upload_or_verify_object(
+            repo_root,
+            rel_key,
+            pdf_path,
+            mime_type="application/pdf",
+            force_update=force_update,
+        )
+    except Exception as exc:
+        print(f"  [INFO] Skipping optional Google Drive mirror for {tb_id}: {exc}", flush=True)
     sha = hashlib.sha256(pdf_path.read_bytes()).hexdigest()
 
     board_tag = "NCERT" if board == "ncert" else "SCERT Kerala"
@@ -288,11 +299,12 @@ def _write_source_and_textbook(
         "accessed_at": today,
         "last_verified": today,
         "object_storage_key": rel_key,
-        "gdrive_file_id": str(uploaded["gdrive_file_id"]),
-        "gdrive_url": str(uploaded["gdrive_url"]),
         "sha256": sha,
         "verified_status": "verified",
     }
+    if uploaded and uploaded.get("gdrive_file_id"):
+        src_doc["gdrive_file_id"] = str(uploaded["gdrive_file_id"])
+        src_doc["gdrive_url"] = str(uploaded["gdrive_url"])
     (repo_root / "content" / "sources" / f"{tb_id}.json").write_text(
         json.dumps(src_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
@@ -307,13 +319,14 @@ def _write_source_and_textbook(
         "medium": "en",
         "edition_year": edition_year,
         "object_storage_key": rel_key,
-        "gdrive_file_id": str(uploaded["gdrive_file_id"]),
-        "gdrive_url": str(uploaded["gdrive_url"]),
         "sha256": sha,
         "total_pages": len(pages),
         "chapters": chapters,
         "pages": pages,
     }
+    if uploaded and uploaded.get("gdrive_file_id"):
+        tb_doc["gdrive_file_id"] = str(uploaded["gdrive_file_id"])
+        tb_doc["gdrive_url"] = str(uploaded["gdrive_url"])
     (repo_root / "content" / "textbooks" / f"{tb_id}.json").write_text(
         json.dumps(tb_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
@@ -344,7 +357,7 @@ def ingest_scert_5_7(repo_root: Path, session: requests.Session, pdftotext_bin: 
         except Exception:
             pass
 
-    for cls in (5, 6, 7):
+    for cls in (5, 6, 7, 8):
         subj_map, tb_rows = _fetch_samagra_class(session, cls, med_id=2)
         grouped: dict[str, list[tuple[str, str]]] = {"social": [], "basicscience": []}
         for row in tb_rows:

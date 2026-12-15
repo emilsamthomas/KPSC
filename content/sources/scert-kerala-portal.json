@@ -1,14 +1,15 @@
 {
   "source_id": "scert-kerala-portal",
   "source_tier": "B_textbook",
-  "kind": "textbook",
+  "kind": "special_reference_set",
   "title": {
-    "en": "SCERT Kerala Official Textbooks",
-    "ml": "എസ്.സി.ഇ.ആർ.ടി കേരള ഔദ്യോഗിക പാഠപുസ്തകങ്ങൾ"
+    "en": "SCERT Kerala — State Council of Educational Research and Training",
+    "ml": "SCERT കേരളം — ഔദ്യോഗിക പോർട്ടൽ"
   },
-  "publisher": "State Council of Educational Research and Training (SCERT), Kerala",
+  "publisher": "SCERT Kerala, Government of Kerala",
   "url": "https://scert.kerala.gov.in/",
-  "accessed_at": "2026-11-28",
-  "last_verified": "2026-11-28",
-  "verified_status": "verified"
+  "accessed_at": "2026-12-15",
+  "last_verified": "2026-12-15",
+  "verified_status": "verified",
+  "notes": "Official curriculum frameworks, Malayalam grammar syllabus guides, and revised Std 1-12 textbooks."
 }
