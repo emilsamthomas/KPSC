@@ -99,8 +99,28 @@
       pop.appendChild(row2);
     }
 
+    function closePopover() {
+      document.removeEventListener("mousedown", onOutsideClick);
+      document.removeEventListener("keydown", onEscKey);
+      if (pop.parentNode) pop.remove();
+    }
+    function onOutsideClick(e) {
+      if (pop.contains(e.target)) return;
+      var btn = document.getElementById("kpsc-display-btn");
+      if (btn && btn.contains(e.target)) return;
+      if (e.target && e.target.closest && e.target.closest(".apk-icon-btn")) return;
+      closePopover();
+    }
+    function onEscKey(e) {
+      if (e.key === "Escape") closePopover();
+    }
+
     render();
     document.body.appendChild(pop);
+    setTimeout(function () {
+      document.addEventListener("mousedown", onOutsideClick);
+      document.addEventListener("keydown", onEscKey);
+    }, 0);
   }
 
   function mountWebDisplayButton() {

@@ -37,5 +37,21 @@ jobs:
       - name: Build catalog & static Astro site
         run: npm run build:web
 
+      - name: Verify built HTML includes valid external stylesheet
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const path = require("node:path");
+            for (const rel of ["index.html", "lessons/index.html", "papers/index.html", "app/index.html"]) {
+              const html = fs.readFileSync(path.join("apps/web/dist", rel), "utf8");
+              const m = html.match(/<link[^>]+rel="stylesheet"[^>]+href="(\/_astro\/[^"]+\.css)"/);
+              if (!m) { console.error("Missing stylesheet link in", rel); process.exit(1); }
+              const cssPath = path.join("apps/web/dist", m[1].slice(1));
+              const stat = fs.statSync(cssPath);
+              if (stat.size < 5000) { console.error("Stylesheet too small:", cssPath, stat.size); process.exit(1); }
+            }
+            console.log("Stylesheet smoke check passed.");
+          '
+
       - name: Run full verification (typecheck, validate, TS & Python tests)
         run: npm run check

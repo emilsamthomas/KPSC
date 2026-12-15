@@ -363,9 +363,19 @@ async function dispatchAuthorizedRequest(
       ...(sanitizedDetails ? { details: sanitizedDetails } : {}),
       created_at: new Date().toISOString().replace(/\.\d{3}Z$/, "Z"),
     };
-    const queueDir = path.join(repoRoot, "content", "queues", "review");
-    await mkdir(queueDir, { recursive: true });
-    await writeFile(path.join(queueDir, `${itemId}.json`), `${JSON.stringify(item, null, 2)}\n`, "utf8");
+    if (isFirestoreEnabled()) {
+      const saved = await setFirestoreDoc("kpsc_error_reports", itemId, item);
+      if (saved !== "ok") {
+        return {
+          status: 503,
+          body: { error: "cloud_storage_unavailable", reason: "Could not save error report to cloud." },
+        };
+      }
+    } else {
+      const queueDir = path.join(repoRoot, "content", "queues", "review");
+      await mkdir(queueDir, { recursive: true });
+      await writeFile(path.join(queueDir, `${itemId}.json`), `${JSON.stringify(item, null, 2)}\n`, "utf8");
+    }
     return { status: 201, body: { ok: true, item_id: itemId, status: item.status } };
   }
 

@@ -181,7 +181,7 @@ const relatedPapers = catalog.papers
     <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.55rem;">
       <a
         class="badge"
-        href="/papers"
+        href="/papers/"
         style="background:rgba(255,255,255,0.16); color:#fff; border-color:rgba(255,255,255,0.35); text-decoration:none;"
       >
         &larr; All {catalog.papers.length} Past Papers
@@ -251,9 +251,9 @@ const relatedPapers = catalog.papers
             </tr>
           </thead>
           <tbody>
-            {changedQuestions.map((q) => {
-              const num = getQNum(q, 0);
-              return (
+            {enrichedQuestions
+              .filter(({ q }) => q.key_status !== "unchanged")
+              .map(({ q, num }) => (
                 <tr>
                   <td><a href={`#q-${num}`}>Q.{num}</a></td>
                   <td>
@@ -263,8 +263,7 @@ const relatedPapers = catalog.papers
                   <td><strong><code>{q.final_answer}</code></strong></td>
                   <td>{q.key_change_note || "Updated in official KPSC final key."}</td>
                 </tr>
-              );
-            })}
+              ))}
           </tbody>
         </table>
       </div>
@@ -399,7 +398,7 @@ const relatedPapers = catalog.papers
           </a>
         );
       })}
-      <a href="/papers" class="badge badge-accent" style="text-decoration:none; padding:0.4rem 0.65rem;">
+      <a href="/papers/" class="badge badge-accent" style="text-decoration:none; padding:0.4rem 0.65rem;">
         Browse all {catalog.papers.length} papers &rarr;
       </a>
     </div>

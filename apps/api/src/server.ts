@@ -23,12 +23,12 @@ const port = Number(process.env.PORT ?? 8787);
 
 const AUTH_RATE_LIMIT_WINDOW_MS = 15 * 60 * 1000;
 const AUTH_RATE_LIMIT_MAX_FAILS = 10;
+const ERROR_REPORT_RATE_LIMIT_MAX = 10;
 const MAX_TRACKED_IPS = 10_000;
 const RATE_LIMITED_AUTH_PATHS = new Set([
   "/api/auth/login",
   "/api/auth/register",
   "/api/auth/recover",
-  "/api/error-reports",
 ]);
 const SYNC_BODY_LIMIT_BYTES = 1_048_576; // 1 MB
 const DEFAULT_BODY_LIMIT_BYTES = 65_536; // 64 KB
@@ -171,19 +171,20 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
   const webDistDir = path.join(targetRepoRoot, "apps", "web", "dist");
   const cookieName = getSessionCookieName(targetRepoRoot);
   const failedAuthByIp = new Map<string, number[]>();
+  const errorReportByIp = new Map<string, number[]>();
 
-  function pruneRateLimiter(nowMs: number): void {
-    if (failedAuthByIp.size <= MAX_TRACKED_IPS) return;
-    for (const [ip, timestamps] of failedAuthByIp.entries()) {
+  function pruneRateLimiter(map: Map<string, number[]>, nowMs: number): void {
+    if (map.size <= MAX_TRACKED_IPS) return;
+    for (const [ip, timestamps] of map.entries()) {
       const recent = timestamps.filter((ts) => nowMs - ts < AUTH_RATE_LIMIT_WINDOW_MS);
-      if (recent.length === 0) failedAuthByIp.delete(ip);
-      else failedAuthByIp.set(ip, recent);
+      if (recent.length === 0) map.delete(ip);
+      else map.set(ip, recent);
     }
-    if (failedAuthByIp.size > MAX_TRACKED_IPS) {
-      const overflow = failedAuthByIp.size - MAX_TRACKED_IPS;
+    if (map.size > MAX_TRACKED_IPS) {
+      const overflow = map.size - MAX_TRACKED_IPS;
       let removed = 0;
-      for (const ip of failedAuthByIp.keys()) {
-        failedAuthByIp.delete(ip);
+      for (const ip of map.keys()) {
+        map.delete(ip);
         if (++removed >= overflow) break;
       }
     }
@@ -208,10 +209,11 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
         const method = req.method ?? "GET";
         const clientIp = getClientIp(req);
         const isAuthPost = method === "POST" && RATE_LIMITED_AUTH_PATHS.has(url.pathname);
+        const isErrorReportPost = method === "POST" && url.pathname === "/api/error-reports";
         const nowMs = Date.now();
 
         if (isAuthPost) {
-          pruneRateLimiter(nowMs);
+          pruneRateLimiter(failedAuthByIp, nowMs);
           const recent = (failedAuthByIp.get(clientIp) ?? []).filter(
             (ts) => nowMs - ts < AUTH_RATE_LIMIT_WINDOW_MS,
           );
@@ -227,6 +229,22 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
             });
             return;
           }
+        }
+
+        if (isErrorReportPost) {
+          pruneRateLimiter(errorReportByIp, nowMs);
+          const recent = (errorReportByIp.get(clientIp) ?? []).filter(
+            (ts) => nowMs - ts < AUTH_RATE_LIMIT_WINDOW_MS,
+          );
+          if (recent.length >= ERROR_REPORT_RATE_LIMIT_MAX) {
+            sendJson(res, 429, {
+              error: "too_many_reports",
+              reason: "Too many error reports submitted recently. Please wait 15 minutes and retry.",
+            });
+            return;
+          }
+          recent.push(nowMs);
+          errorReportByIp.set(clientIp, recent);
         }
 
         const bodyLimit =

@@ -175,9 +175,10 @@ test("Installable App PNG icons, manifest shortcuts, SW v6 (no offline packs), /
   assert.ok(manifest.shortcuts.some((s) => s.url.startsWith("/mistakes/")));
   assert.ok(manifest.screenshots.length >= 1);
 
-  // Verify Service Worker v10 removes offline packs & lazy-caches practice-bank.json (not precached)
+  // Verify Service Worker v10+ removes offline packs & lazy-caches practice-bank.json (not precached)
   const swSrc = await readFile(path.join(pubDir, "sw.js"), "utf8");
-  assert.ok(swSrc.includes("kpsc-shell-v10"));
+  const swVerMatch = swSrc.match(/kpsc-shell-v(\d+)/);
+  assert.ok(swVerMatch && Number(swVerMatch[1]) >= 10, "Expected sw.js cache version >= v10");
   assert.ok(!swSrc.includes("OFFLINE_PACK_CACHE"));
   assert.ok(!swSrc.includes("kpsc-offline-pack"));
   assert.ok(!swSrc.includes('"/data/practice-bank.json"'));
@@ -192,11 +193,17 @@ test("Installable App PNG icons, manifest shortcuts, SW v6 (no offline packs), /
   assert.ok(!plannerSrc.includes("handleDownloadOfflinePack"));
   assert.ok(plannerSrc.includes("/app/") && plannerSrc.includes("/mistakes/"));
 
-  // Verify built HTML outputs and sitemap
+  // Verify built HTML outputs, stylesheet injection, and sitemap
   const distDir = path.join(repoRoot, "apps", "web", "dist");
-  for (const route of ["mistakes", "app"]) {
-    const info = await stat(path.join(distDir, route, "index.html"));
+  for (const route of ["", "mistakes", "app"]) {
+    const htmlPath = route ? path.join(distDir, route, "index.html") : path.join(distDir, "index.html");
+    const info = await stat(htmlPath);
     assert.ok(info.size > 1000 && info.size < 120 * 1024, `/${route}/index.html size ${info.size} out of bounds`);
+    const html = await readFile(htmlPath, "utf8");
+    const cssMatch = html.match(/<link[^>]+rel="stylesheet"[^>]+href="(\/_astro\/[^"]+\.css)"/);
+    assert.ok(cssMatch, `Missing external stylesheet link in /${route}/index.html`);
+    const cssInfo = await stat(path.join(distDir, cssMatch[1]!.slice(1)));
+    assert.ok(cssInfo.size > 5000, `External stylesheet ${cssMatch[1]} unexpectedly small: ${cssInfo.size}`);
   }
 
   const sitemap = await readFile(path.join(pubDir, "sitemap.xml"), "utf8");

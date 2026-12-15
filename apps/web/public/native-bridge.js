@@ -275,6 +275,11 @@
   var lastBackMs = 0;
   if (plugins.App && typeof plugins.App.addListener === "function") {
     plugins.App.addListener("backButton", function (evt) {
+      var pop = document.getElementById("kpsc-display-pop");
+      if (pop) {
+        pop.remove();
+        return;
+      }
       var sheet = document.querySelector(".apk-sheet-backdrop");
       if (sheet) {
         sheet.remove();
