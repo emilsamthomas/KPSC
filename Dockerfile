@@ -6,18 +6,13 @@ COPY package.json package-lock.json tsconfig.json ./
 COPY packages/core/package.json packages/core/package.json
 COPY packages/storage/package.json packages/storage/package.json
 COPY apps/api/package.json apps/api/package.json
-COPY apps/web/package.json apps/web/package.json
 
-RUN npm install --no-audit --no-fund
+RUN npm install --omit=dev --no-audit --no-fund --workspace=@kpsc/core --workspace=@kpsc/storage --workspace=@kpsc/api
 
 COPY config ./config
 COPY schemas ./schemas
-COPY content ./content
 COPY packages ./packages
-COPY pipelines/ts ./pipelines/ts
-COPY apps ./apps
-
-RUN npm run build:web
+COPY apps/api ./apps/api
 
 ENV NODE_ENV=production
 ENV HOST=0.0.0.0

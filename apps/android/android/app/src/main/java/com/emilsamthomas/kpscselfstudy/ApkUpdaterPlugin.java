@@ -328,7 +328,7 @@ public class ApkUpdaterPlugin extends Plugin {
                 if (conn != null) {
                     conn.disconnect();
                 }
-                if (outFile != null && outFile.exists() && ex instanceof SecurityException) {
+                if (outFile != null && outFile.exists()) {
                     //noinspection ResultOfMethodCallIgnored
                     outFile.delete();
                 }

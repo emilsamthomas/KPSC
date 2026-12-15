@@ -1,9 +1,9 @@
 .git
 node_modules
-apps/web/node_modules
-apps/web/.astro
-apps/web/dist
+apps/web
 apps/android
+content
+pipelines
 storage/incoming
 storage/objects
 storage/ocr_cache
