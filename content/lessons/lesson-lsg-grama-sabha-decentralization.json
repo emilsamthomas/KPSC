@@ -33,60 +33,92 @@
   "key_facts_table": [
     {
       "fact_id": "fact-lgd-1",
-      "label": { "en": "Grama Sabha Rules (Section 3, KPR Act)", "ml": "ഗ്രാമസഭാ വ്യവസ്ഥകൾ (സെക്ഷൻ 3)" },
+      "label": {
+        "en": "Grama Sabha Rules (Section 3, KPR Act)",
+        "ml": "ഗ്രാമസഭാ വ്യവസ്ഥകൾ (സെക്ഷൻ 3)"
+      },
       "detail": {
         "en": "Members: all registered voters of the ward | Convenor: Ward Member | Frequency: at least once in 3 months (4/year) | Quorum: 10% of voters (50 for adjourned meeting) | Urban equivalent: Ward Sabha",
         "ml": "അംഗങ്ങൾ: വാർഡിലെ എല്ലാ വോട്ടർമാരും | കൺവീനർ: വാർഡ് മെമ്പർ | യോഗം: 3 മാസത്തിലൊരിക്കൽ | കോറം: 10% (മാറ്റിവെച്ച യോഗത്തിന് 50)"
       },
-      "citation_ids": ["cit-lgd-act"]
+      "citation_ids": [
+        "cit-lgd-act"
+      ]
     },
     {
       "fact_id": "fact-lgd-2",
-      "label": { "en": "People's Plan Campaign (ജനകീയാസൂത്രണം)", "ml": "ജനകീയാസൂത്രണ പ്രസ്ഥാനം" },
+      "label": {
+        "en": "People's Plan Campaign (ജനകീയാസൂത്രണം)",
+        "ml": "ജനകീയാസൂത്രണ പ്രസ്ഥാനം"
+      },
       "detail": {
         "en": "Launched: 17 August 1996 (Chingam 1) | 9th Five-Year Plan | Devolved 35–40% of State Plan outlay to LSGIs | Social Audit & Beneficiary Selection anchored in Grama Sabha",
         "ml": "ആരംഭം: 1996 ഓഗസ്റ്റ് 17 (ചിങ്ങം 1) | ഒമ്പതാം പഞ്ചവത്സര പദ്ധതി | പദ്ധതി വിഹിതത്തിന്റെ 35–40% തദ്ദേശ സ്ഥാപനങ്ങൾക്ക്"
       },
-      "citation_ids": ["cit-lgd-spb"]
+      "citation_ids": [
+        "cit-lgd-spb"
+      ]
     },
     {
       "fact_id": "fact-lgd-3",
-      "label": { "en": "District Planning Committee (DPC — Art. 243ZD)", "ml": "ജില്ലാ ആസൂത്രണ സമിതി (Art. 243ZD)" },
+      "label": {
+        "en": "District Planning Committee (DPC — Art. 243ZD)",
+        "ml": "ജില്ലാ ആസൂത്രണ സമിതി (Art. 243ZD)"
+      },
       "detail": {
         "en": "Consolidates Panchayat & Municipality plans into a District Development Plan | Chairperson: District Panchayat President | Secretary: District Collector",
         "ml": "പഞ്ചായത്ത്–മുനിസിപ്പാലിറ്റി പദ്ധതികൾ ഏകോപിപ്പിക്കുന്നു | ചെയർപേഴ്സൺ: ജില്ലാ പഞ്ചായത്ത് പ്രസിഡന്റ് | സെക്രട്ടറി: ജില്ലാ കളക്ടർ"
       },
-      "citation_ids": ["cit-lgd-const", "cit-lgd-act"]
+      "citation_ids": [
+        "cit-lgd-const",
+        "cit-lgd-act"
+      ]
     },
     {
       "fact_id": "fact-lgd-4",
-      "label": { "en": "Satyabrata Sen Committee (1996)", "ml": "സെൻ കമ്മിറ്റി (1996)" },
+      "label": {
+        "en": "Satyabrata Sen Committee (1996)",
+        "ml": "സെൻ കമ്മിറ്റി (1996)"
+      },
       "detail": {
         "en": "Committee on Decentralization of Powers chaired by Dr. S. B. Sen | Recommended Ombudsman, LSG Tribunal, stronger Grama Sabha powers & 1999 KPR Act amendments",
         "ml": "ഡോ. സത്യബ്രത സെൻ അധ്യക്ഷനായ അധികാര വികേന്ദ്രീകരണ സമിതി; ഓംബുഡ്സ്മാൻ, ട്രൈബ്യൂണൽ എന്നിവ ശുപാർശ ചെയ്തു"
       },
-      "citation_ids": ["cit-lgd-spb"]
+      "citation_ids": [
+        "cit-lgd-spb"
+      ]
     },
     {
       "fact_id": "fact-lgd-5",
-      "label": { "en": "KILA & Kudumbashree", "ml": "കില (KILA), കുടുംബശ്രീ" },
+      "label": {
+        "en": "KILA & Kudumbashree",
+        "ml": "കില (KILA), കുടുംബശ്രീ"
+      },
       "detail": {
         "en": "KILA (est. 1990, Mulamkunnathukavu, Thrissur): capacity building for LSG representatives & officials | Kudumbashree (17 May 1998, Malappuram): 3-tier NHG -> ADS -> CDS community network",
         "ml": "കില (KILA, 1990, മുളംകുന്നത്തുകാവ്, തൃശ്ശൂർ): തദ്ദേശ പരിശീലന സ്ഥാപനം | കുടുംബശ്രീ (1998 മേയ് 17): അയൽക്കൂട്ടം (NHG) -> ADS -> CDS"
       },
-      "citation_ids": ["cit-lgd-prd"]
+      "citation_ids": [
+        "cit-lgd-prd"
+      ]
     }
   ],
   "mnemonics": [
     {
-      "target_concept": { "en": "Grama Sabha Key Numbers", "ml": "ഗ്രാമസഭാ പ്രധാന സംഖ്യകൾ" },
+      "target_concept": {
+        "en": "Grama Sabha Key Numbers",
+        "ml": "ഗ്രാമസഭാ പ്രധാന സംഖ്യകൾ"
+      },
       "hook": {
         "en": "3-10-50: meets every 3 months (4/yr), 10% quorum normally, 50 voters if adjourned.",
         "ml": "3-10-50: 3 മാസത്തിലൊരിക്കൽ യോഗം, 10% കോറം, മാറ്റിവെച്ചാൽ 50 പേർ."
       }
     },
     {
-      "target_concept": { "en": "Kudumbashree 3-Tier Structure", "ml": "കുടുംബശ്രീയുടെ 3 തലങ്ങൾ" },
+      "target_concept": {
+        "en": "Kudumbashree 3-Tier Structure",
+        "ml": "കുടുംബശ്രീയുടെ 3 തലങ്ങൾ"
+      },
       "hook": {
         "en": "NHG (Neighbourhood Group / അയൽക്കൂട്ടം) -> ADS (Area Development Society, Ward level) -> CDS (Community Development Society, Panchayat/Municipal level).",
         "ml": "അയൽക്കൂട്ടം (NHG) -> വാർഡ് തലം (ADS) -> പഞ്ചായത്ത് തലം (CDS)."
@@ -102,17 +134,31 @@
         "ml": "1994-ലെ കേരള പഞ്ചായത്ത് രാജ് നിയമം സെക്ഷൻ 3 പ്രകാരം സാധാരണ ഗ്രാമസഭാ യോഗത്തിന്റെ കോറം എത്രയാണ്?"
       },
       "options": {
-        "A": { "en": "5% of voters", "ml": "വോട്ടർമാരുടെ 5%" },
-        "B": { "en": "10% of the total voters of the ward", "ml": "വാർഡിലെ ആകെ വോട്ടർമാരുടെ 10%" },
-        "C": { "en": "25% of voters", "ml": "വോട്ടർമാരുടെ 25%" },
-        "D": { "en": "50% of voters", "ml": "വോട്ടർമാരുടെ 50%" }
+        "A": {
+          "en": "5% of voters",
+          "ml": "വോട്ടർമാരുടെ 5%"
+        },
+        "B": {
+          "en": "10% of the total voters of the ward",
+          "ml": "വാർഡിലെ ആകെ വോട്ടർമാരുടെ 10%"
+        },
+        "C": {
+          "en": "25% of voters",
+          "ml": "വോട്ടർമാരുടെ 25%"
+        },
+        "D": {
+          "en": "50% of voters",
+          "ml": "വോട്ടർമാരുടെ 50%"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "Section 3(4) prescribes a quorum of 10% of the total voters of the Grama Sabha (50 voters for an adjourned meeting).",
         "ml": "വാർഡിലെ ആകെ വോട്ടർമാരുടെ 10% ആണ് സാധാരണ ഗ്രാമസഭാ യോഗത്തിന്റെ കോറം (മാറ്റിവെച്ച യോഗത്തിന് 50 പേർ)."
       },
-      "citation_ids": ["cit-lgd-act"],
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
       "confidence": "verified"
     },
     {
@@ -122,17 +168,31 @@
         "ml": "കേരളത്തിൽ ഗ്രാമസഭയുടെ കൺവീനർ ആരാണ്?"
       },
       "options": {
-        "A": { "en": "Elected Ward Member of that constituency", "ml": "ആ വാർഡിൽ നിന്ന് തിരഞ്ഞെടുക്കപ്പെട്ട വാർഡ് മെമ്പർ" },
-        "B": { "en": "Panchayat Secretary", "ml": "പഞ്ചായത്ത് സെക്രട്ടറി" },
-        "C": { "en": "Block Development Officer", "ml": "ബ്ലോക്ക് ഡെവലപ്മെന്റ് ഓഫീസർ" },
-        "D": { "en": "Village Officer", "ml": "വില്ലേജ് ഓഫീസർ" }
+        "A": {
+          "en": "Elected Ward Member of that constituency",
+          "ml": "ആ വാർഡിൽ നിന്ന് തിരഞ്ഞെടുക്കപ്പെട്ട വാർഡ് മെമ്പർ"
+        },
+        "B": {
+          "en": "Panchayat Secretary",
+          "ml": "പഞ്ചായത്ത് സെക്രട്ടറി"
+        },
+        "C": {
+          "en": "Block Development Officer",
+          "ml": "ബ്ലോക്ക് ഡെവലപ്മെന്റ് ഓഫീസർ"
+        },
+        "D": {
+          "en": "Village Officer",
+          "ml": "വില്ലേജ് ഓഫീസർ"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "Under the Kerala Panchayat Raj Act, the elected member representing the ward is the Convenor of that ward's Grama Sabha.",
         "ml": "വാർഡിനെ പ്രതിനിധീകരിക്കുന്ന തിരഞ്ഞെടുക്കപ്പെട്ട വാർഡ് മെമ്പറാണ് ഗ്രാമസഭാ കൺവീനർ."
       },
-      "citation_ids": ["cit-lgd-act"],
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
       "confidence": "verified"
     },
     {
@@ -142,17 +202,31 @@
         "ml": "കേരളത്തിൽ ജനകീയാസൂത്രണ പ്രസ്ഥാനം (People's Plan Campaign) ആരംഭിച്ച തീയതി ഏത്?"
       },
       "options": {
-        "A": { "en": "2 October 1995", "ml": "1995 ഒക്ടോബർ 2" },
-        "B": { "en": "1 November 1996", "ml": "1996 നവംബർ 1" },
-        "C": { "en": "17 August 1996", "ml": "1996 ഓഗസ്റ്റ് 17" },
-        "D": { "en": "17 May 1998", "ml": "1998 മേയ് 17" }
+        "A": {
+          "en": "2 October 1995",
+          "ml": "1995 ഒക്ടോബർ 2"
+        },
+        "B": {
+          "en": "1 November 1996",
+          "ml": "1996 നവംബർ 1"
+        },
+        "C": {
+          "en": "17 August 1996",
+          "ml": "1996 ഓഗസ്റ്റ് 17"
+        },
+        "D": {
+          "en": "17 May 1998",
+          "ml": "1998 മേയ് 17"
+        }
       },
       "correct_option": "C",
       "explanation": {
         "en": "The People's Plan Campaign was inaugurated on 17 August 1996 (Chingam 1), while Kudumbashree was launched on 17 May 1998.",
         "ml": "1996 ഓഗസ്റ്റ് 17-നാണ് (ചിങ്ങം 1) കേരളത്തിൽ ജനകീയാസൂത്രണം ആരംഭിച്ചത്."
       },
-      "citation_ids": ["cit-lgd-spb"],
+      "citation_ids": [
+        "cit-lgd-spb"
+      ],
       "confidence": "verified"
     },
     {
@@ -162,17 +236,31 @@
         "ml": "കേരള ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ് ലോക്കൽ അഡ്മിനിസ്ട്രേഷന്റെ (KILA) ആസ്ഥാനം എവിടെയാണ്?"
       },
       "options": {
-        "A": { "en": "Thiruvananthapuram", "ml": "തിരുവനന്തപുരം" },
-        "B": { "en": "Kochi", "ml": "കൊച്ചി" },
-        "C": { "en": "Kozhikode", "ml": "കോഴിക്കോട്" },
-        "D": { "en": "Mulamkunnathukavu, Thrissur", "ml": "മുളംകുന്നത്തുകാവ്, തൃശ്ശൂർ" }
+        "A": {
+          "en": "Thiruvananthapuram",
+          "ml": "തിരുവനന്തപുരം"
+        },
+        "B": {
+          "en": "Kochi",
+          "ml": "കൊച്ചി"
+        },
+        "C": {
+          "en": "Kozhikode",
+          "ml": "കോഴിക്കോട്"
+        },
+        "D": {
+          "en": "Mulamkunnathukavu, Thrissur",
+          "ml": "മുളംകുന്നത്തുകാവ്, തൃശ്ശൂർ"
+        }
       },
       "correct_option": "D",
       "explanation": {
         "en": "KILA is headquartered at Mulamkunnathukavu in Thrissur district and trains LSG elected representatives and officials.",
         "ml": "തൃശ്ശൂർ ജില്ലയിലെ മുളംകുന്നത്തുകാവിലാണ് കില (KILA) സ്ഥിതി ചെയ്യുന്നത്."
       },
-      "citation_ids": ["cit-lgd-prd"],
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
       "confidence": "verified"
     },
     {
@@ -182,17 +270,31 @@
         "ml": "കേരളത്തിലെ ജില്ലാ ആസൂത്രണ സമിതിയുടെ (DPC) അധ്യക്ഷൻ ആരാണ്?"
       },
       "options": {
-        "A": { "en": "District Collector", "ml": "ജില്ലാ കളക്ടർ" },
-        "B": { "en": "District Panchayat President", "ml": "ജില്ലാ പഞ്ചായത്ത് പ്രസിഡന്റ്" },
-        "C": { "en": "District Minister", "ml": "ജില്ലയുടെ ചുമതലയുള്ള മന്ത്രി" },
-        "D": { "en": "Mayor of the Corporation", "ml": "കോർപ്പറേഷൻ മേയർ" }
+        "A": {
+          "en": "District Collector",
+          "ml": "ജില്ലാ കളക്ടർ"
+        },
+        "B": {
+          "en": "District Panchayat President",
+          "ml": "ജില്ലാ പഞ്ചായത്ത് പ്രസിഡന്റ്"
+        },
+        "C": {
+          "en": "District Minister",
+          "ml": "ജില്ലയുടെ ചുമതലയുള്ള മന്ത്രി"
+        },
+        "D": {
+          "en": "Mayor of the Corporation",
+          "ml": "കോർപ്പറേഷൻ മേയർ"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "In Kerala, the District Panchayat President chairs the DPC (Article 243ZD) while the District Collector serves as its Member-Secretary.",
         "ml": "ജില്ലാ പഞ്ചായത്ത് പ്രസിഡന്റാണ് ഡി.പി.സി ചെയർപേഴ്സൺ; ജില്ലാ കളക്ടർ സെക്രട്ടറിയായി പ്രവർത്തിക്കുന്നു."
       },
-      "citation_ids": ["cit-lgd-act"],
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
       "confidence": "verified"
     },
     {
@@ -202,17 +304,31 @@
         "ml": "1996-ൽ കേരള സർക്കാർ നിയമിച്ച ഏത് കമ്മിറ്റിയാണ് തദ്ദേശ ഓംബുഡ്സ്മാൻ ഉൾപ്പെടെയുള്ള അധികാര വികേന്ദ്രീകരണ പരിഷ്കാരങ്ങൾ ശുപാർശ ചെയ്തത്?"
       },
       "options": {
-        "A": { "en": "Satyabrata Sen Committee", "ml": "സത്യബ്രത സെൻ കമ്മിറ്റി" },
-        "B": { "en": "Balwant Rai Mehta Committee", "ml": "ബൽവന്ത് റായ് മേത്ത കമ്മിറ്റി" },
-        "C": { "en": "Ashok Mehta Committee", "ml": "അശോക് മേത്ത കമ്മിറ്റി" },
-        "D": { "en": "L. M. Singhvi Committee", "ml": "എൽ. എം. സിംഗ്വി കമ്മിറ്റി" }
+        "A": {
+          "en": "Satyabrata Sen Committee",
+          "ml": "സത്യബ്രത സെൻ കമ്മിറ്റി"
+        },
+        "B": {
+          "en": "Balwant Rai Mehta Committee",
+          "ml": "ബൽവന്ത് റായ് മേത്ത കമ്മിറ്റി"
+        },
+        "C": {
+          "en": "Ashok Mehta Committee",
+          "ml": "അശോക് മേത്ത കമ്മിറ്റി"
+        },
+        "D": {
+          "en": "L. M. Singhvi Committee",
+          "ml": "എൽ. എം. സിംഗ്വി കമ്മിറ്റി"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "The Committee on Decentralization of Powers headed by Dr. Satyabrata Sen (1996) shaped Kerala's 1999 Panchayat Raj Act amendments.",
         "ml": "ഡോ. സത്യബ്രത സെൻ കമ്മിറ്റിയാണ് കേരളത്തിലെ അധികാര വികേന്ദ്രീകരണ പരിഷ്കാരങ്ങൾ രൂപപ്പെടുത്തിയത്."
       },
-      "citation_ids": ["cit-lgd-spb"],
+      "citation_ids": [
+        "cit-lgd-spb"
+      ],
       "confidence": "verified"
     },
     {
@@ -222,17 +338,31 @@
         "ml": "കേരള പഞ്ചായത്ത് രാജ് നിയമപ്രകാരം ഒരു വർഷത്തിൽ കുറഞ്ഞത് എത്ര തവണ ഗ്രാമസഭ ചേരണം?"
       },
       "options": {
-        "A": { "en": "2 times", "ml": "2 തവണ" },
-        "B": { "en": "3 times", "ml": "3 തവണ" },
-        "C": { "en": "4 times (once in 3 months)", "ml": "4 തവണ (3 മാസത്തിലൊരിക്കൽ)" },
-        "D": { "en": "6 times", "ml": "6 തവണ" }
+        "A": {
+          "en": "2 times",
+          "ml": "2 തവണ"
+        },
+        "B": {
+          "en": "3 times",
+          "ml": "3 തവണ"
+        },
+        "C": {
+          "en": "4 times (once in 3 months)",
+          "ml": "4 തവണ (3 മാസത്തിലൊരിക്കൽ)"
+        },
+        "D": {
+          "en": "6 times",
+          "ml": "6 തവണ"
+        }
       },
       "correct_option": "C",
       "explanation": {
         "en": "Section 3(3) mandates that the Grama Sabha shall meet at least once in three months (i.e., at least 4 times a year).",
         "ml": "മൂന്ന് മാസത്തിലൊരിക്കൽ, അതായത് വർഷത്തിൽ കുറഞ്ഞത് 4 തവണയെങ്കിലും ഗ്രാമസഭ ചേരണമെന്ന് നിയമം അനുശാസിക്കുന്നു."
       },
-      "citation_ids": ["cit-lgd-act"],
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
       "confidence": "verified"
     },
     {
@@ -242,17 +372,31 @@
         "ml": "ഓരോ ജില്ലയിലും ജില്ലാ ആസൂത്രണ സമിതി (DPC) രൂപീകരിക്കാൻ നിർദ്ദേശിക്കുന്ന ഭരണഘടനാ അനുച്ഛേദം ഏത്?"
       },
       "options": {
-        "A": { "en": "Article 243A", "ml": "അനുച്ഛേദം 243A" },
-        "B": { "en": "Article 243ZD", "ml": "അനുച്ഛേദം 243ZD" },
-        "C": { "en": "Article 243I", "ml": "അനുച്ഛേദം 243I" },
-        "D": { "en": "Article 243K", "ml": "അനുച്ഛേദം 243K" }
+        "A": {
+          "en": "Article 243A",
+          "ml": "അനുച്ഛേദം 243A"
+        },
+        "B": {
+          "en": "Article 243ZD",
+          "ml": "അനുച്ഛേദം 243ZD"
+        },
+        "C": {
+          "en": "Article 243I",
+          "ml": "അനുച്ഛേദം 243I"
+        },
+        "D": {
+          "en": "Article 243K",
+          "ml": "അനുച്ഛേദം 243K"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "Article 243ZD provides for District Planning Committees; Article 243A provides for Grama Sabha.",
         "ml": "അനുച്ഛേദം 243ZD ആണ് ജില്ലാ ആസൂത്രണ സമിതിയെക്കുറിച്ച് പ്രതിപാദിക്കുന്നത് (243A ഗ്രാമസഭ)."
       },
-      "citation_ids": ["cit-lgd-const"],
+      "citation_ids": [
+        "cit-lgd-const"
+      ],
       "confidence": "verified"
     },
     {
@@ -262,17 +406,31 @@
         "ml": "കുടുംബശ്രീയുടെ ത്രിതല സംഘടനാ സംവിധാനത്തിൽ വാർഡ് തലത്തിലുള്ള സമിതിയുടെ പേരെന്ത്?"
       },
       "options": {
-        "A": { "en": "NHG (Neighbourhood Group)", "ml": "NHG (അയൽക്കൂട്ടം)" },
-        "B": { "en": "CDS (Community Development Society)", "ml": "CDS" },
-        "C": { "en": "SHG", "ml": "SHG" },
-        "D": { "en": "ADS (Area Development Society)", "ml": "ADS (ഏരിയ ഡെവലപ്മെന്റ് സൊസൈറ്റി)" }
+        "A": {
+          "en": "NHG (Neighbourhood Group)",
+          "ml": "NHG (അയൽക്കൂട്ടം)"
+        },
+        "B": {
+          "en": "CDS (Community Development Society)",
+          "ml": "CDS"
+        },
+        "C": {
+          "en": "SHG",
+          "ml": "SHG"
+        },
+        "D": {
+          "en": "ADS (Area Development Society)",
+          "ml": "ADS (ഏരിയ ഡെവലപ്മെന്റ് സൊസൈറ്റി)"
+        }
       },
       "correct_option": "D",
       "explanation": {
         "en": "NHGs (neighbourhood level) federate into ADS at the Ward level, and ADS units federate into CDS at the Panchayat/Municipality level.",
         "ml": "വാർഡ് തലത്തിലുള്ള സമിതിയാണ് ADS (Area Development Society); പഞ്ചായത്ത് തലത്തിൽ CDS."
       },
-      "citation_ids": ["cit-lgd-prd"],
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
       "confidence": "verified"
     },
     {
@@ -282,17 +440,1391 @@
         "ml": "കേരളത്തിലെ മുനിസിപ്പാലിറ്റികളിലും കോർപ്പറേഷനുകളിലും ഗ്രാമസഭയ്ക്ക് സമാനമായ സംവിധാനം ഏത്?"
       },
       "options": {
-        "A": { "en": "Ward Sabha", "ml": "വാർഡ് സഭ" },
-        "B": { "en": "Nagar Panchayat", "ml": "നഗര പഞ്ചായത്ത്" },
-        "C": { "en": "Standing Committee", "ml": "സ്റ്റാൻഡിംഗ് കമ്മിറ്റി" },
-        "D": { "en": "Town Council", "ml": "ടൗൺ കൗൺസിൽ" }
+        "A": {
+          "en": "Ward Sabha",
+          "ml": "വാർഡ് സഭ"
+        },
+        "B": {
+          "en": "Nagar Panchayat",
+          "ml": "നഗര പഞ്ചായത്ത്"
+        },
+        "C": {
+          "en": "Standing Committee",
+          "ml": "സ്റ്റാൻഡിംഗ് കമ്മിറ്റി"
+        },
+        "D": {
+          "en": "Town Council",
+          "ml": "ടൗൺ കൗൺസിൽ"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "Under the Kerala Municipality Act, 1994, every ward in a Municipality/Corporation has a Ward Sabha (or Ward Committee for larger cities) composed of all ward voters.",
         "ml": "നഗരസഭകളിൽ ഗ്രാമസഭയ്ക്ക് സമാനമായി പ്രവർത്തിക്കുന്നതാണ് വാർഡ് സഭ."
       },
-      "citation_ids": ["cit-lgd-prd"],
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-11",
+      "stem": {
+        "en": "Who presides over a Grama Sabha meeting in a Kerala Grama Panchayat?",
+        "ml": "കേരളത്തിലെ ഒരു ഗ്രാമസഭാ യോഗത്തിന്റെ അധ്യക്ഷത വഹിക്കുന്നത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Ward Member",
+          "ml": "വാർഡ് മെമ്പർ"
+        },
+        "B": {
+          "en": "President of the Grama Panchayat",
+          "ml": "ഗ്രാമപഞ്ചായത്ത് പ്രസിഡന്റ്"
+        },
+        "C": {
+          "en": "Panchayat Secretary",
+          "ml": "പഞ്ചായത്ത് സെക്രട്ടറി"
+        },
+        "D": {
+          "en": "Village Officer",
+          "ml": "വില്ലേജ് ഓഫീസർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 3 of the Kerala Panchayat Raj Act, the President of the Grama Panchayat presides over the Grama Sabha (in absence, Vice President; then the Ward Member/Convenor).",
+        "ml": "ഗ്രാമപഞ്ചായത്ത് പ്രസിഡന്റാണ് ഗ്രാമസഭയുടെ അധ്യക്ഷൻ (അസാന്നിധ്യത്തിൽ വൈസ് പ്രസിഡന്റ്, തുടർന്ന് വാർഡ് മെമ്പർ)."
+      },
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-12",
+      "stem": {
+        "en": "If a Grama Sabha meeting is adjourned for want of quorum (10%), what is the reduced quorum required for the reconvened meeting?",
+        "ml": "കോറം തികയാത്തതിനാൽ മാറ്റിവച്ച ഗ്രാമസഭ വീണ്ടും ചേരുമ്പോൾ ആവശ്യമായ കുറഞ്ഞ അംഗസംഖ്യ എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "25 voters",
+          "ml": "25 വോട്ടർമാർ"
+        },
+        "B": {
+          "en": "50 voters",
+          "ml": "50 വോട്ടർമാർ"
+        },
+        "C": {
+          "en": "100 voters",
+          "ml": "100 വോട്ടർമാർ"
+        },
+        "D": {
+          "en": "5% of voters",
+          "ml": "വോട്ടർമാരുടെ 5%"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 3(5) of the Kerala Panchayat Raj Act, the quorum for a meeting adjourned for lack of quorum is 50 voters.",
+        "ml": "കോറം തികയാതെ മാറ്റിവച്ച ഗ്രാമസഭ വീണ്ടും ചേരുമ്പോൾ 50 വോട്ടർമാരാണ് കോറം."
+      },
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-13",
+      "stem": {
+        "en": "What is the maximum interval permitted between two consecutive meetings of a Grama Sabha in Kerala?",
+        "ml": "കേരളത്തിൽ തുടർച്ചയായ രണ്ട് ഗ്രാമസഭാ യോഗങ്ങൾ തമ്മിൽ ഉണ്ടാകാവുന്ന പരമാവധി ഇടവേള എത്ര മാസമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "2 months",
+          "ml": "2 മാസം"
+        },
+        "B": {
+          "en": "3 months",
+          "ml": "3 മാസം"
+        },
+        "C": {
+          "en": "4 months",
+          "ml": "4 മാസം"
+        },
+        "D": {
+          "en": "6 months",
+          "ml": "6 മാസം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 3(3) of the KPR Act, a Grama Sabha must meet at least once in every 3 months (4 times a year).",
+        "ml": "സെക്ഷൻ 3(3) പ്രകാരം 3 മാസത്തിൽ ഒരിക്കലെങ്കിലും (വർഷത്തിൽ 4 തവണ) ഗ്രാമസഭ കൂടണം."
+      },
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-14",
+      "stem": {
+        "en": "If a Ward Member fails to convene the Grama Sabha consecutively without valid reason, what penalty is prescribed under Section 35(p) of KPR Act?",
+        "ml": "തുടർച്ചയായി ഗ്രാമസഭ വിളിച്ചുചേർക്കുന്നതിൽ പരാജയപ്പെട്ടാൽ വാർഡ് മെമ്പർക്ക് നേരിടേണ്ടിവരുന്ന നടപടി?"
+      },
+      "options": {
+        "A": {
+          "en": "Fine of Rs 100",
+          "ml": "100 രൂപ പിഴ"
+        },
+        "B": {
+          "en": "Disqualification from membership of the Panchayat",
+          "ml": "പഞ്ചായത്ത് അംഗത്വത്തിൽ നിന്നുള്ള അയോഗ്യത"
+        },
+        "C": {
+          "en": "Warning only",
+          "ml": "താക്കീത് മാത്രം"
+        },
+        "D": {
+          "en": "Suspension for 1 week",
+          "ml": "ഒരാഴ്ച സസ്പെൻഷൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 35(p), failing to convene the Grama Sabha twice consecutively without reasonable cause is a ground for disqualification of the member.",
+        "ml": "തുടർച്ചയായി രണ്ട് തവണ ഗ്രാമസഭ വിളിക്കാതെ വന്നാൽ അംഗത്തിന് അയോഗ്യത നേരിടേണ്ടിവരും."
+      },
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-15",
+      "stem": {
+        "en": "How many days' advance notice must be given before convening a regular Grama Sabha meeting?",
+        "ml": "സാധാരണ ഗ്രാമസഭാ യോഗം വിളിച്ചുചേർക്കുന്നതിന് എത്ര ദിവസം മുമ്പ് നോട്ടീസ് നൽകണം?"
+      },
+      "options": {
+        "A": {
+          "en": "3 days",
+          "ml": "3 ദിവസം"
+        },
+        "B": {
+          "en": "7 days",
+          "ml": "7 ദിവസം"
+        },
+        "C": {
+          "en": "14 days",
+          "ml": "14 ദിവസം"
+        },
+        "D": {
+          "en": "21 days",
+          "ml": "21 ദിവസം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "At least 7 clear days' notice must be given to voters before convening a regular Grama Sabha meeting.",
+        "ml": "സാധാരണ ഗ്രാമസഭയ്ക്ക് കുറഞ്ഞത് 7 ദിവസം മുമ്പെങ്കിലും നോട്ടീസ് നൽകേണ്ടതുണ്ട്."
+      },
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-16",
+      "stem": {
+        "en": "When can a Special Grama Sabha be convened on a written request by voters of the ward?",
+        "ml": "വാർഡിലെ എത്ര ശതമാനം വോട്ടർമാർ രേഖാമൂലം ആവശ്യപ്പെട്ടാലാണ് പ്രത്യേക ഗ്രാമസഭ (Special Grama Sabha) വിളിച്ചുചേർക്കേണ്ടത്?"
+      },
+      "options": {
+        "A": {
+          "en": "5% of voters",
+          "ml": "5% വോട്ടർമാർ"
+        },
+        "B": {
+          "en": "10% of voters",
+          "ml": "10% വോട്ടർമാർ"
+        },
+        "C": {
+          "en": "20% of voters",
+          "ml": "20% വോട്ടർമാർ"
+        },
+        "D": {
+          "en": "25% of voters",
+          "ml": "25% വോട്ടർമാർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "If not less than 10% of the voters of a ward submit a written requisition specifying the agenda, the Convenor must convene a Special Grama Sabha within 15 days.",
+        "ml": "വാർഡിലെ 10% വോട്ടർമാർ രേഖാമൂലം ആവശ്യപ്പെട്ടാൽ 15 ദിവസത്തിനകം പ്രത്യേക ഗ്രാമസഭ വിളിക്കണം."
+      },
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-17",
+      "stem": {
+        "en": "Who is the Secretary of the District Planning Committee (DPC) in Kerala?",
+        "ml": "കേരളത്തിലെ ജില്ലാ ആസൂത്രണ സമിതിയുടെ (DPC) സെക്രട്ടറി ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "District Panchayat Secretary",
+          "ml": "ജില്ലാ പഞ്ചായത്ത് സെക്രട്ടറി"
+        },
+        "B": {
+          "en": "District Collector",
+          "ml": "ജില്ലാ കളക്ടർ"
+        },
+        "C": {
+          "en": "District Planning Officer",
+          "ml": "ജില്ലാ പ്ലാനിംഗ് ഓഫീസർ"
+        },
+        "D": {
+          "en": "Sub Collector",
+          "ml": "സബ് കളക്ടർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "In Kerala, the District Panchayat President is the Chairperson of the DPC and the District Collector is its Member Secretary.",
+        "ml": "ജില്ലാ പഞ്ചായത്ത് പ്രസിഡന്റ് അധ്യക്ഷനും ജില്ലാ കളക്ടർ മെമ്പർ സെക്രട്ടറിയുമാണ്."
+      },
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-18",
+      "stem": {
+        "en": "How many total members constitute a District Planning Committee (DPC) in Kerala?",
+        "ml": "കേരളത്തിലെ ഒരു ജില്ലാ ആസൂത്രണ സമിതിയിൽ (DPC) ആകെ എത്ര അംഗങ്ങളാണുള്ളത്?"
+      },
+      "options": {
+        "A": {
+          "en": "10 members",
+          "ml": "10 അംഗങ്ങൾ"
+        },
+        "B": {
+          "en": "15 members",
+          "ml": "15 അംഗങ്ങൾ"
+        },
+        "C": {
+          "en": "20 members",
+          "ml": "20 അംഗങ്ങൾ"
+        },
+        "D": {
+          "en": "25 members",
+          "ml": "25 അംഗങ്ങൾ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "A Kerala DPC consists of 15 members: 12 elected (4/5ths) from District Panchayat & Municipalities, plus 3 ex-officio/nominated (District Panchayat President, District Collector, and 1 Government-nominated expert).",
+        "ml": "കേരളത്തിലെ ഡി.പി.സിയിൽ ആകെ 15 അംഗങ്ങളാണുള്ളത് (12 തിരഞ്ഞെടുക്കപ്പെട്ടവർ + 3 എക്സ്-ഓഫീഷ്യോ/നാമനിർദ്ദേശം)."
+      },
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-19",
+      "stem": {
+        "en": "Under Article 243ZD, at least what fraction of members of the District Planning Committee must be elected from District Panchayat and Municipalities?",
+        "ml": "ആർട്ടിക്കിൾ 243ZD പ്രകാരം ഡി.പി.സി അംഗങ്ങളിൽ കുറഞ്ഞത് എത്ര ഭാഗം തിരഞ്ഞെടുക്കപ്പെട്ട ജനപ്രതിനിധികളായിരിക്കണം?"
+      },
+      "options": {
+        "A": {
+          "en": "One-half (1/2)",
+          "ml": "പകുതി (1/2)"
+        },
+        "B": {
+          "en": "Two-thirds (2/3)",
+          "ml": "മൂന്നിൽ രണ്ട് (2/3)"
+        },
+        "C": {
+          "en": "Three-fourths (3/4)",
+          "ml": "നാലിൽ മൂന്ന് (3/4)"
+        },
+        "D": {
+          "en": "Four-fifths (4/5)",
+          "ml": "അഞ്ചിൽ നാല് (4/5)"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Article 243ZD(3) mandates that not less than four-fifths (4/5) of DPC members shall be elected from among elected members of District Panchayat and Municipalities.",
+        "ml": "ഡി.പി.സി അംഗങ്ങളിൽ കുറഞ്ഞത് അഞ്ചിൽ നാല് (4/5) ഭാഗം തിരഞ്ഞെടുക്കപ്പെട്ടവരായിരിക്കണം."
+      },
+      "citation_ids": [
+        "cit-lgd-const"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-20",
+      "stem": {
+        "en": "During which Five-Year Plan did Kerala launch the People's Plan Campaign (Janakeeyasoothranam) earmarking 35–40% of State Plan funds directly to LSGs?",
+        "ml": "സംസ്ഥാന പ്ലാൻ ഫണ്ടിന്റെ 35–40% തദ്ദേശ സ്ഥാപനങ്ങൾക്ക് നീക്കിവച്ച ജനകീയാസൂത്രണം ഏത് പഞ്ചവത്സര പദ്ധതിക്കാലത്താണ് ആരംഭിച്ചത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Eighth Plan",
+          "ml": "എട്ടാം പദ്ധതി"
+        },
+        "B": {
+          "en": "Ninth Plan (1997–2002)",
+          "ml": "ഒമ്പതാം പദ്ധതി (1997–2002)"
+        },
+        "C": {
+          "en": "Tenth Plan",
+          "ml": "പത്താം പദ്ധതി"
+        },
+        "D": {
+          "en": "Eleventh Plan",
+          "ml": "പതിനൊന്നാം പദ്ധതി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Launched on 17 August 1996 (Chingam 1) in preparation for the Ninth Five-Year Plan (1997–2002), Kerala devolved 35–40% of State Plan outlay to LSGs.",
+        "ml": "ഒമ്പതാം പഞ്ചവത്സര പദ്ധതിയുടെ (1997–2002) ഭാഗമായി 1996 ഓഗസ്റ്റ് 17-നാണ് ജനകീയാസൂത്രണം ആരംഭിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-lgd-spb"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-21",
+      "stem": {
+        "en": "Who chaired the State Planning Board of Kerala during the launch of the People's Plan Campaign (1996)?",
+        "ml": "1996-ൽ ജനകീയാസൂത്രണം ആരംഭിക്കുമ്പോൾ കേരള സംസ്ഥാന ആസൂത്രണ ബോർഡിന്റെ വൈസ് ചെയർമാൻ ആരായിരുന്നു?"
+      },
+      "options": {
+        "A": {
+          "en": "Prof. I.S. Gulati",
+          "ml": "പ്രൊഫ. ഐ.എസ്. ഗുലാത്തി"
+        },
+        "B": {
+          "en": "Dr. K.N. Raj",
+          "ml": "ഡോ. കെ.എൻ. രാജ്"
+        },
+        "C": {
+          "en": "Dr. Thomas Isaac",
+          "ml": "ഡോ. തോമസ് ഐസക്"
+        },
+        "D": {
+          "en": "E.M.S. Namboodiripad",
+          "ml": "ഇ.എം.എസ്. നമ്പൂതിരിപ്പാട്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Prof. I.S. Gulati was Vice-Chairman of the State Planning Board (with Chief Minister E.K. Nayanar as Chairman and E.M.S. Namboodiripad chairing the High-Level Guidance Council).",
+        "ml": "പ്രൊഫ. ഐ.എസ്. ഗുലാത്തി ആയിരുന്നു അന്ന് ആസൂത്രണ ബോർഡ് വൈസ് ചെയർമാൻ (ഇ.എം.എസ് ഹൈ ലെവൽ ഗൈഡൻസ് കൗൺസിൽ അധ്യക്ഷൻ)."
+      },
+      "citation_ids": [
+        "cit-lgd-spb"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-22",
+      "stem": {
+        "en": "What is the Panchayat/Municipality-level apex tier of Kudumbashree called?",
+        "ml": "കുടുംബശ്രീയുടെ പഞ്ചായത്ത്/മുനിസിപ്പാലിറ്റി തലത്തിലുള്ള പരമോന്നത ഘടകം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "NHG (Ayalkoottam)",
+          "ml": "അയൽക്കൂട്ടം (NHG)"
+        },
+        "B": {
+          "en": "ADS (Area Development Society)",
+          "ml": "ഏരിയ ഡെവലപ്മെന്റ് സൊസൈറ്റി (ADS)"
+        },
+        "C": {
+          "en": "CDS (Community Development Society)",
+          "ml": "കമ്മ്യൂണിറ്റി ഡെവലപ്മെന്റ് സൊസൈറ്റി (CDS)"
+        },
+        "D": {
+          "en": "SHG Federation",
+          "ml": "എസ്.എച്ച്.ജി ഫെഡറേഷൻ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Kudumbashree has 3 tiers: NHG (Neighbourhood Group / Ayalkoottam) at hamlet level, ADS at ward level, and CDS at Panchayat/Municipality level.",
+        "ml": "അയൽക്കൂട്ടം (NHG) -> വാർഡ് തലത്തിൽ ADS -> പഞ്ചായത്ത്/നഗരസഭാ തലത്തിൽ CDS എന്നിങ്ങനെയാണ് കുടുംബശ്രീയുടെ ത്രിതല ഘടന."
+      },
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-23",
+      "stem": {
+        "en": "When and where was Kudumbashree officially inaugurated by Prime Minister Atal Bihari Vajpayee?",
+        "ml": "പ്രധാനമന്ത്രി അടൽ ബിഹാരി വാജ്പേയി കുടുംബശ്രീ ഔദ്യോഗികമായി ഉദ്ഘാടനം ചെയ്തത് എന്നും എവിടെയുമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "17 May 1998, Malappuram",
+          "ml": "1998 മേയ് 17, മലപ്പുറം"
+        },
+        "B": {
+          "en": "17 August 1996, Thiruvananthapuram",
+          "ml": "1996 ഓഗസ്റ്റ് 17, തിരുവനന്തപുരം"
+        },
+        "C": {
+          "en": "2 October 1998, Kochi",
+          "ml": "1998 ഒക്ടോബർ 2, കൊച്ചി"
+        },
+        "D": {
+          "en": "1 November 1999, Kozhikode",
+          "ml": "1999 നവംബർ 1, കോഴിക്കോട്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Kudumbashree (State Poverty Eradication Mission) was inaugurated at Malappuram on 17 May 1998 and began full operations on 1 April 1999.",
+        "ml": "1998 മേയ് 17-ന് മലപ്പുറത്താണ് വാജ്പേയി കുടുംബശ്രീ ഉദ്ഘാടനം ചെയ്തത്."
+      },
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-24",
+      "stem": {
+        "en": "Which famous community-based poverty eradication pilot in Alappuzha Municipality (1993) served as the precursor model to Kudumbashree?",
+        "ml": "കുടുംബശ്രീക്ക് മാതൃകയായ 1993-ലെ ആലപ്പുഴ മുനിസിപ്പാലിറ്റിയിലെ ദാരിദ്ര്യ നിർമ്മാർജ്ജന പദ്ധതി?"
+      },
+      "options": {
+        "A": {
+          "en": "UBSP / Community Development Society (CDS) Model",
+          "ml": "ആലപ്പുഴ സി.ഡി.എസ് (CDS) മാതൃക"
+        },
+        "B": {
+          "en": "IRDP Model",
+          "ml": "ഐ.ആർ.ഡി.പി മാതൃക"
+        },
+        "C": {
+          "en": "JRY Model",
+          "ml": "ജെ.ആർ.വൈ മാതൃക"
+        },
+        "D": {
+          "en": "NREGA Model",
+          "ml": "തൊഴിലുറപ്പ് മാതൃക"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "The Alappuzha Urban Basic Services for the Poor (UBSP) CDS experiment (1993) and Malappuram rural CDS (1994) formed the blueprint for Kudumbashree.",
+        "ml": "ആലപ്പുഴയിലെ യു.ബി.എസ്.പി സി.ഡി.എസ് (CDS) മാതൃകയും മലപ്പുറം മാതൃകയുമാണ് കുടുംബശ്രീക്ക് അടിത്തറയായത്."
+      },
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-25",
+      "stem": {
+        "en": "What is the primary role of \"Sulekha\" software developed by Information Kerala Mission (IKM)?",
+        "ml": "ഇൻഫർമേഷൻ കേരള മിഷൻ (IKM) വികസിപ്പിച്ച \"സുലേഖ\" (Sulekha) സോഫ്റ്റ്‌വെയറിന്റെ പ്രധാന ധർമ്മം എന്ത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Birth and death registration",
+          "ml": "ജനന-മരണ രജിസ്ട്രേഷൻ"
+        },
+        "B": {
+          "en": "Plan formulation, approval, and monitoring of LSG projects",
+          "ml": "തദ്ദേശ സ്ഥാപനങ്ങളുടെ പദ്ധതി ആസൂത്രണവും നിരീക്ഷണവും"
+        },
+        "C": {
+          "en": "Property tax collection",
+          "ml": "കെട്ടിട നികുതി പിരിവ്"
+        },
+        "D": {
+          "en": "Pension disbursement",
+          "ml": "പെൻഷൻ വിതരണം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Sulekha is IKM's plan monitoring software for LSGs. (Sevana = Civil Registration, Sanchaya = Revenue/Tax, Sanketham = Building Permits, Saankhya = Accounting).",
+        "ml": "തദ്ദേശ സ്ഥാപനങ്ങളുടെ വാർഷിക പദ്ധതി ആസൂത്രണത്തിനും നിരീക്ഷണത്തിനുമുള്ള സോഫ്റ്റ്‌വെയറാണ് സുലേഖ."
+      },
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-26",
+      "stem": {
+        "en": "Which IKM software handles Civil Registration (Birth, Death, and Marriage) in Kerala LSGs?",
+        "ml": "കേരളത്തിലെ തദ്ദേശ സ്ഥാപനങ്ങളിൽ ജനന-മരണ-വിവാഹ രജിസ്ട്രേഷൻ കൈകാര്യം ചെയ്യുന്ന ഐ.കെ.എം സോഫ്റ്റ്‌വെയർ?"
+      },
+      "options": {
+        "A": {
+          "en": "Sulekha",
+          "ml": "സുലേഖ"
+        },
+        "B": {
+          "en": "Sevana",
+          "ml": "സേവന"
+        },
+        "C": {
+          "en": "Sanchaya",
+          "ml": "സഞ്ചയ"
+        },
+        "D": {
+          "en": "Sanketham",
+          "ml": "സങ്കേതം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Sevana Civil Registration handles birth, death, and marriage records; K-SMART is now integrating all LSG citizen services into a unified portal.",
+        "ml": "സേവന (Sevana) ആണ് ജനന-മരണ-വിവാഹ രജിസ്ട്രേഷൻ സോഫ്റ്റ്‌വെയർ (ഇപ്പോൾ K-SMART-ലേക്ക് ഏകീകരിക്കുന്നു)."
+      },
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-27",
+      "stem": {
+        "en": "What does \"K-SMART\" launched by the Kerala LSGD on 1 January 2024 stand for?",
+        "ml": "2024 ജനുവരി 1-ന് കേരള തദ്ദേശ സ്വയംഭരണ വകുപ്പ് ആരംഭിച്ച \"കെ-സ്മാർട്ട്\" (K-SMART) എന്തിന്റെ ചുരുക്കരൂപമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Kerala Solutions for Managing Administrative Reformation and Transformation",
+          "ml": "കേരള സൊല്യൂഷൻസ് ഫോർ മാനേജിംഗ് അഡ്മിനിസ്ട്രേറ്റീവ് റിഫർമേഷൻ ആൻഡ് ട്രാൻസ്ഫോർമേഷൻ"
+        },
+        "B": {
+          "en": "Kerala State Municipal Audit and Revenue Tool",
+          "ml": "കേരള സ്റ്റേറ്റ് മുനിസിപ്പൽ ഓഡിറ്റ് ടൂൾ"
+        },
+        "C": {
+          "en": "Kerala Smart Agriculture and Rural Tech",
+          "ml": "കേരള സ്മാർട്ട് അഗ്രികൾച്ചർ ടെക്"
+        },
+        "D": {
+          "en": "Kerala System for Monitoring All Rural Taxes",
+          "ml": "കേരള സിസ്റ്റം ഫോർ റൂറൽ ടാക്സസ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "K-SMART (Kerala Solutions for Managing Administrative Reformation and Transformation) brings all LSG services online, including video-KYC marriage registration and instant building permits.",
+        "ml": "തദ്ദേശ സ്ഥാപനങ്ങളിലെ എല്ലാ സേവനങ്ങളും ഓൺലൈനാക്കുന്ന സംവിധാനമാണ് K-SMART."
+      },
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-28",
+      "stem": {
+        "en": "Which IKM software is used for double-entry accrual-based accounting in Kerala LSGs?",
+        "ml": "തദ്ദേശ സ്ഥാപനങ്ങളിലെ ഡബിൾ എൻട്രി അക്കൗണ്ടിംഗിനായി ഉപയോഗിക്കുന്ന ഐ.കെ.എം സോഫ്റ്റ്‌വെയർ?"
+      },
+      "options": {
+        "A": {
+          "en": "Saankhya",
+          "ml": "സാഖ്യ"
+        },
+        "B": {
+          "en": "Sanchaya",
+          "ml": "സഞ്ചയ"
+        },
+        "C": {
+          "en": "Sugama",
+          "ml": "സുഗമ"
+        },
+        "D": {
+          "en": "Soochika",
+          "ml": "സൂചിക"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Saankhya handles double-entry accrual accounting, Sanchaya handles revenue/tax, Soochika handles file tracking, and Sugama handles cost estimation.",
+        "ml": "സാഖ്യ (Saankhya) അക്കൗണ്ടിംഗിനും സഞ്ചയ നികുതി പിരിവിനും സൂചിക ഫയൽ ട്രാക്കിംഗിനുമാണ് ഉപയോഗിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-29",
+      "stem": {
+        "en": "What is the \"Social Audit\" in Grama Sabha primarily meant for?",
+        "ml": "ഗ്രാമസഭയിലെ \"സോഷ്യൽ ഓഡിറ്റ്\" (Social Audit) പ്രധാനമായും എന്തിനാണ് നടത്തുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Auditing private companies",
+          "ml": "സ്വകാര്യ കമ്പനികളെ ഓഡിറ്റ് ചെയ്യാൻ"
+        },
+        "B": {
+          "en": "Public verification of MGNREGS and LSG works, expenditure, and beneficiary lists by citizens",
+          "ml": "തൊഴിലുറപ്പ് പദ്ധതിയും തദ്ദേശ വികസന പ്രവൃത്തികളും ഗുണഭോക്തൃ പട്ടികയും ജനങ്ങൾ നേരിട്ട് പരിശോധിക്കാൻ"
+        },
+        "C": {
+          "en": "Auditing bank loans",
+          "ml": "ബാങ്ക് വായ്പകൾ ഓഡിറ്റ് ചെയ്യാൻ"
+        },
+        "D": {
+          "en": "Counting election votes",
+          "ml": "തിരഞ്ഞെടുപ്പ് വോട്ടെണ്ണാൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Social Audit empowers Grama Sabha members to verify quality, muster rolls, and spending of public schemes like MGNREGS directly.",
+        "ml": "പൊതുപദ്ധതികളുടെ ഗുണനിലവാരവും ചെലവും ഗുണഭോക്തൃ പട്ടികയും ജനങ്ങൾ നേരിട്ട് പരിശോധിക്കുന്ന രീതിയാണ് സോഷ്യൽ ഓഡിറ്റ്."
+      },
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-30",
+      "stem": {
+        "en": "Which Section of the MGNREGA Act, 2005 mandates Social Audit by the Grama Sabha?",
+        "ml": "മഹാത്മാഗാന്ധി ദേശീയ ഗ്രാമീണ തൊഴിലുറപ്പ് നിയമത്തിലെ (MGNREGA 2005) ഏത് വകുപ്പാണ് ഗ്രാമസഭയുടെ സോഷ്യൽ ഓഡിറ്റ് നിർബന്ധമാക്കുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Section 5",
+          "ml": "സെക്ഷൻ 5"
+        },
+        "B": {
+          "en": "Section 12",
+          "ml": "സെക്ഷൻ 12"
+        },
+        "C": {
+          "en": "Section 17",
+          "ml": "സെക്ഷൻ 17"
+        },
+        "D": {
+          "en": "Section 25",
+          "ml": "സെക്ഷൻ 25"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Section 17 of MGNREGA, 2005 empowers the Gram Sabha to monitor works and conduct regular Social Audits of all projects taken up in the Gram Panchayat.",
+        "ml": "MGNREGA നിയമത്തിലെ സെക്ഷൻ 17 ആണ് ഗ്രാമസഭയ്ക്ക് സോഷ്യൽ ഓഡിറ്റ് അധികാരം നൽകുന്നത്."
+      },
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-31",
+      "stem": {
+        "en": "What is the minimum percentage of Plan funds that Kerala LSGs must earmark for the Women Component Plan (WCP)?",
+        "ml": "കേരളത്തിലെ തദ്ദേശ സ്ഥാപനങ്ങൾ പ്ലാൻ ഫണ്ടിന്റെ കുറഞ്ഞത് എത്ര ശതമാനമാണ് വനിതാ ഘടക പദ്ധതിക്കായി (WCP) നീക്കിവയ്ക്കേണ്ടത്?"
+      },
+      "options": {
+        "A": {
+          "en": "5%",
+          "ml": "5%"
+        },
+        "B": {
+          "en": "10%",
+          "ml": "10%"
+        },
+        "C": {
+          "en": "20%",
+          "ml": "20%"
+        },
+        "D": {
+          "en": "33%",
+          "ml": "33%"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Kerala pioneered gender budgeting in LSGs by mandating that at least 10% of the General Sector Plan fund be earmarked for the Women Component Plan (WCP).",
+        "ml": "ജനറൽ സെക്ടർ പ്ലാൻ ഫണ്ടിന്റെ കുറഞ്ഞത് 10% വനിതാ ഘടക പദ്ധതിക്കായി (WCP) നീക്കിവയ്ക്കണമെന്നത് കേരളത്തിന്റെ മാതൃകയാണ്."
+      },
+      "citation_ids": [
+        "cit-lgd-spb"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-32",
+      "stem": {
+        "en": "Which two special sub-plans are mandatory in Kerala LSG annual budgets alongside General Sector funds?",
+        "ml": "കേരളത്തിലെ തദ്ദേശ വാർഷിക പദ്ധതികളിൽ ജനറൽ സെക്ടറിനൊപ്പം നിർബന്ധമായും ഉൾപ്പെടുത്തുന്ന രണ്ട് പ്രത്യേക ഉപപദ്ധതികൾ?"
+      },
+      "options": {
+        "A": {
+          "en": "SCP (Special Component Plan for SC) & TSP (Tribal Sub-Plan for ST)",
+          "ml": "പട്ടികജാതി ഉപപദ്ധതിയും (SCP) പട്ടികവർഗ്ഗ ഉപപദ്ധതിയും (TSP)"
+        },
+        "B": {
+          "en": "Export Plan & Tourism Plan",
+          "ml": "കയറ്റുമതി പദ്ധതിയും ടൂറിസം പദ്ധതിയും"
+        },
+        "C": {
+          "en": "Defence Plan & Railway Plan",
+          "ml": "പ്രതിരോധ പദ്ധതിയും റെയിൽവേ പദ്ധതിയും"
+        },
+        "D": {
+          "en": "Banking Plan & Insurance Plan",
+          "ml": "ബാങ്കിംഗ് പദ്ധതിയും ഇൻഷുറൻസ് പദ്ധതിയും"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Kerala devolves General Sector funds, SCP (Scheduled Caste Sub-Plan), and TSP (Tribal Sub-Plan) separately to LSGs, along with 5% for elderly/children/differently-abled.",
+        "ml": "പട്ടികജാതി (SCP), പട്ടികവർഗ്ഗ (TSP) ഉപപദ്ധതികൾ തദ്ദേശ വാർഷിക പദ്ധതികളിൽ നിർബന്ധമായും നീക്കിവയ്ക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-lgd-spb"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-33",
+      "stem": {
+        "en": "What is the \"Citizen's Charter\" (പൗരാവകാശ രേഖ) that every Kerala LSG is legally required to publish?",
+        "ml": "കേരളത്തിലെ എല്ലാ തദ്ദേശ സ്ഥാപനങ്ങളും പ്രസിദ്ധീകരിക്കേണ്ട \"പൗരാവകാശ രേഖ\" (Citizen's Charter) എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "A list of political parties",
+          "ml": "രാഷ്ട്രീയ പാർട്ടികളുടെ പട്ടിക"
+        },
+        "B": {
+          "en": "A public commitment stating services offered, required documents, fees, and guaranteed time limits",
+          "ml": "സ്ഥാപനം നൽകുന്ന സേവനങ്ങൾ, ആവശ്യമായ രേഖകൾ, ഫീസ്, സമയപരിധി എന്നിവ വ്യക്തമാക്കുന്ന രേഖ"
+        },
+        "C": {
+          "en": "The Panchayat's bank statement",
+          "ml": "പഞ്ചായത്തിന്റെ ബാങ്ക് സ്റ്റേറ്റ്മെന്റ്"
+        },
+        "D": {
+          "en": "Election manifesto",
+          "ml": "തിരഞ്ഞെടുപ്പ് പ്രകടനപത്രിക"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 271B of the KPR Act (and Kerala Right to Service Act 2012), every LSG must publish a Citizen's Charter guaranteeing time-bound service delivery.",
+        "ml": "പൗരന്മാർക്ക് ലഭിക്കേണ്ട സേവനങ്ങളും അവയ്ക്കുള്ള സമയപരിധിയും വ്യക്തമാക്കുന്ന ഔദ്യോഗിക രേഖയാണ് പൗരാവകാശ രേഖ."
+      },
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-34",
+      "stem": {
+        "en": "What is the role of \"Working Groups\" (വർക്കിംഗ് ഗ്രൂപ്പുകൾ) in Kerala's decentralized planning process?",
+        "ml": "കേരളത്തിലെ വികേന്ദ്രീകൃത ആസൂത്രണത്തിലെ \"വർക്കിംഗ് ഗ്രൂപ്പുകളുടെ\" (Working Groups) ചുമതല എന്ത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Conducting elections",
+          "ml": "തിരഞ്ഞെടുപ്പ് നടത്തൽ"
+        },
+        "B": {
+          "en": "Drafting sector-wise project proposals (agriculture, health, education, infrastructure) based on Grama Sabha priorities",
+          "ml": "ഗ്രാമസഭാ നിർദ്ദേശങ്ങൾ അടിസ്ഥാനമാക്കി മേഖല തിരിച്ചുള്ള പ്രൊജക്ടുകൾ തയ്യാറാക്കൽ"
+        },
+        "C": {
+          "en": "Auditing police stations",
+          "ml": "പോലീസ് സ്റ്റേഷൻ ഓഡിറ്റ്"
+        },
+        "D": {
+          "en": "Collecting income tax",
+          "ml": "ആദായനികുതി പിരിവ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Working Groups (composed of elected members, officials, and local experts) translate Grama Sabha demands into technically sound project proposals.",
+        "ml": "ഗ്രാമസഭകൾ മുന്നോട്ടുവയ്ക്കുന്ന ആവശ്യങ്ങൾ സാങ്കേതിക മികവോടെ പ്രൊജക്ടുകളാക്കി മാറ്റുന്ന സമിതികളാണ് വർക്കിംഗ് ഗ്രൂപ്പുകൾ."
+      },
+      "citation_ids": [
+        "cit-lgd-spb"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-35",
+      "stem": {
+        "en": "What is \"Bala Sabha\" (ബാലസഭ) associated with Kerala's decentralized governance?",
+        "ml": "കേരളത്തിലെ വികേന്ദ്രീകൃത ഭരണവുമായി ബന്ധപ്പെട്ട \"ബാലസഭ\" (Bala Sabha) എന്നത് എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "A school sports meet",
+          "ml": "സ്കൂൾ കായികമേള"
+        },
+        "B": {
+          "en": "Ward-level children's neighbourhood assemblies facilitated by Kudumbashree and LSGs to foster democratic participation",
+          "ml": "കുട്ടികളിൽ ജനാധിപത്യ ബോധവും പങ്കാളിത്തവും വളർത്താൻ കുടുംബശ്രീയും തദ്ദേശ സ്ഥാപനങ്ങളും സംഘടിപ്പിക്കുന്ന കൂട്ടായ്മ"
+        },
+        "C": {
+          "en": "A juvenile court",
+          "ml": "ജുവനൈൽ കോടതി"
+        },
+        "D": {
+          "en": "An exam coaching centre",
+          "ml": "പരീക്ഷാ പരിശീലന കേന്ദ്രം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Bala Sabhas are neighbourhood children's collectives (ages 5–18) promoted by Kudumbashree and LSGs to give children a voice in local planning.",
+        "ml": "കുട്ടികളുടെ പങ്കാളിത്തവും അവകാശബോധവും വളർത്താൻ തദ്ദേശ സ്ഥാപനങ്ങളും കുടുംബശ്രീയും നടത്തുന്ന കൂട്ടായ്മയാണ് ബാലസഭ."
+      },
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-36",
+      "stem": {
+        "en": "What is \"Oorukoottam\" (ഊരുകൂട്ടം) in Kerala's decentralized governance?",
+        "ml": "കേരളത്തിലെ വികേന്ദ്രീകൃത ഭരണത്തിലെ \"ഊരുകൂട്ടം\" (Oorukoottam) എന്നത് എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "A temple festival committee",
+          "ml": "ക്ഷേത്രോത്സവ സമിതി"
+        },
+        "B": {
+          "en": "Tribal hamlet-level Grama Sabha for Scheduled Tribe colonies to plan and monitor TSP projects",
+          "ml": "പട്ടികവർഗ്ഗ ഉന്നതികളിലെ (കോളനികളിലെ) പ്രത്യേക ഗ്രാമസഭ"
+        },
+        "C": {
+          "en": "A fishermen's union",
+          "ml": "മത്സ്യത്തൊഴിലാളി യൂണിയൻ"
+        },
+        "D": {
+          "en": "A block-level office",
+          "ml": "ബ്ലോക്ക് തല ഓഫീസ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Oorukoottam is the special hamlet-level assembly of Scheduled Tribe families in Kerala used to prioritize Tribal Sub-Plan (TSP) schemes.",
+        "ml": "പട്ടികവർഗ്ഗ വിഭാഗങ്ങളുടെ ക്ഷേമപദ്ധതികൾ ആസൂത്രണം ചെയ്യാനും നിരീക്ഷിക്കാനും ഉന്നതി തലത്തിൽ ചേരുന്ന പ്രത്യേക ഗ്രാമസഭയാണ് ഊരുകൂട്ടം."
+      },
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-37",
+      "stem": {
+        "en": "What is the primary mandate of the \"Haritha Karma Sena\" working with Kerala LSGs?",
+        "ml": "കേരളത്തിലെ തദ്ദേശ സ്ഥാപനങ്ങളോടൊപ്പം പ്രവർത്തിക്കുന്ന \"ഹരിത കർമ്മ സേന\"യുടെ (Haritha Karma Sena) പ്രധാന ചുമതല?"
+      },
+      "options": {
+        "A": {
+          "en": "Road construction",
+          "ml": "റോഡ് നിർമ്മാണം"
+        },
+        "B": {
+          "en": "Door-to-door non-biodegradable waste collection, segregation, and recycling under Haritha Keralam / Suchitwa Mission",
+          "ml": "വീടുകളിൽ നിന്ന് അജൈവ മാലിന്യം ശേഖരിച്ച് തരംതിരിച്ച് പുനരുപയോഗത്തിന് കൈമാറൽ"
+        },
+        "C": {
+          "en": "Distribution of ration cards",
+          "ml": "റേഷൻ കാർഡ് വിതരണം"
+        },
+        "D": {
+          "en": "Tree felling",
+          "ml": "മരം മുറിക്കൽ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Haritha Karma Sena (predominantly Kudumbashree women micro-entrepreneurs) manages door-to-door collection and MCF/RRF processing of non-biodegradable waste across Kerala LSGs.",
+        "ml": "തദ്ദേശ സ്ഥാപനങ്ങളിൽ അജൈവ മാലിന്യ ശേഖരണവും തരംതിരിക്കലും സംസ്കരണവും നിർവഹിക്കുന്ന സംവിധാനമാണ് ഹരിത കർമ്മ സേന."
+      },
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-38",
+      "stem": {
+        "en": "What does \"MCF\" stand for in Kerala's LSG solid waste management system?",
+        "ml": "കേരളത്തിലെ തദ്ദേശ മാലിന്യ സംസ്കരണ സംവിധാനത്തിൽ \"MCF\" എന്നതിന്റെ പൂർണ്ണരൂപം?"
+      },
+      "options": {
+        "A": {
+          "en": "Municipal Credit Fund",
+          "ml": "മുനിസിപ്പൽ ക്രെഡിറ്റ് ഫണ്ട്"
+        },
+        "B": {
+          "en": "Material Collection Facility",
+          "ml": "മെറ്റീരിയൽ കളക്ഷൻ ഫെസിലിറ്റി"
+        },
+        "C": {
+          "en": "Modern Composting Factory",
+          "ml": "മോഡേൺ കമ്പോസ്റ്റിംഗ് ഫാക്ടറി"
+        },
+        "D": {
+          "en": "Micro Community Forum",
+          "ml": "മൈക്രോ കമ്മ്യൂണിറ്റി ഫോറം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "MCF (Material Collection Facility) is the local hub where Haritha Karma Sena stores and sorts non-biodegradable waste before moving it to RRF (Resource Recovery Facility).",
+        "ml": "ഹരിത കർമ്മ സേന ശേഖരിക്കുന്ന അജൈവ മാലിന്യങ്ങൾ സൂക്ഷിക്കുകയും തരംതിരിക്കുകയും ചെയ്യുന്ന കേന്ദ്രമാണ് MCF (Material Collection Facility)."
+      },
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-39",
+      "stem": {
+        "en": "Which Kerala state mission coordinates decentralized waste management, water conservation, and organic farming with LSGs?",
+        "ml": "തദ്ദേശ സ്ഥാപനങ്ങളുമായി ചേർന്ന് മാലിന്യ സംസ്കരണം, ജലസംരക്ഷണം, ജൈവകൃഷി എന്നിവ ഏകോപിപ്പിക്കുന്ന കേരള മിഷൻ?"
+      },
+      "options": {
+        "A": {
+          "en": "Ardram Mission",
+          "ml": "ആർദ്രം മിഷൻ"
+        },
+        "B": {
+          "en": "Haritha Keralam Mission",
+          "ml": "ഹരിത കേരളം മിഷൻ"
+        },
+        "C": {
+          "en": "LIFE Mission",
+          "ml": "ലൈഫ് മിഷൻ"
+        },
+        "D": {
+          "en": "Vidyakiranam Mission",
+          "ml": "വിദ്യാകിരണം മിഷൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Haritha Keralam Mission (part of Nava Kerala Karma Padhathi) integrates clean sanitation (Suchitwa), water rejuvenation, and agriculture through LSGs.",
+        "ml": "മാലിന്യ സംസ്കരണം, ജലസംരക്ഷണം, കൃഷി എന്നിവ തദ്ദേശ സ്ഥാപനങ്ങൾ വഴി ഏകോപിപ്പിക്കുന്നത് ഹരിത കേരളം മിഷനാണ്."
+      },
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-40",
+      "stem": {
+        "en": "Which Kerala Mission works through LSGs to provide housing for all landless and homeless families?",
+        "ml": "ഭൂരഹിത-ഭവനരഹിത കുടുംബങ്ങൾക്ക് തദ്ദേശ സ്ഥാപനങ്ങൾ വഴി വീട് നൽകുന്ന കേരള സർക്കാർ മിഷൻ?"
+      },
+      "options": {
+        "A": {
+          "en": "Ardram Mission",
+          "ml": "ആർദ്രം മിഷൻ"
+        },
+        "B": {
+          "en": "LIFE Mission (Livelihood Inclusion and Financial Empowerment)",
+          "ml": "ലൈഫ് മിഷൻ (LIFE Mission)"
+        },
+        "C": {
+          "en": "Haritha Keralam Mission",
+          "ml": "ഹരിത കേരളം മിഷൻ"
+        },
+        "D": {
+          "en": "K-FON Mission",
+          "ml": "കെ-ഫോൺ മിഷൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "LIFE Mission (Livelihood Inclusion and Financial Empowerment) identifies beneficiaries via Grama Sabhas and LSGs to build safe housing.",
+        "ml": "ഗ്രാമസഭകളും തദ്ദേശ സ്ഥാപനങ്ങളും വഴി ഭവനരഹിതർക്ക് വീട് നിർമ്മിച്ചുനൽകുന്ന പദ്ധതിയാണ് ലൈഫ് മിഷൻ."
+      },
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-41",
+      "stem": {
+        "en": "What is the \"Performance Audit\" system for Kerala LSGs?",
+        "ml": "കേരളത്തിലെ തദ്ദേശ സ്ഥാപനങ്ങളിലെ \"പെർഫോമൻസ് ഓഡിറ്റ്\" (Performance Audit) എന്തിനാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Only checking cash balances",
+          "ml": "പണത്തിന്റെ ബാലൻസ് മാത്രം പരിശോധിക്കാൻ"
+        },
+        "B": {
+          "en": "Evaluating efficiency, effectiveness, and compliance of LSG schemes and administration periodically",
+          "ml": "തദ്ദേശ സ്ഥാപനങ്ങളുടെ പദ്ധതി നിർവഹണത്തിന്റെ കാര്യക്ഷമതയും നിയമപാലനവും വിലയിരുത്താൻ"
+        },
+        "C": {
+          "en": "Grading students",
+          "ml": "വിദ്യാർത്ഥികളെ ഗ്രേഡ് ചെയ്യാൻ"
+        },
+        "D": {
+          "en": "Auditing private hospitals",
+          "ml": "സ്വകാര്യ ആശുപത്രികൾ ഓഡിറ്റ് ചെയ്യാൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Performance Audit Wing (under LSGD) conducts periodic qualitative and procedural reviews of LSG governance alongside statutory financial audit by Kerala State Audit Department (KSAD).",
+        "ml": "തദ്ദേശ സ്ഥാപനങ്ങളുടെ പദ്ധതി നിർവഹണവും ഭരണനടപടികളും കാര്യക്ഷമമാണോ എന്ന് വിലയിരുത്തുന്ന സംവിധാനമാണ് പെർഫോമൻസ് ഓഡിറ്റ്."
+      },
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-42",
+      "stem": {
+        "en": "Which department conducts the statutory financial audit of Local Self-Government Institutions in Kerala?",
+        "ml": "കേരളത്തിലെ തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങളുടെ നിയമപരമായ സാമ്പത്തിക ഓഡിറ്റ് നടത്തുന്ന വകുപ്പ് ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Kerala State Audit Department (formerly Local Fund Audit)",
+          "ml": "കേരള സംസ്ഥാന ഓഡിറ്റ് വകുപ്പ് (മുൻ ലോക്കൽ ഫണ്ട് ഓഡിറ്റ്)"
+        },
+        "B": {
+          "en": "Revenue Department",
+          "ml": "റവന്യൂ വകുപ്പ്"
+        },
+        "C": {
+          "en": "Vigilance Department",
+          "ml": "വിജിലൻസ് വകുപ്പ്"
+        },
+        "D": {
+          "en": "Co-operation Department",
+          "ml": "സഹകരണ വകുപ്പ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "The Kerala State Audit Department (KSAD, formerly Local Fund Audit Department) is the statutory auditor of all Kerala LSGs, complemented by CAG technical guidance.",
+        "ml": "കേരള സംസ്ഥാന ഓഡിറ്റ് വകുപ്പാണ് (മുൻ ലോക്കൽ ഫണ്ട് ഓഡിറ്റ്) തദ്ദേശ സ്ഥാപനങ്ങളുടെ നിയമപരമായ ഓഡിറ്റ് നടത്തുന്നത്."
+      },
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-43",
+      "stem": {
+        "en": "In Kerala, what is \"Ayyankali Urban Employment Guarantee Scheme (AUEGS)\"?",
+        "ml": "കേരളത്തിലെ \"അയ്യങ്കാളി നഗര തൊഴിലുറപ്പ് പദ്ധതി\" (AUEGS) എന്തിനാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Rural employment scheme",
+          "ml": "ഗ്രാമീണ തൊഴിലുറപ്പ് പദ്ധതി"
+        },
+        "B": {
+          "en": "State-funded wage employment guarantee scheme for urban Municipalities and Corporations in Kerala",
+          "ml": "കേരളത്തിലെ മുനിസിപ്പാലിറ്റികളിലും കോർപ്പറേഷനുകളിലും തൊഴിൽ ഉറപ്പാക്കുന്ന സംസ്ഥാന പദ്ധതി"
+        },
+        "C": {
+          "en": "Central highway project",
+          "ml": "കേന്ദ്ര ഹൈവേ പദ്ധതി"
+        },
+        "D": {
+          "en": "Scholarship scheme",
+          "ml": "സ്കോളർഷിപ്പ് പദ്ധതി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Launched in 2010–11, AUEGS is Kerala's pioneering urban counterpart to MGNREGS, guaranteeing 100 days of unskilled wage employment to urban households through Municipalities/Corporations.",
+        "ml": "നഗരസഭകളിലും കോർപ്പറേഷനുകളിലും 100 തൊഴിൽദിനങ്ങൾ ഉറപ്പാക്കുന്ന കേരളത്തിന്റെ തനത് പദ്ധതിയാണ് അയ്യങ്കാളി നഗര തൊഴിലുറപ്പ് പദ്ധതി."
+      },
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-44",
+      "stem": {
+        "en": "What is the \"Beneficiary Committee\" (ഗുണഭോക്തൃ സമിതി) in Kerala's People's Plan model?",
+        "ml": "കേരളത്തിലെ ജനകീയാസൂത്രണ മാതൃകയിലെ \"ഗുണഭോക്തൃ സമിതി\" (Beneficiary Committee) എന്നത് എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "A committee of private contractors",
+          "ml": "സ്വകാര്യ കരാറുകാരുടെ സമിതി"
+        },
+        "B": {
+          "en": "A committee elected by local beneficiaries to execute small public works transparently without middlemen",
+          "ml": "ഇടനിലക്കാരില്ലാതെ പ്രാദേശിക ഗുണഭോക്താക്കൾ നേരിട്ട് ചെറുകിട പൊതുപ്രവൃത്തികൾ നടപ്പിലാക്കാൻ തിരഞ്ഞെടുക്കുന്ന സമിതി"
+        },
+        "C": {
+          "en": "A bank loan committee",
+          "ml": "ബാങ്ക് വായ്പാ സമിതി"
+        },
+        "D": {
+          "en": "A court panel",
+          "ml": "കോടതി പാനൽ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Beneficiary Committees were introduced to eliminate contractor malpractices and enhance local ownership and quality monitoring of LSG public works.",
+        "ml": "കരാറുകാരുടെ ചൂഷണം ഒഴിവാക്കി പ്രാദേശിക ഗുണഭോക്താക്കൾ നേരിട്ട് പ്രവൃത്തികൾ നടപ്പിലാക്കാൻ രൂപീകരിക്കുന്ന സമിതിയാണിത്."
+      },
+      "citation_ids": [
+        "cit-lgd-spb"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-45",
+      "stem": {
+        "en": "Which institution in Thrissur is the premier national/state training and research institute for Kerala's LSG elected representatives and officials?",
+        "ml": "കേരളത്തിലെ തദ്ദേശ ജനപ്രതിനിധികൾക്കും ഉദ്യോഗസ്ഥർക്കും പരിശീലനം നൽകുന്ന തൃശ്ശൂരിലെ പ്രമുഖ സ്ഥാപനം?"
+      },
+      "options": {
+        "A": {
+          "en": "IMG (Institute of Management in Government)",
+          "ml": "ഐ.എം.ജി"
+        },
+        "B": {
+          "en": "KILA (Kerala Institute of Local Administration)",
+          "ml": "കില (KILA)"
+        },
+        "C": {
+          "en": "CWRDM",
+          "ml": "സി.ഡബ്ല്യു.ആർ.ഡി.എം"
+        },
+        "D": {
+          "en": "KFRI",
+          "ml": "കെ.എഫ്.ആർ.ഐ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "KILA (Kerala Institute of Local Administration), headquartered at Mulamkunnathukavu in Thrissur (est. 1990), leads capacity building for decentralized governance.",
+        "ml": "തൃശ്ശൂർ മുളങ്കുന്നത്തുകാവിലുള്ള കില (KILA) ആണ് തദ്ദേശ സ്വയംഭരണ പരിശീലന-ഗവേഷണ കേന്ദ്രം."
+      },
+      "citation_ids": [
+        "cit-lgd-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-46",
+      "stem": {
+        "en": "Which Article of the Constitution provides that the State Legislature may authorize Panchayats to levy, collect, and appropriate taxes, duties, tolls, and fees?",
+        "ml": "പഞ്ചായത്തുകൾക്ക് നികുതികളും ഫീസുകളും ചുമത്താനും പിരിക്കാനും അധികാരം നൽകുന്ന ഭരണഘടനാ അനുച്ഛേദം?"
+      },
+      "options": {
+        "A": {
+          "en": "Article 243G",
+          "ml": "ആർട്ടിക്കിൾ 243G"
+        },
+        "B": {
+          "en": "Article 243H",
+          "ml": "ആർട്ടിക്കിൾ 243H"
+        },
+        "C": {
+          "en": "Article 243I",
+          "ml": "ആർട്ടിക്കിൾ 243I"
+        },
+        "D": {
+          "en": "Article 243J",
+          "ml": "ആർട്ടിക്കിൾ 243J"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Article 243H empowers the State Legislature to authorize Panchayats to levy taxes/duties/tolls/fees and receive grants-in-aid from the Consolidated Fund of the State.",
+        "ml": "ആർട്ടിക്കിൾ 243H ആണ് പഞ്ചായത്തുകളുടെ നികുതി പിരിവ് അധികാരം വ്യവസ്ഥ ചെയ്യുന്നത്."
+      },
+      "citation_ids": [
+        "cit-lgd-const"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-47",
+      "stem": {
+        "en": "What is the \"Development Seminar\" (വികസന സെമിനാർ) stage in Kerala's LSG annual plan cycle?",
+        "ml": "കേരളത്തിലെ തദ്ദേശ വാർഷിക പദ്ധതി രൂപീകരണത്തിലെ \"വികസന സെമിനാറിന്റെ\" (Development Seminar) ലക്ഷ്യം എന്ത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Holding a cultural festival",
+          "ml": "സാംസ്കാരിക ഉത്സവം നടത്തൽ"
+        },
+        "B": {
+          "en": "Discussing and finalizing the draft Development Report / Annual Plan prepared from Grama Sabha needs before Council approval",
+          "ml": "ഗ്രാമസഭാ നിർദ്ദേശങ്ങളിൽ നിന്ന് തയ്യാറാക്കിയ കരട് വികസന രേഖ ചർച്ച ചെയ്ത് അന്തിമമാക്കൽ"
+        },
+        "C": {
+          "en": "Collecting property tax",
+          "ml": "കെട്ടിട നികുതി പിരിവ്"
+        },
+        "D": {
+          "en": "Recruiting teachers",
+          "ml": "അധ്യാപക നിയമനം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Development Seminar brings together elected members, Working Groups, Grama Sabha representatives, and local experts to refine the Annual Plan before DPC approval.",
+        "ml": "ഗ്രാമസഭാ നിർദ്ദേശങ്ങളും വർക്കിംഗ് ഗ്രൂപ്പ് പ്രൊജക്ടുകളും പൊതുചർച്ചയിലൂടെ അന്തിമമാക്കുന്ന ഘട്ടമാണ് വികസന സെമിനാർ."
+      },
+      "citation_ids": [
+        "cit-lgd-spb"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-48",
+      "stem": {
+        "en": "What is the \"Own Source Revenue\" (OSR) of a Grama Panchayat in Kerala primarily composed of?",
+        "ml": "കേരളത്തിലെ ഒരു ഗ്രാമപഞ്ചായത്തിന്റെ \"തനത് വരുമാനം\" (Own Source Revenue) പ്രധാനമായും ഏതിൽ നിന്നാണ് ലഭിക്കുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Income Tax and Customs Duty",
+          "ml": "ആദായനികുതിയും കസ്റ്റംസ് ഡ്യൂട്ടിയും"
+        },
+        "B": {
+          "en": "Building/Property Tax, Profession Tax, Entertainment Tax, and license fees",
+          "ml": "കെട്ടിട നികുതി, തൊഴിൽ നികുതി, വിനോദ നികുതി, ലൈസൻസ് ഫീസുകൾ"
+        },
+        "C": {
+          "en": "GST on luxury cars",
+          "ml": "ആഡംബര കാറുകളുടെ ജി.എസ്.ടി"
+        },
+        "D": {
+          "en": "RBI dividends",
+          "ml": "ആർ.ബി.ഐ ലാഭവിഹിതം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Building tax (property tax), profession tax, entertainment tax, advertisement tax, and D&O trade license fees form the core Own Source Revenue of Grama Panchayats.",
+        "ml": "കെട്ടിട നികുതി, തൊഴിൽ നികുതി, വിനോദ നികുതി, ലൈസൻസ് ഫീസുകൾ എന്നിവയാണ് പഞ്ചായത്തിന്റെ പ്രധാന തനത് വരുമാനം."
+      },
+      "citation_ids": [
+        "cit-lgd-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-49",
+      "stem": {
+        "en": "Which key principle of decentralization means that \"what can be done at a lower tier should not be done at a higher tier\"?",
+        "ml": "\"താഴെത്തട്ടിൽ ചെയ്യാൻ കഴിയുന്ന കാര്യങ്ങൾ മേൽത്തട്ടിൽ ചെയ്യരുത്\" എന്ന വികേന്ദ്രീകരണ തത്വം ഏത് പേരിൽ അറിയപ്പെടുന്നു?"
+      },
+      "options": {
+        "A": {
+          "en": "Principle of Centralization",
+          "ml": "കേന്ദ്രീകരണ തത്വം"
+        },
+        "B": {
+          "en": "Principle of Subsidiarity",
+          "ml": "സബ്സിഡിയാരിറ്റി തത്വം (Principle of Subsidiarity)"
+        },
+        "C": {
+          "en": "Principle of Lapse",
+          "ml": "ലാപ്സ് തത്വം"
+        },
+        "D": {
+          "en": "Principle of Dual Control",
+          "ml": "ദ്വൈത നിയന്ത്രണ തത്വം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Principle of Subsidiarity (recommended by the Sen Committee for Kerala) ensures functions are assigned to the lowest capable tier of local government.",
+        "ml": "കേരളത്തിൽ സെൻ കമ്മിറ്റി മുന്നോട്ടുവച്ച സബ്സിഡിയാരിറ്റി തത്വം (Principle of Subsidiarity) ആണിത്."
+      },
+      "citation_ids": [
+        "cit-lgd-spb"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lgd-50",
+      "stem": {
+        "en": "What is the role of the \"Technical Advisory Group (TAG)\" / Block/District Level Expert Committee in Kerala LSG projects?",
+        "ml": "കേരളത്തിലെ തദ്ദേശ പദ്ധതികളിൽ സാങ്കേതിക അനുമതി (Technical Sanction) പരിശോധിക്കുന്ന വിദഗ്ധ സംവിധാനത്തിന്റെ ധർമ്മം?"
+      },
+      "options": {
+        "A": {
+          "en": "Approving political manifestos",
+          "ml": "രാഷ്ട്രീയ പ്രകടനപത്രിക അംഗീകരിക്കൽ"
+        },
+        "B": {
+          "en": "Scrutinizing technical feasibility and cost estimates of LSG projects before execution",
+          "ml": "തദ്ദേശ പ്രൊജക്ടുകളുടെ സാങ്കേതിക സാധ്യതയും എസ്റ്റിമേറ്റും പരിശോധിച്ച് സാങ്കേതിക അനുമതി നൽകൽ"
+        },
+        "C": {
+          "en": "Auditing Grama Sabha attendance",
+          "ml": "ഗ്രാമസഭാ ഹാജർ പരിശോധിക്കൽ"
+        },
+        "D": {
+          "en": "Issuing ration cards",
+          "ml": "റേഷൻ കാർഡ് വിതരണം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Technical appraisal ensures that LSG engineering, agriculture, health, and education projects follow technical standards and accurate cost estimates before funds are spent.",
+        "ml": "പദ്ധതികളുടെ സാങ്കേതിക മികവും എസ്റ്റിമേറ്റും പരിശോധിച്ച് സാങ്കേതിക അനുമതി നൽകലാണ് ഈ സംവിധാനത്തിന്റെ ചുമതല."
+      },
+      "citation_ids": [
+        "cit-lgd-spb"
+      ],
       "confidence": "verified"
     }
   ],

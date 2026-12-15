@@ -33,60 +33,91 @@
   "key_facts_table": [
     {
       "fact_id": "fact-tep-1",
-      "label": { "en": "Piaget's 4 Cognitive Stages", "ml": "പിയാഷെയുടെ 4 വൈജ്ഞാനിക ഘട്ടങ്ങൾ" },
+      "label": {
+        "en": "Piaget's 4 Cognitive Stages",
+        "ml": "പിയാഷെയുടെ 4 വൈജ്ഞാനിക ഘട്ടങ്ങൾ"
+      },
       "detail": {
         "en": "Sensorimotor (0–2: Object Permanence) -> Preoperational (2–7: Egocentrism) -> Concrete Operational (7–11: Conservation) -> Formal Operational (11+: Abstract logic)",
         "ml": "ഇന്ദ്രിയചാലക (0–2) -> പ്രാഗ്-മനോവ്യാപാര (2–7) -> മൂർത്തമനോവ്യാപാര (7–11, സംരക്ഷണബോധം) -> അമൂർത്തമനോവ്യാപാര (11+)"
       },
-      "citation_ids": ["cit-tep-syl"]
+      "citation_ids": [
+        "cit-tep-syl"
+      ]
     },
     {
       "fact_id": "fact-tep-2",
-      "label": { "en": "Major Learning Theorists", "ml": "പ്രധാന പഠന സിദ്ധാന്തക്കാർ" },
+      "label": {
+        "en": "Major Learning Theorists",
+        "ml": "പ്രധാന പഠന സിദ്ധാന്തക്കാർ"
+      },
       "detail": {
         "en": "Pavlov (Classical Conditioning) | Skinner (Operant Conditioning) | Thorndike (Trial & Error) | Kohler (Insight Learning) | Bandura (Social/Observational Learning)",
         "ml": "പാവ്‌ലോവ് (ക്ലാസിക്കൽ) | സ്കിന്നർ (ഓപ്പറന്റ്) | തോൺഡൈക്ക് (ശ്രമ-പരാജയം) | കോഹ്‌ലർ (ഉൾക്കാഴ്ചാ പഠനം) | ബന്ദൂര (നിരീക്ഷണ പഠനം)"
       },
-      "citation_ids": ["cit-tep-syl"]
+      "citation_ids": [
+        "cit-tep-syl"
+      ]
     },
     {
       "fact_id": "fact-tep-3",
-      "label": { "en": "Vygotsky & Bruner (Constructivism)", "ml": "വൈഗോട്സ്കിയും ബ്രൂണറും" },
+      "label": {
+        "en": "Vygotsky & Bruner (Constructivism)",
+        "ml": "വൈഗോട്സ്കിയും ബ്രൂണറും"
+      },
       "detail": {
         "en": "Vygotsky: ZPD (gap between unaided & guided performance), social speech -> private speech | Jerome Bruner: Discovery Learning & Spiral Curriculum (Enactive, Iconic, Symbolic)",
         "ml": "വൈഗോട്സ്കി: ZPD, സ്കാഫോൾഡിംഗ് | ജെറോം ബ്രൂണർ: കണ്ടെത്തൽ പഠനം (Discovery Learning), സർപ്പിള പാഠ്യപദ്ധതി (Spiral Curriculum)"
       },
-      "citation_ids": ["cit-tep-syl"]
+      "citation_ids": [
+        "cit-tep-syl"
+      ]
     },
     {
       "fact_id": "fact-tep-4",
-      "label": { "en": "Intelligence Theories & IQ Formula", "ml": "ബുദ്ധി സിദ്ധാന്തങ്ങളും IQ സൂത്രവാക്യവും" },
+      "label": {
+        "en": "Intelligence Theories & IQ Formula",
+        "ml": "ബുദ്ധി സിദ്ധാന്തങ്ങളും IQ സൂത്രവാക്യവും"
+      },
       "detail": {
         "en": "Alfred Binet (First Intelligence Test, 1905) | IQ = (MA/CA) × 100 (Stern/Terman) | Spearman (Two-Factor: g & s) | Howard Gardner (Multiple Intelligences)",
         "ml": "ആൽഫ്രഡ് ബിനെ (ആദ്യ ബുദ്ധിപരീക്ഷ) | IQ = (MA/CA) × 100 | സ്പിയർമാൻ (ദ്വിഘടക സിദ്ധാന്തം) | ഹോവാർഡ് ഗാർഡ്നർ (ബഹുമുഖ ബുദ്ധി)"
       },
-      "citation_ids": ["cit-tep-syl"]
+      "citation_ids": [
+        "cit-tep-syl"
+      ]
     },
     {
       "fact_id": "fact-tep-5",
-      "label": { "en": "Motivation & Moral Development", "ml": "അഭിപ്രേരണയും ധാർമ്മിക വികാസവും" },
+      "label": {
+        "en": "Motivation & Moral Development",
+        "ml": "അഭിപ്രേരണയും ധാർമ്മിക വികാസവും"
+      },
       "detail": {
         "en": "Maslow's Hierarchy: Physiological -> Safety -> Love/Belonging -> Esteem -> Self-Actualization | Kohlberg: Pre-conventional, Conventional, Post-conventional (Heinz dilemma)",
         "ml": "മാസ്ലോ: ശാരീരികം -> സുരക്ഷ -> സ്നേഹം -> ആത്മാഭിമാനം -> ആത്മസാക്ഷാത്കാരം | കോൾബർഗ്: ധാർമ്മിക വികാസ സിദ്ധാന്തം"
       },
-      "citation_ids": ["cit-tep-syl"]
+      "citation_ids": [
+        "cit-tep-syl"
+      ]
     }
   ],
   "mnemonics": [
     {
-      "target_concept": { "en": "Piaget's 4 Cognitive Stages", "ml": "പിയാഷെയുടെ 4 ഘട്ടങ്ങൾ" },
+      "target_concept": {
+        "en": "Piaget's 4 Cognitive Stages",
+        "ml": "പിയാഷെയുടെ 4 ഘട്ടങ്ങൾ"
+      },
       "hook": {
         "en": "S-P-C-F: Sensorimotor, Preoperational, Concrete Operational, Formal Operational ('Some People Can Fly').",
         "ml": "ഇ-പ്രാ-മൂ-അ: ഇന്ദ്രിയചാലക -> പ്രാഗ്-മനോവ്യാപാര -> മൂർത്ത -> അമൂർത്ത."
       }
     },
     {
-      "target_concept": { "en": "Thorndike's Three Primary Laws of Learning", "ml": "തോൺഡൈക്കിന്റെ മൂന്ന് പ്രാഥമിക പഠന നിയമങ്ങൾ" },
+      "target_concept": {
+        "en": "Thorndike's Three Primary Laws of Learning",
+        "ml": "തോൺഡൈക്കിന്റെ മൂന്ന് പ്രാഥമിക പഠന നിയമങ്ങൾ"
+      },
       "hook": {
         "en": "R-E-E: Law of Readiness (സന്നദ്ധത), Law of Exercise (അഭ്യാസം), Law of Effect (ഫലനിയമം).",
         "ml": "സന്നദ്ധതാ നിയമം, അഭ്യാസ നിയമം, ഫലനിയമം (R-E-E)."
@@ -102,17 +133,31 @@
         "ml": "ജീൻ പിയാഷെയുടെ സിദ്ധാന്തപ്രകാരം കുട്ടികളിൽ 'സംരക്ഷണബോധം' (Conservation) രൂപപ്പെടുന്ന ഘട്ടം ഏത്?"
       },
       "options": {
-        "A": { "en": "Sensorimotor stage", "ml": "ഇന്ദ്രിയചാലക ഘട്ടം" },
-        "B": { "en": "Preoperational stage", "ml": "പ്രാഗ്-മനോവ്യാപാര ഘട്ടം" },
-        "C": { "en": "Concrete Operational stage", "ml": "മൂർത്തമനോവ്യാപാര ഘട്ടം" },
-        "D": { "en": "Formal Operational stage", "ml": "അമൂർത്തമനോവ്യാപാര ഘട്ടം" }
+        "A": {
+          "en": "Sensorimotor stage",
+          "ml": "ഇന്ദ്രിയചാലക ഘട്ടം"
+        },
+        "B": {
+          "en": "Preoperational stage",
+          "ml": "പ്രാഗ്-മനോവ്യാപാര ഘട്ടം"
+        },
+        "C": {
+          "en": "Concrete Operational stage",
+          "ml": "മൂർത്തമനോവ്യാപാര ഘട്ടം"
+        },
+        "D": {
+          "en": "Formal Operational stage",
+          "ml": "അമൂർത്തമനോവ്യാപാര ഘട്ടം"
+        }
       },
       "correct_option": "C",
       "explanation": {
         "en": "Conservation and reversibility emerge during the Concrete Operational stage (roughly ages 7–11).",
         "ml": "7 മുതൽ 11 വയസ്സുവരെയുള്ള മൂർത്തമനോവ്യാപാര ഘട്ടത്തിലാണ് സംരക്ഷണബോധം വികസിക്കുന്നത്."
       },
-      "citation_ids": ["cit-tep-syl"],
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -122,17 +167,31 @@
         "ml": "'സമീപസ്ഥ വികാസ മേഖല' (Zone of Proximal Development - ZPD) എന്ന ആശയം അവതരിപ്പിച്ച മനഃശാസ്ത്രജ്ഞൻ ആര്?"
       },
       "options": {
-        "A": { "en": "Lev Vygotsky", "ml": "ലെവ് വൈഗോട്സ്കി" },
-        "B": { "en": "Jean Piaget", "ml": "ജീൻ പിയാഷെ" },
-        "C": { "en": "B. F. Skinner", "ml": "ബി. എഫ്. സ്കിന്നർ" },
-        "D": { "en": "Sigmund Freud", "ml": "സിഗ്മണ്ട് ഫ്രോയിഡ്" }
+        "A": {
+          "en": "Lev Vygotsky",
+          "ml": "ലെവ് വൈഗോട്സ്കി"
+        },
+        "B": {
+          "en": "Jean Piaget",
+          "ml": "ജീൻ പിയാഷെ"
+        },
+        "C": {
+          "en": "B. F. Skinner",
+          "ml": "ബി. എഫ്. സ്കിന്നർ"
+        },
+        "D": {
+          "en": "Sigmund Freud",
+          "ml": "സിഗ്മണ്ട് ഫ്രോയിഡ്"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "Lev Vygotsky defined ZPD as the distance between what a learner can do independently and what they can achieve with guidance.",
         "ml": "ലെവ് വൈഗോട്സ്കിയാണ് ZPD എന്ന ആശയം അവതരിപ്പിച്ചത്."
       },
-      "citation_ids": ["cit-tep-syl"],
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -142,17 +201,31 @@
         "ml": "10 വയസ്സുള്ള ഒരു കുട്ടിയുടെ മാനസിക വയസ്സ് (MA) 12 ആണെങ്കിൽ ആ കുട്ടിയുടെ ബുദ്ധിലബ്ധി (IQ) എത്ര?"
       },
       "options": {
-        "A": { "en": "100", "ml": "100" },
-        "B": { "en": "120", "ml": "120" },
-        "C": { "en": "83", "ml": "83" },
-        "D": { "en": "110", "ml": "110" }
+        "A": {
+          "en": "100",
+          "ml": "100"
+        },
+        "B": {
+          "en": "120",
+          "ml": "120"
+        },
+        "C": {
+          "en": "83",
+          "ml": "83"
+        },
+        "D": {
+          "en": "110",
+          "ml": "110"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "IQ = (Mental Age / Chronological Age) × 100 = (12 / 10) × 100 = 120.",
         "ml": "IQ = (12 / 10) × 100 = 120."
       },
-      "citation_ids": ["cit-tep-syl"],
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -162,17 +235,31 @@
         "ml": "'ബഹുമുഖ ബുദ്ധി സിദ്ധാന്തം' (Theory of Multiple Intelligences) ആവിഷ്കരിച്ചത് ആര്?"
       },
       "options": {
-        "A": { "en": "Charles Spearman", "ml": "ചാൾസ് സ്പിയർമാൻ" },
-        "B": { "en": "Alfred Binet", "ml": "ആൽഫ്രഡ് ബിനെ" },
-        "C": { "en": "Robert Sternberg", "ml": "റോബർട്ട് സ്റ്റേൺബെർഗ്" },
-        "D": { "en": "Howard Gardner", "ml": "ഹോവാർഡ് ഗാർഡ്നർ" }
+        "A": {
+          "en": "Charles Spearman",
+          "ml": "ചാൾസ് സ്പിയർമാൻ"
+        },
+        "B": {
+          "en": "Alfred Binet",
+          "ml": "ആൽഫ്രഡ് ബിനെ"
+        },
+        "C": {
+          "en": "Robert Sternberg",
+          "ml": "റോബർട്ട് സ്റ്റേൺബെർഗ്"
+        },
+        "D": {
+          "en": "Howard Gardner",
+          "ml": "ഹോവാർഡ് ഗാർഡ്നർ"
+        }
       },
       "correct_option": "D",
       "explanation": {
         "en": "Howard Gardner proposed the Theory of Multiple Intelligences in 'Frames of Mind' (1983), challenging single-IQ measurement.",
         "ml": "ഹോവാർഡ് ഗാർഡ്നറാണ് ബഹുമുഖ ബുദ്ധി സിദ്ധാന്തത്തിന്റെ ഉപജ്ഞാതാവ്."
       },
-      "citation_ids": ["cit-tep-syl"],
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -182,17 +269,31 @@
         "ml": "'ഓപ്പറന്റ് കണ്ടീഷനിംഗ്' (പ്രവർത്തനാനുബന്ധനം) സിദ്ധാന്തവുമായി ബന്ധപ്പെട്ട മനഃശാസ്ത്രജ്ഞൻ ആര്?"
       },
       "options": {
-        "A": { "en": "Ivan Pavlov", "ml": "ഇവാൻ പാവ്‌ലോവ്" },
-        "B": { "en": "B. F. Skinner", "ml": "ബി. എഫ്. സ്കിന്നർ" },
-        "C": { "en": "Wolfgang Kohler", "ml": "വൂൾഫ്ഗാങ് കോഹ്‌ലർ" },
-        "D": { "en": "Carl Rogers", "ml": "കാൾ റോജേഴ്സ്" }
+        "A": {
+          "en": "Ivan Pavlov",
+          "ml": "ഇവാൻ പാവ്‌ലോവ്"
+        },
+        "B": {
+          "en": "B. F. Skinner",
+          "ml": "ബി. എഫ്. സ്കിന്നർ"
+        },
+        "C": {
+          "en": "Wolfgang Kohler",
+          "ml": "വൂൾഫ്ഗാങ് കോഹ്‌ലർ"
+        },
+        "D": {
+          "en": "Carl Rogers",
+          "ml": "കാൾ റോജേഴ്സ്"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "B. F. Skinner developed Operant Conditioning based on reinforcement and punishment using the Skinner Box.",
         "ml": "ബി. എഫ്. സ്കിന്നറാണ് ഓപ്പറന്റ് കണ്ടീഷനിംഗ് സിദ്ധാന്തം അവതരിപ്പിച്ചത്."
       },
-      "citation_ids": ["cit-tep-syl"],
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -202,17 +303,31 @@
         "ml": "അബ്രഹാം മാസ്ലോയുടെ ആവശ്യങ്ങളുടെ ശ്രേണിയിൽ (Hierarchy of Needs) ഏറ്റവും ഉയർന്ന തലത്തിലുള്ളത് ഏത്?"
       },
       "options": {
-        "A": { "en": "Self-Actualization", "ml": "ആത്മസാക്ഷാത്കാരം (Self-Actualization)" },
-        "B": { "en": "Esteem needs", "ml": "ആത്മാഭിമാന ആവശ്യങ്ങൾ" },
-        "C": { "en": "Safety needs", "ml": "സുരക്ഷാ ആവശ്യങ്ങൾ" },
-        "D": { "en": "Belongingness needs", "ml": "സ്നേഹവും കൂട്ടായ്മയും" }
+        "A": {
+          "en": "Self-Actualization",
+          "ml": "ആത്മസാക്ഷാത്കാരം (Self-Actualization)"
+        },
+        "B": {
+          "en": "Esteem needs",
+          "ml": "ആത്മാഭിമാന ആവശ്യങ്ങൾ"
+        },
+        "C": {
+          "en": "Safety needs",
+          "ml": "സുരക്ഷാ ആവശ്യങ്ങൾ"
+        },
+        "D": {
+          "en": "Belongingness needs",
+          "ml": "സ്നേഹവും കൂട്ടായ്മയും"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "Maslow placed Self-Actualization (realizing one's full personal potential) at the top of the five-level hierarchy.",
         "ml": "മാസ്ലോയുടെ ശ്രേണിയിൽ ഏറ്റവും മുകളിലുള്ളത് ആത്മസാക്ഷാത്കാരമാണ് (Self-Actualization)."
       },
-      "citation_ids": ["cit-tep-syl"],
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -222,17 +337,31 @@
         "ml": "'സുൽത്താൻ' എന്ന ചിമ്പാൻസിയിൽ വൂൾഫ്ഗാങ് കോഹ്‌ലർ നടത്തിയ പരീക്ഷണം ഏത് പഠനസിദ്ധാന്തം തെളിയിച്ചു?"
       },
       "options": {
-        "A": { "en": "Classical Conditioning", "ml": "ക്ലാസിക്കൽ കണ്ടീഷനിംഗ്" },
-        "B": { "en": "Trial and Error Learning", "ml": "ശ്രമ-പരാജയ പഠനം" },
-        "C": { "en": "Insight Learning (Gestalt)", "ml": "ഉൾക്കാഴ്ചാ പഠനം (Insight Learning)" },
-        "D": { "en": "Observational Learning", "ml": "നിരീക്ഷണ പഠനം" }
+        "A": {
+          "en": "Classical Conditioning",
+          "ml": "ക്ലാസിക്കൽ കണ്ടീഷനിംഗ്"
+        },
+        "B": {
+          "en": "Trial and Error Learning",
+          "ml": "ശ്രമ-പരാജയ പഠനം"
+        },
+        "C": {
+          "en": "Insight Learning (Gestalt)",
+          "ml": "ഉൾക്കാഴ്ചാ പഠനം (Insight Learning)"
+        },
+        "D": {
+          "en": "Observational Learning",
+          "ml": "നിരീക്ഷണ പഠനം"
+        }
       },
       "correct_option": "C",
       "explanation": {
         "en": "Gestalt psychologist Wolfgang Kohler showed through Sultan that learners can grasp problem solutions suddenly via insight.",
         "ml": "ഗെസ്റ്റാൾട്ട് മനഃശാസ്ത്രജ്ഞനായ കോഹ്‌ലർ ഉൾക്കാഴ്ചാ പഠനമാണ് (Insight Learning) തെളിയിച്ചത്."
       },
-      "citation_ids": ["cit-tep-syl"],
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -242,17 +371,31 @@
         "ml": "'ഹെയ്ൻസ് പ്രതിസന്ധി' (Heinz Dilemma) ഉപയോഗിച്ച് ധാർമ്മിക വികാസത്തിന്റെ ഘട്ടങ്ങൾ അവതരിപ്പിച്ചത് ആര്?"
       },
       "options": {
-        "A": { "en": "Erik Erikson", "ml": "എറിക് എറിക്സൺ" },
-        "B": { "en": "Noam Chomsky", "ml": "നോം ചോംസ്കി" },
-        "C": { "en": "Albert Bandura", "ml": "ആൽബർട്ട് ബന്ദൂര" },
-        "D": { "en": "Lawrence Kohlberg", "ml": "ലോറൻസ് കോൾബർഗ്" }
+        "A": {
+          "en": "Erik Erikson",
+          "ml": "എറിക് എറിക്സൺ"
+        },
+        "B": {
+          "en": "Noam Chomsky",
+          "ml": "നോം ചോംസ്കി"
+        },
+        "C": {
+          "en": "Albert Bandura",
+          "ml": "ആൽബർട്ട് ബന്ദൂര"
+        },
+        "D": {
+          "en": "Lawrence Kohlberg",
+          "ml": "ലോറൻസ് കോൾബർഗ്"
+        }
       },
       "correct_option": "D",
       "explanation": {
         "en": "Lawrence Kohlberg used moral dilemmas like the Heinz Dilemma to classify moral reasoning into Pre-conventional, Conventional, and Post-conventional levels.",
         "ml": "ലോറൻസ് കോൾബർഗാണ് ധാർമ്മിക വികാസ സിദ്ധാന്തത്തിന്റെ ഉപജ്ഞാതാവ്."
       },
-      "citation_ids": ["cit-tep-syl"],
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -262,17 +405,31 @@
         "ml": "'കണ്ടെത്തൽ പഠനം' (Discovery Learning), 'സർപ്പിള പാഠ്യപദ്ധതി' (Spiral Curriculum) എന്നിവ അവതരിപ്പിച്ചത് ആര്?"
       },
       "options": {
-        "A": { "en": "Jerome Bruner", "ml": "ജെറോം ബ്രൂണർ" },
-        "B": { "en": "E. L. Thorndike", "ml": "ഇ. എൽ. തോൺഡൈക്ക്" },
-        "C": { "en": "Ivan Pavlov", "ml": "ഇവാൻ പാവ്‌ലോവ്" },
-        "D": { "en": "John B. Watson", "ml": "ജോൺ ബി. വാട്സൺ" }
+        "A": {
+          "en": "Jerome Bruner",
+          "ml": "ജെറോം ബ്രൂണർ"
+        },
+        "B": {
+          "en": "E. L. Thorndike",
+          "ml": "ഇ. എൽ. തോൺഡൈക്ക്"
+        },
+        "C": {
+          "en": "Ivan Pavlov",
+          "ml": "ഇവാൻ പാവ്‌ലോവ്"
+        },
+        "D": {
+          "en": "John B. Watson",
+          "ml": "ജോൺ ബി. വാട്സൺ"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "Jerome Bruner advocated Discovery Learning and the Spiral Curriculum (revisiting concepts at increasing complexity across Enactive, Iconic, and Symbolic modes).",
         "ml": "ജെറോം ബ്രൂണറാണ് കണ്ടെത്തൽ പഠനവും സർപ്പിള പാഠ്യപദ്ധതിയും മുന്നോട്ടുവെച്ചത്."
       },
-      "citation_ids": ["cit-tep-syl"],
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -282,17 +439,1391 @@
         "ml": "ആൽബർട്ട് ബന്ദൂരയുടെ 'ബോബോ ഡോൾ' (Bobo doll) പരീക്ഷണം ഏത് പഠനസിദ്ധാന്തത്തിന്റെ അടിസ്ഥാനമാണ്?"
       },
       "options": {
-        "A": { "en": "Connectivism", "ml": "കണക്ടിവിസം" },
-        "B": { "en": "Social / Observational Learning Theory", "ml": "സാമൂഹിക / നിരീക്ഷണ പഠന സിദ്ധാന്തം" },
-        "C": { "en": "Classical Conditioning", "ml": "ക്ലാസിക്കൽ കണ്ടീഷനിംഗ്" },
-        "D": { "en": "Psychoanalytic Theory", "ml": "മനോവിശ്ലേഷണ സിദ്ധാന്തം" }
+        "A": {
+          "en": "Connectivism",
+          "ml": "കണക്ടിവിസം"
+        },
+        "B": {
+          "en": "Social / Observational Learning Theory",
+          "ml": "സാമൂഹിക / നിരീക്ഷണ പഠന സിദ്ധാന്തം"
+        },
+        "C": {
+          "en": "Classical Conditioning",
+          "ml": "ക്ലാസിക്കൽ കണ്ടീഷനിംഗ്"
+        },
+        "D": {
+          "en": "Psychoanalytic Theory",
+          "ml": "മനോവിശ്ലേഷണ സിദ്ധാന്തം"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "Bandura demonstrated that children learn behaviours by observing and imitating models (Social Learning Theory).",
         "ml": "മറ്റുള്ളവരെ നിരീക്ഷിച്ചും അനുകരിച്ചും പഠിക്കുന്ന സാമൂഹിക/നിരീക്ഷണ പഠന സിദ്ധാന്തമാണ് ബന്ദൂര തെളിയിച്ചത്."
       },
-      "citation_ids": ["cit-tep-syl"],
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-11",
+      "stem": {
+        "en": "Who is considered the \"Father of Educational Psychology\" and proposed the Laws of Learning (Readiness, Exercise, Effect)?",
+        "ml": "\"വിദ്യാഭ്യാസ മനഃശാസ്ത്രത്തിന്റെ പിതാവ്\" എന്നറിയപ്പെടുന്നതും പഠനനിയമങ്ങൾ (സന്നദ്ധത, അഭ്യാസം, ഫലം) ആവിഷ്കരിച്ചതുമായ മനഃശാസ്ത്രജ്ഞൻ?"
+      },
+      "options": {
+        "A": {
+          "en": "B.F. Skinner",
+          "ml": "ബി.എഫ്. സ്കിന്നർ"
+        },
+        "B": {
+          "en": "Edward L. Thorndike",
+          "ml": "എഡ്വേർഡ് എൽ. തോൺഡൈക്ക്"
+        },
+        "C": {
+          "en": "Ivan Pavlov",
+          "ml": "ഇവാൻ പാവ്‌ലോവ്"
+        },
+        "D": {
+          "en": "Jean Piaget",
+          "ml": "ജീൻ പിയാഷെ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Edward L. Thorndike formulated Trial-and-Error learning and the three primary Laws of Learning: Law of Readiness, Law of Exercise, and Law of Effect.",
+        "ml": "എഡ്വേർഡ് തോൺഡൈക്കാണ് വിദ്യാഭ്യാസ മനഃശാസ്ത്രത്തിന്റെ പിതാവും മൂന്ന് പ്രധാന പഠനനിയമങ്ങളുടെ ഉപജ്ഞാതാവും."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-12",
+      "stem": {
+        "en": "Which Russian physiologist discovered \"Classical Conditioning\" through his famous experiments with dogs?",
+        "ml": "നായ്ക്കളിൽ നടത്തിയ പരീക്ഷണങ്ങളിലൂടെ \"ക്ലാസിക്കൽ കണ്ടീഷനിംഗ്\" (ശാസ്ത്രീയ അനുബന്ധനം) കണ്ടെത്തിയ റഷ്യൻ ശാസ്ത്രജ്ഞൻ?"
+      },
+      "options": {
+        "A": {
+          "en": "Ivan Pavlov",
+          "ml": "ഇവാൻ പാവ്‌ലോവ്"
+        },
+        "B": {
+          "en": "Lev Vygotsky",
+          "ml": "ലെവ് വൈഗോട്സ്കി"
+        },
+        "C": {
+          "en": "B.F. Skinner",
+          "ml": "ബി.എഫ്. സ്കിന്നർ"
+        },
+        "D": {
+          "en": "John B. Watson",
+          "ml": "ജോൺ ബി. വാട്സൺ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Ivan Pavlov (1904 Nobel Laureate) demonstrated Classical Conditioning (pairing a neutral stimulus like a bell with food to elicit salivation).",
+        "ml": "ഇവാൻ പാവ്‌ലോവ് ആണ് ക്ലാസിക്കൽ കണ്ടീഷനിംഗ് (ശാസ്ത്രീയ അനുബന്ധനം) കണ്ടെത്തിയത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-13",
+      "stem": {
+        "en": "Who is regarded as the founder of the school of \"Behaviourism\" in psychology?",
+        "ml": "മനഃശാസ്ത്രത്തിലെ \"ബിഹേവിയറിസം\" (വ്യവഹാരവാദം) എന്ന പ്രസ്ഥാനത്തിന്റെ സ്ഥാപകൻ ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Sigmund Freud",
+          "ml": "സിഗ്മണ്ട് ഫ്രോയിഡ്"
+        },
+        "B": {
+          "en": "John B. Watson",
+          "ml": "ജോൺ ബി. വാട്സൺ"
+        },
+        "C": {
+          "en": "Carl Rogers",
+          "ml": "കാൾ റോജേഴ്സ്"
+        },
+        "D": {
+          "en": "Wilhelm Wundt",
+          "ml": "വിൽഹെം വുണ്ട്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "John B. Watson founded Behaviourism in 1913, emphasizing observable stimulus-response behaviour over introspection.",
+        "ml": "1913-ൽ ജോൺ ബി. വാട്സണാണ് ബിഹേവിയറിസം (വ്യവഹാരവാദം) സ്ഥാപിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-14",
+      "stem": {
+        "en": "Who established the world's first psychological laboratory at Leipzig University in 1879?",
+        "ml": "1879-ൽ ജർമ്മനിയിലെ ലെയ്പ്സിഗ് സർവകലാശാലയിൽ ലോകത്തിലെ ആദ്യ മനഃശാസ്ത്ര പരീക്ഷണശാല സ്ഥാപിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "William James",
+          "ml": "വില്യം ജെയിംസ്"
+        },
+        "B": {
+          "en": "Wilhelm Wundt",
+          "ml": "വിൽഹെം വുണ്ട്"
+        },
+        "C": {
+          "en": "Sigmund Freud",
+          "ml": "സിഗ്മണ്ട് ഫ്രോയിഡ്"
+        },
+        "D": {
+          "en": "Alfred Binet",
+          "ml": "ആൽഫ്രഡ് ബിനെ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Wilhelm Wundt (Father of Experimental Psychology / Structuralism) established the first psychology lab in Leipzig in 1879.",
+        "ml": "പരീക്ഷണ മനഃശാസ്ത്രത്തിന്റെ പിതാവായ വിൽഹെം വുണ്ടാണ് 1879-ൽ ലെയ്പ്സിഗിൽ ആദ്യ ലാബ് സ്ഥാപിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-15",
+      "stem": {
+        "en": "In Jean Piaget's theory, what are the four stages of cognitive development in correct chronological order?",
+        "ml": "ജീൻ പിയാഷെയുടെ വൈജ്ഞാനിക വികസന സിദ്ധാന്തത്തിലെ നാല് ഘട്ടങ്ങൾ ശരിയായ ക്രമത്തിൽ ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Sensorimotor → Preoperational → Concrete Operational → Formal Operational",
+          "ml": "ഇന്ദ്രിയചാലക ഘട്ടം → പ്രാഗ്-മനോവ്യാപാര ഘട്ടം → മൂർത്ത മനോവ്യാപാര ഘട്ടം → ഔപചാരിക മനോവ്യാപാര ഘട്ടം"
+        },
+        "B": {
+          "en": "Preoperational → Sensorimotor → Formal → Concrete",
+          "ml": "പ്രാഗ്-മനോവ്യാപാര → ഇന്ദ്രിയചാലക → ഔപചാരിക → മൂർത്ത"
+        },
+        "C": {
+          "en": "Concrete → Sensorimotor → Preoperational → Formal",
+          "ml": "മൂർത്ത → ഇന്ദ്രിയചാലക → പ്രാഗ് → ഔപചാരിക"
+        },
+        "D": {
+          "en": "Formal → Concrete → Preoperational → Sensorimotor",
+          "ml": "ഔപചാരിക → മൂർത്ത → പ്രാഗ് → ഇന്ദ്രിയചാലക"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Piaget's 4 stages: Sensorimotor (0–2 yrs), Preoperational (2–7 yrs), Concrete Operational (7–11 yrs), and Formal Operational (11+ yrs).",
+        "ml": "ഇന്ദ്രിയചാലക (0–2), പ്രാഗ്-മനോവ്യാപാര (2–7), മൂർത്ത മനോവ്യാപാര (7–11), ഔപചാരിക മനോവ്യാപാര (11+) എന്നിവയാണ് നാല് ഘട്ടങ്ങൾ."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-16",
+      "stem": {
+        "en": "In Piaget's theory, modifying an existing schema to fit new information that does not match prior understanding is called:",
+        "ml": "പുതിയ അറിവിന് അനുസൃതമായി നിലവിലുള്ള സ്കീമയിൽ മാറ്റം വരുത്തുന്ന പ്രക്രിയയെ പിയാഷെ എന്താണ് വിളിക്കുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Assimilation",
+          "ml": "സ്വാംശീകരണം (Assimilation)"
+        },
+        "B": {
+          "en": "Accommodation",
+          "ml": "അനുരൂപീകരണം (Accommodation)"
+        },
+        "C": {
+          "en": "Equilibration",
+          "ml": "സന്തുലനം"
+        },
+        "D": {
+          "en": "Conditioning",
+          "ml": "അനുബന്ധനം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Assimilation fits new info into existing schemas; Accommodation alters existing schemas or creates new ones to fit new experience.",
+        "ml": "നിലവിലുള്ള സ്കീമയിലേക്ക് പുതിയ അറിവ് ചേർക്കുന്നത് സ്വാംശീകരണവും സ്കീമ പരിഷ്കരിക്കുന്നത് അനുരൂപീകരണവുമാണ് (Accommodation)."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-17",
+      "stem": {
+        "en": "According to Piaget, \"Egocentrism\" and \"Animism\" are hallmark features of which developmental stage?",
+        "ml": "പിയാഷെയുടെ സിദ്ധാന്തപ്രകാരം \"അഹംകേന്ദ്രിത ചിന്ത\" (Egocentrism), \"ജീവാരോപണം\" (Animism) എന്നിവ ഏത് ഘട്ടത്തിന്റെ സവിശേഷതകളാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Sensorimotor stage (0–2 yrs)",
+          "ml": "ഇന്ദ്രിയചാലക ഘട്ടം"
+        },
+        "B": {
+          "en": "Preoperational stage (2–7 yrs)",
+          "ml": "പ്രാഗ്-മനോവ്യാപാര ഘട്ടം (2–7 വയസ്സ്)"
+        },
+        "C": {
+          "en": "Concrete Operational stage (7–11 yrs)",
+          "ml": "മൂർത്ത മനോവ്യാപാര ഘട്ടം"
+        },
+        "D": {
+          "en": "Formal Operational stage (11+ yrs)",
+          "ml": "ഔപചാരിക മനോവ്യാപാര ഘട്ടം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "During the Preoperational stage (2–7 years), children exhibit egocentrism (difficulty seeing others' viewpoints) and animism (attributing life to inanimate objects).",
+        "ml": "പ്രാഗ്-മനോവ്യാപാര ഘട്ടത്തിലാണ് (2–7 വയസ്സ്) അഹംകേന്ദ്രിത ചിന്തയും ജീവാരോപണവും പ്രകടമാകുന്നത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-18",
+      "stem": {
+        "en": "Which psychologist proposed the \"Psychosocial Theory of Development\" consisting of 8 life stages (e.g., Identity vs. Role Confusion in adolescence)?",
+        "ml": "ജീവിതത്തെ 8 ഘട്ടങ്ങളായി തിരിക്കുന്ന \"മനോ-സാമൂഹിക വികസന സിദ്ധാന്തം\" (Psychosocial Theory) ആവിഷ്കരിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Sigmund Freud",
+          "ml": "സിഗ്മണ്ട് ഫ്രോയിഡ്"
+        },
+        "B": {
+          "en": "Erik Erikson",
+          "ml": "എറിക് എറിക്സൺ"
+        },
+        "C": {
+          "en": "Lawrence Kohlberg",
+          "ml": "ലോറൻസ് കോൾബെർഗ്"
+        },
+        "D": {
+          "en": "Carl Jung",
+          "ml": "കാൾ യുങ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Erik Erikson proposed 8 psychosocial stages from infancy (Trust vs. Mistrust) through adolescence (Identity vs. Role Confusion) to late adulthood (Integrity vs. Despair).",
+        "ml": "എറിക് എറിക്സണാണ് 8 ഘട്ടങ്ങളുള്ള മനോ-സാമൂഹിക വികസന സിദ്ധാന്തം (Psychosocial Theory) അവതരിപ്പിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-19",
+      "stem": {
+        "en": "In Erik Erikson's stages, the primary psychosocial crisis during the elementary school years (6–12 years) is:",
+        "ml": "എറിക് എറിക്സന്റെ സിദ്ധാന്തപ്രകാരം പ്രാഥമിക സ്കൂൾ പ്രായത്തിലെ (6–12 വയസ്സ്) പ്രധാന പ്രതിസന്ധി ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Trust vs. Mistrust",
+          "ml": "വിശ്വാസം vs അവിശ്വാസം"
+        },
+        "B": {
+          "en": "Autonomy vs. Shame",
+          "ml": "സ്വയംഭരണം vs ലജ്ജ"
+        },
+        "C": {
+          "en": "Industry vs. Inferiority",
+          "ml": "പ്രയത്നശീലം vs അപകർഷതാബോധം"
+        },
+        "D": {
+          "en": "Identity vs. Role Confusion",
+          "ml": "സ്വത്വബോധം vs ആശയക്കുഴപ്പം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "School-age children (6–12) navigate Industry vs. Inferiority, building competence in academic and social skills.",
+        "ml": "6–12 വയസ്സ് പ്രായത്തിലെ പ്രധാന ഘട്ടം പ്രയത്നശീലം vs അപകർഷതാബോധം (Industry vs. Inferiority) ആണ്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-20",
+      "stem": {
+        "en": "Who developed the first practical Intelligence Test in 1905 in France?",
+        "ml": "1905-ൽ ഫ്രാൻസിൽ ലോകത്തിലെ ആദ്യ പ്രായോഗിക ബുദ്ധിപരീക്ഷ (Intelligence Test) വികസിപ്പിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Alfred Binet & Theodore Simon",
+          "ml": "ആൽഫ്രഡ് ബിനെയും തിയോഡോർ സൈമണും"
+        },
+        "B": {
+          "en": "Lewis Terman",
+          "ml": "ലൂയിസ് ടെർമാൻ"
+        },
+        "C": {
+          "en": "Charles Spearman",
+          "ml": "ചാൾസ് സ്പിയർമാൻ"
+        },
+        "D": {
+          "en": "David Wechsler",
+          "ml": "ഡേവിഡ് വെക്സ്ലർ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Alfred Binet and Theodore Simon created the Binet-Simon Scale (1905) and introduced the concept of Mental Age (MA).",
+        "ml": "ആൽഫ്രഡ് ബിനെയും തിയോഡോർ സൈമണുമാണ് 1905-ൽ ആദ്യ ബുദ്ധിപരീക്ഷ വികസിപ്പിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-21",
+      "stem": {
+        "en": "Who introduced the formula IQ = (Mental Age / Chronological Age) × 100?",
+        "ml": "IQ = (മാനസിക വയസ്സ് / ശാരീരിക വയസ്സ്) × 100 എന്ന സൂത്രവാക്യം ജനകീയമാക്കിയത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "William Stern (ratio) & Lewis Terman (×100)",
+          "ml": "വില്യം സ്റ്റേണും ലൂയിസ് ടെർമാനും"
+        },
+        "B": {
+          "en": "Howard Gardner",
+          "ml": "ഹവാർഡ് ഗാർഡ്നർ"
+        },
+        "C": {
+          "en": "Daniel Goleman",
+          "ml": "ഡാനിയൽ ഗോൾമാൻ"
+        },
+        "D": {
+          "en": "Raymond Cattell",
+          "ml": "റെയ്മണ്ട് കാറ്റൽ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "William Stern coined the concept of Intelligence Quotient (MA/CA) in 1912, and Lewis Terman multiplied it by 100 in the Stanford-Binet test (1916).",
+        "ml": "വില്യം സ്റ്റേൺ ഐ.ക്യു ആശയം മുന്നോട്ടുവച്ചു; ലൂയിസ് ടെർമാൻ 100 കൊണ്ട് ഗുണിച്ച് സ്റ്റാൻഫോർഡ്-ബിനെ ടെസ്റ്റിൽ ഉപയോഗിച്ചു."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-22",
+      "stem": {
+        "en": "Who proposed the \"Two-Factor Theory of Intelligence\" (General factor \"g\" and Specific factor \"s\")?",
+        "ml": "ബുദ്ധിയുടെ \"ദ്വിഘടക സിദ്ധാന്തം\" (g-factor, s-factor) ആവിഷ്കരിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Charles Spearman",
+          "ml": "ചാൾസ് സ്പിയർമാൻ"
+        },
+        "B": {
+          "en": "L.L. Thurstone",
+          "ml": "എൽ.എൽ. തേർസ്റ്റൺ"
+        },
+        "C": {
+          "en": "J.P. Guilford",
+          "ml": "ജെ.പി. ഗിൽഫോർഡ്"
+        },
+        "D": {
+          "en": "Robert Sternberg",
+          "ml": "റോബർട്ട് സ്റ്റേൺബെർഗ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Charles Spearman (1904) proposed that intelligence consists of a general mental ability (g) and task-specific abilities (s).",
+        "ml": "ചാൾസ് സ്പിയർമാനാണ് ബുദ്ധിയുടെ ദ്വിഘടക സിദ്ധാന്തം (g, s ഘടകങ്ങൾ) അവതരിപ്പിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-23",
+      "stem": {
+        "en": "Who proposed the \"Triarchic Theory of Intelligence\" (Analytical, Creative, Practical)?",
+        "ml": "വിശകലന, സർഗ്ഗാത്മക, പ്രായോഗിക ബുദ്ധികൾ ഉൾപ്പെടുന്ന \"ത്രിഘടക ബുദ്ധി സിദ്ധാന്തം\" (Triarchic Theory) ആവിഷ്കരിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Howard Gardner",
+          "ml": "ഹവാർഡ് ഗാർഡ്നർ"
+        },
+        "B": {
+          "en": "Robert Sternberg",
+          "ml": "റോബർട്ട് സ്റ്റേൺബെർഗ്"
+        },
+        "C": {
+          "en": "J.P. Guilford",
+          "ml": "ജെ.പി. ഗിൽഫോർഡ്"
+        },
+        "D": {
+          "en": "Raymond Cattell",
+          "ml": "റെയ്മണ്ട് കാറ്റൽ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Robert Sternberg proposed the Triarchic Theory comprising Componential (Analytical), Experiential (Creative), and Contextual (Practical) intelligence.",
+        "ml": "റോബർട്ട് സ്റ്റേൺബെർഗാണ് ത്രിഘടക ബുദ്ധി സിദ്ധാന്തത്തിന്റെ ഉപജ്ഞാതാവ്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-24",
+      "stem": {
+        "en": "Who popularized the concept of \"Emotional Intelligence (EQ)\" through his 1995 bestseller?",
+        "ml": "1995-ലെ പുസ്തകത്തിലൂടെ \"വൈകാരിക ബുദ്ധി\" (Emotional Intelligence) ജനകീയമാക്കിയത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Daniel Goleman",
+          "ml": "ഡാനിയൽ ഗോൾമാൻ"
+        },
+        "B": {
+          "en": "Howard Gardner",
+          "ml": "ഹവാർഡ് ഗാർഡ്നർ"
+        },
+        "C": {
+          "en": "Carl Rogers",
+          "ml": "കാൾ റോജേഴ്സ്"
+        },
+        "D": {
+          "en": "Abraham Maslow",
+          "ml": "എബ്രഹാം മാസ്ലോ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "While Peter Salovey and John Mayer coined the term in 1990, Daniel Goleman popularized Emotional Intelligence globally in 1995.",
+        "ml": "ഡാനിയൽ ഗോൾമാനാണ് വൈകാരിക ബുദ്ധി (EQ) എന്ന ആശയം ലോകമെമ്പാടും ജനകീയമാക്കിയത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-25",
+      "stem": {
+        "en": "Who proposed the \"Structure of Intellect (SOI)\" 3D model of intelligence (Operations, Contents, Products)?",
+        "ml": "ബുദ്ധിയുടെ ത്രിമാന മാതൃക (Structure of Intellect — Operations, Contents, Products) ആവിഷ്കരിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "J.P. Guilford",
+          "ml": "ജെ.പി. ഗിൽഫോർഡ്"
+        },
+        "B": {
+          "en": "Charles Spearman",
+          "ml": "ചാൾസ് സ്പിയർമാൻ"
+        },
+        "C": {
+          "en": "L.L. Thurstone",
+          "ml": "എൽ.എൽ. തേർസ്റ്റൺ"
+        },
+        "D": {
+          "en": "E.L. Thorndike",
+          "ml": "ഇ.എൽ. തോൺഡൈക്ക്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "J.P. Guilford proposed the 3D Structure of Intellect model (originally 120, later expanded to 150/180 mental abilities) and distinguished Convergent vs. Divergent thinking.",
+        "ml": "ജെ.പി. ഗിൽഫോർഡാണ് ത്രിമാന ബുദ്ധി മാതൃകയും (SOI) വിവ്രജന ചിന്തയും (Divergent Thinking) അവതരിപ്പിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-26",
+      "stem": {
+        "en": "Which type of thinking, identified by J.P. Guilford, is most closely associated with Creativity?",
+        "ml": "ജെ.പി. ഗിൽഫോർഡിന്റെ അഭിപ്രായത്തിൽ സർഗ്ഗാത്മകതയുമായി (Creativity) ഏറ്റവും ബന്ധപ്പെട്ട ചിന്താരീതി ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Convergent thinking",
+          "ml": "അഭിവ്രജന ചിന്ത (Convergent)"
+        },
+        "B": {
+          "en": "Divergent thinking",
+          "ml": "വിവ്രജന ചിന്ത (Divergent)"
+        },
+        "C": {
+          "en": "Rote memory",
+          "ml": "കാണാതെ പഠിക്കൽ"
+        },
+        "D": {
+          "en": "Conditioned reflex",
+          "ml": "അനുബന്ധിത പ്രതികരണം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Divergent thinking generates multiple novel solutions to an open-ended problem, forming the core of creativity.",
+        "ml": "ഒരു പ്രശ്നത്തിന് ഒന്നിലധികം നൂതന പരിഹാരങ്ങൾ കണ്ടെത്തുന്ന വിവ്രജന ചിന്തയാണ് (Divergent Thinking) സർഗ്ഗാത്മകതയുടെ അടിസ്ഥാനം."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-27",
+      "stem": {
+        "en": "Who proposed the \"Language Acquisition Device (LAD)\" and Universal Grammar?",
+        "ml": "കുട്ടികളിൽ ജന്മനായുള്ള \"ഭാഷാ ആർജ്ജന സംവിധാനം\" (LAD) എന്ന ആശയം മുന്നോട്ടുവച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "B.F. Skinner",
+          "ml": "ബി.എഫ്. സ്കിന്നർ"
+        },
+        "B": {
+          "en": "Noam Chomsky",
+          "ml": "നോം ചോംസ്കി"
+        },
+        "C": {
+          "en": "Jean Piaget",
+          "ml": "ജീൻ പിയാഷെ"
+        },
+        "D": {
+          "en": "Lev Vygotsky",
+          "ml": "ലെവ് വൈഗോട്സ്കി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Linguist Noam Chomsky proposed that humans are born with an innate Language Acquisition Device (LAD) enabling rapid mastery of grammar.",
+        "ml": "മനുഷ്യർക്ക് ജന്മനാ ഭാഷ പഠിക്കാനുള്ള LAD സംവിധാനമുണ്ടെന്ന് നോം ചോംസ്കി വാദിച്ചു."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-28",
+      "stem": {
+        "en": "In Lev Vygotsky's sociocultural theory, what is \"Scaffolding\" (താങ്ങുനൽകൽ)?",
+        "ml": "വൈഗോട്സ്കിയുടെ സാമൂഹിക-സാംസ്കാരിക സിദ്ധാന്തത്തിൽ \"സ്കാഫോൾഡിംഗ്\" (Scaffolding) എന്നത് എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Punishing wrong answers",
+          "ml": "തെറ്റായ ഉത്തരത്തിന് ശിക്ഷ നൽകൽ"
+        },
+        "B": {
+          "en": "Temporary, adjustable support provided by a More Knowledgeable Other (MKO) until the learner becomes independent",
+          "ml": "കുട്ടിക്ക് സ്വയം ചെയ്യാൻ കഴിയുന്നതുവരെ അധ്യാപകനോ മുതിർന്നവരോ നൽകുന്ന താൽക്കാലിക സഹായം"
+        },
+        "C": {
+          "en": "Memorizing textbook pages",
+          "ml": "പാഠപുസ്തകം കാണാതെ പഠിക്കൽ"
+        },
+        "D": {
+          "en": "Standardized testing",
+          "ml": "സ്റ്റാൻഡേർഡൈസ്ഡ് പരീക്ഷ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Scaffolding (coined by Wood, Bruner & Ross building on Vygotsky's ZPD) is temporary structured guidance gradually withdrawn as mastery grows.",
+        "ml": "പഠിതാവിന് സ്വയം ചെയ്യാൻ കഴിയുന്നത് വരെ നൽകുന്നതും ക്രമേണ പിൻവലിക്കുന്നതുമായ താൽക്കാലിക സഹായമാണ് സ്കാഫോൾഡിംഗ്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-29",
+      "stem": {
+        "en": "Who proposed \"Meaningful Verbal Learning\" and the concept of \"Advance Organizer\"?",
+        "ml": "\"അർത്ഥവത്തായ വാചിക പഠനവും\" (Meaningful Verbal Learning) \"അഡ്വാൻസ് ഓർഗനൈസർ\" എന്ന ആശയവും ആവിഷ്കരിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "David Ausubel",
+          "ml": "ഡേവിഡ് ഓസുബെൽ"
+        },
+        "B": {
+          "en": "Jerome Bruner",
+          "ml": "ജെറോം ബ്രൂണർ"
+        },
+        "C": {
+          "en": "Robert Gagne",
+          "ml": "റോബർട്ട് ഗാഗ്നെ"
+        },
+        "D": {
+          "en": "Benjamin Bloom",
+          "ml": "ബെഞ്ചമിൻ ബ്ലൂം"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "David Ausubel advocated Meaningful Reception Learning and Advance Organizers to bridge prior knowledge with new concepts.",
+        "ml": "ഡേവിഡ് ഓസുബെൽ ആണ് അർത്ഥവത്തായ പഠനവും അഡ്വാൻസ് ഓർഗനൈസറും അവതരിപ്പിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-30",
+      "stem": {
+        "en": "Who formulated the \"Conditions of Learning\" and the 8-step Hierarchy of Learning (from Signal Learning to Problem Solving)?",
+        "ml": "സിഗ്നൽ പഠനം മുതൽ പ്രശ്നപരിഹാരം വരെയുള്ള 8 തലങ്ങളുള്ള \"പഠന ശ്രേണി\" (Hierarchy of Learning) ആവിഷ്കരിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Robert Gagne",
+          "ml": "റോബർട്ട് ഗാഗ്നെ"
+        },
+        "B": {
+          "en": "David Ausubel",
+          "ml": "ഡേവിഡ് ഓസുബെൽ"
+        },
+        "C": {
+          "en": "Albert Bandura",
+          "ml": "ആൽബർട്ട് ബന്ദൂര"
+        },
+        "D": {
+          "en": "Kurt Lewin",
+          "ml": "കർട്ട് ലെവിൻ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Robert Gagne's 8-tier Hierarchy progresses from Signal Learning → S-R → Chaining → Verbal Association → Discrimination → Concept → Rule → Problem Solving.",
+        "ml": "റോബർട്ട് ഗാഗ്നെയാണ് 8 തലങ്ങളുള്ള പഠനശ്രേണിയും (Hierarchy of Learning) 9 ബോധന ഘട്ടങ്ങളും അവതരിപ്പിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-31",
+      "stem": {
+        "en": "In Jerome Bruner's Cognitive Development Theory, what are the three modes of representation in sequence?",
+        "ml": "ജെറോം ബ്രൂണറുടെ വൈജ്ഞാനിക വികസന സിദ്ധാന്തത്തിലെ മൂന്ന് ഘട്ടങ്ങൾ ക്രമത്തിൽ ഏതെല്ലാം?"
+      },
+      "options": {
+        "A": {
+          "en": "Enactive → Iconic → Symbolic",
+          "ml": "പ്രവർത്തന ഘട്ടം (Enactive) → ബിംബ ഘട്ടം (Iconic) → പ്രതീകാത്മക ഘട്ടം (Symbolic)"
+        },
+        "B": {
+          "en": "Symbolic → Iconic → Enactive",
+          "ml": "പ്രതീകാത്മക → ബിംബ → പ്രവർത്തന"
+        },
+        "C": {
+          "en": "Iconic → Enactive → Symbolic",
+          "ml": "ബിംബ → പ്രവർത്തന → പ്രതീകാത്മക"
+        },
+        "D": {
+          "en": "Sensorimotor → Concrete → Formal",
+          "ml": "ഇന്ദ്രിയചാലക → മൂർത്ത → ഔപചാരിക"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Bruner's 3 modes: Enactive (action-based), Iconic (image-based), and Symbolic (language/code-based).",
+        "ml": "പ്രവർത്തന ഘട്ടം (Enactive), ബിംബ ഘട്ടം (Iconic), പ്രതീകാത്മക ഘട്ടം (Symbolic) എന്നിവയാണ് ബ്രൂണറുടെ മൂന്ന് ഘട്ടങ്ങൾ."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-32",
+      "stem": {
+        "en": "Who is the founder of Psychoanalysis and proposed the structural model of personality (Id, Ego, Superego)?",
+        "ml": "മനോവിശ്ലേഷണ സിദ്ധാന്തത്തിന്റെ (Psychoanalysis) ഉപജ്ഞാതാവും ഇദ്, ഈഗോ, സൂപ്പർ ഈഗോ എന്നിവ അവതരിപ്പിച്ചതുമായ മനഃശാസ്ത്രജ്ഞൻ?"
+      },
+      "options": {
+        "A": {
+          "en": "Carl Jung",
+          "ml": "കാൾ യുങ്"
+        },
+        "B": {
+          "en": "Sigmund Freud",
+          "ml": "സിഗ്മണ്ട് ഫ്രോയിഡ്"
+        },
+        "C": {
+          "en": "Alfred Adler",
+          "ml": "ആൽഫ്രഡ് അഡ്‌ലർ"
+        },
+        "D": {
+          "en": "Gordon Allport",
+          "ml": "ഗോർഡൻ ആൾപോർട്ട്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Sigmund Freud proposed the Id (pleasure principle), Ego (reality principle), and Superego (morality principle), along with Defense Mechanisms.",
+        "ml": "സിഗ്മണ്ട് ഫ്രോയിഡാണ് മനോവിശ്ലേഷണ സിദ്ധാന്തവും ഇദ്-ഈഗോ-സൂപ്പർ ഈഗോ ഘടനയും അവതരിപ്പിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-33",
+      "stem": {
+        "en": "When a student who fails an exam blames the \"unfair question paper\" rather than lack of study, which Defense Mechanism is being used?",
+        "ml": "പരീക്ഷയിൽ തോറ്റ വിദ്യാർത്ഥി പഠിക്കാത്തതിനു പകരം \"ചോദ്യപേപ്പർ കഠിനമായിരുന്നു\" എന്ന് ന്യായീകരിക്കുന്നത് ഏത് പ്രതിരോധ തന്ത്രമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Projection",
+          "ml": "പ്രൊജക്ഷൻ"
+        },
+        "B": {
+          "en": "Rationalization",
+          "ml": "യുക്തീകരണം (Rationalization)"
+        },
+        "C": {
+          "en": "Sublimation",
+          "ml": "ഉദാത്തീകരണം (Sublimation)"
+        },
+        "D": {
+          "en": "Regression",
+          "ml": "പശ്ചാദ്ഗമനം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Rationalization involves inventing plausible, socially acceptable excuses to justify failure or unacceptable behaviour (like \"sour grapes\").",
+        "ml": "പരാജയത്തിന് യുക്തിസഹമെന്ന് തോന്നുന്ന ഒഴികഴിവുകൾ കണ്ടെത്തുന്ന പ്രതിരോധ തന്ത്രമാണ് യുക്തീകരണം (Rationalization)."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-34",
+      "stem": {
+        "en": "Channeling socially unacceptable impulses (like aggression) into socially valued activities (like sports or art) is called:",
+        "ml": "അസ്വീകാര്യമായ വികാരങ്ങളെ കായികം, കല തുടങ്ങിയ സമൂഹം അംഗീകരിക്കുന്ന ക്രിയാത്മക പ്രവർത്തനങ്ങളിലേക്ക് വഴിതിരിച്ചുവിടുന്ന പ്രതിരോധ തന്ത്രം?"
+      },
+      "options": {
+        "A": {
+          "en": "Repression",
+          "ml": "ദമനം"
+        },
+        "B": {
+          "en": "Sublimation",
+          "ml": "ഉദാത്തീകരണം (Sublimation)"
+        },
+        "C": {
+          "en": "Displacement",
+          "ml": "സ്ഥാനാന്തരണം"
+        },
+        "D": {
+          "en": "Denial",
+          "ml": "നിഷേധം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Sublimation is considered the healthiest, most mature ego defense mechanism.",
+        "ml": "ഉദാത്തീകരണം (Sublimation) ഏറ്റവും ആരോഗ്യകരമായ പ്രതിരോധ തന്ത്രമായി കണക്കാക്കപ്പെടുന്നു."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-35",
+      "stem": {
+        "en": "Who introduced the personality types \"Introvert\" and \"Extrovert\"?",
+        "ml": "വ്യക്തിത്വത്തെ \"അന്തർമുഖർ\" (Introvert), \"ബഹിർമുഖർ\" (Extrovert) എന്നിങ്ങനെ വർഗ്ഗീകരിച്ച മനഃശാസ്ത്രജ്ഞൻ?"
+      },
+      "options": {
+        "A": {
+          "en": "Carl Jung",
+          "ml": "കാൾ യുങ്"
+        },
+        "B": {
+          "en": "Hans Eysenck",
+          "ml": "ഹാൻസ് ഐസെങ്ക്"
+        },
+        "C": {
+          "en": "Raymond Cattell",
+          "ml": "റെയ്മണ്ട് കാറ്റൽ"
+        },
+        "D": {
+          "en": "William Sheldon",
+          "ml": "വില്യം ഷെൽഡൻ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Carl Jung classified personality into Introverts and Extroverts (and later Ambiverts were added as the balanced middle type).",
+        "ml": "കാൾ യുങ് ആണ് വ്യക്തിത്വത്തെ അന്തർമുഖർ, ബഹിർമുഖർ എന്ന് വർഗ്ഗീകരിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-36",
+      "stem": {
+        "en": "Which projective personality test uses 10 symmetrical inkblots?",
+        "ml": "10 സമമിതിയുള്ള മഷിപ്പുള്ളികൾ (Inkblots) ഉപയോഗിക്കുന്ന പ്രൊജക്ടീവ് വ്യക്തിത്വ പരീക്ഷ ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "TAT (Thematic Apperception Test)",
+          "ml": "ടി.എ.ടി (TAT)"
+        },
+        "B": {
+          "en": "Rorschach Inkblot Test",
+          "ml": "റോർഷാക് ഇങ്ക്ബ്ലോട്ട് ടെസ്റ്റ്"
+        },
+        "C": {
+          "en": "16 PF Questionnaire",
+          "ml": "16 പി.എഫ് ചോദ്യാവലി"
+        },
+        "D": {
+          "en": "Word Association Test",
+          "ml": "പദസാഹചര്യ പരീക്ഷ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Hermann Rorschach developed the 10-card Inkblot Test in 1921 (while Morgan & Murray developed TAT).",
+        "ml": "ഹെർമൻ റോർഷാക് 1921-ൽ വികസിപ്പിച്ച മഷിപ്പുള്ളി പരീക്ഷയാണിത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-37",
+      "stem": {
+        "en": "Who developed the Thematic Apperception Test (TAT) for personality assessment?",
+        "ml": "വ്യക്തിത്വ പരിശോധനയ്ക്കുള്ള തിമാറ്റിക് അപ്പെർസെപ്ഷൻ ടെസ്റ്റ് (TAT) വികസിപ്പിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Hermann Rorschach",
+          "ml": "ഹെർമൻ റോർഷാക്"
+        },
+        "B": {
+          "en": "Henry Murray & Christiana Morgan",
+          "ml": "ഹെൻറി മുറേയും ക്രിസ്റ്റ്യാന മോർഗനും"
+        },
+        "C": {
+          "en": "Raymond Cattell",
+          "ml": "റെയ്മണ്ട് കാറ്റൽ"
+        },
+        "D": {
+          "en": "Sigmund Freud",
+          "ml": "സിഗ്മണ്ട് ഫ്രോയിഡ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Henry Murray and Christiana Morgan created TAT (storytelling from ambiguous pictures) in 1935.",
+        "ml": "ഹെൻറി മുറേയും ക്രിസ്റ്റ്യാന മോർഗനുമാണ് 1935-ൽ ടി.എ.ടി (TAT) വികസിപ്പിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-38",
+      "stem": {
+        "en": "Who coined the famous phrase describing Adolescence as a period of \"Storm and Stress\"?",
+        "ml": "കൗമാരത്തെ \"കൊടുങ്കാറ്റിന്റെയും സമ്മർദ്ദത്തിന്റെയും കാലം\" (Period of Storm and Stress) എന്ന് വിശേഷിപ്പിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Jean Piaget",
+          "ml": "ജീൻ പിയാഷെ"
+        },
+        "B": {
+          "en": "G. Stanley Hall",
+          "ml": "ജി. സ്റ്റാൻലി ഹാൾ"
+        },
+        "C": {
+          "en": "Erik Erikson",
+          "ml": "എറിക് എറിക്സൺ"
+        },
+        "D": {
+          "en": "Margaret Mead",
+          "ml": "മാർഗരറ്റ് മീഡ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "G. Stanley Hall (1904) characterized adolescence as a period of \"Storm and Stress\".",
+        "ml": "ജി. സ്റ്റാൻലി ഹാൾ ആണ് കൗമാരത്തെ കൊടുങ്കാറ്റിന്റെയും സമ്മർദ്ദത്തിന്റെയും കാലഘട്ടം എന്ന് വിശേഷിപ്പിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-39",
+      "stem": {
+        "en": "In developmental psychology, what does the \"Cephalocaudal Principle\" of physical development mean?",
+        "ml": "ശാരീരിക വികസനത്തിലെ \"സെഫാലോകോഡൽ തത്വം\" (Cephalocaudal Principle) എന്തിനെ സൂചിപ്പിക്കുന്നു?"
+      },
+      "options": {
+        "A": {
+          "en": "Development proceeds from center outward",
+          "ml": "മധ്യഭാഗത്തുനിന്ന് പുറത്തേക്ക് വളർച്ച"
+        },
+        "B": {
+          "en": "Development proceeds from head to toe",
+          "ml": "തലയിൽ നിന്ന് കാലിലേക്ക് വളർച്ച നടക്കുന്നു"
+        },
+        "C": {
+          "en": "Development is random",
+          "ml": "വളർച്ച ക്രമരഹിതമാണ്"
+        },
+        "D": {
+          "en": "Development stops at age 5",
+          "ml": "5 വയസ്സിൽ വളർച്ച നിലയ്ക്കുന്നു"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Cephalocaudal = head-to-toe direction; Proximodistal = center-of-body outward to extremities.",
+        "ml": "തലയിൽ നിന്ന് താഴോട്ട് (കാൽഭാഗത്തേക്ക്) വികസനം നടക്കുന്നതാണ് സെഫാലോകോഡൽ തത്വം (മധ്യത്തിൽ നിന്ന് പുറത്തേക്ക് = പ്രോക്സിമോഡിസ്റ്റൽ)."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-40",
+      "stem": {
+        "en": "What is \"Dyslexia\" among Specific Learning Disabilities (SLD)?",
+        "ml": "പ്രത്യേക പഠന വൈകല്യങ്ങളിൽ (SLD) \"ഡിസ്‌ലെക്സിയ\" (Dyslexia) എന്തുമായി ബന്ധപ്പെട്ടതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Difficulty in reading and decoding words",
+          "ml": "വായനയിലും അക്ഷരങ്ങൾ തിരിച്ചറിയുന്നതിലുമുള്ള ബുദ്ധിമുട്ട്"
+        },
+        "B": {
+          "en": "Difficulty in arithmetic calculations",
+          "ml": "ഗണിതക്രിയകളിലെ ബുദ്ധിമുട്ട്"
+        },
+        "C": {
+          "en": "Difficulty in handwriting",
+          "ml": "കൈയക്ഷരത്തിലെ ബുദ്ധിമുട്ട്"
+        },
+        "D": {
+          "en": "Difficulty in physical balance",
+          "ml": "ശാരീരിക സന്തുലനത്തിലെ ബുദ്ധിമുട്ട്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Dyslexia = Reading difficulty; Dysgraphia = Writing difficulty; Dyscalculia = Math difficulty; Dyspraxia = Motor coordination difficulty.",
+        "ml": "ഡിസ്‌ലെക്സിയ വായനാ വൈകല്യവും ഡിസ്‌ഗ്രാഫിയ എഴുത്തു വൈകല്യവും ഡിസ്‌കാൽക്കുലിയ ഗണിത വൈകല്യവുമാണ്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-41",
+      "stem": {
+        "en": "Which Specific Learning Disability specifically affects mathematical calculation and number sense?",
+        "ml": "ഗണിതക്രിയകളെയും സംഖ്യാബോധത്തെയും ബാധിക്കുന്ന പ്രത്യേക പഠന വൈകല്യം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Dyslexia",
+          "ml": "ഡിസ്‌ലെക്സിയ"
+        },
+        "B": {
+          "en": "Dysgraphia",
+          "ml": "ഡിസ്‌ഗ്രാഫിയ"
+        },
+        "C": {
+          "en": "Dyscalculia",
+          "ml": "ഡിസ്‌കാൽക്കുലിയ"
+        },
+        "D": {
+          "en": "Aphasia",
+          "ml": "അഫാസിയ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Dyscalculia affects understanding numbers, arithmetic operations, and mathematical reasoning.",
+        "ml": "ഗണിതപഠന വൈകല്യമാണ് ഡിസ്‌കാൽക്കുലിയ (Dyscalculia)."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-42",
+      "stem": {
+        "en": "In Carl Rogers' Humanistic Psychology, what is \"Unconditional Positive Regard\" in a classroom?",
+        "ml": "കാൾ റോജേഴ്സിന്റെ മാനവിക മനഃശാസ്ത്രത്തിലെ \"നിരുപാധികമായ പോസിറ്റീവ് പരിഗണന\" (Unconditional Positive Regard) എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Accepting and valuing a learner wholeheartedly without conditions, even while guiding behaviour",
+          "ml": "നിബന്ധനകളില്ലാതെ പഠിതാവിനെ വ്യക്തിയെന്ന നിലയിൽ അംഗീകരിക്കുകയും വിലമതിക്കുകയും ചെയ്യുക"
+        },
+        "B": {
+          "en": "Giving full marks to everyone",
+          "ml": "എല്ലാവർക്കും മുഴുവൻ മാർക്ക് നൽകൽ"
+        },
+        "C": {
+          "en": "Never giving homework",
+          "ml": "ഗൃഹപാഠം നൽകാതിരിക്കൽ"
+        },
+        "D": {
+          "en": "Strict punishment",
+          "ml": "കർശന ശിക്ഷ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Carl Rogers emphasized client-centred/learner-centred education grounded in Empathy, Congruence (genuineness), and Unconditional Positive Regard.",
+        "ml": "പഠിതാവിനെ നിബന്ധനകളില്ലാതെ അംഗീകരിക്കുകയും ബഹുമാനിക്കുകയും ചെയ്യുന്ന മാനവിക സമീപനമാണിത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-43",
+      "stem": {
+        "en": "In Hermann Ebbinghaus's \"Forgetting Curve\", when does the steepest drop in memory retention occur?",
+        "ml": "എബിംഗ്ഹോസിന്റെ \"വിസ്മൃതി വക്രരേഖ\" (Forgetting Curve) പ്രകാരം മറവി ഏറ്റവും വേഗത്തിൽ സംഭവിക്കുന്നത് എപ്പോഴാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Immediately after learning (first few hours/day)",
+          "ml": "പഠിച്ചതിന് തൊട്ടുപിന്നാലെ (ആദ്യ മണിക്കൂറുകളിൽ/ദിവസത്തിൽ)"
+        },
+        "B": {
+          "en": "After 1 month",
+          "ml": "ഒരു മാസത്തിന് ശേഷം"
+        },
+        "C": {
+          "en": "After 1 year",
+          "ml": "ഒരു വർഷത്തിന് ശേഷം"
+        },
+        "D": {
+          "en": "Never",
+          "ml": "ഒരിക്കലും സംഭവിക്കില്ല"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Ebbinghaus showed that forgetting is sharpest immediately after learning and levels off over time—which is why spaced repetition works.",
+        "ml": "പഠിച്ചതിന് തൊട്ടുപിന്നാലെയാണ് മറവി ഏറ്റവും വേഗത്തിലാകുന്നത്; അതുകൊണ്ടാണ് ഇടവിട്ടുള്ള ആവർത്തനം (Spaced Repetition) ഫലപ്രദമാകുന്നത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-44",
+      "stem": {
+        "en": "When previously learned information interferes with recalling newly learned information, it is called:",
+        "ml": "മുമ്പ് പഠിച്ച കാര്യങ്ങൾ പുതിയതായി പഠിച്ച കാര്യങ്ങൾ ഓർത്തെടുക്കുന്നതിന് തടസ്സമാകുന്ന പ്രതിഭാസം?"
+      },
+      "options": {
+        "A": {
+          "en": "Proactive Interference",
+          "ml": "പ്രോആക്ടീവ് ഇന്റർഫെറൻസ് (മുൻകാല തടസ്സം)"
+        },
+        "B": {
+          "en": "Retroactive Interference",
+          "ml": "റിട്രോആക്ടീവ് ഇന്റർഫെറൻസ്"
+        },
+        "C": {
+          "en": "Positive Transfer",
+          "ml": "പോസിറ്റീവ് ട്രാൻസ്ഫർ"
+        },
+        "D": {
+          "en": "Metacognition",
+          "ml": "മെറ്റാകോഗ്നിഷൻ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Proactive Interference = Old interferes with New; Retroactive Interference = New interferes with Old.",
+        "ml": "പഴയ അറിവ് പുതിയതിനെ തടസ്സപ്പെടുത്തുന്നത് പ്രോആക്ടീവ് ഇന്റർഫെറൻസും പുതിയത് പഴയതിനെ തടസ്സപ്പെടുത്തുന്നത് റിട്രോആക്ടീവ് ഇന്റർഫെറൻസുമാണ്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-45",
+      "stem": {
+        "en": "What is \"Positive Transfer of Learning\"?",
+        "ml": "\"പഠനത്തിന്റെ പോസിറ്റീവ് ട്രാൻസ്ഫർ\" (Positive Transfer of Learning) എന്നത് എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "When learning one skill helps or facilitates learning another skill (e.g., cycling helping motorcycling)",
+          "ml": "ഒരു നൈപുണ്യം പഠിക്കുന്നത് മറ്റൊന്ന് പഠിക്കാൻ സഹായിക്കുന്നത് (ഉദാ: സൈക്കിൾ ഓടിക്കൽ ബൈക്ക് ഓടിക്കാൻ സഹായിക്കുന്നു)"
+        },
+        "B": {
+          "en": "When old learning hinders new learning",
+          "ml": "പഴയ പഠനം പുതിയതിനെ തടസ്സപ്പെടുത്തുന്നത്"
+        },
+        "C": {
+          "en": "When there is no effect between two tasks",
+          "ml": "ഒരു സ്വാധീനവുമില്ലാത്തത്"
+        },
+        "D": {
+          "en": "Forgetting everything after an exam",
+          "ml": "പരീക്ഷ കഴിഞ്ഞ് മറന്നുപോകുന്നത്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Positive transfer occurs when prior knowledge/skill aids new learning; Negative transfer hinders it; Zero transfer has no effect.",
+        "ml": "മുമ്പ് നേടിയ അറിവ് പുതിയ പഠനത്തെ എളുപ്പമാക്കുന്നതിനെയാണ് പോസിറ്റീവ് ട്രാൻസ്ഫർ എന്ന് പറയുന്നത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-46",
+      "stem": {
+        "en": "What is \"Intrinsic Motivation\" in a student?",
+        "ml": "ഒരു വിദ്യാർത്ഥിയിലെ \"ആന്തരിക പ്രേരണ\" (Intrinsic Motivation) എന്നത് എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Studying only to win a cash prize",
+          "ml": "സമ്മാനത്തിന് വേണ്ടി മാത്രം പഠിക്കുന്നത്"
+        },
+        "B": {
+          "en": "Studying out of genuine curiosity, interest, and inner satisfaction in learning",
+          "ml": "പഠനത്തോടുള്ള സ്വാഭാവിക താൽപ്പര്യവും ജിജ്ഞാസയും ആത്മസംതൃപ്തിയും കാരണം പഠിക്കുന്നത്"
+        },
+        "C": {
+          "en": "Studying to avoid punishment",
+          "ml": "ശിക്ഷ ഒഴിവാക്കാൻ പഠിക്കുന്നത്"
+        },
+        "D": {
+          "en": "Studying only for marks",
+          "ml": "മാർക്കിന് വേണ്ടി മാത്രം പഠിക്കുന്നത്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Intrinsic motivation arises from within the learner (curiosity, mastery, joy), whereas extrinsic motivation relies on external rewards or fear of punishment.",
+        "ml": "ബാഹ്യ സമ്മാനങ്ങളോ ഭയമോ ഇല്ലാതെ പഠനത്തോടുള്ള ഉള്ളിലെ താൽപ്പര്യമാണ് ആന്തരിക പ്രേരണ."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-47",
+      "stem": {
+        "en": "According to Lawrence Kohlberg, at which level of moral development does a person follow universal ethical principles of justice and human rights?",
+        "ml": "ലോറൻസ് കോൾബെർഗിന്റെ ധാർമ്മിക വികസന സിദ്ധാന്തത്തിൽ സാർവത്രിക നീതിയും മനുഷ്യാവകാശങ്ങളും പിന്തുടരുന്ന തലം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Pre-conventional level",
+          "ml": "പൂർവ്വ-പാരമ്പര്യ തലം"
+        },
+        "B": {
+          "en": "Conventional level",
+          "ml": "പാരമ്പര്യ തലം"
+        },
+        "C": {
+          "en": "Post-conventional level",
+          "ml": "പാരമ്പര്യാനന്തര തലം (Post-conventional)"
+        },
+        "D": {
+          "en": "Sensorimotor level",
+          "ml": "ഇന്ദ്രിയചാലക തലം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Kohlberg's 3 levels (6 stages): Pre-conventional (obedience/self-interest), Conventional (social approval/law & order), and Post-conventional (social contract/universal ethical principles).",
+        "ml": "പാരമ്പര്യാനന്തര തലത്തിലാണ് (Post-conventional) സാർവത്രിക ധാർമ്മിക തത്വങ്ങൾ പിന്തുടരുന്നത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-48",
+      "stem": {
+        "en": "What is \"Metacognition\" in educational psychology?",
+        "ml": "വിദ്യാഭ്യാസ മനഃശാസ്ത്രത്തിൽ \"മെറ്റാകോഗ്നിഷൻ\" (Metacognition) എന്നതുകൊണ്ട് അർത്ഥമാക്കുന്നത് എന്ത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Thinking about one's own thinking and regulating one's own learning strategies",
+          "ml": "സ്വന്തം ചിന്തയെക്കുറിച്ച് ചിന്തിക്കുകയും പഠനതന്ത്രങ്ങൾ സ്വയം നിയന്ത്രിക്കുകയും ചെയ്യുന്നത്"
+        },
+        "B": {
+          "en": "Memorizing facts rapidly",
+          "ml": "വസ്തുതകൾ വേഗത്തിൽ കാണാതെ പഠിക്കുന്നത്"
+        },
+        "C": {
+          "en": "Physical reflex action",
+          "ml": "ശാരീരിക പ്രതിപ്രവർത്തനം"
+        },
+        "D": {
+          "en": "Group debate",
+          "ml": "ഗ്രൂപ്പ് ചർച്ച"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Coined by John Flavell (1979), Metacognition (\"thinking about thinking\") allows learners to plan, monitor, and evaluate their own understanding.",
+        "ml": "ജോൺ ഫ്ലാവെൽ അവതരിപ്പിച്ച മെറ്റാകോഗ്നിഷൻ എന്നത് സ്വന്തം ചിന്തയെയും പഠനരീതിയെയും കുറിച്ച് ബോധവാനാകുന്ന കഴിവാണ്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-49",
+      "stem": {
+        "en": "In B.F. Skinner's Operant Conditioning, \"Negative Reinforcement\" means:",
+        "ml": "ബി.എഫ്. സ്കിന്നറുടെ ഓപ്പറന്റ് കണ്ടീഷനിംഗിൽ \"നെഗറ്റീവ് റീഇൻഫോഴ്സ്മെന്റ്\" (Negative Reinforcement) എന്നത് എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Punishing a student physically",
+          "ml": "വിദ്യാർത്ഥിയെ ശാരീരികമായി ശിക്ഷിക്കുന്നത്"
+        },
+        "B": {
+          "en": "Removing an unpleasant stimulus to STRENGTHEN a desired behaviour",
+          "ml": "അനിഷ്ടകരമായ ഒരു സാഹചര്യം നീക്കം ചെയ്തുകൊണ്ട് നല്ല പെരുമാറ്റത്തെ പ്രോത്സാഹിപ്പിക്കുന്നത്"
+        },
+        "C": {
+          "en": "Ignoring all behaviour",
+          "ml": "എല്ലാ പെരുമാറ്റവും അവഗണിക്കുന്നത്"
+        },
+        "D": {
+          "en": "Reducing marks",
+          "ml": "മാർക്ക് കുറയ്ക്കുന്നത്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Both positive and negative reinforcement INCREASE desired behaviour: positive adds a reward, negative removes an aversive stimulus (e.g., exempting from extra drill on scoring well).",
+        "ml": "ശിക്ഷയല്ല നെഗറ്റീവ് റീഇൻഫോഴ്സ്മെന്റ്; അനിഷ്ടകരമായ കാര്യം ഒഴിവാക്കിക്കൊണ്ട് നല്ല പെരുമാറ്റം വർദ്ധിപ്പിക്കുന്ന രീതിയാണിത്."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tep-50",
+      "stem": {
+        "en": "Which psychologist proposed the \"Field Theory of Learning\" (B = f(P, E))?",
+        "ml": "B = f(P, E) എന്ന \"ഫീൽഡ് തിയറി ഓഫ് ലേണിംഗ്\" (മണ്ഡല സിദ്ധാന്തം) ആവിഷ്കരിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Kurt Lewin",
+          "ml": "കർട്ട് ലെവിൻ"
+        },
+        "B": {
+          "en": "Max Wertheimer",
+          "ml": "മാക്സ് വെർത്തിമർ"
+        },
+        "C": {
+          "en": "Edward Tolman",
+          "ml": "എഡ്വേർഡ് ടോൾമാൻ"
+        },
+        "D": {
+          "en": "Clark Hull",
+          "ml": "ക്ലാർക്ക് ഹൾ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Kurt Lewin proposed Field Theory (Life Space), stating that Behaviour (B) is a function of Person (P) and Environment (E).",
+        "ml": "പെരുമാറ്റം വ്യക്തിയുടെയും പരിസ്ഥിതിയുടെയും ഫലമാണ് (B = f(P, E)) എന്ന് കർട്ട് ലെവിൻ ഫീൽഡ് തിയറിയിലൂടെ വ്യക്തമാക്കി."
+      },
+      "citation_ids": [
+        "cit-tep-syl"
+      ],
       "confidence": "verified"
     }
   ],

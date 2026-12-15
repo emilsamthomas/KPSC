@@ -33,60 +33,92 @@
   "key_facts_table": [
     {
       "fact_id": "fact-ksr-1",
-      "label": { "en": "KSR Structure & Constitutional Basis", "ml": "KSR ഘടനയും ഭരണഘടനാ അടിസ്ഥാനവും" },
+      "label": {
+        "en": "KSR Structure & Constitutional Basis",
+        "ml": "KSR ഘടനയും ഭരണഘടനാ അടിസ്ഥാനവും"
+      },
       "detail": {
         "en": "Authority: Proviso to Article 309 | Effective Date: 1 November 1959 | Part I: Pay, Leave, Joining Time | Part II: Travelling Allowance (TA) | Part III: Pension",
         "ml": "അധികാരം: അനുച്ഛേദം 309 | പ്രാബല്യം: 1959 നവംബർ 1 | പാർട്ട് I: ശമ്പളം, അവധി | പാർട്ട് II: TA | പാർട്ട് III: പെൻഷൻ"
       },
-      "citation_ids": ["cit-ksr-const", "cit-ksr-kpsc"]
+      "citation_ids": [
+        "cit-ksr-const",
+        "cit-ksr-kpsc"
+      ]
     },
     {
       "fact_id": "fact-ksr-2",
-      "label": { "en": "Major Leave Rules (KSR Part I)", "ml": "പ്രധാന അവധി നിയമങ്ങൾ (പാർട്ട് I)" },
+      "label": {
+        "en": "Major Leave Rules (KSR Part I)",
+        "ml": "പ്രധാന അവധി നിയമങ്ങൾ (പാർട്ട് I)"
+      },
       "detail": {
         "en": "Earned Leave (EL): 1/11 of duty (1/22 in 1st year for non-permanent), max 300 days | HPL: 20 days/completed year | Casual Leave: 20 days/calendar year (Appendix VII) | Maternity: 180 days (Rule 100) | Paternity: 10 days",
         "ml": "EL: ഡ്യൂട്ടിയുടെ 1/11 (പരമാവധി 300 ദിവസം) | HPL: വർഷത്തിൽ 20 ദിവസം | CL: 20 ദിവസം/വർഷം | പ്രസവാവധി: 180 ദിവസം | പിതൃത്വ അവധി: 10 ദിവസം"
       },
-      "citation_ids": ["cit-ksr-kpsc"]
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ]
     },
     {
       "fact_id": "fact-ksr-3",
-      "label": { "en": "Key Service Terms (Part I, Rule 12)", "ml": "പ്രധാന നിർവ്വചനങ്ങൾ (റൂൾ 12)" },
+      "label": {
+        "en": "Key Service Terms (Part I, Rule 12)",
+        "ml": "പ്രധാന നിർവ്വചനങ്ങൾ (റൂൾ 12)"
+      },
       "detail": {
         "en": "Lien (Rule 12(18)): title of an officer to hold a permanent post substantively | Subsistence Allowance (Rule 55): paid during suspension | Dies-Non (Rule 14A): 'no work, no pay' strike/unauthorized absence",
         "ml": "ലിയൻ (Rule 12(18)): സ്ഥിരം തസ്തികയിലുള്ള അവകാശം | ഉപജീവനബത്ത (Rule 55): സസ്പെൻഷൻ കാലത്തെ അലവൻസ് | ഡയസ്-നോൺ (Rule 14A)"
       },
-      "citation_ids": ["cit-ksr-kpsc"]
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ]
     },
     {
       "fact_id": "fact-ksr-4",
-      "label": { "en": "Joining Time & TA (Part I & Part II)", "ml": "ജോയിനിംഗ് ടൈമും യാത്രാബത്തയും" },
+      "label": {
+        "en": "Joining Time & TA (Part I & Part II)",
+        "ml": "ജോയിനിംഗ് ടൈമും യാത്രാബത്തയും"
+      },
       "detail": {
         "en": "Joining Time (Rule 125 Part I): 6 days for preparation + journey time (no joining time if transfer involves no change of residence/station) | TA Grades (Part II): Grade I, II(a), II(b), III, IV based on pay scale",
         "ml": "ജോയിനിംഗ് ടൈം (റൂൾ 125): തയ്യാറെടുപ്പിന് 6 ദിവസം + യാത്രാ സമയം | TA ഗ്രേഡുകൾ (പാർട്ട് II): ശമ്പള സ്കെയിൽ അടിസ്ഥാനമാക്കി"
       },
-      "citation_ids": ["cit-ksr-kpsc"]
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ]
     },
     {
       "fact_id": "fact-ksr-5",
-      "label": { "en": "Pension Rules (KSR Part III)", "ml": "പെൻഷൻ നിയമങ്ങൾ (പാർട്ട് III)" },
+      "label": {
+        "en": "Pension Rules (KSR Part III)",
+        "ml": "പെൻഷൻ നിയമങ്ങൾ (പാർട്ട് III)"
+      },
       "detail": {
         "en": "Minimum qualifying service for pension: 10 years | Full pension: 30 years | Types: Superannuation, Retiring (20 yrs), Invalid, Compensation, Compulsory Retirement | DCRG & Commutation (max 40% of pension)",
         "ml": "കുറഞ്ഞ സർവീസ്: 10 വർഷം | പൂർണ്ണ പെൻഷൻ: 30 വർഷം | കമ്മ്യൂട്ടേഷൻ പരിധി: പെൻഷന്റെ 40% | NPS പ്രാബല്യം: 2013 ഏപ്രിൽ 1"
       },
-      "citation_ids": ["cit-ksr-kpsc"]
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ]
     }
   ],
   "mnemonics": [
     {
-      "target_concept": { "en": "KSR Three Parts", "ml": "KSR-ന്റെ മൂന്ന് ഭാഗങ്ങൾ" },
+      "target_concept": {
+        "en": "KSR Three Parts",
+        "ml": "KSR-ന്റെ മൂന്ന് ഭാഗങ്ങൾ"
+      },
       "hook": {
         "en": "P-T-P: Part I = Pay & Leave, Part II = TA (Travelling Allowance), Part III = Pension.",
         "ml": "പാർട്ട് I: ശമ്പളവും അവധിയും | പാർട്ട് II: യാത്രാബത്ത (TA) | പാർട്ട് III: പെൻഷൻ."
       }
     },
     {
-      "target_concept": { "en": "Key Leave Numbers in KSR", "ml": "KSR അവധി സംഖ്യകൾ" },
+      "target_concept": {
+        "en": "Key Leave Numbers in KSR",
+        "ml": "KSR അവധി സംഖ്യകൾ"
+      },
       "hook": {
         "en": "EL max 300 | HPL 20/yr | CL 20/yr | Maternity 180 | Paternity 10.",
         "ml": "EL പരമാവധി 300 | HPL 20 | CL 20 | പ്രസവാവധി 180 | പിതൃത്വ അവധി 10."
@@ -102,17 +134,31 @@
         "ml": "കേരള സർവീസ് റൂൾസ് (KSR) പ്രാബല്യത്തിൽ വന്ന തീയതി ഏത്?"
       },
       "options": {
-        "A": { "en": "1 November 1956", "ml": "1956 നവംബർ 1" },
-        "B": { "en": "1 November 1959", "ml": "1959 നവംബർ 1" },
-        "C": { "en": "26 January 1950", "ml": "1950 ജനുവരി 26" },
-        "D": { "en": "1 April 1960", "ml": "1960 ഏപ്രിൽ 1" }
+        "A": {
+          "en": "1 November 1956",
+          "ml": "1956 നവംബർ 1"
+        },
+        "B": {
+          "en": "1 November 1959",
+          "ml": "1959 നവംബർ 1"
+        },
+        "C": {
+          "en": "26 January 1950",
+          "ml": "1950 ജനുവരി 26"
+        },
+        "D": {
+          "en": "1 April 1960",
+          "ml": "1960 ഏപ്രിൽ 1"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "KSR came into effect on 1 November 1959 under the proviso to Article 309 of the Constitution.",
         "ml": "1959 നവംബർ 1-നാണ് കേരള സർവീസ് റൂൾസ് (KSR) പ്രാബല്യത്തിൽ വന്നത്."
       },
-      "citation_ids": ["cit-ksr-kpsc"],
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
       "confidence": "verified"
     },
     {
@@ -122,17 +168,31 @@
         "ml": "ഇന്ത്യൻ ഭരണഘടനയുടെ ഏത് അനുച്ഛേദപ്രകാരമാണ് ഗവർണർ കേരള സർവീസ് റൂൾസ് രൂപീകരിച്ചത്?"
       },
       "options": {
-        "A": { "en": "Article 309", "ml": "അനുച്ഛേദം 309" },
-        "B": { "en": "Article 312", "ml": "അനുച്ഛേദം 312" },
-        "C": { "en": "Article 315", "ml": "അനുച്ഛേദം 315" },
-        "D": { "en": "Article 320", "ml": "അനുച്ഛേദം 320" }
+        "A": {
+          "en": "Article 309",
+          "ml": "അനുച്ഛേദം 309"
+        },
+        "B": {
+          "en": "Article 312",
+          "ml": "അനുച്ഛേദം 312"
+        },
+        "C": {
+          "en": "Article 315",
+          "ml": "അനുച്ഛേദം 315"
+        },
+        "D": {
+          "en": "Article 320",
+          "ml": "അനുച്ഛേദം 320"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "The proviso to Article 309 empowers the Governor to make rules regulating recruitment and conditions of service of state government employees.",
         "ml": "അനുച്ഛേദം 309 പ്രകാരമാണ് സംസ്ഥാന ജീവനക്കാരുടെ സേവന വ്യവസ്ഥകൾക്കായുള്ള KSR രൂപീകരിച്ചത്."
       },
-      "citation_ids": ["cit-ksr-const"],
+      "citation_ids": [
+        "cit-ksr-const"
+      ],
       "confidence": "verified"
     },
     {
@@ -142,17 +202,31 @@
         "ml": "യാത്രാബത്ത (Travelling Allowance) നിയമങ്ങൾ പ്രതിപാദിക്കുന്ന KSR ഭാഗം ഏത്?"
       },
       "options": {
-        "A": { "en": "Part I", "ml": "പാർട്ട് I" },
-        "B": { "en": "Part III", "ml": "പാർട്ട് III" },
-        "C": { "en": "Part II", "ml": "പാർട്ട് II" },
-        "D": { "en": "Appendix VII", "ml": "അനുബന്ധം VII" }
+        "A": {
+          "en": "Part I",
+          "ml": "പാർട്ട് I"
+        },
+        "B": {
+          "en": "Part III",
+          "ml": "പാർട്ട് III"
+        },
+        "C": {
+          "en": "Part II",
+          "ml": "പാർട്ട് II"
+        },
+        "D": {
+          "en": "Appendix VII",
+          "ml": "അനുബന്ധം VII"
+        }
       },
       "correct_option": "C",
       "explanation": {
         "en": "KSR Part I covers general service & leave rules, Part II covers Travelling Allowance (TA), and Part III covers Pension.",
         "ml": "KSR പാർട്ട് II ആണ് യാത്രാബത്ത (TA) നിയമങ്ങൾ പ്രതിപാദിക്കുന്നത്."
       },
-      "citation_ids": ["cit-ksr-kpsc"],
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
       "confidence": "verified"
     },
     {
@@ -162,17 +236,31 @@
         "ml": "ഒരു കേരള സർക്കാർ ജീവനക്കാരന് പരമാവധി എത്ര ദിവസം വരെ ആർജ്ജിത അവധി (Earned Leave) ശേഖരിക്കാൻ കഴിയും?"
       },
       "options": {
-        "A": { "en": "180 days", "ml": "180 ദിവസം" },
-        "B": { "en": "240 days", "ml": "240 ദിവസം" },
-        "C": { "en": "365 days", "ml": "365 ദിവസം" },
-        "D": { "en": "300 days", "ml": "300 ദിവസം" }
+        "A": {
+          "en": "180 days",
+          "ml": "180 ദിവസം"
+        },
+        "B": {
+          "en": "240 days",
+          "ml": "240 ദിവസം"
+        },
+        "C": {
+          "en": "365 days",
+          "ml": "365 ദിവസം"
+        },
+        "D": {
+          "en": "300 days",
+          "ml": "300 ദിവസം"
+        }
       },
       "correct_option": "D",
       "explanation": {
         "en": "Under KSR Part I, Earned Leave accrues at 1/11th of duty and can be accumulated up to a maximum of 300 days.",
         "ml": "ആർജ്ജിത അവധി പരമാവധി 300 ദിവസം വരെയാണ് ശേഖരിക്കാനാവുക."
       },
-      "citation_ids": ["cit-ksr-kpsc"],
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
       "confidence": "verified"
     },
     {
@@ -182,17 +270,31 @@
         "ml": "ഒരു കലണ്ടർ വർഷത്തിൽ സർക്കാർ ജീവനക്കാർക്ക് അനുവദനീയമായ കാഷ്വൽ ലീവ് (CL) എത്ര ദിവസമാണ്?"
       },
       "options": {
-        "A": { "en": "12 days", "ml": "12 ദിവസം" },
-        "B": { "en": "20 days", "ml": "20 ദിവസം" },
-        "C": { "en": "15 days", "ml": "15 ദിവസം" },
-        "D": { "en": "30 days", "ml": "30 ദിവസം" }
+        "A": {
+          "en": "12 days",
+          "ml": "12 ദിവസം"
+        },
+        "B": {
+          "en": "20 days",
+          "ml": "20 ദിവസം"
+        },
+        "C": {
+          "en": "15 days",
+          "ml": "15 ദിവസം"
+        },
+        "D": {
+          "en": "30 days",
+          "ml": "30 ദിവസം"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "Appendix VII of KSR Part I allows 20 days of Casual Leave per calendar year (maximum 15 days at a stretch including intervening holidays).",
         "ml": "ഒരു കലണ്ടർ വർഷത്തിൽ 20 കാഷ്വൽ ലീവാണ് അനുവദനീയം (തുടർച്ചയായി അവധികൾ ഉൾപ്പെടെ പരമാവധി 15 ദിവസം)."
       },
-      "citation_ids": ["cit-ksr-kpsc"],
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
       "confidence": "verified"
     },
     {
@@ -202,17 +304,31 @@
         "ml": "KSR പാർട്ട് I പ്രകാരം വനിതാ ജീവനക്കാർക്ക് അനുവദനീയമായ പ്രസവാവധി (Maternity Leave) എത്ര ദിവസമാണ്?"
       },
       "options": {
-        "A": { "en": "180 days", "ml": "180 ദിവസം" },
-        "B": { "en": "90 days", "ml": "90 ദിവസം" },
-        "C": { "en": "135 days", "ml": "135 ദിവസം" },
-        "D": { "en": "120 days", "ml": "120 ദിവസം" }
+        "A": {
+          "en": "180 days",
+          "ml": "180 ദിവസം"
+        },
+        "B": {
+          "en": "90 days",
+          "ml": "90 ദിവസം"
+        },
+        "C": {
+          "en": "135 days",
+          "ml": "135 ദിവസം"
+        },
+        "D": {
+          "en": "120 days",
+          "ml": "120 ദിവസം"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "Rule 100 of KSR Part I grants 180 days of Maternity Leave on full pay.",
         "ml": "KSR പാർട്ട് I റൂൾ 100 പ്രകാരം 180 ദിവസത്തെ പ്രസവാവധിയാണ് അനുവദിക്കുന്നത്."
       },
-      "citation_ids": ["cit-ksr-kpsc"],
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
       "confidence": "verified"
     },
     {
@@ -222,17 +338,31 @@
         "ml": "സമരകാലയളവിലെ അനധികൃത ഹാജരാകാതിരിക്കലിന് 'ഡയസ്-നോൺ' (Dies-Non) വ്യവസ്ഥ ചെയ്യുന്ന KSR പാർട്ട് I റൂൾ ഏത്?"
       },
       "options": {
-        "A": { "en": "Rule 55", "ml": "റൂൾ 55" },
-        "B": { "en": "Rule 100", "ml": "റൂൾ 100" },
-        "C": { "en": "Rule 14A", "ml": "റൂൾ 14A" },
-        "D": { "en": "Rule 125", "ml": "റൂൾ 125" }
+        "A": {
+          "en": "Rule 55",
+          "ml": "റൂൾ 55"
+        },
+        "B": {
+          "en": "Rule 100",
+          "ml": "റൂൾ 100"
+        },
+        "C": {
+          "en": "Rule 14A",
+          "ml": "റൂൾ 14A"
+        },
+        "D": {
+          "en": "Rule 125",
+          "ml": "റൂൾ 125"
+        }
       },
       "correct_option": "C",
       "explanation": {
         "en": "Rule 14A of KSR Part I governs Dies-Non ('a day that does not count' for pay).",
         "ml": "KSR പാർട്ട് I റൂൾ 14A ആണ് ഡയസ്-നോൺ വ്യവസ്ഥ ചെയ്യുന്നത്."
       },
-      "citation_ids": ["cit-ksr-kpsc"],
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
       "confidence": "verified"
     },
     {
@@ -242,17 +372,31 @@
         "ml": "KSR പാർട്ട് III പ്രകാരം സ്റ്റാറ്റ്യൂട്ടറി പെൻഷൻ ലഭിക്കാനുള്ള കുറഞ്ഞ യോഗ്യതാ സർവീസ് എത്ര വർഷമാണ്?"
       },
       "options": {
-        "A": { "en": "5 years", "ml": "5 വർഷം" },
-        "B": { "en": "10 years", "ml": "10 വർഷം" },
-        "C": { "en": "15 years", "ml": "15 വർഷം" },
-        "D": { "en": "20 years", "ml": "20 വർഷം" }
+        "A": {
+          "en": "5 years",
+          "ml": "5 വർഷം"
+        },
+        "B": {
+          "en": "10 years",
+          "ml": "10 വർഷം"
+        },
+        "C": {
+          "en": "15 years",
+          "ml": "15 വർഷം"
+        },
+        "D": {
+          "en": "20 years",
+          "ml": "20 വർഷം"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "Under KSR Part III, an employee requires at least 10 years of qualifying service for statutory pension (30 years for full pension).",
         "ml": "കുറഞ്ഞത് 10 വർഷം യോഗ്യതാ സർവീസ് ഉള്ളവർക്കാണ് സ്റ്റാറ്റ്യൂട്ടറി പെൻഷൻ ലഭിക്കുക (പൂർണ്ണ പെൻഷന് 30 വർഷം)."
       },
-      "citation_ids": ["cit-ksr-kpsc"],
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
       "confidence": "verified"
     },
     {
@@ -262,17 +406,31 @@
         "ml": "കേരള സർക്കാർ സർവീസിൽ പുതുതായി പ്രവേശിക്കുന്നവർക്ക് പങ്കാളിത്ത പെൻഷൻ (NPS) നിർബന്ധമാക്കിയ തീയതി ഏത്?"
       },
       "options": {
-        "A": { "en": "1 January 2004", "ml": "2004 ജനുവരി 1" },
-        "B": { "en": "1 April 2010", "ml": "2010 ഏപ്രിൽ 1" },
-        "C": { "en": "1 November 2012", "ml": "2012 നവംബർ 1" },
-        "D": { "en": "1 April 2013", "ml": "2013 ഏപ്രിൽ 1" }
+        "A": {
+          "en": "1 January 2004",
+          "ml": "2004 ജനുവരി 1"
+        },
+        "B": {
+          "en": "1 April 2010",
+          "ml": "2010 ഏപ്രിൽ 1"
+        },
+        "C": {
+          "en": "1 November 2012",
+          "ml": "2012 നവംബർ 1"
+        },
+        "D": {
+          "en": "1 April 2013",
+          "ml": "2013 ഏപ്രിൽ 1"
+        }
       },
       "correct_option": "D",
       "explanation": {
         "en": "While the Central Government adopted NPS on 1 January 2004, Kerala implemented NPS for state recruits effective 1 April 2013.",
         "ml": "2013 ഏപ്രിൽ 1 മുതലാണ് കേരളത്തിൽ പങ്കാളിത്ത പെൻഷൻ (NPS) പ്രാബല്യത്തിൽ വന്നത്."
       },
-      "citation_ids": ["cit-ksr-kpsc"],
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
       "confidence": "verified"
     },
     {
@@ -282,17 +440,1391 @@
         "ml": "KSR പാർട്ട് I റൂൾ 55 പ്രകാരം സസ്പെൻഷനിലുള്ള ജീവനക്കാരന് നൽകുന്ന അലവൻസിന്റെ പേരെന്ത്?"
       },
       "options": {
-        "A": { "en": "Subsistence Allowance", "ml": "ഉപജീവനബത്ത (Subsistence Allowance)" },
-        "B": { "en": "Dearness Allowance", "ml": "ക്ഷാമബത്ത" },
-        "C": { "en": "Compensatory Allowance", "ml": "നഷ്ടപരിഹാര ബത്ത" },
-        "D": { "en": "Permanent Travelling Allowance", "ml": "സ്ഥിരം യാത്രാബത്ത" }
+        "A": {
+          "en": "Subsistence Allowance",
+          "ml": "ഉപജീവനബത്ത (Subsistence Allowance)"
+        },
+        "B": {
+          "en": "Dearness Allowance",
+          "ml": "ക്ഷാമബത്ത"
+        },
+        "C": {
+          "en": "Compensatory Allowance",
+          "ml": "നഷ്ടപരിഹാര ബത്ത"
+        },
+        "D": {
+          "en": "Permanent Travelling Allowance",
+          "ml": "സ്ഥിരം യാത്രാബത്ത"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "Rule 55 of KSR Part I entitles a suspended officer to Subsistence Allowance (typically equal to leave salary on half pay plus DA).",
         "ml": "സസ്പെൻഷൻ കാലയളവിൽ റൂൾ 55 പ്രകാരം നൽകുന്നതാണ് ഉപജീവനബത്ത (Subsistence Allowance)."
       },
-      "citation_ids": ["cit-ksr-kpsc"],
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-11",
+      "stem": {
+        "en": "Which part of the Kerala Service Rules deals with Pay, Leave, Joining Time, and General Conditions of Service?",
+        "ml": "ശമ്പളം, അവധി, ജോയിനിംഗ് ടൈം, പൊതു സേവന വ്യവസ്ഥകൾ എന്നിവ പ്രതിപാദിക്കുന്ന കെ.എസ്.ആർ ഭാഗം?"
+      },
+      "options": {
+        "A": {
+          "en": "Part I",
+          "ml": "ഭാഗം I"
+        },
+        "B": {
+          "en": "Part II",
+          "ml": "ഭാഗം II"
+        },
+        "C": {
+          "en": "Part III",
+          "ml": "ഭാഗം III"
+        },
+        "D": {
+          "en": "Part IV",
+          "ml": "ഭാഗം IV"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "KSR Part I covers General Conditions of Service, Pay, Allowances, Leave, Joining Time, and Foreign Service.",
+        "ml": "കെ.എസ്.ആർ ഭാഗം I-ലാണ് ശമ്പളം, അവധി, ജോയിനിംഗ് ടൈം തുടങ്ങിയ പൊതു സേവന വ്യവസ്ഥകൾ."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-12",
+      "stem": {
+        "en": "Which part of the Kerala Service Rules governs Pension and Retirement Benefits?",
+        "ml": "പെൻഷൻ, വിരമിക്കൽ ആനുകൂല്യങ്ങൾ എന്നിവ പ്രതിപാദിക്കുന്ന കെ.എസ്.ആർ ഭാഗം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Part I",
+          "ml": "ഭാഗം I"
+        },
+        "B": {
+          "en": "Part II",
+          "ml": "ഭാഗം II"
+        },
+        "C": {
+          "en": "Part III",
+          "ml": "ഭാഗം III"
+        },
+        "D": {
+          "en": "Appendix VII",
+          "ml": "അനുബന്ധം VII"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "KSR Part III contains all statutory rules governing superannuation, retiring, invalid, family pension, and DCRG.",
+        "ml": "പെൻഷനും വിരമിക്കൽ ആനുകൂല്യങ്ങളും കെ.എസ്.ആർ ഭാഗം III-ലാണ് ഉൾപ്പെടുത്തിയിരിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-13",
+      "stem": {
+        "en": "What is the maximum number of days of Half Pay Leave (HPL) earned by a regular Kerala Government employee for each completed year of service?",
+        "ml": "കേരള സർക്കാർ ജീവനക്കാരന് പൂർത്തിയാക്കിയ ഓരോ വർഷത്തെ സേവനത്തിനും ലഭിക്കുന്ന അർദ്ധവേതന അവധി (HPL) എത്ര ദിവസമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "10 days",
+          "ml": "10 ദിവസം"
+        },
+        "B": {
+          "en": "15 days",
+          "ml": "15 ദിവസം"
+        },
+        "C": {
+          "en": "20 days",
+          "ml": "20 ദിവസം"
+        },
+        "D": {
+          "en": "30 days",
+          "ml": "30 ദിവസം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Under Rule 83 of KSR Part I, a regular officer earns 20 days of Half Pay Leave for each completed year of service.",
+        "ml": "കെ.എസ്.ആർ ഭാഗം I റൂൾ 83 പ്രകാരം ഓരോ പൂർത്തിയായ സേവനവർഷത്തിനും 20 ദിവസം HPL ലഭിക്കും."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-14",
+      "stem": {
+        "en": "How many days of Commuted Leave can be sanctioned on medical certificate by debiting twice the amount of Half Pay Leave?",
+        "ml": "അർദ്ധവേതന അവധി ഇരട്ടിയായി കുറച്ച് മെഡിക്കൽ സർട്ടിഫിക്കറ്റിൽ അനുവദിക്കുന്ന അവധി ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Earned Leave",
+          "ml": "ആർജ്ജിത അവധി"
+        },
+        "B": {
+          "en": "Commuted Leave",
+          "ml": "കമ്മ്യൂട്ടഡ് ലീവ്"
+        },
+        "C": {
+          "en": "Special Disability Leave",
+          "ml": "സ്പെഷ്യൽ ഡിസബിലിറ്റി ലീവ്"
+        },
+        "D": {
+          "en": "Hospital Leave",
+          "ml": "ഹോസ്പിറ്റൽ ലീവ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Rule 84 of KSR Part I, Commuted Leave (full pay) is granted by debiting double the number of days from HPL.",
+        "ml": "HPL അക്കൗണ്ടിൽ നിന്ന് ഇരട്ടി ദിവസങ്ങൾ കുറച്ചുകൊണ്ട് പൂർണ്ണ ശമ്പളത്തോടെ നൽകുന്നതാണ് കമ്മ്യൂട്ടഡ് ലീവ്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-15",
+      "stem": {
+        "en": "Under Rule 12(16) of KSR Part I, what does \"Lien\" mean?",
+        "ml": "കെ.എസ്.ആർ ഭാഗം I റൂൾ 12(16) പ്രകാരം \"ലിയൻ\" (Lien) എന്നതുകൊണ്ട് അർത്ഥമാക്കുന്നത് എന്ത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Temporary suspension",
+          "ml": "താൽക്കാലിക സസ്പെൻഷൻ"
+        },
+        "B": {
+          "en": "Title of an officer to hold substantively a permanent post",
+          "ml": "ഒരു സ്ഥിരം തസ്തികയിൽ ഉദ്യോഗസ്ഥനുള്ള അവകാശം"
+        },
+        "C": {
+          "en": "Deduction from pension",
+          "ml": "പെൻഷനിൽ നിന്നുള്ള കിഴിവ്"
+        },
+        "D": {
+          "en": "Transfer to another state",
+          "ml": "മറ്റൊരു സംസ്ഥാനത്തേക്കുള്ള മാറ്റം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Lien is the title of an officer to hold substantively, either immediately or on termination of absence, a permanent post to which he has been appointed substantively.",
+        "ml": "ഒരു സ്ഥിരം തസ്തികയിൽ സ്ഥിരമായി നിയമിക്കപ്പെട്ട ഉദ്യോഗസ്ഥന് ആ തസ്തികയിലുള്ള അവകാശമാണ് ലിയൻ."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-16",
+      "stem": {
+        "en": "What is the normal superannuation (retirement) age for Kerala Government employees under Rule 60(a) of KSR Part I?",
+        "ml": "കെ.എസ്.ആർ ഭാഗം I റൂൾ 60(a) പ്രകാരം കേരള സർക്കാർ ജീവനക്കാരുടെ സാധാരണ വിരമിക്കൽ പ്രായം എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "55 years",
+          "ml": "55 വയസ്സ്"
+        },
+        "B": {
+          "en": "56 years",
+          "ml": "56 വയസ്സ്"
+        },
+        "C": {
+          "en": "58 years",
+          "ml": "58 വയസ്സ്"
+        },
+        "D": {
+          "en": "60 years",
+          "ml": "60 വയസ്സ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Rule 60(a) of KSR Part I (as amended in 2012), the compulsory retirement age for most Kerala Government employees is 56 years.",
+        "ml": "റൂൾ 60(a) പ്രകാരം കേരള സർക്കാർ ജീവനക്കാരുടെ സാധാരണ വിരമിക്കൽ പ്രായം 56 വയസ്സാണ്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-17",
+      "stem": {
+        "en": "What is the retirement age for Last Grade Servants who entered Kerala Government service before 7 April 1970 under Rule 60(b) KSR Part I?",
+        "ml": "1970 ഏപ്രിൽ 7-ന് മുമ്പ് സർവീസിൽ പ്രവേശിച്ച ലാസ്റ്റ് ഗ്രേഡ് ജീവനക്കാരുടെ വിരമിക്കൽ പ്രായം (റൂൾ 60(b))?"
+      },
+      "options": {
+        "A": {
+          "en": "56 years",
+          "ml": "56 വയസ്സ്"
+        },
+        "B": {
+          "en": "58 years",
+          "ml": "58 വയസ്സ്"
+        },
+        "C": {
+          "en": "60 years",
+          "ml": "60 വയസ്സ്"
+        },
+        "D": {
+          "en": "62 years",
+          "ml": "62 വയസ്സ്"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Under Rule 60(b) of KSR Part I, Last Grade Servants appointed prior to 7 April 1970 retire at 60 years.",
+        "ml": "1970 ഏപ്രിൽ 7-ന് മുമ്പ് പ്രവേശിച്ച ലാസ്റ്റ് ഗ്രേഡ് ജീവനക്കാർക്ക് 60 വയസ്സാണ് വിരമിക്കൽ പ്രായം."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-18",
+      "stem": {
+        "en": "Under Rule 102B of KSR Part I, how many days of Paternity Leave are admissible to a male Kerala Government employee per confinement (up to two surviving children)?",
+        "ml": "കെ.എസ്.ആർ ഭാഗം I റൂൾ 102B പ്രകാരം പുരുഷ ജീവനക്കാർക്ക് ലഭിക്കുന്ന പിതൃത്വ അവധി (Paternity Leave) എത്ര ദിവസമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "5 days",
+          "ml": "5 ദിവസം"
+        },
+        "B": {
+          "en": "10 days",
+          "ml": "10 ദിവസം"
+        },
+        "C": {
+          "en": "15 days",
+          "ml": "15 ദിവസം"
+        },
+        "D": {
+          "en": "30 days",
+          "ml": "30 ദിവസം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Male Kerala Government employees are eligible for 10 days of Paternity Leave per confinement for up to two surviving children.",
+        "ml": "രണ്ട് ജീവിച്ചിരിക്കുന്ന കുട്ടികൾ വരെയുള്ള പ്രസവങ്ങൾക്ക് 10 ദിവസത്തെ പിതൃത്വ അവധി അനുവദനീയമാണ്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-19",
+      "stem": {
+        "en": "Under Rule 66 of KSR Part I, what is the principle regarding leave as a right?",
+        "ml": "കെ.എസ്.ആർ ഭാഗം I റൂൾ 66 പ്രകാരം അവധിയെ സംബന്ധിച്ച അടിസ്ഥാന തത്വം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Leave is an absolute right",
+          "ml": "അവധി ഒരു പരമമായ അവകാശമാണ്"
+        },
+        "B": {
+          "en": "Leave cannot be claimed as a matter of right",
+          "ml": "അവധി ഒരു അവകാശമായി ഉന്നയിക്കാൻ കഴിയില്ല"
+        },
+        "C": {
+          "en": "Leave can only be refused by the Governor",
+          "ml": "ഗവർണർക്ക് മാത്രമേ അവധി നിരസിക്കാനാവൂ"
+        },
+        "D": {
+          "en": "Casual leave cannot be refused",
+          "ml": "കാഷ്വൽ ലീവ് നിരസിക്കാനാവില്ല"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Rule 65 of KSR Part I explicitly states that leave cannot be claimed as a matter of right; when exigencies of public service require, discretion to refuse or revoke leave is reserved to the sanctioning authority.",
+        "ml": "അവധി ഒരു അവകാശമായി ആവശ്യപ്പെടാൻ കഴിയില്ലെന്നും പൊതുസേവനത്തിന്റെ ആവശ്യകത അനുസരിച്ച് നിരസിക്കാൻ അധികാരമുണ്ടെന്നും കെ.എസ്.ആർ വ്യവസ്ഥ ചെയ്യുന്നു."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-20",
+      "stem": {
+        "en": "Which rule in KSR Part I governs the fixation of pay on promotion to a higher post carrying higher duties and responsibilities?",
+        "ml": "ഉയർന്ന ഉത്തരവാദിത്തങ്ങളുള്ള തസ്തികയിലേക്ക് സ്ഥാനക്കയറ്റം ലഭിക്കുമ്പോൾ ശമ്പള നിർണ്ണയം നടത്തുന്ന കെ.എസ്.ആർ ഭാഗം I റൂൾ ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Rule 28A",
+          "ml": "റൂൾ 28A"
+        },
+        "B": {
+          "en": "Rule 37(b)",
+          "ml": "റൂൾ 37(b)"
+        },
+        "C": {
+          "en": "Rule 55",
+          "ml": "റൂൾ 55"
+        },
+        "D": {
+          "en": "Rule 88",
+          "ml": "റൂൾ 88"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Rule 28A of KSR Part I governs pay fixation on promotion/appointment to a higher time-scale of pay by adding one notional increment in the lower scale and fixing at the next higher stage in the higher scale.",
+        "ml": "ഉയർന്ന ശമ്പള സ്കെയിലിലേക്കുള്ള പ്രൊമോഷനിൽ ശമ്പള നിർണ്ണയം നടത്തുന്നത് റൂൾ 28A പ്രകാരമാണ്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-21",
+      "stem": {
+        "en": "What is the maximum period of Leave Without Allowances (LWA) for taking up employment abroad under Appendix XIIA of KSR Part I (as revised)?",
+        "ml": "കെ.എസ്.ആർ അനുബന്ധം XIIA പ്രകാരം വിദേശത്ത് ജോലി ചെയ്യുന്നതിന് അനുവദിക്കുന്ന ശൂന്യവേതന അവധിയുടെ (LWA) പരമാവധി പരിധി (പുതുക്കിയത്)?"
+      },
+      "options": {
+        "A": {
+          "en": "5 years",
+          "ml": "5 വർഷം"
+        },
+        "B": {
+          "en": "10 years",
+          "ml": "10 വർഷം"
+        },
+        "C": {
+          "en": "15 years",
+          "ml": "15 വർഷം"
+        },
+        "D": {
+          "en": "20 years",
+          "ml": "20 വർഷം"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "By G.O.(P) No. 152/2020/Fin (5 Nov 2020), the Government of Kerala reduced the maximum LWA under Appendix XIIA/XIIB/XIIC from 20 years to 5 years during the entire service.",
+        "ml": "2020 നവംബറിലെ ഉത്തരവ് പ്രകാരം അനുബന്ധം XIIA പ്രകാരമുള്ള LWA പരമാവധി 5 വർഷമായി പരിമിതപ്പെടുത്തി."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-22",
+      "stem": {
+        "en": "Which Appendix of KSR Part I deals with Leave Without Allowances (LWA) for joining spouse?",
+        "ml": "പങ്കാളിയോടൊപ്പം താമസിക്കുന്നതിനുള്ള ശൂന്യവേതന അവധി (LWA) പ്രതിപാദിക്കുന്ന കെ.എസ്.ആർ അനുബന്ധം?"
+      },
+      "options": {
+        "A": {
+          "en": "Appendix VII",
+          "ml": "അനുബന്ധം VII"
+        },
+        "B": {
+          "en": "Appendix XIIA",
+          "ml": "അനുബന്ധം XIIA"
+        },
+        "C": {
+          "en": "Appendix XIIB",
+          "ml": "അനുബന്ധം XIIB"
+        },
+        "D": {
+          "en": "Appendix XIIC",
+          "ml": "അനുബന്ധം XIIC"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Appendix XIIA is for employment abroad/within India, Appendix XIIB is for study purposes, and Appendix XIIC is for joining spouse.",
+        "ml": "XIIA വിദേശ ജോലിക്കും XIIB പഠനത്തിനും XIIC പങ്കാളിയോടൊപ്പം ചേരുന്നതിനുമുള്ള LWA വ്യവസ്ഥകളാണ്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-23",
+      "stem": {
+        "en": "Which Appendix of KSR Part I deals with Casual Leave rules?",
+        "ml": "കാഷ്വൽ ലീവ് (Casual Leave) വ്യവസ്ഥകൾ പ്രതിപാദിക്കുന്ന കെ.എസ്.ആർ അനുബന്ധം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Appendix IV",
+          "ml": "അനുബന്ധം IV"
+        },
+        "B": {
+          "en": "Appendix VII",
+          "ml": "അനുബന്ധം VII"
+        },
+        "C": {
+          "en": "Appendix IX",
+          "ml": "അനുബന്ധം IX"
+        },
+        "D": {
+          "en": "Appendix XIIA",
+          "ml": "അനുബന്ധം XIIA"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Appendix VII of KSR Part I contains the detailed rules for Casual Leave, Compensation Leave, and Special Casual Leave.",
+        "ml": "കെ.എസ്.ആർ ഭാഗം I-ലെ അനുബന്ധം VII-ലാണ് കാഷ്വൽ ലീവ്, സ്പെഷ്യൽ കാഷ്വൽ ലീവ് ചട്ടങ്ങൾ."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-24",
+      "stem": {
+        "en": "What is the maximum number of days of Casual Leave (including prefixed/suffixed holidays) that can be availed at a single stretch in Kerala?",
+        "ml": "പൊതുഅവധികൾ ഉൾപ്പെടെ തുടർച്ചയായി എടുക്കാവുന്ന പരമാവധി കാഷ്വൽ ലീവ് ദിവസങ്ങൾ എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "7 days",
+          "ml": "7 ദിവസം"
+        },
+        "B": {
+          "en": "10 days",
+          "ml": "10 ദിവസം"
+        },
+        "C": {
+          "en": "15 days",
+          "ml": "15 ദിവസം"
+        },
+        "D": {
+          "en": "20 days",
+          "ml": "20 ദിവസം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Under Appendix VII of KSR Part I, Casual Leave combined with Sundays/holidays cannot exceed 15 days at a time.",
+        "ml": "ഞായറാഴ്ചകളും പൊതുഅവധികളും ഉൾപ്പെടെ ഒറ്റയടിക്ക് 15 ദിവസത്തിൽ കൂടുതൽ കാഷ്വൽ ലീവ് എടുക്കാനാവില്ല."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-25",
+      "stem": {
+        "en": "What is the maximum number of Earned Leave days that can be surrendered in a financial year by a Kerala Government employee (when permitted)?",
+        "ml": "ഒരു സാമ്പത്തിക വർഷത്തിൽ സറണ്ടർ ചെയ്യാവുന്ന പരമാവധി ആർജ്ജിത അവധി (Earned Leave) എത്ര ദിവസമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "15 days",
+          "ml": "15 ദിവസം"
+        },
+        "B": {
+          "en": "30 days",
+          "ml": "30 ദിവസം"
+        },
+        "C": {
+          "en": "45 days",
+          "ml": "45 ദിവസം"
+        },
+        "D": {
+          "en": "60 days",
+          "ml": "60 ദിവസം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Employees can surrender up to 30 days of Earned Leave in a financial year subject to government orders in force.",
+        "ml": "ഒരു സാമ്പത്തിക വർഷത്തിൽ പരമാവധി 30 ദിവസം ആർജ്ജിത അവധി സറണ്ടർ ചെയ്യാവുന്നതാണ്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-26",
+      "stem": {
+        "en": "What is the maximum number of Earned Leave days eligible for Terminal Surrender at the time of retirement?",
+        "ml": "വിരമിക്കുന്ന സമയത്ത് ടെർമിനൽ സറണ്ടർ വഴി പണമാക്കി മാറ്റാവുന്ന പരമാവധി ആർജ്ജിത അവധി ദിവസങ്ങൾ?"
+      },
+      "options": {
+        "A": {
+          "en": "180 days",
+          "ml": "180 ദിവസം"
+        },
+        "B": {
+          "en": "240 days",
+          "ml": "240 ദിവസം"
+        },
+        "C": {
+          "en": "300 days",
+          "ml": "300 ദിവസം"
+        },
+        "D": {
+          "en": "365 days",
+          "ml": "365 ദിവസം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "At retirement, a Kerala Government employee can encash up to 300 days of accumulated Earned Leave as Terminal Surrender.",
+        "ml": "വിരമിക്കുമ്പോൾ പരമാവധി 300 ദിവസം വരെയുള്ള ആർജ്ജിത അവധി ടെർമിനൽ സറണ്ടർ വഴി പണമാക്കാം."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-27",
+      "stem": {
+        "en": "Under KSR Part I, how is Earned Leave earned by a permanent officer in a Non-Vacation Department?",
+        "ml": "വെക്കേഷൻ ഇല്ലാത്ത വകുപ്പിലെ സ്ഥിരം ജീവനക്കാരൻ ആർജ്ജിത അവധി നേടുന്ന നിരക്ക് എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "1/11th of duty period",
+          "ml": "ഡ്യൂട്ടി കാലയളവിന്റെ 1/11 ഭാഗം"
+        },
+        "B": {
+          "en": "1/22nd of duty period",
+          "ml": "ഡ്യൂട്ടി കാലയളവിന്റെ 1/22 ഭാഗം"
+        },
+        "C": {
+          "en": "1/30th of duty period",
+          "ml": "ഡ്യൂട്ടി കാലയളവിന്റെ 1/30 ഭാഗം"
+        },
+        "D": {
+          "en": "1/15th of duty period",
+          "ml": "ഡ്യൂട്ടി കാലയളവിന്റെ 1/15 ഭാഗം"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Under Rule 78 of KSR Part I, a permanent officer in a non-vacation department earns Earned Leave at the rate of 1/11th of the period spent on duty.",
+        "ml": "റൂൾ 78 പ്രകാരം നോൺ-വെക്കേഷൻ വകുപ്പിലെ സ്ഥിരം ജീവനക്കാരന് ഡ്യൂട്ടി ദിവസങ്ങളുടെ 1/11 നിരക്കിൽ EL ലഭിക്കും."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-28",
+      "stem": {
+        "en": "How does an officer in a non-permanent (officiating) post in his first year of service earn Earned Leave under Rule 86 KSR Part I?",
+        "ml": "സേവനത്തിന്റെ ആദ്യ വർഷത്തിൽ താൽക്കാലിക/ഓഫീഷിയേറ്റിംഗ് ജീവനക്കാരന് EL ലഭിക്കുന്ന നിരക്ക്?"
+      },
+      "options": {
+        "A": {
+          "en": "1/11th of duty",
+          "ml": "ഡ്യൂട്ടിയുടെ 1/11"
+        },
+        "B": {
+          "en": "1/22nd of duty",
+          "ml": "ഡ്യൂട്ടിയുടെ 1/22"
+        },
+        "C": {
+          "en": "1/15th of duty",
+          "ml": "ഡ്യൂട്ടിയുടെ 1/15"
+        },
+        "D": {
+          "en": "Nil",
+          "ml": "ഇല്ല"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Rule 86 of KSR Part I, an officer not in permanent employ earns EL at 1/22nd of duty during the first year and 1/11th thereafter.",
+        "ml": "ആദ്യ വർഷം ഡ്യൂട്ടിയുടെ 1/22 നിരക്കിലും തുടർന്ന് 1/11 നിരക്കിലുമാണ് EL ലഭിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-29",
+      "stem": {
+        "en": "Which rule of KSR Part I defines \"Foreign Service\"?",
+        "ml": "കെ.എസ്.ആർ ഭാഗം I-ൽ \"ഫോറിൻ സർവീസ്\" (Foreign Service) നിർവചിക്കുന്നത് ഏത് ചട്ടത്തിലാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Rule 12(9)",
+          "ml": "റൂൾ 12(9)"
+        },
+        "B": {
+          "en": "Rule 12(16)",
+          "ml": "റൂൾ 12(16)"
+        },
+        "C": {
+          "en": "Rule 12(23)",
+          "ml": "റൂൾ 12(23)"
+        },
+        "D": {
+          "en": "Rule 12(33)",
+          "ml": "റൂൾ 12(33)"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Rule 12(9) defines Foreign Service as service in which an officer receives his substantive pay with the sanction of Government from any source other than the Consolidated Fund of India or of a State.",
+        "ml": "സംസ്ഥാന/കേന്ദ്ര സഞ്ചിത നിധിക്ക് പുറത്തുള്ള സ്രോതസ്സിൽ നിന്ന് സർക്കാർ അനുമതിയോടെ ശമ്പളം വാങ്ങുന്ന സേവനമാണ് റൂൾ 12(9) പ്രകാരം ഫോറിൻ സർവീസ്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-30",
+      "stem": {
+        "en": "Under KSR Part I Rule 125, what is the standard preparation time allowed in Joining Time on transfer involving change of station?",
+        "ml": "സ്ഥലംമാറ്റത്തിൽ സ്റ്റേഷൻ മാറുമ്പോൾ ജോയിനിംഗ് ടൈമിൽ അനുവദിക്കുന്ന തയ്യാറെടുപ്പ് കാലയളവ് (Preparation Time) എത്ര ദിവസമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "3 days",
+          "ml": "3 ദിവസം"
+        },
+        "B": {
+          "en": "6 days",
+          "ml": "6 ദിവസം"
+        },
+        "C": {
+          "en": "8 days",
+          "ml": "8 ദിവസം"
+        },
+        "D": {
+          "en": "10 days",
+          "ml": "10 ദിവസം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Rule 127 of KSR Part I, 6 days are allowed for preparation plus actual journey time (subject to the overall ceiling of 30 days).",
+        "ml": "റൂൾ 127 പ്രകാരം 6 ദിവസം തയ്യാറെടുപ്പിനും യാത്രയ്ക്ക് ആവശ്യമായ സമയവും ചേർത്താണ് ജോയിനിംഗ് ടൈം കണക്കാക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-31",
+      "stem": {
+        "en": "When a transfer is made strictly at the officer's own request, is Joining Time admissible under KSR Part I?",
+        "ml": "ജീവനക്കാരന്റെ സ്വന്തം അപേക്ഷ പ്രകാരമുള്ള സ്ഥലംമാറ്റത്തിൽ ജോയിനിംഗ് ടൈം അനുവദനീയമാണോ?"
+      },
+      "options": {
+        "A": {
+          "en": "Yes, full 6 days",
+          "ml": "അതെ, 6 ദിവസം"
+        },
+        "B": {
+          "en": "No, only actual transit time if any, or nil",
+          "ml": "ഇല്ല, ജോയിനിംഗ് ടൈം അനുവദനീയമല്ല"
+        },
+        "C": {
+          "en": "Yes, 3 days",
+          "ml": "അതെ, 3 ദിവസം"
+        },
+        "D": {
+          "en": "Yes, with half pay",
+          "ml": "അതെ, പകുതി ശമ്പളത്തോടെ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "No Joining Time or Transfer TA is admissible when a transfer is made at the officer's own request.",
+        "ml": "സ്വന്തം അപേക്ഷ പ്രകാരമുള്ള സ്ഥലംമാറ്റത്തിന് ജോയിനിംഗ് ടൈമോ ട്രാൻസ്ഫർ ടി.എയോ ലഭിക്കില്ല."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-32",
+      "stem": {
+        "en": "Under KSR Part I, what is the maximum period of Special Disability Leave admissible for an injury intentionally inflicted or caused in consequence of official duties?",
+        "ml": "ഔദ്യോഗിക കൃത്യനിർവഹണത്തിനിടെ ഉണ്ടാകുന്ന പരിക്കിന് അനുവദിക്കുന്ന സ്പെഷ്യൽ ഡിസബിലിറ്റി ലീവിന്റെ പരമാവധി കാലാവധി?"
+      },
+      "options": {
+        "A": {
+          "en": "6 months",
+          "ml": "6 മാസം"
+        },
+        "B": {
+          "en": "12 months",
+          "ml": "12 മാസം"
+        },
+        "C": {
+          "en": "24 months",
+          "ml": "24 മാസം"
+        },
+        "D": {
+          "en": "36 months",
+          "ml": "36 മാസം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Under Rule 97 of KSR Part I, Special Disability Leave may be granted up to a maximum of 24 months in respect of any one disability.",
+        "ml": "റൂൾ 97 പ്രകാരം ഒരു പരിക്കിന് പരമാവധി 24 മാസം വരെ സ്പെഷ്യൽ ഡിസബിലിറ്റി ലീവ് അനുവദിക്കാം."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-33",
+      "stem": {
+        "en": "Under Rule 101 of KSR Part I, how many weeks of Maternity Leave are admissible in case of miscarriage or abortion?",
+        "ml": "ഗർഭച്ഛിദ്രം (Miscarriage/Abortion) സംഭവിച്ചാൽ റൂൾ 101 പ്രകാരം അനുവദിക്കുന്ന പരമാവധി പ്രസവാവധി എത്ര ആഴ്ചയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "4 weeks",
+          "ml": "4 ആഴ്ച"
+        },
+        "B": {
+          "en": "6 weeks",
+          "ml": "6 ആഴ്ച"
+        },
+        "C": {
+          "en": "8 weeks",
+          "ml": "8 ആഴ്ച"
+        },
+        "D": {
+          "en": "12 weeks",
+          "ml": "12 ആഴ്ച"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Rule 101 of KSR Part I, leave on account of miscarriage including abortion may be granted up to 6 weeks supported by a medical certificate.",
+        "ml": "മെഡിക്കൽ സർട്ടിഫിക്കറ്റിന്റെ അടിസ്ഥാനത്തിൽ പരമാവധി 6 ആഴ്ച അവധി റൂൾ 101 പ്രകാരം അനുവദിക്കും."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-34",
+      "stem": {
+        "en": "Under KSR Part I, what is the maximum duration of continuous leave of any kind (except special disability/LWA under appendices) that an officer can take without ceasing to be in government employ?",
+        "ml": "തുടർച്ചയായി എടുക്കാവുന്ന അവധിയുടെ പരമാവധി പരിധി (റൂൾ 24 KSR Part I)?"
+      },
+      "options": {
+        "A": {
+          "en": "2 years",
+          "ml": "2 വർഷം"
+        },
+        "B": {
+          "en": "3 years",
+          "ml": "3 വർഷം"
+        },
+        "C": {
+          "en": "5 years",
+          "ml": "5 വർഷം"
+        },
+        "D": {
+          "en": "7 years",
+          "ml": "7 വർഷം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Under Rule 24 of KSR Part I, unless Government determines otherwise in exceptional circumstances, no officer shall be granted leave of any kind for a continuous period exceeding 5 years.",
+        "ml": "റൂൾ 24 പ്രകാരം തുടർച്ചയായി 5 വർഷത്തിൽ കൂടുതൽ അവധി എടുക്കാൻ പാടില്ല."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-35",
+      "stem": {
+        "en": "Which rule of KSR Part I provides for \"Leave Not Due\" (LND) to a permanent officer on medical certificate when no other leave is at credit?",
+        "ml": "മറ്റ് അവധികൾ ബാക്കിയില്ലാത്തപ്പോൾ സ്ഥിരം ജീവനക്കാരന് മെഡിക്കൽ സർട്ടിഫിക്കറ്റിൽ \"ലീവ് നോട്ട് ഡ്യൂ\" (LND) അനുവദിക്കുന്ന ചട്ടം?"
+      },
+      "options": {
+        "A": {
+          "en": "Rule 84",
+          "ml": "റൂൾ 84"
+        },
+        "B": {
+          "en": "Rule 85",
+          "ml": "റൂൾ 85"
+        },
+        "C": {
+          "en": "Rule 88",
+          "ml": "റൂൾ 88"
+        },
+        "D": {
+          "en": "Rule 91",
+          "ml": "റൂൾ 91"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Rule 85 of KSR Part I provides for Leave Not Due up to 360 days during entire service (maximum 90 days at a time, 180 days in all otherwise than on MC) to be debited against future HPL.",
+        "ml": "റൂൾ 85 പ്രകാരമാണ് ഭാവിയിൽ ലഭിക്കുന്ന HPL-ൽ കുറയ്ക്കത്തക്കവിധം ലീവ് നോട്ട് ഡ്യൂ അനുവദിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-36",
+      "stem": {
+        "en": "Under KSR Part II, Travelling Allowance (TA) is classified as what kind of allowance?",
+        "ml": "കെ.എസ്.ആർ ഭാഗം II പ്രകാരം യാത്രാബത്ത (Travelling Allowance) ഏത് വിഭാഗത്തിൽപ്പെടുന്ന അലവൻസാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Dearness Allowance",
+          "ml": "ക്ഷാമബത്ത"
+        },
+        "B": {
+          "en": "Compensatory Allowance",
+          "ml": "നഷ്ടപരിഹാര അലവൻസ്"
+        },
+        "C": {
+          "en": "Honorarium",
+          "ml": "ഓണറേറിയം"
+        },
+        "D": {
+          "en": "Special Pay",
+          "ml": "സ്പെഷ്യൽ പേ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Rule 12(5) and KSR Part II, TA is a Compensatory Allowance granted to cover expenses incurred in travelling in the interests of public service, not a source of profit.",
+        "ml": "പൊതുസേവനത്തിനായുള്ള യാത്രാച്ചെലവുകൾ നികത്താൻ നൽകുന്ന കോമ്പൻസേറ്ററി അലവൻസാണ് ടി.എ."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-37",
+      "stem": {
+        "en": "Under KSR Part II, how many Grades of Officers are classified for Travelling Allowance purposes?",
+        "ml": "യാത്രാബത്ത (TA) കണക്കാക്കുന്നതിനായി കെ.എസ്.ആർ ഭാഗം II പ്രകാരം ഉദ്യോഗസ്ഥരെ എത്ര ഗ്രേഡുകളായി തിരിച്ചിരിക്കുന്നു?"
+      },
+      "options": {
+        "A": {
+          "en": "Two grades",
+          "ml": "രണ്ട് ഗ്രേഡുകൾ"
+        },
+        "B": {
+          "en": "Three grades",
+          "ml": "മൂന്ന് ഗ്രേഡുകൾ"
+        },
+        "C": {
+          "en": "Four grades",
+          "ml": "നാല് ഗ്രേഡുകൾ"
+        },
+        "D": {
+          "en": "Five grades",
+          "ml": "അഞ്ച് ഗ്രേഡുകൾ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Rule 1 of KSR Part II classifies officers into 4 Grades (Grade I, Grade II(a), Grade II(b), Grade III, Grade IV — 4 main grades with Grade II split into a & b).",
+        "ml": "കെ.എസ്.ആർ ഭാഗം II റൂൾ 1 പ്രകാരം ഉദ്യോഗസ്ഥരെ നാല് പ്രധാന ഗ്രേഡുകളായി തിരിച്ചിട്ടുണ്ട്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-38",
+      "stem": {
+        "en": "What is the minimum distance from headquarters beyond which Daily Allowance (DA) for a tour journey is generally admissible under KSR Part II?",
+        "ml": "കെ.എസ്.ആർ ഭാഗം II പ്രകാരം ഔദ്യോഗിക യാത്രയിൽ ദിനബത്ത (DA) ലഭിക്കുന്നതിന് ആസ്ഥാനത്ത് നിന്നുള്ള കുറഞ്ഞ ദൂരം?"
+      },
+      "options": {
+        "A": {
+          "en": "5 km",
+          "ml": "5 കി.മീ"
+        },
+        "B": {
+          "en": "8 km",
+          "ml": "8 കി.മീ"
+        },
+        "C": {
+          "en": "16 km",
+          "ml": "16 കി.മീ"
+        },
+        "D": {
+          "en": "32 km",
+          "ml": "32 കി.മീ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under KSR Part II Rule 46, a journey on tour must exceed 8 kilometres from headquarters to qualify for Travelling/Daily Allowance.",
+        "ml": "ആസ്ഥാനത്ത് നിന്ന് 8 കിലോമീറ്ററിൽ കൂടുതൽ ദൂരമുള്ള ഔദ്യോഗിക യാത്രകൾക്കാണ് ടി.എ/ഡി.എ അനുവദനീയമാകുന്നത്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-39",
+      "stem": {
+        "en": "What is the minimum qualifying service required for Full Pension (maximum pension) under KSR Part III?",
+        "ml": "കെ.എസ്.ആർ ഭാഗം III പ്രകാരം പൂർണ്ണ പെൻഷൻ (Full Pension) ലഭിക്കുന്നതിന് ആവശ്യമായ കുറഞ്ഞ യോഗ്യതാ സേവനം എത്ര വർഷമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "20 years",
+          "ml": "20 വർഷം"
+        },
+        "B": {
+          "en": "25 years",
+          "ml": "25 വർഷം"
+        },
+        "C": {
+          "en": "30 years",
+          "ml": "30 വർഷം"
+        },
+        "D": {
+          "en": "33 years",
+          "ml": "33 വർഷം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Under KSR Part III, 30 years of qualifying service earns full statutory pension (50% of average emoluments), while 10 years is the minimum for statutory pension.",
+        "ml": "30 വർഷം യോഗ്യതാ സേവനമാണ് പൂർണ്ണ പെൻഷന് ആവശ്യം (കുറഞ്ഞ പെൻഷന് 10 വർഷം)."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-40",
+      "stem": {
+        "en": "How many months' pay is averaged to calculate \"Average Emoluments\" for pension under Rule 63 of KSR Part III?",
+        "ml": "കെ.എസ്.ആർ ഭാഗം III റൂൾ 63 പ്രകാരം പെൻഷൻ കണക്കാക്കാൻ എത്ര മാസത്തെ ശമ്പളത്തിന്റെ ശരാശരിയാണ് എടുക്കുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Last 6 months",
+          "ml": "അവസാന 6 മാസം"
+        },
+        "B": {
+          "en": "Last 10 months",
+          "ml": "അവസാന 10 മാസം"
+        },
+        "C": {
+          "en": "Last 12 months",
+          "ml": "അവസാന 12 മാസം"
+        },
+        "D": {
+          "en": "Last 24 months",
+          "ml": "അവസാന 24 മാസം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Rule 63 of KSR Part III, Average Emoluments means the average calculated upon the last 10 months of qualifying service.",
+        "ml": "വിരമിക്കുന്നതിന് തൊട്ടുമുമ്പുള്ള 10 മാസത്തെ ശമ്പളത്തിന്റെ ശരാശരിയാണ് റൂൾ 63 പ്രകാരം Average Emoluments."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-41",
+      "stem": {
+        "en": "What is the maximum percentage of monthly pension that a Kerala Government pensioner can commute under KSR Part III (Pension Commutation Rules)?",
+        "ml": "കെ.എസ്.ആർ ഭാഗം III പ്രകാരം ഒരു പെൻഷണർക്ക് കമ്മ്യൂട്ട് (Commute) ചെയ്യാവുന്ന പരമാവധി പെൻഷൻ ശതമാനം എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "25%",
+          "ml": "25%"
+        },
+        "B": {
+          "en": "33.33%",
+          "ml": "33.33%"
+        },
+        "C": {
+          "en": "40%",
+          "ml": "40%"
+        },
+        "D": {
+          "en": "50%",
+          "ml": "50%"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "A Kerala Government employee retiring under statutory pension can commute up to 40% of the basic monthly pension.",
+        "ml": "അടിസ്ഥാന പെൻഷന്റെ പരമാവധി 40% വരെ കമ്മ്യൂട്ട് ചെയ്ത് ഒന്നിച്ച് കൈപ്പറ്റാവുന്നതാണ്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-42",
+      "stem": {
+        "en": "After how many years is the commuted portion of pension restored to a Kerala Government pensioner?",
+        "ml": "കമ്മ്യൂട്ട് ചെയ്ത പെൻഷൻ വിഹിതം എത്ര വർഷത്തിന് ശേഷമാണ് പൂർണ്ണമായി പുനഃസ്ഥാപിക്കപ്പെടുന്നത് (Restoration)?"
+      },
+      "options": {
+        "A": {
+          "en": "10 years",
+          "ml": "10 വർഷം"
+        },
+        "B": {
+          "en": "12 years",
+          "ml": "12 വർഷം"
+        },
+        "C": {
+          "en": "15 years",
+          "ml": "15 വർഷം"
+        },
+        "D": {
+          "en": "20 years",
+          "ml": "20 വർഷം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "In Kerala, the commuted portion of pension is restored after 12 years from the date of commutation (unlike 15 years for Central Government employees).",
+        "ml": "കേരള സർക്കാർ പെൻഷണർമാർക്ക് 12 വർഷത്തിന് ശേഷം കമ്മ്യൂട്ട് ചെയ്ത പെൻഷൻ വിഹിതം പുനഃസ്ഥാപിക്കപ്പെടും."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-43",
+      "stem": {
+        "en": "What is the minimum qualifying service required to be eligible for Death-cum-Retirement Gratuity (DCRG) on retirement under KSR Part III?",
+        "ml": "വിരമിക്കുമ്പോൾ DCRG ലഭിക്കുന്നതിന് ആവശ്യമായ കുറഞ്ഞ യോഗ്യതാ സേവനം എത്ര വർഷമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "3 years",
+          "ml": "3 വർഷം"
+        },
+        "B": {
+          "en": "5 years",
+          "ml": "5 വർഷം"
+        },
+        "C": {
+          "en": "10 years",
+          "ml": "10 വർഷം"
+        },
+        "D": {
+          "en": "15 years",
+          "ml": "15 വർഷം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Rule 66 of KSR Part III, an officer who has completed 5 years of qualifying service is eligible for DCRG on retirement (no minimum service if death occurs while in service).",
+        "ml": "വിരമിക്കുമ്പോൾ DCRG ലഭിക്കാൻ കുറഞ്ഞത് 5 വർഷം യോഗ്യതാ സേവനം വേണം (സേവനത്തിലിരിക്കെ മരണപ്പെട്ടാൽ പരിധിയില്ല)."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-44",
+      "stem": {
+        "en": "What is the minimum qualifying service required for Voluntary Retirement under Rule 56 of KSR Part III?",
+        "ml": "കെ.എസ്.ആർ ഭാഗം III റൂൾ 56 പ്രകാരം സ്വയം വിരമിക്കലിന് (Voluntary Retirement) ആവശ്യമായ കുറഞ്ഞ യോഗ്യതാ സേവനം?"
+      },
+      "options": {
+        "A": {
+          "en": "15 years",
+          "ml": "15 വർഷം"
+        },
+        "B": {
+          "en": "20 years",
+          "ml": "20 വർഷം"
+        },
+        "C": {
+          "en": "25 years",
+          "ml": "25 വർഷം"
+        },
+        "D": {
+          "en": "28 years",
+          "ml": "28 വർഷം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Rule 56 of KSR Part III, an employee who has put in not less than 20 years of qualifying service may retire voluntarily by giving 3 months' notice.",
+        "ml": "20 വർഷം യോഗ്യതാ സേവനം പൂർത്തിയാക്കിയ ജീവനക്കാരന് 3 മാസം മുമ്പ് നോട്ടീസ് നൽകി സ്വയം വിരമിക്കാം."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-45",
+      "stem": {
+        "en": "Which type of pension is granted under KSR Part III to an officer who is permanently incapacitated for public service due to bodily or mental infirmity?",
+        "ml": "ശാരീരികമോ മാനസികമോ ആയ വൈകല്യം മൂലം സേവനത്തിന് സ്ഥിരമായി അയോഗ്യനായ ഉദ്യോഗസ്ഥന് നൽകുന്ന പെൻഷൻ ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Compensation Pension",
+          "ml": "കോമ്പൻസേഷൻ പെൻഷൻ"
+        },
+        "B": {
+          "en": "Invalid Pension",
+          "ml": "ഇൻവാലിഡ് പെൻഷൻ"
+        },
+        "C": {
+          "en": "Superannuation Pension",
+          "ml": "സൂപ്പർ ആന്വേഷൻ പെൻഷൻ"
+        },
+        "D": {
+          "en": "Compassionate Allowance",
+          "ml": "കമ്പാഷണേറ്റ് അലവൻസ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Rule 42 of KSR Part III, Invalid Pension is awarded to an officer permanently incapacitated for public service, certified by a Medical Board.",
+        "ml": "മെഡിക്കൽ ബോർഡ് സ്ഥിരമായ അയോഗ്യത സാക്ഷ്യപ്പെടുത്തുമ്പോൾ റൂൾ 42 പ്രകാരം നൽകുന്നതാണ് ഇൻവാലിഡ് പെൻഷൻ."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-46",
+      "stem": {
+        "en": "Which type of pension is granted when a permanent post is abolished and the officer cannot be absorbed into another equivalent post?",
+        "ml": "ഒരു സ്ഥിരം തസ്തിക നിർത്തലാക്കുമ്പോൾ ഉദ്യോഗസ്ഥന് മറ്റൊരു തുല്യ തസ്തിക നൽകാൻ കഴിയാതെ വരുമ്പോൾ അനുവദിക്കുന്ന പെൻഷൻ?"
+      },
+      "options": {
+        "A": {
+          "en": "Retiring Pension",
+          "ml": "റിട്ടയറിംഗ് പെൻഷൻ"
+        },
+        "B": {
+          "en": "Compensation Pension",
+          "ml": "കോമ്പൻസേഷൻ പെൻഷൻ"
+        },
+        "C": {
+          "en": "Invalid Pension",
+          "ml": "ഇൻവാലിഡ് പെൻഷൻ"
+        },
+        "D": {
+          "en": "Anticipatory Pension",
+          "ml": "ആന്റിസിപ്പേറ്ററി പെൻഷൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Rule 33 of KSR Part III, Compensation Pension is granted when an officer is discharged owing to the abolition of his permanent post.",
+        "ml": "സ്ഥിരം തസ്തിക നിർത്തലാക്കുന്ന സാഹചര്യത്തിൽ റൂൾ 33 പ്രകാരം നൽകുന്നതാണ് കോമ്പൻസേഷൻ പെൻഷൻ."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-47",
+      "stem": {
+        "en": "Under Rule 3 of KSR Part III, who holds the authority to withhold or withdraw a pension (or part of it) if a pensioner is found guilty of grave misconduct or negligence in departmental/judicial proceedings?",
+        "ml": "പെൻഷണർ ഗുരുതരമായ വീഴ്ച വരുത്തിയതായി കണ്ടെത്തിയാൽ പെൻഷൻ തടഞ്ഞുവയ്ക്കാൻ കെ.എസ്.ആർ ഭാഗം III റൂൾ 3 പ്രകാരം അധികാരമുള്ളത് ആർക്കാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Head of Office",
+          "ml": "ഓഫീസ് മേധാവി"
+        },
+        "B": {
+          "en": "Accountant General",
+          "ml": "അക്കൗണ്ടന്റ് ജനറൽ"
+        },
+        "C": {
+          "en": "Government of Kerala",
+          "ml": "കേരള സർക്കാർ"
+        },
+        "D": {
+          "en": "Treasury Officer",
+          "ml": "ട്രഷറി ഓഫീസർ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Rule 3 of KSR Part III reserves to the Government the right of withholding or withdrawing a pension (or ordering recovery from pension) for pecuniary loss caused by grave misconduct.",
+        "ml": "റൂൾ 3 പ്രകാരം പെൻഷൻ തടഞ്ഞുവയ്ക്കാനും നഷ്ടം ഈടാക്കാനുമുള്ള അധികാരം കേരള സർക്കാരിൽ നിക്ഷിപ്തമാണ്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-48",
+      "stem": {
+        "en": "What is the time limit from the date of retirement within which departmental proceedings under Rule 3 KSR Part III cannot be instituted for an event that occurred more than 4 years before institution?",
+        "ml": "വിരമിച്ച ജീവനക്കാരനെതിരെ റൂൾ 3 പ്രകാരം അച്ചടക്ക നടപടി ആരംഭിക്കാവുന്ന കാലപരിധി (സംഭവം നടന്ന് എത്ര വർഷത്തിനുള്ളിൽ)?"
+      },
+      "options": {
+        "A": {
+          "en": "2 years",
+          "ml": "2 വർഷം"
+        },
+        "B": {
+          "en": "3 years",
+          "ml": "3 വർഷം"
+        },
+        "C": {
+          "en": "4 years",
+          "ml": "4 വർഷം"
+        },
+        "D": {
+          "en": "5 years",
+          "ml": "5 വർഷം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Under Rule 3(b)(ii) of KSR Part III, departmental proceedings after retirement shall not be instituted in respect of any event which took place more than 4 years before such institution.",
+        "ml": "സംഭവം നടന്ന് 4 വർഷത്തിലധികം കഴിഞ്ഞാൽ വിരമിച്ച ജീവനക്കാരനെതിരെ റൂൾ 3 പ്രകാരം അച്ചടക്ക നടപടി തുടങ്ങാനാവില്ല."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-49",
+      "stem": {
+        "en": "What is \"Service Book\" maintained for every non-gazetted Kerala Government officer under Rule 141 of KSR Part III?",
+        "ml": "കേരള സർക്കാരിലെ ഓരോ നോൺ-ഗസറ്റഡ് ജീവനക്കാരന്റെയും സേവന വിവരങ്ങൾ രേഖപ്പെടുത്തുന്ന പ്രധാന രേഖ ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Cash Book",
+          "ml": "ക്യാഷ് ബുക്ക്"
+        },
+        "B": {
+          "en": "Service Book",
+          "ml": "സർവീസ് ബുക്ക്"
+        },
+        "C": {
+          "en": "Attendance Register",
+          "ml": "ഹാജർ രജിസ്റ്റർ"
+        },
+        "D": {
+          "en": "Acquittance Roll",
+          "ml": "അക്വിറ്റൻസ് റോൾ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Rule 141 of KSR Part III mandates maintaining a Service Book recording date of birth, appointments, pay fixations, leave, increments, and verifications.",
+        "ml": "ജനനത്തീയതി, നിയമനങ്ങൾ, ശമ്പള നിർണ്ണയം, അവധികൾ എന്നിവ രേഖപ്പെടുത്തുന്ന ഔദ്യോഗിക രേഖയാണ് സർവീസ് ബുക്ക്."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-ksr-50",
+      "stem": {
+        "en": "Under Rule 12(12B) of KSR Part I, what is \"Honorarium\"?",
+        "ml": "കെ.എസ്.ആർ ഭാഗം I പ്രകാരം \"ഓണറേറിയം\" (Honorarium) എന്നത് എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Regular monthly salary",
+          "ml": "സ്ഥിരം പ്രതിമാസ ശമ്പളം"
+        },
+        "B": {
+          "en": "Recurring or non-recurring payment from Consolidated Fund for special work of occasional character",
+          "ml": "സഞ്ചിത നിധിയിൽ നിന്ന് പ്രത്യേക ജോലിക്ക് നൽകുന്ന പ്രതിഫലം"
+        },
+        "C": {
+          "en": "Payment from a private source",
+          "ml": "സ്വകാര്യ സ്രോതസ്സിൽ നിന്നുള്ള പ്രതിഫലം"
+        },
+        "D": {
+          "en": "Travelling allowance",
+          "ml": "യാത്രാബത്ത"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Honorarium is a recurring or non-recurring payment granted to an officer from the Consolidated Fund as remuneration for special work of an occasional or intermittent character (whereas Fee is from a non-Consolidated Fund source).",
+        "ml": "സഞ്ചിത നിധിയിൽ നിന്ന് പ്രത്യേക ഔദ്യോഗികേതര ജോലിക്ക് നൽകുന്ന പ്രതിഫലമാണ് ഓണറേറിയം (സ്വകാര്യ സ്രോതസ്സിൽ നിന്നാണെങ്കിൽ ഫീ)."
+      },
+      "citation_ids": [
+        "cit-ksr-kpsc"
+      ],
       "confidence": "verified"
     }
   ],

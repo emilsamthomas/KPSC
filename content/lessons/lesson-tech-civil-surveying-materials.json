@@ -33,60 +33,91 @@
   "key_facts_table": [
     {
       "fact_id": "fact-tcs-1",
-      "label": { "en": "Surveying Chains & Bearings", "ml": "സർവേയിംഗ് ചെയിനുകളും ബെയറിംഗുകളും" },
+      "label": {
+        "en": "Surveying Chains & Bearings",
+        "ml": "സർവേയിംഗ് ചെയിനുകളും ബെയറിംഗുകളും"
+      },
       "detail": {
         "en": "Metric: 20 m (100 links) / 30 m (150 links) | Gunter's: 66 ft (100 links, 10 sq chains = 1 acre) | Engineer's: 100 ft | Prismatic Compass -> WCB (0°–360°); Surveyor's Compass -> QB/RB (0°–90°)",
         "ml": "മെട്രിക്: 20 മീ / 30 മീ | ഗണ്ടേഴ്സ്: 66 അടി | എൻജിനീയേഴ്സ്: 100 അടി | പ്രിസ്മാറ്റിക് കോമ്പസ് -> WCB; സർവേയേഴ്സ് കോമ്പസ് -> RB"
       },
-      "citation_ids": ["cit-tcs-over"]
+      "citation_ids": [
+        "cit-tcs-over"
+      ]
     },
     {
       "fact_id": "fact-tcs-2",
-      "label": { "en": "Levelling & Contouring", "ml": "ലെവലിംഗും കോണ്ടൂർ രേഖകളും" },
+      "label": {
+        "en": "Levelling & Contouring",
+        "ml": "ലെവലിംഗും കോണ്ടൂർ രേഖകളും"
+      },
       "detail": {
         "en": "HI = RL of BM + BS | RL of next point = HI − IS/FS | Contours never cross (except overhanging cliff); closely spaced contours = steep slope; closed contours with higher values inside = hill",
         "ml": "HI = BM + BS | അടുത്ത പോയിന്റിന്റെ RL = HI − FS | അടുത്തടുത്ത കോണ്ടൂർ രേഖകൾ = കുത്തനെയുള്ള ചെരിവ്; ഉള്ളിൽ ഉയർന്ന മൂല്യം = കുന്ന്"
       },
-      "citation_ids": ["cit-tcs-over"]
+      "citation_ids": [
+        "cit-tcs-over"
+      ]
     },
     {
       "fact_id": "fact-tcs-3",
-      "label": { "en": "Cement Tests & Standards (IS 4031)", "ml": "സിമന്റ് പരിശോധനകൾ (IS 4031)" },
+      "label": {
+        "en": "Cement Tests & Standards (IS 4031)",
+        "ml": "സിമന്റ് പരിശോധനകൾ (IS 4031)"
+      },
       "detail": {
         "en": "Initial setting ≥ 30 min | Final setting ≤ 10 hrs (Vicat apparatus) | Soundness: Le Chatelier (expansion ≤ 10 mm) | Gypsum (3–5%) retards flash setting | 1 bag = 50 kg (~35 litres)",
         "ml": "ഇനിഷ്യൽ സെറ്റിംഗ് ≥ 30 മിനിറ്റ് | ഫൈനൽ ≤ 10 മണിക്കൂർ (വൈകാറ്റ്) | സൗണ്ട്‌നസ്: ലെ-ഷാറ്റലിയർ | ജിപ്സം സെറ്റിംഗ് വേഗത നിയന്ത്രിക്കുന്നു"
       },
-      "citation_ids": ["cit-tcs-over"]
+      "citation_ids": [
+        "cit-tcs-over"
+      ]
     },
     {
       "fact_id": "fact-tcs-4",
-      "label": { "en": "Bricks, Masonry & Mortar", "ml": "ഇഷ്ടികയും നിർമ്മാണവും" },
+      "label": {
+        "en": "Bricks, Masonry & Mortar",
+        "ml": "ഇഷ്ടികയും നിർമ്മാണവും"
+      },
       "detail": {
         "en": "Standard modular brick: 19 × 9 × 9 cm (nominal 20 × 10 × 10 cm -> 500 bricks/m³) | 1st class water absorption ≤ 20%, crushing strength ≥ 10.5 N/mm² | English bond (strongest: alternate courses of headers & stretchers)",
         "ml": "സ്റ്റാൻഡേർഡ് ഇഷ്ടിക: 19 × 9 × 9 സെ.മീ (1 m³-ൽ 500 ഇഷ്ടിക) | ഒന്നാം ക്ലാസ് ജലാഗിരണം ≤ 20% | ഏറ്റവും ശക്തമായ ബോണ്ട്: ഇംഗ്ലീഷ് ബോണ്ട്"
       },
-      "citation_ids": ["cit-tcs-over"]
+      "citation_ids": [
+        "cit-tcs-over"
+      ]
     },
     {
       "fact_id": "fact-tcs-5",
-      "label": { "en": "Concrete Mixes & Workability (IS 456)", "ml": "കോൺക്രീറ്റ് ഗ്രേഡുകളും വർക്കബിലിറ്റിയും" },
+      "label": {
+        "en": "Concrete Mixes & Workability (IS 456)",
+        "ml": "കോൺക്രീറ്റ് ഗ്രേഡുകളും വർക്കബിലിറ്റിയും"
+      },
       "detail": {
         "en": "M10 = 1:3:6 | M15 = 1:2:4 | M20 = 1:1.5:3 (min grade for RCC per IS 456:2000) | M25 = 1:1:2 | Workability test: Slump Cone (height 30 cm, top dia 10 cm, bottom dia 20 cm) | 28-day characteristic strength",
         "ml": "M15 = 1:2:4 | M20 = 1:1.5:3 (RCC-ക്ക് കുറഞ്ഞ ഗ്രേഡ്) | M25 = 1:1:2 | വർക്കബിലിറ്റി: സ്ലമ്പ് കോൺ ടെസ്റ്റ് | 28 ദിവസത്തെ ശക്തി"
       },
-      "citation_ids": ["cit-tcs-over"]
+      "citation_ids": [
+        "cit-tcs-over"
+      ]
     }
   ],
   "mnemonics": [
     {
-      "target_concept": { "en": "Concrete Nominal Mix Ratios", "ml": "കോൺക്രീറ്റ് അനുപാതങ്ങൾ" },
+      "target_concept": {
+        "en": "Concrete Nominal Mix Ratios",
+        "ml": "കോൺക്രീറ്റ് അനുപാതങ്ങൾ"
+      },
       "hook": {
         "en": "M10 (1:3:6), M15 (1:2:4), M20 (1:1.5:3), M25 (1:1:2) — coarse aggregate is always double the sand!",
         "ml": "M10 (1:3:6), M15 (1:2:4), M20 (1:1.5:3), M25 (1:1:2) — മെറ്റൽ എപ്പോഴും മണലിന്റെ ഇരട്ടി!"
       }
     },
     {
-      "target_concept": { "en": "Cement Apparatuses", "ml": "സിമന്റ് പരിശോധനാ ഉപകരണങ്ങൾ" },
+      "target_concept": {
+        "en": "Cement Apparatuses",
+        "ml": "സിമന്റ് പരിശോധനാ ഉപകരണങ്ങൾ"
+      },
       "hook": {
         "en": "Vicat = Consistency & Setting Time; Le Chatelier = Soundness (free lime expansion); Blaine = Fineness.",
         "ml": "വൈകാറ്റ് = സെറ്റിംഗ് സമയം | ലെ-ഷാറ്റലിയർ = സൗണ്ട്‌നസ് | ബ്ലെയ്ൻ = ഫൈൻനസ്."
@@ -102,17 +133,31 @@
         "ml": "പിഴവുകൾ കുമിഞ്ഞുകൂടുന്നത് തടയാൻ സർവേയിംഗിൽ പിന്തുടരുന്ന അടിസ്ഥാന തത്വം ഏത്?"
       },
       "options": {
-        "A": { "en": "Work from part to whole", "ml": "ഭാഗത്തിൽ നിന്ന് സമഗ്രത്തിലേക്ക്" },
-        "B": { "en": "Work from whole to part", "ml": "സമഗ്രത്തിൽ നിന്ന് ഭാഗത്തിലേക്ക് (Whole to part)" },
-        "C": { "en": "Work from lower elevation to higher", "ml": "താഴ്ന്ന നിരപ്പിൽ നിന്ന് ഉയർന്നതിലേക്ക്" },
-        "D": { "en": "Work from west to east", "ml": "പടിഞ്ഞാറുനിന്ന് കിഴക്കിലേക്ക്" }
+        "A": {
+          "en": "Work from part to whole",
+          "ml": "ഭാഗത്തിൽ നിന്ന് സമഗ്രത്തിലേക്ക്"
+        },
+        "B": {
+          "en": "Work from whole to part",
+          "ml": "സമഗ്രത്തിൽ നിന്ന് ഭാഗത്തിലേക്ക് (Whole to part)"
+        },
+        "C": {
+          "en": "Work from lower elevation to higher",
+          "ml": "താഴ്ന്ന നിരപ്പിൽ നിന്ന് ഉയർന്നതിലേക്ക്"
+        },
+        "D": {
+          "en": "Work from west to east",
+          "ml": "പടിഞ്ഞാറുനിന്ന് കിഴക്കിലേക്ക്"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "Working from the whole to the part localizes minor errors instead of allowing them to magnify across the survey.",
         "ml": "ചെറിയ പിഴവുകൾ വ്യാപിക്കുന്നത് തടയാൻ 'സമഗ്രത്തിൽ നിന്ന് ഭാഗത്തിലേക്ക്' (Whole to part) എന്ന തത്വമാണ് സർവേയിംഗിൽ ഉപയോഗിക്കുന്നത്."
       },
-      "citation_ids": ["cit-tcs-over"],
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
       "confidence": "verified"
     },
     {
@@ -122,17 +167,31 @@
         "ml": "ഭൂമി അളക്കാൻ ഉപയോഗിക്കുന്ന സ്റ്റാൻഡേർഡ് ഗണ്ടേഴ്സ് ചെയിനിന്റെ (Gunter's Chain) നീളം എത്ര?"
       },
       "options": {
-        "A": { "en": "66 feet (100 links)", "ml": "66 അടി (100 ലിങ്കുകൾ)" },
-        "B": { "en": "100 feet (100 links)", "ml": "100 അടി (100 ലിങ്കുകൾ)" },
-        "C": { "en": "33 feet (16 links)", "ml": "33 അടി (16 ലിങ്കുകൾ)" },
-        "D": { "en": "20 metres (100 links)", "ml": "20 മീറ്റർ (100 ലിങ്കുകൾ)" }
+        "A": {
+          "en": "66 feet (100 links)",
+          "ml": "66 അടി (100 ലിങ്കുകൾ)"
+        },
+        "B": {
+          "en": "100 feet (100 links)",
+          "ml": "100 അടി (100 ലിങ്കുകൾ)"
+        },
+        "C": {
+          "en": "33 feet (16 links)",
+          "ml": "33 അടി (16 ലിങ്കുകൾ)"
+        },
+        "D": {
+          "en": "20 metres (100 links)",
+          "ml": "20 മീറ്റർ (100 ലിങ്കുകൾ)"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "Gunter's chain is 66 feet long with 100 links (10 square Gunter's chains = 1 acre); Engineer's chain is 100 feet and Revenue chain is 33 feet.",
         "ml": "ഗണ്ടേഴ്സ് ചെയിൻ 66 അടിയും (100 ലിങ്ക്), എൻജിനീയേഴ്സ് ചെയിൻ 100 അടിയും, റവന്യൂ ചെയിൻ 33 അടിയുമാണ്."
       },
-      "citation_ids": ["cit-tcs-over"],
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
       "confidence": "verified"
     },
     {
@@ -142,17 +201,31 @@
         "ml": "ഓർഡിനറി പോർട്ട്‌ലാൻഡ് സിമന്റിന്റെ (OPC) പ്രാരംഭ–അന്തിമ സെറ്റിംഗ് സമയം അളക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണം ഏത്?"
       },
       "options": {
-        "A": { "en": "Le Chatelier apparatus", "ml": "ലെ-ഷാറ്റലിയർ ഉപകരണം" },
-        "B": { "en": "Slump Cone", "ml": "സ്ലമ്പ് കോൺ" },
-        "C": { "en": "Vicat apparatus", "ml": "വൈകാറ്റ് ഉപകരണം (Vicat apparatus)" },
-        "D": { "en": "Blaine air permeability apparatus", "ml": "ബ്ലെയ്ൻ ഉപകരണം" }
+        "A": {
+          "en": "Le Chatelier apparatus",
+          "ml": "ലെ-ഷാറ്റലിയർ ഉപകരണം"
+        },
+        "B": {
+          "en": "Slump Cone",
+          "ml": "സ്ലമ്പ് കോൺ"
+        },
+        "C": {
+          "en": "Vicat apparatus",
+          "ml": "വൈകാറ്റ് ഉപകരണം (Vicat apparatus)"
+        },
+        "D": {
+          "en": "Blaine air permeability apparatus",
+          "ml": "ബ്ലെയ്ൻ ഉപകരണം"
+        }
       },
       "correct_option": "C",
       "explanation": {
         "en": "Vicat apparatus measures normal consistency, initial setting time (≥ 30 min), and final setting time (≤ 10 hours) of OPC.",
         "ml": "വൈകാറ്റ് ഉപകരണം (Vicat apparatus) ആണ് സിമന്റിന്റെ സെറ്റിംഗ് സമയം അളക്കാൻ ഉപയോഗിക്കുന്നത്."
       },
-      "citation_ids": ["cit-tcs-over"],
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
       "confidence": "verified"
     },
     {
@@ -162,17 +235,31 @@
         "ml": "ഇന്ത്യയിൽ മോർട്ടാർ കൂടാതെയുള്ള ഒരു സ്റ്റാൻഡേർഡ് മോഡുലാർ ഇഷ്ടികയുടെ (Modular Brick) അളവ് എത്ര?"
       },
       "options": {
-        "A": { "en": "20 cm × 10 cm × 10 cm", "ml": "20 സെ.മീ × 10 സെ.മീ × 10 സെ.മീ" },
-        "B": { "en": "23 cm × 11.5 cm × 7.5 cm", "ml": "23 സെ.മീ × 11.5 സെ.മീ × 7.5 സെ.മീ" },
-        "C": { "en": "18 cm × 9 cm × 9 cm", "ml": "18 സെ.മീ × 9 സെ.മീ × 9 സെ.മീ" },
-        "D": { "en": "19 cm × 9 cm × 9 cm", "ml": "19 സെ.മീ × 9 സെ.മീ × 9 സെ.മീ" }
+        "A": {
+          "en": "20 cm × 10 cm × 10 cm",
+          "ml": "20 സെ.മീ × 10 സെ.മീ × 10 സെ.മീ"
+        },
+        "B": {
+          "en": "23 cm × 11.5 cm × 7.5 cm",
+          "ml": "23 സെ.മീ × 11.5 സെ.മീ × 7.5 സെ.മീ"
+        },
+        "C": {
+          "en": "18 cm × 9 cm × 9 cm",
+          "ml": "18 സെ.മീ × 9 സെ.മീ × 9 സെ.മീ"
+        },
+        "D": {
+          "en": "19 cm × 9 cm × 9 cm",
+          "ml": "19 സെ.മീ × 9 സെ.മീ × 9 സെ.മീ"
+        }
       },
       "correct_option": "D",
       "explanation": {
         "en": "Actual modular brick size is 19 × 9 × 9 cm; with 1 cm mortar joint its nominal size is 20 × 10 × 10 cm (500 bricks per m³).",
         "ml": "സ്റ്റാൻഡേർഡ് മോഡുലാർ ഇഷ്ടികയുടെ യഥാർത്ഥ അളവ് 19 × 9 × 9 സെ.മീ ആണ് (മോർട്ടാർ ഉൾപ്പെടെ 20 × 10 × 10 സെ.മീ)."
       },
-      "citation_ids": ["cit-tcs-over"],
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
       "confidence": "verified"
     },
     {
@@ -182,17 +269,31 @@
         "ml": "M20 ഗ്രേഡ് കോൺക്രീറ്റിന്റെ അനുപാതം (സിമന്റ് : മണൽ : മെറ്റൽ) എത്രയാണ്?"
       },
       "options": {
-        "A": { "en": "1 : 2 : 4", "ml": "1 : 2 : 4" },
-        "B": { "en": "1 : 1.5 : 3", "ml": "1 : 1.5 : 3" },
-        "C": { "en": "1 : 1 : 2", "ml": "1 : 1 : 2" },
-        "D": { "en": "1 : 3 : 6", "ml": "1 : 3 : 6" }
+        "A": {
+          "en": "1 : 2 : 4",
+          "ml": "1 : 2 : 4"
+        },
+        "B": {
+          "en": "1 : 1.5 : 3",
+          "ml": "1 : 1.5 : 3"
+        },
+        "C": {
+          "en": "1 : 1 : 2",
+          "ml": "1 : 1 : 2"
+        },
+        "D": {
+          "en": "1 : 3 : 6",
+          "ml": "1 : 3 : 6"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "M20 nominal mix is 1 : 1.5 : 3 (and per IS 456:2000, M20 is the minimum grade for Reinforced Cement Concrete).",
         "ml": "M20 കോൺക്രീറ്റിന്റെ അനുപാതം 1 : 1.5 : 3 ആണ് (M15 = 1:2:4, M25 = 1:1:2)."
       },
-      "citation_ids": ["cit-tcs-over"],
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
       "confidence": "verified"
     },
     {
@@ -202,17 +303,31 @@
         "ml": "പോർട്ട്‌ലാൻഡ് സിമന്റ് നിർമ്മാണ സമയത്ത് 3–5% ജിപ്സം ചേർക്കുന്നത് എന്തിനാണ്?"
       },
       "options": {
-        "A": { "en": "To retard (slow down) flash setting so cement stays workable", "ml": "സിമന്റ് പെട്ടെന്ന് ഉറച്ചുപോകുന്നത് (Flash setting) തടഞ്ഞ് സെറ്റിംഗ് സമയം നിയന്ത്രിക്കാൻ" },
-        "B": { "en": "To give grey colour to cement", "ml": "സിമന്റിന് ചാരനിറം നൽകാൻ" },
-        "C": { "en": "To accelerate immediate hardening", "ml": "ഉടൻ ഉറയ്ക്കാൻ" },
-        "D": { "en": "To reduce weight of cement bags", "ml": "സിമന്റിന്റെ ഭാരം കുറയ്ക്കാൻ" }
+        "A": {
+          "en": "To retard (slow down) flash setting so cement stays workable",
+          "ml": "സിമന്റ് പെട്ടെന്ന് ഉറച്ചുപോകുന്നത് (Flash setting) തടഞ്ഞ് സെറ്റിംഗ് സമയം നിയന്ത്രിക്കാൻ"
+        },
+        "B": {
+          "en": "To give grey colour to cement",
+          "ml": "സിമന്റിന് ചാരനിറം നൽകാൻ"
+        },
+        "C": {
+          "en": "To accelerate immediate hardening",
+          "ml": "ഉടൻ ഉറയ്ക്കാൻ"
+        },
+        "D": {
+          "en": "To reduce weight of cement bags",
+          "ml": "സിമന്റിന്റെ ഭാരം കുറയ്ക്കാൻ"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "Gypsum acts as a retarder to prevent instantaneous flash setting caused by tricalcium aluminate (C3A).",
         "ml": "സിമന്റ് വെള്ളവുമായി ചേർന്ന് പെട്ടെന്ന് കട്ടപിടിക്കുന്നത് തടയാനാണ് (Retarder) ജിപ്സം ചേർക്കുന്നത്."
       },
-      "citation_ids": ["cit-tcs-over"],
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
       "confidence": "verified"
     },
     {
@@ -222,17 +337,31 @@
         "ml": "കോമ്പസ് സർവേയിംഗിൽ ഒരു രേഖയുടെ Whole Circle Bearing (WCB) 140° ആണെങ്കിൽ അതിന്റെ Reduced Bearing എത്ര?"
       },
       "options": {
-        "A": { "en": "S 40° W", "ml": "S 40° W" },
-        "B": { "en": "N 40° E", "ml": "N 40° E" },
-        "C": { "en": "S 40° E", "ml": "S 40° E" },
-        "D": { "en": "S 50° E", "ml": "S 50° E" }
+        "A": {
+          "en": "S 40° W",
+          "ml": "S 40° W"
+        },
+        "B": {
+          "en": "N 40° E",
+          "ml": "N 40° E"
+        },
+        "C": {
+          "en": "S 40° E",
+          "ml": "S 40° E"
+        },
+        "D": {
+          "en": "S 50° E",
+          "ml": "S 50° E"
+        }
       },
       "correct_option": "C",
       "explanation": {
         "en": "140° lies in the South-East quadrant (90°–180°); RB = 180° − 140° = S 40° E.",
         "ml": "140° തെക്കുകിഴക്ക് (SE) ക്വാഡ്രന്റിലാണ്; Reduced Bearing = 180° − 140° = S 40° E."
       },
-      "citation_ids": ["cit-tcs-over"],
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
       "confidence": "verified"
     },
     {
@@ -242,17 +371,31 @@
         "ml": "ഡമ്പി ലെവൽ സ്ഥാപിച്ച ഉടൻ തന്നെ ബെഞ്ച് മാർക്കിൽ (BM) എടുക്കുന്ന ആദ്യ സ്റ്റാഫ് റീഡിംഗ് ഏത് പേരിലറിയപ്പെടുന്നു?"
       },
       "options": {
-        "A": { "en": "Fore Sight (FS)", "ml": "ഫോർ സൈറ്റ് (FS)" },
-        "B": { "en": "Back Sight (BS)", "ml": "ബാക്ക് സൈറ്റ് (BS)" },
-        "C": { "en": "Intermediate Sight (IS)", "ml": "ഇന്റർമീഡിയറ്റ് സൈറ്റ് (IS)" },
-        "D": { "en": "Change Point (CP)", "ml": "ചേഞ്ച് പോയിന്റ് (CP)" }
+        "A": {
+          "en": "Fore Sight (FS)",
+          "ml": "ഫോർ സൈറ്റ് (FS)"
+        },
+        "B": {
+          "en": "Back Sight (BS)",
+          "ml": "ബാക്ക് സൈറ്റ് (BS)"
+        },
+        "C": {
+          "en": "Intermediate Sight (IS)",
+          "ml": "ഇന്റർമീഡിയറ്റ് സൈറ്റ് (IS)"
+        },
+        "D": {
+          "en": "Change Point (CP)",
+          "ml": "ചേഞ്ച് പോയിന്റ് (CP)"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "Back Sight (BS) is always the first reading taken on a point of known elevation (BM) after setting up the level.",
         "ml": "ലെവൽ സ്ഥാപിച്ച ശേഷം അറിയപ്പെടുന്ന നിരപ്പിൽ (BM) എടുക്കുന്ന ആദ്യ റീഡിംഗ് ബാക്ക് സൈറ്റ് (BS) ആണ്."
       },
-      "citation_ids": ["cit-tcs-over"],
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
       "confidence": "verified"
     },
     {
@@ -262,17 +405,31 @@
         "ml": "ഒരു ടോപ്പോഗ്രാഫിക് ഭൂപടത്തിൽ വളരെ അടുത്തടുത്തായി കാണപ്പെടുന്ന കോണ്ടൂർ രേഖകൾ എന്തിനെയാണ് സൂചിപ്പിക്കുന്നത്?"
       },
       "options": {
-        "A": { "en": "Flat level ground", "ml": "നിരപ്പായ സമതലം" },
-        "B": { "en": "A gentle slope", "ml": "നേരിയ ചെരിവ്" },
-        "C": { "en": "A depression or pond", "ml": "കുഴിയോ കുളമോ" },
-        "D": { "en": "A steep slope", "ml": "കുത്തനെയുള്ള ചെരിവ് (Steep slope)" }
+        "A": {
+          "en": "Flat level ground",
+          "ml": "നിരപ്പായ സമതലം"
+        },
+        "B": {
+          "en": "A gentle slope",
+          "ml": "നേരിയ ചെരിവ്"
+        },
+        "C": {
+          "en": "A depression or pond",
+          "ml": "കുഴിയോ കുളമോ"
+        },
+        "D": {
+          "en": "A steep slope",
+          "ml": "കുത്തനെയുള്ള ചെരിവ് (Steep slope)"
+        }
       },
       "correct_option": "D",
       "explanation": {
         "en": "Closely spaced contours signify rapid elevation change (steep slope), while widely spaced contours indicate gentle terrain.",
         "ml": "കോണ്ടൂർ രേഖകൾ വളരെ അടുത്തടുത്ത് വരുന്നത് കുത്തനെയുള്ള ചെരിവിനെ (Steep slope) സൂചിപ്പിക്കുന്നു."
       },
-      "citation_ids": ["cit-tcs-over"],
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
       "confidence": "verified"
     },
     {
@@ -282,17 +439,1391 @@
         "ml": "നിർമ്മാണ സ്ഥലത്ത് ഫ്രഷ് കോൺക്രീറ്റിന്റെ വർക്കബിലിറ്റി (Workability) പരിശോധിക്കാൻ സാധാരണയായി ഉപയോഗിക്കുന്ന ടെസ്റ്റ് ഏത്?"
       },
       "options": {
-        "A": { "en": "Slump Cone Test", "ml": "സ്ലമ്പ് കോൺ ടെസ്റ്റ് (Slump Test)" },
-        "B": { "en": "Le Chatelier Test", "ml": "ലെ-ഷാറ്റലിയർ ടെസ്റ്റ്" },
-        "C": { "en": "Los Angeles Abrasion Test", "ml": "ലോസ് ഏഞ്ചലസ് അബ്രേഷൻ ടെസ്റ്റ്" },
-        "D": { "en": "Proctor Compaction Test", "ml": "പ്രോക്ടർ കോമ്പാക്ഷൻ ടെസ്റ്റ്" }
+        "A": {
+          "en": "Slump Cone Test",
+          "ml": "സ്ലമ്പ് കോൺ ടെസ്റ്റ് (Slump Test)"
+        },
+        "B": {
+          "en": "Le Chatelier Test",
+          "ml": "ലെ-ഷാറ്റലിയർ ടെസ്റ്റ്"
+        },
+        "C": {
+          "en": "Los Angeles Abrasion Test",
+          "ml": "ലോസ് ഏഞ്ചലസ് അബ്രേഷൻ ടെസ്റ്റ്"
+        },
+        "D": {
+          "en": "Proctor Compaction Test",
+          "ml": "പ്രോക്ടർ കോമ്പാക്ഷൻ ടെസ്റ്റ്"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "The Slump Cone Test (30 cm tall frustum) is the standard field test for measuring the workability/consistency of fresh concrete.",
         "ml": "ഫ്രഷ് കോൺക്രീറ്റിന്റെ വർക്കബിലിറ്റി പരിശോധിക്കാനുള്ള ഫീൽഡ് ടെസ്റ്റാണ് സ്ലമ്പ് കോൺ ടെസ്റ്റ്."
       },
-      "citation_ids": ["cit-tcs-over"],
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-11",
+      "stem": {
+        "en": "What is the length of a standard Revenue Chain used in cadastral surveys?",
+        "ml": "കഡസ്ട്രൽ സർവേയിൽ ഉപയോഗിക്കുന്ന റവന്യൂ ചെയിനിന്റെ (Revenue Chain) നീളം എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "33 feet (16 links)",
+          "ml": "33 അടി (16 ലിങ്കുകൾ)"
+        },
+        "B": {
+          "en": "66 feet (100 links)",
+          "ml": "66 അടി (100 ലിങ്കുകൾ)"
+        },
+        "C": {
+          "en": "100 feet (100 links)",
+          "ml": "100 അടി (100 ലിങ്കുകൾ)"
+        },
+        "D": {
+          "en": "20 metres (100 links)",
+          "ml": "20 മീറ്റർ (100 ലിങ്കുകൾ)"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Revenue chain = 33 ft (16 links); Gunter's chain = 66 ft (100 links); Engineer's chain = 100 ft (100 links).",
+        "ml": "റവന്യൂ ചെയിൻ 33 അടിയും (16 ലിങ്കുകൾ), ഗണ്ടേഴ്സ് ചെയിൻ 66 അടിയും, എഞ്ചിനീയേഴ്സ് ചെയിൻ 100 അടിയുമാണ്."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-12",
+      "stem": {
+        "en": "In a 20 m and 30 m metric chain, what is the length of each link?",
+        "ml": "20 മീറ്റർ, 30 മീറ്റർ മെട്രിക് ചെയിനുകളിൽ ഒരു ലിങ്കിന്റെ നീളം എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "10 cm",
+          "ml": "10 സെ.മീ"
+        },
+        "B": {
+          "en": "20 cm",
+          "ml": "20 സെ.മീ"
+        },
+        "C": {
+          "en": "30 cm",
+          "ml": "30 സെ.മീ"
+        },
+        "D": {
+          "en": "50 cm",
+          "ml": "50 സെ.മീ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Both 20 m (100 links) and 30 m (150 links) metric chains have a uniform link length of 20 cm (0.20 m).",
+        "ml": "20 മീറ്റർ (100 ലിങ്ക്), 30 മീറ്റർ (150 ലിങ്ക്) മെട്രിക് ചെയിനുകളിൽ ഓരോ ലിങ്കിന്റെയും നീളം 20 സെ.മീ ആണ്."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-13",
+      "stem": {
+        "en": "What is the longest chain line passing through the centre of the area to be surveyed called?",
+        "ml": "സർവേ ചെയ്യേണ്ട പ്രദേശത്തിന്റെ മധ്യത്തിലൂടെ കടന്നുപോകുന്ന ഏറ്റവും നീളമുള്ള ചെയിൻ ലൈൻ ഏത് പേരിൽ അറിയപ്പെടുന്നു?"
+      },
+      "options": {
+        "A": {
+          "en": "Tie line",
+          "ml": "ടൈ ലൈൻ"
+        },
+        "B": {
+          "en": "Base line",
+          "ml": "ബേസ് ലൈൻ"
+        },
+        "C": {
+          "en": "Check line",
+          "ml": "ചെക്ക് ലൈൻ"
+        },
+        "D": {
+          "en": "Offset line",
+          "ml": "ഓഫ്സെറ്റ് ലൈൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Base Line is the longest main survey line measured most accurately to form the backbone of the survey framework.",
+        "ml": "സർവേ ചട്ടക്കൂടിന്റെ നട്ടെല്ലായി ഏറ്റവും കൃത്യമായി അളക്കുന്ന ഏറ്റവും നീളമുള്ള രേഖയാണ് ബേസ് ലൈൻ."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-14",
+      "stem": {
+        "en": "Which line in chain surveying is run primarily to check the accuracy of the framework (triangles)?",
+        "ml": "ചെയിൻ സർവേയിൽ ത്രികോണങ്ങളുടെ കൃത്യത പരിശോധിക്കാൻ ഉപയോഗിക്കുന്ന രേഖ ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Check line (Proof line)",
+          "ml": "ചെക്ക് ലൈൻ (പ്രൂഫ് ലൈൻ)"
+        },
+        "B": {
+          "en": "Base line",
+          "ml": "ബേസ് ലൈൻ"
+        },
+        "C": {
+          "en": "Tie line",
+          "ml": "ടൈ ലൈൻ"
+        },
+        "D": {
+          "en": "Datum line",
+          "ml": "ഡാറ്റം ലൈൻ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "A Check Line (Proof Line) connects the apex of a triangle to a fixed point on the opposite side to verify field measurements.",
+        "ml": "ത്രികോണത്തിന്റെ കൃത്യത ഉറപ്പുവരുത്താൻ അളക്കുന്ന രേഖയാണ് ചെക്ക് ലൈൻ (പ്രൂഫ് ലൈൻ)."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-15",
+      "stem": {
+        "en": "Which instrument is used in chain surveying to set out a right angle (90°) quickly?",
+        "ml": "ചെയിൻ സർവേയിൽ 90° (മട്ടകോൺ) വേഗത്തിൽ അടയാളപ്പെടുത്താൻ ഉപയോഗിക്കുന്ന ഉപകരണം?"
+      },
+      "options": {
+        "A": {
+          "en": "Optical Square / Cross Staff",
+          "ml": "ഓപ്റ്റിക്കൽ സ്ക്വയർ / ക്രോസ് സ്റ്റാഫ്"
+        },
+        "B": {
+          "en": "Planimeter",
+          "ml": "പ്ലാനിമീറ്റർ"
+        },
+        "C": {
+          "en": "Clinometer",
+          "ml": "ക്ലിനോമീറ്റർ"
+        },
+        "D": {
+          "en": "Pantograph",
+          "ml": "പാന്റോഗ്രാഫ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Optical Square (based on double reflection with two mirrors at 45°) and Open Cross Staff are used to set out perpendicular offsets.",
+        "ml": "ഓപ്റ്റിക്കൽ സ്ക്വയറും (45° കണ്ണാടികൾ) ക്രോസ് സ്റ്റാഫും 90° കോണുകൾ അടയാളപ്പെടുത്താൻ ഉപയോഗിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-16",
+      "stem": {
+        "en": "In a Prismatic Compass, how are the graduations on the aluminium ring marked?",
+        "ml": "പ്രിസ്മാറ്റിക് കോമ്പസിൽ (Prismatic Compass) അലുമിനിയം വളയത്തിലെ അളവുകൾ എങ്ങനെയാണ് രേഖപ്പെടുത്തിയിരിക്കുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "0° at South, increasing clockwise to 360° (inverted for prism reading)",
+          "ml": "തെക്ക് 0° ആരംഭിച്ച് ഘടികാരദിശയിൽ 360° വരെ (പ്രിസം വഴി വായിക്കാൻ തലകീഴായി)"
+        },
+        "B": {
+          "en": "0° at North and South, 90° at East and West",
+          "ml": "വടക്കും തെക്കും 0°, കിഴക്കും പടിഞ്ഞാറും 90°"
+        },
+        "C": {
+          "en": "0° at East",
+          "ml": "കിഴക്ക് 0°"
+        },
+        "D": {
+          "en": "Counter-clockwise from North",
+          "ml": "വടക്ക് നിന്ന് എതിർദിശയിൽ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Prismatic Compass gives Whole Circle Bearing (0°–360°): 0° is marked at South and numbers are engraved inverted so the prism at the observer's eye reads them upright.",
+        "ml": "പ്രിസ്മാറ്റിക് കോമ്പസ് WCB (0°–360°) നൽകുന്നു; പ്രിസത്തിലൂടെ ശരിയായി വായിക്കാൻ തെക്ക് 0° ആയി അക്കങ്ങൾ തലകീഴായി രേഖപ്പെടുത്തുന്നു."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-17",
+      "stem": {
+        "en": "If the Fore Bearing (FB) of a survey line AB is 65° 30', what is its Back Bearing (BB)?",
+        "ml": "ഒരു സർവേ രേഖ AB-യുടെ ഫോർ ബെയറിംഗ് (FB) 65° 30' ആണെങ്കിൽ ബാക്ക് ബെയറിംഗ് (BB) എത്രയായിരിക്കും?"
+      },
+      "options": {
+        "A": {
+          "en": "114° 30'",
+          "ml": "114° 30'"
+        },
+        "B": {
+          "en": "245° 30'",
+          "ml": "245° 30'"
+        },
+        "C": {
+          "en": "180° 00'",
+          "ml": "180° 00'"
+        },
+        "D": {
+          "en": "294° 30'",
+          "ml": "294° 30'"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "BB = FB ± 180°. Since FB (65° 30') < 180°, add 180° → 65° 30' + 180° = 245° 30'.",
+        "ml": "FB < 180° ആയതിനാൽ 180° കൂട്ടണം: 65° 30' + 180° = 245° 30'."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-18",
+      "stem": {
+        "en": "What is the horizontal angle between True Meridian and Magnetic Meridian at a place called?",
+        "ml": "ഒരു സ്ഥലത്തെ ട്രൂ മെറിഡിയനും മാഗ്നറ്റിക് മെറിഡിയനും തമ്മിലുള്ള തിരശ്ചീന കോൺ എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Dip",
+          "ml": "ഡിപ്പ്"
+        },
+        "B": {
+          "en": "Magnetic Declination",
+          "ml": "മാഗ്നറ്റിക് ഡിക്ലിനേഷൻ"
+        },
+        "C": {
+          "en": "Local Attraction",
+          "ml": "ലോക്കൽ അട്രാക്ഷൻ"
+        },
+        "D": {
+          "en": "Azimuth",
+          "ml": "അസിമുത്ത്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Magnetic Declination is the horizontal angle between True North and Magnetic North (East or West). True Bearing = Magnetic Bearing ± Declination.",
+        "ml": "ട്രൂ മെറിഡിയനും മാഗ്നറ്റിക് മെറിഡിയനും തമ്മിലുള്ള തിരശ്ചീന കോണാണ് മാഗ്നറ്റിക് ഡിക്ലിനേഷൻ."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-19",
+      "stem": {
+        "en": "What are imaginary lines joining points of equal Magnetic Declination on a map called?",
+        "ml": "ഒരേ മാഗ്നറ്റിക് ഡിക്ലിനേഷൻ ഉള്ള സ്ഥലങ്ങളെ ബന്ധിപ്പിക്കുന്ന സാങ്കൽപ്പിക രേഖകൾ ഏത് പേരിൽ അറിയപ്പെടുന്നു?"
+      },
+      "options": {
+        "A": {
+          "en": "Isogonic lines",
+          "ml": "ഐസോഗോണിക് രേഖകൾ"
+        },
+        "B": {
+          "en": "Agonic lines",
+          "ml": "അഗോണിക് രേഖകൾ"
+        },
+        "C": {
+          "en": "Isoclinic lines",
+          "ml": "ഐസോക്ലിനിക് രേഖകൾ"
+        },
+        "D": {
+          "en": "Contour lines",
+          "ml": "കോണ്ടൂർ രേഖകൾ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Isogonic lines join points of equal magnetic declination; Agonic lines join points of zero declination.",
+        "ml": "തുല്യ ഡിക്ലിനേഷൻ ഉള്ള ബിന്ദുക്കളെ ബന്ധിപ്പിക്കുന്നത് ഐസോഗോണിക് രേഖകളും പൂജ്യം ഡിക്ലിനേഷൻ ഉള്ളവയെ ബന്ധിപ്പിക്കുന്നത് അഗോണിക് രേഖകളുമാണ്."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-20",
+      "stem": {
+        "en": "In levelling, what is the arithmetic check for the Height of Instrument (HI) method?",
+        "ml": "ലെവലിംഗിലെ ഹൈറ്റ് ഓഫ് ഇൻസ്ട്രുമെന്റ് (HI) രീതിയിലെ ഗണിത പരിശോധന (Arithmetic Check) ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "ΣBS − ΣFS = Last RL − First RL",
+          "ml": "ΣBS − ΣFS = Last RL − First RL"
+        },
+        "B": {
+          "en": "ΣBS + ΣFS = Last RL + First RL",
+          "ml": "ΣBS + ΣFS = Last RL + First RL"
+        },
+        "C": {
+          "en": "ΣRise − ΣFall = First RL − Last RL",
+          "ml": "ΣRise − ΣFall = First RL − Last RL"
+        },
+        "D": {
+          "en": "ΣIS − ΣBS = Last RL",
+          "ml": "ΣIS − ΣBS = Last RL"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "HI method check: ΣBS − ΣFS = Last RL − First RL. (Rise & Fall method additionally checks ΣRise − ΣFall = ΣBS − ΣFS = Last RL − First RL, checking Intermediate Sights too).",
+        "ml": "ΣBS − ΣFS = Last RL − First RL എന്നതാണ് HI രീതിയിലെ ഗണിത പരിശോധനാ സൂത്രവാക്യം."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-21",
+      "stem": {
+        "en": "In levelling, what is the combined correction for Earth's curvature and atmospheric refraction (in metres) for a distance d in kilometres?",
+        "ml": "ലെവലിംഗിൽ d കിലോമീറ്റർ ദൂരത്തേക്കുള്ള ഭൂമിയുടെ വക്രതയുടെയും അപവർത്തനത്തിന്റെയും സംയുക്ത തിരുത്തൽ (Combined Correction) എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "−0.0673 d² m",
+          "ml": "−0.0673 d² മീറ്റർ"
+        },
+        "B": {
+          "en": "+0.0785 d² m",
+          "ml": "+0.0785 d² മീറ്റർ"
+        },
+        "C": {
+          "en": "−0.0112 d² m",
+          "ml": "−0.0112 d² മീറ്റർ"
+        },
+        "D": {
+          "en": "−0.673 d m",
+          "ml": "−0.673 d മീറ്റർ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Curvature correction = −0.0785 d²; Refraction correction = +0.0112 d² (1/7th of curvature); Combined correction = −0.0673 d² metres (always subtractive).",
+        "ml": "വക്രത (−0.0785 d²) + അപവർത്തനം (+0.0112 d²) = −0.0673 d² മീറ്റർ ആണ് സംയുക്ത തിരുത്തൽ."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-22",
+      "stem": {
+        "en": "Which levelling operation eliminates errors due to collimation, curvature, and refraction when crossing a wide river or valley?",
+        "ml": "വീതിയേറിയ നദിയോ താഴ്‌വരയോ കടക്കുമ്പോൾ കോളിമേഷൻ, വക്രത, അപവർത്തന പിഴവുകൾ ഒഴിവാക്കുന്ന ലെവലിംഗ് രീതി?"
+      },
+      "options": {
+        "A": {
+          "en": "Fly levelling",
+          "ml": "ഫ്ലൈ ലെവലിംഗ്"
+        },
+        "B": {
+          "en": "Reciprocal levelling",
+          "ml": "റെസിപ്രോക്കൽ ലെവലിംഗ്"
+        },
+        "C": {
+          "en": "Profile levelling",
+          "ml": "പ്രൊഫൈൽ ലെവലിംഗ്"
+        },
+        "D": {
+          "en": "Check levelling",
+          "ml": "ചെക്ക് ലെവലിംഗ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Reciprocal levelling takes simultaneous or sequential readings from both banks and averages the elevation differences, cancelling collimation, curvature, and refraction errors.",
+        "ml": "ഇരു കരകളിൽ നിന്നും ഉപകരണം വച്ച് അളവെടുത്ത് ശരാശരി കാണുന്ന റെസിപ്രോക്കൽ ലെവലിംഗ് വഴി പിഴവുകൾ ഒഴിവാക്കാം."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-23",
+      "stem": {
+        "en": "Which instrument is used to measure the area of an irregular figure directly from a plotted map or plan?",
+        "ml": "ഒരു മാപ്പിൽ നിന്നോ പ്ലാനിൽ നിന്നോ ക്രമരഹിതമായ ആകൃതിയുടെ വിസ്തീർണ്ണം നേരിട്ട് അളക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണം?"
+      },
+      "options": {
+        "A": {
+          "en": "Planimeter",
+          "ml": "പ്ലാനിമീറ്റർ"
+        },
+        "B": {
+          "en": "Alidade",
+          "ml": "അലിഡേഡ്"
+        },
+        "C": {
+          "en": "Theodolite",
+          "ml": "തിയോഡോലൈറ്റ്"
+        },
+        "D": {
+          "en": "Pantograph",
+          "ml": "പാന്റോഗ്രാഫ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "A Planimeter measures irregular plotted areas accurately; a Pantograph enlarges or reduces plans.",
+        "ml": "പ്ലാനിമീറ്റർ വിസ്തീർണ്ണം അളക്കാനും പാന്റോഗ്രാഫ് പ്ലാനുകൾ വലുതാക്കാനും ചെറുതാക്കാനും ഉപയോഗിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-24",
+      "stem": {
+        "en": "In Plane Table surveying, which accessory is used for sighting objects and drawing rays along its fiducial edge?",
+        "ml": "പ്ലെയിൻ ടേബിൾ സർവേയിൽ വസ്തുക്കളെ നോക്കാനും രേഖകൾ വരയ്ക്കാനും ഉപയോഗിക്കുന്ന ഉപകരണം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Plumbing fork",
+          "ml": "പ്ലംബിംഗ് ഫോർക്ക്"
+        },
+        "B": {
+          "en": "Alidade",
+          "ml": "അലിഡേഡ്"
+        },
+        "C": {
+          "en": "Trough compass",
+          "ml": "ട്രഫ് കോമ്പസ്"
+        },
+        "D": {
+          "en": "Spirit level",
+          "ml": "സ്പിരിറ്റ് ലെവൽ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Alidade (plain or telescopic) is used for sighting and drawing rays; the Plumbing fork (U-frame) is for centering; the Trough compass is for orientation.",
+        "ml": "അലിഡേഡ് ലക്ഷ്യം നോക്കി രേഖ വരയ്ക്കാനും പ്ലംബിംഗ് ഫോർക്ക് സെന്ററിംഗിനും ട്രഫ് കോമ്പസ് ഓറിയന്റേഷനും ഉപയോഗിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-25",
+      "stem": {
+        "en": "What is the \"Three-Point Problem\" in Plane Table surveying solved by?",
+        "ml": "പ്ലെയിൻ ടേബിൾ സർവേയിലെ \"ത്രീ-പോയിന്റ് പ്രോബ്ലം\" (Three-Point Problem) പരിഹരിക്കാൻ ഉപയോഗിക്കുന്ന രീതി ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Lehmann's Rule (Trial & Error), Bessel's Graphical Method, or Tracing Paper Method",
+          "ml": "ലേമാൻസ് രീതി, ബെസ്സൽസ് രീതി, അല്ലെങ്കിൽ ട്രേസിംഗ് പേപ്പർ രീതി"
+        },
+        "B": {
+          "en": "Simpson's Rule",
+          "ml": "സിംപ്സൺസ് നിയമം"
+        },
+        "C": {
+          "en": "Bowditch Rule",
+          "ml": "ബൗഡിച്ച് നിയമം"
+        },
+        "D": {
+          "en": "Transit Rule",
+          "ml": "ട്രാൻസിറ്റ് നിയമം"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Resection by the Three-Point Problem locates an unknown occupied station from three plotted control points using Lehmann's, Bessel's, or Tracing Paper methods.",
+        "ml": "ലേമാൻസ് രീതി, ബെസ്സൽസ് ഗ്രാഫിക്കൽ രീതി, ട്രേസിംഗ് പേപ്പർ രീതി എന്നിവയാണ് ത്രീ-പോയിന്റ് പ്രോബ്ലം പരിഹരിക്കാൻ ഉപയോഗിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-26",
+      "stem": {
+        "en": "In a Transit Theodolite, what is the process of turning the telescope through 180° in the vertical plane about its horizontal (trunnion) axis called?",
+        "ml": "ട്രാൻസിറ്റ് തിയോഡോലൈറ്റിൽ ദൂരദർശിനിയെ തിരശ്ചീന അക്ഷത്തിന് ചുറ്റും ലംബതലത്തിൽ 180° തിരിക്കുന്നതിനെ എന്ത് വിളിക്കുന്നു?"
+      },
+      "options": {
+        "A": {
+          "en": "Swinging",
+          "ml": "സ്വിംഗിംഗ്"
+        },
+        "B": {
+          "en": "Transiting (Plunging / Reversing)",
+          "ml": "ട്രാൻസിറ്റിംഗ് (പ്ലഞ്ചിംഗ്)"
+        },
+        "C": {
+          "en": "Centring",
+          "ml": "സെന്ററിംഗ്"
+        },
+        "D": {
+          "en": "Levelling",
+          "ml": "ലെവലിംഗ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Transiting rotates the telescope 180° in the vertical plane; Swinging rotates it in the horizontal plane.",
+        "ml": "ലംബതലത്തിൽ 180° തിരിക്കുന്നത് ട്രാൻസിറ്റിംഗും തിരശ്ചീന തലത്തിൽ തിരിക്കുന്നത് സ്വിംഗിംഗുമാണ്."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-27",
+      "stem": {
+        "en": "In Tacheometry with an anallactic lens fitted to the telescope, what are the standard values of the multiplying constant (k) and additive constant (c)?",
+        "ml": "അനാലാക്റ്റിക് ലെൻസ് ഘടിപ്പിച്ച ടാക്കിയോമീറ്ററിൽ മൾട്ടിപ്ലയിംഗ് സ്ഥിരാങ്കവും (k) അഡിറ്റീവ് സ്ഥിരാങ്കവും (c) എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "k = 100, c = 0",
+          "ml": "k = 100, c = 0"
+        },
+        "B": {
+          "en": "k = 50, c = 1",
+          "ml": "k = 50, c = 1"
+        },
+        "C": {
+          "en": "k = 100, c = 0.3",
+          "ml": "k = 100, c = 0.3"
+        },
+        "D": {
+          "en": "k = 10, c = 0",
+          "ml": "k = 10, c = 0"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Porro's anallactic lens eliminates the additive constant (c = 0) and sets k = 100 so horizontal distance D = 100 × s (for horizontal sight).",
+        "ml": "അനാലാക്റ്റിക് ലെൻസ് ഉപയോഗിക്കുമ്പോൾ k = 100 ഉം c = 0 ഉം ആകുന്നു."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-28",
+      "stem": {
+        "en": "In area calculation, Simpson's One-Third Rule requires the number of intervals (divisions) to be:",
+        "ml": "വിസ്തീർണ്ണം കണക്കാക്കാനുള്ള സിംപ്സൺസ് വൺ-തേർഡ് നിയമം (Simpson's Rule) ഉപയോഗിക്കാൻ ഇടവേളകളുടെ (intervals) എണ്ണം എങ്ങനെയായിരിക്കണം?"
+      },
+      "options": {
+        "A": {
+          "en": "Odd",
+          "ml": "ഒറ്റസംഖ്യ"
+        },
+        "B": {
+          "en": "Even (i.e., odd number of ordinates)",
+          "ml": "ഇരട്ടസംഖ്യ (ഓർഡിനേറ്റുകളുടെ എണ്ണം ഒറ്റസംഖ്യ)"
+        },
+        "C": {
+          "en": "Multiple of 5",
+          "ml": "5-ന്റെ ഗുണിതം"
+        },
+        "D": {
+          "en": "Any number",
+          "ml": "ഏത് സംഖ്യയും"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Simpson's 1/3 rule assumes parabolic arcs and requires an EVEN number of equal intervals (meaning an ODD number of ordinates).",
+        "ml": "സിംപ്സൺസ് നിയമത്തിന് തുല്യ ഇടവേളകളുടെ എണ്ണം ഇരട്ടസംഖ്യയും (ഓർഡിനേറ്റുകൾ ഒറ്റസംഖ്യയും) ആയിരിക്കണം."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-29",
+      "stem": {
+        "en": "What is the standard Final Setting Time limit for Ordinary Portland Cement (OPC) as per IS 269 / IS 12269?",
+        "ml": "IS മാനദണ്ഡം പ്രകാരം ഓർഡിനറി പോർട്ട്‌ലാൻഡ് സിമന്റിന്റെ (OPC) പരമാവധി ഫൈനൽ സെറ്റിംഗ് ടൈം എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "30 minutes",
+          "ml": "30 മിനിറ്റ്"
+        },
+        "B": {
+          "en": "2 hours",
+          "ml": "2 മണിക്കൂർ"
+        },
+        "C": {
+          "en": "10 hours (600 minutes)",
+          "ml": "10 മണിക്കൂർ (600 മിനിറ്റ്)"
+        },
+        "D": {
+          "en": "24 hours",
+          "ml": "24 മണിക്കൂർ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "For OPC, Initial Setting Time ≥ 30 minutes and Final Setting Time ≤ 600 minutes (10 hours).",
+        "ml": "OPC-യുടെ ഇനിഷ്യൽ സെറ്റിംഗ് ടൈം കുറഞ്ഞത് 30 മിനിറ്റും ഫൈനൽ സെറ്റിംഗ് ടൈം പരമാവധി 10 മണിക്കൂറുമാണ് (600 മിനിറ്റ്)."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-30",
+      "stem": {
+        "en": "Which apparatus is used to test the \"Soundness\" (expansion due to free lime) of cement?",
+        "ml": "സിമന്റിന്റെ \"സൗണ്ട്നെസ്സ്\" (Soundness - അധിക വികാസം) പരിശോധിക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Vicat apparatus",
+          "ml": "വൈക്കാറ്റ് ഉപകരണം"
+        },
+        "B": {
+          "en": "Le Chatelier apparatus",
+          "ml": "ലീ ഷാറ്റെലിയർ ഉപകരണം"
+        },
+        "C": {
+          "en": "Slump cone",
+          "ml": "സ്ലംപ് കോൺ"
+        },
+        "D": {
+          "en": "Blaine air permeability apparatus",
+          "ml": "ബ്ലെയിൻ എയർ പെർമിയബിലിറ്റി ഉപകരണം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Le Chatelier apparatus tests soundness due to free lime (limit ≤ 10 mm for OPC); Autoclave tests soundness due to both lime and magnesia; Blaine apparatus tests fineness.",
+        "ml": "ലീ ഷാറ്റെലിയർ ഉപകരണം സൗണ്ട്നെസ്സ് പരിശോധിക്കാനും (പരമാവധി 10 mm) വൈക്കാറ്റ് ഉപകരണം സെറ്റിംഗ് ടൈമിനും ഉപയോഗിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-31",
+      "stem": {
+        "en": "Which Bogue's compound in Portland cement is primarily responsible for EARLY strength (first 7 days)?",
+        "ml": "പോർട്ട്‌ലാൻഡ് സിമന്റിൽ ആദ്യകാല ബലം (ആദ്യ 7 ദിവസത്തെ Strength) നൽകുന്ന പ്രധാന ബോഗ്സ് സംയുക്തം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Tricalcium Silicate (C₃S / Alite)",
+          "ml": "ട്രൈകാൽസ്യം സിലിക്കേറ്റ് (C₃S)"
+        },
+        "B": {
+          "en": "Dicalcium Silicate (C₂S / Belite)",
+          "ml": "ഡൈകാൽസ്യം സിലിക്കേറ്റ് (C₂S)"
+        },
+        "C": {
+          "en": "Tricalcium Aluminate (C₃A)",
+          "ml": "ട്രൈകാൽസ്യം അലുമിനേറ്റ് (C₃A)"
+        },
+        "D": {
+          "en": "Tetracalcium Aluminoferrite (C₄AF)",
+          "ml": "ടെട്രാകാൽസ്യം അലുമിനോഫെറൈറ്റ് (C₄AF)"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "C₃S gives early strength (7 days); C₂S gives ultimate/progressive strength (after 28 days); C₃A causes flash setting and highest heat of hydration.",
+        "ml": "C₃S ആദ്യകാല ബലവും C₂S ദീർഘകാല ബലവും C₃A വേഗത്തിലുള്ള സെറ്റിംഗും നൽകുന്നു."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-32",
+      "stem": {
+        "en": "What is the standard weight and volume of one commercial bag of Portland cement in India?",
+        "ml": "ഇന്ത്യയിൽ ഒരു ചാക്ക് പോർട്ട്‌ലാൻഡ് സിമന്റിന്റെ സ്റ്റാൻഡേർഡ് ഭാരവും വ്യാപ്തവും എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "50 kg and ~0.035 m³ (35 litres)",
+          "ml": "50 കി.ഗ്രാം, ~0.035 ഘനമീറ്റർ (35 ലിറ്റർ)"
+        },
+        "B": {
+          "en": "40 kg and 0.05 m³",
+          "ml": "40 കി.ഗ്രാം, 0.05 m³"
+        },
+        "C": {
+          "en": "50 kg and 0.10 m³",
+          "ml": "50 കി.ഗ്രാം, 0.10 m³"
+        },
+        "D": {
+          "en": "25 kg and 0.02 m³",
+          "ml": "25 കി.ഗ്രാം, 0.02 m³"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Bulk density of cement is 1,440 kg/m³, so one 50 kg bag occupies 50 / 1440 ≈ 0.0347 m³ (~35 litres).",
+        "ml": "50 കി.ഗ്രാം ഭാരമുള്ള ഒരു ചാക്ക് സിമന്റിന്റെ വ്യാപ്തം ഏകദേശം 0.035 m³ (35 ലിറ്റർ) ആണ്."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-33",
+      "stem": {
+        "en": "What is the maximum water absorption permitted for a First Class clay brick after 24 hours of immersion in cold water?",
+        "ml": "24 മണിക്കൂർ തണുത്ത വെള്ളത്തിൽ മുക്കിവച്ചാൽ ഒന്നാം തരം കളിമൺ ഇഷ്ടിക (First Class Brick) ആഗിരണം ചെയ്യാവുന്ന പരമാവധി ജലത്തിന്റെ അളവ്?"
+      },
+      "options": {
+        "A": {
+          "en": "10% of dry weight",
+          "ml": "ഉണങ്ങിയ ഭാരത്തിന്റെ 10%"
+        },
+        "B": {
+          "en": "20% of dry weight",
+          "ml": "ഉണങ്ങിയ ഭാരത്തിന്റെ 20%"
+        },
+        "C": {
+          "en": "30% of dry weight",
+          "ml": "ഉണങ്ങിയ ഭാരത്തിന്റെ 30%"
+        },
+        "D": {
+          "en": "40% of dry weight",
+          "ml": "ഉണങ്ങിയ ഭാരത്തിന്റെ 40%"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "As per IS 1077 / standard brick classification, First Class brick water absorption should not exceed 20% by weight (22% for Second Class) and compressive strength ≥ 10.5 N/mm².",
+        "ml": "ഒന്നാം തരം ഇഷ്ടികയുടെ ജലആഗിരണം ഉണങ്ങിയ ഭാരത്തിന്റെ 20%-ൽ കൂടാൻ പാടില്ല."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-34",
+      "stem": {
+        "en": "What is the indentation (depression) provided on the top face of a brick to form a key for mortar called?",
+        "ml": "ഇഷ്ടികയുടെ മുകൾഭാഗത്ത് ചാന്തുമായി ഉറച്ചുനിൽക്കാൻ നൽകുന്ന ചെറിയ കുഴി (Depression) ഏത് പേരിൽ അറിയപ്പെടുന്നു?"
+      },
+      "options": {
+        "A": {
+          "en": "Frog",
+          "ml": "ഫ്രോഗ് (Frog)"
+        },
+        "B": {
+          "en": "Header",
+          "ml": "ഹെഡർ"
+        },
+        "C": {
+          "en": "Stretcher",
+          "ml": "സ്ട്രെച്ചർ"
+        },
+        "D": {
+          "en": "Bat",
+          "ml": "ബാറ്റ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "The Frog (typically 10–20 mm deep) holds mortar to create a mechanical shear key and bears the manufacturer's brand mark.",
+        "ml": "ചാന്ത് ഉറച്ചുനിൽക്കാനും നിർമ്മാതാവിന്റെ പേര് പതിപ്പിക്കാനും ഇഷ്ടികയിലുള്ള കുഴിയാണ് ഫ്രോഗ് (Frog)."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-35",
+      "stem": {
+        "en": "Which brick masonry bond consists of alternate courses of headers and stretchers and is considered the strongest?",
+        "ml": "ഒന്നിടവിട്ട വരികളിൽ ഹെഡറുകളും സ്ട്രെച്ചറുകളും വരുന്നതും ഏറ്റവും ബലമുള്ളതുമായ ഇഷ്ടിക കെട്ട് (Bond) ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "English Bond",
+          "ml": "ഇംഗ്ലീഷ് ബോണ്ട്"
+        },
+        "B": {
+          "en": "Flemish Bond",
+          "ml": "ഫ്ലെമിഷ് ബോണ്ട്"
+        },
+        "C": {
+          "en": "Stretcher Bond",
+          "ml": "സ്ട്രെച്ചർ ബോണ്ട്"
+        },
+        "D": {
+          "en": "Header Bond",
+          "ml": "ഹെഡർ ബോണ്ട്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "English Bond (alternate courses of headers and stretchers, with a queen closer next to the quoin header) is the strongest; Flemish Bond has alternate headers and stretchers in every course.",
+        "ml": "ഓരോ വരിയിലും മാറിമാറി ഹെഡറും സ്ട്രെച്ചറും വരുന്ന ഇംഗ്ലീഷ് ബോണ്ടാണ് ഏറ്റവും ബലമുള്ളത്."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-36",
+      "stem": {
+        "en": "What is the main constituent of good brick earth that imparts plasticity for moulding?",
+        "ml": "ഇഷ്ടിക നിർമ്മാണത്തിനുള്ള കളിമണ്ണിന് രൂപപ്പെടുത്താനുള്ള വഴക്കം (Plasticity) നൽകുന്ന പ്രധാന ഘടകം?"
+      },
+      "options": {
+        "A": {
+          "en": "Alumina (20–30%)",
+          "ml": "അലുമിന (20–30%)"
+        },
+        "B": {
+          "en": "Silica (50–60%)",
+          "ml": "സിലിക്ക (50–60%)"
+        },
+        "C": {
+          "en": "Lime",
+          "ml": "ചുണ്ണാമ്പ്"
+        },
+        "D": {
+          "en": "Iron Oxide",
+          "ml": "അയൺ ഓക്സൈഡ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Alumina (20–30%) gives plasticity; Silica (50–60%) prevents cracking/shrinkage; Iron oxide (5–6%) imparts red colour.",
+        "ml": "അലുമിന വഴക്കവും (Plasticity) സിലിക്ക ആകൃതി നിലനിർത്താനും അയൺ ഓക്സൈഡ് ചുവപ്പ് നിറവും നൽകുന്നു."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-37",
+      "stem": {
+        "en": "What is the phenomenon of white powdery salt deposits appearing on the surface of brick masonry due to soluble salts called?",
+        "ml": "ഇഷ്ടിക ഭിത്തികളുടെ ഉപരിതലത്തിൽ ലവണങ്ങൾ കാരണം വെളുത്ത പൊടി രൂപപ്പെടുന്ന പ്രതിഭാസം ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Efflorescence",
+          "ml": "എഫ്ലോറസെൻസ് (Efflorescence)"
+        },
+        "B": {
+          "en": "Spalling",
+          "ml": "സ്പാളിംഗ്"
+        },
+        "C": {
+          "en": "Segregation",
+          "ml": "സെഗ്രിഗേഷൻ"
+        },
+        "D": {
+          "en": "Bleeding",
+          "ml": "ബ്ലീഡിംഗ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Efflorescence is caused by soluble alkalies/salts in bricks or water crystallizing on the surface as moisture evaporates.",
+        "ml": "ഇഷ്ടികയിലോ വെള്ളത്തിലോ ഉള്ള ലവണങ്ങൾ ബാഷ്പീകരണത്തിലൂടെ ഉപരിതലത്തിൽ വെളുത്ത പാടയായി വരുന്നതാണ് എഫ്ലോറസെൻസ്."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-38",
+      "stem": {
+        "en": "Under IS 456:2000, what is the minimum grade of concrete permitted for Reinforced Cement Concrete (RCC) work?",
+        "ml": "IS 456:2000 പ്രകാരം ആർ.സി.സി (RCC) നിർമ്മാണത്തിന് അനുവദനീയമായ കുറഞ്ഞ കോൺക്രീറ്റ് ഗ്രേഡ് ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "M10",
+          "ml": "M10"
+        },
+        "B": {
+          "en": "M15",
+          "ml": "M15"
+        },
+        "C": {
+          "en": "M20",
+          "ml": "M20"
+        },
+        "D": {
+          "en": "M25",
+          "ml": "M25"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "IS 456:2000 specifies M20 (characteristic compressive strength 20 N/mm² at 28 days) as the minimum grade for RCC in mild exposure.",
+        "ml": "IS 456:2000 പ്രകാരം RCC-യ്ക്ക് കുറഞ്ഞത് M20 ഗ്രേഡ് കോൺക്രീറ്റ് ഉപയോഗിക്കണം."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-39",
+      "stem": {
+        "en": "What is the standard cube size used in India to test the 28-day compressive strength of concrete (IS 516)?",
+        "ml": "ഇന്ത്യയിൽ കോൺക്രീറ്റിന്റെ 28 ദിവസത്തെ കംപ്രസ്സീവ് സ്ട്രെങ്ത് പരിശോധിക്കാൻ ഉപയോഗിക്കുന്ന സ്റ്റാൻഡേർഡ് ക്യൂബ് വലുപ്പം?"
+      },
+      "options": {
+        "A": {
+          "en": "100 mm × 100 mm × 100 mm",
+          "ml": "100 mm × 100 mm × 100 mm"
+        },
+        "B": {
+          "en": "150 mm × 150 mm × 150 mm",
+          "ml": "150 mm × 150 mm × 150 mm"
+        },
+        "C": {
+          "en": "200 mm × 200 mm × 200 mm",
+          "ml": "200 mm × 200 mm × 200 mm"
+        },
+        "D": {
+          "en": "70.6 mm × 70.6 mm × 70.6 mm",
+          "ml": "70.6 mm × 70.6 mm × 70.6 mm"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "150 mm cubes are standard for concrete (70.6 mm cubes are used for testing cement mortar compressive strength).",
+        "ml": "കോൺക്രീറ്റിന് 150 mm ക്യൂബും സിമന്റ് മോർട്ടാറിന് 70.6 mm ക്യൂബുമാണ് ഉപയോഗിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-40",
+      "stem": {
+        "en": "What is the nominal mix proportion (Cement : Sand : Coarse Aggregate) for M15 grade concrete?",
+        "ml": "M15 ഗ്രേഡ് കോൺക്രീറ്റിന്റെ നോമിനൽ മിക്സ് അനുപാതം (സിമന്റ് : മണൽ : മെറ്റൽ) എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "1 : 1 : 2",
+          "ml": "1 : 1 : 2"
+        },
+        "B": {
+          "en": "1 : 1.5 : 3",
+          "ml": "1 : 1.5 : 3"
+        },
+        "C": {
+          "en": "1 : 2 : 4",
+          "ml": "1 : 2 : 4"
+        },
+        "D": {
+          "en": "1 : 3 : 6",
+          "ml": "1 : 3 : 6"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Nominal mixes: M10 = 1:3:6, M15 = 1:2:4, M20 = 1:1.5:3, M25 = 1:1:2.",
+        "ml": "M10 (1:3:6), M15 (1:2:4), M20 (1:1.5:3), M25 (1:1:2) എന്നിവയാണ് പ്രധാന നോമിനൽ മിക്സുകൾ."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-41",
+      "stem": {
+        "en": "According to Abrams' Law, the compressive strength of fully compacted concrete is inversely proportional to:",
+        "ml": "അബ്രാംസ് നിയമപ്രകാരം (Abrams' Law) കോൺക്രീറ്റിന്റെ ബലം ഏതിന് വിപരീത അനുപാതത്തിലാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Water-Cement ratio",
+          "ml": "ജല-സിമന്റ് അനുപാതം (Water-Cement Ratio)"
+        },
+        "B": {
+          "en": "Aggregate size",
+          "ml": "മെറ്റലിന്റെ വലുപ്പം"
+        },
+        "C": {
+          "en": "Curing days",
+          "ml": "ക്യൂറിംഗ് ദിവസങ്ങൾ"
+        },
+        "D": {
+          "en": "Steel percentage",
+          "ml": "സ്റ്റീൽ ശതമാനം"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Lower water-cement ratio (consistent with full compaction) yields higher compressive strength and durability.",
+        "ml": "ജല-സിമന്റ് അനുപാതം (W/C ratio) കുറയുന്തോറും കോൺക്രീറ്റിന്റെ ബലം വർദ്ധിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-42",
+      "stem": {
+        "en": "What is the separation of coarse aggregate from cement mortar during handling or placing of fresh concrete called?",
+        "ml": "കോൺക്രീറ്റ് കൈകാര്യം ചെയ്യുമ്പോഴോ ഒഴിക്കുമ്പോഴോ മെറ്റൽ ചാന്തിൽ നിന്ന് വേർപെട്ടുപോകുന്ന പ്രതിഭാസം?"
+      },
+      "options": {
+        "A": {
+          "en": "Segregation",
+          "ml": "സെഗ്രിഗേഷൻ (Segregation)"
+        },
+        "B": {
+          "en": "Bleeding",
+          "ml": "ബ്ലീഡിംഗ്"
+        },
+        "C": {
+          "en": "Creep",
+          "ml": "ക്രീപ്പ്"
+        },
+        "D": {
+          "en": "Shrinkage",
+          "ml": "ഷ്രിങ്കേജ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Segregation = separation of coarse aggregates from mortar; Bleeding = upward rise of excess water to the surface of fresh concrete.",
+        "ml": "മെറ്റൽ വേർപെടുന്നത് സെഗ്രിഗേഷനും വെള്ളം മുകളിലേക്ക് ഊറിവരുന്നത് ബ്ലീഡിംഗുമാണ്."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-43",
+      "stem": {
+        "en": "What is the minimum period of curing recommended by IS 456:2000 for concrete made with Ordinary Portland Cement (OPC) in normal weather?",
+        "ml": "IS 456:2000 പ്രകാരം സാധാരണ കാലാവസ്ഥയിൽ OPC കോൺക്രീറ്റിന് ആവശ്യമായ കുറഞ്ഞ ക്യൂറിംഗ് (നനയ്ക്കൽ) കാലയളവ്?"
+      },
+      "options": {
+        "A": {
+          "en": "3 days",
+          "ml": "3 ദിവസം"
+        },
+        "B": {
+          "en": "7 days",
+          "ml": "7 ദിവസം"
+        },
+        "C": {
+          "en": "14 days",
+          "ml": "14 ദിവസം"
+        },
+        "D": {
+          "en": "28 days",
+          "ml": "28 ദിവസം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "IS 456:2000 requires at least 7 days curing for OPC concrete (and at least 10 days where mineral admixtures/blended cements like PPC are used).",
+        "ml": "OPC കോൺക്രീറ്റിന് കുറഞ്ഞത് 7 ദിവസവും ബ്ലെൻഡഡ് സിമന്റിന് (PPC) 10 ദിവസവും ക്യൂറിംഗ് ആവശ്യമാണ്."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-44",
+      "stem": {
+        "en": "What is the phenomenon of increase in volume of sand due to the presence of surface moisture (around 4–6%) called?",
+        "ml": "4–6% ഈർപ്പം ഉള്ളപ്പോൾ മണലിന്റെ വ്യാപ്തം വർദ്ധിക്കുന്ന പ്രതിഭാസം ഏത് പേരിൽ അറിയപ്പെടുന്നു?"
+      },
+      "options": {
+        "A": {
+          "en": "Bulking of Sand",
+          "ml": "ബൾക്കിംഗ് ഓഫ് സാൻഡ് (Bulking of Sand)"
+        },
+        "B": {
+          "en": "Slaking",
+          "ml": "സ്ലേക്കിംഗ്"
+        },
+        "C": {
+          "en": "Curing",
+          "ml": "ക്യൂറിംഗ്"
+        },
+        "D": {
+          "en": "Seasoning",
+          "ml": "സീസണിംഗ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Thin films of surface moisture push fine sand particles apart, increasing volume by 20–40% at ~5% moisture content (must be corrected in volume batching).",
+        "ml": "4–6% ഈർപ്പം മൂലം മണലിന്റെ വ്യാപ്തം 20–40% വരെ വർദ്ധിക്കുന്ന പ്രതിഭാസമാണ് ബൾക്കിംഗ് ഓഫ് സാൻഡ്."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-45",
+      "stem": {
+        "en": "Which process removes excess sap and moisture from freshly felled timber to improve strength and prevent warping/decay?",
+        "ml": "പുതുതായി മുറിച്ച തടിയിലെ അധിക ഈർപ്പം നീക്കി ബലവും ഈടും വർദ്ധിപ്പിക്കുന്ന പ്രക്രിയ ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Seasoning",
+          "ml": "സീസണിംഗ് (Seasoning)"
+        },
+        "B": {
+          "en": "Calcination",
+          "ml": "കാൽസിനേഷൻ"
+        },
+        "C": {
+          "en": "Annealing",
+          "ml": "അനീലിംഗ്"
+        },
+        "D": {
+          "en": "Galvanizing",
+          "ml": "ഗാൽവനൈസിംഗ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Seasoning (natural air seasoning or kiln seasoning) reduces timber moisture content to ~10–12% safely.",
+        "ml": "തടിയിലെ ഈർപ്പം നിയന്ത്രിതമായി നീക്കുന്ന പ്രക്രിയയാണ് സീസണിംഗ് (Seasoning)."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-46",
+      "stem": {
+        "en": "Which rock category do Granite and Basalt belong to?",
+        "ml": "ഗ്രാനൈറ്റ് (Granite), ബസാൾട്ട് (Basalt) എന്നിവ ഏത് വിഭാഗത്തിൽപ്പെടുന്ന പാറകളാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Igneous rocks",
+          "ml": "ആഗ്നേയ ശിലകൾ (Igneous)"
+        },
+        "B": {
+          "en": "Sedimentary rocks",
+          "ml": "അവസാദ ശിലകൾ"
+        },
+        "C": {
+          "en": "Metamorphic rocks",
+          "ml": "കായാന്തരിത ശിലകൾ"
+        },
+        "D": {
+          "en": "Argillaceous rocks",
+          "ml": "കളിമൺ ശിലകൾ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Granite (plutonic) and Basalt (volcanic) are Igneous rocks; Sandstone/Limestone are Sedimentary; Marble/Slate/Quartzite are Metamorphic.",
+        "ml": "ഗ്രാനൈറ്റും ബസാൾട്ടും ആഗ്നേയ ശിലകളാണ് (Igneous rocks)."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-47",
+      "stem": {
+        "en": "In Kerala, Laterite (വെട്ടുകല്ല്) widely used for wall masonry is classified geologically as which type of rock?",
+        "ml": "കേരളത്തിൽ നിർമ്മാണത്തിന് വ്യാപകമായി ഉപയോഗിക്കുന്ന വെട്ടുകല്ല് (Laterite) ഭൗമശാസ്ത്രപരമായി ഏത് വിഭാഗത്തിൽപ്പെടുന്നു?"
+      },
+      "options": {
+        "A": {
+          "en": "Sedimentary / Argillaceous weathered rock",
+          "ml": "അവസാദ / കളിമൺ ശില (Argillaceous / Sedimentary)"
+        },
+        "B": {
+          "en": "Igneous plutonic rock",
+          "ml": "ആഗ്നേയ ശില"
+        },
+        "C": {
+          "en": "Metamorphic rock",
+          "ml": "കായാന്തരിത ശില"
+        },
+        "D": {
+          "en": "Artificial stone",
+          "ml": "കൃത്രിമ കല്ല്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Laterite is a porous, iron-and-alumina-rich argillaceous sedimentary/weathered rock that hardens on exposure to air.",
+        "ml": "ഇരുമ്പും അലുമിനയും അടങ്ങിയ, വായു തട്ടുമ്പോൾ ഉറയ്ക്കുന്ന അർജിലേഷ്യസ് അവസാദ ശിലയാണ് വെട്ടുകല്ല്."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-48",
+      "stem": {
+        "en": "What is the standard clear cover for longitudinal reinforcement in an RCC Footing (foundation) as per IS 456:2000?",
+        "ml": "IS 456:2000 പ്രകാരം ആർ.സി.സി ഫൗണ്ടേഷൻ ഫൂട്ടിംഗിൽ (Footing) നൽകേണ്ട കുറഞ്ഞ ക്ലിയർ കവർ എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "20 mm",
+          "ml": "20 mm"
+        },
+        "B": {
+          "en": "25 mm",
+          "ml": "25 mm"
+        },
+        "C": {
+          "en": "40 mm",
+          "ml": "40 mm"
+        },
+        "D": {
+          "en": "50 mm",
+          "ml": "50 mm"
+        }
+      },
+      "correct_option": "D",
+      "explanation": {
+        "en": "Standard nominal covers: Slab = 20 mm, Beam = 25 mm, Column = 40 mm, Footing = 50 mm (minimum).",
+        "ml": "സ്ലാബ്: 20 mm, ബീം: 25 mm, കോളം: 40 mm, ഫൂട്ടിംഗ്: 50 mm എന്നിങ്ങനെയാണ് കുറഞ്ഞ ക്ലിയർ കവർ."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-49",
+      "stem": {
+        "en": "What is the standard unit weight (density) of Reinforced Cement Concrete (RCC) and Plain Cement Concrete (PCC) as per IS 875 Part 1?",
+        "ml": "IS 875 ഭാഗം 1 പ്രകാരം ആർ.സി.സി (RCC), പി.സി.സി (PCC) എന്നിവയുടെ സ്റ്റാൻഡേർഡ് സാന്ദ്രത (Unit Weight) എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "RCC: 25 kN/m³, PCC: 24 kN/m³",
+          "ml": "RCC: 25 kN/m³, PCC: 24 kN/m³"
+        },
+        "B": {
+          "en": "RCC: 20 kN/m³, PCC: 18 kN/m³",
+          "ml": "RCC: 20 kN/m³, PCC: 18 kN/m³"
+        },
+        "C": {
+          "en": "RCC: 78.5 kN/m³, PCC: 25 kN/m³",
+          "ml": "RCC: 78.5 kN/m³, PCC: 25 kN/m³"
+        },
+        "D": {
+          "en": "RCC: 15 kN/m³, PCC: 12 kN/m³",
+          "ml": "RCC: 15 kN/m³, PCC: 12 kN/m³"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Unit weights: PCC = 24 kN/m³ (2,400 kg/m³), RCC = 25 kN/m³ (2,500 kg/m³), Structural Steel = 78.5 kN/m³ (7,850 kg/m³).",
+        "ml": "PCC = 24 kN/m³, RCC = 25 kN/m³, സ്റ്റീൽ = 78.5 kN/m³ എന്നിവയാണ് സ്റ്റാൻഡേർഡ് സാന്ദ്രതകൾ."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tcs-50",
+      "stem": {
+        "en": "What is the primary purpose of \"Damp Proof Course (DPC)\" provided at plinth level in buildings?",
+        "ml": "കെട്ടിടങ്ങളുടെ പ്ലിന്ത് തലത്തിൽ (Plinth Level) നൽകുന്ന \"ഡാംപ് പ്രൂഫ് കോഴ്സ്\" (DPC) എന്തിനാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "To prevent capillary rise of ground moisture into superstructure walls",
+          "ml": "ഭൂമിയിലെ ഈർപ്പം ഭിത്തികളിലേക്ക് കയറുന്നത് തടയാൻ"
+        },
+        "B": {
+          "en": "To increase roof height",
+          "ml": "മേൽക്കൂരയുടെ ഉയരം കൂട്ടാൻ"
+        },
+        "C": {
+          "en": "To carry electrical wires",
+          "ml": "വൈദ്യുത വയറുകൾ കടത്തിവിടാൻ"
+        },
+        "D": {
+          "en": "To decorate the floor",
+          "ml": "തറ അലങ്കരിക്കാൻ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "DPC (typically 25–40 mm thick 1:1.5:3 rich cement concrete with waterproofing compound + bitumen coat) blocks rising dampness from soil.",
+        "ml": "മണ്ണിൽ നിന്നുള്ള ഈർപ്പം ഭിത്തികളിലേക്ക് കയറുന്നത് തടയാനാണ് പ്ലിന്ത് തലത്തിൽ DPC നൽകുന്നത്."
+      },
+      "citation_ids": [
+        "cit-tcs-over"
+      ],
       "confidence": "verified"
     }
   ],

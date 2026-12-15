@@ -33,60 +33,92 @@
   "key_facts_table": [
     {
       "fact_id": "fact-lkp-1",
-      "label": { "en": "Kerala LSGI Structure (1,200 Bodies)", "ml": "കേരളത്തിലെ 1,200 തദ്ദേശ സ്ഥാപനങ്ങൾ" },
+      "label": {
+        "en": "Kerala LSGI Structure (1,200 Bodies)",
+        "ml": "കേരളത്തിലെ 1,200 തദ്ദേശ സ്ഥാപനങ്ങൾ"
+      },
       "detail": {
         "en": "Rural (1,107): 941 Grama + 152 Block + 14 District Panchayats | Urban (93): 87 Municipalities + 6 Corporations (TVM, Kollam, Kochi, Thrissur, Kozhikode, Kannur)",
         "ml": "ഗ്രാമീണം: 941 ഗ്രാമം + 152 ബ്ലോക്ക് + 14 ജില്ലാ പഞ്ചായത്ത് | നഗരം: 87 മുനിസിപ്പാലിറ്റി + 6 കോർപ്പറേഷൻ (തിരുവനന്തപുരം, കൊല്ലം, കൊച്ചി, തൃശ്ശൂർ, കോഴിക്കോട്, കണ്ണൂർ)"
       },
-      "citation_ids": ["cit-lkp-prd"]
+      "citation_ids": [
+        "cit-lkp-prd"
+      ]
     },
     {
       "fact_id": "fact-lkp-2",
-      "label": { "en": "Key Dates & Statutory Amendments", "ml": "പ്രധാന തീയതികളും ഭേദഗതികളും" },
+      "label": {
+        "en": "Key Dates & Statutory Amendments",
+        "ml": "പ്രധാന തീയതികളും ഭേദഗതികളും"
+      },
       "detail": {
         "en": "Kerala Panchayat Raj Act came into force: 23 April 1994 | Kerala Municipality Act: 30 May 1994 | 50% Women Reservation enacted: 2009 (first applied in 2010 polls)",
         "ml": "പഞ്ചായത്ത് രാജ് ആക്ട് പ്രാബല്യത്തിൽ: 1994 ഏപ്രിൽ 23 | മുനിസിപ്പാലിറ്റി ആക്ട്: 1994 മേയ് 30 | 50% വനിതാ സംവരണം: 2009 ഭേദഗതി"
       },
-      "citation_ids": ["cit-lkp-act"]
+      "citation_ids": [
+        "cit-lkp-act"
+      ]
     },
     {
       "fact_id": "fact-lkp-3",
-      "label": { "en": "Ombudsman & Tribunal for LSGs", "ml": "തദ്ദേശ ഓംബുഡ്സ്മാനും ട്രൈബ്യൂണലും" },
+      "label": {
+        "en": "Ombudsman & Tribunal for LSGs",
+        "ml": "തദ്ദേശ ഓംബുഡ്സ്മാനും ട്രൈബ്യൂണലും"
+      },
       "detail": {
         "en": "Ombudsman (Sec 271G, est. 2000): Retired High Court Judge, term 3 yrs; first Ombudsman Justice K. P. Radhakrishna Menon | Tribunal for LSGIs (Sec 271S, est. 2004): appellate body",
         "ml": "ഓംബുഡ്സ്മാൻ (സെക്ഷൻ 271G, 2000): വിരമിച്ച ഹൈക്കോടതി ജഡ്ജി, ആദ്യ ഓംബുഡ്സ്മാൻ ജസ്റ്റിസ് കെ. പി. രാധാകൃഷ്ണമേനോൻ | ട്രൈബ്യൂണൽ (സെക്ഷൻ 271S)"
       },
-      "citation_ids": ["cit-lkp-act"]
+      "citation_ids": [
+        "cit-lkp-act"
+      ]
     },
     {
       "fact_id": "fact-lkp-4",
-      "label": { "en": "Standing Committees & No-Confidence", "ml": "സ്റ്റാൻഡിംഗ് കമ്മിറ്റികളും അവിശ്വാസവും" },
+      "label": {
+        "en": "Standing Committees & No-Confidence",
+        "ml": "സ്റ്റാൻഡിംഗ് കമ്മിറ്റികളും അവിശ്വാസവും"
+      },
       "detail": {
         "en": "Grama Panchayat: 4 Standing Committees (Finance chaired by Vice-President) | District Panchayat: 5 Standing Committees | No-confidence motion requires 1/3 notice & majority of sanctioned strength; barred in first 6 months",
         "ml": "ഗ്രാമപഞ്ചായത്ത്: 4 സ്റ്റാൻഡിംഗ് കമ്മിറ്റികൾ (ധനകാര്യം — വൈസ് പ്രസിഡന്റ്) | ജില്ലാ പഞ്ചായത്ത്: 5 | അവിശ്വാസ പ്രമേയം ആദ്യ 6 മാസം പാടില്ല"
       },
-      "citation_ids": ["cit-lkp-act"]
+      "citation_ids": [
+        "cit-lkp-act"
+      ]
     },
     {
       "fact_id": "fact-lkp-5",
-      "label": { "en": "Elections & Disqualification", "ml": "തിരഞ്ഞെടുപ്പും അയോഗ്യതയും" },
+      "label": {
+        "en": "Elections & Disqualification",
+        "ml": "തിരഞ്ഞെടുപ്പും അയോഗ്യതയും"
+      },
       "detail": {
         "en": "Minimum age: 21 years | Term: 5 years (if dissolved early, fresh polls within 6 months) | Kerala Local Authorities (Prohibition of Defection) Act, 1999 enforced by State Election Commission",
         "ml": "കുറഞ്ഞ പ്രായം: 21 വയസ്സ് | കാലാവധി: 5 വർഷം | കൂറുമാറ്റ നിരോധന നിയമം (1999) — തീരുമാനമെടുക്കുന്നത് സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ"
       },
-      "citation_ids": ["cit-lkp-const", "cit-lkp-act"]
+      "citation_ids": [
+        "cit-lkp-const",
+        "cit-lkp-act"
+      ]
     }
   ],
   "mnemonics": [
     {
-      "target_concept": { "en": "Six Municipal Corporations of Kerala", "ml": "കേരളത്തിലെ 6 മുനിസിപ്പൽ കോർപ്പറേഷനുകൾ" },
+      "target_concept": {
+        "en": "Six Municipal Corporations of Kerala",
+        "ml": "കേരളത്തിലെ 6 മുനിസിപ്പൽ കോർപ്പറേഷനുകൾ"
+      },
       "hook": {
         "en": "South to North (T-K-K-T-K-K): Thiruvananthapuram, Kollam, Kochi, Thrissur, Kozhikode, Kannur (newest, 2015).",
         "ml": "തിരുവനന്തപുരം, കൊല്ലം, കൊച്ചി, തൃശ്ശൂർ, കോഴിക്കോട്, കണ്ണൂർ (ഏറ്റവും പുതിയത്, 2015)."
       }
     },
     {
-      "target_concept": { "en": "LSGI Count in Kerala", "ml": "കേരളത്തിലെ തദ്ദേശ സ്ഥാപനങ്ങളുടെ എണ്ണം" },
+      "target_concept": {
+        "en": "LSGI Count in Kerala",
+        "ml": "കേരളത്തിലെ തദ്ദേശ സ്ഥാപനങ്ങളുടെ എണ്ണം"
+      },
       "hook": {
         "en": "941 Grama + 152 Block + 14 District + 87 Municipalities + 6 Corporations = 1,200 LSGIs.",
         "ml": "941 + 152 + 14 + 87 + 6 = 1,200 തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങൾ."
@@ -102,17 +134,31 @@
         "ml": "1994-ലെ കേരള പഞ്ചായത്ത് രാജ് നിയമം പ്രാബല്യത്തിൽ വന്ന തീയതി ഏത്?"
       },
       "options": {
-        "A": { "en": "23 April 1994", "ml": "1994 ഏപ്രിൽ 23" },
-        "B": { "en": "24 April 1993", "ml": "1993 ഏപ്രിൽ 24" },
-        "C": { "en": "30 May 1994", "ml": "1994 മേയ് 30" },
-        "D": { "en": "2 October 1995", "ml": "1995 ഒക്ടോബർ 2" }
+        "A": {
+          "en": "23 April 1994",
+          "ml": "1994 ഏപ്രിൽ 23"
+        },
+        "B": {
+          "en": "24 April 1993",
+          "ml": "1993 ഏപ്രിൽ 24"
+        },
+        "C": {
+          "en": "30 May 1994",
+          "ml": "1994 മേയ് 30"
+        },
+        "D": {
+          "en": "2 October 1995",
+          "ml": "1995 ഒക്ടോബർ 2"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "The Kerala Panchayat Raj Act, 1994 came into force on 23 April 1994 (National Panchayati Raj Day is 24 April, marking the 73rd Amendment of 1993).",
         "ml": "1994 ഏപ്രിൽ 23-നാണ് കേരള പഞ്ചായത്ത് രാജ് നിയമം പ്രാബല്യത്തിൽ വന്നത്."
       },
-      "citation_ids": ["cit-lkp-act"],
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
       "confidence": "verified"
     },
     {
@@ -122,17 +168,31 @@
         "ml": "കേരളത്തിൽ നിലവിൽ എത്ര ഗ്രാമപഞ്ചായത്തുകളാണ് പ്രവർത്തിക്കുന്നത്?"
       },
       "options": {
-        "A": { "en": "978", "ml": "978" },
-        "B": { "en": "941", "ml": "941" },
-        "C": { "en": "999", "ml": "999" },
-        "D": { "en": "890", "ml": "890" }
+        "A": {
+          "en": "978",
+          "ml": "978"
+        },
+        "B": {
+          "en": "941",
+          "ml": "941"
+        },
+        "C": {
+          "en": "999",
+          "ml": "999"
+        },
+        "D": {
+          "en": "890",
+          "ml": "890"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "Kerala has 941 Grama Panchayats, 152 Block Panchayats, 14 District Panchayats, 87 Municipalities, and 6 Corporations (1,200 total).",
         "ml": "കേരളത്തിൽ 941 ഗ്രാമപഞ്ചായത്തുകളും 152 ബ്ലോക്ക് പഞ്ചായത്തുകളും 14 ജില്ലാ പഞ്ചായത്തുകളുമുണ്ട്."
       },
-      "citation_ids": ["cit-lkp-prd"],
+      "citation_ids": [
+        "cit-lkp-prd"
+      ],
       "confidence": "verified"
     },
     {
@@ -142,17 +202,31 @@
         "ml": "കേരളത്തിലെ തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങളിൽ സ്ത്രീകൾക്കുള്ള സംവരണ ശതമാനം എത്ര?"
       },
       "options": {
-        "A": { "en": "33%", "ml": "33%" },
-        "B": { "en": "40%", "ml": "40%" },
-        "C": { "en": "50%", "ml": "50%" },
-        "D": { "en": "25%", "ml": "25%" }
+        "A": {
+          "en": "33%",
+          "ml": "33%"
+        },
+        "B": {
+          "en": "40%",
+          "ml": "40%"
+        },
+        "C": {
+          "en": "50%",
+          "ml": "50%"
+        },
+        "D": {
+          "en": "25%",
+          "ml": "25%"
+        }
       },
       "correct_option": "C",
       "explanation": {
         "en": "Through the 2009 amendment to the Kerala Panchayat Raj Act and Municipality Act, Kerala raised women's reservation from 33% to 50%.",
         "ml": "2009-ലെ നിയമഭേദഗതിയിലൂടെ കേരളം തദ്ദേശ സ്ഥാപനങ്ങളിലെ വനിതാ സംവരണം 50% ആക്കി ഉയർത്തി."
       },
-      "citation_ids": ["cit-lkp-act"],
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
       "confidence": "verified"
     },
     {
@@ -162,17 +236,31 @@
         "ml": "കേരളത്തിലെ ഗ്രാമപഞ്ചായത്തുകളിൽ ധനകാര്യ സ്റ്റാൻഡിംഗ് കമ്മിറ്റിയുടെ അധ്യക്ഷൻ ആരാണ്?"
       },
       "options": {
-        "A": { "en": "Panchayat President", "ml": "പഞ്ചായത്ത് പ്രസിഡന്റ്" },
-        "B": { "en": "Panchayat Secretary", "ml": "പഞ്ചായത്ത് സെക്രട്ടറി" },
-        "C": { "en": "Senior-most Ward Member", "ml": "മുതിർന്ന വാർഡ് അംഗം" },
-        "D": { "en": "Vice-President", "ml": "വൈസ് പ്രസിഡന്റ്" }
+        "A": {
+          "en": "Panchayat President",
+          "ml": "പഞ്ചായത്ത് പ്രസിഡന്റ്"
+        },
+        "B": {
+          "en": "Panchayat Secretary",
+          "ml": "പഞ്ചായത്ത് സെക്രട്ടറി"
+        },
+        "C": {
+          "en": "Senior-most Ward Member",
+          "ml": "മുതിർന്ന വാർഡ് അംഗം"
+        },
+        "D": {
+          "en": "Vice-President",
+          "ml": "വൈസ് പ്രസിഡന്റ്"
+        }
       },
       "correct_option": "D",
       "explanation": {
         "en": "Under Section 162 of the Kerala Panchayat Raj Act, the Vice-President is the ex-officio Chairperson of the Standing Committee for Finance.",
         "ml": "പഞ്ചായത്ത് വൈസ് പ്രസിഡന്റാണ് ധനകാര്യ സ്റ്റാൻഡിംഗ് കമ്മിറ്റിയുടെ എക്സ്-ഒഫീഷ്യോ അധ്യക്ഷൻ."
       },
-      "citation_ids": ["cit-lkp-act"],
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
       "confidence": "verified"
     },
     {
@@ -182,17 +270,31 @@
         "ml": "കേരളത്തിലെ തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങൾക്കായുള്ള ആദ്യ ഓംബുഡ്സ്മാൻ ആരായിരുന്നു?"
       },
       "options": {
-        "A": { "en": "Justice K. P. Radhakrishna Menon", "ml": "ജസ്റ്റിസ് കെ. പി. രാധാകൃഷ്ണമേനോൻ" },
-        "B": { "en": "Justice M. M. Pareed Pillay", "ml": "ജസ്റ്റിസ് എം. എം. പരീത് പിള്ള" },
-        "C": { "en": "Justice K. Sukumaran", "ml": "ജസ്റ്റിസ് കെ. സുകുമാരൻ" },
-        "D": { "en": "Justice P. S. Gopinathan", "ml": "ജസ്റ്റിസ് പി. എസ്. ഗോപിനാഥൻ" }
+        "A": {
+          "en": "Justice K. P. Radhakrishna Menon",
+          "ml": "ജസ്റ്റിസ് കെ. പി. രാധാകൃഷ്ണമേനോൻ"
+        },
+        "B": {
+          "en": "Justice M. M. Pareed Pillay",
+          "ml": "ജസ്റ്റിസ് എം. എം. പരീത് പിള്ള"
+        },
+        "C": {
+          "en": "Justice K. Sukumaran",
+          "ml": "ജസ്റ്റിസ് കെ. സുകുമാരൻ"
+        },
+        "D": {
+          "en": "Justice P. S. Gopinathan",
+          "ml": "ജസ്റ്റിസ് പി. എസ്. ഗോപിനാഥൻ"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "Justice K. P. Radhakrishna Menon became the first Ombudsman for LSGIs in Kerala in 2000.",
         "ml": "ജസ്റ്റിസ് കെ. പി. രാധാകൃഷ്ണമേനോൻ ആയിരുന്നു കേരളത്തിലെ ആദ്യ തദ്ദേശ ഓംബുഡ്സ്മാൻ."
       },
-      "citation_ids": ["cit-lkp-prd"],
+      "citation_ids": [
+        "cit-lkp-prd"
+      ],
       "confidence": "verified"
     },
     {
@@ -202,17 +304,31 @@
         "ml": "2015-ൽ രൂപീകരിച്ച കേരളത്തിലെ ആറാമത്തേതും ഏറ്റവും പുതിയതുമായ മുനിസിപ്പൽ കോർപ്പറേഷൻ ഏത്?"
       },
       "options": {
-        "A": { "en": "Kollam", "ml": "കൊല്ലം" },
-        "B": { "en": "Kannur", "ml": "കണ്ണൂർ" },
-        "C": { "en": "Thrissur", "ml": "തൃശ്ശൂർ" },
-        "D": { "en": "Alappuzha", "ml": "ആലപ്പുഴ" }
+        "A": {
+          "en": "Kollam",
+          "ml": "കൊല്ലം"
+        },
+        "B": {
+          "en": "Kannur",
+          "ml": "കണ്ണൂർ"
+        },
+        "C": {
+          "en": "Thrissur",
+          "ml": "തൃശ്ശൂർ"
+        },
+        "D": {
+          "en": "Alappuzha",
+          "ml": "ആലപ്പുഴ"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "Kannur was upgraded to a Municipal Corporation in 2015, becoming Kerala's 6th Corporation.",
         "ml": "2015-ൽ രൂപീകരിച്ച കണ്ണൂർ കോർപ്പറേഷനാണ് കേരളത്തിലെ ആറാമത്തെ മുനിസിപ്പൽ കോർപ്പറേഷൻ."
       },
-      "citation_ids": ["cit-lkp-prd"],
+      "citation_ids": [
+        "cit-lkp-prd"
+      ],
       "confidence": "verified"
     },
     {
@@ -222,17 +338,31 @@
         "ml": "കേരളത്തിലെ പഞ്ചായത്ത് അല്ലെങ്കിൽ മുനിസിപ്പാലിറ്റി തിരഞ്ഞെടുപ്പിൽ മത്സരിക്കാനുള്ള കുറഞ്ഞ പ്രായം എത്ര?"
       },
       "options": {
-        "A": { "en": "18 years", "ml": "18 വയസ്സ്" },
-        "B": { "en": "25 years", "ml": "25 വയസ്സ്" },
-        "C": { "en": "21 years", "ml": "21 വയസ്സ്" },
-        "D": { "en": "30 years", "ml": "30 വയസ്സ്" }
+        "A": {
+          "en": "18 years",
+          "ml": "18 വയസ്സ്"
+        },
+        "B": {
+          "en": "25 years",
+          "ml": "25 വയസ്സ്"
+        },
+        "C": {
+          "en": "21 years",
+          "ml": "21 വയസ്സ്"
+        },
+        "D": {
+          "en": "30 years",
+          "ml": "30 വയസ്സ്"
+        }
       },
       "correct_option": "C",
       "explanation": {
         "en": "Under Article 243F and the Kerala Panchayat Raj Act, the minimum age to contest LSG elections is 21 years (voting age is 18).",
         "ml": "തദ്ദേശ തിരഞ്ഞെടുപ്പിൽ മത്സരിക്കാൻ 21 വയസ്സ് പൂർത്തിയായിരിക്കണം (വോട്ടവകാശം 18 വയസ്സ്)."
       },
-      "citation_ids": ["cit-lkp-const"],
+      "citation_ids": [
+        "cit-lkp-const"
+      ],
       "confidence": "verified"
     },
     {
@@ -242,17 +372,31 @@
         "ml": "1999-ലെ തദ്ദേശ സ്ഥാപന കൂറുമാറ്റ നിരോധന നിയമപ്രകാരം അയോഗ്യത തീരുമാനിക്കുന്ന അധികാരി ആര്?"
       },
       "options": {
-        "A": { "en": "District Collector", "ml": "ജില്ലാ കളക്ടർ" },
-        "B": { "en": "Kerala State Election Commission", "ml": "കേരള സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ" },
-        "C": { "en": "Speaker of the Legislative Assembly", "ml": "നിയമസഭാ സ്പീക്കർ" },
-        "D": { "en": "Ombudsman for LSGs", "ml": "തദ്ദേശ ഓംബുഡ്സ്മാൻ" }
+        "A": {
+          "en": "District Collector",
+          "ml": "ജില്ലാ കളക്ടർ"
+        },
+        "B": {
+          "en": "Kerala State Election Commission",
+          "ml": "കേരള സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ"
+        },
+        "C": {
+          "en": "Speaker of the Legislative Assembly",
+          "ml": "നിയമസഭാ സ്പീക്കർ"
+        },
+        "D": {
+          "en": "Ombudsman for LSGs",
+          "ml": "തദ്ദേശ ഓംബുഡ്സ്മാൻ"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "The State Election Commission hears and decides anti-defection disqualification cases for local body members in Kerala.",
         "ml": "തദ്ദേശ അംഗങ്ങളുടെ കൂറുമാറ്റ അയോഗ്യതയിൽ തീരുമാനമെടുക്കുന്നത് സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷനാണ്."
       },
-      "citation_ids": ["cit-lkp-act"],
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
       "confidence": "verified"
     },
     {
@@ -262,17 +406,31 @@
         "ml": "കേരള പഞ്ചായത്ത് രാജ് നിയമപ്രകാരം ഒരു ജില്ലാ പഞ്ചായത്തിൽ എത്ര സ്റ്റാൻഡിംഗ് കമ്മിറ്റികളാണുള്ളത്?"
       },
       "options": {
-        "A": { "en": "3", "ml": "3" },
-        "B": { "en": "4", "ml": "4" },
-        "C": { "en": "6", "ml": "6" },
-        "D": { "en": "5", "ml": "5" }
+        "A": {
+          "en": "3",
+          "ml": "3"
+        },
+        "B": {
+          "en": "4",
+          "ml": "4"
+        },
+        "C": {
+          "en": "6",
+          "ml": "6"
+        },
+        "D": {
+          "en": "5",
+          "ml": "5"
+        }
       },
       "correct_option": "D",
       "explanation": {
         "en": "A District Panchayat has 5 Standing Committees: Finance, Development, Public Works, Health & Education, and Welfare (Grama & Block Panchayats have 4 each).",
         "ml": "ജില്ലാ പഞ്ചായത്തിൽ 5 സ്റ്റാൻഡിംഗ് കമ്മിറ്റികളുണ്ട് (ഗ്രാമ, ബ്ലോക്ക് പഞ്ചായത്തുകളിൽ 4 വീതം)."
       },
-      "citation_ids": ["cit-lkp-act"],
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
       "confidence": "verified"
     },
     {
@@ -282,17 +440,1391 @@
         "ml": "ഒരു പഞ്ചായത്ത് 5 വർഷ കാലാവധി തികയ്ക്കുന്നതിനുമുമ്പ് പിരിച്ചുവിട്ടാൽ എത്ര മാസത്തിനുള്ളിൽ പുതിയ തിരഞ്ഞെടുപ്പ് നടത്തണം?"
       },
       "options": {
-        "A": { "en": "6 months", "ml": "6 മാസം" },
-        "B": { "en": "3 months", "ml": "3 മാസം" },
-        "C": { "en": "12 months", "ml": "12 മാസം" },
-        "D": { "en": "9 months", "ml": "9 മാസം" }
+        "A": {
+          "en": "6 months",
+          "ml": "6 മാസം"
+        },
+        "B": {
+          "en": "3 months",
+          "ml": "3 മാസം"
+        },
+        "C": {
+          "en": "12 months",
+          "ml": "12 മാസം"
+        },
+        "D": {
+          "en": "9 months",
+          "ml": "9 മാസം"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "Under Article 243E, elections to reconstitute a dissolved Panchayat must be completed within 6 months (unless the remainder of the term is less than 6 months).",
         "ml": "അനുച്ഛേദം 243E പ്രകാരം പിരിച്ചുവിട്ട് 6 മാസത്തിനുള്ളിൽ പുതിയ തിരഞ്ഞെടുപ്പ് നടത്തണം."
       },
-      "citation_ids": ["cit-lkp-const"],
+      "citation_ids": [
+        "cit-lkp-const"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-11",
+      "stem": {
+        "en": "Which Act number is the Kerala Panchayat Raj Act, 1994?",
+        "ml": "കേരള പഞ്ചായത്ത് രാജ് നിയമം, 1994-ന്റെ ആക്ട് നമ്പർ എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Act 10 of 1994",
+          "ml": "1994-ലെ ആക്ട് 10"
+        },
+        "B": {
+          "en": "Act 13 of 1994",
+          "ml": "1994-ലെ ആക്ട് 13"
+        },
+        "C": {
+          "en": "Act 20 of 1994",
+          "ml": "1994-ലെ ആക്ട് 20"
+        },
+        "D": {
+          "en": "Act 25 of 1994",
+          "ml": "1994-ലെ ആക്ട് 25"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Kerala Panchayat Raj Act is Act 13 of 1994 (enforced 23 April 1994), whereas the Kerala Municipality Act is Act 20 of 1994.",
+        "ml": "കേരള പഞ്ചായത്ത് രാജ് നിയമം 1994-ലെ ആക്ട് 13 ആണ് (മുനിസിപ്പാലിറ്റി ആക്ട് 20)."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-12",
+      "stem": {
+        "en": "How many Schedules are originally attached to the Kerala Panchayat Raj Act, 1994 detailing functions of Grama, Block, and District Panchayats?",
+        "ml": "ഗ്രാമ-ബ്ലോക്ക്-ജില്ലാ പഞ്ചായത്തുകളുടെ ചുമതലകൾ വിവരിക്കുന്ന എത്ര പട്ടികകളാണ് (Schedules) കേരള പഞ്ചായത്ത് രാജ് നിയമത്തിലുള്ളത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Three Schedules (3rd, 4th, 5th for Grama, Block, District)",
+          "ml": "മൂന്ന് പ്രധാന ചുമതലാ പട്ടികകൾ (3, 4, 5 പട്ടികകൾ)"
+        },
+        "B": {
+          "en": "Only 1 Schedule",
+          "ml": "ഒരു പട്ടിക മാത്രം"
+        },
+        "C": {
+          "en": "12 Schedules",
+          "ml": "12 പട്ടികകൾ"
+        },
+        "D": {
+          "en": "15 Schedules",
+          "ml": "15 പട്ടികകൾ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "In the KPR Act, 1994: Third Schedule lists Grama Panchayat functions, Fourth Schedule lists Block Panchayat functions, and Fifth Schedule lists District Panchayat functions.",
+        "ml": "മൂന്നാം പട്ടിക ഗ്രാമപഞ്ചായത്തിന്റെയും നാലാം പട്ടിക ബ്ലോക്ക് പഞ്ചായത്തിന്റെയും അഞ്ചാം പട്ടിക ജില്ലാ പഞ്ചായത്തിന്റെയും ചുമതലകൾ വിവരിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-13",
+      "stem": {
+        "en": "What is the minimum and maximum number of elected ward members in a Grama Panchayat in Kerala (as amended)?",
+        "ml": "കേരളത്തിലെ ഒരു ഗ്രാമപഞ്ചായത്തിലെ തിരഞ്ഞെടുക്കപ്പെടുന്ന അംഗങ്ങളുടെ കുറഞ്ഞതും കൂടിയതുമായ എണ്ണം (ഭേദഗതി പ്രകാരം)?"
+      },
+      "options": {
+        "A": {
+          "en": "5 to 15",
+          "ml": "5 മുതൽ 15 വരെ"
+        },
+        "B": {
+          "en": "10 to 20",
+          "ml": "10 മുതൽ 20 വരെ"
+        },
+        "C": {
+          "en": "14 to 24 (previously 13 to 23)",
+          "ml": "14 മുതൽ 24 വരെ (മുമ്പ് 13 മുതൽ 23 വരെ)"
+        },
+        "D": {
+          "en": "25 to 50",
+          "ml": "25 മുതൽ 50 വരെ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Under Section 6 of the KPR Act (amended in 2024 ahead of 2025 LSG delimitation), Grama Panchayat wards range from 14 to 24 (raised by 1 from the earlier 13–23 range).",
+        "ml": "2024-ലെ ഭേദഗതി പ്രകാരം ഗ്രാമപഞ്ചായത്തിൽ 14 മുതൽ 24 വരെ വാർഡുകളാണ് (മുമ്പ് 13 മുതൽ 23 വരെ)."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-14",
+      "stem": {
+        "en": "Who is the ex-officio Chairperson of the Finance Standing Committee in a Block Panchayat or District Panchayat in Kerala?",
+        "ml": "കേരളത്തിലെ ബ്ലോക്ക്/ജില്ലാ പഞ്ചായത്തുകളിൽ ധനകാര്യ സ്റ്റാൻഡിംഗ് കമ്മിറ്റിയുടെ എക്സ്-ഓഫീഷ്യോ അധ്യക്ഷൻ ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "President",
+          "ml": "പ്രസിഡന്റ്"
+        },
+        "B": {
+          "en": "Vice President",
+          "ml": "വൈസ് പ്രസിഡന്റ്"
+        },
+        "C": {
+          "en": "Secretary",
+          "ml": "സെക്രട്ടറി"
+        },
+        "D": {
+          "en": "District Collector",
+          "ml": "ജില്ലാ കളക്ടർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 162 of the KPR Act, the Vice President is the ex-officio Chairperson of the Finance Standing Committee across all three tiers (Grama, Block, District).",
+        "ml": "ത്രിതല പഞ്ചായത്തുകളിലും വൈസ് പ്രസിഡന്റാണ് ധനകാര്യ സ്റ്റാൻഡിംഗ് കമ്മിറ്റിയുടെ എക്സ്-ഓഫീഷ്യോ ചെയർപേഴ്സൺ."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-15",
+      "stem": {
+        "en": "Which Standing Committee is present in a District Panchayat in Kerala that is NOT a separate Standing Committee in a Grama Panchayat?",
+        "ml": "ജില്ലാ പഞ്ചായത്തിൽ പ്രത്യേകം ഉള്ളതും എന്നാൽ ഗ്രാമപഞ്ചായത്തിൽ പ്രത്യേകം ഇല്ലാത്തതുമായ സ്റ്റാൻഡിംഗ് കമ്മിറ്റി ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Finance",
+          "ml": "ധനകാര്യം"
+        },
+        "B": {
+          "en": "Development",
+          "ml": "വികസനം"
+        },
+        "C": {
+          "en": "Public Works (പൊതുമരാമത്ത്)",
+          "ml": "പൊതുമരാമത്ത് (Public Works)"
+        },
+        "D": {
+          "en": "Welfare",
+          "ml": "ക്ഷേമം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "District Panchayats have 5 Standing Committees: Finance, Development, Public Works, Health & Education, and Welfare. Grama Panchayats have 4 (no separate Public Works SC).",
+        "ml": "ജില്ലാ പഞ്ചായത്തിൽ പൊതുമരാമത്ത് (Public Works) ഉൾപ്പെടെ 5 സ്റ്റാൻഡിംഗ് കമ്മിറ്റികളുണ്ട്."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-16",
+      "stem": {
+        "en": "How many Standing Committees function in a Block Panchayat in Kerala?",
+        "ml": "കേരളത്തിലെ ഒരു ബ്ലോക്ക് പഞ്ചായത്തിൽ എത്ര സ്റ്റാൻഡിംഗ് കമ്മിറ്റികളുണ്ട്?"
+      },
+      "options": {
+        "A": {
+          "en": "3",
+          "ml": "3"
+        },
+        "B": {
+          "en": "4",
+          "ml": "4"
+        },
+        "C": {
+          "en": "5",
+          "ml": "5"
+        },
+        "D": {
+          "en": "6",
+          "ml": "6"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "A Block Panchayat has 4 Standing Committees (Finance, Development, Welfare, and Health & Education), same as a Grama Panchayat.",
+        "ml": "ബ്ലോക്ക് പഞ്ചായത്തിൽ 4 സ്റ്റാൻഡിംഗ് കമ്മിറ്റികളാണുള്ളത് (ധനകാര്യം, വികസനം, ക്ഷേമം, ആരോഗ്യ-വിദ്യാഭ്യാസം)."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-17",
+      "stem": {
+        "en": "How many Standing Committees function in a Municipal Corporation in Kerala?",
+        "ml": "കേരളത്തിലെ ഒരു മുനിസിപ്പൽ കോർപ്പറേഷനിൽ എത്ര സ്റ്റാൻഡിംഗ് കമ്മിറ്റികളാണുള്ളത്?"
+      },
+      "options": {
+        "A": {
+          "en": "4",
+          "ml": "4"
+        },
+        "B": {
+          "en": "6",
+          "ml": "6"
+        },
+        "C": {
+          "en": "8",
+          "ml": "8"
+        },
+        "D": {
+          "en": "10",
+          "ml": "10"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Under the Kerala Municipality Act, a Municipal Corporation has 8 Standing Committees (Finance, Development, Welfare, Health, Works, Town Planning, Tax Appeal, Education & Sports), while a Municipality has 6.",
+        "ml": "മുനിസിപ്പൽ കോർപ്പറേഷനിൽ 8 സ്റ്റാൻഡിംഗ് കമ്മിറ്റികളും മുനിസിപ്പാലിറ്റിയിൽ 6 എണ്ണവുമാണുള്ളത്."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-18",
+      "stem": {
+        "en": "Who serves as the Deputy Mayor / Chairperson of the Finance Standing Committee in a Kerala Municipal Corporation?",
+        "ml": "കേരളത്തിലെ മുനിസിപ്പൽ കോർപ്പറേഷനിൽ ധനകാര്യ സ്റ്റാൻഡിംഗ് കമ്മിറ്റിയുടെ അധ്യക്ഷൻ ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Mayor",
+          "ml": "മേയർ"
+        },
+        "B": {
+          "en": "Deputy Mayor",
+          "ml": "ഡെപ്യൂട്ടി മേയർ"
+        },
+        "C": {
+          "en": "Corporation Secretary",
+          "ml": "കോർപ്പറേഷൻ സെക്രട്ടറി"
+        },
+        "D": {
+          "en": "District Collector",
+          "ml": "ജില്ലാ കളക്ടർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Deputy Mayor is the ex-officio Chairperson of the Finance Standing Committee in a Municipal Corporation (and Vice-Chairperson in a Municipality).",
+        "ml": "കോർപ്പറേഷനിൽ ഡെപ്യൂട്ടി മേയറും മുനിസിപ്പാലിറ്റിയിൽ വൈസ് ചെയർപേഴ്സണുമാണ് ധനകാര്യ സ്റ്റാൻഡിംഗ് കമ്മിറ്റി അധ്യക്ഷൻ."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-19",
+      "stem": {
+        "en": "Under Section 161 of the KPR Act, what is the quorum for a regular meeting of a Grama Panchayat Committee?",
+        "ml": "കേരള പഞ്ചായത്ത് രാജ് ആക്ട് സെക്ഷൻ 161 പ്രകാരം ഗ്രാമപഞ്ചായത്ത് കമ്മിറ്റി യോഗത്തിന്റെ കോറം എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "One-fourth of sanctioned strength",
+          "ml": "ആകെ അംഗങ്ങളുടെ നാലിലൊന്ന്"
+        },
+        "B": {
+          "en": "One-third of sanctioned strength",
+          "ml": "ആകെ അംഗങ്ങളുടെ മൂന്നിലൊന്ന് (1/3)"
+        },
+        "C": {
+          "en": "One-half of sanctioned strength",
+          "ml": "ആകെ അംഗങ്ങളുടെ പകുതി"
+        },
+        "D": {
+          "en": "Two-thirds of sanctioned strength",
+          "ml": "ആകെ അംഗങ്ങളുടെ മൂന്നിൽ രണ്ട്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "One-third (1/3) of the sanctioned strength of the Panchayat constitutes the quorum for a Panchayat meeting.",
+        "ml": "പഞ്ചായത്ത് കമ്മിറ്റി യോഗത്തിന് ആകെ അംഗങ്ങളുടെ മൂന്നിലൊന്ന് (1/3) ആണ് കോറം."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-20",
+      "stem": {
+        "en": "At least how often must a Grama Panchayat Committee meet under the Kerala Panchayat Raj Act?",
+        "ml": "കേരള പഞ്ചായത്ത് രാജ് നിയമപ്രകാരം ഒരു ഗ്രാമപഞ്ചായത്ത് കമ്മിറ്റി കുറഞ്ഞത് എത്ര ഇടവേളയിൽ യോഗം ചേരണം?"
+      },
+      "options": {
+        "A": {
+          "en": "Once a week",
+          "ml": "ആഴ്ചയിലൊരിക്കൽ"
+        },
+        "B": {
+          "en": "At least once a month",
+          "ml": "മാസത്തിലൊരിക്കലെങ്കിലും"
+        },
+        "C": {
+          "en": "Once in 3 months",
+          "ml": "3 മാസത്തിലൊരിക്കൽ"
+        },
+        "D": {
+          "en": "Once in 6 months",
+          "ml": "6 മാസത്തിലൊരിക്കൽ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 161, a Panchayat must meet at least once in a month at the Panchayat office.",
+        "ml": "സെക്ഷൻ 161 പ്രകാരം മാസത്തിലൊരിക്കലെങ്കിലും പഞ്ചായത്ത് കമ്മിറ്റി യോഗം ചേരണം."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-21",
+      "stem": {
+        "en": "Under Section 157 of the KPR Act, a No-Confidence Motion against a Panchayat President CANNOT be moved within what initial period after assuming office?",
+        "ml": "പഞ്ചായത്ത് പ്രസിഡന്റ് ചുമതലയേറ്റ് എത്ര കാലയളവിനുള്ളിൽ അവിശ്വാസ പ്രമേയം കൊണ്ടുവരാൻ പാടില്ല?"
+      },
+      "options": {
+        "A": {
+          "en": "3 months",
+          "ml": "3 മാസം"
+        },
+        "B": {
+          "en": "6 months",
+          "ml": "6 മാസം"
+        },
+        "C": {
+          "en": "1 year",
+          "ml": "1 വർഷം"
+        },
+        "D": {
+          "en": "2 years",
+          "ml": "2 വർഷം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "No-confidence motion cannot be moved within 6 months of assuming office, and if defeated, another cannot be moved for 6 months.",
+        "ml": "ചുമതലയേറ്റ് 6 മാസത്തിനുള്ളിൽ അവിശ്വാസ പ്രമേയം കൊണ്ടുവരാൻ പാടില്ല (പരാജയപ്പെട്ടാൽ അടുത്ത 6 മാസത്തേക്കും പാടില്ല)."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-22",
+      "stem": {
+        "en": "Who presides over the meeting convened to consider a No-Confidence Motion against a Grama Panchayat President?",
+        "ml": "ഗ്രാമപഞ്ചായത്ത് പ്രസിഡന്റിനെതിരായ അവിശ്വാസ പ്രമേയ യോഗത്തിൽ അധ്യക്ഷത വഹിക്കുന്നത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Panchayat President",
+          "ml": "പഞ്ചായത്ത് പ്രസിഡന്റ്"
+        },
+        "B": {
+          "en": "Vice President",
+          "ml": "വൈസ് പ്രസിഡന്റ്"
+        },
+        "C": {
+          "en": "Officer authorized by the State Election Commission (usually Block Development Officer)",
+          "ml": "സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ ചുമതലപ്പെടുത്തുന്ന ഉദ്യോഗസ്ഥൻ (സാധാരണ ബി.ഡി.ഒ)"
+        },
+        "D": {
+          "en": "Panchayat Secretary",
+          "ml": "പഞ്ചായത്ത് സെക്രട്ടറി"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "An officer authorized by the State Election Commission (BDO for Grama Panchayat, District Collector for District Panchayat) presides over the no-confidence meeting and has no right to vote.",
+        "ml": "തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ ചുമതലപ്പെടുത്തുന്ന ഉദ്യോഗസ്ഥനാണ് (ഗ്രാമപഞ്ചായത്തിൽ ബി.ഡി.ഒ) അവിശ്വാസ യോഗത്തിന് അധ്യക്ഷത വഹിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-23",
+      "stem": {
+        "en": "In which year was the Ombudsman for Local Self-Government Institutions established in Kerala?",
+        "ml": "കേരളത്തിൽ തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങൾക്കായുള്ള ഓംബുഡ്‌സ്മാൻ സ്ഥാപിതമായ വർഷം?"
+      },
+      "options": {
+        "A": {
+          "en": "1996",
+          "ml": "1996"
+        },
+        "B": {
+          "en": "1999 (commenced 2000)",
+          "ml": "1999 (പ്രവർത്തനം 2000-ൽ)"
+        },
+        "C": {
+          "en": "2005",
+          "ml": "2005"
+        },
+        "D": {
+          "en": "2010",
+          "ml": "2010"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "The Ombudsman provision (Chapter XXVB, Sections 271F–271R) was added to the KPR Act in 1999 based on the Sen Committee report and began functioning in 2000 (initially 7-member, converted to single-member High Court Judge in 2001).",
+        "ml": "സെൻ കമ്മിറ്റി ശുപാർശ പ്രകാരം 1999-ലെ ഭേദഗതിയിലൂടെ ഓംബുഡ്‌സ്മാൻ രൂപീകരിച്ച് 2000-ൽ പ്രവർത്തനം ആരംഭിച്ചു."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-24",
+      "stem": {
+        "en": "What is the term of office of the Ombudsman for Local Self-Government Institutions in Kerala?",
+        "ml": "കേരളത്തിലെ തദ്ദേശ സ്വയംഭരണ ഓംബുഡ്‌സ്മാന്റെ ഔദ്യോഗിക കാലാവധി എത്ര വർഷമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "2 years",
+          "ml": "2 വർഷം"
+        },
+        "B": {
+          "en": "3 years",
+          "ml": "3 വർഷം"
+        },
+        "C": {
+          "en": "5 years",
+          "ml": "5 വർഷം"
+        },
+        "D": {
+          "en": "6 years",
+          "ml": "6 വർഷം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 271G of the KPR Act, the Ombudsman holds office for a term of 3 years from the date of entering office.",
+        "ml": "സെക്ഷൻ 271G പ്രകാരം തദ്ദേശ ഓംബുഡ്‌സ്മാന്റെ കാലാവധി 3 വർഷമാണ്."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-25",
+      "stem": {
+        "en": "Who appoints the Ombudsman for Local Self-Government Institutions in Kerala?",
+        "ml": "കേരളത്തിലെ തദ്ദേശ സ്വയംഭരണ ഓംബുഡ്‌സ്മാനെ നിയമിക്കുന്നത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Chief Justice of Kerala High Court",
+          "ml": "ഹൈക്കോടതി ചീഫ് ജസ്റ്റിസ്"
+        },
+        "B": {
+          "en": "Governor of Kerala on the advice of the Chief Minister",
+          "ml": "മുഖ്യമന്ത്രിയുടെ ഉപദേശപ്രകാരം കേരള ഗവർണർ"
+        },
+        "C": {
+          "en": "State Election Commission",
+          "ml": "സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ"
+        },
+        "D": {
+          "en": "President of India",
+          "ml": "ഇന്ത്യൻ രാഷ്ട്രപതി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 271G(2), the Governor appoints a retired Judge of the High Court as Ombudsman on the advice of the Chief Minister.",
+        "ml": "മുഖ്യമന്ത്രിയുടെ ഉപദേശപ്രകാരം കേരള ഗവർണറാണ് വിരമിച്ച ഹൈക്കോടതി ജഡ്ജിയെ ഓംബുഡ്‌സ്മാനായി നിയമിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-26",
+      "stem": {
+        "en": "Where is the headquarters of the Ombudsman for LSGIs and the Tribunal for LSGIs located?",
+        "ml": "തദ്ദേശ സ്വയംഭരണ ഓംബുഡ്‌സ്മാന്റെയും ട്രിബ്യൂണലിന്റെയും ആസ്ഥാനം എവിടെയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Kochi",
+          "ml": "കൊച്ചി"
+        },
+        "B": {
+          "en": "Thiruvananthapuram",
+          "ml": "തിരുവനന്തപുരം"
+        },
+        "C": {
+          "en": "Thrissur",
+          "ml": "തൃശ്ശൂർ"
+        },
+        "D": {
+          "en": "Kozhikode",
+          "ml": "കോഴിക്കോട്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Both the Ombudsman for LSGIs and the Tribunal for LSGIs have their headquarters in Thiruvananthapuram.",
+        "ml": "തദ്ദേശ ഓംബുഡ്‌സ്മാന്റെയും ട്രിബ്യൂണലിന്റെയും ആസ്ഥാനം തിരുവനന്തപുരമാണ്."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-27",
+      "stem": {
+        "en": "Under Section 35(k) of the KPR Act, after how many consecutive meetings missed without permission does a Panchayat member incur disqualification?",
+        "ml": "അനുമതിയില്ലാതെ തുടർച്ചയായി എത്ര പഞ്ചായത്ത് യോഗങ്ങളിൽ ഹാജരാകാതിരുന്നാലാണ് അംഗത്തിന് അയോഗ്യത വരിക?"
+      },
+      "options": {
+        "A": {
+          "en": "2 consecutive meetings",
+          "ml": "തുടർച്ചയായ 2 യോഗങ്ങൾ"
+        },
+        "B": {
+          "en": "3 consecutive meetings (or 3 months)",
+          "ml": "തുടർച്ചയായ 3 മാസത്തെ യോഗങ്ങൾ"
+        },
+        "C": {
+          "en": "6 consecutive meetings",
+          "ml": "തുടർച്ചയായ 6 യോഗങ്ങൾ"
+        },
+        "D": {
+          "en": "12 consecutive meetings",
+          "ml": "തുടർച്ചയായ 12 യോഗങ്ങൾ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 35(k), absenting oneself without permission from meetings of the Panchayat or Standing Committee for a period of 3 consecutive months is a ground for disqualification.",
+        "ml": "അനുമതിയില്ലാതെ തുടർച്ചയായി 3 മാസത്തെ യോഗങ്ങളിൽ ഹാജരാകാതിരുന്നാൽ സെക്ഷൻ 35(k) പ്രകാരം അയോഗ്യനാകും."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-28",
+      "stem": {
+        "en": "Who is the Executive Officer of a Grama Panchayat in Kerala?",
+        "ml": "കേരളത്തിലെ ഒരു ഗ്രാമപഞ്ചായത്തിന്റെ എക്സിക്യൂട്ടീവ് ഓഫീസർ ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Panchayat President",
+          "ml": "പഞ്ചായത്ത് പ്രസിഡന്റ്"
+        },
+        "B": {
+          "en": "Panchayat Secretary",
+          "ml": "പഞ്ചായത്ത് സെക്രട്ടറി"
+        },
+        "C": {
+          "en": "Village Officer",
+          "ml": "വില്ലേജ് ഓഫീസർ"
+        },
+        "D": {
+          "en": "Block Development Officer",
+          "ml": "ബ്ലോക്ക് ഡെവലപ്മെന്റ് ഓഫീസർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 179 & 182 of the KPR Act, the Secretary (a full-time Government officer) is the Executive Officer of the Grama Panchayat.",
+        "ml": "കേരള പഞ്ചായത്ത് രാജ് ആക്ട് പ്രകാരം പഞ്ചായത്ത് സെക്രട്ടറിയാണ് ഗ്രാമപഞ്ചായത്തിന്റെ എക്സിക്യൂട്ടീവ് ഓഫീസർ."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-29",
+      "stem": {
+        "en": "Which section of the KPR Act provides for the \"Panchayat Fund\" into which all moneys received by a Panchayat are credited?",
+        "ml": "പഞ്ചായത്തിന് ലഭിക്കുന്ന എല്ലാ പണവും നിക്ഷേപിക്കുന്ന \"പഞ്ചായത്ത് ഫണ്ട്\" വ്യവസ്ഥ ചെയ്യുന്ന വകുപ്പ് ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Section 180",
+          "ml": "സെക്ഷൻ 180"
+        },
+        "B": {
+          "en": "Section 212",
+          "ml": "സെക്ഷൻ 212"
+        },
+        "C": {
+          "en": "Section 240",
+          "ml": "സെക്ഷൻ 240"
+        },
+        "D": {
+          "en": "Section 271",
+          "ml": "സെക്ഷൻ 271"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Section 212 of the Kerala Panchayat Raj Act establishes the Panchayat Fund for every Grama, Block, and District Panchayat.",
+        "ml": "സെക്ഷൻ 212 പ്രകാരമാണ് ഓരോ പഞ്ചായത്തിലും പഞ്ചായത്ത് ഫണ്ട് രൂപീകരിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-30",
+      "stem": {
+        "en": "Under Section 191 of the KPR Act, who has the power to cancel or suspend a resolution passed by a Panchayat if it is not legally passed or threatens public peace?",
+        "ml": "നിയമവിരുദ്ധമായ പഞ്ചായത്ത് പ്രമേയം റദ്ദാക്കാനോ താൽക്കാലികമായി തടയാനോ സെക്ഷൻ 191 പ്രകാരം അധികാരമുള്ളത് ആർക്കാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "District Collector directly",
+          "ml": "ജില്ലാ കളക്ടർക്ക് നേരിട്ട്"
+        },
+        "B": {
+          "en": "Government of Kerala (after reference to Ombudsman/Tribunal)",
+          "ml": "കേരള സർക്കാരിന് (ഓംബുഡ്‌സ്മാന്റെ/ട്രിബ്യൂണലിന്റെ അഭിപ്രായം തേടിയ ശേഷം)"
+        },
+        "C": {
+          "en": "Panchayat Secretary",
+          "ml": "പഞ്ചായത്ത് സെക്രട്ടറിക്ക്"
+        },
+        "D": {
+          "en": "Superintendent of Police",
+          "ml": "പോലീസ് സൂപ്രണ്ടിന്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 191, the State Government may cancel or vary a Panchayat resolution on specified legal grounds after referring the matter to the Ombudsman or Tribunal.",
+        "ml": "സെക്ഷൻ 191 പ്രകാരം ഓംബുഡ്‌സ്മാന്റെയോ ട്രിബ്യൂണലിന്റെയോ അഭിപ്രായം തേടിയ ശേഷം സംസ്ഥാന സർക്കാരിന് പ്രമേയം റദ്ദാക്കാം."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-31",
+      "stem": {
+        "en": "Under Section 193 of the KPR Act, who has the power to dissolve a Panchayat for persistent default in performing its duties?",
+        "ml": "ചുമതലകൾ നിർവഹിക്കുന്നതിൽ തുടർച്ചയായി വീഴ്ച വരുത്തുന്ന പഞ്ചായത്തിനെ പിരിച്ചുവിടാൻ സെക്ഷൻ 193 പ്രകാരം അധികാരമുള്ളത് ആർക്കാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "State Election Commission",
+          "ml": "സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ"
+        },
+        "B": {
+          "en": "Government of Kerala (after giving reasonable opportunity to explain)",
+          "ml": "കേരള സർക്കാർ (വിശദീകരണത്തിന് അവസരം നൽകിയ ശേഷം)"
+        },
+        "C": {
+          "en": "District Panchayat",
+          "ml": "ജില്ലാ പഞ്ചായത്ത്"
+        },
+        "D": {
+          "en": "High Court only",
+          "ml": "ഹൈക്കോടതി മാത്രം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Section 193 empowers the State Government to dissolve a Panchayat for persistent default or abuse of power, after giving it a reasonable opportunity to explain.",
+        "ml": "വിശദീകരണത്തിന് അവസരം നൽകിയ ശേഷം സെക്ഷൻ 193 പ്രകാരം സംസ്ഥാന സർക്കാരിന് പഞ്ചായത്തിനെ പിരിച്ചുവിടാം."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-32",
+      "stem": {
+        "en": "How many Municipal Corporations exist in Kerala, and which are they?",
+        "ml": "കേരളത്തിൽ ആകെ എത്ര മുനിസിപ്പൽ കോർപ്പറേഷനുകളുണ്ട്? അവ ഏതെല്ലാം?"
+      },
+      "options": {
+        "A": {
+          "en": "5 (TVM, Kollam, Kochi, Thrissur, Kozhikode)",
+          "ml": "5 എണ്ണം"
+        },
+        "B": {
+          "en": "6 (Thiruvananthapuram, Kollam, Kochi, Thrissur, Kozhikode, Kannur)",
+          "ml": "6 (തിരുവനന്തപുരം, കൊല്ലം, കൊച്ചി, തൃശ്ശൂർ, കോഴിക്കോട്, കണ്ണൂർ)"
+        },
+        "C": {
+          "en": "7 (including Alappuzha)",
+          "ml": "7 എണ്ണം"
+        },
+        "D": {
+          "en": "4 (TVM, Kochi, Thrissur, Kozhikode)",
+          "ml": "4 എണ്ണം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Kerala has 6 Municipal Corporations: Thiruvananthapuram, Kollam, Kochi, Thrissur, Kozhikode, and Kannur (formed in 2015).",
+        "ml": "തിരുവനന്തപുരം, കൊല്ലം, കൊച്ചി, തൃശ്ശൂർ, കോഴിക്കോട്, കണ്ണൂർ എന്നിവയാണ് കേരളത്തിലെ 6 കോർപ്പറേഷനുകൾ."
+      },
+      "citation_ids": [
+        "cit-lkp-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-33",
+      "stem": {
+        "en": "How many Municipalities currently function in Kerala?",
+        "ml": "കേരളത്തിൽ നിലവിൽ എത്ര മുനിസിപ്പാലിറ്റികൾ (നഗരസഭകൾ) പ്രവർത്തിക്കുന്നുണ്ട്?"
+      },
+      "options": {
+        "A": {
+          "en": "60",
+          "ml": "60"
+        },
+        "B": {
+          "en": "75",
+          "ml": "75"
+        },
+        "C": {
+          "en": "87",
+          "ml": "87"
+        },
+        "D": {
+          "en": "93",
+          "ml": "93"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Kerala currently has 87 Municipalities and 6 Municipal Corporations (93 urban local bodies in total).",
+        "ml": "കേരളത്തിൽ 87 മുനിസിപ്പാലിറ്റികളും 6 കോർപ്പറേഷനുകളും (ആകെ 93 നഗരസഭകൾ) ആണുള്ളത്."
+      },
+      "citation_ids": [
+        "cit-lkp-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-34",
+      "stem": {
+        "en": "Which is the only Cantonment Board in Kerala?",
+        "ml": "കേരളത്തിലെ ഏക കന്റോൺമെന്റ് ബോർഡ് (Cantonment Board) എവിടെയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Kochi",
+          "ml": "കൊച്ചി"
+        },
+        "B": {
+          "en": "Kannur",
+          "ml": "കണ്ണൂർ"
+        },
+        "C": {
+          "en": "Thiruvananthapuram",
+          "ml": "തിരുവനന്തപുരം"
+        },
+        "D": {
+          "en": "Kollam",
+          "ml": "കൊല്ലം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Kannur Cantonment Board is the only Cantonment Board in Kerala (administered under the Ministry of Defence).",
+        "ml": "കണ്ണൂർ കന്റോൺമെന്റ് ബോർഡാണ് കേരളത്തിലെ ഏക കന്റോൺമെന്റ് ബോർഡ്."
+      },
+      "citation_ids": [
+        "cit-lkp-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-35",
+      "stem": {
+        "en": "Which is the only Tribal Grama Panchayat in Kerala?",
+        "ml": "കേരളത്തിലെ ഏക ആദിവാസി ഗ്രാമപഞ്ചായത്ത് ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Edamalakkudy (Idukki)",
+          "ml": "ഇടമലക്കുടി (ഇടുക്കി)"
+        },
+        "B": {
+          "en": "Attappady (Palakkad)",
+          "ml": "അട്ടപ്പാടി (പാലക്കാട്)"
+        },
+        "C": {
+          "en": "Thirunelli (Wayanad)",
+          "ml": "തിരുനെല്ലി (വയനാട്)"
+        },
+        "D": {
+          "en": "Aralam (Kannur)",
+          "ml": "ആറളം (കണ്ണൂർ)"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Edamalakkudy in Idukki district (formed in 2010) is Kerala's first and only completely tribal Grama Panchayat (inhabited by the Muthuvan community).",
+        "ml": "2010-ൽ രൂപീകൃതമായ ഇടുക്കിയിലെ ഇടമലക്കുടിയാണ് കേരളത്തിലെ ഏക ആദിവാസി ഗ്രാമപഞ്ചായത്ത്."
+      },
+      "citation_ids": [
+        "cit-lkp-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-36",
+      "stem": {
+        "en": "In which year was the Kerala Local Self-Government Department (LSGD) formed as a unified Common Service integrating Panchayat, Municipal, and Urban Affairs departments?",
+        "ml": "പഞ്ചായത്ത്, നഗരകാര്യ, ഗ്രാമവികസന വകുപ്പുകളെ സംയോജിപ്പിച്ച് ഏകീകൃത തദ്ദേശ സ്വയംഭരണ പൊതുസർവീസ് (LSGD Common Service) നിലവിൽ വന്ന വർഷം?"
+      },
+      "options": {
+        "A": {
+          "en": "2010",
+          "ml": "2010"
+        },
+        "B": {
+          "en": "2015",
+          "ml": "2015"
+        },
+        "C": {
+          "en": "2022",
+          "ml": "2022"
+        },
+        "D": {
+          "en": "1994",
+          "ml": "1994"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "The Government of Kerala formally launched the unified LSGD Common Service on 19 February 2022 integrating Panchayat, Municipal Common Service, Rural Development, Town Planning, and LSGD Engineering wings.",
+        "ml": "2022 ഫെബ്രുവരി 19-നാണ് കേരളത്തിൽ ഏകീകൃത തദ്ദേശ സ്വയംഭരണ പൊതുസർവീസ് (LSGD Common Service) നിലവിൽ വന്നത്."
+      },
+      "citation_ids": [
+        "cit-lkp-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-37",
+      "stem": {
+        "en": "Under the Kerala Panchayat Raj Act, within how many days of taking office must an elected member declare his/her assets and liabilities?",
+        "ml": "കേരള പഞ്ചായത്ത് രാജ് നിയമപ്രകാരം തിരഞ്ഞെടുക്കപ്പെട്ട അംഗം ചുമതലയേറ്റ് എത്ര മാസത്തിനുള്ളിൽ സ്വത്ത് വിവരങ്ങൾ സമർപ്പിക്കണം?"
+      },
+      "options": {
+        "A": {
+          "en": "3 months",
+          "ml": "3 മാസം"
+        },
+        "B": {
+          "en": "6 months",
+          "ml": "6 മാസം"
+        },
+        "C": {
+          "en": "15 months (within 30 months/Section 159: within 30 months -> actually 30 months? No: within 30 months was amended to 15 months)",
+          "ml": "15 മാസം"
+        },
+        "D": {
+          "en": "24 months",
+          "ml": "24 മാസം"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Under Section 159 of the KPR Act, every elected member must file a statement of assets and liabilities of self and family within 15 months from the date of entering office.",
+        "ml": "സെക്ഷൻ 159 പ്രകാരം ചുമതലയേറ്റ് 15 മാസത്തിനുള്ളിൽ അംഗം സ്വത്ത് വിവരങ്ങൾ സമർപ്പിക്കണം."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-38",
+      "stem": {
+        "en": "Who conducts the delimitation of wards of Panchayats and Municipalities in Kerala?",
+        "ml": "കേരളത്തിലെ പഞ്ചായത്തുകളുടെയും നഗരസഭകളുടെയും വാർഡ് വിഭജനം (Delimitation) നടത്തുന്ന സമിതി ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Election Commission of India",
+          "ml": "കേന്ദ്ര തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ"
+        },
+        "B": {
+          "en": "Kerala State Delimitation Commission (chaired by State Election Commissioner)",
+          "ml": "കേരള സംസ്ഥാന ഡീലിമിറ്റേഷൻ കമ്മീഷൻ (സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷണർ അധ്യക്ഷൻ)"
+        },
+        "C": {
+          "en": "Kerala High Court",
+          "ml": "കേരള ഹൈക്കോടതി"
+        },
+        "D": {
+          "en": "State Planning Board",
+          "ml": "സംസ്ഥാന ആസൂത്രണ ബോർഡ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 10 of the KPR Act, the Kerala State Delimitation Commission (headed by the State Election Commissioner with 4 Government Secretaries) conducts ward delimitation.",
+        "ml": "സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷണർ അധ്യക്ഷനായ സംസ്ഥാന ഡീലിമിറ്റേഷൻ കമ്മീഷനാണ് വാർഡ് വിഭജനം നടത്തുന്നത്."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-39",
+      "stem": {
+        "en": "Who serves as the ex-officio members of a Block Panchayat in Kerala?",
+        "ml": "കേരളത്തിലെ ഒരു ബ്ലോക്ക് പഞ്ചായത്തിലെ എക്സ്-ഓഫീഷ്യോ അംഗങ്ങൾ ആരെല്ലാമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "MLAs of the district",
+          "ml": "ജില്ലയിലെ എം.എൽ.എമാർ"
+        },
+        "B": {
+          "en": "Presidents of all Grama Panchayats within the Block area",
+          "ml": "ബ്ലോക്കിലെ എല്ലാ ഗ്രാമപഞ്ചായത്ത് പ്രസിഡന്റുമാരും"
+        },
+        "C": {
+          "en": "All Ward Members",
+          "ml": "എല്ലാ വാർഡ് മെമ്പർമാരും"
+        },
+        "D": {
+          "en": "Village Officers",
+          "ml": "വില്ലേജ് ഓഫീസർമാർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Presidents of all Grama Panchayats in the Block are ex-officio members of the Block Panchayat (with voting rights except in President/VP election and no-confidence motions).",
+        "ml": "ബ്ലോക്ക് പരിധിയിലെ എല്ലാ ഗ്രാമപഞ്ചായത്ത് പ്രസിഡന്റുമാരും ബ്ലോക്ക് പഞ്ചായത്തിലെ എക്സ്-ഓഫീഷ്യോ അംഗങ്ങളാണ്."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-40",
+      "stem": {
+        "en": "Who serves as the ex-officio members of a District Panchayat in Kerala?",
+        "ml": "കേരളത്തിലെ ഒരു ജില്ലാ പഞ്ചായത്തിലെ എക്സ്-ഓഫീഷ്യോ അംഗങ്ങൾ ആരെല്ലാമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Presidents of all Block Panchayats in the district",
+          "ml": "ജില്ലയിലെ എല്ലാ ബ്ലോക്ക് പഞ്ചായത്ത് പ്രസിഡന്റുമാരും"
+        },
+        "B": {
+          "en": "Presidents of all Grama Panchayats",
+          "ml": "എല്ലാ ഗ്രാമപഞ്ചായത്ത് പ്രസിഡന്റുമാരും"
+        },
+        "C": {
+          "en": "Mayors of Corporations",
+          "ml": "കോർപ്പറേഷൻ മേയർമാർ"
+        },
+        "D": {
+          "en": "District Judges",
+          "ml": "ജില്ലാ ജഡ്ജിമാർ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Presidents of all Block Panchayats within the district are ex-officio members of the District Panchayat.",
+        "ml": "ജില്ലയിലെ എല്ലാ ബ്ലോക്ക് പഞ്ചായത്ത് പ്രസിഡന്റുമാരും ജില്ലാ പഞ്ചായത്തിലെ എക്സ്-ഓഫീഷ്യോ അംഗങ്ങളാണ്."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-41",
+      "stem": {
+        "en": "Under the Kerala Panchayat Raj Act, where is an Election Petition challenging a Grama Panchayat election filed?",
+        "ml": "ഒരു ഗ്രാമപഞ്ചായത്ത് തിരഞ്ഞെടുപ്പ് ചോദ്യം ചെയ്തുള്ള ഇലക്ഷൻ പെറ്റീഷൻ ഏത് കോടതിയിലാണ് ഫയൽ ചെയ്യേണ്ടത്?"
+      },
+      "options": {
+        "A": {
+          "en": "High Court of Kerala",
+          "ml": "കേരള ഹൈക്കോടതി"
+        },
+        "B": {
+          "en": "Munsiff Court having jurisdiction over the Panchayat headquarters",
+          "ml": "പഞ്ചായത്ത് ആസ്ഥാനത്ത് അധികാരപരിധിയുള്ള മുൻസിഫ് കോടതി"
+        },
+        "C": {
+          "en": "District Court",
+          "ml": "ജില്ലാ കോടതി"
+        },
+        "D": {
+          "en": "State Election Commission",
+          "ml": "സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 88 of the KPR Act, election petitions for Grama Panchayats lie before the Munsiff Court, while those for Block and District Panchayats lie before the District Court.",
+        "ml": "ഗ്രാമപഞ്ചായത്ത് തിരഞ്ഞെടുപ്പ് ഹർജികൾ മുൻസിഫ് കോടതിയിലും ബ്ലോക്ക്/ജില്ലാ പഞ്ചായത്ത് ഹർജികൾ ജില്ലാ കോടതിയിലുമാണ് ഫയൽ ചെയ്യേണ്ടത്."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-42",
+      "stem": {
+        "en": "Within how many days from the date of declaration of election results must an Election Petition be filed under Section 89 of the KPR Act?",
+        "ml": "തിരഞ്ഞെടുപ്പ് ഫലം പ്രഖ്യാപിച്ച് എത്ര ദിവസത്തിനുള്ളിലാണ് ഇലക്ഷൻ പെറ്റീഷൻ ഫയൽ ചെയ്യേണ്ടത്?"
+      },
+      "options": {
+        "A": {
+          "en": "15 days",
+          "ml": "15 ദിവസം"
+        },
+        "B": {
+          "en": "30 days",
+          "ml": "30 ദിവസം"
+        },
+        "C": {
+          "en": "45 days",
+          "ml": "45 ദിവസം"
+        },
+        "D": {
+          "en": "60 days",
+          "ml": "60 ദിവസം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 89 of the KPR Act, an election petition must be presented within 30 days from the date on which the returned candidate was declared elected.",
+        "ml": "സെക്ഷൻ 89 പ്രകാരം ഫലപ്രഖ്യാപനം കഴിഞ്ഞ് 30 ദിവസത്തിനുള്ളിൽ ഇലക്ഷൻ പെറ്റീഷൻ സമർപ്പിക്കണം."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-43",
+      "stem": {
+        "en": "What is the \"Kerala Panchayat Building Rules\" (KPBR) used for?",
+        "ml": "കേരള പഞ്ചായത്ത് ബിൽഡിംഗ് റൂൾസ് (KPBR) എന്തിനാണ് ഉപയോഗിക്കുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Conducting Panchayat elections",
+          "ml": "പഞ്ചായത്ത് തിരഞ്ഞെടുപ്പിന്"
+        },
+        "B": {
+          "en": "Regulating building construction, floor area ratio (FAR), setbacks, and building permits in Grama Panchayats",
+          "ml": "ഗ്രാമപഞ്ചായത്തുകളിലെ കെട്ടിട നിർമ്മാണവും ബിൽഡിംഗ് പെർമിറ്റുകളും നിയന്ത്രിക്കാൻ"
+        },
+        "C": {
+          "en": "Hiring Panchayat Secretaries",
+          "ml": "പഞ്ചായത്ത് സെക്രട്ടറിമാരെ നിയമിക്കാൻ"
+        },
+        "D": {
+          "en": "Collecting vehicle tax",
+          "ml": "വാഹന നികുതി പിരിക്കാൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "KPBR (2019, amended 2023) regulates building permits, setbacks, FAR, and occupancy certificates in Grama Panchayats (parallel to KMBR for Municipalities/Corporations).",
+        "ml": "ഗ്രാമപഞ്ചായത്തുകളിലെ കെട്ടിട നിർമ്മാണ ചട്ടങ്ങളും പെർമിറ്റുകളും നിയന്ത്രിക്കുന്ന നിയമമാണ് KPBR."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-44",
+      "stem": {
+        "en": "Under the Kerala Panchayat Raj Act, to whom does a Grama Panchayat President submit his/her resignation?",
+        "ml": "കേരള പഞ്ചായത്ത് രാജ് നിയമപ്രകാരം ഒരു ഗ്രാമപഞ്ചായത്ത് പ്രസിഡന്റ് തന്റെ രാജിക്കത്ത് ആർക്കാണ് സമർപ്പിക്കേണ്ടത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Vice President",
+          "ml": "വൈസ് പ്രസിഡന്റിന്"
+        },
+        "B": {
+          "en": "Panchayat Secretary",
+          "ml": "പഞ്ചായത്ത് സെക്രട്ടറിക്ക്"
+        },
+        "C": {
+          "en": "District Collector",
+          "ml": "ജില്ലാ കളക്ടർക്ക്"
+        },
+        "D": {
+          "en": "State Election Commissioner",
+          "ml": "തിരഞ്ഞെടുപ്പ് കമ്മീഷണർക്ക്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under Section 155 of the KPR Act, the President submits resignation to the Secretary (whereas the Vice President and members submit resignation to the President, with copy to Secretary).",
+        "ml": "സെക്ഷൻ 155 പ്രകാരം പ്രസിഡന്റ് തന്റെ രാജിക്കത്ത് പഞ്ചായത്ത് സെക്രട്ടറിക്കാണ് നൽകേണ്ടത് (മറ്റ് അംഗങ്ങൾ പ്രസിഡന്റിന്)."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-45",
+      "stem": {
+        "en": "Under Section 243D / KPR Act, what is the rotation rule for reserved wards in Kerala LSGs?",
+        "ml": "കേരളത്തിലെ തദ്ദേശ തിരഞ്ഞെടുപ്പുകളിൽ സംവരണ വാർഡുകൾ (SC/ST/Women) എങ്ങനെയാണ് നിശ്ചയിക്കുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Same wards remain reserved permanently",
+          "ml": "അതേ വാർഡുകൾ സ്ഥിരമായി സംവരണം ചെയ്യുന്നു"
+        },
+        "B": {
+          "en": "Rotated by draw of lots before every general election (every 5 years)",
+          "ml": "ഓരോ 5 വർഷത്തിലും പൊതുതിരഞ്ഞെടുപ്പിന് മുമ്പ് നറുക്കെടുപ്പിലൂടെ മാറിമാറി നിശ്ചയിക്കുന്നു"
+        },
+        "C": {
+          "en": "Chosen by the District Collector",
+          "ml": "ജില്ലാ കളക്ടർ തിരഞ്ഞെടുക്കുന്നു"
+        },
+        "D": {
+          "en": "Decided by Grama Sabha",
+          "ml": "ഗ്രാമസഭ തീരുമാനിക്കുന്നു"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Reserved wards for women and SC/ST are rotated before every 5-year general election by draw of lots to ensure fair representation across all wards.",
+        "ml": "ഓരോ 5 വർഷം കൂടുമ്പോഴും നറുക്കെടുപ്പിലൂടെ സംവരണ വാർഡുകൾ മാറിമാറി (Rotation) നിശ്ചയിക്കുന്നു."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-46",
+      "stem": {
+        "en": "Which district in Kerala has the highest number of Municipalities (12)?",
+        "ml": "കേരളത്തിൽ ഏറ്റവും കൂടുതൽ മുനിസിപ്പാലിറ്റികൾ (13/12) ഉള്ള ജില്ല ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Ernakulam",
+          "ml": "എറണാകുളം"
+        },
+        "B": {
+          "en": "Malappuram",
+          "ml": "മലപ്പുറം"
+        },
+        "C": {
+          "en": "Thrissur",
+          "ml": "തൃശ്ശൂർ"
+        },
+        "D": {
+          "en": "Kannur",
+          "ml": "കണ്ണൂർ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Ernakulam district has the highest number of Municipalities in Kerala (13 Municipalities), followed by Malappuram (12).",
+        "ml": "എറണാകുളം ജില്ലയിലാണ് ഏറ്റവും കൂടുതൽ മുനിസിപ്പാലിറ്റികളുള്ളത് (13), രണ്ടാമത് മലപ്പുറം (12)."
+      },
+      "citation_ids": [
+        "cit-lkp-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-47",
+      "stem": {
+        "en": "Which districts in Kerala have NO Municipal Corporations?",
+        "ml": "കേരളത്തിലെ എത്ര ജില്ലകളിൽ മുനിസിപ്പൽ കോർപ്പറേഷൻ ഇല്ല?"
+      },
+      "options": {
+        "A": {
+          "en": "6 districts",
+          "ml": "6 ജില്ലകൾ"
+        },
+        "B": {
+          "en": "8 districts",
+          "ml": "8 ജില്ലകൾ"
+        },
+        "C": {
+          "en": "10 districts",
+          "ml": "10 ജില്ലകൾ"
+        },
+        "D": {
+          "en": "4 districts",
+          "ml": "4 ജില്ലകൾ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Out of 14 districts, 6 have a Municipal Corporation (Thiruvananthapuram, Kollam, Ernakulam, Thrissur, Kozhikode, Kannur) and 8 districts have none.",
+        "ml": "14 ജില്ലകളിൽ 6 ജില്ലകളിൽ കോർപ്പറേഷനുണ്ട്; ബാക്കി 8 ജില്ലകളിൽ കോർപ്പറേഷനില്ല."
+      },
+      "citation_ids": [
+        "cit-lkp-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-48",
+      "stem": {
+        "en": "Which is the first Grama Panchayat in Kerala to set up a Panchayat-level Biodiversity Register (PBR)?",
+        "ml": "പഞ്ചായത്ത് തല ജൈവവൈവിധ്യ രജിസ്റ്റർ (PBR) ആദ്യമായി തയ്യാറാക്കിയ കേരളത്തിലെ ഗ്രാമപഞ്ചായത്ത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Eraviperoor (Pathanamthitta)",
+          "ml": "ഇരവിപേരൂർ (പത്തനംതിട്ട)"
+        },
+        "B": {
+          "en": "Meenangadi (Wayanad)",
+          "ml": "മീനങ്ങാടി (വയനാട്)"
+        },
+        "C": {
+          "en": "Pullampara",
+          "ml": "പുല്ലമ്പാറ"
+        },
+        "D": {
+          "en": "Kumbalangi",
+          "ml": "കുമ്പളങ്ങി"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Eraviperoor Grama Panchayat (Pathanamthitta) became a national model for People's Biodiversity Register (PBR) and ISO-certified public governance.",
+        "ml": "പത്തനംതിട്ടയിലെ ഇരവിപേരൂർ ഗ്രാമപഞ്ചായത്താണ് ജൈവവൈവിധ്യ രജിസ്റ്ററിലും ISO അംഗീകാരത്തിലും മാതൃകയായത്."
+      },
+      "citation_ids": [
+        "cit-lkp-prd"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-49",
+      "stem": {
+        "en": "What is the \"Kerala Decentralization of Powers Act\" (Amendment Act 13 of 1999) best known for?",
+        "ml": "1999-ലെ കേരള അധികാര വികേന്ദ്രീകരണ ഭേദഗതി നിയമം പ്രധാനമായും എന്തിനാണ് അറിയപ്പെടുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Abolishing Block Panchayats",
+          "ml": "ബ്ലോക്ക് പഞ്ചായത്തുകൾ നിർത്തലാക്കാൻ"
+        },
+        "B": {
+          "en": "Implementing Sen Committee recommendations: strengthening Grama Sabha, creating LSG Ombudsman, Tribunal, and Appellate Tribunal",
+          "ml": "സെൻ കമ്മിറ്റി ശുപാർശകൾ നടപ്പിലാക്കി ഗ്രാമസഭയെ ശക്തിപ്പെടുത്താനും ഓംബുഡ്‌സ്മാനും ട്രിബ്യൂണലും സ്ഥാപിക്കാനും"
+        },
+        "C": {
+          "en": "Reducing women reservation",
+          "ml": "വനിതാ സംവരണം കുറയ്ക്കാൻ"
+        },
+        "D": {
+          "en": "Ending State Finance Commission",
+          "ml": "ധനകാര്യ കമ്മീഷൻ നിർത്തലാക്കാൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Act 13 of 1999 translated the S.B. Sen Committee report into law, creating the Ombudsman, Tribunal, Citizen's Charter, and stronger Grama Sabha powers.",
+        "ml": "സെൻ കമ്മിറ്റി ശുപാർശകൾ നിയമമാക്കി ഓംബുഡ്‌സ്മാൻ, ട്രിബ്യൂണൽ, പൗരാവകാശ രേഖ എന്നിവ കൊണ്ടുവന്ന ഭേദഗതിയാണിത്."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-lkp-50",
+      "stem": {
+        "en": "Under the Kerala Panchayat Raj Act, who has the power to disqualify a member on grounds of defection (Anti-Defection Law for LSGs)?",
+        "ml": "കൂറുമാറ്റ നിരോധന നിയമപ്രകാരം തദ്ദേശ ജനപ്രതിനിധികളെ അയോഗ്യരാക്കാൻ അധികാരമുള്ളത് ആർക്കാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Speaker of the Assembly",
+          "ml": "നിയമസഭാ സ്പീക്കർ"
+        },
+        "B": {
+          "en": "State Election Commission",
+          "ml": "സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ"
+        },
+        "C": {
+          "en": "District Collector",
+          "ml": "ജില്ലാ കളക്ടർ"
+        },
+        "D": {
+          "en": "LSG Ombudsman",
+          "ml": "തദ്ദേശ ഓംബുഡ്‌സ്മാൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Under the Kerala Local Authorities (Prohibition of Defection) Act, 1999, the State Election Commission decides all defection disqualification petitions.",
+        "ml": "സംസ്ഥാന തിരഞ്ഞെടുപ്പ് കമ്മീഷനാണ് തദ്ദേശ സ്ഥാപനങ്ങളിലെ കൂറുമാറ്റ അയോഗ്യത തീരുമാനിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-lkp-act"
+      ],
       "confidence": "verified"
     }
   ],

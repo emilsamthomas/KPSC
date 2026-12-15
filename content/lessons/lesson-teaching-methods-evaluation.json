@@ -33,60 +33,91 @@
   "key_facts_table": [
     {
       "fact_id": "fact-tme-1",
-      "label": { "en": "Revised Bloom's Taxonomy (2001)", "ml": "പരിഷ്കരിച്ച ബ്ലൂംസ് ടാക്സോണമി (2001)" },
+      "label": {
+        "en": "Revised Bloom's Taxonomy (2001)",
+        "ml": "പരിഷ്കരിച്ച ബ്ലൂംസ് ടാക്സോണമി (2001)"
+      },
       "detail": {
         "en": "Remembering -> Understanding -> Applying -> Analyzing -> Evaluating -> Creating (Anderson & Krathwohl replaced nouns with verbs)",
         "ml": "ഓർമ്മിക്കൽ -> മനസ്സിലാക്കൽ -> പ്രയോഗിക്കൽ -> വിശകലനം -> വിലയിരുത്തൽ -> സൃഷ്ടിക്കൽ"
       },
-      "citation_ids": ["cit-tme-syl"]
+      "citation_ids": [
+        "cit-tme-syl"
+      ]
     },
     {
       "fact_id": "fact-tme-2",
-      "label": { "en": "Classic Teaching Methods & Founders", "ml": "ബോധനരീതികളും ഉപജ്ഞാതാക്കളും" },
+      "label": {
+        "en": "Classic Teaching Methods & Founders",
+        "ml": "ബോധനരീതികളും ഉപജ്ഞാതാക്കളും"
+      },
       "detail": {
         "en": "Project Method: W. H. Kilpatrick | Heuristic Method: H. E. Armstrong | Kindergarten: Friedrich Froebel | Montessori: Maria Montessori | Microteaching: Dwight Allen",
         "ml": "പ്രോജക്ട്: കിൽപാട്രിക് | ഹ്യൂറിസ്റ്റിക്: എച്ച്. ഇ. ആംസ്ട്രോങ് | കിന്റർഗാർട്ടൻ: ഫ്രോബൽ | മൈക്രോടീച്ചിംഗ്: ഡ്വൈറ്റ് അലൻ"
       },
-      "citation_ids": ["cit-tme-syl"]
+      "citation_ids": [
+        "cit-tme-syl"
+      ]
     },
     {
       "fact_id": "fact-tme-3",
-      "label": { "en": "Formative vs Summative vs Diagnostic", "ml": "മൂല്യനിർണ്ണയ രീതികൾ" },
+      "label": {
+        "en": "Formative vs Summative vs Diagnostic",
+        "ml": "മൂല്യനിർണ്ണയ രീതികൾ"
+      },
       "detail": {
         "en": "Formative: Assessment FOR learning (continuous feedback) | Summative: Assessment OF learning (term-end grade) | Diagnostic: locates exact misconceptions before Remedial Teaching",
         "ml": "ഫോർമേറ്റീവ് (പഠനത്തിനായുള്ള വിലയിരുത്തൽ) | സമ്മേറ്റീവ് (പഠനത്തിന്റെ വിലയിരുത്തൽ) | ഡയഗ്നോസ്റ്റിക് (പഠനവൈകല്യ/പിന്നാക്കാവസ്ഥ കണ്ടെത്തൽ)"
       },
-      "citation_ids": ["cit-tme-syl"]
+      "citation_ids": [
+        "cit-tme-syl"
+      ]
     },
     {
       "fact_id": "fact-tme-4",
-      "label": { "en": "Good Test Characteristics", "ml": "മികച്ച പരീക്ഷയുടെ ഗുണങ്ങൾ" },
+      "label": {
+        "en": "Good Test Characteristics",
+        "ml": "മികച്ച പരീക്ഷയുടെ ഗുണങ്ങൾ"
+      },
       "detail": {
         "en": "Validity (measures what it intends to measure) | Reliability (consistency across retests) | Objectivity (free from scorer bias) | Usability",
         "ml": "സാധുത (Validity — ഉദ്ദേശിച്ചത് അളക്കൽ) | വിശ്വാസ്യത (Reliability — സ്ഥിരത) | വസ്തുനിഷ്ഠത (Objectivity)"
       },
-      "citation_ids": ["cit-tme-syl"]
+      "citation_ids": [
+        "cit-tme-syl"
+      ]
     },
     {
       "fact_id": "fact-tme-5",
-      "label": { "en": "Norm-Referenced vs Criterion-Referenced", "ml": "നോം-റഫറൻസ്ഡ് vs ക്രൈറ്റീരിയൻ-റഫറൻസ്ഡ്" },
+      "label": {
+        "en": "Norm-Referenced vs Criterion-Referenced",
+        "ml": "നോം-റഫറൻസ്ഡ് vs ക്രൈറ്റീരിയൻ-റഫറൻസ്ഡ്"
+      },
       "detail": {
         "en": "Norm-referenced compares a student against peers (e.g., KPSC rank list/percentile) | Criterion-referenced measures mastery against fixed learning objectives",
         "ml": "നോം-റഫറൻസ്ഡ്: മറ്റു കുട്ടികളുമായി താരതമ്യം ചെയ്യുന്നു (റാങ്ക്) | ക്രൈറ്റീരിയൻ-റഫറൻസ്ഡ്: നിശ്ചിത പഠനലക്ഷ്യം നേടിയോ എന്ന് അളക്കുന്നു"
       },
-      "citation_ids": ["cit-tme-syl"]
+      "citation_ids": [
+        "cit-tme-syl"
+      ]
     }
   ],
   "mnemonics": [
     {
-      "target_concept": { "en": "Revised Bloom's 6 Cognitive Levels", "ml": "പരിഷ്കരിച്ച ബ്ലൂംസ് 6 തലങ്ങൾ" },
+      "target_concept": {
+        "en": "Revised Bloom's 6 Cognitive Levels",
+        "ml": "പരിഷ്കരിച്ച ബ്ലൂംസ് 6 തലങ്ങൾ"
+      },
       "hook": {
         "en": "R-U-A-A-E-C: Remember, Understand, Apply, Analyze, Evaluate, Create.",
         "ml": "ഓ-മ-പ്ര-വി-വി-സൃ: ഓർമ്മിക്കൽ, മനസ്സിലാക്കൽ, പ്രയോഗിക്കൽ, വിശകലനം, വിലയിരുത്തൽ, സൃഷ്ടിക്കൽ."
       }
     },
     {
-      "target_concept": { "en": "Inductive vs Deductive Direction", "ml": "ആഗമന–നിഗമന ദിശ" },
+      "target_concept": {
+        "en": "Inductive vs Deductive Direction",
+        "ml": "ആഗമന–നിഗമന ദിശ"
+      },
       "hook": {
         "en": "Inductive = Examples -> Rule ('In-to a rule'); Deductive = Rule -> Examples ('Down from rule').",
         "ml": "ആഗമനം = ഉദാഹരണം -> നിയമം; നിഗമനം = നിയമം -> ഉദാഹരണം."
@@ -102,17 +133,31 @@
         "ml": "ജോൺ ഡ്യൂയിയുടെ ദർശനത്തെ അടിസ്ഥാനമാക്കി 'പ്രോജക്ട് ബോധനരീതി' (Project Method) ആവിഷ്കരിച്ചത് ആര്?"
       },
       "options": {
-        "A": { "en": "H. E. Armstrong", "ml": "എച്ച്. ഇ. ആംസ്ട്രോങ്" },
-        "B": { "en": "W. H. Kilpatrick", "ml": "ഡബ്ല്യു. എച്ച്. കിൽപാട്രിക്" },
-        "C": { "en": "Friedrich Froebel", "ml": "ഫ്രെഡറിക് ഫ്രോബൽ" },
-        "D": { "en": "Maria Montessori", "ml": "മരിയ മോണ്ടിസ്സോറി" }
+        "A": {
+          "en": "H. E. Armstrong",
+          "ml": "എച്ച്. ഇ. ആംസ്ട്രോങ്"
+        },
+        "B": {
+          "en": "W. H. Kilpatrick",
+          "ml": "ഡബ്ല്യു. എച്ച്. കിൽപാട്രിക്"
+        },
+        "C": {
+          "en": "Friedrich Froebel",
+          "ml": "ഫ്രെഡറിക് ഫ്രോബൽ"
+        },
+        "D": {
+          "en": "Maria Montessori",
+          "ml": "മരിയ മോണ്ടിസ്സോറി"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "William Heard Kilpatrick formalized the Project Method ('a whole-hearted purposeful activity proceeding in a social environment').",
         "ml": "വില്യം ഹേർഡ് കിൽപാട്രിക് ആണ് പ്രോജക്ട് രീതി ആവിഷ്കരിച്ചത്."
       },
-      "citation_ids": ["cit-tme-syl"],
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -122,17 +167,31 @@
         "ml": "2001-ലെ പരിഷ്കരിച്ച ബ്ലൂംസ് ടാക്സോണമിയിൽ ഏറ്റവും ഉയർന്ന വൈജ്ഞാനിക തലം ഏതാണ്?"
       },
       "options": {
-        "A": { "en": "Creating", "ml": "സൃഷ്ടിക്കൽ (Creating)" },
-        "B": { "en": "Evaluating", "ml": "വിലയിരുത്തൽ (Evaluating)" },
-        "C": { "en": "Analyzing", "ml": "വിശകലനം (Analyzing)" },
-        "D": { "en": "Applying", "ml": "പ്രയോഗിക്കൽ (Applying)" }
+        "A": {
+          "en": "Creating",
+          "ml": "സൃഷ്ടിക്കൽ (Creating)"
+        },
+        "B": {
+          "en": "Evaluating",
+          "ml": "വിലയിരുത്തൽ (Evaluating)"
+        },
+        "C": {
+          "en": "Analyzing",
+          "ml": "വിശകലനം (Analyzing)"
+        },
+        "D": {
+          "en": "Applying",
+          "ml": "പ്രയോഗിക്കൽ (Applying)"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "The 2001 revision placed 'Creating' at the pinnacle above 'Evaluating'.",
         "ml": "പരിഷ്കരിച്ച ബ്ലൂംസ് ടാക്സോണമിയിൽ ഏറ്റവും ഉയർന്ന തലം 'സൃഷ്ടിക്കൽ' (Creating) ആണ്."
       },
-      "citation_ids": ["cit-tme-syl"],
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -142,17 +201,31 @@
         "ml": "'ഞാൻ കണ്ടെത്തുന്നു' എന്നർത്ഥമുള്ള 'ഹ്യൂറിസ്റ്റിക് രീതി' (Heuristic Method) ആവിഷ്കരിച്ചത് ആര്?"
       },
       "options": {
-        "A": { "en": "Dwight Allen", "ml": "ഡ്വൈറ്റ് അലൻ" },
-        "B": { "en": "Benjamin Bloom", "ml": "ബെഞ്ചമിൻ ബ്ലൂം" },
-        "C": { "en": "H. E. Armstrong", "ml": "എച്ച്. ഇ. ആംസ്ട്രോങ്" },
-        "D": { "en": "Johann Herbart", "ml": "ജോഹാൻ ഹെർബർട്ട്" }
+        "A": {
+          "en": "Dwight Allen",
+          "ml": "ഡ്വൈറ്റ് അലൻ"
+        },
+        "B": {
+          "en": "Benjamin Bloom",
+          "ml": "ബെഞ്ചമിൻ ബ്ലൂം"
+        },
+        "C": {
+          "en": "H. E. Armstrong",
+          "ml": "എച്ച്. ഇ. ആംസ്ട്രോങ്"
+        },
+        "D": {
+          "en": "Johann Herbart",
+          "ml": "ജോഹാൻ ഹെർബർട്ട്"
+        }
       },
       "correct_option": "C",
       "explanation": {
         "en": "Professor Henry Edward Armstrong pioneered the Heuristic Method, placing the student in the attitude of a discoverer.",
         "ml": "പ്രൊഫ. എച്ച്. ഇ. ആംസ്ട്രോങ് ആണ് ഹ്യൂറിസ്റ്റിക് രീതിയുടെ ഉപജ്ഞാതാവ്."
       },
-      "citation_ids": ["cit-tme-syl"],
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -162,17 +235,31 @@
         "ml": "പഠനപ്രവർത്തനത്തിനിടയിൽ തുടർച്ചയായി ഫീഡ്‌ബാക്ക് നൽകി പഠനം മെച്ചപ്പെടുത്താൻ നടത്തുന്ന മൂല്യനിർണ്ണയം ഏത്?"
       },
       "options": {
-        "A": { "en": "Summative Assessment", "ml": "സമാപന മൂല്യനിർണ്ണയം (Summative)" },
-        "B": { "en": "Placement Assessment", "ml": "പ്ലേസ്മെന്റ് മൂല്യനിർണ്ണയം" },
-        "C": { "en": "Norm-Referenced Testing", "ml": "നോം-റഫറൻസ്ഡ് പരീക്ഷ" },
-        "D": { "en": "Formative Assessment", "ml": "രൂപീകരണ മൂല്യനിർണ്ണയം (Formative)" }
+        "A": {
+          "en": "Summative Assessment",
+          "ml": "സമാപന മൂല്യനിർണ്ണയം (Summative)"
+        },
+        "B": {
+          "en": "Placement Assessment",
+          "ml": "പ്ലേസ്മെന്റ് മൂല്യനിർണ്ണയം"
+        },
+        "C": {
+          "en": "Norm-Referenced Testing",
+          "ml": "നോം-റഫറൻസ്ഡ് പരീക്ഷ"
+        },
+        "D": {
+          "en": "Formative Assessment",
+          "ml": "രൂപീകരണ മൂല്യനിർണ്ണയം (Formative)"
+        }
       },
       "correct_option": "D",
       "explanation": {
         "en": "Formative Assessment ('Assessment FOR Learning') monitors ongoing learning to guide timely instructional adjustments.",
         "ml": "പഠനപ്രക്രിയയ്ക്കിടയിൽ പഠനം മെച്ചപ്പെടുത്താൻ നടത്തുന്നതാണ് രൂപീകരണ മൂല്യനിർണ്ണയം (Formative Assessment)."
       },
-      "citation_ids": ["cit-tme-syl"],
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -182,17 +269,31 @@
         "ml": "ഒരു പരീക്ഷ അത് അളക്കാൻ ഉദ്ദേശിക്കുന്ന കാര്യം തന്നെ കൃത്യമായി അളക്കുന്നുണ്ടെന്ന് ഉറപ്പാക്കുന്ന ഗുണം ഏത്?"
       },
       "options": {
-        "A": { "en": "Reliability", "ml": "വിശ്വാസ്യത (Reliability)" },
-        "B": { "en": "Validity", "ml": "സാധുത (Validity)" },
-        "C": { "en": "Practicability", "ml": "പ്രായോഗികത" },
-        "D": { "en": "Usability", "ml": "ഉപയോഗക്ഷമത" }
+        "A": {
+          "en": "Reliability",
+          "ml": "വിശ്വാസ്യത (Reliability)"
+        },
+        "B": {
+          "en": "Validity",
+          "ml": "സാധുത (Validity)"
+        },
+        "C": {
+          "en": "Practicability",
+          "ml": "പ്രായോഗികത"
+        },
+        "D": {
+          "en": "Usability",
+          "ml": "ഉപയോഗക്ഷമത"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "Validity means a test accurately measures its intended construct; Reliability refers to consistency of scores across administrations.",
         "ml": "ഉദ്ദേശിച്ച കാര്യം കൃത്യമായി അളക്കാനുള്ള കഴിവിനെയാണ് സാധുത (Validity) എന്ന് പറയുന്നത്."
       },
-      "citation_ids": ["cit-tme-syl"],
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -202,17 +303,31 @@
         "ml": "സ്റ്റാൻഫോർഡ് സർവ്വകലാശാലയിൽ 'മൈക്രോടീച്ചിംഗ്' ആദ്യമായി വികസിപ്പിച്ചെടുത്തത് ആര്?"
       },
       "options": {
-        "A": { "en": "Dwight W. Allen", "ml": "ഡ്വൈറ്റ് ഡബ്ല്യു. അലൻ" },
-        "B": { "en": "B. F. Skinner", "ml": "ബി. എഫ്. സ്കിന്നർ" },
-        "C": { "en": "Robert Gagne", "ml": "റോബർട്ട് ഗാഗ്നെ" },
-        "D": { "en": "David Ausubel", "ml": "ഡേവിഡ് ഓസുബെൽ" }
+        "A": {
+          "en": "Dwight W. Allen",
+          "ml": "ഡ്വൈറ്റ് ഡബ്ല്യു. അലൻ"
+        },
+        "B": {
+          "en": "B. F. Skinner",
+          "ml": "ബി. എഫ്. സ്കിന്നർ"
+        },
+        "C": {
+          "en": "Robert Gagne",
+          "ml": "റോബർട്ട് ഗാഗ്നെ"
+        },
+        "D": {
+          "en": "David Ausubel",
+          "ml": "ഡേവിഡ് ഓസുബെൽ"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "Dwight W. Allen and colleagues at Stanford University introduced Microteaching in 1963.",
         "ml": "1963-ൽ ഡ്വൈറ്റ് ഡബ്ല്യു. അലൻ ആണ് മൈക്രോടീച്ചിംഗ് വികസിപ്പിച്ചത്."
       },
-      "citation_ids": ["cit-tme-syl"],
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -222,17 +337,31 @@
         "ml": "പല ത്രികോണങ്ങളുടെയും കോണുകൾ അളന്ന് കോണുകളുടെ തുക 180° ആണെന്ന് കുട്ടികളെക്കൊണ്ട് കണ്ടെത്തിക്കുന്ന രീതി ഏത്?"
       },
       "options": {
-        "A": { "en": "Deductive Method", "ml": "നിഗമന രീതി (Deductive)" },
-        "B": { "en": "Lecture Method", "ml": "പ്രഭാഷണ രീതി" },
-        "C": { "en": "Inductive Method", "ml": "ആഗമന രീതി (Inductive)" },
-        "D": { "en": "Drill Method", "ml": "അഭ്യാസ രീതി" }
+        "A": {
+          "en": "Deductive Method",
+          "ml": "നിഗമന രീതി (Deductive)"
+        },
+        "B": {
+          "en": "Lecture Method",
+          "ml": "പ്രഭാഷണ രീതി"
+        },
+        "C": {
+          "en": "Inductive Method",
+          "ml": "ആഗമന രീതി (Inductive)"
+        },
+        "D": {
+          "en": "Drill Method",
+          "ml": "അഭ്യാസ രീതി"
+        }
       },
       "correct_option": "C",
       "explanation": {
         "en": "Moving from concrete examples to a generalized rule is the Inductive Method.",
         "ml": "പ്രത്യേക ഉദാഹരണങ്ങളിൽ നിന്ന് പൊതുതത്വത്തിൽ എത്തുന്നതാണ് ആഗമന രീതി (Inductive Method)."
       },
-      "citation_ids": ["cit-tme-syl"],
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -242,17 +371,31 @@
         "ml": "ക്ലാസ്സ്മുറിയിൽ ഒരു 'രോഗനിർണ്ണയ പരീക്ഷ' (Diagnostic Test) നടത്തുന്നതിന്റെ പ്രധാന ലക്ഷ്യം എന്ത്?"
       },
       "options": {
-        "A": { "en": "To rank students for scholarships", "ml": "സ്കോളർഷിപ്പിനായി റാങ്ക് പട്ടിക തയ്യാറാക്കാൻ" },
-        "B": { "en": "To identify specific learning difficulties and gaps for remedial teaching", "ml": "പഠനപ്രയാസങ്ങളും വിടവുകളും കണ്ടെത്തി പരിഹാരബോധനം നൽകാൻ" },
-        "C": { "en": "To assign final annual grades", "ml": "വാർഷിക ഗ്രേഡ് നൽകാൻ" },
-        "D": { "en": "To evaluate teacher attendance", "ml": "അധ്യാപക ഹാജർ പരിശോധിക്കാൻ" }
+        "A": {
+          "en": "To rank students for scholarships",
+          "ml": "സ്കോളർഷിപ്പിനായി റാങ്ക് പട്ടിക തയ്യാറാക്കാൻ"
+        },
+        "B": {
+          "en": "To identify specific learning difficulties and gaps for remedial teaching",
+          "ml": "പഠനപ്രയാസങ്ങളും വിടവുകളും കണ്ടെത്തി പരിഹാരബോധനം നൽകാൻ"
+        },
+        "C": {
+          "en": "To assign final annual grades",
+          "ml": "വാർഷിക ഗ്രേഡ് നൽകാൻ"
+        },
+        "D": {
+          "en": "To evaluate teacher attendance",
+          "ml": "അധ്യാപക ഹാജർ പരിശോധിക്കാൻ"
+        }
       },
       "correct_option": "B",
       "explanation": {
         "en": "Diagnostic testing pinpoints exact conceptual errors so teachers can plan targeted Remedial Teaching.",
         "ml": "കുട്ടികളുടെ പ്രത്യേക പഠനപ്രയാസങ്ങൾ കൃത്യമായി കണ്ടെത്തി പരിഹാരബോധനം (Remedial Teaching) ആസൂത്രണം ചെയ്യാനാണ് ഡയഗ്നോസ്റ്റിക് ടെസ്റ്റ്."
       },
-      "citation_ids": ["cit-tme-syl"],
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -262,17 +405,31 @@
         "ml": "വികാരങ്ങൾ, മൂല്യങ്ങൾ, മനോഭാവങ്ങൾ എന്നിവയുമായി ബന്ധപ്പെട്ട ബ്ലൂംസ് ടാക്സോണമിയിലെ മണ്ഡലം ഏത്?"
       },
       "options": {
-        "A": { "en": "Cognitive Domain", "ml": "വൈജ്ഞാനിക മണ്ഡലം" },
-        "B": { "en": "Psychomotor Domain", "ml": "മനശ്ചാലക മണ്ഡലം" },
-        "C": { "en": "Conative Domain", "ml": "കൊണേറ്റീവ് മണ്ഡലം" },
-        "D": { "en": "Affective Domain", "ml": "വൈകാരിക മണ്ഡലം (Affective Domain)" }
+        "A": {
+          "en": "Cognitive Domain",
+          "ml": "വൈജ്ഞാനിക മണ്ഡലം"
+        },
+        "B": {
+          "en": "Psychomotor Domain",
+          "ml": "മനശ്ചാലക മണ്ഡലം"
+        },
+        "C": {
+          "en": "Conative Domain",
+          "ml": "കൊണേറ്റീവ് മണ്ഡലം"
+        },
+        "D": {
+          "en": "Affective Domain",
+          "ml": "വൈകാരിക മണ്ഡലം (Affective Domain)"
+        }
       },
       "correct_option": "D",
       "explanation": {
         "en": "The Affective Domain (developed by Krathwohl, Bloom & Masia) covers attitudes, values, and emotional responses.",
         "ml": "മനോഭാവങ്ങൾ, മൂല്യങ്ങൾ, വികാരങ്ങൾ എന്നിവ വൈകാരിക മണ്ഡലത്തിൽ (Affective Domain) ഉൾപ്പെടുന്നു."
       },
-      "citation_ids": ["cit-tme-syl"],
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
       "confidence": "verified"
     },
     {
@@ -282,17 +439,1391 @@
         "ml": "നിരന്തരവും സമഗ്രവുമായ മൂല്യനിർണ്ണയത്തിൽ (CCE) 'സമഗ്രം' (Comprehensive) എന്നതുകൊണ്ട് അർത്ഥമാക്കുന്നത് എന്ത്?"
       },
       "options": {
-        "A": { "en": "Assessing both scholastic and co-scholastic aspects of a child's development", "ml": "പഠനവും പഠനേതരവുമായ എല്ലാ മേഖലകളുടെയും വിലയിരുത്തൽ" },
-        "B": { "en": "Conducting only written year-end examinations", "ml": "വർഷാവസാന എഴുത്തുപരീക്ഷ മാത്രം നടത്തൽ" },
-        "C": { "en": "Testing only mathematics and science", "ml": "ഗണിതവും ശാസ്ത്രവും മാത്രം പരീക്ഷിക്കൽ" },
-        "D": { "en": "Using only multiple-choice questions", "ml": "മൾട്ടിപ്പിൾ ചോയ്സ് ചോദ്യങ്ങൾ മാത്രം ഉപയോഗിക്കൽ" }
+        "A": {
+          "en": "Assessing both scholastic and co-scholastic aspects of a child's development",
+          "ml": "പഠനവും പഠനേതരവുമായ എല്ലാ മേഖലകളുടെയും വിലയിരുത്തൽ"
+        },
+        "B": {
+          "en": "Conducting only written year-end examinations",
+          "ml": "വർഷാവസാന എഴുത്തുപരീക്ഷ മാത്രം നടത്തൽ"
+        },
+        "C": {
+          "en": "Testing only mathematics and science",
+          "ml": "ഗണിതവും ശാസ്ത്രവും മാത്രം പരീക്ഷിക്കൽ"
+        },
+        "D": {
+          "en": "Using only multiple-choice questions",
+          "ml": "മൾട്ടിപ്പിൾ ചോയ്സ് ചോദ്യങ്ങൾ മാത്രം ഉപയോഗിക്കൽ"
+        }
       },
       "correct_option": "A",
       "explanation": {
         "en": "'Comprehensive' in CCE means holistic evaluation covering both scholastic (academic) and co-scholastic (life skills, arts, values, sports) growth.",
         "ml": "കുട്ടിയുടെ പഠനപരവും (Scholastic) പഠനേതരവുമായ (Co-scholastic) സമഗ്ര വികാസം വിലയിരുത്തുന്നതാണ് 'സമഗ്രം' എന്നതുകൊണ്ട് ഉദ്ദേശിക്കുന്നത്."
       },
-      "citation_ids": ["cit-tme-syl"],
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-11",
+      "stem": {
+        "en": "Which method of teaching proceeds from a general rule or formula to specific examples?",
+        "ml": "പൊതുനിയമത്തിൽ നിന്നോ സൂത്രവാക്യത്തിൽ നിന്നോ പ്രത്യേക ഉദാഹരണങ്ങളിലേക്ക് നീങ്ങുന്ന ബോധനരീതി ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Inductive Method",
+          "ml": "ആഗമന രീതി (Inductive)"
+        },
+        "B": {
+          "en": "Deductive Method",
+          "ml": "നിഗമന രീതി (Deductive)"
+        },
+        "C": {
+          "en": "Heuristic Method",
+          "ml": "ഹ്യൂറിസ്റ്റിക് രീതി"
+        },
+        "D": {
+          "en": "Project Method",
+          "ml": "പ്രൊജക്ട് രീതി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Inductive moves from specific examples to a general rule; Deductive moves from a general rule/law to specific applications.",
+        "ml": "പ്രത്യേക ഉദാഹരണങ്ങളിൽ നിന്ന് പൊതുനിയമത്തിലേക്ക് എത്തുന്നത് ആഗമന രീതിയും പൊതുനിയമത്തിൽ നിന്ന് ഉദാഹരണങ്ങളിലേക്ക് എത്തുന്നത് നിഗമന രീതിയുമാണ്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-12",
+      "stem": {
+        "en": "Who developed the \"Kindergarten\" (Children's Garden) system of early childhood education?",
+        "ml": "പ്രാഥമിക ബാലവിദ്യാഭ്യാസത്തിനായി \"കിന്റർഗാർട്ടൻ\" (Kindergarten) സമ്പ്രദായം ആവിഷ്കരിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Maria Montessori",
+          "ml": "മരിയ മോണ്ടിസോറി"
+        },
+        "B": {
+          "en": "Friedrich Froebel",
+          "ml": "ഫ്രെഡറിക് ഫ്രോബൽ"
+        },
+        "C": {
+          "en": "John Dewey",
+          "ml": "ജോൺ ഡ്യൂയി"
+        },
+        "D": {
+          "en": "Johann Pestalozzi",
+          "ml": "ജൊഹാൻ പെസ്റ്റലോസി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "German educator Friedrich Froebel founded the Kindergarten system (1837), emphasizing play-way learning through \"Gifts\" and \"Occupations\".",
+        "ml": "ജർമ്മൻ വിദ്യാഭ്യാസ വിചക്ഷണനായ ഫ്രെഡറിക് ഫ്രോബലാണ് കിന്റർഗാർട്ടൻ സമ്പ്രദായത്തിന്റെ ഉപജ്ഞാതാവ്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-13",
+      "stem": {
+        "en": "Who introduced the \"Dalton Plan\" of individualized self-paced schooling?",
+        "ml": "വ്യക്തിഗത സ്വയംപഠനത്തിന് ഊന്നൽ നൽകുന്ന \"ഡാൾട്ടൺ പ്ലാൻ\" (Dalton Plan) ആവിഷ്കരിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Helen Parkhurst",
+          "ml": "ഹെലൻ പാർക്ക്ഹേഴ്സ്റ്റ്"
+        },
+        "B": {
+          "en": "William Kilpatrick",
+          "ml": "വില്യം കിൽപാട്രിക്"
+        },
+        "C": {
+          "en": "Maria Montessori",
+          "ml": "മരിയ മോണ്ടിസോറി"
+        },
+        "D": {
+          "en": "H.E. Armstrong",
+          "ml": "എച്ച്.ഇ. ആംസ്ട്രോംഗ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Helen Parkhurst formulated the Dalton Plan (1920) replacing rigid classrooms with subject laboratories and monthly student contracts.",
+        "ml": "ഹെലൻ പാർക്ക്ഹേഴ്സ്റ്റാണ് 1920-ൽ ഡാൾട്ടൺ പ്ലാൻ ആവിഷ്കരിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-14",
+      "stem": {
+        "en": "Who introduced the \"Montessori Method\" emphasizing prepared environments, sensory apparatus, and self-directed activity?",
+        "ml": "ഇന്ദ്രിയാനുഭവ ഉപകരണങ്ങൾക്കും സ്വയംനിയന്ത്രിത പഠനത്തിനും ഊന്നൽ നൽകുന്ന \"മോണ്ടിസോറി രീതി\" ആവിഷ്കരിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Maria Montessori",
+          "ml": "മരിയ മോണ്ടിസോറി"
+        },
+        "B": {
+          "en": "Friedrich Froebel",
+          "ml": "ഫ്രെഡറിക് ഫ്രോബൽ"
+        },
+        "C": {
+          "en": "Jean-Jacques Rousseau",
+          "ml": "റൂസ്സോ"
+        },
+        "D": {
+          "en": "A.S. Neill",
+          "ml": "എ.എസ്. നീൽ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Italian physician Maria Montessori developed the Montessori Method (Casa dei Bambini, 1907) where the teacher acts as a \"Directress\"/guide.",
+        "ml": "ഇറ്റാലിയൻ ഡോക്ടറായ മരിയ മോണ്ടിസോറിയാണ് മോണ്ടിസോറി വിദ്യാഭ്യാസ രീതി ആവിഷ്കരിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-15",
+      "stem": {
+        "en": "Who popularized the \"Play-Way Method\" in education (specifically coining the term in his book \"The Play Way\")?",
+        "ml": "വിദ്യാഭ്യാസത്തിൽ \"പ്ലേ-വേ രീതി\" (Play-Way Method) എന്ന പദം ജനകീയമാക്കിയത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Henry Caldwell Cook",
+          "ml": "ഹെൻറി കാൾഡ്‌വെൽ കുക്ക്"
+        },
+        "B": {
+          "en": "John Locke",
+          "ml": "ജോൺ ലോക്ക്"
+        },
+        "C": {
+          "en": "Herbert Spencer",
+          "ml": "ഹെർബെർട്ട് സ്പെൻസർ"
+        },
+        "D": {
+          "en": "B.F. Skinner",
+          "ml": "ബി.എഫ്. സ്കിന്നർ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Henry Caldwell Cook coined and popularized \"The Play Way\" (1917), building on Froebel's philosophy of learning through play.",
+        "ml": "ഹെൻറി കാൾഡ്‌വെൽ കുക്കാണ് \"ദി പ്ലേ വേ\" എന്ന പുസ്തകത്തിലൂടെ പ്ലേ-വേ രീതി ജനകീയമാക്കിയത്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-16",
+      "stem": {
+        "en": "Who developed the \"Five Formal Steps of Lesson Planning\" (Preparation, Presentation, Association, Generalization, Application)?",
+        "ml": "പാഠാസൂത്രണത്തിന്റെ പഞ്ചപദ സമീപനം (Herbartian Five Steps) ആവിഷ്കരിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Johann Friedrich Herbart",
+          "ml": "ജൊഹാൻ ഫ്രെഡറിക് ഹെർബാർട്ട്"
+        },
+        "B": {
+          "en": "John Dewey",
+          "ml": "ജോൺ ഡ്യൂയി"
+        },
+        "C": {
+          "en": "Benjamin Bloom",
+          "ml": "ബെഞ്ചമിൻ ബ്ലൂം"
+        },
+        "D": {
+          "en": "Jerome Bruner",
+          "ml": "ജെറോം ബ്രൂണർ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "J.F. Herbart's disciples formalized the 5 Herbartian steps: Preparation, Presentation, Association/Comparison, Generalization, and Application.",
+        "ml": "ഹെർബാർട്ടിന്റെ ആശയങ്ങളെ അടിസ്ഥാനമാക്കിയാണ് പാഠാസൂത്രണത്തിന്റെ പഞ്ചപദ സമീപനം രൂപീകരിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-17",
+      "stem": {
+        "en": "What is the \"5E Instructional Model\" widely used in Constructivist science and math pedagogy?",
+        "ml": "ജ്ഞാനനിർമ്മിതിവാദ (Constructivist) ബോധനത്തിൽ വ്യാപകമായി ഉപയോഗിക്കുന്ന \"5E മാതൃക\" ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Engage, Explore, Explain, Elaborate, Evaluate",
+          "ml": "എൻഗേജ്, എക്സ്പ്ലോർ, എക്സ്പ്ലെയിൻ, ഇലാബറേറ്റ്, ഇവാലുവേറ്റ്"
+        },
+        "B": {
+          "en": "Enter, Edit, Execute, Export, Exit",
+          "ml": "എന്റർ, എഡിറ്റ്, എക്സിക്യൂട്ട്, എക്സ്പോർട്ട്, എക്സിറ്റ്"
+        },
+        "C": {
+          "en": "Educate, Examine, Enforce, End, Excel",
+          "ml": "എജ്യുക്കേറ്റ്, എക്സാമിൻ, എൻഫോഴ്സ്, എൻഡ്, എക്സൽ"
+        },
+        "D": {
+          "en": "Explain, Exercise, Exam, Evaluate, End",
+          "ml": "എക്സ്പ്ലെയിൻ, എക്സർസൈസ്, എക്സാം, ഇവാലുവേറ്റ്, എൻഡ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Developed by Rodger Bybee (BSCS), the 5E model comprises Engage, Explore, Explain, Elaborate, and Evaluate.",
+        "ml": "റോഡ്ജർ ബൈബി വികസിപ്പിച്ച 5E മാതൃക: Engage, Explore, Explain, Elaborate, Evaluate."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-18",
+      "stem": {
+        "en": "Who proposed the \"Cone of Experience\" classifying audio-visual teaching aids from direct purposeful experiences to verbal symbols?",
+        "ml": "പ്രത്യക്ഷ അനുഭവങ്ങൾ മുതൽ വാചിക പ്രതീകങ്ങൾ വരെ ബോധനോപകരണങ്ങളെ തരംതിരിക്കുന്ന \"അനുഭവ ശങ്കു\" (Cone of Experience) ആവിഷ്കരിച്ചത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Edgar Dale",
+          "ml": "എഡ്ഗാർ ഡെയ്‌ൽ"
+        },
+        "B": {
+          "en": "Benjamin Bloom",
+          "ml": "ബെഞ്ചമിൻ ബ്ലൂം"
+        },
+        "C": {
+          "en": "Robert Mager",
+          "ml": "റോബർട്ട് മേഗർ"
+        },
+        "D": {
+          "en": "David Kolb",
+          "ml": "ഡേവിഡ് കോൾബ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Edgar Dale (1946) created the Cone of Experience placing Direct Purposeful Experiences at the broad base and Verbal Symbols at the narrow apex.",
+        "ml": "എഡ്ഗാർ ഡെയ്‌ൽ (1946) ആണ് അനുഭവ ശങ്കു (Cone of Experience) അവതരിപ്പിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-19",
+      "stem": {
+        "en": "In Edgar Dale's Cone of Experience, which experience forms the broadest and most concrete base?",
+        "ml": "എഡ്ഗാർ ഡെയ്‌ലിന്റെ അനുഭവ ശങ്കുവിന്റെ ഏറ്റവും അടിത്തട്ടിൽ (ഏറ്റവും മൂർത്തമായ അനുഭവം) വരുന്നത് ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Verbal Symbols",
+          "ml": "വാചിക പ്രതീകങ്ങൾ"
+        },
+        "B": {
+          "en": "Motion Pictures",
+          "ml": "ചലച്ചിത്രങ്ങൾ"
+        },
+        "C": {
+          "en": "Direct Purposeful Experiences",
+          "ml": "പ്രത്യക്ഷ ലക്ഷ്യാധിഷ്ഠിത അനുഭവങ്ങൾ"
+        },
+        "D": {
+          "en": "Field Trips",
+          "ml": "പഠനയാത്രകൾ"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "Direct Purposeful Experiences (learning by doing in real life) form the base of Dale's Cone, while Verbal Symbols sit at the top.",
+        "ml": "പ്രത്യക്ഷ ലക്ഷ്യാധിഷ്ഠിത അനുഭവങ്ങളാണ് അനുഭവ ശങ്കുവിന്റെ അടിത്തറ."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-20",
+      "stem": {
+        "en": "Who developed \"Brainstorming\" as a creative group problem-solving technique?",
+        "ml": "സർഗ്ഗാത്മക പ്രശ്നപരിഹാരത്തിനുള്ള \"ബ്രെയിൻസ്റ്റോമിംഗ്\" (Brainstorming) എന്ന രീതി ആവിഷ്കരിച്ചത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Alex F. Osborn",
+          "ml": "അലക്സ് എഫ്. ഓസ്ബോൺ"
+        },
+        "B": {
+          "en": "Edward de Bono",
+          "ml": "എഡ്വേർഡ് ഡി ബോണോ"
+        },
+        "C": {
+          "en": "William Gordon",
+          "ml": "വില്യം ഗോർഡൻ"
+        },
+        "D": {
+          "en": "J.P. Guilford",
+          "ml": "ജെ.പി. ഗിൽഫോർഡ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Alex F. Osborn introduced Brainstorming (1953) with the core rule of deferring criticism while generating maximum ideas.",
+        "ml": "വിമർശനം മാറ്റിവച്ച് പരമാവധി ആശയങ്ങൾ സമാഹരിക്കുന്ന ബ്രെയിൻസ്റ്റോമിംഗ് രീതി അലക്സ് ഓസ്ബോൺ ആവിഷ്കരിച്ചു."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-21",
+      "stem": {
+        "en": "Who introduced the \"Six Thinking Hats\" technique for parallel creative and critical thinking?",
+        "ml": "വ്യത്യസ്ത കാഴ്ചപ്പാടുകളിലൂടെ ചിന്തിക്കാനുള്ള \"സിക്സ് തിങ്കിംഗ് ഹാറ്റ്സ്\" (Six Thinking Hats) രീതി ആവിഷ്കരിച്ചത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Alex Osborn",
+          "ml": "അലക്സ് ഓസ്ബോൺ"
+        },
+        "B": {
+          "en": "Edward de Bono",
+          "ml": "എഡ്വേർഡ് ഡി ബോണോ"
+        },
+        "C": {
+          "en": "Tony Buzan",
+          "ml": "ടോണി ബുസാൻ"
+        },
+        "D": {
+          "en": "Howard Gardner",
+          "ml": "ഹവാർഡ് ഗാർഡ്നർ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Edward de Bono introduced Lateral Thinking and Six Thinking Hats (White=facts, Red=emotion, Black=caution, Yellow=optimism, Green=creativity, Blue=process).",
+        "ml": "എഡ്വേർഡ് ഡി ബോണോയാണ് ലാറ്ററൽ തിങ്കിംഗും സിക്സ് തിങ്കിംഗ് ഹാറ്റ്സും അവതരിപ്പിച്ചത്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-22",
+      "stem": {
+        "en": "Who popularized \"Mind Mapping\" as a radiant visual note-taking and study technique?",
+        "ml": "\"മൈൻഡ് മാപ്പിംഗ്\" (Mind Mapping) എന്ന പഠനതന്ത്രം ജനകീയമാക്കിയത് ആരാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Tony Buzan",
+          "ml": "ടോണി ബുസാൻ"
+        },
+        "B": {
+          "en": "Joseph Novak",
+          "ml": "ജോസഫ് നോവാക്"
+        },
+        "C": {
+          "en": "David Ausubel",
+          "ml": "ഡേവിഡ് ഓസുബെൽ"
+        },
+        "D": {
+          "en": "Edgar Dale",
+          "ml": "എഡ്ഗാർ ഡെയ്‌ൽ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Tony Buzan popularized Mind Mapping, while Joseph Novak developed Concept Mapping (based on Ausubel's meaningful learning).",
+        "ml": "ടോണി ബുസാൻ മൈൻഡ് മാപ്പിംഗും ജോസഫ് നോവാക് കൺസെപ്റ്റ് മാപ്പിംഗും വികസിപ്പിച്ചു."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-23",
+      "stem": {
+        "en": "What is the standard cycle duration of an Indian NCERT Microteaching session (Teach → Feedback → Replan → Reteach → Refeedback)?",
+        "ml": "ഇന്ത്യൻ എൻ.സി.ഇ.ആർ.ടി മാതൃകയിലുള്ള മൈക്രോടീച്ചിംഗ് ചക്രത്തിന്റെ ആകെ സമയദൈർഘ്യം എത്ര മിനിറ്റാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "15 minutes",
+          "ml": "15 മിനിറ്റ്"
+        },
+        "B": {
+          "en": "24 minutes",
+          "ml": "24 മിനിറ്റ്"
+        },
+        "C": {
+          "en": "36 minutes",
+          "ml": "36 മിനിറ്റ്"
+        },
+        "D": {
+          "en": "60 minutes",
+          "ml": "60 മിനിറ്റ്"
+        }
+      },
+      "correct_option": "C",
+      "explanation": {
+        "en": "NCERT Microteaching cycle = 36 minutes: Teach (6 min) + Feedback (6 min) + Re-plan (12 min) + Re-teach (6 min) + Re-feedback (6 min).",
+        "ml": "പഠിപ്പിക്കൽ (6) + ഫീഡ്ബാക്ക് (6) + പുനരാസൂത്രണം (12) + പുനർബോധനം (6) + പുനർഫീഡ്ബാക്ക് (6) = ആകെ 36 മിനിറ്റ്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-24",
+      "stem": {
+        "en": "Which type of evaluation is conducted at the END of a course or term to certify achievement and assign grades?",
+        "ml": "ഒരു കോഴ്സിന്റെയോ ടേമിന്റെയോ അവസാനം നേട്ടങ്ങൾ സാക്ഷ്യപ്പെടുത്താനും ഗ്രേഡ് നൽകാനും നടത്തുന്ന വിലയിരുത്തൽ?"
+      },
+      "options": {
+        "A": {
+          "en": "Formative Evaluation",
+          "ml": "രൂപീകരണ മൂല്യനിർണ്ണയം (Formative)"
+        },
+        "B": {
+          "en": "Summative Evaluation",
+          "ml": "സമാഹരണ മൂല്യനിർണ്ണയം (Summative)"
+        },
+        "C": {
+          "en": "Diagnostic Evaluation",
+          "ml": "രോഗനിർണ്ണയ മൂല്യനിർണ്ണയം"
+        },
+        "D": {
+          "en": "Placement Evaluation",
+          "ml": "പ്ലേസ്മെന്റ് മൂല്യനിർണ്ണയം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Summative Evaluation (e.g., final board exams) is \"Assessment OF Learning\", whereas Formative Evaluation is \"Assessment FOR Learning\".",
+        "ml": "കോഴ്സിന്റെ അവസാനം ഗ്രേഡും സർട്ടിഫിക്കറ്റും നൽകാൻ നടത്തുന്നതാണ് സമാഹരണ മൂല്യനിർണ്ണയം (Summative Evaluation)."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-25",
+      "stem": {
+        "en": "Which characteristic of a good test refers to the CONSISTENCY of scores when the same test is administered repeatedly?",
+        "ml": "ഒരേ പരീക്ഷ വീണ്ടും നടത്തുമ്പോൾ ഫലങ്ങളിൽ സ്ഥിരത (Consistency) ഉറപ്പാക്കുന്ന പരീക്ഷാ ഗുണമേന്മ ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Validity",
+          "ml": "സാധുത (Validity)"
+        },
+        "B": {
+          "en": "Reliability",
+          "ml": "വിശ്വാസ്യത (Reliability)"
+        },
+        "C": {
+          "en": "Objectivity",
+          "ml": "വസ്തുനിഷ്ഠത (Objectivity)"
+        },
+        "D": {
+          "en": "Usability",
+          "ml": "ഉപയോഗക്ഷമത"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Reliability = consistency/stability of measurement; Validity = accuracy in measuring the intended construct; Objectivity = freedom from scorer bias.",
+        "ml": "ഫലങ്ങളിലെ സ്ഥിരതയാണ് വിശ്വാസ്യത (Reliability); അളക്കാൻ ഉദ്ദേശിക്കുന്നത് തന്നെ അളക്കുന്നതാണ് സാധുത (Validity)."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-26",
+      "stem": {
+        "en": "Which test characteristic ensures that different examiners scoring the same answer sheet award the exact same marks?",
+        "ml": "വ്യത്യസ്ത മൂല്യനിർണ്ണയക്കാർ ഒരേ ഉത്തരക്കടലാസ് പരിശോധിക്കുമ്പോൾ ഒരേ മാർക്ക് തന്നെ ലഭിക്കുന്നതിനെ എന്താണ് വിളിക്കുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Objectivity",
+          "ml": "വസ്തുനിഷ്ഠത (Objectivity)"
+        },
+        "B": {
+          "en": "Subjectivity",
+          "ml": "വ്യക്തിനിഷ്ഠത"
+        },
+        "C": {
+          "en": "Difficulty",
+          "ml": "കാഠിന്യം"
+        },
+        "D": {
+          "en": "Comprehensiveness",
+          "ml": "സമഗ്രത"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Objectivity eliminates personal judgment or bias of the scorer (e.g., MCQ with a verified answer key).",
+        "ml": "മൂല്യനിർണ്ണയക്കാരന്റെ വ്യക്തിപരമായ മുൻവിധിയില്ലാതെ ഒരേ സ്കോർ ലഭിക്കുന്ന ഗുണമാണ് വസ്തുനിഷ്ഠത (Objectivity)."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-27",
+      "stem": {
+        "en": "What is the difference between \"Criterion-Referenced\" and \"Norm-Referenced\" testing?",
+        "ml": "\"ക്രൈറ്റീരിയൻ-റഫറൻസ്ഡ്\" പരീക്ഷയും \"നോം-റഫറൻസ്ഡ്\" പരീക്ഷയും തമ്മിലുള്ള പ്രധാന വ്യത്യാസം?"
+      },
+      "options": {
+        "A": {
+          "en": "Criterion compares against fixed learning standards/objectives; Norm compares a student against peer group ranking",
+          "ml": "ക്രൈറ്റീരിയൻ നിശ്ചിത പഠനലക്ഷ്യങ്ങളുമായി താരതമ്യം ചെയ്യുന്നു; നോം മറ്റ് വിദ്യാർത്ഥികളുമായി റാങ്ക് താരതമ്യം ചെയ്യുന്നു"
+        },
+        "B": {
+          "en": "Both are identical",
+          "ml": "രണ്ടും ഒന്നുതന്നെയാണ്"
+        },
+        "C": {
+          "en": "Norm-referenced has no scores",
+          "ml": "നോം-റഫറൻസ്ഡിന് സ്കോർ ഇല്ല"
+        },
+        "D": {
+          "en": "Criterion-referenced is only for sports",
+          "ml": "ക്രൈറ്റീരിയൻ കായികമേഖലയ്ക്ക് മാത്രം"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Criterion-referenced tests check mastery of specific objectives (e.g., driving test, KTET qualifying score); Norm-referenced tests rank examinees relative to each other (e.g., KPSC rank list).",
+        "ml": "നിശ്ചിത നിലവാരം നേടിയോ എന്ന് പരിശോധിക്കുന്നത് ക്രൈറ്റീരിയൻ-റഫറൻസ്ഡും സഹപാഠികളുമായി താരതമ്യം ചെയ്ത് റാങ്ക് നിശ്ചയിക്കുന്നത് നോം-റഫറൻസ്ഡുമാണ്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-28",
+      "stem": {
+        "en": "What is a \"Blueprint\" (Table of Specifications) in Achievement Test construction?",
+        "ml": "അച്ചീവ്മെന്റ് ടെസ്റ്റ് തയ്യാറാക്കുന്നതിലെ \"ബ്ലൂപ്രിന്റ്\" (Blueprint) എന്നത് എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "The colour of the question paper",
+          "ml": "ചോദ്യപേപ്പറിന്റെ നിറം"
+        },
+        "B": {
+          "en": "A 3D grid mapping weightage to Content units, Instructional Objectives (Knowledge/Understanding/Application), and Question Types",
+          "ml": "പാഠഭാഗങ്ങൾ, പഠനലക്ഷ്യങ്ങൾ, ചോദ്യങ്ങളുടെ തരം എന്നിവയ്ക്ക് നൽകുന്ന വെയ്റ്റേജ് വ്യക്തമാക്കുന്ന ചട്ടക്കൂട്"
+        },
+        "C": {
+          "en": "List of absent students",
+          "ml": "ഹാജരാകാത്ത വിദ്യാർത്ഥികളുടെ പട്ടിക"
+        },
+        "D": {
+          "en": "The school building plan",
+          "ml": "സ്കൂൾ കെട്ടിടത്തിന്റെ പ്ലാൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "A Blueprint ensures Content Validity by balancing questions across topics, cognitive levels, and item formats before writing the test.",
+        "ml": "പാഠഭാഗങ്ങൾ, ബോധനലക്ഷ്യങ്ങൾ, ചോദ്യരൂപങ്ങൾ എന്നിവയുടെ തുല്യത ഉറപ്പാക്കുന്ന ത്രിമാന പട്ടികയാണ് ബ്ലൂപ്രിന്റ്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-29",
+      "stem": {
+        "en": "What is \"Remedial Teaching\" (പരിഹാര ബോധനം) designed to follow immediately?",
+        "ml": "\"പരിഹാര ബോധനം\" (Remedial Teaching) ഏത് പരിശോധനയ്ക്ക് തൊട്ടുപിന്നാലെയാണ് നൽകേണ്ടത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Summative Exam",
+          "ml": "വാർഷിക പരീക്ഷ"
+        },
+        "B": {
+          "en": "Diagnostic Test",
+          "ml": "രോഗനിർണ്ണയ പരീക്ഷ (Diagnostic Test)"
+        },
+        "C": {
+          "en": "Aptitude Test",
+          "ml": "അഭിരുചി പരീക്ഷ"
+        },
+        "D": {
+          "en": "Entrance Exam",
+          "ml": "പ്രവേശന പരീക്ഷ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "A Diagnostic Test pinpoints specific learning gaps and errors; Remedial Teaching directly addresses those identified difficulties.",
+        "ml": "പഠനവിടവുകൾ കണ്ടെത്തുന്ന ഡയഗ്നോസ്റ്റിക് ടെസ്റ്റിന് ശേഷമാണ് പരിഹാര ബോധനം (Remedial Teaching) നൽകുന്നത്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-30",
+      "stem": {
+        "en": "In Item Analysis of an objective test, what is the ideal \"Difficulty Index\" range for a moderately good test item?",
+        "ml": "ഒബ്ജക്ടീവ് ചോദ്യങ്ങളുടെ ഐറ്റം അനാലിസിസിൽ (Item Analysis) മിതമായ കാഠിന്യമുള്ള ചോദ്യത്തിന്റെ ഡിഫിക്കൽറ്റി ഇൻഡക്സ് സാധാരണയായി എത്രയാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "0.00 to 0.10",
+          "ml": "0.00 മുതൽ 0.10 വരെ"
+        },
+        "B": {
+          "en": "0.30 to 0.70 (ideal ~0.50)",
+          "ml": "0.30 മുതൽ 0.70 വരെ (മികച്ചത് ~0.50)"
+        },
+        "C": {
+          "en": "0.95 to 1.00",
+          "ml": "0.95 മുതൽ 1.00 വരെ"
+        },
+        "D": {
+          "en": "Negative values",
+          "ml": "നെഗറ്റീവ് മൂല്യം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "A Difficulty Index (proportion answering correctly) around 0.40–0.60 (acceptable 0.30–0.70) discriminates best between high and low achievers.",
+        "ml": "0.30 മുതൽ 0.70 വരെയുള്ള (ഏകദേശം 0.50) കാഠിന്യ സൂചികയുള്ള ചോദ്യങ്ങളാണ് മികച്ചവയായി കണക്കാക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-31",
+      "stem": {
+        "en": "What is \"Action Research\" (പ്രവർത്തന ഗവേഷണം) in a school setting (pioneered by Stephen Corey)?",
+        "ml": "സ്കൂൾ തലത്തിൽ സ്റ്റീഫൻ കോറി ജനകീയമാക്കിയ \"പ്രവർത്തന ഗവേഷണം\" (Action Research) എന്തിനാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Building universal scientific laws",
+          "ml": "സാർവത്രിക ശാസ്ത്രനിയമങ്ങൾ കണ്ടെത്താൻ"
+        },
+        "B": {
+          "en": "Solving immediate, practical classroom or school problems scientifically by teachers themselves",
+          "ml": "ക്ലാസ് മുറിയിലെ അടിയന്തര പ്രായോഗിക പ്രശ്നങ്ങൾക്ക് അധ്യാപകർ തന്നെ ശാസ്ത്രീയ പരിഹാരം കണ്ടെത്താൻ"
+        },
+        "C": {
+          "en": "Writing a PhD thesis",
+          "ml": "പി.എച്ച്.ഡി പ്രബന്ധം എഴുതാൻ"
+        },
+        "D": {
+          "en": "Conducting census",
+          "ml": "സെൻസസ് നടത്താൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Action Research is small-scale, participatory, local inquiry by practitioners (teachers) to immediately improve classroom practice.",
+        "ml": "ക്ലാസ് മുറിയിലെ തൽക്ഷണ പ്രശ്നങ്ങൾ അധ്യാപകർ തന്നെ ശാസ്ത്രീയമായി പഠിച്ച് പരിഹരിക്കുന്നതാണ് പ്രവർത്തന ഗവേഷണം."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-32",
+      "stem": {
+        "en": "Which three domains of learning did Benjamin Bloom and colleagues classify in 1956?",
+        "ml": "ബെഞ്ചമിൻ ബ്ലൂമും സംഘവും തരംതിരിച്ച പഠനത്തിന്റെ മൂന്ന് മണ്ഡലങ്ങൾ (Domains) ഏതെല്ലാം?"
+      },
+      "options": {
+        "A": {
+          "en": "Cognitive (Head), Affective (Heart), Psychomotor (Hand)",
+          "ml": "വൈജ്ഞാനികം (Cognitive), വൈകാരികം (Affective), മനശ്ചാലകം (Psychomotor)"
+        },
+        "B": {
+          "en": "Reading, Writing, Arithmetic",
+          "ml": "വായന, എഴുത്ത്, ഗണിതം"
+        },
+        "C": {
+          "en": "Visual, Auditory, Kinesthetic",
+          "ml": "ദൃശ്യം, ശ്രാവ്യം, ചാലകം"
+        },
+        "D": {
+          "en": "Pre-primary, Primary, Secondary",
+          "ml": "പ്രീ-പ്രൈമറി, പ്രൈമറി, സെക്കൻഡറി"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Bloom's Taxonomy covers Cognitive (knowledge/thinking), Affective (attitudes/values, Krathwohl), and Psychomotor (physical skills, Simpson/Dave/Harrow).",
+        "ml": "വൈജ്ഞാനികം (തല), വൈകാരികം (ഹൃദയം), മനശ്ചാലകം (കൈകൾ) എന്നിവയാണ് ബ്ലൂമിന്റെ മൂന്ന് മണ്ഡലങ്ങൾ."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-33",
+      "stem": {
+        "en": "In the Revised Bloom's Taxonomy (2001), what are the 6 cognitive levels from lowest to highest?",
+        "ml": "പുതുക്കിയ ബ്ലൂംസ് ടാക്സോണമിയിലെ (2001) 6 വൈജ്ഞാനിക തലങ്ങൾ താഴെ നിന്ന് മുകളിലേക്ക് ശരിയായ ക്രമത്തിൽ?"
+      },
+      "options": {
+        "A": {
+          "en": "Remember → Understand → Apply → Analyze → Evaluate → Create",
+          "ml": "ഓർമ്മിക്കുക → മനസ്സിലാക്കുക → പ്രയോഗിക്കുക → വിശകലനം ചെയ്യുക → വിലയിരുത്തുക → സൃഷ്ടിക്കുക"
+        },
+        "B": {
+          "en": "Create → Evaluate → Analyze → Apply → Understand → Remember",
+          "ml": "സൃഷ്ടിക്കുക → വിലയിരുത്തുക → വിശകലനം → പ്രയോഗം → മനസ്സിലാക്കൽ → ഓർമ്മ"
+        },
+        "C": {
+          "en": "Know → Apply → Create → Remember → Analyze → Evaluate",
+          "ml": "അറിയുക → പ്രയോഗിക്കുക → സൃഷ്ടിക്കുക → ഓർമ്മിക്കുക"
+        },
+        "D": {
+          "en": "Remember → Apply → Understand → Evaluate → Analyze → Create",
+          "ml": "ഓർമ്മ → പ്രയോഗം → മനസ്സിലാക്കൽ → വിലയിരുത്തൽ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Anderson & Krathwohl (2001) changed nouns to verbs and swapped the top two: Remember, Understand, Apply, Analyze, Evaluate, Create.",
+        "ml": "Remember, Understand, Apply, Analyze, Evaluate, Create എന്നിവയാണ് പുതുക്കിയ 6 തലങ്ങൾ."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-34",
+      "stem": {
+        "en": "What is \"Portfolio Assessment\" in Continuous and Comprehensive Evaluation (CCE)?",
+        "ml": "തുടർച്ചയായതും സമഗ്രവുമായ മൂല്യനിർണ്ണയത്തിലെ (CCE) \"പോർട്ട്ഫോളിയോ വിലയിരുത്തൽ\" (Portfolio Assessment) എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "A single 3-hour final exam",
+          "ml": "ഒറ്റ 3 മണിക്കൂർ വാർഷിക പരീക്ഷ"
+        },
+        "B": {
+          "en": "A purposeful, longitudinal collection of a student's work samples (essays, art, projects, reflections) showing growth over time",
+          "ml": "കുട്ടിയുടെ പുരോഗതി വ്യക്തമാക്കുന്ന വിവിധ പഠനസൃഷ്ടികളുടെ (പ്രൊജക്ടുകൾ, രചനകൾ, ചിത്രങ്ങൾ) ക്രമമായ ശേഖരം വിലയിരുത്തൽ"
+        },
+        "C": {
+          "en": "Checking school uniform",
+          "ml": "സ്കൂൾ യൂണിഫോം പരിശോധിക്കൽ"
+        },
+        "D": {
+          "en": "Counting attendance days",
+          "ml": "ഹാജർ ദിവസങ്ങൾ എണ്ണൽ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Portfolios document authentic student progress, reflection, and multi-dimensional achievement across a term or year.",
+        "ml": "ഒരു അധ്യയന വർഷത്തിലെ കുട്ടിയുടെ വൈവിധ്യമാർന്ന പഠനസൃഷ്ടികൾ ശേഖരിച്ച് വളർച്ച വിലയിരുത്തുന്ന രീതിയാണ് പോർട്ട്ഫോളിയോ."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-35",
+      "stem": {
+        "en": "What is an \"Anecdotal Record\" maintained by a teacher?",
+        "ml": "ഒരു അധ്യാപകൻ സൂക്ഷിക്കുന്ന \"അനക്ഡോട്ടൽ റെക്കോർഡ്\" (Anecdotal Record) എന്നത് എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Attendance sheet",
+          "ml": "ഹാജർ പട്ടിക"
+        },
+        "B": {
+          "en": "Brief, objective written narrative of a specific significant incident or behaviour observed in a student",
+          "ml": "വിദ്യാർത്ഥിയുടെ ശ്രദ്ധേയമായ പെരുമാറ്റത്തിന്റെയോ സംഭവത്തിന്റെയോ വസ്തുനിഷ്ഠമായ ഹ്രസ്വ വിവരണം"
+        },
+        "C": {
+          "en": "Fee receipt book",
+          "ml": "ഫീസ് രസീത് ബുക്ക്"
+        },
+        "D": {
+          "en": "Exam timetable",
+          "ml": "പരീക്ഷാ ടൈംടേബിൾ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "An Anecdotal Record captures concrete, factual observations of meaningful student behaviour without teacher bias or premature labelling.",
+        "ml": "വിദ്യാർത്ഥിയിൽ നിരീക്ഷിച്ച ശ്രദ്ധേയമായ ഒരു സംഭവത്തെക്കുറിച്ചുള്ള വസ്തുനിഷ്ഠമായ രേഖപ്പെടുത്തലാണ് അനക്ഡോട്ടൽ റെക്കോർഡ്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-36",
+      "stem": {
+        "en": "What is a \"Rubric\" in modern educational evaluation?",
+        "ml": "ആധുനിക വിദ്യാഭ്യാസ മൂല്യനിർണ്ണയത്തിലെ \"റൂബ്രിക്\" (Rubric) എന്നത് എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "A red pen",
+          "ml": "ചുവന്ന പേന"
+        },
+        "B": {
+          "en": "An explicit scoring guide listing evaluation criteria and levels of performance quality (e.g., Novice to Exemplary)",
+          "ml": "മൂല്യനിർണ്ണയ മാനദണ്ഡങ്ങളും ഓരോ പ്രകടന നിലവാരത്തിനുമുള്ള സ്കോറിംഗ് വിവരണങ്ങളും അടങ്ങിയ പട്ടിക"
+        },
+        "C": {
+          "en": "A seating chart",
+          "ml": "ഇരിപ്പിട ക്രമീകരണം"
+        },
+        "D": {
+          "en": "A homework diary",
+          "ml": "ഗൃഹപാഠ ഡയറി"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Rubrics make subjective performance assessments (projects, essays, presentations) transparent, consistent, and objective.",
+        "ml": "പ്രൊജക്ടുകളും ഉപന്യാസങ്ങളും സുതാര്യമായും വസ്തുനിഷ്ഠമായും വിലയിരുത്താൻ സഹായിക്കുന്ന മാനദണ്ഡ പട്ടികയാണ് റൂബ്രിക്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-37",
+      "stem": {
+        "en": "What is \"Sociometry\" (developed by Jacob L. Moreno) used for in a classroom?",
+        "ml": "ജേക്കബ് എൽ. മൊറീനോ വികസിപ്പിച്ച \"സോഷ്യോമെട്രി\" (Sociometry) ക്ലാസ് മുറിയിൽ എന്തിനാണ് ഉപയോഗിക്കുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Measuring height and weight",
+          "ml": "ഉയരവും ഭാരവും അളക്കാൻ"
+        },
+        "B": {
+          "en": "Mapping social relationships, friendships, leaders (\"stars\"), and isolated students (\"isolates\") within a group",
+          "ml": "ക്ലാസ്സിലെ സാമൂഹിക ബന്ധങ്ങൾ, സൗഹൃദങ്ങൾ, നേതാക്കൾ, ഒറ്റപ്പെടുന്ന കുട്ടികൾ എന്നിവയെ കണ്ടെത്താൻ"
+        },
+        "C": {
+          "en": "Testing eyesight",
+          "ml": "കാഴ്ച പരിശോധിക്കാൻ"
+        },
+        "D": {
+          "en": "Calculating IQ",
+          "ml": "ഐ.ക്യു കണക്കാക്കാൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Sociometry uses a Sociogram to visualize interpersonal acceptance, cliques, and social isolates so teachers can foster inclusion.",
+        "ml": "ക്ലാസ്സിലെ കുട്ടികൾ തമ്മിലുള്ള സാമൂഹിക ബന്ധങ്ങളും ഒറ്റപ്പെടുന്ന കുട്ടികളെയും സോഷ്യോഗ്രാം വഴി കണ്ടെത്താനാണ് സോഷ്യോമെട്രി ഉപയോഗിക്കുന്നത്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-38",
+      "stem": {
+        "en": "What is \"Flipped Classroom\" pedagogy?",
+        "ml": "\"ഫ്ലിപ്ഡ് ക്ലാസ്റൂം\" (Flipped Classroom) എന്ന ആധുനിക ബോധനരീതി എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Sitting facing the back wall",
+          "ml": "പിന്നിലേക്ക് തിരിഞ്ഞിരിക്കൽ"
+        },
+        "B": {
+          "en": "Students review lecture videos/readings at home and use classroom time for active discussion, problem-solving, and guided practice",
+          "ml": "പാഠഭാഗത്തിന്റെ വീഡിയോ/കുറിപ്പുകൾ വീട്ടിൽ വച്ച് പഠിക്കുകയും ക്ലാസ് സമയം ചർച്ചകൾക്കും പ്രശ്നപരിഹാരത്തിനും ഉപയോഗിക്കുകയും ചെയ്യൽ"
+        },
+        "C": {
+          "en": "Students teach while teachers take exams",
+          "ml": "വിദ്യാർത്ഥികൾ പഠിപ്പിക്കൽ"
+        },
+        "D": {
+          "en": "No textbooks allowed",
+          "ml": "പാഠപുസ്തകങ്ങൾ നിരോധിക്കൽ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Flipped Classroom reverses traditional instruction: direct content delivery happens asynchronously at home, freeing class time for higher-order active learning.",
+        "ml": "വീട്ടിൽ വച്ച് അടിസ്ഥാന വിവരങ്ങൾ മനസ്സിലാക്കി, ക്ലാസ് മുറി സജീവ ചർച്ചകൾക്കും പ്രായോഗിക പരിശീലനത്തിനും ഉപയോഗിക്കുന്ന രീതിയാണിത്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-39",
+      "stem": {
+        "en": "Which Cooperative Learning strategy involves students becoming \"experts\" on one sub-topic and then teaching it to their home group?",
+        "ml": "ഓരോ വിദ്യാർത്ഥിയും ഓരോ ഉപവിഷയത്തിൽ \"വിദഗ്ധനായി\" മാറി സ്വന്തം ഗ്രൂപ്പിലെ മറ്റുള്ളവരെ പഠിപ്പിക്കുന്ന സഹകരണ പഠനരീതി?"
+      },
+      "options": {
+        "A": {
+          "en": "Jigsaw Method (Elliot Aronson)",
+          "ml": "ജിഗ്സോ രീതി (Jigsaw Method)"
+        },
+        "B": {
+          "en": "Lecture Method",
+          "ml": "പ്രഭാഷണ രീതി"
+        },
+        "C": {
+          "en": "Dictation Method",
+          "ml": "കേട്ടെഴുത്ത് രീതി"
+        },
+        "D": {
+          "en": "Drill Method",
+          "ml": "ആവർത്തന രീതി"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Developed by Elliot Aronson (1971), the Jigsaw Classroom builds interdependence and reduces classroom conflict.",
+        "ml": "എലിയട്ട് അരോൺസൺ ആവിഷ്കരിച്ച ജിഗ്സോ രീതി (Jigsaw Method) സഹകരണ പഠനത്തിന്റെ മികച്ച മാതൃകയാണ്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-40",
+      "stem": {
+        "en": "What is \"Peer Tutoring\" (സമപ്രായക്കാരുടെ പഠനസഹായം)?",
+        "ml": "\"പിയർ ട്യൂട്ടറിംഗ്\" (Peer Tutoring) എന്നത് എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Hiring private tuition teachers",
+          "ml": "സ്വകാര്യ ട്യൂഷൻ അധ്യാപകരെ വയ്ക്കൽ"
+        },
+        "B": {
+          "en": "Students teaching and supporting fellow students under teacher guidance, benefiting both tutor and tutee",
+          "ml": "അധ്യാപകന്റെ മേൽനോട്ടത്തിൽ വിദ്യാർത്ഥികൾ പരസ്പരം പഠിപ്പിക്കുകയും സഹായിക്കുകയും ചെയ്യുന്ന രീതി"
+        },
+        "C": {
+          "en": "Online coaching",
+          "ml": "ഓൺലൈൻ കോച്ചിംഗ്"
+        },
+        "D": {
+          "en": "Parent-teacher meeting",
+          "ml": "പി.ടി.എ യോഗം"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Peer tutoring deepens mastery for the student-tutor while giving the tutee relatable, low-anxiety individualized support.",
+        "ml": "സഹപാഠികൾ പരസ്പരം പഠിപ്പിക്കുന്നത് പഠിക്കുന്നയാൾക്കും പഠിപ്പിക്കുന്നയാൾക്കും ഒരുപോലെ ആശയവ്യക്തത നൽകുന്നു."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-41",
+      "stem": {
+        "en": "What is \"Programmed Instruction\" (Linear Programming) associated with B.F. Skinner?",
+        "ml": "ബി.എഫ്. സ്കിന്നറുമായി ബന്ധപ്പെട്ട \"പ്രോഗ്രാംഡ് ഇൻസ്ട്രക്ഷൻ\" (Linear Programming) സവിശേഷത എന്ത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Long unbroken lectures",
+          "ml": "നീണ്ട പ്രഭാഷണങ്ങൾ"
+        },
+        "B": {
+          "en": "Breaking content into small sequential frames with active response and immediate feedback at the learner's own pace",
+          "ml": "പാഠഭാഗം ചെറിയ ഫ്രെയിമുകളാക്കി തിരിച്ച് ഉടനടി ഫീഡ്ബാക്കോടെ സ്വന്തം വേഗതയിൽ പഠിക്കാൻ സഹായിക്കൽ"
+        },
+        "C": {
+          "en": "Group singing",
+          "ml": "സംഘഗാനം"
+        },
+        "D": {
+          "en": "Annual essay writing",
+          "ml": "വാർഷിക ഉപന്യാസ രചന"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Skinner's Linear Programmed Instruction uses small steps, active responding, immediate confirmation, and self-pacing (Norman Crowder developed Branching Programming).",
+        "ml": "ചെറിയ ഘട്ടങ്ങൾ, സജീവ പ്രതികരണം, ഉടനടിയുള്ള ഫീഡ്ബാക്ക്, സ്വയംവേഗത എന്നിവയാണ് പ്രോഗ്രാംഡ് ഇൻസ്ട്രക്ഷന്റെ സവിശേഷതകൾ."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-42",
+      "stem": {
+        "en": "Which maxim of teaching is violated if a primary teacher starts teaching abstract algebra before concrete counting objects?",
+        "ml": "പ്രൈമറി ക്ലാസ്സിൽ മൂർത്തമായ വസ്തുക്കൾ ഉപയോഗിച്ച് എണ്ണാൻ പഠിപ്പിക്കുന്നതിന് മുമ്പ് അമൂർത്തമായ ബീജഗണിതം പഠിപ്പിച്ചാൽ ഏത് ബോധനതത്വമാണ് ലംഘിക്കപ്പെടുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "From Concrete to Abstract",
+          "ml": "മൂർത്തത്തിൽ നിന്ന് അമൂർത്തത്തിലേക്ക് (Concrete to Abstract)"
+        },
+        "B": {
+          "en": "From Abstract to Concrete",
+          "ml": "അമൂർത്തത്തിൽ നിന്ന് മൂർത്തത്തിലേക്ക്"
+        },
+        "C": {
+          "en": "From Unknown to Known",
+          "ml": "അജ്ഞാതത്തിൽ നിന്ന് ജ്ഞാതത്തിലേക്ക്"
+        },
+        "D": {
+          "en": "From Complex to Simple",
+          "ml": "സങ്കീർണ്ണത്തിൽ നിന്ന് ലളിതത്തിലേക്ക്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Core maxims of teaching: Known to Unknown, Simple to Complex, Concrete to Abstract, Particular to General, Empirical to Rational.",
+        "ml": "മൂർത്തത്തിൽ നിന്ന് അമൂർത്തത്തിലേക്ക് (Concrete to Abstract) എന്ന അടിസ്ഥാന ബോധനതത്വമാണ് ഇവിടെ ലംഘിക്കപ്പെടുന്നത്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-43",
+      "stem": {
+        "en": "What does \"TPACK\" stand for in modern educational technology integration?",
+        "ml": "ആധുനിക വിദ്യാഭ്യാസ സാങ്കേതികവിദ്യയിലെ \"TPACK\" എന്തിന്റെ ചുരുക്കരൂപമാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Technological Pedagogical Content Knowledge",
+          "ml": "ടെക്നോളജിക്കൽ പെഡഗോജിക്കൽ കണ്ടന്റ് നോളജ്"
+        },
+        "B": {
+          "en": "Teacher Performance and Classroom Kit",
+          "ml": "ടീച്ചർ പെർഫോമൻസ് കിറ്റ്"
+        },
+        "C": {
+          "en": "Technical Practice and Academic Curriculum Key",
+          "ml": "ടെക്നിക്കൽ പ്രാക്ടീസ് കീ"
+        },
+        "D": {
+          "en": "Total Primary Assessment and Curriculum Knowledge",
+          "ml": "ടോട്ടൽ പ്രൈമറി അസസ്മെന്റ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "Proposed by Mishra & Koehler (2006), TPACK integrates Technology, Pedagogy, and Content Knowledge for effective digital teaching.",
+        "ml": "സാങ്കേതികവിദ്യ, ബോധനശാസ്ത്രം, വിഷയജ്ഞാനം എന്നിവയുടെ സംയോജനമാണ് TPACK (മിശ്ര & കോഹ്‌ലർ)."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-44",
+      "stem": {
+        "en": "What is the Kerala Government's official digital learning portal developed by KITE for school teachers and students?",
+        "ml": "കേരളത്തിലെ സ്കൂൾ അധ്യാപകർക്കും വിദ്യാർത്ഥികൾക്കുമായി കൈറ്റ് (KITE) വികസിപ്പിച്ച ഔദ്യോഗിക ഡിജിറ്റൽ പഠന പോർട്ടൽ ഏതാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "SAMAGRA",
+          "ml": "സമഗ്ര (SAMAGRA)"
+        },
+        "B": {
+          "en": "SPARK",
+          "ml": "സ്പാർക്ക്"
+        },
+        "C": {
+          "en": "BIMS",
+          "ml": "ബിംസ്"
+        },
+        "D": {
+          "en": "SULEKHA",
+          "ml": "സുലേഖ"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "SAMAGRA (samagra.kite.kerala.gov.in) is Kerala's official SCERT/KITE e-resource portal hosting digital textbooks, videos, and lesson plans.",
+        "ml": "സമഗ്ര (SAMAGRA) ആണ് കൈറ്റും എസ്.സി.ഇ.ആർ.ടിയും ചേർന്ന് ഒരുക്കിയ ഔദ്യോഗിക ഡിജിറ്റൽ പഠന പോർട്ടൽ."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-45",
+      "stem": {
+        "en": "Which educational television channel operated by KITE broadcasts Kerala's SCERT school classes (\"First Bell\")?",
+        "ml": "കേരളത്തിലെ സ്കൂൾ ക്ലാസുകൾ (\"ഫസ്റ്റ് ബെൽ\") സംപ്രേഷണം ചെയ്യുന്ന കൈറ്റിന്റെ (KITE) ഔദ്യോഗിക വിദ്യാഭ്യാസ ചാനൽ?"
+      },
+      "options": {
+        "A": {
+          "en": "KITE VICTERS",
+          "ml": "കൈറ്റ് വിക്ടേഴ്സ് (KITE VICTERS)"
+        },
+        "B": {
+          "en": "Gyan Darshan",
+          "ml": "ഗ്യാൻ ദർശൻ"
+        },
+        "C": {
+          "en": "SWAYAM Prabha",
+          "ml": "സ്വയം പ്രഭ"
+        },
+        "D": {
+          "en": "DD Malayalam",
+          "ml": "ഡി.ഡി മലയാളം"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "KITE VICTERS (Versatile ICT Enabled Resource for Students), launched in 2005, is India's first complete educational channel operated by a State Government.",
+        "ml": "കൈറ്റ് വിക്ടേഴ്സ് (VICTERS) ചാനലിലൂടെയാണ് കേരളത്തിലെ \"ഫസ്റ്റ് ബെൽ\" ഡിജിറ്റൽ ക്ലാസുകൾ സംപ്രേഷണം ചെയ്തത്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-46",
+      "stem": {
+        "en": "What does \"SWAYAM\" launched by the Ministry of Education, Government of India, stand for?",
+        "ml": "കേന്ദ്ര വിദ്യാഭ്യാസ മന്ത്രാലയത്തിന്റെ \"സ്വയം\" (SWAYAM) ഓൺലൈൻ പഠന പ്ലാറ്റ്ഫോമിന്റെ പൂർണ്ണരൂപം?"
+      },
+      "options": {
+        "A": {
+          "en": "Study Webs of Active-Learning for Young Aspiring Minds",
+          "ml": "സ്റ്റഡി വെബ്സ് ഓഫ് ആക്ടീവ്-ലേണിംഗ് ഫോർ യംഗ് ആസ്പയറിംഗ് മൈൻഡ്സ്"
+        },
+        "B": {
+          "en": "State Wide Academic Youth Assessment Mission",
+          "ml": "സ്റ്റേറ്റ് വൈഡ് അക്കാദമിക് മിഷൻ"
+        },
+        "C": {
+          "en": "School Web Application for Youth and Mentors",
+          "ml": "സ്കൂൾ വെബ് ആപ്ലിക്കേഷൻ"
+        },
+        "D": {
+          "en": "System for Web-based Academic Yield Analysis",
+          "ml": "സിസ്റ്റം ഫോർ വെബ് അനാലിസിസ്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "SWAYAM offers free MOOCs from Class 9 to Post-Graduation across 4 quadrants: video lectures, downloadable readings, self-assessment tests, and discussion forums.",
+        "ml": "Study Webs of Active-Learning for Young Aspiring Minds എന്നതാണ് SWAYAM-ന്റെ പൂർണ്ണരൂപം."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-47",
+      "stem": {
+        "en": "What is \"DIKSHA\" (National Digital Infrastructure for Teachers) used for across India?",
+        "ml": "ദേശീയ അധ്യാപക ഡിജിറ്റൽ പ്ലാറ്റ്ഫോമായ \"ദീക്ഷ\" (DIKSHA) എന്തിനാണ് ഉപയോഗിക്കുന്നത്?"
+      },
+      "options": {
+        "A": {
+          "en": "QR-coded Energized Textbooks, teacher training (NISHTHA), and e-content in Indian languages",
+          "ml": "ക്യു.ആർ കോഡ് പാഠപുസ്തകങ്ങൾ, അധ്യാപക പരിശീലനം (നിഷ്ഠ), ബഹുഭാഷാ ഡിജിറ്റൽ പഠനവിഭവങ്ങൾ എന്നിവയ്ക്കായി"
+        },
+        "B": {
+          "en": "Only university admissions",
+          "ml": "യൂണിവേഴ്സിറ്റി അഡ്മിഷന് മാത്രം"
+        },
+        "C": {
+          "en": "Pension distribution",
+          "ml": "പെൻഷൻ വിതരണത്തിന്"
+        },
+        "D": {
+          "en": "School bus tracking",
+          "ml": "സ്കൂൾ ബസ് ട്രാക്കിംഗിന്"
+        }
+      },
+      "correct_option": "A",
+      "explanation": {
+        "en": "DIKSHA (Digital Infrastructure for Knowledge Sharing), launched in 2017 by NCERT/MoE, powers QR-coded textbooks and NISHTHA teacher professional development.",
+        "ml": "ക്യു.ആർ കോഡ് പാഠപുസ്തകങ്ങളും നിഷ്ഠ (NISHTHA) അധ്യാപക പരിശീലനവും നൽകുന്ന ദേശീയ പോർട്ടലാണ് ദീക്ഷ."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-48",
+      "stem": {
+        "en": "What is \"Holistic Progress Card (HPC)\" recommended by NEP 2020?",
+        "ml": "ദേശീയ വിദ്യാഭ്യാസ നയം 2020 (NEP 2020) ശുപാർശ ചെയ്യുന്ന \"ഹോളിസ്റ്റിക് പ്രോഗ്രസ് കാർഡ്\" (HPC) എന്തിനാണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Only listing final exam percentage",
+          "ml": "അവസാന പരീക്ഷയുടെ ശതമാനം മാത്രം രേഖപ്പെടുത്താൻ"
+        },
+        "B": {
+          "en": "A 360-degree multidimensional report including self-assessment, peer assessment, teacher evaluation, and cognitive/affective/psychomotor growth",
+          "ml": "സ്വയം വിലയിരുത്തൽ, സഹപാഠി വിലയിരുത്തൽ, അധ്യാപക വിലയിരുത്തൽ എന്നിവ ഉൾപ്പെടുന്ന 360-ഡിഗ്രി സമഗ്ര പുരോഗതി രേഖ"
+        },
+        "C": {
+          "en": "Medical fitness certificate",
+          "ml": "മെഡിക്കൽ സർട്ടിഫിക്കറ്റ്"
+        },
+        "D": {
+          "en": "Library card",
+          "ml": "ലൈബ്രറി കാർഡ്"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "NEP 2020 replaces marks-only report cards with a 360-degree Holistic Progress Card tracking cognitive, socio-emotional, and psychomotor development.",
+        "ml": "സ്വയം വിലയിരുത്തലും സഹപാഠി-അധ്യാപക വിലയിരുത്തലും ഉൾപ്പെടുന്ന 360-ഡിഗ്രി സമഗ്ര പുരോഗതി കാർഡാണ് HPC."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-49",
+      "stem": {
+        "en": "What is \"Differentiated Instruction\" in a diverse classroom?",
+        "ml": "വൈവിധ്യമാർന്ന ക്ലാസ് മുറിയിലെ \"ഡിഫറൻഷിയേറ്റഡ് ഇൻസ്ട്രക്ഷൻ\" (Differentiated Instruction) എന്നത് എന്താണ്?"
+      },
+      "options": {
+        "A": {
+          "en": "Separating students into different schools",
+          "ml": "കുട്ടികളെ വ്യത്യസ്ത സ്കൂളുകളിലേക്ക് മാറ്റൽ"
+        },
+        "B": {
+          "en": "Tailoring content, process, products, and learning environment to match diverse learner readiness, interests, and profiles",
+          "ml": "വിദ്യാർത്ഥികളുടെ വ്യത്യസ്ത പഠനനിലവാരത്തിനും താൽപ്പര്യങ്ങൾക്കും അനുസരിച്ച് പഠനരീതികളും പ്രവർത്തനങ്ങളും വൈവിധ്യവൽക്കരിക്കൽ"
+        },
+        "C": {
+          "en": "Teaching only top rankers",
+          "ml": "ഒന്നാം റാങ്കുകാരെ മാത്രം പഠിപ്പിക്കൽ"
+        },
+        "D": {
+          "en": "Giving the exact same worksheet to everyone",
+          "ml": "എല്ലാവർക്കും ഒരേ വർക്ക്ഷീറ്റ് നൽകൽ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Pioneered by Carol Ann Tomlinson, Differentiated Instruction adapts content, process, and product so every learner in the same classroom progresses.",
+        "ml": "ഓരോ കുട്ടിയുടെയും പഠനവേഗതയ്ക്കും അഭിരുചിക്കും അനുസരിച്ച് ബോധനരീതികൾ അനുയോജ്യമാക്കുന്നതാണ് ഡിഫറൻഷിയേറ്റഡ് ഇൻസ്ട്രക്ഷൻ."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
+      "confidence": "verified"
+    },
+    {
+      "mcq_id": "mcq-tme-50",
+      "stem": {
+        "en": "What is \"Grading\" (9-point/5-point absolute or relative grading) primarily intended to reduce compared to raw 0–100 marks?",
+        "ml": "0–100 മാർക്ക് രീതിയെ അപേക്ഷിച്ച് \"ഗ്രേഡിംഗ്\" (Grading) സമ്പ്രദായം പ്രധാനമായും ലക്ഷ്യമിടുന്നത് എന്ത്?"
+      },
+      "options": {
+        "A": {
+          "en": "Eliminating exams completely",
+          "ml": "പരീക്ഷകൾ പൂർണ്ണമായി ഒഴിവാക്കാൻ"
+        },
+        "B": {
+          "en": "Minimizing unhealthy 1-mark competition, measurement error, and exam anxiety among students",
+          "ml": "ഒരു മാർക്കിന്റെ പേരിലുള്ള അനാരോഗ്യകരമായ മത്സരവും പരീക്ഷാ സമ്മർദ്ദവും അളവിലെ പിഴവുകളും കുറയ്ക്കാൻ"
+        },
+        "C": {
+          "en": "Making question papers easier",
+          "ml": "ചോദ്യപേപ്പർ എളുപ്പമാക്കാൻ"
+        },
+        "D": {
+          "en": "Increasing syllabus size",
+          "ml": "സിലബസ് വർദ്ധിപ്പിക്കാൻ"
+        }
+      },
+      "correct_option": "B",
+      "explanation": {
+        "en": "Grading groups statistically indistinguishable score bands (e.g., 90–100 = A+) to reduce unhealthy mark-chasing and measurement error.",
+        "ml": "ചെറിയ മാർക്ക് വ്യത്യാസങ്ങളുടെ പേരിലുള്ള അനാരോഗ്യകരമായ മത്സരവും പരീക്ഷാ ഭയവും കുറയ്ക്കാനാണ് ഗ്രേഡിംഗ് നടപ്പിലാക്കിയത്."
+      },
+      "citation_ids": [
+        "cit-tme-syl"
+      ],
       "confidence": "verified"
     }
   ],
