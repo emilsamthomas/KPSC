@@ -111,6 +111,29 @@
           "topic_ids": [
             "quant-mensuration-shortcuts",
             "quant-number-system-simplification"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-maths-part2-ml",
+              "chapter_no": 1,
+              "chapter_title": "scert-kl-std10-maths-part2-ml",
+              "page_from": 7,
+              "page_to": 144
+            },
+            {
+              "textbook_id": "scert-kl-std10-maths-part1-ml",
+              "chapter_no": 1,
+              "chapter_title": "scert-kl-std10-maths-part1-ml",
+              "page_from": 59,
+              "page_to": 72
+            },
+            {
+              "textbook_id": "ncert-std10-maths-en",
+              "chapter_no": 1,
+              "chapter_title": "ncert-std10-maths-en",
+              "page_from": 15,
+              "page_to": 23
+            }
           ]
         }
       ]
@@ -164,6 +187,22 @@
             "general-science-physics",
             "environment-climate-disaster-management",
             "technical-optional-index-overview"
+          ],
+          "textbook_refs": [
+            {
+              "textbook_id": "scert-kl-std10-physics-part1-ml",
+              "chapter_no": 1,
+              "chapter_title": "scert-kl-std10-physics-part1-ml",
+              "page_from": 1,
+              "page_to": 88
+            },
+            {
+              "textbook_id": "scert-kl-std10-physics-part2-ml",
+              "chapter_no": 1,
+              "chapter_title": "scert-kl-std10-physics-part2-ml",
+              "page_from": 27,
+              "page_to": 72
+            }
           ]
         }
       ]

@@ -6,13 +6,28 @@ import {
   type Flashcard,
   type Sm2Quality,
 } from "@kpsc/core/sm2";
-import { useEffect, useMemo, useState } from "preact/hooks";
+import { useCallback, useEffect, useMemo, useState } from "preact/hooks";
 import { loadLocalProgress, saveLocalProgress } from "../lib/idb-progress.ts";
 import { loadStudyState, recordFlashcardReview } from "../lib/studyEngine.ts";
 
+interface ExamShellSummary {
+  exam_id: string;
+  title: { en: string; ml: string };
+  referenced_module_ids?: string[];
+}
+
+function formatInterval(days: number): string {
+  if (days <= 1) return "1d";
+  if (days < 30) return `${days}d`;
+  const months = Math.round(days / 30);
+  return `${months}mo`;
+}
+
 export default function FlashcardsSm2Island() {
   const [cards, setCards] = useState<Flashcard[]>([]);
-  const [autoCardCount, setAutoCardCount] = useState(0);
+  const [autoCardIds, setAutoCardIds] = useState<Set<string>>(() => new Set());
+  const [targetExamTitle, setTargetExamTitle] = useState("");
+  const [targetExamModules, setTargetExamModules] = useState<Set<string>>(() => new Set());
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState("");
   const [moduleFilter, setModuleFilter] = useState("all");
@@ -33,7 +48,22 @@ export default function FlashcardsSm2Island() {
       citation_ids: c.citation_ids,
       is_time_sensitive: false,
     }));
-    setAutoCardCount(autoCards.length);
+    setAutoCardIds(new Set(autoCards.map((c) => c.card_id)));
+
+    const activeExamId = engineState.profile.exam_id;
+    fetch("/data/index-shell.json")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((shell: { coverage?: { exams?: ExamShellSummary[] } } | null) => {
+        const exams = shell?.coverage?.exams ?? [];
+        const match = exams.find((ex) => ex.exam_id === activeExamId);
+        if (match && Array.isArray(match.referenced_module_ids) && match.referenced_module_ids.length > 0) {
+          setTargetExamTitle(match.title.en);
+          setTargetExamModules(new Set(match.referenced_module_ids));
+        }
+      })
+      .catch(() => {
+        // Optional target-exam enrichment; ignore if unavailable offline
+      });
 
     fetch("/data/flashcards.json")
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
@@ -54,10 +84,16 @@ export default function FlashcardsSm2Island() {
     [cards],
   );
 
-  const filteredCards = useMemo(
-    () => (moduleFilter === "all" ? cards : cards.filter((c) => c.module_id === moduleFilter)),
-    [cards, moduleFilter],
-  );
+  const filteredCards = useMemo(() => {
+    if (moduleFilter === "all") return cards;
+    if (moduleFilter === "__mistakes__") return cards.filter((c) => autoCardIds.has(c.card_id));
+    if (moduleFilter === "__target_exam__") {
+      return targetExamModules.size > 0
+        ? cards.filter((c) => targetExamModules.has(c.module_id))
+        : cards;
+    }
+    return cards.filter((c) => c.module_id === moduleFilter);
+  }, [cards, moduleFilter, autoCardIds, targetExamModules]);
 
   const dueQueue = useMemo(
     () => getDueFlashcards(filteredCards, snapshot.sm2_states, nowIso),
@@ -66,26 +102,84 @@ export default function FlashcardsSm2Island() {
 
   const currentCard = dueQueue[0];
 
-  function handleRate(quality: Sm2Quality) {
-    if (!currentCard) return;
-    const reviewNow = new Date().toISOString();
+  const intervalPreviews = useMemo(() => {
+    if (!currentCard) return { again: "1d", hard: "1d", good: "6d", easy: "15d" };
     const prevState =
-      snapshot.sm2_states[currentCard.card_id] ?? createInitialSm2State(currentCard.card_id, reviewNow);
-    const nextState = scheduleSm2Review(prevState, quality, reviewNow);
-    const nextSnapshot: UserProgressSnapshot = {
-      ...snapshot,
-      updated_at: reviewNow,
-      sm2_states: {
-        ...snapshot.sm2_states,
-        [currentCard.card_id]: nextState,
-      },
+      snapshot.sm2_states[currentCard.card_id] ?? createInitialSm2State(currentCard.card_id, nowIso);
+    return {
+      again: formatInterval(scheduleSm2Review(prevState, 1, nowIso).interval_days),
+      hard: formatInterval(scheduleSm2Review(prevState, 3, nowIso).interval_days),
+      good: formatInterval(scheduleSm2Review(prevState, 4, nowIso).interval_days),
+      easy: formatInterval(scheduleSm2Review(prevState, 5, nowIso).interval_days),
     };
-    setSnapshot(nextSnapshot);
-    setNowIso(reviewNow);
-    setFlipped(false);
-    void saveLocalProgress(nextSnapshot);
-    recordFlashcardReview();
-  }
+  }, [currentCard, snapshot.sm2_states, nowIso]);
+
+  const handleRate = useCallback(
+    (quality: Sm2Quality) => {
+      if (!currentCard) return;
+      const reviewNow = new Date().toISOString();
+      const prevState =
+        snapshot.sm2_states[currentCard.card_id] ?? createInitialSm2State(currentCard.card_id, reviewNow);
+      const nextState = scheduleSm2Review(prevState, quality, reviewNow);
+      const nextSnapshot: UserProgressSnapshot = {
+        ...snapshot,
+        updated_at: reviewNow,
+        sm2_states: {
+          ...snapshot.sm2_states,
+          [currentCard.card_id]: nextState,
+        },
+      };
+      setSnapshot(nextSnapshot);
+      setNowIso(reviewNow);
+      setFlipped(false);
+      void saveLocalProgress(nextSnapshot);
+      recordFlashcardReview();
+    },
+    [currentCard, snapshot],
+  );
+
+  useEffect(() => {
+    function onKeyDown(e: KeyboardEvent) {
+      if (!currentCard || e.metaKey || e.ctrlKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "SELECT" ||
+          target.tagName === "TEXTAREA" ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+
+      if (!flipped && (e.code === "Space" || e.key === "Enter")) {
+        e.preventDefault();
+        setFlipped(true);
+        return;
+      }
+
+      if (flipped) {
+        if (e.key === "1") {
+          e.preventDefault();
+          handleRate(1);
+        } else if (e.key === "2") {
+          e.preventDefault();
+          handleRate(3);
+        } else if (e.key === "3") {
+          e.preventDefault();
+          handleRate(4);
+        } else if (e.key === "4") {
+          e.preventDefault();
+          handleRate(5);
+        }
+      }
+    }
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [currentCard, flipped, handleRate]);
+
+  const autoCardCount = autoCardIds.size;
 
   return (
     <section>
@@ -100,6 +194,15 @@ export default function FlashcardsSm2Island() {
             }}
           >
             <option value="all">All Modules ({cards.length} cards)</option>
+            {targetExamModules.size > 0 && (
+              <option value="__target_exam__">
+                My Target Exam{targetExamTitle ? `: ${targetExamTitle}` : ""} (
+                {cards.filter((c) => targetExamModules.has(c.module_id)).length} cards)
+              </option>
+            )}
+            {autoCardCount > 0 && (
+              <option value="__mistakes__">My Mistakes Only ({autoCardCount} cards)</option>
+            )}
             {modules.map((m) => (
               <option key={m} value={m}>
                 {m}
@@ -138,6 +241,9 @@ export default function FlashcardsSm2Island() {
       ) : (
         <article class="card">
           <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.6rem;">
+            {autoCardIds.has(currentCard.card_id) && (
+              <span class="badge badge-pending">Mistake Vault</span>
+            )}
             <span class="badge badge-accent">{currentCard.module_id}</span>
             <span class="badge">{currentCard.topic_id}</span>
             {currentCard.is_time_sensitive && <span class="badge badge-pending">Time-Sensitive</span>}
@@ -152,9 +258,14 @@ export default function FlashcardsSm2Island() {
           </p>
 
           {!flipped ? (
-            <button type="button" class="btn btn-primary" onClick={() => setFlipped(true)}>
-              Show Answer / ഉത്തരം കാണിക്കുക
-            </button>
+            <div>
+              <button type="button" class="btn btn-primary" onClick={() => setFlipped(true)}>
+                Show Answer / ഉത്തരം കാണിക്കുക
+              </button>
+              <p style="margin: 0.65rem 0 0; font-size: 0.8rem; color: var(--muted);">
+                Keyboard: <kbd>Space</kbd> or <kbd>Enter</kbd> to flip · <kbd>1</kbd>–<kbd>4</kbd> to rate
+              </p>
+            </div>
           ) : (
             <div>
               <div style="background: var(--surface-muted); padding: 0.85rem; border-radius: 6px; margin-bottom: 1rem;">
@@ -168,17 +279,17 @@ export default function FlashcardsSm2Island() {
               </div>
 
               <div class="controls">
-                <button type="button" class="btn" onClick={() => handleRate(1)}>
-                  Again (1d)
+                <button type="button" class="btn" onClick={() => handleRate(1)} title="Shortcut: 1">
+                  1 · Again ({intervalPreviews.again})
                 </button>
-                <button type="button" class="btn" onClick={() => handleRate(3)}>
-                  Hard (SM-2)
+                <button type="button" class="btn" onClick={() => handleRate(3)} title="Shortcut: 2">
+                  2 · Hard ({intervalPreviews.hard})
                 </button>
-                <button type="button" class="btn btn-primary" onClick={() => handleRate(4)}>
-                  Good (SM-2)
+                <button type="button" class="btn btn-primary" onClick={() => handleRate(4)} title="Shortcut: 3">
+                  3 · Good ({intervalPreviews.good})
                 </button>
-                <button type="button" class="btn" onClick={() => handleRate(5)}>
-                  Easy (SM-2)
+                <button type="button" class="btn" onClick={() => handleRate(5)} title="Shortcut: 4">
+                  4 · Easy ({intervalPreviews.easy})
                 </button>
               </div>
             </div>

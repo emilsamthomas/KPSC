@@ -413,6 +413,7 @@ export default function MockRunnerIsland({ exams }: Props) {
   const [autoSubmitted, setAutoSubmitted] = useState(false);
   const [showAllReview, setShowAllReview] = useState(false);
   const [reviewFilter, setReviewFilter] = useState<"all" | "wrong_or_skipped">("all");
+  const [focusedIdx, setFocusedIdx] = useState(0);
   const activeSectionRef = useRef(activeSectionId);
   activeSectionRef.current = activeSectionId;
 
@@ -693,6 +694,85 @@ export default function MockRunnerIsland({ exams }: Props) {
     return questions.filter((q) => q.section_id === activeSectionId);
   }, [questions, activeSectionId]);
 
+  useEffect(() => {
+    setFocusedIdx(0);
+  }, [activeSectionId, phase]);
+
+  useEffect(() => {
+    if (phase !== "running" || visibleQuestions.length === 0) return;
+
+    function onKeyDown(e: KeyboardEvent) {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "SELECT" ||
+          target.tagName === "TEXTAREA" ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+
+      const key = e.key.toLowerCase();
+      const activeQ = visibleQuestions[focusedIdx] ?? visibleQuestions[0];
+      if (!activeQ) return;
+
+      const optMap: Record<string, "A" | "B" | "C" | "D"> = {
+        a: "A",
+        b: "B",
+        c: "C",
+        d: "D",
+        "1": "A",
+        "2": "B",
+        "3": "C",
+        "4": "D",
+      };
+      const chosen = optMap[key];
+      if (chosen) {
+        e.preventDefault();
+        setAnswers((prev) => ({ ...prev, [activeQ.question_id]: chosen }));
+        return;
+      }
+
+      if (e.key === "ArrowRight" || e.key === "ArrowDown" || key === "n") {
+        e.preventDefault();
+        const next = Math.min(visibleQuestions.length - 1, focusedIdx + 1);
+        setFocusedIdx(next);
+        const nextQ = visibleQuestions[next];
+        if (nextQ) {
+          document.getElementById(`mock-q-${nextQ.exam_qno}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+        return;
+      }
+
+      if (e.key === "ArrowLeft" || e.key === "ArrowUp" || key === "p") {
+        e.preventDefault();
+        const prev = Math.max(0, focusedIdx - 1);
+        setFocusedIdx(prev);
+        const prevQ = visibleQuestions[prev];
+        if (prevQ) {
+          document.getElementById(`mock-q-${prevQ.exam_qno}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+        return;
+      }
+
+      if (key === "f") {
+        e.preventDefault();
+        setMarkedReview((prev) => ({ ...prev, [activeQ.question_id]: !prev[activeQ.question_id] }));
+        return;
+      }
+
+      if (key === "o") {
+        e.preventDefault();
+        setShowOmrPalette((v) => !v);
+      }
+    }
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [phase, visibleQuestions, focusedIdx]);
+
   const activeSectionMeta = useMemo(
     () => activeSections.find((s) => s.section_id === activeSectionId) ?? activeSections[0],
     [activeSections, activeSectionId],
@@ -915,7 +995,7 @@ export default function MockRunnerIsland({ exams }: Props) {
             <div>
               <strong style="font-size:0.95rem;">{mockTitle}</strong>
               <div style="font-size:0.84rem; color:var(--muted);">
-                Answered: <strong>{answeredCount} / {questions.length}</strong> · Scoring: +1 / −1/3 · Auto-submit at 0:00
+                Answered: <strong>{answeredCount} / {questions.length}</strong> · Scoring: +1 / −1/3 · Auto-submit at 0:00 · Keys: <kbd>A–D</kbd>/<kbd>1–4</kbd>, <kbd>←/→</kbd>, <kbd>F</kbd> flag, <kbd>O</kbd> OMR
               </div>
             </div>
             <div style="display:flex; align-items:center; gap:0.65rem; flex-wrap:wrap;">
@@ -996,10 +1076,17 @@ export default function MockRunnerIsland({ exams }: Props) {
           )}
         </div>
 
-        {visibleQuestions.map((q) => {
+        {visibleQuestions.map((q, vIdx) => {
           const picked = answers[q.question_id];
+          const isFocused = vIdx === focusedIdx;
           return (
-            <article id={`mock-q-${q.exam_qno}`} key={q.question_id} class="card">
+            <article
+              id={`mock-q-${q.exam_qno}`}
+              key={q.question_id}
+              class="card"
+              style={isFocused ? "border-left: 4px solid var(--primary);" : undefined}
+              onClick={() => setFocusedIdx(vIdx)}
+            >
               <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.35rem;">
                 <span class="badge">
                   Q{q.exam_qno} · {q.section_title}
