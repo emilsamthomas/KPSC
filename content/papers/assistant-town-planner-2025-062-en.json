@@ -255,7 +255,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-8890b7cd45"
+      "canonical_group_id": "cg-8890b7cd45",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 6,
+          "page_from": 231,
+          "page_to": 231
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q004",
@@ -338,7 +346,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-3efb331f8f"
+      "canonical_group_id": "cg-3efb331f8f",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-phys-en",
+          "chapter_no": 5,
+          "page_from": 49,
+          "page_to": 49
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q006",
@@ -421,7 +437,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-60e38887d6"
+      "canonical_group_id": "cg-60e38887d6",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 2,
+          "page_from": 65,
+          "page_to": 65
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q010",
@@ -460,7 +484,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was A).",
-      "canonical_group_id": "cg-98cd1a230d"
+      "canonical_group_id": "cg-98cd1a230d",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 3,
+          "page_from": 61,
+          "page_to": 61
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q011",
@@ -535,7 +567,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-5555a5ccbd"
+      "canonical_group_id": "cg-5555a5ccbd",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-maths-part1-en",
+          "chapter_no": 2,
+          "page_from": 57,
+          "page_to": 57
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q013",
@@ -846,7 +886,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-bc752f2890"
+      "canonical_group_id": "cg-bc752f2890",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-maths-part2-en",
+          "chapter_no": 1,
+          "page_from": 5,
+          "page_to": 5
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q020",
@@ -1231,7 +1279,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-6755c3b64d"
+      "canonical_group_id": "cg-6755c3b64d",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 8,
+          "page_from": 60,
+          "page_to": 60
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q027",
@@ -1645,7 +1701,15 @@
           "en": "NCERT Std 11 (p.51): “ical weathering processes are caused by thermal expansion and pressure release. These processes are small and slow but can cause great damage to…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 51): “ical weathering processes are caused by thermal expansion and pressure release. These processes are small and slow but can cause great damage to…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 4,
+          "page_from": 122,
+          "page_to": 122
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q035",
@@ -1752,7 +1816,15 @@
           "en": "SCERT Std 6 (p.73): “es, and prepare an album/digital album. Environmental Changes and Cultural Changes Do changes in the environment reflect in human life? Observe t…”",
           "ml": "SCERT ക്ലാസ് 6 (പേജ് 73): “es, and prepare an album/digital album. Environmental Changes and Cultural Changes Do changes in the environment reflect in human life? Observe t…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 5,
+          "page_from": 235,
+          "page_to": 235
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q037",
@@ -1846,7 +1918,15 @@
           "en": "SCERT Std 7 (p.65): “r during my childhood days. Look at the condition of this river now. 169 Surface water 0.3% Others 0.9%…”",
           "ml": "SCERT ക്ലാസ് 7 (പേജ് 65): “r during my childhood days. Look at the condition of this river now. 169 Surface water 0.3% Others 0.9%…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 13,
+          "page_from": 264,
+          "page_to": 264
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q039",
@@ -1884,7 +1964,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was A).",
-      "canonical_group_id": "cg-9ac48f4b7b"
+      "canonical_group_id": "cg-9ac48f4b7b",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 165,
+          "page_to": 165
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q040",
@@ -1974,7 +2062,15 @@
           "en": "NCERT Std 9 (p.3): “School Education (NCF-SE) 2023 provides concrete expression to this vision by laying out a coherent curricular pathway across various stages of s…”",
           "ml": "NCERT ക്ലാസ് 9 (പേജ് 3): “School Education (NCF-SE) 2023 provides concrete expression to this vision by laying out a coherent curricular pathway across various stages of s…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 2,
+          "page_from": 37,
+          "page_to": 37
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q042",
@@ -2103,7 +2199,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-dbdc8ce726"
+      "canonical_group_id": "cg-dbdc8ce726",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-maths-en",
+          "chapter_no": 1,
+          "page_from": 18,
+          "page_to": 18
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q045",
@@ -2140,7 +2244,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-cd274b4b4f"
+      "canonical_group_id": "cg-cd274b4b4f",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-physics-part1-en",
+          "chapter_no": 6,
+          "page_from": 177,
+          "page_to": 177
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q046",
@@ -2470,7 +2582,15 @@
           "en": "NCERT Std 9 (p.191): “shares its valence electrons. Explain. Bridging Science and Society Atoms can release enormous energy when their nuclei split or combine to form…”",
           "ml": "NCERT ക്ലാസ് 9 (പേജ് 191): “shares its valence electrons. Explain. Bridging Science and Society Atoms can release enormous energy when their nuclei split or combine to form…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 93,
+          "page_to": 93
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q053",
@@ -2774,7 +2894,15 @@
           "en": "SCERT Std 11 (p.22): “truthful, brave and generous, but short-tempered… My father never had any ambition to accumulate riches and left us very little property. He had…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 22): “truthful, brave and generous, but short-tempered… My father never had any ambition to accumulate riches and left us very little property. He had…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 2,
+          "page_from": 46,
+          "page_to": 46
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q059",
@@ -2821,7 +2949,15 @@
           "en": "NCERT Std 12 (p.57): “atershed management basically refers to efficient management and conservation of surface and groundwater resources. It involves prevention of run…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 57): “atershed management basically refers to efficient management and conservation of surface and groundwater resources. It involves prevention of run…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 6,
+          "page_from": 156,
+          "page_to": 156
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q060",
@@ -2858,7 +2994,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-cb41a6558c"
+      "canonical_group_id": "cg-cb41a6558c",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 8,
+          "page_from": 151,
+          "page_to": 151
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q061",
@@ -3003,7 +3147,15 @@
           "en": "SCERT Std 11 (p.183): “that of the reactants, there will be a resultant increase in entropy. The change in entropy accompanying a chemical reaction may be estimated qu…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 183): “that of the reactants, there will be a resultant increase in entropy. The change in entropy accompanying a chemical reaction may be estimated qu…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 3,
+          "page_from": 67,
+          "page_to": 67
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q064",
@@ -3459,7 +3611,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d4c7c8e247"
+      "canonical_group_id": "cg-d4c7c8e247",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 1,
+          "page_from": 3,
+          "page_to": 3
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q073",
@@ -3664,7 +3824,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-70546f53ad"
+      "canonical_group_id": "cg-70546f53ad",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-polity-india-en",
+          "chapter_no": 4,
+          "page_from": 70,
+          "page_to": 70
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q077",
@@ -3711,7 +3879,15 @@
           "en": "SCERT Std 12 (p.279): “n, nickel and gold are recovered during recycling process. Unlike developed countries, which have specifically built facilities for recycling of…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 279): “n, nickel and gold are recovered during recycling process. Unlike developed countries, which have specifically built facilities for recycling of…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part1-en",
+          "chapter_no": 4,
+          "page_from": 124,
+          "page_to": 124
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q078",
@@ -3819,7 +3995,15 @@
           "en": "NCERT Std 12 (p.97): “yan, Shankar’s Weekly Challenges to and Restoration of the Congress System 20 July 1969 A cartoonist’s impression of the leadership rivalry in th…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 97): “yan, Shankar’s Weekly Challenges to and Restoration of the Congress System 20 July 1969 A cartoonist’s impression of the leadership rivalry in th…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part1-en",
+          "chapter_no": 4,
+          "page_from": 124,
+          "page_to": 124
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q080",
@@ -3870,7 +4054,15 @@
           "en": "SCERT Std 6 (p.61): “at the individual level but also at the societal level. Find out Malayalam poems or songs reflecting national unity and present as a group in cla…”",
           "ml": "SCERT ക്ലാസ് 6 (പേജ് 61): “at the individual level but also at the societal level. Find out Malayalam poems or songs reflecting national unity and present as a group in cla…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 4,
+          "page_from": 119,
+          "page_to": 119
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q081",
@@ -3921,7 +4113,15 @@
           "en": "NCERT Std 11 (p.21): “9 writing and city life CITY life began in Mesopotamia*, the land between the Euphrates and the Tigris rivers that is now part of the Republic of…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 21): “9 writing and city life CITY life began in Mesopotamia*, the land between the Euphrates and the Tigris rivers that is now part of the Republic of…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part1-en",
+          "chapter_no": 4,
+          "page_from": 124,
+          "page_to": 124
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q082",
@@ -3968,7 +4168,15 @@
           "en": "NCERT Std 9 (p.221): “tions from the walls in a large hall or auditorium. Multiple reflections make sound persist after the source stops emitting sound, a phenomenon c…”",
           "ml": "NCERT ക്ലാസ് 9 (പേജ് 221): “tions from the walls in a large hall or auditorium. Multiple reflections make sound persist after the source stops emitting sound, a phenomenon c…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 1,
+          "page_from": 19,
+          "page_to": 19
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q083",
@@ -4120,7 +4328,15 @@
           "en": "NCERT Std 9 (p.224): “s at a fixed point per unit time is the frequency of the sound wave. y The time taken for one complete density oscillation at a fixed point is de…”",
           "ml": "NCERT ക്ലാസ് 9 (പേജ് 224): “s at a fixed point per unit time is the frequency of the sound wave. y The time taken for one complete density oscillation at a fixed point is de…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 12,
+          "page_from": 254,
+          "page_to": 254
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q086",
@@ -4588,7 +4804,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-c53275828e"
+      "canonical_group_id": "cg-c53275828e",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 6,
+          "page_from": 228,
+          "page_to": 228
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q095",
@@ -4799,7 +5023,15 @@
           "en": "NCERT Std 12 (p.13): “t 50 years as the density of population increased from 117 persons/ sq km in 1951 to 382 persons/sq km in 2011. The data shown in Appendix (i) gi…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 13): “t 50 years as the density of population increased from 117 persons/ sq km in 1951 to 382 persons/sq km in 2011. The data shown in Appendix (i) gi…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 2,
+          "page_from": 74,
+          "page_to": 74
+        }
+      ]
     },
     {
       "question_id": "assistant-town-planner-2025-062-en-q099",

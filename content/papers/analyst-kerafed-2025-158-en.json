@@ -702,7 +702,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-6a162f6749"
+      "canonical_group_id": "cg-6a162f6749",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 6,
+          "page_from": 286,
+          "page_to": 286
+        }
+      ]
     },
     {
       "question_id": "analyst-kerafed-2025-158-en-q013",
@@ -1346,7 +1354,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-408849c589"
+      "canonical_group_id": "cg-408849c589",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 3,
+          "page_from": 93,
+          "page_to": 93
+        }
+      ]
     },
     {
       "question_id": "analyst-kerafed-2025-158-en-q028",
@@ -1911,7 +1927,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was D).",
-      "canonical_group_id": "cg-8888e618ff"
+      "canonical_group_id": "cg-8888e618ff",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 5,
+          "page_from": 178,
+          "page_to": 178
+        }
+      ]
     },
     {
       "question_id": "analyst-kerafed-2025-158-en-q040",
@@ -2189,7 +2213,15 @@
           "en": "SCERT Std 12 (p.160): “number of chemical substances including nicotine, an alkaloid. Nicotine stimulates adrenal gland to release adrenaline and nor-adrenaline into bl…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 160): “number of chemical substances including nicotine, an alkaloid. Nicotine stimulates adrenal gland to release adrenaline and nor-adrenaline into bl…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 2,
+          "page_from": 34,
+          "page_to": 34
+        }
+      ]
     },
     {
       "question_id": "analyst-kerafed-2025-158-en-q046",
@@ -2496,7 +2528,15 @@
           "en": "Verified PYQ fact (151/2025, 2025): Answer to “Which vitamin is necessary for intestinal absorption of calcium?”",
           "ml": "KPSC വസ്തുത (151/2025, 2025): “Which vitamin is necessary for intestinal absorption of calcium?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 3,
+          "page_from": 128,
+          "page_to": 128
+        }
+      ]
     },
     {
       "question_id": "analyst-kerafed-2025-158-en-q052",
@@ -2533,7 +2573,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-7868a7c2ed"
+      "canonical_group_id": "cg-7868a7c2ed",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 4,
+          "page_from": 73,
+          "page_to": 73
+        }
+      ]
     },
     {
       "question_id": "analyst-kerafed-2025-158-en-q053",
@@ -2789,7 +2837,15 @@
           "en": "NCERT Std 11 (p.101): “d data, particularly on temperature and precipitation. Genetic classification attempts to organise climates according to their causes. Applied cl…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 101): “d data, particularly on temperature and precipitation. Genetic classification attempts to organise climates according to their causes. Applied cl…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 1,
+          "page_from": 11,
+          "page_to": 11
+        }
+      ]
     },
     {
       "question_id": "analyst-kerafed-2025-158-en-q058",
@@ -2872,7 +2928,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-07f230b97f"
+      "canonical_group_id": "cg-07f230b97f",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 6,
+          "page_from": 117,
+          "page_to": 117
+        }
+      ]
     },
     {
       "question_id": "analyst-kerafed-2025-158-en-q060",
@@ -3115,7 +3179,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-512c588b77"
+      "canonical_group_id": "cg-512c588b77",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 5,
+          "page_from": 280,
+          "page_to": 280
+        }
+      ]
     },
     {
       "question_id": "analyst-kerafed-2025-158-en-q065",
@@ -3685,7 +3757,15 @@
           "en": "SCERT Std 11 (p.142): “the centre of gravity of the resulting flat body. A metre stick is balanced on a knife edge at its centre. When two coins, each of mass 5 g are…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 142): “the centre of gravity of the resulting flat body. A metre stick is balanced on a knife edge at its centre. When two coins, each of mass 5 g are…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 3,
+          "page_from": 126,
+          "page_to": 126
+        }
+      ]
     },
     {
       "question_id": "analyst-kerafed-2025-158-en-q076",
@@ -3785,7 +3865,15 @@
           "en": "SCERT Std 11 (p.231): “aqueous solutions is due to anions and cations produced by the dissociation or ionization of electrolytes in aqueous solution. The strong electr…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 231): “aqueous solutions is due to anions and cations produced by the dissociation or ionization of electrolytes in aqueous solution. The strong electr…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 1,
+          "page_from": 2,
+          "page_to": 2
+        }
+      ]
     },
     {
       "question_id": "analyst-kerafed-2025-158-en-q078",
@@ -3920,7 +4008,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-6bedd3a909"
+      "canonical_group_id": "cg-6bedd3a909",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-basicscience-part1-en",
+          "chapter_no": 4,
+          "page_from": 66,
+          "page_to": 66
+        }
+      ]
     },
     {
       "question_id": "analyst-kerafed-2025-158-en-q081",
@@ -4663,7 +4759,15 @@
           "en": "SCERT Std 11 (p.69): “he answer change if the temperature and pressure are changed ? 13 6 56 88 C, 168 O, 24 12 Mg, 26 Fe, 38 Sr 2.4 Write the complete symbol for the…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 69): “he answer change if the temperature and pressure are changed ? 13 6 56 88 C, 168 O, 24 12 Mg, 26 Fe, 38 Sr 2.4 Write the complete symbol for the…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 2,
+          "page_from": 44,
+          "page_to": 44
+        }
+      ]
     },
     {
       "question_id": "analyst-kerafed-2025-158-en-q096",

@@ -163,7 +163,15 @@
           "en": "Verified PYQ fact (64/2026, 2026): Answer to “\u0007According to IS 456:2000, the maximum design shear stress (τc, max ) is specified to prevent which of the following failure ”",
           "ml": "KPSC വസ്തുത (64/2026, 2026): “\u0007According to IS 456:2000, the maximum design shear stress (τc, max ) is specified to prevent which of the following failure ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 1,
+          "page_from": 2,
+          "page_to": 2
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q005",
@@ -419,7 +427,15 @@
           "en": "SCERT Std 12 (p.182): “can define our own functions also. The biggest advantage of using a function is that if we need to execute a piece of program code more than onc…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 182): “can define our own functions also. The biggest advantage of using a function is that if we need to execute a piece of program code more than onc…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 5,
+          "page_from": 135,
+          "page_to": 135
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q012",
@@ -563,6 +579,14 @@
           "question_paper_code": "10-2026",
           "year": 2026
         }
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part2-en",
+          "chapter_no": 2,
+          "page_from": 37,
+          "page_to": 37
+        }
       ]
     },
     {
@@ -662,6 +686,14 @@
           "question_paper_code": "10-2026",
           "year": 2026
         }
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-phys-en",
+          "chapter_no": 13,
+          "page_from": 119,
+          "page_to": 119
+        }
       ]
     },
     {
@@ -745,7 +777,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-2cd62c0dc7"
+      "canonical_group_id": "cg-2cd62c0dc7",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-social-part2-en",
+          "chapter_no": 2,
+          "page_from": 41,
+          "page_to": 41
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q019",
@@ -796,7 +836,15 @@
           "en": "NCERT Std 11 (p.83): “ounced curve or loop in the course of a river channel. Monsoon : A complete reversal of winds over a large area leading to a change of seasons. N…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 83): “ounced curve or loop in the course of a river channel. Monsoon : A complete reversal of winds over a large area leading to a change of seasons. N…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 1,
+          "page_from": 40,
+          "page_to": 40
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q020",
@@ -1151,7 +1199,15 @@
           "en": "NCERT Std 7 (p.60): “amount of soil that splashes out is the maximum and least in case of the first can. The coins or caps represent the tree covers. It is clear that…”",
           "ml": "NCERT ക്ലാസ് 7 (പേജ് 60): “amount of soil that splashes out is the maximum and least in case of the first can. The coins or caps represent the tree covers. It is clear that…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std7-science-en",
+          "chapter_no": 1,
+          "page_from": 19,
+          "page_to": 19
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q027",
@@ -1290,7 +1346,15 @@
           "en": "NCERT Std 12 (p.36): “ulpture. Archaeologists have to develop frames of reference. We have seen that the first Harappan seal that was found could not be understood til…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 36): “ulpture. Archaeologists have to develop frames of reference. We have seen that the first Harappan seal that was found could not be understood til…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-maths-part1-en",
+          "chapter_no": 7,
+          "page_from": 178,
+          "page_to": 178
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q030",
@@ -1384,7 +1448,15 @@
           "en": "SCERT Std 12 (p.36): “albuminous. Nonalbuminous seeds have no residual endosperm as it is completely consumed during embryo development (e.g., pea, groundnut). Albumin…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 36): “albuminous. Nonalbuminous seeds have no residual endosperm as it is completely consumed during embryo development (e.g., pea, groundnut). Albumin…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 6,
+          "page_from": 161,
+          "page_to": 161
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q032",
@@ -1527,7 +1599,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-44640fc17c"
+      "canonical_group_id": "cg-44640fc17c",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 2,
+          "page_from": 69,
+          "page_to": 69
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q035",
@@ -1657,7 +1737,15 @@
           "en": "SCERT Std 11 (p.273): “thelium of alveolar capillaries and the basement substance in between them. However, its total thickness is much less than a millimetre. Therefor…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 273): “thelium of alveolar capillaries and the basement substance in between them. However, its total thickness is much less than a millimetre. Therefor…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-sociology-part1-en",
+          "chapter_no": 3,
+          "page_from": 58,
+          "page_to": 58
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q038",
@@ -1864,7 +1952,15 @@
           "en": "NCERT Std 12 (p.53): “an missionaries. In such a situation of uncertainty, rumours spread with remarkable swiftness. To explore the basis of the revolt of 1857 in some…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 53): “an missionaries. In such a situation of uncertainty, rumours spread with remarkable swiftness. To explore the basis of the revolt of 1857 in some…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 3,
+          "page_from": 117,
+          "page_to": 117
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q042",
@@ -2173,7 +2269,15 @@
           "en": "Verified PYQ fact (98/24, 2024): Answer to “Who is known as the father of modern theory of management ?”",
           "ml": "KPSC വസ്തുത (98/24, 2024): “Who is known as the father of modern theory of management ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 6,
+          "page_from": 164,
+          "page_to": 164
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q048",
@@ -2324,7 +2428,15 @@
           "en": "NCERT Std 10 (p.52): “galises the use of rupee as a medium of payment that cannot be refused in settling transactions in India. No individual in India can legally refu…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 52): “galises the use of rupee as a medium of payment that cannot be refused in settling transactions in India. No individual in India can legally refu…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 79,
+          "page_to": 79
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q051",
@@ -2743,7 +2855,15 @@
           "en": "Verified PYQ fact (71/2024 M, 2024): Answer to “P, Q, R and S start from the same point to walk around in a circular path, in the same direction, around a garden whose circu”",
           "ml": "KPSC വസ്തുത (71/2024 M, 2024): “P, Q, R and S start from the same point to walk around in a circular path, in the same direction, around a garden whose circu” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-polity-india-en",
+          "chapter_no": 7,
+          "page_from": 132,
+          "page_to": 132
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q059",
@@ -2930,7 +3050,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-6e881104f7"
+      "canonical_group_id": "cg-6e881104f7",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 165,
+          "page_to": 165
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q063",
@@ -2968,7 +3096,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-0fdcc16faf"
+      "canonical_group_id": "cg-0fdcc16faf",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 165,
+          "page_to": 165
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q065",
@@ -3020,7 +3156,15 @@
           "en": "NCERT Std 12 (p.89): “na – ‘Road’ to country’s infrastructure development • • The Bharatmala Pariyojna envisages development of about 26,000 km length of Economic Corr…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 89): “na – ‘Road’ to country’s infrastructure development • • The Bharatmala Pariyojna envisages development of about 26,000 km length of Economic Corr…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 165,
+          "page_to": 165
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q066",
@@ -3186,7 +3330,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e754dd6031"
+      "canonical_group_id": "cg-e754dd6031",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 165,
+          "page_to": 165
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q070",
@@ -3224,7 +3376,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-81e0f269a0"
+      "canonical_group_id": "cg-81e0f269a0",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 53,
+          "page_to": 53
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q071",
@@ -3576,7 +3736,15 @@
           "en": "SCERT Std 11 (p.271): “XCHANGE OF GASES 271 sternum causing an increase in the volume of the thoracic chamber in the dorso-ventral axis. The overall increase in the tho…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 271): “XCHANGE OF GASES 271 sternum causing an increase in the volume of the thoracic chamber in the dorso-ventral axis. The overall increase in the tho…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 3,
+          "page_from": 129,
+          "page_to": 129
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q078",
@@ -3675,7 +3843,15 @@
           "en": "Verified PYQ fact (64/2026, 2026): Answer to “A fillet weld is primarily subjected to”",
           "ml": "KPSC വസ്തുത (64/2026, 2026): “A fillet weld is primarily subjected to” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 8,
+          "page_from": 209,
+          "page_to": 209
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q080",
@@ -3722,7 +3898,15 @@
           "en": "SCERT Std 5 (p.73): “on the bulletin board in your class.  reduce air pollution  prevent deforestation  reduce the use of plastic  increase the use of organic fe…”",
           "ml": "SCERT ക്ലാസ് 5 (പേജ് 73): “on the bulletin board in your class.  reduce air pollution  prevent deforestation  reduce the use of plastic  increase the use of organic fe…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 3,
+          "page_from": 55,
+          "page_to": 55
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q081",
@@ -3974,7 +4158,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was C).",
-      "canonical_group_id": "cg-575ce076c1"
+      "canonical_group_id": "cg-575ce076c1",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-macroeconomics-en",
+          "chapter_no": 2,
+          "page_from": 24,
+          "page_to": 24
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q087",
@@ -4011,7 +4203,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ac275245af"
+      "canonical_group_id": "cg-ac275245af",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 5,
+          "page_from": 127,
+          "page_to": 127
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q088",
@@ -4104,7 +4304,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-0d9e79cc1e"
+      "canonical_group_id": "cg-0d9e79cc1e",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 2,
+          "page_from": 78,
+          "page_to": 78
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q090",
@@ -4151,7 +4359,15 @@
           "en": "SCERT Std 11 (p.69): “t instantly. He needs to provide a much greater force to stop the ball instantly, and this hurts. The conclusion is clear: force not only depends…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 69): “t instantly. He needs to provide a much greater force to stop the ball instantly, and this hurts. The conclusion is clear: force not only depends…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-phys-en",
+          "chapter_no": 5,
+          "page_from": 53,
+          "page_to": 53
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q091",
@@ -4227,7 +4443,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was B).",
-      "canonical_group_id": "cg-54199fee1a"
+      "canonical_group_id": "cg-54199fee1a",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 3,
+          "page_from": 93,
+          "page_to": 93
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q093",
@@ -4264,7 +4488,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-984a253169"
+      "canonical_group_id": "cg-984a253169",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-polity-theory-en",
+          "chapter_no": 1,
+          "page_from": 20,
+          "page_to": 20
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q094",
@@ -4358,7 +4590,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-af6cf0137c"
+      "canonical_group_id": "cg-af6cf0137c",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 6,
+          "page_from": 250,
+          "page_to": 250
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q096",
@@ -4406,7 +4646,15 @@
           "en": "NCERT Std 8 (p.111): “there any change in its speed? Does it increase or decrease? Next, place your palm in front of the moving ball. Remove your palm as soon as the…”",
           "ml": "NCERT ക്ലാസ് 8 (പേജ് 111): “there any change in its speed? Does it increase or decrease? Next, place your palm in front of the moving ball. Remove your palm as soon as the…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-sociology-part1-en",
+          "chapter_no": 2,
+          "page_from": 27,
+          "page_to": 27
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q097",
@@ -4443,7 +4691,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ed6f84d7d8"
+      "canonical_group_id": "cg-ed6f84d7d8",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 1,
+          "page_from": 39,
+          "page_to": 39
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q098",
@@ -4540,7 +4796,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-5a5af736e7"
+      "canonical_group_id": "cg-5a5af736e7",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 3,
+          "page_from": 163,
+          "page_to": 163
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-civil-2026-064-en-q100",

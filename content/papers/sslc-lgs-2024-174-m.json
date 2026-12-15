@@ -67,6 +67,14 @@
           "question_paper_code": "85-26 M",
           "year": 2026
         }
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "chapter_no": 1,
+          "page_from": 17,
+          "page_to": 17
+        }
       ]
     },
     {
@@ -320,7 +328,15 @@
       },
       "parse_confidence": 0.861,
       "review_status": "verified",
-      "canonical_group_id": "cg-dc83fe777a"
+      "canonical_group_id": "cg-dc83fe777a",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-ml",
+          "chapter_no": 3,
+          "page_from": 58,
+          "page_to": 58
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q009",
@@ -461,7 +477,15 @@
       "parse_confidence": 0.86,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was A).",
-      "canonical_group_id": "cg-90dcb590d6"
+      "canonical_group_id": "cg-90dcb590d6",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 1,
+          "page_from": 26,
+          "page_to": 26
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q012",
@@ -499,7 +523,15 @@
       },
       "parse_confidence": 0.86,
       "review_status": "verified",
-      "canonical_group_id": "cg-023299b240"
+      "canonical_group_id": "cg-023299b240",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 61,
+          "page_to": 61
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q013",
@@ -1083,7 +1115,15 @@
           "en": "SCERT Std 8 (p.47): “വിഷുവം (Equinox) ത. ഉത്തരായണരേഖ മാർച്ച്‌ 21 ara a 1 A ഭക്ഷിണായനരേഖ 2314\" വടക്ക്‌ സെപ്റ്റംബർ 23 \\ ചിത്രം 3.10 @ ee ചിത്രം 3.10 വിരികഗിച്ച്‌ DONG H…”",
           "ml": "SCERT ക്ലാസ് 8 (പേജ് 47): “വിഷുവം (Equinox) ത. ഉത്തരായണരേഖ മാർച്ച്‌ 21 ara a 1 A ഭക്ഷിണായനരേഖ 2314\" വടക്ക്‌ സെപ്റ്റംബർ 23 \\ ചിത്രം 3.10 @ ee ചിത്രം 3.10 വിരികഗിച്ച്‌ DONG H…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 2,
+          "page_from": 34,
+          "page_to": 34
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q025",
@@ -1404,7 +1444,15 @@
           "en": "Verified PYQ fact (32/2025/M, 2025): Answer to “സൂര്യപ്രകാശത്തിന്റെ ലഭ്യതയ്ക്ക്‌ അനുസരിച്ച്‌ സമുദ്രത്തെ മൂന്ന്‌ മേഖലകളായി തിരിച്ചിട്ടുണ്ട്‌ 1. ഉപരിതലം മുതൽ 200 മീറ്റർവരെ ആഴത”",
           "ml": "KPSC വസ്തുത (32/2025/M, 2025): “സൂര്യപ്രകാശത്തിന്റെ ലഭ്യതയ്ക്ക്‌ അനുസരിച്ച്‌ സമുദ്രത്തെ മൂന്ന്‌ മേഖലകളായി തിരിച്ചിട്ടുണ്ട്‌ 1. ഉപരിതലം മുതൽ 200 മീറ്റർവരെ ആഴത” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 47,
+          "page_to": 47
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q032",
@@ -1488,7 +1536,15 @@
       },
       "parse_confidence": 0.8688,
       "review_status": "verified",
-      "canonical_group_id": "cg-72c0636b0c"
+      "canonical_group_id": "cg-72c0636b0c",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 3,
+          "page_from": 59,
+          "page_to": 59
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q034",
@@ -1535,7 +1591,15 @@
           "en": "Lesson Fact (Physiography, Rivers, Backwaters & Districts of Kerala): Answer to “Which is the southernmost river of Kerala?”",
           "ml": "പാഠഭാഗ വസ്തുത (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): “കേരളത്തിലെ ഏറ്റവും തെക്കേയറ്റത്തുള്ള നദി ഏത്?” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 5,
+          "page_from": 119,
+          "page_to": 119
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q035",
@@ -1616,7 +1680,15 @@
           "en": "SCERT Std 9 (p.4): “ലപ്പുഴ ഷാൻലാൽ എ.ബി. രജനി എസ്‌. എച്ച്‌.എസ്‌.എസ്‌.ടി, ജ്യോഗ്രഫി, എച്ച്‌.എസ്‌.ടി, സോഷ്യൽ സയൻസ്‌ ജി.എച്ച്‌.എസ്‌.എസ്‌. പീരുമേട്‌, ഇടുക്കി ജി.വി.എച്ച്‌…”",
           "ml": "SCERT ക്ലാസ് 9 (പേജ് 4): “ലപ്പുഴ ഷാൻലാൽ എ.ബി. രജനി എസ്‌. എച്ച്‌.എസ്‌.എസ്‌.ടി, ജ്യോഗ്രഫി, എച്ച്‌.എസ്‌.ടി, സോഷ്യൽ സയൻസ്‌ ജി.എച്ച്‌.എസ്‌.എസ്‌. പീരുമേട്‌, ഇടുക്കി ജി.വി.എച്ച്‌…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 5,
+          "page_from": 119,
+          "page_to": 119
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q037",
@@ -1659,7 +1731,15 @@
           "en": "Verified PYQ fact (32/2025/M, 2025): Answer to “കേരള സംസ്ഥാനത്തിലെ തൊഴിൽ വകുപ്പ്‌ മന്ത്രി ആര്‌ ?”",
           "ml": "KPSC വസ്തുത (32/2025/M, 2025): “കേരള സംസ്ഥാനത്തിലെ തൊഴിൽ വകുപ്പ്‌ മന്ത്രി ആര്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 2,
+          "page_from": 44,
+          "page_to": 44
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q038",
@@ -1840,7 +1920,15 @@
           "en": "SCERT Std 10 (p.84): “ണ്ട്‌. എസ്‌-കോണുകൾ ഹ്രസ്വ തരംഗദൈർഘ്യത്തിലും (നീല വെളിച്ചം), എം-കോണുകൾ ഇടത്തരം തരംഗദൈർഘ്യത്തിലും പച്ച വെളിച്ച എൽ-കോണുകൾ ദീർഘ തരംഗദൈർഘ്യത്തി ലും (N…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 84): “ണ്ട്‌. എസ്‌-കോണുകൾ ഹ്രസ്വ തരംഗദൈർഘ്യത്തിലും (നീല വെളിച്ചം), എം-കോണുകൾ ഇടത്തരം തരംഗദൈർഘ്യത്തിലും പച്ച വെളിച്ച എൽ-കോണുകൾ ദീർഘ തരംഗദൈർഘ്യത്തി ലും (N…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social2-part2-ml",
+          "chapter_no": 2,
+          "page_from": 39,
+          "page_to": 39
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q042",
@@ -1877,7 +1965,15 @@
       },
       "parse_confidence": 0.8631,
       "review_status": "verified",
-      "canonical_group_id": "cg-ba9104ace2"
+      "canonical_group_id": "cg-ba9104ace2",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 2,
+          "page_from": 56,
+          "page_to": 56
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q043",
@@ -2357,7 +2453,15 @@
       },
       "parse_confidence": 0.8667,
       "review_status": "verified",
-      "canonical_group_id": "cg-8a22cc028d"
+      "canonical_group_id": "cg-8a22cc028d",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 1,
+          "page_from": 11,
+          "page_to": 11
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q054",
@@ -2468,7 +2572,15 @@
       },
       "parse_confidence": 0.8667,
       "review_status": "verified",
-      "canonical_group_id": "cg-cc845dc901"
+      "canonical_group_id": "cg-cc845dc901",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 2,
+          "page_from": 30,
+          "page_to": 30
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q057",
@@ -2554,7 +2666,15 @@
           "en": "Verified PYQ fact (080/2026/M, 2026): Answer to “വംശനാശ ഭീഷണി നേരിടുന്ന ജീവജാലങ്ങളെ അവയുടെ സ്വാഭാവിക ആവാസവ്യവസ്ഥയിൽ നിന്നും മാറ്റി സുരക്ഷിതമായ സ്ഥലങ്ങളിൽ സംരക്ഷിക്കുന്ന രീതിയ”",
           "ml": "KPSC വസ്തുത (080/2026/M, 2026): “വംശനാശ ഭീഷണി നേരിടുന്ന ജീവജാലങ്ങളെ അവയുടെ സ്വാഭാവിക ആവാസവ്യവസ്ഥയിൽ നിന്നും മാറ്റി സുരക്ഷിതമായ സ്ഥലങ്ങളിൽ സംരക്ഷിക്കുന്ന രീതിയ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 1,
+          "page_from": 3,
+          "page_to": 3
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q059",
@@ -2648,7 +2768,15 @@
           "en": "SCERT Std 10 (p.46): “പാടുകൾ, നിറംമങ്ങിയ കട്ടിയുള്ള നഖങ്ങൾ ' പി ഭട aca ono പ്രോട്ടോസോവ (Protozoa) ഏകകോശ യൂക്കാരിയോട്ടുകളാണ്‌ പ്രോട്ടോസോവകൾ. ചില പ്രോട്ടോസോവകൾ ചുവന്ന രക…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 46): “പാടുകൾ, നിറംമങ്ങിയ കട്ടിയുള്ള നഖങ്ങൾ ' പി ഭട aca ono പ്രോട്ടോസോവ (Protozoa) ഏകകോശ യൂക്കാരിയോട്ടുകളാണ്‌ പ്രോട്ടോസോവകൾ. ചില പ്രോട്ടോസോവകൾ ചുവന്ന രക…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-ml",
+          "chapter_no": 2,
+          "page_from": 40,
+          "page_to": 40
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q061",
@@ -2755,7 +2883,15 @@
           "en": "SCERT Std 10 (p.43): “ആസിഡിന്റെ ഉപയോഗങ്ങൾ €₹ വിനാഗിരി നിർമ്മിക്കുന്നതിന്‌. * അസെറ്റിക്‌ അൺഹൈഡ്രൈഡ്‌, അസറ്റേറ്റ്‌ എസ്റ്റർ, കൃത്രിമനാരുകൾ എന്നിവയുടെ നിർമ്മാണത്തിന്‌. * പ…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 43): “ആസിഡിന്റെ ഉപയോഗങ്ങൾ €₹ വിനാഗിരി നിർമ്മിക്കുന്നതിന്‌. * അസെറ്റിക്‌ അൺഹൈഡ്രൈഡ്‌, അസറ്റേറ്റ്‌ എസ്റ്റർ, കൃത്രിമനാരുകൾ എന്നിവയുടെ നിർമ്മാണത്തിന്‌. * പ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 49,
+          "page_to": 49
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q063",
@@ -2802,7 +2938,15 @@
           "en": "SCERT Std 10 (p.9): “ഈർജം സൂര്യനിൽ നിന്ന്‌ ഫ്രസ്വതരംഗങ്ങളായി വികിരണം ചെയ്യപ്പെടുന്നു. സൂര്യനിൽ നിന്നുള്ള വികിരണത്തിന്റെ ഒരു ചെറിയ ഭാഗം (ഏകദേശം 200 ദശലക്ഷത്തിൽ ഒരു ഭാ…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 9): “ഈർജം സൂര്യനിൽ നിന്ന്‌ ഫ്രസ്വതരംഗങ്ങളായി വികിരണം ചെയ്യപ്പെടുന്നു. സൂര്യനിൽ നിന്നുള്ള വികിരണത്തിന്റെ ഒരു ചെറിയ ഭാഗം (ഏകദേശം 200 ദശലക്ഷത്തിൽ ഒരു ഭാ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part2-ml",
+          "chapter_no": 2,
+          "page_from": 37,
+          "page_to": 37
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q064",
@@ -2840,7 +2984,15 @@
       "parse_confidence": 0.8662,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was B).",
-      "canonical_group_id": "cg-92968eaf40"
+      "canonical_group_id": "cg-92968eaf40",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 61,
+          "page_to": 61
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q065",
@@ -2988,7 +3140,15 @@
       },
       "parse_confidence": 0.8145,
       "review_status": "verified",
-      "canonical_group_id": "cg-defb6d6a97"
+      "canonical_group_id": "cg-defb6d6a97",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 43,
+          "page_to": 43
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q069",
@@ -3083,7 +3243,15 @@
           "en": "Verified PYQ fact (135-2025 M, 2025): Answer to “ജലത്തിലൂടെ പകരുന്ന ഒരു വൈറസ്‌ രോഗം”",
           "ml": "KPSC വസ്തുത (135-2025 M, 2025): “ജലത്തിലൂടെ പകരുന്ന ഒരു വൈറസ്‌ രോഗം” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 61,
+          "page_to": 61
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q071",
@@ -3314,7 +3482,15 @@
           "en": "Verified PYQ fact (92/2025 M, 2025): Answer to “എംഫിസീമ ഏത്‌ അവയവത്തെ ബാധിക്കുന്ന ഒരു ജീവിതശൈലി രോഗമാണ്‌?”",
           "ml": "KPSC വസ്തുത (92/2025 M, 2025): “എംഫിസീമ ഏത്‌ അവയവത്തെ ബാധിക്കുന്ന ഒരു ജീവിതശൈലി രോഗമാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 6,
+          "page_from": 100,
+          "page_to": 100
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q076",
@@ -3365,7 +3541,15 @@
           "en": "Lesson Fact (Kerala Renaissance Journalism & Social Reform Literature): Answer to “അവയവദാനത്തെ പ്രോത്സാഹിപ്പിക്കുന്നതിനായുള്ള കേരള സർക്കാരിന്റെ പദ്ധതി ഏതാണ്‌?”",
           "ml": "പാഠഭാഗ വസ്തുത (കേരള നവോത്ഥാന പത്രപ്രവർത്തനവും സാമൂഹിക പരിഷ്കരണ സാഹിത്യവും): “അവയവദാനത്തെ പ്രോത്സാഹിപ്പിക്കുന്നതിനായുള്ള കേരള സർക്കാരിന്റെ പദ്ധതി ഏതാണ്‌?” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 1,
+          "page_from": 28,
+          "page_to": 28
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q077",
@@ -3413,7 +3597,15 @@
           "en": "Verified PYQ fact (063/2026 M, 2026): Answer to “കേരള സർക്കാരിന്റെ കിടപ്പു രോഗികൾക്കായുള്ള ശുശൂഷാ പദ്ധതിയാണ്‌.”",
           "ml": "KPSC വസ്തുത (063/2026 M, 2026): “കേരള സർക്കാരിന്റെ കിടപ്പു രോഗികൾക്കായുള്ള ശുശൂഷാ പദ്ധതിയാണ്‌.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "chapter_no": 6,
+          "page_from": 92,
+          "page_to": 92
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q078",
@@ -3550,7 +3742,15 @@
           "en": "SCERT Std 10 (p.81): “്ദർഭങ്ങൾ. * വേനൽക്കാലത്ത്‌ വാഹനങ്ങളുടെ ടയറിൽ കുറഞ്ഞ മർദത്തിൽ വായു നിറയ്ക്കുന്നു.…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 81): “്ദർഭങ്ങൾ. * വേനൽക്കാലത്ത്‌ വാഹനങ്ങളുടെ ടയറിൽ കുറഞ്ഞ മർദത്തിൽ വായു നിറയ്ക്കുന്നു.…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part1-ml",
+          "chapter_no": 3,
+          "page_from": 54,
+          "page_to": 54
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q081",
@@ -3709,7 +3909,15 @@
       },
       "parse_confidence": 0.8678,
       "review_status": "verified",
-      "canonical_group_id": "cg-6f09acef46"
+      "canonical_group_id": "cg-6f09acef46",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part2-ml",
+          "chapter_no": 5,
+          "page_from": 120,
+          "page_to": 120
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q086",
@@ -3784,7 +3992,15 @@
       },
       "parse_confidence": 0.8678,
       "review_status": "verified",
-      "canonical_group_id": "cg-91a4e5dfa5"
+      "canonical_group_id": "cg-91a4e5dfa5",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 3,
+          "page_from": 62,
+          "page_to": 62
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q088",
@@ -4249,7 +4465,15 @@
       },
       "parse_confidence": 0.8762,
       "review_status": "verified",
-      "canonical_group_id": "cg-84e29aca04"
+      "canonical_group_id": "cg-84e29aca04",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part2-ml",
+          "chapter_no": 4,
+          "page_from": 78,
+          "page_to": 78
+        }
+      ]
     },
     {
       "question_id": "sslc-lgs-2024-174-m-q100",

@@ -171,7 +171,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-93f75cd219"
+      "canonical_group_id": "cg-93f75cd219",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 6,
+          "page_from": 131,
+          "page_to": 131
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q004",
@@ -398,7 +406,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-fca2840a65"
+      "canonical_group_id": "cg-fca2840a65",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 3,
+          "page_from": 54,
+          "page_to": 54
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q009",
@@ -435,7 +451,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e492bfaf66"
+      "canonical_group_id": "cg-e492bfaf66",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part2-en",
+          "chapter_no": 1,
+          "page_from": 17,
+          "page_to": 17
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q010",
@@ -580,7 +604,15 @@
           "en": "SCERT Std 11 (p.37): “or maintaining order in society. Social control may be informal or formal. When the codified, systematic, and other formal mechanism of control i…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 37): “or maintaining order in society. Social control may be informal or formal. When the codified, systematic, and other formal mechanism of control i…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 3,
+          "page_from": 136,
+          "page_to": 136
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q013",
@@ -701,7 +733,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was N/A).",
-      "canonical_group_id": "cg-ae7c4de5c5"
+      "canonical_group_id": "cg-ae7c4de5c5",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 5,
+          "page_from": 94,
+          "page_to": 94
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q016",
@@ -1036,7 +1076,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-a1efd86ba9"
+      "canonical_group_id": "cg-a1efd86ba9",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-maths-en",
+          "chapter_no": 1,
+          "page_from": 15,
+          "page_to": 15
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q023",
@@ -1227,7 +1275,15 @@
           "en": "SCERT Std 7 (p.16): “ction conservation of traditional water resources garbage treatment granting licence to domestic dogs 128 Social Science VII - Part 2…”",
           "ml": "SCERT ക്ലാസ് 7 (പേജ് 16): “ction conservation of traditional water resources garbage treatment granting licence to domestic dogs 128 Social Science VII - Part 2…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std5-social-part2-en",
+          "chapter_no": 2,
+          "page_from": 43,
+          "page_to": 43
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q027",
@@ -1310,7 +1366,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-13c2b4faeb"
+      "canonical_group_id": "cg-13c2b4faeb",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-sociology-part1-en",
+          "chapter_no": 5,
+          "page_from": 120,
+          "page_to": 120
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q029",
@@ -1612,7 +1676,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was N/A).",
-      "canonical_group_id": "cg-972f09a9f9"
+      "canonical_group_id": "cg-972f09a9f9",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 3,
+          "page_from": 71,
+          "page_to": 71
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q035",
@@ -1871,7 +1943,15 @@
           "en": "SCERT Std 7 (p.46): “Environment Protection Act All the laws mentioned above are made in accordance with the Constitution. List out the laws related to children's rig…”",
           "ml": "SCERT ക്ലാസ് 7 (പേജ് 46): “Environment Protection Act All the laws mentioned above are made in accordance with the Constitution. List out the laws related to children's rig…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-physics-part1-en",
+          "chapter_no": 4,
+          "page_from": 111,
+          "page_to": 111
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q040",
@@ -1908,7 +1988,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d61c5dd7c0"
+      "canonical_group_id": "cg-d61c5dd7c0",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-science-en",
+          "chapter_no": 10,
+          "page_from": 145,
+          "page_to": 145
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q041",
@@ -2043,7 +2131,15 @@
           "en": "NCERT Std 9 (p.224): “nge in density of the medium at a fixed point, from maximum to minimum, and then again to the maximum (or vice versa), makes one complete oscilla…”",
           "ml": "NCERT ക്ലാസ് 9 (പേജ് 224): “nge in density of the medium at a fixed point, from maximum to minimum, and then again to the maximum (or vice versa), makes one complete oscilla…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 1,
+          "page_from": 32,
+          "page_to": 32
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q044",
@@ -2178,7 +2274,15 @@
           "en": "NCERT Std 8 (p.10): “rative, open-ended, contextual and even error detection from geometry, arithmetic and generalising it to algebraic relations etc. 2. Children nee…”",
           "ml": "NCERT ക്ലാസ് 8 (പേജ് 10): “rative, open-ended, contextual and even error detection from geometry, arithmetic and generalising it to algebraic relations etc. 2. Children nee…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 3,
+          "page_from": 146,
+          "page_to": 146
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q047",
@@ -2373,7 +2477,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-06500585a6"
+      "canonical_group_id": "cg-06500585a6",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 3,
+          "page_from": 74,
+          "page_to": 74
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q051",
@@ -2410,7 +2522,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d9b28a3f5c"
+      "canonical_group_id": "cg-d9b28a3f5c",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std5-social-part1-en",
+          "chapter_no": 5,
+          "page_from": 83,
+          "page_to": 83
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q052",
@@ -2751,7 +2871,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-3207ad0157"
+      "canonical_group_id": "cg-3207ad0157",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 7,
+          "page_from": 143,
+          "page_to": 143
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q059",
@@ -2788,7 +2916,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-32ff7eb19f"
+      "canonical_group_id": "cg-32ff7eb19f",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 3,
+          "page_from": 77,
+          "page_to": 77
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q060",
@@ -3235,7 +3371,15 @@
           "en": "SCERT Std 5 (p.9): “ant-eating creatures. Complete the food relationship by adding other creatures that feed on them. Deer Plant Rabbit Grasshopper Present the compl…”",
           "ml": "SCERT ക്ലാസ് 5 (പേജ് 9): “ant-eating creatures. Complete the food relationship by adding other creatures that feed on them. Deer Plant Rabbit Grasshopper Present the compl…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 1,
+          "page_from": 22,
+          "page_to": 22
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q069",
@@ -3591,7 +3735,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-2c7836c2b3"
+      "canonical_group_id": "cg-2c7836c2b3",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-basicscience-part2-en",
+          "chapter_no": 6,
+          "page_from": 133,
+          "page_to": 133
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q077",
@@ -3739,7 +3891,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-36115090be"
+      "canonical_group_id": "cg-36115090be",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-polity-theory-en",
+          "chapter_no": 6,
+          "page_from": 142,
+          "page_to": 142
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q080",
@@ -3782,7 +3942,15 @@
           "en": "Lesson Fact (Matter, Periodic Table, Acids, Bases & Alloys): Answer to “In plane table survey three point problem can be solved by:”",
           "ml": "പാഠഭാഗ വസ്തുത (പദാർത്ഥം, ആവർത്തനപ്പട്ടിക, ആസിഡുകൾ, ക്ഷാരങ്ങൾ, ലോഹസങ്കരങ്ങൾ): “In plane table survey three point problem can be solved by:” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part2-en",
+          "chapter_no": 2,
+          "page_from": 67,
+          "page_to": 67
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q081",
@@ -3826,7 +3994,15 @@
           "en": "SCERT Std 11 (p.38): “by different names. Some examples are: radio frequency region around 106 Hz, used for broadcasting; microwave region around 1010 Hz used for rad…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 38): “by different names. Some examples are: radio frequency region around 106 Hz, used for broadcasting; microwave region around 1010 Hz used for rad…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std5-social-part2-en",
+          "chapter_no": 4,
+          "page_from": 85,
+          "page_to": 85
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q082",
@@ -4187,7 +4363,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-b29f9e5efc"
+      "canonical_group_id": "cg-b29f9e5efc",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-maths-en",
+          "chapter_no": 1,
+          "page_from": 27,
+          "page_to": 27
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q090",
@@ -4235,7 +4419,15 @@
           "en": "SCERT Std 11 (p.186): “at perhaps a root cannot do. The fungus provides minerals and water to the roots, in turn the roots provide sugars and N-containing compounds to…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 186): “at perhaps a root cannot do. The fungus provides minerals and water to the roots, in turn the roots provide sugars and N-containing compounds to…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 3,
+          "page_from": 86,
+          "page_to": 86
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q091",
@@ -4422,7 +4614,15 @@
           "en": "SCERT Std 11 (p.256): “subject lines in e-mails, avoiding loud media playback in public places, muting your microphone during online meetings while not speaking etc. Bu…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 256): “subject lines in e-mails, avoiding loud media playback in public places, muting your microphone during online meetings while not speaking etc. Bu…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-science-en",
+          "chapter_no": 12,
+          "page_from": 175,
+          "page_to": 175
+        }
+      ]
     },
     {
       "question_id": "lecturer-it-2024-079-en-q095",

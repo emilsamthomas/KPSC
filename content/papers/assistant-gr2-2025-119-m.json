@@ -341,7 +341,15 @@
           "en": "SCERT Std 12 (p.178): “Publishers Panchyat raj In India - M.G. Krishnan, Mittal Publications Panchayati Raj Institutions - B.S. Bhargava, Ashish Publishing House 178…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 178): “Publishers Panchyat raj In India - M.G. Krishnan, Mittal Publications Panchayati Raj Institutions - B.S. Bhargava, Ashish Publishing House 178…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 4,
+          "page_from": 121,
+          "page_to": 121
+        }
+      ]
     },
     {
       "question_id": "assistant-gr2-2025-119-m-q004",
@@ -1326,7 +1334,15 @@
           "en": "Verified PYQ fact (101 - 2024, 2024): Answer to “Who is the present chairman of RBI?”",
           "ml": "KPSC വസ്തുത (101 - 2024, 2024): “Who is the present chairman of RBI?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-polity-india-en",
+          "chapter_no": 8,
+          "page_from": 158,
+          "page_to": 158
+        }
+      ]
     },
     {
       "question_id": "assistant-gr2-2025-119-m-q022",
@@ -2553,7 +2569,15 @@
           "en": "NCERT Std 10 (p.52): “different forms. Each form is called an allotrope. Diamond, an allotrope of carbon, is the hardest natural substance known and has a very high me…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 52): “different forms. Each form is called an allotrope. Diamond, an allotrope of carbon, is the hardest natural substance known and has a very high me…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 4,
+          "page_from": 73,
+          "page_to": 73
+        }
+      ]
     },
     {
       "question_id": "assistant-gr2-2025-119-m-q045",
@@ -3143,7 +3167,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-7b91688bf8"
+      "canonical_group_id": "cg-7b91688bf8",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-maths-en",
+          "chapter_no": 5,
+          "page_from": 83,
+          "page_to": 83
+        }
+      ]
     },
     {
       "question_id": "assistant-gr2-2025-119-m-q057",
@@ -3297,7 +3329,15 @@
           "en": "SCERT Std 11 (p.209): “\", \"Tuesday\", \"Wednesday\", \"Thursday\", \"Friday\", \"Saturday\", \"Sunday\") >>>print(days[-1]) Sunday >>>print(days[-3]) Friday Negative indexing is v…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 209): “\", \"Tuesday\", \"Wednesday\", \"Thursday\", \"Friday\", \"Saturday\", \"Sunday\") >>>print(days[-1]) Sunday >>>print(days[-3]) Friday Negative indexing is v…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std7-geography-en",
+          "chapter_no": 5,
+          "page_from": 46,
+          "page_to": 46
+        }
+      ]
     },
     {
       "question_id": "assistant-gr2-2025-119-m-q060",
@@ -3542,7 +3582,15 @@
           "en": "Verified PYQ fact (119/2025/M, 2025): Answer to “Identify the correct spelling from below. (i) acquiesce (ii) acqiuesce (iii) acqiuiesce (iv) acquisce”",
           "ml": "KPSC വസ്തുത (119/2025/M, 2025): “Identify the correct spelling from below. (i) acquiesce (ii) acqiuesce (iii) acqiuiesce (iv) acquisce” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 7,
+          "page_from": 133,
+          "page_to": 133
+        }
+      ]
     },
     {
       "question_id": "assistant-gr2-2025-119-m-q065",
@@ -4307,7 +4355,15 @@
           "en": "SCERT Std 11 (p.197): “suring that each row appears separately just like a matrix. Accessing Elements of a Matrix Each element of a matrix can be accessed using its add…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 197): “suring that each row appears separately just like a matrix. Accessing Elements of a Matrix Each element of a matrix can be accessed using its add…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part2-en",
+          "chapter_no": 5,
+          "page_from": 80,
+          "page_to": 80
+        }
+      ]
     },
     {
       "question_id": "assistant-gr2-2025-119-m-q080",
@@ -4367,7 +4423,15 @@
           "en": "NCERT Std 10 (p.117): “6.1.3 How are these Tissues protected? A delicate organ like the brain, which is so important for a variety of activities, needs to be carefully…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 117): “6.1.3 How are these Tissues protected? A delicate organ like the brain, which is so important for a variety of activities, needs to be carefully…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-science-en",
+          "chapter_no": 5,
+          "page_from": 114,
+          "page_to": 114
+        }
+      ]
     },
     {
       "question_id": "assistant-gr2-2025-119-m-q081",
@@ -4572,7 +4636,15 @@
           "en": "SCERT Std 11 (p.66): “Computer Science - XI Compiler: It is a language processor that translates a program written in high level language into machine language. It sca…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 66): “Computer Science - XI Compiler: It is a language processor that translates a program written in high level language into machine language. It sca…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-sociology-part1-en",
+          "chapter_no": 3,
+          "page_from": 62,
+          "page_to": 62
+        }
+      ]
     },
     {
       "question_id": "assistant-gr2-2025-119-m-q085",
@@ -4609,7 +4681,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-f0b46c067e"
+      "canonical_group_id": "cg-f0b46c067e",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-geography-india-en",
+          "chapter_no": 3,
+          "page_from": 34,
+          "page_to": 34
+        }
+      ]
     },
     {
       "question_id": "assistant-gr2-2025-119-m-q086",
@@ -4656,7 +4736,15 @@
           "en": "NCERT Std 11 (p.24): “out what the basic requirements are for setting up any modern industry? What, for example, might have been the reasons for the setting up of the…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 24): “out what the basic requirements are for setting up any modern industry? What, for example, might have been the reasons for the setting up of the…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 3,
+          "page_from": 100,
+          "page_to": 100
+        }
+      ]
     },
     {
       "question_id": "assistant-gr2-2025-119-m-q087",
@@ -4867,7 +4955,15 @@
           "en": "SCERT Std 12 (p.180): “script engine executes the code. If an HTML page does not contain any JavaScript code, the browser alone is able to render the HTML page. But if…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 180): “script engine executes the code. If an HTML page does not contain any JavaScript code, the browser alone is able to render the HTML page. But if…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-physics-part1-en",
+          "chapter_no": 5,
+          "page_from": 132,
+          "page_to": 132
+        }
+      ]
     }
   ]
 }

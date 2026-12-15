@@ -153,7 +153,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-73d44b7d2c"
+      "canonical_group_id": "cg-73d44b7d2c",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-economics-stats-en",
+          "chapter_no": 5,
+          "page_from": 105,
+          "page_to": 105
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q004",
@@ -190,7 +198,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-28613c6cc0"
+      "canonical_group_id": "cg-28613c6cc0",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part1-en",
+          "chapter_no": 3,
+          "page_from": 85,
+          "page_to": 85
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q005",
@@ -383,7 +399,15 @@
           "en": "NCERT Std 9 (p.165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”",
           "ml": "NCERT ക്ലാസ് 9 (പേജ് 165): “l was not completely correct, and a new explanation was needed to describe how electrons remain in motion without collapsing into the nucleus. Bu…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 2,
+          "page_from": 38,
+          "page_to": 38
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q009",
@@ -594,7 +618,15 @@
           "en": "SCERT Std 11 (p.181): “py, ly = zpx – xpz 72 cm 3675 N on each front wheel, 5145 N on each back wheel. Sphere 6.11 Kinetic Energy = 3125 J; Angular Momentum = 62.5 J s…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 181): “py, ly = zpx – xpz 72 cm 3675 N on each front wheel, 5145 N on each back wheel. Sphere 6.11 Kinetic Energy = 3125 J; Angular Momentum = 62.5 J s…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 3,
+          "page_from": 88,
+          "page_to": 88
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q013",
@@ -631,7 +663,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-8c45516c1a"
+      "canonical_group_id": "cg-8c45516c1a",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-polity-en",
+          "chapter_no": 3,
+          "page_from": 56,
+          "page_to": 56
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q014",
@@ -817,7 +857,15 @@
           "en": "NCERT Std 11 (p.20): “ng questions is related to cause-effect relationship? (a) Why (c) What (b) Where (d) When Which one of the following disciplines attempts tempora…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 20): “ng questions is related to cause-effect relationship? (a) Why (c) What (b) Where (d) When Which one of the following disciplines attempts tempora…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 9,
+          "page_from": 186,
+          "page_to": 186
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q018",
@@ -902,7 +950,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was C).",
-      "canonical_group_id": "cg-1d162599d9"
+      "canonical_group_id": "cg-1d162599d9",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-physics-part1-en",
+          "chapter_no": 4,
+          "page_from": 94,
+          "page_to": 94
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q020",
@@ -939,7 +995,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-6f8dd01e93"
+      "canonical_group_id": "cg-6f8dd01e93",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-maths-part2-en",
+          "chapter_no": 4,
+          "page_from": 102,
+          "page_to": 102
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q021",
@@ -1902,7 +1966,15 @@
           "en": "SCERT Std 10 (p.121): “owerment of women and the marginalized, promotion of entrepreneurship and ensuring job creation, and improvement of quality of life are all goals…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 121): “owerment of women and the marginalized, promotion of entrepreneurship and ensuring job creation, and improvement of quality of life are all goals…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std7-history-en",
+          "chapter_no": 8,
+          "page_from": 96,
+          "page_to": 96
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q041",
@@ -1982,7 +2054,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-a694fbf3f8"
+      "canonical_group_id": "cg-a694fbf3f8",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 7,
+          "page_from": 141,
+          "page_to": 141
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q043",
@@ -2029,7 +2109,15 @@
           "en": "Lesson Fact (Fundamental Rights, Writs, DPSP & Fundamental Duties): Answer to “Which of the following statement(s) correctly reflect(s) the Goods and Services Tax (GST) structure in India? (i) The GST Cou”",
           "ml": "പാഠഭാഗ വസ്തുത (മൗലികാവകാശങ്ങൾ, റിട്ടുകൾ, നിർദ്ദേശക തത്വങ്ങൾ, മൗലിക കടമകൾ): “ഇന്ത്യയിലെ ചരക്ക്‌ സേവന നികുതി (GST) ഘടനയെക്കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? G) GST കയൺസിലിന്‌ ” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 7,
+          "page_from": 53,
+          "page_to": 53
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q045",
@@ -2297,7 +2385,15 @@
           "en": "NCERT Std 10 (p.76): “ralisation of foreign trade and foreign investment policy Let us return to the example of imports of Chinese toys in India. Suppose the Indian go…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 76): “ralisation of foreign trade and foreign investment policy Let us return to the example of imports of Chinese toys in India. Suppose the Indian go…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 1,
+          "page_from": 32,
+          "page_to": 32
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q050",
@@ -2404,7 +2500,15 @@
           "en": "Verified PYQ fact (176-2024, 2024): Answer to “Assertion (A) : Cabana rooms are typically found in Budget hotels. Reason (R) : Cabana rooms are often located near swimming ”",
           "ml": "KPSC വസ്തുത (176-2024, 2024): “Assertion (A) : Cabana rooms are typically found in Budget hotels. Reason (R) : Cabana rooms are often located near swimming ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-economics-stats-en",
+          "chapter_no": 6,
+          "page_from": 129,
+          "page_to": 129
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q052",
@@ -2722,7 +2826,15 @@
           "en": "Verified PYQ fact (78/2025, 2025): Answer to “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of”",
           "ml": "KPSC വസ്തുത (78/2025, 2025): “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 169,
+          "page_to": 169
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q058",
@@ -2770,7 +2882,15 @@
           "en": "Verified PYQ fact (114/2025, 2025): Answer to “Assertion (A) : Loss from speculative business can be set off against regular (non-speculative) business income. Reason (R) :”",
           "ml": "KPSC വസ്തുത (114/2025, 2025): “Assertion (A) : Loss from speculative business can be set off against regular (non-speculative) business income. Reason (R) :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std5-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 92,
+          "page_to": 92
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q059",
@@ -2817,7 +2937,15 @@
           "en": "NCERT Std 8 (p.28): “and peacock. These can be conserved by increasing awareness. National parks, wildlife sanctuaries, biosphere reserves are made to protect our na…”",
           "ml": "NCERT ക്ലാസ് 8 (പേജ് 28): “and peacock. These can be conserved by increasing awareness. National parks, wildlife sanctuaries, biosphere reserves are made to protect our na…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 13,
+          "page_from": 225,
+          "page_to": 225
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q060",
@@ -2864,7 +2992,15 @@
           "en": "NCERT Std 11 (p.170): “HEMES IN WORLD H ISTORY Perry’s ship: a Japanese woodblock print. What the Japanese called ‘black ships’ (tar was used to seal the joints of the…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 170): “HEMES IN WORLD H ISTORY Perry’s ship: a Japanese woodblock print. What the Japanese called ‘black ships’ (tar was used to seal the joints of the…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 5,
+          "page_from": 260,
+          "page_to": 260
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q061",
@@ -3218,7 +3354,15 @@
           "en": "NCERT Std 11 (p.13): “– DEMOGRAPHIC CONDITION – OCCUPATIONAL STRUCTURE – INFRASTRUCTURE 3 4 5 7 8 9 10 11 CHAPTER 2: INDIAN ECONOMY 1950-1990 – THE GOALS OF FIVE YEAR…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 13): “– DEMOGRAPHIC CONDITION – OCCUPATIONAL STRUCTURE – INFRASTRUCTURE 3 4 5 7 8 9 10 11 CHAPTER 2: INDIAN ECONOMY 1950-1990 – THE GOALS OF FIVE YEAR…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-economics-part1-en",
+          "chapter_no": 2,
+          "page_from": 16,
+          "page_to": 16
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q068",
@@ -3370,7 +3514,15 @@
           "en": "SCERT Std 12 (p.151): “age and content on any current issue of interest What do people feel about the decline of letter writing after the coming of phones? Try not to p…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 151): “age and content on any current issue of interest What do people feel about the decline of letter writing after the coming of phones? Try not to p…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-macroeconomics-en",
+          "chapter_no": 3,
+          "page_from": 60,
+          "page_to": 60
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q071",
@@ -3509,7 +3661,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-c20dab5949"
+      "canonical_group_id": "cg-c20dab5949",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-polity-theory-en",
+          "chapter_no": 2,
+          "page_from": 37,
+          "page_to": 37
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q074",
@@ -4018,7 +4178,15 @@
           "en": "Lesson Fact (Fundamental Rights, Writs, DPSP & Fundamental Duties): Answer to “Which of the following statement(s) correctly reflect(s) the Goods and Services Tax (GST) structure in India? (i) The GST Cou”",
           "ml": "പാഠഭാഗ വസ്തുത (മൗലികാവകാശങ്ങൾ, റിട്ടുകൾ, നിർദ്ദേശക തത്വങ്ങൾ, മൗലിക കടമകൾ): “ഇന്ത്യയിലെ ചരക്ക്‌ സേവന നികുതി (GST) ഘടനയെക്കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? G) GST കയൺസിലിന്‌ ” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 6,
+          "page_from": 142,
+          "page_to": 142
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q084",
@@ -4662,7 +4830,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-b5414bb8d3"
+      "canonical_group_id": "cg-b5414bb8d3",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-en",
+          "chapter_no": 2,
+          "page_from": 31,
+          "page_to": 31
+        }
+      ]
     },
     {
       "question_id": "hsst-commerce-2025-075-en-q096",

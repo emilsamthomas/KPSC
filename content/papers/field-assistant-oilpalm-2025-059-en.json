@@ -116,7 +116,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9911a42a6d"
+      "canonical_group_id": "cg-9911a42a6d",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part3-en",
+          "chapter_no": 3,
+          "page_from": 77,
+          "page_to": 77
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q004",
@@ -163,7 +171,15 @@
           "en": "NCERT Std 12 (p.83): “agriculture. Measures for Promotion of Sustainable Development The ecological sustainability of Indira Gandhi Canal Project has been questioned…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 83): “agriculture. Measures for Promotion of Sustainable Development The ecological sustainability of Indira Gandhi Canal Project has been questioned…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-geography-en",
+          "chapter_no": 1,
+          "page_from": 15,
+          "page_to": 15
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q005",
@@ -679,7 +695,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-642399ea4e"
+      "canonical_group_id": "cg-642399ea4e",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 2,
+          "page_from": 41,
+          "page_to": 41
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q015",
@@ -730,7 +754,15 @@
           "en": "Verified PYQ fact (176-2024, 2024): Answer to “Assertion (A) : Cabana rooms are typically found in Budget hotels. Reason (R) : Cabana rooms are often located near swimming ”",
           "ml": "KPSC വസ്തുത (176-2024, 2024): “Assertion (A) : Cabana rooms are typically found in Budget hotels. Reason (R) : Cabana rooms are often located near swimming ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 3,
+          "page_from": 87,
+          "page_to": 87
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q016",
@@ -767,7 +799,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-7bec4563ca"
+      "canonical_group_id": "cg-7bec4563ca",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 2,
+          "page_from": 43,
+          "page_to": 43
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q017",
@@ -972,7 +1012,15 @@
           "en": "Verified PYQ fact (059/2025, 2025): Answer to “Assertion (A) : In seed certification, isolation distance for maize is kept higher than for rice. Reason (R) : Maize is a cro”",
           "ml": "KPSC വസ്തുത (059/2025, 2025): “Assertion (A) : In seed certification, isolation distance for maize is kept higher than for rice. Reason (R) : Maize is a cro” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 11,
+          "page_from": 237,
+          "page_to": 237
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q021",
@@ -1019,7 +1067,15 @@
           "en": "NCERT Std 9 (p.95): “ghing it, for example, in medicines and laboratories. A common example is 5% glucose solution (Fig. 5.4b). It tells us how many grams of the solu…”",
           "ml": "NCERT ക്ലാസ് 9 (പേജ് 95): “ghing it, for example, in medicines and laboratories. A common example is 5% glucose solution (Fig. 5.4b). It tells us how many grams of the solu…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-geography-en",
+          "chapter_no": 6,
+          "page_from": 80,
+          "page_to": 80
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q022",
@@ -1112,7 +1168,15 @@
           "en": "SCERT Std 10 (p.86): “eeping consumption of other commodities constant. 86 Assumptions and Limitations of Cardinal Utility Theory The Law of Diminishing Marginal Utili…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 86): “eeping consumption of other commodities constant. 86 Assumptions and Limitations of Cardinal Utility Theory The Law of Diminishing Marginal Utili…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-polity-en",
+          "chapter_no": 2,
+          "page_from": 38,
+          "page_to": 38
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q024",
@@ -1496,7 +1560,15 @@
           "en": "NCERT Std 8 (p.98): “is is, therefore, always on the selling price of an item and is added to the value of the bill. There is another type of tax which is included in…”",
           "ml": "NCERT ക്ലാസ് 8 (പേജ് 98): “is is, therefore, always on the selling price of an item and is added to the value of the bill. There is another type of tax which is included in…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-economics-part2-en",
+          "chapter_no": 6,
+          "page_from": 106,
+          "page_to": 106
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q031",
@@ -2088,7 +2160,15 @@
           "en": "SCERT Std 11 (p.222): “is is very important in determining the yield of plants including crop plants. Photosynthesis is under the influence of several factors, both int…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 222): “is is very important in determining the yield of plants including crop plants. Photosynthesis is under the influence of several factors, both int…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 6,
+          "page_from": 163,
+          "page_to": 163
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q042",
@@ -2125,7 +2205,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-b2383ff883"
+      "canonical_group_id": "cg-b2383ff883",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 6,
+          "page_from": 340,
+          "page_to": 340
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q043",
@@ -2162,7 +2250,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-4c1f8d5dd9"
+      "canonical_group_id": "cg-4c1f8d5dd9",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 5,
+          "page_from": 199,
+          "page_to": 199
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q044",
@@ -2504,7 +2600,15 @@
           "en": "SCERT Std 7 (p.90): “ement Sowing months Harvest months Rice Abundant water is needed June September Wheat Moderate amount of water is needed October March Watermelon…”",
           "ml": "SCERT ക്ലാസ് 7 (പേജ് 90): “ement Sowing months Harvest months Rice Abundant water is needed June September Wheat Moderate amount of water is needed October March Watermelon…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 1,
+          "page_from": 23,
+          "page_to": 23
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q051",
@@ -2541,7 +2645,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-a29d8b971b"
+      "canonical_group_id": "cg-a29d8b971b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 3,
+          "page_from": 108,
+          "page_to": 108
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q052",
@@ -2592,7 +2704,15 @@
           "en": "SCERT Std 12 (p.196): “hese are of two kinds; exonucleases and endonucleases. Exonucleases remove nucleotides from the ends of the DNA whereas, endonucleases make cuts…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 196): “hese are of two kinds; exonucleases and endonucleases. Exonucleases remove nucleotides from the ends of the DNA whereas, endonucleases make cuts…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part1-en",
+          "chapter_no": 1,
+          "page_from": 34,
+          "page_to": 34
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q053",
@@ -2629,7 +2749,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-6aa15cb120"
+      "canonical_group_id": "cg-6aa15cb120",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 2,
+          "page_from": 94,
+          "page_to": 94
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q054",
@@ -3284,7 +3412,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-fd186a3064"
+      "canonical_group_id": "cg-fd186a3064",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-history-world-en",
+          "chapter_no": 7,
+          "page_from": 177,
+          "page_to": 177
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q066",
@@ -3985,7 +4121,15 @@
           "en": "NCERT Std 8 (p.21): “, silt and clay Weathered rock material Parent rock Do you know? It takes hundreds of years to make just one centimetre of soil. Fig. 2.3: Soil P…”",
           "ml": "NCERT ക്ലാസ് 8 (പേജ് 21): “, silt and clay Weathered rock material Parent rock Do you know? It takes hundreds of years to make just one centimetre of soil. Fig. 2.3: Soil P…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-india-en",
+          "chapter_no": 6,
+          "page_from": 76,
+          "page_to": 76
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q079",
@@ -4413,7 +4557,15 @@
           "en": "Verified PYQ fact (059/2025, 2025): Answer to “Consider the statements for clear felling system followed by artificial system, Statement I : Casurina plantations Statement ”",
           "ml": "KPSC വസ്തുത (059/2025, 2025): “Consider the statements for clear felling system followed by artificial system, Statement I : Casurina plantations Statement ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 2,
+          "page_from": 66,
+          "page_to": 66
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q088",
@@ -4552,7 +4704,15 @@
           "en": "Verified PYQ fact (059/2025, 2025): Answer to “Consider the statements for clear felling system followed by artificial system, Statement I : Casurina plantations Statement ”",
           "ml": "KPSC വസ്തുത (059/2025, 2025): “Consider the statements for clear felling system followed by artificial system, Statement I : Casurina plantations Statement ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-en",
+          "chapter_no": 3,
+          "page_from": 39,
+          "page_to": 39
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q091",
@@ -4632,7 +4792,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-6a2e5d9ac0"
+      "canonical_group_id": "cg-6a2e5d9ac0",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-polity-en",
+          "chapter_no": 8,
+          "page_from": 116,
+          "page_to": 116
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q093",
@@ -4821,7 +4989,15 @@
           "en": "SCERT Std 10 (p.85): “ontrol Observe the board displayed in a religious harmony meeting place. The truth is great. Living honestly is even greater. The Guru Granth Sah…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 85): “ontrol Observe the board displayed in a religious harmony meeting place. The truth is great. Living honestly is even greater. The Guru Granth Sah…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 2,
+          "page_from": 54,
+          "page_to": 54
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q097",
@@ -4904,7 +5080,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-1f8a309765"
+      "canonical_group_id": "cg-1f8a309765",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 2,
+          "page_from": 54,
+          "page_to": 54
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q099",
@@ -4941,7 +5125,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d5aa1a7e5b"
+      "canonical_group_id": "cg-d5aa1a7e5b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-economics-part2-en",
+          "chapter_no": 6,
+          "page_from": 114,
+          "page_to": 114
+        }
+      ]
     },
     {
       "question_id": "field-assistant-oilpalm-2025-059-en-q100",

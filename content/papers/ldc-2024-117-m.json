@@ -484,7 +484,15 @@
       },
       "parse_confidence": 0.8574,
       "review_status": "verified",
-      "canonical_group_id": "cg-36e23bbca2"
+      "canonical_group_id": "cg-36e23bbca2",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social2-part1-ml",
+          "chapter_no": 1,
+          "page_from": 19,
+          "page_to": 19
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q011",
@@ -809,7 +817,15 @@
       },
       "parse_confidence": 0.8574,
       "review_status": "verified",
-      "canonical_group_id": "cg-78d2c81f89"
+      "canonical_group_id": "cg-78d2c81f89",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 5,
+          "page_from": 92,
+          "page_to": 92
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q018",
@@ -902,7 +918,15 @@
       },
       "parse_confidence": 0.8359,
       "review_status": "verified",
-      "canonical_group_id": "cg-c29b5faba3"
+      "canonical_group_id": "cg-c29b5faba3",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 2,
+          "page_from": 38,
+          "page_to": 38
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q020",
@@ -982,7 +1006,15 @@
       },
       "parse_confidence": 0.8359,
       "review_status": "verified",
-      "canonical_group_id": "cg-81d0212f4e"
+      "canonical_group_id": "cg-81d0212f4e",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 4,
+          "page_from": 101,
+          "page_to": 101
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q022",
@@ -1124,7 +1156,15 @@
       },
       "parse_confidence": 0.8359,
       "review_status": "verified",
-      "canonical_group_id": "cg-31b4931118"
+      "canonical_group_id": "cg-31b4931118",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part2-ml",
+          "chapter_no": 2,
+          "page_from": 30,
+          "page_to": 30
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q025",
@@ -1654,7 +1694,15 @@
       },
       "parse_confidence": 0.8392,
       "review_status": "verified",
-      "canonical_group_id": "cg-2c0c96502d"
+      "canonical_group_id": "cg-2c0c96502d",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social2-part2-ml",
+          "chapter_no": 1,
+          "page_from": 23,
+          "page_to": 23
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q038",
@@ -1772,7 +1820,15 @@
       },
       "parse_confidence": 0.8417,
       "review_status": "verified",
-      "canonical_group_id": "cg-5123123538"
+      "canonical_group_id": "cg-5123123538",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 7,
+          "page_from": 45,
+          "page_to": 45
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q042",
@@ -2010,7 +2066,15 @@
           "en": "SCERT Std 10 (p.41): “രഗവേഷണ ദനത്യം, ബഹിരാകാശ കാലാവ സ്ഥാപഠനം എന്നിവ ലക്ഷ്യമാക്കിയുള്ള ആദിത്യ എൽ 1 വിക്ഷേപണ ദത്യം “മിസൈൽ മാൻ ഓഫ്‌ ഇന്ത്യ” ഇന്ത്യയുടെ രാഷ്ട്രപതിയായിരുന്ന…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 41): “രഗവേഷണ ദനത്യം, ബഹിരാകാശ കാലാവ സ്ഥാപഠനം എന്നിവ ലക്ഷ്യമാക്കിയുള്ള ആദിത്യ എൽ 1 വിക്ഷേപണ ദത്യം “മിസൈൽ മാൻ ഓഫ്‌ ഇന്ത്യ” ഇന്ത്യയുടെ രാഷ്ട്രപതിയായിരുന്ന…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 1,
+          "page_from": 25,
+          "page_to": 25
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q047",
@@ -2280,7 +2344,15 @@
           "en": "Verified PYQ fact (05-2025, 2025): Answer to “ഇലക്രോ നെഗറ്റിവിറ്റി ഏറ്റവും കൂടിയ മൂലകം ഏത്‌ ?”",
           "ml": "KPSC വസ്തുത (05-2025, 2025): “ഇലക്രോ നെഗറ്റിവിറ്റി ഏറ്റവും കൂടിയ മൂലകം ഏത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part1-ml",
+          "chapter_no": 2,
+          "page_from": 46,
+          "page_to": 46
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q054",
@@ -2950,7 +3022,15 @@
       "parse_confidence": 0.8571,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was D).",
-      "canonical_group_id": "cg-4882c99364"
+      "canonical_group_id": "cg-4882c99364",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 2,
+          "page_from": 42,
+          "page_to": 42
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q070",
@@ -3085,7 +3165,15 @@
       },
       "parse_confidence": 0.8721,
       "review_status": "verified",
-      "canonical_group_id": "cg-2378fad01f"
+      "canonical_group_id": "cg-2378fad01f",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part2-ml",
+          "chapter_no": 3,
+          "page_from": 63,
+          "page_to": 63
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q073",
@@ -3122,7 +3210,15 @@
       },
       "parse_confidence": 0.8721,
       "review_status": "verified",
-      "canonical_group_id": "cg-96c27d3048"
+      "canonical_group_id": "cg-96c27d3048",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part2-ml",
+          "chapter_no": 3,
+          "page_from": 58,
+          "page_to": 58
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q074",
@@ -3159,7 +3255,15 @@
       },
       "parse_confidence": 0.8721,
       "review_status": "verified",
-      "canonical_group_id": "cg-2b3c048b8c"
+      "canonical_group_id": "cg-2b3c048b8c",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part1-ml",
+          "chapter_no": 1,
+          "page_from": 27,
+          "page_to": 27
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q075",
@@ -3340,7 +3444,15 @@
           "en": "Verified PYQ fact (89/2025/M, 2025): Answer to “2001 ജനുവരി 5 വെള്ളിയാഴ്ചയാണെങ്കിൽ 2010 ജനുവരി 5 ഏത്‌ ദിവസമായിരിക്കും ?”",
           "ml": "KPSC വസ്തുത (89/2025/M, 2025): “2001 ജനുവരി 5 വെള്ളിയാഴ്ചയാണെങ്കിൽ 2010 ജനുവരി 5 ഏത്‌ ദിവസമായിരിക്കും ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part1-ml",
+          "chapter_no": 4,
+          "page_from": 85,
+          "page_to": 85
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q079",
@@ -3378,7 +3490,15 @@
       "parse_confidence": 0.8721,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was A).",
-      "canonical_group_id": "cg-163fccc28e"
+      "canonical_group_id": "cg-163fccc28e",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part2-ml",
+          "chapter_no": 1,
+          "page_from": 12,
+          "page_to": 12
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q080",
@@ -3624,7 +3744,15 @@
           "en": "Lesson Fact (Indian River Systems, Monsoon Mechanism & Soils): Answer to “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph”",
           "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 1,
+          "page_from": 14,
+          "page_to": 14
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q085",
@@ -3850,7 +3978,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-90c0b38077"
+      "canonical_group_id": "cg-90c0b38077",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 6,
+          "page_from": 214,
+          "page_to": 214
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q090",
@@ -3893,7 +4029,15 @@
           "en": "Lesson Fact (Indian River Systems, Monsoon Mechanism & Soils): Answer to “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph”",
           "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-phys-en",
+          "chapter_no": 5,
+          "page_from": 51,
+          "page_to": 51
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q091",
@@ -3982,7 +4126,15 @@
       },
       "parse_confidence": 0.8631,
       "review_status": "verified",
-      "canonical_group_id": "cg-690f32a80a"
+      "canonical_group_id": "cg-690f32a80a",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 2,
+          "page_from": 54,
+          "page_to": 54
+        }
+      ]
     },
     {
       "question_id": "ldc-2024-117-m-q093",

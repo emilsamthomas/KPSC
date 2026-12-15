@@ -61,7 +61,15 @@
       },
       "parse_confidence": 0.8379,
       "review_status": "verified",
-      "canonical_group_id": "cg-c13b390c7b"
+      "canonical_group_id": "cg-c13b390c7b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social2-part1-ml",
+          "chapter_no": 4,
+          "page_from": 83,
+          "page_to": 83
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q002",
@@ -505,7 +513,15 @@
       "parse_confidence": 0.8339,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was D).",
-      "canonical_group_id": "cg-ffc9205eca"
+      "canonical_group_id": "cg-ffc9205eca",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social2-part1-ml",
+          "chapter_no": 3,
+          "page_from": 54,
+          "page_to": 54
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q015",
@@ -595,7 +611,15 @@
           "en": "SCERT Std 9 (p.9): “പ്രവർത്തനങ്ങൾ നടക്കുന്നത്‌ ദ്വിതീയമേഖല യിലാണ്‌. വ്യവസായങ്ങൾക്ക്‌ പ്രാധാന്യം നൽകുന്നതിനാൽ ദ്വിതീയ മേഖലയെ വ്യവസായമേഖല (Industrial Sector) എന്നും വ…”",
           "ml": "SCERT ക്ലാസ് 9 (പേജ് 9): “പ്രവർത്തനങ്ങൾ നടക്കുന്നത്‌ ദ്വിതീയമേഖല യിലാണ്‌. വ്യവസായങ്ങൾക്ക്‌ പ്രാധാന്യം നൽകുന്നതിനാൽ ദ്വിതീയ മേഖലയെ വ്യവസായമേഖല (Industrial Sector) എന്നും വ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part2-ml",
+          "chapter_no": 2,
+          "page_from": 43,
+          "page_to": 43
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q017",
@@ -836,7 +860,15 @@
       },
       "parse_confidence": 0.8038,
       "review_status": "verified",
-      "canonical_group_id": "cg-e5d5ff3408"
+      "canonical_group_id": "cg-e5d5ff3408",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part2-ml",
+          "chapter_no": 3,
+          "page_from": 59,
+          "page_to": 59
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q025",
@@ -1069,7 +1101,15 @@
           "en": "Verified PYQ fact (097-2024 M, 2024): Answer to “ഐസോട്ടോണിക്‌ ലായനികളുടെ -- തുല്യമായിരിക്കും.”",
           "ml": "KPSC വസ്തുത (097-2024 M, 2024): “ഐസോട്ടോണിക്‌ ലായനികളുടെ -- തുല്യമായിരിക്കും.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 3,
+          "page_from": 50,
+          "page_to": 50
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q030",
@@ -1368,7 +1408,15 @@
           "en": "Verified PYQ fact (185-2024 M, 2024): Answer to “സമചതുരാകൃതിയായ ഒരു തുണിയുടെ നീളം 1 മീറ്റർ ആണ്‌. ആ തുണിക്ക്‌ 100 രൂപ വിലയുണ്ട്‌. എങ്കിൽ ആ തുണിയുടെ പകുതി നീളവും വീതിയുമുള്ള സമ”",
           "ml": "KPSC വസ്തുത (185-2024 M, 2024): “സമചതുരാകൃതിയായ ഒരു തുണിയുടെ നീളം 1 മീറ്റർ ആണ്‌. ആ തുണിക്ക്‌ 100 രൂപ വിലയുണ്ട്‌. എങ്കിൽ ആ തുണിയുടെ പകുതി നീളവും വീതിയുമുള്ള സമ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 5,
+          "page_from": 97,
+          "page_to": 97
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q037",
@@ -1494,7 +1542,15 @@
       },
       "parse_confidence": 0.8581,
       "review_status": "verified",
-      "canonical_group_id": "cg-7b62aceb76"
+      "canonical_group_id": "cg-7b62aceb76",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part2-ml",
+          "chapter_no": 2,
+          "page_from": 39,
+          "page_to": 39
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q040",
@@ -1545,7 +1601,15 @@
           "en": "Lesson Fact (73rd & 74th Constitutional Amendments and Kerala Panchayat Raj Act, 1994): Answer to “Which state launched the landmark 'People's Plan Campaign' (Janakeeyasoothranam) in 1996?”",
           "ml": "പാഠഭാഗ വസ്തുത (73, 74 ഭരണഘടനാ ഭേദഗതികളും കേരള പഞ്ചായത്ത് രാജ് നിയമവും (1994)): “1996-ൽ 'ജനകീയാസൂത്രണ പ്രസ്ഥാനം' ആരംഭിച്ച സംസ്ഥാനം ഏത്?” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 2,
+          "page_from": 37,
+          "page_to": 37
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q041",
@@ -1960,7 +2024,15 @@
           "en": "Verified PYQ fact (097-2024 M, 2024): Answer to “ഐസോട്ടോണിക്‌ ലായനികളുടെ —————._ തുല്യമായിരിക്കും.”",
           "ml": "KPSC വസ്തുത (097-2024 M, 2024): “ഐസോട്ടോണിക്‌ ലായനികളുടെ —————._ തുല്യമായിരിക്കും.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 3,
+          "page_from": 50,
+          "page_to": 50
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q050",
@@ -2328,7 +2400,15 @@
       },
       "parse_confidence": 0.8295,
       "review_status": "verified",
-      "canonical_group_id": "cg-82daf60dbf"
+      "canonical_group_id": "cg-82daf60dbf",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 2,
+          "page_from": 38,
+          "page_to": 38
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q059",
@@ -2365,7 +2445,15 @@
       },
       "parse_confidence": 0.8295,
       "review_status": "verified",
-      "canonical_group_id": "cg-950b672ebe"
+      "canonical_group_id": "cg-950b672ebe",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 5,
+          "page_from": 113,
+          "page_to": 113
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q061",
@@ -2546,7 +2634,15 @@
       },
       "parse_confidence": 0.8078,
       "review_status": "verified",
-      "canonical_group_id": "cg-5dc77d1e42"
+      "canonical_group_id": "cg-5dc77d1e42",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 5,
+          "page_from": 97,
+          "page_to": 97
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q067",
@@ -2715,7 +2811,15 @@
       "parse_confidence": 0.8432,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was C).",
-      "canonical_group_id": "cg-1edb1d3a73"
+      "canonical_group_id": "cg-1edb1d3a73",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 3,
+          "page_from": 51,
+          "page_to": 51
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q072",
@@ -2840,7 +2944,15 @@
           "en": "SCERT Std 9 (p.31): “ീമുഖം മുതൽ ഗംഗാ നദീമുഖം വരെ ഏകദേശം 3200 കിലോമീറ്റർ നീളത്തിൽ വ്യാപിച്ചുകിടക്കുന്ന ഈ സമതലം ലോകത്തിലെ തന്നെ ഏറ്റവും വലിയ എക്കൽപ്രദേശമാണ്‌. ഏകദേശം 24…”",
           "ml": "SCERT ക്ലാസ് 9 (പേജ് 31): “ീമുഖം മുതൽ ഗംഗാ നദീമുഖം വരെ ഏകദേശം 3200 കിലോമീറ്റർ നീളത്തിൽ വ്യാപിച്ചുകിടക്കുന്ന ഈ സമതലം ലോകത്തിലെ തന്നെ ഏറ്റവും വലിയ എക്കൽപ്രദേശമാണ്‌. ഏകദേശം 24…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 3,
+          "page_from": 44,
+          "page_to": 44
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q076",
@@ -3012,7 +3124,15 @@
       },
       "parse_confidence": 0.8432,
       "review_status": "verified",
-      "canonical_group_id": "cg-d25f255a31"
+      "canonical_group_id": "cg-d25f255a31",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part1-ml",
+          "chapter_no": 3,
+          "page_from": 54,
+          "page_to": 54
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q081",
@@ -3063,7 +3183,15 @@
           "en": "SCERT Std 11 (p.244): “s also given in Figure 12.1. The output will be as in Figure 12.2. Figure 12.2: Output of bubble_sort() function 12.1.2 Selection Sort To sort a…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 244): “s also given in Figure 12.1. The output will be as in Figure 12.2. Figure 12.2: Output of bubble_sort() function 12.1.2 Selection Sort To sort a…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-maths-en",
+          "chapter_no": 13,
+          "page_from": 195,
+          "page_to": 195
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q082",
@@ -3101,7 +3229,15 @@
       "parse_confidence": 0.9162,
       "review_status": "verified",
       "key_change_note": "Revised in final KPSC key from provisional A to final B.",
-      "canonical_group_id": "cg-26dd35a251"
+      "canonical_group_id": "cg-26dd35a251",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 3,
+          "page_from": 47,
+          "page_to": 47
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q083",
@@ -3198,7 +3334,15 @@
       },
       "parse_confidence": 0.9162,
       "review_status": "verified",
-      "canonical_group_id": "cg-a121fb1e5d"
+      "canonical_group_id": "cg-a121fb1e5d",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 4,
+          "page_from": 98,
+          "page_to": 98
+        }
+      ]
     },
     {
       "question_id": "ldc-accountant-2024-097-m-q085",
@@ -3790,7 +3934,15 @@
       },
       "parse_confidence": 0.8074,
       "review_status": "verified",
-      "canonical_group_id": "cg-81112ee439"
+      "canonical_group_id": "cg-81112ee439",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part1-ml",
+          "chapter_no": 1,
+          "page_from": 15,
+          "page_to": 15
+        }
+      ]
     }
   ]
 }

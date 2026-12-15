@@ -345,7 +345,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-fd2db278f9"
+      "canonical_group_id": "cg-fd2db278f9",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-social-part2-en",
+          "chapter_no": 4,
+          "page_from": 85,
+          "page_to": 85
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q008",
@@ -760,7 +768,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-1d4e27e46e"
+      "canonical_group_id": "cg-1d4e27e46e",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-polity-en",
+          "chapter_no": 8,
+          "page_from": 124,
+          "page_to": 124
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q017",
@@ -844,7 +860,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-77a66ba393"
+      "canonical_group_id": "cg-77a66ba393",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 5,
+          "page_from": 113,
+          "page_to": 113
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q019",
@@ -1130,7 +1154,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-8dda2f7f25"
+      "canonical_group_id": "cg-8dda2f7f25",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-macroeconomics-en",
+          "chapter_no": 1,
+          "page_from": 12,
+          "page_to": 12
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q025",
@@ -1167,7 +1199,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9f135157b5"
+      "canonical_group_id": "cg-9f135157b5",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 5,
+          "page_from": 113,
+          "page_to": 113
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q026",
@@ -1206,7 +1246,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was D).",
-      "canonical_group_id": "cg-29a09023e1"
+      "canonical_group_id": "cg-29a09023e1",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 12,
+          "page_from": 198,
+          "page_to": 198
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q027",
@@ -1243,7 +1291,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-5b3e875fbc"
+      "canonical_group_id": "cg-5b3e875fbc",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-macroeconomics-en",
+          "chapter_no": 5,
+          "page_from": 76,
+          "page_to": 76
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q028",
@@ -1512,7 +1568,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-6dbb362cb9"
+      "canonical_group_id": "cg-6dbb362cb9",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 5,
+          "page_from": 113,
+          "page_to": 113
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q034",
@@ -1720,7 +1784,15 @@
           "en": "NCERT Std 12 (p.76): “Chapter 5 Chapter 5 Government Budget and the Economy We introduced the government in chapter one as denoting the state. We stated that apart fro…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 76): “Chapter 5 Chapter 5 Government Budget and the Economy We introduced the government in chapter one as denoting the state. We stated that apart fro…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 3,
+          "page_from": 84,
+          "page_to": 84
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q038",
@@ -2019,7 +2091,15 @@
           "en": "SCERT Std 5 (p.45): “e Crop Employment Wages/Salary Business Profit Bank Deposit Interest Assets Rent/Lease Stock Investment Profit Share/Divident Organise a discussi…”",
           "ml": "SCERT ക്ലാസ് 5 (പേജ് 45): “e Crop Employment Wages/Salary Business Profit Bank Deposit Interest Assets Rent/Lease Stock Investment Profit Share/Divident Organise a discussi…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 5,
+          "page_from": 145,
+          "page_to": 145
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q044",
@@ -2117,7 +2197,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e03467af91"
+      "canonical_group_id": "cg-e03467af91",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 7,
+          "page_from": 37,
+          "page_to": 37
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q046",
@@ -2164,7 +2252,15 @@
           "en": "Verified PYQ fact (096/2021, 2021): Answer to “Among the following statements which are true in relation to the event of the Partition of Bengal ? (i) lord Curzon issued th”",
           "ml": "KPSC വസ്തുത (096/2021, 2021): “Among the following statements which are true in relation to the event of the Partition of Bengal ? (i) lord Curzon issued th” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 7,
+          "page_from": 35,
+          "page_to": 35
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q047",
@@ -2212,7 +2308,15 @@
           "en": "Verified PYQ fact (78/2025, 2025): Answer to “Statement I : Yellowing of plants, vascular discoloration of stem and reddish appearance in the pith extending towards roots ”",
           "ml": "KPSC വസ്തുത (78/2025, 2025): “Statement I : Yellowing of plants, vascular discoloration of stem and reddish appearance in the pith extending towards roots ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-history-en",
+          "chapter_no": 2,
+          "page_from": 34,
+          "page_to": 34
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q048",
@@ -2296,7 +2400,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-915f134ef8"
+      "canonical_group_id": "cg-915f134ef8",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 2,
+          "page_from": 49,
+          "page_to": 49
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q050",
@@ -3231,7 +3343,15 @@
           "en": "Verified PYQ fact (175/2024, 2024): Answer to “Assertion [A]: Virtual meetings allow participants to vote remotely without attending the meeting physically. Reason [R]: The”",
           "ml": "KPSC വസ്തുത (175/2024, 2024): “Assertion [A]: Virtual meetings allow participants to vote remotely without attending the meeting physically. Reason [R]: The” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 3,
+          "page_from": 115,
+          "page_to": 115
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q070",
@@ -3573,7 +3693,15 @@
           "en": "Lesson Fact (Indian River Systems, Monsoon Mechanism & Soils): Answer to “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph”",
           "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-social-part2-en",
+          "chapter_no": 1,
+          "page_from": 14,
+          "page_to": 14
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q077",
@@ -3756,7 +3884,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was B).",
-      "canonical_group_id": "cg-22a58cd4b7"
+      "canonical_group_id": "cg-22a58cd4b7",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 2,
+          "page_from": 38,
+          "page_to": 38
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q081",
@@ -3864,7 +4000,15 @@
           "en": "SCERT Std 10 (p.107): “Functions of the Reserve Bank of India Printing and Issuing Currency As per the Reserve Bank of India Act 1934, only the Reserve Bank of India h…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 107): “Functions of the Reserve Bank of India Printing and Issuing Currency As per the Reserve Bank of India Act 1934, only the Reserve Bank of India h…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-macroeconomics-en",
+          "chapter_no": 3,
+          "page_from": 52,
+          "page_to": 52
+        }
+      ]
     },
     {
       "question_id": "junior-cooperative-inspector-2024-120-en-q083",

@@ -243,7 +243,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-039ff7c229"
+      "canonical_group_id": "cg-039ff7c229",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 2,
+          "page_from": 44,
+          "page_to": 44
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q007",
@@ -373,7 +381,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-4cbcb9af3b"
+      "canonical_group_id": "cg-4cbcb9af3b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 6,
+          "page_from": 222,
+          "page_to": 222
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q010",
@@ -692,7 +708,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e634c4e535"
+      "canonical_group_id": "cg-e634c4e535",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-polity-theory-en",
+          "chapter_no": 2,
+          "page_from": 49,
+          "page_to": 49
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q017",
@@ -729,7 +753,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-eebc74fb32"
+      "canonical_group_id": "cg-eebc74fb32",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std5-basicscience-part2-en",
+          "chapter_no": 1,
+          "page_from": 18,
+          "page_to": 18
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q018",
@@ -1058,7 +1090,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-07690059f9"
+      "canonical_group_id": "cg-07690059f9",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-science-en",
+          "chapter_no": 7,
+          "page_from": 98,
+          "page_to": 98
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q025",
@@ -1105,7 +1145,15 @@
           "en": "NCERT Std 9 (p.98): “the process of forming crystals from a saturated solution is called crystallization. This method can be used for the separation of two solids, i…”",
           "ml": "NCERT ക്ലാസ് 9 (പേജ് 98): “the process of forming crystals from a saturated solution is called crystallization. This method can be used for the separation of two solids, i…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 6,
+          "page_from": 278,
+          "page_to": 278
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q026",
@@ -1274,7 +1322,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was D).",
-      "canonical_group_id": "cg-55126ed5e8"
+      "canonical_group_id": "cg-55126ed5e8",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std7-science-en",
+          "chapter_no": 13,
+          "page_from": 181,
+          "page_to": 181
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q030",
@@ -1413,7 +1469,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-a10f1a4ebe"
+      "canonical_group_id": "cg-a10f1a4ebe",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-physics-part1-en",
+          "chapter_no": 1,
+          "page_from": 30,
+          "page_to": 30
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q033",
@@ -1506,7 +1570,15 @@
           "en": "Lesson Fact (Indian River Systems, Monsoon Mechanism & Soils): Answer to “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph”",
           "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-physics-part1-en",
+          "chapter_no": 2,
+          "page_from": 57,
+          "page_to": 57
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q035",
@@ -2040,7 +2112,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-3011b01953"
+      "canonical_group_id": "cg-3011b01953",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 5,
+          "page_from": 193,
+          "page_to": 193
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q046",
@@ -2465,7 +2545,15 @@
           "en": "NCERT Std 11 (p.40): “Pradesh) on the same day. On a December night, temperature in Drass (Ladakh) may drop down to minus 45°°C while Thiruvananthapuram or Chennai on…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 40): “Pradesh) on the same day. On a December night, temperature in Drass (Ladakh) may drop down to minus 45°°C while Thiruvananthapuram or Chennai on…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 1,
+          "page_from": 43,
+          "page_to": 43
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q054",
@@ -2679,7 +2767,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-cbdb9700eb"
+      "canonical_group_id": "cg-cbdb9700eb",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 3,
+          "page_from": 98,
+          "page_to": 98
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q059",
@@ -2963,7 +3059,15 @@
           "en": "SCERT Std 11 (p.19): “odes at a point of sale (POS) system to capture product codes and prices. • Web forms collecting the details of students. • IoT sensors sending t…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 19): “odes at a point of sale (POS) system to capture product codes and prices. • Web forms collecting the details of students. • IoT sensors sending t…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 13,
+          "page_from": 258,
+          "page_to": 258
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q065",
@@ -3625,7 +3729,15 @@
           "en": "NCERT Std 11 (p.52): “nd include creep, flow, slide and fall. Gravity exerts its force on all matter, both bedrock and the products of weathering. So, weathering is no…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 52): “nd include creep, flow, slide and fall. Gravity exerts its force on all matter, both bedrock and the products of weathering. So, weathering is no…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 4,
+          "page_from": 156,
+          "page_to": 156
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q078",
@@ -3662,7 +3774,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-2eb58d97b2"
+      "canonical_group_id": "cg-2eb58d97b2",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 7,
+          "page_from": 157,
+          "page_to": 157
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q079",
@@ -3792,7 +3912,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e59176cbad"
+      "canonical_group_id": "cg-e59176cbad",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-basicscience-part1-en",
+          "chapter_no": 6,
+          "page_from": 95,
+          "page_to": 95
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q092",
@@ -3885,7 +4013,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e5cc81a0b8"
+      "canonical_group_id": "cg-e5cc81a0b8",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 5,
+          "page_from": 100,
+          "page_to": 100
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q094",
@@ -3974,7 +4110,15 @@
           "en": "SCERT Std 12 (p.273): “les, use of unleaded petrol, use of low-sulphur petrol and diesel, use of catalytic converters in vehicles, application of stringent pollution-le…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 273): “les, use of unleaded petrol, use of low-sulphur petrol and diesel, use of catalytic converters in vehicles, application of stringent pollution-le…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 6,
+          "page_from": 164,
+          "page_to": 164
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-pcb-2026-004-en-q096",

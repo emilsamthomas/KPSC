@@ -185,7 +185,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9447e9eb25"
+      "canonical_group_id": "cg-9447e9eb25",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-en",
+          "chapter_no": 2,
+          "page_from": 20,
+          "page_to": 20
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2021-075-m-q006",
@@ -315,7 +323,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-216c51eede"
+      "canonical_group_id": "cg-216c51eede",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 2,
+          "page_from": 89,
+          "page_to": 89
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2021-075-m-q009",
@@ -2507,7 +2523,15 @@
           "en": "NCERT Std 10 (p.60): “ranath Tagore. Here she is shown with a trishul, standing beside a lion and an elephant – both symbols of power and authority. Activity Look at F…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 60): “ranath Tagore. Here she is shown with a trishul, standing beside a lion and an elephant – both symbols of power and authority. Activity Look at F…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 12,
+          "page_from": 260,
+          "page_to": 260
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2021-075-m-q051",
@@ -2934,7 +2958,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9b9d3ccf52"
+      "canonical_group_id": "cg-9b9d3ccf52",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part1-en",
+          "chapter_no": 3,
+          "page_from": 48,
+          "page_to": 48
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2021-075-m-q060",
@@ -3355,7 +3387,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key.",
-      "canonical_group_id": "cg-e51cf050c4"
+      "canonical_group_id": "cg-e51cf050c4",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-science-en",
+          "chapter_no": 3,
+          "page_from": 74,
+          "page_to": 74
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2021-075-m-q069",
@@ -3490,7 +3530,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-fc91556380"
+      "canonical_group_id": "cg-fc91556380",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 5,
+          "page_from": 271,
+          "page_to": 271
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2021-075-m-q072",
@@ -3652,7 +3700,15 @@
           "en": "NCERT Std 11 (p.129): “cess, members of the legislature get an opportunity to deliberate on the policy direction of the executive and the ways in which policies are imp…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 129): “cess, members of the legislature get an opportunity to deliberate on the policy direction of the executive and the ways in which policies are imp…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 2,
+          "page_from": 57,
+          "page_to": 57
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2021-075-m-q075",
@@ -4035,7 +4091,15 @@
           "en": "Verified PYQ fact (PYQ-2021 (12+ KPSC Papers), 2021): Answer to “[075/2021 · Common Preliminary Examination Stage-I - Variou…] Pick the option that turns the sentence passive. Something ____”",
           "ml": "KPSC വസ്തുത (PYQ-2021 (12+ KPSC Papers), 2021): “[075/2021 · Common Preliminary Examination Stage-I - Variou…] Pick the option that turns the sentence passive. Something ____” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part1-en",
+          "chapter_no": 2,
+          "page_from": 27,
+          "page_to": 27
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2021-075-m-q083",
@@ -4355,7 +4419,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-bb3a93e6bd"
+      "canonical_group_id": "cg-bb3a93e6bd",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 8,
+          "page_from": 144,
+          "page_to": 144
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2021-075-m-q089",

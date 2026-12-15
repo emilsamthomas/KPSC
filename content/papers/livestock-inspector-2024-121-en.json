@@ -109,7 +109,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ae3939d08e"
+      "canonical_group_id": "cg-ae3939d08e",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part3-en",
+          "chapter_no": 2,
+          "page_from": 66,
+          "page_to": 66
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q003",
@@ -588,7 +596,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was C).",
-      "canonical_group_id": "cg-49dc84277d"
+      "canonical_group_id": "cg-49dc84277d",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 4,
+          "page_from": 168,
+          "page_to": 168
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q013",
@@ -683,7 +699,15 @@
           "en": "NCERT Std 12 (p.69): “elds of Gujarat are Ankaleshwar, Kalol, Mehsana, Nawagam, Kosamba and Lunej. Mumbai High which lies 160 km off Mumbai was discovered in 1973 and…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 69): “elds of Gujarat are Ankaleshwar, Kalol, Mehsana, Nawagam, Kosamba and Lunej. Mumbai High which lies 160 km off Mumbai was discovered in 1973 and…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std7-geography-en",
+          "chapter_no": 6,
+          "page_from": 57,
+          "page_to": 57
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q015",
@@ -1002,7 +1026,15 @@
           "en": "Verified PYQ fact (169/2025, 2025): Answer to “Presently GIFT tilapia is being successfully produced and farmed in out country. Which of the following statements are true r”",
           "ml": "KPSC വസ്തുത (169/2025, 2025): “Presently GIFT tilapia is being successfully produced and farmed in out country. Which of the following statements are true r” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-india-en",
+          "chapter_no": 3,
+          "page_from": 37,
+          "page_to": 37
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q021",
@@ -1368,7 +1400,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-6e264136e2"
+      "canonical_group_id": "cg-6e264136e2",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-science-en",
+          "chapter_no": 2,
+          "page_from": 40,
+          "page_to": 40
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q028",
@@ -1610,7 +1650,15 @@
           "en": "Verified PYQ fact (151/2025, 2025): Answer to “Species showing nucleated erythrocytes in peripheral blood:”",
           "ml": "KPSC വസ്തുത (151/2025, 2025): “Species showing nucleated erythrocytes in peripheral blood:” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 7,
+          "page_from": 136,
+          "page_to": 136
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q033",
@@ -1657,7 +1705,15 @@
           "en": "Verified PYQ fact (136-2025, 2025): Answer to “Which of the following is a primary symptom of brucellosis in cattle ?”",
           "ml": "KPSC വസ്തുത (136-2025, 2025): “Which of the following is a primary symptom of brucellosis in cattle ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 2,
+          "page_from": 54,
+          "page_to": 54
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q034",
@@ -1845,7 +1901,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was A).",
-      "canonical_group_id": "cg-4d837f05d7"
+      "canonical_group_id": "cg-4d837f05d7",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 4,
+          "page_from": 91,
+          "page_to": 91
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q038",
@@ -1975,7 +2039,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-18cd0b7019"
+      "canonical_group_id": "cg-18cd0b7019",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 8,
+          "page_from": 209,
+          "page_to": 209
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q041",
@@ -2065,7 +2137,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was C).",
-      "canonical_group_id": "cg-c37dd54b81"
+      "canonical_group_id": "cg-c37dd54b81",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 5,
+          "page_from": 143,
+          "page_to": 143
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q043",
@@ -2102,7 +2182,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-b36ebb1e43"
+      "canonical_group_id": "cg-b36ebb1e43",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 2,
+          "page_from": 73,
+          "page_to": 73
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q044",
@@ -2153,7 +2241,15 @@
           "en": "Lesson Fact (Human Physiology, Vitamins & Deficiency Diseases): Answer to “Which of the following is a bacterial disease?”",
           "ml": "പാഠഭാഗ വസ്തുത (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): “താഴെ പറയുന്നവയിൽ ബാക്ടീരിയ മൂലമുണ്ടാകുന്ന രോഗം ഏത്?” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part2-en",
+          "chapter_no": 2,
+          "page_from": 59,
+          "page_to": 59
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q045",
@@ -2256,7 +2352,15 @@
           "en": "Lesson Fact (Human Physiology, Vitamins & Deficiency Diseases): Answer to “Which of the following is a bacterial disease?”",
           "ml": "പാഠഭാഗ വസ്തുത (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): “താഴെ പറയുന്നവയിൽ ബാക്ടീരിയ മൂലമുണ്ടാകുന്ന രോഗം ഏത്?” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 2,
+          "page_from": 58,
+          "page_to": 58
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q047",
@@ -2293,7 +2397,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d8ba5b7c7f"
+      "canonical_group_id": "cg-d8ba5b7c7f",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-science-en",
+          "chapter_no": 2,
+          "page_from": 38,
+          "page_to": 38
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q048",
@@ -2499,7 +2611,15 @@
           "en": "NCERT Std 7 (p.65): “ngerous to look for long at the burning magnesium ribbon. The teachers should advise children not to stare at the burning ribbon. Get a small pie…”",
           "ml": "NCERT ക്ലാസ് 7 (പേജ് 65): “ngerous to look for long at the burning magnesium ribbon. The teachers should advise children not to stare at the burning ribbon. Get a small pie…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 3,
+          "page_from": 75,
+          "page_to": 75
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q052",
@@ -2594,7 +2714,15 @@
           "en": "NCERT Std 7 (p.27): “e ground, tiny-headed bitches lay after whelping. The red-crested cocks crowed before dawn calling the brawny Pulaiyar (plural) to their day’s wo…”",
           "ml": "NCERT ക്ലാസ് 7 (പേജ് 27): “e ground, tiny-headed bitches lay after whelping. The red-crested cocks crowed before dawn calling the brawny Pulaiyar (plural) to their day’s wo…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 2,
+          "page_from": 54,
+          "page_to": 54
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q054",
@@ -2846,7 +2974,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ae2d5a7f73"
+      "canonical_group_id": "cg-ae2d5a7f73",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-en",
+          "chapter_no": 5,
+          "page_from": 82,
+          "page_to": 82
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q060",
@@ -3089,7 +3225,15 @@
           "en": "SCERT Std 11 (p.112): “12 Head is triangular in shape and lies anteriorly at right angles to the longitudinal body axis. It is formed by the fusion of six segments and…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 112): “12 Head is triangular in shape and lies anteriorly at right angles to the longitudinal body axis. It is formed by the fusion of six segments and…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 2,
+          "page_from": 73,
+          "page_to": 73
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q065",
@@ -3200,7 +3344,15 @@
           "en": "SCERT Std 11 (p.47): “.1b). Figure 4.1 (b) Bilateral symmetry Ectoderm Mesoglea Endoderm 4.1.3 Diploblastic and Triploblastic Organisation Animals in which the cells a…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 47): “.1b). Figure 4.1 (b) Bilateral symmetry Ectoderm Mesoglea Endoderm 4.1.3 Diploblastic and Triploblastic Organisation Animals in which the cells a…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-geography-india-en",
+          "chapter_no": 3,
+          "page_from": 49,
+          "page_to": 49
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q067",
@@ -3568,7 +3720,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was B).",
-      "canonical_group_id": "cg-1ace60e108"
+      "canonical_group_id": "cg-1ace60e108",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-science-en",
+          "chapter_no": 6,
+          "page_from": 92,
+          "page_to": 92
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q074",
@@ -3652,7 +3812,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-18ed65e982"
+      "canonical_group_id": "cg-18ed65e982",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-geography-en",
+          "chapter_no": 5,
+          "page_from": 57,
+          "page_to": 57
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q076",
@@ -3752,7 +3920,15 @@
           "en": "NCERT Std 6 (p.147): “of the country — cereals such as rice, barley and wheat; millets such as pearl millet (bajra), sorghum (jowar), finger millet (ragi); and pulses…”",
           "ml": "NCERT ക്ലാസ് 6 (പേജ് 147): “of the country — cereals such as rice, barley and wheat; millets such as pearl millet (bajra), sorghum (jowar), finger millet (ragi); and pulses…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std7-science-en",
+          "chapter_no": 12,
+          "page_from": 165,
+          "page_to": 165
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q078",
@@ -3993,7 +4169,15 @@
           "en": "Lesson Fact (Malayalam Grammar: Sandhi, Samasam, Vakya Shuddhi & Usage): Answer to “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ”",
           "ml": "പാഠഭാഗ വസ്തുത (മലയാള വ്യാകരണം: സന്ധി, സമാസം, വാക്യശുദ്ധി, പദപ്രയോഗം): “[115/2024 · Reporter Gr II (Malayalam) (Legislature Secretariat )] The three basic parts of a ribbon in Microsoft Word are : ” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 6,
+          "page_from": 236,
+          "page_to": 236
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q083",
@@ -4165,7 +4349,15 @@
           "en": "Verified PYQ fact (136-2025, 2025): Answer to “Which among the following is not a duck breed ?”",
           "ml": "KPSC വസ്തുത (136-2025, 2025): “Which among the following is not a duck breed ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-en",
+          "chapter_no": 4,
+          "page_from": 71,
+          "page_to": 71
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q087",
@@ -4202,7 +4394,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-36cda2fc7e"
+      "canonical_group_id": "cg-36cda2fc7e",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 3,
+          "page_from": 93,
+          "page_to": 93
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q088",
@@ -4474,7 +4674,15 @@
           "en": "SCERT Std 7 (p.87): “solution • Cherry • • Preserved in low temperature Preserved in air tight container • Milk • Biscuit • • • • Salt Solution and Sugar Solution Mi…”",
           "ml": "SCERT ക്ലാസ് 7 (പേജ് 87): “solution • Cherry • • Preserved in low temperature Preserved in air tight container • Milk • Biscuit • • • • Salt Solution and Sugar Solution Mi…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-basicscience-part2-en",
+          "chapter_no": 3,
+          "page_from": 47,
+          "page_to": 47
+        }
+      ]
     },
     {
       "question_id": "livestock-inspector-2024-121-en-q093",
@@ -4874,7 +5082,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e6c3746df0"
+      "canonical_group_id": "cg-e6c3746df0",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 8,
+          "page_from": 65,
+          "page_to": 65
+        }
+      ]
     }
   ]
 }

@@ -291,7 +291,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d08f255882"
+      "canonical_group_id": "cg-d08f255882",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-phys-en",
+          "chapter_no": 5,
+          "page_from": 46,
+          "page_to": 46
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q008",
@@ -365,7 +373,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-55421c09c3"
+      "canonical_group_id": "cg-55421c09c3",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-geography-en",
+          "chapter_no": 1,
+          "page_from": 18,
+          "page_to": 18
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q010",
@@ -412,7 +428,15 @@
           "en": "NCERT Std 10 (p.122): “m1  10 m2 m1 1 m2 8 8  = (Dividing throughout by m2) 2  10 7 6 2 1 7 Reprint 2026-27 (1)…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 122): “m1  10 m2 m1 1 m2 8 8  = (Dividing throughout by m2) 2  10 7 6 2 1 7 Reprint 2026-27 (1)…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 10,
+          "page_from": 237,
+          "page_to": 237
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q011",
@@ -618,7 +642,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d425385f3b"
+      "canonical_group_id": "cg-d425385f3b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 5,
+          "page_from": 155,
+          "page_to": 155
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q015",
@@ -708,7 +740,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-17dee1e66c"
+      "canonical_group_id": "cg-17dee1e66c",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 1,
+          "page_from": 12,
+          "page_to": 12
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q017",
@@ -801,7 +841,15 @@
           "en": "SCERT Std 10 (p.8): “lso gained strength. Let us examine the characteristic features of these changes. Greco-Roman Civilisations The two most important civilisations…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 8): “lso gained strength. Let us examine the characteristic features of these changes. Greco-Roman Civilisations The two most important civilisations…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-india-en",
+          "chapter_no": 5,
+          "page_from": 60,
+          "page_to": 60
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q019",
@@ -891,7 +939,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-bb52e8c43b"
+      "canonical_group_id": "cg-bb52e8c43b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 2,
+          "page_from": 103,
+          "page_to": 103
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q021",
@@ -1736,7 +1792,15 @@
           "en": "NCERT Std 11 (p.99): “ovides an important aspect to judge its effectiveness. In some regions rainfall is distributed evenly throughout the year such as in the equatori…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 99): “ovides an important aspect to judge its effectiveness. In some regions rainfall is distributed evenly throughout the year such as in the equatori…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part2-en",
+          "chapter_no": 1,
+          "page_from": 12,
+          "page_to": 12
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q037",
@@ -1865,7 +1929,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-79616aa51d"
+      "canonical_group_id": "cg-79616aa51d",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-economics-part1-en",
+          "chapter_no": 5,
+          "page_from": 71,
+          "page_to": 71
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q040",
@@ -2034,7 +2106,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-0a55876b80"
+      "canonical_group_id": "cg-0a55876b80",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-maths-en",
+          "chapter_no": 12,
+          "page_from": 184,
+          "page_to": 184
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q044",
@@ -2072,7 +2152,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was D).",
-      "canonical_group_id": "cg-8b5dc1df26"
+      "canonical_group_id": "cg-8b5dc1df26",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 9,
+          "page_from": 147,
+          "page_to": 147
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q045",
@@ -2331,7 +2419,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-2c9a3c84df"
+      "canonical_group_id": "cg-2c9a3c84df",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-maths-en",
+          "chapter_no": 10,
+          "page_from": 141,
+          "page_to": 141
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q051",
@@ -2807,7 +2903,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ae67950577"
+      "canonical_group_id": "cg-ae67950577",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-maths-part1-en",
+          "chapter_no": 8,
+          "page_from": 204,
+          "page_to": 204
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q062",
@@ -2960,7 +3064,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-af246ce08d"
+      "canonical_group_id": "cg-af246ce08d",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 5,
+          "page_from": 109,
+          "page_to": 109
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q065",
@@ -3574,7 +3686,15 @@
           "en": "SCERT Std 7 (p.63): “Class - VII Smoke Testing Look at the picture given below. Haven't you seen smoke testing of vehicles being done at Pollution Testing Centres? Sm…”",
           "ml": "SCERT ക്ലാസ് 7 (പേജ് 63): “Class - VII Smoke Testing Look at the picture given below. Haven't you seen smoke testing of vehicles being done at Pollution Testing Centres? Sm…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 3,
+          "page_from": 98,
+          "page_to": 98
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q077",
@@ -3611,7 +3731,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-12af5bede9"
+      "canonical_group_id": "cg-12af5bede9",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-sociology-part1-en",
+          "chapter_no": 3,
+          "page_from": 55,
+          "page_to": 55
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q078",
@@ -3658,7 +3786,15 @@
           "en": "NCERT Std 10 (p.105): “an instrument called sphygmomanometer. High blood pressure is also called hypertension and is caused by the constriction of arterioles, which re…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 105): “an instrument called sphygmomanometer. High blood pressure is also called hypertension and is caused by the constriction of arterioles, which re…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-polity-en",
+          "chapter_no": 5,
+          "page_from": 83,
+          "page_to": 83
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q079",
@@ -3920,7 +4056,15 @@
           "en": "SCERT Std 11 (p.38): “tion of the wave. Simplified picture of electromagnetic wave is shown in Fig. 2.6. (ii) Unlike sound waves or waves produced in water, electromag…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 38): “tion of the wave. Simplified picture of electromagnetic wave is shown in Fig. 2.6. (ii) Unlike sound waves or waves produced in water, electromag…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-maths-en",
+          "chapter_no": 12,
+          "page_from": 184,
+          "page_to": 184
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q084",
@@ -3967,7 +4111,15 @@
           "en": "SCERT Std 11 (p.198): “ich participate in nitrogen metabolism. Chlorine: It is absorbed in the form of chloride anion (Cl–). Along with Na+ and K+, it helps in determin…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 198): “ich participate in nitrogen metabolism. Chlorine: It is absorbed in the form of chloride anion (Cl–). Along with Na+ and K+, it helps in determin…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-sociology-part1-en",
+          "chapter_no": 3,
+          "page_from": 52,
+          "page_to": 52
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q085",
@@ -4498,7 +4650,15 @@
           "en": "SCERT Std 10 (p.23): “ിവർ ത്തനം ചെയ്ത്‌ സൂചിപ്പിക്കുന്നതിനെയാണ്‌ കാർബൺപാദ REDUCE @ nee 9 മുദ്ര (Carbon foot print) എന്നു വിളിക്കുന്നത്‌. ഓരോ വ്യക്തിയും വ്യക്തിഗത കാർബൺ…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 23): “ിവർ ത്തനം ചെയ്ത്‌ സൂചിപ്പിക്കുന്നതിനെയാണ്‌ കാർബൺപാദ REDUCE @ nee 9 മുദ്ര (Carbon foot print) എന്നു വിളിക്കുന്നത്‌. ഓരോ വ്യക്തിയും വ്യക്തിഗത കാർബൺ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-geography-india-en",
+          "chapter_no": 4,
+          "page_from": 57,
+          "page_to": 57
+        }
+      ]
     },
     {
       "question_id": "assistant-engineer-kwa-2026-084-en-q100",

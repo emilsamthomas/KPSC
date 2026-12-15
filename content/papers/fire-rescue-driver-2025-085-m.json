@@ -149,7 +149,15 @@
       },
       "parse_confidence": 0.8525,
       "review_status": "verified",
-      "canonical_group_id": "cg-a0c04c96da"
+      "canonical_group_id": "cg-a0c04c96da",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 2,
+          "page_from": 30,
+          "page_to": 30
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q005",
@@ -277,7 +285,15 @@
       },
       "parse_confidence": 0.8604,
       "review_status": "verified",
-      "canonical_group_id": "cg-4be8c6ac54"
+      "canonical_group_id": "cg-4be8c6ac54",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 4,
+          "page_from": 70,
+          "page_to": 70
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q008",
@@ -682,7 +698,15 @@
       },
       "parse_confidence": 0.8144,
       "review_status": "verified",
-      "canonical_group_id": "cg-61b5ada644"
+      "canonical_group_id": "cg-61b5ada644",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 4,
+          "page_from": 64,
+          "page_to": 64
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q017",
@@ -886,7 +910,15 @@
       },
       "parse_confidence": 0.8514,
       "review_status": "verified",
-      "canonical_group_id": "cg-7532adba9a"
+      "canonical_group_id": "cg-7532adba9a",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 4,
+          "page_from": 65,
+          "page_to": 65
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q024",
@@ -923,7 +955,15 @@
       },
       "parse_confidence": 0.8709,
       "review_status": "verified",
-      "canonical_group_id": "cg-ce93d73d5b"
+      "canonical_group_id": "cg-ce93d73d5b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "chapter_no": 1,
+          "page_from": 7,
+          "page_to": 7
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q025",
@@ -1209,7 +1249,15 @@
           "en": "SCERT Std 10 (p.17): “യുന്നത്‌. അപ്പോൾ ഫലകാതിരു എന്നിവയാണവ Gam eae കളിൽ ഉയർന്ന സമ്മർദ്ദം സൃഷ്ടിക്കുകയും വലിയ തരംഗങ്ങളാണ്‌ ഏറ്റവും വിനാശകാരികൾ. തോതിൽ ഈർജം സംഭരിക്കപ്പെട…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 17): “യുന്നത്‌. അപ്പോൾ ഫലകാതിരു എന്നിവയാണവ Gam eae കളിൽ ഉയർന്ന സമ്മർദ്ദം സൃഷ്ടിക്കുകയും വലിയ തരംഗങ്ങളാണ്‌ ഏറ്റവും വിനാശകാരികൾ. തോതിൽ ഈർജം സംഭരിക്കപ്പെട…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part2-ml",
+          "chapter_no": 3,
+          "page_from": 59,
+          "page_to": 59
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q031",
@@ -1246,7 +1294,15 @@
       },
       "parse_confidence": 0.8371,
       "review_status": "verified",
-      "canonical_group_id": "cg-452136c9ea"
+      "canonical_group_id": "cg-452136c9ea",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part2-ml",
+          "chapter_no": 3,
+          "page_from": 52,
+          "page_to": 52
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q032",
@@ -1363,7 +1419,15 @@
       },
       "parse_confidence": 0.8371,
       "review_status": "verified",
-      "canonical_group_id": "cg-3863a68500"
+      "canonical_group_id": "cg-3863a68500",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part1-ml",
+          "chapter_no": 2,
+          "page_from": 42,
+          "page_to": 42
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q035",
@@ -1686,7 +1750,15 @@
       },
       "parse_confidence": 0.8916,
       "review_status": "verified",
-      "canonical_group_id": "cg-e4f86e377c"
+      "canonical_group_id": "cg-e4f86e377c",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part1-ml",
+          "chapter_no": 1,
+          "page_from": 7,
+          "page_to": 7
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q043",
@@ -1812,7 +1884,15 @@
           "en": "Verified PYQ fact (066/2026, 2026): Answer to “ഒരു ക്ലോക്കിൽ സമയം 4 മണിയാകുമ്പോൾ മിനിട്ടു സൂചിക്കും മണിക്കൂർ സൂചിക്കും ഇടയിലുള്ള കോൺ എത്രയായിരിക്കും ?”",
           "ml": "KPSC വസ്തുത (066/2026, 2026): “ഒരു ക്ലോക്കിൽ സമയം 4 മണിയാകുമ്പോൾ മിനിട്ടു സൂചിക്കും മണിക്കൂർ സൂചിക്കും ഇടയിലുള്ള കോൺ എത്രയായിരിക്കും ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part1-ml",
+          "chapter_no": 2,
+          "page_from": 46,
+          "page_to": 46
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q046",
@@ -1849,7 +1929,15 @@
       },
       "parse_confidence": 0.8928,
       "review_status": "verified",
-      "canonical_group_id": "cg-42eea121ea"
+      "canonical_group_id": "cg-42eea121ea",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 2,
+          "page_from": 32,
+          "page_to": 32
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q047",
@@ -1929,7 +2017,15 @@
           "en": "Verified PYQ fact (53-2025 M, 2025): Answer to “2018 ജനുവരി 1 തിങ്കൾ ആയാൾ 2022 ജനുവരി 1 ഏതു ദിവസം ?”",
           "ml": "KPSC വസ്തുത (53-2025 M, 2025): “2018 ജനുവരി 1 തിങ്കൾ ആയാൾ 2022 ജനുവരി 1 ഏതു ദിവസം ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 2,
+          "page_from": 35,
+          "page_to": 35
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q049",
@@ -1966,7 +2062,15 @@
       },
       "parse_confidence": 0.8928,
       "review_status": "verified",
-      "canonical_group_id": "cg-319675beae"
+      "canonical_group_id": "cg-319675beae",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part1-ml",
+          "chapter_no": 3,
+          "page_from": 68,
+          "page_to": 68
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q050",
@@ -2535,7 +2639,15 @@
       },
       "parse_confidence": 0.7675,
       "review_status": "verified",
-      "canonical_group_id": "cg-40afea469b"
+      "canonical_group_id": "cg-40afea469b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part1-ml",
+          "chapter_no": 1,
+          "page_from": 29,
+          "page_to": 29
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q064",
@@ -2744,7 +2856,15 @@
           "en": "SCERT Std 10 (p.86): “നോപ്പതി വിധേയമല്ലാത്ത അവസ്ഥ. ദീർഘദൃഷ്ടിയും നിശാന്ധത വിറ്റാമിൻ എ യൂടെ അഭാവം പരിഹാരവും സീറോഫ്ലാൽമിയ | വിറ്റാമിൻ എ യൂടെ ദീർഘകാലത്തെ അഭാവം മൂലം കോർണ്…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 86): “നോപ്പതി വിധേയമല്ലാത്ത അവസ്ഥ. ദീർഘദൃഷ്ടിയും നിശാന്ധത വിറ്റാമിൻ എ യൂടെ അഭാവം പരിഹാരവും സീറോഫ്ലാൽമിയ | വിറ്റാമിൻ എ യൂടെ ദീർഘകാലത്തെ അഭാവം മൂലം കോർണ്…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part1-ml",
+          "chapter_no": 2,
+          "page_from": 46,
+          "page_to": 46
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q069",
@@ -3032,7 +3152,15 @@
       },
       "parse_confidence": 0.7948,
       "review_status": "verified",
-      "canonical_group_id": "cg-c4e71baf59"
+      "canonical_group_id": "cg-c4e71baf59",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part2-ml",
+          "chapter_no": 2,
+          "page_from": 45,
+          "page_to": 45
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q076",
@@ -3150,7 +3278,15 @@
       },
       "parse_confidence": 0.847,
       "review_status": "verified",
-      "canonical_group_id": "cg-7ca43488d9"
+      "canonical_group_id": "cg-7ca43488d9",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part1-ml",
+          "chapter_no": 2,
+          "page_from": 47,
+          "page_to": 47
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q079",
@@ -3188,7 +3324,15 @@
       },
       "parse_confidence": 0.847,
       "review_status": "verified",
-      "canonical_group_id": "cg-dfceca2121"
+      "canonical_group_id": "cg-dfceca2121",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part2-ml",
+          "chapter_no": 4,
+          "page_from": 93,
+          "page_to": 93
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q080",
@@ -3226,7 +3370,15 @@
       },
       "parse_confidence": 0.847,
       "review_status": "verified",
-      "canonical_group_id": "cg-e702c034e1"
+      "canonical_group_id": "cg-e702c034e1",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part2-ml",
+          "chapter_no": 2,
+          "page_from": 30,
+          "page_to": 30
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q081",
@@ -3343,7 +3495,15 @@
       },
       "parse_confidence": 0.8575,
       "review_status": "verified",
-      "canonical_group_id": "cg-4be0b51cc8"
+      "canonical_group_id": "cg-4be0b51cc8",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part1-ml",
+          "chapter_no": 2,
+          "page_from": 66,
+          "page_to": 66
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q084",
@@ -3417,7 +3577,15 @@
       },
       "parse_confidence": 0.8575,
       "review_status": "verified",
-      "canonical_group_id": "cg-ff5c8169be"
+      "canonical_group_id": "cg-ff5c8169be",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 32,
+          "page_to": 32
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q086",
@@ -3595,7 +3763,15 @@
       },
       "parse_confidence": 0.8757,
       "review_status": "verified",
-      "canonical_group_id": "cg-fb59479aa8"
+      "canonical_group_id": "cg-fb59479aa8",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 4,
+          "page_from": 70,
+          "page_to": 70
+        }
+      ]
     },
     {
       "question_id": "fire-rescue-driver-2025-085-m-q090",

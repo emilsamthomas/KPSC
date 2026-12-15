@@ -163,7 +163,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e34725eaa0"
+      "canonical_group_id": "cg-e34725eaa0",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-history-en",
+          "chapter_no": 3,
+          "page_from": 40,
+          "page_to": 40
+        }
+      ]
     },
     {
       "question_id": "sub-inspector-2024-127-m-q004",
@@ -200,7 +208,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-fde9c9c83f"
+      "canonical_group_id": "cg-fde9c9c83f",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-social-part1-en",
+          "chapter_no": 5,
+          "page_from": 81,
+          "page_to": 81
+        }
+      ]
     },
     {
       "question_id": "sub-inspector-2024-127-m-q005",
@@ -283,7 +299,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-cd92bc7394"
+      "canonical_group_id": "cg-cd92bc7394",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-science-en",
+          "chapter_no": 7,
+          "page_from": 151,
+          "page_to": 151
+        }
+      ]
     },
     {
       "question_id": "sub-inspector-2024-127-m-q007",
@@ -451,7 +475,15 @@
           "en": "Verified PYQ fact (148/2024, 2024): Answer to “Which country has the longest coastline in the world?”",
           "ml": "KPSC വസ്തുത (148/2024, 2024): “Which country has the longest coastline in the world?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-phys-en",
+          "chapter_no": 11,
+          "page_from": 101,
+          "page_to": 101
+        }
+      ]
     },
     {
       "question_id": "sub-inspector-2024-127-m-q010",
@@ -548,7 +580,15 @@
           "en": "NCERT Std 12 (p.28): “ers or pesticides to produce wheat. The value of these inputs will have to be deducted from the value of output of wheat. Or the bakers may be se…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 28): “ers or pesticides to produce wheat. The value of these inputs will have to be deducted from the value of output of wheat. Or the bakers may be se…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-social-part2-en",
+          "chapter_no": 3,
+          "page_from": 49,
+          "page_to": 49
+        }
+      ]
     },
     {
       "question_id": "sub-inspector-2024-127-m-q012",
@@ -1186,7 +1226,15 @@
           "en": "SCERT Std 6 (p.15): “Class VI Vitamin u Significance Vitamin A maintains the health of eyes, skin and hair Vitamin B maintains the health of brain, nerves, heart and…”",
           "ml": "SCERT ക്ലാസ് 6 (പേജ് 15): “Class VI Vitamin u Significance Vitamin A maintains the health of eyes, skin and hair Vitamin B maintains the health of brain, nerves, heart and…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-basicscience-part1-en",
+          "chapter_no": 1,
+          "page_from": 16,
+          "page_to": 16
+        }
+      ]
     },
     {
       "question_id": "sub-inspector-2024-127-m-q024",
@@ -1277,7 +1325,15 @@
           "en": "NCERT Std 12 (p.91): “her satisfaction from the good without reducing that obtained by others and they are non-excludable, and there is no feasible way of excluding a…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 91): “her satisfaction from the good without reducing that obtained by others and they are non-excludable, and there is no feasible way of excluding a…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 3,
+          "page_from": 131,
+          "page_to": 131
+        }
+      ]
     },
     {
       "question_id": "sub-inspector-2024-127-m-q026",
@@ -1975,7 +2031,15 @@
           "en": "SCERT Std 11 (p.286): “guration, any deviation from this shape indicates a possible abnormality or disease. Hence, it is of a great clinical significance. 18.4 DOUBLE C…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 286): “guration, any deviation from this shape indicates a possible abnormality or disease. Hence, it is of a great clinical significance. 18.4 DOUBLE C…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-en",
+          "chapter_no": 2,
+          "page_from": 32,
+          "page_to": 32
+        }
+      ]
     },
     {
       "question_id": "sub-inspector-2024-127-m-q040",
@@ -2444,7 +2508,15 @@
           "en": "SCERT Std 7 (p.66): “n. Nelson Mandela was sentenced to life imprisonment for sabotage, treason and conspiracy in 1964. He had to suffer rigorous imprisonment in the…”",
           "ml": "SCERT ക്ലാസ് 7 (പേജ് 66): “n. Nelson Mandela was sentenced to life imprisonment for sabotage, treason and conspiracy in 1964. He had to suffer rigorous imprisonment in the…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 4,
+          "page_from": 111,
+          "page_to": 111
+        }
+      ]
     },
     {
       "question_id": "sub-inspector-2024-127-m-q049",
@@ -3244,7 +3316,15 @@
           "en": "SCERT Std 12 (p.91): “tp is the protocol, google.co.in is the domain name and 80 is the port number. Some well-known ports and the associated services are listed in Ta…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 91): “tp is the protocol, google.co.in is the domain name and 80 is the port number. Some well-known ports and the associated services are listed in Ta…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 1,
+          "page_from": 17,
+          "page_to": 17
+        }
+      ]
     },
     {
       "question_id": "sub-inspector-2024-127-m-q064",
@@ -3554,7 +3634,15 @@
           "en": "SCERT Std 12 (p.75): “usively through computerised electronic communications. It allows stock brokers and investors from around the world to buy and sell shares in the…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 75): “usively through computerised electronic communications. It allows stock brokers and investors from around the world to buy and sell shares in the…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-geography-india-en",
+          "chapter_no": 1,
+          "page_from": 18,
+          "page_to": 18
+        }
+      ]
     },
     {
       "question_id": "sub-inspector-2024-127-m-q070",
@@ -3894,7 +3982,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was B).",
-      "canonical_group_id": "cg-61144e71bb"
+      "canonical_group_id": "cg-61144e71bb",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 8,
+          "page_from": 151,
+          "page_to": 151
+        }
+      ]
     },
     {
       "question_id": "sub-inspector-2024-127-m-q078",
@@ -4106,7 +4202,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ef05fd557c"
+      "canonical_group_id": "cg-ef05fd557c",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 6,
+          "page_from": 225,
+          "page_to": 225
+        }
+      ]
     },
     {
       "question_id": "sub-inspector-2024-127-m-q084",
@@ -4143,7 +4247,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9e0317488c"
+      "canonical_group_id": "cg-9e0317488c",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part2-en",
+          "chapter_no": 3,
+          "page_from": 75,
+          "page_to": 75
+        }
+      ]
     },
     {
       "question_id": "sub-inspector-2024-127-m-q085",

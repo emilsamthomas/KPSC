@@ -224,7 +224,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-bfd993fbef"
+      "canonical_group_id": "cg-bfd993fbef",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-social-part1-en",
+          "chapter_no": 4,
+          "page_from": 70,
+          "page_to": 70
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q005",
@@ -1194,7 +1202,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-74b7e5e1ec"
+      "canonical_group_id": "cg-74b7e5e1ec",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 10,
+          "page_from": 217,
+          "page_to": 217
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q024",
@@ -1231,7 +1247,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ca04779a01"
+      "canonical_group_id": "cg-ca04779a01",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-social-part2-en",
+          "chapter_no": 3,
+          "page_from": 47,
+          "page_to": 47
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q025",
@@ -1282,7 +1306,15 @@
           "en": "Lesson Fact (Indian River Systems, Monsoon Mechanism & Soils): Answer to “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph”",
           "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-phys-en",
+          "chapter_no": 7,
+          "page_from": 74,
+          "page_to": 74
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q026",
@@ -1546,7 +1578,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-41f22b9aee"
+      "canonical_group_id": "cg-41f22b9aee",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 3,
+          "page_from": 88,
+          "page_to": 88
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q031",
@@ -1910,7 +1950,15 @@
           "en": "SCERT Std 11 (p.312): “ent. This type of joint is shown by the flat skull bones which fuse end-to-end with the help of dense fibrous connective tissues in the form of s…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 312): “ent. This type of joint is shown by the flat skull bones which fuse end-to-end with the help of dense fibrous connective tissues in the form of s…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-geography-en",
+          "chapter_no": 6,
+          "page_from": 78,
+          "page_to": 78
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q038",
@@ -1994,7 +2042,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-944d0a4223"
+      "canonical_group_id": "cg-944d0a4223",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-social-part2-en",
+          "chapter_no": 1,
+          "page_from": 16,
+          "page_to": 16
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q040",
@@ -2124,7 +2180,15 @@
           "en": "NCERT Std 11 (p.42): “ludes the crust and top mantle with its thickness range varying between 5 and100 km in oceanic parts and about 200 km in the continental areas. A…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 42): “ludes the crust and top mantle with its thickness range varying between 5 and100 km in oceanic parts and about 200 km in the continental areas. A…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 4,
+          "page_from": 98,
+          "page_to": 98
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q043",
@@ -2161,7 +2225,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-8ba64e9691"
+      "canonical_group_id": "cg-8ba64e9691",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 4,
+          "page_from": 211,
+          "page_to": 211
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q044",
@@ -2198,7 +2270,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-adbceda054"
+      "canonical_group_id": "cg-adbceda054",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-maths-en",
+          "chapter_no": 14,
+          "page_from": 216,
+          "page_to": 216
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q045",
@@ -2282,7 +2362,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-be75fdd62c"
+      "canonical_group_id": "cg-be75fdd62c",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 8,
+          "page_from": 209,
+          "page_to": 209
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q047",
@@ -2497,7 +2585,15 @@
           "en": "NCERT Std 8 (p.33): “ut how the Indian Constitution contains Fundamental Rights that protect us against State power as well as against the tyranny of the majority. Th…”",
           "ml": "NCERT ക്ലാസ് 8 (പേജ് 33): “ut how the Indian Constitution contains Fundamental Rights that protect us against State power as well as against the tyranny of the majority. Th…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-polity-en",
+          "chapter_no": 2,
+          "page_from": 41,
+          "page_to": 41
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q051",
@@ -2850,7 +2946,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-38876ecb74"
+      "canonical_group_id": "cg-38876ecb74",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 11,
+          "page_from": 187,
+          "page_to": 187
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q058",
@@ -3498,7 +3602,15 @@
           "en": "SCERT Std 12 (p.172): “required to attend the GS meetings. The Block level Grama Sabha consisting of GP Presidents and Block Samiti members and the District level Grama…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 172): “required to attend the GS meetings. The Block level Grama Sabha consisting of GP Presidents and Block Samiti members and the District level Grama…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 3,
+          "page_from": 53,
+          "page_to": 53
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q070",
@@ -3696,7 +3808,15 @@
           "en": "NCERT Std 12 (p.57): “ally refers to efficient management and conservation of surface and groundwater resources. It involves prevention of runoff and storage and recha…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 57): “ally refers to efficient management and conservation of surface and groundwater resources. It involves prevention of runoff and storage and recha…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-maths-en",
+          "chapter_no": 12,
+          "page_from": 169,
+          "page_to": 169
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q074",
@@ -3733,7 +3853,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-478385c7b8"
+      "canonical_group_id": "cg-478385c7b8",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 2,
+          "page_from": 39,
+          "page_to": 39
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q075",
@@ -4037,7 +4165,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-0055367481"
+      "canonical_group_id": "cg-0055367481",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-geography-india-en",
+          "chapter_no": 4,
+          "page_from": 54,
+          "page_to": 54
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q091",
@@ -4196,7 +4332,15 @@
           "en": "SCERT Std 12 (p.65): “they can in the crush, trying to avoid treading on the goods of less established traders, who make use of every nook and cranny between the perm…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 65): “they can in the crush, trying to avoid treading on the goods of less established traders, who make use of every nook and cranny between the perm…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-science-en",
+          "chapter_no": 1,
+          "page_from": 17,
+          "page_to": 17
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q094",
@@ -4279,7 +4423,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-0dc2ee88e3"
+      "canonical_group_id": "cg-0dc2ee88e3",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-physics-part1-en",
+          "chapter_no": 4,
+          "page_from": 107,
+          "page_to": 107
+        }
+      ]
     },
     {
       "question_id": "work-supt-soil-survey-2025-137-en-q096",
@@ -4549,7 +4701,15 @@
           "en": "NCERT Std 9 (p.225): “e explosion of a spacecraft in space, a flash of light is shown along with sound at the same time. What are the errors in this depiction? 9. A so…”",
           "ml": "NCERT ക്ലാസ് 9 (പേജ് 225): “e explosion of a spacecraft in space, a flash of light is shown along with sound at the same time. What are the errors in this depiction? 9. A so…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-science-en",
+          "chapter_no": 3,
+          "page_from": 49,
+          "page_to": 49
+        }
+      ]
     }
   ]
 }

@@ -343,7 +343,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-4aa1a1dac0"
+      "canonical_group_id": "cg-4aa1a1dac0",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 3,
+          "page_from": 131,
+          "page_to": 131
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q006",
@@ -432,7 +440,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-0e5cc5ffae"
+      "canonical_group_id": "cg-0e5cc5ffae",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-social-part1-en",
+          "chapter_no": 1,
+          "page_from": 11,
+          "page_to": 11
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q008",
@@ -610,7 +626,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-4ce1d4a5c5"
+      "canonical_group_id": "cg-4ce1d4a5c5",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std7-geography-en",
+          "chapter_no": 1,
+          "page_from": 2,
+          "page_to": 2
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q012",
@@ -745,7 +769,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-073f325b46"
+      "canonical_group_id": "cg-073f325b46",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 1,
+          "page_from": 39,
+          "page_to": 39
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q015",
@@ -1182,7 +1214,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-889dbbb714"
+      "canonical_group_id": "cg-889dbbb714",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 5,
+          "page_from": 212,
+          "page_to": 212
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q025",
@@ -1225,7 +1265,15 @@
           "en": "SCERT Std 11 (p.157): “temperature intermolecular forces start operating strongly between the molecules of gases because they come close to each other. Under suitable t…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 157): “temperature intermolecular forces start operating strongly between the molecules of gases because they come close to each other. Under suitable t…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std7-science-en",
+          "chapter_no": 10,
+          "page_from": 126,
+          "page_to": 126
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q026",
@@ -1319,7 +1367,15 @@
           "en": "SCERT Std 11 (p.117): “force acting on the system is zero, the centre of mass moves with a constant velocity, i.e., moves uniformly in a straight line like a free parti…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 117): “force acting on the system is zero, the centre of mass moves with a constant velocity, i.e., moves uniformly in a straight line like a free parti…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 4,
+          "page_from": 117,
+          "page_to": 117
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q028",
@@ -1408,7 +1464,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-1fb16352ef"
+      "canonical_group_id": "cg-1fb16352ef",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 9,
+          "page_from": 203,
+          "page_to": 203
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q030",
@@ -1445,7 +1509,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-96d3daa905"
+      "canonical_group_id": "cg-96d3daa905",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 10,
+          "page_from": 221,
+          "page_to": 221
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q031",
@@ -1586,7 +1658,15 @@
           "en": "SCERT Std 11 (p.94): “first element of each of the groups 1 (lithium) and 2 (beryllium) and groups 13-17 (boron to fluorine) differs in many respects from the other m…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 94): “first element of each of the groups 1 (lithium) and 2 (beryllium) and groups 13-17 (boron to fluorine) differs in many respects from the other m…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 5,
+          "page_from": 212,
+          "page_to": 212
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q034",
@@ -1623,7 +1703,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-5dae7dfb4a"
+      "canonical_group_id": "cg-5dae7dfb4a",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-science-en",
+          "chapter_no": 8,
+          "page_from": 178,
+          "page_to": 178
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q035",
@@ -1660,7 +1748,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-8a5427a1d1"
+      "canonical_group_id": "cg-8a5427a1d1",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 5,
+          "page_from": 175,
+          "page_to": 175
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q036",
@@ -1697,7 +1793,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-485193a97c"
+      "canonical_group_id": "cg-485193a97c",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 3,
+          "page_from": 143,
+          "page_to": 143
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q037",
@@ -1833,7 +1937,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was B).",
-      "canonical_group_id": "cg-472441e9fe"
+      "canonical_group_id": "cg-472441e9fe",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 8,
+          "page_from": 169,
+          "page_to": 169
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q040",
@@ -1957,7 +2069,15 @@
           "en": "SCERT Std 11 (p.98): “of elements. (a) Lithium and oxygen (b) Magnesium and nitrogen (c) Aluminium and iodine (d) Silicon and oxygen (e) Phosphorus and fluorine (f) El…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 98): “of elements. (a) Lithium and oxygen (b) Magnesium and nitrogen (c) Aluminium and iodine (d) Silicon and oxygen (e) Phosphorus and fluorine (f) El…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 1,
+          "page_from": 22,
+          "page_to": 22
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q043",
@@ -2491,7 +2611,15 @@
           "en": "NCERT Std 9 (p.109): “sed on their different densities. y The transition of a solid directly into a vapour (below its melting point) without passing through the liquid…”",
           "ml": "NCERT ക്ലാസ് 9 (പേജ് 109): “sed on their different densities. y The transition of a solid directly into a vapour (below its melting point) without passing through the liquid…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 3,
+          "page_from": 113,
+          "page_to": 113
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q055",
@@ -2584,7 +2712,15 @@
           "en": "NCERT Std 10 (p.89): “uch as alcohols, aldehydes, ketones and carboxylic acids bestow characteristic properties to the carbon compounds that contain them. Carbon and i…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 89): “uch as alcohols, aldehydes, ketones and carboxylic acids bestow characteristic properties to the carbon compounds that contain them. Carbon and i…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 5,
+          "page_from": 97,
+          "page_to": 97
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q057",
@@ -2740,7 +2876,15 @@
           "en": "SCERT Std 11 (p.232): “ure? b) How do rates of evaporation and condensation change initially? c) What happens when equilibrium is restored finally and what will be the…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 232): “ure? b) How do rates of evaporation and condensation change initially? c) What happens when equilibrium is restored finally and what will be the…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 2,
+          "page_from": 85,
+          "page_to": 85
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q060",
@@ -2837,7 +2981,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-0af88606c4"
+      "canonical_group_id": "cg-0af88606c4",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 4,
+          "page_from": 154,
+          "page_to": 154
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q062",
@@ -3046,7 +3198,15 @@
           "en": "SCERT Std 11 (p.176): “others. 11.1 MEANS OF TRANSPORT 11.1.1 Diffusion Movement by diffusion is passive, and may be from one part of the cell to the other, or from ce…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 176): “others. 11.1 MEANS OF TRANSPORT 11.1.1 Diffusion Movement by diffusion is passive, and may be from one part of the cell to the other, or from ce…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 9,
+          "page_from": 158,
+          "page_to": 158
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q066",
@@ -3203,7 +3363,15 @@
           "en": "SCERT Std 11 (p.113): “l atom A are : linear, trigonal planar, tetrahedral, trigonalbipyramidal and octahedral, respectively. Such arrangement can be seen in the molecu…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 113): “l atom A are : linear, trigonal planar, tetrahedral, trigonalbipyramidal and octahedral, respectively. Such arrangement can be seen in the molecu…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 1,
+          "page_from": 43,
+          "page_to": 43
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q069",
@@ -3297,7 +3465,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was A).",
-      "canonical_group_id": "cg-c678d97de6"
+      "canonical_group_id": "cg-c678d97de6",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-maths-part1-en",
+          "chapter_no": 1,
+          "page_from": 26,
+          "page_to": 26
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q071",
@@ -3608,7 +3784,15 @@
           "en": "NCERT Std 8 (p.95): “om their school of the place where they stopped at was 40% of the total distance they had to travel. Therefore, the percent distance left to be t…”",
           "ml": "NCERT ക്ലാസ് 8 (പേജ് 95): “om their school of the place where they stopped at was 40% of the total distance they had to travel. Therefore, the percent distance left to be t…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part2-en",
+          "chapter_no": 1,
+          "page_from": 12,
+          "page_to": 12
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q077",
@@ -3921,7 +4105,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-2be7715fec"
+      "canonical_group_id": "cg-2be7715fec",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 13,
+          "page_from": 228,
+          "page_to": 228
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q083",
@@ -3958,7 +4150,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-30fd58b6e7"
+      "canonical_group_id": "cg-30fd58b6e7",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-maths-en",
+          "chapter_no": 5,
+          "page_from": 64,
+          "page_to": 64
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q084",
@@ -4382,7 +4582,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-b1179143b4"
+      "canonical_group_id": "cg-b1179143b4",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 3,
+          "page_from": 64,
+          "page_to": 64
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-chem-2024-163-en-q093",
@@ -4792,7 +5000,15 @@
           "en": "NCERT Std 6 (p.199): “articles related to various methods of separation implemented in your society, such as in agricultural fields or at construction sites. (ii) Con…”",
           "ml": "NCERT ക്ലാസ് 6 (പേജ് 199): “articles related to various methods of separation implemented in your society, such as in agricultural fields or at construction sites. (ii) Con…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 5,
+          "page_from": 102,
+          "page_to": 102
+        }
+      ]
     }
   ]
 }

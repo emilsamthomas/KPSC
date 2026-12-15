@@ -266,7 +266,15 @@
       },
       "parse_confidence": 0.8426,
       "review_status": "verified",
-      "canonical_group_id": "cg-2ed3e5fb59"
+      "canonical_group_id": "cg-2ed3e5fb59",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "chapter_no": 6,
+          "page_from": 95,
+          "page_to": 95
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q007",
@@ -424,7 +432,15 @@
       },
       "parse_confidence": 0.8426,
       "review_status": "verified",
-      "canonical_group_id": "cg-6b081445c5"
+      "canonical_group_id": "cg-6b081445c5",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part1-ml",
+          "chapter_no": 4,
+          "page_from": 84,
+          "page_to": 84
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q011",
@@ -500,7 +516,15 @@
       },
       "parse_confidence": 0.8425,
       "review_status": "verified",
-      "canonical_group_id": "cg-b41a24498e"
+      "canonical_group_id": "cg-b41a24498e",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part1-ml",
+          "chapter_no": 4,
+          "page_from": 88,
+          "page_to": 88
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q013",
@@ -892,7 +916,15 @@
           "en": "SCERT Std 9 (p.76): “കൂട്ടിച്ചേർക്കലുകളോ വരുത്തുന്നതിനെയാണ്‌ ഭരണഘടനാഭേദഗതിയെന്ന്‌ പറയുന്നത്‌. സാമൂഹിക- രാഷ്ട്രീയ ആവശ്യങ്ങളെ പരിഗണിച്ച്‌ കാലാനുസ്കതമായി ഭരണഘടനയിൽ മാറ്…”",
           "ml": "SCERT ക്ലാസ് 9 (പേജ് 76): “കൂട്ടിച്ചേർക്കലുകളോ വരുത്തുന്നതിനെയാണ്‌ ഭരണഘടനാഭേദഗതിയെന്ന്‌ പറയുന്നത്‌. സാമൂഹിക- രാഷ്ട്രീയ ആവശ്യങ്ങളെ പരിഗണിച്ച്‌ കാലാനുസ്കതമായി ഭരണഘടനയിൽ മാറ്…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 4,
+          "page_from": 78,
+          "page_to": 78
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q022",
@@ -974,7 +1006,15 @@
           "en": "Lesson Fact (73rd & 74th Constitutional Amendments and Kerala Panchayat Raj Act, 1994): Answer to “Who first recommended the three-tier Panchayati Raj system in India (1957)?”",
           "ml": "പാഠഭാഗ വസ്തുത (73, 74 ഭരണഘടനാ ഭേദഗതികളും കേരള പഞ്ചായത്ത് രാജ് നിയമവും (1994)): “ഇന്ത്യയിൽ ത്രിതല പഞ്ചായത്തിരാജ് സംവിധാനം ശുപാർശ ചെയ്ത ആദ്യ കമ്മിറ്റി (1957)?” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part2-ml",
+          "chapter_no": 2,
+          "page_from": 44,
+          "page_to": 44
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q024",
@@ -1012,7 +1052,15 @@
       },
       "parse_confidence": 0.849,
       "review_status": "verified",
-      "canonical_group_id": "cg-ca8bfe142e"
+      "canonical_group_id": "cg-ca8bfe142e",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 61,
+          "page_to": 61
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q025",
@@ -1392,6 +1440,14 @@
           "question_paper_code": "185-2024 M",
           "year": 2024
         }
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 1,
+          "page_from": 29,
+          "page_to": 29
+        }
       ]
     },
     {
@@ -1429,7 +1485,15 @@
       },
       "parse_confidence": 0.8644,
       "review_status": "verified",
-      "canonical_group_id": "cg-fc250b186e"
+      "canonical_group_id": "cg-fc250b186e",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 3,
+          "page_from": 73,
+          "page_to": 73
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q034",
@@ -1610,7 +1674,15 @@
           "en": "SCERT Std 10 (p.25): “വൃത്യാസമാണ്‌ ഉള്ളത്‌? ഈ സംയുക്തങ്ങളിലെ കാർബൺ ആറ്റങ്ങൾ മാത്രം ഉൾപ്പെടുത്തി ഘടന വരച്ചു നോക്കൂ. i) ... . 11 ൦ € ന € ഇവയുടെ തന്മാത്രാസൂത്രം ഒരുപോലെയാ…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 25): “വൃത്യാസമാണ്‌ ഉള്ളത്‌? ഈ സംയുക്തങ്ങളിലെ കാർബൺ ആറ്റങ്ങൾ മാത്രം ഉൾപ്പെടുത്തി ഘടന വരച്ചു നോക്കൂ. i) ... . 11 ൦ € ന € ഇവയുടെ തന്മാത്രാസൂത്രം ഒരുപോലെയാ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 40,
+          "page_to": 40
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q038",
@@ -1654,7 +1726,15 @@
           "en": "Verified PYQ fact (53-2025 M, 2025): Answer to “താഴെ പറയുന്നവയിൽ ശരിയായ പ്രസ്താവന ഏതാണ്‌ ? i. സാൽമോണെല്ല ടൈഫി പരത്തുന്ന ടൈഫോയിഡ്‌ രോഗികളിൽ രോഗം കാഠിന്യ മേറുന്ന സന്ദർഭങ്ങളിൽ ”",
           "ml": "KPSC വസ്തുത (53-2025 M, 2025): “താഴെ പറയുന്നവയിൽ ശരിയായ പ്രസ്താവന ഏതാണ്‌ ? i. സാൽമോണെല്ല ടൈഫി പരത്തുന്ന ടൈഫോയിഡ്‌ രോഗികളിൽ രോഗം കാഠിന്യ മേറുന്ന സന്ദർഭങ്ങളിൽ ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "chapter_no": 6,
+          "page_from": 92,
+          "page_to": 92
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q039",
@@ -1870,7 +1950,15 @@
           "en": "SCERT Std 10 (p.59): “ത്മകമായി വിലയിരുത്താനുള്ള നൈപൂണി യാണ്‌ സ്വയംപ്രതിഫലനം (Self-reflexivity). സ്വയംപ്രതിഫലനം നടത്തിയ പ്പോഴാണ്‌ ഇഷാന്‌ ഈ തിരിച്ചറിവ്‌ ലഭിച്ചത്‌. വ്യക്…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 59): “ത്മകമായി വിലയിരുത്താനുള്ള നൈപൂണി യാണ്‌ സ്വയംപ്രതിഫലനം (Self-reflexivity). സ്വയംപ്രതിഫലനം നടത്തിയ പ്പോഴാണ്‌ ഇഷാന്‌ ഈ തിരിച്ചറിവ്‌ ലഭിച്ചത്‌. വ്യക്…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part1-ml",
+          "chapter_no": 2,
+          "page_from": 34,
+          "page_to": 34
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q044",
@@ -2105,7 +2193,15 @@
           "en": "SCERT Std 10 (p.44): “തെർറെൈറ്റ്‌ പ്രവർത്തനം അലുമിനിയം പൊടിയും ഫെറിക്‌ മഗ്നീഷ്യം റിബൺ ഓക്സൈഡും തമ്മിൽ കലർത്തിയ മിശ്രിതം ബേരിയം പെറോക്്‌സൈഡിന്റെയും മണൽ മഗ്നീഷ്യം പൊടിയ…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 44): “തെർറെൈറ്റ്‌ പ്രവർത്തനം അലുമിനിയം പൊടിയും ഫെറിക്‌ മഗ്നീഷ്യം റിബൺ ഓക്സൈഡും തമ്മിൽ കലർത്തിയ മിശ്രിതം ബേരിയം പെറോക്്‌സൈഡിന്റെയും മണൽ മഗ്നീഷ്യം പൊടിയ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social2-part1-ml",
+          "chapter_no": 3,
+          "page_from": 69,
+          "page_to": 69
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q049",
@@ -2148,7 +2244,15 @@
           "en": "SCERT Std 10 (p.16): “ൾ കമ്പനം ചെയ്യുന്നു. © ഉച്ചമർദമേഖലകളും നീചമർദമേഖലകളും ഉണ്ടാകുന്നു. € മാധ്യമത്തിൽ മർദവ്ൃതിയാനങ്ങൾ ഉണ്ടാകുന്നു. © ശൃംഗങ്ങളും ഗർത്തങ്ങളും ഉണ്ടാകുന്ന…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 16): “ൾ കമ്പനം ചെയ്യുന്നു. © ഉച്ചമർദമേഖലകളും നീചമർദമേഖലകളും ഉണ്ടാകുന്നു. € മാധ്യമത്തിൽ മർദവ്ൃതിയാനങ്ങൾ ഉണ്ടാകുന്നു. © ശൃംഗങ്ങളും ഗർത്തങ്ങളും ഉണ്ടാകുന്ന…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part2-ml",
+          "chapter_no": 3,
+          "page_from": 67,
+          "page_to": 67
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q050",
@@ -2333,7 +2437,15 @@
           "en": "SCERT Std 8 (p.11): “ചറ? കൊച്ച? രാജ്യത്ൌൌ പാലിയം എനാ നായർ Moangloel കാരണവന്മാരെയാണ്‌ കുണ്ടറ വിളംബരം (കാല്ല്വർഘ 948, മകരം 1) 3 തിരുവിതാംകുറിനെ സംരകഴിക്കുന്നു എന്ന്‌ അവ…”",
           "ml": "SCERT ക്ലാസ് 8 (പേജ് 11): “ചറ? കൊച്ച? രാജ്യത്ൌൌ പാലിയം എനാ നായർ Moangloel കാരണവന്മാരെയാണ്‌ കുണ്ടറ വിളംബരം (കാല്ല്വർഘ 948, മകരം 1) 3 തിരുവിതാംകുറിനെ സംരകഴിക്കുന്നു എന്ന്‌ അവ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part2-ml",
+          "chapter_no": 3,
+          "page_from": 53,
+          "page_to": 53
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q054",
@@ -2751,7 +2863,15 @@
       },
       "parse_confidence": 0.8674,
       "review_status": "verified",
-      "canonical_group_id": "cg-3b212e9d4f"
+      "canonical_group_id": "cg-3b212e9d4f",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "chapter_no": 2,
+          "page_from": 35,
+          "page_to": 35
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q064",
@@ -2794,7 +2914,15 @@
           "en": "Verified PYQ fact (084/2022, 2022): Answer to “കൂട്ടത്തിൽ ഒറ്റപ്പെട്ടത്‌ ഏത്‌?”",
           "ml": "KPSC വസ്തുത (084/2022, 2022): “കൂട്ടത്തിൽ ഒറ്റപ്പെട്ടത്‌ ഏത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part2-ml",
+          "chapter_no": 2,
+          "page_from": 39,
+          "page_to": 39
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q065",
@@ -3188,7 +3316,15 @@
       },
       "parse_confidence": 0.8751,
       "review_status": "verified",
-      "canonical_group_id": "cg-2ec7dc97ba"
+      "canonical_group_id": "cg-2ec7dc97ba",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part2-ml",
+          "chapter_no": 3,
+          "page_from": 58,
+          "page_to": 58
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q074",
@@ -3308,7 +3444,15 @@
       },
       "parse_confidence": 0.8751,
       "review_status": "verified",
-      "canonical_group_id": "cg-710b78138d"
+      "canonical_group_id": "cg-710b78138d",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part2-ml",
+          "chapter_no": 2,
+          "page_from": 49,
+          "page_to": 49
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q077",
@@ -3948,7 +4092,15 @@
           "en": "NCERT Std 9 (p.170): “nce the atom as a whole is neutral, the number of protons in it equals the number of electrons orbiting the nucleus. For example, hydrogen has on…”",
           "ml": "NCERT ക്ലാസ് 9 (പേജ് 170): “nce the atom as a whole is neutral, the number of protons in it equals the number of electrons orbiting the nucleus. For example, hydrogen has on…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 2,
+          "page_from": 42,
+          "page_to": 42
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q091",
@@ -3999,7 +4151,15 @@
           "en": "NCERT Std 12 (p.88): “discussion in Chapter Three and in the previous section of this chapter that the period was fraught with grave economic crisis resulting from su…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 88): “discussion in Chapter Three and in the previous section of this chapter that the period was fraught with grave economic crisis resulting from su…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std5-social-part2-en",
+          "chapter_no": 3,
+          "page_from": 66,
+          "page_to": 66
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q092",
@@ -4130,7 +4290,15 @@
       },
       "parse_confidence": 0.8605,
       "review_status": "verified",
-      "canonical_group_id": "cg-374c8251b3"
+      "canonical_group_id": "cg-374c8251b3",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 3,
+          "page_from": 51,
+          "page_to": 51
+        }
+      ]
     },
     {
       "question_id": "village-field-assistant-2025-032-m-q095",

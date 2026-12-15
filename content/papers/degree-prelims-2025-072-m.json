@@ -408,7 +408,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-f75b30a765"
+      "canonical_group_id": "cg-f75b30a765",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-economics-stats-en",
+          "chapter_no": 6,
+          "page_from": 131,
+          "page_to": 131
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2025-072-m-q008",
@@ -1856,7 +1864,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-f11fb59d55"
+      "canonical_group_id": "cg-f11fb59d55",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-en",
+          "chapter_no": 1,
+          "page_from": 15,
+          "page_to": 15
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2025-072-m-q037",
@@ -2034,7 +2050,15 @@
           "en": "SCERT Std 6 (p.101): “ture. Cities like Sydney, Melbourne and Brisbane are famous for their high standards of living and cultural activities. Complete the worksheet re…”",
           "ml": "SCERT ക്ലാസ് 6 (പേജ് 101): “ture. Cities like Sydney, Melbourne and Brisbane are famous for their high standards of living and cultural activities. Complete the worksheet re…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 24,
+          "page_to": 24
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2025-072-m-q041",
@@ -3361,7 +3385,15 @@
           "en": "Verified PYQ fact (72/2025 M, 2025): Answer to “If \"EARTH\" is written as \"FCUXM\" in a certain code, then how is \"SPOON\" written in that code?”",
           "ml": "KPSC വസ്തുത (72/2025 M, 2025): “If \"EARTH\" is written as \"FCUXM\" in a certain code, then how is \"SPOON\" written in that code?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part1-ml",
+          "chapter_no": 1,
+          "page_from": 20,
+          "page_to": 20
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2025-072-m-q067",
@@ -3490,7 +3522,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-4fa01f16e9"
+      "canonical_group_id": "cg-4fa01f16e9",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 3,
+          "page_from": 57,
+          "page_to": 57
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2025-072-m-q070",
@@ -3534,7 +3574,15 @@
           "en": "Verified PYQ fact (127/24 M, 2024): Answer to “during a family function, a lady points towards a man and says, “my mother is the only daughter of his mother”. What is the r”",
           "ml": "KPSC വസ്തുത (127/24 M, 2024): “during a family function, a lady points towards a man and says, “my mother is the only daughter of his mother”. What is the r” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 9,
+          "page_from": 162,
+          "page_to": 162
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2025-072-m-q071",
@@ -3617,7 +3665,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-2196315b0f"
+      "canonical_group_id": "cg-2196315b0f",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-sociology-part1-en",
+          "chapter_no": 3,
+          "page_from": 57,
+          "page_to": 57
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2025-072-m-q073",
@@ -3654,7 +3710,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ddc90758d7"
+      "canonical_group_id": "cg-ddc90758d7",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 5,
+          "page_from": 149,
+          "page_to": 149
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2025-072-m-q074",
@@ -3938,7 +4002,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was C).",
-      "canonical_group_id": "cg-8d239838a3"
+      "canonical_group_id": "cg-8d239838a3",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 11,
+          "page_from": 241,
+          "page_to": 241
+        }
+      ]
     },
     {
       "question_id": "degree-prelims-2025-072-m-q080",

@@ -316,7 +316,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-6482a28e51"
+      "canonical_group_id": "cg-6482a28e51",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 3,
+          "page_from": 113,
+          "page_to": 113
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q005",
@@ -367,7 +375,15 @@
           "en": "Verified PYQ fact (PYQ-2020 (8+ KPSC Papers), 2020): Answer to “[004/2020 · Computer Assistant Gr II - Govt Secretariat / Kpsc / Ag'S Offi…] What will happen if we press Function key F12 ?”",
           "ml": "KPSC വസ്തുത (PYQ-2020 (8+ KPSC Papers), 2020): “[004/2020 · Computer Assistant Gr II - Govt Secretariat / Kpsc / Ag'S Offi…] What will happen if we press Function key F12 ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 4,
+          "page_from": 76,
+          "page_to": 76
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q006",
@@ -696,7 +712,15 @@
           "en": "SCERT Std 11 (p.24): “ur maps, each colour is selected from a palette of about 16 million colours. Hence, 24 bits are used to represent each colour, with 8 bits each f…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 24): “ur maps, each colour is selected from a palette of about 16 million colours. Hence, 24 bits are used to represent each colour, with 8 bits each f…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 5,
+          "page_from": 81,
+          "page_to": 81
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q012",
@@ -743,7 +767,15 @@
           "en": "NCERT Std 11 (p.69): “Sabha members described below. Did the same four persons win the election in each of these methods? If not, what was the difference? Why? can be…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 69): “Sabha members described below. Did the same four persons win the election in each of these methods? If not, what was the difference? Why? can be…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 11,
+          "page_from": 240,
+          "page_to": 240
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q013",
@@ -1287,7 +1319,15 @@
           "en": "Verified PYQ fact (PYQ-2024 (12+ KPSC Papers), 2024): Answer to “[098/2024 · Superintendent - Govt.Commercial Institute (Technical Educatio…] What is the shortcut key to inserts a new worksh”",
           "ml": "KPSC വസ്തുത (PYQ-2024 (12+ KPSC Papers), 2024): “[098/2024 · Superintendent - Govt.Commercial Institute (Technical Educatio…] What is the shortcut key to inserts a new worksh” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std5-social-part1-en",
+          "chapter_no": 5,
+          "page_from": 82,
+          "page_to": 82
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q023",
@@ -1570,7 +1610,15 @@
           "en": "Lesson Fact (ISRO Space Missions, Atomic Energy & Defence Technology): Answer to “[098/2024 · Superintendent - Govt.Commercial Institute (Technical Educatio…] What is the shortcut key use displays the Print ”",
           "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യൻ ബഹിരാകാശ ദൗത്യങ്ങൾ (ISRO), ആണവോർജ്ജം, പ്രതിരോധ സാങ്കേതികവിദ്യ): “[098/2024 · Superintendent - Govt.Commercial Institute (Technical Educatio…] What is the shortcut key use displays the Print ” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 1,
+          "page_from": 32,
+          "page_to": 32
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q028",
@@ -1614,6 +1662,14 @@
           "paper_id": "kpsc-pyq-archive-2024",
           "question_paper_code": "PYQ-2024 (12+ KPSC Papers)",
           "year": 2024
+        }
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 7,
+          "page_from": 140,
+          "page_to": 140
         }
       ]
     },
@@ -1836,7 +1892,15 @@
           "en": "Verified PYQ fact (98/24, 2024): Answer to “What is the shortcut key to replace a data with another in mS Excel 2007 sheet ?”",
           "ml": "KPSC വസ്തുത (98/24, 2024): “What is the shortcut key to replace a data with another in mS Excel 2007 sheet ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-en",
+          "chapter_no": 6,
+          "page_from": 104,
+          "page_to": 104
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q033",
@@ -1879,7 +1943,15 @@
           "en": "Verified PYQ fact (PYQ-2016 (12+ KPSC Papers), 2016): Answer to “[100/2016 · Data Entry Operator - Dcb] Chart command in MS Excel 2003 contained in ——____— menu.”",
           "ml": "KPSC വസ്തുത (PYQ-2016 (12+ KPSC Papers), 2016): “[100/2016 · Data Entry Operator - Dcb] Chart command in MS Excel 2003 contained in ——____— menu.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-basicscience-part2-en",
+          "chapter_no": 4,
+          "page_from": 83,
+          "page_to": 83
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q034",
@@ -2131,7 +2203,15 @@
           "en": "Verified PYQ fact (PYQ-2016 (12+ KPSC Papers), 2016): Answer to “[022/2016 · Computer Assistant Grade II - Government Secretariat-Kpsc -Lfa…] To print in wide format, which orientation is su”",
           "ml": "KPSC വസ്തുത (PYQ-2016 (12+ KPSC Papers), 2016): “[022/2016 · Computer Assistant Grade II - Government Secretariat-Kpsc -Lfa…] To print in wide format, which orientation is su” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 7,
+          "page_from": 127,
+          "page_to": 127
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q039",
@@ -2330,7 +2410,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-cd377f6c79"
+      "canonical_group_id": "cg-cd377f6c79",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 2,
+          "page_from": 57,
+          "page_to": 57
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q043",
@@ -2404,7 +2492,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-93fd0227d4"
+      "canonical_group_id": "cg-93fd0227d4",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-science-en",
+          "chapter_no": 13,
+          "page_from": 190,
+          "page_to": 190
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q045",
@@ -2441,7 +2537,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-97b04dee1f"
+      "canonical_group_id": "cg-97b04dee1f",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-physics-part1-en",
+          "chapter_no": 6,
+          "page_from": 168,
+          "page_to": 168
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q046",
@@ -2737,7 +2841,15 @@
           "en": "NCERT Std 11 (p.62): “Fig. 3.1 Outsourcing: a new employment opportunity in big cities 46 INDIAN ECONOMIC DEVELOPMENT Reprint 2026-27…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 62): “Fig. 3.1 Outsourcing: a new employment opportunity in big cities 46 INDIAN ECONOMIC DEVELOPMENT Reprint 2026-27…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 3,
+          "page_from": 88,
+          "page_to": 88
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q053",
@@ -2942,7 +3054,15 @@
           "en": "Lesson Fact (Indian River Systems, Monsoon Mechanism & Soils): Answer to “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph”",
           "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-science-en",
+          "chapter_no": 8,
+          "page_from": 166,
+          "page_to": 166
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q057",
@@ -2985,7 +3105,15 @@
           "en": "SCERT Std 11 (p.93): “ations. For Gandhi - and for anyone who shares this perspective - physical Nature is our Ecosophy Ecosophy is a philosophy of ecological harmony,…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 93): “ations. For Gandhi - and for anyone who shares this perspective - physical Nature is our Ecosophy Ecosophy is a philosophy of ecological harmony,…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 5,
+          "page_from": 131,
+          "page_to": 131
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q058",
@@ -3527,7 +3655,15 @@
           "en": "SCERT Std 11 (p.247): “ion. These are also called plant growth promoters, e.g., auxins, gibberellins and cytokinins. The PGRs of the other group play an important role…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 247): “ion. These are also called plant growth promoters, e.g., auxins, gibberellins and cytokinins. The PGRs of the other group play an important role…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 3,
+          "page_from": 93,
+          "page_to": 93
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q068",
@@ -3932,7 +4068,15 @@
           "en": "Verified PYQ fact (41/2026, 2026): Answer to “Compute residential status in the following case. Mr. Mohan. an Indian citizen, serving in a company in New York comes to Ind”",
           "ml": "KPSC വസ്തുത (41/2026, 2026): “Compute residential status in the following case. Mr. Mohan. an Indian citizen, serving in a company in New York comes to Ind” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-history-en",
+          "chapter_no": 2,
+          "page_from": 26,
+          "page_to": 26
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q076",
@@ -3975,7 +4119,15 @@
           "en": "Verified PYQ fact (145-2024, 2024): Answer to “The ‘Need hierarchy theory’ of motivation was developed by :”",
           "ml": "KPSC വസ്തുത (145-2024, 2024): “The ‘Need hierarchy theory’ of motivation was developed by :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 7,
+          "page_from": 44,
+          "page_to": 44
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q077",
@@ -4012,7 +4164,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-a1ecc96dff"
+      "canonical_group_id": "cg-a1ecc96dff",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-economics-part1-en",
+          "chapter_no": 5,
+          "page_from": 76,
+          "page_to": 76
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q078",
@@ -4063,7 +4223,15 @@
           "en": "SCERT Std 6 (p.21): “rt of writing is mostly found on seals. Decline of Harappan Civilization Fig 1.13 Harappan cities faced decline around 1900 BCE. There are differ…”",
           "ml": "SCERT ക്ലാസ് 6 (പേജ് 21): “rt of writing is mostly found on seals. Decline of Harappan Civilization Fig 1.13 Harappan cities faced decline around 1900 BCE. There are differ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 3,
+          "page_from": 117,
+          "page_to": 117
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q079",
@@ -4635,7 +4803,15 @@
           "en": "Lesson Fact (Indian Agriculture, Minerals & Transport Network): Answer to “Which of the following statements is/are correct about Non-Banking Financial Companies (NBFCs) in India? (i) NBFCs cannot acc”",
           "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ കൃഷി, ധാതുക്കൾ, ഗതാഗത ശൃംഖല): “ഇന്ത്യയിലെ നോൺ-ബാങ്കിംഗ്‌ ഫിനാൻഷ്യൽ കമ്പനികളെ (NBFCs) കുറിച്ച്‌ താഴെ പറയുന്നവയിൽ ഏതെല്ലാം പ്രസ്താവനകളാണ്‌ ശരിയായത്‌? ദ) വാണിജ” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part1-en",
+          "chapter_no": 4,
+          "page_from": 116,
+          "page_to": 116
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q089",
@@ -4860,7 +5036,15 @@
           "en": "Verified PYQ fact (PYQ-2024 (12+ KPSC Papers), 2024): Answer to “[098/2024 · Superintendent - Govt.Commercial Institute] The serang used a ______ rope to secure the boat to the dock.”",
           "ml": "KPSC വസ്തുത (PYQ-2024 (12+ KPSC Papers), 2024): “[098/2024 · Superintendent - Govt.Commercial Institute] The serang used a ______ rope to secure the boat to the dock.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part3-en",
+          "chapter_no": 1,
+          "page_from": 38,
+          "page_to": 38
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q093",
@@ -5011,7 +5195,15 @@
           "en": "Verified PYQ fact (172-2025 M, 2025): Answer to “Choose the correctly spelt word.”",
           "ml": "KPSC വസ്തുത (172-2025 M, 2025): “Choose the correctly spelt word.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-science-en",
+          "chapter_no": 6,
+          "page_from": 137,
+          "page_to": 137
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q096",
@@ -5206,7 +5398,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e00d2b18aa"
+      "canonical_group_id": "cg-e00d2b18aa",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 1,
+          "page_from": 4,
+          "page_to": 4
+        }
+      ]
     },
     {
       "question_id": "superintendent-commercial-2024-098-en-q100",

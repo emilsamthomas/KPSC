@@ -420,7 +420,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-8ea8834298"
+      "canonical_group_id": "cg-8ea8834298",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 1,
+          "page_from": 37,
+          "page_to": 37
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q008",
@@ -682,7 +690,15 @@
           "en": "SCERT Std 11 (p.54): “m is provided with a heat sink and fan. Intel Core i3, Core i5, Core i7, Core i9, Apple M-series, and AMD Ryzen processors are mainly used in des…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 54): “m is provided with a heat sink and fan. Intel Core i3, Core i5, Core i7, Core i9, Apple M-series, and AMD Ryzen processors are mainly used in des…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 2,
+          "page_from": 29,
+          "page_to": 29
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q013",
@@ -947,7 +963,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d87892dfce"
+      "canonical_group_id": "cg-d87892dfce",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 2,
+          "page_from": 56,
+          "page_to": 56
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q018",
@@ -1327,7 +1351,15 @@
           "en": "Verified PYQ fact (79/2024, 2024): Answer to “What is the width of the address bus in a 8086 processor?”",
           "ml": "KPSC വസ്തുത (79/2024, 2024): “What is the width of the address bus in a 8086 processor?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 1,
+          "page_from": 14,
+          "page_to": 14
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q025",
@@ -1365,7 +1397,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was A).",
-      "canonical_group_id": "cg-56f682d7ad"
+      "canonical_group_id": "cg-56f682d7ad",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 1,
+          "page_from": 14,
+          "page_to": 14
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q026",
@@ -1545,7 +1585,15 @@
           "en": "SCERT Std 11 (p.133): “ven though the condition roll<=10 would normally allow more iterations. If the roll number is not Figure 6.30(b): Output of program shown in Figu…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 133): “ven though the condition roll<=10 would normally allow more iterations. If the roll number is not Figure 6.30(b): Output of program shown in Figu…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-maths-en",
+          "chapter_no": 8,
+          "page_from": 138,
+          "page_to": 138
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q030",
@@ -2209,7 +2257,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was B).",
-      "canonical_group_id": "cg-a23f989a51"
+      "canonical_group_id": "cg-a23f989a51",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-polity-theory-en",
+          "chapter_no": 1,
+          "page_from": 21,
+          "page_to": 21
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q043",
@@ -2420,7 +2476,15 @@
           "en": "Verified PYQ fact (002/2026, 2026): Answer to “Which command is used to change the definition of table in SQL?”",
           "ml": "KPSC വസ്തുത (002/2026, 2026): “Which command is used to change the definition of table in SQL?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 4,
+          "page_from": 79,
+          "page_to": 79
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q047",
@@ -3469,7 +3533,15 @@
           "en": "SCERT Std 11 (p.67): “These tools help users to create, copy, delete, rename, move and organise files and folders efficiently. These utilities also assist in storing,…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 67): “These tools help users to create, copy, delete, rename, move and organise files and folders efficiently. These utilities also assist in storing,…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 4,
+          "page_from": 76,
+          "page_to": 76
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q066",
@@ -3774,7 +3846,15 @@
           "en": "SCERT Std 5 (p.11): “Transport and Communication Systems vehicles, there have been big changes in the field of transportation. Gradually, different modes of transport…”",
           "ml": "SCERT ക്ലാസ് 5 (പേജ് 11): “Transport and Communication Systems vehicles, there have been big changes in the field of transportation. Gradually, different modes of transport…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 13,
+          "page_from": 253,
+          "page_to": 253
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q072",
@@ -4158,7 +4238,15 @@
           "en": "SCERT Std 12 (p.89): “4. Web Technology the actual server itself. Once the servers are authenticated, the servers communicate using encrypted data. Payment gateway is…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 89): “4. Web Technology the actual server itself. Once the servers are authenticated, the servers communicate using encrypted data. Payment gateway is…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 3,
+          "page_from": 85,
+          "page_to": 85
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q080",
@@ -4425,7 +4513,15 @@
           "en": "SCERT Std 11 (p.67): “ftware such as viruses, worms, trojans, spyware and ransomware. It continuously monitors files, applications and system activities to identify su…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 67): “ftware such as viruses, worms, trojans, spyware and ransomware. It continuously monitors files, applications and system activities to identify su…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 3,
+          "page_from": 67,
+          "page_to": 67
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q085",
@@ -4704,7 +4800,15 @@
           "en": "Verified PYQ fact (78/2025, 2025): Answer to “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of”",
           "ml": "KPSC വസ്തുത (78/2025, 2025): “Select the wrong statements : (i) Calcium, magnesium and sulphur are the secondary nutrients (ii) Magnesium is a component of” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 1,
+          "page_from": 7,
+          "page_to": 7
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q090",
@@ -4793,7 +4897,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-1a1ceb233a"
+      "canonical_group_id": "cg-1a1ceb233a",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 3,
+          "page_from": 108,
+          "page_to": 108
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q092",
@@ -4882,7 +4994,15 @@
           "en": "SCERT Std 12 (p.146): “includes the controls of the multimedia automatically in the browser window. In case, the browser does not support the <EMBED> tag, then we can u…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 146): “includes the controls of the multimedia automatically in the browser window. In case, the browser does not support the <EMBED> tag, then we can u…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-basicscience-part1-en",
+          "chapter_no": 3,
+          "page_from": 48,
+          "page_to": 48
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q094",
@@ -5033,7 +5153,15 @@
           "en": "SCERT Std 12 (p.102): “e implemented in three different ways - inline, embedded and linked. • In inline style, the CSS style is applied to each tag separately using the…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 102): “e implemented in three different ways - inline, embedded and linked. • In inline style, the CSS style is applied to each tag separately using the…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 3,
+          "page_from": 110,
+          "page_to": 110
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q097",
@@ -5136,7 +5264,15 @@
           "en": "SCERT Std 11 (p.113): “variable day. The match statement then compares the value of day with each case. When a case value matches the input, the corresponding block of…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 113): “variable day. The match statement then compares the value of day with each case. When a case value matches the input, the corresponding block of…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 5,
+          "page_from": 180,
+          "page_to": 180
+        }
+      ]
     },
     {
       "question_id": "junior-instructor-ict-2026-002-en-q099",

@@ -299,7 +299,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e4c8767887"
+      "canonical_group_id": "cg-e4c8767887",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-maths-en",
+          "chapter_no": 3,
+          "page_from": 38,
+          "page_to": 38
+        }
+      ]
     },
     {
       "question_id": "fireman-kerafed-2025-142-en-q006",
@@ -1230,7 +1238,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-20a3280eab"
+      "canonical_group_id": "cg-20a3280eab",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 6,
+          "page_from": 118,
+          "page_to": 118
+        }
+      ]
     },
     {
       "question_id": "fireman-kerafed-2025-142-en-q024",
@@ -1473,7 +1489,15 @@
           "en": "NCERT Std 10 (p.192): “e of length 1 m is 26 Ω at 20°C. If the diameter of the wire is 0.3 mm, what will be the resistivity of the metal at that temperature? Using Tabl…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 192): “e of length 1 m is 26 Ω at 20°C. If the diameter of the wire is 0.3 mm, what will be the resistivity of the metal at that temperature? Using Tabl…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-economics-part1-en",
+          "chapter_no": 5,
+          "page_from": 91,
+          "page_to": 91
+        }
+      ]
     },
     {
       "question_id": "fireman-kerafed-2025-142-en-q029",
@@ -2416,7 +2440,15 @@
           "en": "Verified PYQ fact (142/2025, 2025): Answer to “Which boiler makes use of pressurised combustion?”",
           "ml": "KPSC വസ്തുത (142/2025, 2025): “Which boiler makes use of pressurised combustion?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 5,
+          "page_from": 285,
+          "page_to": 285
+        }
+      ]
     },
     {
       "question_id": "fireman-kerafed-2025-142-en-q047",
@@ -2467,7 +2499,15 @@
           "en": "SCERT Std 7 (p.77): “n the reconstruction of history. As the marine damsel settled in this city the mother sea rocked, with her waves, the ships that carry gems from…”",
           "ml": "SCERT ക്ലാസ് 7 (പേജ് 77): “n the reconstruction of history. As the marine damsel settled in this city the mother sea rocked, with her waves, the ships that carry gems from…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-phys-en",
+          "chapter_no": 9,
+          "page_from": 86,
+          "page_to": 86
+        }
+      ]
     },
     {
       "question_id": "fireman-kerafed-2025-142-en-q048",
@@ -3102,7 +3142,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-4d05ad939e"
+      "canonical_group_id": "cg-4d05ad939e",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-basicscience-part1-en",
+          "chapter_no": 2,
+          "page_from": 36,
+          "page_to": 36
+        }
+      ]
     },
     {
       "question_id": "fireman-kerafed-2025-142-en-q061",
@@ -3209,7 +3257,15 @@
           "en": "SCERT Std 12 (p.185): “he displacement of people refers to the forced movement of Let us do: Many people from Bangladesh are migrating to India as refugees. Analyze the…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 185): “he displacement of people refers to the forced movement of Let us do: Many people from Bangladesh are migrating to India as refugees. Analyze the…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-economics-en",
+          "chapter_no": 2,
+          "page_from": 32,
+          "page_to": 32
+        }
+      ]
     },
     {
       "question_id": "fireman-kerafed-2025-142-en-q063",
@@ -3422,7 +3478,15 @@
           "en": "NCERT Std 10 (p.195): “ltmeter reading. It gives the potential difference across the series combination of resistors. Let it be V. Now measure the potential difference…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 195): “ltmeter reading. It gives the potential difference across the series combination of resistors. Let it be V. Now measure the potential difference…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-polity-en",
+          "chapter_no": 8,
+          "page_from": 123,
+          "page_to": 123
+        }
+      ]
     },
     {
       "question_id": "fireman-kerafed-2025-142-en-q067",
@@ -3469,7 +3533,15 @@
           "en": "SCERT Std 12 (p.114): “ention of river bank erosion, flood and draught control measures, community capacity building area are also included in this dimension Let us kno…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 114): “ention of river bank erosion, flood and draught control measures, community capacity building area are also included in this dimension Let us kno…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-macroeconomics-en",
+          "chapter_no": 6,
+          "page_from": 108,
+          "page_to": 108
+        }
+      ]
     },
     {
       "question_id": "fireman-kerafed-2025-142-en-q068",
@@ -3516,7 +3588,15 @@
           "en": "SCERT Std 11 (p.167): “ew State Function We know that the heat absorbed at constant volume is equal to change in the internal energy i.e., ∆U = q . But most of chemical…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 167): “ew State Function We know that the heat absorbed at constant volume is equal to change in the internal energy i.e., ∆U = q . But most of chemical…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 3,
+          "page_from": 115,
+          "page_to": 115
+        }
+      ]
     },
     {
       "question_id": "fireman-kerafed-2025-142-en-q069",
@@ -3921,7 +4001,15 @@
           "en": "NCERT Std 12 (p.68): “hat each of the traditions we have been considering in this chapter generated a wide range of textual and oral modes of communication, some of wh…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 68): “hat each of the traditions we have been considering in this chapter generated a wide range of textual and oral modes of communication, some of wh…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 4,
+          "page_from": 179,
+          "page_to": 179
+        }
+      ]
     },
     {
       "question_id": "fireman-kerafed-2025-142-en-q077",
@@ -4070,7 +4158,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9eef54949e"
+      "canonical_group_id": "cg-9eef54949e",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-polity-en",
+          "chapter_no": 1,
+          "page_from": 25,
+          "page_to": 25
+        }
+      ]
     },
     {
       "question_id": "fireman-kerafed-2025-142-en-q080",
@@ -4121,7 +4217,15 @@
           "en": "SCERT Std 6 (p.66): “Smoking, obesity, potassium deficiency, excessive salt intake and ageing can cause variations in normal blood pressure level. What are the measur…”",
           "ml": "SCERT ക്ലാസ് 6 (പേജ് 66): “Smoking, obesity, potassium deficiency, excessive salt intake and ageing can cause variations in normal blood pressure level. What are the measur…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part2-en",
+          "chapter_no": 2,
+          "page_from": 66,
+          "page_to": 66
+        }
+      ]
     },
     {
       "question_id": "fireman-kerafed-2025-142-en-q081",
@@ -4394,7 +4498,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-5568b9d12a"
+      "canonical_group_id": "cg-5568b9d12a",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 5,
+          "page_from": 177,
+          "page_to": 177
+        }
+      ]
     },
     {
       "question_id": "fireman-kerafed-2025-142-en-q086",
@@ -4790,7 +4902,15 @@
           "en": "NCERT Std 11 (p.152): “pression in the countries in Asia.” All three countries had started planning their development strategies in similar ways. While India announced…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 152): “pression in the countries in Asia.” All three countries had started planning their development strategies in similar ways. While India announced…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 5,
+          "page_from": 137,
+          "page_to": 137
+        }
+      ]
     },
     {
       "question_id": "fireman-kerafed-2025-142-en-q094",

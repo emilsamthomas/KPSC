@@ -469,7 +469,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-1e99f42bfc"
+      "canonical_group_id": "cg-1e99f42bfc",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part3-en",
+          "chapter_no": 1,
+          "page_from": 21,
+          "page_to": 21
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q010",
@@ -820,7 +828,15 @@
           "en": "NCERT Std 12 (p.43): “50. Of the remaining Rs 450, Raju pays sales tax worth Rs 30, takes home Rs 200 and retains Rs 220 for improvement and buying of new equipment.…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 43): “50. Of the remaining Rs 450, Raju pays sales tax worth Rs 30, takes home Rs 200 and retains Rs 220 for improvement and buying of new equipment.…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 4,
+          "page_from": 151,
+          "page_to": 151
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q017",
@@ -1496,7 +1512,15 @@
           "en": "NCERT Std 10 (p.71): “ii) Electric Bulbs (iv) Fuse wires (ix) Paint brushes (v) Watches (x) Automobiles Agro-based Industries Cotton, jute, silk, woollen textiles, sug…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 71): “ii) Electric Bulbs (iv) Fuse wires (ix) Paint brushes (v) Watches (x) Automobiles Agro-based Industries Cotton, jute, silk, woollen textiles, sug…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 5,
+          "page_from": 205,
+          "page_to": 205
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q030",
@@ -1641,7 +1665,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-44eb27e838"
+      "canonical_group_id": "cg-44eb27e838",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 3,
+          "page_from": 115,
+          "page_to": 115
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q033",
@@ -1883,7 +1915,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-a4e99de530"
+      "canonical_group_id": "cg-a4e99de530",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 1,
+          "page_from": 8,
+          "page_to": 8
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q038",
@@ -1934,7 +1974,15 @@
           "en": "SCERT Std 6 (p.63): “l context. It is through the process of socialisation, each individual acquire their own culture. Socialisation Socialisation is the learning pro…”",
           "ml": "SCERT ക്ലാസ് 6 (പേജ് 63): “l context. It is through the process of socialisation, each individual acquire their own culture. Socialisation Socialisation is the learning pro…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 2,
+          "page_from": 56,
+          "page_to": 56
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q039",
@@ -1977,7 +2025,15 @@
           "en": "NCERT Std 12 (p.79): “al assets of the central government. It relates to those expenses incurred for the normal functioning of the government departments and various s…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 79): “al assets of the central government. It relates to those expenses incurred for the normal functioning of the government departments and various s…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 2,
+          "page_from": 45,
+          "page_to": 45
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q040",
@@ -2076,7 +2132,15 @@
           "en": "Verified PYQ fact (168-2025, 2025): Answer to “Consider a data set, where one of the data point is zero. Its geometric mean is :”",
           "ml": "KPSC വസ്തുത (168-2025, 2025): “Consider a data set, where one of the data point is zero. Its geometric mean is :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-economics-part1-en",
+          "chapter_no": 2,
+          "page_from": 34,
+          "page_to": 34
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q042",
@@ -2325,7 +2389,15 @@
           "en": "SCERT Std 11 (p.178): “Led by A well-known temple is situated there, Mannathu Padmanabhan in bordered by public roads on all four sides. 1924, was a historic nonFor ma…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 178): “Led by A well-known temple is situated there, Mannathu Padmanabhan in bordered by public roads on all four sides. 1924, was a historic nonFor ma…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 4,
+          "page_from": 110,
+          "page_to": 110
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q047",
@@ -2428,7 +2500,15 @@
           "en": "SCERT Std 11 (p.32): “ity, acceleration can also be positive, negative or zero. Position-time graphs for motion with positive, negative and zero acceleration are shown…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 32): “ity, acceleration can also be positive, negative or zero. Position-time graphs for motion with positive, negative and zero acceleration are shown…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 179,
+          "page_to": 179
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q049",
@@ -2946,7 +3026,15 @@
           "en": "NCERT Std 12 (p.129): “s 1947 29 January Muslim League demands dissolution of Constituent Assembly 16 July Last meeting of the Interim Government 11 August Jinnah elect…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 129): “s 1947 29 January Muslim League demands dissolution of Constituent Assembly 16 July Last meeting of the Interim Government 11 August Jinnah elect…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 8,
+          "page_from": 209,
+          "page_to": 209
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q059",
@@ -3081,7 +3169,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-47c54179f5"
+      "canonical_group_id": "cg-47c54179f5",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-economics-part2-en",
+          "chapter_no": 6,
+          "page_from": 109,
+          "page_to": 109
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q062",
@@ -3184,7 +3280,15 @@
           "en": "SCERT Std 7 (p.107): “nts of victims of crime who are suffering financial hardship l Ayyankali Urban Employment Guarantee Scheme Employment is provided to the adult me…”",
           "ml": "SCERT ക്ലാസ് 7 (പേജ് 107): “nts of victims of crime who are suffering financial hardship l Ayyankali Urban Employment Guarantee Scheme Employment is provided to the adult me…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 9,
+          "page_from": 230,
+          "page_to": 230
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q064",
@@ -3231,7 +3335,15 @@
           "en": "NCERT Std 12 (p.98): “nclude services, transfers and flows of income that take place between different countries. Services trade includes both factor and non-factor in…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 98): “nclude services, transfers and flows of income that take place between different countries. Services trade includes both factor and non-factor in…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 2,
+          "page_from": 50,
+          "page_to": 50
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q065",
@@ -3595,7 +3707,15 @@
           "en": "NCERT Std 8 (p.75): “ing back because it is not advisable to stay in the jungle after sunset. On getting back, Professor Ahmad and the children thank Madhavji for gui…”",
           "ml": "NCERT ക്ലാസ് 8 (പേജ് 75): “ing back because it is not advisable to stay in the jungle after sunset. On getting back, Professor Ahmad and the children thank Madhavji for gui…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 2,
+          "page_from": 75,
+          "page_to": 75
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q072",
@@ -3782,7 +3902,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-151287c02c"
+      "canonical_group_id": "cg-151287c02c",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 8,
+          "page_from": 145,
+          "page_to": 145
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q076",
@@ -4108,7 +4236,15 @@
           "en": "NCERT Std 11 (p.45): “fession, or to carry on any occupation, trade or business. Protection in respect of conviction for offences Right to life and personal liberty Ri…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 45): “fession, or to carry on any occupation, trade or business. Protection in respect of conviction for offences Right to life and personal liberty Ri…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 5,
+          "page_from": 107,
+          "page_to": 107
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q083",
@@ -4198,7 +4334,15 @@
           "en": "NCERT Std 10 (p.50): “heir bank deposits rather than cash for transactions. Hence, digital transactions started by using bank-to-bank transfer through the internet or…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 50): “heir bank deposits rather than cash for transactions. Hence, digital transactions started by using bank-to-bank transfer through the internet or…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 12,
+          "page_from": 198,
+          "page_to": 198
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q085",
@@ -4235,7 +4379,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-0aab32d7db"
+      "canonical_group_id": "cg-0aab32d7db",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-phys-en",
+          "chapter_no": 2,
+          "page_from": 23,
+          "page_to": 23
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q086",
@@ -4708,7 +4860,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-58b28c4396"
+      "canonical_group_id": "cg-58b28c4396",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-economics-stats-en",
+          "chapter_no": 1,
+          "page_from": 18,
+          "page_to": 18
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q095",
@@ -4798,7 +4958,15 @@
           "en": "SCERT Std 11 (p.168): “ality, cleanliness, or selfreliance and prepare a report linking their observations with Gandhi’s social ideas. 4. Prepare a project on specific…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 168): “ality, cleanliness, or selfreliance and prepare a report linking their observations with Gandhi’s social ideas. 4. Prepare a project on specific…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 4,
+          "page_from": 133,
+          "page_to": 133
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q097",
@@ -4930,7 +5098,15 @@
           "en": "SCERT Std 10 (p.8): “onduct a discussion in the class on the significance of weather studies in day-to-day human activities. Hints: Agriculture, travel/ transport, fi…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 8): “onduct a discussion in the class on the significance of weather studies in day-to-day human activities. Hints: Agriculture, travel/ transport, fi…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 1,
+          "page_from": 11,
+          "page_to": 11
+        }
+      ]
     },
     {
       "question_id": "accountant-coir-corp-2024-099-en-q100",

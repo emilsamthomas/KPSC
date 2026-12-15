@@ -1462,7 +1462,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-f85ddd7b18"
+      "canonical_group_id": "cg-f85ddd7b18",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-maths-en",
+          "chapter_no": 5,
+          "page_from": 76,
+          "page_to": 76
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q028",
@@ -1618,7 +1626,15 @@
           "en": "Verified PYQ fact (03/2025, 2025): Answer to “A series of closed contour line on the map represents a _________ if the higher values are inside.”",
           "ml": "KPSC വസ്തുത (03/2025, 2025): “A series of closed contour line on the map represents a _________ if the higher values are inside.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 2,
+          "page_from": 45,
+          "page_to": 45
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q031",
@@ -1677,7 +1693,15 @@
           "en": "Lesson Fact (Indian River Systems, Monsoon Mechanism & Soils): Answer to “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph”",
           "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 1,
+          "page_from": 31,
+          "page_to": 31
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q032",
@@ -1796,7 +1820,15 @@
           "en": "Lesson Fact (Matter, Periodic Table, Acids, Bases & Alloys): Answer to “In plane table survey three point problem can be solved by:”",
           "ml": "പാഠഭാഗ വസ്തുത (പദാർത്ഥം, ആവർത്തനപ്പട്ടിക, ആസിഡുകൾ, ക്ഷാരങ്ങൾ, ലോഹസങ്കരങ്ങൾ): “In plane table survey three point problem can be solved by:” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 4,
+          "page_from": 195,
+          "page_to": 195
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q034",
@@ -2015,7 +2047,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-b92f12898b"
+      "canonical_group_id": "cg-b92f12898b",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-macroeconomics-en",
+          "chapter_no": 2,
+          "page_from": 27,
+          "page_to": 27
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q039",
@@ -2136,7 +2176,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Revised in final KPSC key from provisional B to final C.",
-      "canonical_group_id": "cg-b775b5e588"
+      "canonical_group_id": "cg-b775b5e588",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-economics-india-en",
+          "chapter_no": 8,
+          "page_from": 165,
+          "page_to": 165
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q042",
@@ -2932,7 +2980,15 @@
           "en": "SCERT Std 11 (p.128): “torque about the CG is zero, i.e. 6.8.2 Centre of gravity Many of you may have the experience of balancing your notebook on the tip of a finger.…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 128): “torque about the CG is zero, i.e. 6.8.2 Centre of gravity Many of you may have the experience of balancing your notebook on the tip of a finger.…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-basicscience-part1-en",
+          "chapter_no": 3,
+          "page_from": 44,
+          "page_to": 44
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q057",
@@ -3025,7 +3081,15 @@
           "en": "SCERT Std 11 (p.128): “orque about the CG, due to the force of gravity on the particle is τi = ri × mi g. The total gravitational torque about the CG is zero, i.e. 6.8.…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 128): “orque about the CG, due to the force of gravity on the particle is τi = ri × mi g. The total gravitational torque about the CG is zero, i.e. 6.8.…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-physics-part1-en",
+          "chapter_no": 5,
+          "page_from": 140,
+          "page_to": 140
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q059",
@@ -3701,7 +3765,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-435c92a6c0"
+      "canonical_group_id": "cg-435c92a6c0",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-sociology-part1-en",
+          "chapter_no": 2,
+          "page_from": 48,
+          "page_to": 48
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q071",
@@ -3836,7 +3908,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-1648a17172"
+      "canonical_group_id": "cg-1648a17172",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 3,
+          "page_from": 120,
+          "page_to": 120
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q074",
@@ -3966,7 +4046,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-f5c8e1fa36"
+      "canonical_group_id": "cg-f5c8e1fa36",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part2-en",
+          "chapter_no": 3,
+          "page_from": 81,
+          "page_to": 81
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q077",
@@ -4013,7 +4101,15 @@
           "en": "NCERT Std 9 (p.135): “the branch, increasing the friction and reducing the force required, making it much easier to hold the same load. The reduction in effort is much…”",
           "ml": "NCERT ക്ലാസ് 9 (പേജ് 135): “the branch, increasing the friction and reducing the force required, making it much easier to hold the same load. The reduction in effort is much…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-basicscience-part1-en",
+          "chapter_no": 2,
+          "page_from": 38,
+          "page_to": 38
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q078",
@@ -4050,7 +4146,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-71c2db646a"
+      "canonical_group_id": "cg-71c2db646a",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-history-world-en",
+          "chapter_no": 1,
+          "page_from": 7,
+          "page_to": 7
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q079",
@@ -4171,7 +4275,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-4dbf754cdf"
+      "canonical_group_id": "cg-4dbf754cdf",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-maths-en",
+          "chapter_no": 10,
+          "page_from": 141,
+          "page_to": 141
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q082",
@@ -4475,7 +4587,15 @@
           "en": "Verified PYQ fact (079/2026, 2026): Answer to “In spur gear, which one of the following term is the radial distance between the pitch circle and the root circle?”",
           "ml": "KPSC വസ്തുത (079/2026, 2026): “In spur gear, which one of the following term is the radial distance between the pitch circle and the root circle?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 1,
+          "page_from": 23,
+          "page_to": 23
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q088",
@@ -4727,7 +4847,15 @@
           "en": "SCERT Std 12 (p.69): “3. Data Structures and Operations 3.3.2 Operations on queue As in the case of stacks, there are some restrictions in the insertion and deletion o…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 69): “3. Data Structures and Operations 3.3.2 Operations on queue As in the case of stacks, there are some restrictions in the insertion and deletion o…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 2,
+          "page_from": 84,
+          "page_to": 84
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q093",
@@ -4771,7 +4899,15 @@
           "en": "SCERT Std 11 (p.271): “XCHANGE OF GASES 271 sternum causing an increase in the volume of the thoracic chamber in the dorso-ventral axis. The overall increase in the tho…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 271): “XCHANGE OF GASES 271 sternum causing an increase in the volume of the thoracic chamber in the dorso-ventral axis. The overall increase in the tho…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-en",
+          "chapter_no": 1,
+          "page_from": 7,
+          "page_to": 7
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q094",
@@ -5032,7 +5168,15 @@
           "en": "NCERT Std 12 (p.26): “l feature, particularly in the northern plains. However, there are several areas, which have other forms of rural settlements. There are various…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 26): “l feature, particularly in the northern plains. However, there are several areas, which have other forms of rural settlements. There are various…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-geography-india-en",
+          "chapter_no": 2,
+          "page_from": 26,
+          "page_to": 26
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr3-2025-139-en-q099",

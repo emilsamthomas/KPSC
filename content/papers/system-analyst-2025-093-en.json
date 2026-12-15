@@ -182,7 +182,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-0a65c38b79"
+      "canonical_group_id": "cg-0a65c38b79",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-economics-part1-en",
+          "chapter_no": 2,
+          "page_from": 21,
+          "page_to": 21
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q004",
@@ -465,7 +473,15 @@
           "en": "NCERT Std 12 (p.41): “on, it was decided to place inside each polling booth a box for each candidate with the election symbol of that candidate. Each voter was given a…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 41): “on, it was decided to place inside each polling booth a box for each candidate with the election symbol of that candidate. Each voter was given a…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 4,
+          "page_from": 135,
+          "page_to": 135
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q013",
@@ -585,7 +601,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-c395f224db"
+      "canonical_group_id": "cg-c395f224db",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 3,
+          "page_from": 71,
+          "page_to": 71
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q016",
@@ -985,7 +1009,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-c07307d917"
+      "canonical_group_id": "cg-c07307d917",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-social-part2-en",
+          "chapter_no": 1,
+          "page_from": 9,
+          "page_to": 9
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q024",
@@ -1092,7 +1124,15 @@
           "en": "Verified PYQ fact (93/2025, 2025): Answer to “In VBScript, what is the scope of a variable declared with Dim inside a procedure?”",
           "ml": "KPSC വസ്തുത (93/2025, 2025): “In VBScript, what is the scope of a variable declared with Dim inside a procedure?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 2,
+          "page_from": 54,
+          "page_to": 54
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q027",
@@ -1801,7 +1841,15 @@
           "en": "SCERT Std 12 (p.165): “ay. The HTML code given in Example 5.18 creates an HTML Form to input a name and password. Figure 5.24 shows the resultant web page. Example 5.18…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 165): “ay. The HTML code given in Example 5.18 creates an HTML Form to input a name and password. Figure 5.24 shows the resultant web page. Example 5.18…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 9,
+          "page_from": 168,
+          "page_to": 168
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q042",
@@ -2610,7 +2658,15 @@
           "en": "SCERT Std 12 (p.138): “er the terms of the Act, any person may request information from a “public authority” (a body of Government or instrumentality of State) which is…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 138): “er the terms of the Act, any person may request information from a “public authority” (a body of Government or instrumentality of State) which is…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 1,
+          "page_from": 4,
+          "page_to": 4
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q057",
@@ -2999,7 +3055,15 @@
           "en": "Verified PYQ fact (002/2026, 2026): Answer to “Which layer is responsible for logical addressing (IP addressing)?”",
           "ml": "KPSC വസ്തുത (002/2026, 2026): “Which layer is responsible for logical addressing (IP addressing)?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 17,
+          "page_to": 17
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q065",
@@ -3092,7 +3156,15 @@
           "en": "NCERT Std 11 (p.197): “ers a village or group of villages. The intermediary level is the Mandal (also referred to as Block or Taluka). These bodies are called Mandal or…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 197): “ers a village or group of villages. The intermediary level is the Mandal (also referred to as Block or Taluka). These bodies are called Mandal or…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 3,
+          "page_from": 88,
+          "page_to": 88
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q067",
@@ -3325,7 +3397,15 @@
           "en": "SCERT Std 12 (p.46): “e presence or absence of hymen is not a reliable indicator of virginity or sexual experience. 46 Figure 3.4 A diagrammatic sectional view of Mamm…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 46): “e presence or absence of hymen is not a reliable indicator of virginity or sexual experience. 46 Figure 3.4 A diagrammatic sectional view of Mamm…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 179,
+          "page_to": 179
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q072",
@@ -3368,7 +3448,15 @@
           "en": "SCERT Std 11 (p.132): “ll not only gives shape to the cell and protects the cell from mechanical damage and infection, it also helps in cell-to-cell interaction and pro…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 132): “ll not only gives shape to the cell and protects the cell from mechanical damage and infection, it also helps in cell-to-cell interaction and pro…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-geography-en",
+          "chapter_no": 7,
+          "page_from": 90,
+          "page_to": 90
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q073",
@@ -3462,7 +3550,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-7d0f13ca0e"
+      "canonical_group_id": "cg-7d0f13ca0e",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 3,
+          "page_from": 70,
+          "page_to": 70
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q075",
@@ -3510,7 +3606,15 @@
           "en": "SCERT Std 12 (p.89): “te will be transferred to our computer (client) from the web server of DHSE. The client is usually a computer or a mobile device which has a brow…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 89): “te will be transferred to our computer (client) from the web server of DHSE. The client is usually a computer or a mobile device which has a brow…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 3,
+          "page_from": 88,
+          "page_to": 88
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q076",
@@ -3702,7 +3806,15 @@
           "en": "NCERT Std 11 (p.82): “at regularly spaced distances. For the maintenance of this communication system the Mongol nomads contributed a tenth of their herd – either hor…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 82): “at regularly spaced distances. For the maintenance of this communication system the Mongol nomads contributed a tenth of their herd – either hor…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-polity-theory-en",
+          "chapter_no": 6,
+          "page_from": 152,
+          "page_to": 152
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q080",
@@ -3889,7 +4001,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-96e1c5406e"
+      "canonical_group_id": "cg-96e1c5406e",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 3,
+          "page_from": 101,
+          "page_to": 101
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q094",
@@ -3982,7 +4102,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d5d447198b"
+      "canonical_group_id": "cg-d5d447198b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std5-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 91,
+          "page_to": 91
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q096",
@@ -4077,7 +4205,15 @@
           "en": "NCERT Std 10 (p.165): “3.5 Image Formation in Lenses Using Ray Diagrams We can represent image formation by lenses using ray diagrams. Ray diagrams will also help us to…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 165): “3.5 Image Formation in Lenses Using Ray Diagrams We can represent image formation by lenses using ray diagrams. Ray diagrams will also help us to…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 2,
+          "page_from": 57,
+          "page_to": 57
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q098",
@@ -4160,7 +4296,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-20bd57e3cf"
+      "canonical_group_id": "cg-20bd57e3cf",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 9,
+          "page_from": 194,
+          "page_to": 194
+        }
+      ]
     },
     {
       "question_id": "system-analyst-2025-093-en-q100",

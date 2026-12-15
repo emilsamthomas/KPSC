@@ -277,7 +277,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was C).",
-      "canonical_group_id": "cg-5cac166e36"
+      "canonical_group_id": "cg-5cac166e36",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-maths-en",
+          "chapter_no": 11,
+          "page_from": 155,
+          "page_to": 155
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q004",
@@ -328,7 +336,15 @@
           "en": "NCERT Std 10 (p.66): “ng, chrome plating, anodising or making alloys. Galvanisation is a method of protecting steel and iron from rusting by coating them with a thin l…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 66): “ng, chrome plating, anodising or making alloys. Galvanisation is a method of protecting steel and iron from rusting by coating them with a thin l…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 1,
+          "page_from": 13,
+          "page_to": 13
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q005",
@@ -501,7 +517,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-c03bfd0157"
+      "canonical_group_id": "cg-c03bfd0157",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-economics-part1-en",
+          "chapter_no": 5,
+          "page_from": 51,
+          "page_to": 51
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q009",
@@ -773,7 +797,15 @@
           "en": "SCERT Std 11 (p.18): “of length. It is defined by taking the fixed numerical value of the speed of light in vacuum c to be 299792458 when expressed in the unit m s–1…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 18): “of length. It is defined by taking the fixed numerical value of the speed of light in vacuum c to be 299792458 when expressed in the unit m s–1…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 2,
+          "page_from": 85,
+          "page_to": 85
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q015",
@@ -811,7 +843,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-32be8649d1"
+      "canonical_group_id": "cg-32be8649d1",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-en",
+          "chapter_no": 3,
+          "page_from": 58,
+          "page_to": 58
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q016",
@@ -1055,7 +1095,15 @@
           "en": "Verified PYQ fact (155/2025, 2025): Answer to “To determine the length of Bridge proposed to be built across a very wide river, the surveying method of choice will be :”",
           "ml": "KPSC വസ്തുത (155/2025, 2025): “To determine the length of Bridge proposed to be built across a very wide river, the surveying method of choice will be :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 6,
+          "page_from": 176,
+          "page_to": 176
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q021",
@@ -1941,7 +1989,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-f90bed74e0"
+      "canonical_group_id": "cg-f90bed74e0",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 6,
+          "page_from": 265,
+          "page_to": 265
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q039",
@@ -1978,7 +2034,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-89739cb5b2"
+      "canonical_group_id": "cg-89739cb5b2",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-polity-en",
+          "chapter_no": 4,
+          "page_from": 70,
+          "page_to": 70
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q040",
@@ -2015,7 +2079,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-b3439bffed"
+      "canonical_group_id": "cg-b3439bffed",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-maths-part1-en",
+          "chapter_no": 2,
+          "page_from": 46,
+          "page_to": 46
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q041",
@@ -2062,7 +2134,15 @@
           "en": "Verified PYQ fact (95/2025, 2025): Answer to “The uppermost horizontal structural member supporting the common rafters in a sloped roof is called :”",
           "ml": "KPSC വസ്തുത (95/2025, 2025): “The uppermost horizontal structural member supporting the common rafters in a sloped roof is called :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-history-en",
+          "chapter_no": 7,
+          "page_from": 98,
+          "page_to": 98
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q042",
@@ -2268,7 +2348,15 @@
           "en": "NCERT Std 11 (p.36): “ate the problems of floods and droughts simultaneously occuring in different parts of the country? (See Chapter 6 of the book). Can these problem…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 36): “ate the problems of floods and droughts simultaneously occuring in different parts of the country? (See Chapter 6 of the book). Can these problem…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 4,
+          "page_from": 149,
+          "page_to": 149
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q047",
@@ -2533,7 +2621,15 @@
           "en": "Verified PYQ fact (01/2025, 2025): Answer to “Act/Acts based on the provisions of which the entry of exotic pests to India is checked. i. The Insecticides Act, 1968 ii. Th”",
           "ml": "KPSC വസ്തുത (01/2025, 2025): “Act/Acts based on the provisions of which the entry of exotic pests to India is checked. i. The Insecticides Act, 1968 ii. Th” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-physics-part1-en",
+          "chapter_no": 1,
+          "page_from": 21,
+          "page_to": 21
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q053",
@@ -2732,7 +2828,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-bd8ee51edf"
+      "canonical_group_id": "cg-bd8ee51edf",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-physics-part1-en",
+          "chapter_no": 3,
+          "page_from": 87,
+          "page_to": 87
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q057",
@@ -3041,7 +3145,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e44e91cb38"
+      "canonical_group_id": "cg-e44e91cb38",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-geography-india-en",
+          "chapter_no": 4,
+          "page_from": 52,
+          "page_to": 52
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q063",
@@ -3084,7 +3196,15 @@
           "en": "Verified PYQ fact (95/2025, 2025): Answer to “Which brick wall thickness is measured in sq.m?”",
           "ml": "KPSC വസ്തുത (95/2025, 2025): “Which brick wall thickness is measured in sq.m?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std7-science-en",
+          "chapter_no": 12,
+          "page_from": 171,
+          "page_to": 171
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q064",
@@ -3287,7 +3407,15 @@
           "en": "Verified PYQ fact (71/2025, 2025): Answer to “Load bearing partition wall is called to be”",
           "ml": "KPSC വസ്തുത (71/2025, 2025): “Load bearing partition wall is called to be” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-physics-part1-en",
+          "chapter_no": 5,
+          "page_from": 122,
+          "page_to": 122
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q068",
@@ -3382,7 +3510,15 @@
           "en": "SCERT Std 12 (p.91): “dergoes polymerisation under low oxygen tension causing the change in the shape of the RBC from biconcave disc to elongated sickle like structure…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 91): “dergoes polymerisation under low oxygen tension causing the change in the shape of the RBC from biconcave disc to elongated sickle like structure…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 3,
+          "page_from": 108,
+          "page_to": 108
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q070",
@@ -3794,7 +3930,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-895e516ab2"
+      "canonical_group_id": "cg-895e516ab2",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-basicscience-part2-en",
+          "chapter_no": 2,
+          "page_from": 39,
+          "page_to": 39
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q078",
@@ -3934,7 +4078,15 @@
           "en": "NCERT Std 10 (p.46): “and the deltaic regions. Development of dense network of canal irrigation and tubewells have made it possible to grow rice in areas of less rainf…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 46): “and the deltaic regions. Development of dense network of canal irrigation and tubewells have made it possible to grow rice in areas of less rainf…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 3,
+          "page_from": 61,
+          "page_to": 61
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q081",
@@ -4126,7 +4278,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-644657e870"
+      "canonical_group_id": "cg-644657e870",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 7,
+          "page_from": 158,
+          "page_to": 158
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q086",
@@ -4791,7 +4951,15 @@
           "en": "NCERT Std 7 (p.182): “) The location of the sewage plant. (b) Treatment capacity. (c) The purpose of screening as the initial process. (d) How is air bubbled through t…”",
           "ml": "NCERT ക്ലാസ് 7 (പേജ് 182): “) The location of the sewage plant. (b) Treatment capacity. (c) The purpose of screening as the initial process. (d) How is air bubbled through t…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 3,
+          "page_from": 77,
+          "page_to": 77
+        }
+      ]
     },
     {
       "question_id": "overseer-civil-gr1-2026-061-en-q099",

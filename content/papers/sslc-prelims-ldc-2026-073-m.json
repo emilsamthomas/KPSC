@@ -310,7 +310,15 @@
       },
       "parse_confidence": 0.8414,
       "review_status": "verified",
-      "canonical_group_id": "cg-8b921e8f97"
+      "canonical_group_id": "cg-8b921e8f97",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 4,
+          "page_from": 70,
+          "page_to": 70
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q008",
@@ -573,7 +581,15 @@
       },
       "parse_confidence": 0.8118,
       "review_status": "verified",
-      "canonical_group_id": "cg-d83cb7e024"
+      "canonical_group_id": "cg-d83cb7e024",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 61,
+          "page_to": 61
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q014",
@@ -889,7 +905,15 @@
           "en": "Verified PYQ fact (172-2025 M, 2025): Answer to “ഇൻഡ്യയിൽ ഏറ്റവും കൂടുതൽ വനാവരണം (Forest Cover) ഉള്ള സംസ്ഥാനം ഏതാണ്‌ ?”",
           "ml": "KPSC വസ്തുത (172-2025 M, 2025): “ഇൻഡ്യയിൽ ഏറ്റവും കൂടുതൽ വനാവരണം (Forest Cover) ഉള്ള സംസ്ഥാനം ഏതാണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 5,
+          "page_from": 83,
+          "page_to": 83
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q020",
@@ -1350,7 +1374,15 @@
       "parse_confidence": 0.8533,
       "review_status": "verified",
       "key_change_note": "Revised in final KPSC key from provisional B to final D.",
-      "canonical_group_id": "cg-38048a5a83"
+      "canonical_group_id": "cg-38048a5a83",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "chapter_no": 4,
+          "page_from": 72,
+          "page_to": 72
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q030",
@@ -1790,7 +1822,15 @@
       },
       "parse_confidence": 0.8847,
       "review_status": "verified",
-      "canonical_group_id": "cg-8cc3c5a17e"
+      "canonical_group_id": "cg-8cc3c5a17e",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 3,
+          "page_from": 68,
+          "page_to": 68
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q040",
@@ -1875,7 +1915,15 @@
       },
       "parse_confidence": 0.8847,
       "review_status": "verified",
-      "canonical_group_id": "cg-8cbcd621b9"
+      "canonical_group_id": "cg-8cbcd621b9",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 3,
+          "page_from": 54,
+          "page_to": 54
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q042",
@@ -1912,7 +1960,15 @@
       },
       "parse_confidence": 0.8847,
       "review_status": "verified",
-      "canonical_group_id": "cg-a7d755eae6"
+      "canonical_group_id": "cg-a7d755eae6",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 61,
+          "page_to": 61
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q043",
@@ -1950,7 +2006,15 @@
       },
       "parse_confidence": 0.8503,
       "review_status": "verified",
-      "canonical_group_id": "cg-c9ac38e11f"
+      "canonical_group_id": "cg-c9ac38e11f",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 61,
+          "page_to": 61
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q044",
@@ -1988,7 +2052,15 @@
       },
       "parse_confidence": 0.8503,
       "review_status": "verified",
-      "canonical_group_id": "cg-d02522d5ba"
+      "canonical_group_id": "cg-d02522d5ba",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 61,
+          "page_to": 61
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q045",
@@ -2025,7 +2097,15 @@
       },
       "parse_confidence": 0.8503,
       "review_status": "verified",
-      "canonical_group_id": "cg-d549d36847"
+      "canonical_group_id": "cg-d549d36847",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 61,
+          "page_to": 61
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q046",
@@ -2105,7 +2185,15 @@
       },
       "parse_confidence": 0.833,
       "review_status": "verified",
-      "canonical_group_id": "cg-91ccdd9847"
+      "canonical_group_id": "cg-91ccdd9847",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 4,
+          "page_from": 99,
+          "page_to": 99
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q048",
@@ -2204,7 +2292,15 @@
           "en": "Lesson Fact (Physiography, Rivers, Backwaters & Districts of Kerala): Answer to “Which district has the longest coastline in Kerala?”",
           "ml": "പാഠഭാഗ വസ്തുത (കേരളത്തിന്റെ ഭൂപ്രകൃതി, നദികൾ, കായലുകൾ, ജില്ലകൾ): “കേരളത്തിൽ ഏറ്റവും കൂടുതൽ കടൽത്തീരമുള്ള ജില്ല?” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 61,
+          "page_to": 61
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q050",
@@ -2497,7 +2593,15 @@
       },
       "parse_confidence": 0.8612,
       "review_status": "verified",
-      "canonical_group_id": "cg-b3fa9e88f8"
+      "canonical_group_id": "cg-b3fa9e88f8",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 6,
+          "page_from": 104,
+          "page_to": 104
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q057",
@@ -2535,7 +2639,15 @@
       },
       "parse_confidence": 0.8612,
       "review_status": "verified",
-      "canonical_group_id": "cg-c81bd63d40"
+      "canonical_group_id": "cg-c81bd63d40",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 1,
+          "page_from": 8,
+          "page_to": 8
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q058",
@@ -2586,7 +2698,15 @@
           "en": "SCERT Std 9 (p.87): “ാഴ്വാരവും പാടവും? ആസ്ലാം പണിക്കാർ വൈലോപ്പിള്ളി ശ്രീധരമേനോൻ) രണ്ടാം ലോകയുദ്ധകാലത്ത്‌ കേരളത്തിൽനിന്നും ആസ്ലാമിലേക്ക്‌ തൊഴിലന്വേഷിച്ചു പോയ ആളുകളെക്ക…”",
           "ml": "SCERT ക്ലാസ് 9 (പേജ് 87): “ാഴ്വാരവും പാടവും? ആസ്ലാം പണിക്കാർ വൈലോപ്പിള്ളി ശ്രീധരമേനോൻ) രണ്ടാം ലോകയുദ്ധകാലത്ത്‌ കേരളത്തിൽനിന്നും ആസ്ലാമിലേക്ക്‌ തൊഴിലന്വേഷിച്ചു പോയ ആളുകളെക്ക…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part2-ml",
+          "chapter_no": 2,
+          "page_from": 43,
+          "page_to": 43
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q059",
@@ -2629,7 +2749,15 @@
           "en": "Verified PYQ fact (053/2022, 2022): Answer to “കൊച്ചി രാജ്യപരജാമണ്ഡലത്തിന്റെ ആദ്യ പ്രസിഡന്റ്‌.”",
           "ml": "KPSC വസ്തുത (053/2022, 2022): “കൊച്ചി രാജ്യപരജാമണ്ഡലത്തിന്റെ ആദ്യ പ്രസിഡന്റ്‌.” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part2-ml",
+          "chapter_no": 1,
+          "page_from": 22,
+          "page_to": 22
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q060",
@@ -2840,7 +2968,15 @@
           "en": "Verified PYQ fact (003/2018, 2018): Answer to “വെള്ളത്തിൽ ലയിക്കുന്ന വിറ്റാമിൻ”",
           "ml": "KPSC വസ്തുത (003/2018, 2018): “വെള്ളത്തിൽ ലയിക്കുന്ന വിറ്റാമിൻ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 1,
+          "page_from": 32,
+          "page_to": 32
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q065",
@@ -2883,7 +3019,15 @@
           "en": "SCERT Std 10 (p.41): “സംവിധാനത്തെ ഉത്തേജിപ്പിച്ച്‌ രോഗകാരികൾക്കെതിരെ ആന്റിബോഡികൾ ഉൽപാദിപ്പിക്കാൻ സഹായിക്കുന്നു. ഈ ആന്റിബോഡികൾ പിന്നീട്‌ ശരീരത്തിൽ നിലനിൽക്കുകയും രോഗങ്ങ…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 41): “സംവിധാനത്തെ ഉത്തേജിപ്പിച്ച്‌ രോഗകാരികൾക്കെതിരെ ആന്റിബോഡികൾ ഉൽപാദിപ്പിക്കാൻ സഹായിക്കുന്നു. ഈ ആന്റിബോഡികൾ പിന്നീട്‌ ശരീരത്തിൽ നിലനിൽക്കുകയും രോഗങ്ങ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-ml",
+          "chapter_no": 1,
+          "page_from": 23,
+          "page_to": 23
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q066",
@@ -3016,7 +3160,15 @@
           "en": "SCERT Std 10 (p.34): “1 = ദഹനപഥത്തിലെയും മൂത്രചഥത്തിലെയും ഉപകാരി ബാക്ടീരിയകൾ - ശ്രേഷ്ടം, ശ്ലേഷ്ടസ്മരം ചിത്രികണം 2! പ്രേമികരല പ്രതിരോധ സംവിധാനങ്ങൾ ശരീരഭാഗം പ്രതിരോധസംവി…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 34): “1 = ദഹനപഥത്തിലെയും മൂത്രചഥത്തിലെയും ഉപകാരി ബാക്ടീരിയകൾ - ശ്രേഷ്ടം, ശ്ലേഷ്ടസ്മരം ചിത്രികണം 2! പ്രേമികരല പ്രതിരോധ സംവിധാനങ്ങൾ ശരീരഭാഗം പ്രതിരോധസംവി…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social2-part2-ml",
+          "chapter_no": 1,
+          "page_from": 12,
+          "page_to": 12
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q069",
@@ -3054,7 +3206,15 @@
       },
       "parse_confidence": 0.8253,
       "review_status": "verified",
-      "canonical_group_id": "cg-91045411e8"
+      "canonical_group_id": "cg-91045411e8",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 2,
+          "page_from": 53,
+          "page_to": 53
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q070",
@@ -3280,7 +3440,15 @@
           "en": "SCERT Std 9 (p.91): “മാനവവിഭവശേഷി രാഷ്ട്രപുരോഗതിക്കായി aaa കുറഞ്ഞ ഉൽപാദനക്ഷമത, [ ദാരിദ്യം ജോലി ചെയ്യാനുള്ള ശേഷിക്കുറവ്‌ ഉയർന്ന ശിശുമരണ നിരക്ക്‌, കുറഞ്ഞ ആയുർദൈർഘ്യം, ആ…”",
           "ml": "SCERT ക്ലാസ് 9 (പേജ് 91): “മാനവവിഭവശേഷി രാഷ്ട്രപുരോഗതിക്കായി aaa കുറഞ്ഞ ഉൽപാദനക്ഷമത, [ ദാരിദ്യം ജോലി ചെയ്യാനുള്ള ശേഷിക്കുറവ്‌ ഉയർന്ന ശിശുമരണ നിരക്ക്‌, കുറഞ്ഞ ആയുർദൈർഘ്യം, ആ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part2-ml",
+          "chapter_no": 3,
+          "page_from": 66,
+          "page_to": 66
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q075",
@@ -3331,7 +3499,15 @@
           "en": "SCERT Std 10 (p.41): “്‌? ഇരുമ്പിന്റെ ഉപരിതലത്തിൽ രൂപപ്പെടുന്ന ഹൈഡ്രേറ്റഡ്‌ അയൺ ഓക്സൈഡ്‌ (തുരുമ്പ്‌), സുഷിരങ്ങളുള്ളതും പൊടിയുന്നതും ആണ്‌ (ചിത്രം 6.8). അതിനാൽ ലോഹം പൂർണ…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 41): “്‌? ഇരുമ്പിന്റെ ഉപരിതലത്തിൽ രൂപപ്പെടുന്ന ഹൈഡ്രേറ്റഡ്‌ അയൺ ഓക്സൈഡ്‌ (തുരുമ്പ്‌), സുഷിരങ്ങളുള്ളതും പൊടിയുന്നതും ആണ്‌ (ചിത്രം 6.8). അതിനാൽ ലോഹം പൂർണ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 3,
+          "page_from": 58,
+          "page_to": 58
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q076",
@@ -3412,7 +3588,15 @@
       },
       "parse_confidence": 0.8357,
       "review_status": "verified",
-      "canonical_group_id": "cg-a4d0224931"
+      "canonical_group_id": "cg-a4d0224931",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 1,
+          "page_from": 7,
+          "page_to": 7
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q078",
@@ -3810,7 +3994,15 @@
       },
       "parse_confidence": 0.8801,
       "review_status": "verified",
-      "canonical_group_id": "cg-cc0385d6dd"
+      "canonical_group_id": "cg-cc0385d6dd",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part1-ml",
+          "chapter_no": 1,
+          "page_from": 26,
+          "page_to": 26
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q090",
@@ -3893,7 +4085,15 @@
       },
       "parse_confidence": 0.8801,
       "review_status": "verified",
-      "canonical_group_id": "cg-ee84c9bb8f"
+      "canonical_group_id": "cg-ee84c9bb8f",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part1-ml",
+          "chapter_no": 1,
+          "page_from": 22,
+          "page_to": 22
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q092",
@@ -3930,7 +4130,15 @@
       },
       "parse_confidence": 0.8801,
       "review_status": "verified",
-      "canonical_group_id": "cg-9ba10d33f4"
+      "canonical_group_id": "cg-9ba10d33f4",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part2-ml",
+          "chapter_no": 1,
+          "page_from": 14,
+          "page_to": 14
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q093",
@@ -4012,7 +4220,15 @@
       },
       "parse_confidence": 0.8931,
       "review_status": "verified",
-      "canonical_group_id": "cg-e5f12e515c"
+      "canonical_group_id": "cg-e5f12e515c",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part2-ml",
+          "chapter_no": 6,
+          "page_from": 129,
+          "page_to": 129
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q095",
@@ -4049,7 +4265,15 @@
       },
       "parse_confidence": 0.8931,
       "review_status": "verified",
-      "canonical_group_id": "cg-2a2af07eea"
+      "canonical_group_id": "cg-2a2af07eea",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 3,
+          "page_from": 51,
+          "page_to": 51
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q096",
@@ -4219,7 +4443,15 @@
       },
       "parse_confidence": 0.8931,
       "review_status": "verified",
-      "canonical_group_id": "cg-c1769ee13f"
+      "canonical_group_id": "cg-c1769ee13f",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 7,
+          "page_from": 110,
+          "page_to": 110
+        }
+      ]
     },
     {
       "question_id": "sslc-prelims-ldc-2026-073-m-q100",
@@ -4256,7 +4488,15 @@
       },
       "parse_confidence": 0.8931,
       "review_status": "verified",
-      "canonical_group_id": "cg-7322740efb"
+      "canonical_group_id": "cg-7322740efb",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part1-ml",
+          "chapter_no": 3,
+          "page_from": 64,
+          "page_to": 64
+        }
+      ]
     }
   ]
 }

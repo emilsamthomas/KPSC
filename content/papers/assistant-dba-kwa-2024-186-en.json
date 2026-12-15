@@ -97,7 +97,15 @@
       },
       "parse_confidence": 0.8996,
       "review_status": "verified",
-      "canonical_group_id": "cg-957dfea0e7"
+      "canonical_group_id": "cg-957dfea0e7",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 11,
+          "page_from": 237,
+          "page_to": 237
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q003",
@@ -285,7 +293,15 @@
       },
       "parse_confidence": 0.8667,
       "review_status": "verified",
-      "canonical_group_id": "cg-aa87dbab4b"
+      "canonical_group_id": "cg-aa87dbab4b",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-polity-const-en",
+          "chapter_no": 7,
+          "page_from": 181,
+          "page_to": 181
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q007",
@@ -1131,7 +1147,15 @@
           "en": "SCERT Std 12 (p.46): “or programs. b. It is good for defining abstract data types. c. Implementation details are hidden from other modules and have a clearly defined i…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 46): “or programs. b. It is good for defining abstract data types. c. Implementation details are hidden from other modules and have a clearly defined i…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-en",
+          "chapter_no": 5,
+          "page_from": 80,
+          "page_to": 80
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q025",
@@ -1261,7 +1285,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was B).",
-      "canonical_group_id": "cg-237bbf8550"
+      "canonical_group_id": "cg-237bbf8550",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-basicscience-part1-en",
+          "chapter_no": 5,
+          "page_from": 96,
+          "page_to": 96
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q028",
@@ -1716,7 +1748,15 @@
           "en": "SCERT Std 11 (p.104): “s worldwide. Gandhi believed that peace does not come from everyone accepting and following the same religion, but from appreciating the religion…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 104): “s worldwide. Gandhi believed that peace does not come from everyone accepting and following the same religion, but from appreciating the religion…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 4,
+          "page_from": 98,
+          "page_to": 98
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q037",
@@ -1977,7 +2017,15 @@
           "en": "SCERT Std 5 (p.14): “Village. There is Peeli! 14 I have been waiting here for a long time. Why are you so late?…”",
           "ml": "SCERT ക്ലാസ് 5 (പേജ് 14): “Village. There is Peeli! 14 I have been waiting here for a long time. Why are you so late?…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part1-en",
+          "chapter_no": 2,
+          "page_from": 44,
+          "page_to": 44
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q042",
@@ -2295,7 +2343,15 @@
           "en": "Verified PYQ fact (61-2025, 2025): Answer to “According to Berwick Sayers, which is the quality of notation ? i. Brevity ii. mnemonics iii. Simplicity iv. Flexibility”",
           "ml": "KPSC വസ്തുത (61-2025, 2025): “According to Berwick Sayers, which is the quality of notation ? i. Brevity ii. mnemonics iii. Simplicity iv. Flexibility” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-macroeconomics-en",
+          "chapter_no": 5,
+          "page_from": 89,
+          "page_to": 89
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q048",
@@ -3088,7 +3144,15 @@
           "en": "SCERT Std 7 (p.62): “corching sunlight is coming through the window! Close the curtain dear… But the window is closed! Then how can the sunlight enter the room? This…”",
           "ml": "SCERT ക്ലാസ് 7 (പേജ് 62): “corching sunlight is coming through the window! Close the curtain dear… But the window is closed! Then how can the sunlight enter the room? This…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 1,
+          "page_from": 32,
+          "page_to": 32
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q064",
@@ -3478,7 +3542,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-02db989483"
+      "canonical_group_id": "cg-02db989483",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 5,
+          "page_from": 140,
+          "page_to": 140
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q072",
@@ -3521,7 +3593,15 @@
           "en": "SCERT Std 12 (p.148): “shree initiative has today succeeded in addressing the basic needs of the less privileged women by providing them a more dignified life and a bet…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 148): “shree initiative has today succeeded in addressing the basic needs of the less privileged women by providing them a more dignified life and a bet…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-geography-india-en",
+          "chapter_no": 2,
+          "page_from": 25,
+          "page_to": 25
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q073",
@@ -3558,7 +3638,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-fc2d19ee43"
+      "canonical_group_id": "cg-fc2d19ee43",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 7,
+          "page_from": 196,
+          "page_to": 196
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q074",
@@ -3605,7 +3693,15 @@
           "en": "Verified PYQ fact (91/26 - M, 2026): Answer to “A person receives an apparently genuine email asking them to click a link and provide their bank login credentials. The email”",
           "ml": "KPSC വസ്തുത (91/26 - M, 2026): “A person receives an apparently genuine email asking them to click a link and provide their bank login credentials. The email” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 2,
+          "page_from": 45,
+          "page_to": 45
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q075",
@@ -3642,7 +3738,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-ab10d76ff7"
+      "canonical_group_id": "cg-ab10d76ff7",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 1,
+          "page_from": 29,
+          "page_to": 29
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q076",
@@ -3725,7 +3829,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-bd7bade6f7"
+      "canonical_group_id": "cg-bd7bade6f7",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 9,
+          "page_from": 203,
+          "page_to": 203
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q078",
@@ -3870,7 +3982,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-171325afab"
+      "canonical_group_id": "cg-171325afab",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 2,
+          "page_from": 48,
+          "page_to": 48
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q081",
@@ -3913,7 +4033,15 @@
           "en": "SCERT Std 10 (p.70): “density of forest and the difficulty of transporting logs hinder commercial lumbering. Additionally, the hardwoods are too heavy to be floated do…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 70): “density of forest and the difficulty of transporting logs hinder commercial lumbering. Additionally, the hardwoods are too heavy to be floated do…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 14,
+          "page_from": 221,
+          "page_to": 221
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q082",
@@ -4063,7 +4191,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-463b15bf28"
+      "canonical_group_id": "cg-463b15bf28",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 4,
+          "page_from": 145,
+          "page_to": 145
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q092",
@@ -4153,7 +4289,15 @@
           "en": "NCERT Std 12 (p.78): “popular movement Gandhiji hoped that by coupling non-cooperation with Khilafat, India’s two major religious communities, Hindus and Muslims, coul…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 78): “popular movement Gandhiji hoped that by coupling non-cooperation with Khilafat, India’s two major religious communities, Hindus and Muslims, coul…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 5,
+          "page_from": 190,
+          "page_to": 190
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q094",
@@ -4356,7 +4500,15 @@
           "en": "SCERT Std 11 (p.18): “nits, there are two more units that are defined for (a) plane angle dθ as the ratio of length of arc ds to the radius r and (b) solid angle dΩ as…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 18): “nits, there are two more units that are defined for (a) plane angle dθ as the ratio of length of arc ds to the radius r and (b) solid angle dΩ as…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 1,
+          "page_from": 4,
+          "page_to": 4
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q098",
@@ -4451,7 +4603,15 @@
           "en": "SCERT Std 12 (p.46): “. It can be used to implement real life scenarios. f. It can define new data types as well as new operations for operators. 2.2 Basic concepts of…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 46): “. It can be used to implement real life scenarios. f. It can define new data types as well as new operations for operators. 2.2 Basic concepts of…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 4,
+          "page_from": 134,
+          "page_to": 134
+        }
+      ]
     },
     {
       "question_id": "assistant-dba-kwa-2024-186-en-q100",
@@ -4488,7 +4648,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-dccbaadaab"
+      "canonical_group_id": "cg-dccbaadaab",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 2,
+          "page_from": 52,
+          "page_to": 52
+        }
+      ]
     }
   ]
 }

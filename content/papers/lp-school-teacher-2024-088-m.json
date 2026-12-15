@@ -442,7 +442,15 @@
       },
       "parse_confidence": 0.8543,
       "review_status": "verified",
-      "canonical_group_id": "cg-52b626a563"
+      "canonical_group_id": "cg-52b626a563",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part1-ml",
+          "chapter_no": 1,
+          "page_from": 26,
+          "page_to": 26
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q010",
@@ -555,7 +563,15 @@
       },
       "parse_confidence": 0.8543,
       "review_status": "verified",
-      "canonical_group_id": "cg-34a252bfd6"
+      "canonical_group_id": "cg-34a252bfd6",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 1,
+          "page_from": 4,
+          "page_to": 4
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q013",
@@ -593,7 +609,15 @@
       "parse_confidence": 0.8543,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was N/A).",
-      "canonical_group_id": "cg-7fba62b5e6"
+      "canonical_group_id": "cg-7fba62b5e6",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 1,
+          "page_from": 26,
+          "page_to": 26
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q014",
@@ -700,7 +724,15 @@
           "en": "SCERT Std 9 (p.78): “കാര്യനിർവഹണ വിഭാഗം (Political Executive) രാഷ്ട്രപതി, ഉപരാഷ്ട്രപതി, സർക്കാരിന്‌ നേതൃത്വം നൽ കുന്ന പ്രധാനമന്തി, മന്ത്രിമാർ എന്നിവരടങ്ങുന്നതാണ്‌ രാ…”",
           "ml": "SCERT ക്ലാസ് 9 (പേജ് 78): “കാര്യനിർവഹണ വിഭാഗം (Political Executive) രാഷ്ട്രപതി, ഉപരാഷ്ട്രപതി, സർക്കാരിന്‌ നേതൃത്വം നൽ കുന്ന പ്രധാനമന്തി, മന്ത്രിമാർ എന്നിവരടങ്ങുന്നതാണ്‌ രാ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 5,
+          "page_from": 107,
+          "page_to": 107
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q016",
@@ -788,7 +820,15 @@
           "en": "Verified PYQ fact (50-2025, 2025): Answer to “Choose the correct statement/s connected to Voyage Accounts from the following: (i) \u0007Primage is the additional freight collec”",
           "ml": "KPSC വസ്തുത (50-2025, 2025): “Choose the correct statement/s connected to Voyage Accounts from the following: (i) \u0007Primage is the additional freight collec” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-ml",
+          "chapter_no": 5,
+          "page_from": 96,
+          "page_to": 96
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q018",
@@ -836,7 +876,15 @@
           "en": "Verified PYQ fact (89/2025/M, 2025): Answer to “Al അധിഷ്ഠിത റിയൽ ടൈം ഫോറസ്റ്റ്‌ അലേർട്ട്‌ സിസ്റ്റം ആരംഭിച്ച ആദ്യസംസ്ഥാനം ഏത്‌ ?”",
           "ml": "KPSC വസ്തുത (89/2025/M, 2025): “Al അധിഷ്ഠിത റിയൽ ടൈം ഫോറസ്റ്റ്‌ അലേർട്ട്‌ സിസ്റ്റം ആരംഭിച്ച ആദ്യസംസ്ഥാനം ഏത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 1,
+          "page_from": 3,
+          "page_to": 3
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q019",
@@ -961,7 +1009,15 @@
       },
       "parse_confidence": 0.8449,
       "review_status": "verified",
-      "canonical_group_id": "cg-52f81fb752"
+      "canonical_group_id": "cg-52f81fb752",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part1-ml",
+          "chapter_no": 1,
+          "page_from": 15,
+          "page_to": 15
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q022",
@@ -1036,7 +1092,15 @@
       },
       "parse_confidence": 0.826,
       "review_status": "verified",
-      "canonical_group_id": "cg-638c08460b"
+      "canonical_group_id": "cg-638c08460b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part2-ml",
+          "chapter_no": 1,
+          "page_from": 17,
+          "page_to": 17
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q024",
@@ -1156,7 +1220,15 @@
       },
       "parse_confidence": 0.8464,
       "review_status": "verified",
-      "canonical_group_id": "cg-0338f6446e"
+      "canonical_group_id": "cg-0338f6446e",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part2-ml",
+          "chapter_no": 1,
+          "page_from": 18,
+          "page_to": 18
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q027",
@@ -1230,7 +1302,15 @@
       },
       "parse_confidence": 0.8464,
       "review_status": "verified",
-      "canonical_group_id": "cg-0bf60259f0"
+      "canonical_group_id": "cg-0bf60259f0",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part1-ml",
+          "chapter_no": 1,
+          "page_from": 15,
+          "page_to": 15
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q029",
@@ -1396,7 +1476,15 @@
       },
       "parse_confidence": 0.8298,
       "review_status": "verified",
-      "canonical_group_id": "cg-3c6eb07eeb"
+      "canonical_group_id": "cg-3c6eb07eeb",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part1-ml",
+          "chapter_no": 4,
+          "page_from": 81,
+          "page_to": 81
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q033",
@@ -1523,7 +1611,15 @@
       },
       "parse_confidence": 0.8298,
       "review_status": "verified",
-      "canonical_group_id": "cg-dee2cb386e"
+      "canonical_group_id": "cg-dee2cb386e",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 56,
+          "page_to": 56
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q036",
@@ -1687,7 +1783,15 @@
           "en": "SCERT Std 10 (p.90): “ജീവശാസ്ത്രം - X കേൾവി (Hearing) കാഴ്ച പോലെ കേൾവിയും ഒരു സംവേദനാനുഭവമാണെന്നറിയാ മല്ലോ. ചെവികളും മസ്തിഷ്‌കവും ചേർന്നുതരുന്ന അനുഭവമാണ്‌ കേൾവി. കേൾവി…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 90): “ജീവശാസ്ത്രം - X കേൾവി (Hearing) കാഴ്ച പോലെ കേൾവിയും ഒരു സംവേദനാനുഭവമാണെന്നറിയാ മല്ലോ. ചെവികളും മസ്തിഷ്‌കവും ചേർന്നുതരുന്ന അനുഭവമാണ്‌ കേൾവി. കേൾവി…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 55,
+          "page_to": 55
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q041",
@@ -1822,7 +1926,15 @@
           "en": "Lesson Fact (Human Physiology, Vitamins & Deficiency Diseases): Answer to “Which vitamin is essential for normal blood clotting?”",
           "ml": "പാഠഭാഗ വസ്തുത (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): “രക്തം കട്ടപിടിക്കാൻ അത്യന്താപേക്ഷിതമായ വിറ്റാമിൻ ഏത്?” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social2-part2-ml",
+          "chapter_no": 3,
+          "page_from": 53,
+          "page_to": 53
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q044",
@@ -1869,7 +1981,15 @@
           "en": "SCERT Std 10 (p.70): “ിക്‌ ജീൻ 8 നിക്ഷേപിക്കുന്നതിനാൽ, ഈ ചികിത്സാരീതിയെ ജീൻതെറാപ്പി എന്നും തൊറാപ്പിയിലൂടെ ആരോഗ്യമുള്ള ജീനുകളെ സ്റ്റം സെൽ തൊറാപ്പി എന്നും വിശേഷിപ്പിക്കാ…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 70): “ിക്‌ ജീൻ 8 നിക്ഷേപിക്കുന്നതിനാൽ, ഈ ചികിത്സാരീതിയെ ജീൻതെറാപ്പി എന്നും തൊറാപ്പിയിലൂടെ ആരോഗ്യമുള്ള ജീനുകളെ സ്റ്റം സെൽ തൊറാപ്പി എന്നും വിശേഷിപ്പിക്കാ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 3,
+          "page_from": 70,
+          "page_to": 70
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q045",
@@ -1920,7 +2040,15 @@
           "en": "SCERT Std 9 (p.24): “‌ (ലഡാക്ക്‌) AQ) സെയ്കോവ (അസം) പൂക്കളുടെ താഴ്വര (ഉത്തരാഖണ്ഡ്‌) കാസിരംഗ (അസം) കോർബറ്റ്‌ (ഉത്തരാഖണ്ഡ്‌) മാനസ്‌ (അസം) രാജാജി ദേശീയോദ്യാനം (ഉത്തരാഖണ്…”",
           "ml": "SCERT ക്ലാസ് 9 (പേജ് 24): “‌ (ലഡാക്ക്‌) AQ) സെയ്കോവ (അസം) പൂക്കളുടെ താഴ്വര (ഉത്തരാഖണ്ഡ്‌) കാസിരംഗ (അസം) കോർബറ്റ്‌ (ഉത്തരാഖണ്ഡ്‌) മാനസ്‌ (അസം) രാജാജി ദേശീയോദ്യാനം (ഉത്തരാഖണ്…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part2-ml",
+          "chapter_no": 2,
+          "page_from": 48,
+          "page_to": 48
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q046",
@@ -2472,7 +2600,15 @@
       },
       "parse_confidence": 0.8508,
       "review_status": "verified",
-      "canonical_group_id": "cg-2ace958a16"
+      "canonical_group_id": "cg-2ace958a16",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part2-ml",
+          "chapter_no": 5,
+          "page_from": 113,
+          "page_to": 113
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q061",
@@ -2509,7 +2645,15 @@
       },
       "parse_confidence": 0.8508,
       "review_status": "verified",
-      "canonical_group_id": "cg-5b4586306b"
+      "canonical_group_id": "cg-5b4586306b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social2-part2-ml",
+          "chapter_no": 2,
+          "page_from": 35,
+          "page_to": 35
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q062",
@@ -2552,7 +2696,15 @@
           "en": "Verified PYQ fact (80/2024, 2024): Answer to “താഴെ പറയുന്നവയിൽ വികാസത്തെ സംബന്ധിച്ച്‌ ശരിയല്ലാത്ത പ്രസ്താവന ഏത്‌ ?”",
           "ml": "KPSC വസ്തുത (80/2024, 2024): “താഴെ പറയുന്നവയിൽ വികാസത്തെ സംബന്ധിച്ച്‌ ശരിയല്ലാത്ത പ്രസ്താവന ഏത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part1-ml",
+          "chapter_no": 5,
+          "page_from": 123,
+          "page_to": 123
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q063",
@@ -2632,7 +2784,15 @@
       },
       "parse_confidence": 0.8508,
       "review_status": "verified",
-      "canonical_group_id": "cg-16ea0368da"
+      "canonical_group_id": "cg-16ea0368da",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 4,
+          "page_from": 94,
+          "page_to": 94
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q065",
@@ -3017,7 +3177,15 @@
       },
       "parse_confidence": 0.8408,
       "review_status": "verified",
-      "canonical_group_id": "cg-8fb77c5fe9"
+      "canonical_group_id": "cg-8fb77c5fe9",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part2-ml",
+          "chapter_no": 2,
+          "page_from": 34,
+          "page_to": 34
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q076",
@@ -3214,7 +3382,15 @@
       },
       "parse_confidence": 0.9431,
       "review_status": "verified",
-      "canonical_group_id": "cg-4dbc58c598"
+      "canonical_group_id": "cg-4dbc58c598",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-ml",
+          "chapter_no": 3,
+          "page_from": 65,
+          "page_to": 65
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q081",
@@ -3419,7 +3595,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-cb46a1d7f5"
+      "canonical_group_id": "cg-cb46a1d7f5",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std7-geography-en",
+          "chapter_no": 1,
+          "page_from": 5,
+          "page_to": 5
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q085",
@@ -3810,7 +3994,15 @@
           "en": "Lesson Fact (Malayalam Literary Movements, Classic Works & Major Awards): Answer to “Which Malayalam writer is known as the 'Beypore Sultan' and authored 'Balyakalasakhi' and 'Ntuppuppakkoranendarnnu'?”",
           "ml": "പാഠഭാഗ വസ്തുത (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): “'ബേപ്പൂർ സുൽത്താൻ' എന്നറിയപ്പെടുന്നതും 'ബാല്യകാലസഖി' രചിച്ചതുമായ മലയാള സാഹിത്യകാരൻ ആര്?” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social2-part2-ml",
+          "chapter_no": 3,
+          "page_from": 53,
+          "page_to": 53
+        }
+      ]
     },
     {
       "question_id": "lp-school-teacher-2024-088-m-q093",

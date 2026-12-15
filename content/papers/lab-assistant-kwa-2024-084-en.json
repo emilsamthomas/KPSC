@@ -161,7 +161,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-56b8190d50"
+      "canonical_group_id": "cg-56b8190d50",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part2-en",
+          "chapter_no": 4,
+          "page_from": 69,
+          "page_to": 69
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q004",
@@ -408,7 +416,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9e2d21550f"
+      "canonical_group_id": "cg-9e2d21550f",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 12,
+          "page_from": 256,
+          "page_to": 256
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q009",
@@ -455,7 +471,15 @@
           "en": "SCERT Std 7 (p.41): “report of the project you have done and present it in your class. Let’s Assess 1. Which among the following can be used as an indicator of acid?…”",
           "ml": "SCERT ക്ലാസ് 7 (പേജ് 41): “report of the project you have done and present it in your class. Let’s Assess 1. Which among the following can be used as an indicator of acid?…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-social-part2-en",
+          "chapter_no": 1,
+          "page_from": 17,
+          "page_to": 17
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q010",
@@ -600,7 +624,15 @@
           "en": "Lesson Fact (Indian River Systems, Monsoon Mechanism & Soils): Answer to “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph”",
           "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യയിലെ നദീവ്യവസ്ഥകൾ, മൺസൂൺ, മണ്ണിനങ്ങൾ): “Which among the following statements is/are correct? (i) The plot of discharge of a river against time is known as Hyetograph” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part2-en",
+          "chapter_no": 2,
+          "page_from": 25,
+          "page_to": 25
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q013",
@@ -742,7 +774,15 @@
           "en": "SCERT Std 11 (p.128): “is selectively permeable in nature and interacts with the outside world. This membrane is similar structurally to that of the eukaryotes. A spec…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 128): “is selectively permeable in nature and interacts with the outside world. This membrane is similar structurally to that of the eukaryotes. A spec…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 6,
+          "page_from": 329,
+          "page_to": 329
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q016",
@@ -793,7 +833,15 @@
           "en": "SCERT Std 11 (p.279): “different types of granulocytes, while lymphocytes and monocytes are the agranulocytes. Neutrophils are the most abundant cells (60-65 per cent)…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 279): “different types of granulocytes, while lymphocytes and monocytes are the agranulocytes. Neutrophils are the most abundant cells (60-65 per cent)…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 36,
+          "page_to": 36
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q017",
@@ -998,7 +1046,15 @@
           "en": "SCERT Std 11 (p.280): “BO grouping is based on the presence or absence of two surface antigens (chemicals that can induce immune response) on the RBCs namely A and B. S…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 280): “BO grouping is based on the presence or absence of two surface antigens (chemicals that can induce immune response) on the RBCs namely A and B. S…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-macroeconomics-en",
+          "chapter_no": 4,
+          "page_from": 67,
+          "page_to": 67
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q021",
@@ -1041,7 +1097,15 @@
           "en": "SCERT Std 10 (p.60): “scuss some important women's movements. Anti-Arrack Movement The Anti-Arrack Movement is a women's movement that emerged in the Nellore district…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 60): “scuss some important women's movements. Anti-Arrack Movement The Anti-Arrack Movement is a women's movement that emerged in the Nellore district…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 4,
+          "page_from": 152,
+          "page_to": 152
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q022",
@@ -1088,7 +1152,15 @@
           "en": "SCERT Std 11 (p.281): “substance present in the plasma called prothrombin. An enzyme complex, thrombokinase, is required for the above reaction. This complex is formed…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 281): “substance present in the plasma called prothrombin. An enzyme complex, thrombokinase, is required for the above reaction. This complex is formed…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 5,
+          "page_from": 106,
+          "page_to": 106
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q023",
@@ -1328,7 +1400,15 @@
           "en": "SCERT Std 12 (p.63): “ydiasis, genital warts, trichomoniasis, hepatitis-B and of course, the most discussed infection in the recent years, HIV leading to AIDS are some…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 63): “ydiasis, genital warts, trichomoniasis, hepatitis-B and of course, the most discussed infection in the recent years, HIV leading to AIDS are some…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 6,
+          "page_from": 298,
+          "page_to": 298
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q028",
@@ -1371,7 +1451,15 @@
           "en": "SCERT Std 5 (p.27): “mmunicable diseases Dengue fever Cancer Jaundice Diabetes Table 2.1…”",
           "ml": "SCERT ക്ലാസ് 5 (പേജ് 27): “mmunicable diseases Dengue fever Cancer Jaundice Diabetes Table 2.1…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 5,
+          "page_from": 279,
+          "page_to": 279
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q029",
@@ -1923,7 +2011,15 @@
           "en": "SCERT Std 11 (p.18): “acilli), the comma-shaped Vibrium (pl.: vibrio) and the spiral Spirillum (pl.: spirilla) (Figure 2.1). Flagellum Spore Cocci Spirilla Bacilli Vib…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 18): “acilli), the comma-shaped Vibrium (pl.: vibrio) and the spiral Spirillum (pl.: spirilla) (Figure 2.1). Flagellum Spore Cocci Spirilla Bacilli Vib…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-science-en",
+          "chapter_no": 4,
+          "page_from": 59,
+          "page_to": 59
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q040",
@@ -1960,7 +2056,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9b0b85047c"
+      "canonical_group_id": "cg-9b0b85047c",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 3,
+          "page_from": 127,
+          "page_to": 127
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q041",
@@ -2057,7 +2161,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-26d224fd05"
+      "canonical_group_id": "cg-26d224fd05",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-phys-en",
+          "chapter_no": 3,
+          "page_from": 29,
+          "page_to": 29
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q043",
@@ -2353,7 +2465,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-69e814b951"
+      "canonical_group_id": "cg-69e814b951",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 4,
+          "page_from": 203,
+          "page_to": 203
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q049",
@@ -2456,7 +2576,15 @@
           "en": "Verified PYQ fact (121-2024, 2024): Answer to “The iodine test is used for the detection of adulteration of milk with which of the following compounds?”",
           "ml": "KPSC വസ്തുത (121-2024, 2024): “The iodine test is used for the detection of adulteration of milk with which of the following compounds?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 3,
+          "page_from": 138,
+          "page_to": 138
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q051",
@@ -3102,7 +3230,15 @@
           "en": "SCERT Std 12 (p.202): “preparation of recombinant DNA. 11.3.3 Amplification of Gene of Interest using PCR PCR stands for Polymerase Chain Reaction. In this reaction, m…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 202): “preparation of recombinant DNA. 11.3.3 Amplification of Gene of Interest using PCR PCR stands for Polymerase Chain Reaction. In this reaction, m…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 3,
+          "page_from": 95,
+          "page_to": 95
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q065",
@@ -3446,7 +3582,15 @@
           "en": "SCERT Std 11 (p.251): “O4 + – + Ag + e → Ag Co3+ + e– → Co2+ H2O2 + 2H+ + 2e– → 2H2O Au+ + e– → Au Pb4+ + 2e– → Pb2+ 2HClO + 2H+ + 2e– → Cl2 + 2H2O Ce4+ + e– → C…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 251): “O4 + – + Ag + e → Ag Co3+ + e– → Co2+ H2O2 + 2H+ + 2e– → 2H2O Au+ + e– → Au Pb4+ + 2e– → Pb2+ 2HClO + 2H+ + 2e– → Cl2 + 2H2O Ce4+ + e– → C…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 1,
+          "page_from": 16,
+          "page_to": 16
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q072",
@@ -3543,7 +3687,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-b0c5aeb187"
+      "canonical_group_id": "cg-b0c5aeb187",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 8,
+          "page_from": 169,
+          "page_to": 169
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q074",
@@ -3722,7 +3874,15 @@
           "en": "SCERT Std 12 (p.182): “iliar with the commonly used antibiotic Penicillin. Do you know that Penicillin was the first antibiotic to be discovered, and it was a chance di…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 182): “iliar with the commonly used antibiotic Penicillin. Do you know that Penicillin was the first antibiotic to be discovered, and it was a chance di…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 2,
+          "page_from": 46,
+          "page_to": 46
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q078",
@@ -3829,7 +3989,15 @@
           "en": "Verified PYQ fact (122/2025 M, 2025): Answer to “A mineral in which India is one of the leading producers, used in steel manufacturing, is:”",
           "ml": "KPSC വസ്തുത (122/2025 M, 2025): “A mineral in which India is one of the leading producers, used in steel manufacturing, is:” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 5,
+          "page_from": 109,
+          "page_to": 109
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q080",
@@ -3880,7 +4048,15 @@
           "en": "NCERT Std 7 (p.101): “able algae grow and multiply rapidly by fragmentation. An alga breaks up into two or more fragments. These fragments or pieces grow into new indi…”",
           "ml": "NCERT ക്ലാസ് 7 (പേജ് 101): “able algae grow and multiply rapidly by fragmentation. An alga breaks up into two or more fragments. These fragments or pieces grow into new indi…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 1,
+          "page_from": 26,
+          "page_to": 26
+        }
+      ]
     },
     {
       "question_id": "lab-assistant-kwa-2024-084-en-q081",

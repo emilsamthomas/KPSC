@@ -66,7 +66,15 @@
       },
       "parse_confidence": 0.6662,
       "review_status": "verified",
-      "canonical_group_id": "cg-f07d0e5ee1"
+      "canonical_group_id": "cg-f07d0e5ee1",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "chapter_no": 6,
+          "page_from": 95,
+          "page_to": 95
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q003",
@@ -1145,7 +1153,15 @@
           "en": "Verified PYQ fact (140-2024 M, 2024): Answer to “സംസ്ഥാനങ്ങളിൽ മുഖ്യ വിവരാവകാശ കമ്മീഷണറെ നിയമിക്കുന്നത്‌ ആരാണ്‌ ?”",
           "ml": "KPSC വസ്തുത (140-2024 M, 2024): “സംസ്ഥാനങ്ങളിൽ മുഖ്യ വിവരാവകാശ കമ്മീഷണറെ നിയമിക്കുന്നത്‌ ആരാണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social2-part2-ml",
+          "chapter_no": 4,
+          "page_from": 86,
+          "page_to": 86
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q025",
@@ -1495,7 +1511,15 @@
           "en": "Verified PYQ fact (174/2024 M, 2024): Answer to “എംഫിസീമ രോഗം ബാധിക്കുന്ന അവയവം ഏത്‌ ?”",
           "ml": "KPSC വസ്തുത (174/2024 M, 2024): “എംഫിസീമ രോഗം ബാധിക്കുന്ന അവയവം ഏത്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 6,
+          "page_from": 100,
+          "page_to": 100
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q033",
@@ -1602,7 +1626,15 @@
           "en": "Verified PYQ fact (003/2018, 2018): Answer to “ശരിരത്തിൽ ആവശ്യമായ ജലം നിലനിർത്തുന്നതിന സഹായിക്കുന്ന ധാതു ലവണം”",
           "ml": "KPSC വസ്തുത (003/2018, 2018): “ശരിരത്തിൽ ആവശ്യമായ ജലം നിലനിർത്തുന്നതിന സഹായിക്കുന്ന ധാതു ലവണം” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 1,
+          "page_from": 13,
+          "page_to": 13
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q035",
@@ -1910,7 +1942,15 @@
       },
       "parse_confidence": 0.8037,
       "review_status": "verified",
-      "canonical_group_id": "cg-4fb83ab741"
+      "canonical_group_id": "cg-4fb83ab741",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part2-ml",
+          "chapter_no": 3,
+          "page_from": 55,
+          "page_to": 55
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q044",
@@ -1992,7 +2032,15 @@
           "en": "Verified PYQ fact (92/2025 M, 2025): Answer to “താഴെ പറയുന്നവയിൽ ശരിയായ പ്രസ്താവന ഏത്‌? (i) 2019 ലെജ്ഞാനപീഠ പുരസ്കാരത്തിന്റെ 55-മത്ജേതാവാണ്‌ അക്കിത്തം അച്യുതൻ നമ്പൂതിരി (ii)”",
           "ml": "KPSC വസ്തുത (92/2025 M, 2025): “താഴെ പറയുന്നവയിൽ ശരിയായ പ്രസ്താവന ഏത്‌? (i) 2019 ലെജ്ഞാനപീഠ പുരസ്കാരത്തിന്റെ 55-മത്ജേതാവാണ്‌ അക്കിത്തം അച്യുതൻ നമ്പൂതിരി (ii)” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 61,
+          "page_to": 61
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q047",
@@ -2210,7 +2258,15 @@
       "parse_confidence": 0.8601,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was B).",
-      "canonical_group_id": "cg-d5ad50e66f"
+      "canonical_group_id": "cg-d5ad50e66f",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 3,
+          "page_from": 51,
+          "page_to": 51
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q052",
@@ -2367,7 +2423,15 @@
       },
       "parse_confidence": 0.8601,
       "review_status": "verified",
-      "canonical_group_id": "cg-07fb1cc014"
+      "canonical_group_id": "cg-07fb1cc014",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part1-en",
+          "chapter_no": 4,
+          "page_from": 82,
+          "page_to": 82
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q057",
@@ -2515,7 +2579,15 @@
           "en": "SCERT Std 9 (p.31): “ീമുഖം മുതൽ ഗംഗാ നദീമുഖം വരെ ഏകദേശം 3200 കിലോമീറ്റർ നീളത്തിൽ വ്യാപിച്ചുകിടക്കുന്ന ഈ സമതലം ലോകത്തിലെ തന്നെ ഏറ്റവും വലിയ എക്കൽപ്രദേശമാണ്‌. ഏകദേശം 24…”",
           "ml": "SCERT ക്ലാസ് 9 (പേജ് 31): “ീമുഖം മുതൽ ഗംഗാ നദീമുഖം വരെ ഏകദേശം 3200 കിലോമീറ്റർ നീളത്തിൽ വ്യാപിച്ചുകിടക്കുന്ന ഈ സമതലം ലോകത്തിലെ തന്നെ ഏറ്റവും വലിയ എക്കൽപ്രദേശമാണ്‌. ഏകദേശം 24…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part1-ml",
+          "chapter_no": 5,
+          "page_from": 135,
+          "page_to": 135
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q060",
@@ -2637,7 +2709,15 @@
       },
       "parse_confidence": 0.8927,
       "review_status": "verified",
-      "canonical_group_id": "cg-7b9b55688b"
+      "canonical_group_id": "cg-7b9b55688b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-ml",
+          "chapter_no": 3,
+          "page_from": 57,
+          "page_to": 57
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q063",
@@ -2684,7 +2764,15 @@
           "en": "SCERT Std 8 (p.84): “ുത്തുന്നു. മയലികാവകാശങ്ങൾ ലംഘിക്കപ്പെടുമ്പോൾ സുപ്രിംകോടതിയെയോ ഹൈക്കോടതിയെയോ സമീപിക്കാൻ സാധിക്കും. നിർദേശകതത്യങ്ങൾ ലംഘിക്കപ്പെട്ടാർ കോടതിയെ സമീപിക…”",
           "ml": "SCERT ക്ലാസ് 8 (പേജ് 84): “ുത്തുന്നു. മയലികാവകാശങ്ങൾ ലംഘിക്കപ്പെടുമ്പോൾ സുപ്രിംകോടതിയെയോ ഹൈക്കോടതിയെയോ സമീപിക്കാൻ സാധിക്കും. നിർദേശകതത്യങ്ങൾ ലംഘിക്കപ്പെട്ടാർ കോടതിയെ സമീപിക…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part1-ml",
+          "chapter_no": 2,
+          "page_from": 41,
+          "page_to": 41
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q064",
@@ -2727,7 +2815,15 @@
           "en": "SCERT Std 8 (p.21): “്മാച്ച ഡോ. കെ.ബ? മേനോൻ ഉൾപ്പെടെ യുള്ളവരെ ബ്രിട്ടീഷ്‌ പോലിസ്‌ ചിടികൂടുകയും കഠിന തടവിന്‌ ശികഴിക്കുകയും ചെയ്തു. കൊച്ചി രാജവാഴ്ച നിലനിന്നിരുന്ന കൊച്ച…”",
           "ml": "SCERT ക്ലാസ് 8 (പേജ് 21): “്മാച്ച ഡോ. കെ.ബ? മേനോൻ ഉൾപ്പെടെ യുള്ളവരെ ബ്രിട്ടീഷ്‌ പോലിസ്‌ ചിടികൂടുകയും കഠിന തടവിന്‌ ശികഴിക്കുകയും ചെയ്തു. കൊച്ചി രാജവാഴ്ച നിലനിന്നിരുന്ന കൊച്ച…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "chapter_no": 2,
+          "page_from": 27,
+          "page_to": 27
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q066",
@@ -2774,7 +2870,15 @@
           "en": "SCERT Std 10 (p.65): “ന്റെ ജീവനും സ്വാതന്ത്യത്തിനും ഭീഷണിയായ കാര്യങ്ങ ളാണെങ്കിൽ 48 മണിക്കൂറിനുള്ളിൽ വിവരങ്ങൾ നൽകണം. വിവരങ്ങൾ നൽകുന്നതിനായി ഓരോ സ്ഥാപനത്തിലും ഒരു ചിഫ്‌…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 65): “ന്റെ ജീവനും സ്വാതന്ത്യത്തിനും ഭീഷണിയായ കാര്യങ്ങ ളാണെങ്കിൽ 48 മണിക്കൂറിനുള്ളിൽ വിവരങ്ങൾ നൽകണം. വിവരങ്ങൾ നൽകുന്നതിനായി ഓരോ സ്ഥാപനത്തിലും ഒരു ചിഫ്‌…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 5,
+          "page_from": 117,
+          "page_to": 117
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q068",
@@ -2876,7 +2980,15 @@
           "en": "NCERT Std 6 (p.18): “acknowledged. Dr. Shveta Uppal, former Chief Editor of the Publication Division, NCERT, and the dedicated editors from the division, have provid…”",
           "ml": "NCERT ക്ലാസ് 6 (പേജ് 18): “acknowledged. Dr. Shveta Uppal, former Chief Editor of the Publication Division, NCERT, and the dedicated editors from the division, have provid…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "chapter_no": 2,
+          "page_from": 41,
+          "page_to": 41
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q072",
@@ -2996,7 +3108,15 @@
       },
       "parse_confidence": 0.8629,
       "review_status": "verified",
-      "canonical_group_id": "cg-25e6dcd626"
+      "canonical_group_id": "cg-25e6dcd626",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 1,
+          "page_from": 24,
+          "page_to": 24
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q075",
@@ -3113,7 +3233,15 @@
           "en": "SCERT Std 10 (p.73): “വ്യാപാരത്തിൽ നിന്ന്‌ അകറ്റി നിർത്തുവാനും അവർ ശ്രമിച്ചു. ഇക്കാരണത്താൽ പോർച്ചുഗീസുകാരല്ലാത്ത യൂറോ പ്യരെ പോർച്ചുഗീസ്‌ കപ്പലുകളിൽ യാത്രചെയ്യാൻ അവർ അ…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 73): “വ്യാപാരത്തിൽ നിന്ന്‌ അകറ്റി നിർത്തുവാനും അവർ ശ്രമിച്ചു. ഇക്കാരണത്താൽ പോർച്ചുഗീസുകാരല്ലാത്ത യൂറോ പ്യരെ പോർച്ചുഗീസ്‌ കപ്പലുകളിൽ യാത്രചെയ്യാൻ അവർ അ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-physics-part2-ml",
+          "chapter_no": 3,
+          "page_from": 69,
+          "page_to": 69
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q079",
@@ -3384,7 +3512,15 @@
       },
       "parse_confidence": 0.8524,
       "review_status": "verified",
-      "canonical_group_id": "cg-bfe06f700c"
+      "canonical_group_id": "cg-bfe06f700c",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 61,
+          "page_to": 61
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q086",
@@ -3428,7 +3564,15 @@
           "en": "SCERT Std 10 (p.87): “പിക്കുക; (OW) പൊതുസ്വത്ത്‌ പരിരക്ഷിക്കുകയും ശപഥം ചെയ്ത്‌ അക്രമം ഉപേക്ഷിക്കു കയും ചെയ്യുകഃ (6D) രാഷ്ട്രം യതത്തിന്റെയും ലക്ഷ്യപ്രാപ്മിയുടെയും ഉന്നത…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 87): “പിക്കുക; (OW) പൊതുസ്വത്ത്‌ പരിരക്ഷിക്കുകയും ശപഥം ചെയ്ത്‌ അക്രമം ഉപേക്ഷിക്കു കയും ചെയ്യുകഃ (6D) രാഷ്ട്രം യതത്തിന്റെയും ലക്ഷ്യപ്രാപ്മിയുടെയും ഉന്നത…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-maths-part1-ml",
+          "chapter_no": 1,
+          "page_from": 28,
+          "page_to": 28
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q087",
@@ -3778,6 +3922,14 @@
           "question_paper_code": "PYQ-2025 (12+ KPSC Papers)",
           "year": 2025
         }
+      ],
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-maths-part1-en",
+          "chapter_no": 4,
+          "page_from": 101,
+          "page_to": 101
+        }
       ]
     },
     {
@@ -3821,7 +3973,15 @@
           "en": "SCERT Std 6 (p.79): “r quantity important in making the food delicious? Let’s Prepare a Salad Shall we prepare a delicious salad in the class? What are the ingredient…”",
           "ml": "SCERT ക്ലാസ് 6 (പേജ് 79): “r quantity important in making the food delicious? Let’s Prepare a Salad Shall we prepare a delicious salad in the class? What are the ingredient…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-basicscience-part1-en",
+          "chapter_no": 5,
+          "page_from": 79,
+          "page_to": 79
+        }
+      ]
     },
     {
       "question_id": "police-constable-2025-092-m-q096",

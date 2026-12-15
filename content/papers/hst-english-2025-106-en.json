@@ -565,7 +565,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was A).",
-      "canonical_group_id": "cg-d9a6b7ac0d"
+      "canonical_group_id": "cg-d9a6b7ac0d",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std7-history-en",
+          "chapter_no": 3,
+          "page_from": 36,
+          "page_to": 36
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q012",
@@ -603,7 +611,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was B).",
-      "canonical_group_id": "cg-91ea1c328f"
+      "canonical_group_id": "cg-91ea1c328f",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-en",
+          "chapter_no": 2,
+          "page_from": 25,
+          "page_to": 25
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q013",
@@ -767,7 +783,15 @@
           "en": "NCERT Std 10 (p.34): “he course of (1707) between England and Scotland that resulted in the formation the campaign, till their numbers grew to about of the ‘United Kin…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 34): “he course of (1707) between England and Scotland that resulted in the formation the campaign, till their numbers grew to about of the ‘United Kin…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-history-world-en",
+          "chapter_no": 6,
+          "page_from": 162,
+          "page_to": 162
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q016",
@@ -930,7 +954,15 @@
           "en": "Lesson Fact (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Answer to “Which of the following statements is/are correct about the Right to Information Act, 2005? (i)  The Act provides citizens the”",
           "ml": "പാഠഭാഗ വസ്തുത (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): “Which of the following statements is/are correct about the Right to Information Act, 2005? (i)  The Act provides citizens the” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 1,
+          "page_from": 3,
+          "page_to": 3
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q019",
@@ -1598,7 +1630,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d56c7c814d"
+      "canonical_group_id": "cg-d56c7c814d",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-geography-en",
+          "chapter_no": 3,
+          "page_from": 38,
+          "page_to": 38
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q033",
@@ -1812,7 +1852,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-6577ced8ec"
+      "canonical_group_id": "cg-6577ced8ec",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part2-en",
+          "chapter_no": 7,
+          "page_from": 54,
+          "page_to": 54
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q038",
@@ -1859,7 +1907,15 @@
           "en": "SCERT Std 11 (p.55): “vertebrates. Besides the basic chordate characters, vertebrates have a ventral muscular heart with two, three or four chambers, kidneys for excre…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 55): “vertebrates. Besides the basic chordate characters, vertebrates have a ventral muscular heart with two, three or four chambers, kidneys for excre…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-sociology-part1-en",
+          "chapter_no": 4,
+          "page_from": 66,
+          "page_to": 66
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q039",
@@ -1902,7 +1958,15 @@
           "en": "SCERT Std 6 (p.70): “ies which provide exercise to the body. Playing chess Playing shuttle badminton Dancing Playing football Playing video games Playing violin Engag…”",
           "ml": "SCERT ക്ലാസ് 6 (പേജ് 70): “ies which provide exercise to the body. Playing chess Playing shuttle badminton Dancing Playing football Playing video games Playing violin Engag…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 6,
+          "page_from": 342,
+          "page_to": 342
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q040",
@@ -2162,7 +2226,15 @@
           "en": "Verified PYQ fact (139-2025, 2025): Answer to ““It is the difference between the maximum limit of size and the minimum limit of size, it is always positive and is expressed”",
           "ml": "KPSC വസ്തുത (139-2025, 2025): ““It is the difference between the maximum limit of size and the minimum limit of size, it is always positive and is expressed” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 44,
+          "page_to": 44
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q045",
@@ -2269,7 +2341,15 @@
           "en": "NCERT Std 11 (p.147): “history). Today, it is possible to read historical works and fiction written by the native peoples, and visitors to museums in these countries wi…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 147): “history). Today, it is possible to read historical works and fiction written by the native peoples, and visitors to museums in these countries wi…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 12,
+          "page_from": 269,
+          "page_to": 269
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q047",
@@ -2320,7 +2400,15 @@
           "en": "SCERT Std 5 (p.31): “Know Our Land We have familiarised ourselves with certain geographical features of Vaniyamkulam Grama Panchayat. Haven't you observed that such g…”",
           "ml": "SCERT ക്ലാസ് 5 (പേജ് 31): “Know Our Land We have familiarised ourselves with certain geographical features of Vaniyamkulam Grama Panchayat. Haven't you observed that such g…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-social-part1-en",
+          "chapter_no": 2,
+          "page_from": 32,
+          "page_to": 32
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q048",
@@ -2406,7 +2494,15 @@
           "en": "SCERT Std 12 (p.174): “ite rust Cauliflower Pusa Shubhra, Pusa Snowball K-1 Black rot and Curl blight black rot Cowpea Pusa Komal Bacterial blight Chilli Pusa Sadabahar…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 174): “ite rust Cauliflower Pusa Shubhra, Pusa Snowball K-1 Black rot and Curl blight black rot Cowpea Pusa Komal Bacterial blight Chilli Pusa Sadabahar…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part3-en",
+          "chapter_no": 1,
+          "page_from": 31,
+          "page_to": 31
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q050",
@@ -2870,7 +2966,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-0bcdd5462d"
+      "canonical_group_id": "cg-0bcdd5462d",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-gandhian-en",
+          "chapter_no": 2,
+          "page_from": 37,
+          "page_to": 37
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q060",
@@ -3099,7 +3203,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-c316af8c43"
+      "canonical_group_id": "cg-c316af8c43",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-economics-stats-en",
+          "chapter_no": 2,
+          "page_from": 25,
+          "page_to": 25
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q065",
@@ -3444,7 +3556,15 @@
           "en": "SCERT Std 11 (p.29): “ssification used only gross superficial morphological characters such as habit, colour, number and shape of leaves, etc. They were based mainly o…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 29): “ssification used only gross superficial morphological characters such as habit, colour, number and shape of leaves, etc. They were based mainly o…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 1,
+          "page_from": 14,
+          "page_to": 14
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q072",
@@ -3927,7 +4047,15 @@
           "en": "SCERT Std 12 (p.57): “timulates the intellectual and physical faculties in children. Education is a means for a balanced all round harmonious development of a personal…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 57): “timulates the intellectual and physical faculties in children. Education is a means for a balanced all round harmonious development of a personal…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-maths-en",
+          "chapter_no": 3,
+          "page_from": 41,
+          "page_to": 41
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q082",
@@ -3970,7 +4098,15 @@
           "en": "Verified PYQ fact (119/2025/M, 2025): Answer to “Identify the correct spelling from below. (i) acquiesce (ii) acqiuesce (iii) acqiuiesce (iv) acquisce”",
           "ml": "KPSC വസ്തുത (119/2025/M, 2025): “Identify the correct spelling from below. (i) acquiesce (ii) acqiuesce (iii) acqiuiesce (iv) acquisce” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part1-en",
+          "chapter_no": 1,
+          "page_from": 23,
+          "page_to": 23
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q083",
@@ -4194,7 +4330,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-194401540d"
+      "canonical_group_id": "cg-194401540d",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-sociology-part1-en",
+          "chapter_no": 4,
+          "page_from": 78,
+          "page_to": 78
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q088",
@@ -4471,7 +4615,15 @@
           "en": "NCERT Std 8 (p.38): “d control breeding of mosquitoes by not allowing water to collect in the surroundings. in other animals. For example, anthrax is a dangerous huma…”",
           "ml": "NCERT ക്ലാസ് 8 (പേജ് 38): “d control breeding of mosquitoes by not allowing water to collect in the surroundings. in other animals. For example, anthrax is a dangerous huma…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-polity-en",
+          "chapter_no": 1,
+          "page_from": 10,
+          "page_to": 10
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q094",
@@ -4518,7 +4670,15 @@
           "en": "NCERT Std 11 (p.121): “e was much to be learnt which religious teaching alone could not give. This was the culture which historians in the nineteenth century were to la…”",
           "ml": "NCERT ക്ലാസ് 11 (പേജ് 121): “e was much to be learnt which religious teaching alone could not give. This was the culture which historians in the nineteenth century were to la…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-maths-en",
+          "chapter_no": 1,
+          "page_from": 7,
+          "page_to": 7
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q095",
@@ -4697,7 +4857,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-f7054fb2f9"
+      "canonical_group_id": "cg-f7054fb2f9",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-macroeconomics-en",
+          "chapter_no": 1,
+          "page_from": 17,
+          "page_to": 17
+        }
+      ]
     },
     {
       "question_id": "hst-english-2025-106-en-q099",

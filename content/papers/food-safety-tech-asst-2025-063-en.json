@@ -254,7 +254,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-64679dec14"
+      "canonical_group_id": "cg-64679dec14",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-science-en",
+          "chapter_no": 2,
+          "page_from": 40,
+          "page_to": 40
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q004",
@@ -404,7 +412,15 @@
           "en": "SCERT Std 11 (p.57): “ory is classified 1 Kilo Byte (KB) into volatile and non-volatile. Volatile 1 Mega Byte (MB) 1024 KB memory requires a contineous supply 1 Giga B…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 57): “ory is classified 1 Kilo Byte (KB) into volatile and non-volatile. Volatile 1 Mega Byte (MB) 1024 KB memory requires a contineous supply 1 Giga B…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 3,
+          "page_from": 143,
+          "page_to": 143
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q007",
@@ -558,7 +574,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-71175d2ff6"
+      "canonical_group_id": "cg-71175d2ff6",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-science-en",
+          "chapter_no": 3,
+          "page_from": 65,
+          "page_to": 65
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q010",
@@ -661,7 +685,15 @@
           "en": "NCERT Std 10 (p.25): “lly substances which prevent oxidation (antioxidants) are added to foods containing fats and oil. Keeping food in air tight containers helps to s…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 25): “lly substances which prevent oxidation (antioxidants) are added to foods containing fats and oil. Keeping food in air tight containers helps to s…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 9,
+          "page_to": 9
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q012",
@@ -762,7 +794,15 @@
           "en": "SCERT Std 12 (p.277): “e can literally choke to death. Heated (thermal) wastewaters flowing out of electricity-generating units, e.g., thermal power plants, constitute…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 277): “e can literally choke to death. Heated (thermal) wastewaters flowing out of electricity-generating units, e.g., thermal power plants, constitute…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-science-en",
+          "chapter_no": 2,
+          "page_from": 40,
+          "page_to": 40
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q014",
@@ -1014,7 +1054,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-b7c8297994"
+      "canonical_group_id": "cg-b7c8297994",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part1-en",
+          "chapter_no": 4,
+          "page_from": 82,
+          "page_to": 82
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q019",
@@ -1104,7 +1152,15 @@
           "en": "SCERT Std 11 (p.161): “ens when milk is converted into curd or yoghurt, from your understanding of proteins. 9. Can you attempt building models of biomolecules using co…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 161): “ens when milk is converted into curd or yoghurt, from your understanding of proteins. 9. Can you attempt building models of biomolecules using co…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 4,
+          "page_from": 183,
+          "page_to": 183
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q021",
@@ -1225,7 +1281,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-46dcd24bec"
+      "canonical_group_id": "cg-46dcd24bec",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part2-en",
+          "chapter_no": 5,
+          "page_from": 89,
+          "page_to": 89
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q024",
@@ -1272,7 +1336,15 @@
           "en": "SCERT Std 11 (p.134): “es, proteases, carbohydrases) optimally active at the acidic pH. These enzymes are capable of digesting carbohydrates, proteins, lipids and nucle…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 134): “es, proteases, carbohydrases) optimally active at the acidic pH. These enzymes are capable of digesting carbohydrates, proteins, lipids and nucle…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 7,
+          "page_from": 32,
+          "page_to": 32
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q025",
@@ -1319,7 +1391,15 @@
           "en": "SCERT Std 11 (p.77): “nary relative to the train. Example 4.7 Determine the maximum acceleration of the train in which a box lying on its floor will remain stationary,…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 77): “nary relative to the train. Example 4.7 Determine the maximum acceleration of the train in which a box lying on its floor will remain stationary,…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-science-en",
+          "chapter_no": 5,
+          "page_from": 102,
+          "page_to": 102
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q026",
@@ -1409,7 +1489,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was A).",
-      "canonical_group_id": "cg-8c1d930096"
+      "canonical_group_id": "cg-8c1d930096",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-science-en",
+          "chapter_no": 9,
+          "page_from": 132,
+          "page_to": 132
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q028",
@@ -1446,7 +1534,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-04bdb0a990"
+      "canonical_group_id": "cg-04bdb0a990",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 5,
+          "page_from": 205,
+          "page_to": 205
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q029",
@@ -1549,7 +1645,15 @@
           "en": "NCERT Std 9 (p.108): “ples of oil-in-water emulsions, whereas butter, body lotions, cold cream, etc., are examples of water-in-oil emulsions. Some medicines are prepar…”",
           "ml": "NCERT ക്ലാസ് 9 (പേജ് 108): “ples of oil-in-water emulsions, whereas butter, body lotions, cold cream, etc., are examples of water-in-oil emulsions. Some medicines are prepar…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 1,
+          "page_from": 12,
+          "page_to": 12
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q031",
@@ -1586,7 +1690,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e4f97e5dbe"
+      "canonical_group_id": "cg-e4f97e5dbe",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 5,
+          "page_from": 230,
+          "page_to": 230
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q032",
@@ -1629,7 +1741,15 @@
           "en": "SCERT Std 5 (p.60): “ure of the Sun and the celestial bodies revolving around it? Are only the planets revolving around the Sun? Apart from the planets, dwarf planets…”",
           "ml": "SCERT ക്ലാസ് 5 (പേജ് 60): “ure of the Sun and the celestial bodies revolving around it? Are only the planets revolving around the Sun? Apart from the planets, dwarf planets…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-sociology-part1-en",
+          "chapter_no": 3,
+          "page_from": 49,
+          "page_to": 49
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q033",
@@ -1736,7 +1856,15 @@
           "en": "SCERT Std 12 (p.223): “s of the soil such as soil composition, grain size and aggregation determine the percolation and water holding capacity of the soils. These chara…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 223): “s of the soil such as soil composition, grain size and aggregation determine the percolation and water holding capacity of the soils. These chara…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 5,
+          "page_from": 97,
+          "page_to": 97
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q035",
@@ -1843,7 +1971,15 @@
           "en": "Lesson Fact (Human Physiology, Vitamins & Deficiency Diseases): Answer to “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ”",
           "ml": "പാഠഭാഗ വസ്തുത (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): “Which of the following statements hold true about hormone leptin ? i. This hormone is found in higher levels in obese individ” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-sociology-part1-en",
+          "chapter_no": 2,
+          "page_from": 22,
+          "page_to": 22
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q037",
@@ -2066,7 +2202,15 @@
           "en": "NCERT Std 6 (p.193): “y 1. 2. 3. 4. 5. 6. 7. 8. 9. Separating small stones from pulses. Churning curd to obtain butter. Taking out green chillies from cooked dalia (di…”",
           "ml": "NCERT ക്ലാസ് 6 (പേജ് 193): “y 1. 2. 3. 4. 5. 6. 7. 8. 9. Separating small stones from pulses. Churning curd to obtain butter. Taking out green chillies from cooked dalia (di…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-en",
+          "chapter_no": 1,
+          "page_from": 28,
+          "page_to": 28
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q041",
@@ -3307,7 +3451,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-97e81933e6"
+      "canonical_group_id": "cg-97e81933e6",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-geography-india-en",
+          "chapter_no": 7,
+          "page_from": 88,
+          "page_to": 88
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q065",
@@ -3538,7 +3690,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-25f9dca8b1"
+      "canonical_group_id": "cg-25f9dca8b1",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-gandhian-en",
+          "chapter_no": 6,
+          "page_from": 211,
+          "page_to": 211
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q070",
@@ -3967,7 +4127,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-727b010ee1"
+      "canonical_group_id": "cg-727b010ee1",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part2-en",
+          "chapter_no": 2,
+          "page_from": 31,
+          "page_to": 31
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q079",
@@ -4110,7 +4278,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-bd182418e9"
+      "canonical_group_id": "cg-bd182418e9",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 4,
+          "page_from": 157,
+          "page_to": 157
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q082",
@@ -4217,7 +4393,15 @@
           "en": "SCERT Std 12 (p.110): “A remains bound to the enzyme. Once the polymerases reaches the terminator region, the nascent RNA falls off, so also the RNA polymerase. This re…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 110): “A remains bound to the enzyme. Once the polymerases reaches the terminator region, the nascent RNA falls off, so also the RNA polymerase. This re…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-biology-en",
+          "chapter_no": 5,
+          "page_from": 202,
+          "page_to": 202
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q084",
@@ -4264,7 +4448,15 @@
           "en": "NCERT Std 7 (p.87): “Since the blood flow is rapid and at a high pressure, the arteries have thick elastic walls. Let us perform an activity to study the flow of blo…”",
           "ml": "NCERT ക്ലാസ് 7 (പേജ് 87): “Since the blood flow is rapid and at a high pressure, the arteries have thick elastic walls. Let us perform an activity to study the flow of blo…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 5,
+          "page_from": 102,
+          "page_to": 102
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q085",
@@ -4301,7 +4493,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-14f44d0c9d"
+      "canonical_group_id": "cg-14f44d0c9d",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 1,
+          "page_from": 30,
+          "page_to": 30
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q086",
@@ -4405,7 +4605,15 @@
           "en": "Verified PYQ fact (62/2025, 2025): Answer to “The rate of heat transfer that occurs through a unit thickness of material for a unit area subjected to a unit difference in ”",
           "ml": "KPSC വസ്തുത (62/2025, 2025): “The rate of heat transfer that occurs through a unit thickness of material for a unit area subjected to a unit difference in ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-physics-part1-en",
+          "chapter_no": 4,
+          "page_from": 97,
+          "page_to": 97
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q088",
@@ -4442,7 +4650,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-abb48c3b8e"
+      "canonical_group_id": "cg-abb48c3b8e",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 6,
+          "page_from": 230,
+          "page_to": 230
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q089",
@@ -4493,7 +4709,15 @@
           "en": "SCERT Std 11 (p.119): “2py1 2pz1. The energy required for this excitation is compensated by the release of energy due to overlap between the orbitals of carbon and the…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 119): “2py1 2pz1. The energy required for this excitation is compensated by the release of energy due to overlap between the orbitals of carbon and the…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 1,
+          "page_from": 39,
+          "page_to": 39
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q090",
@@ -4536,7 +4760,15 @@
           "en": "NCERT Std 9 (p.32): “olute (concentrated solution) until the concentrations in the two areas become equal. This movement of water through a selectively permeable memb…”",
           "ml": "NCERT ക്ലാസ് 9 (പേജ് 32): “olute (concentrated solution) until the concentrations in the two areas become equal. This movement of water through a selectively permeable memb…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 11,
+          "page_from": 188,
+          "page_to": 188
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q091",
@@ -4626,7 +4858,15 @@
           "en": "Verified PYQ fact (172-2025 M, 2025): Answer to “Synonyms of succumb. i) yield ii) relent iii) revolt iv) conquer”",
           "ml": "KPSC വസ്തുത (172-2025 M, 2025): “Synonyms of succumb. i) yield ii) relent iii) revolt iv) conquer” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-computer-en",
+          "chapter_no": 13,
+          "page_from": 263,
+          "page_to": 263
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q093",
@@ -4793,7 +5033,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-183d3ba6dd"
+      "canonical_group_id": "cg-183d3ba6dd",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std5-social-part2-en",
+          "chapter_no": 2,
+          "page_from": 27,
+          "page_to": 27
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q097",
@@ -4830,7 +5078,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-751cb12213"
+      "canonical_group_id": "cg-751cb12213",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-social-en",
+          "chapter_no": 3,
+          "page_from": 76,
+          "page_to": 76
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q098",
@@ -4913,7 +5169,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-181337f0c8"
+      "canonical_group_id": "cg-181337f0c8",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 8,
+          "page_to": 8
+        }
+      ]
     },
     {
       "question_id": "food-safety-tech-asst-2025-063-en-q100",

@@ -101,7 +101,15 @@
       },
       "parse_confidence": 0.8621,
       "review_status": "verified",
-      "canonical_group_id": "cg-b5db89dd8b"
+      "canonical_group_id": "cg-b5db89dd8b",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 1,
+          "page_from": 15,
+          "page_to": 15
+        }
+      ]
     },
     {
       "question_id": "up-school-teacher-2020-044-m-q006",
@@ -1076,7 +1084,15 @@
           "en": "SCERT Std 10 (p.67): “സികത വർധിപ്പിക്കാൻ CH,COONa ഉപയോഗിക്കുന്നു. 2. ഹൈഡ്രോക്ലോറിക്‌ ആസിഡിന്റെ വ്യാവസായിക നിർമ്മാണത്തിന്റെ ഫ്ലോ ചാർട്ട്‌ ചുവടെ നൽകിയിരിക്കുന്നു. 11 B 2…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 67): “സികത വർധിപ്പിക്കാൻ CH,COONa ഉപയോഗിക്കുന്നു. 2. ഹൈഡ്രോക്ലോറിക്‌ ആസിഡിന്റെ വ്യാവസായിക നിർമ്മാണത്തിന്റെ ഫ്ലോ ചാർട്ട്‌ ചുവടെ നൽകിയിരിക്കുന്നു. 11 B 2…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part2-ml",
+          "chapter_no": 3,
+          "page_from": 56,
+          "page_to": 56
+        }
+      ]
     },
     {
       "question_id": "up-school-teacher-2020-044-m-q026",
@@ -1253,7 +1269,15 @@
       },
       "parse_confidence": 0.8008,
       "review_status": "verified",
-      "canonical_group_id": "cg-b135d0f94d"
+      "canonical_group_id": "cg-b135d0f94d",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-chemistry-part1-ml",
+          "chapter_no": 2,
+          "page_from": 41,
+          "page_to": 41
+        }
+      ]
     },
     {
       "question_id": "up-school-teacher-2020-044-m-q030",
@@ -1704,7 +1728,15 @@
           "en": "SCERT Std 10 (p.18): “126mg/dL നു മുകളിൽ) ഉയരുന്ന രോഗാവസ്ഥയാണ്‌ പ്രമേഹം അഥവാ ഡയബറ്റിസ്‌ മെലിറ്റസ്‌. അമിത ദാഹം, വിശപ്പ്‌, കൂടെക്കൂ ടെയുള്ള മൂത്രമൊഴിക്കൽ, ശരീരഭാരം കുറയ…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 18): “126mg/dL നു മുകളിൽ) ഉയരുന്ന രോഗാവസ്ഥയാണ്‌ പ്രമേഹം അഥവാ ഡയബറ്റിസ്‌ മെലിറ്റസ്‌. അമിത ദാഹം, വിശപ്പ്‌, കൂടെക്കൂ ടെയുള്ള മൂത്രമൊഴിക്കൽ, ശരീരഭാരം കുറയ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-biology-part2-ml",
+          "chapter_no": 2,
+          "page_from": 46,
+          "page_to": 46
+        }
+      ]
     },
     {
       "question_id": "up-school-teacher-2020-044-m-q039",
@@ -1751,7 +1783,15 @@
           "en": "SCERT Std 10 (p.59): “ഴുന്നു. കുരുമുളകിന്റെ ഫംഗസ്‌ ഇലകളിലും തണ്ടുകളിലും നനഞ്ഞപാടുകൾ. ഇലകൾ ദ്രുതവാട്ടം കൊഴിയുകയും ചെടി പെട്ടെന്ന്‌ വാടുകയും ചെയ്യുന്നു. als ളി സമ്യങാമങ്…”",
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 59): “ഴുന്നു. കുരുമുളകിന്റെ ഫംഗസ്‌ ഇലകളിലും തണ്ടുകളിലും നനഞ്ഞപാടുകൾ. ഇലകൾ ദ്രുതവാട്ടം കൊഴിയുകയും ചെടി പെട്ടെന്ന്‌ വാടുകയും ചെയ്യുന്നു. als ളി സമ്യങാമങ്…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part1-ml",
+          "chapter_no": 6,
+          "page_from": 100,
+          "page_to": 100
+        }
+      ]
     },
     {
       "question_id": "up-school-teacher-2020-044-m-q040",
@@ -2174,7 +2214,15 @@
           "en": "Verified PYQ fact (135-2025 M, 2025): Answer to “'വാദിക്കാനും ജയിക്കാനുമല്ല, അറിയാനും അറിയിക്കാനുമാണ്‌ ' എന്ന പ്രഖ്യാപനത്തോടെ ആലുവയിൽ സർവമത സമ്മേളനം വിളിച്ചുകൂട്ടിയ സാമൂഹിക പ”",
           "ml": "KPSC വസ്തുത (135-2025 M, 2025): “'വാദിക്കാനും ജയിക്കാനുമല്ല, അറിയാനും അറിയിക്കാനുമാണ്‌ ' എന്ന പ്രഖ്യാപനത്തോടെ ആലുവയിൽ സർവമത സമ്മേളനം വിളിച്ചുകൂട്ടിയ സാമൂഹിക പ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-ml",
+          "chapter_no": 2,
+          "page_from": 28,
+          "page_to": 28
+        }
+      ]
     },
     {
       "question_id": "up-school-teacher-2020-044-m-q048",
@@ -2222,7 +2270,15 @@
           "en": "Lesson Fact (Major Social Reformers of Kerala: Guru, Ayyankali & Chattampi Swamikal): Answer to “Which reformer authored 'Pracheena Malayalam' and 'Vedadhikara Nirupanam'?”",
           "ml": "പാഠഭാഗ വസ്തുത (കേരളത്തിലെ പ്രമുഖ നവോത്ഥാന നായകർ: ഗുരു, അയ്യങ്കാളി, ചട്ടമ്പിസ്വാമികൾ): “'പ്രാചീന മലയാളം', 'വേദാധികാര നിരൂപണം' എന്നീ കൃതികൾ രചിച്ചതാര്?” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-ml",
+          "chapter_no": 1,
+          "page_from": 26,
+          "page_to": 26
+        }
+      ]
     },
     {
       "question_id": "up-school-teacher-2020-044-m-q049",
@@ -2317,7 +2373,15 @@
           "en": "Lesson Fact (Indian National Movement: Gandhian Era to Independence): Answer to “Who led the Salt Satyagraha march from Kozhikode to Payyanur?”",
           "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): “കോഴിക്കോട്ടുനിന്ന് പയ്യന്നൂരിലേക്ക് ഉപ്പുസത്യാഗ്രഹ ജാഥ നയിച്ചതാര്?” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "chapter_no": 1,
+          "page_from": 18,
+          "page_to": 18
+        }
+      ]
     },
     {
       "question_id": "up-school-teacher-2020-044-m-q051",
@@ -2616,7 +2680,15 @@
           "en": "SCERT Std 8 (p.15): “« ചിത്രം 8.15 ൫ പൊയ്കയിൽ യോഹന്നാൻ വി.ടി. ഭട്ടതിരിപ്പാട്‌ നമ്പൂതിരി സമൂദായ പരിഷ്കർത്താവ്‌, സാമൂഹിക പ്രവർത്തകൻ, എഴുത്തുകാരൻ എന്നീ നിലകളിൽ അറിയപ്പെട…”",
           "ml": "SCERT ക്ലാസ് 8 (പേജ് 15): “« ചിത്രം 8.15 ൫ പൊയ്കയിൽ യോഹന്നാൻ വി.ടി. ഭട്ടതിരിപ്പാട്‌ നമ്പൂതിരി സമൂദായ പരിഷ്കർത്താവ്‌, സാമൂഹിക പ്രവർത്തകൻ, എഴുത്തുകാരൻ എന്നീ നിലകളിൽ അറിയപ്പെട…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social2-part1-ml",
+          "chapter_no": 2,
+          "page_from": 45,
+          "page_to": 45
+        }
+      ]
     },
     {
       "question_id": "up-school-teacher-2020-044-m-q057",
@@ -2812,7 +2884,15 @@
           "en": "Verified PYQ fact (066/2026, 2026): Answer to “സാധുജന പരിപാലന സംഘത്തിന്റെ സ്ഥാപകൻ ആര്‌ ?”",
           "ml": "KPSC വസ്തുത (066/2026, 2026): “സാധുജന പരിപാലന സംഘത്തിന്റെ സ്ഥാപകൻ ആര്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "chapter_no": 1,
+          "page_from": 18,
+          "page_to": 18
+        }
+      ]
     },
     {
       "question_id": "up-school-teacher-2020-044-m-q061",
@@ -3605,7 +3685,15 @@
           "en": "SCERT Std 11 (p.137): “with loops executes only when the loop completes normally without encountering a break. Together, these loop control statements help programmers…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 137): “with loops executes only when the loop completes normally without encountering a break. Together, these loop control statements help programmers…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 7,
+          "page_from": 137,
+          "page_to": 137
+        }
+      ]
     },
     {
       "question_id": "up-school-teacher-2020-044-m-q082",
@@ -4307,7 +4395,15 @@
           "en": "SCERT Std 8 (p.13): “വില്യം ലോഗൻ തന്റെ അന്വേഷണ റിപ്പോർട്ടിൽ രേഖപ്പെടുത്തിയിട്ടുണ്ട്‌. ചൂഷകരായ ജന്മിമാർക്കും ബ്രിട്ടീഷ്‌ സർക്കാരിനുമെതിരെ കർഷകരുടെ . പ്രതിഷേധവും അക്രമവ…”",
           "ml": "SCERT ക്ലാസ് 8 (പേജ് 13): “വില്യം ലോഗൻ തന്റെ അന്വേഷണ റിപ്പോർട്ടിൽ രേഖപ്പെടുത്തിയിട്ടുണ്ട്‌. ചൂഷകരായ ജന്മിമാർക്കും ബ്രിട്ടീഷ്‌ സർക്കാരിനുമെതിരെ കർഷകരുടെ . പ്രതിഷേധവും അക്രമവ…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std9-social1-part1-ml",
+          "chapter_no": 2,
+          "page_from": 28,
+          "page_to": 28
+        }
+      ]
     },
     {
       "question_id": "up-school-teacher-2020-044-m-q100",

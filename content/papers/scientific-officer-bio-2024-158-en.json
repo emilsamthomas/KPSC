@@ -158,7 +158,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e7e12497e4"
+      "canonical_group_id": "cg-e7e12497e4",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-maths-en",
+          "chapter_no": 14,
+          "page_from": 216,
+          "page_to": 216
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q005",
@@ -426,7 +434,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-514d03f7e7"
+      "canonical_group_id": "cg-514d03f7e7",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 8,
+          "page_from": 143,
+          "page_to": 143
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q011",
@@ -625,7 +641,15 @@
           "en": "NCERT Std 6 (p.8): “extbook development committee for their contributions in shaping this textbook. We look forward to the feedback of the readers. Textbook Developm…”",
           "ml": "NCERT ക്ലാസ് 6 (പേജ് 8): “extbook development committee for their contributions in shaping this textbook. We look forward to the feedback of the readers. Textbook Developm…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-social-part1-en",
+          "chapter_no": 3,
+          "page_from": 42,
+          "page_to": 42
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q016",
@@ -760,7 +784,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-8be01c68b3"
+      "canonical_group_id": "cg-8be01c68b3",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-economics-stats-en",
+          "chapter_no": 3,
+          "page_from": 57,
+          "page_to": 57
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q020",
@@ -807,7 +839,15 @@
           "en": "SCERT Std 11 (p.94): “ar electronic medium. The survey’s main advantage as a social scientific method is that it allows us to generalise results for a large population…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 94): “ar electronic medium. The survey’s main advantage as a social scientific method is that it allows us to generalise results for a large population…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-social-part2-en",
+          "chapter_no": 3,
+          "page_from": 41,
+          "page_to": 41
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q021",
@@ -939,7 +979,15 @@
           "en": "SCERT Std 12 (p.85): “isability. Thus women from a privileged background may face sexual harassment in public places. A middle class professional from a minority relig…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 85): “isability. Thus women from a privileged background may face sexual harassment in public places. A middle class professional from a minority relig…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 2,
+          "page_from": 30,
+          "page_to": 30
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q024",
@@ -1417,7 +1465,15 @@
           "en": "SCERT Std 12 (p.109): “se sequences do not code for any RNA or protein. 6.5.3 Types of RNA and the process of Transcription In bacteria, there are three major types of…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 109): “se sequences do not code for any RNA or protein. 6.5.3 Types of RNA and the process of Transcription In bacteria, there are three major types of…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part1-en",
+          "chapter_no": 1,
+          "page_from": 18,
+          "page_to": 18
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q035",
@@ -1454,7 +1510,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-4887f9d414"
+      "canonical_group_id": "cg-4887f9d414",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 3,
+          "page_from": 149,
+          "page_to": 149
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q036",
@@ -1491,7 +1555,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e1436084b1"
+      "canonical_group_id": "cg-e1436084b1",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std6-science-en",
+          "chapter_no": 4,
+          "page_from": 80,
+          "page_to": 80
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q037",
@@ -2147,7 +2219,15 @@
           "en": "SCERT Std 11 (p.21): “ample: Euglena (Figure 2.4a). (b) 2.2.4 Slime Moulds Slime moulds are saprophytic protists. The body moves along decaying twigs and leaves engulf…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 21): “ample: Euglena (Figure 2.4a). (b) 2.2.4 Slime Moulds Slime moulds are saprophytic protists. The body moves along decaying twigs and leaves engulf…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 2,
+          "page_from": 32,
+          "page_to": 32
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q050",
@@ -2909,7 +2989,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-fb398dc108"
+      "canonical_group_id": "cg-fb398dc108",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part2-en",
+          "chapter_no": 4,
+          "page_from": 65,
+          "page_to": 65
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q064",
@@ -3167,7 +3255,15 @@
           "en": "SCERT Std 11 (p.129): “some homonuclear diatomic molecules. 1. Hydrogen molecule (H2 ): It is formed by the combination of two hydrogen atoms. Each hydrogen atom has on…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 129): “some homonuclear diatomic molecules. 1. Hydrogen molecule (H2 ): It is formed by the combination of two hydrogen atoms. Each hydrogen atom has on…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std5-social-part1-en",
+          "chapter_no": 6,
+          "page_from": 85,
+          "page_to": 85
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q069",
@@ -3392,7 +3488,15 @@
           "en": "SCERT Std 12 (p.23): “n C++ and it triggers the allocation of memory during run-time (execution). It is a unary operator and the required operand is either a fundament…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 23): “n C++ and it triggers the allocation of memory during run-time (execution). It is a unary operator and the required operand is either a fundament…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 6,
+          "page_from": 297,
+          "page_to": 297
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q073",
@@ -3650,7 +3754,15 @@
       "parse_confidence": 1.0,
       "review_status": "verified",
       "key_change_note": "Cancelled in final KPSC key (provisional Series A was D).",
-      "canonical_group_id": "cg-3d3a1559fb"
+      "canonical_group_id": "cg-3d3a1559fb",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-basicscience-part1-en",
+          "chapter_no": 9,
+          "page_from": 144,
+          "page_to": 144
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q078",
@@ -3923,7 +4035,15 @@
           "en": "Verified PYQ fact (84/2024, 2024): Answer to “Name the enzyme used to break the bacterial cell for DNA isolation :”",
           "ml": "KPSC വസ്തുത (84/2024, 2024): “Name the enzyme used to break the bacterial cell for DNA isolation :” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-science-en",
+          "chapter_no": 3,
+          "page_from": 61,
+          "page_to": 61
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q084",
@@ -4237,7 +4357,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-9035606eed"
+      "canonical_group_id": "cg-9035606eed",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 8,
+          "page_from": 62,
+          "page_to": 62
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q090",
@@ -4664,7 +4792,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-d750436477"
+      "canonical_group_id": "cg-d750436477",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part1-en",
+          "chapter_no": 5,
+          "page_from": 155,
+          "page_to": 155
+        }
+      ]
     },
     {
       "question_id": "scientific-officer-bio-2024-158-en-q099",

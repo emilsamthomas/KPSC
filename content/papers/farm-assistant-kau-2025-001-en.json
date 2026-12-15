@@ -253,7 +253,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-a6b7371dac"
+      "canonical_group_id": "cg-a6b7371dac",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part2-en",
+          "chapter_no": 2,
+          "page_from": 31,
+          "page_to": 31
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q004",
@@ -290,7 +298,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-59d47f59ca"
+      "canonical_group_id": "cg-59d47f59ca",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-maths-en",
+          "chapter_no": 13,
+          "page_from": 192,
+          "page_to": 192
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q005",
@@ -327,7 +343,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-eb475cf870"
+      "canonical_group_id": "cg-eb475cf870",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part2-en",
+          "chapter_no": 7,
+          "page_from": 37,
+          "page_to": 37
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q006",
@@ -563,7 +587,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-5ca7856b5a"
+      "canonical_group_id": "cg-5ca7856b5a",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-history-part3-en",
+          "chapter_no": 3,
+          "page_from": 77,
+          "page_to": 77
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q011",
@@ -839,7 +871,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-4bdbe97bc6"
+      "canonical_group_id": "cg-4bdbe97bc6",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 1,
+          "page_from": 18,
+          "page_to": 18
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q017",
@@ -1015,7 +1055,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-426dddd44b"
+      "canonical_group_id": "cg-426dddd44b",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-phys-en",
+          "chapter_no": 10,
+          "page_from": 99,
+          "page_to": 99
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q021",
@@ -1145,7 +1193,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-3d5df8218a"
+      "canonical_group_id": "cg-3d5df8218a",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-social-part2-en",
+          "chapter_no": 3,
+          "page_from": 46,
+          "page_to": 46
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q024",
@@ -1592,7 +1648,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-79392b9cc2"
+      "canonical_group_id": "cg-79392b9cc2",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 1,
+          "page_from": 24,
+          "page_to": 24
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q034",
@@ -1682,7 +1746,15 @@
           "en": "SCERT Std 12 (p.8): “. Are you aware how plants like potato, sugarcane, banana, ginger, dahlia are cultivated? Have you seen small plants emerging from the buds (call…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 8): “. Are you aware how plants like potato, sugarcane, banana, ginger, dahlia are cultivated? Have you seen small plants emerging from the buds (call…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std6-basicscience-part1-en",
+          "chapter_no": 1,
+          "page_from": 18,
+          "page_to": 18
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q036",
@@ -1729,7 +1801,15 @@
           "en": "SCERT Std 11 (p.80): “(belladonna, ashwagandha); fumigatory (tobacco); ornamentals (petunia). 2018-19…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 80): “(belladonna, ashwagandha); fumigatory (tobacco); ornamentals (petunia). 2018-19…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-biology-en",
+          "chapter_no": 3,
+          "page_from": 128,
+          "page_to": 128
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q037",
@@ -2076,7 +2156,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-bb1244642f"
+      "canonical_group_id": "cg-bb1244642f",
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-basicscience-part1-en",
+          "chapter_no": 7,
+          "page_from": 112,
+          "page_to": 112
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q045",
@@ -2448,7 +2536,15 @@
           "en": "Lesson Fact (Kerala Service Rules (KSR): Parts I, II & III Essentials): Answer to “How many days of Casual Leave (CL) are admissible to a regular Kerala Government employee in a calendar year?”",
           "ml": "പാഠഭാഗ വസ്തുത (കേരള സർവീസ് റൂൾസ് (KSR): പാർട്ട് I, II, III അടിസ്ഥാന നിയമങ്ങൾ): “ഒരു കലണ്ടർ വർഷത്തിൽ സർക്കാർ ജീവനക്കാർക്ക് അനുവദനീയമായ കാഷ്വൽ ലീവ് (CL) എത്ര ദിവസമാണ്?” എന്നതിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std12-computer-part1-en",
+          "chapter_no": 3,
+          "page_from": 87,
+          "page_to": 87
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q053",
@@ -2547,7 +2643,15 @@
           "en": "NCERT Std 10 (p.97): “Agmark, Hallmark or +F. These logos and certification help consumers get assured of quality while purchasing the goods and services. The organisa…”",
           "ml": "NCERT ക്ലാസ് 10 (പേജ് 97): “Agmark, Hallmark or +F. These logos and certification help consumers get assured of quality while purchasing the goods and services. The organisa…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-geography-en",
+          "chapter_no": 7,
+          "page_from": 92,
+          "page_to": 92
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q055",
@@ -2594,7 +2698,15 @@
           "en": "NCERT Std 8 (p.116): “eet risk by the poor quality of certain prescribed products such as electrical standards. For example, appliances, food, medicines. electrical ap…”",
           "ml": "NCERT ക്ലാസ് 8 (പേജ് 116): “eet risk by the poor quality of certain prescribed products such as electrical standards. For example, appliances, food, medicines. electrical ap…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-geography-india-en",
+          "chapter_no": 1,
+          "page_from": 8,
+          "page_to": 8
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q056",
@@ -2781,7 +2893,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-7ef49278e8"
+      "canonical_group_id": "cg-7ef49278e8",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std8-geography-en",
+          "chapter_no": 2,
+          "page_from": 29,
+          "page_to": 29
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q060",
@@ -2884,7 +3004,15 @@
           "en": "NCERT Std 6 (p.82): “g up to 365 days, and a leap year every four years. However, century years — for example, 1800, 1900, 2000 — are leap years only if they are mult…”",
           "ml": "NCERT ക്ലാസ് 6 (പേജ് 82): “g up to 365 days, and a leap year every four years. However, century years — for example, 1800, 1900, 2000 — are leap years only if they are mult…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std10-social1-part1-en",
+          "chapter_no": 4,
+          "page_from": 69,
+          "page_to": 69
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q062",
@@ -3004,7 +3132,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-f539ffe692"
+      "canonical_group_id": "cg-f539ffe692",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-science-en",
+          "chapter_no": 1,
+          "page_from": 22,
+          "page_to": 22
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q065",
@@ -3139,7 +3275,15 @@
           "en": "Verified PYQ fact (41/2026, 2026): Answer to “Which of the following income is/are assessed to tax in the same year in which the income is earned? (i) Income of a person l”",
           "ml": "KPSC വസ്തുത (41/2026, 2026): “Which of the following income is/are assessed to tax in the same year in which the income is earned? (i) Income of a person l” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std11-chemistry-part1-en",
+          "chapter_no": 1,
+          "page_from": 3,
+          "page_to": 3
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q068",
@@ -3176,7 +3320,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-36ab33e8d8"
+      "canonical_group_id": "cg-36ab33e8d8",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std10-history-en",
+          "chapter_no": 5,
+          "page_from": 121,
+          "page_to": 121
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q069",
@@ -3219,7 +3371,15 @@
           "en": "SCERT Std 11 (p.198): “defined function of manganese is in the splitting of water to liberate oxygen during photosynthesis. Zinc: Plants obtain zinc as Zn2+ ions. It ac…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 198): “defined function of manganese is in the splitting of water to liberate oxygen during photosynthesis. Zinc: Plants obtain zinc as Zn2+ ions. It ac…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std7-basicscience-part2-en",
+          "chapter_no": 5,
+          "page_from": 79,
+          "page_to": 79
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q070",
@@ -3464,7 +3624,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-675e46c7aa"
+      "canonical_group_id": "cg-675e46c7aa",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-phys-en",
+          "chapter_no": 6,
+          "page_from": 70,
+          "page_to": 70
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q075",
@@ -3507,7 +3675,15 @@
           "en": "Verified PYQ fact (01/2025, 2025): Answer to “Select the correct match of the following. i. Winged bean a. Canavalia ensiformis ii. Sword bean b. Canavalia gladiata iii. J”",
           "ml": "KPSC വസ്തുത (01/2025, 2025): “Select the correct match of the following. i. Winged bean a. Canavalia ensiformis ii. Sword bean b. Canavalia gladiata iii. J” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-social-part2-en",
+          "chapter_no": 5,
+          "page_from": 80,
+          "page_to": 80
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q076",
@@ -3600,7 +3776,15 @@
           "en": "SCERT Std 11 (p.199): “riculture and horticulture. The kind of deficiency symptoms shown in plants include chlorosis, necrosis, stunted plant growth, premature fall of…”",
           "ml": "SCERT ക്ലാസ് 11 (പേജ് 199): “riculture and horticulture. The kind of deficiency symptoms shown in plants include chlorosis, necrosis, stunted plant growth, premature fall of…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "scert-kl-std8-basicscience-part1-en",
+          "chapter_no": 4,
+          "page_from": 54,
+          "page_to": 54
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q078",
@@ -3852,7 +4036,15 @@
           "en": "SCERT Std 12 (p.20): “an one cell constitute a single storage location (known as memory word), the address of the first cell will be the address of that storage locati…”",
           "ml": "SCERT ക്ലാസ് 12 (പേജ് 20): “an one cell constitute a single storage location (known as memory word), the address of the first cell will be the address of that storage locati…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std12-geography-india-en",
+          "chapter_no": 9,
+          "page_from": 113,
+          "page_to": 113
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q083",
@@ -4049,7 +4241,15 @@
       },
       "parse_confidence": 1.0,
       "review_status": "verified",
-      "canonical_group_id": "cg-e1d4ed49e5"
+      "canonical_group_id": "cg-e1d4ed49e5",
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 2,
+          "page_from": 60,
+          "page_to": 60
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q087",
@@ -4144,7 +4344,15 @@
           "en": "NCERT Std 12 (p.34): “onsumption (the output which is used in production of output further, and not used in final consumption). Here we discuss the concept of basic pr…”",
           "ml": "NCERT ക്ലാസ് 12 (പേജ് 34): “onsumption (the output which is used in production of output further, and not used in final consumption). Here we discuss the concept of basic pr…”"
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std9-social-part2-en",
+          "chapter_no": 6,
+          "page_from": 167,
+          "page_to": 167
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q089",
@@ -4688,7 +4896,15 @@
           "en": "Verified PYQ fact (91/26 - M, 2026): Answer to “Which of the following reagent is used for the detection of alkaloids ? i. mayer’s Reagent. ii. Erdmann’s Reagent. iii. marqu”",
           "ml": "KPSC വസ്തുത (91/26 - M, 2026): “Which of the following reagent is used for the detection of alkaloids ? i. mayer’s Reagent. ii. Erdmann’s Reagent. iii. marqu” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
-      }
+      },
+      "textbook_refs": [
+        {
+          "textbook_id": "ncert-std11-geography-india-en",
+          "chapter_no": 6,
+          "page_from": 69,
+          "page_to": 69
+        }
+      ]
     },
     {
       "question_id": "farm-assistant-kau-2025-001-en-q099",
