@@ -40,6 +40,10 @@ declare global {
 const APP_CORE_URLS = [
   "/",
   "/app/",
+  "/calendar/",
+  "/current-affairs/",
+  "/mains/",
+  "/dossiers/",
   "/mistakes/",
   "/planner/",
   "/flashcards/",
@@ -56,6 +60,8 @@ const APP_CORE_URLS = [
   "/data/index-shell.json",
   "/data/flashcards.json",
   "/data/practice-bank.json",
+  "/data/mains-studio.json",
+  "/data/dossiers.json",
 ];
 
 export default function AppInstallHubIsland() {
