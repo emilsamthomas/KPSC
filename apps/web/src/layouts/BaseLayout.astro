@@ -70,6 +70,9 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
         try {
           if (localStorage.getItem("kpsc_theme") === "dark") r.setAttribute("data-theme", "dark");
           if (localStorage.getItem("kpsc_text_size") === "large") r.setAttribute("data-text-size", "large");
+          var lm = localStorage.getItem("kpsc_lang_mode");
+          if (lm === "en" || lm === "ml" || lm === "both") r.setAttribute("data-lang-mode", lm);
+          if (sessionStorage.getItem("kpsc_disclaimer_hidden") === "1") r.classList.add("disclaimer-hidden");
           if (location.search.indexOf("source=android-apk") !== -1 || sessionStorage.getItem("kpsc_apk_shell") === "1" || (window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform())) {
             r.classList.add("is-native-app");
             sessionStorage.setItem("kpsc_apk_shell", "1");
@@ -84,47 +87,74 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <div class="disclaimer-bar" role="note">
-      <div class="wrap">
-        <strong>Notice:</strong> {catalog.disclaimer.text_en}
-        <div lang="ml">{catalog.disclaimer.text_ml}</div>
+      <div class="wrap disclaimer-row">
+        <span class="disclaimer-text" title={`${catalog.disclaimer.text_en} ${catalog.disclaimer.text_ml}`}>
+          <strong>Independent study aid</strong> · Not affiliated with Kerala PSC · Verify dates on keralapsc.gov.in
+        </span>
+        <button
+          type="button"
+          class="disclaimer-close"
+          aria-label="Hide notice for this session"
+          onclick="document.documentElement.classList.add('disclaimer-hidden');try{sessionStorage.setItem('kpsc_disclaimer_hidden','1')}catch(e){}"
+        >
+          ✕
+        </button>
       </div>
     </div>
 
     <header class="site-header">
       <div class="wrap header-row">
         <a class="brand" href="/">
-          {catalog.i18n.en.app_name} <span lang="ml">({catalog.i18n.ml.app_name})</span>
+          <span>KPSC Study</span>
+          <span lang="ml" class="brand-ml">(പി.എസ്.സി)</span>
         </a>
         <nav class="main-nav" aria-label="Primary navigation">
-          <a href="/">Exams</a>
-          <a href="/current-affairs/" class="nav-highlight">Current Affairs 2026</a>
-          <a href="/lessons/">Lessons</a>
-          <a href="/library/">Textbooks</a>
-          <a href="/papers/">Past Papers</a>
-          <a href="/drills/">Drills</a>
-          <a href="/trainers/">Trainers</a>
-          <a href="/mains/">Mains</a>
-          <a href="/dossiers/">Dossiers</a>
-          <a href="/mocks/">Mocks</a>
-          <a href="/cutoffs/">Cutoffs</a>
-          <a href="/key-challenge/">Key Objection</a>
-          <a href="/practice/">Practice</a>
-          <a href="/mistakes/">Mistakes</a>
-          <a href="/flashcards/">Flashcards</a>
-          <a href="/planner/">Planner</a>
-          <a href="/calendar/">Calendar</a>
-          <a href="/account/" class="nav-highlight">Account</a>
-          <a href="/app/" class="nav-highlight">App</a>
+          <a href="/" class="nav-primary-link">Today</a>
+          <a href="/lessons/" class="nav-primary-link">Learn</a>
+          <a href="/practice/" class="nav-primary-link">Practice</a>
+          <a href="/calendar/" class="nav-primary-link">Calendar</a>
+          <a href="/account/" class="nav-primary-link nav-highlight">Account</a>
+          <details class="nav-more">
+            <summary class="nav-more-btn">Tools ▾</summary>
+            <div class="nav-more-menu" role="menu">
+              <a href="/mocks/">⏱ Timed Mocks</a>
+              <a href="/papers/">📝 Past Papers (PYQ)</a>
+              <a href="/mistakes/">🔁 Mistake Vault</a>
+              <a href="/flashcards/">🃏 SM-2 Flashcards</a>
+              <a href="/current-affairs/">📰 Current Affairs 2026</a>
+              <a href="/library/">📖 SCERT/NCERT Textbooks</a>
+              <a href="/drills/">🎯 Statement Drills</a>
+              <a href="/trainers/">⚡ Speed Trainers</a>
+              <a href="/mains/">✍️ Mains Studio</a>
+              <a href="/dossiers/">📂 Exam Dossiers</a>
+              <a href="/cutoffs/">📊 Cutoffs &amp; Safe Targets</a>
+              <a href="/key-challenge/">⚖️ Key Objection</a>
+              <a href="/planner/">🗓 Study Planner</a>
+              <a href="/app/">📲 Install App / APK</a>
+            </div>
+          </details>
         </nav>
-        <button
-          type="button"
-          class="btn search-trigger"
-          onclick="window.__kpscSearchPending=true;window.dispatchEvent(new CustomEvent('kpsc:open-search'))"
-          aria-label="Search lessons, past papers, SCERT books, and tools (Ctrl+K)"
-          title="Global Search (Ctrl+K)"
-        >
-          🔍 Search <kbd class="search-kbd">Ctrl+K</kbd>
-        </button>
+        <div class="header-actions">
+          <button
+            type="button"
+            id="lang-mode-btn"
+            class="btn header-icon-btn"
+            data-lang-toggle="true"
+            aria-label="Toggle bilingual language display (Both, English, Malayalam)"
+            title="Switch language display: Both / EN / ML"
+          >
+            EN+ML
+          </button>
+          <button
+            type="button"
+            class="btn search-trigger"
+            onclick="window.__kpscSearchPending=true;window.dispatchEvent(new CustomEvent('kpsc:open-search'))"
+            aria-label="Search lessons, past papers, SCERT books, and tools (Ctrl+K)"
+            title="Global Search (Ctrl+K)"
+          >
+            🔍 <span class="search-label">Search</span> <kbd class="search-kbd">Ctrl+K</kbd>
+          </button>
+        </div>
       </div>
     </header>
     <GlobalSearchIsland client:idle />
@@ -152,13 +182,49 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
       </div>
     </footer>
     <nav class="mobile-bottom-nav" aria-label="Mobile quick navigation">
-      <a href="/"><span>🏠</span><span>Home</span></a>
+      <a href="/"><span>🏠</span><span>Today</span></a>
       <a href="/lessons/"><span>📚</span><span>Learn</span></a>
-      <a href="/papers/"><span>📝</span><span>Papers</span></a>
-      <a href="/drills/"><span>🎯</span><span>Drills</span></a>
-      <a href="/mocks/"><span>⏱</span><span>Mocks</span></a>
+      <a href="/practice/"><span>📝</span><span>Practice</span></a>
+      <a href="/calendar/"><span>📅</span><span>Calendar</span></a>
+      <a href="/account/"><span>👤</span><span>Account</span></a>
     </nav>
     <script is:inline>
+      (function () {
+        var langBtn = document.getElementById("lang-mode-btn");
+        var labels = { both: "EN+ML", en: "EN", ml: "മല" };
+        function applyLang(mode) {
+          document.documentElement.setAttribute("data-lang-mode", mode);
+          if (langBtn) langBtn.textContent = labels[mode] || "EN+ML";
+          try { localStorage.setItem("kpsc_lang_mode", mode); } catch (e) {}
+        }
+        var cur = "both";
+        try { cur = localStorage.getItem("kpsc_lang_mode") || "both"; } catch (e) {}
+        applyLang(cur);
+        if (langBtn) {
+          langBtn.addEventListener("click", function () {
+            var order = ["both", "en", "ml"];
+            var next = order[(order.indexOf(cur) + 1) % order.length];
+            cur = next;
+            applyLang(next);
+          });
+        }
+        // Track last studied item for "Resume where you left off" on Home
+        try {
+          var p = location.pathname;
+          if (/^\/(lessons|papers|exams|library)\/.+/.test(p) || p === "/mocks/" || p === "/practice/") {
+            var h1 = document.querySelector("main h1");
+            var t = h1 ? (h1.innerText || "").split("\n")[0].trim().slice(0, 72) : document.title.split("—")[0].trim();
+            if (t) {
+              localStorage.setItem("kpsc_last_studied", JSON.stringify({ title: t, href: p, at: new Date().toISOString() }));
+            }
+          }
+        } catch (e) {}
+        // Close Tools dropdown on outside click
+        document.addEventListener("click", function (ev) {
+          var det = document.querySelector("details.nav-more[open]");
+          if (det && !det.contains(ev.target)) det.removeAttribute("open");
+        });
+      })();
       if ("serviceWorker" in navigator) {
         window.addEventListener("load", function () {
           navigator.serviceWorker.register("/sw.js").catch(function () {});

@@ -1,8 +1,11 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ExamHomeWorkspaceIsland from "../components/ExamHomeWorkspaceIsland.tsx";
+import TodayPulseStripIsland from "../components/TodayPulseStripIsland.tsx";
 import { getSafeTargetForExam } from "../lib/examTargets.ts";
 import catalog from "../generated/catalog.json";
+import type { ExamCalendarDocument } from "../../../../packages/core/src/calendar-ics.ts";
+import type { ExamReadinessTargetMeta } from "../../../../packages/core/src/readiness.ts";
 
 const totals = catalog.coverage.totals;
 const caStaticCount = catalog.current_affairs.static_2026.topics.length;
@@ -11,6 +14,20 @@ const papersCount = catalog.papers.length;
 const totalPaperQuestions = catalog.papers.reduce((s, p) => s + p.summary.total_questions, 0);
 const textbooksCount = catalog.library_summary.textbooks_ingested;
 const textbookPagesCount = catalog.library_summary.textbook_pages_indexed;
+
+const allTopicIds = Array.from(new Set(catalog.lessons.map((l) => l.topic_id)));
+const readinessExams: ExamReadinessTargetMeta[] = catalog.coverage.exams.map((ex) => {
+  const modSet = new Set(ex.referenced_module_ids);
+  const examTopics = Array.from(
+    new Set(catalog.lessons.filter((l) => modSet.has(l.module_id)).map((l) => l.topic_id)),
+  );
+  return {
+    exam_id: ex.exam_id,
+    title_en: ex.title.en,
+    topic_ids: examTopics.length > 0 ? examTopics : allTopicIds,
+  };
+});
+const cal = catalog.exam_calendar as ExamCalendarDocument;
 
 const homeExams = catalog.coverage.exams.map((ex) => ({
   exam_id: ex.exam_id,
@@ -40,6 +57,11 @@ const initialPapers = catalog.papers.slice(0, 6).map((p) => ({
 }));
 ---
 <BaseLayout title="All-in-One Kerala PSC Study Hub">
+  <TodayPulseStripIsland
+    client:load
+    exams={readinessExams}
+    calendar={cal}
+  />
   <ExamHomeWorkspaceIsland
     client:load
     exams={homeExams}

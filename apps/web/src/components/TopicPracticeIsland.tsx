@@ -41,16 +41,40 @@ export default function TopicPracticeIsland() {
   const [bookmarked, setBookmarked] = useState<Record<string, boolean>>({});
   const [snapshot, setSnapshot] = useState<UserProgressSnapshot>(() => createEmptyProgressSnapshot());
   const [visibleCap, setVisibleCap] = useState(20);
+  const [quickDrillIds, setQuickDrillIds] = useState<string[] | null>(null);
+
+  function startQuick10Drill(sourceList: PracticeQuestion[] = eligibleQuestions) {
+    const pool = sourceList.length > 0 ? sourceList : questions;
+    if (pool.length === 0) return;
+    const copy = [...pool];
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    setModuleFilter("all");
+    setTopicFilter("all");
+    setQuickDrillIds(copy.slice(0, 10).map((q) => q.question_id));
+    setVisibleCap(10);
+  }
 
   useEffect(() => {
     const map: Record<string, boolean> = {};
     for (const b of loadStudyState().bookmarks) map[b.question_id] = true;
     setBookmarked(map);
     void loadLocalProgress().then(setSnapshot);
+    const params = new URLSearchParams(window.location.search);
+    const urlTopic = params.get("topic");
+    const wantQuick = params.get("quick") === "10";
+    if (urlTopic) setTopicFilter(urlTopic);
     fetch("/data/practice-bank.json")
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
       .then((data: { questions?: PracticeQuestion[] }) => {
-        setQuestions(Array.isArray(data.questions) ? data.questions : []);
+        const list = Array.isArray(data.questions) ? data.questions : [];
+        setQuestions(list);
+        if (wantQuick && list.length > 0) {
+          const verified = list.filter((q) => q.confidence === "verified");
+          startQuick10Drill(verified.length >= 10 ? verified : list);
+        }
         setLoading(false);
       })
       .catch(() => setLoading(false));
@@ -90,15 +114,17 @@ export default function TopicPracticeIsland() {
     [questions, includeUnverifiedPreview],
   );
 
-  const filtered = useMemo(
-    () =>
-      eligibleQuestions.filter((q) => {
-        if (moduleFilter !== "all" && q.module_id !== moduleFilter) return false;
-        if (topicFilter !== "all" && q.topic_id !== topicFilter) return false;
-        return true;
-      }),
-    [eligibleQuestions, moduleFilter, topicFilter],
-  );
+  const filtered = useMemo(() => {
+    if (quickDrillIds && quickDrillIds.length > 0) {
+      const idSet = new Set(quickDrillIds);
+      return eligibleQuestions.filter((q) => idSet.has(q.question_id));
+    }
+    return eligibleQuestions.filter((q) => {
+      if (moduleFilter !== "all" && q.module_id !== moduleFilter) return false;
+      if (topicFilter !== "all" && q.topic_id !== topicFilter) return false;
+      return true;
+    });
+  }, [eligibleQuestions, moduleFilter, topicFilter, quickDrillIds]);
 
   const weakInsights = useMemo(
     () => detectWeakTopics(Object.values(snapshot.topic_stats)),
@@ -207,6 +233,7 @@ export default function TopicPracticeIsland() {
             aria-label="Filter by topic"
             value={topicFilter}
             onChange={(e) => {
+              setQuickDrillIds(null);
               setTopicFilter((e.target as HTMLSelectElement).value);
               setVisibleCap(20);
             }}
@@ -218,6 +245,26 @@ export default function TopicPracticeIsland() {
               </option>
             ))}
           </select>
+
+          <button
+            type="button"
+            class="btn btn-primary"
+            onClick={() => startQuick10Drill()}
+          >
+            ⚡ Start 10-Q Quick Drill
+          </button>
+          {quickDrillIds && (
+            <button
+              type="button"
+              class="btn"
+              onClick={() => {
+                setQuickDrillIds(null);
+                setVisibleCap(20);
+              }}
+            >
+              Show All Topics
+            </button>
+          )}
         </div>
 
         <p style="margin: 0; color: var(--muted);">

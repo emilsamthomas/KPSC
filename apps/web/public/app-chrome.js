@@ -124,16 +124,16 @@
   }
 
   function mountWebDisplayButton() {
-    var row = document.querySelector("header.site-header .header-row");
-    if (!row || document.getElementById("kpsc-display-btn")) return;
+    var actions = document.querySelector("header.site-header .header-actions") || document.querySelector("header.site-header .header-row");
+    if (!actions || document.getElementById("kpsc-display-btn")) return;
     var btn = document.createElement("button");
     btn.id = "kpsc-display-btn";
     btn.type = "button";
-    btn.className = "btn search-trigger";
-    btn.textContent = "Aa Display";
+    btn.className = "btn header-icon-btn";
+    btn.innerHTML = 'Aa<span class="display-label"> Display</span>';
     btn.setAttribute("aria-label", "Theme and text size settings");
     btn.onclick = openDisplayPopover;
-    row.appendChild(btn);
+    actions.appendChild(btn);
   }
 
   function openToolsSheet() {

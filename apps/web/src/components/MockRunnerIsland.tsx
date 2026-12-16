@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
+import { computeHonestReadiness, type HonestReadinessReport } from "@kpsc/core/readiness";
+import type { ReadinessMockAttempt } from "@kpsc/core/study-state";
 import { getSafeTargetForExam } from "../lib/examTargets.ts";
-import { loadStudyState, recordQuestionAttemptsBatch, toggleBookmark } from "../lib/studyEngine.ts";
+import { loadStudyState, recordQuestionAttemptsBatch, saveStudyState, toggleBookmark } from "../lib/studyEngine.ts";
 import ScorecardShareBar from "./ScorecardShareBar.tsx";
 
 interface ExamProp {
@@ -410,6 +412,8 @@ export default function MockRunnerIsland({ exams }: Props) {
   const [showOmrPalette, setShowOmrPalette] = useState<boolean>(false);
   const [bookmarked, setBookmarked] = useState<Record<string, boolean>>({});
   const [secondsLeft, setSecondsLeft] = useState(0);
+  const [totalDurationSec, setTotalDurationSec] = useState(0);
+  const [readinessAfter, setReadinessAfter] = useState<HonestReadinessReport | null>(null);
   const [autoSubmitted, setAutoSubmitted] = useState(false);
   const [showAllReview, setShowAllReview] = useState(false);
   const [reviewFilter, setReviewFilter] = useState<"all" | "wrong_or_skipped">("all");
@@ -586,6 +590,48 @@ export default function MockRunnerIsland({ exams }: Props) {
       });
     }
     recordQuestionAttemptsBatch(batch);
+
+    // Record completed timed mock in StudyEngineState.mock_attempts for Honest Readiness Score
+    let correct = 0;
+    let wrong = 0;
+    for (const q of questions) {
+      const chosen = answers[q.question_id];
+      if (!chosen) continue;
+      if (chosen === q.correct_option) correct += 1;
+      else wrong += 1;
+    }
+    const attempted = correct + wrong;
+    const netScore = Number((correct - wrong / 3).toFixed(2));
+    const durSec = totalDurationSec > 0 ? totalDurationSec : Math.max(60, Math.round(questions.length * 45));
+    const elapsedSec = Math.max(1, durSec - secondsLeft);
+    const attempt: ReadinessMockAttempt = {
+      exam_id: selectedExamId,
+      completed_at: new Date().toISOString(),
+      total_questions: questions.length,
+      attempted,
+      correct,
+      wrong,
+      net_score: netScore,
+      max_score: questions.length,
+      elapsed_seconds: elapsedSec,
+      duration_seconds: durSec,
+    };
+    const latestState = loadStudyState();
+    const nextAttempts = [...(latestState.mock_attempts ?? []), attempt].slice(-40);
+    const updatedState = {
+      ...latestState,
+      mock_attempts: nextAttempts,
+    };
+    saveStudyState(updatedState);
+
+    const examMeta = exams.find((e) => e.exam_id === selectedExamId) ?? exams[0];
+    const topicIds = Array.from(new Set(questions.map((q) => q.topic_id)));
+    const report = computeHonestReadiness(updatedState, {
+      exam_id: selectedExamId,
+      title_en: examMeta?.title_en ?? selectedExamId,
+      topic_ids: topicIds,
+    });
+    setReadinessAfter(report);
   }, [phase]);
 
   // Main countdown + sectional pace tracker
@@ -649,6 +695,7 @@ export default function MockRunnerIsland({ exams }: Props) {
     setAutoSubmitted(false);
     setShowAllReview(false);
     setReviewFilter("all");
+    setTotalDurationSec(pattern.duration_minutes * 60);
     setSecondsLeft(pattern.duration_minutes * 60);
     setPhase("running");
   }
@@ -685,7 +732,9 @@ export default function MockRunnerIsland({ exams }: Props) {
     setRiskyGuesses({});
     setShowOmrPalette(false);
     setAutoSubmitted(false);
-    setSecondsLeft(Math.max(60, Math.round(picked.length * 45)));
+    const durSec = Math.max(60, Math.round(picked.length * 45));
+    setTotalDurationSec(durSec);
+    setSecondsLeft(durSec);
     setPhase("running");
   }
 
@@ -1017,6 +1066,7 @@ export default function MockRunnerIsland({ exams }: Props) {
               <button
                 type="button"
                 class="btn btn-secondary"
+                data-palette="true"
                 onClick={() => setShowOmrPalette((v) => !v)}
               >
                 {showOmrPalette ? "Hide OMR Grid" : `OMR Grid (${questions.length})`}
@@ -1219,6 +1269,36 @@ export default function MockRunnerIsland({ exams }: Props) {
             <a href="/cutoffs/">Open Full Cutoff &amp; Simulator →</a>
           </div>
         </div>
+        {readinessAfter && (
+          <div
+            data-readiness-impact="true"
+            style="margin-top:0.75rem; padding:0.8rem 0.95rem; border-radius:8px; background:var(--surface-tint-accent); border:1px solid var(--ok-border); font-size:0.9rem;"
+          >
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+              <div>
+                <strong>Honest Readiness Updated ({readinessAfter.exam_title}):</strong>{" "}
+                <span class="badge badge-ok" style="font-size:0.9rem;">
+                  {readinessAfter.score} / 100 · {readinessAfter.band_label}
+                </span>
+                {readinessAfter.confidence_cap_applied && (
+                  <span style="margin-left:0.4rem; font-size:0.82rem; color:var(--muted);">
+                    (Capped at 45 until 2 timed mocks &amp; 100 Qs · {readinessAfter.timed_mocks_completed}/2 mocks done)
+                  </span>
+                )}
+              </div>
+              <a href="/account/" class="btn btn-primary" style="text-decoration:none; font-size:0.84rem;">
+                Open Readiness Dashboard →
+              </a>
+            </div>
+            <div style="margin-top:0.35rem; font-size:0.85rem; color:var(--muted);">
+              <strong>#1 Bottleneck:</strong> {readinessAfter.bottleneck.summary}{" "}
+              <a href={readinessAfter.bottleneck.action_href} style="font-weight:700;">
+                {readinessAfter.bottleneck.action_label} →
+              </a>
+            </div>
+          </div>
+        )}
+
         <div style="margin-top:0.85rem; display:flex; gap:0.5rem; flex-wrap:wrap;">
           <button type="button" class="btn btn-primary" onClick={() => setPhase("setup")}>
             Take Another Mock
