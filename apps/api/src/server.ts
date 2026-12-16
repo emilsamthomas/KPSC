@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readFileSync, realpathSync } from "node:fs";
 import { readFile, stat } from "node:fs/promises";
 import http from "node:http";
 import path from "node:path";
@@ -357,9 +357,17 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
   });
 }
 
+function safeRealpath(p: string): string {
+  try {
+    return realpathSync(p);
+  } catch {
+    return path.resolve(p);
+  }
+}
+
 const isMainModule =
   process.argv[1] !== undefined &&
-  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+  safeRealpath(process.argv[1]) === safeRealpath(fileURLToPath(import.meta.url));
 
 if (isMainModule) {
   const server = createKpscHttpServer(repoRoot);

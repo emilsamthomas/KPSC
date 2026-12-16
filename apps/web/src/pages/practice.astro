@@ -11,20 +11,27 @@ const totalMcqs = catalog.lessons.reduce((sum, l) => sum + (l.practice_mcqs?.len
   description={`Practice ${totalMcqs} source-cited bilingual Kerala PSC MCQs across ${catalog.lessons.length} syllabus topics, with 168 dedicated exam-wise 20-MCQ sets for LDC, LGS, and VEO/VFA.`}
   canonicalPath="/practice/"
 >
-  <section class="card">
-    <h1 style="margin-top: 0;">Topic-Wise Bilingual Practice</h1>
-    <p>
-      Practice <strong>{totalMcqs.toLocaleString()}</strong> source-cited MCQs filtered by module or syllabus topic,
-      with instant bilingual explanations and local weak-area tracking stored in IndexedDB without requiring sign-in.
-    </p>
-    <p lang="ml">
-      ലോഗിൻ ഇല്ലാതെ തന്നെ വിഷയാടിസ്ഥാനത്തിലുള്ള ചോദ്യങ്ങൾ പരിശീലിക്കാനും നിങ്ങളുടെ പഠനപുരോഗതി ഫോണിൽ സൂക്ഷിക്കാനും സാധിക്കും.
-    </p>
-    <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
-      <a href="/mistakes/" class="btn btn-primary" style="font-size:0.88rem;">
-        🎯 Open Personal Mistake Vault &amp; Saved Bookmarks →
-      </a>
+  <section class="card" data-practice-hub="true">
+    <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.5rem;">
+      <h1 style="margin: 0;">Practice Hub</h1>
+      <span class="badge badge-cite" data-kpsc-scoring-pill="true" title="Official Kerala PSC OMR marking rule">
+        +1 Correct · −⅓ Wrong · Cancelled Qs Excluded
+      </span>
     </div>
+    <p style="margin:0 0 0.45rem;">
+      One home for all Kerala PSC practice — <strong>{totalMcqs.toLocaleString()}</strong> source-cited topic MCQs, 100-Q timed mocks, past papers, speed trainers, and your personal Mistake Vault.
+    </p>
+    <p lang="ml" style="margin:0 0 0.75rem; color:var(--muted);">
+      ലോഗിൻ ഇല്ലാതെ തന്നെ വിഷയാടിസ്ഥാനത്തിലുള്ള ചോദ്യങ്ങൾ, 100-ചോദ്യ മോക്ക് ടെസ്റ്റുകൾ, മുൻവർഷ ചോദ്യപേപ്പറുകൾ എന്നിവ ഇവിടെ പരിശീലിക്കാം.
+    </p>
+    <nav aria-label="Practice modes" data-practice-hub-tabs="true" style="display:flex; flex-wrap:wrap; gap:0.45rem;">
+      <a href="/practice/" class="btn btn-primary" aria-current="page" style="font-size:0.86rem;">⚡ Topic &amp; Quick Drill</a>
+      <a href="/mocks/" class="btn" style="font-size:0.86rem;">⏱ 100-Q Timed Mocks</a>
+      <a href="/papers/" class="btn" style="font-size:0.86rem;">📝 Past Papers (PYQ)</a>
+      <a href="/trainers/" class="btn" style="font-size:0.86rem;">🧮 Subject Trainers</a>
+      <a href="/drills/" class="btn" style="font-size:0.86rem;">🎯 Statement Drills</a>
+      <a href="/mistakes/" class="btn" style="font-size:0.86rem;">🔁 Mistake Vault</a>
+    </nav>
   </section>
 
   <TopicPracticeIsland client:load />

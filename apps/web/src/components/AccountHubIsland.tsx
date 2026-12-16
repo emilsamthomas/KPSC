@@ -51,6 +51,13 @@ function downloadTextFile(filename: string, content: string, mime: string) {
 }
 
 export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Props) {
+  const effectiveApiBase = useMemo(() => {
+    if (typeof window !== "undefined") {
+      const h = window.location.hostname;
+      if (h === "127.0.0.1" || h === "localhost") return "";
+    }
+    return apiBase;
+  }, [apiBase]);
   const [activeTab, setActiveTab] = useState<"readiness" | "profile" | "alerts" | "auth">("readiness");
   const [studyState, setStudyState] = useState<StudyEngineState>(() => loadStudyState());
   const [profile, setProfile] = useState<CandidateProfile>(() => ({
@@ -96,7 +103,7 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
       }
     }
     // Check existing cloud session quietly
-    fetch(`${apiBase}/api/auth/me`, { credentials: "include" })
+    fetch(`${effectiveApiBase}/api/auth/me`, { credentials: "include" })
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
         if (data?.authenticated && data?.user) {
@@ -121,7 +128,7 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
   async function syncToCloud(stateToSync: StudyEngineState) {
     try {
       setSyncStatus("Syncing to cloud...");
-      const res = await fetch(`${apiBase}/api/sync/study-state`, {
+      const res = await fetch(`${effectiveApiBase}/api/sync/study-state`, {
         method: "PUT",
         credentials: "include",
         headers: { "Content-Type": "application/json" },
@@ -172,12 +179,27 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
     };
     persistState(nextState, "Alert preferences updated.");
     if (authUser) {
-      fetch(`${apiBase}/api/alerts/subscribe`, {
+      const days: number[] = [];
+      if (updated.deadline_7d) days.push(7);
+      if (updated.deadline_3d) days.push(3);
+      if (updated.deadline_1d) days.push(1);
+      fetch(`${effectiveApiBase}/api/alerts/subscribe`, {
         method: "POST",
         credentials: "include",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ preferences: updated }),
-      }).catch(() => {});
+        body: JSON.stringify({
+          browser_notifications: updated.browser_notifications,
+          email_digest: Boolean(updated.email_digest),
+          email: updated.email_digest ?? null,
+          deadline_days_before: days.length > 0 ? days : [7, 3, 1],
+        }),
+      })
+        .then((r) => {
+          if (!r.ok) setSyncStatus("Alert prefs saved locally (cloud subscribe unavailable)");
+        })
+        .catch(() => {
+          setSyncStatus("Alert prefs saved locally (offline)");
+        });
     }
   }
 
@@ -230,7 +252,7 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
         : { handle: handleInput.trim(), passphrase: passInput };
 
     try {
-      const res = await fetch(`${apiBase}${endpoint}`, {
+      const res = await fetch(`${effectiveApiBase}${endpoint}`, {
         method: "POST",
         credentials: "include",
         headers: { "Content-Type": "application/json" },
@@ -261,7 +283,7 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
 
   async function handleLogout() {
     try {
-      await fetch(`${apiBase}/api/auth/logout`, { method: "POST", credentials: "include" });
+      await fetch(`${effectiveApiBase}/api/auth/logout`, { method: "POST", credentials: "include" });
     } catch {}
     setAuthUser(null);
     setSyncStatus(null);

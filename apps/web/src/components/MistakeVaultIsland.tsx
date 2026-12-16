@@ -1,13 +1,14 @@
 import type { UserProgressSnapshot } from "@kpsc/core/progress-sync";
 import { useEffect, useMemo, useState } from "preact/hooks";
-import { loadLocalProgress, saveLocalProgress } from "../lib/idb-progress.ts";
+import {
+  exportUnifiedBackupJson,
+  loadUnifiedProgress,
+  restoreUnifiedBackupJson,
+} from "../lib/unifiedProgress.ts";
 import {
   computeStreak,
   createDefaultStudyState,
-  exportFullBackupJson,
-  loadStudyState,
   MISTAKE_GRADUATION_STREAK,
-  parseFullBackupJson,
   recordMistakeDrillAttempt,
   removeMistakeEntry,
   reopenGraduatedMistake,
@@ -25,15 +26,6 @@ function optLabel(opt?: { en?: string; ml?: string }): string {
   if (!opt) return "";
   if (opt.en && opt.ml && opt.en !== opt.ml) return `${opt.en} · ${opt.ml}`;
   return opt.en || opt.ml || "";
-}
-
-function readLsJson<T>(key: string): T | undefined {
-  try {
-    const raw = localStorage.getItem(key);
-    return raw ? (JSON.parse(raw) as T) : undefined;
-  } catch {
-    return undefined;
-  }
 }
 
 export default function MistakeVaultIsland() {
@@ -57,9 +49,11 @@ export default function MistakeVaultIsland() {
   const [backupStatus, setBackupStatus] = useState<string | null>(null);
 
   useEffect(() => {
-    setState(loadStudyState());
-    void loadLocalProgress().then((snap) => setSm2Snap(snap));
-    setHydrated(true);
+    void loadUnifiedProgress().then((bundle) => {
+      setState(bundle.studyState);
+      setSm2Snap(bundle.sm2Snapshot);
+      setHydrated(true);
+    });
     const h = window.location.hash.replace("#", "");
     if (h === "bookmarks") setTab("bookmarks");
     else if (h === "backup") setTab("backup");
@@ -172,12 +166,7 @@ export default function MistakeVaultIsland() {
   }
 
   async function handleExportFullBackup() {
-    const latestSnap = await loadLocalProgress().catch(() => sm2Snap);
-    const json = exportFullBackupJson(loadStudyState(), {
-      sm2_snapshot: latestSnap ?? undefined,
-      selected_exams: readLsJson<string[]>("kpsc_selected_exam_ids"),
-      mains_rubric: readLsJson<Record<string, unknown>>("kpsc_mains_rubric_v1"),
-    });
+    const { json, bundle } = await exportUnifiedBackupJson();
     const blob = new Blob([json], { type: "application/json" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
@@ -185,32 +174,21 @@ export default function MistakeVaultIsland() {
     a.download = `kpsc-full-progress-backup-${todayDateStr()}.json`;
     a.click();
     URL.revokeObjectURL(url);
+    const sm2Count = bundle.sm2Snapshot ? Object.keys(bundle.sm2Snapshot.sm2_states).length : sm2ReviewedCount;
     setBackupStatus(
-      `✅ Downloaded complete backup (${activeMistakes.length} active mistakes, ${graduatedMistakes.length} graduated, ${state.bookmarks.length} bookmarks, ${sm2ReviewedCount} SM-2 cards).`,
+      `✅ Downloaded complete backup (${activeMistakes.length} active mistakes, ${graduatedMistakes.length} graduated, ${state.bookmarks.length} bookmarks, ${sm2Count} SM-2 cards).`,
     );
   }
 
   async function applyBackupPayload(raw: string) {
-    const res = parseFullBackupJson(raw);
+    const res = await restoreUnifiedBackupJson(raw);
     if (!res.ok) {
       setBackupStatus(`❌ Restore failed: ${res.error}`);
       return;
     }
     setState(res.state);
-    if (res.extras.sm2_snapshot) {
-      const snap = res.extras.sm2_snapshot as UserProgressSnapshot;
-      await saveLocalProgress(snap);
-      setSm2Snap(snap);
-    }
-    if (res.extras.selected_exams) {
-      try {
-        localStorage.setItem("kpsc_selected_exam_ids", JSON.stringify(res.extras.selected_exams));
-      } catch {}
-    }
-    if (res.extras.mains_rubric) {
-      try {
-        localStorage.setItem("kpsc_mains_rubric_v1", JSON.stringify(res.extras.mains_rubric));
-      } catch {}
+    if (res.sm2Snapshot) {
+      setSm2Snap(res.sm2Snapshot);
     }
     setPasteJson("");
     setBackupStatus(

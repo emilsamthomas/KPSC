@@ -376,6 +376,17 @@ html[data-lang-mode="en"] main [lang="ml"] {
   display: none !important;
 }
 
+html[data-lang-mode="ml"] main [lang="ml"] {
+  color: var(--text) !important;
+  font-size: 1.03em;
+}
+
+html[data-lang-mode="ml"] main p:not([lang="ml"]):has(+ [lang="ml"]),
+html[data-lang-mode="ml"] main div:not([lang="ml"]):has(+ [lang="ml"]),
+html[data-lang-mode="ml"] main span:not([lang="ml"]):has(+ [lang="ml"]) {
+  display: none !important;
+}
+
 main button, main a.btn, main select, main input:not([type="checkbox"]):not([type="radio"]) {
   min-height: 36px;
 }

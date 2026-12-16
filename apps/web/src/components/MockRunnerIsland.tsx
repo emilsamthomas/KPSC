@@ -394,10 +394,77 @@ function fmtClock(totalSec: number): string {
   return `${m}:${s}`;
 }
 
+const MOCK_DRAFT_KEY = "kpsc_active_mock_v1";
+const MOCK_DRAFT_MAX_AGE_MS = 6 * 60 * 60 * 1000;
+
+interface MockDraftPayload {
+  mockTitle: string;
+  selectedExamId: string;
+  activeSections: PatternSection[];
+  activeSectionId: string;
+  sectionElapsed: Record<string, number>;
+  questions: AssignedQuestion[];
+  answers: Record<string, "A" | "B" | "C" | "D">;
+  markedReview: Record<string, boolean>;
+  riskyGuesses: Record<string, boolean>;
+  secondsLeft: number;
+  totalDurationSec: number;
+  savedAt: string;
+}
+
+function readMockDraft(): MockDraftPayload | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = window.localStorage.getItem(MOCK_DRAFT_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as Partial<MockDraftPayload>;
+    if (
+      !parsed ||
+      !Array.isArray(parsed.questions) ||
+      parsed.questions.length === 0 ||
+      typeof parsed.secondsLeft !== "number" ||
+      typeof parsed.savedAt !== "string"
+    ) {
+      return null;
+    }
+    const ageMs = Date.now() - Date.parse(parsed.savedAt);
+    if (!Number.isFinite(ageMs) || ageMs < 0 || ageMs > MOCK_DRAFT_MAX_AGE_MS) {
+      window.localStorage.removeItem(MOCK_DRAFT_KEY);
+      return null;
+    }
+    return {
+      mockTitle: parsed.mockTitle || "Interrupted KPSC Mock",
+      selectedExamId: parsed.selectedExamId || "sslc-prelims-ldc",
+      activeSections: Array.isArray(parsed.activeSections) ? parsed.activeSections : [],
+      activeSectionId: parsed.activeSectionId || "all",
+      sectionElapsed: parsed.sectionElapsed ?? {},
+      questions: parsed.questions,
+      answers: parsed.answers ?? {},
+      markedReview: parsed.markedReview ?? {},
+      riskyGuesses: parsed.riskyGuesses ?? {},
+      secondsLeft: Math.max(1, parsed.secondsLeft),
+      totalDurationSec: parsed.totalDurationSec || Math.max(60, parsed.questions.length * 45),
+      savedAt: parsed.savedAt,
+    };
+  } catch {
+    return null;
+  }
+}
+
+function clearMockDraft(): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.removeItem(MOCK_DRAFT_KEY);
+  } catch {
+    // ignore storage errors
+  }
+}
+
 export default function MockRunnerIsland({ exams }: Props) {
   const [pool, setPool] = useState<BankQuestion[]>([]);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState("");
+  const [savedDraft, setSavedDraft] = useState<MockDraftPayload | null>(null);
   const [selectedExamId, setSelectedExamId] = useState("sslc-prelims-ldc");
   const [qCount, setQCount] = useState(25);
   const [phase, setPhase] = useState<"setup" | "running" | "results">("setup");
@@ -425,7 +492,82 @@ export default function MockRunnerIsland({ exams }: Props) {
     const map: Record<string, boolean> = {};
     for (const b of loadStudyState().bookmarks) map[b.question_id] = true;
     setBookmarked(map);
+    setSavedDraft(readMockDraft());
   }, []);
+
+  // Auto-save active mock progress to localStorage so refresh / Android tab-kill never wipes a 75-min test
+  const latestDraftRef = useRef<MockDraftPayload | null>(null);
+  useEffect(() => {
+    if (phase !== "running" || questions.length === 0) {
+      latestDraftRef.current = null;
+      return;
+    }
+    const payload: MockDraftPayload = {
+      mockTitle,
+      selectedExamId,
+      activeSections,
+      activeSectionId,
+      sectionElapsed,
+      questions,
+      answers,
+      markedReview,
+      riskyGuesses,
+      secondsLeft,
+      totalDurationSec,
+      savedAt: new Date().toISOString(),
+    };
+    latestDraftRef.current = payload;
+  }, [
+    phase,
+    mockTitle,
+    selectedExamId,
+    activeSections,
+    activeSectionId,
+    sectionElapsed,
+    questions,
+    answers,
+    markedReview,
+    riskyGuesses,
+    secondsLeft,
+    totalDurationSec,
+  ]);
+
+  useEffect(() => {
+    if (phase !== "running" || questions.length === 0) return;
+    const persist = () => {
+      if (!latestDraftRef.current) return;
+      try {
+        window.localStorage.setItem(MOCK_DRAFT_KEY, JSON.stringify(latestDraftRef.current));
+      } catch {
+        // ignore quota errors
+      }
+    };
+    persist();
+    window.addEventListener("beforeunload", persist);
+    window.addEventListener("pagehide", persist);
+    return () => {
+      window.removeEventListener("beforeunload", persist);
+      window.removeEventListener("pagehide", persist);
+    };
+  }, [phase, answers, markedReview, riskyGuesses, activeSectionId, questions]);
+
+  useEffect(() => {
+    if (phase !== "running" || questions.length === 0) return;
+    if (secondsLeft > 0 && secondsLeft % 5 !== 0) return;
+    if (!latestDraftRef.current) return;
+    try {
+      window.localStorage.setItem(MOCK_DRAFT_KEY, JSON.stringify(latestDraftRef.current));
+    } catch {
+      // ignore quota errors
+    }
+  }, [phase, secondsLeft, questions.length]);
+
+  useEffect(() => {
+    if (phase === "results") {
+      clearMockDraft();
+      setSavedDraft(null);
+    }
+  }, [phase]);
 
   useEffect(() => {
     void (async () => {
@@ -935,9 +1077,59 @@ export default function MockRunnerIsland({ exams }: Props) {
     );
   }
 
+  function resumeSavedDraft() {
+    if (!savedDraft) return;
+    setSelectedExamId(savedDraft.selectedExamId);
+    setMockTitle(savedDraft.mockTitle);
+    setActiveSections(savedDraft.activeSections);
+    setActiveSectionId(savedDraft.activeSectionId);
+    setSectionElapsed(savedDraft.sectionElapsed);
+    setQuestions(savedDraft.questions);
+    setAnswers(savedDraft.answers);
+    setMarkedReview(savedDraft.markedReview);
+    setRiskyGuesses(savedDraft.riskyGuesses);
+    setShowOmrPalette(false);
+    setAutoSubmitted(false);
+    setShowAllReview(false);
+    setReviewFilter("all");
+    setTotalDurationSec(savedDraft.totalDurationSec);
+    setSecondsLeft(savedDraft.secondsLeft);
+    setPhase("running");
+  }
+
+  function discardSavedDraft() {
+    clearMockDraft();
+    setSavedDraft(null);
+  }
+
   if (phase === "setup") {
     return (
-      <section data-mock-running="true">
+      <section data-mock-setup="true">
+        {savedDraft && (
+          <div
+            class="card"
+            data-mock-resume="true"
+            style="border:2px solid var(--primary); background:var(--primary-soft, var(--surface)); margin-bottom:1rem;"
+          >
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem;">
+              <div>
+                <span class="badge badge-primary">Interrupted Mock Saved</span>
+                <h3 style="margin:0.35rem 0 0.2rem; font-size:1.05rem;">{savedDraft.mockTitle}</h3>
+                <p style="margin:0; font-size:0.88rem; color:var(--muted);">
+                  {Object.keys(savedDraft.answers).length}/{savedDraft.questions.length} answered · {fmtClock(savedDraft.secondsLeft)} remaining
+                </p>
+              </div>
+              <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                <button type="button" class="btn btn-primary" onClick={resumeSavedDraft}>
+                  Resume Mock →
+                </button>
+                <button type="button" class="btn btn-secondary" onClick={discardSavedDraft}>
+                  Discard
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
         <div class="card">
           <span class="badge badge-ok">
             Phase 1 Tier-1 Full-Length Mocks · {pool.length.toLocaleString()} Verified Questions Ready
@@ -1043,8 +1235,10 @@ export default function MockRunnerIsland({ exams }: Props) {
           <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.65rem;">
             <div>
               <strong style="font-size:0.95rem;">{mockTitle}</strong>
-              <div style="font-size:0.84rem; color:var(--muted);">
-                Answered: <strong>{answeredCount} / {questions.length}</strong> · Scoring: +1 / −1/3 · Auto-submit at 0:00 · Keys: <kbd>A–D</kbd>/<kbd>1–4</kbd>, <kbd>←/→</kbd>, <kbd>F</kbd> flag, <kbd>O</kbd> OMR
+              <div style="font-size:0.84rem; color:var(--muted); display:flex; flex-wrap:wrap; align-items:center; gap:0.35rem; margin-top:0.2rem;">
+                <span>Answered: <strong>{answeredCount} / {questions.length}</strong></span>
+                <span class="badge badge-cite" data-kpsc-scoring-pill="true" style="font-size:0.75rem;">+1 / −⅓ · Cancelled Qs excluded</span>
+                <span>Auto-submit at 0:00 · Keys: <kbd>A–D</kbd>/<kbd>1–4</kbd>, <kbd>←/→</kbd>, <kbd>F</kbd> flag, <kbd>O</kbd> OMR</span>
               </div>
             </div>
             <div style="display:flex; align-items:center; gap:0.65rem; flex-wrap:wrap;">
