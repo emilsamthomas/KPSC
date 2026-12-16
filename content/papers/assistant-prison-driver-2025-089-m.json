@@ -53,14 +53,14 @@
       "topic_ids": [
         "kerala-history-european-formation"
       ],
-      "direct_from_textbook": false,
+      "direct_from_textbook": true,
       "explanation": {
-        "en": "Official Final Key: Option D — പോർച്ചുഗീസുകാർ. Key Concept (European Advent, Resistance & Formation of Kerala): Battle of Colachel (1741): 10 August 1741 — Marthanda Varma defeated Dutch Commander Eustachius De Lannoy",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — പോർച്ചുഗീസുകാർ. പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): കുളച്ചൽ യുദ്ധം (1741): 1741 ഓഗസ്റ്റ് 10 — മാർത്താണ്ഡവർമ്മ ഡച്ച് കമാൻഡർ ഡി ലനോയിയെ പരാജയപ്പെടുത്തി"
+        "en": "Official Final Key: Option D — പോർച്ചുഗീസുകാർ. SCERT Reference: SCERT Std 8 Social Science Pt.1 — Invasion and Resistance (p.11) — “€ ഇന്ത്യയിലെ ആദ്യത്തെ യൂറോപ്യൻ കോട്ട മാനുവൽകോട്ട കൊച്ചിയിൽ സ്ഥാപിച്ചു. € കൊച്ചി, ഗോവ, ദാമൻ, ദിയു എന്നീ പ്രദേശങ്ങൾ പോർച്ചുഗീസ്‌ ആധിപത്യത്തിൻ കീഴിലായി. € അച്…” Key Concept (European Advent, Resistance & Formation of Kerala): Battle of Colachel (1741): 10 August 1741 — Marthanda Varma defeated Dutch Commander Eustachius De Lannoy",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — പോർച്ചുഗീസുകാർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — അധിനിവേശവും ചെറുത്തുനിൽപ്പും (പേജ് 11) — “€ ഇന്ത്യയിലെ ആദ്യത്തെ യൂറോപ്യൻ കോട്ട മാനുവൽകോട്ട കൊച്ചിയിൽ സ്ഥാപിച്ചു. € കൊച്ചി, ഗോവ, ദാമൻ, ദിയു എന്നീ പ്രദേശങ്ങൾ പോർച്ചുഗീസ്‌ ആധിപത്യത്തിൻ കീഴിലായി. € അച്…” പ്രധാന ആശയം (യൂറോപ്യൻ ആഗമനം, ചെറുത്തുനിൽപ്പുകൾ, ഐക്യകേരള രൂപീകരണം): കുളച്ചൽ യുദ്ധം (1741): 1741 ഓഗസ്റ്റ് 10 — മാർത്താണ്ഡവർമ്മ ഡച്ച് കമാൻഡർ ഡി ലനോയിയെ പരാജയപ്പെടുത്തി"
       },
       "parse_confidence": 0.8258,
       "review_status": "verified",
-      "canonical_group_id": "cg-58862b90c9",
+      "canonical_group_id": "cg-22f5fbd7de",
       "distractor_notes": {
         "B": {
           "en": "Verified PYQ fact (094-2026 M, 2026): Answer to “ഏറ്റവും ഒടുവിലായി കേരളത്തിൽ എത്തിയ യൂറോപ്പ്യൻ കൊളോണിയൽ ശക്തി”",
@@ -73,12 +73,13 @@
       },
       "textbook_refs": [
         {
-          "textbook_id": "scert-kl-std8-social-part2-ml",
+          "textbook_id": "scert-kl-std8-social-part1-ml",
           "chapter_no": 1,
-          "page_from": 16,
-          "page_to": 16
+          "page_from": 11,
+          "page_to": 11
         }
-      ]
+      ],
+      "textbook_match_excerpt": "€ ഇന്ത്യയിലെ ആദ്യത്തെ യൂറോപ്യൻ കോട്ട മാനുവൽകോട്ട കൊച്ചിയിൽ സ്ഥാപിച്ചു. € കൊച്ചി, ഗോവ, ദാമൻ, ദിയു എന്നീ പ്രദേശങ്ങൾ പോർച്ചുഗീസ്‌ ആധിപത്യത്തിൻ കീഴിലായി. € അച്ചടിവിദ്യ പ്രചരിപ്പിച്ചു. @ ചവിട്ടുന"
     },
     {
       "question_id": "assistant-prison-driver-2025-089-m-q003",
@@ -265,8 +266,8 @@
           "ml": "പാഠഭാഗ വസ്തുത (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): “സ്വാതന്ത്യം, സമത്വം, സാഹോദര്യം എന്നീ ആശയങ്ങൾ ഇന്ത്യൻ ഭരണഘടനയി ലേക്ക്‌ കൂട്ടിചേർത്തത്‌” എന്നതിന്റെ ഉത്തരം."
         },
         "D": {
-          "en": "Verified PYQ fact (11-2025, 2025): Answer to “ഇന്ത്യൻ ഭരണഘടനയിൽ “AVN കടമകൾ” എന്ന ആശയം ഉൾപ്പെടുത്തിയത്‌ ഏത്‌ രാജ്യത്തിന്റെ ഭരണഘടനയിൽ നിന്നാണ്‌?”",
-          "ml": "KPSC വസ്തുത (11-2025, 2025): “ഇന്ത്യൻ ഭരണഘടനയിൽ “AVN കടമകൾ” എന്ന ആശയം ഉൾപ്പെടുത്തിയത്‌ ഏത്‌ രാജ്യത്തിന്റെ ഭരണഘടനയിൽ നിന്നാണ്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Verified PYQ fact (003/2020 (M), 2020): Answer to “2019 ലോകകപ്പ്‌ ക്രിക്കറ്റ്‌ സെമിഫൈനൽ മൽസരത്തിൽ ഇന്ത്യയെ പരാജയപ്പെടുത്തിയ രാജ്യം ഏത്‌?”",
+          "ml": "KPSC വസ്തുത (003/2020 (M), 2020): “2019 ലോകകപ്പ്‌ ക്രിക്കറ്റ്‌ സെമിഫൈനൽ മൽസരത്തിൽ ഇന്ത്യയെ പരാജയപ്പെടുത്തിയ രാജ്യം ഏത്‌?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         }
       }
     },
@@ -517,8 +518,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — വി.കെ. ആർ. വി. റാവു. Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): High-Yield Synonyms (പര്യായപദങ്ങൾ): സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, രവി, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, അംബു, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — വി.കെ. ആർ. വി. റാവു. പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന പര്യായപദങ്ങൾ: സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ"
+        "en": "Official Final Key: Option C — വി.കെ. ആർ. വി. റാവു. SCERT Reference: SCERT Std 8 Social Science Pt.1 — Constitution of India: Rights and Duties (p.76). Key Concept (Malayalam Vocabulary: Synonyms, Antonyms, Idioms & Proverbs): High-Yield Synonyms (പര്യായപദങ്ങൾ): സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, രവി, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, അംബു, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — വി.കെ. ആർ. വി. റാവു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 8 സാമൂഹ്യശാസ്ത്രം ഭാഗം 1 — ഇന്ത്യൻ ഭരണഘടന: അവകാശങ്ങളും കർത്തവ്യങ്ങളും (പേജ് 76). പ്രധാന ആശയം (മലയാളം പര്യായപദങ്ങൾ, വിപരീതപദങ്ങൾ, ശൈലികൾ, പഴഞ്ചൊല്ലുകൾ): പ്രധാന പര്യായപദങ്ങൾ: സൂര്യൻ: ആദിത്യൻ, ഭാസ്കരൻ, അർക്കൻ | ചന്ദ്രൻ: ഇന്ദു, ശശി, സോമൻ | വെള്ളം: തോയം, സലിലം, ഉദകം | തീ: അഗ്നി, അനലൻ, പാവകൻ"
       },
       "parse_confidence": 0.8551,
       "review_status": "verified",
@@ -648,6 +649,10 @@
       "review_status": "verified",
       "canonical_group_id": "cg-cd9b5774a8",
       "distractor_notes": {
+        "B": {
+          "en": "Verified PYQ fact (100/2021, 2021): Answer to “2018-ലെ കോമൺവെൽത്ത്‌ ഗെയിംസിൽ മെഡൽ നിലയിൽ ഇന്ത്യയുടെ സ്ഥാനം എത്രയായിരുന്നു ?”",
+          "ml": "KPSC വസ്തുത (100/2021, 2021): “2018-ലെ കോമൺവെൽത്ത്‌ ഗെയിംസിൽ മെഡൽ നിലയിൽ ഇന്ത്യയുടെ സ്ഥാനം എത്രയായിരുന്നു ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+        },
         "D": {
           "en": "Verified PYQ fact (89/2025/M, 2025): Answer to “പരസ്പരം കടന്നു പോകാൻ അസ൯കര്യമുള്ള AVENSM റോഡുകളിലും, കുത്ത നെയുള്ള റോഡുകളിലും ഒരു വാഹനം കയറി വരുമ്പോൾ ഇറക്കം ഇറങ്ങുന്ന വാഹനത്”",
           "ml": "KPSC വസ്തുത (89/2025/M, 2025): “പരസ്പരം കടന്നു പോകാൻ അസ൯കര്യമുള്ള AVENSM റോഡുകളിലും, കുത്ത നെയുള്ള റോഡുകളിലും ഒരു വാഹനം കയറി വരുമ്പോൾ ഇറക്കം ഇറങ്ങുന്ന വാഹനത്” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
@@ -1177,8 +1182,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — ചിറ്ദയം ഗോപകുമാർ. Key Concept (Indian National Movement: Gandhian Era to Independence): Payyanur Salt Satyagraha (1930): Led by K. Kelappan ('Kerala Gandhi')",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ചിറ്ദയം ഗോപകുമാർ. പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): പയ്യന്നൂർ ഉപ്പുസത്യാഗ്രഹം (1930): കെ. കേളപ്പൻ ('കേരള ഗാന്ധി') നേതൃത്വം നൽകി"
+        "en": "Official Final Key: Option C — ചിറ്ദയം ഗോപകുമാർ. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Climatic Regions and Climate Change (p.56). Key Concept (Indian National Movement: Gandhian Era to Independence): Payyanur Salt Satyagraha (1930): Led by K. Kelappan ('Kerala Gandhi')",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ചിറ്ദയം ഗോപകുമാർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — കാലാവസ്ഥാമേഖലകളും കാലാവസ്ഥാമാറ്റവും (പേജ് 56). പ്രധാന ആശയം (ഇന്ത്യൻ സ്വാതന്ത്ര്യ സമരം: ഗാന്ധിയൻ യുഗം മുതൽ സ്വാതന്ത്ര്യം വരെ): പയ്യന്നൂർ ഉപ്പുസത്യാഗ്രഹം (1930): കെ. കേളപ്പൻ ('കേരള ഗാന്ധി') നേതൃത്വം നൽകി"
       },
       "parse_confidence": 0.8386,
       "review_status": "verified",
@@ -1416,8 +1421,8 @@
           "ml": "KPSC വസ്തുത (88-2024, 2024): “രാജ്യത്ത്‌ ഏറ്റവും കൂടുതൽ വനിതാ പ്രാതിനിധ്യമുള്ള നിയമസഭ ഏതാണ്‌ ?” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
         },
         "C": {
-          "en": "Verified PYQ fact (103-2026 M, 2026): Answer to “Which State recorded the highest number of mines reporting mCdR returns in India during 2023-24 ?”",
-          "ml": "KPSC വസ്തുത (103-2026 M, 2026): “2023-24 സാമ്പത്തിക വർഷത്തിൽ ഇന്ത്യയിൽ aQQaijo കൂടുതൽ MCDR റിട്ടേജുകൾ റിപ്പോർട്ട്‌ ചെയ്ത ഖനികൾ രേഖപ്പെടുത്തിയ സംസ്ഥാനം ഏതാണ്‌ ” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (73rd & 74th Constitutional Amendments and Kerala Panchayat Raj Act, 1994): Answer to “Which was the first state in India to hold Panchayat elections after the 73rd Constitutional Amendment came into force?”",
+          "ml": "പാഠഭാഗ വസ്തുത (73, 74 ഭരണഘടനാ ഭേദഗതികളും കേരള പഞ്ചായത്ത് രാജ് നിയമവും (1994)): “73-ാം ഭരണഘടനാ ഭേദഗതിക്ക് ശേഷം ആദ്യമായി പഞ്ചായത്ത് തിരഞ്ഞെടുപ്പ് നടത്തിയ ഇന്ത്യൻ സംസ്ഥാനം?” എന്നതിന്റെ ഉത്തരം."
         },
         "D": {
           "en": "Verified PYQ fact (85-26 M, 2026): Answer to “ഇന്ത്യയിലെ കാപ്പി ഉൽപാദനത്തിൽ ഒന്നാം സ്ഥാനത്തുള്ള സംസ്ഥാനം”",
@@ -1492,8 +1497,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — ജഡത്വം. Key Concept (Light, Optics & Everyday Electricity): Concave mirrors form real or magnified erect images and are used in headlights and shaving mirrors.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ജഡത്വം. പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): കോൺകേവ് ദർപ്പണങ്ങൾ വലുതാക്കിയതോ യഥാർത്ഥമായതോ ആയ പ്രതിബിംബം നൽകുന്നതിനാൽ ഹെഡ്‌ലൈറ്റുകളിലും ഷേവിംഗ് കണ്ണാടികളിലും ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option C — ജഡത്വം. SCERT Reference: SCERT Std 10 Physics Pt.1 — Sound Waves (p.11). Key Concept (Light, Optics & Everyday Electricity): Concave mirrors form real or magnified erect images and are used in headlights and shaving mirrors.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — ജഡത്വം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഭൗതികശാസ്ത്രം ഭാഗം 1 — ശബ്ദതരംഗങ്ങൾ (പേജ് 11). പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): കോൺകേവ് ദർപ്പണങ്ങൾ വലുതാക്കിയതോ യഥാർത്ഥമായതോ ആയ പ്രതിബിംബം നൽകുന്നതിനാൽ ഹെഡ്‌ലൈറ്റുകളിലും ഷേവിംഗ് കണ്ണാടികളിലും ഉപയോഗിക്കുന്നു."
       },
       "parse_confidence": 0.8386,
       "review_status": "verified",
@@ -1590,8 +1595,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — ദൃശ്യമേഖല. Key Concept (Number & Letter Series, Analogy & Odd One Out): Common Number Series Patterns: Prime numbers (2,3,5,7,11,13) | Squares (n^2) | Cubes (n^3) | Fibonacci (sum of previous two) | Alternating",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ദൃശ്യമേഖല. പ്രധാന ആശയം (സംഖ്യാ-അക്ഷര ശ്രേണികൾ, സാദൃശ്യം, ഒറ്റയാനെ കണ്ടെത്തൽ): പ്രധാന സംഖ്യാ ശ്രേണി രീതികൾ: അഭാജ്യ സംഖ്യകൾ | വർഗ്ഗങ്ങൾ | ഘനങ്ങൾ | ഫിബൊനാച്ചി | ഇടവിട്ടുള്ള ശ്രേണികൾ"
+        "en": "Official Final Key: Option B — ദൃശ്യമേഖല. SCERT Reference: SCERT Std 9 Social Science II Pt.1 — In the Expansive Northern Plains (p.48). Key Concept (Number & Letter Series, Analogy & Odd One Out): Common Number Series Patterns: Prime numbers (2,3,5,7,11,13) | Squares (n^2) | Cubes (n^3) | Fibonacci (sum of previous two) | Alternating",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — ദൃശ്യമേഖല. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — വിശാലമായ വടക്കൻ സമതലത്തിൽ (പേജ് 48). പ്രധാന ആശയം (സംഖ്യാ-അക്ഷര ശ്രേണികൾ, സാദൃശ്യം, ഒറ്റയാനെ കണ്ടെത്തൽ): പ്രധാന സംഖ്യാ ശ്രേണി രീതികൾ: അഭാജ്യ സംഖ്യകൾ | വർഗ്ഗങ്ങൾ | ഘനങ്ങൾ | ഫിബൊനാച്ചി | ഇടവിട്ടുള്ള ശ്രേണികൾ"
       },
       "parse_confidence": 0.8133,
       "review_status": "verified",
@@ -1863,8 +1868,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — iii, iv എന്നിവ. Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): Major Kerala Literary Honours: Ezhuthachan Puraskaram (1993 — first: Sooranad Kunjan Pillai) | Vayalar Award (1977 — first: Lalithambika Antharjanam for Agnisakshi) | First Kendra Sahitya Akademi Malayalam winner: R. Narayana Panicker (1955)",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — iii, iv എന്നിവ. പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): പ്രധാന മലയാള സാഹിത്യ പുരസ്കാരങ്ങൾ: എഴുത്തച്ഛൻ പുരസ്കാരം (1993, ആദ്യം: ശൂരനാട് കുഞ്ഞൻപിള്ള) | വയലാർ അവാർഡ് (1977, ആദ്യം: ലളിതാംബിക അന്തർജ്ജനം — അഗ്നിസാക്ഷി) | ആദ്യ കേന്ദ്ര സാഹിത്യ അക്കാദമി: ആർ. നാരായണപ്പണിക്കർ (1955)"
+        "en": "Official Final Key: Option B — iii, iv എന്നിവ. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Humanism (p.24). Key Concept (Malayalam Literary Movements, Classic Works & Major Awards): Major Kerala Literary Honours: Ezhuthachan Puraskaram (1993 — first: Sooranad Kunjan Pillai) | Vayalar Award (1977 — first: Lalithambika Antharjanam for Agnisakshi) | First Kendra Sahitya Akademi Malayalam winner: R. Narayana Panicker (1955)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — iii, iv എന്നിവ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — മാനവികത (പേജ് 24). പ്രധാന ആശയം (മലയാള സാഹിത്യ പ്രസ്ഥാനങ്ങൾ, പ്രധാന കൃതികൾ, പുരസ്കാരങ്ങൾ): പ്രധാന മലയാള സാഹിത്യ പുരസ്കാരങ്ങൾ: എഴുത്തച്ഛൻ പുരസ്കാരം (1993, ആദ്യം: ശൂരനാട് കുഞ്ഞൻപിള്ള) | വയലാർ അവാർഡ് (1977, ആദ്യം: ലളിതാംബിക അന്തർജ്ജനം — അഗ്നിസാക്ഷി) | ആദ്യ കേന്ദ്ര സാഹിത്യ അക്കാദമി: ആർ. നാരായണപ്പണിക്കർ (1955)"
       },
       "parse_confidence": 0.8858,
       "review_status": "verified",
@@ -2196,12 +2201,12 @@
       "canonical_group_id": "cg-1d943704ee",
       "distractor_notes": {
         "A": {
-          "en": "SCERT Std 8 (p.57): “ും പടിഞ്ഞാറോട്ട്‌ യാത്ര ചെയ്യുന്ന വ്യക്തിക്ക്‌ ഒരു ദിവസം അധികം ലഭിക്കുകയും ചെയ്യും. അന്താരാഷ്ട്ര ഉടമ്പടി പ്രകാരം 180\" രേഖാംശരേഖയെ അന്താരാഷ്ട്രദിന…”",
-          "ml": "SCERT ക്ലാസ് 8 (പേജ് 57): “ും പടിഞ്ഞാറോട്ട്‌ യാത്ര ചെയ്യുന്ന വ്യക്തിക്ക്‌ ഒരു ദിവസം അധികം ലഭിക്കുകയും ചെയ്യും. അന്താരാഷ്ട്ര ഉടമ്പടി പ്രകാരം 180\" രേഖാംശരേഖയെ അന്താരാഷ്ട്രദിന…”"
+          "en": "Lesson Fact (Kerala Service Rules (KSR): Parts I, II & III Essentials): Answer to “Under Rule 102B of KSR Part I, how many days of Paternity Leave are admissible to a male Kerala Government employee per confi”",
+          "ml": "പാഠഭാഗ വസ്തുത (കേരള സർവീസ് റൂൾസ് (KSR): പാർട്ട് I, II, III അടിസ്ഥാന നിയമങ്ങൾ): “കെ.എസ്.ആർ ഭാഗം I റൂൾ 102B പ്രകാരം പുരുഷ ജീവനക്കാർക്ക് ലഭിക്കുന്ന പിതൃത്വ അവധി (Paternity Leave) എത്ര ദിവസമാണ്?” എന്നതിന്റെ ഉത്തരം."
         },
         "B": {
-          "en": "SCERT Std 8 (p.57): “ും പടിഞ്ഞാറോട്ട്‌ യാത്ര ചെയ്യുന്ന വ്യക്തിക്ക്‌ ഒരു ദിവസം അധികം ലഭിക്കുകയും ചെയ്യും. അന്താരാഷ്ട്ര ഉടമ്പടി പ്രകാരം 180\" രേഖാംശരേഖയെ അന്താരാഷ്ട്രദിന…”",
-          "ml": "SCERT ക്ലാസ് 8 (പേജ് 57): “ും പടിഞ്ഞാറോട്ട്‌ യാത്ര ചെയ്യുന്ന വ്യക്തിക്ക്‌ ഒരു ദിവസം അധികം ലഭിക്കുകയും ചെയ്യും. അന്താരാഷ്ട്ര ഉടമ്പടി പ്രകാരം 180\" രേഖാംശരേഖയെ അന്താരാഷ്ട്രദിന…”"
+          "en": "Lesson Fact (Grama Sabha, People's Plan Campaign & Decentralized Institutions): Answer to “How many days' advance notice must be given before convening a regular Grama Sabha meeting?”",
+          "ml": "പാഠഭാഗ വസ്തുത (ഗ്രാമസഭ, ജനകീയാസൂത്രണം, അധികാര വികേന്ദ്രീകരണ സ്ഥാപനങ്ങൾ): “സാധാരണ ഗ്രാമസഭാ യോഗം വിളിച്ചുചേർക്കുന്നതിന് എത്ര ദിവസം മുമ്പ് നോട്ടീസ് നൽകണം?” എന്നതിന്റെ ഉത്തരം."
         },
         "D": {
           "en": "SCERT Std 8 (p.57): “ും പടിഞ്ഞാറോട്ട്‌ യാത്ര ചെയ്യുന്ന വ്യക്തിക്ക്‌ ഒരു ദിവസം അധികം ലഭിക്കുകയും ചെയ്യും. അന്താരാഷ്ട്ര ഉടമ്പടി പ്രകാരം 180\" രേഖാംശരേഖയെ അന്താരാഷ്ട്രദിന…”",
@@ -2239,8 +2244,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — 66 Kg. Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Average Speed (Equal Distance): 2uv / (u + v) (NOT (u+v)/2)",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 66 Kg. പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): തുല്യദൂര ശരാശരി വേഗത: 2uv / (u + v)"
+        "en": "Official Final Key: Option B — 66 Kg. SCERT Reference: SCERT Std 10 Physics Pt.1 — Lenses (p.41). Key Concept (Ratio, Averages, Time & Work, and Time-Speed-Distance): Average Speed (Equal Distance): 2uv / (u + v) (NOT (u+v)/2)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 66 Kg. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഭൗതികശാസ്ത്രം ഭാഗം 1 — ലെൻസുകൾ (പേജ് 41). പ്രധാന ആശയം (അംശബന്ധം, ശരാശരി, സമയവും പ്രവൃത്തിയും, വേഗതയും ദൂരവും): തുല്യദൂര ശരാശരി വേഗത: 2uv / (u + v)"
       },
       "parse_confidence": 0.8908,
       "review_status": "verified",
@@ -2361,8 +2366,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option C — വിദേശരാജ്യങ്ങളുടെ സർക്കാരിൽ നിന്നുള്ള രഹസ്യാത്മക രേഖ. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — വിദേശരാജ്യങ്ങളുടെ സർക്കാരിൽ നിന്നുള്ള രഹസ്യാത്മക രേഖ. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
+        "en": "Official Final Key: Option C — വിദേശരാജ്യങ്ങളുടെ സർക്കാരിൽ നിന്നുള്ള രഹസ്യാത്മക രേഖ. SCERT Reference: SCERT Std 9 Social Science II Pt.2 — Price and Market (p.37). Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): The President of India (Art 52) is the constitutional head of the Union, elected by an electoral college of elected MPs and MLAs (Art 54), and can issue ordinances under Art 123.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ C — വിദേശരാജ്യങ്ങളുടെ സർക്കാരിൽ നിന്നുള്ള രഹസ്യാത്മക രേഖ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — വിലയും വിപണിയും (പേജ് 37). പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ആർട്ടിക്കിൾ 52 പ്രകാരം രാഷ്ട്രപതി ഇന്ത്യയുടെ ഭരണഘടനാ തലവനാണ്; തിരഞ്ഞെടുക്കപ്പെട്ട എം.പിമാരും എം.എൽ.എമാരും ചേർന്ന ഇലക്ടറൽ കോളേജാണ് രാഷ്ട്രപതിയെ തിരഞ്ഞെടുക്കുന്നത് (ആർട്ടിക്കിൾ 54)."
       },
       "parse_confidence": 0.8908,
       "review_status": "verified",
@@ -2406,8 +2411,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — പത്ത്‌ രൂപ. Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): BPL applicants pay zero RTI fee; Central/State Information Commissions adjudicate second appeals.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — പത്ത്‌ രൂപ. പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): ദാരിദ്ര്യരേഖയ്ക്ക് താഴെയുള്ളവർക്ക് (BPL) വിവരാവകാശ അപേക്ഷാ ഫീസ് സൗജന്യമാണ്."
+        "en": "Official Final Key: Option D — പത്ത്‌ രൂപ. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Liberty, Equality, Fraternity (p.30). Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): BPL applicants pay zero RTI fee; Central/State Information Commissions adjudicate second appeals.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — പത്ത്‌ രൂപ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — സ്വാതന്ത്ര്യം, സമത്വം, സാഹോദര്യം (പേജ് 30). പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): ദാരിദ്ര്യരേഖയ്ക്ക് താഴെയുള്ളവർക്ക് (BPL) വിവരാവകാശ അപേക്ഷാ ഫീസ് സൗജന്യമാണ്."
       },
       "parse_confidence": 0.8908,
       "review_status": "verified",
@@ -2461,8 +2466,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Revised in KPSC Final Answer Key: Option A (30 ദിവസം) replaced provisional Option C. Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): BPL applicants pay zero RTI fee; Central/State Information Commissions adjudicate second appeals.",
-        "ml": "അന്തിമ ഉത്തരസൂചികയിൽ തിരുത്തിയ ഉത്തരം: ഓപ്ഷൻ A (30 ദിവസം) — താൽക്കാലിക ഉത്തരസൂചികയിൽ C ആയിരുന്നു. പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): ദാരിദ്ര്യരേഖയ്ക്ക് താഴെയുള്ളവർക്ക് (BPL) വിവരാവകാശ അപേക്ഷാ ഫീസ് സൗജന്യമാണ്."
+        "en": "Revised in KPSC Final Answer Key: Option A (30 ദിവസം) replaced provisional Option C. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.65). Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): BPL applicants pay zero RTI fee; Central/State Information Commissions adjudicate second appeals.",
+        "ml": "അന്തിമ ഉത്തരസൂചികയിൽ തിരുത്തിയ ഉത്തരം: ഓപ്ഷൻ A (30 ദിവസം) — താൽക്കാലിക ഉത്തരസൂചികയിൽ C ആയിരുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 65). പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): ദാരിദ്ര്യരേഖയ്ക്ക് താഴെയുള്ളവർക്ക് (BPL) വിവരാവകാശ അപേക്ഷാ ഫീസ് സൗജന്യമാണ്."
       },
       "parse_confidence": 0.8908,
       "review_status": "verified",
@@ -2534,8 +2539,8 @@
       "canonical_group_id": "cg-03f6b2d42a",
       "distractor_notes": {
         "A": {
-          "en": "SCERT Std 10 (p.136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”",
-          "ml": "SCERT ക്ലാസ് 10 (പേജ് 136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”"
+          "en": "Lesson Fact (Kerala Panchayat Raj Act (1994) & Municipality Structure): Answer to “What is the term of office of the Ombudsman for Local Self-Government Institutions in Kerala?”",
+          "ml": "പാഠഭാഗ വസ്തുത (കേരള പഞ്ചായത്ത് രാജ് നിയമവും (1994) മുനിസിപ്പാലിറ്റി സംവിധാനവും): “കേരളത്തിലെ തദ്ദേശ സ്വയംഭരണ ഓംബുഡ്‌സ്മാന്റെ ഔദ്യോഗിക കാലാവധി എത്ര വർഷമാണ്?” എന്നതിന്റെ ഉത്തരം."
         },
         "B": {
           "en": "Verified PYQ fact (89/2025/M, 2025): Answer to “ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ ചെയർപേഴ്‌സണായി നിയമിക്കപ്പെടുന്ന വ്യക്തി യൂടെ ഈദ്യോഗിക കാലാവധി”",
@@ -2577,8 +2582,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — 20,000 രൂപ. Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Section 20 Penalty: Rs. 250 per day up to maximum Rs. 25,000 for unreasonable denial/delay",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 20,000 രൂപ. പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): സെക്ഷൻ 20 പിഴ: പ്രതിദിനം 250 രൂപ വീതം പരമാവധി 25,000 രൂപ വരെ പിഴ"
+        "en": "Official Final Key: Option B — 20,000 രൂപ. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Consumer: Rights and Protection (p.92). Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Section 20 Penalty: Rs. 250 per day up to maximum Rs. 25,000 for unreasonable denial/delay",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 20,000 രൂപ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — ഉപഭോക്താവ്: അവകാശങ്ങളും സംരക്ഷണവും (പേജ് 92). പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): സെക്ഷൻ 20 പിഴ: പ്രതിദിനം 250 രൂപ വീതം പരമാവധി 25,000 രൂപ വരെ പിഴ"
       },
       "parse_confidence": 0.8443,
       "review_status": "verified",
@@ -2628,8 +2633,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — ജൂൺ 21. Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): National Human Rights Commission (NHRC) was constituted under the Protection of Human Rights Act, 1993.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ജൂൺ 21. പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): 1993-ലെ മനുഷ്യാവകാശ സംരക്ഷണ നിയമപ്രകാരമാണ് ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ (NHRC) സ്ഥാപിച്ചത്."
+        "en": "Official Final Key: Option A — ജൂൺ 21. SCERT Reference: SCERT Std 9 Social Science I Pt.2 — Expansion of Democracy through Institutions (p.34). Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): National Human Rights Commission (NHRC) was constituted under the Protection of Human Rights Act, 1993.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ജൂൺ 21. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 9 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യത്തിന്റെ വ്യാപനം സ്ഥാപനങ്ങളിലൂടെ (പേജ് 34). പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): 1993-ലെ മനുഷ്യാവകാശ സംരക്ഷണ നിയമപ്രകാരമാണ് ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ (NHRC) സ്ഥാപിച്ചത്."
       },
       "parse_confidence": 0.8443,
       "review_status": "verified",
@@ -2687,24 +2692,24 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option B — 2 വർഷം. Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): National Human Rights Commission (NHRC) was constituted under the Protection of Human Rights Act, 1993.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 2 വർഷം. പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): 1993-ലെ മനുഷ്യാവകാശ സംരക്ഷണ നിയമപ്രകാരമാണ് ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ (NHRC) സ്ഥാപിച്ചത്."
+        "en": "Official Final Key: Option B — 2 വർഷം. SCERT Reference: SCERT Std 10 Biology Pt.1 — Paths of Evolution (p.64). Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): National Human Rights Commission (NHRC) was constituted under the Protection of Human Rights Act, 1993.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ B — 2 വർഷം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ജീവശാസ്ത്രം ഭാഗം 1 — പരിണാമത്തിന്റെ വഴികൾ (പേജ് 64). പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): 1993-ലെ മനുഷ്യാവകാശ സംരക്ഷണ നിയമപ്രകാരമാണ് ദേശീയ മനുഷ്യാവകാശ കമ്മീഷൻ (NHRC) സ്ഥാപിച്ചത്."
       },
       "parse_confidence": 0.8443,
       "review_status": "verified",
       "canonical_group_id": "cg-0530a2d68b",
       "distractor_notes": {
         "A": {
-          "en": "SCERT Std 10 (p.136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”",
-          "ml": "SCERT ക്ലാസ് 10 (പേജ് 136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”"
+          "en": "Lesson Fact (Kerala Panchayat Raj Act (1994) & Municipality Structure): Answer to “What is the term of office of the Ombudsman for Local Self-Government Institutions in Kerala?”",
+          "ml": "പാഠഭാഗ വസ്തുത (കേരള പഞ്ചായത്ത് രാജ് നിയമവും (1994) മുനിസിപ്പാലിറ്റി സംവിധാനവും): “കേരളത്തിലെ തദ്ദേശ സ്വയംഭരണ ഓംബുഡ്‌സ്മാന്റെ ഔദ്യോഗിക കാലാവധി എത്ര വർഷമാണ്?” എന്നതിന്റെ ഉത്തരം."
         },
         "C": {
-          "en": "Verified PYQ fact (89/2025/M, 2025): Answer to “സംസ്ഥാന ചീഫ്‌ ഇൻഫർമേഷൻ കമ്മീഷണറുടെ ഈദ്യോഗിക കാലാവധി”",
-          "ml": "KPSC വസ്തുത (89/2025/M, 2025): “സംസ്ഥാന ചീഫ്‌ ഇൻഫർമേഷൻ കമ്മീഷണറുടെ ഈദ്യോഗിക കാലാവധി” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Kerala Service Rules (KSR): Parts I, II & III Essentials): Answer to “What is the maximum period of Leave Without Allowances (LWA) for taking up employment abroad under Appendix XIIA of KSR Part ”",
+          "ml": "പാഠഭാഗ വസ്തുത (കേരള സർവീസ് റൂൾസ് (KSR): പാർട്ട് I, II, III അടിസ്ഥാന നിയമങ്ങൾ): “കെ.എസ്.ആർ അനുബന്ധം XIIA പ്രകാരം വിദേശത്ത് ജോലി ചെയ്യുന്നതിന് അനുവദിക്കുന്ന ശൂന്യവേതന അവധിയുടെ (LWA) പരമാവധി പരിധി (പുതുക്കിയത” എന്നതിന്റെ ഉത്തരം."
         },
         "D": {
-          "en": "SCERT Std 10 (p.136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”",
-          "ml": "SCERT ക്ലാസ് 10 (പേജ് 136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”"
+          "en": "Lesson Fact (Kerala Service Rules (KSR): Parts I, II & III Essentials): Answer to “What is the time limit from the date of retirement within which departmental proceedings under Rule 3 KSR Part III cannot be ”",
+          "ml": "പാഠഭാഗ വസ്തുത (കേരള സർവീസ് റൂൾസ് (KSR): പാർട്ട് I, II, III അടിസ്ഥാന നിയമങ്ങൾ): “വിരമിച്ച ജീവനക്കാരനെതിരെ റൂൾ 3 പ്രകാരം അച്ചടക്ക നടപടി ആരംഭിക്കാവുന്ന കാലപരിധി (സംഭവം നടന്ന് എത്ര വർഷത്തിനുള്ളിൽ)?” എന്നതിന്റെ ഉത്തരം."
         }
       },
       "textbook_refs": [
@@ -2746,8 +2751,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — 48 മണിക്കൂർ. Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Standard vs Life/Liberty SLA: 30 days normal; 48 hours for life or liberty; 35 days if via APIO",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 48 മണിക്കൂർ. പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): മറുപടി സമയപരിധി: സാധാരണ 30 ദിവസം; ജീവനും സ്വാതന്ത്ര്യവും 48 മണിക്കൂർ"
+        "en": "Official Final Key: Option A — 48 മണിക്കൂർ. SCERT Reference: SCERT Std 10 Social Science I Pt.2 — Democracy: An Indian Experience (p.65). Key Concept (Key Acts: Right to Information (RTI 2005), Consumer & Human Rights): Standard vs Life/Liberty SLA: 30 days normal; 48 hours for life or liberty; 35 days if via APIO",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 48 മണിക്കൂർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 2 — ജനാധിപത്യം ഒരു ഇന്ത്യൻ അനുഭവം (പേജ് 65). പ്രധാന ആശയം (പ്രധാന നിയമങ്ങൾ: വിവരാവകാശ നിയമം (RTI 2005), ഉപഭോക്തൃ-മനുഷ്യാവകാശ നിയമങ്ങൾ): മറുപടി സമയപരിധി: സാധാരണ 30 ദിവസം; ജീവനും സ്വാതന്ത്ര്യവും 48 മണിക്കൂർ"
       },
       "parse_confidence": 0.8443,
       "review_status": "verified",
@@ -2855,12 +2860,12 @@
           "ml": "SCERT ക്ലാസ് 10 (പേജ് 136): “ume x | ഗണിതം ഭാഗം - 11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര…”"
         },
         "B": {
-          "en": "SCERT Std 10 (p.136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”",
-          "ml": "SCERT ക്ലാസ് 10 (പേജ് 136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”"
+          "en": "Lesson Fact (Kerala Panchayat Raj Act (1994) & Municipality Structure): Answer to “What is the term of office of the Ombudsman for Local Self-Government Institutions in Kerala?”",
+          "ml": "പാഠഭാഗ വസ്തുത (കേരള പഞ്ചായത്ത് രാജ് നിയമവും (1994) മുനിസിപ്പാലിറ്റി സംവിധാനവും): “കേരളത്തിലെ തദ്ദേശ സ്വയംഭരണ ഓംബുഡ്‌സ്മാന്റെ ഔദ്യോഗിക കാലാവധി എത്ര വർഷമാണ്?” എന്നതിന്റെ ഉത്തരം."
         },
         "D": {
-          "en": "SCERT Std 10 (p.136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”",
-          "ml": "SCERT ക്ലാസ് 10 (പേജ് 136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”"
+          "en": "Lesson Fact (Kerala Service Rules (KSR): Parts I, II & III Essentials): Answer to “What is the time limit from the date of retirement within which departmental proceedings under Rule 3 KSR Part III cannot be ”",
+          "ml": "പാഠഭാഗ വസ്തുത (കേരള സർവീസ് റൂൾസ് (KSR): പാർട്ട് I, II, III അടിസ്ഥാന നിയമങ്ങൾ): “വിരമിച്ച ജീവനക്കാരനെതിരെ റൂൾ 3 പ്രകാരം അച്ചടക്ക നടപടി ആരംഭിക്കാവുന്ന കാലപരിധി (സംഭവം നടന്ന് എത്ര വർഷത്തിനുള്ളിൽ)?” എന്നതിന്റെ ഉത്തരം."
         }
       }
     },
@@ -2894,8 +2899,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Cancelled in final KPSC key (provisional Series A was D). Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Core 2D areas: Square = a² = d²/2; Rectangle = l × b; Triangle = ½bh (Equilateral = (√3/4)a²); Rhombus = ½ × d₁ × d₂; Circle = πr² (Circumference = 2πr).",
-        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: D); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): പ്രധാന 2D വിസ്തീർണ്ണങ്ങൾ: സമചതുരം = a² = d²/2; ചതുരം = l × b; സമഭുജ ത്രികോണം = (√3/4)a²; സമഭുജ സാമാന്തരികം = ½ × d₁ × d₂; വൃത്തം = πr²."
+        "en": "Cancelled in final KPSC key (provisional Series A was D). SCERT Reference: SCERT Std 10 Physics Pt.2 — Electromagnetic Induction in Daily Life (p.41). Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Core 2D areas: Square = a² = d²/2; Rectangle = l × b; Triangle = ½bh (Equilateral = (√3/4)a²); Rhombus = ½ × d₁ × d₂; Circle = πr² (Circumference = 2πr).",
+        "ml": "ഔദ്യോഗിക KPSC അന്തിമ ഉത്തരസൂചികയിൽ ഈ ചോദ്യം റദ്ദാക്കിയിട്ടുണ്ട് (താൽക്കാലിക ഉത്തരം: D); മാർക്ക് കണക്കാക്കുമ്പോൾ ഒഴിവാക്കുന്നു. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഭൗതികശാസ്ത്രം ഭാഗം 2 — വൈദ്യുതകാന്തികപ്രേരണം നിത്യജീവിതത്തിൽ (പേജ് 41). പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): പ്രധാന 2D വിസ്തീർണ്ണങ്ങൾ: സമചതുരം = a² = d²/2; ചതുരം = l × b; സമഭുജ ത്രികോണം = (√3/4)a²; സമഭുജ സാമാന്തരികം = ½ × d₁ × d₂; വൃത്തം = πr²."
       },
       "parse_confidence": 0.8443,
       "review_status": "verified",
@@ -3183,8 +3188,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — ഗാർഡനർ. Key Concept (Ancient India: Indus Valley, Vedic Age, Buddhism, Mauryas & Guptas): The Indus Valley Civilization (c. 2600–1900 BCE) featured grid-planned cities and covered drainage; key sites include Harappa (Daya Ram Sahni, 1921), Mohenjo-daro (Great Bath, R. D. Banerji, 1922), Lothal (dockyard), and Dholavira (UNESCO site).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ഗാർഡനർ. പ്രധാന ആശയം (പ്രാചീന ഇന്ത്യ: സിന്ധുനദീതടം, വേദകാലം, ബുദ്ധ–ജൈനമതങ്ങൾ, മൗര്യ–ഗുപ്ത സാമ്രാജ്യങ്ങൾ): സിന്ധുനദീതട സംസ്കാരം (ബി.സി.ഇ. 2600–1900) ആസൂത്രിത നഗരങ്ങൾക്കും അഴുക്കുചാൽ സംവിധാനത്തിനും പ്രശസ്തമാണ്: ഹരപ്പ (1921, ദയാറാം സാഹ്നി), മോഹൻജദാരോ (മഹാസ്നാനഘട്ടം), ലോഥൽ (തുറമുഖം), ധോളവീര."
+        "en": "Official Final Key: Option A — ഗാർഡനർ. SCERT Reference: SCERT Std 10 Social Science I Pt.1 — Social Analysis: Through Sociological Imagination (p.57). Key Concept (Ancient India: Indus Valley, Vedic Age, Buddhism, Mauryas & Guptas): The Indus Valley Civilization (c. 2600–1900 BCE) featured grid-planned cities and covered drainage; key sites include Harappa (Daya Ram Sahni, 1921), Mohenjo-daro (Great Bath, R. D. Banerji, 1922), Lothal (dockyard), and Dholavira (UNESCO site).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — ഗാർഡനർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം I ഭാഗം 1 — സാമൂഹിക വിശകലനം: സമൂഹശാസ്ത്ര സങ്കല്പത്തിലൂടെ (പേജ് 57). പ്രധാന ആശയം (പ്രാചീന ഇന്ത്യ: സിന്ധുനദീതടം, വേദകാലം, ബുദ്ധ–ജൈനമതങ്ങൾ, മൗര്യ–ഗുപ്ത സാമ്രാജ്യങ്ങൾ): സിന്ധുനദീതട സംസ്കാരം (ബി.സി.ഇ. 2600–1900) ആസൂത്രിത നഗരങ്ങൾക്കും അഴുക്കുചാൽ സംവിധാനത്തിനും പ്രശസ്തമാണ്: ഹരപ്പ (1921, ദയാറാം സാഹ്നി), മോഹൻജദാരോ (മഹാസ്നാനഘട്ടം), ലോഥൽ (തുറമുഖം), ധോളവീര."
       },
       "parse_confidence": 0.8134,
       "review_status": "verified",
@@ -3302,8 +3307,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — പ്ലാറ്റിനം മണിക്കൂർ. Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Fat-soluble vitamins are A, D, E, and K (stored in liver/adipose tissue); water-soluble vitamins are B-complex and C.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — പ്ലാറ്റിനം മണിക്കൂർ. പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): കൊഴുപ്പിൽ ലയിക്കുന്ന വിറ്റാമിനുകൾ A, D, E, K എന്നിവയും ജലത്തിൽ ലയിക്കുന്നവ B-കോംപ്ലക്സും C-യും ആണ്."
+        "en": "Official Final Key: Option A — പ്ലാറ്റിനം മണിക്കൂർ. SCERT Reference: SCERT Std 10 Social Science II Pt.1 — Money and Economy (p.117). Key Concept (Human Physiology, Vitamins & Deficiency Diseases): Fat-soluble vitamins are A, D, E, and K (stored in liver/adipose tissue); water-soluble vitamins are B-complex and C.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — പ്ലാറ്റിനം മണിക്കൂർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 1 — പണവും സമ്പദ്‌വ്യവസ്ഥയും (പേജ് 117). പ്രധാന ആശയം (മനുഷ്യശരീരം, വിറ്റാമിനുകൾ, അപര്യാപ്തതാ രോഗങ്ങൾ): കൊഴുപ്പിൽ ലയിക്കുന്ന വിറ്റാമിനുകൾ A, D, E, K എന്നിവയും ജലത്തിൽ ലയിക്കുന്നവ B-കോംപ്ലക്സും C-യും ആണ്."
       },
       "parse_confidence": 0.8367,
       "review_status": "verified",
@@ -3495,20 +3500,20 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option A — 2 വർഷം. Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Core 2D areas: Square = a² = d²/2; Rectangle = l × b; Triangle = ½bh (Equilateral = (√3/4)a²); Rhombus = ½ × d₁ × d₂; Circle = πr² (Circumference = 2πr).",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 2 വർഷം. പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): പ്രധാന 2D വിസ്തീർണ്ണങ്ങൾ: സമചതുരം = a² = d²/2; ചതുരം = l × b; സമഭുജ ത്രികോണം = (√3/4)a²; സമഭുജ സാമാന്തരികം = ½ × d₁ × d₂; വൃത്തം = πr²."
+        "en": "Official Final Key: Option A — 2 വർഷം. SCERT Reference: SCERT Std 10 Physics Pt.2 — Mechanical Advantage in Action (p.64). Key Concept (Mensuration: 2D Areas, 3D Volumes & Exam Shortcuts): Core 2D areas: Square = a² = d²/2; Rectangle = l × b; Triangle = ½bh (Equilateral = (√3/4)a²); Rhombus = ½ × d₁ × d₂; Circle = πr² (Circumference = 2πr).",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ A — 2 വർഷം. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഭൗതികശാസ്ത്രം ഭാഗം 2 — യാന്ത്രികലാഭം പ്രയോഗത്തിൽ (പേജ് 64). പ്രധാന ആശയം (ക്ഷേത്രഗണിതവും അളവുകളും (Mensuration): വിസ്തീർണ്ണം, വ്യാപ്തം, കുറുക്കുവഴികൾ): പ്രധാന 2D വിസ്തീർണ്ണങ്ങൾ: സമചതുരം = a² = d²/2; ചതുരം = l × b; സമഭുജ ത്രികോണം = (√3/4)a²; സമഭുജ സാമാന്തരികം = ½ × d₁ × d₂; വൃത്തം = πr²."
       },
       "parse_confidence": 0.8367,
       "review_status": "verified",
       "canonical_group_id": "cg-1b52495c80",
       "distractor_notes": {
         "B": {
-          "en": "SCERT Std 10 (p.136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”",
-          "ml": "SCERT ക്ലാസ് 10 (പേജ് 136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”"
+          "en": "Lesson Fact (Kerala Service Rules (KSR): Parts I, II & III Essentials): Answer to “What is the time limit from the date of retirement within which departmental proceedings under Rule 3 KSR Part III cannot be ”",
+          "ml": "പാഠഭാഗ വസ്തുത (കേരള സർവീസ് റൂൾസ് (KSR): പാർട്ട് I, II, III അടിസ്ഥാന നിയമങ്ങൾ): “വിരമിച്ച ജീവനക്കാരനെതിരെ റൂൾ 3 പ്രകാരം അച്ചടക്ക നടപടി ആരംഭിക്കാവുന്ന കാലപരിധി (സംഭവം നടന്ന് എത്ര വർഷത്തിനുള്ളിൽ)?” എന്നതിന്റെ ഉത്തരം."
         },
         "C": {
-          "en": "Verified PYQ fact (89/2025/M, 2025): Answer to “സംസ്ഥാന ചീഫ്‌ ഇൻഫർമേഷൻ കമ്മീഷണറുടെ ഈദ്യോഗിക കാലാവധി”",
-          "ml": "KPSC വസ്തുത (89/2025/M, 2025): “സംസ്ഥാന ചീഫ്‌ ഇൻഫർമേഷൻ കമ്മീഷണറുടെ ഈദ്യോഗിക കാലാവധി” എന്ന ചോദ്യത്തിന്റെ ഉത്തരം."
+          "en": "Lesson Fact (Kerala Service Rules (KSR): Parts I, II & III Essentials): Answer to “What is the maximum period of Leave Without Allowances (LWA) for taking up employment abroad under Appendix XIIA of KSR Part ”",
+          "ml": "പാഠഭാഗ വസ്തുത (കേരള സർവീസ് റൂൾസ് (KSR): പാർട്ട് I, II, III അടിസ്ഥാന നിയമങ്ങൾ): “കെ.എസ്.ആർ അനുബന്ധം XIIA പ്രകാരം വിദേശത്ത് ജോലി ചെയ്യുന്നതിന് അനുവദിക്കുന്ന ശൂന്യവേതന അവധിയുടെ (LWA) പരമാവധി പരിധി (പുതുക്കിയത” എന്നതിന്റെ ഉത്തരം."
         },
         "D": {
           "en": "Lesson Fact (Kerala Service Rules (KSR): Parts I, II & III Essentials): Answer to “What is the minimum qualifying service required to earn a statutory service pension under KSR Part III?”",
@@ -3562,8 +3567,8 @@
       "canonical_group_id": "cg-4df65a00b3",
       "distractor_notes": {
         "B": {
-          "en": "SCERT Std 10 (p.136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”",
-          "ml": "SCERT ക്ലാസ് 10 (പേജ് 136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”"
+          "en": "Lesson Fact (Kerala Service Rules (KSR): Parts I, II & III Essentials): Answer to “What is the time limit from the date of retirement within which departmental proceedings under Rule 3 KSR Part III cannot be ”",
+          "ml": "പാഠഭാഗ വസ്തുത (കേരള സർവീസ് റൂൾസ് (KSR): പാർട്ട് I, II, III അടിസ്ഥാന നിയമങ്ങൾ): “വിരമിച്ച ജീവനക്കാരനെതിരെ റൂൾ 3 പ്രകാരം അച്ചടക്ക നടപടി ആരംഭിക്കാവുന്ന കാലപരിധി (സംഭവം നടന്ന് എത്ര വർഷത്തിനുള്ളിൽ)?” എന്നതിന്റെ ഉത്തരം."
         },
         "C": {
           "en": "SCERT Std 10 (p.136): “11 (3) ഒരു സ്ഥാപനത്തിലെ ഉദ്യോഗസ്ഥർ ഒരു വർഷം കൊടുത്ത ആദായനികുതിയുടെ പട്ടിക യാണ്‌ ചുവടെ കൊടുത്തിരിക്കുന്നത്‌. Aa! piss ള്‌ ത ര ൧ ൽ 2 യു ടക്‌. ന ഴു…”",
@@ -3887,8 +3892,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — മണിക്കൂറിൽ 70 കിലോമീറ്റർ. Key Concept (Light, Optics & Everyday Electricity): Concave mirrors form real or magnified erect images and are used in headlights and shaving mirrors.",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — മണിക്കൂറിൽ 70 കിലോമീറ്റർ. പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): കോൺകേവ് ദർപ്പണങ്ങൾ വലുതാക്കിയതോ യഥാർത്ഥമായതോ ആയ പ്രതിബിംബം നൽകുന്നതിനാൽ ഹെഡ്‌ലൈറ്റുകളിലും ഷേവിംഗ് കണ്ണാടികളിലും ഉപയോഗിക്കുന്നു."
+        "en": "Official Final Key: Option D — മണിക്കൂറിൽ 70 കിലോമീറ്റർ. SCERT Reference: SCERT Std 10 Physics Pt.1 — Sound Waves (p.14). Key Concept (Light, Optics & Everyday Electricity): Concave mirrors form real or magnified erect images and are used in headlights and shaving mirrors.",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — മണിക്കൂറിൽ 70 കിലോമീറ്റർ. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 ഭൗതികശാസ്ത്രം ഭാഗം 1 — ശബ്ദതരംഗങ്ങൾ (പേജ് 14). പ്രധാന ആശയം (പ്രകാശം, പ്രകാശശാസ്ത്രം, നിത്യജീവിതത്തിലെ വൈദ്യുതി): കോൺകേവ് ദർപ്പണങ്ങൾ വലുതാക്കിയതോ യഥാർത്ഥമായതോ ആയ പ്രതിബിംബം നൽകുന്നതിനാൽ ഹെഡ്‌ലൈറ്റുകളിലും ഷേവിംഗ് കണ്ണാടികളിലും ഉപയോഗിക്കുന്നു."
       },
       "parse_confidence": 0.845,
       "review_status": "verified",
@@ -4337,8 +4342,8 @@
       ],
       "direct_from_textbook": false,
       "explanation": {
-        "en": "Official Final Key: Option D — ഫയർ ടെൻഡർ, ക്വാട്രി സൈക്കിൾ, ആംബുലൻസ്‌. Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): President vs Governor Ordinance: President: Article 123 | Governor: Article 213 (valid max 6 weeks after legislature reassembles)",
-        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — ഫയർ ടെൻഡർ, ക്വാട്രി സൈക്കിൾ, ആംബുലൻസ്‌. പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ഓർഡിനൻസ് അധികാരം: രാഷ്ട്രപതി: ആർട്ടിക്കിൾ 123 | ഗവർണർ: ആർട്ടിക്കിൾ 213"
+        "en": "Official Final Key: Option D — ഫയർ ടെൻഡർ, ക്വാട്രി സൈക്കിൾ, ആംബുലൻസ്‌. SCERT Reference: SCERT Std 10 Social Science II Pt.2 — Indian Economy: Growth and Transformation (p.47). Key Concept (Union & State Executive, Parliament, Judiciary & Constitutional Bodies): President vs Governor Ordinance: President: Article 123 | Governor: Article 213 (valid max 6 weeks after legislature reassembles)",
+        "ml": "ഔദ്യോഗിക അന്തിമ ഉത്തരം: ഓപ്ഷൻ D — ഫയർ ടെൻഡർ, ക്വാട്രി സൈക്കിൾ, ആംബുലൻസ്‌. SCERT പാഠപുസ്തക തെളിവ്: SCERT ക്ലാസ് 10 സാമൂഹ്യശാസ്ത്രം II ഭാഗം 2 — ഇന്ത്യൻ സമ്പദ്‌വ്യവസ്ഥ: വളർച്ചയും പരിവർത്തനവും (പേജ് 47). പ്രധാന ആശയം (കേന്ദ്ര-സംസ്ഥാന എക്സിക്യൂട്ടീവ്, പാർലമെന്റ്, നീതിന്യായ വ്യവസ്ഥ, ഭരണഘടനാ സ്ഥാപനങ്ങൾ): ഓർഡിനൻസ് അധികാരം: രാഷ്ട്രപതി: ആർട്ടിക്കിൾ 123 | ഗവർണർ: ആർട്ടിക്കിൾ 213"
       },
       "parse_confidence": 0.7865,
       "review_status": "verified",

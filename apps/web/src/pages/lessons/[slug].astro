@@ -231,11 +231,11 @@ const lessonFaqJsonLd = buildFaqJsonLd([
   </section>
 
   <!-- Section 3: Mnemonics & Memory Hooks -->
-  <section class="card">
+  <section id="lesson-mnemonics" class="card">
     <h2 style="margin-top: 0;">3. {labels.mnemonics} <span lang="ml">({labelsMl.mnemonics})</span></h2>
     <div class="grid">
       {lesson.mnemonics.map((m) => (
-        <div class="subtopic-card" style="margin-bottom: 0;">
+        <div class="subtopic-card" data-mnemonic-item="true" style="margin-bottom: 0;">
           <strong>{m.target_concept.en}</strong>
           <div lang="ml" style="font-size: 0.9rem; color: var(--muted);">{m.target_concept.ml}</div>
           <p style="margin: 0.4rem 0 0.2rem;">{m.hook.en}</p>

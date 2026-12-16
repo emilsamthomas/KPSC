@@ -20,7 +20,6 @@ function collectAudioFromDom(): AudioItem[] {
   });
   const factRows = document.querySelectorAll("#lesson-key-facts tbody tr");
   factRows.forEach((tr, i) => {
-    if (i >= 8) return;
     const tds = tr.querySelectorAll("td");
     if (tds.length < 2) return;
     const lblEn = tds[0].querySelector("strong")?.textContent?.trim() ?? "";
@@ -33,6 +32,21 @@ function collectAudioFromDom(): AudioItem[] {
         label: lblEn || `Key Fact ${i + 1}`,
         text_en: `${lblEn}: ${detEn}`.trim(),
         text_ml: lblMl || detMl ? `${lblMl}: ${detMl}`.trim() : "",
+      });
+    }
+  });
+  const mnemonicItems = document.querySelectorAll("#lesson-mnemonics li, [data-mnemonic-item]");
+  mnemonicItems.forEach((el, i) => {
+    const enText = el.querySelector("strong")?.textContent?.trim() ?? "";
+    const mlEl = el.querySelector('[lang="ml"]');
+    const mlText = mlEl?.textContent?.trim() ?? "";
+    const fullText = el.textContent?.replace(mlText, "").trim() ?? "";
+    if (fullText) {
+      items.push({
+        id: `mnem-${i}`,
+        label: `Memory Hook ${i + 1}`,
+        text_en: fullText || enText,
+        text_ml: mlText,
       });
     }
   });
@@ -86,9 +100,11 @@ export default function LessonStudyToolbarIsland({ lessonTitleEn }: Props) {
             type="button"
             class={`btn ${showAudio ? "btn-primary" : ""}`}
             style="padding:0.32rem 0.7rem; font-size:0.85rem;"
+            data-read-aloud="true"
+            aria-label="Toggle Bilingual Read-Aloud"
             onClick={toggleAudio}
           >
-            🔊 {showAudio ? "Hide Audio" : "Commute Audio"}
+            🔊 {showAudio ? "Hide Read-Aloud" : "Read Aloud (EN / ML)"}
           </button>
           <button
             type="button"

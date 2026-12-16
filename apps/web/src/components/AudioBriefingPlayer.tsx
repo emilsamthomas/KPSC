@@ -14,8 +14,30 @@ interface Props {
   compact?: boolean;
 }
 
-export default function AudioBriefingPlayer({ title, items, defaultLang = "en", compact = false }: Props) {
+export function pickBestOfflineVoice(
+  voices: SpeechSynthesisVoice[],
+  lang: "en" | "ml",
+): SpeechSynthesisVoice | undefined {
+  const prefix = lang === "ml" ? "ml" : "en";
+  const matching = voices.filter((v) => v.lang.toLowerCase().startsWith(prefix));
+  if (matching.length === 0) return undefined;
+  const preferredLocale = lang === "ml" ? "ml-in" : "en-in";
+  return (
+    matching.find((v) => v.localService && v.lang.toLowerCase() === preferredLocale) ??
+    matching.find((v) => v.lang.toLowerCase() === preferredLocale) ??
+    matching.find((v) => v.localService) ??
+    matching[0]
+  );
+}
+
+export default function AudioBriefingPlayer({
+  title,
+  items,
+  defaultLang = "en",
+  compact = false,
+}: Props) {
   const [supported, setSupported] = useState(true);
+  const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [playing, setPlaying] = useState(false);
   const [paused, setPaused] = useState(false);
   const [idx, setIdx] = useState(0);
@@ -30,7 +52,17 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
       setSupported(false);
       return;
     }
+    const syncVoices = () => {
+      try {
+        setVoices(window.speechSynthesis.getVoices?.() ?? []);
+      } catch {
+        setVoices([]);
+      }
+    };
+    syncVoices();
+    window.speechSynthesis.addEventListener?.("voiceschanged", syncVoices);
     return () => {
+      window.speechSynthesis.removeEventListener?.("voiceschanged", syncVoices);
       playTokenRef.current++;
       try {
         window.speechSynthesis.cancel();
@@ -41,6 +73,7 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
   }, []);
 
   const hasMl = items.some((it) => Boolean(it.text_ml && it.text_ml.trim().length > 0));
+  const mlVoiceAvailable = voices.some((v) => v.lang.toLowerCase().startsWith("ml"));
 
   function speakAt(targetIdx: number, speechRate = rate, speechLang = lang) {
     const list = itemsRef.current;
@@ -57,10 +90,8 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
     const utter = new SpeechSynthesisUtterance(spokenText);
     utter.rate = speechRate;
     utter.lang = speechLang === "ml" ? "ml-IN" : "en-IN";
-    const voices = window.speechSynthesis.getVoices?.() ?? [];
-    const matchVoice = voices.find((v) =>
-      v.lang.toLowerCase().startsWith(speechLang === "ml" ? "ml" : "en"),
-    );
+    const availableVoices = voices.length > 0 ? voices : (window.speechSynthesis.getVoices?.() ?? []);
+    const matchVoice = pickBestOfflineVoice(availableVoices, speechLang);
     if (matchVoice) utter.voice = matchVoice;
     utter.onend = () => {
       if (playTokenRef.current !== myToken) return;
@@ -109,8 +140,8 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
 
   if (!supported) {
     return (
-      <div class="citation-item" style="font-size:0.86rem; color:var(--muted);">
-        🔊 Commute Audio Read-Aloud requires a browser supporting Web Speech Synthesis.
+      <div class="citation-item" data-read-aloud="true" style="font-size:0.86rem; color:var(--muted);">
+        🔊 Offline Bilingual Read-Aloud requires a browser supporting Web Speech Synthesis.
       </div>
     );
   }
@@ -122,6 +153,7 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
   return (
     <div
       class="no-print"
+      data-read-aloud="true"
       style={`background:var(--surface-tint-accent); border:1px solid var(--ok-border); border-radius:9px; padding:${compact ? "0.65rem 0.8rem" : "0.85rem 1rem"};`}
       role="region"
       aria-label={title}
@@ -130,7 +162,7 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
         <div>
           <strong style="font-size:0.92rem; color:var(--accent-dark);">🔊 {title}</strong>
           <div style="font-size:0.8rem; color:var(--muted);">
-            Commute Mode · Item {idx + 1} / {items.length}
+            Offline Read-Aloud · Item {idx + 1} / {items.length}
             {activeItem?.label ? ` · ${activeItem.label}` : ""}
           </div>
         </div>
@@ -149,6 +181,7 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
             class="btn btn-primary"
             style="padding:0.28rem 0.72rem; font-size:0.84rem;"
             onClick={togglePlay}
+            aria-label="Play or pause Read-Aloud"
           >
             {playing && !paused ? "⏸ Pause" : paused ? "▶ Resume" : "▶ Listen"}
           </button>
@@ -181,6 +214,7 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
               if (playing) speakAt(idx, r, lang);
             }}
           >
+            <option value="0.8">0.8x</option>
             <option value="0.9">0.9x</option>
             <option value="1">1.0x</option>
             <option value="1.25">1.25x</option>
@@ -198,11 +232,16 @@ export default function AudioBriefingPlayer({ title, items, defaultLang = "en", 
               }}
             >
               <option value="en">EN Audio</option>
-              <option value="ml">ML Audio</option>
+              <option value="ml">ML മലയാളം</option>
             </select>
           )}
         </div>
       </div>
+      {lang === "ml" && voices.length > 0 && !mlVoiceAvailable && (
+        <div style="margin-top:0.35rem; font-size:0.78rem; color:var(--warn-text);">
+          Tip: Your device has no offline Malayalam (ml-IN) TTS voice installed yet; speech falls back to system default. Android / Chrome on mobile includes Malayalam offline voices.
+        </div>
+      )}
       {playing && activeItem && (
         <p style="margin:0.45rem 0 0; font-size:0.84rem; color:var(--text); background:var(--surface); padding:0.4rem 0.6rem; border-radius:6px; border:1px solid var(--border);">
           {(lang === "ml" && activeItem.text_ml ? activeItem.text_ml : activeItem.text_en).slice(0, 220)}

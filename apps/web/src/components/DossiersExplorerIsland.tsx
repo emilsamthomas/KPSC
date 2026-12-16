@@ -27,6 +27,7 @@ export default function DossiersExplorerIsland() {
   const [activeCat, setActiveCat] = useState("all");
   const [query, setQuery] = useState("");
   const [loading, setLoading] = useState(true);
+  const [openAudioId, setOpenAudioId] = useState<string | null>(null);
 
   useEffect(() => {
     void (async () => {
@@ -136,13 +137,51 @@ export default function DossiersExplorerIsland() {
         <AudioBriefingPlayer title="Commute Audio: Primary Government Dossiers" items={audioItems} compact />
       </div>
 
-      {filtered.map((d) => (
+      {filtered.map((d) => {
+        const isAudioOpen = openAudioId === d.dossier_id;
+        const dossierAudioItems: AudioItem[] = [
+          {
+            id: `${d.dossier_id}-sum`,
+            label: "Overview",
+            text_en: `${d.title.en}. ${d.summary.en}`,
+            text_ml: `${d.title.ml}. ${d.summary.ml}`,
+          },
+          ...d.stats_table.map((row, sIdx) => ({
+            id: `${d.dossier_id}-s${sIdx}`,
+            label: row.indicator_en,
+            text_en: `${row.indicator_en}: ${row.value_en}`,
+            text_ml: `${row.indicator_ml}: ${row.value_ml}`,
+          })),
+          ...d.key_bullets_en.map((b, bIdx) => ({
+            id: `${d.dossier_id}-b${bIdx}`,
+            label: `Takeaway ${bIdx + 1}`,
+            text_en: b,
+            text_ml: d.key_bullets_ml[bIdx] ?? "",
+          })),
+        ];
+        return (
         <article class="card" key={d.dossier_id} id={d.dossier_id}>
-          <div style="display:flex; flex-wrap:wrap; gap:0.4rem; align-items:center; margin-bottom:0.45rem;">
-            <span class="badge badge-cite">{d.source_tier}</span>
-            <span class="badge badge-accent">{d.category}</span>
-            <span class="badge badge-ok">Verified {d.last_verified}</span>
+          <div style="display:flex; flex-wrap:wrap; gap:0.4rem; align-items:center; justify-content:space-between; margin-bottom:0.45rem;">
+            <div style="display:flex; flex-wrap:wrap; gap:0.4rem; align-items:center;">
+              <span class="badge badge-cite">{d.source_tier}</span>
+              <span class="badge badge-accent">{d.category}</span>
+              <span class="badge badge-ok">Verified {d.last_verified}</span>
+            </div>
+            <button
+              type="button"
+              class={`btn no-print ${isAudioOpen ? "btn-primary" : ""}`}
+              style="padding:0.24rem 0.6rem; font-size:0.8rem;"
+              data-read-aloud="true"
+              onClick={() => setOpenAudioId(isAudioOpen ? null : d.dossier_id)}
+            >
+              🔊 {isAudioOpen ? "Hide Audio" : "Listen (EN / ML)"}
+            </button>
           </div>
+          {isAudioOpen && (
+            <div style="margin-bottom:0.7rem;">
+              <AudioBriefingPlayer title={`Read-Aloud: ${d.title.en}`} items={dossierAudioItems} compact />
+            </div>
+          )}
           <h2 style="margin:0.15rem 0 0.25rem;">{d.title.en}</h2>
           <p lang="ml" style="margin:0 0 0.5rem; color:var(--accent-dark); font-weight:600;">{d.title.ml}</p>
           <p style="margin:0 0 0.35rem; font-size:0.95rem;">{d.summary.en}</p>
@@ -192,7 +231,8 @@ export default function DossiersExplorerIsland() {
             <a href={d.url} target="_blank" rel="noopener noreferrer">{d.url} ↗</a>
           </div>
         </article>
-      ))}
+        );
+      })}
     </section>
   );
 }

@@ -9,6 +9,7 @@ import {
 import { useCallback, useEffect, useMemo, useState } from "preact/hooks";
 import { loadLocalProgress, saveLocalProgress } from "../lib/idb-progress.ts";
 import { loadStudyState, recordFlashcardReview } from "../lib/studyEngine.ts";
+import { pickBestOfflineVoice } from "./AudioBriefingPlayer.tsx";
 
 interface ExamShellSummary {
   exam_id: string;
@@ -34,6 +35,36 @@ export default function FlashcardsSm2Island() {
   const [flipped, setFlipped] = useState(false);
   const [snapshot, setSnapshot] = useState<UserProgressSnapshot>(() => createEmptyProgressSnapshot());
   const [nowIso, setNowIso] = useState(() => new Date().toISOString());
+  const [speechSupported, setSpeechSupported] = useState(true);
+  const [speaking, setSpeaking] = useState(false);
+  const [speechLang, setSpeechLang] = useState<"en" | "ml">("en");
+  const [speechRate, setSpeechRate] = useState(1.0);
+  const [autoRead, setAutoRead] = useState(false);
+  const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
+
+  useEffect(() => {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+      setSpeechSupported(false);
+      return;
+    }
+    const syncVoices = () => {
+      try {
+        setVoices(window.speechSynthesis.getVoices?.() ?? []);
+      } catch {
+        setVoices([]);
+      }
+    };
+    syncVoices();
+    window.speechSynthesis.addEventListener?.("voiceschanged", syncVoices);
+    return () => {
+      window.speechSynthesis.removeEventListener?.("voiceschanged", syncVoices);
+      try {
+        window.speechSynthesis.cancel();
+      } catch {
+        // Ignore cleanup errors
+      }
+    };
+  }, []);
 
   useEffect(() => {
     void loadLocalProgress().then(setSnapshot);
@@ -102,6 +133,47 @@ export default function FlashcardsSm2Island() {
 
   const currentCard = dueQueue[0];
 
+  const stopSpeech = useCallback(() => {
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch {
+        // Ignore cleanup errors
+      }
+    }
+    setSpeaking(false);
+  }, []);
+
+  const speakCurrentCard = useCallback(
+    (side: "front" | "back" = flipped ? "back" : "front", langOverride?: "en" | "ml") => {
+      if (!currentCard || typeof window === "undefined" || !("speechSynthesis" in window)) return;
+      const targetLang = langOverride ?? speechLang;
+      const source = side === "back" ? currentCard.back : currentCard.front;
+      const text =
+        targetLang === "ml" && source.ml && source.ml.trim()
+          ? source.ml
+          : source.en;
+      if (!text) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.rate = speechRate;
+      utter.lang = targetLang === "ml" ? "ml-IN" : "en-IN";
+      const avail = voices.length > 0 ? voices : (window.speechSynthesis.getVoices?.() ?? []);
+      const voice = pickBestOfflineVoice(avail, targetLang);
+      if (voice) utter.voice = voice;
+      utter.onend = () => setSpeaking(false);
+      utter.onerror = () => setSpeaking(false);
+      setSpeaking(true);
+      window.speechSynthesis.speak(utter);
+    },
+    [currentCard, flipped, speechLang, speechRate, voices],
+  );
+
+  useEffect(() => {
+    if (!autoRead || !currentCard || !speechSupported) return;
+    speakCurrentCard(flipped ? "back" : "front");
+  }, [autoRead, currentCard?.card_id, flipped, speechSupported]);
+
   const intervalPreviews = useMemo(() => {
     if (!currentCard) return { again: "1d", hard: "1d", good: "6d", easy: "15d" };
     const prevState =
@@ -132,10 +204,11 @@ export default function FlashcardsSm2Island() {
       setSnapshot(nextSnapshot);
       setNowIso(reviewNow);
       setFlipped(false);
+      stopSpeech();
       void saveLocalProgress(nextSnapshot);
       recordFlashcardReview();
     },
-    [currentCard, snapshot],
+    [currentCard, snapshot, stopSpeech],
   );
 
   useEffect(() => {
@@ -149,6 +222,12 @@ export default function FlashcardsSm2Island() {
           target.tagName === "TEXTAREA" ||
           target.isContentEditable)
       ) {
+        return;
+      }
+
+      if (e.key === "r" || e.key === "R") {
+        e.preventDefault();
+        speakCurrentCard(flipped ? "back" : "front");
         return;
       }
 
@@ -253,9 +332,68 @@ export default function FlashcardsSm2Island() {
           </div>
 
           <h2 style="margin: 0.25rem 0;">{currentCard.front.en}</h2>
-          <p lang="ml" style="margin: 0 0 1rem; color: var(--muted); font-size: 1.05rem;">
+          <p lang="ml" style="margin: 0 0 0.85rem; color: var(--muted); font-size: 1.05rem;">
             {currentCard.front.ml}
           </p>
+
+          {speechSupported && (
+            <div
+              class="no-print"
+              data-read-aloud="true"
+              style="display:flex; flex-wrap:wrap; align-items:center; gap:0.4rem; margin-bottom:0.9rem; padding:0.45rem 0.65rem; border-radius:8px; background:var(--surface-tint-accent); border:1px solid var(--ok-border);"
+            >
+              <button
+                type="button"
+                class={`btn ${speaking && speechLang === "en" ? "btn-primary" : ""}`}
+                style="padding:0.24rem 0.6rem; font-size:0.8rem;"
+                onClick={() => {
+                  setSpeechLang("en");
+                  speakCurrentCard(flipped ? "back" : "front", "en");
+                }}
+              >
+                🔊 Read EN
+              </button>
+              <button
+                type="button"
+                class={`btn ${speaking && speechLang === "ml" ? "btn-primary" : ""}`}
+                style="padding:0.24rem 0.6rem; font-size:0.8rem;"
+                onClick={() => {
+                  setSpeechLang("ml");
+                  speakCurrentCard(flipped ? "back" : "front", "ml");
+                }}
+              >
+                🔊 കേൾക്കാം (ML)
+              </button>
+              {speaking && (
+                <button
+                  type="button"
+                  class="btn"
+                  style="padding:0.24rem 0.55rem; font-size:0.8rem;"
+                  onClick={stopSpeech}
+                >
+                  ⏹ Stop
+                </button>
+              )}
+              <select
+                aria-label="Flashcard speech speed"
+                value={String(speechRate)}
+                style="padding:0.2rem 0.4rem; font-size:0.8rem;"
+                onChange={(e) => setSpeechRate(Number((e.target as HTMLSelectElement).value) || 1.0)}
+              >
+                <option value="0.85">0.85x</option>
+                <option value="1">1.0x</option>
+                <option value="1.25">1.25x</option>
+              </select>
+              <label style="display:inline-flex; align-items:center; gap:0.3rem; font-size:0.8rem; color:var(--muted); cursor:pointer; margin-left:auto;">
+                <input
+                  type="checkbox"
+                  checked={autoRead}
+                  onChange={(e) => setAutoRead((e.target as HTMLInputElement).checked)}
+                />
+                Auto-read
+              </label>
+            </div>
+          )}
 
           {!flipped ? (
             <div>
@@ -263,7 +401,7 @@ export default function FlashcardsSm2Island() {
                 Show Answer / ഉത്തരം കാണിക്കുക
               </button>
               <p style="margin: 0.65rem 0 0; font-size: 0.8rem; color: var(--muted);">
-                Keyboard: <kbd>Space</kbd> or <kbd>Enter</kbd> to flip · <kbd>1</kbd>–<kbd>4</kbd> to rate
+                Keyboard: <kbd>Space</kbd> or <kbd>Enter</kbd> to flip · <kbd>R</kbd> to read aloud · <kbd>1</kbd>–<kbd>4</kbd> to rate
               </p>
             </div>
           ) : (
