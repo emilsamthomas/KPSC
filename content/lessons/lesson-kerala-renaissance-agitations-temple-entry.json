@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 7,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -130,6 +130,41 @@
       "exam_id": "sslc-lgs",
       "year": 2026,
       "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "assistant-gr2-2025-119-m-q002",
+      "exam_id": "company-corporation-board-assistant",
+      "year": 2025,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2025-056-m-q010",
+      "exam_id": "degree-prelims",
+      "year": 2025,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "kas-prelims-2025-064-m-q014",
+      "exam_id": "kas-prelims-mains",
+      "year": 2025,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "probation-officer-2024-161-en-q017",
+      "exam_id": "degree-prelims",
+      "year": 2024,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "ldc-khadi-2019-012-m-q040",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2019,
+      "final_answer": "A",
       "key_status": "unchanged"
     }
   ],

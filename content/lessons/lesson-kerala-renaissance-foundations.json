@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -124,7 +124,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "sslc-prelims-ldc-2026-066-m-q035",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "attender-storekeeper-2025-135-m-q057",
+      "exam_id": "sslc-lgs",
+      "year": 2025,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sslc-lgs-2024-174-m-q015",
+      "exam_id": "sslc-lgs",
+      "year": 2024,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "tenth-prelims-2022-053-m-q035",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2022,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "lp-up-teacher-2020-051-m-q029",
+      "exam_id": "lp-up-school-teacher",
+      "year": 2020,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sslc-lgs-2018-062-m-q057",
+      "exam_id": "sslc-lgs",
+      "year": 2018,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-kerala-renaissance-01",

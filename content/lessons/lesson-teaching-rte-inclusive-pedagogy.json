@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -124,7 +124,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "university-board-assistant-2026-091-m-q057",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "university-board-assistant-2026-091-m-q062",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "university-board-assistant-2026-091-m-q065",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "hst-english-2025-106-en-q100",
+      "exam_id": "lp-up-school-teacher",
+      "year": 2025,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "legal-assistant-2025-133-en-q094",
+      "exam_id": "secretariat-assistant-mains",
+      "year": 2025,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "welfare-officer-2025-163-en-q068",
+      "exam_id": "degree-prelims",
+      "year": 2025,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-teaching-rte-inclu-01",

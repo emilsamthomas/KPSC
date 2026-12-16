@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-13",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-13T05:30:00Z",
@@ -124,7 +124,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "degree-prelims-2025-072-m-q036",
+      "exam_id": "degree-prelims",
+      "year": 2025,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "police-constable-2025-092-m-q046",
+      "exam_id": "police-cpo-fire-excise",
+      "year": 2025,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "hsst-history-2024-107-en-q094",
+      "exam_id": "hsa-social-science",
+      "year": 2024,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "hsst-history-2024-107-en-q097",
+      "exam_id": "hsa-social-science",
+      "year": 2024,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "probation-officer-2024-161-en-q012",
+      "exam_id": "degree-prelims",
+      "year": 2024,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "tenth-prelims-2021-stage1-m-q056",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2021,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-krp-01",

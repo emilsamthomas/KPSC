@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -144,6 +144,27 @@
       "exam_id": "university-board-assistant",
       "year": 2026,
       "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "divisional-accounts-officer-2025-050-en-q020",
+      "exam_id": "departmental-account-test",
+      "year": 2025,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2016-q032",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2016,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "kpsc-pyq-archive-2016-q081",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2016,
+      "final_answer": "D",
       "key_status": "unchanged"
     }
   ],

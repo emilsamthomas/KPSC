@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 7,
   "workflow_state": "published",
-  "last_verified": "2026-12-13",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-13T05:30:00Z",
@@ -125,7 +125,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "district-executive-officer-2026-035-en-q100",
+      "exam_id": "degree-prelims",
+      "year": 2026,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "junior-assistant-ldc-2026-102-m-q025",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "assistant-finance-manager-2025-144-en-q021",
+      "exam_id": "departmental-account-test",
+      "year": 2025,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2025-056-m-q008",
+      "exam_id": "degree-prelims",
+      "year": 2025,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "secretariat-assistant-2025-123-m-q038",
+      "exam_id": "secretariat-assistant-mains",
+      "year": 2025,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sub-inspector-2023-097-m-q057",
+      "exam_id": "sub-inspector-police",
+      "year": 2023,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-ksr-01",

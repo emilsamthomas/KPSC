@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -124,7 +124,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "ldc-assistant-sergeant-2026-069-m-q011",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "ldc-assistant-sergeant-2026-069-m-q030",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "A",
+      "key_status": "changed"
+    },
+    {
+      "question_id": "degree-prelims-2025-072-m-q014",
+      "exam_id": "degree-prelims",
+      "year": 2025,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2025-072-m-q048",
+      "exam_id": "degree-prelims",
+      "year": 2025,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2024-071-m-q015",
+      "exam_id": "degree-prelims",
+      "year": 2024,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "tenth-prelims-2022-053-m-q049",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2022,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-environment-kerala-01",

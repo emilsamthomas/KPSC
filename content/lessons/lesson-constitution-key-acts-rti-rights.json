@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -126,6 +126,13 @@
   ],
   "asked_before_refs": [
     {
+      "question_id": "junior-assistant-ldc-2026-102-m-q067",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
       "question_id": "university-board-assistant-2026-091-m-q014",
       "exam_id": "university-board-assistant",
       "year": 2026,
@@ -144,6 +151,20 @@
       "exam_id": "university-board-assistant",
       "year": 2026,
       "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "kas-prelims-2025-064-m-q050",
+      "exam_id": "kas-prelims-mains",
+      "year": 2025,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2021-075-m-q029",
+      "exam_id": "degree-prelims",
+      "year": 2021,
+      "final_answer": "C",
       "key_status": "unchanged"
     }
   ],

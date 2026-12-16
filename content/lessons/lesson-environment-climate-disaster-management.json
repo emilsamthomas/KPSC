@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-12T14:30:00Z",
@@ -124,7 +124,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "junior-assistant-ldc-2026-102-m-q029",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "kat-assistant-2026-103-m-q013",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "secretariat-assistant-2025-123-m-q089",
+      "exam_id": "secretariat-assistant-mains",
+      "year": 2025,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sub-inspector-mains-2025-109-m-q015",
+      "exam_id": "sub-inspector-police",
+      "year": 2025,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sub-inspector-2024-127-m-q019",
+      "exam_id": "sub-inspector-police",
+      "year": 2024,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sub-inspector-2023-097-m-q022",
+      "exam_id": "sub-inspector-police",
+      "year": 2023,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-ecd-01",

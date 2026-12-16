@@ -715559,7 +715559,7 @@
     }
   ],
   "coverage": {
-    "generated_at": "2026-12-16T03:39:05.589Z",
+    "generated_at": "2026-12-16T03:45:27.064Z",
     "totals": {
       "exams_total": 18,
       "exams_ingested": 18,
@@ -726142,7 +726142,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -726260,6 +726260,20 @@
       ],
       "asked_before_refs": [
         {
+          "question_id": "excise-inspector-2026-096-m-q022",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "university-board-assistant-2026-091-m-q023",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
           "question_id": "university-board-assistant-2026-091-m-q028",
           "exam_id": "university-board-assistant",
           "year": 2026,
@@ -726278,6 +726292,13 @@
           "exam_id": "university-board-assistant",
           "year": 2026,
           "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-mains-2023-076-m-q021",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2023,
+          "final_answer": "A",
           "key_status": "unchanged"
         }
       ],
@@ -728658,7 +728679,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -728776,6 +728797,13 @@
       ],
       "asked_before_refs": [
         {
+          "question_id": "junior-assistant-ldc-2026-102-m-q067",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
           "question_id": "university-board-assistant-2026-091-m-q014",
           "exam_id": "university-board-assistant",
           "year": 2026,
@@ -728794,6 +728822,20 @@
           "exam_id": "university-board-assistant",
           "year": 2026,
           "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kas-prelims-2025-064-m-q050",
+          "exam_id": "kas-prelims-mains",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2021-075-m-q029",
+          "exam_id": "degree-prelims",
+          "year": 2021,
+          "final_answer": "C",
           "key_status": "unchanged"
         }
       ],
@@ -731174,7 +731216,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -731290,7 +731332,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "divisional-accounts-officer-kseb-2025-138-en-q010",
+          "exam_id": "departmental-account-test",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretariat-assistant-2025-123-m-q022",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "storekeeper-main-2025-128-m-q021",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "assistant-manager-kscb-2024-149-m-q020",
+          "exam_id": "junior-cooperative-inspector",
+          "year": 2024,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "computer-operator-2024-101-en-q016",
+          "exam_id": "plus-two-prelims",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2022-120-m-q020",
+          "exam_id": "degree-prelims",
+          "year": 2022,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-constitution-pream-01",
@@ -733671,7 +733756,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T14:30:00Z",
@@ -733787,7 +733872,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "excise-inspector-2026-096-m-q021",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "excise-inspector-2026-096-m-q023",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "excise-inspector-2026-096-m-q028",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q023",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "university-board-assistant-2026-091-m-q028",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-mains-2022-118-m-q020",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2022,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-usj-01",
@@ -736150,7 +736278,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -736270,6 +736398,20 @@
       ],
       "asked_before_refs": [
         {
+          "question_id": "excise-inspector-2026-096-m-q036",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "junior-assistant-ldc-2026-102-m-q027",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
           "question_id": "sslc-lgs-2026-062-m-q010",
           "exam_id": "sslc-lgs",
           "year": 2026,
@@ -736286,6 +736428,13 @@
         {
           "question_id": "sslc-lgs-2026-062-m-q084",
           "exam_id": "sslc-lgs",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "university-board-assistant-2026-091-m-q035",
+          "exam_id": "university-board-assistant",
           "year": 2026,
           "final_answer": "B",
           "key_status": "unchanged"
@@ -738686,7 +738835,7 @@
       },
       "estimated_read_minutes": 5,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "expiry": {
         "is_time_sensitive": true,
         "review_after": "2027-03-12",
@@ -738808,7 +738957,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "sslc-prelims-ldc-2026-073-m-q050",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "changed"
+        },
+        {
+          "question_id": "women-civil-excise-officer-2026-011-m-q047",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "assistant-prison-driver-2025-089-m-q038",
+          "exam_id": "police-cpo-fire-excise",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "fire-rescue-officer-2025-167-m-q005",
+          "exam_id": "police-cpo-fire-excise",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sslc-lgs-2024-165-m-q032",
+          "exam_id": "sslc-lgs",
+          "year": 2024,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sslc-lgs-2024-170-m-q043",
+          "exam_id": "sslc-lgs",
+          "year": 2024,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-cak-01",
@@ -741186,7 +741378,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-13T05:30:00Z",
@@ -741303,7 +741495,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "district-executive-officer-2026-035-en-q100",
+          "exam_id": "degree-prelims",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "junior-assistant-ldc-2026-102-m-q025",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "assistant-finance-manager-2025-144-en-q021",
+          "exam_id": "departmental-account-test",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-056-m-q008",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretariat-assistant-2025-123-m-q038",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sub-inspector-2023-097-m-q057",
+          "exam_id": "sub-inspector-police",
+          "year": 2023,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-ksr-01",
@@ -743051,7 +743286,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-13T05:30:00Z",
@@ -743168,7 +743403,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "accountant-accounts-clerk-2026-041-en-q010",
+          "exam_id": "departmental-account-test",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2026-054-m-q020",
+          "exam_id": "degree-prelims",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "accountant-ld-2025-051-en-q002",
+          "exam_id": "departmental-account-test",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "assistant-finance-manager-2025-144-en-q008",
+          "exam_id": "departmental-account-test",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "clerk-cashier-kerala-bank-2024-063-en-q025",
+          "exam_id": "junior-cooperative-inspector",
+          "year": 2024,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-mains-2023-076-m-q014",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2023,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-ktc-01",
@@ -744916,7 +745194,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T14:30:00Z",
@@ -745032,7 +745310,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "civil-excise-officer-2026-051-m-q030",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretariat-assistant-2025-123-m-q057",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretariat-assistant-2025-123-m-q066",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "woman-police-constable-2025-088-m-q013",
+          "exam_id": "police-cpo-fire-excise",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2022-120-m-q033",
+          "exam_id": "degree-prelims",
+          "year": 2022,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2022-123-m-q036",
+          "exam_id": "degree-prelims",
+          "year": 2022,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-kem-01",
@@ -747410,7 +747731,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -747528,9 +747849,44 @@
       ],
       "asked_before_refs": [
         {
+          "question_id": "excise-inspector-2026-096-m-q013",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kat-assistant-2026-103-m-q007",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
           "question_id": "sslc-lgs-2026-062-m-q008",
           "exam_id": "sslc-lgs",
           "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "university-board-assistant-2026-091-m-q016",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "village-field-assistant-2026-085-m-q019",
+          "exam_id": "village-field-assistant",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-2024-135-m-q025",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2024,
           "final_answer": "B",
           "key_status": "unchanged"
         }
@@ -749930,7 +750286,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T12:00:00Z",
@@ -750046,7 +750402,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "junior-assistant-ldc-2026-102-m-q020",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q013",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretariat-assistant-2025-123-m-q040",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "assistant-manager-kscb-2024-149-m-q023",
+          "exam_id": "junior-cooperative-inspector",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "computer-operator-2024-101-en-q014",
+          "exam_id": "plus-two-prelims",
+          "year": 2024,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2022-130-m-q014",
+          "exam_id": "degree-prelims",
+          "year": 2022,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-pf-01",
@@ -752427,7 +752826,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -752563,6 +752962,27 @@
           "exam_id": "university-board-assistant",
           "year": 2026,
           "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "divisional-accounts-officer-2025-050-en-q020",
+          "exam_id": "departmental-account-test",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kpsc-pyq-archive-2016-q032",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2016,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kpsc-pyq-archive-2016-q081",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2016,
+          "final_answer": "D",
           "key_status": "unchanged"
         }
       ],
@@ -754943,7 +755363,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T14:30:00Z",
@@ -755059,7 +755479,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q081",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "village-field-assistant-2026-094-m-q086",
+          "exam_id": "village-field-assistant",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-072-m-q087",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretariat-assistant-2025-122-m-q079",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-accountant-2024-097-m-q090",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kpsc-pyq-archive-2020-q091",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2020,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-engv-01",
@@ -757422,7 +757885,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T14:30:00Z",
@@ -757538,7 +758001,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "junior-assistant-ldc-2026-102-m-q029",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kat-assistant-2026-103-m-q013",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretariat-assistant-2025-123-m-q089",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sub-inspector-mains-2025-109-m-q015",
+          "exam_id": "sub-inspector-police",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sub-inspector-2024-127-m-q019",
+          "exam_id": "sub-inspector-police",
+          "year": 2024,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sub-inspector-2023-097-m-q022",
+          "exam_id": "sub-inspector-police",
+          "year": 2023,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-ecd-01",
@@ -759916,7 +760422,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -760032,7 +760538,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q011",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q030",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "changed"
+        },
+        {
+          "question_id": "degree-prelims-2025-072-m-q014",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-072-m-q048",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2024-071-m-q015",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "tenth-prelims-2022-053-m-q049",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2022,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-environment-kerala-01",
@@ -762410,7 +762959,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T14:30:00Z",
@@ -762526,7 +763075,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "degree-prelims-2026-054-m-q034",
+          "exam_id": "degree-prelims",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "excise-inspector-2026-096-m-q049",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "junior-assistant-ldc-2026-102-m-q054",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2024-071-m-q032",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2023-047-m-q035",
+          "exam_id": "degree-prelims",
+          "year": 2023,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2021-096-m-q035",
+          "exam_id": "degree-prelims",
+          "year": 2021,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-acs-01",
@@ -764904,7 +765496,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -765039,6 +765631,27 @@
           "question_id": "sslc-lgs-2026-062-m-q036",
           "exam_id": "sslc-lgs",
           "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "university-board-assistant-2026-091-m-q004",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "university-board-assistant-2026-091-m-q008",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2021-096-m-q008",
+          "exam_id": "degree-prelims",
+          "year": 2021,
           "final_answer": "A",
           "key_status": "unchanged"
         }
@@ -767426,7 +768039,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T12:00:00Z",
@@ -767542,7 +768155,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "kat-assistant-2026-103-m-q012",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "field-assistant-oilpalm-2025-059-en-q036",
+          "exam_id": "plus-two-prelims",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "junior-health-inspector-2025-030-en-q008",
+          "exam_id": "plus-two-prelims",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sub-inspector-mains-2025-109-m-q022",
+          "exam_id": "sub-inspector-police",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "livestock-inspector-2024-121-en-q089",
+          "exam_id": "plus-two-prelims",
+          "year": 2024,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-mains-2023-076-m-q039",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2023,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-bio-01",
@@ -769926,7 +770582,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T12:00:00Z",
@@ -770042,7 +770698,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q050",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "assistant-gr2-2025-119-m-q043",
+          "exam_id": "company-corporation-board-assistant",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-056-m-q051",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "overseer-civil-gr2-2025-090-en-q033",
+          "exam_id": "technical-overseer-civil",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "assistant-manager-kscb-2024-149-m-q051",
+          "exam_id": "junior-cooperative-inspector",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "lab-assistant-kwa-2024-084-en-q070",
+          "exam_id": "plus-two-prelims",
+          "year": 2024,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-chem-01",
@@ -772426,7 +773125,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -772562,6 +773261,27 @@
           "exam_id": "sslc-lgs",
           "year": 2026,
           "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "police-constable-2025-092-m-q038",
+          "exam_id": "police-cpo-fire-excise",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-accountant-2024-097-m-q026",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2024,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "tenth-prelims-2024-185-m-q013",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2024,
+          "final_answer": "D",
           "key_status": "unchanged"
         }
       ],
@@ -774948,7 +775668,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T14:50:00Z",
@@ -775064,7 +775784,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "junior-assistant-ldc-2026-102-m-q014",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q018",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "fire-rescue-officer-2025-167-m-q012",
+          "exam_id": "police-cpo-fire-excise",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretariat-assistant-2025-122-m-q012",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "tenth-prelims-2024-185-m-q014",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2024,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "tenth-prelims-2022-053-m-q014",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2022,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-iga-01",
@@ -777463,7 +778226,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -777581,10 +778344,45 @@
       ],
       "asked_before_refs": [
         {
+          "question_id": "excise-inspector-2026-096-m-q009",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "excise-inspector-2026-096-m-q012",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "junior-assistant-ldc-2026-102-m-q009",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
           "question_id": "university-board-assistant-2026-091-m-q011",
           "exam_id": "university-board-assistant",
           "year": 2026,
           "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-056-m-q014",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-056-m-q015",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "C",
           "key_status": "unchanged"
         }
       ],
@@ -779971,7 +780769,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T12:00:00Z",
@@ -780087,7 +780885,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "excise-inspector-2026-096-m-q009",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "excise-inspector-2026-096-m-q012",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "junior-assistant-ldc-2026-102-m-q007",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-056-m-q014",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-056-m-q015",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-056-m-q016",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-igr-01",
@@ -782471,7 +783312,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T16:35:00Z",
@@ -782587,7 +783428,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "district-executive-officer-2026-035-en-q012",
+          "exam_id": "degree-prelims",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "university-board-assistant-2026-091-m-q009",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-056-m-q007",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "divisional-accounts-officer-kseb-2025-138-en-q002",
+          "exam_id": "departmental-account-test",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kas-prelims-2025-064-m-q003",
+          "exam_id": "kas-prelims-mains",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "hsst-history-2024-107-en-q025",
+          "exam_id": "hsa-social-science",
+          "year": 2024,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-iha-01",
@@ -784953,7 +785837,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T14:50:00Z",
@@ -785069,7 +785953,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "assistant-gr2-2025-119-m-q004",
+          "exam_id": "company-corporation-board-assistant",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-056-m-q011",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretariat-assistant-2025-122-m-q004",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sub-inspector-2024-127-m-q003",
+          "exam_id": "sub-inspector-police",
+          "year": 2024,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2022-120-m-q003",
+          "exam_id": "degree-prelims",
+          "year": 2022,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sslc-lgs-2019-033-m-q039",
+          "exam_id": "sslc-lgs",
+          "year": 2019,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-ihb-01",
@@ -787453,7 +788380,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T14:50:00Z",
@@ -787569,7 +788496,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "degree-prelims-2025-056-m-q003",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "divisional-accounts-officer-2025-050-en-q002",
+          "exam_id": "departmental-account-test",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "hsst-history-2024-107-en-q030",
+          "exam_id": "hsa-social-science",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2023-047-m-q006",
+          "exam_id": "degree-prelims",
+          "year": 2023,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-sslc-2020-003-m-q011",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2020,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-khadi-2019-012-m-q012",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2019,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-ihm-01",
@@ -789953,7 +790923,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -790089,6 +791059,27 @@
           "exam_id": "sslc-lgs",
           "year": 2026,
           "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "university-board-assistant-2026-091-m-q008",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "hst-english-2025-106-en-q009",
+          "exam_id": "lp-up-school-teacher",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2022-130-m-q002",
+          "exam_id": "degree-prelims",
+          "year": 2022,
+          "final_answer": "A",
           "key_status": "unchanged"
         }
       ],
@@ -792475,7 +793466,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -792593,6 +793584,13 @@
       ],
       "asked_before_refs": [
         {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q030",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "changed"
+        },
+        {
           "question_id": "sslc-lgs-2026-062-m-q028",
           "exam_id": "sslc-lgs",
           "year": 2026,
@@ -792611,6 +793609,20 @@
           "exam_id": "sslc-lgs",
           "year": 2026,
           "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sslc-prelims-ldc-2026-073-m-q043",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sslc-lgs-2018-064-m-q027",
+          "exam_id": "sslc-lgs",
+          "year": 2018,
+          "final_answer": "C",
           "key_status": "unchanged"
         }
       ],
@@ -794994,7 +796006,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-13T05:30:00Z",
@@ -795110,7 +796122,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "sslc-prelims-ldc-2026-066-m-q048",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-072-m-q003",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "tenth-prelims-2025-011-m-q056",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2024-071-m-q037",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "hsst-history-2024-107-en-q043",
+          "exam_id": "hsa-social-science",
+          "year": 2024,
+          "final_answer": "A",
+          "key_status": "changed"
+        },
+        {
+          "question_id": "hsst-history-2024-107-en-q050",
+          "exam_id": "hsa-social-science",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-khe-01",
@@ -797491,7 +798546,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T12:00:00Z",
@@ -797607,7 +798662,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "degree-prelims-2026-054-m-q001",
+          "exam_id": "degree-prelims",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-072-m-q002",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "police-constable-2025-092-m-q002",
+          "exam_id": "police-cpo-fire-excise",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretariat-assistant-2025-122-m-q007",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "assistant-manager-kscb-2024-149-m-q001",
+          "exam_id": "junior-cooperative-inspector",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "tenth-prelims-2024-185-m-q031",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2024,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-kh-01",
@@ -799988,7 +801086,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -800110,6 +801208,41 @@
           "exam_id": "sslc-lgs",
           "year": 2026,
           "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "assistant-gr2-2025-119-m-q002",
+          "exam_id": "company-corporation-board-assistant",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-056-m-q010",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kas-prelims-2025-064-m-q014",
+          "exam_id": "kas-prelims-mains",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "probation-officer-2024-161-en-q017",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-khadi-2019-012-m-q040",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2019,
+          "final_answer": "A",
           "key_status": "unchanged"
         }
       ],
@@ -802493,7 +803626,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -802609,7 +803742,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "sslc-prelims-ldc-2026-066-m-q035",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "attender-storekeeper-2025-135-m-q057",
+          "exam_id": "sslc-lgs",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sslc-lgs-2024-174-m-q015",
+          "exam_id": "sslc-lgs",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "tenth-prelims-2022-053-m-q035",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2022,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "lp-up-teacher-2020-051-m-q029",
+          "exam_id": "lp-up-school-teacher",
+          "year": 2020,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sslc-lgs-2018-062-m-q057",
+          "exam_id": "sslc-lgs",
+          "year": 2018,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-kerala-renaissance-01",
@@ -804990,7 +806166,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -805108,6 +806284,20 @@
       ],
       "asked_before_refs": [
         {
+          "question_id": "degree-prelims-2026-054-m-q032",
+          "exam_id": "degree-prelims",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "excise-inspector-2026-096-m-q048",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
           "question_id": "sslc-lgs-2026-062-m-q040",
           "exam_id": "sslc-lgs",
           "year": 2026,
@@ -805125,6 +806315,13 @@
           "question_id": "university-board-assistant-2026-091-m-q001",
           "exam_id": "university-board-assistant",
           "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kas-prelims-2025-064-m-q013",
+          "exam_id": "kas-prelims-mains",
+          "year": 2025,
           "final_answer": "B",
           "key_status": "unchanged"
         }
@@ -807527,7 +808724,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-13T05:30:00Z",
@@ -807643,7 +808840,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "degree-prelims-2025-072-m-q036",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "police-constable-2025-092-m-q046",
+          "exam_id": "police-cpo-fire-excise",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "hsst-history-2024-107-en-q094",
+          "exam_id": "hsa-social-science",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "hsst-history-2024-107-en-q097",
+          "exam_id": "hsa-social-science",
+          "year": 2024,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "probation-officer-2024-161-en-q012",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "tenth-prelims-2021-stage1-m-q056",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2021,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-krp-01",
@@ -810024,7 +811264,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T14:50:00Z",
@@ -810143,7 +811383,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "fire-rescue-officer-2026-063-m-q028",
+          "exam_id": "police-cpo-fire-excise",
+          "year": 2026,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "junior-assistant-ldc-2026-102-m-q027",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q034",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q035",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q036",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sub-inspector-mains-2025-109-m-q017",
+          "exam_id": "sub-inspector-police",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-kgd-01",
@@ -812551,7 +813834,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -812667,7 +813950,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "kat-assistant-2026-103-m-q014",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q040",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "village-field-assistant-2026-094-m-q037",
+          "exam_id": "village-field-assistant",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "junior-health-inspector-2025-030-en-q081",
+          "exam_id": "plus-two-prelims",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretariat-assistant-2025-123-m-q064",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretary-lsgi-2024-156-m-q086",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-kerala-welfare-mis-01",
@@ -815045,7 +816371,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -815161,7 +816487,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "agricultural-officer-2025-078-en-q096",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-056-m-q027",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2025-072-m-q030",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "computer-operator-2024-101-en-q015",
+          "exam_id": "plus-two-prelims",
+          "year": 2024,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretary-lsgi-2024-155-m-q042",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretary-lsgi-2024-156-m-q058",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-lsg-73rd-74th-kera-01",
@@ -816909,7 +818278,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-13T05:30:00Z",
@@ -817026,7 +818395,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "junior-assistant-ldc-2026-102-m-q036",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretary-lsgi-2024-156-m-q055",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "D",
+          "key_status": "changed"
+        },
+        {
+          "question_id": "secretary-lsgi-2024-156-m-q061",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretary-lsgi-2024-156-m-q070",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretary-lsgi-2024-156-m-q095",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "supervisor-icds-2024-142-en-q019",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-lgd-01",
@@ -818804,7 +820216,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-13T05:30:00Z",
@@ -818921,7 +820333,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "excise-inspector-2026-096-m-q024",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "woman-police-constable-2025-088-m-q030",
+          "exam_id": "police-cpo-fire-excise",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "woman-police-constable-2025-088-m-q032",
+          "exam_id": "police-cpo-fire-excise",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretary-lsgi-2024-156-m-q052",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretary-lsgi-2024-156-m-q054",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2022-123-m-q029",
+          "exam_id": "degree-prelims",
+          "year": 2022,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-lkp-01",
@@ -820684,7 +822139,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T14:50:00Z",
@@ -820800,7 +822255,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "degree-prelims-2026-054-m-q036",
+          "exam_id": "degree-prelims",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2026-054-m-q037",
+          "exam_id": "degree-prelims",
+          "year": 2026,
+          "final_answer": "D",
+          "key_status": "changed"
+        },
+        {
+          "question_id": "degree-prelims-2026-054-m-q038",
+          "exam_id": "degree-prelims",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "excise-inspector-2026-096-m-q050",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q055",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sslc-lgs-2017-117-m-q037",
+          "exam_id": "sslc-lgs",
+          "year": 2017,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-mll-01",
@@ -823178,7 +824676,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -823314,6 +824812,27 @@
           "exam_id": "university-board-assistant",
           "year": 2026,
           "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "village-field-assistant-2026-094-m-q091",
+          "exam_id": "village-field-assistant",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kpsc-pyq-archive-2025-q002",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kpsc-pyq-archive-2025-q018",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2025,
+          "final_answer": "C",
           "key_status": "unchanged"
         }
       ],
@@ -825694,7 +827213,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T14:50:00Z",
@@ -825810,7 +827329,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "kat-assistant-2026-103-m-q004",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "police-constable-2025-092-m-q081",
+          "exam_id": "police-cpo-fire-excise",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "tenth-prelims-2025-011-m-q078",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kpsc-pyq-archive-2024-q034",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2024,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-sslc-2021-100-m-q016",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2021,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kpsc-pyq-archive-2017-q022",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2017,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-mlv-01",
@@ -828188,7 +829750,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T16:35:00Z",
@@ -828304,7 +829866,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "excise-inspector-2026-096-m-q060",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "junior-assistant-ldc-2026-102-m-q078",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kas-prelims-2025-064-m-q083",
+          "exam_id": "kas-prelims-mains",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "sub-inspector-mains-2025-109-m-q035",
+          "exam_id": "sub-inspector-police",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2022-127-m-q075",
+          "exam_id": "degree-prelims",
+          "year": 2022,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2021-075-m-q071",
+          "exam_id": "degree-prelims",
+          "year": 2021,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-rcs-01",
@@ -830667,7 +832272,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -830785,6 +832390,13 @@
       ],
       "asked_before_refs": [
         {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q078",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
           "question_id": "sslc-lgs-2026-062-m-q020",
           "exam_id": "sslc-lgs",
           "year": 2026,
@@ -830803,6 +832415,20 @@
           "exam_id": "university-board-assistant",
           "year": 2026,
           "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "assistant-gr2-2025-119-m-q060",
+          "exam_id": "company-corporation-board-assistant",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2023-047-m-q067",
+          "exam_id": "degree-prelims",
+          "year": 2023,
+          "final_answer": "B",
           "key_status": "unchanged"
         }
       ],
@@ -833183,7 +834809,7 @@
       },
       "estimated_read_minutes": 5,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T14:30:00Z",
@@ -833299,7 +834925,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "degree-prelims-2026-054-m-q063",
+          "exam_id": "degree-prelims",
+          "year": 2026,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2026-054-m-q065",
+          "exam_id": "degree-prelims",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "computer-operator-2024-101-en-q046",
+          "exam_id": "plus-two-prelims",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-mains-2022-118-m-q079",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2022,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2022-130-m-q052",
+          "exam_id": "degree-prelims",
+          "year": 2022,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2021-096-m-q062",
+          "exam_id": "degree-prelims",
+          "year": 2021,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-rso-01",
@@ -835662,7 +837331,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T16:35:00Z",
@@ -835778,7 +837447,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "assistant-engineer-kwa-2026-084-en-q002",
+          "exam_id": "technical-overseer-civil",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "draftsman-civil-gr2-2026-070-en-q015",
+          "exam_id": "technical-overseer-civil",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q016",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q049",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "civil-excise-officer-2025-053-m-q056",
+          "exam_id": "civil-excise-officer",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "divisional-accounts-officer-kseb-2025-138-en-q038",
+          "exam_id": "departmental-account-test",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-qms-01",
@@ -838159,7 +839871,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -838277,10 +839989,45 @@
       ],
       "asked_before_refs": [
         {
+          "question_id": "excise-inspector-2026-096-m-q055",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kat-assistant-2026-103-m-q022",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
           "question_id": "university-board-assistant-2026-091-m-q060",
           "exam_id": "university-board-assistant",
           "year": 2026,
           "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "assistant-gr2-2025-119-m-q056",
+          "exam_id": "company-corporation-board-assistant",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "up-school-teacher-2024-080-m-q052",
+          "exam_id": "lp-up-school-teacher",
+          "year": 2024,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2023-047-m-q059",
+          "exam_id": "degree-prelims",
+          "year": 2023,
+          "final_answer": "B",
           "key_status": "unchanged"
         }
       ],
@@ -840667,7 +842414,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -840785,6 +842532,13 @@
       ],
       "asked_before_refs": [
         {
+          "question_id": "excise-inspector-2026-096-m-q052",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
           "question_id": "sslc-lgs-2026-062-m-q089",
           "exam_id": "sslc-lgs",
           "year": 2026,
@@ -840802,6 +842556,20 @@
           "question_id": "university-board-assistant-2026-091-m-q033",
           "exam_id": "university-board-assistant",
           "year": 2026,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "kas-prelims-2025-064-m-q085",
+          "exam_id": "kas-prelims-mains",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2022-127-m-q064",
+          "exam_id": "degree-prelims",
+          "year": 2022,
           "final_answer": "D",
           "key_status": "unchanged"
         }
@@ -843189,7 +844957,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -843307,6 +845075,13 @@
       ],
       "asked_before_refs": [
         {
+          "question_id": "junior-assistant-ldc-2026-102-m-q074",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
           "question_id": "sslc-lgs-2026-062-m-q061",
           "exam_id": "sslc-lgs",
           "year": 2026,
@@ -843325,6 +845100,20 @@
           "exam_id": "university-board-assistant",
           "year": 2026,
           "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "assistant-manager-kscb-2024-149-m-q075",
+          "exam_id": "junior-cooperative-inspector",
+          "year": 2024,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2022-127-m-q064",
+          "exam_id": "degree-prelims",
+          "year": 2022,
+          "final_answer": "D",
           "key_status": "unchanged"
         }
       ],
@@ -845711,7 +847500,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T16:35:00Z",
@@ -845827,7 +847616,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "excise-inspector-2026-096-m-q079",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q062",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "university-board-assistant-2026-091-m-q053",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "police-constable-driver-2025-086-m-q070",
+          "exam_id": "police-cpo-fire-excise",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "microbiologist-kwa-2024-096-en-q059",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "degree-prelims-2022-123-m-q030",
+          "exam_id": "degree-prelims",
+          "year": 2022,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-stb-01",
@@ -848223,7 +850055,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -848341,6 +850173,13 @@
       ],
       "asked_before_refs": [
         {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q048",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
           "question_id": "sslc-lgs-2026-062-m-q010",
           "exam_id": "sslc-lgs",
           "year": 2026,
@@ -848359,6 +850198,20 @@
           "exam_id": "university-board-assistant",
           "year": 2026,
           "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "village-field-assistant-2026-085-m-q043",
+          "exam_id": "village-field-assistant",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "secretariat-assistant-2025-122-m-q032",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2025,
+          "final_answer": "A",
           "key_status": "unchanged"
         }
       ],
@@ -850742,7 +852595,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T16:35:00Z",
@@ -850858,7 +852711,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "assistant-prison-driver-2025-089-m-q069",
+          "exam_id": "police-cpo-fire-excise",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "hst-english-2025-106-en-q020",
+          "exam_id": "lp-up-school-teacher",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "probation-officer-2024-161-en-q071",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "probation-officer-2024-161-en-q073",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "supervisor-icds-2024-142-en-q085",
+          "exam_id": "degree-prelims",
+          "year": 2024,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "lp-up-teacher-2020-051-m-q087",
+          "exam_id": "lp-up-school-teacher",
+          "year": 2020,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-tep-01",
@@ -852591,7 +854487,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-12T16:35:00Z",
@@ -852707,7 +854603,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "fisheries-officer-2026-053-en-q086",
+          "exam_id": "degree-prelims",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "hsst-comm-english-2025-105-en-q089",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "hsst-comm-english-2025-105-en-q095",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "hst-english-2025-106-en-q019",
+          "exam_id": "lp-up-school-teacher",
+          "year": 2025,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "hsst-history-2024-107-en-q074",
+          "exam_id": "hsa-social-science",
+          "year": 2024,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "hsst-history-2024-107-en-q075",
+          "exam_id": "hsa-social-science",
+          "year": 2024,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-tme-01",
@@ -854440,7 +856379,7 @@
       },
       "estimated_read_minutes": 6,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -854556,7 +856495,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "university-board-assistant-2026-091-m-q057",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "university-board-assistant-2026-091-m-q062",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "university-board-assistant-2026-091-m-q065",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "hst-english-2025-106-en-q100",
+          "exam_id": "lp-up-school-teacher",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "legal-assistant-2025-133-en-q094",
+          "exam_id": "secretariat-assistant-mains",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "welfare-officer-2025-163-en-q068",
+          "exam_id": "degree-prelims",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-teaching-rte-inclu-01",
@@ -856304,7 +858286,7 @@
       },
       "estimated_read_minutes": 7,
       "workflow_state": "published",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-13T05:30:00Z",
@@ -856420,7 +858402,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "overseer-civil-gr1-2026-061-en-q007",
+          "exam_id": "technical-overseer-civil",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "technical-overseer-civil-2026-071-en-q032",
+          "exam_id": "technical-overseer-civil",
+          "year": 2026,
+          "final_answer": "D",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "tracer-soil-survey-2026-079-en-q028",
+          "exam_id": "technical-overseer-civil",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "overseer-civil-gr2-2025-071-en-q005",
+          "exam_id": "technical-overseer-civil",
+          "year": 2025,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "overseer-civil-gr2-2025-090-en-q055",
+          "exam_id": "technical-overseer-civil",
+          "year": 2025,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "overseer-work-supt-2025-155-en-q072",
+          "exam_id": "technical-overseer-civil",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-tcs-01",
@@ -858153,7 +860178,7 @@
       },
       "estimated_read_minutes": 5,
       "workflow_state": "published",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-16",
       "reviewer_signoff": {
         "reviewer_id": "rev-curriculum-lead",
         "signed_at": "2026-12-06T09:40:00Z",
@@ -858269,7 +860294,50 @@
           }
         }
       ],
-      "asked_before_refs": [],
+      "asked_before_refs": [
+        {
+          "question_id": "degree-prelims-2026-054-m-q022",
+          "exam_id": "degree-prelims",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "excise-inspector-2026-096-m-q031",
+          "exam_id": "civil-excise-officer",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "junior-assistant-ldc-2026-102-m-q025",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "A",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "ldc-assistant-sergeant-2026-069-m-q027",
+          "exam_id": "sslc-prelims-ldc",
+          "year": 2026,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "university-board-assistant-2026-091-m-q057",
+          "exam_id": "university-board-assistant",
+          "year": 2026,
+          "final_answer": "B",
+          "key_status": "unchanged"
+        },
+        {
+          "question_id": "accountant-ld-2025-051-en-q016",
+          "exam_id": "departmental-account-test",
+          "year": 2025,
+          "final_answer": "C",
+          "key_status": "unchanged"
+        }
+      ],
       "practice_mcqs": [
         {
           "mcq_id": "mcq-technical-optional-01",

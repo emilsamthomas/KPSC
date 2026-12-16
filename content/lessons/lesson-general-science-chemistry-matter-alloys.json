@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-12T12:00:00Z",
@@ -124,7 +124,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "ldc-assistant-sergeant-2026-069-m-q050",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "assistant-gr2-2025-119-m-q043",
+      "exam_id": "company-corporation-board-assistant",
+      "year": 2025,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2025-056-m-q051",
+      "exam_id": "degree-prelims",
+      "year": 2025,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "overseer-civil-gr2-2025-090-en-q033",
+      "exam_id": "technical-overseer-civil",
+      "year": 2025,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "assistant-manager-kscb-2024-149-m-q051",
+      "exam_id": "junior-cooperative-inspector",
+      "year": 2024,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "lab-assistant-kwa-2024-084-en-q070",
+      "exam_id": "plus-two-prelims",
+      "year": 2024,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-chem-01",

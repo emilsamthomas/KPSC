@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-12T12:00:00Z",
@@ -124,7 +124,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "kat-assistant-2026-103-m-q012",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "field-assistant-oilpalm-2025-059-en-q036",
+      "exam_id": "plus-two-prelims",
+      "year": 2025,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "junior-health-inspector-2025-030-en-q008",
+      "exam_id": "plus-two-prelims",
+      "year": 2025,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sub-inspector-mains-2025-109-m-q022",
+      "exam_id": "sub-inspector-police",
+      "year": 2025,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "livestock-inspector-2024-121-en-q089",
+      "exam_id": "plus-two-prelims",
+      "year": 2024,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-mains-2023-076-m-q039",
+      "exam_id": "secretariat-assistant-mains",
+      "year": 2023,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-bio-01",

@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 7,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -126,6 +126,13 @@
   ],
   "asked_before_refs": [
     {
+      "question_id": "junior-assistant-ldc-2026-102-m-q074",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
       "question_id": "sslc-lgs-2026-062-m-q061",
       "exam_id": "sslc-lgs",
       "year": 2026,
@@ -144,6 +151,20 @@
       "exam_id": "university-board-assistant",
       "year": 2026,
       "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "assistant-manager-kscb-2024-149-m-q075",
+      "exam_id": "junior-cooperative-inspector",
+      "year": 2024,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2022-127-m-q064",
+      "exam_id": "degree-prelims",
+      "year": 2022,
+      "final_answer": "D",
       "key_status": "unchanged"
     }
   ],

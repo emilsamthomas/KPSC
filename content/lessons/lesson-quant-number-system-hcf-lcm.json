@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -126,10 +126,45 @@
   ],
   "asked_before_refs": [
     {
+      "question_id": "excise-inspector-2026-096-m-q055",
+      "exam_id": "civil-excise-officer",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "kat-assistant-2026-103-m-q022",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
       "question_id": "university-board-assistant-2026-091-m-q060",
       "exam_id": "university-board-assistant",
       "year": 2026,
       "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "assistant-gr2-2025-119-m-q056",
+      "exam_id": "company-corporation-board-assistant",
+      "year": 2025,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "up-school-teacher-2024-080-m-q052",
+      "exam_id": "lp-up-school-teacher",
+      "year": 2024,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2023-047-m-q059",
+      "exam_id": "degree-prelims",
+      "year": 2023,
+      "final_answer": "B",
       "key_status": "unchanged"
     }
   ],

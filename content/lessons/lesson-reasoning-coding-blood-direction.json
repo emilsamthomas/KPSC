@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -126,6 +126,13 @@
   ],
   "asked_before_refs": [
     {
+      "question_id": "ldc-assistant-sergeant-2026-069-m-q078",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
       "question_id": "sslc-lgs-2026-062-m-q020",
       "exam_id": "sslc-lgs",
       "year": 2026,
@@ -144,6 +151,20 @@
       "exam_id": "university-board-assistant",
       "year": 2026,
       "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "assistant-gr2-2025-119-m-q060",
+      "exam_id": "company-corporation-board-assistant",
+      "year": 2025,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2023-047-m-q067",
+      "exam_id": "degree-prelims",
+      "year": 2023,
+      "final_answer": "B",
       "key_status": "unchanged"
     }
   ],

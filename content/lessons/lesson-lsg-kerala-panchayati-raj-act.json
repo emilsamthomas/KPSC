@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-13",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-13T05:30:00Z",
@@ -125,7 +125,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "excise-inspector-2026-096-m-q024",
+      "exam_id": "civil-excise-officer",
+      "year": 2026,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "woman-police-constable-2025-088-m-q030",
+      "exam_id": "police-cpo-fire-excise",
+      "year": 2025,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "woman-police-constable-2025-088-m-q032",
+      "exam_id": "police-cpo-fire-excise",
+      "year": 2025,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "secretary-lsgi-2024-156-m-q052",
+      "exam_id": "degree-prelims",
+      "year": 2024,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "secretary-lsgi-2024-156-m-q054",
+      "exam_id": "degree-prelims",
+      "year": 2024,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2022-123-m-q029",
+      "exam_id": "degree-prelims",
+      "year": 2022,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-lkp-01",

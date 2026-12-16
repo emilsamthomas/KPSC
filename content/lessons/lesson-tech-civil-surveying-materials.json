@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 7,
   "workflow_state": "published",
-  "last_verified": "2026-12-13",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-13T05:30:00Z",
@@ -124,7 +124,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "overseer-civil-gr1-2026-061-en-q007",
+      "exam_id": "technical-overseer-civil",
+      "year": 2026,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "technical-overseer-civil-2026-071-en-q032",
+      "exam_id": "technical-overseer-civil",
+      "year": 2026,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "tracer-soil-survey-2026-079-en-q028",
+      "exam_id": "technical-overseer-civil",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "overseer-civil-gr2-2025-071-en-q005",
+      "exam_id": "technical-overseer-civil",
+      "year": 2025,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "overseer-civil-gr2-2025-090-en-q055",
+      "exam_id": "technical-overseer-civil",
+      "year": 2025,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "overseer-work-supt-2025-155-en-q072",
+      "exam_id": "technical-overseer-civil",
+      "year": 2025,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-tcs-01",

@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-12T16:35:00Z",
@@ -124,7 +124,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "assistant-prison-driver-2025-089-m-q069",
+      "exam_id": "police-cpo-fire-excise",
+      "year": 2025,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "hst-english-2025-106-en-q020",
+      "exam_id": "lp-up-school-teacher",
+      "year": 2025,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "probation-officer-2024-161-en-q071",
+      "exam_id": "degree-prelims",
+      "year": 2024,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "probation-officer-2024-161-en-q073",
+      "exam_id": "degree-prelims",
+      "year": 2024,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "supervisor-icds-2024-142-en-q085",
+      "exam_id": "degree-prelims",
+      "year": 2024,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "lp-up-teacher-2020-051-m-q087",
+      "exam_id": "lp-up-school-teacher",
+      "year": 2020,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-tep-01",

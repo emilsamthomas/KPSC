@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-12T14:50:00Z",
@@ -124,7 +124,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "degree-prelims-2026-054-m-q036",
+      "exam_id": "degree-prelims",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2026-054-m-q037",
+      "exam_id": "degree-prelims",
+      "year": 2026,
+      "final_answer": "D",
+      "key_status": "changed"
+    },
+    {
+      "question_id": "degree-prelims-2026-054-m-q038",
+      "exam_id": "degree-prelims",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "excise-inspector-2026-096-m-q050",
+      "exam_id": "civil-excise-officer",
+      "year": 2026,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "ldc-assistant-sergeant-2026-069-m-q055",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sslc-lgs-2017-117-m-q037",
+      "exam_id": "sslc-lgs",
+      "year": 2017,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-mll-01",

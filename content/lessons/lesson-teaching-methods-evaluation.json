@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-12T16:35:00Z",
@@ -124,7 +124,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "fisheries-officer-2026-053-en-q086",
+      "exam_id": "degree-prelims",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "hsst-comm-english-2025-105-en-q089",
+      "exam_id": "degree-prelims",
+      "year": 2025,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "hsst-comm-english-2025-105-en-q095",
+      "exam_id": "degree-prelims",
+      "year": 2025,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "hst-english-2025-106-en-q019",
+      "exam_id": "lp-up-school-teacher",
+      "year": 2025,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "hsst-history-2024-107-en-q074",
+      "exam_id": "hsa-social-science",
+      "year": 2024,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "hsst-history-2024-107-en-q075",
+      "exam_id": "hsa-social-science",
+      "year": 2024,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-tme-01",

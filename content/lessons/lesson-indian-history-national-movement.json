@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 7,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -144,6 +144,27 @@
       "exam_id": "sslc-lgs",
       "year": 2026,
       "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "university-board-assistant-2026-091-m-q008",
+      "exam_id": "university-board-assistant",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "hst-english-2025-106-en-q009",
+      "exam_id": "lp-up-school-teacher",
+      "year": 2025,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2022-130-m-q002",
+      "exam_id": "degree-prelims",
+      "year": 2022,
+      "final_answer": "A",
       "key_status": "unchanged"
     }
   ],

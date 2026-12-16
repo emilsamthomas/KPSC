@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 5,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-12T14:30:00Z",
@@ -124,7 +124,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "degree-prelims-2026-054-m-q063",
+      "exam_id": "degree-prelims",
+      "year": 2026,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2026-054-m-q065",
+      "exam_id": "degree-prelims",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "computer-operator-2024-101-en-q046",
+      "exam_id": "plus-two-prelims",
+      "year": 2024,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-mains-2022-118-m-q079",
+      "exam_id": "secretariat-assistant-mains",
+      "year": 2022,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2022-130-m-q052",
+      "exam_id": "degree-prelims",
+      "year": 2022,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2021-096-m-q062",
+      "exam_id": "degree-prelims",
+      "year": 2021,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-rso-01",

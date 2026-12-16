@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-12T16:35:00Z",
@@ -124,7 +124,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "assistant-engineer-kwa-2026-084-en-q002",
+      "exam_id": "technical-overseer-civil",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "draftsman-civil-gr2-2026-070-en-q015",
+      "exam_id": "technical-overseer-civil",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "ldc-assistant-sergeant-2026-069-m-q016",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "ldc-assistant-sergeant-2026-069-m-q049",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "civil-excise-officer-2025-053-m-q056",
+      "exam_id": "civil-excise-officer",
+      "year": 2025,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "divisional-accounts-officer-kseb-2025-138-en-q038",
+      "exam_id": "departmental-account-test",
+      "year": 2025,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-qms-01",

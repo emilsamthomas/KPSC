@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 7,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -126,6 +126,13 @@
   ],
   "asked_before_refs": [
     {
+      "question_id": "excise-inspector-2026-096-m-q052",
+      "exam_id": "civil-excise-officer",
+      "year": 2026,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
       "question_id": "sslc-lgs-2026-062-m-q089",
       "exam_id": "sslc-lgs",
       "year": 2026,
@@ -143,6 +150,20 @@
       "question_id": "university-board-assistant-2026-091-m-q033",
       "exam_id": "university-board-assistant",
       "year": 2026,
+      "final_answer": "D",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "kas-prelims-2025-064-m-q085",
+      "exam_id": "kas-prelims-mains",
+      "year": 2025,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2022-127-m-q064",
+      "exam_id": "degree-prelims",
+      "year": 2022,
       "final_answer": "D",
       "key_status": "unchanged"
     }

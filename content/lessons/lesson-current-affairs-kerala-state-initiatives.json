@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 5,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "expiry": {
     "is_time_sensitive": true,
     "review_after": "2027-03-12",
@@ -130,7 +130,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "sslc-prelims-ldc-2026-073-m-q050",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "changed"
+    },
+    {
+      "question_id": "women-civil-excise-officer-2026-011-m-q047",
+      "exam_id": "civil-excise-officer",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "assistant-prison-driver-2025-089-m-q038",
+      "exam_id": "police-cpo-fire-excise",
+      "year": 2025,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "fire-rescue-officer-2025-167-m-q005",
+      "exam_id": "police-cpo-fire-excise",
+      "year": 2025,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sslc-lgs-2024-165-m-q032",
+      "exam_id": "sslc-lgs",
+      "year": 2024,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sslc-lgs-2024-170-m-q043",
+      "exam_id": "sslc-lgs",
+      "year": 2024,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-cak-01",

@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-12T16:35:00Z",
@@ -124,7 +124,50 @@
       }
     }
   ],
-  "asked_before_refs": [],
+  "asked_before_refs": [
+    {
+      "question_id": "excise-inspector-2026-096-m-q060",
+      "exam_id": "civil-excise-officer",
+      "year": 2026,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "junior-assistant-ldc-2026-102-m-q078",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "kas-prelims-2025-064-m-q083",
+      "exam_id": "kas-prelims-mains",
+      "year": 2025,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sub-inspector-mains-2025-109-m-q035",
+      "exam_id": "sub-inspector-police",
+      "year": 2025,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2022-127-m-q075",
+      "exam_id": "degree-prelims",
+      "year": 2022,
+      "final_answer": "C",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "degree-prelims-2021-075-m-q071",
+      "exam_id": "degree-prelims",
+      "year": 2021,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    }
+  ],
   "practice_mcqs": [
     {
       "mcq_id": "mcq-rcs-01",

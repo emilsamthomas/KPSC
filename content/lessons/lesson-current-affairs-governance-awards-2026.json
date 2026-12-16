@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 6,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -128,6 +128,20 @@
   ],
   "asked_before_refs": [
     {
+      "question_id": "excise-inspector-2026-096-m-q036",
+      "exam_id": "civil-excise-officer",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "junior-assistant-ldc-2026-102-m-q027",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
       "question_id": "sslc-lgs-2026-062-m-q010",
       "exam_id": "sslc-lgs",
       "year": 2026,
@@ -144,6 +158,13 @@
     {
       "question_id": "sslc-lgs-2026-062-m-q084",
       "exam_id": "sslc-lgs",
+      "year": 2026,
+      "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "university-board-assistant-2026-091-m-q035",
+      "exam_id": "university-board-assistant",
       "year": 2026,
       "final_answer": "B",
       "key_status": "unchanged"

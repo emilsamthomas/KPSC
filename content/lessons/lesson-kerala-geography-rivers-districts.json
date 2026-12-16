@@ -8,7 +8,7 @@
   },
   "estimated_read_minutes": 7,
   "workflow_state": "published",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-16",
   "reviewer_signoff": {
     "reviewer_id": "rev-curriculum-lead",
     "signed_at": "2026-12-06T09:40:00Z",
@@ -126,6 +126,13 @@
   ],
   "asked_before_refs": [
     {
+      "question_id": "ldc-assistant-sergeant-2026-069-m-q030",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "A",
+      "key_status": "changed"
+    },
+    {
       "question_id": "sslc-lgs-2026-062-m-q028",
       "exam_id": "sslc-lgs",
       "year": 2026,
@@ -144,6 +151,20 @@
       "exam_id": "sslc-lgs",
       "year": 2026,
       "final_answer": "B",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sslc-prelims-ldc-2026-073-m-q043",
+      "exam_id": "sslc-prelims-ldc",
+      "year": 2026,
+      "final_answer": "A",
+      "key_status": "unchanged"
+    },
+    {
+      "question_id": "sslc-lgs-2018-064-m-q027",
+      "exam_id": "sslc-lgs",
+      "year": 2018,
+      "final_answer": "C",
       "key_status": "unchanged"
     }
   ],
