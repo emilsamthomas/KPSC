@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "last_verified": "2026-12-14",
+  "version": "2.0.0",
+  "last_verified": "2026-12-16",
   "title": {
     "en": "KAS & Degree Mains Descriptive, Translation & Essay Studio",
     "ml": "കെ.എ.എസ് & ഡിഗ്രി മെയിൻസ് — വിവരണം, പരിഭാഷ & പ്രബന്ധ പരിശീലന കേന്ദ്രം"
@@ -414,6 +414,493 @@
         "Historical Roots: Kerala Renaissance (Sree Narayana Guru, Ayyankali, Vaikom Satyagraha) feeding into Arts. 14, 15, 17, 21 & Fundamental Duties Art. 51A(h).",
         "Judicial Milestones: Kesavananda Bharati (1973 Basic Structure), Maneka Gandhi (Art. 21 due process), Navtej Johar (2018).",
         "Balanced Conclusion: Active civic education and scientific temper keep constitutional values alive beyond courtroom judgments."
+      ]
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "cs-1-flood-relief-bias",
+      "exam_focus": "KAS Mains Paper II / Ethics & Governance",
+      "marks": 15,
+      "time_minutes": 11,
+      "word_limit": 180,
+      "title_en": "Flood Relief Allocation & Political Pressure in a Grama Panchayat",
+      "title_ml": "ഗ്രാമപഞ്ചായത്തിലെ പ്രളയ ദുരിതാശ്വാസ വിതരണവും രാഷ്ട്രീയ സമ്മർദ്ദവും",
+      "scenario_en": "You are the Block Development Officer (BDO) supervising flood relief camps in a hilly Kerala block after extreme rainfall. A local elected representative urges you to prioritize relief kits and immediate ₹10,000 ex-gratia verification for Ward 4 (a politically influential area with moderate waterlogging) ahead of Ward 9 (a remote tribal hamlet cut off by a minor landslide). Media reporters are already arriving at the block office.",
+      "scenario_ml": "അതിതീവ്ര മഴയെ തുടർന്ന് കേരളത്തിലെ ഒരു മലയോര ബ്ലോക്കിൽ ദുരിതാശ്വാസ ക്യാമ്പുകൾക്ക് മേൽനോട്ടം വഹിക്കുന്ന ബി.ഡി.ഒ ആണ് നിങ്ങൾ. ചെറിയ വെള്ളക്കെട്ടുള്ള വാർഡ് 4-ൽ ആദ്യം കിറ്റുകളും ₹10,000 അടിയന്തര ധനസഹായ പരിശോധനയും നടത്താൻ ഒരു പ്രാദേശിക ജനപ്രതിനിധി സമ്മർദ്ദം ചെലുത്തുന്നു. എന്നാൽ ഉരുൾപൊട്ടലിൽ ഒറ്റപ്പെട്ട വാർഡ് 9-ലെ ആദിവാസി ഉന്നതിയിൽ സഹായം അടിയന്തരമായി എത്തിക്കേണ്ടതുണ്ട്.",
+      "stakeholders": [
+        "Isolated tribal families in Ward 9 (highest vulnerability & right to life under Art. 21)",
+        "Waterlogged households in Ward 4 (legitimate need, lower immediate mortality risk)",
+        "Elected local representative (democratic accountability vs. partisan bias)",
+        "District Collector / DDMA, relief volunteers, and public trust in KSDMA norms"
+      ],
+      "legal_anchors": [
+        "Disaster Management Act, 2005 (Sec 25–30 DDMA priority protocols & Sec 61 non-discrimination)",
+        "Constitution of India Art. 14 (Equality) & Art. 21 (Right to Life)",
+        "Kerala Government Servants' Conduct Rules, 1960 (Impartiality & Integrity)"
+      ],
+      "model_framework_en": "1) Immediate Triage (Life First): Invoke DM Act 2005 Sec 61 (non-discrimination in relief) and dispatch the first NDRF/Revenue mobile team with rations and medical kits to isolated Ward 9 immediately. 2) Transparent Communication: Politely brief the elected representative using objective DDMA vulnerability criteria and assign a second verification team to Ward 4 simultaneously so no eligible citizen feels neglected. 3) Documentation & Media Protocol: Publish camp-wise dispatch logs on the DDMA control-room dashboard and route media briefings through the District Collectorate PRO to prevent rumors. 4) Long-Term Fix: Recommend pre-monsoon GIS hazard mapping and Grama Sabha-vetted vulnerable-household lists.",
+      "model_framework_ml": "1) ജീവൻ രക്ഷയ്ക്ക് പ്രഥമ പരിഗണന: ദുരന്തനിവാരണ നിയമം (2005) വകുപ്പ് 61 പ്രകാരം വിവേചനരഹിത സഹായം ഉറപ്പാക്കി ഒറ്റപ്പെട്ട വാർഡ് 9-ലേക്ക് ആദ്യ രക്ഷാസംഘത്തെ അയയ്ക്കുക. 2) സുതാര്യമായ ആശയവിനിമയം: അപകടസാധ്യതാ മാനദണ്ഡങ്ങൾ ജനപ്രതിനിധിയെ മാന്യമായി ബോധ്യപ്പെടുത്തി, രണ്ടാമത്തെ സംഘത്തെ വാർഡ് 4-ലേക്കും നിയോഗിക്കുക. 3) രേഖപ്പെടുത്തൽ: DDMA കൺട്രോൾ റൂമിൽ വാർഡ് തിരിച്ചുള്ള വിതരണ വിവരങ്ങൾ രേഖപ്പെടുത്തി സുതാര്യത ഉറപ്പാക്കുക.",
+      "rubric": [
+        "Identifies all key stakeholders and ethical dilemma (impartiality vs. political pressure) (3 marks)",
+        "Cites DM Act 2005 (Sec 61 non-discrimination / DDMA) & Art. 21 accurately (3 marks)",
+        "Balances immediate triage for Ward 9 with parallel non-confrontational coverage for Ward 4 (3 marks)",
+        "Includes transparent documentation & official media handling protocol (3 marks)",
+        "Proposes systemic preventive measure (GIS/Grama Sabha vulnerability list) (3 marks)"
+      ]
+    },
+    {
+      "id": "cs-2-rti-procurement",
+      "exam_focus": "KAS Mains Paper II / Public Administration",
+      "marks": 15,
+      "time_minutes": 11,
+      "word_limit": 180,
+      "title_en": "RTI Disclosure vs. Commercial Confidentiality in Public Hospital Procurement",
+      "title_ml": "പൊതുആശുപത്രി ഉപകരണ വാങ്ങലിലെ വിവരാവകാശ അപേക്ഷയും വാണിജ്യ രഹസ്യവും",
+      "scenario_en": "As State Public Information Officer (SPIO) in a Government Medical College, you receive an RTI application seeking comparative price bids, technical evaluation scores, and warranty terms of a recently awarded ₹4.5 crore MRI maintenance contract. The winning vendor sends a legal notice claiming the documents are 'trade secrets' exempt under Section 8(1)(d) of the RTI Act, 2005, and warns of litigation if disclosed.",
+      "scenario_ml": "ഒരു ഗവൺമെന്റ് മെഡിക്കൽ കോളേജിലെ സ്റ്റേറ്റ് പബ്ലിക് ഇൻഫർമേഷൻ ഓഫീസർ (SPIO) എന്ന നിലയിൽ, ₹4.5 കോടിയുടെ എം.ആർ.ഐ മെയിന്റനൻസ് കരാറിന്റെ വിലനിർണ്ണയ പട്ടികയും ടെക്നിക്കൽ സ്കോറുകളും ആവശ്യപ്പെട്ട് വിവരാവകാശ അപേക്ഷ ലഭിക്കുന്നു. ഇവ വാണിജ്യ രഹസ്യമാണെന്നും RTI നിയമം 8(1)(d) പ്രകാരം നൽകരുതെന്നും ആവശ്യപ്പെട്ട് കരാർ നേടിയ കമ്പനി വക്കീൽ നോട്ടീസ് അയക്കുന്നു.",
+      "stakeholders": [
+        "RTI applicant & taxpayers (right to transparency in public expenditure)",
+        "Winning vendor (legitimate protection of proprietary trade formulas)",
+        "Hospital patients & administration (uninterrupted MRI service & legal compliance)",
+        "State Information Commission (SIC) appellate authority"
+      ],
+      "legal_anchors": [
+        "RTI Act, 2005 Sec 8(1)(d) (Commercial confidence exemption) & Sec 8(2) (Public Interest Override)",
+        "RTI Act, 2005 Sec 10 (Severability) & Sec 11 (Third-Party Information Procedure)",
+        "RTI Act, 2005 Sec 7(1) (30-day statutory disposal deadline)"
+      ],
+      "model_framework_en": "1) Follow Statutory Procedure (Sec 11): Issue formal written notice to the third-party vendor within 5 days inviting representation within 10 days, documenting their objections objectively. 2) Apply Public Interest Test (Sec 8(2)): Once a public tender is finalized and paid from the Consolidated Fund, comparative financial bids, evaluation scores, and warranty terms are matters of overriding public interest and cannot be shielded as trade secrets. 3) Use Severability (Sec 10): Redact genuinely proprietary schematics or internal cost-engineering formulas if present, while releasing bid prices, evaluation matrix, and contract terms within the 30-day limit (Sec 7(1)). 4) Record Reasoned Order: Communicate the reasoned speaking order to both applicant and vendor with First Appellate Authority details.",
+      "model_framework_ml": "1) വകുപ്പ് 11 പ്രകാരമുള്ള നടപടി: മൂന്നാം കക്ഷിയായ കമ്പനിക്ക് 5 ദിവസത്തിനുള്ളിൽ ഔദ്യോഗിക നോട്ടീസ് നൽകി അവരുടെ വാദം രേഖപ്പെടുത്തുക. 2) പൊതുതാൽപ്പര്യ പരിശോധന (വകുപ്പ് 8(2)): പൊതുപണം ചെലവഴിക്കുന്ന ടെൻഡർ പൂർത്തിയായ ശേഷം വിലനിർണ്ണയ പട്ടികയും സ്കോറുകളും പൊതുതാൽപ്പര്യത്തിന്റെ പരിധിയിൽ വരും. 3) വകുപ്പ് 10 (Severability): കമ്പനിയുടെ സാങ്കേതിക രഹസ്യങ്ങൾ മാത്രം ഒഴിവാക്കി, കരാർ വ്യവസ്ഥകളും വിലവിവരങ്ങളും 30 ദിവസത്തിനുള്ളിൽ കൈമാറുക.",
+      "rubric": [
+        "Correctly invokes Sec 11 third-party notice procedure and timelines (3 marks)",
+        "Distinguishes Sec 8(1)(d) trade secrets from finalized public tender bids (3 marks)",
+        "Applies Sec 8(2) Public Interest Override & Sec 10 Severability (3 marks)",
+        "Adheres to 30-day disposal timeline & reasoned speaking order with appellate info (3 marks)",
+        "Maintains neutral, non-intimidated statutory independence despite legal threat (3 marks)"
+      ]
+    },
+    {
+      "id": "cs-3-coastal-erosion-port",
+      "exam_focus": "KAS Mains Paper III / Environment & Development",
+      "marks": 15,
+      "time_minutes": 11,
+      "word_limit": 180,
+      "title_en": "Coastal Erosion, Artisanal Fisherfolk Livelihoods & Port Infrastructure",
+      "title_ml": "തീരശോഷണം, പരമ്പരാഗത മത്സ്യത്തൊഴിലാളി ഉപജീവനവും തുറമുഖ വികസനവും",
+      "scenario_en": "As Sub-Collector of a coastal division in Kerala, you face protests by artisanal fishing communities alleging accelerated sea erosion and loss of beach landing sites near a major coastal infrastructure project. Local trade chambers demand strict police action to prevent project delays. Monsoon swell waves have already damaged 18 coastal houses.",
+      "scenario_ml": "കേരളത്തിലെ ഒരു തീരദേശ ഡിവിഷനിലെ സബ് കളക്ടറാണ് നിങ്ങൾ. പ്രധാന തുറമുഖ/തീരദേശ പദ്ധതിക്ക് സമീപം കടലാക്രമണവും വള്ളം അടുപ്പിക്കാനുള്ള തീരവും നഷ്ടപ്പെട്ടതായി ആരോപിച്ച് പരമ്പരാഗത മത്സ്യത്തൊഴിലാളികൾ സമരം നടത്തുന്നു. കാലവർഷ തിരമാലകളിൽ 18 വീടുകൾക്ക് കേടുപാടുകൾ സംഭവിച്ചു.",
+      "stakeholders": [
+        "Artisanal fisherfolk families (housing safety, Art. 21 livelihood & right to shelter)",
+        "Infrastructure project authorities & regional trade bodies (economic growth & port jobs)",
+        "Kerala Coastal Zone Management Authority (KCZMA) & Fisheries Department",
+        "Local Grama Panchayats / Municipal Councillors"
+      ],
+      "legal_anchors": [
+        "CRZ Notification, 2019 & Environment (Protection) Act, 1986",
+        "Kerala Punargeham Rehabilitation Scheme (safe housing beyond 50m HTL)",
+        "Public Trust Doctrine (M.C. Mehta v. Kamal Nath) & Precautionary Principle"
+      ],
+      "model_framework_en": "1) Immediate Humanitarian Relief: Shift the 18 affected families to safe transit shelters immediately, sanction house-damage compensation, and expedite Punargeham housing grants beyond the 50m High Tide Line. 2) Evidence-Based Dialogue: Convene a tripartite meeting (fisherfolk leaders, Fisheries Dept, project engineers, and independent NCESS/NIO oceanographers) instead of coercive policing. 3) Scientific Mitigation: Commission shoreline monitoring, geofabric/submerged reef protection, and alternative safe fish-landing harbours funded via project CSR/EMP budgets. 4) Participatory Monitoring: Establish a Joint Coastal Monitoring Committee with community representation so development and ecological justice advance together.",
+      "model_framework_ml": "1) അടിയന്തര പുനരധിവാസം: വീട് തകർന്ന 18 കുടുംബങ്ങളെ സുരക്ഷിത കേന്ദ്രങ്ങളിലേക്ക് മാറ്റി അടിയന്തര നഷ്ടപരിഹാരവും പുനർഗേഹം പദ്ധതി ആനുകൂല്യവും വേഗത്തിലാക്കുക. 2) ശാസ്ത്രീയ ചർച്ച: ബലപ്രയോഗം ഒഴിവാക്കി മത്സ്യത്തൊഴിലാളികൾ, ഫിഷറീസ് വകുപ്പ്, NCESS ശാസ്ത്രജ്ഞർ എന്നിവരുടെ സംയുക്ത യോഗം വിളിക്കുക. 3) സുസ്ഥിര പരിഹാരം: തീരസംരക്ഷണ നിർമ്മാണങ്ങളും ബദൽ ഫിഷ് ലാൻഡിംഗ് സൗകര്യങ്ങളും ഉറപ്പാക്കുക.",
+      "rubric": [
+        "Prioritizes humanitarian relief & Punargeham relocation for 18 affected families (3 marks)",
+        "Rejects coercive policing in favor of tripartite stakeholder dialogue (3 marks)",
+        "Integrates CRZ 2019, NCESS/scientific shoreline assessment & Public Trust Doctrine (3 marks)",
+        "Links project EMP/CSR obligations to livelihood & landing-site mitigation (3 marks)",
+        "Creates ongoing Joint Monitoring Committee for trust-building (3 marks)"
+      ]
+    },
+    {
+      "id": "cs-4-digital-exclusion-pension",
+      "exam_focus": "KAS Mains Paper II / Social Justice & e-Governance",
+      "marks": 15,
+      "time_minutes": 11,
+      "word_limit": 180,
+      "title_en": "Biometric Failure & Digital Exclusion of Elderly Welfare Pensioners",
+      "title_ml": "ബയോമെട്രിക് പരാജയവും വയോജന ക്ഷേമപെൻഷൻ മുടങ്ങലും",
+      "scenario_en": "You are the Municipal Secretary implementing mandatory annual biometric mustering for social security pensions. Over 140 elderly, bedridden, and manual-labour pensioners in your municipality fail fingerprint authentication at Akshaya centres and risk losing their ₹1,600 monthly pension. A directive from headquarters insists on 100% digital verification to eliminate ghost beneficiaries.",
+      "scenario_ml": "മുനിസിപ്പൽ സെക്രട്ടറി എന്ന നിലയിൽ ക്ഷേമപെൻഷൻ വാർഷിക ബയോമെട്രിക് മസ്റ്ററിംഗ് നടപ്പാക്കുകയാണ് നിങ്ങൾ. വിരലടയാളം പതിയാത്തതിനാലും കിടപ്പുരോഗികളായതിനാലും 140-ലധികം വയോജനങ്ങൾക്ക് പെൻഷൻ മുടങ്ങുന്ന അവസ്ഥയുണ്ട്. അനർഹരെ ഒഴിവാക്കാൻ 100% ഡിജിറ്റൽ പരിശോധന നിർബന്ധമാണെന്ന് മേലധികാരി നിർദ്ദേശിക്കുന്നു.",
+      "stakeholders": [
+        "140 elderly / bedridden / manual-labour pensioners (dependent on pension for survival)",
+        "Municipal Ward Councillors, Kudumbashree volunteers & Akshaya entrepreneurs",
+        "State Finance / Local Self-Government Department (fiscal integrity vs. welfare duty)"
+      ],
+      "legal_anchors": [
+        "Constitution of India Art. 41 (DPSP: Public assistance in old age & sickness) & Art. 21",
+        "Supreme Court K.S. Puttaswamy (Aadhaar) Judgment (2018): No genuine beneficiary shall be denied welfare solely due to biometric authentication failure",
+        "Kerala Right to Service Act, 2012 & K-SMART assisted-service framework"
+      ],
+      "model_framework_en": "1) Uphold Constitutional & Judicial Mandate: Cite the Supreme Court's Aadhaar ruling that technology is an enabler and cannot deny entitlements due to worn fingerprints. 2) Deploy Doorstep Exception Protocol: Organize mobile Akshaya + Kudumbashree / Palliative Care home-visit squads for bedridden pensioners using iris scan or OTP/offline life-certificate verification attested by the Gazetted Officer / Medical Officer. 3) Escalate Policy Exception Cleanly: Submit a consolidated ward-verified exception register to the LSGD Directorate requesting extension/manual override for the 140 genuine cases while maintaining zero ghost entries. 4) Compassionate Helpdesk: Set up a ground-floor Senior Citizen Helpdesk at the Municipal office.",
+      "model_framework_ml": "1) ഭരണഘടനാ-കോടതി നിർദ്ദേശം: ബയോമെട്രിക് പരാജയം കാരണം അർഹരായവർക്ക് ആനുകൂല്യം നിഷേധിക്കരുതെന്ന സുപ്രീം കോടതി വിധിയും അനുച്ഛേദം 41-ഉം മുൻനിർത്തുക. 2) ഗൃഹസന്ദർശന മസ്റ്ററിംഗ്: അക്ഷയ, കുടുംബശ്രീ, പാലിയേറ്റീവ് പ്രവർത്തകർ വഴി കിടപ്പുരോഗികൾക്ക് വീട്ടിലെത്തി ഐറിസ് സ്കാൻ അല്ലെങ്കിൽ ലൈഫ് സർട്ടിഫിക്കറ്റ് പരിശോധന നടത്തുക. 3) അപവാദ രജിസ്റ്റർ: അർഹരായ 140 പേരുടെ പരിശോധിച്ച പട്ടിക മേലധികാരിക്ക് സമർപ്പിച്ച് പെൻഷൻ തുടർച്ച ഉറപ്പാക്കുക.",
+      "rubric": [
+        "Cites Art. 41 DPSP & Supreme Court Puttaswamy/Aadhaar non-exclusion principle (3 marks)",
+        "Proposes practical doorstep verification (iris scan / life certificate / palliative teams) (3 marks)",
+        "Balances fiscal anti-fraud goal with compassionate exception register for headquarters (3 marks)",
+        "Leverages local Kerala institutions (Akshaya, Kudumbashree, Ward Sabhas) (3 marks)",
+        "Clear, empathetic administrative tone within word budget (3 marks)"
+      ]
+    },
+    {
+      "id": "cs-5-whistleblower-tender-ethics",
+      "exam_focus": "KAS Mains Paper II / Ethics & Integrity",
+      "marks": 15,
+      "time_minutes": 11,
+      "word_limit": 180,
+      "title_en": "Tender Irregularity & Substandard Materials in a Public Works Project",
+      "title_ml": "പൊതുമരാമത്ത് പദ്ധതിയിലെ നിലവാരമില്ലാത്ത നിർമ്മാണവും അഴിമതി സമ്മർദ്ദവും",
+      "scenario_en": "As an Assistant Engineer in LSGD, you discover during a surprise inspection that a contractor building a rural primary health centre is using substandard steel and cement. When you refuse to sign the Measurement Book (M-Book), your immediate superior advises you to 'adjust' the bill to meet the March 31 financial-year fund-utilization target and avoid losing plan funds.",
+      "scenario_ml": "തദ്ദേശ സ്വയംഭരണ വകുപ്പിലെ അസിസ്റ്റന്റ് എഞ്ചിനീയറായ നിങ്ങൾ, പ്രാഥമികാരോഗ്യ കേന്ദ്ര നിർമ്മാണത്തിൽ നിലവാരമില്ലാത്ത കമ്പിയും സിമന്റും ഉപയോഗിക്കുന്നതായി കണ്ടെത്തുന്നു. എം-ബുക്കിൽ ഒപ്പിടാൻ വിസമ്മതിക്കുമ്പോൾ, മാർച്ച് 31-നകം ഫണ്ട് വിനിയോഗം പൂർത്തിയാക്കാൻ ബിൽ പാസാക്കാൻ മേലുദ്യോഗസ്ഥൻ നിർദ്ദേശിക്കുന്നു.",
+      "stakeholders": [
+        "Rural patients, doctors, and nurses (structural safety of a public health building)",
+        "Junior engineer (professional ethics, statutory liability, career risk)",
+        "Immediate superior & contractor (fund-lapse pressure vs. financial integrity)",
+        "LSGD Vigilance / Quality Control Wing & State Audit"
+      ],
+      "legal_anchors": [
+        "Prevention of Corruption Act, 1988 (Sec 7 & 13 criminal misconduct)",
+        "Kerala Financial Code & PWD Manual (Measurement Book certification liability)",
+        "Kerala Government Servants' Conduct Rules, 1960 (Rule 3: Absolute Integrity & Devotion to Duty)"
+      ],
+      "model_framework_en": "1) Refuse Unlawful Certification: Never sign a false M-Book entry; under the Kerala Financial Code and PC Act, the certifying officer bears personal criminal and financial liability for structural defects. 2) Scientific Evidence Gathering: Collect sealed concrete/steel samples in the presence of the contractor and send them to the PWD Quality Control Lab, issuing a formal Stop-Work / Rectification Memo. 3) Written Escalation: Record your inspection findings factually in the official file (e-Office) and request written directions if the superior insists, while escalating to the Executive Engineer / Quality Control Wing. 4) Protect Public Funds Properly: Recommend legal re-budgeting / spillover provision rather than compromising hospital safety for March-rush spending.",
+      "model_framework_ml": "1) വ്യാജ സാക്ഷ്യപ്പെടുത്തൽ നിരസിക്കുക: കേരള ഫിനാൻഷ്യൽ കോഡും അഴിമതി നിരോധന നിയമവും പ്രകാരം എം-ബുക്കിൽ ഒപ്പിടുന്ന ഉദ്യോഗസ്ഥനാണ് പൂർണ്ണ ഉത്തരവാദിത്തം. 2) ശാസ്ത്രീയ പരിശോധന: സാമ്പിളുകൾ ശേഖരിച്ച് പി.ഡബ്ല്യു.ഡി ക്വാളിറ്റി കൺട്രോൾ ലാബിൽ പരിശോധിച്ച് നിർമ്മാണം നിർത്തിവെക്കാൻ മെമ്മോ നൽകുക. 3) രേഖാമൂലമുള്ള റിപ്പോർട്ട്: ഇ-ഓഫീസ് ഫയലിൽ വസ്തുതകൾ രേഖപ്പെടുത്തി ഉന്നത ഉദ്യോഗസ്ഥരെ അറിയിക്കുകയും സ്പിൽ-ഓവർ വ്യവസ്ഥ വഴി ഫണ്ട് സംരക്ഷിക്കുകയും ചെയ്യുക.",
+      "rubric": [
+        "Firm refusal to certify false M-Book citing personal statutory liability (3 marks)",
+        "Cites Prevention of Corruption Act, Kerala Financial Code & KSR Conduct Rules (3 marks)",
+        "Uses objective Quality Control Lab testing & formal Stop-Work Memo (3 marks)",
+        "Maintains written e-Office audit trail & escalates professionally (3 marks)",
+        "Resolves March-rush dilemma via lawful spillover/re-appropriation (3 marks)"
+      ]
+    },
+    {
+      "id": "cs-6-human-wildlife-conflict",
+      "exam_focus": "KAS Mains Paper III / Kerala Governance & Ecology",
+      "marks": 15,
+      "time_minutes": 11,
+      "word_limit": 180,
+      "title_en": "Escalating Human-Wildlife Conflict in Western Ghats Fringe Wards",
+      "title_ml": "പശ്ചിമഘട്ട വനാതിർത്തി വാർഡുകളിലെ വന്യജീവി ആക്രമണ പ്രതിസന്ധി",
+      "scenario_en": "As District Collector of a high-range Kerala district, you face road blockades by farmers after repeated wild-elephant crop raids and a fatal attack near a forest-fringe village. Farmers demand immediate culling orders, while wildlife groups insist on strict enforcement of the Wildlife (Protection) Act, 1972.",
+      "scenario_ml": "കേരളത്തിലെ ഒരു മലയോര ജില്ലയിലെ കളക്ടറാണ് നിങ്ങൾ. വനാതിർത്തി ഗ്രാമത്തിൽ കാട്ടാനയുടെ ആക്രമണത്തിലും കൃഷിനാശത്തിലും പ്രതിഷേധിച്ച് കർഷകർ റോഡ് ഉപരോധിക്കുന്നു. വന്യജീവികളെ വെടിവെച്ചു കൊല്ലാൻ കർഷകർ ആവശ്യപ്പെടുമ്പോൾ, വന്യജീവി സംരക്ഷണ നിയമം കർശനമായി പാലിക്കണമെന്ന് പരിസ്ഥിതി പ്രവർത്തകർ വാദിക്കുന്നു.",
+      "stakeholders": [
+        "Forest-fringe farmers & daily-wage workers (life, crops, psychological trauma)",
+        "Forest Department (Chief Wildlife Warden, Rapid Response Teams)",
+        "Conservationists & wildlife corridors (ecological balance & statutory protection)"
+      ],
+      "legal_anchors": [
+        "Wildlife (Protection) Act, 1972 (Sec 11 powers of Chief Wildlife Warden for dangerous animals)",
+        "Kerala State Disaster Management Authority (KSDMA) recognition of Human-Wildlife Conflict as a State-Specific Disaster (2024)",
+        "Ex-gratia compensation & crop-loss relief norms"
+      ],
+      "model_framework_en": "1) Immediate Relief & Lawful Action: Visit the affected family, release immediate ex-gratia relief, and deploy joint Forest–Police Rapid Response Teams (RRTs) with radio-collaring/drone tracking; request the Chief Wildlife Warden to evaluate Sec 11 WPA options strictly per scientific protocol. 2) State-Specific Disaster Coordination: Activate the District-level Human-Wildlife Conflict Control Room (using Kerala's 2024 State-Specific Disaster framework) for real-time SMS/siren alerts to fringe wards. 3) Structural & Ecological Mitigation: Repair solar hanging fences, clear invasive Senna spectabilis to restore natural forest fodder/water holes, and clear bush overgrowth along school/plantation paths. 4) Fast-Track Claims: Digitize crop-loss verification via Krishi Bhavan + Forest beat officers for time-bound payouts.",
+      "model_framework_ml": "1) അടിയന്തര നടപടി: ദുരിതബാധിത കുടുംബത്തിന് അടിയന്തര ധനസഹായം അനുവദിച്ച് വനം-പോലീസ് റാപ്പിഡ് റെസ്പോൺസ് ടീമുകളെ വിന്യസിക്കുക; വന്യജീവി സംരക്ഷണ നിയമം വകുപ്പ് 11 പ്രകാരമുള്ള നിയമപരമായ നടപടികൾ ചീഫ് വൈൽഡ് ലൈഫ് വാർഡന്റെ പരിഗണനയ്ക്ക് വിടുക. 2) സംസ്ഥാന സവിശേഷ ദുരന്ത ചട്ടക്കൂട് (2024): ജില്ലാതല കൺട്രോൾ റൂമും തത്സമയ മുന്നറിയിപ്പുകളും ശക്തിപ്പെടുത്തുക. 3) ദീർഘകാല പരിഹാരം: സൗരോർജ്ജ തൂക്കുവേലികൾ, വനത്തിനുള്ളിലെ ജല-തീറ്റ സ്രോതസ്സുകളുടെ പുനരുജ്ജീവനം, കൃഷിനാശ നഷ്ടപരിഹാരം വേഗത്തിലാക്കൽ.",
+      "rubric": [
+        "Demonstrates immediate empathy, ex-gratia relief & joint RRT deployment (3 marks)",
+        "Accurately cites Wildlife Protection Act 1972 (Sec 11) & Kerala's 2024 State-Specific Disaster status (3 marks)",
+        "Combines short-term warning/fencing with ecological habitat restoration (invasive removal, water holes) (3 marks)",
+        "Streamlines Krishi Bhavan + Forest crop-loss compensation (3 marks)",
+        "Balanced, non-polarizing administrative tone (3 marks)"
+      ]
+    }
+  ],
+  "bhasha_nighandu": [
+    {
+      "en": "Jurisdiction",
+      "ml": "അധികാരപരിധി",
+      "cat": "Administrative"
+    },
+    {
+      "en": "Notification",
+      "ml": "വിജ്ഞാപനം",
+      "cat": "Administrative"
+    },
+    {
+      "en": "Circular",
+      "ml": "പരിപത്രം",
+      "cat": "Administrative"
+    },
+    {
+      "en": "Annexure / Appendix",
+      "ml": "അനുബന്ധം",
+      "cat": "Administrative"
+    },
+    {
+      "en": "Ratification",
+      "ml": "സ്ഥിരീകരണം / അംഗീകാരം",
+      "cat": "Administrative"
+    },
+    {
+      "en": "Cadre / Post",
+      "ml": "തസ്തിക",
+      "cat": "Administrative"
+    },
+    {
+      "en": "Recommendation",
+      "ml": "ശുപാർശ",
+      "cat": "Administrative"
+    },
+    {
+      "en": "Disciplinary Action",
+      "ml": "അച്ചടക്ക നടപടി",
+      "cat": "Administrative"
+    },
+    {
+      "en": "Without Undue Delay",
+      "ml": "കാലതാമസം കൂടാതെ",
+      "cat": "Administrative"
+    },
+    {
+      "en": "Grievance Redressal",
+      "ml": "പരാതി പരിഹാരം",
+      "cat": "Administrative"
+    },
+    {
+      "en": "Ex-officio",
+      "ml": "ഔദ്യോഗിക പദവിയാൽ",
+      "cat": "Administrative"
+    },
+    {
+      "en": "Deputation",
+      "ml": "ഡെപ്യൂട്ടേഷൻ / അന്യത്ര സേവനം",
+      "cat": "Administrative"
+    },
+    {
+      "en": "Superannuation",
+      "ml": "സേവന വിരമിക്കൽ",
+      "cat": "Administrative"
+    },
+    {
+      "en": "Endorsement",
+      "ml": "മേൽക്കുറിപ്പ്",
+      "cat": "Administrative"
+    },
+    {
+      "en": "Quorum",
+      "ml": "കോറം / കുറഞ്ഞ ഹാജർ സംഖ്യ",
+      "cat": "Constitutional & Legal"
+    },
+    {
+      "en": "Amendment",
+      "ml": "ഭേദഗതി",
+      "cat": "Constitutional & Legal"
+    },
+    {
+      "en": "Resolution",
+      "ml": "പ്രമേയം",
+      "cat": "Constitutional & Legal"
+    },
+    {
+      "en": "Ordinance",
+      "ml": "ഓർഡിനൻസ് / അടിയന്തര നിയമം",
+      "cat": "Constitutional & Legal"
+    },
+    {
+      "en": "Statute / Enactment",
+      "ml": "നിയമനിർമ്മാണം / ചട്ടം",
+      "cat": "Constitutional & Legal"
+    },
+    {
+      "en": "Ultra Vires",
+      "ml": "അധികാരപരിധിക്ക് പുറത്തുള്ളത്",
+      "cat": "Constitutional & Legal"
+    },
+    {
+      "en": "Affidavit",
+      "ml": "സത്യവാങ്മൂലം",
+      "cat": "Constitutional & Legal"
+    },
+    {
+      "en": "Writ Petition",
+      "ml": "റിട്ട് ഹർജി",
+      "cat": "Constitutional & Legal"
+    },
+    {
+      "en": "Judicial Review",
+      "ml": "നീതിന്യായ പുനഃപരിശോധന",
+      "cat": "Constitutional & Legal"
+    },
+    {
+      "en": "Directive Principles",
+      "ml": "നിർദ്ദേശക തത്വങ്ങൾ",
+      "cat": "Constitutional & Legal"
+    },
+    {
+      "en": "Fundamental Duties",
+      "ml": "മൗലിക കർത്തവ്യങ്ങൾ",
+      "cat": "Constitutional & Legal"
+    },
+    {
+      "en": "Appropriation Bill",
+      "ml": "ധനവിനിയോഗ ബിൽ",
+      "cat": "Finance & Budget"
+    },
+    {
+      "en": "Consolidated Fund",
+      "ml": "സഞ്ചിത നിധി",
+      "cat": "Finance & Budget"
+    },
+    {
+      "en": "Contingency Fund",
+      "ml": "അടിയന്തര നിധി",
+      "cat": "Finance & Budget"
+    },
+    {
+      "en": "Fiscal Deficit",
+      "ml": "ധനക്കമ്മി",
+      "cat": "Finance & Budget"
+    },
+    {
+      "en": "Primary Deficit",
+      "ml": "പ്രാഥമിക കമ്മി",
+      "cat": "Finance & Budget"
+    },
+    {
+      "en": "Revenue Expenditure",
+      "ml": "റവന്യൂ ചെലവ്",
+      "cat": "Finance & Budget"
+    },
+    {
+      "en": "Capital Outlay",
+      "ml": "മൂലധന ചെലവ്",
+      "cat": "Finance & Budget"
+    },
+    {
+      "en": "Audit Objection",
+      "ml": "ഓഡിറ്റ് തടസ്സം",
+      "cat": "Finance & Budget"
+    },
+    {
+      "en": "Arrears",
+      "ml": "കുടിശ്ശിക",
+      "cat": "Finance & Budget"
+    },
+    {
+      "en": "Re-appropriation",
+      "ml": "പുനർവിനിയോഗം",
+      "cat": "Finance & Budget"
+    },
+    {
+      "en": "Land Acquisition",
+      "ml": "ഭൂമി ഏറ്റെടുക്കൽ",
+      "cat": "Revenue & LSG"
+    },
+    {
+      "en": "Title Deed (Patta)",
+      "ml": "പട്ടയം",
+      "cat": "Revenue & LSG"
+    },
+    {
+      "en": "Encroachment",
+      "ml": "കൈയേറ്റം",
+      "cat": "Revenue & LSG"
+    },
+    {
+      "en": "Social Audit",
+      "ml": "സാമൂഹിക ഓഡിറ്റ്",
+      "cat": "Revenue & LSG"
+    },
+    {
+      "en": "Decentralized Planning",
+      "ml": "വികേന്ദ്രീകൃത ആസൂത്രണം",
+      "cat": "Revenue & LSG"
+    },
+    {
+      "en": "Beneficiary Selection",
+      "ml": "ഗുണഭോക്തൃ തിരഞ്ഞെടുപ്പ്",
+      "cat": "Revenue & LSG"
+    },
+    {
+      "en": "Right to Service",
+      "ml": "സേവനാവകാശം",
+      "cat": "Revenue & LSG"
+    },
+    {
+      "en": "Disaster Mitigation",
+      "ml": "ദുരന്ത ലഘൂകരണം",
+      "cat": "Disaster & Welfare"
+    },
+    {
+      "en": "Rehabilitation",
+      "ml": "പുനരധിവാസം",
+      "cat": "Disaster & Welfare"
+    },
+    {
+      "en": "Ex-gratia Assistance",
+      "ml": "സമാശ്വാസ ധനസഹായം",
+      "cat": "Disaster & Welfare"
+    },
+    {
+      "en": "Early Warning System",
+      "ml": "മുന്നറിയിപ്പ് സംവിധാനം",
+      "cat": "Disaster & Welfare"
+    },
+    {
+      "en": "Direct Benefit Transfer",
+      "ml": "നേരിട്ടുള്ള ആനുകൂല്യ കൈമാറ്റം",
+      "cat": "Disaster & Welfare"
+    },
+    {
+      "en": "Sustainable Development",
+      "ml": "സുസ്ഥിര വികസനം",
+      "cat": "Disaster & Welfare"
+    }
+  ],
+  "timed_checklists": [
+    {
+      "id": "chk-10m",
+      "title_en": "10-Mark / 100-Word Sprint (KAS Paper I–III)",
+      "title_ml": "10 മാർക്ക് / 100 വാക്ക് ഉത്തരം (7 മിനിറ്റ്)",
+      "minutes": 7,
+      "word_target": "95–110 words",
+      "phases": [
+        "Min 0–1: Deconstruct directive word (Analyze / Examine / Outline) & jot 3 anchors (Article/Act/Year).",
+        "Min 1–2: Write a crisp 1–2 line Intro defining the concept or historical context.",
+        "Min 2–6: Write 3–4 numbered/bulleted core points with 1 Kerala/India datum each.",
+        "Min 6–7: Add a 1-line Way Forward / Conclusion and underline 4 key terms."
+      ],
+      "checklist": [
+        "Answered every sub-part of the question directive",
+        "Included at least 1 verified Article, Act, Year, or official datum",
+        "Used clean Intro → Bulleted Body → 1-line Conclusion layout",
+        "Stayed inside 95–115 words (no rambling paragraphs)"
+      ]
+    },
+    {
+      "id": "chk-15m",
+      "title_en": "15-Mark / 150–180 Word Case Study or Analytical Answer",
+      "title_ml": "15 മാർക്ക് കേസ് സ്റ്റഡി / വിശകലന ഉത്തരം (11 മിനിറ്റ്)",
+      "minutes": 11,
+      "word_target": "150–185 words",
+      "phases": [
+        "Min 0–2: List stakeholders, core ethical/legal tension, and 2 statutory anchors.",
+        "Min 2–4: Outline Immediate Action (triage/relief) vs. Statutory Procedure.",
+        "Min 4–9: Detail balanced multi-stakeholder steps + institutional mechanisms (LSG/DDMA/RTI).",
+        "Min 9–11: Close with Long-Term Systemic Reform & verify neutral administrative tone."
+      ],
+      "checklist": [
+        "Explicitly identified stakeholders & core ethical/administrative conflict",
+        "Cited relevant Act/Rule/Constitutional Article accurately",
+        "Separated Immediate Action from Long-Term Systemic Reform",
+        "Maintained practical, lawful, non-partisan civil-servant tone"
+      ]
+    },
+    {
+      "id": "chk-20m",
+      "title_en": "20-Mark / 250-Word Long Essay or Policy Synthesis",
+      "title_ml": "20 മാർക്ക് പ്രബന്ധം / നയ വിശകലനം (16 മിനിറ്റ്)",
+      "minutes": 16,
+      "word_target": "240–275 words",
+      "phases": [
+        "Min 0–3: Frame thesis + PESTEL/Kerala-India-Constitutional outline.",
+        "Min 3–5: Write engaging Intro with 1 verified Census/Economic Review/Constitutional anchor.",
+        "Min 5–13: Build 3–4 thematic subheadings (Achievements, Challenges, Kerala Model, Way Forward).",
+        "Min 13–16: Write forward-looking Conclusion & review spelling/Malayalam chillu accuracy."
+      ],
+      "checklist": [
+        "Clear central thesis in the opening paragraph",
+        "Multi-dimensional coverage (Social, Economic, Constitutional, Environmental)",
+        "Balanced critique: both strengths and persistent gaps addressed",
+        "Concrete Kerala & India examples with verified years/schemes"
       ]
     }
   ]
