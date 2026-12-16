@@ -8,13 +8,18 @@ import {
 import {
   evaluateCycleEligibility,
   evaluateEntryEligibility,
+  SPECIAL_CREDENTIAL_OPTIONS,
   type EligibilityEvaluation,
 } from "@kpsc/core/eligibility";
 import {
   createDefaultCandidateProfile,
+  type AppliedCalendarEntryRecord,
+  type AppliedCalendarStatus,
+  type CandidateEducation,
   type CandidateProfile,
+  type CandidateQuotaCategory,
 } from "@kpsc/core/study-state";
-import { loadStudyState } from "../lib/studyEngine.ts";
+import { loadStudyState, saveStudyState } from "../lib/studyEngine.ts";
 
 interface StandingEquivalencyOrder {
   title: string;
@@ -103,7 +108,11 @@ export default function ExamCalendarIsland({
   const [levelFilter, setLevelFilter] = useState<"all" | QualificationLevel>("all");
   const [generalOnly, setGeneralOnly] = useState<boolean>(true);
   const [eligibleOnly, setEligibleOnly] = useState<boolean>(false);
+  const [appliedOnly, setAppliedOnly] = useState<boolean>(false);
   const [candidateProfile, setCandidateProfile] = useState<CandidateProfile>(() => createDefaultCandidateProfile());
+  const [appliedEntries, setAppliedEntries] = useState<Record<string, AppliedCalendarEntryRecord>>({});
+  const [showQuickElig, setShowQuickElig] = useState<boolean>(false);
+  const [quickEligSavedNotice, setQuickEligSavedNotice] = useState<string | null>(null);
   const [todayUtcMs, setTodayUtcMs] = useState<number | null>(null);
 
   useEffect(() => {
@@ -116,6 +125,9 @@ export default function ExamCalendarIsland({
       if (st.candidate_profile) {
         setCandidateProfile({ ...createDefaultCandidateProfile(), ...st.candidate_profile });
       }
+      if (st.applied_calendar_entries) {
+        setAppliedEntries(st.applied_calendar_entries);
+      }
       const hash = window.location.hash.replace("#", "");
       if (hash === "equivalencies" || hash === "expected" || hash === "active") {
         setActiveTab(hash);
@@ -124,6 +136,57 @@ export default function ExamCalendarIsland({
       // Ignore storage failures in restricted contexts
     }
   }, []);
+
+  function toggleQuickCredential(credId: string) {
+    setCandidateProfile((prev) => {
+      const has = prev.special_credentials.includes(credId);
+      return {
+        ...prev,
+        special_credentials: has
+          ? prev.special_credentials.filter((c) => c !== credId)
+          : [...prev.special_credentials, credId],
+      };
+    });
+  }
+
+  function handleSaveQuickProfile(ev: Event) {
+    ev.preventDefault();
+    const updated: CandidateProfile = {
+      ...candidateProfile,
+      updated_at: new Date().toISOString(),
+    };
+    setCandidateProfile(updated);
+    try {
+      const st = loadStudyState();
+      saveStudyState({ ...st, candidate_profile: updated });
+    } catch {
+      // ignore storage errors
+    }
+    setEligibleOnly(true);
+    setQuickEligSavedNotice("Saved! Showing eligible & ViewEQ-matched posts for your profile.");
+    setTimeout(() => setQuickEligSavedNotice(null), 4000);
+  }
+
+  function toggleAppliedStatus(entryId: string, status: AppliedCalendarStatus) {
+    setAppliedEntries((prev) => {
+      const next = { ...prev };
+      if (next[entryId]?.status === status) {
+        delete next[entryId];
+      } else {
+        next[entryId] = { status, updated_at: new Date().toISOString() };
+      }
+      try {
+        const st = loadStudyState();
+        saveStudyState({
+          ...st,
+          applied_calendar_entries: Object.keys(next).length > 0 ? next : undefined,
+        });
+      } catch {
+        // ignore storage errors
+      }
+      return next;
+    });
+  }
 
   const entryEligibilityMap = useMemo(() => {
     const map = new Map<string, EligibilityEvaluation>();
@@ -155,10 +218,15 @@ export default function ExamCalendarIsland({
     [entries],
   );
   const nonGeneralCount = entries.length - generalCount;
+  const appliedCount = useMemo(
+    () => entries.filter((e) => Boolean(appliedEntries[e.entry_id])).length,
+    [entries, appliedEntries],
+  );
 
   const filteredEntries = useMemo(() => {
     const q = query.trim().toLowerCase();
     return entries.filter((e) => {
+      if (appliedOnly && !appliedEntries[e.entry_id]) return false;
       if (generalOnly && !e.is_general_direct) return false;
       if (eligibleOnly) {
         const ev = entryEligibilityMap.get(e.entry_id);
@@ -183,7 +251,7 @@ export default function ExamCalendarIsland({
         .toLowerCase();
       return hay.includes(q);
     });
-  }, [entries, query, windowFilter, levelFilter, generalOnly, eligibleOnly, entryEligibilityMap]);
+  }, [entries, query, windowFilter, levelFilter, generalOnly, eligibleOnly, appliedOnly, appliedEntries, entryEligibilityMap]);
 
   const filteredCycles = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -305,6 +373,21 @@ export default function ExamCalendarIsland({
             />
             <span>Eligible for Me Only</span>
           </label>
+          <label
+            style="display:inline-flex;align-items:center;gap:0.5rem;cursor:pointer;font-weight:700;font-size:0.93rem"
+          >
+            <input
+              type="checkbox"
+              checked={appliedOnly}
+              data-applied-only-toggle="true"
+              onChange={(ev) => setAppliedOnly((ev.target as HTMLInputElement).checked)}
+              style="width:1.05rem;height:1.05rem;accent-color:#16a34a"
+            />
+            <span>Applied &amp; Tracking</span>
+            <span class="badge" style="font-size:0.75rem">
+              {appliedCount}
+            </span>
+          </label>
         </div>
         <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.6rem;font-size:0.84rem;color:var(--muted)">
           <span>
@@ -316,11 +399,131 @@ export default function ExamCalendarIsland({
               <>Showing all quotas ({generalCount} General + {nonGeneralCount} NCA).</>
             )}
           </span>
+          <button
+            type="button"
+            class={showQuickElig ? "btn btn-primary" : "btn"}
+            data-quick-eligibility-toggle="true"
+            style="font-size:0.8rem;padding:0.28rem 0.65rem"
+            onClick={() => setShowQuickElig((v) => !v)}
+          >
+            {showQuickElig
+              ? "Hide Quick Eligibility ▲"
+              : candidateProfile.date_of_birth
+                ? "Edit Eligibility (15 sec) ▾"
+                : "⚡ Check My Eligibility (15 sec) ▾"}
+          </button>
           <a href="/account/#profile" class="btn" style="text-decoration:none;font-size:0.8rem;padding:0.25rem 0.6rem">
-            Edit My Qualifications →
+            Full Profile →
           </a>
         </div>
       </div>
+
+      {/* Inline 15-Second Eligibility Quick-Drawer */}
+      {showQuickElig && (
+        <form
+          class="card"
+          data-quick-eligibility-drawer="true"
+          onSubmit={handleSaveQuickProfile}
+          style="border-left:4px solid var(--accent);margin-bottom:0.85rem;display:flex;flex-direction:column;gap:0.7rem"
+        >
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem">
+            <div>
+              <strong style="font-size:0.96rem">Check My KPSC Eligibility in 15 Seconds</strong>
+              <div style="font-size:0.82rem;color:var(--muted)">
+                Saved locally to your profile — instantly highlights Eligible &amp; ViewEQ-matched notifications below.
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" data-quick-eligibility-save="true" style="font-size:0.84rem">
+              Save &amp; Filter Eligible Posts
+            </button>
+          </div>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(175px, 1fr));gap:0.65rem">
+            <label style="display:flex;flex-direction:column;gap:0.25rem;font-size:0.82rem;font-weight:700">
+              <span>Date of Birth (for Jan-1 Age)</span>
+              <input
+                type="date"
+                data-quick-elig-dob="true"
+                value={candidateProfile.date_of_birth ?? ""}
+                onInput={(ev) =>
+                  setCandidateProfile({
+                    ...candidateProfile,
+                    date_of_birth: (ev.target as HTMLInputElement).value || null,
+                  })
+                }
+              />
+            </label>
+            <label style="display:flex;flex-direction:column;gap:0.25rem;font-size:0.82rem;font-weight:700">
+              <span>Highest Education</span>
+              <select
+                data-quick-elig-edu="true"
+                value={candidateProfile.highest_education}
+                onChange={(ev) =>
+                  setCandidateProfile({
+                    ...candidateProfile,
+                    highest_education: (ev.target as HTMLSelectElement).value as CandidateEducation,
+                  })
+                }
+              >
+                <option value="sslc">SSLC / 10th</option>
+                <option value="plus_two">Plus Two / VHSE</option>
+                <option value="diploma_iti">Diploma / ITI</option>
+                <option value="degree">Degree (BA/BSc/BCom/BTech)</option>
+                <option value="pg">Postgraduate (MA/MSc/MBA/MTech)</option>
+              </select>
+            </label>
+            <label style="display:flex;flex-direction:column;gap:0.25rem;font-size:0.82rem;font-weight:700">
+              <span>Reservation / Age Quota</span>
+              <select
+                data-quick-elig-quota="true"
+                value={candidateProfile.quota_category}
+                onChange={(ev) =>
+                  setCandidateProfile({
+                    ...candidateProfile,
+                    quota_category: (ev.target as HTMLSelectElement).value as CandidateQuotaCategory,
+                  })
+                }
+              >
+                <option value="general">General / Direct</option>
+                <option value="obc">OBC / Ezhava / Muslim (+3 yrs)</option>
+                <option value="sc_st">SC / ST (+5 yrs)</option>
+                <option value="ex_servicemen">Ex-Servicemen</option>
+                <option value="differently_abled">Differently Abled</option>
+              </select>
+            </label>
+          </div>
+
+          <div>
+            <div style="font-size:0.8rem;font-weight:700;color:var(--muted);margin-bottom:0.35rem">
+              Optional Specialist Credentials (for Agriculture, Engineering, Commerce, Nursing, KGTE, etc.)
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.4rem">
+              {SPECIAL_CREDENTIAL_OPTIONS.map((opt) => {
+                const checked = candidateProfile.special_credentials.includes(opt.id);
+                return (
+                  <label
+                    key={opt.id}
+                    style={`display:inline-flex;align-items:center;gap:0.35rem;padding:0.25rem 0.55rem;border-radius:999px;border:1px solid ${checked ? "var(--accent)" : "var(--border)"};background:${checked ? "var(--surface-alt)" : "transparent"};font-size:0.78rem;cursor:pointer`}
+                  >
+                    <input
+                      type="checkbox"
+                      checked={checked}
+                      onChange={() => toggleQuickCredential(opt.id)}
+                    />
+                    <span>{opt.label}</span>
+                  </label>
+                );
+              })}
+            </div>
+          </div>
+
+          {quickEligSavedNotice && (
+            <div role="status" style="font-size:0.84rem;font-weight:700;color:#15803d">
+              ✓ {quickEligSavedNotice}
+            </div>
+          )}
+        </form>
+      )}
 
       {/* Search & Filters */}
       <div class="controls" style="flex-wrap:wrap">
@@ -516,6 +719,43 @@ export default function ExamCalendarIsland({
                 {entry.notes && (
                   <p style="margin:0;font-size:0.83rem;color:var(--muted)">{entry.notes}</p>
                 )}
+
+                {/* Thulasi Apply / OTR Confirmed Tracker */}
+                {(() => {
+                  const tracked = appliedEntries[entry.entry_id]?.status;
+                  return (
+                    <div
+                      data-applied-tracker={entry.entry_id}
+                      style="display:flex;flex-wrap:wrap;align-items:center;gap:0.4rem;padding-top:0.25rem;border-top:1px dashed var(--border)"
+                    >
+                      <button
+                        type="button"
+                        data-mark-applied-btn="true"
+                        aria-pressed={tracked === "applied"}
+                        class={tracked === "applied" ? "btn btn-primary" : "btn"}
+                        style="font-size:0.78rem;padding:0.25rem 0.55rem"
+                        onClick={() => toggleAppliedStatus(entry.entry_id, "applied")}
+                      >
+                        {tracked === "applied" ? "✓ Applied on Thulasi" : "Mark Applied"}
+                      </button>
+                      <button
+                        type="button"
+                        data-mark-otr-btn="true"
+                        aria-pressed={tracked === "otr_confirmed"}
+                        class={tracked === "otr_confirmed" ? "btn btn-primary" : "btn"}
+                        style="font-size:0.78rem;padding:0.25rem 0.55rem"
+                        onClick={() => toggleAppliedStatus(entry.entry_id, "otr_confirmed")}
+                      >
+                        {tracked === "otr_confirmed" ? "✓ OTR Confirmed" : "Mark OTR Confirmed"}
+                      </button>
+                      {tracked && (
+                        <span class="badge badge-ok" style="font-size:0.74rem">
+                          Deadline alerts muted
+                        </span>
+                      )}
+                    </div>
+                  );
+                })()}
 
                 <div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-top:auto;padding-top:0.3rem">
                   <a

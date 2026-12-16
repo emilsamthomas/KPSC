@@ -38,6 +38,7 @@ export function generateUserAlerts(
   const profile = state.candidate_profile ?? createDefaultCandidateProfile();
   const prefs = state.alert_preferences ?? createDefaultAlertPreferences();
   const dismissed = new Set(state.dismissed_alert_ids ?? []);
+  const appliedMap = state.applied_calendar_entries ?? {};
   const todayUtcMs = Date.UTC(
     nowDate.getUTCFullYear(),
     nowDate.getUTCMonth(),
@@ -51,10 +52,16 @@ export function generateUserAlerts(
     const elig = evaluateEntryEligibility(entry, profile);
     if (elig.status === "not_eligible") continue;
 
+    const appliedStatus = appliedMap[entry.entry_id]?.status;
+    const isConfirmWindow = entry.window_type === "confirmation";
+    const deadlineCompleted = isConfirmWindow
+      ? appliedStatus === "otr_confirmed"
+      : appliedStatus === "applied" || appliedStatus === "otr_confirmed";
+
     const lastDays = diffDaysFromIso(entry.last_date, todayUtcMs);
     const examDays = diffDaysFromIso(entry.exam_date, todayUtcMs);
 
-    if (lastDays !== null && lastDays >= 0) {
+    if (!deadlineCompleted && lastDays !== null && lastDays >= 0) {
       const want1d = lastDays <= 1 && prefs.deadline_1d;
       const want3d = lastDays <= 3 && prefs.deadline_3d;
       const want7d = lastDays <= 7 && prefs.deadline_7d;

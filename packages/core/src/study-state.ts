@@ -184,6 +184,13 @@ export function createDefaultAlertPreferences(): AlertPreferences {
   };
 }
 
+export type AppliedCalendarStatus = "applied" | "otr_confirmed";
+
+export interface AppliedCalendarEntryRecord {
+  status: AppliedCalendarStatus;
+  updated_at: string;
+}
+
 export interface StudyEngineState {
   version: 1;
   profile: StudyProfile;
@@ -200,6 +207,7 @@ export interface StudyEngineState {
   alert_preferences?: AlertPreferences;
   dismissed_alert_ids?: string[];
   mock_attempts?: ReadinessMockAttempt[];
+  applied_calendar_entries?: Record<string, AppliedCalendarEntryRecord>;
 }
 
 function isPlainRecord(val: unknown): val is Record<string, unknown> {
@@ -479,6 +487,23 @@ export function sanitizeStudyEngineState(raw: unknown): StudyEngineState | null 
         .slice(0, 100)
     : undefined;
 
+  let appliedCalendarEntries: Record<string, AppliedCalendarEntryRecord> | undefined;
+  if (isPlainRecord(raw.applied_calendar_entries)) {
+    const cleaned: Record<string, AppliedCalendarEntryRecord> = {};
+    for (const [entryId, val] of Object.entries(raw.applied_calendar_entries).slice(0, 200)) {
+      if (!entryId || !isPlainRecord(val)) continue;
+      if (val.status === "applied" || val.status === "otr_confirmed") {
+        cleaned[entryId] = {
+          status: val.status,
+          updated_at: safeTimestamp(val.updated_at),
+        };
+      }
+    }
+    if (Object.keys(cleaned).length > 0) {
+      appliedCalendarEntries = cleaned;
+    }
+  }
+
   return {
     version: 1,
     profile: {
@@ -503,6 +528,7 @@ export function sanitizeStudyEngineState(raw: unknown): StudyEngineState | null 
     ...(alertPreferences ? { alert_preferences: alertPreferences } : {}),
     ...(dismissedAlertIds ? { dismissed_alert_ids: dismissedAlertIds } : {}),
     ...(mockAttempts ? { mock_attempts: mockAttempts } : {}),
+    ...(appliedCalendarEntries ? { applied_calendar_entries: appliedCalendarEntries } : {}),
   };
 }
 
@@ -664,6 +690,18 @@ export function mergeStudyEngineStates(
           .slice(0, 100)
       : undefined;
 
+  const mergedApplied: Record<string, AppliedCalendarEntryRecord> = {
+    ...(existing.applied_calendar_entries ?? {}),
+  };
+  for (const [entryId, inc] of Object.entries(incoming.applied_calendar_entries ?? {})) {
+    const cur = mergedApplied[entryId];
+    if (!cur || safeTimestamp(inc.updated_at) >= safeTimestamp(cur.updated_at)) {
+      mergedApplied[entryId] = inc;
+    }
+  }
+  const applied_calendar_entries =
+    Object.keys(mergedApplied).length > 0 ? mergedApplied : undefined;
+
   return {
     version: 1,
     profile: newerProfile,
@@ -680,5 +718,6 @@ export function mergeStudyEngineStates(
     ...(alert_preferences ? { alert_preferences } : {}),
     ...(dismissed_alert_ids ? { dismissed_alert_ids } : {}),
     ...(mock_attempts ? { mock_attempts } : {}),
+    ...(applied_calendar_entries ? { applied_calendar_entries } : {}),
   };
 }
