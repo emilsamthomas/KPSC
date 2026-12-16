@@ -562,6 +562,59 @@ export default function MockRunnerIsland({ exams }: Props) {
     }
   }, [phase, secondsLeft, questions.length]);
 
+  function launchTopicDrillFromBank(bank: BankQuestion[], topicId: string, drillCount = 10) {
+    if (bank.length === 0) return;
+    const topicMatches = bank.filter((q) => q.topic_id === topicId);
+    const sameModuleId = topicMatches[0]?.module_id;
+    let selected = shuffle(topicMatches).slice(0, drillCount);
+    if (selected.length < drillCount && sameModuleId) {
+      const used = new Set(selected.map((q) => q.question_id));
+      const extras = shuffle(
+        bank.filter((q) => q.module_id === sameModuleId && !used.has(q.question_id)),
+      ).slice(0, drillCount - selected.length);
+      selected = [...selected, ...extras];
+    }
+    if (selected.length === 0) {
+      selected = shuffle(bank).slice(0, drillCount);
+    }
+    const label = topicId.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+    const picked: AssignedQuestion[] = selected.map((q, i) => ({
+      ...q,
+      section_id: "topic-drill",
+      section_title: `Focused Drill: ${label}`,
+      exam_qno: i + 1,
+    }));
+    const durMin = Math.max(5, Math.round((picked.length * 45) / 60));
+    setMockTitle(`Weak-Topic Drill: ${label} (${picked.length} Q · ${durMin} min)`);
+    setActiveSections([
+      {
+        section_id: "topic-drill",
+        title_en: `Weak-Topic Drill (${label})`,
+        title_ml: "ദുർബല വിഷയ ഡ്രിൽ",
+        question_count: picked.length,
+        target_minutes: durMin,
+        module_ids: sameModuleId ? [sameModuleId] : [],
+      },
+    ]);
+    setActiveSectionId("topic-drill");
+    setSectionElapsed({});
+    setQuestions(picked);
+    setAnswers({});
+    setMarkedReview({});
+    setRiskyGuesses({});
+    setShowOmrPalette(false);
+    setAutoSubmitted(false);
+    setShowAllReview(false);
+    setReviewFilter("all");
+    setFocusedIdx(0);
+    setTotalDurationSec(durMin * 60);
+    setSecondsLeft(durMin * 60);
+    setPhase("running");
+    if (typeof window !== "undefined") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  }
+
   useEffect(() => {
     if (phase === "results") {
       clearMockDraft();
@@ -663,6 +716,14 @@ export default function MockRunnerIsland({ exams }: Props) {
         const data = (await res.json()) as { questions?: BankQuestion[] };
         const bank = data.questions ?? [];
         setPool(bank);
+
+        // Support ?topic=<topic_id>&count=<n> focused weak-topic drills
+        const topicParam = params.get("topic");
+        if (!paperParam && topicParam && bank.length > 0) {
+          const drillCount = Math.max(5, Math.min(30, Number(params.get("count") ?? 10) || 10));
+          launchTopicDrillFromBank(bank, topicParam, drillCount);
+          return;
+        }
 
         // Support ?module=<module_id>&count=<n> sectional drills from Study Planner
         const moduleParam = params.get("module");
@@ -1494,7 +1555,17 @@ export default function MockRunnerIsland({ exams }: Props) {
         )}
 
         <div style="margin-top:0.85rem; display:flex; gap:0.5rem; flex-wrap:wrap;">
-          <button type="button" class="btn btn-primary" onClick={() => setPhase("setup")}>
+          {scoreSummary.weakTopics[0] && pool.length > 0 && (
+            <button
+              type="button"
+              class="btn btn-primary"
+              data-drill-weakest-topic="true"
+              onClick={() => launchTopicDrillFromBank(pool, scoreSummary.weakTopics[0].topic_id, 10)}
+            >
+              ⚡ Drill Weakest Topic: {scoreSummary.weakTopics[0].topic_id.replace(/-/g, " ")} (10 Q)
+            </button>
+          )}
+          <button type="button" class="btn btn-secondary" onClick={() => setPhase("setup")}>
             Take Another Mock
           </button>
           <a class="btn" href="/mistakes/">
@@ -1575,9 +1646,21 @@ export default function MockRunnerIsland({ exams }: Props) {
                   ({wt.correct}/{wt.total} correct · Net {wt.net})
                 </span>
               </div>
-              <a class="btn btn-primary" style="font-size:0.82rem; padding:0.3rem 0.65rem;" href={`/lessons/${wt.lesson_id}/`}>
-                Revise Lesson →
-              </a>
+              <div style="display:flex; gap:0.4rem; flex-wrap:wrap;">
+                {pool.length > 0 && (
+                  <button
+                    type="button"
+                    class="btn btn-primary"
+                    style="font-size:0.82rem; padding:0.3rem 0.65rem;"
+                    onClick={() => launchTopicDrillFromBank(pool, wt.topic_id, 10)}
+                  >
+                    ⚡ Drill 10 Q
+                  </button>
+                )}
+                <a class="btn btn-secondary" style="font-size:0.82rem; padding:0.3rem 0.65rem;" href={`/lessons/${wt.lesson_id}/`}>
+                  Revise Lesson →
+                </a>
+              </div>
             </li>
           ))}
         </ul>

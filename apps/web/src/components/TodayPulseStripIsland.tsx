@@ -70,8 +70,14 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
           secondsLeft?: unknown;
           savedAt?: unknown;
         };
-        const savedAt = Number(parsed?.savedAt ?? 0);
-        const isFresh = savedAt > 0 && Date.now() - savedAt < ACTIVE_MOCK_MAX_AGE_MS;
+        const savedAtRaw = parsed?.savedAt;
+        const savedAt =
+          typeof savedAtRaw === "number"
+            ? savedAtRaw
+            : typeof savedAtRaw === "string"
+              ? Date.parse(savedAtRaw)
+              : 0;
+        const isFresh = Number.isFinite(savedAt) && savedAt > 0 && Date.now() - savedAt < ACTIVE_MOCK_MAX_AGE_MS;
         if (isFresh && Array.isArray(parsed?.questions) && parsed.questions.length > 0) {
           const answeredCount =
             parsed.answers && typeof parsed.answers === "object"

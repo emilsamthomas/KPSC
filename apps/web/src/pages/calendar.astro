@@ -2,6 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ExamCalendarIsland from "../components/ExamCalendarIsland.tsx";
 import catalog from "../generated/catalog.json";
+import equivalencyOrders from "../../../../content/calendar/equivalency-orders.json";
 import type { ExamCalendarDocument } from "../../../../packages/core/src/calendar-ics.ts";
 
 const cal = catalog.exam_calendar as ExamCalendarDocument;
@@ -27,5 +28,6 @@ const cal = catalog.exam_calendar as ExamCalendarDocument;
     officialNotificationsUrl={cal.official_notifications_url}
     entries={cal.entries}
     expectedCycles={cal.expected_cycles ?? []}
+    equivalencyOrders={equivalencyOrders}
   />
 </BaseLayout>

@@ -16,12 +16,33 @@ import {
 } from "@kpsc/core/study-state";
 import { loadStudyState } from "../lib/studyEngine.ts";
 
+interface StandingEquivalencyOrder {
+  title: string;
+  pdf_url: string;
+  source_page: string;
+}
+
+interface CategoryEquivalencyRecord {
+  category_no: string;
+  post_title: string;
+  equivalency_pdf_url: string;
+  accepted_qualifications: string[];
+}
+
+interface EquivalencyOrdersDocument {
+  generated_at: string;
+  official_qualifications_url: string;
+  standing_orders: StandingEquivalencyOrder[];
+  category_equivalencies: CategoryEquivalencyRecord[];
+}
+
 interface Props {
   curatedAt: string;
   officialPortalUrl: string;
   officialNotificationsUrl: string;
   entries: ExamCalendarEntry[];
   expectedCycles: ExpectedExamCycle[];
+  equivalencyOrders?: EquivalencyOrdersDocument;
 }
 
 const GENERAL_ONLY_STORAGE_KEY = "kpsc.calendar.generalOnly";
@@ -73,9 +94,11 @@ export default function ExamCalendarIsland({
   officialNotificationsUrl,
   entries,
   expectedCycles,
+  equivalencyOrders,
 }: Props) {
-  const [activeTab, setActiveTab] = useState<"active" | "expected">("active");
+  const [activeTab, setActiveTab] = useState<"active" | "expected" | "equivalencies">("active");
   const [query, setQuery] = useState("");
+  const [eqQuery, setEqQuery] = useState("");
   const [windowFilter, setWindowFilter] = useState<"all" | "application" | "confirmation" | "exam_scheduled">("all");
   const [levelFilter, setLevelFilter] = useState<"all" | QualificationLevel>("all");
   const [generalOnly, setGeneralOnly] = useState<boolean>(true);
@@ -92,6 +115,10 @@ export default function ExamCalendarIsland({
       const st = loadStudyState();
       if (st.candidate_profile) {
         setCandidateProfile({ ...createDefaultCandidateProfile(), ...st.candidate_profile });
+      }
+      const hash = window.location.hash.replace("#", "");
+      if (hash === "equivalencies" || hash === "expected" || hash === "active") {
+        setActiveTab(hash);
       }
     } catch {
       // Ignore storage failures in restricted contexts
@@ -230,6 +257,19 @@ export default function ExamCalendarIsland({
         >
           Expected Recurring Cycles &amp; Rank List Validity ({filteredCycles.length})
         </button>
+        {equivalencyOrders && (
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activeTab === "equivalencies"}
+            data-tab="equivalencies"
+            class={activeTab === "equivalencies" ? "btn btn-primary" : "btn"}
+            onClick={() => setActiveTab("equivalencies")}
+          >
+            Equivalency Orders &amp; ViewEQ (
+            {equivalencyOrders.standing_orders.length + equivalencyOrders.category_equivalencies.length})
+          </button>
+        )}
       </div>
 
       {/* General Quota & Eligibility Filter Banner */}
@@ -668,6 +708,143 @@ export default function ExamCalendarIsland({
           </div>
         </div>
       )}
+
+      {activeTab === "equivalencies" && equivalencyOrders && (() => {
+        const qNorm = eqQuery.trim().toLowerCase();
+        const filteredStanding = equivalencyOrders.standing_orders.filter(
+          (o) => !qNorm || o.title.toLowerCase().includes(qNorm),
+        );
+        const filteredCategories = equivalencyOrders.category_equivalencies.filter((cat) => {
+          if (!qNorm) return true;
+          return (
+            cat.category_no.toLowerCase().includes(qNorm) ||
+            cat.post_title.toLowerCase().includes(qNorm) ||
+            cat.accepted_qualifications.some((q) => q.toLowerCase().includes(qNorm))
+          );
+        });
+        return (
+          <div data-equivalency-browser="true" style="display:flex;flex-direction:column;gap:0.9rem">
+            <div class="card" style="display:flex;flex-direction:column;gap:0.6rem">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem">
+                <div>
+                  <h2 style="margin:0;font-size:1.08rem">
+                    KPSC Standing Equivalency Orders &amp; Thulasi ViewEQ Browser
+                  </h2>
+                  <p style="margin:0.2rem 0 0;font-size:0.84rem;color:var(--muted)">
+                    Search accepted equivalent &amp; higher qualifications across official KPSC standing orders and category-wise Thulasi ViewEQ lists (synced {equivalencyOrders.generated_at.slice(0, 10)}).
+                  </p>
+                </div>
+                <a
+                  href={equivalencyOrders.official_qualifications_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn"
+                  style="text-decoration:none;font-size:0.84rem"
+                >
+                  Official KPSC Qualifications Page ↗
+                </a>
+              </div>
+              <input
+                type="search"
+                data-equivalency-search="true"
+                value={eqQuery}
+                onInput={(ev) => setEqQuery((ev.target as HTMLInputElement).value)}
+                placeholder="Search by degree, diploma, KGTE, BSc Agriculture, MBA, PGDM, or Category No (e.g. 181/2026)..."
+                style="width:100%;max-width:640px"
+              />
+            </div>
+
+            <div class="card">
+              <h3 style="margin:0 0 0.55rem;font-size:0.98rem">
+                Standing KPSC Equivalency Orders ({filteredStanding.length})
+              </h3>
+              {filteredStanding.length === 0 ? (
+                <p style="margin:0;font-size:0.85rem;color:var(--muted)">
+                  No standing orders match &ldquo;{eqQuery}&rdquo;.
+                </p>
+              ) : (
+                <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:0.65rem">
+                  {filteredStanding.map((ord) => (
+                    <article
+                      key={ord.pdf_url}
+                      data-standing-order-card="true"
+                      style="padding:0.7rem 0.8rem;border:1px solid var(--border);border-radius:8px;background:var(--surface-alt);display:flex;flex-direction:column;gap:0.45rem"
+                    >
+                      <strong style="font-size:0.88rem;line-height:1.35">{ord.title}</strong>
+                      <div style="margin-top:auto;display:flex;gap:0.45rem;flex-wrap:wrap">
+                        <a
+                          href={ord.pdf_url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="btn btn-primary"
+                          style="text-decoration:none;font-size:0.8rem;padding:0.3rem 0.65rem"
+                        >
+                          Open Official PDF ↗
+                        </a>
+                      </div>
+                    </article>
+                  ))}
+                </div>
+              )}
+            </div>
+
+            <div class="card">
+              <h3 style="margin:0 0 0.55rem;font-size:0.98rem">
+                Category-Wise Thulasi ViewEQ Lists ({filteredCategories.length})
+              </h3>
+              {filteredCategories.length === 0 ? (
+                <p style="margin:0;font-size:0.85rem;color:var(--muted)">
+                  No category ViewEQ records match &ldquo;{eqQuery}&rdquo;.
+                </p>
+              ) : (
+                <div style="display:grid;gap:0.75rem">
+                  {filteredCategories.map((cat) => {
+                    const cleanQuals = cat.accepted_qualifications.filter(
+                      (item) => item.length > 0 && item.length <= 180 && !item.startsWith("THIRUVANANTHAPURAM KERALA PUBLIC SERVICE"),
+                    );
+                    return (
+                      <article
+                        key={cat.category_no}
+                        data-vieweq-category-card="true"
+                        style="padding:0.75rem 0.85rem;border:1px solid var(--border);border-radius:9px;background:var(--surface-alt);display:flex;flex-direction:column;gap:0.45rem"
+                      >
+                        <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:0.5rem">
+                          <div>
+                            <span class="badge badge-accent" style="margin-right:0.45rem">
+                              Cat {cat.category_no}
+                            </span>
+                            <strong style="font-size:0.92rem">{cat.post_title}</strong>
+                          </div>
+                          <a
+                            href={cat.equivalency_pdf_url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn"
+                            style="text-decoration:none;font-size:0.8rem;padding:0.28rem 0.6rem"
+                          >
+                            Official ViewEQ PDF ↗
+                          </a>
+                        </div>
+                        <div style="display:flex;flex-wrap:wrap;gap:0.35rem">
+                          {cleanQuals.map((qual) => (
+                            <span
+                              key={qual}
+                              class="badge"
+                              style="font-size:0.77rem;font-weight:500;white-space:normal;text-align:left"
+                            >
+                              {qual}
+                            </span>
+                          ))}
+                        </div>
+                      </article>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          </div>
+        );
+      })()}
     </section>
   );
 }
