@@ -1006,6 +1006,23 @@ def _auto_detect_and_parse_qp(
     return parsed
 
 
+def _safe_upload(
+    repo_root: Path,
+    rel_key: str,
+    pdf_path: Path,
+    *,
+    mime_type: str = "application/pdf",
+    remote_folder_cache: dict[str, str] | None = None,
+) -> dict[str, object]:
+    try:
+        return upload_or_verify_object(
+            repo_root, rel_key, pdf_path, mime_type=mime_type, remote_folder_cache=remote_folder_cache
+        )
+    except Exception as exc:
+        print(f"  [INFO] Skipping optional Google Drive mirror for {rel_key}: {exc}", flush=True)
+        return {}
+
+
 def _write_source_doc(
     repo_root: Path,
     *,
@@ -1033,11 +1050,12 @@ def _write_source_doc(
         "accessed_at": today,
         "last_verified": today,
         "object_storage_key": rel_key,
-        "gdrive_file_id": str(uploaded["gdrive_file_id"]),
-        "gdrive_url": str(uploaded["gdrive_url"]),
         "sha256": sha,
         "verified_status": "verified",
     }
+    if uploaded and uploaded.get("gdrive_file_id"):
+        doc["gdrive_file_id"] = str(uploaded["gdrive_file_id"])
+        doc["gdrive_url"] = str(uploaded["gdrive_url"])
     if notes:
         doc["notes"] = notes
     out = repo_root / "content" / "sources" / f"{source_id}.json"
@@ -1149,6 +1167,7 @@ def process_candidate(
     textbooks_by_id: dict[str, dict[str, object]],
     fts_conn: sqlite3.Connection | None,
     remote_folder_cache: dict[str, list[dict[str, object]]] | None = None,
+    min_clean_qs: int = 85,
 ) -> tuple[bool, int]:
     pdftotext_bin = shutil.which("pdftotext") or "pdftotext"
     with tempfile.TemporaryDirectory(prefix="kpsc-exp-") as tmp:
@@ -1234,8 +1253,8 @@ def process_candidate(
             textbooks_by_id,
         )
         print(f"  [{paper_id}] clean_questions={len(clean_qs)}/{len(reconciled)} (date={exam_date}, code={qp_code})", flush=True)
-        if len(clean_qs) < 85:
-            print(f"  [SKIP-LOW-YIELD] {paper_id}: only {len(clean_qs)} < 85 clean questions.", flush=True)
+        if len(clean_qs) < min_clean_qs:
+            print(f"  [SKIP-LOW-YIELD] {paper_id}: only {len(clean_qs)} < {min_clean_qs} clean questions.", flush=True)
             return False, len(clean_qs)
 
         # Upload verified PDFs to Google Drive only AFTER passing quality gate
@@ -1243,11 +1262,11 @@ def process_candidate(
         qp_key = f"papers/{stem}.pdf"
         fin_key = f"keys/{stem}_final.pdf"
         time.sleep(1.0)
-        qp_up = upload_or_verify_object(
+        qp_up = _safe_upload(
             repo_root, qp_key, qp_pdf, mime_type="application/pdf", remote_folder_cache=remote_folder_cache
         )
         time.sleep(1.0)
-        fin_up = upload_or_verify_object(
+        fin_up = _safe_upload(
             repo_root, fin_key, fin_pdf, mime_type="application/pdf", remote_folder_cache=remote_folder_cache
         )
 
@@ -1287,7 +1306,7 @@ def process_candidate(
             if prov_url:
                 prov_key = f"keys/{stem}_provisional.pdf"
                 time.sleep(1.0)
-                prov_up = upload_or_verify_object(
+                prov_up = _safe_upload(
                     repo_root, prov_key, prov_pdf, mime_type="application/pdf", remote_folder_cache=remote_folder_cache
                 )
                 prov_sha = hashlib.sha256(prov_pdf.read_bytes()).hexdigest()
