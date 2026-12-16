@@ -150,6 +150,7 @@ export default function ExamCalendarIsland({
         e.qualifications.education.en,
         e.qualifications.education.ml,
         e.qualifications.age_limit,
+        ...(e.qualifications.equivalent_qualifications ?? []),
       ]
         .join(" ")
         .toLowerCase();
@@ -426,6 +427,31 @@ export default function ExamCalendarIsland({
                       </span>
                     )}
                   </div>
+                  {(entry.qualifications.equivalent_qualifications?.length ?? 0) > 0 && (
+                    <details
+                      data-equivalency-box="true"
+                      style="margin-top:0.35rem;border-top:1px solid var(--border);padding-top:0.35rem"
+                    >
+                      <summary style="cursor:pointer;font-weight:700;color:var(--accent);font-size:0.82rem">
+                        ✓ {entry.qualifications.equivalent_qualifications!.length} KPSC Accepted Equivalent / Higher Qualifications
+                      </summary>
+                      <ul style="margin:0.35rem 0 0.25rem;padding-left:1.1rem;font-size:0.8rem;line-height:1.4">
+                        {entry.qualifications.equivalent_qualifications!.map((eq) => (
+                          <li key={eq}>{eq}</li>
+                        ))}
+                      </ul>
+                      {entry.qualifications.equivalency_pdf_url && (
+                        <a
+                          href={entry.qualifications.equivalency_pdf_url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          style="font-size:0.78rem;font-weight:700"
+                        >
+                          Official Thulasi ViewEQ PDF ↗
+                        </a>
+                      )}
+                    </details>
+                  )}
                 </div>
 
                 <dl style="display:grid;grid-template-columns:auto 1fr;gap:0.25rem 0.75rem;margin:0;font-size:0.85rem">

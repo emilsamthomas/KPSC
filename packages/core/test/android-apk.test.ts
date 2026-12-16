@@ -189,7 +189,7 @@ test("Capacitor Android workspace, signing config, mipmaps, native-bridge, CI wo
 
   const homeHtmlPath = path.join(repoRoot, "apps", "web", "dist", "index.html");
   const homeStat = await stat(homeHtmlPath);
-  assert.ok(homeStat.size > 1000 && homeStat.size < 150 * 1024, `/index.html size=${homeStat.size}`);
+  assert.ok(homeStat.size > 1000 && homeStat.size < 200 * 1024, `/index.html size=${homeStat.size}`);
   const homeHtml = await readFile(homeHtmlPath, "utf8");
   assert.ok(homeHtml.includes("Select Target KPSC Exam") && homeHtml.includes("Exam-First Workspace") || homeHtml.includes("Focused Exam Workspace"));
 });

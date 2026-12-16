@@ -28,6 +28,31 @@ const readinessExams: ExamReadinessTargetMeta[] = catalog.coverage.exams.map((ex
   };
 });
 const cal = catalog.exam_calendar as ExamCalendarDocument;
+const pulseCalendarEntries = cal.entries.map((e) => ({
+  entry_id: e.entry_id,
+  exam_id: e.exam_id,
+  category_no: e.category_no,
+  title: { en: e.title.en, ml: "" },
+  department: "",
+  quota_type: e.quota_type,
+  quota_label: e.quota_label,
+  is_general_direct: e.is_general_direct,
+  qualifications: {
+    level: e.qualifications.level,
+    education: { en: e.qualifications.education.en.slice(0, 140), ml: "" },
+    age_limit: e.qualifications.age_limit,
+    equivalent_qualifications: e.qualifications.equivalent_qualifications,
+    rule_10a_ii: e.qualifications.rule_10a_ii,
+  },
+  notification_date: e.notification_date,
+  application_start: null,
+  last_date: e.last_date,
+  exam_date: e.exam_date,
+  window_type: e.window_type,
+  notification_pdf_url: e.notification_pdf_url,
+  source_url: "",
+  verify_url: "",
+}));
 
 const homeExams = catalog.coverage.exams.map((ex) => ({
   exam_id: ex.exam_id,
@@ -60,7 +85,7 @@ const initialPapers = catalog.papers.slice(0, 6).map((p) => ({
   <TodayPulseStripIsland
     client:load
     exams={readinessExams}
-    calendar={cal}
+    calendar={{ ...cal, entries: pulseCalendarEntries, expected_cycles: [] }}
   />
   <ExamHomeWorkspaceIsland
     client:load

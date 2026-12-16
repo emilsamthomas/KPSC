@@ -7,6 +7,9 @@ export interface PostQualifications {
   education: { en: string; ml: string };
   age_limit: string;
   extra_requirements?: string | null;
+  equivalent_qualifications?: string[];
+  equivalency_pdf_url?: string | null;
+  rule_10a_ii?: boolean;
 }
 
 export interface ExamCalendarEntry {

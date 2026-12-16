@@ -20,14 +20,35 @@ export interface EligibilityResult {
 }
 
 export const SPECIAL_CREDENTIAL_OPTIONS: Array<{ id: string; label: string }> = [
+  { id: "plus_two_science", label: "Plus Two / CBSE 12th (Science Stream)" },
+  { id: "bsc_life_science", label: "B.Sc. Botany / Zoology / Biology / Life Sciences" },
+  { id: "agriculture_cert_degree", label: "Agriculture (Cert / VHSE / Diploma / B.Sc. / B.Tech / M.Sc.)" },
+  { id: "it_cs_degree_diploma", label: "CS / IT / BCA / MCA / DCA / PGDCA / KGTE Word Processing" },
+  { id: "commerce_accounting", label: "B.Com / M.Com / Accountancy / Tally" },
   { id: "bcom_coop", label: "B.Com (Co-operation) / HDC / JDC" },
+  { id: "nursing_health_paramed", label: "Nursing / Pharmacy / ECG / Lab Tech / Health Inspector" },
   { id: "llb", label: "LLB (Law Degree) + Bar Practice" },
   { id: "mba_marketing", label: "MBA (Marketing / PG Diploma)" },
   { id: "bed_deled_ktet", label: "D.El.Ed / B.Ed + K-TET" },
   { id: "heavy_licence", label: "Valid Heavy Driving Licence" },
-  { id: "civil_survey_iti", label: "Civil Engg / Chain Survey / ITI" },
+  { id: "civil_survey_iti", label: "Civil / Mech / Electrical Engg / Chain Survey / ITI" },
   { id: "physical_fit", label: "Meets Uniformed Physical / PET Standards" },
 ];
+
+const CREDENTIAL_EQUIV_PATTERNS: Record<string, RegExp> = {
+  plus_two_science: /plus\s*2\s*\(?science|plus\s*two\s*\(?science|12th\s*\(?science|hse\s*\(?science/i,
+  bsc_life_science: /b\.?sc\.?\s*\(?(?:honours\s*)?(?:botany|zoology|biology|biotechnology|microbiology|life\s*science)/i,
+  agriculture_cert_degree: /agricultur|horticultur|vhse\s*\(?\s*agri|b\.?voc\s*\(?sustainable\s*agri/i,
+  it_cs_degree_diploma: /computer|bca|mca|b\.?tech.*(?:cs|it|computer)|pgdca|dca|kgte|word\s*processing|information\s*technology/i,
+  commerce_accounting: /b\.?com|m\.?com|accountancy|commerce|tally/i,
+  bcom_coop: /co-?operation|hdc|jdc/i,
+  nursing_health_paramed: /nursing|gnm|b\.?sc\.?\s*nursing|pharmacy|d\.?pharm|b\.?pharm|ecg|mlt|lab\s*tech|health\s*inspector/i,
+  llb: /\bllb\b|bachelor.*law|ba\s*llb/i,
+  mba_marketing: /\bmba\b|pgdm|marketing/i,
+  bed_deled_ktet: /b\.?ed|d\.?el\.?ed|ttc|k-?tet/i,
+  heavy_licence: /heavy.*licence|hgv|hpv/i,
+  civil_survey_iti: /civil\s*eng|mechanical\s*eng|electrical\s*eng|chain\s*survey|iti|ntc|diploma\s*in\s*eng/i,
+};
 
 const EDUCATION_RANK: Record<CandidateEducation, number> = {
   sslc: 1,
@@ -180,28 +201,61 @@ function evaluateCore(post: EvaluatablePost, profile: CandidateProfile): Eligibi
     };
   }
 
-  // 5. Special credential checks
+  // 5. Special credential & KPSC Equivalent/Higher Qualification (ViewEQ / Rule 10 a (ii)) checks
   const creds = new Set(profile.special_credentials);
+  const equivList = post.qualifications.equivalent_qualifications ?? [];
+  const matchedEquivs: string[] = [];
+  if (equivList.length > 0 && creds.size > 0) {
+    for (const eqItem of equivList) {
+      for (const credId of creds) {
+        const pat = CREDENTIAL_EQUIV_PATTERNS[credId];
+        if (pat && pat.test(eqItem)) {
+          if (!matchedEquivs.includes(eqItem)) matchedEquivs.push(eqItem);
+        }
+      }
+    }
+  }
+
   const credentialRules: Array<{ match: RegExp; credId: string; label: string; strict: boolean }> = [
+    { match: /agricultur|horticultur/i, credId: "agriculture_cert_degree", label: "Agriculture qualification (or KPSC accepted equivalent)", strict: true },
     { match: /\bllb\b|graduation in law/i, credId: "llb", label: "LLB + Bar/APP experience", strict: true },
     { match: /\bmba\b/i, credId: "mba_marketing", label: "MBA (Marketing)", strict: true },
     { match: /k-tet|d\.el\.ed|b\.ed/i, credId: "bed_deled_ktet", label: "D.El.Ed / B.Ed + K-TET", strict: true },
     { match: /co-operation|hdc|jdc/i, credId: "bcom_coop", label: "B.Com (Co-op) / HDC / JDC", strict: true },
+    { match: /b\.?com\b|accountancy|chartered accountant|cost accountant/i, credId: "commerce_accounting", label: "B.Com / Accountancy qualification", strict: true },
+    { match: /e\.c\.g|nursing|pharmacist|laboratory technician|health inspector|paramedical|optometrist/i, credId: "nursing_health_paramed", label: "Nursing / Pharmacy / Paramedical qualification", strict: true },
+    { match: /computer\s*science|information\s*technology|\bbca\b|\bmca\b|pgdca|kgte.*word\s*processing|systems\s*manager/i, credId: "it_cs_degree_diploma", label: "CS / IT / Computer qualification", strict: true },
     { match: /heavy.*driving licence|heavy duty driving/i, credId: "heavy_licence", label: "Heavy Driving Licence", strict: true },
-    { match: /chain survey|iti|civil engineering diploma|mechanic tractor|b\.f\.sc/i, credId: "civil_survey_iti", label: "Technical ITI / Diploma / Survey", strict: true },
+    { match: /chain survey|iti|civil engineering diploma|mechanic tractor|b\.f\.sc|overseer|draftsman/i, credId: "civil_survey_iti", label: "Technical ITI / Diploma / Survey", strict: true },
     { match: /physical measurement|pet events|endurance test/i, credId: "physical_fit", label: "Physical / PET standards", strict: false },
   ];
 
   for (const rule of credentialRules) {
     if (rule.match.test(edText) && !creds.has(rule.credId)) {
+      // If the candidate matches an official KPSC ViewEQ equivalent/higher qualification, treat strict credential as satisfied
+      if (rule.strict && matchedEquivs.length > 0) {
+        continue;
+      }
       if (rule.strict) {
         status = "check_criteria";
-        reasons.push(`Requires ${rule.label} (not checked in your profile).`);
+        const equivHint =
+          equivList.length > 0
+            ? ` (${equivList.length} KPSC equivalent/higher qualifications accepted, e.g., ${equivList.slice(0, 3).join(", ")})`
+            : post.qualifications.rule_10a_ii
+              ? " (Rule 10 a (ii) equivalent/higher qualifications applicable)"
+              : "";
+        reasons.push(`Requires ${rule.label}${equivHint}.`);
       } else {
         if (status === "eligible") status = "check_criteria";
         reasons.push(`Includes ${rule.label} — verify you meet physical norms.`);
       }
     }
+  }
+
+  if (matchedEquivs.length > 0) {
+    reasons.push(
+      `Matches KPSC accepted Equivalent/Higher Qualification: ${matchedEquivs.slice(0, 3).join(", ")}${matchedEquivs.length > 3 ? ` (+${matchedEquivs.length - 3} more)` : ""}.`,
+    );
   }
 
   if (reasons.length === 0) {
