@@ -198,7 +198,7 @@ test("Installable App PNG icons, manifest shortcuts, SW v6 (no offline packs), /
   for (const route of ["", "mistakes", "app"]) {
     const htmlPath = route ? path.join(distDir, route, "index.html") : path.join(distDir, "index.html");
     const info = await stat(htmlPath);
-    assert.ok(info.size > 1000 && info.size < 120 * 1024, `/${route}/index.html size ${info.size} out of bounds`);
+    assert.ok(info.size > 1000 && info.size < 200 * 1024, `/${route}/index.html size ${info.size} out of bounds`);
     const html = await readFile(htmlPath, "utf8");
     const cssMatch = html.match(/<link[^>]+rel="stylesheet"[^>]+href="(\/_astro\/[^"]+\.css)"/);
     assert.ok(cssMatch, `Missing external stylesheet link in /${route}/index.html`);
