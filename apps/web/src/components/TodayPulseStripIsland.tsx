@@ -15,9 +15,37 @@ interface LastStudied {
   at: string;
 }
 
+interface InterruptedMockSummary {
+  mockTitle: string;
+  answeredCount: number;
+  totalQuestions: number;
+  secondsLeft: number;
+}
+
+interface NextBestAction {
+  kind: "resume_mock" | "urgent_deadline" | "due_reviews" | "setup_profile" | "bottleneck";
+  badge: string;
+  headline: string;
+  detail: string;
+  cta: string;
+  href: string;
+  urgent?: boolean;
+}
+
+const ACTIVE_MOCK_STORAGE_KEY = "kpsc_active_mock_v1";
+const ACTIVE_MOCK_MAX_AGE_MS = 6 * 60 * 60 * 1000;
+
+function formatRemainingClock(seconds: number): string {
+  const safe = Math.max(0, Math.floor(seconds));
+  const mins = Math.floor(safe / 60);
+  const secs = safe % 60;
+  return `${mins}:${secs.toString().padStart(2, "0")}`;
+}
+
 export default function TodayPulseStripIsland({ exams, calendar }: Props) {
   const [hydrated, setHydrated] = useState(false);
   const [lastStudied, setLastStudied] = useState<LastStudied | null>(null);
+  const [interruptedMock, setInterruptedMock] = useState<InterruptedMockSummary | null>(null);
   const [stateTick, setStateTick] = useState(0);
 
   useEffect(() => {
@@ -28,6 +56,34 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
       if (raw) {
         const parsed = JSON.parse(raw) as LastStudied;
         if (parsed?.title && parsed?.href) setLastStudied(parsed);
+      }
+    } catch {
+      // ignore storage errors
+    }
+    try {
+      const rawMock = window.localStorage.getItem(ACTIVE_MOCK_STORAGE_KEY);
+      if (rawMock) {
+        const parsed = JSON.parse(rawMock) as {
+          mockTitle?: unknown;
+          questions?: unknown[];
+          answers?: Record<string, unknown>;
+          secondsLeft?: unknown;
+          savedAt?: unknown;
+        };
+        const savedAt = Number(parsed?.savedAt ?? 0);
+        const isFresh = savedAt > 0 && Date.now() - savedAt < ACTIVE_MOCK_MAX_AGE_MS;
+        if (isFresh && Array.isArray(parsed?.questions) && parsed.questions.length > 0) {
+          const answeredCount =
+            parsed.answers && typeof parsed.answers === "object"
+              ? Object.keys(parsed.answers).length
+              : 0;
+          setInterruptedMock({
+            mockTitle: String(parsed.mockTitle ?? "KPSC Mock Test"),
+            answeredCount,
+            totalQuestions: parsed.questions.length,
+            secondsLeft: Number(parsed.secondsLeft ?? 0),
+          });
+        }
       }
     } catch {
       // ignore storage errors
@@ -47,14 +103,76 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
     const topDeadline = alerts.find((a) => a.category === "deadline") ?? alerts[0] ?? null;
     const dueMistakes = st.error_log.filter((e) => !e.graduated).length;
     const dueCards = readiness.overdue_cards;
+    const totalDue = dueMistakes + dueCards;
+    const hasDob = Boolean(st.candidate_profile?.date_of_birth);
+    const hasAttempts = (st.mock_attempts?.length ?? 0) > 0 || (st.topic_mastery && Object.keys(st.topic_mastery).length > 0);
+
+    const deadlineSeverity = String((topDeadline as { severity?: string } | null)?.severity ?? "").toLowerCase();
+    const isUrgentDeadline =
+      topDeadline?.category === "deadline" &&
+      (deadlineSeverity === "urgent" ||
+        deadlineSeverity === "critical" ||
+        /\b(today|tomorrow|[0-3]\s*day)/i.test(topDeadline.title));
+
+    let nextBestAction: NextBestAction;
+    if (interruptedMock) {
+      nextBestAction = {
+        kind: "resume_mock",
+        badge: "Resume Mock",
+        headline: `Resume Interrupted Mock: ${interruptedMock.mockTitle}`,
+        detail: `${interruptedMock.answeredCount}/${interruptedMock.totalQuestions} answered · ${formatRemainingClock(interruptedMock.secondsLeft)} remaining`,
+        cta: "Resume Mock →",
+        href: "/mocks/",
+        urgent: true,
+      };
+    } else if (isUrgentDeadline && topDeadline) {
+      nextBestAction = {
+        kind: "urgent_deadline",
+        badge: "Closing Soon",
+        headline: topDeadline.title,
+        detail: "Eligible KPSC application deadline approaching — verify and submit on Thulasi.",
+        cta: `${topDeadline.action_label} →`,
+        href: topDeadline.action_href,
+        urgent: true,
+      };
+    } else if (totalDue >= 5) {
+      nextBestAction = {
+        kind: "due_reviews",
+        badge: "Due Revision",
+        headline: `Clear ${totalDue} Due Revisions (${dueMistakes} mistakes · ${dueCards} flashcards)`,
+        detail: "Knock out your due queue in a 5-minute sprint before starting new chapters.",
+        cta: dueMistakes > 0 ? "Clear Mistakes →" : "Review Cards →",
+        href: dueMistakes > 0 ? "/mistakes/" : "/flashcards/",
+      };
+    } else if (!hasDob && !hasAttempts) {
+      nextBestAction = {
+        kind: "setup_profile",
+        badge: "30-Sec Setup",
+        headline: "Set Qualifications & DOB to Unlock Exact KPSC Eligibility",
+        detail: "Auto-filter 30+ Gazette notifications & ViewEQ degree equivalents for your profile.",
+        cta: "Set Profile →",
+        href: "/account/#profile",
+      };
+    } else {
+      nextBestAction = {
+        kind: "bottleneck",
+        badge: "Next Best Step",
+        headline: `Fix #1 Readiness Gap: ${readiness.bottleneck.action_label}`,
+        detail: `Current honest readiness: ${readiness.score}/100 (${readiness.band_label}) for ${readiness.exam_title}.`,
+        cta: "Start Now →",
+        href: readiness.bottleneck.action_href,
+      };
+    }
+
     return {
       readiness,
       topDeadline,
       dueMistakes,
       dueCards,
-      totalDue: dueMistakes + dueCards,
+      totalDue,
+      nextBestAction,
     };
-  }, [exams, calendar, stateTick]);
+  }, [exams, calendar, stateTick, interruptedMock]);
 
   return (
     <section
@@ -72,6 +190,37 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
         </div>
         <a href="/account/" style="font-size:0.84rem; font-weight:700; text-decoration:none;">
           Full Readiness &amp; Alerts →
+        </a>
+      </div>
+
+      {/* Adaptive Next Best Action Banner */}
+      <div
+        data-next-best-action="true"
+        data-action-kind={summary.nextBestAction.kind}
+        style={`display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem; padding:0.7rem 0.85rem; margin-bottom:0.75rem; border-radius:9px; border:1px solid ${summary.nextBestAction.urgent ? "var(--warn, #d97706)" : "var(--accent)"}; background:var(--surface-alt);`}
+      >
+        <div style="min-width:0; flex:1 1 240px;">
+          <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap; margin-bottom:0.2rem;">
+            <span
+              class="badge"
+              style={`font-size:0.72rem; font-weight:700; ${summary.nextBestAction.urgent ? "background:var(--warn, #d97706); color:#fff;" : "background:var(--accent); color:#fff;"}`}
+            >
+              {summary.nextBestAction.badge}
+            </span>
+            <strong style="font-size:0.92rem; line-height:1.3;">
+              {summary.nextBestAction.headline}
+            </strong>
+          </div>
+          <div style="font-size:0.82rem; color:var(--muted); line-height:1.35;">
+            {summary.nextBestAction.detail}
+          </div>
+        </div>
+        <a
+          href={summary.nextBestAction.href}
+          class="btn btn-primary"
+          style="white-space:nowrap; font-size:0.84rem; padding:0.45rem 0.9rem; text-decoration:none;"
+        >
+          {summary.nextBestAction.cta}
         </a>
       </div>
 

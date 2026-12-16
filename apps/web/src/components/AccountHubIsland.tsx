@@ -24,6 +24,11 @@ import {
   type StudyEngineState,
 } from "@kpsc/core/study-state";
 import { loadStudyState, saveStudyState } from "../lib/studyEngine.ts";
+import {
+  exportUnifiedBackupJson,
+  loadUnifiedProgress,
+  restoreUnifiedBackupJson,
+} from "../lib/unifiedProgress.ts";
 
 interface Props {
   exams: ExamReadinessTargetMeta[];
@@ -83,16 +88,24 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
   const [authMessage, setAuthMessage] = useState<string | null>(null);
   const [syncStatus, setSyncStatus] = useState<string | null>(null);
   const [notifPermission, setNotifPermission] = useState<string>("default");
+  const [sm2CardCount, setSm2CardCount] = useState<number>(0);
+  const [backupMessage, setBackupMessage] = useState<string | null>(null);
 
   useEffect(() => {
-    const loaded = loadStudyState();
-    setStudyState(loaded);
-    if (loaded.candidate_profile) {
-      setProfile({ ...createDefaultCandidateProfile(), ...loaded.candidate_profile });
-    }
-    if (loaded.alert_preferences) {
-      setAlertPrefs({ ...createDefaultAlertPreferences(), ...loaded.alert_preferences });
-    }
+    let active = true;
+    loadUnifiedProgress().then((bundle) => {
+      if (!active) return;
+      const loaded = bundle.studyState;
+      setStudyState(loaded);
+      if (loaded.candidate_profile) {
+        setProfile({ ...createDefaultCandidateProfile(), ...loaded.candidate_profile });
+      }
+      if (loaded.alert_preferences) {
+        setAlertPrefs({ ...createDefaultAlertPreferences(), ...loaded.alert_preferences });
+      }
+      const sm2States = bundle.sm2Snapshot?.sm2_states;
+      setSm2CardCount(sm2States && typeof sm2States === "object" ? Object.keys(sm2States).length : 0);
+    });
     if (typeof window !== "undefined") {
       if ("Notification" in window) {
         setNotifPermission(window.Notification.permission);
@@ -106,11 +119,14 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
     fetch(`${effectiveApiBase}/api/auth/me`, { credentials: "include" })
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
-        if (data?.authenticated && data?.user) {
+        if (active && data?.authenticated && data?.user) {
           setAuthUser(data.user as AuthSessionUser);
         }
       })
       .catch(() => {});
+    return () => {
+      active = false;
+    };
   }, [apiBase]);
 
   function persistState(nextState: StudyEngineState, notice?: string) {
@@ -278,6 +294,62 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
       await syncToCloud(studyState);
     } catch {
       setAuthMessage("Could not reach Cloud Sync API (working in offline local mode).");
+    }
+  }
+
+  async function handleExportUnifiedBackup() {
+    try {
+      saveStudyState(effectiveState);
+      const { json, bundle } = await exportUnifiedBackupJson();
+      const cardCount = bundle.sm2Snapshot?.sm2_states
+        ? Object.keys(bundle.sm2Snapshot.sm2_states).length
+        : 0;
+      setSm2CardCount(cardCount);
+      downloadTextFile(
+        `kpsc-unified-backup-${new Date().toISOString().slice(0, 10)}.json`,
+        json,
+        "application/json",
+      );
+      setBackupMessage(
+        `Exported unified backup (${bundle.studyState.error_log.length} mistakes · ${cardCount} SM-2 flashcards).`,
+      );
+    } catch {
+      setBackupMessage("Could not export backup. Please try again.");
+    }
+  }
+
+  async function handleImportUnifiedBackupFile(ev: Event) {
+    const input = ev.target as HTMLInputElement;
+    const file = input.files?.[0];
+    if (!file) return;
+    try {
+      const raw = await file.text();
+      const res = await restoreUnifiedBackupJson(raw);
+      if (!res.ok) {
+        setBackupMessage(`Restore failed: ${res.error}`);
+        return;
+      }
+      if (res.state.candidate_profile) {
+        setProfile({ ...createDefaultCandidateProfile(), ...res.state.candidate_profile });
+      }
+      if (res.state.alert_preferences) {
+        setAlertPrefs({ ...createDefaultAlertPreferences(), ...res.state.alert_preferences });
+      }
+      const restoredCards = res.sm2Snapshot?.sm2_states
+        ? Object.keys(res.sm2Snapshot.sm2_states).length
+        : sm2CardCount;
+      setSm2CardCount(restoredCards);
+      persistState(
+        res.state,
+        `Unified backup restored (${res.state.error_log.length} mistakes · ${restoredCards} SM-2 flashcards).`,
+      );
+      setBackupMessage(
+        `Restored ${res.state.error_log.length} mistakes and ${restoredCards} SM-2 flashcards from ${file.name}.`,
+      );
+    } catch {
+      setBackupMessage("Restore failed: could not read the selected JSON file.");
+    } finally {
+      input.value = "";
     }
   }
 
@@ -994,23 +1066,42 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
             )}
           </div>
 
-          <div class="card">
-            <h3 style="margin:0 0 0.4rem;font-size:1rem">Local Backup &amp; Portability</h3>
-            <div style="display:flex;flex-wrap:wrap;gap:0.5rem">
+          <div class="card" data-unified-backup-panel="true">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.45rem;margin-bottom:0.4rem">
+              <h3 style="margin:0;font-size:1rem">Unified Local Backup &amp; Restore</h3>
+              <span class="badge">
+                {effectiveState.error_log.length} mistakes · {sm2CardCount} SM-2 flashcards
+              </span>
+            </div>
+            <p style="margin:0 0 0.7rem;font-size:0.84rem;color:var(--muted)">
+              Exports and restores one combined snapshot covering your Qualifications Profile, Readiness &amp; Mock History, Mistake Vault, and IndexedDB SM-2 Flashcards — fully compatible with{" "}
+              <a href="/mistakes/">Mistake Vault</a> backups.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center">
               <button
                 type="button"
-                class="btn"
-                onClick={() =>
-                  downloadTextFile(
-                    `kpsc-study-backup-${new Date().toISOString().slice(0, 10)}.json`,
-                    JSON.stringify(effectiveState, null, 2),
-                    "application/json",
-                  )
-                }
+                class="btn btn-primary"
+                data-export-unified-backup="true"
+                onClick={handleExportUnifiedBackup}
               >
-                Export Full Backup (.json)
+                Export Unified Backup (.json)
               </button>
+              <label class="btn" style="cursor:pointer;margin:0">
+                Restore Backup (.json)
+                <input
+                  type="file"
+                  accept="application/json,.json"
+                  data-import-unified-backup="true"
+                  onChange={handleImportUnifiedBackupFile}
+                  style="display:none"
+                />
+              </label>
             </div>
+            {backupMessage && (
+              <p role="status" style="margin:0.6rem 0 0;font-size:0.84rem;font-weight:600">
+                {backupMessage}
+              </p>
+            )}
           </div>
         </div>
       )}
