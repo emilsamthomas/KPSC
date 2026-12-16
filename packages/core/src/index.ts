@@ -16,3 +16,6 @@ export * from "./review-queue.ts";
 export * from "./validator.ts";
 export * from "./study-state.ts";
 export * from "./calendar-ics.ts";
+export * from "./eligibility.ts";
+export * from "./readiness.ts";
+export * from "./alerts.ts";

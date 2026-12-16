@@ -1,0 +1,345 @@
+import type {
+  ExamCalendarEntry,
+  ExpectedExamCycle,
+  PostQualifications,
+  QuotaType,
+} from "./calendar-ics.ts";
+import type {
+  CandidateEducation,
+  CandidateProfile,
+  CandidateQuotaCategory,
+} from "./study-state.ts";
+
+export type EligibilityStatus = "eligible" | "check_criteria" | "not_eligible";
+
+export interface EligibilityResult {
+  status: EligibilityStatus;
+  reasons: string[];
+  age_on_jan1: number | null;
+  age_out_warning: string | null;
+}
+
+export const SPECIAL_CREDENTIAL_OPTIONS: Array<{ id: string; label: string }> = [
+  { id: "bcom_coop", label: "B.Com (Co-operation) / HDC / JDC" },
+  { id: "llb", label: "LLB (Law Degree) + Bar Practice" },
+  { id: "mba_marketing", label: "MBA (Marketing / PG Diploma)" },
+  { id: "bed_deled_ktet", label: "D.El.Ed / B.Ed + K-TET" },
+  { id: "heavy_licence", label: "Valid Heavy Driving Licence" },
+  { id: "civil_survey_iti", label: "Civil Engg / Chain Survey / ITI" },
+  { id: "physical_fit", label: "Meets Uniformed Physical / PET Standards" },
+];
+
+const EDUCATION_RANK: Record<CandidateEducation, number> = {
+  sslc: 1,
+  plus_two: 2,
+  diploma_iti: 2,
+  degree: 3,
+  pg: 4,
+};
+
+const QUOTA_AGE_RELAXATION: Record<CandidateQuotaCategory, number> = {
+  general: 0,
+  obc: 3,
+  sc_st: 5,
+  ex_servicemen: 5,
+  differently_abled: 10,
+};
+
+/**
+ * Kerala PSC official rule: candidate age is calculated as of January 1 of the notification year.
+ */
+export function computeKpscAgeOnJan1(dobIso: string | null, referenceYear: number): number | null {
+  if (!dobIso || !/^\d{4}-\d{2}-\d{2}$/.test(dobIso)) return null;
+  const [y, m, d] = dobIso.split("-").map(Number);
+  if (!y || !m || !d) return null;
+  let age = referenceYear - y;
+  // Born after Jan 1 means they haven't completed that year yet on Jan 1
+  if (m > 1 || d > 1) {
+    age -= 1;
+  }
+  return age;
+}
+
+export function parseAgeRange(ageLimitStr: string): { min: number; max: number } | null {
+  const m = ageLimitStr.match(/(\d{2})\s*[–-]\s*(\d{2})/);
+  if (!m) return null;
+  return { min: Number(m[1]), max: Number(m[2]) };
+}
+
+interface EvaluatablePost {
+  exam_id: string;
+  title_en: string;
+  quota_type: QuotaType;
+  quota_label: string;
+  is_general_direct: boolean;
+  qualifications: PostQualifications;
+  reference_year: number;
+}
+
+function evaluateCore(post: EvaluatablePost, profile: CandidateProfile): EligibilityResult {
+  const reasons: string[] = [];
+  let status: EligibilityStatus = "eligible";
+  let ageOutWarning: string | null = null;
+
+  // 1. Quota check
+  if (profile.quota_category === "general" && !post.is_general_direct) {
+    return {
+      status: "not_eligible",
+      reasons: [`Restricted quota (${post.quota_label}) — General/Direct candidates cannot apply.`],
+      age_on_jan1: computeKpscAgeOnJan1(profile.date_of_birth, post.reference_year),
+      age_out_warning: null,
+    };
+  }
+  if (!post.is_general_direct && post.quota_type === "nca") {
+    status = "check_criteria";
+    reasons.push(`NCA reserved post (${post.quota_label}) — confirm your exact community matches.`);
+  }
+
+  // 2. Age check (KPSC Jan 1 reference rule)
+  const ageOnJan1 = computeKpscAgeOnJan1(profile.date_of_birth, post.reference_year);
+  const parsedRange = parseAgeRange(post.qualifications.age_limit);
+  if (ageOnJan1 !== null && parsedRange) {
+    const relaxation = QUOTA_AGE_RELAXATION[profile.quota_category] ?? 0;
+    const effectiveMax = Math.min(50, parsedRange.max + relaxation);
+    if (ageOnJan1 < parsedRange.min) {
+      return {
+        status: "not_eligible",
+        reasons: [
+          `Age on Jan 1, ${post.reference_year} is ${ageOnJan1} (minimum required: ${parsedRange.min}).`,
+        ],
+        age_on_jan1: ageOnJan1,
+        age_out_warning: null,
+      };
+    }
+    if (ageOnJan1 > effectiveMax) {
+      return {
+        status: "not_eligible",
+        reasons: [
+          `Age on Jan 1, ${post.reference_year} is ${ageOnJan1} (exceeds max ${effectiveMax} for ${profile.quota_category.toUpperCase()}).`,
+        ],
+        age_on_jan1: ageOnJan1,
+        age_out_warning: null,
+      };
+    }
+    if (effectiveMax - ageOnJan1 <= 2) {
+      ageOutWarning = `Approaching upper age limit (${ageOnJan1}/${effectiveMax} as of Jan 1, ${post.reference_year}) — likely your final cycle.`;
+    }
+  } else if (ageOnJan1 === null) {
+    if (status === "eligible") status = "check_criteria";
+    reasons.push("Add Date of Birth in Account Profile to verify exact KPSC age limit.");
+  }
+
+  // 3. Education check (including LGS non-graduate disqualification rule!)
+  const edText = `${post.qualifications.education.en} ${post.qualifications.extra_requirements ?? ""}`.toLowerCase();
+  const userRank = EDUCATION_RANK[profile.highest_education];
+
+  if (
+    (post.exam_id === "sslc-lgs" || edText.includes("must not hold a degree") || edText.includes("graduation disqualifies")) &&
+    userRank >= EDUCATION_RANK.degree
+  ) {
+    return {
+      status: "not_eligible",
+      reasons: ["LGS Various-Departments rule: Graduates are disqualified from applying."],
+      age_on_jan1: ageOnJan1,
+      age_out_warning: null,
+    };
+  }
+
+  if (post.qualifications.level === "degree" && userRank < EDUCATION_RANK.degree) {
+    return {
+      status: "not_eligible",
+      reasons: [`Requires a Bachelor's Degree (your profile: ${profile.highest_education.toUpperCase()}).`],
+      age_on_jan1: ageOnJan1,
+      age_out_warning: null,
+    };
+  }
+  if (post.qualifications.level === "plus_two" && userRank < EDUCATION_RANK.plus_two) {
+    return {
+      status: "not_eligible",
+      reasons: ["Requires Plus Two (HSE) or equivalent."],
+      age_on_jan1: ageOnJan1,
+      age_out_warning: null,
+    };
+  }
+
+  // 4. Gender-specific restrictions
+  if (edText.includes("male candidates only") && profile.gender === "female") {
+    return {
+      status: "not_eligible",
+      reasons: ["Notification specifies Male candidates only."],
+      age_on_jan1: ageOnJan1,
+      age_out_warning: null,
+    };
+  }
+  if (post.title_en.toLowerCase().includes("woman police") && !post.title_en.toLowerCase().includes("/") && profile.gender === "male") {
+    return {
+      status: "not_eligible",
+      reasons: ["Notification specifies Women candidates only."],
+      age_on_jan1: ageOnJan1,
+      age_out_warning: null,
+    };
+  }
+
+  // 5. Special credential checks
+  const creds = new Set(profile.special_credentials);
+  const credentialRules: Array<{ match: RegExp; credId: string; label: string; strict: boolean }> = [
+    { match: /\bllb\b|graduation in law/i, credId: "llb", label: "LLB + Bar/APP experience", strict: true },
+    { match: /\bmba\b/i, credId: "mba_marketing", label: "MBA (Marketing)", strict: true },
+    { match: /k-tet|d\.el\.ed|b\.ed/i, credId: "bed_deled_ktet", label: "D.El.Ed / B.Ed + K-TET", strict: true },
+    { match: /co-operation|hdc|jdc/i, credId: "bcom_coop", label: "B.Com (Co-op) / HDC / JDC", strict: true },
+    { match: /heavy.*driving licence|heavy duty driving/i, credId: "heavy_licence", label: "Heavy Driving Licence", strict: true },
+    { match: /chain survey|iti|civil engineering diploma|mechanic tractor|b\.f\.sc/i, credId: "civil_survey_iti", label: "Technical ITI / Diploma / Survey", strict: true },
+    { match: /physical measurement|pet events|endurance test/i, credId: "physical_fit", label: "Physical / PET standards", strict: false },
+  ];
+
+  for (const rule of credentialRules) {
+    if (rule.match.test(edText) && !creds.has(rule.credId)) {
+      if (rule.strict) {
+        status = "check_criteria";
+        reasons.push(`Requires ${rule.label} (not checked in your profile).`);
+      } else {
+        if (status === "eligible") status = "check_criteria";
+        reasons.push(`Includes ${rule.label} — verify you meet physical norms.`);
+      }
+    }
+  }
+
+  if (reasons.length === 0) {
+    reasons.push(
+      `Matches ${profile.quota_category === "general" ? "General/Direct" : profile.quota_category.toUpperCase()} quota, age (${ageOnJan1} yrs), and education.`,
+    );
+  }
+
+  return { status, reasons, age_on_jan1: ageOnJan1, age_out_warning: ageOutWarning };
+}
+
+export function evaluateEntryEligibility(
+  entry: ExamCalendarEntry,
+  profile: CandidateProfile,
+): EligibilityResult {
+  const refYear = Number((entry.notification_date || "2026-01-01").slice(0, 4)) || 2026;
+  return evaluateCore(
+    {
+      exam_id: entry.exam_id,
+      title_en: entry.title.en,
+      quota_type: entry.quota_type,
+      quota_label: entry.quota_label,
+      is_general_direct: entry.is_general_direct,
+      qualifications: entry.qualifications,
+      reference_year: refYear,
+    },
+    profile,
+  );
+}
+
+export function evaluateCycleEligibility(
+  cycle: ExpectedExamCycle,
+  profile: CandidateProfile,
+  referenceYear: number = 2027,
+): EligibilityResult {
+  return evaluateCore(
+    {
+      exam_id: cycle.exam_id,
+      title_en: cycle.title.en,
+      quota_type: cycle.quota_type,
+      quota_label: cycle.quota_label,
+      is_general_direct: true,
+      qualifications: cycle.qualifications,
+      reference_year: referenceYear,
+    },
+    profile,
+  );
+}
+
+/**
+ * Generates a personal .ics calendar containing ONLY eligible active entries
+ * with built-in VALARM reminders at 7d, 3d, and 1d before deadlines.
+ */
+export function buildPersonalEligibleIcs(
+  entries: ExamCalendarEntry[],
+  profile: CandidateProfile,
+  nowIso: string = new Date().toISOString(),
+): string {
+  const eligibleEntries = entries.filter(
+    (e) => evaluateEntryEligibility(e, profile).status !== "not_eligible",
+  );
+  const parsedNow = Date.parse(nowIso);
+  const dtStamp = (Number.isNaN(parsedNow) ? new Date() : new Date(parsedNow))
+    .toISOString()
+    .replace(/[-:]/g, "")
+    .replace(/\.\d{3}Z$/, "Z");
+
+  const esc = (v: string) =>
+    v.replace(/\\/g, "\\\\").replace(/\r?\n/g, "\\n").replace(/,/g, "\\,").replace(/;/g, "\\;");
+  const toDate = (iso: string) => iso.replace(/-/g, "");
+  const nextDay = (iso: string) => {
+    const [y = 2026, m = 1, d = 1] = iso.split("-").map(Number);
+    const dt = new Date(Date.UTC(y, m - 1, d + 1));
+    return `${dt.getUTCFullYear()}${String(dt.getUTCMonth() + 1).padStart(2, "0")}${String(dt.getUTCDate()).padStart(2, "0")}`;
+  };
+
+  const lines: string[] = [
+    "BEGIN:VCALENDAR",
+    "VERSION:2.0",
+    "PRODID:-//KPSC Self-Study//Personal Eligible Calendar//EN",
+    "CALSCALE:GREGORIAN",
+    "METHOD:PUBLISH",
+    "X-WR-CALNAME:My Eligible KPSC Exams & Deadlines",
+  ];
+
+  const pushAlarms = (summary: string) => {
+    for (const days of [7, 3, 1]) {
+      lines.push(
+        "BEGIN:VALARM",
+        "ACTION:DISPLAY",
+        `TRIGGER:-P${days}D`,
+        `DESCRIPTION:${esc(`${days}d reminder: ${summary}`)}`,
+        "END:VALARM",
+      );
+    }
+  };
+
+  for (const entry of eligibleEntries) {
+    const desc = [
+      `Category: ${entry.category_no}`,
+      `Quota: ${entry.quota_label}`,
+      `Qualification: ${entry.qualifications.education.en} (Age: ${entry.qualifications.age_limit})`,
+      `Official Notification: ${entry.notification_pdf_url}`,
+    ].join("\n");
+
+    if (entry.last_date) {
+      const summary = `[KPSC ${entry.window_type === "confirmation" ? "Confirm" : "Apply By"}] ${entry.title.en}`;
+      lines.push(
+        "BEGIN:VEVENT",
+        `UID:personal-${entry.entry_id}-last@kpsc-self-study.web.app`,
+        `DTSTAMP:${dtStamp}`,
+        `DTSTART;VALUE=DATE:${toDate(entry.last_date)}`,
+        `DTEND;VALUE=DATE:${nextDay(entry.last_date)}`,
+        `SUMMARY:${esc(summary)}`,
+        `DESCRIPTION:${esc(desc)}`,
+        `URL:${entry.notification_pdf_url}`,
+      );
+      pushAlarms(summary);
+      lines.push("END:VEVENT");
+    }
+
+    if (entry.exam_date) {
+      const summary = `[KPSC Exam] ${entry.title.en}`;
+      lines.push(
+        "BEGIN:VEVENT",
+        `UID:personal-${entry.entry_id}-exam@kpsc-self-study.web.app`,
+        `DTSTAMP:${dtStamp}`,
+        `DTSTART;VALUE=DATE:${toDate(entry.exam_date)}`,
+        `DTEND;VALUE=DATE:${nextDay(entry.exam_date)}`,
+        `SUMMARY:${esc(summary)}`,
+        `DESCRIPTION:${esc(desc)}`,
+        `URL:${entry.notification_pdf_url}`,
+      );
+      pushAlarms(summary);
+      lines.push("END:VEVENT");
+    }
+  }
+
+  lines.push("END:VCALENDAR");
+  return lines.join("\r\n") + "\r\n";
+}

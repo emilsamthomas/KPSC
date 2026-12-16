@@ -8,6 +8,7 @@ import {
   buildClearSessionSetCookies,
   buildSessionSetCookies,
   ForbiddenRoleError,
+  generateUserAlerts,
   getEffectivePermissions,
   mergeStudyEngineStates,
   recoverUserAccount,
@@ -18,6 +19,7 @@ import {
 import type {
   AccessRulesConfig,
   AuthenticatedUser,
+  ExamCalendarDocument,
   ReviewItem,
   RoleName,
   StudyEngineState,
@@ -40,6 +42,7 @@ export interface ApiRequest {
   role: RoleName;
   authUser?: AuthenticatedUser;
   isSecure?: boolean;
+  cronSecret?: string;
   body?: unknown;
 }
 
@@ -301,6 +304,129 @@ async function dispatchAuthorizedRequest(
         storage: useCloud ? "firestore" : "local",
         synced_at: new Date().toISOString(),
         state: merged,
+      },
+    };
+  }
+
+  // ---- Automated Alerts (/api/alerts/feed, /api/alerts/subscribe, /api/alerts/dispatch) ----
+  if (req.method === "GET" && req.pathname === "/api/alerts/feed") {
+    if (!req.authUser) {
+      return { status: 401, body: { error: "authentication_required" } };
+    }
+    const cleanUser = req.authUser.user_id.replace(/[^a-zA-Z0-9_-]/g, "_");
+    const useCloud = isFirestoreEnabled();
+    const syncFile = path.join(repoRoot, ".kpsc-local", "study-states", `${cleanUser}.json`);
+    let existingRaw: unknown = useCloud
+      ? await getFirestoreDoc("kpsc_study_states", cleanUser)
+      : null;
+    if (!existingRaw && !useCloud) {
+      try {
+        existingRaw = JSON.parse(await readFile(syncFile, "utf8")) as unknown;
+      } catch {
+        existingRaw = null;
+      }
+    }
+    const state = sanitizeStudyEngineState(existingRaw) ?? sanitizeStudyEngineState({ version: 1 })!;
+    let calendar: ExamCalendarDocument;
+    try {
+      const calPath = path.join(repoRoot, "content", "calendar", "exam-calendar.json");
+      calendar = JSON.parse(await readFile(calPath, "utf8")) as ExamCalendarDocument;
+    } catch {
+      return { status: 500, body: { error: "calendar_unavailable" } };
+    }
+    const alerts = generateUserAlerts(state, calendar);
+    return {
+      status: 200,
+      body: {
+        ok: true,
+        generated_at: new Date().toISOString(),
+        count: alerts.length,
+        alerts,
+      },
+    };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/alerts/subscribe") {
+    if (!req.authUser) {
+      return { status: 401, body: { error: "authentication_required" } };
+    }
+    const payload = (req.body && typeof req.body === "object" ? req.body : {}) as {
+      browser_notifications?: unknown;
+      email_digest?: unknown;
+      email?: unknown;
+      deadline_days_before?: unknown;
+    };
+    const cleanUser = req.authUser.user_id.replace(/[^a-zA-Z0-9_-]/g, "_");
+    const emailStr =
+      typeof payload.email === "string" && payload.email.trim().length <= 160
+        ? payload.email.trim()
+        : null;
+    const subRecord = {
+      user_id: req.authUser.user_id,
+      handle: req.authUser.handle,
+      browser_notifications: Boolean(payload.browser_notifications),
+      email_digest: Boolean(payload.email_digest),
+      email: emailStr,
+      deadline_days_before: Array.isArray(payload.deadline_days_before)
+        ? payload.deadline_days_before.filter((d): d is number => typeof d === "number" && d >= 0 && d <= 60).slice(0, 5)
+        : [7, 3, 1],
+      updated_at: new Date().toISOString(),
+    };
+    const useCloud = isFirestoreEnabled();
+    if (useCloud) {
+      const saved = await setFirestoreDoc("kpsc_alert_subscriptions", cleanUser, subRecord);
+      if (saved !== "ok") {
+        return {
+          status: 503,
+          body: { error: "cloud_storage_unavailable", reason: "Could not save alert subscription." },
+        };
+      }
+    } else {
+      const subDir = path.join(repoRoot, ".kpsc-local", "alert-subscriptions");
+      await mkdir(subDir, { recursive: true });
+      await writeFile(path.join(subDir, `${cleanUser}.json`), `${JSON.stringify(subRecord, null, 2)}\n`, "utf8");
+    }
+    return {
+      status: 200,
+      body: {
+        ok: true,
+        storage: useCloud ? "firestore" : "local",
+        subscription: subRecord,
+      },
+    };
+  }
+
+  if (req.method === "POST" && req.pathname === "/api/alerts/dispatch") {
+    const expectedSecret = process.env.ALERTS_CRON_SECRET?.trim() || "";
+    const providedSecret = req.cronSecret?.trim() || "";
+    if (!expectedSecret) {
+      return { status: 503, body: { error: "cron_secret_not_configured" } };
+    }
+    const expBuf = Buffer.from(expectedSecret, "utf8");
+    const provBuf = Buffer.from(providedSecret, "utf8");
+    if (expBuf.length !== provBuf.length || !crypto.timingSafeEqual(expBuf, provBuf)) {
+      return { status: 403, body: { error: "invalid_cron_secret" } };
+    }
+    let calendar: ExamCalendarDocument;
+    try {
+      const calPath = path.join(repoRoot, "content", "calendar", "exam-calendar.json");
+      calendar = JSON.parse(await readFile(calPath, "utf8")) as ExamCalendarDocument;
+    } catch {
+      return { status: 500, body: { error: "calendar_unavailable" } };
+    }
+    const sampleAlerts = generateUserAlerts(
+      sanitizeStudyEngineState({ version: 1 })!,
+      calendar,
+    );
+    const urgentDeadlines = sampleAlerts.filter((a) => a.category === "deadline");
+    return {
+      status: 200,
+      body: {
+        ok: true,
+        dispatched_at: new Date().toISOString(),
+        calendar_curated_at: calendar.curated_at,
+        urgent_deadline_alerts: urgentDeadlines.length,
+        total_active_entries: calendar.entries.length,
       },
     };
   }

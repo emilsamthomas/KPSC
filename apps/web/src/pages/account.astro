@@ -1,0 +1,48 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import AccountHubIsland from "../components/AccountHubIsland.tsx";
+import catalog from "../generated/catalog.json";
+import type { ExamCalendarDocument } from "../../../../packages/core/src/calendar-ics.ts";
+import type { ExamReadinessTargetMeta } from "../../../../packages/core/src/readiness.ts";
+
+const cal = catalog.exam_calendar as ExamCalendarDocument;
+
+const allTopicIds = Array.from(new Set(catalog.lessons.map((l) => l.topic_id)));
+
+const exams: ExamReadinessTargetMeta[] = catalog.coverage.exams.map((ex) => {
+  const modSet = new Set(ex.referenced_module_ids);
+  const examTopics = Array.from(
+    new Set(
+      catalog.lessons
+        .filter((l) => modSet.has(l.module_id))
+        .map((l) => l.topic_id),
+    ),
+  );
+  return {
+    exam_id: ex.exam_id,
+    title_en: ex.title.en,
+    topic_ids: examTopics.length > 0 ? examTopics : allTopicIds,
+  };
+});
+---
+
+<BaseLayout title="Account, Readiness & Eligibility">
+  <section class="card">
+    <h1 style="margin:0 0 0.25rem;font-size:1.35rem">
+      Account, Honest Readiness &amp; Automated Alerts
+      <span lang="ml" style="display:block;font-size:1.05rem;font-weight:600;color:var(--muted)">
+        അക്കൗണ്ട്, സത്യസന്ധമായ തയ്യാറെടുപ്പ് സ്കോർ &amp; യോഗ്യതാ മുന്നറിയിപ്പുകൾ
+      </span>
+    </h1>
+    <p style="margin:0;color:var(--muted);font-size:0.92rem">
+      Anti-vanity readiness scoring grounded in KPSC −1/3 negative marking, strict Jan-1 age &amp; qualification eligibility matching, automated deadline/cycle alerts, and optional cloud sync.
+    </p>
+  </section>
+
+  <AccountHubIsland
+    client:load
+    exams={exams}
+    calendar={cal}
+    apiBase="https://kpsc-5aroq6nuza-el.a.run.app"
+  />
+</BaseLayout>

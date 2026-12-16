@@ -11,7 +11,10 @@
     "./planner": "./src/planner.ts",
     "./progress-sync": "./src/progress-sync.ts",
     "./study-state": "./src/study-state.ts",
-    "./calendar-ics": "./src/calendar-ics.ts"
+    "./calendar-ics": "./src/calendar-ics.ts",
+    "./eligibility": "./src/eligibility.ts",
+    "./readiness": "./src/readiness.ts",
+    "./alerts": "./src/alerts.ts"
   },
   "dependencies": {
     "ajv": "^8.17.1",

@@ -91,6 +91,13 @@ export function loadStudyState(): StudyEngineState {
       auto_cards: Array.isArray(parsed.auto_cards) ? parsed.auto_cards : [],
       lesson_revisits: parsed.lesson_revisits ?? {},
       daily_log: parsed.daily_log ?? {},
+      ...(parsed.sm2_snapshot ? { sm2_snapshot: parsed.sm2_snapshot } : {}),
+      ...(Array.isArray(parsed.selected_exams) ? { selected_exams: parsed.selected_exams } : {}),
+      ...(parsed.mains_rubric ? { mains_rubric: parsed.mains_rubric } : {}),
+      ...(parsed.candidate_profile ? { candidate_profile: parsed.candidate_profile } : {}),
+      ...(parsed.alert_preferences ? { alert_preferences: parsed.alert_preferences } : {}),
+      ...(Array.isArray(parsed.dismissed_alert_ids) ? { dismissed_alert_ids: parsed.dismissed_alert_ids } : {}),
+      ...(Array.isArray(parsed.mock_attempts) ? { mock_attempts: parsed.mock_attempts } : {}),
     };
   } catch {
     return createDefaultStudyState();

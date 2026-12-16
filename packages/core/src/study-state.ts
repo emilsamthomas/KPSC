@@ -112,6 +112,78 @@ export interface StudySm2Snapshot {
   updated_at?: string;
 }
 
+export type CandidateQuotaCategory =
+  | "general"
+  | "obc"
+  | "sc_st"
+  | "ex_servicemen"
+  | "differently_abled";
+
+export type CandidateEducation = "sslc" | "plus_two" | "diploma_iti" | "degree" | "pg";
+
+export type CandidateGender = "male" | "female" | "prefer_not_to_say";
+
+export interface CandidateProfile {
+  date_of_birth: string | null; // YYYY-MM-DD
+  quota_category: CandidateQuotaCategory;
+  highest_education: CandidateEducation;
+  special_credentials: string[];
+  gender: CandidateGender;
+  target_exams: string[];
+  updated_at: string;
+}
+
+export interface AlertPreferences {
+  deadline_7d: boolean;
+  deadline_3d: boolean;
+  deadline_1d: boolean;
+  new_eligible_posts: boolean;
+  expected_cycles: boolean;
+  readiness_nudges: boolean;
+  browser_notifications: boolean;
+  email_digest?: string | null;
+  updated_at?: string;
+}
+
+export interface ReadinessMockAttempt {
+  exam_id: string;
+  completed_at: string;
+  total_questions: number;
+  attempted: number;
+  correct: number;
+  wrong: number;
+  net_score: number;
+  max_score: number;
+  elapsed_seconds: number;
+  duration_seconds: number;
+}
+
+export function createDefaultCandidateProfile(): CandidateProfile {
+  return {
+    date_of_birth: null,
+    quota_category: "general",
+    highest_education: "degree",
+    special_credentials: [],
+    gender: "prefer_not_to_say",
+    target_exams: ["degree-prelims", "secretariat-assistant-mains", "sslc-prelims-ldc"],
+    updated_at: "",
+  };
+}
+
+export function createDefaultAlertPreferences(): AlertPreferences {
+  return {
+    deadline_7d: true,
+    deadline_3d: true,
+    deadline_1d: true,
+    new_eligible_posts: true,
+    expected_cycles: true,
+    readiness_nudges: true,
+    browser_notifications: false,
+    email_digest: null,
+    updated_at: "",
+  };
+}
+
 export interface StudyEngineState {
   version: 1;
   profile: StudyProfile;
@@ -124,6 +196,10 @@ export interface StudyEngineState {
   sm2_snapshot?: StudySm2Snapshot;
   selected_exams?: string[];
   mains_rubric?: Record<string, unknown>;
+  candidate_profile?: CandidateProfile;
+  alert_preferences?: AlertPreferences;
+  dismissed_alert_ids?: string[];
+  mock_attempts?: ReadinessMockAttempt[];
 }
 
 function isPlainRecord(val: unknown): val is Record<string, unknown> {
@@ -337,6 +413,72 @@ export function sanitizeStudyEngineState(raw: unknown): StudyEngineState | null 
 
   const mainsRubric = isPlainRecord(raw.mains_rubric) ? raw.mains_rubric : undefined;
 
+  const candidateProfile: CandidateProfile | undefined = isPlainRecord(raw.candidate_profile)
+    ? (() => {
+        const cp = raw.candidate_profile;
+        const validQuotas: CandidateQuotaCategory[] = [
+          "general",
+          "obc",
+          "sc_st",
+          "ex_servicemen",
+          "differently_abled",
+        ];
+        const validEd: CandidateEducation[] = ["sslc", "plus_two", "diploma_iti", "degree", "pg"];
+        const validGen: CandidateGender[] = ["male", "female", "prefer_not_to_say"];
+        const dob =
+          typeof cp.date_of_birth === "string" && /^\d{4}-\d{2}-\d{2}$/.test(cp.date_of_birth)
+            ? cp.date_of_birth
+            : null;
+        return {
+          date_of_birth: dob,
+          quota_category: validQuotas.includes(cp.quota_category as CandidateQuotaCategory)
+            ? (cp.quota_category as CandidateQuotaCategory)
+            : "general",
+          highest_education: validEd.includes(cp.highest_education as CandidateEducation)
+            ? (cp.highest_education as CandidateEducation)
+            : "degree",
+          special_credentials: Array.isArray(cp.special_credentials)
+            ? cp.special_credentials.filter((x): x is string => typeof x === "string").slice(0, 30)
+            : [],
+          gender: validGen.includes(cp.gender as CandidateGender)
+            ? (cp.gender as CandidateGender)
+            : "prefer_not_to_say",
+          target_exams: Array.isArray(cp.target_exams)
+            ? cp.target_exams.filter((x): x is string => typeof x === "string").slice(0, 10)
+            : ["degree-prelims", "secretariat-assistant-mains", "sslc-prelims-ldc"],
+          updated_at: safeTimestamp(cp.updated_at),
+        };
+      })()
+    : undefined;
+
+  const alertPreferences: AlertPreferences | undefined = isPlainRecord(raw.alert_preferences)
+    ? {
+        deadline_7d: raw.alert_preferences.deadline_7d !== false,
+        deadline_3d: raw.alert_preferences.deadline_3d !== false,
+        deadline_1d: raw.alert_preferences.deadline_1d !== false,
+        new_eligible_posts: raw.alert_preferences.new_eligible_posts !== false,
+        expected_cycles: raw.alert_preferences.expected_cycles !== false,
+        readiness_nudges: raw.alert_preferences.readiness_nudges !== false,
+        browser_notifications: Boolean(raw.alert_preferences.browser_notifications),
+        email_digest:
+          typeof raw.alert_preferences.email_digest === "string" &&
+          raw.alert_preferences.email_digest.includes("@")
+            ? raw.alert_preferences.email_digest.trim().slice(0, 120)
+            : null,
+        updated_at: safeTimestamp(raw.alert_preferences.updated_at),
+      }
+    : undefined;
+
+  const dismissedAlertIds = Array.isArray(raw.dismissed_alert_ids)
+    ? raw.dismissed_alert_ids.filter((x): x is string => typeof x === "string").slice(0, 200)
+    : undefined;
+
+  const mockAttempts: ReadinessMockAttempt[] | undefined = Array.isArray(raw.mock_attempts)
+    ? raw.mock_attempts
+        .filter((x): x is ReadinessMockAttempt => isPlainRecord(x) && typeof x.exam_id === "string" && typeof x.completed_at === "string")
+        .slice(0, 100)
+    : undefined;
+
   return {
     version: 1,
     profile: {
@@ -357,6 +499,10 @@ export function sanitizeStudyEngineState(raw: unknown): StudyEngineState | null 
     ...(sm2Snapshot ? { sm2_snapshot: sm2Snapshot } : {}),
     ...(selectedExams ? { selected_exams: selectedExams } : {}),
     ...(mainsRubric ? { mains_rubric: mainsRubric } : {}),
+    ...(candidateProfile ? { candidate_profile: candidateProfile } : {}),
+    ...(alertPreferences ? { alert_preferences: alertPreferences } : {}),
+    ...(dismissedAlertIds ? { dismissed_alert_ids: dismissedAlertIds } : {}),
+    ...(mockAttempts ? { mock_attempts: mockAttempts } : {}),
   };
 }
 
@@ -484,6 +630,40 @@ export function mergeStudyEngineStates(
       ? { ...(existing.mains_rubric ?? {}), ...(incoming.mains_rubric ?? {}) }
       : undefined;
 
+  const candidate_profile =
+    incoming.candidate_profile && existing.candidate_profile
+      ? safeTimestamp(incoming.candidate_profile.updated_at) >=
+        safeTimestamp(existing.candidate_profile.updated_at)
+        ? incoming.candidate_profile
+        : existing.candidate_profile
+      : incoming.candidate_profile ?? existing.candidate_profile;
+
+  const alert_preferences =
+    incoming.alert_preferences && existing.alert_preferences
+      ? safeTimestamp(incoming.alert_preferences.updated_at) >=
+        safeTimestamp(existing.alert_preferences.updated_at)
+        ? incoming.alert_preferences
+        : existing.alert_preferences
+      : incoming.alert_preferences ?? existing.alert_preferences;
+
+  const dismissedSet = new Set([
+    ...(existing.dismissed_alert_ids ?? []),
+    ...(incoming.dismissed_alert_ids ?? []),
+  ]);
+  const dismissed_alert_ids =
+    dismissedSet.size > 0 ? Array.from(dismissedSet).slice(-200) : undefined;
+
+  const mockMap = new Map<string, ReadinessMockAttempt>();
+  for (const m of [...(existing.mock_attempts ?? []), ...(incoming.mock_attempts ?? [])]) {
+    mockMap.set(`${m.exam_id}::${m.completed_at}`, m);
+  }
+  const mock_attempts =
+    mockMap.size > 0
+      ? Array.from(mockMap.values())
+          .sort((a, b) => safeTimestamp(b.completed_at).localeCompare(safeTimestamp(a.completed_at)))
+          .slice(0, 100)
+      : undefined;
+
   return {
     version: 1,
     profile: newerProfile,
@@ -496,5 +676,9 @@ export function mergeStudyEngineStates(
     ...(sm2_snapshot ? { sm2_snapshot } : {}),
     ...(selected_exams ? { selected_exams } : {}),
     ...(mains_rubric ? { mains_rubric } : {}),
+    ...(candidate_profile ? { candidate_profile } : {}),
+    ...(alert_preferences ? { alert_preferences } : {}),
+    ...(dismissed_alert_ids ? { dismissed_alert_ids } : {}),
+    ...(mock_attempts ? { mock_attempts } : {}),
   };
 }

@@ -5,6 +5,16 @@ import {
   type ExpectedExamCycle,
   type QualificationLevel,
 } from "@kpsc/core/calendar-ics";
+import {
+  evaluateCycleEligibility,
+  evaluateEntryEligibility,
+  type EligibilityEvaluation,
+} from "@kpsc/core/eligibility";
+import {
+  createDefaultCandidateProfile,
+  type CandidateProfile,
+} from "@kpsc/core/study-state";
+import { loadStudyState } from "../lib/studyEngine.ts";
 
 interface Props {
   curatedAt: string;
@@ -69,6 +79,8 @@ export default function ExamCalendarIsland({
   const [windowFilter, setWindowFilter] = useState<"all" | "application" | "confirmation" | "exam_scheduled">("all");
   const [levelFilter, setLevelFilter] = useState<"all" | QualificationLevel>("all");
   const [generalOnly, setGeneralOnly] = useState<boolean>(true);
+  const [eligibleOnly, setEligibleOnly] = useState<boolean>(false);
+  const [candidateProfile, setCandidateProfile] = useState<CandidateProfile>(() => createDefaultCandidateProfile());
   const [todayUtcMs, setTodayUtcMs] = useState<number | null>(null);
 
   useEffect(() => {
@@ -77,10 +89,30 @@ export default function ExamCalendarIsland({
     try {
       const saved = window.localStorage.getItem(GENERAL_ONLY_STORAGE_KEY);
       if (saved === "false") setGeneralOnly(false);
+      const st = loadStudyState();
+      if (st.candidate_profile) {
+        setCandidateProfile({ ...createDefaultCandidateProfile(), ...st.candidate_profile });
+      }
     } catch {
       // Ignore storage failures in restricted contexts
     }
   }, []);
+
+  const entryEligibilityMap = useMemo(() => {
+    const map = new Map<string, EligibilityEvaluation>();
+    for (const entry of entries) {
+      map.set(entry.entry_id, evaluateEntryEligibility(entry, candidateProfile));
+    }
+    return map;
+  }, [entries, candidateProfile]);
+
+  const cycleEligibilityMap = useMemo(() => {
+    const map = new Map<string, EligibilityEvaluation>();
+    for (const cycle of expectedCycles) {
+      map.set(cycle.cycle_id, evaluateCycleEligibility(cycle, candidateProfile));
+    }
+    return map;
+  }, [expectedCycles, candidateProfile]);
 
   function toggleGeneralOnly(nextVal: boolean) {
     setGeneralOnly(nextVal);
@@ -101,6 +133,10 @@ export default function ExamCalendarIsland({
     const q = query.trim().toLowerCase();
     return entries.filter((e) => {
       if (generalOnly && !e.is_general_direct) return false;
+      if (eligibleOnly) {
+        const ev = entryEligibilityMap.get(e.entry_id);
+        if (ev && ev.status === "not_eligible") return false;
+      }
       if (windowFilter !== "all" && e.window_type !== windowFilter) return false;
       if (levelFilter !== "all" && e.qualifications.level !== levelFilter) return false;
       if (!q) return true;
@@ -119,11 +155,15 @@ export default function ExamCalendarIsland({
         .toLowerCase();
       return hay.includes(q);
     });
-  }, [entries, query, windowFilter, levelFilter, generalOnly]);
+  }, [entries, query, windowFilter, levelFilter, generalOnly, eligibleOnly, entryEligibilityMap]);
 
   const filteredCycles = useMemo(() => {
     const q = query.trim().toLowerCase();
     return expectedCycles.filter((c) => {
+      if (eligibleOnly) {
+        const ev = cycleEligibilityMap.get(c.cycle_id);
+        if (ev && ev.status === "not_eligible") return false;
+      }
       if (levelFilter !== "all" && c.qualifications.level !== levelFilter) return false;
       if (!q) return true;
       const hay = [
@@ -140,7 +180,7 @@ export default function ExamCalendarIsland({
         .toLowerCase();
       return hay.includes(q);
     });
-  }, [expectedCycles, query, levelFilter]);
+  }, [expectedCycles, query, levelFilter, eligibleOnly, cycleEligibilityMap]);
 
   return (
     <section aria-label="KPSC Exam Calendar" data-calendar-enhanced="true">
@@ -191,34 +231,53 @@ export default function ExamCalendarIsland({
         </button>
       </div>
 
-      {/* General Quota & Direct Recruitment Default Filter Banner */}
+      {/* General Quota & Eligibility Filter Banner */}
       <div
         class="card"
-        style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.6rem;border-left:4px solid #16a34a;padding:0.75rem 1rem"
+        style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.65rem;border-left:4px solid #16a34a;padding:0.75rem 1rem"
       >
-        <label
-          style="display:inline-flex;align-items:center;gap:0.55rem;cursor:pointer;font-weight:700;font-size:0.94rem"
-        >
-          <input
-            type="checkbox"
-            checked={generalOnly}
-            data-general-only-toggle="true"
-            onChange={(ev) => toggleGeneralOnly((ev.target as HTMLInputElement).checked)}
-            style="width:1.05rem;height:1.05rem;accent-color:#16a34a"
-          />
-          <span>General Quota &amp; Direct Posts Only</span>
-          <span class="badge badge-ok" style="font-size:0.76rem">
-            {generalCount} Direct General
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem">
+          <label
+            style="display:inline-flex;align-items:center;gap:0.5rem;cursor:pointer;font-weight:700;font-size:0.93rem"
+          >
+            <input
+              type="checkbox"
+              checked={generalOnly}
+              data-general-only-toggle="true"
+              onChange={(ev) => toggleGeneralOnly((ev.target as HTMLInputElement).checked)}
+              style="width:1.05rem;height:1.05rem;accent-color:#16a34a"
+            />
+            <span>General Quota &amp; Direct Posts Only</span>
+            <span class="badge badge-ok" style="font-size:0.76rem">
+              {generalCount} Direct General
+            </span>
+          </label>
+          <label
+            style="display:inline-flex;align-items:center;gap:0.5rem;cursor:pointer;font-weight:700;font-size:0.93rem"
+          >
+            <input
+              type="checkbox"
+              checked={eligibleOnly}
+              data-eligible-only-toggle="true"
+              onChange={(ev) => setEligibleOnly((ev.target as HTMLInputElement).checked)}
+              style="width:1.05rem;height:1.05rem;accent-color:var(--accent)"
+            />
+            <span>Eligible for Me Only</span>
+          </label>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.6rem;font-size:0.84rem;color:var(--muted)">
+          <span>
+            {generalOnly ? (
+              <>
+                Hiding <strong>{nonGeneralCount}</strong> NCA / Special posts.
+              </>
+            ) : (
+              <>Showing all quotas ({generalCount} General + {nonGeneralCount} NCA).</>
+            )}
           </span>
-        </label>
-        <div style="font-size:0.84rem;color:var(--muted)">
-          {generalOnly ? (
-            <>
-              Hiding <strong>{nonGeneralCount}</strong> NCA / By-Transfer / Special posts. Uncheck to view all quotas.
-            </>
-          ) : (
-            <>Showing all recruitment quotas ({generalCount} General Direct + {nonGeneralCount} NCA / Reserved).</>
-          )}
+          <a href="/account/#profile" class="btn" style="text-decoration:none;font-size:0.8rem;padding:0.25rem 0.6rem">
+            Edit My Qualifications →
+          </a>
         </div>
       </div>
 
@@ -289,11 +348,26 @@ export default function ExamCalendarIsland({
               ? "border-left:4px solid #16a34a"
               : "border-left:4px solid var(--border);opacity:0.9";
 
+            const elig = entryEligibilityMap.get(entry.entry_id);
+            const eligBadgeClass =
+              elig?.status === "eligible"
+                ? "badge badge-ok"
+                : elig?.status === "check_criteria"
+                  ? "badge badge-pending"
+                  : "badge";
+            const eligBadgeLabel =
+              elig?.status === "eligible"
+                ? "✓ Eligible for You"
+                : elig?.status === "check_criteria"
+                  ? "⚠ Check Criteria"
+                  : "✕ Not Eligible";
+
             return (
               <article
                 class="card"
                 key={entry.entry_id}
                 data-general-direct={String(entry.is_general_direct)}
+                data-eligibility-status={elig?.status ?? "check_criteria"}
                 style={`display:flex;flex-direction:column;gap:0.55rem;min-width:0;${cardBorder}`}
               >
                 <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:0.4rem;flex-wrap:wrap">
@@ -303,9 +377,27 @@ export default function ExamCalendarIsland({
                       {entry.is_general_direct ? "✓ General / Direct" : entry.quota_label}
                     </span>
                     <span class="badge">{LEVEL_LABELS[entry.qualifications.level]}</span>
+                    {elig && (
+                      <span
+                        class={eligBadgeClass}
+                        data-eligibility-badge="true"
+                        style={elig.status === "not_eligible" ? "background:#fee2e2;color:#991b1b;border-color:#fca5a5" : undefined}
+                      >
+                        {eligBadgeLabel}
+                      </span>
+                    )}
                   </div>
                   <span class={badgeClass} data-countdown="true">{primaryCountdown.text}</span>
                 </div>
+
+                {elig && (elig.reasons.length > 0 || elig.age_out_warning) && (
+                  <div style="font-size:0.8rem;color:var(--muted);line-height:1.35">
+                    {elig.reasons[0]}
+                    {elig.age_out_warning && (
+                      <span style="display:block;color:#b45309;font-weight:600">{elig.age_out_warning}</span>
+                    )}
+                  </div>
+                )}
 
                 <div>
                   <h2 style="margin:0;font-size:1.02rem">{entry.title.en}</h2>
@@ -418,20 +510,54 @@ export default function ExamCalendarIsland({
           </div>
 
           <div class="grid">
-            {filteredCycles.map((cycle) => (
+            {filteredCycles.map((cycle) => {
+              const elig = cycleEligibilityMap.get(cycle.cycle_id);
+              const eligBadgeClass =
+                elig?.status === "eligible"
+                  ? "badge badge-ok"
+                  : elig?.status === "check_criteria"
+                    ? "badge badge-pending"
+                    : "badge";
+              const eligBadgeLabel =
+                elig?.status === "eligible"
+                  ? "✓ Eligible for You"
+                  : elig?.status === "check_criteria"
+                    ? "⚠ Check Criteria"
+                    : "✕ Not Eligible";
+
+              return (
               <article
                 class="card"
                 key={cycle.cycle_id}
                 data-expected-cycle-card="true"
+                data-eligibility-status={elig?.status ?? "check_criteria"}
                 style="display:flex;flex-direction:column;gap:0.55rem;min-width:0;border-left:4px solid #16a34a"
               >
                 <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:0.4rem;flex-wrap:wrap">
                   <div style="display:flex;flex-wrap:wrap;gap:0.35rem;align-items:center">
                     <span class="badge badge-ok">✓ General / Direct</span>
                     <span class="badge badge-accent">{LEVEL_LABELS[cycle.qualifications.level]}</span>
+                    {elig && (
+                      <span
+                        class={eligBadgeClass}
+                        data-eligibility-badge="true"
+                        style={elig.status === "not_eligible" ? "background:#fee2e2;color:#991b1b;border-color:#fca5a5" : undefined}
+                      >
+                        {eligBadgeLabel}
+                      </span>
+                    )}
                   </div>
                   <span class="badge badge-pending">Estimated Cycle</span>
                 </div>
+
+                {elig && (elig.reasons.length > 0 || elig.age_out_warning) && (
+                  <div style="font-size:0.8rem;color:var(--muted);line-height:1.35">
+                    {elig.reasons[0]}
+                    {elig.age_out_warning && (
+                      <span style="display:block;color:#b45309;font-weight:600">{elig.age_out_warning}</span>
+                    )}
+                  </div>
+                )}
 
                 <div>
                   <h2 style="margin:0;font-size:1.02rem">{cycle.title.en}</h2>
@@ -511,7 +637,8 @@ export default function ExamCalendarIsland({
                   </a>
                 </div>
               </article>
-            ))}
+              );
+            })}
           </div>
         </div>
       )}

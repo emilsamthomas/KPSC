@@ -40,6 +40,7 @@ declare global {
 const APP_CORE_URLS = [
   "/",
   "/app/",
+  "/account/",
   "/calendar/",
   "/current-affairs/",
   "/mains/",

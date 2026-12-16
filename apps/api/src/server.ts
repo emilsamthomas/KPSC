@@ -268,6 +268,9 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
         const isSecure =
           process.env.NODE_ENV === "production" || req.headers["x-forwarded-proto"] === "https";
 
+        const rawCronSecret = req.headers["x-cron-secret"];
+        const cronSecret = Array.isArray(rawCronSecret) ? rawCronSecret[0] : rawCronSecret;
+
         const out = await handleApiRequest(
           {
             method,
@@ -276,6 +279,7 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
             role: resolvedRole,
             authUser,
             isSecure,
+            cronSecret,
             body: parsedBody.body,
           },
           targetRepoRoot,

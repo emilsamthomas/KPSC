@@ -66,6 +66,8 @@
     { "pattern": "/api/error-reports", "required_permission": "error_report:create", "surface": "api" },
     { "pattern": "/api/auth/*", "required_permission": "auth:public", "surface": "api" },
     { "pattern": "/api/sync/*", "required_permission": "progress:cloud_sync", "surface": "api" },
+    { "pattern": "/api/alerts/dispatch", "required_permission": "auth:public", "surface": "api" },
+    { "pattern": "/api/alerts/*", "required_permission": "progress:cloud_sync", "surface": "api" },
     { "pattern": "/mocks/*", "required_permission": "mock_tests:full", "surface": "web" },
     { "pattern": "/planner/*", "required_permission": "study_plan:personalized", "surface": "web" },
     { "pattern": "/library/*", "required_permission": "textbook_library:read_search", "surface": "web" }
