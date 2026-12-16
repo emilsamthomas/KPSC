@@ -11,6 +11,7 @@ RUN npm install --omit=dev --no-audit --no-fund --workspace=@kpsc/core --workspa
 
 COPY config ./config
 COPY schemas ./schemas
+COPY content/calendar ./content/calendar
 COPY packages ./packages
 COPY apps/api ./apps/api
 

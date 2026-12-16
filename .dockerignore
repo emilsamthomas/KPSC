@@ -2,7 +2,8 @@
 node_modules
 apps/web
 apps/android
-content
+content/*
+!content/calendar
 pipelines
 storage/incoming
 storage/objects
