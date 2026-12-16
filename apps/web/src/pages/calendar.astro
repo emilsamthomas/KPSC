@@ -16,7 +16,7 @@ const cal = catalog.exam_calendar as ExamCalendarDocument;
       </span>
     </h1>
     <p style="margin:0;color:var(--muted);font-size:0.92rem">
-      Track active KPSC notifications, application &amp; confirmation windows, exam dates, countdowns, and export reminders to your calendar (.ics).
+      Track active KPSC notifications (General / Direct Recruitment highlighted by default), post qualifications, direct notification PDFs, expected recurring exam cycles, and Rank List validity windows.
     </p>
   </section>
 
@@ -26,5 +26,6 @@ const cal = catalog.exam_calendar as ExamCalendarDocument;
     officialPortalUrl={cal.official_portal_url}
     officialNotificationsUrl={cal.official_notifications_url}
     entries={cal.entries}
+    expectedCycles={cal.expected_cycles ?? []}
   />
 </BaseLayout>

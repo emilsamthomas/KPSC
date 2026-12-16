@@ -1,16 +1,54 @@
+export type QuotaType = "general" | "nca" | "by_transfer" | "special";
+
+export type QualificationLevel = "degree" | "plus_two" | "sslc" | "technical" | "other";
+
+export interface PostQualifications {
+  level: QualificationLevel;
+  education: { en: string; ml: string };
+  age_limit: string;
+  extra_requirements?: string | null;
+}
+
 export interface ExamCalendarEntry {
   entry_id: string;
   exam_id: string;
   category_no: string;
   title: { en: string; ml: string };
   department: string;
+  quota_type: QuotaType;
+  quota_label: string;
+  is_general_direct: boolean;
+  qualifications: PostQualifications;
   notification_date: string;
   application_start: string | null;
   last_date: string | null;
   exam_date: string | null;
   window_type: "application" | "confirmation" | "exam_scheduled";
+  notification_pdf_url: string;
   source_url: string;
   verify_url: string;
+  notes?: string;
+}
+
+export interface RankListValidityInfo {
+  duration_label: string;
+  rule_summary: string;
+  estimated_expiry_window: string;
+}
+
+export interface ExpectedExamCycle {
+  cycle_id: string;
+  exam_id: string;
+  title: { en: string; ml: string };
+  quota_type: "general";
+  quota_label: string;
+  qualifications: PostQualifications;
+  recurrence_pattern: string;
+  last_exam_date: string;
+  last_paper_code?: string;
+  rank_list_validity: RankListValidityInfo;
+  next_expected_window: string;
+  official_reference_url: string;
   notes?: string;
 }
 
@@ -19,6 +57,7 @@ export interface ExamCalendarDocument {
   official_portal_url: string;
   official_notifications_url: string;
   entries: ExamCalendarEntry[];
+  expected_cycles: ExpectedExamCycle[];
 }
 
 function escapeIcsText(value: string): string {
@@ -63,13 +102,18 @@ export function buildExamCalendarIcs(
   for (const entry of entries) {
     const descBase = [
       `Category: ${entry.category_no}`,
+      `Quota: ${entry.quota_label}`,
       `Department: ${entry.department}`,
+      `Qualification: ${entry.qualifications.education.en} (Age: ${entry.qualifications.age_limit})`,
+      entry.qualifications.extra_requirements
+        ? `Extra: ${entry.qualifications.extra_requirements}`
+        : null,
       `Notification Date: ${entry.notification_date}`,
       entry.application_start && entry.last_date
         ? `Window: ${entry.application_start} to ${entry.last_date}`
         : null,
       entry.notes ?? null,
-      `Source: ${entry.source_url}`,
+      `Official Notification: ${entry.notification_pdf_url}`,
       `Verify on keralapsc.gov.in: ${entry.verify_url}`,
     ]
       .filter(Boolean)
@@ -88,7 +132,7 @@ export function buildExamCalendarIcs(
         `DTEND;VALUE=DATE:${nextIsoDay(entry.last_date)}`,
         `SUMMARY:${escapeIcsText(`[KPSC ${label}] ${entry.title.en} (${entry.category_no})`)}`,
         `DESCRIPTION:${escapeIcsText(descBase)}`,
-        `URL:${entry.source_url}`,
+        `URL:${entry.notification_pdf_url}`,
         "END:VEVENT"
       );
     }
@@ -102,7 +146,7 @@ export function buildExamCalendarIcs(
         `DTEND;VALUE=DATE:${nextIsoDay(entry.exam_date)}`,
         `SUMMARY:${escapeIcsText(`[KPSC Exam] ${entry.title.en} (${entry.category_no})`)}`,
         `DESCRIPTION:${escapeIcsText(descBase)}`,
-        `URL:${entry.source_url}`,
+        `URL:${entry.notification_pdf_url}`,
         "END:VEVENT"
       );
     }
