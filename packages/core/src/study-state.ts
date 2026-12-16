@@ -191,6 +191,76 @@ export interface AppliedCalendarEntryRecord {
   updated_at: string;
 }
 
+export interface StudyStreakSummary {
+  current_streak: number;
+  best_streak: number;
+  today_done: boolean;
+  today_capsule_done: boolean;
+  today_questions: number;
+  today_cards: number;
+}
+
+function isoDateShift(isoDay: string, deltaDays: number): string {
+  const [y = 2026, m = 1, d = 1] = isoDay.split("-").map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d + deltaDays));
+  return dt.toISOString().slice(0, 10);
+}
+
+export function computeStudyStreak(
+  dailyLog: Record<string, DailyActivity> | undefined,
+  capsuleDates: string[] | undefined,
+  todayIso: string = new Date().toISOString().slice(0, 10),
+): StudyStreakSummary {
+  const log = dailyLog ?? {};
+  const capsuleSet = new Set(capsuleDates ?? []);
+  const activeDays = new Set<string>();
+  for (const [day, act] of Object.entries(log)) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(day) || !act) continue;
+    if (act.questions_answered > 0 || act.cards_reviewed > 0 || act.lessons_revisited > 0) {
+      activeDays.add(day);
+    }
+  }
+  for (const day of capsuleSet) {
+    if (/^\d{4}-\d{2}-\d{2}$/.test(day)) activeDays.add(day);
+  }
+
+  const todayAct = log[todayIso];
+  const todayQuestions = todayAct?.questions_answered ?? 0;
+  const todayCards = todayAct?.cards_reviewed ?? 0;
+  const todayDone = activeDays.has(todayIso);
+  const todayCapsuleDone = capsuleSet.has(todayIso);
+
+  let currentStreak = 0;
+  let cursor = todayDone ? todayIso : isoDateShift(todayIso, -1);
+  while (activeDays.has(cursor)) {
+    currentStreak += 1;
+    cursor = isoDateShift(cursor, -1);
+  }
+
+  const sortedDays = Array.from(activeDays).sort();
+  let bestStreak = currentStreak;
+  let run = 0;
+  let prevDay: string | null = null;
+  for (const day of sortedDays) {
+    if (prevDay && isoDateShift(prevDay, 1) === day) {
+      run += 1;
+    } else {
+      run = 1;
+    }
+    if (run > bestStreak) bestStreak = run;
+    prevDay = day;
+  }
+
+  return {
+    current_streak: currentStreak,
+    best_streak: bestStreak,
+    today_done: todayDone,
+    today_capsule_done: todayCapsuleDone,
+    today_questions: todayQuestions,
+    today_cards: todayCards,
+  };
+}
+
 export interface StudyEngineState {
   version: 1;
   profile: StudyProfile;
@@ -208,6 +278,7 @@ export interface StudyEngineState {
   dismissed_alert_ids?: string[];
   mock_attempts?: ReadinessMockAttempt[];
   applied_calendar_entries?: Record<string, AppliedCalendarEntryRecord>;
+  daily_capsule_completed_dates?: string[];
 }
 
 function isPlainRecord(val: unknown): val is Record<string, unknown> {
@@ -504,6 +575,18 @@ export function sanitizeStudyEngineState(raw: unknown): StudyEngineState | null 
     }
   }
 
+  const dailyCapsuleCompletedDates = Array.isArray(raw.daily_capsule_completed_dates)
+    ? Array.from(
+        new Set(
+          raw.daily_capsule_completed_dates.filter(
+            (x): x is string => typeof x === "string" && /^\d{4}-\d{2}-\d{2}$/.test(x),
+          ),
+        ),
+      )
+        .sort()
+        .slice(-365)
+    : undefined;
+
   return {
     version: 1,
     profile: {
@@ -529,6 +612,9 @@ export function sanitizeStudyEngineState(raw: unknown): StudyEngineState | null 
     ...(dismissedAlertIds ? { dismissed_alert_ids: dismissedAlertIds } : {}),
     ...(mockAttempts ? { mock_attempts: mockAttempts } : {}),
     ...(appliedCalendarEntries ? { applied_calendar_entries: appliedCalendarEntries } : {}),
+    ...(dailyCapsuleCompletedDates && dailyCapsuleCompletedDates.length > 0
+      ? { daily_capsule_completed_dates: dailyCapsuleCompletedDates }
+      : {}),
   };
 }
 
@@ -702,6 +788,13 @@ export function mergeStudyEngineStates(
   const applied_calendar_entries =
     Object.keys(mergedApplied).length > 0 ? mergedApplied : undefined;
 
+  const capsuleDatesSet = new Set([
+    ...(existing.daily_capsule_completed_dates ?? []),
+    ...(incoming.daily_capsule_completed_dates ?? []),
+  ]);
+  const daily_capsule_completed_dates =
+    capsuleDatesSet.size > 0 ? Array.from(capsuleDatesSet).sort().slice(-365) : undefined;
+
   return {
     version: 1,
     profile: newerProfile,
@@ -719,5 +812,6 @@ export function mergeStudyEngineStates(
     ...(dismissed_alert_ids ? { dismissed_alert_ids } : {}),
     ...(mock_attempts ? { mock_attempts } : {}),
     ...(applied_calendar_entries ? { applied_calendar_entries } : {}),
+    ...(daily_capsule_completed_dates ? { daily_capsule_completed_dates } : {}),
   };
 }

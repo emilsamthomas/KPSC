@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "preact/hooks";
 import type { ExamCalendarDocument } from "@kpsc/core/calendar-ics";
 import { generateUserAlerts } from "@kpsc/core/alerts";
 import { computeHonestReadiness, type ExamReadinessTargetMeta } from "@kpsc/core/readiness";
+import { computeStudyStreak } from "@kpsc/core/study-state";
 import { loadStudyState } from "../lib/studyEngine.ts";
 
 interface Props {
@@ -170,6 +171,10 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
       };
     }
 
+    const nowLocal = new Date();
+    const todayLocalIso = `${nowLocal.getFullYear()}-${String(nowLocal.getMonth() + 1).padStart(2, "0")}-${String(nowLocal.getDate()).padStart(2, "0")}`;
+    const streak = computeStudyStreak(st.daily_log, st.daily_capsule_completed_dates, todayLocalIso);
+
     return {
       readiness,
       topDeadline,
@@ -177,6 +182,7 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
       dueCards,
       totalDue,
       nextBestAction,
+      streak,
     };
   }, [exams, calendar, stateTick, interruptedMock]);
 
@@ -188,10 +194,18 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
       style="border-left:4px solid var(--accent); margin-bottom:1rem; padding:0.9rem 1rem;"
     >
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
-        <div>
+        <div style="display:flex; align-items:center; flex-wrap:wrap; gap:0.45rem;">
           <strong style="font-size:0.98rem;">Today&apos;s Study Pulse</strong>
-          <span style="margin-left:0.5rem; font-size:0.82rem; color:var(--muted);">
+          <span style="font-size:0.82rem; color:var(--muted);">
             Target: {summary.readiness.exam_title}
+          </span>
+          <span
+            class={summary.streak.current_streak > 0 ? "badge badge-ok" : "badge"}
+            data-study-streak="true"
+            style="font-size:0.74rem;"
+          >
+            🔥 {hydrated ? summary.streak.current_streak : 0}-day streak
+            {hydrated && summary.streak.today_capsule_done ? " · ✓ Capsule Done" : ""}
           </span>
         </div>
         <a href="/account/" style="font-size:0.84rem; font-weight:700; text-decoration:none;">
@@ -283,19 +297,34 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
           </a>
         </div>
 
-        {/* 4. Resume Studying */}
-        <div style="padding:0.65rem 0.75rem; border:1px solid var(--border); border-radius:9px; background:var(--surface-alt); display:flex; flex-direction:column; gap:0.35rem;">
+        {/* 4. Daily 10-Q Capsule & Resume */}
+        <div
+          data-daily-capsule-cta="true"
+          style="padding:0.65rem 0.75rem; border:1px solid var(--border); border-radius:9px; background:var(--surface-alt); display:flex; flex-direction:column; gap:0.35rem;"
+        >
           <div style="font-size:0.78rem; color:var(--muted); font-weight:700; text-transform:uppercase;">
-            Resume Session
+            Daily 10-Q Capsule
           </div>
           <div style="font-size:0.85rem; line-height:1.35;">
-            {lastStudied ? lastStudied.title : "Jump straight into a 10-question diagnostic drill"}
+            {hydrated && summary.streak.today_capsule_done
+              ? `✓ Completed today (${summary.streak.today_questions} Qs · Best streak: ${summary.streak.best_streak}d)`
+              : "10 rotated KPSC Qs + Mistake Vault mix (6 min) to lock today's streak"}
           </div>
           <a
-            href={lastStudied ? lastStudied.href : "/practice/?quick=10"}
+            href={
+              hydrated && summary.streak.today_capsule_done
+                ? lastStudied
+                  ? lastStudied.href
+                  : "/mocks/"
+                : "/mocks/?mode=daily"
+            }
             style="font-size:0.82rem; font-weight:700; margin-top:auto; text-decoration:none;"
           >
-            {lastStudied ? "Continue Studying →" : "Start 10-Q Quick Drill →"}
+            {hydrated && summary.streak.today_capsule_done
+              ? lastStudied
+                ? "Continue Studying →"
+                : "Take Full-Length Mock →"
+              : "🔥 Start Today's 10-Q Capsule →"}
           </a>
         </div>
       </div>

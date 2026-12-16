@@ -562,6 +562,102 @@ export default function MockRunnerIsland({ exams }: Props) {
     }
   }, [phase, secondsLeft, questions.length]);
 
+  function launchDailyCapsuleFromBank(bank: BankQuestion[]) {
+    if (bank.length === 0) return;
+    const now = new Date();
+    const todayIso = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+    // Deterministic daily hash (FNV-1a -> Mulberry32)
+    let seed = 2166136261;
+    for (let i = 0; i < todayIso.length; i += 1) {
+      seed ^= todayIso.charCodeAt(i);
+      seed = Math.imul(seed, 16777619);
+    }
+    const rand = () => {
+      seed = (seed + 0x6d2b79f5) | 0;
+      let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+
+    // 1) Up to 3 ungraduated mistakes from Mistake Vault (if present in bank)
+    const bankById = new Map(bank.map((q) => [q.question_id, q]));
+    const st = loadStudyState();
+    const selected: BankQuestion[] = [];
+    const used = new Set<string>();
+    for (const err of st.error_log) {
+      if (selected.length >= 3) break;
+      if (err.graduated) continue;
+      const match = bankById.get(err.question_id);
+      if (match && !used.has(match.question_id)) {
+        selected.push(match);
+        used.add(match.question_id);
+      }
+    }
+
+    // 2) Deterministic rotation across modules for remaining slots up to 10
+    const deterministicBank = [...bank].sort((a, b) => a.question_id.localeCompare(b.question_id));
+    for (let i = deterministicBank.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(rand() * (i + 1));
+      const tmp = deterministicBank[i];
+      deterministicBank[i] = deterministicBank[j];
+      deterministicBank[j] = tmp;
+    }
+    const modCount = new Map<string, number>();
+    for (const q of selected) {
+      modCount.set(q.module_id, (modCount.get(q.module_id) ?? 0) + 1);
+    }
+    for (const q of deterministicBank) {
+      if (selected.length >= 10) break;
+      if (used.has(q.question_id)) continue;
+      if ((modCount.get(q.module_id) ?? 0) >= 2) continue;
+      selected.push(q);
+      used.add(q.question_id);
+      modCount.set(q.module_id, (modCount.get(q.module_id) ?? 0) + 1);
+    }
+    for (const q of deterministicBank) {
+      if (selected.length >= 10) break;
+      if (used.has(q.question_id)) continue;
+      selected.push(q);
+      used.add(q.question_id);
+    }
+
+    const picked: AssignedQuestion[] = selected.map((q, i) => ({
+      ...q,
+      section_id: "daily-capsule",
+      section_title: `Daily 10-Q Capsule (${todayIso})`,
+      exam_qno: i + 1,
+    }));
+    const durSec = 6 * 60;
+    setMockTitle(`Daily KPSC Capsule · ${todayIso} (${picked.length} Q · 6 min)`);
+    setActiveSections([
+      {
+        section_id: "daily-capsule",
+        title_en: `Daily 10-Q Capsule (${todayIso})`,
+        title_ml: "ദൈനംദിന 10 ചോദ്യ ക്യാപ്സ്യൂൾ",
+        question_count: picked.length,
+        target_minutes: 6,
+        module_ids: [],
+      },
+    ]);
+    setActiveSectionId("daily-capsule");
+    setSectionElapsed({});
+    setQuestions(picked);
+    setAnswers({});
+    setMarkedReview({});
+    setRiskyGuesses({});
+    setShowOmrPalette(false);
+    setAutoSubmitted(false);
+    setShowAllReview(false);
+    setReviewFilter("all");
+    setFocusedIdx(0);
+    setTotalDurationSec(durSec);
+    setSecondsLeft(durSec);
+    setPhase("running");
+    if (typeof window !== "undefined") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  }
+
   function launchTopicDrillFromBank(bank: BankQuestion[], topicId: string, drillCount = 10) {
     if (bank.length === 0) return;
     const topicMatches = bank.filter((q) => q.topic_id === topicId);
@@ -717,6 +813,13 @@ export default function MockRunnerIsland({ exams }: Props) {
         const bank = data.questions ?? [];
         setPool(bank);
 
+        // Support ?mode=daily deterministic Daily 10-Q Capsule
+        const modeParam = params.get("mode");
+        if (!paperParam && modeParam === "daily" && bank.length > 0) {
+          launchDailyCapsuleFromBank(bank);
+          return;
+        }
+
         // Support ?topic=<topic_id>&count=<n> focused weak-topic drills
         const topicParam = params.get("topic");
         if (!paperParam && topicParam && bank.length > 0) {
@@ -821,9 +924,18 @@ export default function MockRunnerIsland({ exams }: Props) {
     };
     const latestState = loadStudyState();
     const nextAttempts = [...(latestState.mock_attempts ?? []), attempt].slice(-40);
+    const isDailyCapsule = activeSections[0]?.section_id === "daily-capsule";
+    const nowLocal = new Date();
+    const todayLocalIso = `${nowLocal.getFullYear()}-${String(nowLocal.getMonth() + 1).padStart(2, "0")}-${String(nowLocal.getDate()).padStart(2, "0")}`;
+    const nextCapsuleDates = isDailyCapsule
+      ? Array.from(new Set([...(latestState.daily_capsule_completed_dates ?? []), todayLocalIso])).sort().slice(-365)
+      : latestState.daily_capsule_completed_dates;
     const updatedState = {
       ...latestState,
       mock_attempts: nextAttempts,
+      ...(nextCapsuleDates && nextCapsuleDates.length > 0
+        ? { daily_capsule_completed_dates: nextCapsuleDates }
+        : {}),
     };
     saveStudyState(updatedState);
 
@@ -1191,6 +1303,29 @@ export default function MockRunnerIsland({ exams }: Props) {
             </div>
           </div>
         )}
+        <div
+          class="card"
+          data-daily-capsule-card="true"
+          style="border-left:4px solid var(--accent); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem;"
+        >
+          <div style="min-width:0; flex:1 1 240px;">
+            <span class="badge badge-accent">Daily Habit · 10 Q · 6 min</span>
+            <h2 style="margin:0.35rem 0 0.2rem; font-size:1.05rem;">Today&apos;s Daily KPSC Capsule</h2>
+            <p style="margin:0; font-size:0.86rem; color:var(--muted);">
+              Rotates daily across high-yield KPSC topics + up to 3 due items from your Mistake Vault to keep your study streak alive.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="btn btn-primary"
+            data-start-daily-capsule="true"
+            disabled={pool.length === 0}
+            onClick={() => launchDailyCapsuleFromBank(pool)}
+          >
+            🔥 Start Today&apos;s 10-Q Capsule →
+          </button>
+        </div>
+
         <div class="card">
           <span class="badge badge-ok">
             Phase 1 Tier-1 Full-Length Mocks · {pool.length.toLocaleString()} Verified Questions Ready

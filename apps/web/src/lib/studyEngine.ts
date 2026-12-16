@@ -98,6 +98,12 @@ export function loadStudyState(): StudyEngineState {
       ...(parsed.alert_preferences ? { alert_preferences: parsed.alert_preferences } : {}),
       ...(Array.isArray(parsed.dismissed_alert_ids) ? { dismissed_alert_ids: parsed.dismissed_alert_ids } : {}),
       ...(Array.isArray(parsed.mock_attempts) ? { mock_attempts: parsed.mock_attempts } : {}),
+      ...(parsed.applied_calendar_entries && typeof parsed.applied_calendar_entries === "object"
+        ? { applied_calendar_entries: parsed.applied_calendar_entries }
+        : {}),
+      ...(Array.isArray(parsed.daily_capsule_completed_dates)
+        ? { daily_capsule_completed_dates: parsed.daily_capsule_completed_dates }
+        : {}),
     };
   } catch {
     return createDefaultStudyState();
