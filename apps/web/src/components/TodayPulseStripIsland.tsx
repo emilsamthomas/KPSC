@@ -1,9 +1,14 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
 import type { ExamCalendarDocument } from "@kpsc/core/calendar-ics";
-import { generateUserAlerts } from "@kpsc/core/alerts";
+import {
+  generateUserAlerts,
+  prioritizeTargetExams,
+  type PrioritizedTargetExamOption,
+} from "@kpsc/core/alerts";
 import { computeHonestReadiness, type ExamReadinessTargetMeta } from "@kpsc/core/readiness";
 import { computeStudyStreak } from "@kpsc/core/study-state";
-import { loadStudyState } from "../lib/studyEngine.ts";
+import type { ThulasiApplication, ThulasiTrackerStore } from "@kpsc/core/thulasi-tracker";
+import { loadStudyState, saveStudyState } from "../lib/studyEngine.ts";
 
 interface Props {
   exams: ExamReadinessTargetMeta[];
@@ -35,6 +40,8 @@ interface NextBestAction {
 
 const ACTIVE_MOCK_STORAGE_KEY = "kpsc_active_mock_v1";
 const ACTIVE_MOCK_MAX_AGE_MS = 6 * 60 * 60 * 1000;
+const THULASI_STORAGE_KEY = "kpsc_thulasi_applications_v1";
+const MANUAL_TARGET_STORAGE_KEY = "kpsc_pulse_target_exam_v1";
 
 function formatRemainingClock(seconds: number): string {
   const safe = Math.max(0, Math.floor(seconds));
@@ -47,14 +54,52 @@ function stripTrailingArrow(label: string): string {
   return label.replace(/\s*→\s*$/, "").trim();
 }
 
+function readThulasiApplications(): ThulasiApplication[] {
+  if (typeof window === "undefined") return [];
+  try {
+    const raw = window.localStorage.getItem(THULASI_STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw) as Partial<ThulasiTrackerStore>;
+    return Array.isArray(parsed?.applications) ? parsed.applications : [];
+  } catch {
+    return [];
+  }
+}
+
+function readManualTargetExam(): string | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const val = window.localStorage.getItem(MANUAL_TARGET_STORAGE_KEY);
+    return val && val.trim() ? val.trim() : null;
+  } catch {
+    return null;
+  }
+}
+
+function formatAppliedOptionLabel(opt: PrioritizedTargetExamOption): string {
+  if (opt.days_until !== null) {
+    const kindLabel = opt.next_date_kind === "confirmation" ? "Confirm" : "Exam";
+    const dayLabel = opt.days_until === 0 ? "today" : `in ${opt.days_until}d`;
+    return `${opt.exam.title_en} — ${kindLabel} ${dayLabel}`;
+  }
+  if (opt.category_numbers.length > 0) {
+    return `${opt.exam.title_en} — Applied (Cat. ${opt.category_numbers[0]})`;
+  }
+  return `${opt.exam.title_en} — Applied`;
+}
+
 export default function TodayPulseStripIsland({ exams, calendar }: Props) {
   const [hydrated, setHydrated] = useState(false);
   const [lastStudied, setLastStudied] = useState<LastStudied | null>(null);
   const [interruptedMock, setInterruptedMock] = useState<InterruptedMockSummary | null>(null);
+  const [thulasiApps, setThulasiApps] = useState<ThulasiApplication[]>([]);
+  const [manualExamId, setManualExamId] = useState<string | null>(null);
   const [stateTick, setStateTick] = useState(0);
 
   useEffect(() => {
     setHydrated(true);
+    setThulasiApps(readThulasiApplications());
+    setManualExamId(readManualTargetExam());
     setStateTick((t) => t + 1);
     try {
       const raw = window.localStorage.getItem("kpsc_last_studied");
@@ -99,31 +144,95 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
     } catch {
       // ignore storage errors
     }
+
+    const handleStorage = () => {
+      setThulasiApps(readThulasiApplications());
+      setManualExamId(readManualTargetExam());
+      setStateTick((t) => t + 1);
+    };
+    window.addEventListener("storage", handleStorage);
+    return () => window.removeEventListener("storage", handleStorage);
   }, []);
+
+  const handleSelectTargetExam = (nextExamId: string) => {
+    setManualExamId(nextExamId);
+    try {
+      window.localStorage.setItem(MANUAL_TARGET_STORAGE_KEY, nextExamId);
+    } catch {
+      // ignore storage errors
+    }
+    try {
+      const st = loadStudyState();
+      st.profile = {
+        ...st.profile,
+        exam_id: nextExamId,
+        updated_at: new Date().toISOString(),
+      };
+      saveStudyState(st);
+    } catch {
+      // ignore storage errors
+    }
+    setStateTick((t) => t + 1);
+  };
 
   const summary = useMemo(() => {
     const st = loadStudyState();
-    const targetId = st.candidate_profile?.target_exams?.[0] ?? st.profile?.exam_id ?? exams[0]?.exam_id ?? "degree-prelims";
-    const targetExam = exams.find((e) => e.exam_id === targetId) ?? exams[0] ?? {
+    const prioritized = prioritizeTargetExams(
+      exams,
+      st,
+      calendar,
+      thulasiApps,
+      new Date(),
+      manualExamId,
+    );
+    const activeOption =
+      prioritized.all.find((opt) => opt.exam.exam_id === prioritized.default_exam_id) ??
+      prioritized.all[0] ??
+      null;
+    const targetExam = activeOption?.exam ?? exams[0] ?? {
       exam_id: "degree-prelims",
       title_en: "Degree Level Prelims",
       topic_ids: [],
     };
+
     const readiness = computeHonestReadiness(st, targetExam);
-    const alerts = generateUserAlerts(st, calendar, [readiness]);
-    const topDeadline = alerts.find((a) => a.category === "deadline") ?? alerts[0] ?? null;
+    const alerts = generateUserAlerts(st, calendar, [readiness], new Date(), thulasiApps);
+    const activeAlerts = alerts.filter((a) => !a.dismissed);
+
+    const topAppliedDeadline =
+      activeAlerts.find(
+        (a) =>
+          a.category === "deadline" &&
+          (a.source_kind === "applied_confirmation" || a.source_kind === "applied_exam"),
+      ) ?? null;
+
+    const topOpenApplication =
+      activeAlerts.find(
+        (a) =>
+          a.source_kind === "open_application" &&
+          (a.category === "deadline" || a.category === "eligible_post"),
+      ) ?? null;
+
+    const topDeadline = topAppliedDeadline ?? topOpenApplication;
+    const deadlineCardKind: "applied" | "open_application" | "empty" = topAppliedDeadline
+      ? "applied"
+      : topOpenApplication
+        ? "open_application"
+        : "empty";
+
     const dueMistakes = st.error_log.filter((e) => !e.graduated).length;
     const dueCards = readiness.overdue_cards;
     const totalDue = dueMistakes + dueCards;
     const hasDob = Boolean(st.candidate_profile?.date_of_birth);
-    const hasAttempts = (st.mock_attempts?.length ?? 0) > 0 || (st.topic_mastery && Object.keys(st.topic_mastery).length > 0);
+    const hasAttempts =
+      (st.mock_attempts?.length ?? 0) > 0 ||
+      Object.keys(st.topic_stats ?? {}).length > 0;
 
-    const deadlineSeverity = String((topDeadline as { severity?: string } | null)?.severity ?? "").toLowerCase();
+    const deadlineSeverity = String(topDeadline?.severity ?? "").toLowerCase();
     const isUrgentDeadline =
       topDeadline?.category === "deadline" &&
       (deadlineSeverity === "urgent" ||
-        deadlineSeverity === "critical" ||
-        /\b(today|tomorrow|[0-3]\s*day)/i.test(topDeadline.title));
+        /\b(today|tomorrow|[0-3]\s*day|in [0-3]d)\b/i.test(topDeadline.title));
 
     let nextBestAction: NextBestAction;
     if (interruptedMock) {
@@ -137,11 +246,16 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
         urgent: true,
       };
     } else if (isUrgentDeadline && topDeadline) {
+      const isAppliedAlert =
+        topDeadline.source_kind === "applied_confirmation" ||
+        topDeadline.source_kind === "applied_exam";
       nextBestAction = {
         kind: "urgent_deadline",
-        badge: "Closing Soon",
+        badge: isAppliedAlert ? "Applied Deadline" : "Closing Soon",
         headline: topDeadline.title,
-        detail: "Eligible KPSC application deadline approaching — verify and submit on Thulasi.",
+        detail: isAppliedAlert
+          ? "Your tracked Thulasi application has an approaching deadline."
+          : "Eligible KPSC application window closing soon — verify and apply on Thulasi.",
         cta: `${stripTrailingArrow(topDeadline.action_label)} →`,
         href: topDeadline.action_href,
         urgent: true,
@@ -180,15 +294,25 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
     const streak = computeStudyStreak(st.daily_log, st.daily_capsule_completed_dates, todayLocalIso);
 
     return {
+      prioritized,
+      activeOption,
       readiness,
       topDeadline,
+      deadlineCardKind,
       dueMistakes,
       dueCards,
       totalDue,
       nextBestAction,
       streak,
     };
-  }, [exams, calendar, stateTick, interruptedMock]);
+  }, [exams, calendar, thulasiApps, manualExamId, stateTick, interruptedMock]);
+
+  const activeBadgeText =
+    summary.activeOption?.group === "applied"
+      ? summary.activeOption.days_until !== null
+        ? `Applied · ${summary.activeOption.days_until === 0 ? "Today" : `${summary.activeOption.days_until}d`}`
+        : "Applied"
+      : "Eligible";
 
   return (
     <section
@@ -200,8 +324,43 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
         <div style="display:flex; align-items:center; flex-wrap:wrap; gap:0.45rem;">
           <strong style="font-size:0.98rem;">Today&apos;s Study Pulse</strong>
-          <span style="font-size:0.82rem; color:var(--muted);">
-            Target: {summary.readiness.exam_title}
+          <label
+            style="display:inline-flex; align-items:center; gap:0.35rem; font-size:0.82rem; color:var(--muted); max-width:100%;"
+          >
+            <span>Target:</span>
+            <select
+              aria-label="Target Exam"
+              data-target-exam-select="true"
+              value={summary.readiness.exam_id}
+              onChange={(e) => handleSelectTargetExam((e.currentTarget as HTMLSelectElement).value)}
+              style="font-size:0.82rem; font-weight:600; padding:0.2rem 0.45rem; border-radius:6px; border:1px solid var(--border); background:var(--surface-alt); color:var(--ink); max-width:min(320px, 68vw);"
+            >
+              {summary.prioritized.applied.length > 0 && (
+                <optgroup label={`Applied (${summary.prioritized.applied.length}) — Nearest First`}>
+                  {summary.prioritized.applied.map((opt) => (
+                    <option key={opt.exam.exam_id} value={opt.exam.exam_id}>
+                      {formatAppliedOptionLabel(opt)}
+                    </option>
+                  ))}
+                </optgroup>
+              )}
+              {summary.prioritized.eligible.length > 0 && (
+                <optgroup label={`Eligible Exams (${summary.prioritized.eligible.length})`}>
+                  {summary.prioritized.eligible.map((opt) => (
+                    <option key={opt.exam.exam_id} value={opt.exam.exam_id}>
+                      {opt.exam.title_en}
+                    </option>
+                  ))}
+                </optgroup>
+              )}
+            </select>
+          </label>
+          <span
+            class={summary.activeOption?.group === "applied" ? "badge badge-ok" : "badge"}
+            data-target-exam-status="true"
+            style="font-size:0.72rem;"
+          >
+            {activeBadgeText}
           </span>
           <span
             class={summary.streak.current_streak > 0 ? "badge badge-ok" : "badge"}
@@ -213,6 +372,9 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
           </span>
         </div>
         <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.65rem;">
+          <a href="/applications/" style="font-size:0.82rem; font-weight:700; text-decoration:none;">
+            My Applications ({hydrated ? summary.prioritized.applied.length : 0}) →
+          </a>
           <a
             href="https://thulasi.psc.kerala.gov.in/thulasi/"
             target="_blank"
@@ -295,19 +457,32 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
           </a>
         </div>
 
-        {/* 3. Urgent Eligible Deadline */}
-        <div style="padding:0.65rem 0.75rem; border:1px solid var(--border); border-radius:9px; background:var(--surface-alt); display:flex; flex-direction:column; gap:0.35rem;">
+        {/* 3. Applied Deadline or Eligible Open Application */}
+        <div
+          data-deadline-card-kind={summary.deadlineCardKind}
+          style="padding:0.65rem 0.75rem; border:1px solid var(--border); border-radius:9px; background:var(--surface-alt); display:flex; flex-direction:column; gap:0.35rem;"
+        >
           <div style="font-size:0.78rem; color:var(--muted); font-weight:700; text-transform:uppercase;">
-            Next Eligible Deadline
+            {summary.deadlineCardKind === "applied"
+              ? "Next Applied Deadline"
+              : summary.deadlineCardKind === "open_application"
+                ? "Next Open Application"
+                : "Applied Exams & Deadlines"}
           </div>
           <div style="font-size:0.85rem; line-height:1.35;">
-            {summary.topDeadline ? summary.topDeadline.title : "General/Direct Calendar active"}
+            {summary.topDeadline
+              ? summary.topDeadline.title
+              : "No urgent applied exam or open application deadline right now."}
           </div>
           <a
-            href={summary.topDeadline?.action_href ?? "/calendar/"}
+            href={summary.topDeadline?.action_href ?? "/applications/"}
+            target={summary.topDeadline?.external ? "_blank" : undefined}
+            rel={summary.topDeadline?.external ? "noopener noreferrer" : undefined}
             style="font-size:0.82rem; font-weight:700; margin-top:auto; text-decoration:none;"
           >
-            {stripTrailingArrow(summary.topDeadline?.action_label ?? "Check Eligible Dates")} →
+            {summary.topDeadline
+              ? `${stripTrailingArrow(summary.topDeadline.action_label)}${summary.topDeadline.external ? "" : " →"}`
+              : "Track Applied Exams →"}
           </a>
         </div>
 

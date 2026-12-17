@@ -10,6 +10,8 @@ import {
   computeKpscAgeOnJan1,
   createDefaultAlertPreferences,
   createDefaultCandidateProfile,
+  createThulasiApplication,
+  prioritizeTargetExams,
   evaluateCycleEligibility,
   evaluateEntryEligibility,
   generateUserAlerts,
@@ -272,4 +274,106 @@ test("Target Exams auto-includes all eligible exams without 5-exam cap and exclu
   assert.ok(sslcSynced.target_exams.includes("village-field-assistant"));
   assert.ok(!sslcSynced.target_exams.includes("degree-prelims"));
   assert.ok(!sslcSynced.target_exams.includes("plus-two-prelims"));
+});
+
+test("Unapplied upcoming exams are suppressed from alerts while applied exams and Thulasi deadlines surface first", async () => {
+  const raw = await readFile(path.join(repoRoot, "content", "calendar", "exam-calendar.json"), "utf8");
+  const cal = JSON.parse(raw) as ExamCalendarDocument;
+  const st = baseState();
+
+  // On 2026-12-17, Assistant Director of National Savings (exam_date 2027-01-12, 26d away) is NOT applied
+  const unappliedAlerts = generateUserAlerts(st, cal, [], new Date("2026-12-17T00:00:00Z"));
+  assert.ok(
+    !unappliedAlerts.some((a) => a.title.includes("Assistant Director of National Savings")),
+    "Unapplied upcoming exam must not generate an exam study alert",
+  );
+  assert.ok(
+    !unappliedAlerts.some((a) => a.source_kind === "applied_exam"),
+    "No applied_exam alerts should fire when user has not applied to any exam",
+  );
+
+  // Once marked applied in calendar entries, it MUST emit an applied_exam alert
+  const appliedState: StudyEngineState = {
+    ...st,
+    applied_calendar_entries: {
+      "kpsc-2027-jan-asst-director-national-savings": {
+        status: "applied",
+        updated_at: "2026-12-17T00:00:00Z",
+      },
+    },
+  };
+  const appliedAlerts = generateUserAlerts(appliedState, cal, [], new Date("2026-12-17T00:00:00Z"));
+  assert.ok(
+    appliedAlerts.some(
+      (a) => a.source_kind === "applied_exam" && a.title.includes("Assistant Director of National Savings"),
+    ),
+    "Applied upcoming exam must emit an applied_exam alert",
+  );
+
+  // Direct Thulasi application with upcoming exam_date & confirmation_window_end
+  const appClose = createThulasiApplication({
+    category_no: "227/2026",
+    post_name: "Police Constable Trainee",
+    department_or_district: "Kerala Police",
+    exam_date: "2027-01-05",
+    confirmation_window_end: "2026-12-22",
+    status: "confirmation_pending",
+    exam_id: "police-cpo-fire-excise",
+  });
+  const appFar = createThulasiApplication({
+    category_no: "051/2026",
+    post_name: "Degree Level Prelims",
+    department_or_district: "Various",
+    exam_date: "2027-02-11",
+    status: "confirmed",
+    exam_id: "degree-prelims",
+  });
+  const thulasiAlerts = generateUserAlerts(st, cal, [], new Date("2026-12-17T00:00:00Z"), [appFar, appClose]);
+  assert.ok(
+    thulasiAlerts.some((a) => a.source_kind === "applied_confirmation" && a.title.includes("Police Constable Trainee")),
+  );
+  assert.ok(
+    thulasiAlerts.some((a) => a.source_kind === "applied_exam" && a.title.includes("Police Constable Trainee")),
+  );
+
+  // Target exam prioritization: never alphabetical BFO; nearest applied exam wins
+  const exams = [
+    { exam_id: "beat-forest-officer", title_en: "Beat Forest Officer (BFO)", topic_ids: [] },
+    { exam_id: "degree-prelims", title_en: "Degree Level Prelims", topic_ids: [] },
+    { exam_id: "police-cpo-fire-excise", title_en: "CPO / Fire / Excise", topic_ids: [] },
+    { exam_id: "sslc-prelims-ldc", title_en: "10th Level Prelims & LDC", topic_ids: [] },
+  ];
+
+  // Without applied apps: core track (degree-prelims) wins over alphabetical beat-forest-officer
+  const noApplied = prioritizeTargetExams(exams, st, cal, [], new Date("2026-12-17T00:00:00Z"));
+  assert.equal(noApplied.applied.length, 0);
+  assert.equal(noApplied.default_exam_id, "degree-prelims");
+  assert.equal(noApplied.eligible[0]?.exam.exam_id, "degree-prelims");
+
+  // With applied apps: nearest applied exam (police-cpo-fire-excise, 5d to confirm) wins over degree-prelims (56d)
+  const withApplied = prioritizeTargetExams(
+    exams,
+    st,
+    cal,
+    [appFar, appClose],
+    new Date("2026-12-17T00:00:00Z"),
+  );
+  assert.deepEqual(
+    withApplied.applied.map((x) => x.exam.exam_id),
+    ["police-cpo-fire-excise", "degree-prelims"],
+  );
+  assert.equal(withApplied.default_exam_id, "police-cpo-fire-excise");
+  assert.ok(!withApplied.eligible.some((x) => x.exam.exam_id === "police-cpo-fire-excise"));
+  assert.ok(!withApplied.eligible.some((x) => x.exam.exam_id === "degree-prelims"));
+
+  // Explicit manual selection overrides default
+  const manual = prioritizeTargetExams(
+    exams,
+    st,
+    cal,
+    [appFar, appClose],
+    new Date("2026-12-17T00:00:00Z"),
+    "sslc-prelims-ldc",
+  );
+  assert.equal(manual.default_exam_id, "sslc-prelims-ldc");
 });
