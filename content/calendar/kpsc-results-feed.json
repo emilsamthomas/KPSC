@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "polled_at": "2026-12-17T06:00:00.000Z",
+  "source": "keralapsc.gov.in (public result & answer key feeds)",
+  "items": [
+    {
+      "feed_id": "kpsc-shortlist-227-2026",
+      "item_type": "shortlist",
+      "category_numbers": ["227/2026"],
+      "title": "Shortlist — Police Constable (Trainee) Armed Police Battalion (Cat. No. 227/2026)",
+      "published_at": "2026-12-15",
+      "url": "https://www.keralapsc.gov.in/short-list",
+      "source_endpoint": "kpsc_shortlist"
+    },
+    {
+      "feed_id": "kpsc-final-key-227-2026",
+      "item_type": "final_key",
+      "category_numbers": ["227/2026"],
+      "title": "Final Answer Key — Police Constable (Trainee) OMR Exam (Cat. No. 227/2026)",
+      "published_at": "2026-12-10",
+      "url": "https://www.keralapsc.gov.in/answerkey_omrexams",
+      "source_endpoint": "kpsc_omr_key"
+    },
+    {
+      "feed_id": "kpsc-ranked-list-503-2023",
+      "item_type": "ranked_list",
+      "category_numbers": ["503/2023"],
+      "title": "Ranked List — Lower Division Clerk (LDC) Various Departments (Cat. No. 503/2023)",
+      "published_at": "2026-12-12",
+      "url": "https://www.keralapsc.gov.in/ranked-list",
+      "source_endpoint": "kpsc_ranked_list"
+    },
+    {
+      "feed_id": "kpsc-probability-list-145-2024",
+      "item_type": "probability_list",
+      "category_numbers": ["145/2024"],
+      "title": "Probability List — Last Grade Servants (LGS) Various Departments (Cat. No. 145/2024)",
+      "published_at": "2026-12-08",
+      "url": "https://www.keralapsc.gov.in/probability-list",
+      "source_endpoint": "kpsc_probability_list"
+    },
+    {
+      "feed_id": "kpsc-provisional-key-041-2026",
+      "item_type": "provisional_key",
+      "category_numbers": ["041/2026"],
+      "title": "Provisional Answer Key — Accountant / Accounts Clerk (Cat. No. 041/2026)",
+      "published_at": "2026-12-14",
+      "url": "https://www.keralapsc.gov.in/answerkey_omrexams",
+      "source_endpoint": "kpsc_omr_key"
+    },
+    {
+      "feed_id": "kpsc-exam-calendar-2026-q4",
+      "item_type": "exam_calendar",
+      "category_numbers": ["227/2026", "041/2026"],
+      "title": "Kerala PSC Official Examination Programme & Confirmation Schedule (2026)",
+      "published_at": "2026-12-01",
+      "url": "https://www.keralapsc.gov.in/exam-calendar",
+      "source_endpoint": "kpsc_exam_calendar"
+    }
+  ]
+}
