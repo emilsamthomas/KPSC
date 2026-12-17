@@ -169,16 +169,6 @@ function stripTags(html) {
 
 /**
  * Dedicated parser for KPSC Thulasi's "My Application" (`scripts/application.php`) year tabs.
- *
- * Exact Thulasi DOM structure:
- * - Summary row (`tr.row-a` / `tr.row-b`):
- *   - Cell 1: `<b>227/2026 - POLICE CONSTABLE (TRAINEE)</b> ... Department ... Selection for : THRISSUR`
- *   - Cell 2: `Submitted` / `Disposed` / `Rejected` / `Admitted`
- * - Detail row (`<tr id="app227_2026_08" ...>`) right below it:
- *   - `Category Code District/Statewide : 227/2026 THRISSUR`
- *   - `Application submitted on : 17/12/2026 08:48:23`
- *   - `Application Status : Submitted`
- *   - `Place where you prefer to write the Examination : District - THRISSUR Taluk - TALAPPILLY ...`
  */
 export function parseThulasiMyApplicationsHtml(html, yearLabel = "") {
   const rows = [];
@@ -186,7 +176,6 @@ export function parseThulasiMyApplicationsHtml(html, yearLabel = "") {
     return rows;
   }
 
-  // Pair each summary row (`tr.row-a` / `tr.row-b`) with its following detail row (`tr[id^="app"]`)
   const trRegex = /<tr\b([^>]*)>([\s\S]*?)<\/tr>/gi;
   const allTrs = [];
   let m;
@@ -208,7 +197,6 @@ export function parseThulasiMyApplicationsHtml(html, yearLabel = "") {
     const cat = normalizeCategoryNo(postCellText);
     if (!cat) continue;
 
-    // Extract Post Name from <b>...</b> and Department from text after </b>
     const boldMatch = postCellHtml.match(/<b\b[^>]*>([\s\S]*?)<\/b>/i);
     let postName = boldMatch ? stripTags(boldMatch[1]) : postCellText;
     postName = postName.replace(/(?<!\d[/-])\b\d{1,4}\s*\/\s*20[1-3]\d\s*[-–:]?\s*/, "").trim();
@@ -222,14 +210,12 @@ export function parseThulasiMyApplicationsHtml(html, yearLabel = "") {
     }
     const department = afterBold || "Kerala PSC";
 
-    // Look ahead for nested detail rows inside the following `<tr id="app...">`
     let appDate = null;
     let districtOrStatewide = selectionDistrict;
     let detailStatus = statusCellText;
     let examPreference = null;
     let detailRemarks = "";
 
-    // Find matching detail block `id="app<catNum>_<year>_..."` in the full HTML
     const catParts = cat.split("/");
     const appRowIdRe = new RegExp(
       `<tr\\b[^>]*id="app0*${Number(catParts[0])}_${catParts[1]}[^"]*"[^>]*>([\\s\\S]*?)<\\/table>\\s*<\\/div>\\s*<\\/td>\\s*<\\/tr>`,
@@ -396,16 +382,21 @@ export function parseThulasiHallTicketHtml(html) {
 export function applyCommonTestsToRows(rows, commonTests) {
   if (!commonTests.length) return rows;
   const norm = (s) => String(s ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  const GENERIC_SINGLE = new Set(["assistant", "supervisor", "officer", "clerk", "attender", "trainee", "inspector"]);
   return rows.map((row) => {
-    if (row.status === "disposed") return row;
+    if (row.status === "disposed" || row.exam_date || row.register_no) return row;
     const postNorm = norm(row.post_name);
     if (!postNorm) return row;
-    const match = commonTests.find((ct) =>
-      ct.post_tokens.some((tok) => {
+    const match = commonTests.find((ct) => {
+      if (ct.exam_date && row.application_date && ct.exam_date < row.application_date) return false;
+      return ct.post_tokens.some((tok) => {
         const t = norm(tok);
-        return t.length >= 5 && (postNorm.includes(t) || t.includes(postNorm));
-      }),
-    );
+        if (t.length < 6 || GENERIC_SINGLE.has(t)) return false;
+        const words = t.split(" ").filter((w) => w.length >= 3);
+        if (words.length === 1) return postNorm === t;
+        return postNorm === t || postNorm.includes(t) || t.includes(postNorm);
+      });
+    });
     if (!match) return row;
     return {
       ...row,
@@ -932,7 +923,6 @@ async function main() {
         register_no: row.register_no ?? prev?.register_no ?? null,
       });
     } else if (prev) {
-      // Preserve richer metadata from lower-priority row (e.g. application_date / department from My Application when status is admitted)
       dedupedByKey.set(k, {
         ...prev,
         post_name: prev.post_name && !prev.post_name.startsWith("KPSC Post (") ? prev.post_name : row.post_name,
