@@ -8,6 +8,7 @@ import {
   isDeadlineWithinDays,
   matchCategoryNumbers,
   matchFeedItemsToApplications,
+  mergeSyncedThulasiApplications,
   normalizeCategoryNo,
   parseThulasiApplicationsPaste,
   THULASI_PORTAL_URL,
@@ -156,6 +157,9 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
   const [checkingFeed, setCheckingFeed] = useState(false);
   const [feedMessage, setFeedMessage] = useState<string | null>(null);
   const [notifPermission, setNotifPermission] = useState<string>("default");
+  const [isLocalHost, setIsLocalHost] = useState(false);
+  const [syncingLocal, setSyncingLocal] = useState(false);
+  const [localSyncStatus, setLocalSyncStatus] = useState<string | null>(null);
 
   // Views & Filters
   const [groupTab, setGroupTab] = useState<"active" | "disposed" | "all">("active");
@@ -193,6 +197,12 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
     if (matched.new_alerts.length > 0) {
       sendBrowserNotifications(matched.new_alerts);
     }
+    const host = typeof window !== "undefined" ? window.location.hostname : "";
+    const local = host === "localhost" || host === "127.0.0.1";
+    setIsLocalHost(local);
+    if (local) {
+      void pullLocalThulasiSnapshot(true);
+    }
   }, [initialFeed]);
 
   function updateStore(updater: (prev: ThulasiTrackerStore) => ThulasiTrackerStore) {
@@ -201,6 +211,66 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
       persistStore(next);
       return next;
     });
+  }
+
+  async function pullLocalThulasiSnapshot(silent = false) {
+    if (typeof window === "undefined") return;
+    const host = window.location.hostname;
+    if (host !== "localhost" && host !== "127.0.0.1") return;
+    if (!silent) {
+      setSyncingLocal(true);
+      setLocalSyncStatus(null);
+    }
+    try {
+      const res = await fetch("/api/local/thulasi-sync", { cache: "no-store" });
+      if (!res.ok) {
+        if (!silent) setLocalSyncStatus("Local sync endpoint unavailable on this host.");
+        return;
+      }
+      const data = (await res.json()) as {
+        synced_at?: string | null;
+        applications?: ThulasiApplication[];
+      };
+      const rows = Array.isArray(data.applications) ? data.applications : [];
+      if (rows.length === 0) {
+        if (!silent) {
+          setLocalSyncStatus("No local snapshot yet — run `npm run thulasi:sync:local` in your terminal.");
+        }
+        return;
+      }
+      let added = 0;
+      let updated = 0;
+      const hints = calendarLookup.map((c) => ({ category_no: c.category_no, exam_id: c.exam_id }));
+      updateStore((prev) => {
+        const merged = mergeSyncedThulasiApplications(prev.applications, rows, hints);
+        added = merged.added_count;
+        updated = merged.updated_count;
+        const matched = matchFeedItemsToApplications(
+          { ...prev, applications: merged.applications },
+          feed.items ?? [],
+        );
+        if (matched.new_alerts.length > 0) {
+          sendBrowserNotifications(matched.new_alerts);
+        }
+        return {
+          ...prev,
+          applications: matched.applications,
+          alerts: matched.all_alerts,
+          seen_alert_keys: matched.seen_alert_keys,
+          last_checked_at: new Date().toISOString(),
+        };
+      });
+      if (!silent || added > 0 || updated > 0) {
+        const stamp = data.synced_at ? new Date(data.synced_at).toLocaleString() : "just now";
+        setLocalSyncStatus(
+          `Synced local Thulasi snapshot (${added} added, ${updated} updated · snapshot ${stamp}).`,
+        );
+      }
+    } catch {
+      if (!silent) setLocalSyncStatus("Could not reach local sync API.");
+    } finally {
+      if (!silent) setSyncingLocal(false);
+    }
   }
 
   async function checkPublicKpscFeeds() {
@@ -699,6 +769,18 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
           >
             📋 Paste from Thulasi "My Applications"
           </button>
+          {isLocalHost && (
+            <button
+              type="button"
+              class="btn"
+              data-sync-local-snapshot="true"
+              disabled={syncingLocal}
+              onClick={() => void pullLocalThulasiSnapshot(false)}
+              title="Pull latest snapshot created by `npm run thulasi:sync:local` (localhost only)"
+            >
+              {syncingLocal ? "Syncing Local..." : "🔄 Sync Local Snapshot"}
+            </button>
+          )}
         </div>
         <a
           href={THULASI_PORTAL_URL}
@@ -709,6 +791,11 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
         >
           Open Official KPSC Thulasi Portal ↗
         </a>
+        {isLocalHost && localSyncStatus && (
+          <div style="flex-basis:100%; font-size:0.82rem; color:var(--accent); font-weight:600;">
+            {localSyncStatus}
+          </div>
+        )}
       </section>
 
       {/* Add / Edit Form */}
