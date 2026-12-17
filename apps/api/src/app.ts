@@ -127,6 +127,7 @@ export async function handleApiRequest(req: ApiRequest, repoRoot: string): Promi
   }
 }
 
+
 function isLoopbackLocalRequest(req: ApiRequest): boolean {
   // Never expose local personal Thulasi sync on Cloud Run or when Firestore cloud storage is active
   if (process.env.K_SERVICE || isFirestoreEnabled()) return false;
@@ -149,16 +150,24 @@ function isLoopbackLocalRequest(req: ApiRequest): boolean {
 }
 
 async function resolveLocalSyncToken(repoRoot: string): Promise<string | null> {
-  const fromEnv = (process.env.THULASI_LOCAL_SYNC_TOKEN ?? "").trim();
+  const fromEnv = (process.env.THULASI_LOCAL_SYNC_TOKEN ?? process.env.KPSC_LOCAL_SYNC_TOKEN ?? "").trim();
   if (fromEnv) return fromEnv;
   try {
     const raw = await readFile(path.join(repoRoot, ".env.local"), "utf8");
+    let fallback: string | null = null;
     for (const line of raw.split(/\r?\n/)) {
-      const m = line.match(/^\s*THULASI_LOCAL_SYNC_TOKEN\s*=\s*(.*?)\s*$/);
-      if (m && m[1]) {
-        return m[1].replace(/^['"]|['"]$/g, "").trim() || null;
+      const mPrimary = line.match(/^\s*THULASI_LOCAL_SYNC_TOKEN\s*=\s*(.*?)\s*$/);
+      if (mPrimary && mPrimary[1]) {
+        const val = mPrimary[1].replace(/^['"]|['"]$/g, "").trim();
+        if (val) return val;
+      }
+      const mFallback = line.match(/^\s*KPSC_LOCAL_SYNC_TOKEN\s*=\s*(.*?)\s*$/);
+      if (mFallback && mFallback[1] && !fallback) {
+        const val = mFallback[1].replace(/^['"]|['"]$/g, "").trim();
+        if (val) fallback = val;
       }
     }
+    if (fallback) return fallback;
   } catch {
     // .env.local not present
   }
@@ -218,6 +227,7 @@ async function dispatchAuthorizedRequest(
           synced_at?: string | null;
           source?: string;
           applications?: ThulasiApplication[];
+          dashboard_extras?: Record<string, unknown> | null;
         };
         return {
           status: 200,
@@ -227,6 +237,10 @@ async function dispatchAuthorizedRequest(
             synced_at: parsed.synced_at ?? null,
             source: parsed.source ?? "local_playwright_sync",
             applications: Array.isArray(parsed.applications) ? parsed.applications : [],
+            dashboard_extras:
+              parsed.dashboard_extras && typeof parsed.dashboard_extras === "object"
+                ? parsed.dashboard_extras
+                : null,
           },
         };
       } catch {
@@ -238,11 +252,13 @@ async function dispatchAuthorizedRequest(
             synced_at: null,
             source: "local_playwright_sync",
             applications: [],
+            dashboard_extras: null,
           },
         };
       }
     }
 
+    // POST requires matching local sync token if THULASI_LOCAL_SYNC_TOKEN is configured
     const expectedToken = await resolveLocalSyncToken(repoRoot);
     if (expectedToken) {
       const provided = (req.localSyncToken ?? "").trim();
@@ -252,22 +268,40 @@ async function dispatchAuthorizedRequest(
     }
 
     const payload = (req.body && typeof req.body === "object"
-      ? (req.body as { applications?: unknown; synced_at?: unknown; source?: unknown })
-      : {}) as { applications?: unknown; synced_at?: unknown; source?: unknown };
+      ? (req.body as {
+          applications?: unknown;
+          synced_at?: unknown;
+          source?: unknown;
+          dashboard_extras?: unknown;
+        })
+      : {}) as {
+      applications?: unknown;
+      synced_at?: unknown;
+      source?: unknown;
+      dashboard_extras?: unknown;
+    };
 
     if (!Array.isArray(payload.applications)) {
       return { status: 400, body: { error: "invalid_applications_array" } };
     }
 
     let existingApps: ThulasiApplication[] = [];
+    let existingExtras: Record<string, unknown> | null = null;
     try {
       const rawExisting = await readFile(syncFile, "utf8");
-      const parsedExisting = JSON.parse(rawExisting) as { applications?: ThulasiApplication[] };
+      const parsedExisting = JSON.parse(rawExisting) as {
+        applications?: ThulasiApplication[];
+        dashboard_extras?: Record<string, unknown> | null;
+      };
       if (Array.isArray(parsedExisting.applications)) {
         existingApps = parsedExisting.applications;
       }
+      if (parsedExisting.dashboard_extras && typeof parsedExisting.dashboard_extras === "object") {
+        existingExtras = parsedExisting.dashboard_extras;
+      }
     } catch {
       existingApps = [];
+      existingExtras = null;
     }
 
     let calendarHints: Array<{ category_no: string; exam_id: string }> = [];
@@ -292,15 +326,24 @@ async function dispatchAuthorizedRequest(
       nowIso,
     );
 
+    const nextExtras =
+      payload.dashboard_extras &&
+      typeof payload.dashboard_extras === "object" &&
+      !Array.isArray(payload.dashboard_extras)
+        ? (payload.dashboard_extras as Record<string, unknown>)
+        : existingExtras;
+
     const snapshot = {
       version: 1,
       synced_at: nowIso,
       source: typeof payload.source === "string" ? payload.source : "local_playwright_sync",
       applications: merged.applications,
+      ...(nextExtras ? { dashboard_extras: nextExtras } : {}),
     };
 
     await mkdir(syncDir, { recursive: true });
-    await writeFile(syncFile, `${JSON.stringify(snapshot, null, 2)}\n`, "utf8");
+    await writeFile(syncFile, `${JSON.stringify(snapshot, null, 2)}
+`, "utf8");
 
     return {
       status: 200,

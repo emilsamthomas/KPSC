@@ -1,28 +1,23 @@
 #!/usr/bin/env node
 /**
- * Private Local-Only KPSC Thulasi Application Sync CLI (Human-in-the-Loop CAPTCHA)
+ * Private Local-Only KPSC Thulasi Full Dashboard Sync CLI (Human-in-the-Loop CAPTCHA)
  *
  * Security & Ethics Guardrails:
  * - Strictly local CLI — reads credentials ONLY from gitignored `.env.local` (or env vars).
  * - Never logs, prints, or persists passwords.
  * - Headed Chromium only: auto-fills User ID & Password, pauses for you to solve the
  *   official Thulasi CAPTCHA manually, and hard-aborts on any login error (zero retries).
- * - Read-only navigation with polite human-paced delays (1.5s–2.5s) and a 10-minute cooldown.
- * - Writes normalized snapshot to gitignored `storage/sync/thulasi-applications.local.json`
+ * - Read-only navigation with polite human-paced delays (1.5s–2.4s) and a 10-minute cooldown.
+ * - Writes normalized, sorted snapshot to gitignored `storage/sync/thulasi-applications.local.json`
  *   and POSTs to localhost `http://127.0.0.1:8787/api/local/thulasi-sync` if running.
  *
- * Captures full Thulasi dashboard data across ALL year tabs:
- * - My Application (`scripts/application.php`) — every year tab (2026, 2025, 2024, ...)
- * - Admission Ticket (`scripts/hallticket.php`) — every year tab (direct + Common Test tickets, centers, dates, register nos)
- * - Confirmation for Exams (`scripts/Confirmation.php`) — Active Confirmation + Previous Confirmation history
- * - My Results (`scripts/results.php`) — personal published result entries
- * - Profile Messages (`scripts/message.php`) — official KPSC profile messages
- *
- * Usage:
- *   npm run thulasi:sync:local                # Live headed Playwright sync
- *   npm run thulasi:sync:local -- --force     # Bypass 10-minute cooldown
- *   npm run thulasi:sync:local -- --dump-html # Also save post-login HTML to storage/sync/thulasi-debug/
- *   npm run thulasi:sync:local -- --dry-run   # Test parser + local snapshot merge with built-in sample HTML
+ * Captures ALL Thulasi dashboard sections:
+ * 1. My Profile (`scripts/ProfileLanding.php` + `profilemenu.php`): Personal, Education/Qualifications, Work Experience, Physical/Additional
+ * 2. My Application (`scripts/application.php`): ALL year tabs (2026, 2025, 2024, ...)
+ * 3. Confirmation for Exams (`scripts/Confirmation.php`): Active + Previous Confirmation (`#etype2`)
+ * 4. Admission Ticket (`scripts/hallticket.php`): ALL year tabs (direct + Common Test tickets, centers, dates, register nos)
+ * 5. My Results (`scripts/results.php`): ALL 4 tabs (Short List, Ranked List, Examination Mark, Advice Memo)
+ * 6. Profile Messages (`scripts/message.php`)
  */
 
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -38,7 +33,7 @@ const PROFILE_DIR = path.join(SYNC_DIR, "thulasi-browser-profile");
 const DEBUG_DIR = path.join(SYNC_DIR, "thulasi-debug");
 
 const THULASI_URL = "https://thulasi.psc.kerala.gov.in/thulasi/";
-const COOLDOWN_MS = 10 * 60 * 1000; // 10 minutes polite minimum interval
+const COOLDOWN_MS = 10 * 60 * 1000;
 
 const args = new Set(process.argv.slice(2));
 const DRY_RUN = args.has("--dry-run");
@@ -49,7 +44,7 @@ function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-function randomHumanDelay(minMs = 1500, maxMs = 2500) {
+function randomHumanDelay(minMs = 1500, maxMs = 2400) {
   return sleep(Math.floor(minMs + Math.random() * (maxMs - minMs)));
 }
 
@@ -87,9 +82,7 @@ async function loadDotEnvLocal() {
 }
 
 /**
- * Strict Kerala PSC Category Number matcher:
- * - Requires forward slash `/` and realistic KPSC notification year (2010–2035)
- * - Uses negative lookbehind `(?<!\d[/-])` so DD/MM/YYYY dates like `17/12/2026` NEVER match `12/2026`!
+ * Strict Kerala PSC Category Number matcher (forward slash + year 2010–2035, never matches DD/MM/YYYY dates).
  */
 export function normalizeCategoryNo(raw) {
   const m = String(raw ?? "").match(/(?<!\d[/-])\b(\d{1,4})\s*\/\s*(20[1-3]\d)\b/);
@@ -127,7 +120,13 @@ function extractAllIsoDates(text) {
 
 function inferStatusFromRow(text, tabHint) {
   const lower = `${tabHint} ${text}`.toLowerCase();
-  if (lower.includes("disposed") || lower.includes("rejected") || lower.includes("cancelled") || lower.includes("not shortlisted")) {
+  if (
+    lower.includes("disposed") ||
+    lower.includes("rejected") ||
+    lower.includes("cancelled") ||
+    lower.includes("not shortlisted") ||
+    lower.includes("did not submit your confirmation")
+  ) {
     return "disposed";
   }
   if (lower.includes("admission ticket") || lower.includes("hall ticket") || lower.includes("admitted")) {
@@ -136,7 +135,7 @@ function inferStatusFromRow(text, tabHint) {
   if (lower.includes("confirm now") || lower.includes("confirmation pending") || lower.includes("pending confirmation")) {
     return "confirmation_pending";
   }
-  if (lower.includes("confirmed") || lower.includes("previous_confirmation")) {
+  if (lower.includes("confirmed") || lower.includes("confirmation received") || lower.includes("previous_confirmation")) {
     return "confirmed";
   }
   if (lower.includes("shortlist") || lower.includes("ranked list") || lower.includes("probability list")) {
@@ -269,6 +268,81 @@ export function parseThulasiMyApplicationsHtml(html, yearLabel = "") {
       exam_preference: examPreference,
       thulasi_raw_status: detailStatus || "Submitted",
       status_note: `Synced from Thulasi My Application${yearLabel ? ` (${yearLabel})` : ""} — ${detailStatus || "Submitted"}`,
+    });
+  }
+
+  return rows;
+}
+
+/**
+ * Dedicated parser for KPSC Thulasi's "Confirmation for Exams" (`scripts/Confirmation.php`) —
+ * handles both Active Confirmation and Previous Confirmation (`tabConfirmMsg_*` / `tabConfirmOTP_*`).
+ */
+export function parseThulasiConfirmationHtml(html, mode = "active") {
+  const rows = [];
+  if (!/tabConfirmMsg_/i.test(html)) {
+    return rows;
+  }
+
+  const blocks = [
+    ...html.matchAll(/<tr\b[^>]*id="tabConfirmMsg_([^"]+)"[^>]*>([\s\S]*?)(?=<tr\b[^>]*id="tabConfirmMsg_|<\/form>|<div id="footer")/gi),
+  ];
+
+  for (const blk of blocks) {
+    const blockHtml = blk[2];
+    const blockText = stripTags(blockHtml);
+    const cat = normalizeCategoryNo(blockText);
+    if (!cat) continue;
+
+    // Extract Post Name cleanly from the first row's second cell
+    const firstTr = blockHtml.match(/<tr\b[^>]*>([\s\S]*?)<\/tr>/i);
+    const firstTds = firstTr ? [...firstTr[1].matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map((c) => stripTags(c[1])) : [];
+    const postRaw = (firstTds[1] ?? "").trim();
+    const postName =
+      postRaw && !/name of post|തസ്തികയുടെ പേര്/i.test(postRaw) ? postRaw : `KPSC Post (${cat})`;
+
+    // Extract Confirmation Last Date
+    const lastDateMatch = blockText.match(/Last Date for submitting confirmation[^0-9]*(\d{1,2}[/-]\d{1,2}[/-]\d{4})/i);
+    const confirmation_window_end = lastDateMatch ? toIsoDate(lastDateMatch[1]) : null;
+
+    // Extract Examination Date
+    const examDateMatch = blockText.match(/Examination Date[^0-9]*(\d{1,2}[/-]\d{1,2}[/-]\d{4})/i);
+    const exam_date = examDateMatch ? toIsoDate(examDateMatch[1]) : null;
+
+    // Extract Confirmation received date & medium
+    const confirmedMatch = blockText.match(/Confirmation received on\s*(\d{1,2}[/-]\d{1,2}[/-]\d{4})/i);
+    const missedMatch = /did not submit your confirmation|not submitted/i.test(blockText);
+    const mediumMatch = blockText.match(/opted\s+([A-Za-z]+)\s+as\s+medium/i);
+    const mediumNote = mediumMatch ? ` · Medium: ${mediumMatch[1]}` : "";
+
+    let status = mode === "active" ? "confirmation_pending" : "confirmed";
+    let disposed_reason = null;
+    let disposed_note = null;
+    let status_note = `Synced from Thulasi Confirmation (${mode})`;
+
+    if (confirmedMatch) {
+      status = "confirmed";
+      status_note = `Confirmation submitted on ${toIsoDate(confirmedMatch[1]) ?? confirmedMatch[1]}${mediumNote}`;
+    } else if (missedMatch) {
+      status = "disposed";
+      disposed_reason = "other";
+      disposed_note = `Confirmation window closed (${confirmation_window_end ?? "past"}) — not submitted`;
+      status_note = disposed_note;
+    }
+
+    rows.push({
+      category_no: cat,
+      post_name: postName,
+      department_or_district: "Kerala PSC / Statewide",
+      application_date: null,
+      exam_date,
+      confirmation_window_start: null,
+      confirmation_window_end,
+      register_no: null,
+      status,
+      disposed_reason,
+      disposed_note,
+      status_note,
     });
   }
 
@@ -410,11 +484,130 @@ export function applyCommonTestsToRows(rows, commonTests) {
 }
 
 /**
- * Header-aware fallback parser for Thulasi HTML tables (Confirmation, Results, dry-run fixtures).
+ * Parse Thulasi `My Results` tabs (`Short List`, `Ranked List`, `Examination Mark`, `Advice Memo`).
+ */
+export function parseThulasiResultsTabHtml(html, tabLabel = "Examination Mark") {
+  const entries = [];
+  const trMatches = html.match(/<tr\b[\s\S]*?<\/tr>/gi) ?? [];
+  let headers = [];
+
+  for (const tr of trMatches) {
+    if (/<table\b/i.test(tr)) continue;
+    const ths = [...tr.matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/gi)].map((c) => stripTags(c[1]).toLowerCase());
+    if (ths.length >= 2) {
+      headers = ths;
+      continue;
+    }
+    const tds = [...tr.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map((c) => stripTags(c[1]));
+    if (tds.length < 2) continue;
+    const joined = tds.join(" | ");
+    if (/no\s+(?:short\s+lists|ranked\s+lists|examination\s+mark|marks|advice\s+memo|records)\s+available/i.test(joined)) {
+      continue;
+    }
+
+    const cat = normalizeCategoryNo(joined);
+    const hasMarkSignal = /\b\d{1,3}(?:\.\d{1,2})?\b/.test(joined) && (cat || /mark|score|rank|omr|written|interview|total|test/i.test(joined));
+    if (!cat && !hasMarkSignal) continue;
+
+    const findByHeader = (patterns) => {
+      for (let i = 0; i < headers.length && i < tds.length; i++) {
+        if (patterns.some((p) => headers[i].includes(p))) return tds[i];
+      }
+      return "";
+    };
+
+    const dates = extractAllIsoDates(joined);
+    const markCell = findByHeader(["mark", "score", "total", "obtained"]);
+    const markMatch = (markCell || joined).match(/\b(\d{1,3}(?:\.\d{1,2})?)\s*(?:\/\s*(\d{2,3}))?\b/);
+    const regCell = findByHeader(["register", "reg"]);
+    const regMatch = (regCell || joined).match(/\b([A-Z]?\s*\d{6,10})\b/i);
+    const postCell =
+      findByHeader(["post", "name of post", "exam"]) ||
+      tds.find((c) => c.length > 5 && !/^\d+(\.\d+)?$/.test(c) && !toIsoDate(c)) ||
+      (cat ? `KPSC Post (${cat})` : tabLabel);
+
+    entries.push({
+      tab: tabLabel,
+      category_no: cat || null,
+      post_name: postCell.replace(/(?<!\d[/-])\b\d{1,4}\s*\/\s*20[1-3]\d\s*[-–:]?\s*/, "").trim(),
+      register_no: regMatch ? regMatch[1].replace(/\s+/g, " ").trim() : null,
+      exam_date: dates[0] ?? null,
+      marks_scored: markCell || (markMatch ? markMatch[1] : null),
+      raw_cells: tds.filter(Boolean).slice(0, 8),
+    });
+  }
+  return entries;
+}
+
+/**
+ * Extract structured key-value pairs and table rows from Thulasi `My Profile` sub-pages
+ * (Personal Details, Education/Qualifications, Work Experience, Physical/Additional).
+ */
+export function parseThulasiProfileSectionHtml(html, sectionName = "profile") {
+  const fields = {};
+  const records = [];
+  const tableMatches = html.match(/<table[\s\S]*?<\/table>/gi) ?? [];
+
+  for (const tableHtml of tableMatches) {
+    const trMatches = tableHtml.match(/<tr\b[\s\S]*?<\/tr>/gi) ?? [];
+    if (trMatches.length === 0) continue;
+
+    let headers = [];
+    for (const tr of trMatches) {
+      if (/<table\b/i.test(tr)) continue;
+      const ths = [...tr.matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/gi)].map((c) => stripTags(c[1]));
+      if (ths.length >= 2) {
+        headers = ths;
+        continue;
+      }
+      const tds = [...tr.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map((c) => stripTags(c[1]));
+      if (tds.length < 2) continue;
+
+      // Key : Value pattern (e.g. ["Date of Birth", ":", "24-03-2005"] or ["Height", "175 cm"])
+      if (tds.length === 3 && tds[1] === ":" && tds[0].length > 1 && tds[0].length < 80 && tds[2]) {
+        const k = tds[0].replace(/\s+/g, " ").trim();
+        if (!/password|captcha|access code/i.test(k)) {
+          fields[k] = tds[2];
+        }
+        continue;
+      }
+      if (tds.length === 2 && headers.length === 0 && tds[0].length > 1 && tds[0].length < 70 && tds[1]) {
+        const k = tds[0].replace(/:$/, "").trim();
+        if (!/password|captcha|access code/i.test(k)) {
+          fields[k] = tds[1];
+        }
+        continue;
+      }
+
+      // Tabular record (Education / Qualification / Experience list)
+      if (headers.length >= 2) {
+        const obj = {};
+        for (let i = 0; i < headers.length && i < tds.length; i++) {
+          const hk = headers[i] || `col_${i}`;
+          if (tds[i]) obj[hk] = tds[i];
+        }
+        if (Object.keys(obj).length >= 2) records.push(obj);
+      } else if (tds.length >= 3) {
+        const nonEmpty = tds.filter(Boolean);
+        if (nonEmpty.length >= 2 && !/no\s+records|not\s+available/i.test(nonEmpty.join(" "))) {
+          records.push({ cells: nonEmpty });
+        }
+      }
+    }
+  }
+
+  return { section: sectionName, fields, records };
+}
+
+/**
+ * Header-aware fallback parser for generic HTML tables (dry-run fixtures, etc.).
  */
 export function parseThulasiTablesFromHtml(html, tabHint = "active") {
   if (/id="tabApplication"|Year-wise Applications submitted by you/i.test(html)) {
     return parseThulasiMyApplicationsHtml(html, tabHint);
+  }
+  if (/tabConfirmMsg_/i.test(html)) {
+    return parseThulasiConfirmationHtml(html, tabHint === "previous_confirmation" ? "previous" : "active");
   }
   if (/Admission Tickets Download Center/i.test(html)) {
     return parseThulasiHallTicketHtml(html).directRows;
@@ -424,7 +617,7 @@ export function parseThulasiTablesFromHtml(html, tabHint = "active") {
   const tableMatches = html.match(/<table[\s\S]*?<\/table>/gi) ?? [];
 
   for (const tableHtml of tableMatches) {
-    const trMatches = tableHtml.match(/<tr[\s\S]*?<\/tr>/gi) ?? [];
+    const trMatches = tableHtml.match(/<tr\b[\s\S]*?<\/tr>/gi) ?? [];
     if (trMatches.length < 2) continue;
 
     let headers = [];
@@ -438,15 +631,6 @@ export function parseThulasiTablesFromHtml(html, tabHint = "active") {
       if (tds.length < 2) continue;
 
       const joined = tds.join(" | ");
-      if (
-        headers.length === 0 &&
-        /cat\.?\s*no|category/i.test(joined) &&
-        /post|department|status|applied|confirm/i.test(joined)
-      ) {
-        headers = tds.map((c) => c.toLowerCase());
-        continue;
-      }
-
       const cat = normalizeCategoryNo(joined);
       if (!cat) continue;
 
@@ -464,10 +648,7 @@ export function parseThulasiTablesFromHtml(html, tabHint = "active") {
         tds.find((c) => c.length > 4 && !/^\d+$/.test(c) && !normalizeCategoryNo(c) && !toIsoDate(c)) ||
         `KPSC Post (${cat})`;
 
-      const dept =
-        findByHeader(["department", "district", "office"]) ||
-        "Kerala PSC / Statewide";
-
+      const dept = findByHeader(["department", "district", "office"]) || "Kerala PSC / Statewide";
       const appDateRaw = findByHeader(["applied", "application date", "submitted", "date of application"]);
       const examDateRaw = findByHeader(["exam date", "date of exam", "test date"]);
       const confWindowRaw = findByHeader(["confirmation", "confirm", "last date"]);
@@ -507,9 +688,6 @@ export function parseThulasiTablesFromHtml(html, tabHint = "active") {
   return rows;
 }
 
-/**
- * Extract recent Profile Messages from `scripts/message.php` (text summary + date + any Category No).
- */
 function parseThulasiProfileMessagesHtml(html) {
   const messages = [];
   const trMatches = html.match(/<tr\b[\s\S]*?<\/tr>/gi) ?? [];
@@ -518,7 +696,7 @@ function parseThulasiProfileMessagesHtml(html) {
     const tds = [...tr.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map((c) => stripTags(c[1]));
     if (tds.length < 2) continue;
     const joined = tds.join(" — ").trim();
-    if (joined.length < 15 || /^(sl\.?\s*no|date|subject|message)/i.test(joined)) continue;
+    if (joined.length < 15 || /^(sl\.?\s*no|date|subject|message|messages for me)/i.test(joined)) continue;
     const dates = extractAllIsoDates(joined);
     const cat = normalizeCategoryNo(joined) || null;
     if (dates.length > 0 || cat || /exam|confirm|ticket|shortlist|rank|application|post/i.test(joined)) {
@@ -531,6 +709,41 @@ function parseThulasiProfileMessagesHtml(html) {
     if (messages.length >= 30) break;
   }
   return messages;
+}
+
+/**
+ * Sort applications cleanly for daily study & follow-up:
+ * 1. Upcoming exam or open confirmation window (nearest date first)
+ * 2. Active / Submitted applications (newest application_date first)
+ * 3. Past Admitted / Confirmed / Result Published (newest exam_date / application_date first)
+ * 4. Disposed / Missed confirmation (newest first)
+ */
+export function sortApplicationsForDashboard(apps, todayIso = new Date().toISOString().slice(0, 10)) {
+  const tier = (a) => {
+    const nextDate = a.exam_date && a.exam_date >= todayIso
+      ? a.exam_date
+      : a.confirmation_window_end && a.confirmation_window_end >= todayIso
+        ? a.confirmation_window_end
+        : null;
+    if (nextDate && a.status !== "disposed") return 0;
+    if (a.status === "confirmation_pending" || a.status === "applied_active") return 1;
+    if (a.status === "result_published" || a.status === "admitted" || a.status === "confirmed") return 2;
+    return 3;
+  };
+
+  return [...apps].sort((a, b) => {
+    const ta = tier(a);
+    const tb = tier(b);
+    if (ta !== tb) return ta - tb;
+    if (ta === 0) {
+      const da = a.exam_date && a.exam_date >= todayIso ? a.exam_date : (a.confirmation_window_end ?? "9999-12-31");
+      const db = b.exam_date && b.exam_date >= todayIso ? b.exam_date : (b.confirmation_window_end ?? "9999-12-31");
+      return da.localeCompare(db);
+    }
+    const fa = a.exam_date ?? a.application_date ?? "0000-00-00";
+    const fb = b.exam_date ?? b.application_date ?? "0000-00-00";
+    return fb.localeCompare(fa);
+  });
 }
 
 const DRY_RUN_SAMPLE_HTML = {
@@ -631,7 +844,7 @@ function mergeRowsLocally(existingApps, syncedRows, nowIso) {
       }
     }
   }
-  return { applications: Array.from(byKey.values()), added, updated };
+  return { applications: sortApplicationsForDashboard(Array.from(byKey.values())), added, updated };
 }
 
 async function checkCooldown() {
@@ -654,20 +867,23 @@ async function checkCooldown() {
   }
 }
 
-async function openThulasiSection(page, phpScript, fallbackLabels = []) {
+async function openThulasiSection(page, phpScript, fallbackLabels = [], showSidebar = false, sidebarPhp = "") {
   const clicked = await page
-    .evaluate((script) => {
-      const link = document.querySelector(`a[onclick*="${script}"]`);
-      if (link) {
-        link.click();
-        return true;
-      }
-      if (typeof window.ShowPage === "function") {
-        window.ShowPage(script, "false", "", "CloseAppNavi");
-        return true;
-      }
-      return false;
-    }, phpScript)
+    .evaluate(
+      ({ script, sb, sbPhp }) => {
+        const link = document.querySelector(`a[onclick*="${script}"]`);
+        if (link) {
+          link.click();
+          return true;
+        }
+        if (typeof window.ShowPage === "function") {
+          window.ShowPage(script, sb ? "true" : "false", sbPhp, "CloseAppNavi");
+          return true;
+        }
+        return false;
+      },
+      { script: phpScript, sb: showSidebar, sbPhp: sidebarPhp },
+    )
     .catch(() => false);
 
   if (!clicked) {
@@ -680,14 +896,10 @@ async function openThulasiSection(page, phpScript, fallbackLabels = []) {
     }
   }
   await page.waitForLoadState("networkidle", { timeout: 10_000 }).catch(() => {});
-  await randomHumanDelay(1700, 2500);
+  await randomHumanDelay(1600, 2400);
 }
 
-/**
- * Click every year tab inside `.dhtmlgoodies_tabPane > div` (e.g. 2026, 2025, 2024)
- * so all AJAX-loaded year tables populate into the DOM.
- */
-async function iterateDhtmlGoodiesYearTabs(page, onTabHtml) {
+async function iterateDhtmlGoodiesTabs(page, onTabHtml) {
   const tabs = page.locator(".dhtmlgoodies_tabPane > div");
   const count = await tabs.count().catch(() => 0);
   if (count === 0) {
@@ -700,7 +912,7 @@ async function iterateDhtmlGoodiesYearTabs(page, onTabHtml) {
     if (i > 0) {
       await tab.click().catch(() => {});
       await page.waitForLoadState("networkidle", { timeout: 10_000 }).catch(() => {});
-      await randomHumanDelay(1500, 2300);
+      await randomHumanDelay(1500, 2200);
     }
     const html = await page.content();
     await onTabHtml(label, html);
@@ -733,8 +945,17 @@ async function scrapeLiveWithPlaywright(config) {
   const extracted = [];
   const commonTests = [];
   const dashboardExtras = {
+    profile: {
+      personal: {},
+      education: [],
+      experience: [],
+      other_sections: {},
+    },
     common_tests: [],
-    results: [],
+    marks: [],
+    shortlists: [],
+    ranked_lists: [],
+    advice_memos: [],
     messages: [],
     years_synced: [],
   };
@@ -784,12 +1005,75 @@ async function scrapeLiveWithPlaywright(config) {
       }
     }
 
-    console.log("[thulasi:sync:local] Logged in. Reading ALL Thulasi dashboard sections politely...");
-    await randomHumanDelay(1500, 2200);
+    console.log("[thulasi:sync:local] Logged in. Pulling ALL Thulasi dashboard sections politely...");
+    await randomHumanDelay(1400, 2100);
 
-    // 1. My Application (`scripts/application.php`) — ALL Year Tabs (2026, 2025, 2024, ...)
+    // 1. My Profile (`scripts/ProfileLanding.php` + `profilemenu.php`): Personal, Education, Work Experience, Physical
+    await openThulasiSection(page, "scripts/ProfileLanding.php", ["My Profile"], true, "profilemenu.php");
+    const profileLandingHtml = await page.content();
+    if (DUMP_HTML) {
+      await writeFile(path.join(DEBUG_DIR, "thulasi-profile-landing.html"), profileLandingHtml, "utf8");
+    }
+    const landingParsed = parseThulasiProfileSectionHtml(profileLandingHtml, "landing");
+    Object.assign(dashboardExtras.profile.personal, landingParsed.fields);
+
+    // Discover safe read-only links inside the Profile sidebar menu
+    const profileLinks = await page
+      .evaluate(() => {
+        const links = Array.from(document.querySelectorAll('a[onclick*="ShowPage"]'));
+        const out = [];
+        const seen = new Set();
+        for (const a of links) {
+          const text = (a.textContent || "").replace(/\s+/g, " ").trim();
+          const onclick = a.getAttribute("onclick") || "";
+          const m = onclick.match(/ShowPage\s*\(\s*["']([^"']+)["']/i);
+          if (!m) continue;
+          const script = m[1];
+          if (
+            !/personal|basic|communication|address|qualif|educat|experien|work|service|physical|height|weight|prefer|special|categor|caste|community|declaration|view\s+profile|my\s+profile/i.test(
+              `${text} ${script}`,
+            )
+          ) {
+            continue;
+          }
+          if (/passwd|password|photo|sign|delete|logout|aadhaar|feedback|faq/i.test(`${text} ${script}`)) {
+            continue;
+          }
+          if (seen.has(script)) continue;
+          seen.add(script);
+          out.push({ text: text || script, script });
+        }
+        return out;
+      })
+      .catch(() => []);
+
+    for (const pl of profileLinks) {
+      if (pl.script === "scripts/ProfileLanding.php") continue;
+      await openThulasiSection(page, pl.script, [pl.text], true, "profilemenu.php");
+      const secHtml = await page.content();
+      const slug = pl.text.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "").slice(0, 32) || "section";
+      if (DUMP_HTML) {
+        await writeFile(path.join(DEBUG_DIR, `thulasi-profile-${slug}.html`), secHtml, "utf8");
+      }
+      const parsed = parseThulasiProfileSectionHtml(secHtml, pl.text);
+      if (/qualif|educat/i.test(`${pl.text} ${pl.script}`)) {
+        dashboardExtras.profile.education.push(...parsed.records);
+        if (Object.keys(parsed.fields).length) dashboardExtras.profile.other_sections[pl.text] = parsed.fields;
+      } else if (/experien|work|service/i.test(`${pl.text} ${pl.script}`)) {
+        dashboardExtras.profile.experience.push(...parsed.records);
+        if (Object.keys(parsed.fields).length) dashboardExtras.profile.other_sections[pl.text] = parsed.fields;
+      } else if (/personal|basic|comm|address|physical/i.test(`${pl.text} ${pl.script}`)) {
+        Object.assign(dashboardExtras.profile.personal, parsed.fields);
+        if (parsed.records.length) dashboardExtras.profile.other_sections[pl.text] = parsed.records;
+      } else {
+        dashboardExtras.profile.other_sections[pl.text] = { fields: parsed.fields, records: parsed.records };
+      }
+      console.log(`  - Profile [${pl.text}]: ${Object.keys(parsed.fields).length} field(s), ${parsed.records.length} record(s)`);
+    }
+
+    // 2. My Application (`scripts/application.php`) — ALL Year Tabs (2026, 2025, 2024, ...)
     await openThulasiSection(page, "scripts/application.php", ["My Application", "My Applications"]);
-    await iterateDhtmlGoodiesYearTabs(page, async (yearLabel, html) => {
+    await iterateDhtmlGoodiesTabs(page, async (yearLabel, html) => {
       if (DUMP_HTML) {
         await writeFile(path.join(DEBUG_DIR, `thulasi-my-application-${yearLabel.replace(/[^a-z0-9]/gi, "_")}.html`), html, "utf8");
       }
@@ -801,13 +1085,13 @@ async function scrapeLiveWithPlaywright(config) {
       extracted.push(...parsed);
     });
 
-    // 2. Confirmation for Exams (`scripts/Confirmation.php`) — Active + Previous Confirmation
+    // 3. Confirmation for Exams (`scripts/Confirmation.php`) — Active + Previous Confirmation
     await openThulasiSection(page, "scripts/Confirmation.php", ["Confirmation for Exams", "Confirmation"]);
     const activeConfHtml = await page.content();
     if (DUMP_HTML) {
       await writeFile(path.join(DEBUG_DIR, "thulasi-confirmation-active.html"), activeConfHtml, "utf8");
     }
-    const activeConfRows = parseThulasiTablesFromHtml(activeConfHtml, "confirmation_pending");
+    const activeConfRows = parseThulasiConfirmationHtml(activeConfHtml, "active");
     console.log(`  - Confirmation [Active]: found ${activeConfRows.length} active confirmation call(s)`);
     extracted.push(...activeConfRows);
 
@@ -815,19 +1099,19 @@ async function scrapeLiveWithPlaywright(config) {
     if (await prevConfRadio.isVisible().catch(() => false)) {
       await prevConfRadio.click().catch(() => {});
       await page.waitForLoadState("networkidle", { timeout: 10_000 }).catch(() => {});
-      await randomHumanDelay(1500, 2300);
+      await randomHumanDelay(1500, 2200);
       const prevConfHtml = await page.content();
       if (DUMP_HTML) {
         await writeFile(path.join(DEBUG_DIR, "thulasi-confirmation-previous.html"), prevConfHtml, "utf8");
       }
-      const prevConfRows = parseThulasiTablesFromHtml(prevConfHtml, "previous_confirmation");
+      const prevConfRows = parseThulasiConfirmationHtml(prevConfHtml, "previous");
       console.log(`  - Confirmation [Previous]: found ${prevConfRows.length} past confirmation(s)`);
       extracted.push(...prevConfRows);
     }
 
-    // 3. Admission Ticket (`scripts/hallticket.php`) — ALL Year Tabs (2026, 2025, ...)
+    // 4. Admission Ticket (`scripts/hallticket.php`) — ALL Year Tabs (2026, 2025, ...)
     await openThulasiSection(page, "scripts/hallticket.php", ["Admission Ticket"]);
-    await iterateDhtmlGoodiesYearTabs(page, async (yearLabel, html) => {
+    await iterateDhtmlGoodiesTabs(page, async (yearLabel, html) => {
       if (DUMP_HTML) {
         await writeFile(path.join(DEBUG_DIR, `thulasi-admitted-${yearLabel.replace(/[^a-z0-9]/gi, "_")}.html`), html, "utf8");
       }
@@ -844,18 +1128,27 @@ async function scrapeLiveWithPlaywright(config) {
     });
     dashboardExtras.common_tests = commonTests;
 
-    // 4. My Results (`scripts/results.php`)
+    // 5. My Results (`scripts/results.php`) — ALL 4 Tabs (Short List, Ranked List, Examination Mark, Advice Memo)
     await openThulasiSection(page, "scripts/results.php", ["My Results"]);
-    const resHtml = await page.content();
-    if (DUMP_HTML) {
-      await writeFile(path.join(DEBUG_DIR, "thulasi-results.html"), resHtml, "utf8");
-    }
-    const resultRows = parseThulasiTablesFromHtml(resHtml, "result_published");
-    console.log(`  - My Results: found ${resultRows.length} result row(s)`);
-    dashboardExtras.results = resultRows;
-    extracted.push(...resultRows);
+    await iterateDhtmlGoodiesTabs(page, async (tabLabel, html) => {
+      const slug = tabLabel.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "") || "tab";
+      if (DUMP_HTML) {
+        await writeFile(path.join(DEBUG_DIR, `thulasi-results-${slug}.html`), html, "utf8");
+      }
+      const entries = parseThulasiResultsTabHtml(html, tabLabel);
+      console.log(`  - My Results [${tabLabel}]: found ${entries.length} entry/entries`);
+      if (/mark/i.test(tabLabel)) {
+        dashboardExtras.marks.push(...entries);
+      } else if (/rank/i.test(tabLabel)) {
+        dashboardExtras.ranked_lists.push(...entries);
+      } else if (/advice/i.test(tabLabel)) {
+        dashboardExtras.advice_memos.push(...entries);
+      } else {
+        dashboardExtras.shortlists.push(...entries);
+      }
+    });
 
-    // 5. Profile Messages (`scripts/message.php`)
+    // 6. Profile Messages (`scripts/message.php`)
     await openThulasiSection(page, "scripts/message.php", ["Profile Messages"]);
     const msgHtml = await page.content();
     if (DUMP_HTML) {
@@ -869,7 +1162,8 @@ async function scrapeLiveWithPlaywright(config) {
   }
 
   return {
-    rows: applyCommonTestsToRows(extracted, commonTests),
+    rows: extracted,
+    commonTests,
     dashboardExtras,
   };
 }
@@ -880,6 +1174,7 @@ async function main() {
 
   const nowIso = new Date().toISOString();
   let syncedRows = [];
+  let commonTests = [];
   let dashboardExtras = null;
 
   if (DRY_RUN) {
@@ -890,10 +1185,10 @@ async function main() {
   } else {
     const live = await scrapeLiveWithPlaywright(config);
     syncedRows = live.rows;
+    commonTests = live.commonTests ?? [];
     dashboardExtras = live.dashboardExtras;
   }
 
-  // Deduplicate rows across tabs (preferring higher-specificity status)
   const priority = {
     result_published: 5,
     admitted: 4,
@@ -938,7 +1233,7 @@ async function main() {
       });
     }
   }
-  const finalRows = Array.from(dedupedByKey.values());
+  const finalRows = sortApplicationsForDashboard(applyCommonTestsToRows(Array.from(dedupedByKey.values()), commonTests));
 
   // 1. Try POSTing to running local API server first
   let syncedViaApi = false;
@@ -952,6 +1247,7 @@ async function main() {
         synced_at: nowIso,
         source: DRY_RUN ? "local_dry_run" : "local_playwright_sync",
         applications: finalRows,
+        ...(dashboardExtras ? { dashboard_extras: dashboardExtras } : {}),
       }),
     });
     if (res.ok) {
@@ -966,7 +1262,7 @@ async function main() {
     // Local API not running — fall back to writing snapshot file directly
   }
 
-  // 2. Write snapshot (plus dashboard_extras if present) to gitignored storage/sync/thulasi-applications.local.json
+  // 2. Write sorted snapshot + full dashboard_extras to gitignored storage/sync/thulasi-applications.local.json
   if (!syncedViaApi) {
     await mkdir(SYNC_DIR, { recursive: true });
     let existingApps = [];
@@ -993,7 +1289,7 @@ async function main() {
       "utf8",
     );
     console.log(
-      `[thulasi:sync:local] Saved local snapshot (${SNAPSHOT_FILE}): ` +
+      `[thulasi:sync:local] Saved sorted local snapshot (${SNAPSHOT_FILE}): ` +
         `${merged.added} added, ${merged.updated} updated, ${merged.applications.length} total.`,
     );
   }
