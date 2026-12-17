@@ -72,3 +72,5 @@ jobs:
             echo "No new watcher or Gazette calendar changes."
           fi
           rm -f watcher-pr-body.md
+          node pipelines/ts/poll-kpsc-results.mjs --self-test
+          node pipelines/ts/poll-kpsc-results.mjs
