@@ -5,7 +5,9 @@ import {
   computeKpscAgeOnJan1,
   evaluateCycleEligibility,
   evaluateEntryEligibility,
+  evaluateExamTargetEligibility,
   SPECIAL_CREDENTIAL_OPTIONS,
+  syncProfileTargetExams,
 } from "@kpsc/core/eligibility";
 import {
   computeHonestReadiness,
@@ -67,10 +69,16 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
   const effectiveApiBase = useMemo(() => resolveApiBase(apiBase || undefined), [apiBase]);
   const [activeTab, setActiveTab] = useState<"readiness" | "profile" | "alerts" | "auth">("readiness");
   const [studyState, setStudyState] = useState<StudyEngineState>(() => loadStudyState());
-  const [profile, setProfile] = useState<CandidateProfile>(() => ({
-    ...createDefaultCandidateProfile(),
-    ...(loadStudyState().candidate_profile ?? {}),
-  }));
+  const [profile, setProfile] = useState<CandidateProfile>(() =>
+    syncProfileTargetExams(
+      {
+        ...createDefaultCandidateProfile(),
+        ...(loadStudyState().candidate_profile ?? {}),
+      },
+      exams,
+      calendar,
+    ),
+  );
   const [alertPrefs, setAlertPrefs] = useState<AlertPreferences>(() => ({
     ...createDefaultAlertPreferences(),
     ...(loadStudyState().alert_preferences ?? {}),
@@ -100,7 +108,13 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
       const loaded = bundle.studyState;
       setStudyState(loaded);
       if (loaded.candidate_profile) {
-        setProfile({ ...createDefaultCandidateProfile(), ...loaded.candidate_profile });
+        setProfile(
+          syncProfileTargetExams(
+            { ...createDefaultCandidateProfile(), ...loaded.candidate_profile },
+            exams,
+            calendar,
+          ),
+        );
       }
       if (loaded.alert_preferences) {
         setAlertPrefs({ ...createDefaultAlertPreferences(), ...loaded.alert_preferences });
@@ -130,7 +144,13 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
             if (!active || !res.synced) return;
             setStudyState(res.state);
             if (res.state.candidate_profile) {
-              setProfile({ ...createDefaultCandidateProfile(), ...res.state.candidate_profile });
+              setProfile(
+                syncProfileTargetExams(
+                  { ...createDefaultCandidateProfile(), ...res.state.candidate_profile },
+                  exams,
+                  calendar,
+                ),
+              );
             }
             if (res.state.alert_preferences) {
               setAlertPrefs({ ...createDefaultAlertPreferences(), ...res.state.alert_preferences });
@@ -172,7 +192,13 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
           saveStudyState(merged);
           setStudyState(merged);
           if (merged.candidate_profile) {
-            setProfile({ ...createDefaultCandidateProfile(), ...merged.candidate_profile });
+            setProfile(
+              syncProfileTargetExams(
+                { ...createDefaultCandidateProfile(), ...merged.candidate_profile },
+                exams,
+                calendar,
+              ),
+            );
           }
           if (merged.alert_preferences) {
             setAlertPrefs({ ...createDefaultAlertPreferences(), ...merged.alert_preferences });
@@ -189,8 +215,9 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
 
   function handleSaveProfile(ev: Event) {
     ev.preventDefault();
+    const synced = syncProfileTargetExams(profile, exams, calendar);
     const updatedProfile: CandidateProfile = {
-      ...profile,
+      ...synced,
       updated_at: new Date().toISOString(),
     };
     const nextState: StudyEngineState = {
@@ -354,7 +381,13 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
         return;
       }
       if (res.state.candidate_profile) {
-        setProfile({ ...createDefaultCandidateProfile(), ...res.state.candidate_profile });
+        setProfile(
+          syncProfileTargetExams(
+            { ...createDefaultCandidateProfile(), ...res.state.candidate_profile },
+            exams,
+            calendar,
+          ),
+        );
       }
       if (res.state.alert_preferences) {
         setAlertPrefs({ ...createDefaultAlertPreferences(), ...res.state.alert_preferences });
@@ -442,10 +475,32 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
   const age2026 = computeKpscAgeOnJan1(profile.date_of_birth, 2026);
   const age2027 = computeKpscAgeOnJan1(profile.date_of_birth, 2027);
 
+  const examTargetEligibility = useMemo(
+    () =>
+      exams.map((ex) => ({
+        exam: ex,
+        res: evaluateExamTargetEligibility(ex, calendar, profile),
+      })),
+    [exams, calendar, profile],
+  );
+  const eligibleTargetExams = useMemo(
+    () => examTargetEligibility.filter((x) => x.res.status !== "not_eligible"),
+    [examTargetEligibility],
+  );
+  const ineligibleTargetExams = useMemo(
+    () => examTargetEligibility.filter((x) => x.res.status === "not_eligible"),
+    [examTargetEligibility],
+  );
+
+  function updateEligibilityCriteria(patch: Partial<CandidateProfile>) {
+    setProfile((prev) =>
+      syncProfileTargetExams({ ...prev, ...patch }, exams, calendar, { forceAuto: true }),
+    );
+  }
+
   function toggleCredential(credId: string) {
     const has = profile.special_credentials.includes(credId);
-    setProfile({
-      ...profile,
+    updateEligibilityCriteria({
       special_credentials: has
         ? profile.special_credentials.filter((c) => c !== credId)
         : [...profile.special_credentials, credId],
@@ -453,11 +508,23 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
   }
 
   function toggleTargetExam(examId: string) {
+    const eligibleIds = eligibleTargetExams.map((x) => x.exam.exam_id);
+    if (!eligibleIds.includes(examId)) return;
     const has = profile.target_exams.includes(examId);
     const next = has
       ? profile.target_exams.filter((id) => id !== examId)
-      : [...profile.target_exams, examId].slice(0, 5);
-    setProfile({ ...profile, target_exams: next.length > 0 ? next : [examId] });
+      : eligibleIds.filter((id) => profile.target_exams.includes(id) || id === examId);
+    const finalTargetExams = next.length > 0 ? next : [examId];
+    setProfile({
+      ...profile,
+      target_exams: finalTargetExams,
+      target_exams_mode:
+        finalTargetExams.length === eligibleIds.length ? "auto_eligible" : "custom",
+    });
+  }
+
+  function selectAllEligibleTargetExams() {
+    setProfile((prev) => syncProfileTargetExams(prev, exams, calendar, { forceAuto: true }));
   }
 
   return (
@@ -690,8 +757,7 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
                   data-profile-dob="true"
                   value={profile.date_of_birth ?? ""}
                   onInput={(ev) =>
-                    setProfile({
-                      ...profile,
+                    updateEligibilityCriteria({
                       date_of_birth: (ev.target as HTMLInputElement).value || null,
                     })
                   }
@@ -709,8 +775,7 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
                   data-profile-quota="true"
                   value={profile.quota_category}
                   onChange={(ev) =>
-                    setProfile({
-                      ...profile,
+                    updateEligibilityCriteria({
                       quota_category: (ev.target as HTMLSelectElement).value as CandidateQuotaCategory,
                     })
                   }
@@ -729,8 +794,7 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
                   data-profile-education="true"
                   value={profile.highest_education}
                   onChange={(ev) =>
-                    setProfile({
-                      ...profile,
+                    updateEligibilityCriteria({
                       highest_education: (ev.target as HTMLSelectElement).value as CandidateEducation,
                     })
                   }
@@ -753,8 +817,7 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
                 <select
                   value={profile.gender}
                   onChange={(ev) =>
-                    setProfile({
-                      ...profile,
+                    updateEligibilityCriteria({
                       gender: (ev.target as HTMLSelectElement).value as CandidateGender,
                     })
                   }
@@ -788,18 +851,32 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
             </div>
 
             <div>
-              <strong style="display:block;font-size:0.88rem;margin-bottom:0.35rem">
-                Target Exams (up to 5 — tracked in Readiness &amp; Alerts)
-              </strong>
+              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.35rem">
+                <strong style="font-size:0.88rem">
+                  Target Exams (All {eligibleTargetExams.length} eligible auto-included · {profile.target_exams.length} tracked in Readiness &amp; Alerts)
+                </strong>
+                {profile.target_exams.length < eligibleTargetExams.length && (
+                  <button
+                    type="button"
+                    class="btn"
+                    style="font-size:0.76rem;padding:0.2rem 0.55rem"
+                    onClick={selectAllEligibleTargetExams}
+                  >
+                    Select All Eligible ({eligibleTargetExams.length})
+                  </button>
+                )}
+              </div>
               <div style="display:flex;flex-wrap:wrap;gap:0.4rem">
-                {exams.slice(0, 12).map((ex) => {
+                {eligibleTargetExams.map(({ exam: ex, res }) => {
                   const active = profile.target_exams.includes(ex.exam_id);
                   return (
                     <button
                       type="button"
                       key={ex.exam_id}
+                      data-target-exam={ex.exam_id}
                       class={active ? "btn btn-primary" : "btn"}
                       style="font-size:0.8rem;padding:0.3rem 0.6rem"
+                      title={res.reasons[0]}
                       onClick={() => toggleTargetExam(ex.exam_id)}
                     >
                       {active ? "✓ " : ""}{ex.title_en}
@@ -807,6 +884,17 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
                   );
                 })}
               </div>
+              {ineligibleTargetExams.length > 0 && (
+                <div style="margin-top:0.5rem;font-size:0.78rem;color:var(--muted)">
+                  <span>Auto-excluded ({ineligibleTargetExams.length} ineligible for your profile): </span>
+                  {ineligibleTargetExams.map(({ exam: ex, res }, idx) => (
+                    <span key={ex.exam_id} title={res.reasons[0]}>
+                      {idx > 0 ? " · " : ""}
+                      {ex.title_en}
+                    </span>
+                  ))}
+                </div>
+              )}
             </div>
 
             <div style="display:flex;flex-wrap:wrap;gap:0.55rem;align-items:center">
