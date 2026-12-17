@@ -215,6 +215,7 @@
         title: "Exam Strategy & App",
         items: [
           ["📅", "Exam Calendar", "/calendar/"],
+          ["🪪", "Thulasi Tracker", "/applications/"],
           ["👤", "Account & Sync", "/account/"],
           ["🧭", "Study Planner", "/planner/"],
           ["📊", "Cutoffs & PET", "/cutoffs/"],

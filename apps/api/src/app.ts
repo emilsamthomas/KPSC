@@ -136,6 +136,21 @@ async function dispatchAuthorizedRequest(
     };
   }
 
+  // ---- Public KPSC Results & Answer Key Feed (server-side polled, no Thulasi credentials) ----
+  if (req.method === "GET" && req.pathname === "/api/thulasi/results-feed") {
+    try {
+      const feedPath = path.join(repoRoot, "content", "calendar", "kpsc-results-feed.json");
+      const raw = await readFile(feedPath, "utf8");
+      const parsed = JSON.parse(raw) as Record<string, unknown>;
+      return { status: 200, body: parsed };
+    } catch {
+      return {
+        status: 200,
+        body: { version: 1, polled_at: new Date().toISOString(), source: "keralapsc.gov.in", items: [] },
+      };
+    }
+  }
+
   // ---- Auth Endpoints (/api/auth/*) ----
   if (req.method === "GET" && req.pathname === "/api/auth/me") {
     const permissions = Array.from(getEffectivePermissions(rules, req.role)).sort();

@@ -602,6 +602,10 @@ const writeTasks: Array<() => Promise<void>> = [
   ...(mainsRaw
     ? [() => writeFile(path.join(publicDataDir, "mains-studio.json"), `${mainsRaw.trim()}\n`, "utf8")]
     : []),
+  () =>
+    readFile(path.join(repoRoot, "content", "calendar", "kpsc-results-feed.json"), "utf8")
+      .then((raw) => writeFile(path.join(publicDataDir, "kpsc-results-feed.json"), `${raw.trim()}\n`, "utf8"))
+      .catch(() => Promise.resolve()),
   ...publishedLessons.map((lesson) => () =>
     writeFile(
       path.join(publicLessonsDir, `${lesson.lesson_id}.json`),
