@@ -239,6 +239,8 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
     setIsLocalHost(local);
     if (local) {
       void pullLocalThulasiSnapshot(true);
+    } else {
+      void pullCloudAccountBundle();
     }
   }, [initialFeed]);
 
@@ -248,6 +250,81 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
       persistStore(next);
       return next;
     });
+  }
+
+  function applyBundleExtras(bundle: {
+    synced_at?: string;
+    years_synced?: string[];
+    applications?: ThulasiApplication[];
+    marks?: LocalDashboardExtras["marks"];
+    education?: NonNullable<LocalDashboardExtras["profile"]>["education"];
+    experience?: NonNullable<LocalDashboardExtras["profile"]>["experience"];
+    physique?: Record<string, string>;
+  }) {
+    setLocalExtras({
+      years_synced: bundle.years_synced,
+      marks: bundle.marks ?? [],
+      profile: {
+        education: bundle.education ?? [],
+        experience: bundle.experience ?? [],
+        personal: bundle.physique ?? {},
+      },
+    });
+    const rows = Array.isArray(bundle.applications) ? bundle.applications : [];
+    if (rows.length > 0) {
+      const hints = calendarLookup.map((c) => ({ category_no: c.category_no, exam_id: c.exam_id }));
+      updateStore((prev) => {
+        const merged = mergeSyncedThulasiApplications(prev.applications, rows, hints);
+        const matched = matchFeedItemsToApplications(
+          { ...prev, applications: merged.applications },
+          feed.items ?? [],
+        );
+        return {
+          ...prev,
+          applications: matched.applications,
+          alerts: matched.all_alerts,
+          seen_alert_keys: matched.seen_alert_keys,
+          last_checked_at: new Date().toISOString(),
+        };
+      });
+    }
+  }
+
+  async function pullCloudAccountBundle() {
+    if (typeof window === "undefined") return;
+    // 1. Check cached localStorage study-engine state first (instant on Web & Android)
+    try {
+      const cached = JSON.parse(window.localStorage.getItem("kpsc_study_engine_v1") || "{}") as {
+        thulasi_sync_bundle?: Parameters<typeof applyBundleExtras>[0];
+      };
+      if (cached?.thulasi_sync_bundle) {
+        applyBundleExtras(cached.thulasi_sync_bundle);
+      }
+    } catch {
+      // ignore
+    }
+    // 2. Also fetch fresh state from Cloud Run API if signed in
+    try {
+      const apiBase = (window as unknown as { __KPSC_API_BASE__?: string }).__KPSC_API_BASE__
+        || "https://kpsc-5aroq6nuza-el.a.run.app";
+      const token = window.localStorage.getItem("kpsc_auth_token_v1") || "";
+      const headers: Record<string, string> = {};
+      if (token) headers["Authorization"] = `Bearer ${token}`;
+      const res = await fetch(`${apiBase}/api/sync/study-state`, {
+        credentials: "include",
+        headers,
+        cache: "no-store",
+      });
+      if (!res.ok) return;
+      const data = (await res.json()) as {
+        state?: { thulasi_sync_bundle?: Parameters<typeof applyBundleExtras>[0] } | null;
+      };
+      if (data?.state?.thulasi_sync_bundle) {
+        applyBundleExtras(data.state.thulasi_sync_bundle);
+      }
+    } catch {
+      // Not signed in or offline
+    }
   }
 
   async function pullLocalThulasiSnapshot(silent = false) {
@@ -840,7 +917,7 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
       </section>
 
       {/* Private Local-Only Thulasi Profile, Education, Experience & Examination Marks */}
-      {isLocalHost && localExtras && (
+      {localExtras && (
         <section
           class="card"
           data-local-thulasi-extras="true"
@@ -849,7 +926,7 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
           <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.65rem;">
             <div>
               <strong style="font-size:0.96rem;">
-                ?? Private Local Thulasi Snapshot (Localhost Only)
+                {isLocalHost ? "?? Private Local Thulasi Snapshot" : "?? Synced Thulasi Snapshot (Cloud Account)"}
               </strong>
               <div style="font-size:0.78rem; color:var(--muted);">
                 Years: {(localExtras.years_synced ?? []).join(", ") || "?"} ? Marks: {(localExtras.marks ?? []).length} ? Qualifications: {(localExtras.profile?.education ?? []).length} ? Experience: {(localExtras.profile?.experience ?? []).length}

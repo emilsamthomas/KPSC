@@ -283,6 +283,17 @@ export interface StudyEngineState {
   mock_attempts?: ReadinessMockAttempt[];
   applied_calendar_entries?: Record<string, AppliedCalendarEntryRecord>;
   daily_capsule_completed_dates?: string[];
+  thulasi_sync_bundle?: ThulasiSyncBundle;
+}
+
+export interface ThulasiSyncBundle {
+  synced_at: string;
+  years_synced?: string[];
+  applications: Array<Record<string, unknown>>;
+  marks?: Array<Record<string, unknown>>;
+  education?: Array<Record<string, unknown>>;
+  experience?: Array<Record<string, unknown>>;
+  physique?: Record<string, string>;
 }
 
 function isPlainRecord(val: unknown): val is Record<string, unknown> {
@@ -593,6 +604,44 @@ export function sanitizeStudyEngineState(raw: unknown): StudyEngineState | null 
         .slice(-365)
     : undefined;
 
+  let thulasiSyncBundle: ThulasiSyncBundle | undefined;
+  if (isPlainRecord(raw.thulasi_sync_bundle) && Array.isArray(raw.thulasi_sync_bundle.applications)) {
+    const b = raw.thulasi_sync_bundle;
+    const safePhys: Record<string, string> = {};
+    if (isPlainRecord(b.physique)) {
+      const allowedKeys = new Set([
+        "Native District",
+        "Residing District",
+        "Height (in cms)",
+        "Chest cms (Before Expansion)",
+        "Chest cms (After Expansion)",
+        "Vision",
+      ]);
+      for (const [pk, pv] of Object.entries(b.physique)) {
+        if (allowedKeys.has(pk) && typeof pv === "string" && pv.trim().length > 0 && pv.length <= 80) {
+          safePhys[pk] = pv.trim();
+        }
+      }
+    }
+    thulasiSyncBundle = {
+      synced_at: safeTimestamp(b.synced_at) || new Date().toISOString(),
+      years_synced: Array.isArray(b.years_synced)
+        ? b.years_synced.filter((y): y is string => typeof y === "string" && /^20\d{2}$/.test(y)).slice(0, 15)
+        : undefined,
+      applications: b.applications.filter((x): x is Record<string, unknown> => isPlainRecord(x)).slice(0, 150),
+      marks: Array.isArray(b.marks)
+        ? b.marks.filter((x): x is Record<string, unknown> => isPlainRecord(x)).slice(0, 50)
+        : undefined,
+      education: Array.isArray(b.education)
+        ? b.education.filter((x): x is Record<string, unknown> => isPlainRecord(x)).slice(0, 20)
+        : undefined,
+      experience: Array.isArray(b.experience)
+        ? b.experience.filter((x): x is Record<string, unknown> => isPlainRecord(x)).slice(0, 20)
+        : undefined,
+      ...(Object.keys(safePhys).length > 0 ? { physique: safePhys } : {}),
+    };
+  }
+
   return {
     version: 1,
     profile: {
@@ -621,6 +670,7 @@ export function sanitizeStudyEngineState(raw: unknown): StudyEngineState | null 
     ...(dailyCapsuleCompletedDates && dailyCapsuleCompletedDates.length > 0
       ? { daily_capsule_completed_dates: dailyCapsuleCompletedDates }
       : {}),
+    ...(thulasiSyncBundle ? { thulasi_sync_bundle: thulasiSyncBundle } : {}),
   };
 }
 
@@ -819,5 +869,15 @@ export function mergeStudyEngineStates(
     ...(mock_attempts ? { mock_attempts } : {}),
     ...(applied_calendar_entries ? { applied_calendar_entries } : {}),
     ...(daily_capsule_completed_dates ? { daily_capsule_completed_dates } : {}),
+    ...(() => {
+      const a = existing.thulasi_sync_bundle;
+      const b = incoming.thulasi_sync_bundle;
+      if (!a && !b) return {};
+      if (a && !b) return { thulasi_sync_bundle: a };
+      if (!a && b) return { thulasi_sync_bundle: b };
+      return {
+        thulasi_sync_bundle: safeTimestamp(b!.synced_at) >= safeTimestamp(a!.synced_at) ? b! : a!,
+      };
+    })(),
   };
 }
