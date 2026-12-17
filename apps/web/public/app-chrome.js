@@ -13,6 +13,28 @@
     } catch (_) {}
   }
 
+  function mirrorStudyStateToIdb() {
+    try {
+      if (typeof indexedDB === "undefined") return;
+      var raw = localStorage.getItem(STUDY_KEY);
+      if (!raw) return;
+      var req = indexedDB.open("kpsc_self_study_db", 1);
+      req.onupgradeneeded = function () {
+        if (!req.result.objectStoreNames.contains("progress")) {
+          req.result.createObjectStore("progress");
+        }
+      };
+      req.onsuccess = function () {
+        try {
+          var db = req.result;
+          var tx = db.transaction("progress", "readwrite");
+          tx.objectStore("progress").put(raw, "study_engine_v1_mirror");
+          tx.oncomplete = function () { db.close(); };
+        } catch (_) {}
+      };
+    } catch (_) {}
+  }
+
   function isNativeShell() {
     if (document.documentElement.classList.contains("is-native-app")) return true;
     try {
@@ -306,7 +328,6 @@
     var path = window.location.pathname || "";
     var match = path.match(/^\/lessons\/(lesson-[^/]+)(?:\/index\.html)?\/?$/);
     if (!match) return;
-    var currentLessonId = match[1];
 
     var prog = document.createElement("div");
     prog.className = "lesson-read-progress";
@@ -326,75 +347,24 @@
       new ResizeObserver(updateProg).observe(document.body);
     }
     updateProg();
-
-    try {
-      var res = await fetch("/data/index-shell.json");
-      if (!res.ok) return;
-      var shell = await res.json();
-      var lessons = Array.isArray(shell && shell.lessons) ? shell.lessons : [];
-      var exams = (shell && shell.coverage && Array.isArray(shell.coverage.exams)) ? shell.coverage.exams : [];
-      if (lessons.length === 0) return;
-
-      var targetExamId = "sslc-prelims-ldc";
-      try {
-        var st = JSON.parse(localStorage.getItem(STUDY_KEY) || "{}");
-        if (st && st.profile && st.profile.exam_id) targetExamId = st.profile.exam_id;
-      } catch (_) {}
-
-      var examObj = null;
-      for (var i = 0; i < exams.length; i++) {
-        if (exams[i] && exams[i].exam_id === targetExamId) {
-          examObj = exams[i];
-          break;
-        }
-      }
-      var modList = examObj && Array.isArray(examObj.referenced_module_ids)
-        ? examObj.referenced_module_ids
-        : (examObj && Array.isArray(examObj.module_ids) ? examObj.module_ids : []);
-      var modSet = new Set(modList);
-      var pool = lessons.filter(function (l) {
-        return modSet.size === 0 || modSet.has(l.module_id);
-      });
-      if (pool.length === 0) pool = lessons;
-
-      var idx = pool.findIndex(function (l) { return l.lesson_id === currentLessonId; });
-      var nextLesson = idx >= 0 ? pool[(idx + 1) % pool.length] : pool[0];
-      if (!nextLesson) return;
-
-      var main = document.querySelector("main");
-      if (!main || document.getElementById("kpsc-next-lesson-card")) return;
-
-      var card = document.createElement("section");
-      card.id = "kpsc-next-lesson-card";
-      card.className = "card no-print";
-      card.style.cssText = "border-left:5px solid var(--accent);margin-top:1rem;";
-      card.innerHTML =
-        '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;">' +
-        '<div><span class="badge badge-accent">Seamless Study Flow</span>' +
-        '<h3 style="margin:0.3rem 0 0.15rem;font-size:1.02rem;">Next in Your Exam Syllabus</h3>' +
-        '<div style="font-size:0.9rem;color:var(--muted);"></div></div>' +
-        '<div style="display:flex;flex-wrap:wrap;gap:0.45rem;">' +
-        '<a class="btn btn-primary" href="/lessons/' + nextLesson.lesson_id + '/">Next Lesson →</a>' +
-        '<a class="btn" href="/mistakes/">Mistake Vault</a>' +
-        "</div></div>";
-      var subDiv = card.querySelector("div > div > div");
-      if (subDiv) {
-        subDiv.textContent = nextLesson.title.en + (nextLesson.title.ml ? " · " + nextLesson.title.ml : "");
-      }
-      main.appendChild(card);
-    } catch (_) {}
   }
 
   applyPrefs();
+  window.addEventListener("pagehide", mirrorStudyStateToIdb);
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "hidden") mirrorStudyStateToIdb();
+  });
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", function () {
       if (isNativeShell()) mountApkChrome();
       else mountWebDisplayButton();
       void mountSeamlessLessonFlow();
+      mirrorStudyStateToIdb();
     });
   } else {
     if (isNativeShell()) mountApkChrome();
     else mountWebDisplayButton();
     void mountSeamlessLessonFlow();
+    mirrorStudyStateToIdb();
   }
 })();

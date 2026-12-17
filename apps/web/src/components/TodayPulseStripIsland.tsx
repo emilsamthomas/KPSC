@@ -43,6 +43,10 @@ function formatRemainingClock(seconds: number): string {
   return `${mins}:${secs.toString().padStart(2, "0")}`;
 }
 
+function stripTrailingArrow(label: string): string {
+  return label.replace(/\s*→\s*$/, "").trim();
+}
+
 export default function TodayPulseStripIsland({ exams, calendar }: Props) {
   const [hydrated, setHydrated] = useState(false);
   const [lastStudied, setLastStudied] = useState<LastStudied | null>(null);
@@ -138,7 +142,7 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
         badge: "Closing Soon",
         headline: topDeadline.title,
         detail: "Eligible KPSC application deadline approaching — verify and submit on Thulasi.",
-        cta: `${topDeadline.action_label} →`,
+        cta: `${stripTrailingArrow(topDeadline.action_label)} →`,
         href: topDeadline.action_href,
         urgent: true,
       };
@@ -164,7 +168,7 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
       nextBestAction = {
         kind: "bottleneck",
         badge: "Next Best Step",
-        headline: `Fix #1 Readiness Gap: ${readiness.bottleneck.action_label}`,
+        headline: `Fix #1 Readiness Gap: ${stripTrailingArrow(readiness.bottleneck.action_label)}`,
         detail: `Current honest readiness: ${readiness.score}/100 (${readiness.band_label}) for ${readiness.exam_title}.`,
         cta: "Start Now →",
         href: readiness.bottleneck.action_href,
@@ -208,9 +212,19 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
             {hydrated && summary.streak.today_capsule_done ? " · ✓ Capsule Done" : ""}
           </span>
         </div>
-        <a href="/account/" style="font-size:0.84rem; font-weight:700; text-decoration:none;">
-          Full Readiness &amp; Alerts →
-        </a>
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.65rem;">
+          <a
+            href="https://thulasi.psc.kerala.gov.in/thulasi/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="font-size:0.82rem; font-weight:700; text-decoration:none;"
+          >
+            Apply on Thulasi ↗
+          </a>
+          <a href="/account/" style="font-size:0.84rem; font-weight:700; text-decoration:none;">
+            Full Readiness &amp; Alerts →
+          </a>
+        </div>
       </div>
 
       {/* Adaptive Next Best Action Banner */}
@@ -260,7 +274,7 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
             href={summary.readiness.bottleneck.action_href}
             style="font-size:0.82rem; font-weight:700; margin-top:auto; text-decoration:none;"
           >
-            Fix #1 Gap: {summary.readiness.bottleneck.action_label} →
+            Fix #1 Gap: {stripTrailingArrow(summary.readiness.bottleneck.action_label)} →
           </a>
         </div>
 
@@ -293,7 +307,7 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
             href={summary.topDeadline?.action_href ?? "/calendar/"}
             style="font-size:0.82rem; font-weight:700; margin-top:auto; text-decoration:none;"
           >
-            {summary.topDeadline?.action_label ?? "Check Eligible Dates"} →
+            {stripTrailingArrow(summary.topDeadline?.action_label ?? "Check Eligible Dates")} →
           </a>
         </div>
 

@@ -121,6 +121,9 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
       <a class="btn" href={`/lessons/${lesson.lesson_id}/`} style="background:#ffffff; color:#0f5132; border-color:#ffffff;">
         📘 Open Full Study Lesson ({lesson.practice_mcqs.length} MCQs) →
       </a>
+      <a class="btn" href={`/papers/?topic=${encodeURIComponent(lesson.topic_id)}`} style="background:#fef3c7; color:#78350f; border-color:#fde68a; font-weight:700;">
+        🎯 Practice Topic PYQs (+1 / −⅓) →
+      </a>
       {PROGRAMMATIC_EXAMS.map((ex) => (
         <a
           class="btn"
@@ -171,9 +174,14 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
   <section class="card">
     <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.45rem; margin-bottom:0.65rem;">
       <h2 style="margin:0;">Repeated &amp; Past KPSC Questions on This Topic ({matchingPyqs.length})</h2>
-      <a class="btn btn-primary" href="/drills/" style="font-size:0.84rem; padding:0.32rem 0.7rem;">
-        🎯 Practice Statement Traps →
-      </a>
+      <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
+        <a class="btn btn-primary" href={`/papers/?topic=${encodeURIComponent(lesson.topic_id)}`} style="font-size:0.84rem; padding:0.32rem 0.7rem;">
+          🎯 Practice These PYQs Interactively →
+        </a>
+        <a class="btn" href="/drills/" style="font-size:0.84rem; padding:0.32rem 0.7rem;">
+          Statement Traps →
+        </a>
+      </div>
     </div>
     {samplePyqs.length === 0 ? (
       <p style="margin:0; color:var(--muted);">Attempt the 10 verified topic MCQs inside the full lesson above.</p>
@@ -194,7 +202,8 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
               <strong>Answer ({pq.final_answer}):</strong> {pq.ans_text}
             </div>
             <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-top:0.4rem; font-size:0.82rem;">
-              <a href={`/papers/${pq.paper_id}/`} class="badge" style="text-decoration:none;">Open Full Paper →</a>
+              <a href={`/papers/?paper=${encodeURIComponent(pq.paper_id)}`} class="badge badge-cite" style="text-decoration:none;">Practice Full Paper →</a>
+              <a href={`/papers/${pq.paper_id}/`} class="badge" style="text-decoration:none;">Answer Key →</a>
               {pq.tb_ref && (
                 <a
                   href={`/library/?book=${encodeURIComponent(pq.tb_ref.textbook_id)}&page=${pq.tb_ref.page_from}&q=${encodeURIComponent(pq.stem_en.slice(0, 90))}`}
