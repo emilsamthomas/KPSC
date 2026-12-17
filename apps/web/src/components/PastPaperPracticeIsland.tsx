@@ -103,6 +103,21 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
     const map: Record<string, boolean> = {};
     for (const b of loadStudyState().bookmarks) map[b.question_id] = true;
     setBookmarked(map);
+
+    if (typeof window !== "undefined") {
+      const params = new URLSearchParams(window.location.search);
+      const qPaper = params.get("paper")?.trim();
+      const qTopic = params.get("topic")?.trim();
+      if (qPaper) {
+        setSelectedYear("all");
+        setSelectedPaperId(qPaper);
+      } else if (qTopic) {
+        setSelectedYear("all");
+        setSelectedPaperId("all");
+        setTopicFilter(qTopic);
+        setLoadedBatchLimit(32);
+      }
+    }
   }, []);
 
   useEffect(() => {
@@ -116,7 +131,16 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
         const list = shell.papers ?? [];
         if (!cancelled && list.length > 0) {
           setPapers(list);
-          setSelectedPaperId(list[0].paper_id);
+          const params = typeof window !== "undefined" ? new URLSearchParams(window.location.search) : null;
+          const qPaper = params?.get("paper")?.trim();
+          const qTopic = params?.get("topic")?.trim();
+          if (qPaper) {
+            setSelectedPaperId(qPaper);
+          } else if (qTopic) {
+            setSelectedPaperId("all");
+          } else {
+            setSelectedPaperId(list[0].paper_id);
+          }
         }
       } finally {
         if (!cancelled) setLoadingShell(false);
@@ -201,6 +225,7 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
 
   const availableTopics = useMemo(() => {
     const s = new Set<string>();
+    if (topicFilter !== "all") s.add(topicFilter);
     for (const p of papersInYear) {
       if (selectedPaperId !== "all" && p.paper_id !== selectedPaperId) continue;
       for (const q of loadedQuestions[p.paper_id] ?? []) {
@@ -208,7 +233,7 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
       }
     }
     return Array.from(s).sort();
-  }, [papersInYear, selectedPaperId, loadedQuestions]);
+  }, [papersInYear, selectedPaperId, loadedQuestions, topicFilter]);
 
   const filteredQuestions = useMemo(() => {
     const out: Array<{ paper: PublicPaperSummary; q: PublicQuestion }> = [];

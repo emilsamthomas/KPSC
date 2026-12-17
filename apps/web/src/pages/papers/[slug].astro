@@ -210,11 +210,18 @@ const relatedPapers = catalog.papers
 
     <div style="display:flex; flex-wrap:wrap; gap:0.65rem; align-items:center;">
       <a
-        href={`/mocks/?paper=${encodeURIComponent(paper.paper_id)}`}
+        href={`/papers/?paper=${encodeURIComponent(paper.paper_id)}`}
         class="btn"
         style="background:#ffffff; color:var(--accent); font-weight:700; text-decoration:none; border:2px solid #ffffff;"
       >
-        ⏱ Solve this paper as a timed mock ({paper.summary.total_questions} Q · 75 min)
+        🎯 Practice Interactive Mode (+1 / −⅓ + Mistake Vault) →
+      </a>
+      <a
+        href={`/mocks/?paper=${encodeURIComponent(paper.paper_id)}`}
+        class="btn"
+        style="background:rgba(255,255,255,0.16); color:#fff; font-weight:700; text-decoration:none; border:1px solid rgba(255,255,255,0.5);"
+      >
+        ⏱ Timed Mock ({paper.summary.total_questions} Q · 75 min)
       </a>
       {changedQuestions.length > 0 && (
         <a

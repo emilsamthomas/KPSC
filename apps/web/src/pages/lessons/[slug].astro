@@ -175,10 +175,10 @@ const lessonFaqJsonLd = buildFaqJsonLd([
   </section>
 
   <div id="lesson-study-root" data-study-mode="deep">
-  <LessonStudyToolbarIsland client:load lessonTitleEn={lesson.title.en} />
+  <LessonStudyToolbarIsland client:load lessonTitleEn={lesson.title.en} lessonId={lesson.lesson_id} />
 
   <!-- Prominent Top Citation Highlight Bar -->
-  <section class="citation-bar" aria-label="Primary verified sources">
+  <section class="citation-bar deep-only" aria-label="Primary verified sources">
     <div class="citation-bar-title">
       <span>Verified Official Citations &amp; Textbooks ({lesson.citations.length})</span>
       <a href="#citations" class="badge badge-cite" style="text-decoration:none;">Jump to full bibliography ↓</a>
@@ -236,8 +236,8 @@ const lessonFaqJsonLd = buildFaqJsonLd([
           </tr>
         </thead>
         <tbody>
-          {lesson.key_facts_table.map((row) => (
-            <tr>
+          {lesson.key_facts_table.map((row, rowIdx) => (
+            <tr class={rowIdx >= 5 ? "deep-only" : undefined}>
               <td>
                 <strong>{row.label.en}</strong>
                 <div lang="ml" style="color: var(--muted); font-size: 0.9rem;">{row.label.ml}</div>
@@ -394,8 +394,8 @@ const lessonFaqJsonLd = buildFaqJsonLd([
             ← {prevLesson.title.en}
           </a>
         )}
-        <a href={`/topics/${lesson.topic_id}/`} class="btn" style="text-decoration:none; font-size:0.84rem;">
-          📝 Topic PYQs →
+        <a href={`/papers/?topic=${encodeURIComponent(lesson.topic_id)}`} class="btn" style="text-decoration:none; font-size:0.84rem;">
+          🎯 Practice Topic PYQs →
         </a>
         <a href="/exams/" class="btn" style="text-decoration:none; font-size:0.84rem;">
           📋 Exam Syllabi
@@ -409,4 +409,28 @@ const lessonFaqJsonLd = buildFaqJsonLd([
     </div>
   </section>
   </div>
+
+<style is:global>
+  .lesson-toolbar-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    align-items: center;
+  }
+  @media (max-width: 480px) {
+    .lesson-toolbar-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.4rem;
+    }
+    .lesson-toolbar-grid > button {
+      width: 100%;
+      justify-content: center;
+      text-align: center;
+    }
+    .lesson-toolbar-print {
+      grid-column: 1 / -1;
+    }
+  }
+</style>
 </BaseLayout>
