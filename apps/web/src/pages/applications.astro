@@ -1,0 +1,49 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ThulasiTrackerIsland from "../components/ThulasiTrackerIsland.tsx";
+import catalog from "../generated/catalog.json";
+import resultsFeed from "../../../../content/calendar/kpsc-results-feed.json";
+import type { ExamCalendarDocument } from "../../../../packages/core/src/calendar-ics.ts";
+import type { KpscPublicResultsFeed } from "../../../../packages/core/src/thulasi-tracker.ts";
+
+const cal = catalog.exam_calendar as ExamCalendarDocument;
+const calendarLookup = cal.entries.map((entry) => ({
+  entry_id: entry.entry_id,
+  exam_id: entry.category_no === "227/2026" ? "police-cpo-fire-excise" : entry.exam_id,
+  category_no: entry.category_no,
+  title_en: entry.title.en,
+  department: entry.department,
+  last_date: entry.last_date,
+  exam_date: entry.exam_date,
+  window_type: entry.window_type,
+}));
+---
+
+<BaseLayout
+  title="KPSC Thulasi Application Tracker"
+  description="Track your Kerala PSC Thulasi applications by Category Number with mirrored Thulasi statuses (Active, Confirmation Pending, Confirmed, Admitted, Disposed, Result Published) and automated official KPSC result alerts."
+  canonicalPath="/applications/"
+>
+  <section class="card">
+    <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.45rem;">
+      <a class="badge" href="/calendar/">&larr; Exam Calendar</a>
+      <a class="badge" href="/exams/">📋 Official Exam Syllabi</a>
+      <span class="badge badge-ok">No Thulasi Password Stored · Local + IDB</span>
+    </div>
+    <h1 style="margin:0 0 0.25rem; font-size:1.35rem;">
+      Kerala PSC Thulasi Application Tracker
+      <span lang="ml" style="display:block; font-size:1.02rem; font-weight:600; color:var(--muted);">
+        കേരള പി.എസ്.സി തുളസി അപേക്ഷാ ട്രാക്കറും ഫല അലർട്ടുകളും
+      </span>
+    </h1>
+    <p style="margin:0; color:var(--muted); font-size:0.9rem;">
+      Organize your Thulasi applications by Category Number, mirror official Thulasi statuses (Active, Confirmation Pending, Confirmed, Admitted, Disposed, Result Published) with timestamped history, and receive deduplicated alerts when Kerala PSC publishes matching Shortlists, Probability Lists, Ranked Lists, or Answer Keys.
+    </p>
+  </section>
+
+  <ThulasiTrackerIsland
+    client:load
+    calendarLookup={calendarLookup}
+    initialFeed={resultsFeed as KpscPublicResultsFeed}
+  />
+</BaseLayout>
