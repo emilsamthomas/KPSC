@@ -5,6 +5,7 @@ import test from "node:test";
 import { fileURLToPath } from "node:url";
 import {
   buildPersonalEligibleIcs,
+  computeEligibleTargetExams,
   computeHonestReadiness,
   computeKpscAgeOnJan1,
   createDefaultAlertPreferences,
@@ -14,6 +15,7 @@ import {
   generateUserAlerts,
   mergeStudyEngineStates,
   sanitizeStudyEngineState,
+  syncProfileTargetExams,
   type ExamCalendarDocument,
   type StudyEngineState,
 } from "../src/index.ts";
@@ -200,4 +202,74 @@ test("Real Student Persona Regression: 20yo General Degree + Plus Two Science + 
     const fsRes = evaluateEntryEligibility(fsEntry, studentProfile);
     assert.equal(fsRes.status, "eligible", "Plus Two Science must unlock Field Supervisor 181/2026 via ViewEQ");
   }
+});
+
+test("Target Exams auto-includes all eligible exams without 5-exam cap and excludes ineligible exams", async () => {
+  const raw = await readFile(path.join(repoRoot, "content", "calendar", "exam-calendar.json"), "utf8");
+  const cal = JSON.parse(raw) as ExamCalendarDocument;
+  const catalogExams = [
+    { exam_id: "beat-forest-officer", title_en: "Beat Forest Officer (BFO)" },
+    { exam_id: "civil-excise-officer", title_en: "Civil Excise Officer (CEO)" },
+    { exam_id: "company-corporation-board-assistant", title_en: "Company / Corporation / Board Assistant" },
+    { exam_id: "degree-prelims", title_en: "Degree Level Common Preliminary Examination" },
+    { exam_id: "departmental-account-test", title_en: "Departmental Tests" },
+    { exam_id: "hsa-social-science", title_en: "High School Teacher (HSA) — Social Science" },
+    { exam_id: "junior-cooperative-inspector", title_en: "Junior Co-operative Inspector" },
+    { exam_id: "kas-prelims-mains", title_en: "Kerala Administrative Service (KAS)" },
+    { exam_id: "lp-up-school-teacher", title_en: "LP / UP School Teacher" },
+    { exam_id: "plus-two-prelims", title_en: "Plus Two (12th) Level Preliminary" },
+    { exam_id: "police-cpo-fire-excise", title_en: "Civil Police Officer, Fire & Rescue Officer and Civil Excise Officer" },
+    { exam_id: "secretariat-assistant-mains", title_en: "Secretariat Assistant / Degree Level Mains" },
+    { exam_id: "sslc-lgs", title_en: "Last Grade Servants (LGS)" },
+    { exam_id: "sslc-prelims-ldc", title_en: "10th Level Preliminary & Lower Division Clerk (LDC)" },
+    { exam_id: "sub-inspector-police", title_en: "Sub Inspector of Police (SI)" },
+    { exam_id: "technical-overseer-civil", title_en: "Technical Posts — Overseer (Civil)" },
+    { exam_id: "university-board-assistant", title_en: "University / Company / Corporation / Board Assistant" },
+    { exam_id: "village-field-assistant", title_en: "Village Field Assistant (VFA)" },
+  ];
+
+  const studentProfile = {
+    ...createDefaultCandidateProfile(),
+    date_of_birth: "2005-03-24",
+    highest_education: "degree" as const,
+    quota_category: "general" as const,
+    gender: "male" as const,
+    special_credentials: ["plus_two_science", "bed_deled_ktet", "physical_fit"],
+  };
+
+  const eligible = computeEligibleTargetExams(catalogExams, cal, studentProfile, 2027);
+  assert.ok(eligible.length > 10, `Expected >10 eligible exams, got ${eligible.length}`);
+  assert.ok(eligible.includes("degree-prelims"));
+  assert.ok(eligible.includes("kas-prelims-mains"));
+  assert.ok(eligible.includes("lp-up-school-teacher"));
+  assert.ok(eligible.includes("hsa-social-science"));
+  assert.ok(eligible.includes("company-corporation-board-assistant"));
+  assert.ok(eligible.includes("police-cpo-fire-excise"));
+
+  // Must automatically exclude ineligible exams
+  assert.ok(!eligible.includes("sslc-lgs"), "Degree holders must be excluded from LGS");
+  assert.ok(!eligible.includes("junior-cooperative-inspector"), "Must require B.Com Co-op / HDC / JDC");
+  assert.ok(!eligible.includes("technical-overseer-civil"), "Must require Civil Engg / ITI");
+  assert.ok(!eligible.includes("departmental-account-test"), "Must exclude Departmental Tests for General direct");
+
+  // sanitizeStudyEngineState must preserve all >10 auto-synced target exams
+  const synced = syncProfileTargetExams(studentProfile, catalogExams, cal);
+  const st = baseState();
+  st.candidate_profile = synced;
+  const sanitized = sanitizeStudyEngineState(st);
+  assert.equal(sanitized?.candidate_profile?.target_exams.length, eligible.length);
+  assert.equal(sanitized?.candidate_profile?.target_exams_mode, "auto_eligible");
+
+  // Switching to SSLC automatically includes LGS and excludes Degree/Plus Two exams
+  const sslcSynced = syncProfileTargetExams(
+    { ...studentProfile, highest_education: "sslc", special_credentials: [] },
+    catalogExams,
+    cal,
+    { forceAuto: true },
+  );
+  assert.ok(sslcSynced.target_exams.includes("sslc-lgs"));
+  assert.ok(sslcSynced.target_exams.includes("sslc-prelims-ldc"));
+  assert.ok(sslcSynced.target_exams.includes("village-field-assistant"));
+  assert.ok(!sslcSynced.target_exams.includes("degree-prelims"));
+  assert.ok(!sslcSynced.target_exams.includes("plus-two-prelims"));
 });

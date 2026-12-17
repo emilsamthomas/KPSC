@@ -123,6 +123,8 @@ export type CandidateEducation = "sslc" | "plus_two" | "diploma_iti" | "degree" 
 
 export type CandidateGender = "male" | "female" | "prefer_not_to_say";
 
+export type TargetExamsMode = "auto_eligible" | "custom";
+
 export interface CandidateProfile {
   date_of_birth: string | null; // YYYY-MM-DD
   quota_category: CandidateQuotaCategory;
@@ -130,6 +132,7 @@ export interface CandidateProfile {
   special_credentials: string[];
   gender: CandidateGender;
   target_exams: string[];
+  target_exams_mode?: TargetExamsMode;
   updated_at: string;
 }
 
@@ -166,6 +169,7 @@ export function createDefaultCandidateProfile(): CandidateProfile {
     special_credentials: [],
     gender: "prefer_not_to_say",
     target_exams: ["degree-prelims", "secretariat-assistant-mains", "sslc-prelims-ldc"],
+    target_exams_mode: "auto_eligible",
     updated_at: "",
   };
 }
@@ -487,7 +491,7 @@ export function sanitizeStudyEngineState(raw: unknown): StudyEngineState | null 
     : undefined;
 
   const selectedExams = Array.isArray(raw.selected_exams)
-    ? raw.selected_exams.filter((x): x is string => typeof x === "string").slice(0, 24)
+    ? Array.from(new Set(raw.selected_exams.filter((x): x is string => typeof x === "string"))).slice(0, 30)
     : undefined;
 
   const mainsRubric = isPlainRecord(raw.mains_rubric) ? raw.mains_rubric : undefined;
@@ -523,8 +527,10 @@ export function sanitizeStudyEngineState(raw: unknown): StudyEngineState | null 
             ? (cp.gender as CandidateGender)
             : "prefer_not_to_say",
           target_exams: Array.isArray(cp.target_exams)
-            ? cp.target_exams.filter((x): x is string => typeof x === "string").slice(0, 10)
+            ? Array.from(new Set(cp.target_exams.filter((x): x is string => typeof x === "string"))).slice(0, 30)
             : ["degree-prelims", "secretariat-assistant-mains", "sslc-prelims-ldc"],
+          target_exams_mode:
+            cp.target_exams_mode === "custom" ? "custom" : "auto_eligible",
           updated_at: safeTimestamp(cp.updated_at),
         };
       })()

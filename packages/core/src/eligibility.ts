@@ -1,4 +1,5 @@
 import type {
+  ExamCalendarDocument,
   ExamCalendarEntry,
   ExpectedExamCycle,
   PostQualifications,
@@ -368,6 +369,179 @@ export function evaluateCycleEligibility(
     },
     profile,
   );
+}
+
+export interface ExamTargetCandidate {
+  exam_id: string;
+  title_en: string;
+}
+
+const FALLBACK_EXAM_TARGET_RULES: Record<
+  string,
+  Omit<EvaluatablePost, "exam_id" | "title_en" | "reference_year">
+> = {
+  "company-corporation-board-assistant": {
+    quota_type: "general",
+    quota_label: "General / Direct",
+    is_general_direct: true,
+    qualifications: {
+      level: "degree",
+      education: {
+        en: "Any Bachelor's Degree from a recognized University",
+        ml: "അംഗീകൃത സർവകലാശാലയിൽ നിന്നുള്ള ഏതെങ്കിലും ബിരുദം",
+      },
+      age_limit: "18–36 (General)",
+    },
+  },
+  "hsa-social-science": {
+    quota_type: "general",
+    quota_label: "General / Direct",
+    is_general_direct: true,
+    qualifications: {
+      level: "degree",
+      education: {
+        en: "Bachelor's Degree in History / Economics / Politics / Geography + B.Ed + K-TET Category III",
+        ml: "ബന്ധപ്പെട്ട വിഷയത്തിൽ ബിരുദം + ബി.എഡ് + കെ-ടെറ്റ് കാറ്റഗറി III",
+      },
+      age_limit: "18–40 (General)",
+    },
+  },
+  "technical-overseer-civil": {
+    quota_type: "general",
+    quota_label: "General / Direct",
+    is_general_direct: true,
+    qualifications: {
+      level: "technical",
+      education: {
+        en: "Diploma / ITI / NTC in Civil Engineering or Chain Survey",
+        ml: "സിവിൽ എഞ്ചിനീയറിംഗ് ഡിപ്ലോമ / ഐ.ടി.ഐ / ചെയിൻ സർവേ",
+      },
+      age_limit: "18–36 (General)",
+    },
+  },
+  "departmental-account-test": {
+    quota_type: "by_transfer",
+    quota_label: "Departmental (Serving Govt Employees Only)",
+    is_general_direct: false,
+    qualifications: {
+      level: "other",
+      education: {
+        en: "Restricted to serving Kerala Government employees (Departmental Test)",
+        ml: "സേവനത്തിലുള്ള കേരള സർക്കാർ ജീവനക്കാർക്ക് മാത്രം",
+      },
+      age_limit: "18–56",
+    },
+  },
+};
+
+const ELIGIBILITY_STATUS_RANK: Record<EligibilityStatus, number> = {
+  eligible: 2,
+  check_criteria: 1,
+  not_eligible: 0,
+};
+
+/**
+ * Evaluates whether a candidate is eligible for a catalog exam (used for auto-populating Target Exams).
+ * Uses the exact same KPSC Jan-1 age, quota, education, non-graduate LGS, and credential rules as the Calendar.
+ */
+export function evaluateExamTargetEligibility(
+  exam: ExamTargetCandidate,
+  calendar: Pick<ExamCalendarDocument, "entries" | "expected_cycles">,
+  profile: CandidateProfile,
+  referenceYear: number = 2027,
+): EligibilityResult {
+  const matchingCycle = (calendar.expected_cycles ?? []).find((c) => c.exam_id === exam.exam_id);
+  if (matchingCycle) {
+    return evaluateCycleEligibility(matchingCycle, profile, referenceYear);
+  }
+
+  const fallbackRule = FALLBACK_EXAM_TARGET_RULES[exam.exam_id];
+  if (fallbackRule) {
+    return evaluateCore(
+      {
+        ...fallbackRule,
+        exam_id: exam.exam_id,
+        title_en: exam.title_en,
+        reference_year: referenceYear,
+      },
+      profile,
+    );
+  }
+
+  const matchingEntries = (calendar.entries ?? []).filter((e) => e.exam_id === exam.exam_id);
+  const firstMatch = matchingEntries[0];
+  if (firstMatch) {
+    let best = evaluateEntryEligibility(firstMatch, profile);
+    for (const entry of matchingEntries.slice(1)) {
+      const res = evaluateEntryEligibility(entry, profile);
+      if (ELIGIBILITY_STATUS_RANK[res.status] > ELIGIBILITY_STATUS_RANK[best.status]) {
+        best = res;
+      }
+    }
+    return best;
+  }
+
+  return {
+    status: "check_criteria",
+    reasons: ["Verify official KPSC notification criteria for this exam."],
+    age_on_jan1: computeKpscAgeOnJan1(profile.date_of_birth, referenceYear),
+    age_out_warning: null,
+  };
+}
+
+/**
+ * Returns all catalog exam IDs the candidate is eligible for (eligible or check_criteria).
+ */
+export function computeEligibleTargetExams(
+  exams: readonly ExamTargetCandidate[],
+  calendar: Pick<ExamCalendarDocument, "entries" | "expected_cycles">,
+  profile: CandidateProfile,
+  referenceYear: number = 2027,
+): string[] {
+  return exams
+    .filter((ex) => evaluateExamTargetEligibility(ex, calendar, profile, referenceYear).status !== "not_eligible")
+    .map((ex) => ex.exam_id);
+}
+
+/**
+ * Synchronizes candidate_profile.target_exams with all eligible exams.
+ * - In default "auto_eligible" mode (or when forceAuto is true), selects ALL eligible exams automatically.
+ * - In "custom" mode (user manually opted out of specific eligible exams), keeps only still-eligible selections.
+ */
+export function syncProfileTargetExams(
+  profile: CandidateProfile,
+  exams: readonly ExamTargetCandidate[],
+  calendar: Pick<ExamCalendarDocument, "entries" | "expected_cycles">,
+  options?: { forceAuto?: boolean; referenceYear?: number },
+): CandidateProfile {
+  const eligibleIds = computeEligibleTargetExams(
+    exams,
+    calendar,
+    profile,
+    options?.referenceYear ?? 2027,
+  );
+  const mode = options?.forceAuto ? "auto_eligible" : (profile.target_exams_mode ?? "auto_eligible");
+  if (mode === "auto_eligible") {
+    return {
+      ...profile,
+      target_exams_mode: "auto_eligible",
+      target_exams: eligibleIds,
+    };
+  }
+  const eligibleSet = new Set(eligibleIds);
+  const filtered = Array.from(new Set(profile.target_exams)).filter((id) => eligibleSet.has(id));
+  if (filtered.length === 0 && eligibleIds.length > 0) {
+    return {
+      ...profile,
+      target_exams_mode: "auto_eligible",
+      target_exams: eligibleIds,
+    };
+  }
+  return {
+    ...profile,
+    target_exams_mode: filtered.length === eligibleIds.length ? "auto_eligible" : "custom",
+    target_exams: filtered,
+  };
 }
 
 /**
