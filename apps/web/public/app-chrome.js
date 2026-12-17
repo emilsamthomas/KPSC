@@ -171,6 +171,7 @@
       {
         title: "Learn & Reference",
         items: [
+          ["📋", "18 Exam Syllabi", "/exams/"],
           ["📰", "CA 2026", "/current-affairs/"],
           ["📖", "72 Textbooks", "/library/"],
           ["📚", "56 Lessons", "/lessons/"],
@@ -180,9 +181,10 @@
       {
         title: "Practice & Mastery",
         items: [
+          ["🎯", "Mistake Vault", "/mistakes/"],
           ["⏱", "Timed Mocks", "/mocks/"],
           ["🗂", "Flashcards", "/flashcards/"],
-          ["🎯", "Trap Drills", "/drills/"],
+          ["⚡", "Trap Drills", "/drills/"],
           ["📝", "Topic MCQs", "/practice/"],
           ["🧮", "Maths & Atlas", "/trainers/"],
         ],
@@ -190,11 +192,12 @@
       {
         title: "Exam Strategy & App",
         items: [
+          ["📅", "Exam Calendar", "/calendar/"],
+          ["👤", "Account & Sync", "/account/"],
           ["🧭", "Study Planner", "/planner/"],
           ["📊", "Cutoffs & PET", "/cutoffs/"],
           ["✍", "Mains Studio", "/mains/"],
           ["⚖", "Key Objection", "/key-challenge/"],
-          ["📅", "Exam Calendar", "/calendar/"],
           ["📲", "App Updates", "/app/"],
         ],
       },
@@ -278,9 +281,9 @@
     nav.setAttribute("aria-label", "App navigation");
     var tabs = [
       { icon: "🏠", label: "Home", href: "/" },
+      { icon: "📋", label: "Syllabus", href: "/exams/" },
       { icon: "📚", label: "Learn", href: "/lessons/" },
       { icon: "📝", label: "Papers", href: "/papers/" },
-      { icon: "🎯", label: "Mistakes", href: "/mistakes/" },
     ];
     tabs.forEach(function (t) {
       var a = document.createElement("a");
