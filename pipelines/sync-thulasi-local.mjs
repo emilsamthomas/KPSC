@@ -68,19 +68,30 @@ async function loadDotEnvLocal() {
   return {
     userId: (process.env.THULASI_USER_ID ?? envMap.THULASI_USER_ID ?? "").trim(),
     password: (process.env.THULASI_PASSWORD ?? envMap.THULASI_PASSWORD ?? "").trim(),
-    syncToken: (process.env.THULASI_LOCAL_SYNC_TOKEN ?? envMap.THULASI_LOCAL_SYNC_TOKEN ?? "").trim(),
+    syncToken: (
+      process.env.THULASI_LOCAL_SYNC_TOKEN ??
+      envMap.THULASI_LOCAL_SYNC_TOKEN ??
+      process.env.KPSC_LOCAL_SYNC_TOKEN ??
+      envMap.KPSC_LOCAL_SYNC_TOKEN ??
+      ""
+    ).trim(),
     apiBase: (process.env.KPSC_LOCAL_API_URL ?? envMap.KPSC_LOCAL_API_URL ?? "http://127.0.0.1:8787").replace(/\/+$/, ""),
   };
 }
 
-function normalizeCategoryNo(raw) {
-  const m = String(raw ?? "").match(/(\d{1,4})\s*[/-]\s*(\d{4})/);
+/**
+ * Strict Kerala PSC Category Number matcher:
+ * ALWAYS requires a forward slash `/` and a realistic KPSC notification year (2010–2035),
+ * preventing false positives from dates (18-04-2026) or landline numbers (04923-227036).
+ */
+export function normalizeCategoryNo(raw) {
+  const m = String(raw ?? "").match(/\b(\d{1,4})\s*\/\s*(20[1-3]\d)\b/);
   if (!m) return "";
   return `${m[1].padStart(3, "0")}/${m[2]}`;
 }
 
 function canonicalCatKey(raw) {
-  const m = String(raw ?? "").match(/(\d{1,4})\s*[/-]\s*(\d{4})/);
+  const m = String(raw ?? "").match(/\b(\d{1,4})\s*\/\s*(20[1-3]\d)\b/);
   if (!m) return "";
   return `${Number(m[1])}/${m[2]}`;
 }
@@ -90,7 +101,10 @@ function toIsoDate(raw) {
   if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
   const dmy = s.match(/(\d{1,2})[/-](\d{1,2})[/-](\d{4})/);
   if (!dmy) return null;
-  return `${dmy[3]}-${dmy[2].padStart(2, "0")}-${dmy[1].padStart(2, "0")}`;
+  const day = Number(dmy[1]);
+  const month = Number(dmy[2]);
+  if (month < 1 || month > 12 || day < 1 || day > 31) return null;
+  return `${dmy[3]}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
 }
 
 function extractAllIsoDates(text) {
@@ -147,9 +161,147 @@ function stripTags(html) {
 }
 
 /**
+ * Dedicated parser for KPSC Thulasi's "Admission Tickets Download Center" (`scripts/hallticket.php`).
+ *
+ * Structure observed on live Thulasi:
+ * - Post header row (e.g. `420/2025 - ASSISTANT PRISON OFFICER ...` or Common Test post list)
+ * - Followed by nested `Examination Details` rows:
+ *   - `Register No. : S 123456` or `Z 123456 (Common Test)`
+ *   - `Date & Time : 18-04-2026 (Saturday) From 01:30 PM To 03:20 PM`
+ *
+ * Returns `{ directRows, commonTests }`:
+ * - `directRows`: entries with an explicit `NNN/YYYY` category number
+ * - `commonTests`: Common Test entries (no category number in header) used to enrich matching `My Application` rows
+ */
+export function parseThulasiHallTicketHtml(html) {
+  const directRows = [];
+  const commonTests = [];
+  if (!/Admission Tickets Download Center/i.test(html)) {
+    return { directRows, commonTests };
+  }
+
+  const trMatches = html.match(/<tr\b[\s\S]*?<\/tr>/gi) ?? [];
+  let currentHeader = null;
+
+  const flushCurrent = () => {
+    if (!currentHeader) return;
+    const { cat, postName, registerNo, examDate } = currentHeader;
+    if (cat) {
+      directRows.push({
+        category_no: cat,
+        post_name: postName || `KPSC Post (${cat})`,
+        department_or_district: "Kerala PSC / Statewide",
+        application_date: null,
+        exam_date: examDate ?? null,
+        confirmation_window_start: null,
+        confirmation_window_end: null,
+        register_no: registerNo ?? null,
+        status: "admitted",
+        disposed_reason: null,
+        disposed_note: null,
+        status_note: "Synced from Thulasi (Admission Ticket Download Center)",
+      });
+    } else if (postName && (examDate || registerNo)) {
+      commonTests.push({
+        post_tokens: postName
+          .split(/,|\/|\band\b/i)
+          .map((s) => s.replace(/\d+\s+Post\(s\).*/i, "").replace(/OMR Examination.*/i, "").trim())
+          .filter((s) => s.length >= 4),
+        raw_title: postName,
+        exam_date: examDate ?? null,
+        register_no: registerNo ?? null,
+      });
+    }
+    currentHeader = null;
+  };
+
+  for (const tr of trMatches) {
+    const text = stripTags(tr);
+    if (!text) continue;
+
+    // Skip nested-table wrapper rows that repeat the whole block
+    if (/<table\b/i.test(tr) && /Examination Details/i.test(text)) {
+      // Check if this outer tr starts a new post block (contains a category number or "Post(s) applied by you")
+      const cat = normalizeCategoryNo(text);
+      if (cat && !/Register No\./i.test(text)) {
+        flushCurrent();
+        const cleaned = text
+          .replace(/^\s*(?:20\d{2}\s+)+/, "")
+          .replace(new RegExp(`\\b\\d{1,4}\\s*\\/\\s*20[1-3]\\d\\s*[-–:]?\\s*`), "")
+          .replace(/OMR Examination.*$/i, "")
+          .replace(/Online Examination.*$/i, "")
+          .trim();
+        currentHeader = { cat, postName: cleaned, registerNo: null, examDate: null };
+      }
+      continue;
+    }
+
+    const cat = normalizeCategoryNo(text);
+    const isCommonTestHeader = /Post\(s\)\s+applied\s+by\s+you/i.test(text);
+    if (cat || isCommonTestHeader) {
+      flushCurrent();
+      const cleaned = text
+        .replace(/^\s*(?:20\d{2}\s+)+/, "")
+        .replace(/\b\d{1,4}\s*\/\s*20[1-3]\d\s*[-–:]?\s*/, "")
+        .replace(/\d+\s+Post\(s\)\s+applied\s+by\s+you.*$/i, "")
+        .replace(/OMR Examination.*$/i, "")
+        .replace(/Online Examination.*$/i, "")
+        .trim();
+      currentHeader = { cat: cat || "", postName: cleaned, registerNo: null, examDate: null };
+      continue;
+    }
+
+    if (currentHeader) {
+      if (/^Register\s*No\.?/i.test(text)) {
+        const regMatch = text.match(/:\s*([A-Z]?\s*\d{5,10})/i);
+        if (regMatch) currentHeader.registerNo = regMatch[1].replace(/\s+/g, " ").trim();
+      } else if (/^Date\s*&\s*Time/i.test(text)) {
+        const iso = toIsoDate(text);
+        if (iso) currentHeader.examDate = iso;
+      }
+    }
+  }
+  flushCurrent();
+
+  return { directRows, commonTests };
+}
+
+/**
+ * Enrich `My Application` rows with Common Test exam dates & register numbers from `hallticket.php`.
+ */
+export function applyCommonTestsToRows(rows, commonTests) {
+  if (!commonTests.length) return rows;
+  const norm = (s) => String(s ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  return rows.map((row) => {
+    if (row.status === "disposed") return row;
+    const postNorm = norm(row.post_name);
+    if (!postNorm) return row;
+    const match = commonTests.find((ct) =>
+      ct.post_tokens.some((tok) => {
+        const t = norm(tok);
+        return t.length >= 5 && (postNorm.includes(t) || t.includes(postNorm));
+      }),
+    );
+    if (!match) return row;
+    return {
+      ...row,
+      status: row.status === "result_published" ? "result_published" : "admitted",
+      exam_date: match.exam_date ?? row.exam_date,
+      register_no: match.register_no ?? row.register_no,
+      status_note: "Matched Common Test Admission Ticket on Thulasi",
+    };
+  });
+}
+
+/**
  * Header-aware parser for Thulasi HTML tables (used both in `--dry-run` and live Playwright scraping).
  */
 export function parseThulasiTablesFromHtml(html, tabHint = "active") {
+  // Route Admission Tickets Download Center to dedicated parser
+  if (/Admission Tickets Download Center/i.test(html)) {
+    return parseThulasiHallTicketHtml(html).directRows;
+  }
+
   const rows = [];
   const tableMatches = html.match(/<table[\s\S]*?<\/table>/gi) ?? [];
 
@@ -168,6 +320,16 @@ export function parseThulasiTablesFromHtml(html, tabHint = "active") {
       if (tds.length < 2) continue;
 
       const joined = tds.join(" | ");
+      // Detect header row rendered with <td> instead of <th>
+      if (
+        headers.length === 0 &&
+        /cat\.?\s*no|category/i.test(joined) &&
+        /post|department|status|applied/i.test(joined)
+      ) {
+        headers = tds.map((c) => c.toLowerCase());
+        continue;
+      }
+
       const cat = normalizeCategoryNo(joined);
       if (!cat) continue;
 
@@ -189,7 +351,7 @@ export function parseThulasiTablesFromHtml(html, tabHint = "active") {
         findByHeader(["department", "district", "office"]) ||
         "Kerala PSC / Statewide";
 
-      const appDateRaw = findByHeader(["applied", "application date", "submitted"]);
+      const appDateRaw = findByHeader(["applied", "application date", "submitted", "date of application"]);
       const examDateRaw = findByHeader(["exam date", "date of exam", "test date"]);
       const confWindowRaw = findByHeader(["confirmation", "confirm"]);
       const regRaw = findByHeader(["register", "reg no", "reg. no", "roll"]);
@@ -202,8 +364,8 @@ export function parseThulasiTablesFromHtml(html, tabHint = "active") {
       const confirmation_window_start = confDates.length >= 2 ? confDates[0] : null;
       const confirmation_window_end = confDates.length >= 2 ? confDates[1] : confDates[0] ?? null;
 
-      const regMatch = (regRaw || joined).match(/\b(\d{6,10})\b/);
-      const register_no = regMatch ? regMatch[1] : null;
+      const regMatch = (regRaw || "").match(/\b([A-Z]?\s*\d{5,10})\b/i);
+      const register_no = regMatch ? regMatch[1].replace(/\s+/g, " ").trim() : null;
 
       const status = inferStatusFromRow(`${statusRaw} ${joined}`, tabHint);
       const disposed_reason = status === "disposed" ? inferDisposedReason(`${statusRaw} ${joined}`) : null;
@@ -347,6 +509,38 @@ async function checkCooldown() {
   }
 }
 
+/**
+ * Trigger a Thulasi `ShowPage(...)` section politely and wait for AJAX DOM update.
+ */
+async function openThulasiSection(page, phpScript, fallbackLabels = []) {
+  const clicked = await page
+    .evaluate((script) => {
+      const link = document.querySelector(`a[onclick*="${script}"]`);
+      if (link) {
+        link.click();
+        return true;
+      }
+      if (typeof window.ShowPage === "function") {
+        window.ShowPage(script, "false", "", "CloseAppNavi");
+        return true;
+      }
+      return false;
+    }, phpScript)
+    .catch(() => false);
+
+  if (!clicked) {
+    for (const label of fallbackLabels) {
+      const el = page.locator(`a:has-text("${label}"), button:has-text("${label}")`).first();
+      if (await el.isVisible().catch(() => false)) {
+        await el.click().catch(() => {});
+        break;
+      }
+    }
+  }
+  await page.waitForLoadState("networkidle", { timeout: 10_000 }).catch(() => {});
+  await randomHumanDelay(1800, 2600);
+}
+
 async function scrapeLiveWithPlaywright(config) {
   let playwright;
   try {
@@ -371,11 +565,13 @@ async function scrapeLiveWithPlaywright(config) {
 
   const page = context.pages()[0] ?? (await context.newPage());
   const extracted = [];
+  let commonTests = [];
 
   try {
     await page.goto(THULASI_URL, { waitUntil: "domcontentloaded", timeout: 45_000 });
     await randomHumanDelay(1200, 1800);
 
+    // Detect if already logged in (persistent session still active)
     const loginFormVisible = await page.locator('input[type="password"]').first().isVisible().catch(() => false);
 
     if (loginFormVisible) {
@@ -405,7 +601,7 @@ async function scrapeLiveWithPlaywright(config) {
           );
         }
         const stillHasPassword = await page.locator('input[type="password"]').first().isVisible().catch(() => false);
-        if (!stillHasPassword && /my\s+applications|my\s+profile|admission\s+ticket|logout/i.test(bodyText)) {
+        if (!stillHasPassword && /my\s+application|my\s+profile|admission\s+ticket|logout/i.test(bodyText)) {
           loggedIn = true;
           break;
         }
@@ -417,45 +613,69 @@ async function scrapeLiveWithPlaywright(config) {
       }
     }
 
-    console.log("[thulasi:sync:local] Logged in. Reading My Applications tabs politely...");
+    console.log("[thulasi:sync:local] Logged in. Reading Thulasi sections politely...");
     await randomHumanDelay(1500, 2400);
 
-    const myAppsLink = page.locator('a:has-text("My Applications"), button:has-text("My Applications")').first();
-    if (await myAppsLink.isVisible().catch(() => false)) {
-      await myAppsLink.click();
-      await page.waitForLoadState("domcontentloaded").catch(() => {});
-      await randomHumanDelay(1800, 2600);
+    // 1. My Application (`scripts/application.php`) — Active & Disposed sub-tabs
+    await openThulasiSection(page, "scripts/application.php", ["My Application", "My Applications"]);
+    const myAppHtml = await page.content();
+    if (DUMP_HTML) {
+      await writeFile(path.join(DEBUG_DIR, "thulasi-my-application.html"), myAppHtml, "utf8");
     }
+    const myAppRows = parseThulasiTablesFromHtml(myAppHtml, "active");
+    console.log(`  - My Application (default view): found ${myAppRows.length} application row(s)`);
+    extracted.push(...myAppRows);
 
-    const tabsToCheck = [
-      { key: "active", labels: ["Active", "Applied", "All Applications"] },
-      { key: "admitted", labels: ["Admitted", "Admission Ticket"] },
-      { key: "disposed", labels: ["Disposed", "Rejected"] },
-      { key: "confirmation", labels: ["Confirmation"] },
-    ];
-
-    for (const tab of tabsToCheck) {
-      for (const label of tab.labels) {
-        const el = page.locator(`a:has-text("${label}"), button:has-text("${label}"), li:has-text("${label}")`).first();
+    // Check for Disposed / Previous Applications sub-tab inside My Application
+    for (const subTab of [
+      { key: "disposed", labels: ["Disposed", "Disposed Applications", "Rejected", "Closed"] },
+      { key: "active-sub", labels: ["Active Applications", "Active"] },
+    ]) {
+      for (const label of subTab.labels) {
+        const el = page.locator(`a:has-text("${label}"), button:has-text("${label}"), input[value*="${label}" i]`).first();
         if (await el.isVisible().catch(() => false)) {
           await el.click().catch(() => {});
-          await randomHumanDelay(1600, 2500);
+          await page.waitForLoadState("networkidle", { timeout: 8_000 }).catch(() => {});
+          await randomHumanDelay(1600, 2400);
+          const subHtml = await page.content();
+          if (DUMP_HTML) {
+            await writeFile(path.join(DEBUG_DIR, `thulasi-${subTab.key}.html`), subHtml, "utf8");
+          }
+          const subRows = parseThulasiTablesFromHtml(subHtml, subTab.key === "disposed" ? "disposed" : "active");
+          console.log(`  - My Application (${subTab.key}): found ${subRows.length} application row(s)`);
+          extracted.push(...subRows);
           break;
         }
       }
-      const html = await page.content();
-      if (DUMP_HTML) {
-        await writeFile(path.join(DEBUG_DIR, `thulasi-${tab.key}.html`), html, "utf8");
-      }
-      const parsed = parseThulasiTablesFromHtml(html, tab.key);
-      console.log(`  - ${tab.key} tab: found ${parsed.length} application row(s)`);
-      extracted.push(...parsed);
     }
+
+    // 2. Confirmation for Exams (`scripts/Confirmation.php`)
+    await openThulasiSection(page, "scripts/Confirmation.php", ["Confirmation for Exams", "Confirmation"]);
+    const confHtml = await page.content();
+    if (DUMP_HTML) {
+      await writeFile(path.join(DEBUG_DIR, "thulasi-confirmation.html"), confHtml, "utf8");
+    }
+    const confRows = parseThulasiTablesFromHtml(confHtml, "confirmation");
+    console.log(`  - Confirmation for Exams: found ${confRows.length} active confirmation row(s)`);
+    extracted.push(...confRows);
+
+    // 3. Admission Ticket (`scripts/hallticket.php`)
+    await openThulasiSection(page, "scripts/hallticket.php", ["Admission Ticket"]);
+    const admHtml = await page.content();
+    if (DUMP_HTML) {
+      await writeFile(path.join(DEBUG_DIR, "thulasi-admitted.html"), admHtml, "utf8");
+    }
+    const hallParsed = parseThulasiHallTicketHtml(admHtml);
+    commonTests = hallParsed.commonTests;
+    console.log(
+      `  - Admission Ticket: found ${hallParsed.directRows.length} direct ticket(s) + ${commonTests.length} Common Test ticket(s)`,
+    );
+    extracted.push(...hallParsed.directRows);
   } finally {
     await context.close().catch(() => {});
   }
 
-  return extracted;
+  return applyCommonTestsToRows(extracted, commonTests);
 }
 
 async function main() {
@@ -474,6 +694,7 @@ async function main() {
     syncedRows = await scrapeLiveWithPlaywright(config);
   }
 
+  // Deduplicate rows across tabs (preferring higher-specificity status: result_published > admitted > confirmation_pending > confirmed > disposed > applied_active)
   const priority = {
     result_published: 5,
     admitted: 4,
@@ -491,6 +712,11 @@ async function main() {
       dedupedByKey.set(k, {
         ...prev,
         ...row,
+        post_name: row.post_name && !row.post_name.startsWith("KPSC Post (") ? row.post_name : (prev?.post_name ?? row.post_name),
+        department_or_district:
+          row.department_or_district && row.department_or_district !== "Kerala PSC / Statewide"
+            ? row.department_or_district
+            : (prev?.department_or_district ?? row.department_or_district),
         application_date: row.application_date ?? prev?.application_date ?? null,
         exam_date: row.exam_date ?? prev?.exam_date ?? null,
         confirmation_window_start: row.confirmation_window_start ?? prev?.confirmation_window_start ?? null,
@@ -501,6 +727,7 @@ async function main() {
   }
   const finalRows = Array.from(dedupedByKey.values());
 
+  // 1. Try POSTing to running local API server first (uses core mergeSyncedThulasiApplications + exam_id auto-linking)
   let syncedViaApi = false;
   try {
     const headers = { "Content-Type": "application/json" };
@@ -526,6 +753,7 @@ async function main() {
     // Local API not running — fall back to writing snapshot file directly
   }
 
+  // 2. Fallback: write directly to gitignored storage/sync/thulasi-applications.local.json
   if (!syncedViaApi) {
     await mkdir(SYNC_DIR, { recursive: true });
     let existingApps = [];
