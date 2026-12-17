@@ -628,7 +628,9 @@ export function sanitizeStudyEngineState(raw: unknown): StudyEngineState | null 
       years_synced: Array.isArray(b.years_synced)
         ? b.years_synced.filter((y): y is string => typeof y === "string" && /^20\d{2}$/.test(y)).slice(0, 15)
         : undefined,
-      applications: b.applications.filter((x): x is Record<string, unknown> => isPlainRecord(x)).slice(0, 150),
+      applications: Array.isArray(b.applications)
+        ? b.applications.filter((x): x is Record<string, unknown> => isPlainRecord(x)).slice(0, 150)
+        : [],
       marks: Array.isArray(b.marks)
         ? b.marks.filter((x): x is Record<string, unknown> => isPlainRecord(x)).slice(0, 50)
         : undefined,
