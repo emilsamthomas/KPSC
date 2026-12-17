@@ -222,7 +222,7 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
               "Access-Control-Allow-Origin": allowedCorsOrigin,
               "Access-Control-Allow-Credentials": "true",
               "Access-Control-Allow-Methods": "GET, POST, PUT, OPTIONS",
-              "Access-Control-Allow-Headers": "Content-Type, Authorization",
+              "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Local-Sync-Token",
               Vary: "Origin",
             }
           : {};
@@ -274,7 +274,9 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
         }
 
         const bodyLimit =
-          url.pathname === "/api/sync/study-state" ? SYNC_BODY_LIMIT_BYTES : DEFAULT_BODY_LIMIT_BYTES;
+          (url.pathname === "/api/sync/study-state" || url.pathname === "/api/local/thulasi-sync")
+            ? SYNC_BODY_LIMIT_BYTES
+            : DEFAULT_BODY_LIMIT_BYTES;
         const parsedBody = await readJsonBodyWithLimit(req, bodyLimit);
         if (!parsedBody.ok) {
           sendJson(res, parsedBody.status, { error: parsedBody.error });
@@ -296,6 +298,10 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
 
         const rawCronSecret = req.headers["x-cron-secret"];
         const cronSecret = Array.isArray(rawCronSecret) ? rawCronSecret[0] : rawCronSecret;
+        const rawLocalSyncToken = req.headers["x-local-sync-token"];
+        const localSyncToken = Array.isArray(rawLocalSyncToken) ? rawLocalSyncToken[0] : rawLocalSyncToken;
+        const rawHost = req.headers.host;
+        const hostHeader = Array.isArray(rawHost) ? rawHost[0] : rawHost;
 
         const out = await handleApiRequest(
           {
@@ -306,6 +312,9 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
             authUser,
             isSecure,
             cronSecret,
+            clientIp,
+            hostHeader,
+            localSyncToken,
             body: parsedBody.body,
           },
           targetRepoRoot,

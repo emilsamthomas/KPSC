@@ -11,6 +11,7 @@ import {
   generateUserAlerts,
   getEffectivePermissions,
   mergeStudyEngineStates,
+  mergeSyncedThulasiApplications,
   recoverUserAccount,
   registerPublicMember,
   sanitizeStudyEngineState,
@@ -23,6 +24,8 @@ import type {
   ReviewItem,
   RoleName,
   StudyEngineState,
+  SyncedThulasiApplicationInput,
+  ThulasiApplication,
 } from "../../../packages/core/src/index.ts";
 import {
   ensureCloudSessionSecret,
@@ -43,6 +46,9 @@ export interface ApiRequest {
   authUser?: AuthenticatedUser;
   isSecure?: boolean;
   cronSecret?: string;
+  clientIp?: string;
+  hostHeader?: string;
+  localSyncToken?: string;
   body?: unknown;
 }
 
@@ -121,6 +127,51 @@ export async function handleApiRequest(req: ApiRequest, repoRoot: string): Promi
   }
 }
 
+function isLoopbackLocalRequest(req: ApiRequest): boolean {
+  // Never expose local personal Thulasi sync on Cloud Run or when Firestore cloud storage is active
+  if (process.env.K_SERVICE || isFirestoreEnabled()) return false;
+  const ip = (req.clientIp ?? "").trim().toLowerCase();
+  const isLoopbackIp =
+    ip === "127.0.0.1" ||
+    ip === "::1" ||
+    ip === "::ffff:127.0.0.1" ||
+    ip === "local";
+  if (!isLoopbackIp) return false;
+  const host = (req.hostHeader ?? "").trim().toLowerCase();
+  if (!host) return true;
+  return (
+    host === "localhost" ||
+    host.startsWith("localhost:") ||
+    host === "127.0.0.1" ||
+    host.startsWith("127.0.0.1:") ||
+    host.startsWith("[::1]")
+  );
+}
+
+async function resolveLocalSyncToken(repoRoot: string): Promise<string | null> {
+  const fromEnv = (process.env.THULASI_LOCAL_SYNC_TOKEN ?? "").trim();
+  if (fromEnv) return fromEnv;
+  try {
+    const raw = await readFile(path.join(repoRoot, ".env.local"), "utf8");
+    for (const line of raw.split(/\r?\n/)) {
+      const m = line.match(/^\s*THULASI_LOCAL_SYNC_TOKEN\s*=\s*(.*?)\s*$/);
+      if (m && m[1]) {
+        return m[1].replace(/^['"]|['"]$/g, "").trim() || null;
+      }
+    }
+  } catch {
+    // .env.local not present
+  }
+  return null;
+}
+
+function timingSafeTokenMatch(expected: string, provided: string): boolean {
+  const a = Buffer.from(expected, "utf8");
+  const b = Buffer.from(provided, "utf8");
+  if (a.length !== b.length) return false;
+  return crypto.timingSafeEqual(a, b);
+}
+
 async function dispatchAuthorizedRequest(
   req: ApiRequest,
   repoRoot: string,
@@ -149,6 +200,119 @@ async function dispatchAuthorizedRequest(
         body: { version: 1, polled_at: new Date().toISOString(), source: "keralapsc.gov.in", items: [] },
       };
     }
+  }
+
+  // ---- Private Local-Only Thulasi Sync (/api/local/thulasi-sync) ----
+  if (req.pathname === "/api/local/thulasi-sync" && (req.method === "GET" || req.method === "POST")) {
+    if (!isLoopbackLocalRequest(req)) {
+      return { status: 404, body: { error: "not_found" } };
+    }
+    const syncDir = path.join(repoRoot, "storage", "sync");
+    const syncFile = path.join(syncDir, "thulasi-applications.local.json");
+
+    if (req.method === "GET") {
+      try {
+        const raw = await readFile(syncFile, "utf8");
+        const parsed = JSON.parse(raw) as {
+          version?: number;
+          synced_at?: string | null;
+          source?: string;
+          applications?: ThulasiApplication[];
+        };
+        return {
+          status: 200,
+          body: {
+            ok: true,
+            available: true,
+            synced_at: parsed.synced_at ?? null,
+            source: parsed.source ?? "local_playwright_sync",
+            applications: Array.isArray(parsed.applications) ? parsed.applications : [],
+          },
+        };
+      } catch {
+        return {
+          status: 200,
+          body: {
+            ok: true,
+            available: true,
+            synced_at: null,
+            source: "local_playwright_sync",
+            applications: [],
+          },
+        };
+      }
+    }
+
+    const expectedToken = await resolveLocalSyncToken(repoRoot);
+    if (expectedToken) {
+      const provided = (req.localSyncToken ?? "").trim();
+      if (!provided || !timingSafeTokenMatch(expectedToken, provided)) {
+        return { status: 401, body: { error: "invalid_local_sync_token" } };
+      }
+    }
+
+    const payload = (req.body && typeof req.body === "object"
+      ? (req.body as { applications?: unknown; synced_at?: unknown; source?: unknown })
+      : {}) as { applications?: unknown; synced_at?: unknown; source?: unknown };
+
+    if (!Array.isArray(payload.applications)) {
+      return { status: 400, body: { error: "invalid_applications_array" } };
+    }
+
+    let existingApps: ThulasiApplication[] = [];
+    try {
+      const rawExisting = await readFile(syncFile, "utf8");
+      const parsedExisting = JSON.parse(rawExisting) as { applications?: ThulasiApplication[] };
+      if (Array.isArray(parsedExisting.applications)) {
+        existingApps = parsedExisting.applications;
+      }
+    } catch {
+      existingApps = [];
+    }
+
+    let calendarHints: Array<{ category_no: string; exam_id: string }> = [];
+    try {
+      const calRaw = await readFile(path.join(repoRoot, "content", "calendar", "exam-calendar.json"), "utf8");
+      const calDoc = JSON.parse(calRaw) as ExamCalendarDocument;
+      calendarHints = (calDoc.entries ?? [])
+        .filter((e) => e.category_no && e.exam_id)
+        .map((e) => ({ category_no: e.category_no, exam_id: e.exam_id }));
+    } catch {
+      calendarHints = [];
+    }
+
+    const nowIso =
+      typeof payload.synced_at === "string" && payload.synced_at.trim()
+        ? payload.synced_at.trim()
+        : new Date().toISOString();
+    const merged = mergeSyncedThulasiApplications(
+      existingApps,
+      payload.applications as SyncedThulasiApplicationInput[],
+      calendarHints,
+      nowIso,
+    );
+
+    const snapshot = {
+      version: 1,
+      synced_at: nowIso,
+      source: typeof payload.source === "string" ? payload.source : "local_playwright_sync",
+      applications: merged.applications,
+    };
+
+    await mkdir(syncDir, { recursive: true });
+    await writeFile(syncFile, `${JSON.stringify(snapshot, null, 2)}\n`, "utf8");
+
+    return {
+      status: 200,
+      body: {
+        ok: true,
+        synced_at: nowIso,
+        added_count: merged.added_count,
+        updated_count: merged.updated_count,
+        unchanged_count: merged.unchanged_count,
+        total: merged.applications.length,
+      },
+    };
   }
 
   // ---- Auth Endpoints (/api/auth/*) ----

@@ -64,6 +64,7 @@
   "route_gates": [
     { "pattern": "/api/health", "required_permission": "syllabi:read", "surface": "api" },
     { "pattern": "/api/thulasi/results-feed", "required_permission": "syllabi:read", "surface": "api" },
+    { "pattern": "/api/local/*", "required_permission": "syllabi:read", "surface": "api" },
     { "pattern": "/api/error-reports", "required_permission": "error_report:create", "surface": "api" },
     { "pattern": "/api/auth/*", "required_permission": "auth:public", "surface": "api" },
     { "pattern": "/api/sync/*", "required_permission": "progress:cloud_sync", "surface": "api" },

@@ -8,6 +8,7 @@ import {
   extractCategoryNumbersFromText,
   matchCategoryNumbers,
   matchFeedItemsToApplications,
+  mergeSyncedThulasiApplications,
   normalizeCategoryNo,
   parseThulasiApplicationsPaste,
   transitionApplicationStatus,
@@ -107,7 +108,6 @@ describe("Thulasi Application Tracker — Status Transitions & History", () => {
     assert.equal(blocked.application.status, "disposed");
     assert.equal(blocked.application.disposed_note, "Scored 58.33, cutoff was 63.00");
 
-    // Once user explicitly confirms, status updates while preserving note
     const confirmed = transitionApplicationStatus(app, {
       toStatus: "result_published",
       source: "feed_alert",
@@ -177,16 +177,13 @@ describe("Thulasi Application Tracker — Result Matching & Alert Deduplication"
 
     const res1 = matchFeedItemsToApplications(initialStore, feedRound1, "2026-12-17T08:00:00.000Z");
     assert.equal(res1.new_alerts.length, 3);
-    // Active app should auto-update to result_published (shortlist)
     assert.equal(res1.applications[0]?.status, "result_published");
     assert.equal(res1.applications[0]?.result_stage, "shortlist");
-    // Disposed app must NOT be silently overwritten; alert flagged for confirmation
     assert.equal(res1.applications[1]?.status, "disposed");
     const disposedAlert = res1.new_alerts.find((a) => a.category_no === "503/2023");
     assert.equal(disposedAlert?.requires_disposed_confirm, true);
     assert.equal(disposedAlert?.auto_applied, false);
 
-    // Re-running with identical feed produces ZERO duplicate alerts
     const storeAfter1 = {
       ...initialStore,
       applications: res1.applications,
@@ -196,7 +193,6 @@ describe("Thulasi Application Tracker — Result Matching & Alert Deduplication"
     const res2 = matchFeedItemsToApplications(storeAfter1, feedRound1, "2026-12-17T09:00:00.000Z");
     assert.equal(res2.new_alerts.length, 0);
 
-    // A NEW distinct update (Ranked List for 227/2026) DOES produce 1 new alert
     const feedRound2: KpscPublicFeedItem[] = [
       ...feedRound1,
       {
@@ -241,5 +237,108 @@ describe("Thulasi Application Tracker — Paste Importer", () => {
 
     assert.equal(imported[2]?.category_no, "041/2026");
     assert.equal(imported[2]?.status, "confirmation_pending");
+  });
+});
+
+describe("Thulasi Application Tracker — Idempotent Local Sync Merge", () => {
+  it("upserts by canonical Category Number, records status transitions, and preserves manual notes & exam_id", () => {
+    const existing = [
+      createThulasiApplication({
+        category_no: "051/2026",
+        post_name: "Degree Level Prelims",
+        status: "applied_active",
+        exam_id: "degree-prelims",
+        nowIso: "2026-10-01T08:00:00.000Z",
+      }),
+      createThulasiApplication({
+        category_no: "503/2023",
+        post_name: "Lower Division Clerk",
+        status: "disposed",
+        disposed_reason: "not_shortlisted",
+        disposed_note: "Manual note: scored 61.33, missed cutoff by 1.67",
+        exam_id: "sslc-prelims-ldc",
+        nowIso: "2026-09-01T08:00:00.000Z",
+      }),
+    ];
+
+    const round1 = mergeSyncedThulasiApplications(
+      existing,
+      [
+        {
+          category_no: "51/2026",
+          post_name: "Degree Level Prelims",
+          exam_date: "11/02/2027",
+          register_no: "2048192",
+          status: "admitted",
+        },
+        {
+          category_no: "227/2026",
+          post_name: "Police Constable (Trainee)",
+          department_or_district: "Kerala Police / Armed Police Battalion",
+          application_date: "15/06/2026",
+          confirmation_window_end: "2026-12-28",
+          status: "confirmation_pending",
+        },
+        {
+          category_no: "503/2023",
+          post_name: "Lower Division Clerk",
+          status: "disposed",
+          disposed_reason: "other",
+          disposed_note: "Portal generic disposed text",
+        },
+      ],
+      [{ category_no: "227/2026", exam_id: "police-cpo-fire-excise" }],
+      "2026-12-17T16:00:00.000Z",
+    );
+
+    assert.equal(round1.added_count, 1);
+    assert.equal(round1.updated_count, 1);
+    assert.equal(round1.unchanged_count, 1);
+    assert.equal(round1.applications.length, 3);
+
+    const deg = round1.applications.find((a) => canonicalCategoryKey(a.category_no) === "51/2026")!;
+    assert.equal(deg.status, "admitted");
+    assert.equal(deg.register_no, "2048192");
+    assert.equal(deg.exam_date, "2027-02-11");
+    assert.equal(deg.exam_id, "degree-prelims");
+    assert.equal(deg.status_history.length, 2);
+    assert.equal(deg.status_history[1]?.source, "import");
+
+    const cpo = round1.applications.find((a) => canonicalCategoryKey(a.category_no) === "227/2026")!;
+    assert.equal(cpo.status, "confirmation_pending");
+    assert.equal(cpo.exam_id, "police-cpo-fire-excise");
+
+    const ldc = round1.applications.find((a) => canonicalCategoryKey(a.category_no) === "503/2023")!;
+    assert.equal(ldc.disposed_note, "Manual note: scored 61.33, missed cutoff by 1.67");
+    assert.equal(ldc.exam_id, "sslc-prelims-ldc");
+
+    const round2 = mergeSyncedThulasiApplications(
+      round1.applications,
+      [
+        {
+          category_no: "051/2026",
+          post_name: "Degree Level Prelims",
+          exam_date: "2027-02-11",
+          register_no: "2048192",
+          status: "admitted",
+        },
+        {
+          category_no: "227/2026",
+          post_name: "Police Constable (Trainee)",
+          department_or_district: "Kerala Police / Armed Police Battalion",
+          application_date: "2026-06-15",
+          confirmation_window_end: "2026-12-28",
+          status: "confirmation_pending",
+        },
+      ],
+      [{ category_no: "227/2026", exam_id: "police-cpo-fire-excise" }],
+      "2026-12-17T16:15:00.000Z",
+    );
+    assert.equal(round2.added_count, 0);
+    assert.equal(round2.updated_count, 0);
+    assert.equal(round2.unchanged_count, 2);
+    assert.equal(round2.applications.length, 3);
+    const deg2 = round2.applications.find((a) => canonicalCategoryKey(a.category_no) === "51/2026")!;
+    assert.equal(deg2.status_history.length, 2);
   });
 });

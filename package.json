@@ -30,6 +30,7 @@
     "deploy:web": "node pipelines/ts/deploy-firebase-hosting.mjs",
     "ca:update": "node pipelines/ts/update-daily-ca.mjs",
     "kpsc:watch": "node pipelines/ts/check-kpsc-updates.mjs",
+    "thulasi:sync:local": "node pipelines/sync-thulasi-local.mjs",
     "start": "node --experimental-strip-types apps/api/src/server.ts",
     "test": "node --test --experimental-strip-types packages/core/test/*.test.ts",
     "check": "npm run typecheck && npm run validate && npm test && npm run test:py"

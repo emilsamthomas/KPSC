@@ -607,3 +607,192 @@ export function isDeadlineWithinDays(isoDate: string | null, days: number, nowDa
   const diff = Math.round((targetUtc - todayUtc) / 86_400_000);
   return diff >= 0 && diff <= days;
 }
+
+export interface SyncedThulasiApplicationInput {
+  category_no: string;
+  post_name: string;
+  department_or_district?: string;
+  application_date?: string | null;
+  exam_date?: string | null;
+  confirmation_window_start?: string | null;
+  confirmation_window_end?: string | null;
+  register_no?: string | null;
+  status: ThulasiApplicationStatus;
+  disposed_reason?: DisposedReason | null;
+  disposed_note?: string | null;
+  exam_id?: string | null;
+  status_note?: string;
+}
+
+export interface CalendarExamLookupHint {
+  category_no: string;
+  exam_id: string;
+}
+
+export interface MergeSyncedApplicationsResult {
+  applications: ThulasiApplication[];
+  added_count: number;
+  updated_count: number;
+  unchanged_count: number;
+}
+
+/**
+ * Idempotently merges synced Thulasi portal rows into existing tracked applications.
+ * - Matches by canonical Category Number (`NNN/YYYY`) so re-syncing never duplicates rows.
+ * - Preserves manual `disposed_note`, manual `exam_id`, and `result_published` / `result_url` metadata.
+ * - Records timestamped `status_history` entries (`source: "import"`) only when status actually changes.
+ */
+export function mergeSyncedThulasiApplications(
+  existingApps: ThulasiApplication[],
+  syncedRows: SyncedThulasiApplicationInput[],
+  calendarHints: CalendarExamLookupHint[] = [],
+  nowIso: string = new Date().toISOString(),
+): MergeSyncedApplicationsResult {
+  const hintExamByCatKey = new Map<string, string>();
+  for (const hint of calendarHints) {
+    if (!hint.exam_id) continue;
+    for (const cat of extractCategoryNumbersFromText(hint.category_no)) {
+      const k = canonicalCategoryKey(cat);
+      if (k && !hintExamByCatKey.has(k)) {
+        hintExamByCatKey.set(k, hint.exam_id);
+      }
+    }
+    const directKey = canonicalCategoryKey(hint.category_no);
+    if (directKey && !hintExamByCatKey.has(directKey)) {
+      hintExamByCatKey.set(directKey, hint.exam_id);
+    }
+  }
+
+  const nextApps = existingApps.map((a) => ({ ...a }));
+  const indexByCatKey = new Map<string, number>();
+  nextApps.forEach((app, idx) => {
+    const key = canonicalCategoryKey(app.category_no);
+    if (key && !indexByCatKey.has(key)) {
+      indexByCatKey.set(key, idx);
+    }
+  });
+
+  let addedCount = 0;
+  let updatedCount = 0;
+  let unchangedCount = 0;
+  const seenIncomingKeys = new Set<string>();
+
+  for (const row of syncedRows) {
+    const normCat = normalizeCategoryNo(row.category_no ?? "");
+    const catKey = canonicalCategoryKey(normCat);
+    if (!catKey || !row.post_name?.trim() || seenIncomingKeys.has(catKey)) continue;
+    seenIncomingKeys.add(catKey);
+
+    const resolvedExamId = row.exam_id?.trim() || hintExamByCatKey.get(catKey) || null;
+    const existingIdx = indexByCatKey.get(catKey);
+
+    if (existingIdx === undefined) {
+      const created = createThulasiApplication({
+        category_no: normCat,
+        post_name: row.post_name.trim(),
+        department_or_district: row.department_or_district,
+        application_date: row.application_date,
+        exam_date: row.exam_date,
+        confirmation_window_start: row.confirmation_window_start,
+        confirmation_window_end: row.confirmation_window_end,
+        register_no: row.register_no,
+        status: row.status,
+        disposed_reason: row.disposed_reason,
+        disposed_note: row.disposed_note,
+        exam_id: resolvedExamId,
+        source: "import",
+        nowIso,
+      });
+      nextApps.unshift(created);
+      indexByCatKey.clear();
+      nextApps.forEach((app, idx) => {
+        const k = canonicalCategoryKey(app.category_no);
+        if (k && !indexByCatKey.has(k)) indexByCatKey.set(k, idx);
+      });
+      addedCount++;
+      continue;
+    }
+
+    const existing = nextApps[existingIdx]!;
+    const cleanAppDate = cleanIsoDate(row.application_date);
+    const cleanExamDate = cleanIsoDate(row.exam_date);
+    const cleanConfStart = cleanIsoDate(row.confirmation_window_start);
+    const cleanConfEnd = cleanIsoDate(row.confirmation_window_end);
+    const cleanRegNo = row.register_no?.trim() || null;
+    const cleanDept = row.department_or_district?.trim() || "";
+
+    let fieldChanged = false;
+    const nextPostName = row.post_name.trim() || existing.post_name;
+    const nextDept =
+      cleanDept && (existing.department_or_district === "Kerala PSC / Statewide" || !existing.department_or_district)
+        ? cleanDept
+        : existing.department_or_district;
+    const nextAppDate = cleanAppDate ?? existing.application_date;
+    const nextExamDate = cleanExamDate ?? existing.exam_date;
+    const nextConfStart = cleanConfStart ?? existing.confirmation_window_start;
+    const nextConfEnd = cleanConfEnd ?? existing.confirmation_window_end;
+    const nextRegNo = cleanRegNo ?? existing.register_no;
+    const nextExamId = existing.exam_id ?? resolvedExamId;
+
+    if (
+      nextPostName !== existing.post_name ||
+      nextDept !== existing.department_or_district ||
+      nextAppDate !== existing.application_date ||
+      nextExamDate !== existing.exam_date ||
+      nextConfStart !== existing.confirmation_window_start ||
+      nextConfEnd !== existing.confirmation_window_end ||
+      nextRegNo !== existing.register_no ||
+      nextExamId !== existing.exam_id
+    ) {
+      fieldChanged = true;
+    }
+
+    let candidate: ThulasiApplication = {
+      ...existing,
+      post_name: nextPostName,
+      department_or_district: nextDept,
+      application_date: nextAppDate,
+      exam_date: nextExamDate,
+      confirmation_window_start: nextConfStart,
+      confirmation_window_end: nextConfEnd,
+      register_no: nextRegNo,
+      exam_id: nextExamId,
+      updated_at: fieldChanged ? nowIso : existing.updated_at,
+    };
+
+    const skipStatusTransition =
+      existing.status === "result_published" && row.status !== "disposed" && row.status !== "result_published";
+
+    let statusChanged = false;
+    if (!skipStatusTransition && row.status !== existing.status) {
+      const preservedDisposedNote =
+        existing.disposed_note && existing.disposed_note.trim()
+          ? existing.disposed_note
+          : (row.disposed_note ?? null);
+      const trans = transitionApplicationStatus(candidate, {
+        toStatus: row.status,
+        source: "import",
+        note: row.status_note ?? `Synced from Thulasi portal (${THULASI_STATUS_META[row.status].label})`,
+        disposedReason: row.status === "disposed" ? (row.disposed_reason ?? existing.disposed_reason ?? "other") : null,
+        disposedNote: row.status === "disposed" ? preservedDisposedNote : null,
+        nowIso,
+      });
+      candidate = trans.application;
+      statusChanged = trans.changed;
+    }
+
+    nextApps[existingIdx] = candidate;
+    if (fieldChanged || statusChanged) {
+      updatedCount++;
+    } else {
+      unchangedCount++;
+    }
+  }
+
+  return {
+    applications: nextApps,
+    added_count: addedCount,
+    updated_count: updatedCount,
+    unchanged_count: unchangedCount,
+  };
+}
