@@ -120,6 +120,7 @@ export default function ExamCalendarIsland({
   const [generalOnly, setGeneralOnly] = useState<boolean>(true);
   const [eligibleOnly, setEligibleOnly] = useState<boolean>(false);
   const [appliedOnly, setAppliedOnly] = useState<boolean>(false);
+  const [hideClosed, setHideClosed] = useState<boolean>(true);
   const [candidateProfile, setCandidateProfile] = useState<CandidateProfile>(() => createDefaultCandidateProfile());
   const [appliedEntries, setAppliedEntries] = useState<Record<string, AppliedCalendarEntryRecord>>({});
   const [showQuickElig, setShowQuickElig] = useState<boolean>(false);
@@ -137,6 +138,8 @@ export default function ExamCalendarIsland({
       if (savedEligible === "true") setEligibleOnly(true);
       const savedApplied = window.localStorage.getItem(APPLIED_ONLY_STORAGE_KEY);
       if (savedApplied === "true") setAppliedOnly(true);
+      const savedHideClosed = window.localStorage.getItem("kpsc.calendar.hideClosed");
+      if (savedHideClosed === "false") setHideClosed(false);
 
       const st = loadStudyState();
       if (st.candidate_profile) {
@@ -234,6 +237,15 @@ export default function ExamCalendarIsland({
     }
   }
 
+  function toggleHideClosed(nextVal: boolean) {
+    setHideClosed(nextVal);
+    try {
+      window.localStorage.setItem("kpsc.calendar.hideClosed", String(nextVal));
+    } catch {
+      // Ignore storage failures
+    }
+  }
+
   function toggleAppliedStatus(entryId: string, status: AppliedCalendarStatus) {
     setAppliedEntries((prev) => {
       const next = { ...prev };
@@ -296,7 +308,12 @@ export default function ExamCalendarIsland({
   const filteredEntries = useMemo(() => {
     const q = query.trim().toLowerCase();
     return entries.filter((e) => {
-      if (appliedOnly && !isActiveAppliedRecord(appliedEntries[e.entry_id])) return false;
+      const isApplied = isActiveAppliedRecord(appliedEntries[e.entry_id]);
+      if (appliedOnly && !isApplied) return false;
+      if (hideClosed && !appliedOnly && !isApplied && todayUtcMs !== null && e.last_date) {
+        const dLeft = daysUntil(e.last_date, todayUtcMs);
+        if (dLeft !== null && dLeft < 0) return false;
+      }
       if (generalOnly && !e.is_general_direct) return false;
       if (eligibleOnly) {
         const ev = entryEligibilityMap.get(e.entry_id);
@@ -321,7 +338,7 @@ export default function ExamCalendarIsland({
         .toLowerCase();
       return hay.includes(q);
     });
-  }, [entries, query, windowFilter, levelFilter, generalOnly, eligibleOnly, appliedOnly, appliedEntries, entryEligibilityMap]);
+  }, [entries, query, windowFilter, levelFilter, generalOnly, eligibleOnly, appliedOnly, hideClosed, todayUtcMs, appliedEntries, entryEligibilityMap]);
 
   const filteredCycles = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -457,6 +474,18 @@ export default function ExamCalendarIsland({
             <span class="badge" style="font-size:0.75rem">
               {appliedCount}
             </span>
+          </label>
+          <label
+            style="display:inline-flex;align-items:center;gap:0.5rem;cursor:pointer;font-weight:700;font-size:0.93rem"
+          >
+            <input
+              type="checkbox"
+              checked={hideClosed}
+              data-hide-closed-toggle="true"
+              onChange={(ev) => toggleHideClosed((ev.target as HTMLInputElement).checked)}
+              style="width:1.05rem;height:1.05rem;accent-color:var(--accent)"
+            />
+            <span>Hide Closed Deadlines</span>
           </label>
         </div>
         <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.6rem;font-size:0.84rem;color:var(--muted)">
@@ -653,7 +682,7 @@ export default function ExamCalendarIsland({
 
       {/* TAB 1: Active Notifications & Scheduled Exams */}
       {activeTab === "active" && (
-        <div class="grid" data-active-entries-grid="true">
+        <div class="calendar-grid" data-active-entries-grid="true">
           {filteredEntries.map((entry) => {
             const lastDays = daysUntil(entry.last_date, todayUtcMs);
             const examDays = daysUntil(entry.exam_date, todayUtcMs);
@@ -898,7 +927,7 @@ export default function ExamCalendarIsland({
             .
           </div>
 
-          <div class="grid">
+          <div class="calendar-grid">
             {filteredCycles.map((cycle) => {
               const elig = cycleEligibilityMap.get(cycle.cycle_id);
               const eligBadgeClass =

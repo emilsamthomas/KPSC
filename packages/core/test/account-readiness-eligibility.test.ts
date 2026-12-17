@@ -147,3 +147,57 @@ test("Automated Alerts & StudyEngineState sanitize/merge preserve candidate_prof
   });
   assert.ok(merged.dismissed_alert_ids?.includes("cycle:cycle-degree-prelims"));
 });
+
+test("Real Student Persona Regression: 20yo General Degree + Plus Two Science + B.Ed has zero specialist false positives", async () => {
+  const raw = await readFile(path.join(repoRoot, "content", "calendar", "exam-calendar.json"), "utf8");
+  const cal = JSON.parse(raw) as ExamCalendarDocument;
+  const studentProfile = {
+    ...createDefaultCandidateProfile(),
+    date_of_birth: "2005-03-24",
+    highest_education: "degree" as const,
+    quota_category: "general" as const,
+    gender: "male" as const,
+    special_credentials: ["plus_two_science", "bed_deled_ktet"],
+  };
+
+  const mustRejectCats = [
+    "193/2026", // Assistant Professor in General Surgery (Medical PG)
+    "194/2026", // Assistant Professor in Orthopaedics (Medical PG)
+    "195/2026", // Public Prosecutor (LLB)
+    "196/2026", // Fire and Rescue Officer Driver (Heavy Licence)
+    "197/2026", // Fitter Grade II (ITI)
+    "198/2026", // Dredger Cleaner (NTC Mechanic)
+    "199/2026", // Fitter (SKB)
+    "200/2026", // Welder (ITI)
+    "201/2026", // Electrician Gr II (ITI)
+    "221/2026", // Junior Chemist (M.Sc PG)
+    "222/2026", // Junior Overseer Civil (Technical)
+    "223/2026", // Assistant Personnel Officer (MSW/PG)
+    "225/2026", // Mixingyard Supervisor (Technical)
+    "183/2026", // Saddler (Ex-Servicemen Only + Non-Graduate)
+  ];
+
+  for (const cat of mustRejectCats) {
+    const entry = cal.entries.find((e) => e.category_no === cat);
+    if (!entry) continue;
+    const res = evaluateEntryEligibility(entry, studentProfile);
+    assert.equal(
+      res.status,
+      "not_eligible",
+      `Expected ${cat} (${entry.title.en}) to be not_eligible for 20yo Degree+B.Ed, got ${res.status}: ${res.reasons.join("; ")}`,
+    );
+  }
+
+  // CPO 227/2026 (Plus Two, Age 18-30, General Male) MUST remain eligible/check_criteria (PET note)
+  const cpo = cal.entries.find((e) => e.category_no === "227/2026");
+  assert.ok(cpo, "Expected Cat. No. 227/2026 (CPO) in exam-calendar.json");
+  const cpoRes = evaluateEntryEligibility(cpo, studentProfile);
+  assert.notEqual(cpoRes.status, "not_eligible", "20yo General Male Degree holder must be eligible for CPO 227/2026");
+
+  // Field Supervisor 181/2026 MUST unlock via ViewEQ Plus Two Science equivalence
+  const fsEntry = cal.entries.find((e) => e.category_no === "181/2026");
+  if (fsEntry) {
+    const fsRes = evaluateEntryEligibility(fsEntry, studentProfile);
+    assert.equal(fsRes.status, "eligible", "Plus Two Science must unlock Field Supervisor 181/2026 via ViewEQ");
+  }
+});

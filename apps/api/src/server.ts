@@ -206,7 +206,33 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
       }
 
       if (url.pathname.startsWith("/api/")) {
+        const originRaw = req.headers.origin;
+        const origin = Array.isArray(originRaw) ? originRaw[0] : originRaw;
+        const allowedCorsOrigin =
+          origin &&
+          (origin === "https://localhost" ||
+            origin === "capacitor://localhost" ||
+            origin === "https://kpsc-self-study.web.app" ||
+            origin === "https://kpsc-self-study.firebaseapp.com" ||
+            /^http:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?$/.test(origin))
+            ? origin
+            : null;
+        const corsHeaders: http.OutgoingHttpHeaders = allowedCorsOrigin
+          ? {
+              "Access-Control-Allow-Origin": allowedCorsOrigin,
+              "Access-Control-Allow-Credentials": "true",
+              "Access-Control-Allow-Methods": "GET, POST, PUT, OPTIONS",
+              "Access-Control-Allow-Headers": "Content-Type, Authorization",
+              Vary: "Origin",
+            }
+          : {};
+
         const method = req.method ?? "GET";
+        if (method === "OPTIONS") {
+          res.writeHead(204, corsHeaders);
+          res.end();
+          return;
+        }
         const clientIp = getClientIp(req);
         const isAuthPost = method === "POST" && RATE_LIMITED_AUTH_PATHS.has(url.pathname);
         const isErrorReportPost = method === "POST" && url.pathname === "/api/error-reports";
@@ -295,7 +321,7 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
           }
         }
 
-        const extraHeaders: http.OutgoingHttpHeaders = {};
+        const extraHeaders: http.OutgoingHttpHeaders = { ...corsHeaders };
         if (out.cookies && out.cookies.length > 0) {
           extraHeaders["Set-Cookie"] = out.cookies;
         }

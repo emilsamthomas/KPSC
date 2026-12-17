@@ -176,6 +176,7 @@ async function dispatchAuthorizedRequest(
         ok: true,
         user: result.user,
         recovery_code: result.recovery_code,
+        session_token: result.session_token,
       },
       cookies: buildSessionSetCookies(result.session_token, result.ttl_seconds, cookieName, isSecure),
     };
@@ -190,7 +191,7 @@ async function dispatchAuthorizedRequest(
     const result = await authenticateWithPassphrase(repoRoot, { handle, passphrase });
     return {
       status: 200,
-      body: { ok: true, user: result.user },
+      body: { ok: true, user: result.user, session_token: result.session_token },
       cookies: buildSessionSetCookies(result.session_token, result.ttl_seconds, cookieName, isSecure),
     };
   }
@@ -234,6 +235,7 @@ async function dispatchAuthorizedRequest(
         ok: true,
         user: result.user,
         recovery_code: result.recovery_code,
+        session_token: result.session_token,
       },
       cookies: buildSessionSetCookies(result.session_token, result.ttl_seconds, cookieName, isSecure),
     };

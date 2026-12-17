@@ -150,17 +150,68 @@ function evaluateCore(post: EvaluatablePost, profile: CandidateProfile): Eligibi
     reasons.push("Add Date of Birth in Account Profile to verify exact KPSC age limit.");
   }
 
-  // 3. Education check (including LGS non-graduate disqualification rule!)
-  const edText = `${post.qualifications.education.en} ${post.qualifications.extra_requirements ?? ""}`.toLowerCase();
+  // 3. Education & Special Quota checks (including LGS/Saddler non-graduate & Ex-Servicemen rules)
+  const fullText = `${post.title_en} ${post.qualifications.education.en} ${post.qualifications.extra_requirements ?? ""}`.toLowerCase();
   const userRank = EDUCATION_RANK[profile.highest_education];
 
   if (
-    (post.exam_id === "sslc-lgs" || edText.includes("must not hold a degree") || edText.includes("graduation disqualifies")) &&
+    /ex[-\s]*servicemen\s+only/i.test(fullText) &&
+    profile.quota_category !== "ex_servicemen"
+  ) {
+    return {
+      status: "not_eligible",
+      reasons: ["Restricted to Ex-Servicemen candidates only."],
+      age_on_jan1: ageOnJan1,
+      age_out_warning: null,
+    };
+  }
+
+  if (
+    (post.exam_id === "sslc-lgs" ||
+      fullText.includes("must not hold a degree") ||
+      fullText.includes("graduation disqualifies") ||
+      fullText.includes("should not have acquired graduation")) &&
     userRank >= EDUCATION_RANK.degree
   ) {
     return {
       status: "not_eligible",
-      reasons: ["LGS Various-Departments rule: Graduates are disqualified from applying."],
+      reasons: ["Non-graduate restriction: Graduates are disqualified from applying."],
+      age_on_jan1: ageOnJan1,
+      age_out_warning: null,
+    };
+  }
+
+  // Medical PG (Assistant Professor in Medical Education — MD/MS/DNB/MBBS)
+  const isMedicalPgPost =
+    /assistant\s+professor\s+in\s+(?:orthopaedics|general\s+surgery|medicine|paediatrics|anatomy|pathology|pharmacology|anaesthesiology|radiodiagnosis|obstetrics|gynaecology|dermatology|psychiatry|ophthalmology|ent|microbiology|biochemistry|physiology|community\s+medicine)/i.test(
+      fullText,
+    ) ||
+    /medical\s+education/i.test(fullText) ||
+    /\b(?:mbbs|md\/ms|dnb|dm\/mch)\b/i.test(fullText);
+
+  if (isMedicalPgPost) {
+    return {
+      status: "not_eligible",
+      reasons: [
+        "Requires Medical Postgraduate degree (MD / MS / DNB) & MBBS + TCMC registration (Medical Education).",
+      ],
+      age_on_jan1: ageOnJan1,
+      age_out_warning: null,
+    };
+  }
+
+  // Postgraduate (PG / M.Sc / M.A / MSW / Assistant Professor / Junior Chemist)
+  const isPgPost =
+    /\b(?:assistant\s+professor|junior\s+chemist|m\.?sc|m\.?a\.?|m\.?com|msw|m\.?tech|post\s*graduate|master'?s\s+degree)\b/i.test(
+      fullText,
+    ) && !/plus\s*two|sslc/i.test(post.qualifications.education.en.toLowerCase());
+
+  if (isPgPost && userRank < EDUCATION_RANK.pg) {
+    return {
+      status: "not_eligible",
+      reasons: [
+        `Requires a Postgraduate degree (M.Sc / M.A / MSW / PG) — your profile is ${profile.highest_education.toUpperCase()}.`,
+      ],
       age_on_jan1: ageOnJan1,
       age_out_warning: null,
     };
@@ -184,7 +235,11 @@ function evaluateCore(post: EvaluatablePost, profile: CandidateProfile): Eligibi
   }
 
   // 4. Gender-specific restrictions
-  if (edText.includes("male candidates only") && profile.gender === "female") {
+  if (
+    (fullText.includes("male candidates only") ||
+      (fullText.includes("police constable (trainee)") && !fullText.includes("woman police"))) &&
+    profile.gender === "female"
+  ) {
     return {
       status: "not_eligible",
       reasons: ["Notification specifies Male candidates only."],
@@ -218,38 +273,48 @@ function evaluateCore(post: EvaluatablePost, profile: CandidateProfile): Eligibi
 
   const credentialRules: Array<{ match: RegExp; credId: string; label: string; strict: boolean }> = [
     { match: /agricultur|horticultur/i, credId: "agriculture_cert_degree", label: "Agriculture qualification (or KPSC accepted equivalent)", strict: true },
-    { match: /\bllb\b|graduation in law/i, credId: "llb", label: "LLB + Bar/APP experience", strict: true },
-    { match: /\bmba\b/i, credId: "mba_marketing", label: "MBA (Marketing)", strict: true },
+    { match: /\bllb\b|graduation in law|public\s+prosecutor/i, credId: "llb", label: "LLB + Bar/APP experience", strict: true },
+    { match: /\bmba\b|marketing\s+executive|personnel\s+management|assistant\s+personnel\s+officer/i, credId: "mba_marketing", label: "MBA / MSW / Personnel Management PG", strict: true },
     { match: /k-tet|d\.el\.ed|b\.ed/i, credId: "bed_deled_ktet", label: "D.El.Ed / B.Ed + K-TET", strict: true },
     { match: /co-operation|hdc|jdc/i, credId: "bcom_coop", label: "B.Com (Co-op) / HDC / JDC", strict: true },
     { match: /b\.?com\b|accountancy|chartered accountant|cost accountant/i, credId: "commerce_accounting", label: "B.Com / Accountancy qualification", strict: true },
     { match: /e\.c\.g|nursing|pharmacist|laboratory technician|health inspector|paramedical|optometrist/i, credId: "nursing_health_paramed", label: "Nursing / Pharmacy / Paramedical qualification", strict: true },
     { match: /computer\s*science|information\s*technology|\bbca\b|\bmca\b|pgdca|kgte.*word\s*processing|systems\s*manager/i, credId: "it_cs_degree_diploma", label: "CS / IT / Computer qualification", strict: true },
-    { match: /heavy.*driving licence|heavy duty driving/i, credId: "heavy_licence", label: "Heavy Driving Licence", strict: true },
-    { match: /chain survey|iti|civil engineering diploma|mechanic tractor|b\.f\.sc|overseer|draftsman/i, credId: "civil_survey_iti", label: "Technical ITI / Diploma / Survey", strict: true },
-    { match: /physical measurement|pet events|endurance test/i, credId: "physical_fit", label: "Physical / PET standards", strict: false },
+    { match: /heavy.*driving licence|heavy duty driving|fire\s+and\s+rescue\s+officer\s*\(driver\)/i, credId: "heavy_licence", label: "Valid Heavy Driving Licence", strict: true },
+    { match: /chain\s*survey|\biti\b|national\s+trade\s+certificate|civil\s+engineering|mechanic\s*(?:tractor|diesel|motor)|b\.f\.sc|overseer|draftsman|\bfitter\b|\bwelder\b|\belectrician\b|dredger\s+cleaner|mixingyard\s+supervisor/i, credId: "civil_survey_iti", label: "Technical ITI / Engineering Diploma / Trade Certificate", strict: true },
+    { match: /palmgur\s+instructor|palm\s+products/i, credId: "agriculture_cert_degree", label: "Advanced Course in Palm Products Technology", strict: true },
+    { match: /physical\s+measurement|pet\s+events|endurance\s+test|police\s+constable\s*\(trainee\)/i, credId: "physical_fit", label: "Uniformed Physical / PET standards", strict: false },
   ];
 
+  const missingStrictReasons: string[] = [];
   for (const rule of credentialRules) {
-    if (rule.match.test(edText) && !creds.has(rule.credId)) {
+    if (rule.match.test(fullText) && !creds.has(rule.credId)) {
       // If the candidate matches an official KPSC ViewEQ equivalent/higher qualification, treat strict credential as satisfied
       if (rule.strict && matchedEquivs.length > 0) {
         continue;
       }
       if (rule.strict) {
-        status = "check_criteria";
         const equivHint =
           equivList.length > 0
-            ? ` (${equivList.length} KPSC equivalent/higher qualifications accepted, e.g., ${equivList.slice(0, 3).join(", ")})`
+            ? ` (${equivList.length} KPSC equivalent/higher qualifications accepted, e.g., ${equivList.slice(0, 2).join(", ")})`
             : post.qualifications.rule_10a_ii
               ? " (Rule 10 a (ii) equivalent/higher qualifications applicable)"
               : "";
-        reasons.push(`Requires ${rule.label}${equivHint}.`);
+        missingStrictReasons.push(`Requires ${rule.label}${equivHint}.`);
       } else {
         if (status === "eligible") status = "check_criteria";
         reasons.push(`Includes ${rule.label} — verify you meet physical norms.`);
       }
     }
+  }
+
+  if (missingStrictReasons.length > 0) {
+    return {
+      status: "not_eligible",
+      reasons: missingStrictReasons,
+      age_on_jan1: ageOnJan1,
+      age_out_warning: null,
+    };
   }
 
   if (matchedEquivs.length > 0) {

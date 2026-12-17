@@ -670,13 +670,21 @@ const DEFAULT_CLOUD_API_BASE = "https://kpsc-5aroq6nuza-el.a.run.app";
  * while native Capacitor shells fall back to the Cloud Run URL.
  */
 export function resolveApiBase(fallbackBase = DEFAULT_CLOUD_API_BASE): string {
-  const loc = (
-    globalThis as unknown as {
-      location?: { protocol?: string; hostname?: string };
-    }
-  ).location;
+  const g = globalThis as unknown as {
+    location?: { protocol?: string; hostname?: string };
+    Capacitor?: { isNativePlatform?: () => boolean };
+  };
+  // Native Capacitor Android/iOS APK must always talk to the Cloud Run API origin
+  if (typeof g.Capacitor?.isNativePlatform === "function" && g.Capacitor.isNativePlatform()) {
+    return fallbackBase;
+  }
+  const loc = g.location;
   if (!loc?.hostname) return "";
   const { protocol, hostname } = loc;
+  // Capacitor Android WebView serves static assets at https://localhost (no local API)
+  if (hostname === "localhost" && protocol === "https:") {
+    return fallbackBase;
+  }
   if (
     hostname === "127.0.0.1" ||
     hostname === "localhost" ||
@@ -687,6 +695,45 @@ export function resolveApiBase(fallbackBase = DEFAULT_CLOUD_API_BASE): string {
     return protocol === "http:" || protocol === "https:" ? "" : fallbackBase;
   }
   return fallbackBase;
+}
+
+const SESSION_TOKEN_STORAGE_KEY = "kpsc.auth.session_token";
+
+export function getStoredSessionToken(): string | null {
+  try {
+    const val = getBrowserStorage()?.getItem(SESSION_TOKEN_STORAGE_KEY);
+    return val && val.trim() ? val.trim() : null;
+  } catch {
+    return null;
+  }
+}
+
+export function setStoredSessionToken(token: string | null | undefined): void {
+  cachedAuthSession = null;
+  try {
+    const store = getBrowserStorage();
+    if (!store) return;
+    if (token && token.trim()) {
+      store.setItem(SESSION_TOKEN_STORAGE_KEY, token.trim());
+    } else {
+      store.setItem(SESSION_TOKEN_STORAGE_KEY, "");
+    }
+  } catch {
+    // ignore storage failures
+  }
+}
+
+export function clearStoredSessionToken(): void {
+  setStoredSessionToken(null);
+}
+
+export function getAuthHeaders(extra?: Record<string, string>): Record<string, string> {
+  const headers: Record<string, string> = { ...(extra ?? {}) };
+  const token = getStoredSessionToken();
+  if (token) {
+    headers["Authorization"] = `Bearer ${token}`;
+  }
+  return headers;
 }
 
 let cachedAuthSession: {
@@ -709,6 +756,7 @@ async function hasCloudAuthSession(base: string): Promise<boolean> {
     const res = await fetch(`${base}/api/auth/me`, {
       method: "GET",
       credentials: "include",
+      headers: getAuthHeaders(),
     });
     if (!res.ok) {
       cachedAuthSession = { base, authenticated: false, checkedAt: now };
@@ -737,6 +785,7 @@ export async function pullAndMergeCloudStudyState(
     const res = await fetch(`${base}/api/sync/study-state`, {
       method: "GET",
       credentials: "include",
+      headers: getAuthHeaders(),
     });
     if (!res.ok) {
       if (res.status === 401 || res.status === 403) {
@@ -770,7 +819,7 @@ export async function pushAndMergeCloudStudyState(
     const res = await fetch(`${base}/api/sync/study-state`, {
       method: "POST",
       credentials: "include",
-      headers: { "Content-Type": "application/json" },
+      headers: getAuthHeaders({ "Content-Type": "application/json" }),
       body: JSON.stringify({ state: stateToSync }),
     });
     if (!res.ok) {

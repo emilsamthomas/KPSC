@@ -24,10 +24,13 @@ import {
   type StudyEngineState,
 } from "@kpsc/core/study-state";
 import {
+  clearStoredSessionToken,
+  getAuthHeaders,
   loadStudyState,
   pullAndMergeCloudStudyState,
   resolveApiBase,
   saveStudyState,
+  setStoredSessionToken,
 } from "../lib/studyEngine.ts";
 import {
   exportUnifiedBackupJson,
@@ -115,7 +118,10 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
       }
     }
     // Check existing cloud session quietly and pull latest cloud state
-    fetch(`${effectiveApiBase}/api/auth/me`, { credentials: "include" })
+    fetch(`${effectiveApiBase}/api/auth/me`, {
+      credentials: "include",
+      headers: getAuthHeaders(),
+    })
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
         if (active && data?.authenticated && data?.user) {
@@ -156,7 +162,7 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
       const res = await fetch(`${effectiveApiBase}/api/sync/study-state`, {
         method: "POST",
         credentials: "include",
-        headers: { "Content-Type": "application/json" },
+        headers: getAuthHeaders({ "Content-Type": "application/json" }),
         body: JSON.stringify({ state: stateToSync }),
       });
       if (res.ok) {
@@ -165,6 +171,12 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
           const merged = mergeStudyEngineStates(stateToSync, data.state as StudyEngineState);
           saveStudyState(merged);
           setStudyState(merged);
+          if (merged.candidate_profile) {
+            setProfile({ ...createDefaultCandidateProfile(), ...merged.candidate_profile });
+          }
+          if (merged.alert_preferences) {
+            setAlertPrefs({ ...createDefaultAlertPreferences(), ...merged.alert_preferences });
+          }
         }
         setSyncStatus(`Synced at ${new Date().toLocaleTimeString()}`);
       } else {
@@ -288,6 +300,9 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
         setAuthMessage(data?.reason || data?.error || "Authentication failed.");
         return;
       }
+      if (data?.session_token) {
+        setStoredSessionToken(String(data.session_token));
+      }
       if (data?.user) {
         setAuthUser(data.user as AuthSessionUser);
       }
@@ -297,10 +312,10 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
       setAuthMessage(
         authMode === "register"
           ? "Account created & signed in. Save your recovery code below!"
-          : "Signed in! Syncing your study state...",
+          : "Signed in! Syncing your study state across Web & Android APK...",
       );
       setPassInput("");
-      await syncToCloud(studyState);
+      await syncToCloud(loadStudyState());
     } catch {
       setAuthMessage("Could not reach Cloud Sync API (working in offline local mode).");
     }
@@ -364,8 +379,13 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
 
   async function handleLogout() {
     try {
-      await fetch(`${effectiveApiBase}/api/auth/logout`, { method: "POST", credentials: "include" });
+      await fetch(`${effectiveApiBase}/api/auth/logout`, {
+        method: "POST",
+        credentials: "include",
+        headers: getAuthHeaders(),
+      });
     } catch {}
+    clearStoredSessionToken();
     setAuthUser(null);
     setSyncStatus(null);
     setAuthMessage("Signed out. Your local study progress remains saved on this device.");
