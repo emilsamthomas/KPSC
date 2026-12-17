@@ -19,7 +19,12 @@ import {
   type CandidateProfile,
   type CandidateQuotaCategory,
 } from "@kpsc/core/study-state";
-import { loadStudyState, saveStudyState } from "../lib/studyEngine.ts";
+import {
+  loadStudyState,
+  pullAndMergeCloudStudyState,
+  pushAndMergeCloudStudyState,
+  saveStudyState,
+} from "../lib/studyEngine.ts";
 
 interface StandingEquivalencyOrder {
   title: string;
@@ -51,6 +56,12 @@ interface Props {
 }
 
 const GENERAL_ONLY_STORAGE_KEY = "kpsc.calendar.generalOnly";
+const ELIGIBLE_ONLY_STORAGE_KEY = "kpsc.calendar.eligibleOnly";
+const APPLIED_ONLY_STORAGE_KEY = "kpsc.calendar.appliedOnly";
+
+function isActiveAppliedRecord(rec: AppliedCalendarEntryRecord | undefined): boolean {
+  return Boolean(rec && (rec.status === "applied" || rec.status === "otr_confirmed"));
+}
 
 const LEVEL_LABELS: Record<QualificationLevel, string> = {
   degree: "Degree",
@@ -116,11 +127,17 @@ export default function ExamCalendarIsland({
   const [todayUtcMs, setTodayUtcMs] = useState<number | null>(null);
 
   useEffect(() => {
+    let active = true;
     const now = new Date();
     setTodayUtcMs(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()));
     try {
-      const saved = window.localStorage.getItem(GENERAL_ONLY_STORAGE_KEY);
-      if (saved === "false") setGeneralOnly(false);
+      const savedGeneral = window.localStorage.getItem(GENERAL_ONLY_STORAGE_KEY);
+      if (savedGeneral === "false") setGeneralOnly(false);
+      const savedEligible = window.localStorage.getItem(ELIGIBLE_ONLY_STORAGE_KEY);
+      if (savedEligible === "true") setEligibleOnly(true);
+      const savedApplied = window.localStorage.getItem(APPLIED_ONLY_STORAGE_KEY);
+      if (savedApplied === "true") setAppliedOnly(true);
+
       const st = loadStudyState();
       if (st.candidate_profile) {
         setCandidateProfile({ ...createDefaultCandidateProfile(), ...st.candidate_profile });
@@ -135,52 +152,105 @@ export default function ExamCalendarIsland({
     } catch {
       // Ignore storage failures in restricted contexts
     }
+    // Pull latest cloud state quietly if the student is signed in (e.g. fresh session / new device)
+    pullAndMergeCloudStudyState().then((res) => {
+      if (!active || !res.synced) return;
+      if (res.state.candidate_profile) {
+        setCandidateProfile({ ...createDefaultCandidateProfile(), ...res.state.candidate_profile });
+      }
+      if (res.state.applied_calendar_entries) {
+        setAppliedEntries(res.state.applied_calendar_entries);
+      }
+    });
+    return () => {
+      active = false;
+    };
   }, []);
 
-  function toggleQuickCredential(credId: string) {
+  function persistCandidateProfile(
+    updater: (prev: CandidateProfile) => CandidateProfile,
+    notice?: string,
+  ) {
     setCandidateProfile((prev) => {
-      const has = prev.special_credentials.includes(credId);
-      return {
-        ...prev,
-        special_credentials: has
-          ? prev.special_credentials.filter((c) => c !== credId)
-          : [...prev.special_credentials, credId],
+      const updated: CandidateProfile = {
+        ...updater(prev),
+        updated_at: new Date().toISOString(),
       };
+      try {
+        const st = loadStudyState();
+        const nextState = { ...st, candidate_profile: updated };
+        saveStudyState(nextState);
+        void pushAndMergeCloudStudyState(nextState);
+      } catch {
+        // ignore storage errors
+      }
+      return updated;
     });
+    if (notice) {
+      setQuickEligSavedNotice(notice);
+      setTimeout(() => setQuickEligSavedNotice(null), 3500);
+    }
+  }
+
+  function toggleQuickCredential(credId: string) {
+    persistCandidateProfile(
+      (prev) => {
+        const has = prev.special_credentials.includes(credId);
+        return {
+          ...prev,
+          special_credentials: has
+            ? prev.special_credentials.filter((c) => c !== credId)
+            : [...prev.special_credentials, credId],
+        };
+      },
+      "Qualifications auto-saved.",
+    );
   }
 
   function handleSaveQuickProfile(ev: Event) {
     ev.preventDefault();
-    const updated: CandidateProfile = {
-      ...candidateProfile,
-      updated_at: new Date().toISOString(),
-    };
-    setCandidateProfile(updated);
+    persistCandidateProfile(
+      (prev) => prev,
+      "Saved! Showing eligible & ViewEQ-matched posts for your profile.",
+    );
+    toggleEligibleOnly(true);
+  }
+
+  function toggleEligibleOnly(nextVal: boolean) {
+    setEligibleOnly(nextVal);
     try {
-      const st = loadStudyState();
-      saveStudyState({ ...st, candidate_profile: updated });
+      window.localStorage.setItem(ELIGIBLE_ONLY_STORAGE_KEY, String(nextVal));
     } catch {
-      // ignore storage errors
+      // Ignore storage failures
     }
-    setEligibleOnly(true);
-    setQuickEligSavedNotice("Saved! Showing eligible & ViewEQ-matched posts for your profile.");
-    setTimeout(() => setQuickEligSavedNotice(null), 4000);
+  }
+
+  function toggleAppliedOnly(nextVal: boolean) {
+    setAppliedOnly(nextVal);
+    try {
+      window.localStorage.setItem(APPLIED_ONLY_STORAGE_KEY, String(nextVal));
+    } catch {
+      // Ignore storage failures
+    }
   }
 
   function toggleAppliedStatus(entryId: string, status: AppliedCalendarStatus) {
     setAppliedEntries((prev) => {
       const next = { ...prev };
+      const nowIso = new Date().toISOString();
       if (next[entryId]?.status === status) {
-        delete next[entryId];
+        next[entryId] = { status: "none", updated_at: nowIso };
       } else {
-        next[entryId] = { status, updated_at: new Date().toISOString() };
+        next[entryId] = { status, updated_at: nowIso };
       }
       try {
         const st = loadStudyState();
-        saveStudyState({
+        const nextState = {
           ...st,
-          applied_calendar_entries: Object.keys(next).length > 0 ? next : undefined,
-        });
+          applied_calendar_entries: next,
+        };
+        saveStudyState(nextState);
+        void pushAndMergeCloudStudyState(nextState);
       } catch {
         // ignore storage errors
       }
@@ -219,14 +289,14 @@ export default function ExamCalendarIsland({
   );
   const nonGeneralCount = entries.length - generalCount;
   const appliedCount = useMemo(
-    () => entries.filter((e) => Boolean(appliedEntries[e.entry_id])).length,
+    () => entries.filter((e) => isActiveAppliedRecord(appliedEntries[e.entry_id])).length,
     [entries, appliedEntries],
   );
 
   const filteredEntries = useMemo(() => {
     const q = query.trim().toLowerCase();
     return entries.filter((e) => {
-      if (appliedOnly && !appliedEntries[e.entry_id]) return false;
+      if (appliedOnly && !isActiveAppliedRecord(appliedEntries[e.entry_id])) return false;
       if (generalOnly && !e.is_general_direct) return false;
       if (eligibleOnly) {
         const ev = entryEligibilityMap.get(e.entry_id);
@@ -368,7 +438,7 @@ export default function ExamCalendarIsland({
               type="checkbox"
               checked={eligibleOnly}
               data-eligible-only-toggle="true"
-              onChange={(ev) => setEligibleOnly((ev.target as HTMLInputElement).checked)}
+              onChange={(ev) => toggleEligibleOnly((ev.target as HTMLInputElement).checked)}
               style="width:1.05rem;height:1.05rem;accent-color:var(--accent)"
             />
             <span>Eligible for Me Only</span>
@@ -380,7 +450,7 @@ export default function ExamCalendarIsland({
               type="checkbox"
               checked={appliedOnly}
               data-applied-only-toggle="true"
-              onChange={(ev) => setAppliedOnly((ev.target as HTMLInputElement).checked)}
+              onChange={(ev) => toggleAppliedOnly((ev.target as HTMLInputElement).checked)}
               style="width:1.05rem;height:1.05rem;accent-color:#16a34a"
             />
             <span>Applied &amp; Tracking</span>
@@ -390,6 +460,15 @@ export default function ExamCalendarIsland({
           </label>
         </div>
         <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.6rem;font-size:0.84rem;color:var(--muted)">
+          {(candidateProfile.date_of_birth || candidateProfile.special_credentials.length > 0) && (
+            <span class="badge badge-ok" data-saved-profile-pill="true" style="font-size:0.75rem">
+              ✓ Saved: {candidateProfile.highest_education.replace("_", " ").toUpperCase()}
+              {candidateProfile.date_of_birth ? ` · DOB ${candidateProfile.date_of_birth}` : ""}
+              {candidateProfile.special_credentials.length > 0
+                ? ` · ${candidateProfile.special_credentials.length} cred${candidateProfile.special_credentials.length === 1 ? "" : "s"}`
+                : ""}
+            </span>
+          )}
           <span>
             {generalOnly ? (
               <>
@@ -430,7 +509,7 @@ export default function ExamCalendarIsland({
             <div>
               <strong style="font-size:0.96rem">Check My KPSC Eligibility in 15 Seconds</strong>
               <div style="font-size:0.82rem;color:var(--muted)">
-                Saved locally to your profile — instantly highlights Eligible &amp; ViewEQ-matched notifications below.
+                Auto-saved immediately as you edit (local + Cloud Sync when signed in).
               </div>
             </div>
             <button type="submit" class="btn btn-primary" data-quick-eligibility-save="true" style="font-size:0.84rem">
@@ -445,12 +524,13 @@ export default function ExamCalendarIsland({
                 type="date"
                 data-quick-elig-dob="true"
                 value={candidateProfile.date_of_birth ?? ""}
-                onInput={(ev) =>
-                  setCandidateProfile({
-                    ...candidateProfile,
-                    date_of_birth: (ev.target as HTMLInputElement).value || null,
-                  })
-                }
+                onInput={(ev) => {
+                  const val = (ev.target as HTMLInputElement).value || null;
+                  persistCandidateProfile(
+                    (prev) => ({ ...prev, date_of_birth: val }),
+                    "DOB auto-saved.",
+                  );
+                }}
               />
             </label>
             <label style="display:flex;flex-direction:column;gap:0.25rem;font-size:0.82rem;font-weight:700">
@@ -458,12 +538,13 @@ export default function ExamCalendarIsland({
               <select
                 data-quick-elig-edu="true"
                 value={candidateProfile.highest_education}
-                onChange={(ev) =>
-                  setCandidateProfile({
-                    ...candidateProfile,
-                    highest_education: (ev.target as HTMLSelectElement).value as CandidateEducation,
-                  })
-                }
+                onChange={(ev) => {
+                  const val = (ev.target as HTMLSelectElement).value as CandidateEducation;
+                  persistCandidateProfile(
+                    (prev) => ({ ...prev, highest_education: val }),
+                    "Education auto-saved.",
+                  );
+                }}
               >
                 <option value="sslc">SSLC / 10th</option>
                 <option value="plus_two">Plus Two / VHSE</option>
@@ -477,12 +558,13 @@ export default function ExamCalendarIsland({
               <select
                 data-quick-elig-quota="true"
                 value={candidateProfile.quota_category}
-                onChange={(ev) =>
-                  setCandidateProfile({
-                    ...candidateProfile,
-                    quota_category: (ev.target as HTMLSelectElement).value as CandidateQuotaCategory,
-                  })
-                }
+                onChange={(ev) => {
+                  const val = (ev.target as HTMLSelectElement).value as CandidateQuotaCategory;
+                  persistCandidateProfile(
+                    (prev) => ({ ...prev, quota_category: val }),
+                    "Quota auto-saved.",
+                  );
+                }}
               >
                 <option value="general">General / Direct</option>
                 <option value="obc">OBC / Ezhava / Muslim (+3 yrs)</option>
@@ -722,7 +804,8 @@ export default function ExamCalendarIsland({
 
                 {/* Thulasi Apply / OTR Confirmed Tracker */}
                 {(() => {
-                  const tracked = appliedEntries[entry.entry_id]?.status;
+                  const rec = appliedEntries[entry.entry_id];
+                  const tracked = isActiveAppliedRecord(rec) ? rec?.status : undefined;
                   return (
                     <div
                       data-applied-tracker={entry.entry_id}

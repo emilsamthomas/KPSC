@@ -184,7 +184,7 @@ export function createDefaultAlertPreferences(): AlertPreferences {
   };
 }
 
-export type AppliedCalendarStatus = "applied" | "otr_confirmed";
+export type AppliedCalendarStatus = "applied" | "otr_confirmed" | "none";
 
 export interface AppliedCalendarEntryRecord {
   status: AppliedCalendarStatus;
@@ -563,7 +563,7 @@ export function sanitizeStudyEngineState(raw: unknown): StudyEngineState | null 
     const cleaned: Record<string, AppliedCalendarEntryRecord> = {};
     for (const [entryId, val] of Object.entries(raw.applied_calendar_entries).slice(0, 200)) {
       if (!entryId || !isPlainRecord(val)) continue;
-      if (val.status === "applied" || val.status === "otr_confirmed") {
+      if (val.status === "applied" || val.status === "otr_confirmed" || val.status === "none") {
         cleaned[entryId] = {
           status: val.status,
           updated_at: safeTimestamp(val.updated_at),

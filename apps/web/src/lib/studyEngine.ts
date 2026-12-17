@@ -5,6 +5,7 @@ import {
   MASTERY_ACCURACY_THRESHOLD,
   MASTERY_MIN_ATTEMPTS,
   MISTAKE_GRADUATION_STREAK,
+  mergeStudyEngineStates,
   type AutoReviewCard,
   type BookmarkedQuestion,
   type DailyActivity,
@@ -619,6 +620,18 @@ export function parseFullBackupJson(
       auto_cards: Array.isArray(candidate.auto_cards) ? candidate.auto_cards : [],
       lesson_revisits: candidate.lesson_revisits ?? {},
       daily_log: candidate.daily_log ?? {},
+      ...(candidate.candidate_profile ? { candidate_profile: candidate.candidate_profile } : {}),
+      ...(candidate.alert_preferences ? { alert_preferences: candidate.alert_preferences } : {}),
+      ...(Array.isArray(candidate.dismissed_alert_ids)
+        ? { dismissed_alert_ids: candidate.dismissed_alert_ids }
+        : {}),
+      ...(Array.isArray(candidate.mock_attempts) ? { mock_attempts: candidate.mock_attempts } : {}),
+      ...(candidate.applied_calendar_entries && typeof candidate.applied_calendar_entries === "object"
+        ? { applied_calendar_entries: candidate.applied_calendar_entries }
+        : {}),
+      ...(Array.isArray(candidate.daily_capsule_completed_dates)
+        ? { daily_capsule_completed_dates: candidate.daily_capsule_completed_dates }
+        : {}),
     };
     saveStudyState(merged);
     const extras: FullBackupExtras = {};
@@ -647,4 +660,133 @@ export function exportStudyStateJson(state: StudyEngineState): string {
     null,
     2,
   );
+}
+
+const DEFAULT_CLOUD_API_BASE = "https://kpsc-5aroq6nuza-el.a.run.app";
+
+/**
+ * Resolves the API origin so Firebase Hosting (`kpsc-self-study.web.app`),
+ * Cloud Run (`*.run.app`), and localhost use same-origin `/api/**` (first-party cookies),
+ * while native Capacitor shells fall back to the Cloud Run URL.
+ */
+export function resolveApiBase(fallbackBase = DEFAULT_CLOUD_API_BASE): string {
+  const loc = (
+    globalThis as unknown as {
+      location?: { protocol?: string; hostname?: string };
+    }
+  ).location;
+  if (!loc?.hostname) return "";
+  const { protocol, hostname } = loc;
+  if (
+    hostname === "127.0.0.1" ||
+    hostname === "localhost" ||
+    hostname.endsWith(".web.app") ||
+    hostname.endsWith(".firebaseapp.com") ||
+    hostname.endsWith(".run.app")
+  ) {
+    return protocol === "http:" || protocol === "https:" ? "" : fallbackBase;
+  }
+  return fallbackBase;
+}
+
+let cachedAuthSession: {
+  base: string;
+  authenticated: boolean;
+  checkedAt: number;
+} | null = null;
+
+async function hasCloudAuthSession(base: string): Promise<boolean> {
+  if (typeof fetch === "undefined") return false;
+  const now = Date.now();
+  if (
+    cachedAuthSession &&
+    cachedAuthSession.base === base &&
+    now - cachedAuthSession.checkedAt < 30_000
+  ) {
+    return cachedAuthSession.authenticated;
+  }
+  try {
+    const res = await fetch(`${base}/api/auth/me`, {
+      method: "GET",
+      credentials: "include",
+    });
+    if (!res.ok) {
+      cachedAuthSession = { base, authenticated: false, checkedAt: now };
+      return false;
+    }
+    const data = (await res.json()) as { authenticated?: boolean };
+    const authenticated = Boolean(data?.authenticated);
+    cachedAuthSession = { base, authenticated, checkedAt: now };
+    return authenticated;
+  } catch {
+    cachedAuthSession = { base, authenticated: false, checkedAt: now };
+    return false;
+  }
+}
+
+export async function pullAndMergeCloudStudyState(
+  fallbackBase = DEFAULT_CLOUD_API_BASE,
+): Promise<{ synced: boolean; state: StudyEngineState }> {
+  const local = loadStudyState();
+  if (typeof fetch === "undefined") return { synced: false, state: local };
+  try {
+    const base = resolveApiBase(fallbackBase);
+    if (!(await hasCloudAuthSession(base))) {
+      return { synced: false, state: local };
+    }
+    const res = await fetch(`${base}/api/sync/study-state`, {
+      method: "GET",
+      credentials: "include",
+    });
+    if (!res.ok) {
+      if (res.status === 401 || res.status === 403) {
+        cachedAuthSession = { base, authenticated: false, checkedAt: Date.now() };
+      }
+      return { synced: false, state: local };
+    }
+    const data = (await res.json()) as { state?: StudyEngineState | null };
+    if (data?.state) {
+      const merged = mergeStudyEngineStates(local, data.state);
+      saveStudyState(merged);
+      return { synced: true, state: merged };
+    }
+    return { synced: true, state: local };
+  } catch {
+    return { synced: false, state: local };
+  }
+}
+
+export async function pushAndMergeCloudStudyState(
+  stateToSync: StudyEngineState,
+  fallbackBase = DEFAULT_CLOUD_API_BASE,
+): Promise<{ synced: boolean; state: StudyEngineState }> {
+  saveStudyState(stateToSync);
+  if (typeof fetch === "undefined") return { synced: false, state: stateToSync };
+  try {
+    const base = resolveApiBase(fallbackBase);
+    if (!(await hasCloudAuthSession(base))) {
+      return { synced: false, state: stateToSync };
+    }
+    const res = await fetch(`${base}/api/sync/study-state`, {
+      method: "POST",
+      credentials: "include",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ state: stateToSync }),
+    });
+    if (!res.ok) {
+      if (res.status === 401 || res.status === 403) {
+        cachedAuthSession = { base, authenticated: false, checkedAt: Date.now() };
+      }
+      return { synced: false, state: stateToSync };
+    }
+    const data = (await res.json()) as { state?: StudyEngineState | null };
+    if (data?.state) {
+      const merged = mergeStudyEngineStates(stateToSync, data.state);
+      saveStudyState(merged);
+      return { synced: true, state: merged };
+    }
+    return { synced: true, state: stateToSync };
+  } catch {
+    return { synced: false, state: stateToSync };
+  }
 }

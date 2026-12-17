@@ -23,7 +23,12 @@ import {
   type CandidateQuotaCategory,
   type StudyEngineState,
 } from "@kpsc/core/study-state";
-import { loadStudyState, saveStudyState } from "../lib/studyEngine.ts";
+import {
+  loadStudyState,
+  pullAndMergeCloudStudyState,
+  resolveApiBase,
+  saveStudyState,
+} from "../lib/studyEngine.ts";
 import {
   exportUnifiedBackupJson,
   loadUnifiedProgress,
@@ -56,13 +61,7 @@ function downloadTextFile(filename: string, content: string, mime: string) {
 }
 
 export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Props) {
-  const effectiveApiBase = useMemo(() => {
-    if (typeof window !== "undefined") {
-      const h = window.location.hostname;
-      if (h === "127.0.0.1" || h === "localhost") return "";
-    }
-    return apiBase;
-  }, [apiBase]);
+  const effectiveApiBase = useMemo(() => resolveApiBase(apiBase || undefined), [apiBase]);
   const [activeTab, setActiveTab] = useState<"readiness" | "profile" | "alerts" | "auth">("readiness");
   const [studyState, setStudyState] = useState<StudyEngineState>(() => loadStudyState());
   const [profile, setProfile] = useState<CandidateProfile>(() => ({
@@ -115,19 +114,29 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
         setActiveTab(hash);
       }
     }
-    // Check existing cloud session quietly
+    // Check existing cloud session quietly and pull latest cloud state
     fetch(`${effectiveApiBase}/api/auth/me`, { credentials: "include" })
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
         if (active && data?.authenticated && data?.user) {
           setAuthUser(data.user as AuthSessionUser);
+          pullAndMergeCloudStudyState(effectiveApiBase || undefined).then((res) => {
+            if (!active || !res.synced) return;
+            setStudyState(res.state);
+            if (res.state.candidate_profile) {
+              setProfile({ ...createDefaultCandidateProfile(), ...res.state.candidate_profile });
+            }
+            if (res.state.alert_preferences) {
+              setAlertPrefs({ ...createDefaultAlertPreferences(), ...res.state.alert_preferences });
+            }
+          });
         }
       })
       .catch(() => {});
     return () => {
       active = false;
     };
-  }, [apiBase]);
+  }, [effectiveApiBase]);
 
   function persistState(nextState: StudyEngineState, notice?: string) {
     saveStudyState(nextState);
@@ -145,7 +154,7 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
     try {
       setSyncStatus("Syncing to cloud...");
       const res = await fetch(`${effectiveApiBase}/api/sync/study-state`, {
-        method: "PUT",
+        method: "POST",
         credentials: "include",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ state: stateToSync }),

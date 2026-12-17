@@ -240,7 +240,7 @@ async function dispatchAuthorizedRequest(
   }
 
   // ---- Study State Sync (/api/sync/study-state) ----
-  if (req.pathname === "/api/sync/study-state" && (req.method === "GET" || req.method === "POST")) {
+  if (req.pathname === "/api/sync/study-state" && (req.method === "GET" || req.method === "POST" || req.method === "PUT")) {
     if (!req.authUser) {
       return { status: 403, body: { error: "authentication_required" } };
     }
