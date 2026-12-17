@@ -88,6 +88,7 @@ test("Govt dossiers, Mains studio data, programmatic SEO routes, and KPSC watche
     "key-challenge",
     "dossiers",
     "mains",
+    "exams",
     path.join("exams", "sslc-prelims-ldc"),
     path.join("topics", "kerala-renaissance-reformers"),
   ]) {
@@ -95,8 +96,10 @@ test("Govt dossiers, Mains studio data, programmatic SEO routes, and KPSC watche
     assert.ok(info.size > 1000 && info.size < 120 * 1024, `/${route}/index.html size ${info.size} out of bounds`);
   }
 
-  // Verify all 18 exams and all 56 topics were emitted cleanly
-  const examHtmlDirs = await readdir(path.join(distDir, "exams"));
+  // Verify /exams/ hub index plus all 18 exams and all 56 topics were emitted cleanly
+  const examEntries = await readdir(path.join(distDir, "exams"));
+  assert.ok(examEntries.includes("index.html"), "Expected /exams/index.html Syllabus Hub page");
+  const examHtmlDirs = examEntries.filter((name) => name !== "index.html");
   const topicHtmlDirs = await readdir(path.join(distDir, "topics"));
   assert.equal(examHtmlDirs.length, 18);
   assert.equal(topicHtmlDirs.length, 56);
