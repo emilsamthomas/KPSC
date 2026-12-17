@@ -211,26 +211,31 @@ def parse_view_eq_text(text: str) -> list[str]:
 
 def classify_quota(title: str, method_text: str) -> tuple[str, str, bool]:
     combo = f"{title} {method_text}".lower()
-    if "nca" in combo or "no candidate available" in combo:
+    if re.search(r"\bnca\b", combo) or "no candidate available" in combo:
         return ("nca", "NCA Reserved Recruitment", False)
-    if "by transfer" in combo or "in-service" in combo or "in service" in combo or "part ii" in combo:
+    if (
+        "by transfer" in combo
+        or "in-service" in combo
+        or "in service" in combo
+        or re.search(r"\bpart\s*[-–]?\s*ii\b(?!\s*ks\s*&?\s*ssr)", combo)
+    ):
         return ("by_transfer", "By Transfer / In-Service Quota", False)
-    if "special recruitment" in combo or "differently abled" in combo and "special" in combo:
+    if "special recruitment" in combo or ("differently abled" in combo and "special" in combo):
         return ("special", "Special Recruitment", False)
     return ("general", "General / Direct Recruitment", True)
 
 
 def infer_level_and_exam(title: str, qual_text: str) -> tuple[str, str]:
     combo = f"{title} {qual_text}".lower()
-    if re.search(r"m\.?sc|m\.?a\.?|m\.?com|mba|mca|m\.?tech|post\s*grad|master", combo):
+    if re.search(r"\b(?:m\.?sc|m\.?a|m\.?com|mba|mca|m\.?tech|post\s*grad|master(?:'s)?)\b", combo):
         return ("degree", "degree-prelims")
-    if re.search(r"b\.?sc|b\.?tech|b\.?com|b\.?a\.?|llb|degree|graduation|graduate|b\.?ed", combo):
+    if re.search(r"\b(?:b\.?sc|b\.?tech|b\.?com|b\.?a|llb|degree|graduation|graduate|b\.?ed)\b", combo):
         return ("degree", "degree-prelims")
-    if re.search(r"diploma|iti|ntc|kgte|survey|technician|overseer|draftsman|electrician|mechanic|pharmacist|nurse|nursing|agriculture", combo):
-        return ("technical", "technical-overseer-civil")
-    if re.search(r"plus\s*two|plus\s*2|hse|vhse|12th|higher\s*secondary", combo):
+    if re.search(r"\b(?:plus\s*two|plus\s*2|hse|vhse|12th|higher\s*secondary)\b", combo):
         return ("plus_two", "plus-two-prelims")
-    if re.search(r"sslc|s\.s\.l\.c|s\.sl\.c|10th|vii\b|7th", combo):
+    if re.search(r"\b(?:diploma|iti|ntc|kgte|survey|technician|overseer|draftsman|electrician|mechanic|pharmacist|nurse|nursing|agriculture)\b", combo):
+        return ("technical", "technical-overseer-civil")
+    if re.search(r"\b(?:sslc|s\.s\.l\.c|s\.sl\.c|10th|vii|7th)\b", combo):
         return ("sslc", "sslc-prelims-ldc")
     return ("other", "degree-prelims")
 
@@ -249,18 +254,18 @@ def parse_notification_pdf_text(
     last_m = re.search(r"LAST\s+DATE\s*[:\-]\s*(\d{1,2}[./-]\d{1,2}[./-]\d{4})", norm, re.I)
     if not last_m:
         last_m = re.search(
-            r"Last\s+date\s+for\s+(?:receipt|submission)\s+of\s+applications?\s*[:\-]+\s*(\d{1,2}[./-]\d{1,2}[./-]\d{4})",
+            r"Last\s+date\s+(?:for|of)\s+(?:receipt|submission)\s+of\s+applications?\s*[:\-–\s]{0,25}(\d{1,2}[./-]\d{1,2}[./-]\d{4})",
             norm,
             re.I,
         )
 
-    dept_m = re.search(r"(?:1\.\s*(?:Department|Firm|Name\s+of\s+Firm|Name\s+of\s+the\s+Firm))\s*[:\-]+\s*([^\n]+)", norm, re.I)
-    post_m = re.search(r"(?:2\.\s*Name\s+of\s+Post)\s*[:\-]+\s*([^\n]+)", norm, re.I)
-    pay_m = re.search(r"(?:3\.\s*Scale\s+of\s+pay)\s*[:\-]+\s*([^\n]+)", norm, re.I)
-    vac_m = re.search(r"(?:4\.\s*Number\s+of\s+vacanc(?:y|ies))\s*[:\-]+\s*([^\n]+)", norm, re.I)
-    meth_m = re.search(r"(?:5\.\s*Method\s+of\s+appointment)\s*[:\-]+\s*([^\n]+)", norm, re.I)
-    age_m = re.search(r"(?:6\.\s*Age\s+limit)\s*[:\-]+\s*(\d{2}\s*[–-]\s*\d{2})", norm, re.I)
-    qual_m = re.search(r"7\.\s*Qualifications?\s*[:\-]+\s*([\s\S]{10,600}?)(?:\n\s*(?:Note\s*[:\-]|8\.\s*Probation|8\.\s*Mode|Equivalent/Higher))", norm, re.I)
+    dept_m = re.search(r"(?:1\.?\s*(?:Department|Firm|Name\s+of\s+Firm|Name\s+of\s+the\s+Firm))\s*[:\-]+\s*([^\n]+)", norm, re.I)
+    post_m = re.search(r"(?:2\.?\s*Name\s+of\s+(?:the\s+)?Post)\s*[:\-]+\s*([^\n]+)", norm, re.I)
+    pay_m = re.search(r"(?:3\.?\s*Scale\s+of\s+pay)\s*[:\-]+\s*([^\n]+)", norm, re.I)
+    vac_m = re.search(r"(?:4\.?\s*Number\s+of\s+vacanc(?:y|ies))\s*[:\-]+\s*([^\n]+)", norm, re.I)
+    meth_m = re.search(r"(?:5\.?\s*Method\s+of\s+appointment)\s*[:\-]+\s*([^\n]+)", norm, re.I)
+    age_m = re.search(r"(?:6\.?\s*Age\s+limit)\s*[:\-]+\s*(\d{2}\s*[–-]\s*\d{2})", norm, re.I)
+    qual_m = re.search(r"7\.?\s*Qualifications?\s*[:\-]+\s*([\s\S]{10,600}?)(?:\n\s*(?:Note\s*[:\-]|8\.?\s*Probation|8\.?\s*Mode|Equivalent/Higher))", norm, re.I)
 
     # Fallback post/department from Gazette anchor label "Post - Dept (Cat.No.181/2026)"
     clean_label = re.sub(r"\s*\(Cat\.?\s*No\.?[^)]+\)\s*", "", fallback_label, flags=re.I).strip()
@@ -275,7 +280,8 @@ def parse_notification_pdf_text(
         dept_name = dept_name.title()
 
     method_text = meth_m.group(1).strip() if meth_m else ""
-    quota_type, quota_label, is_general_direct = classify_quota(f"{post_name} {clean_label}", method_text)
+    intro_snippet = norm[:900]
+    quota_type, quota_label, is_general_direct = classify_quota(f"{post_name} {clean_label} {intro_snippet}", method_text)
 
     qual_en = re.sub(r"\s+", " ", qual_m.group(1)).strip() if qual_m else "Check official notification PDF for prescribed qualifications."
     qual_en = re.sub(r"^1\.\s*", "", qual_en)[:280]
@@ -375,6 +381,68 @@ def fetch_view_eq_for_category(cat_no: str, explicit_url: str | None = None) -> 
         return (None, [])
 
 
+def find_highest_category_number(entries: list[dict[str, Any]], year: int) -> int:
+    """Return the highest numeric KPSC category number seen for `year` (handles ranges like 215/2026–220/2026)."""
+    highest = 0
+    for entry in entries:
+        raw = str(entry.get("category_no", ""))
+        for m in re.finditer(r"(\d{1,4})\s*/\s*(\d{4})", raw):
+            num, yr = int(m.group(1)), int(m.group(2))
+            if yr == year and num > highest:
+                highest = num
+    return highest
+
+
+def probe_unindexed_notifications(
+    start_cat: int,
+    year: int,
+    month: int,
+    max_probe: int = 40,
+    max_consecutive_misses: int = 5,
+) -> list[dict[str, Any]]:
+    """
+    KPSC frequently uploads individual Extraordinary Gazette PDFs to
+    /sites/default/files/YYYY-MM/noti-{N}-{YY}.pdf hours or days before updating
+    the /notifications Drupal index page. Probe sequentially past `start_cat`
+    so students see new notifications (e.g. CPO 227/2026) immediately.
+    """
+    yy = str(year)[-2:]
+    ym_candidates = [f"{year:04d}-{month:02d}"]
+    if date.today().day <= 3:
+        prev_month = date(year, month, 1) - timedelta(days=1)
+        ym_candidates.append(f"{prev_month.year:04d}-{prev_month.month:02d}")
+
+    discovered: list[dict[str, Any]] = []
+    misses = 0
+    for n in range(start_cat + 1, start_cat + 1 + max_probe):
+        found_pdf: tuple[str, bytes] | None = None
+        num_forms = [str(n)] if n >= 100 else [f"{n:02d}", str(n), f"{n:03d}"]
+        for ym in ym_candidates:
+            for nf in num_forms:
+                url = f"https://www.keralapsc.gov.in/sites/default/files/{ym}/noti-{nf}-{yy}.pdf"
+                try:
+                    raw = fetch_bytes(url, timeout=12)
+                    if raw.startswith(b"%PDF"):
+                        found_pdf = (url, raw)
+                        break
+                except Exception:
+                    continue
+            if found_pdf:
+                break
+        if found_pdf:
+            misses = 0
+            discovered.append({
+                "category_no": f"{n}/{year}",
+                "pdf_url": found_pdf[0],
+                "pdf_bytes": found_pdf[1],
+            })
+        else:
+            misses += 1
+            if misses >= max_consecutive_misses:
+                break
+    return discovered
+
+
 def ingest_live(max_gazettes: int = 2, merge: bool = False) -> dict[str, Any]:
     notif_html = fetch_bytes(NOTIFICATIONS_URL).decode("utf-8", errors="ignore")
     gazettes = extract_gazette_page_urls(notif_html, max_gazettes=max_gazettes)
@@ -383,7 +451,42 @@ def ingest_live(max_gazettes: int = 2, merge: bool = False) -> dict[str, Any]:
     standing_orders = extract_standing_equivalency_orders(qual_html)
 
     parsed_entries: list[dict[str, Any]] = []
+    seen_cats: set[str] = set()
     cat_equivalencies: dict[str, dict[str, Any]] = {}
+
+    def process_pdf(
+        cat_no: str,
+        pdf_url: str,
+        pdf_bytes: bytes,
+        fallback_label: str,
+        fallback_gazette_date: str | None,
+    ) -> None:
+        if cat_no in seen_cats:
+            return
+        txt, emb_links = extract_pdf_text_and_links(pdf_bytes)
+        entry = parse_notification_pdf_text(
+            txt,
+            category_no=cat_no,
+            pdf_url=pdf_url,
+            fallback_label=fallback_label,
+            fallback_gazette_date=fallback_gazette_date,
+            embedded_links=emb_links,
+        )
+        eq_url, eq_items = fetch_view_eq_for_category(
+            cat_no,
+            entry["qualifications"].get("equivalency_pdf_url"),
+        )
+        if eq_items:
+            entry["qualifications"]["equivalent_qualifications"] = eq_items
+            entry["qualifications"]["equivalency_pdf_url"] = eq_url
+            cat_equivalencies[cat_no] = {
+                "category_no": cat_no,
+                "post_title": entry["title"]["en"],
+                "equivalency_pdf_url": eq_url,
+                "accepted_qualifications": eq_items,
+            }
+        seen_cats.add(cat_no)
+        parsed_entries.append(entry)
 
     for gz in gazettes:
         gz_html = fetch_bytes(gz["url"]).decode("utf-8", errors="ignore")
@@ -395,31 +498,34 @@ def ingest_live(max_gazettes: int = 2, merge: bool = False) -> dict[str, Any]:
                 pdf_bytes = fetch_bytes(pdf_url, timeout=20)
                 if not pdf_bytes.startswith(b"%PDF"):
                     continue
-                txt, emb_links = extract_pdf_text_and_links(pdf_bytes)
-                entry = parse_notification_pdf_text(
-                    txt,
-                    category_no=cat_no,
-                    pdf_url=pdf_url,
-                    fallback_label=item["label"],
-                    fallback_gazette_date=gz["gazette_date"],
-                    embedded_links=emb_links,
-                )
-                eq_url, eq_items = fetch_view_eq_for_category(
-                    cat_no,
-                    entry["qualifications"].get("equivalency_pdf_url"),
-                )
-                if eq_items:
-                    entry["qualifications"]["equivalent_qualifications"] = eq_items
-                    entry["qualifications"]["equivalency_pdf_url"] = eq_url
-                    cat_equivalencies[cat_no] = {
-                        "category_no": cat_no,
-                        "post_title": entry["title"]["en"],
-                        "equivalency_pdf_url": eq_url,
-                        "accepted_qualifications": eq_items,
-                    }
-                parsed_entries.append(entry)
+                process_pdf(cat_no, pdf_url, pdf_bytes, item["label"], gz["gazette_date"])
             except Exception as exc:
                 print(f"[warn] skipped {cat_no} ({pdf_url}): {exc}", file=sys.stderr)
+
+    # Probe for freshly uploaded Gazette PDFs not yet linked on /notifications
+    today = date.today()
+    existing_cal_entries: list[dict[str, Any]] = []
+    if CALENDAR_PATH.exists():
+        try:
+            existing_cal_entries = json.loads(CALENDAR_PATH.read_text(encoding="utf-8")).get("entries", [])
+        except Exception:
+            existing_cal_entries = []
+    highest_cat = max(
+        find_highest_category_number(parsed_entries, today.year),
+        find_highest_category_number(existing_cal_entries, today.year),
+    )
+    unindexed = probe_unindexed_notifications(highest_cat, today.year, today.month)
+    for item in unindexed:
+        try:
+            process_pdf(
+                item["category_no"],
+                item["pdf_url"],
+                item["pdf_bytes"],
+                fallback_label=f"Category No. {item['category_no']}",
+                fallback_gazette_date=today.isoformat(),
+            )
+        except Exception as exc:
+            print(f"[warn] skipped unindexed {item['category_no']} ({item['pdf_url']}): {exc}", file=sys.stderr)
 
     if merge and CALENDAR_PATH.exists():
         cal = json.loads(CALENDAR_PATH.read_text(encoding="utf-8"))

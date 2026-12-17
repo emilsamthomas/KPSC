@@ -2,9 +2,10 @@ name: Weekly KPSC Official Release Watcher
 
 on:
   schedule:
-    # Runs every Sunday + 1st & 16th of each month (KPSC Extraordinary Gazette days) at 02:00 UTC (07:30 IST)
+    # Runs every Sunday, evening of 1st & 16th (19:30 IST after KPSC uploads Gazette PDFs), and morning of 2nd & 17th (07:30 IST)
     - cron: "0 2 * * 0"
-    - cron: "0 2 1,16 * *"
+    - cron: "0 14 1,16 * *"
+    - cron: "0 2 2,17 * *"
   workflow_dispatch:
 
 permissions:
