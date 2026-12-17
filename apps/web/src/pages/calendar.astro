@@ -6,6 +6,12 @@ import equivalencyOrders from "../../../../content/calendar/equivalency-orders.j
 import type { ExamCalendarDocument } from "../../../../packages/core/src/calendar-ics.ts";
 
 const cal = catalog.exam_calendar as ExamCalendarDocument;
+// Ensure Police Constable (Trainee) Cat. 227/2026 links directly to the Police CPO Syllabus & PYQs
+const normalizedEntries = cal.entries.map((entry) =>
+  entry.category_no === "227/2026"
+    ? { ...entry, exam_id: "police-cpo-fire-excise" }
+    : entry,
+);
 ---
 
 <BaseLayout title="KPSC Exam Calendar">
@@ -16,9 +22,29 @@ const cal = catalog.exam_calendar as ExamCalendarDocument;
         കേരള പി.എസ്.സി പരീക്ഷാ കലണ്ടറും വിജ്ഞാപനങ്ങളും
       </span>
     </h1>
-    <p style="margin:0;color:var(--muted);font-size:0.92rem">
+    <p style="margin:0 0 0.65rem;color:var(--muted);font-size:0.92rem">
       Track active KPSC notifications (General / Direct Recruitment highlighted by default), post qualifications, direct notification PDFs, expected recurring exam cycles, and Rank List validity windows.
     </p>
+    <div style="display:flex;flex-wrap:wrap;gap:0.45rem;align-items:center;">
+      <a
+        href="https://thulasi.psc.kerala.gov.in/thulasi/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary"
+        style="text-decoration:none;font-size:0.84rem"
+      >
+        1. Apply on KPSC Thulasi ↗
+      </a>
+      <a href="/exams/" class="btn" style="text-decoration:none;font-size:0.84rem">
+        2. Open Official Exam Syllabi →
+      </a>
+      <a href="/lessons/" class="btn" style="text-decoration:none;font-size:0.84rem">
+        3. Topic-by-Topic Lessons →
+      </a>
+      <a href="/papers/" class="btn" style="text-decoration:none;font-size:0.84rem">
+        4. Past Papers (PYQ) →
+      </a>
+    </div>
   </section>
 
   <ExamCalendarIsland
@@ -26,7 +52,7 @@ const cal = catalog.exam_calendar as ExamCalendarDocument;
     curatedAt={cal.curated_at}
     officialPortalUrl={cal.official_portal_url}
     officialNotificationsUrl={cal.official_notifications_url}
-    entries={cal.entries}
+    entries={normalizedEntries}
     expectedCycles={cal.expected_cycles ?? []}
     equivalencyOrders={equivalencyOrders}
   />

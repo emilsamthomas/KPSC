@@ -20,6 +20,27 @@ const linkedLessons = uniqueTopicIds
   .map((tid) => lessonByTopic.get(tid))
   .filter((l): l is (typeof catalog.lessons)[number] => Boolean(l));
 
+// Group official syllabus lines by unit_id for clear topic-by-topic syllabus browsing
+type SyllabusUnitGroup = {
+  unit_id: string;
+  unit_title: { en: string; ml: string };
+  lines: typeof exam.lines;
+};
+const unitMap = new Map<string, SyllabusUnitGroup>();
+for (const ln of exam.lines) {
+  const existing = unitMap.get(ln.unit_id);
+  if (existing) {
+    existing.lines.push(ln);
+  } else {
+    unitMap.set(ln.unit_id, {
+      unit_id: ln.unit_id,
+      unit_title: ln.unit_title,
+      lines: [ln],
+    });
+  }
+}
+const syllabusUnits = Array.from(unitMap.values());
+
 const linkedPapers = catalog.papers.filter((p) => p.exam_ids.includes(exam.exam_id));
 const durationMins = exam.scoring_rule?.duration_minutes ?? 75;
 const negLabel = exam.scoring_rule?.penalty_label ?? "−1/3";
@@ -74,7 +95,7 @@ const quizJsonLd = buildQuizJsonLd({
 
 const breadcrumbJsonLd = buildBreadcrumbJsonLd([
   { name: "Home", url: SITE_BASE_URL },
-  { name: "Exams", url: `${SITE_BASE_URL}/coverage/` },
+  { name: "Exam Syllabi", url: `${SITE_BASE_URL}/exams/` },
   { name: exam.title.en, url: examUrl },
 ]);
 ---
@@ -86,6 +107,9 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
 >
   <section class="card card-hero">
     <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.55rem;">
+      <a class="badge" href="/exams/" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35); text-decoration:none;">
+        ← All Exam Syllabi
+      </a>
       <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
         {exam.level} Level
       </span>
@@ -99,14 +123,17 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
     <h1 style="margin:0 0 0.3rem;">{exam.title.en}</h1>
     <p lang="ml" class="hero-sub" style="margin:0 0 0.75rem; font-size:1rem;">{exam.title.ml}</p>
     <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
-      <a class="btn" href={`/mocks/?exam=${encodeURIComponent(exam.exam_id)}`} style="background:#ffffff; color:#0f5132; border-color:#ffffff;">
+      <a class="btn" href="#syllabus-units" style="background:#ffffff; color:#0f5132; border-color:#ffffff;">
+        📋 Official Syllabus ({syllabusUnits.length} Units) ↓
+      </a>
+      <a class="btn" href={`/mocks/?exam=${encodeURIComponent(exam.exam_id)}`} style="background:rgba(255,255,255,0.15); color:#ffffff; border-color:rgba(255,255,255,0.4);">
         ⏱ Start Timed 100-Q Mock →
       </a>
-      <a class="btn" href="/cutoffs/" style="background:rgba(255,255,255,0.15); color:#ffffff; border-color:rgba(255,255,255,0.4);">
-        📊 Historical Cutoffs
+      <a class="btn" href="https://thulasi.psc.kerala.gov.in/thulasi/" target="_blank" rel="noopener noreferrer" style="background:rgba(255,255,255,0.15); color:#ffffff; border-color:rgba(255,255,255,0.4);">
+        Apply on Thulasi ↗
       </a>
-      <a class="btn" href="/planner/" style="background:rgba(255,255,255,0.15); color:#ffffff; border-color:rgba(255,255,255,0.4);">
-        🧭 Open Study Planner
+      <a class="btn" href="/calendar/" style="background:rgba(255,255,255,0.15); color:#ffffff; border-color:rgba(255,255,255,0.4);">
+        📅 Calendar &amp; Deadlines
       </a>
     </div>
   </section>
@@ -122,14 +149,87 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
       ))}
     </div>
     <p style="margin:0; font-size:0.93rem; color:var(--muted);">
-      Covers <strong>{exam.summary.total_lines}</strong> official syllabus lines mapped across{" "}
+      Covers <strong>{exam.summary.total_lines}</strong> official syllabus lines across <strong>{syllabusUnits.length}</strong> units, mapped to{" "}
       <strong>{linkedLessons.length}</strong> verified bilingual lessons and{" "}
       <strong>{linkedPapers.length}</strong> directly tagged past KPSC papers.
     </p>
   </section>
 
-  <section class="card">
-    <h2 style="margin-top:0;">Syllabus Units &amp; Verified Lessons ({linkedLessons.length})</h2>
+  {syllabusUnits.length > 0 && (
+    <section id="syllabus-units" class="card">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.75rem;">
+        <div>
+          <h2 style="margin:0;">1. Official Syllabus Units — Topic-by-Topic Roadmap ({exam.summary.total_lines} Lines)</h2>
+          <p style="margin:0.2rem 0 0; font-size:0.88rem; color:var(--muted);">
+            Expand each official syllabus unit to study its exact topics and jump straight into verified lessons and past KPSC MCQs.
+          </p>
+        </div>
+        <a href="#past-papers" class="badge badge-accent" style="text-decoration:none;">Jump to Past Papers ↓</a>
+      </div>
+
+      {syllabusUnits.map((unit, idx) => (
+        <details class="drill" open={idx < 2}>
+          <summary>
+            <span>
+              <strong>{unit.unit_title.en}</strong>{" "}
+              {unit.unit_title.ml && (
+                <span lang="ml" style="color:var(--accent-dark); font-weight:600;">({unit.unit_title.ml})</span>
+              )}
+            </span>
+            <span class="badge badge-accent">{unit.lines.length} Syllabus Lines</span>
+          </summary>
+          <div class="drill-body">
+            <div style="display:flex; flex-direction:column; gap:0.55rem;">
+              {unit.lines.map((ln) => {
+                const matchedLessons = ln.topic_ids
+                  .map((tid) => lessonByTopic.get(tid))
+                  .filter((l): l is (typeof catalog.lessons)[number] => Boolean(l));
+                return (
+                  <div class="subtopic-card" style="margin:0;">
+                    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.35rem; margin-bottom:0.25rem;">
+                      <strong style="font-size:0.93rem;">{ln.text.en}</strong>
+                      <div style="display:flex; flex-wrap:wrap; gap:0.3rem;">
+                        {ln.past_questions_tagged > 0 && (
+                          <span class="badge badge-gold">{ln.past_questions_tagged} Past PYQs</span>
+                        )}
+                        {matchedLessons.length > 0 ? (
+                          <span class="badge badge-ok">{matchedLessons.length} Lesson{matchedLessons.length === 1 ? "" : "s"}</span>
+                        ) : (
+                          <span class="badge">General Topic</span>
+                        )}
+                      </div>
+                    </div>
+                    {ln.text.ml && (
+                      <div lang="ml" style="font-size:0.86rem; color:var(--muted); margin-bottom:0.4rem;">
+                        {ln.text.ml}
+                      </div>
+                    )}
+                    {matchedLessons.length > 0 && (
+                      <div style="display:flex; flex-wrap:wrap; gap:0.35rem;">
+                        {matchedLessons.map((lesson) => (
+                          <>
+                            <a href={`/lessons/${lesson.lesson_id}/`} class="badge badge-cite" style="text-decoration:none;">
+                              📖 {lesson.title.en} →
+                            </a>
+                            <a href={`/topics/${lesson.topic_id}/`} class="badge" style="text-decoration:none;">
+                              PYQs →
+                            </a>
+                          </>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </details>
+      ))}
+    </section>
+  )}
+
+  <section id="syllabus-lessons" class="card">
+    <h2 style="margin-top:0;">2. All Mapped Bilingual Lessons ({linkedLessons.length})</h2>
     <div class="grid-2">
       {linkedLessons.map((lesson) => (
         <article class="subtopic-card" style="margin-bottom:0;">
@@ -151,8 +251,8 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
   </section>
 
   {linkedPapers.length > 0 && (
-    <section class="card">
-      <h2 style="margin-top:0;">Directly Linked KPSC Past Papers ({linkedPapers.length})</h2>
+    <section id="past-papers" class="card">
+      <h2 style="margin-top:0;">3. Directly Linked KPSC Past Papers ({linkedPapers.length})</h2>
       <div class="grid-2">
         {linkedPapers.map((p) => {
           const t = getPaperTitle(p.paper_id, p.year, p.question_paper_code);

@@ -22,6 +22,23 @@ const labels = catalog.i18n.en.lesson;
 const labelsMl = catalog.i18n.ml.lesson;
 const isVerified = Boolean(lesson.verified_by && lesson.verified_at);
 
+// Sequential topic-by-topic navigation within the same module (falling back to overall lesson order)
+const moduleLessons = catalog.lessons.filter((l) => l.module_id === lesson.module_id);
+const modIdx = moduleLessons.findIndex((l) => l.lesson_id === lesson.lesson_id);
+const allIdx = catalog.lessons.findIndex((l) => l.lesson_id === lesson.lesson_id);
+const prevLesson =
+  modIdx > 0
+    ? moduleLessons[modIdx - 1]
+    : allIdx > 0
+      ? catalog.lessons[allIdx - 1]
+      : null;
+const nextLesson =
+  modIdx >= 0 && modIdx < moduleLessons.length - 1
+    ? moduleLessons[modIdx + 1]
+    : allIdx >= 0 && allIdx < catalog.lessons.length - 1
+      ? catalog.lessons[allIdx + 1]
+      : null;
+
 const seenQids = new Set(lesson.asked_before_refs.map((r) => r.question_id));
 const refMetaMap = new Map<
   string,
@@ -125,6 +142,7 @@ const lessonFaqJsonLd = buildFaqJsonLd([
 
   <section class="card">
     <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem;">
+      <a class="badge" href="/exams/">&larr; Exam Syllabi</a>
       <a class="badge" href="/lessons/">&larr; All Lessons</a>
       <span class="badge badge-accent">{lesson.module_id}</span>
       <span class="badge badge-ok">{lesson.estimated_read_minutes} min read</span>
@@ -359,6 +377,36 @@ const lessonFaqJsonLd = buildFaqJsonLd([
         </li>
       ))}
     </ul>
+  </section>
+
+  <!-- Topic-by-Topic Progression Bar -->
+  <section class="card" style="border-left:4px solid var(--accent);">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.6rem;">
+      <div>
+        <strong style="font-size:0.96rem;">Continue Your Topic-by-Topic Flow</strong>
+        <p style="margin:0.2rem 0 0; font-size:0.84rem; color:var(--muted);">
+          Practice previous KPSC questions on this topic, review mistakes, or move directly to the next syllabus topic.
+        </p>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
+        {prevLesson && (
+          <a href={`/lessons/${prevLesson.lesson_id}/`} class="btn" style="text-decoration:none; font-size:0.84rem;">
+            ← {prevLesson.title.en}
+          </a>
+        )}
+        <a href={`/topics/${lesson.topic_id}/`} class="btn" style="text-decoration:none; font-size:0.84rem;">
+          📝 Topic PYQs →
+        </a>
+        <a href="/exams/" class="btn" style="text-decoration:none; font-size:0.84rem;">
+          📋 Exam Syllabi
+        </a>
+        {nextLesson && (
+          <a href={`/lessons/${nextLesson.lesson_id}/`} class="btn btn-primary" style="text-decoration:none; font-size:0.84rem;">
+            Next: {nextLesson.title.en} →
+          </a>
+        )}
+      </div>
+    </div>
   </section>
   </div>
 </BaseLayout>

@@ -1,0 +1,160 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import catalog from "../../generated/catalog.json";
+import { SITE_BASE_URL, buildBreadcrumbJsonLd } from "../../lib/seo";
+
+const exams = catalog.coverage.exams;
+const papersByExam = new Map<string, number>();
+for (const p of catalog.papers) {
+  for (const eid of p.exam_ids) {
+    papersByExam.set(eid, (papersByExam.get(eid) ?? 0) + 1);
+  }
+}
+
+const totalSyllabusLines = exams.reduce((s, e) => s + e.summary.total_lines, 0);
+const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+  { name: "Home", url: SITE_BASE_URL },
+  { name: "Exam Syllabi", url: `${SITE_BASE_URL}/exams/` },
+]);
+---
+
+<BaseLayout
+  title="Official Kerala PSC Exam Syllabi & Study Roadmaps"
+  description={`Browse all ${exams.length} Kerala PSC exam syllabi (${totalSyllabusLines} official syllabus lines) mapped topic-by-topic to SCERT/NCERT verified lessons, previous year MCQs, and timed mocks.`}
+  canonicalPath="/exams/"
+  jsonLd={[breadcrumbJsonLd]}
+>
+  <section class="card card-hero">
+    <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.5rem;">
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        {exams.length} KPSC Exams
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        {totalSyllabusLines} Official Syllabus Lines
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        {catalog.lessons.length} Verified Lessons
+      </span>
+      <span class="badge" style="background:rgba(255,255,255,0.18); color:#fff; border-color:rgba(255,255,255,0.35);">
+        {catalog.papers.length} Past KPSC Papers
+      </span>
+    </div>
+    <h1 style="margin:0 0 0.3rem;">Official KPSC Exam Syllabi &amp; Study Roadmaps</h1>
+    <p lang="ml" class="hero-sub" style="margin:0 0 0.7rem; font-size:0.98rem;">
+      കേരള പി.എസ്.സി പരീക്ഷകളുടെ ഔദ്യോഗിക സിലബസ്, യൂണിറ്റ് തിരിച്ചുള്ള പാഠങ്ങൾ, മുൻവർഷ ചോദ്യപേപ്പറുകൾ (PYQ).
+    </p>
+    <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+      <a
+        class="btn"
+        href="https://thulasi.psc.kerala.gov.in/thulasi/"
+        target="_blank"
+        rel="noopener noreferrer"
+        style="background:#ffffff; color:#0f5132; border-color:#ffffff;"
+      >
+        1. Apply on Thulasi ↗
+      </a>
+      <a
+        class="btn"
+        href="/calendar/"
+        style="background:rgba(255,255,255,0.15); color:#ffffff; border-color:rgba(255,255,255,0.4);"
+      >
+        2. Track Deadlines &amp; OTR →
+      </a>
+      <a
+        class="btn"
+        href="/account/#profile"
+        style="background:rgba(255,255,255,0.15); color:#ffffff; border-color:rgba(255,255,255,0.4);"
+      >
+        ✓ Check My Eligible Exams →
+      </a>
+    </div>
+  </section>
+
+  <!-- 5-Step Self-Paced Student Flow -->
+  <section class="card" style="border-left:4px solid var(--accent);">
+    <h2 style="margin:0 0 0.5rem; font-size:1.05rem;">Complete Self-Paced KPSC Learning Flow</h2>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(175px, 1fr)); gap:0.55rem; font-size:0.86rem;">
+      <div class="subtopic-card" style="margin:0;">
+        <strong>1. Apply in Thulasi</strong>
+        <p style="margin:0.25rem 0 0; color:var(--muted);">
+          Check eligible notifications on <a href="/calendar/">Calendar</a> and apply on{" "}
+          <a href="https://thulasi.psc.kerala.gov.in/thulasi/" target="_blank" rel="noopener noreferrer">Thulasi ↗</a>.
+        </p>
+      </div>
+      <div class="subtopic-card" style="margin:0;">
+        <strong>2. Follow-Up &amp; OTR</strong>
+        <p style="margin:0.25rem 0 0; color:var(--muted);">
+          Mark Applied / OTR Confirmed on Calendar &amp; track alerts in <a href="/account/#alerts">Account</a>.
+        </p>
+      </div>
+      <div class="subtopic-card" style="margin:0;">
+        <strong>3. Open Your Syllabus</strong>
+        <p style="margin:0.25rem 0 0; color:var(--muted);">
+          Pick your exam below to see every official syllabus unit mapped to lessons &amp; PYQ counts.
+        </p>
+      </div>
+      <div class="subtopic-card" style="margin:0;">
+        <strong>4. Topic-by-Topic Study</strong>
+        <p style="margin:0.25rem 0 0; color:var(--muted);">
+          Read bilingual <a href="/lessons/">Lessons</a> with SCERT/NCERT page proofs and step through Next Topic →.
+        </p>
+      </div>
+      <div class="subtopic-card" style="margin:0;">
+        <strong>5. PYQs, Mistakes &amp; Mocks</strong>
+        <p style="margin:0.25rem 0 0; color:var(--muted);">
+          Solve <a href="/papers/">Past Papers</a> &amp; <a href="/mocks/">Timed Mocks</a>; clear errors in <a href="/mistakes/">Mistake Vault</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.75rem;">
+      <div>
+        <h2 style="margin:0;">All {exams.length} Kerala PSC Exam Syllabi</h2>
+        <p style="margin:0.2rem 0 0; font-size:0.88rem; color:var(--muted);">
+          Tap any exam to open its unit-by-unit official syllabus, mapped bilingual lessons, and linked past KPSC question papers.
+        </p>
+      </div>
+      <a class="btn" href="/coverage/" style="font-size:0.84rem;">Syllabus Coverage Matrix →</a>
+    </div>
+
+    <div class="grid-2">
+      {exams.map((exam) => {
+        const paperCount = papersByExam.get(exam.exam_id) ?? 0;
+        const durationMins = exam.scoring_rule?.duration_minutes ?? 75;
+        const negLabel = exam.scoring_rule?.penalty_label ?? "−1/3";
+        return (
+          <article class="subtopic-card" style="margin-bottom:0; display:flex; flex-direction:column; gap:0.45rem;">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.35rem;">
+              <span class="badge badge-accent">{exam.level}</span>
+              <span class="badge badge-ok">{exam.summary.content_ready_pct}% Ready</span>
+            </div>
+            <div>
+              <h3 style="margin:0; font-size:1.02rem;">
+                <a href={`/exams/${exam.exam_id}/`} style="text-decoration:none;">{exam.title.en}</a>
+              </h3>
+              <div lang="ml" style="font-size:0.88rem; color:var(--muted); margin-top:0.15rem;">
+                {exam.title.ml}
+              </div>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.35rem; font-size:0.8rem; color:var(--muted);">
+              <span>📋 {exam.summary.total_lines} syllabus lines</span>
+              <span>· 📚 {exam.summary.published_lessons} lessons</span>
+              <span>· 📝 {paperCount} past papers</span>
+              <span>· ⏱ {durationMins}m ({negLabel})</span>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-top:auto; padding-top:0.25rem;">
+              <a href={`/exams/${exam.exam_id}/`} class="btn btn-primary" style="font-size:0.82rem; padding:0.3rem 0.65rem; text-decoration:none;">
+                Open Syllabus &amp; Topics →
+              </a>
+              <a href={`/mocks/?exam=${encodeURIComponent(exam.exam_id)}`} class="btn" style="font-size:0.82rem; padding:0.3rem 0.65rem; text-decoration:none;">
+                Timed Mock
+              </a>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+</BaseLayout>

@@ -1,9 +1,10 @@
-const CACHE_VERSION = "kpsc-shell-v35";
-const RUNTIME_CACHE = "kpsc-runtime-v35";
+const CACHE_VERSION = "kpsc-shell-v36";
+const RUNTIME_CACHE = "kpsc-runtime-v36";
 
 const PRECACHE_URLS = [
   "/",
   "/app/",
+  "/exams/",
   "/account/",
   "/current-affairs/",
   "/calendar/",
