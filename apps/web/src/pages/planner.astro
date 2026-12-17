@@ -38,4 +38,34 @@ import catalog from "../generated/catalog.json";
       minutes: l.estimated_read_minutes,
     }))}
   />
+
+  <script is:inline>
+    (function () {
+      function persistDate(val) {
+        if (!val) return;
+        try {
+          var raw = localStorage.getItem("kpsc_study_engine_v1");
+          var st = raw ? JSON.parse(raw) : { version: 1, profile: { exam_id: "sslc-prelims-ldc", hours_per_day: 2, language: "bilingual", onboarded: false }, topic_stats: {}, error_log: [], bookmarks: [], auto_cards: [], lesson_revisits: {}, daily_log: {} };
+          st.profile = Object.assign({}, st.profile || {}, { exam_date: val, updated_at: new Date().toISOString() });
+          var serialized = JSON.stringify(st);
+          localStorage.setItem("kpsc_study_engine_v1", serialized);
+          if (typeof indexedDB !== "undefined") {
+            var req = indexedDB.open("kpsc_self_study_db", 1);
+            req.onupgradeneeded = function () {
+              if (!req.result.objectStoreNames.contains("progress")) req.result.createObjectStore("progress");
+            };
+            req.onsuccess = function () {
+              try {
+                var tx = req.result.transaction("progress", "readwrite");
+                tx.objectStore("progress").put(serialized, "study_engine_v1_mirror");
+              } catch (_) {}
+            };
+          }
+        } catch (_) {}
+      }
+      document.addEventListener("change", function (e) {
+        if (e.target && e.target.matches && e.target.matches('input[type="date"]')) persistDate(e.target.value);
+      });
+    })();
+  </script>
 </BaseLayout>

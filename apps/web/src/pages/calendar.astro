@@ -47,6 +47,33 @@ const normalizedEntries = cal.entries.map((entry) =>
     </div>
   </section>
 
+  <section class="card" data-thulasi-checklist="true" style="border-left:4px solid var(--accent);">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.45rem;">
+      <strong style="font-size:0.95rem;">My KPSC Thulasi Application &amp; Confirmation Checklist</strong>
+      <a href="https://thulasi.psc.kerala.gov.in/thulasi/" target="_blank" rel="noopener noreferrer" style="font-size:0.83rem;font-weight:700;text-decoration:none;">
+        Open Thulasi Portal ↗
+      </a>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:0.7rem;font-size:0.86rem;">
+      <label style="display:inline-flex;align-items:center;gap:0.35rem;cursor:pointer;">
+        <input type="checkbox" data-thulasi-step="otr" />
+        1. OTR Profile Verified
+      </label>
+      <label style="display:inline-flex;align-items:center;gap:0.35rem;cursor:pointer;">
+        <input type="checkbox" data-thulasi-step="applied" />
+        2. Applied via Notification
+      </label>
+      <label style="display:inline-flex;align-items:center;gap:0.35rem;cursor:pointer;">
+        <input type="checkbox" data-thulasi-step="confirmed" />
+        3. Exam Confirmation Submitted (2 mo prior)
+      </label>
+      <label style="display:inline-flex;align-items:center;gap:0.35rem;cursor:pointer;">
+        <input type="checkbox" data-thulasi-step="hallTicket" />
+        4. Admission Ticket Downloaded
+      </label>
+    </div>
+  </section>
+
   <ExamCalendarIsland
     client:load
     curatedAt={cal.curated_at}
@@ -56,4 +83,21 @@ const normalizedEntries = cal.entries.map((entry) =>
     expectedCycles={cal.expected_cycles ?? []}
     equivalencyOrders={equivalencyOrders}
   />
+
+  <script is:inline>
+    (function () {
+      var KEY = "kpsc_thulasi_checklist_v1";
+      var state = {};
+      try { state = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (_) {}
+      document.querySelectorAll("input[data-thulasi-step]").forEach(function (cb) {
+        var step = cb.getAttribute("data-thulasi-step");
+        if (!step) return;
+        cb.checked = Boolean(state[step]);
+        cb.addEventListener("change", function () {
+          state[step] = cb.checked;
+          try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (_) {}
+        });
+      });
+    })();
+  </script>
 </BaseLayout>

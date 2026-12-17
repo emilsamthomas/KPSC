@@ -1,8 +1,10 @@
 import { useEffect, useState } from "preact/hooks";
+import { isLessonCompleted, toggleLessonCompleted } from "../lib/idb-progress.ts";
 import AudioBriefingPlayer, { type AudioItem } from "./AudioBriefingPlayer.tsx";
 
 interface Props {
   lessonTitleEn: string;
+  lessonId?: string;
 }
 
 function collectAudioFromDom(): AudioItem[] {
@@ -53,10 +55,15 @@ function collectAudioFromDom(): AudioItem[] {
   return items;
 }
 
-export default function LessonStudyToolbarIsland({ lessonTitleEn }: Props) {
+export default function LessonStudyToolbarIsland({ lessonTitleEn, lessonId }: Props) {
   const [mode, setMode] = useState<"deep" | "cram">("deep");
   const [showAudio, setShowAudio] = useState(false);
   const [audioItems, setAudioItems] = useState<AudioItem[]>([]);
+  const [completed, setCompleted] = useState(false);
+
+  useEffect(() => {
+    if (lessonId) setCompleted(isLessonCompleted(lessonId));
+  }, [lessonId]);
 
   useEffect(() => {
     const root = document.getElementById("lesson-study-root");
@@ -72,54 +79,75 @@ export default function LessonStudyToolbarIsland({ lessonTitleEn }: Props) {
     setShowAudio((v) => !v);
   }
 
-  return (
-    <section class="card no-print" style="padding:0.75rem 1rem; margin-bottom:1rem;">
-      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem;">
-        <div style="display:flex; flex-wrap:wrap; gap:0.4rem; align-items:center;">
-          <span style="font-size:0.84rem; font-weight:700; color:var(--muted);">Study Mode:</span>
-          <button
-            type="button"
-            class={`btn ${mode === "deep" ? "btn-primary" : ""}`}
-            style="padding:0.32rem 0.7rem; font-size:0.85rem;"
-            onClick={() => setMode("deep")}
-          >
-            📘 Deep Study Mode
-          </button>
-          <button
-            type="button"
-            class={`btn ${mode === "cram" ? "btn-primary" : ""}`}
-            style="padding:0.32rem 0.7rem; font-size:0.85rem;"
-            onClick={() => setMode("cram")}
-          >
-            ⚡ 5-Min Cram Mode
-          </button>
-        </div>
+  function handleToggleCompleted() {
+    if (!lessonId) return;
+    setCompleted(toggleLessonCompleted(lessonId));
+  }
 
-        <div style="display:flex; flex-wrap:wrap; gap:0.4rem; align-items:center;">
+  return (
+    <section class="card no-print" style="padding:0.65rem 0.85rem; margin-bottom:0.85rem;">
+      <div class="lesson-toolbar-grid">
+        <button
+          type="button"
+          class={`btn ${mode === "deep" ? "btn-primary" : ""}`}
+          style="padding:0.32rem 0.65rem; font-size:0.83rem; justify-content:center;"
+          onClick={() => setMode("deep")}
+        >
+          📘 Deep Study
+        </button>
+        <button
+          type="button"
+          class={`btn ${mode === "cram" ? "btn-primary" : ""}`}
+          style="padding:0.32rem 0.65rem; font-size:0.83rem; justify-content:center;"
+          onClick={() => setMode("cram")}
+        >
+          ⚡ 5-Min Cram
+        </button>
+        <button
+          type="button"
+          class={`btn ${showAudio ? "btn-primary" : ""}`}
+          style="padding:0.32rem 0.65rem; font-size:0.83rem; justify-content:center;"
+          data-read-aloud="true"
+          aria-label="Toggle Bilingual Read-Aloud"
+          onClick={toggleAudio}
+        >
+          🔊 {showAudio ? "Hide Audio" : "Read Aloud"}
+        </button>
+        {lessonId ? (
           <button
             type="button"
-            class={`btn ${showAudio ? "btn-primary" : ""}`}
-            style="padding:0.32rem 0.7rem; font-size:0.85rem;"
-            data-read-aloud="true"
-            aria-label="Toggle Bilingual Read-Aloud"
-            onClick={toggleAudio}
+            class={`btn ${completed ? "btn-primary" : ""}`}
+            data-mark-lesson-complete="true"
+            style={`padding:0.32rem 0.65rem; font-size:0.83rem; justify-content:center; ${completed ? "background:#0f5132; border-color:#0f5132; color:#fff;" : ""}`}
+            onClick={handleToggleCompleted}
           >
-            🔊 {showAudio ? "Hide Read-Aloud" : "Read Aloud (EN / ML)"}
+            {completed ? "✓ Topic Completed" : "○ Mark Topic Done"}
           </button>
+        ) : (
           <button
             type="button"
             class="btn"
-            style="padding:0.32rem 0.7rem; font-size:0.85rem;"
+            style="padding:0.32rem 0.65rem; font-size:0.83rem; justify-content:center;"
+            onClick={() => window.print()}
+          >
+            🖨 Print
+          </button>
+        )}
+        {lessonId && (
+          <button
+            type="button"
+            class="btn lesson-toolbar-print"
+            style="padding:0.32rem 0.65rem; font-size:0.83rem; justify-content:center;"
             onClick={() => window.print()}
           >
             🖨 Print Cheat-Sheet
           </button>
-        </div>
+        )}
       </div>
 
       {mode === "cram" && (
         <p style="margin:0.5rem 0 0; font-size:0.83rem; color:var(--gold-text); background:var(--gold-bg); border:1px solid var(--gold-border); border-radius:6px; padding:0.35rem 0.6rem;">
-          ⚡ <strong>5-Min Cram Mode Active:</strong> Showing Must-Know Summary, Key Facts, Mnemonics, and All Practice MCQs (deep reference timelines hidden).
+          ⚡ <strong>5-Min Cram Mode Active:</strong> Showing Must-Know Summary, Top 5 High-Yield Facts, Mnemonics, and Practice MCQs (extended rows, citations &amp; archive links hidden).
         </p>
       )}
 
