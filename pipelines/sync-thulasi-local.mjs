@@ -39,6 +39,7 @@ const args = new Set(process.argv.slice(2));
 const DRY_RUN = args.has("--dry-run");
 const FORCE = args.has("--force");
 const DUMP_HTML = args.has("--dump-html");
+const REPARSE_DEBUG = args.has("--reparse-debug");
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -484,118 +485,173 @@ export function applyCommonTestsToRows(rows, commonTests) {
 }
 
 /**
- * Parse Thulasi `My Results` tabs (`Short List`, `Ranked List`, `Examination Mark`, `Advice Memo`).
+ * Parse all 4 `#tabmain` panels of Thulasi `My Results` (`scripts/results.php`):
+ * Panel 0 = Short List, Panel 1 = Ranked List, Panel 2 = Examination Mark, Panel 3 = Advice Memo.
  */
-export function parseThulasiResultsTabHtml(html, tabLabel = "Examination Mark") {
-  const entries = [];
-  const trMatches = html.match(/<tr\b[\s\S]*?<\/tr>/gi) ?? [];
-  let headers = [];
+export function parseThulasiResultsAllTabsHtml(html) {
+  const result = { shortlists: [], ranked_lists: [], marks: [], advice_memos: [] };
+  const tabDivs = [
+    ...html.matchAll(
+      /<div\b[^>]*class="dhtmlgoodies_aTab"[^>]*>([\s\S]*?)(?=<div\b[^>]*class="dhtmlgoodies_aTab"|<div\b[^>]*id="footer"|<\/form>)/gi,
+    ),
+  ].map((m) => m[1]);
+  if (tabDivs.length === 0) return result;
 
-  for (const tr of trMatches) {
-    if (/<table\b/i.test(tr)) continue;
-    const ths = [...tr.matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/gi)].map((c) => stripTags(c[1]).toLowerCase());
-    if (ths.length >= 2) {
-      headers = ths;
-      continue;
+  const parseGenericListPanel = (panelHtml, tabLabel) => {
+    const out = [];
+    const text = stripTags(panelHtml);
+    if (!text || /no\s+(?:short\s+lists|ranked\s+list|advice\s+memo|records)\s+available/i.test(text)) return out;
+    const trMatches = panelHtml.match(/<tr\b[\s\S]*?<\/tr>/gi) ?? [];
+    for (const tr of trMatches) {
+      if (/<table\b/i.test(tr)) continue;
+      const t = stripTags(tr);
+      const cat = normalizeCategoryNo(t);
+      if (!cat) continue;
+      const dates = extractAllIsoDates(t);
+      out.push({
+        tab: tabLabel,
+        category_no: cat,
+        post_name: t.replace(/(?<!\d[/-])\b\d{1,4}\s*\/\s*20[1-3]\d\s*[-?:]?\s*/, "").trim(),
+        exam_date: dates[0] ?? null,
+      });
     }
-    const tds = [...tr.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map((c) => stripTags(c[1]));
-    if (tds.length < 2) continue;
-    const joined = tds.join(" | ");
-    if (/no\s+(?:short\s+lists|ranked\s+lists|examination\s+mark|marks|advice\s+memo|records)\s+available/i.test(joined)) {
-      continue;
+    return out;
+  };
+
+  const parseMarksPanel = (panelHtml) => {
+    const out = [];
+    const text = stripTags(panelHtml);
+    if (!text || /no\s+(?:examination\s+mark|marks|records)\s+available/i.test(text)) return out;
+    const catRe = /(?<!\d[/-])\b(\d{1,4}\s*\/\s*20[1-3]\d)\b/g;
+    const positions = [];
+    let m;
+    while ((m = catRe.exec(text)) !== null) {
+      positions.push({ index: m.index, cat: normalizeCategoryNo(m[1]) });
     }
+    for (let i = 0; i < positions.length; i++) {
+      const start = positions[i].index;
+      const end = i + 1 < positions.length ? positions[i + 1].index : text.length;
+      const chunk = text.slice(start, end).trim();
+      const cat = positions[i].cat;
+      if (!cat) continue;
+      const postPart = chunk
+        .replace(/(?<!\d[/-])\b\d{1,4}\s*\/\s*20[1-3]\d\s*/, "")
+        .replace(/OMR Examination.*$/i, "")
+        .replace(/Online Examination.*$/i, "")
+        .replace(/Reg\.?\s*No\.?.*$/i, "")
+        .replace(/^[-?:\s]+/, "")
+        .trim();
+      const examDateMatch = chunk.match(/Examination\s+held\s+on\s+(\d{1,2}[/-]\d{1,2}[/-]\d{4})/i);
+      const regMatch = chunk.match(/Reg\.?\s*No\.?\s*:\s*([A-Z]?\s*\d{5,10})/i);
+      const markMatch = chunk.match(/Mark\s*:\s*([0-9]+(?:\.[0-9]+)?)(?:\s*\(([^)]+)\))?/i);
+      const remarksMatch = chunk.match(/Remarks\s*:\s*(.+?)(?=\s+Status\s*:|$)/i);
+      out.push({
+        tab: "Examination Mark",
+        category_no: cat,
+        post_name: postPart || `KPSC Post (${cat})`,
+        exam_date: examDateMatch ? toIsoDate(examDateMatch[1]) : null,
+        register_no: regMatch ? regMatch[1].replace(/\s+/g, " ").trim() : null,
+        marks_scored: markMatch ? Number(markMatch[1]).toFixed(2) : null,
+        marks_raw: markMatch ? markMatch[1] : null,
+        marks_words: markMatch?.[2]?.trim() ?? null,
+        remarks: remarksMatch && remarksMatch[1].trim() !== "--" ? remarksMatch[1].trim() : null,
+      });
+    }
+    return out;
+  };
 
-    const cat = normalizeCategoryNo(joined);
-    const hasMarkSignal = /\b\d{1,3}(?:\.\d{1,2})?\b/.test(joined) && (cat || /mark|score|rank|omr|written|interview|total|test/i.test(joined));
-    if (!cat && !hasMarkSignal) continue;
+  if (tabDivs[0]) result.shortlists = parseGenericListPanel(tabDivs[0], "Short List");
+  if (tabDivs[1]) result.ranked_lists = parseGenericListPanel(tabDivs[1], "Ranked List");
+  if (tabDivs[2]) result.marks = parseMarksPanel(tabDivs[2]);
+  if (tabDivs[3]) result.advice_memos = parseGenericListPanel(tabDivs[3], "Advice Memo");
+  return result;
+}
 
-    const findByHeader = (patterns) => {
-      for (let i = 0; i < headers.length && i < tds.length; i++) {
-        if (patterns.some((p) => headers[i].includes(p))) return tds[i];
+export function parseThulasiEducationHtml(html) {
+  const quals = [];
+  const tableMatches = html.match(/<table\b[\s\S]*?<\/table>/gi) ?? [];
+  for (const tableHtml of tableMatches) {
+    if (/<select\b|<input\b[^>]*type="text"/i.test(tableHtml)) continue;
+    const text = stripTags(tableHtml);
+    if (!/Qualification\s*:/i.test(text) || !/Issuing Authority\s*:/i.test(text)) continue;
+    const record = {};
+    const trMatches = tableHtml.match(/<tr\b[\s\S]*?<\/tr>/gi) ?? [];
+    for (const tr of trMatches) {
+      if (/<table\b/i.test(tr)) continue;
+      const tds = [...tr.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map((c) => stripTags(c[1]));
+      if (tds.length >= 3 && tds[1] === ":" && tds[0] && tds[2]) {
+        const key = tds[0].replace(/\s+/g, " ").trim();
+        const val = tds[2].replace(/\s+/g, " ").trim();
+        if (val && val !== "*") record[key] = val;
       }
-      return "";
-    };
-
-    const dates = extractAllIsoDates(joined);
-    const markCell = findByHeader(["mark", "score", "total", "obtained"]);
-    const markMatch = (markCell || joined).match(/\b(\d{1,3}(?:\.\d{1,2})?)\s*(?:\/\s*(\d{2,3}))?\b/);
-    const regCell = findByHeader(["register", "reg"]);
-    const regMatch = (regCell || joined).match(/\b([A-Z]?\s*\d{6,10})\b/i);
-    const postCell =
-      findByHeader(["post", "name of post", "exam"]) ||
-      tds.find((c) => c.length > 5 && !/^\d+(\.\d+)?$/.test(c) && !toIsoDate(c)) ||
-      (cat ? `KPSC Post (${cat})` : tabLabel);
-
-    entries.push({
-      tab: tabLabel,
-      category_no: cat || null,
-      post_name: postCell.replace(/(?<!\d[/-])\b\d{1,4}\s*\/\s*20[1-3]\d\s*[-–:]?\s*/, "").trim(),
-      register_no: regMatch ? regMatch[1].replace(/\s+/g, " ").trim() : null,
-      exam_date: dates[0] ?? null,
-      marks_scored: markCell || (markMatch ? markMatch[1] : null),
-      raw_cells: tds.filter(Boolean).slice(0, 8),
-    });
+    }
+    if (record["Qualification"]) {
+      quals.push({
+        qualification: record["Qualification"],
+        subject: record["Subject"] ?? null,
+        issuing_authority: record["Issuing Authority"] ?? null,
+        stream: record["Stream"] ?? null,
+        percentage: record["Percentage Mark"] ?? null,
+        grade: record["Grade"] ?? null,
+        passed_on: record["Month and Year of Passing"] ?? null,
+        classification: record["Result Classification"] ?? null,
+        register_no: record["Register No."] ?? null,
+      });
+    }
   }
+  return quals;
+}
+
+export function parseThulasiExperienceHtml(html) {
+  const entries = [];
+  const trMatches = html.match(/<tr\b[^>]*class="row-[ab]"[^>]*>[\s\S]*?<\/tr>/gi) ?? [];
+  let current = null;
+  const flush = () => {
+    if (current && current.institution && current.institution !== "*") entries.push(current);
+    current = null;
+  };
+  for (const tr of trMatches) {
+    if (/<table\b|<input\b|<textarea\b|<select\b/i.test(tr)) continue;
+    const tds = [...tr.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map((c) => stripTags(c[1]));
+    if (tds.length < 3 || tds[1] !== ":") continue;
+    const label = tds[0].toLowerCase().trim();
+    const val = tds[2].trim();
+    if (!val || val === "*") continue;
+    if (label === "institution") {
+      flush();
+      current = { institution: val, from: null, to: null, details: null };
+    } else if (current && label === "from") {
+      current.from = toIsoDate(val) ?? val;
+    } else if (current && label === "to") {
+      current.to = toIsoDate(val) ?? val;
+    } else if (current && label.startsWith("details")) {
+      current.details = val;
+    }
+  }
+  flush();
   return entries;
 }
 
-/**
- * Extract structured key-value pairs and table rows from Thulasi `My Profile` sub-pages
- * (Personal Details, Education/Qualifications, Work Experience, Physical/Additional).
- */
 export function parseThulasiProfileSectionHtml(html, sectionName = "profile") {
   const fields = {};
   const records = [];
   const tableMatches = html.match(/<table[\s\S]*?<\/table>/gi) ?? [];
-
   for (const tableHtml of tableMatches) {
+    if (/<select\b|<input\b[^>]*type="text"/i.test(tableHtml)) continue;
     const trMatches = tableHtml.match(/<tr\b[\s\S]*?<\/tr>/gi) ?? [];
-    if (trMatches.length === 0) continue;
-
-    let headers = [];
     for (const tr of trMatches) {
       if (/<table\b/i.test(tr)) continue;
-      const ths = [...tr.matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/gi)].map((c) => stripTags(c[1]));
-      if (ths.length >= 2) {
-        headers = ths;
-        continue;
-      }
       const tds = [...tr.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map((c) => stripTags(c[1]));
       if (tds.length < 2) continue;
-
-      // Key : Value pattern (e.g. ["Date of Birth", ":", "24-03-2005"] or ["Height", "175 cm"])
-      if (tds.length === 3 && tds[1] === ":" && tds[0].length > 1 && tds[0].length < 80 && tds[2]) {
+      if (tds.length === 3 && tds[1] === ":" && tds[0].length > 1 && tds[0].length < 80 && tds[2] && tds[2] !== "*") {
         const k = tds[0].replace(/\s+/g, " ").trim();
-        if (!/password|captcha|access code/i.test(k)) {
-          fields[k] = tds[2];
-        }
-        continue;
-      }
-      if (tds.length === 2 && headers.length === 0 && tds[0].length > 1 && tds[0].length < 70 && tds[1]) {
+        if (!/password|captcha|access code/i.test(k)) fields[k] = tds[2];
+      } else if (tds.length === 2 && tds[0].length > 1 && tds[0].length < 70 && tds[1] && tds[1] !== "*") {
         const k = tds[0].replace(/:$/, "").trim();
-        if (!/password|captcha|access code/i.test(k)) {
-          fields[k] = tds[1];
-        }
-        continue;
-      }
-
-      // Tabular record (Education / Qualification / Experience list)
-      if (headers.length >= 2) {
-        const obj = {};
-        for (let i = 0; i < headers.length && i < tds.length; i++) {
-          const hk = headers[i] || `col_${i}`;
-          if (tds[i]) obj[hk] = tds[i];
-        }
-        if (Object.keys(obj).length >= 2) records.push(obj);
-      } else if (tds.length >= 3) {
-        const nonEmpty = tds.filter(Boolean);
-        if (nonEmpty.length >= 2 && !/no\s+records|not\s+available/i.test(nonEmpty.join(" "))) {
-          records.push({ cells: nonEmpty });
-        }
+        if (!/password|captcha|access code/i.test(k)) fields[k] = tds[1];
       }
     }
   }
-
   return { section: sectionName, fields, records };
 }
 
@@ -848,7 +904,7 @@ function mergeRowsLocally(existingApps, syncedRows, nowIso) {
 }
 
 async function checkCooldown() {
-  if (FORCE || DRY_RUN) return;
+  if (FORCE || DRY_RUN || REPARSE_DEBUG) return;
   try {
     const meta = JSON.parse(await readFile(META_FILE, "utf8"));
     const lastMs = Date.parse(meta?.last_sync_at ?? "");
@@ -1055,20 +1111,23 @@ async function scrapeLiveWithPlaywright(config) {
       if (DUMP_HTML) {
         await writeFile(path.join(DEBUG_DIR, `thulasi-profile-${slug}.html`), secHtml, "utf8");
       }
-      const parsed = parseThulasiProfileSectionHtml(secHtml, pl.text);
       if (/qualif|educat/i.test(`${pl.text} ${pl.script}`)) {
-        dashboardExtras.profile.education.push(...parsed.records);
-        if (Object.keys(parsed.fields).length) dashboardExtras.profile.other_sections[pl.text] = parsed.fields;
-      } else if (/experien|work|service/i.test(`${pl.text} ${pl.script}`)) {
-        dashboardExtras.profile.experience.push(...parsed.records);
-        if (Object.keys(parsed.fields).length) dashboardExtras.profile.other_sections[pl.text] = parsed.fields;
-      } else if (/personal|basic|comm|address|physical/i.test(`${pl.text} ${pl.script}`)) {
-        Object.assign(dashboardExtras.profile.personal, parsed.fields);
-        if (parsed.records.length) dashboardExtras.profile.other_sections[pl.text] = parsed.records;
+        const quals = parseThulasiEducationHtml(secHtml);
+        dashboardExtras.profile.education.push(...quals);
+        console.log(`  - Profile [${pl.text}]: ${quals.length} qualification(s)`);
+      } else if (/experien|work/i.test(`${pl.text} ${pl.script}`)) {
+        const exps = parseThulasiExperienceHtml(secHtml);
+        dashboardExtras.profile.experience.push(...exps);
+        console.log(`  - Profile [${pl.text}]: ${exps.length} experience record(s)`);
       } else {
-        dashboardExtras.profile.other_sections[pl.text] = { fields: parsed.fields, records: parsed.records };
+        const parsed = parseThulasiProfileSectionHtml(secHtml, pl.text);
+        if (/personal|basic|comm|address|physique|physical/i.test(`${pl.text} ${pl.script}`)) {
+          Object.assign(dashboardExtras.profile.personal, parsed.fields);
+        } else if (Object.keys(parsed.fields).length) {
+          dashboardExtras.profile.other_sections[pl.text] = parsed.fields;
+        }
+        console.log(`  - Profile [${pl.text}]: ${Object.keys(parsed.fields).length} field(s)`);
       }
-      console.log(`  - Profile [${pl.text}]: ${Object.keys(parsed.fields).length} field(s), ${parsed.records.length} record(s)`);
     }
 
     // 2. My Application (`scripts/application.php`) — ALL Year Tabs (2026, 2025, 2024, ...)
@@ -1130,23 +1189,22 @@ async function scrapeLiveWithPlaywright(config) {
 
     // 5. My Results (`scripts/results.php`) — ALL 4 Tabs (Short List, Ranked List, Examination Mark, Advice Memo)
     await openThulasiSection(page, "scripts/results.php", ["My Results"]);
+    let lastResultsHtml = "";
     await iterateDhtmlGoodiesTabs(page, async (tabLabel, html) => {
+      lastResultsHtml = html;
       const slug = tabLabel.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "") || "tab";
       if (DUMP_HTML) {
         await writeFile(path.join(DEBUG_DIR, `thulasi-results-${slug}.html`), html, "utf8");
       }
-      const entries = parseThulasiResultsTabHtml(html, tabLabel);
-      console.log(`  - My Results [${tabLabel}]: found ${entries.length} entry/entries`);
-      if (/mark/i.test(tabLabel)) {
-        dashboardExtras.marks.push(...entries);
-      } else if (/rank/i.test(tabLabel)) {
-        dashboardExtras.ranked_lists.push(...entries);
-      } else if (/advice/i.test(tabLabel)) {
-        dashboardExtras.advice_memos.push(...entries);
-      } else {
-        dashboardExtras.shortlists.push(...entries);
-      }
     });
+    if (lastResultsHtml) {
+      const resParsed = parseThulasiResultsAllTabsHtml(lastResultsHtml);
+      dashboardExtras.shortlists = resParsed.shortlists;
+      dashboardExtras.ranked_lists = resParsed.ranked_lists;
+      dashboardExtras.marks = resParsed.marks;
+      dashboardExtras.advice_memos = resParsed.advice_memos;
+      console.log(`  - My Results: ${resParsed.shortlists.length} shortlist(s), ${resParsed.ranked_lists.length} ranked list(s), ${resParsed.marks.length} exam mark(s), ${resParsed.advice_memos.length} advice memo(s)`);
+    }
 
     // 6. Profile Messages (`scripts/message.php`)
     await openThulasiSection(page, "scripts/message.php", ["Profile Messages"]);
@@ -1168,6 +1226,56 @@ async function scrapeLiveWithPlaywright(config) {
   };
 }
 
+async function reparseSavedDebugHtml() {
+  const readDbg = async (name) => readFile(path.join(DEBUG_DIR, name), "utf8").catch(() => "");
+  const { readdir } = await import("node:fs/promises");
+  const files = (await readdir(DEBUG_DIR).catch(() => [])).sort();
+  const extracted = [];
+  const commonTests = [];
+  const dashboardExtras = {
+    profile: { personal: {}, education: [], experience: [], other_sections: {} },
+    common_tests: [], marks: [], shortlists: [], ranked_lists: [], advice_memos: [], messages: [], years_synced: [],
+  };
+  for (const f of files) {
+    if (!f.endsWith(".html")) continue;
+    const html = await readDbg(f);
+    if (!html) continue;
+    if (f.startsWith("thulasi-my-application-20")) {
+      const yr = f.match(/(20\d{2})/)?.[1] ?? "";
+      if (yr && !dashboardExtras.years_synced.includes(yr)) dashboardExtras.years_synced.push(yr);
+      extracted.push(...parseThulasiMyApplicationsHtml(html, yr));
+    } else if (f === "thulasi-confirmation-active.html") {
+      extracted.push(...parseThulasiConfirmationHtml(html, "active"));
+    } else if (f === "thulasi-confirmation-previous.html") {
+      extracted.push(...parseThulasiConfirmationHtml(html, "previous"));
+    } else if (f.startsWith("thulasi-admitted-20")) {
+      const hall = parseThulasiHallTicketHtml(html);
+      extracted.push(...hall.directRows);
+      for (const ct of hall.commonTests) {
+        if (!commonTests.some((x) => x.raw_title === ct.raw_title && x.exam_date === ct.exam_date)) commonTests.push(ct);
+      }
+    } else if (f === "thulasi-profile-educational_qualifications.html") {
+      dashboardExtras.profile.education = parseThulasiEducationHtml(html);
+    } else if (f === "thulasi-profile-experience.html") {
+      dashboardExtras.profile.experience = parseThulasiExperienceHtml(html);
+    } else if (f.startsWith("thulasi-profile-") && !f.includes("declarations")) {
+      const parsed = parseThulasiProfileSectionHtml(html, f);
+      Object.assign(dashboardExtras.profile.personal, parsed.fields);
+    } else if (f === "thulasi-results-examination_mark.html" || f === "thulasi-results-advice_memo.html") {
+      const resParsed = parseThulasiResultsAllTabsHtml(html);
+      if (resParsed.marks.length) dashboardExtras.marks = resParsed.marks;
+      if (resParsed.shortlists.length) dashboardExtras.shortlists = resParsed.shortlists;
+      if (resParsed.ranked_lists.length) dashboardExtras.ranked_lists = resParsed.ranked_lists;
+      if (resParsed.advice_memos.length) dashboardExtras.advice_memos = resParsed.advice_memos;
+    } else if (f === "thulasi-messages.html") {
+      dashboardExtras.messages = parseThulasiProfileMessagesHtml(html);
+    }
+  }
+  dashboardExtras.years_synced.sort().reverse();
+  dashboardExtras.common_tests = commonTests;
+  return { rows: extracted, commonTests, dashboardExtras };
+}
+
 async function main() {
   const config = await loadDotEnvLocal();
   await checkCooldown();
@@ -1182,6 +1290,12 @@ async function main() {
     for (const [tabKey, html] of Object.entries(DRY_RUN_SAMPLE_HTML)) {
       syncedRows.push(...parseThulasiTablesFromHtml(html, tabKey));
     }
+  } else if (REPARSE_DEBUG) {
+    console.log("[thulasi:sync:local] Re-parsing saved thulasi-debug/*.html offline (no login needed)...");
+    const reparsed = await reparseSavedDebugHtml();
+    syncedRows = reparsed.rows;
+    commonTests = reparsed.commonTests ?? [];
+    dashboardExtras = reparsed.dashboardExtras;
   } else {
     const live = await scrapeLiveWithPlaywright(config);
     syncedRows = live.rows;
@@ -1233,7 +1347,23 @@ async function main() {
       });
     }
   }
-  const finalRows = sortApplicationsForDashboard(applyCommonTestsToRows(Array.from(dedupedByKey.values()), commonTests));
+  const markByKey = new Map();
+  for (const mk of dashboardExtras?.marks ?? []) {
+    const k = canonicalCatKey(mk.category_no);
+    if (k) markByKey.set(k, mk);
+  }
+  const enrichedRows = applyCommonTestsToRows(Array.from(dedupedByKey.values()), commonTests).map((row) => {
+    const mk = markByKey.get(canonicalCatKey(row.category_no));
+    if (!mk) return row;
+    return {
+      ...row,
+      register_no: row.register_no ?? mk.register_no ?? null,
+      exam_date: row.exam_date ?? mk.exam_date ?? null,
+      exam_mark: mk.marks_scored ?? null,
+      status_note: mk.marks_scored ? `OMR Mark: ${mk.marks_scored} (Reg. ${mk.register_no ?? "?"})` : row.status_note,
+    };
+  });
+  const finalRows = sortApplicationsForDashboard(enrichedRows);
 
   // 1. Try POSTing to running local API server first
   let syncedViaApi = false;

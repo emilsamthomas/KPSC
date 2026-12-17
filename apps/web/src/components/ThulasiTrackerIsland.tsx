@@ -157,9 +157,46 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
   const [checkingFeed, setCheckingFeed] = useState(false);
   const [feedMessage, setFeedMessage] = useState<string | null>(null);
   const [notifPermission, setNotifPermission] = useState<string>("default");
+  interface LocalDashboardExtras {
+    profile?: {
+      personal?: Record<string, string>;
+      education?: Array<{
+        qualification?: string;
+        subject?: string | null;
+        issuing_authority?: string | null;
+        percentage?: string | null;
+        passed_on?: string | null;
+        classification?: string | null;
+      }>;
+      experience?: Array<{
+        institution?: string;
+        from?: string | null;
+        to?: string | null;
+        details?: string | null;
+      }>;
+    };
+    marks?: Array<{
+      category_no?: string | null;
+      post_name?: string;
+      exam_date?: string | null;
+      register_no?: string | null;
+      marks_scored?: string | null;
+      marks_words?: string | null;
+    }>;
+    common_tests?: Array<{
+      raw_title?: string;
+      exam_date?: string | null;
+      register_no?: string | null;
+      exam_center?: string | null;
+    }>;
+    years_synced?: string[];
+  }
+
   const [isLocalHost, setIsLocalHost] = useState(false);
   const [syncingLocal, setSyncingLocal] = useState(false);
   const [localSyncStatus, setLocalSyncStatus] = useState<string | null>(null);
+  const [localExtras, setLocalExtras] = useState<LocalDashboardExtras | null>(null);
+  const [localExtrasTab, setLocalExtrasTab] = useState<"marks" | "education" | "experience" | "profile">("marks");
 
   // Views & Filters
   const [groupTab, setGroupTab] = useState<"active" | "disposed" | "all">("active");
@@ -230,7 +267,11 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
       const data = (await res.json()) as {
         synced_at?: string | null;
         applications?: ThulasiApplication[];
+        dashboard_extras?: LocalDashboardExtras | null;
       };
+      if (data.dashboard_extras && typeof data.dashboard_extras === "object") {
+        setLocalExtras(data.dashboard_extras);
+      }
       const rows = Array.isArray(data.applications) ? data.applications : [];
       if (rows.length === 0) {
         if (!silent) {
@@ -797,6 +838,141 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
           </div>
         )}
       </section>
+
+      {/* Private Local-Only Thulasi Profile, Education, Experience & Examination Marks */}
+      {isLocalHost && localExtras && (
+        <section
+          class="card"
+          data-local-thulasi-extras="true"
+          style="border-left:4px solid #0f766e;"
+        >
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.65rem;">
+            <div>
+              <strong style="font-size:0.96rem;">
+                ?? Private Local Thulasi Snapshot (Localhost Only)
+              </strong>
+              <div style="font-size:0.78rem; color:var(--muted);">
+                Years: {(localExtras.years_synced ?? []).join(", ") || "?"} ? Marks: {(localExtras.marks ?? []).length} ? Qualifications: {(localExtras.profile?.education ?? []).length} ? Experience: {(localExtras.profile?.experience ?? []).length}
+              </div>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.35rem;">
+              {(
+                [
+                  ["marks", `?? Marks (${(localExtras.marks ?? []).length})`],
+                  ["education", `?? Education (${(localExtras.profile?.education ?? []).length})`],
+                  ["experience", `?? Experience (${(localExtras.profile?.experience ?? []).length})`],
+                  ["profile", "?? Physique & District"],
+                ] as const
+              ).map(([key, label]) => (
+                <button
+                  key={key}
+                  type="button"
+                  class={localExtrasTab === key ? "btn btn-primary" : "btn"}
+                  style="font-size:0.78rem; padding:0.28rem 0.58rem;"
+                  onClick={() => setLocalExtrasTab(key)}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {localExtrasTab === "marks" && (
+            <div style="display:grid; gap:0.45rem;">
+              {(localExtras.marks ?? []).length === 0 ? (
+                <p style="margin:0; font-size:0.84rem; color:var(--muted);">No published OMR examination marks found in your Thulasi snapshot yet.</p>
+              ) : (
+                (localExtras.marks ?? []).map((mk, idx) => (
+                  <div
+                    key={`${mk.category_no ?? idx}`}
+                    style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; padding:0.55rem 0.75rem; border:1px solid var(--border); border-radius:8px; background:var(--surface);"
+                  >
+                    <div>
+                      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.35rem;">
+                        {mk.category_no && <span class="badge badge-accent">Cat. {mk.category_no}</span>}
+                        <strong style="font-size:0.88rem;">{mk.post_name}</strong>
+                      </div>
+                      <div style="font-size:0.78rem; color:var(--muted); margin-top:0.2rem;">
+                        Exam: {mk.exam_date ?? "?"} ? Reg. No: {mk.register_no ?? "?"}
+                      </div>
+                    </div>
+                    <div style="text-align:right;">
+                      <div style="font-size:1.1rem; font-weight:800; color:#0f766e;">
+                        {mk.marks_scored ?? "?"}
+                      </div>
+                      <div style="font-size:0.72rem; color:var(--muted);">OMR Mark</div>
+                    </div>
+                  </div>
+                ))
+              )}
+            </div>
+          )}
+
+          {localExtrasTab === "education" && (
+            <div style="display:grid; gap:0.45rem;">
+              {(localExtras.profile?.education ?? []).map((ed, idx) => (
+                <div
+                  key={idx}
+                  style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; padding:0.55rem 0.75rem; border:1px solid var(--border); border-radius:8px; background:var(--surface);"
+                >
+                  <div>
+                    <strong style="font-size:0.88rem;">{ed.qualification}{ed.subject ? ` ? ${ed.subject}` : ""}</strong>
+                    <div style="font-size:0.78rem; color:var(--muted); margin-top:0.15rem;">
+                      {ed.issuing_authority ?? "?"} ? Passed: {ed.passed_on ?? "?"}
+                    </div>
+                  </div>
+                  <div style="text-align:right;">
+                    <span class="badge badge-accent">{ed.percentage ? `${ed.percentage}%` : "?"}</span>
+                    {ed.classification && (
+                      <div style="font-size:0.74rem; color:var(--muted); margin-top:0.15rem;">{ed.classification}</div>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+
+          {localExtrasTab === "experience" && (
+            <div style="display:grid; gap:0.45rem;">
+              {(localExtras.profile?.experience ?? []).length === 0 ? (
+                <p style="margin:0; font-size:0.84rem; color:var(--muted);">No work experience entries recorded in your Thulasi profile.</p>
+              ) : (
+                (localExtras.profile?.experience ?? []).map((ex, idx) => (
+                  <div
+                    key={idx}
+                    style="padding:0.55rem 0.75rem; border:1px solid var(--border); border-radius:8px; background:var(--surface);"
+                  >
+                    <strong style="font-size:0.88rem;">{ex.institution}</strong>
+                    <div style="font-size:0.78rem; color:var(--muted); margin-top:0.15rem;">
+                      {ex.from ?? "?"} ? {ex.to ?? "?"} ? {ex.details ?? "?"}
+                    </div>
+                  </div>
+                ))
+              )}
+            </div>
+          )}
+
+          {localExtrasTab === "profile" && (
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:0.45rem;">
+              {[
+                ["Native District", localExtras.profile?.personal?.["Native District"]],
+                ["Residing District", localExtras.profile?.personal?.["Residing District"]],
+                ["Height (cm)", localExtras.profile?.personal?.["Height (in cms)"]],
+                ["Chest (Before Exp.)", localExtras.profile?.personal?.["Chest cms (Before Expansion)"]],
+                ["Chest (After Exp.)", localExtras.profile?.personal?.["Chest cms (After Expansion)"]],
+                ["Vision", localExtras.profile?.personal?.["Vision"]],
+              ]
+                .filter(([, val]) => Boolean(val))
+                .map(([label, val]) => (
+                  <div key={label} style="padding:0.45rem 0.65rem; border:1px solid var(--border); border-radius:8px; background:var(--surface);">
+                    <div style="font-size:0.74rem; color:var(--muted);">{label}</div>
+                    <div style="font-size:0.88rem; font-weight:700;">{val}</div>
+                  </div>
+                ))}
+            </div>
+          )}
+        </section>
+      )}
 
       {/* Add / Edit Form */}
       {showAddForm && (
