@@ -15,6 +15,46 @@
   var BUILD_KEY = "kpsc_web_build_id";
   var SNOOZE_KEY = "kpsc_apk_snooze_until";
   var SNOOZE_MS = 10 * 60 * 1000;
+  var LAST_CHECK_KEY = "kpsc_apk_last_check_v1";
+  var CHECK_TTL_MS = 6 * 60 * 60 * 1000;
+  var pendingPermissionResume = null;
+
+  function readCachedApkCheck() {
+    try {
+      var raw = localStorage.getItem(LAST_CHECK_KEY);
+      if (!raw) return null;
+      var parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed.checkedAt !== "number") return null;
+      return parsed;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function writeCachedApkCheck(entry) {
+    try {
+      localStorage.setItem(LAST_CHECK_KEY, JSON.stringify(entry));
+    } catch (_) {}
+  }
+
+  function isReloadBlockedByUserActivity() {
+    if (document.querySelector('[data-mock-running="true"]')) return true;
+    if (/^\/mocks\/?$/i.test(window.location.pathname)) return true;
+    try {
+      if (window.speechSynthesis && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) {
+        return true;
+      }
+    } catch (_) {}
+    var active = document.activeElement;
+    if (active) {
+      var tag = String(active.tagName || "").toUpperCase();
+      if (tag === "TEXTAREA" || active.isContentEditable) return true;
+      if (tag === "INPUT" && !/^(button|submit|reset|checkbox|radio)$/i.test(String(active.type || ""))) {
+        return true;
+      }
+    }
+    return false;
+  }
 
   function cmpSemver(a, b) {
     var pa = String(a || "").replace(/^v/i, "").split(/[^0-9]+/).filter(Boolean);
@@ -104,6 +144,7 @@
 
     var laterBtn = document.createElement("button");
     laterBtn.type = "button";
+    laterBtn.setAttribute("data-apk-later", "true");
     laterBtn.textContent = "Later";
     laterBtn.style.cssText =
       "min-height:44px;background:var(--surface-alt,#f1f5f9);color:var(--text,#0f172a);border:1px solid var(--border,#cbd5e1);border-radius:10px;font-weight:600;font-size:0.9rem;cursor:pointer;padding:0.5rem 0.9rem;";
@@ -118,15 +159,17 @@
 
     laterBtn.onclick = function () {
       cleanupProgListener();
+      pendingPermissionResume = null;
       try {
         sessionStorage.setItem(SNOOZE_KEY, String(Date.now() + SNOOZE_MS));
       } catch (_) {}
       backdrop.remove();
     };
 
-    updateBtn.onclick = async function () {
+    var runNativeUpdate = async function () {
       var updater = plugins.ApkUpdater;
       if (updater && typeof updater.downloadAndInstall === "function") {
+        pendingPermissionResume = null;
         updateBtn.disabled = true;
         updateBtn.textContent = "Preparing Update...";
         progWrap.style.display = "block";
@@ -145,10 +188,16 @@
             cleanupProgListener();
             updateBtn.disabled = false;
             updateBtn.textContent = "⬇ Retry Install Now";
-            progText.textContent = "Enable 'Allow from this source' in Settings, then tap Retry Install Now.";
+            progText.textContent = "Enable 'Allow from this source' in Settings, then return here to resume automatically.";
+            pendingPermissionResume = function () {
+              if (document.getElementById("kpsc-apk-update-modal")) {
+                void runNativeUpdate();
+              }
+            };
             return;
           }
           cleanupProgListener();
+          pendingPermissionResume = null;
           progFill.style.width = "100%";
           progText.textContent = "Opening Android package installer...";
           setTimeout(function () {
@@ -156,19 +205,22 @@
           }, 2000);
         } catch (err) {
           cleanupProgListener();
+          pendingPermissionResume = null;
           updateBtn.disabled = false;
           updateBtn.textContent = "⬇ Download APK in Browser";
           progText.textContent = "Direct download fallback ready (" + (err && err.message ? err.message : "tap to open") + ").";
           updateBtn.onclick = function () {
-            window.open(apkUrl, "_blank", "noopener,noreferrer");
             backdrop.remove();
+            window.location.href = apkUrl;
           };
         }
       } else {
-        window.open(apkUrl, "_blank", "noopener,noreferrer");
         backdrop.remove();
+        window.location.href = apkUrl;
       }
     };
+
+    updateBtn.onclick = runNativeUpdate;
 
     row.appendChild(updateBtn);
     row.appendChild(laterBtn);
@@ -194,11 +246,11 @@
         return;
       }
       if (prev !== bid) {
-        sessionStorage.setItem(BUILD_KEY, bid);
-        var activeMock = document.querySelector('[data-mock-running="true"]');
-        if (!activeMock && !/^\/mocks\/?$/i.test(window.location.pathname)) {
-          window.location.reload();
+        if (isReloadBlockedByUserActivity()) {
+          return;
         }
+        sessionStorage.setItem(BUILD_KEY, bid);
+        window.location.reload();
       }
     } catch (_) {}
   }
@@ -216,6 +268,31 @@
       if (plugins.App && typeof plugins.App.getInfo === "function") {
         var info = await plugins.App.getInfo();
         if (info && info.version) installedVersion = info.version;
+      }
+
+      if (!force) {
+        var cached = readCachedApkCheck();
+        if (cached && Date.now() - cached.checkedAt < CHECK_TTL_MS) {
+          var cachedUpdate = Boolean(
+            cached.apkUrl && cached.latestTag && cmpSemver(cached.latestTag, installedVersion) > 0,
+          );
+          if (cachedUpdate) {
+            showApkUpdateModal(
+              cached.latestTag,
+              cached.apkUrl,
+              cached.sizeBytes || 0,
+              cached.sha256Url || "",
+            );
+          }
+          return {
+            checked: true,
+            cached: true,
+            installedVersion: installedVersion,
+            latestTag: cached.latestTag || "",
+            apkUrl: cached.apkUrl || "",
+            updateAvailable: cachedUpdate,
+          };
+        }
       }
 
       var res = await fetch(LATEST_API, {
@@ -236,20 +313,26 @@
         }
       }
       var tag = rel && rel.tag_name ? String(rel.tag_name) : "";
-      var updateAvailable = Boolean(apk && tag && cmpSemver(tag, installedVersion) > 0);
-      if (updateAvailable && apk) {
-        showApkUpdateModal(
-          tag,
-          apk.browser_download_url,
-          apk.size || 0,
-          shaAsset ? shaAsset.browser_download_url : "",
-        );
+      var apkUrl = apk ? apk.browser_download_url : "";
+      var sizeBytes = apk ? apk.size || 0 : 0;
+      var sha256Url = shaAsset ? shaAsset.browser_download_url : "";
+      writeCachedApkCheck({
+        checkedAt: Date.now(),
+        latestTag: tag,
+        apkUrl: apkUrl,
+        sizeBytes: sizeBytes,
+        sha256Url: sha256Url,
+      });
+
+      var updateAvailable = Boolean(apkUrl && tag && cmpSemver(tag, installedVersion) > 0);
+      if (updateAvailable) {
+        showApkUpdateModal(tag, apkUrl, sizeBytes, sha256Url);
       }
       return {
         checked: true,
         installedVersion: installedVersion,
         latestTag: tag,
-        apkUrl: apk ? apk.browser_download_url : "",
+        apkUrl: apkUrl,
         updateAvailable: updateAvailable,
       };
     } catch (_) {
@@ -273,11 +356,24 @@
   }
 
   var lastBackMs = 0;
+  var lastMockBackMs = 0;
   if (plugins.App && typeof plugins.App.addListener === "function") {
     plugins.App.addListener("backButton", function (evt) {
+      var searchBackdrop = document.querySelector(".search-backdrop");
+      if (searchBackdrop) {
+        window.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
+        if (document.querySelector(".search-backdrop")) {
+          var escBtn = searchBackdrop.querySelector("button");
+          if (escBtn) escBtn.click();
+        }
+        return;
+      }
       var pop = document.getElementById("kpsc-display-pop");
       if (pop) {
-        pop.remove();
+        document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
+        if (document.getElementById("kpsc-display-pop")) {
+          pop.remove();
+        }
         return;
       }
       var sheet = document.querySelector(".apk-sheet-backdrop");
@@ -287,8 +383,24 @@
       }
       var modal = document.getElementById("kpsc-apk-update-modal");
       if (modal) {
-        modal.remove();
+        var later = modal.querySelector('[data-apk-later="true"]');
+        if (later) {
+          later.click();
+        } else {
+          pendingPermissionResume = null;
+          modal.remove();
+        }
         return;
+      }
+      var activeMock = document.querySelector('[data-mock-running="true"]');
+      if (activeMock) {
+        var mockNow = Date.now();
+        if (mockNow - lastMockBackMs >= 2000) {
+          lastMockBackMs = mockNow;
+          showExitToast("Press Back again to leave mock — your answers are saved");
+          return;
+        }
+        lastMockBackMs = 0;
       }
       var canGoBack = evt && evt.canGoBack;
       var atHome = window.location.pathname === "/" || window.location.pathname === "/index.html";
@@ -307,6 +419,20 @@
 
     plugins.App.addListener("appStateChange", function (state) {
       if (state && state.isActive) {
+        if (
+          pendingPermissionResume &&
+          plugins.ApkUpdater &&
+          typeof plugins.ApkUpdater.canInstallPackages === "function"
+        ) {
+          var resumeFn = pendingPermissionResume;
+          void plugins.ApkUpdater.canInstallPackages()
+            .then(function (perm) {
+              if (perm && perm.allowed && pendingPermissionResume === resumeFn) {
+                resumeFn();
+              }
+            })
+            .catch(function () {});
+        }
         void checkWebFreshness();
         void checkApkUpdate(false);
       }

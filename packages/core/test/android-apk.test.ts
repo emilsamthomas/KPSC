@@ -96,6 +96,9 @@ test("Capacitor Android workspace, signing config, mipmaps, native-bridge, CI wo
   assert.ok(bridge.includes("/version.json"));
   assert.ok(bridge.includes("ApkUpdater"));
   assert.ok(bridge.includes("api.github.com/repos/emilsamthomas/KPSC/releases/latest"));
+  assert.ok(bridge.includes("kpsc_apk_last_check_v1") && bridge.includes("6 * 60 * 60 * 1000"));
+  assert.ok(bridge.includes(".search-backdrop") && bridge.includes("Press Back again to leave mock"));
+  assert.ok(bridge.includes("speechSynthesis") && bridge.includes("TEXTAREA"));
 
   // Native Java ApkUpdaterPlugin & MainActivity registration
   const updaterJava = await readFile(
@@ -162,6 +165,7 @@ test("Capacitor Android workspace, signing config, mipmaps, native-bridge, CI wo
   assert.ok(chromeJs.includes("kpsc_theme") && chromeJs.includes("kpsc_text_size"));
   assert.ok(chromeJs.includes("apk-topbar") && chromeJs.includes("apk-bottom-nav"));
   assert.ok(chromeJs.includes("lesson-read-progress"));
+  assert.ok(chromeJs.includes("84 Textbooks") && !chromeJs.includes("72 Textbooks"));
 
   const versionJson = JSON.parse(
     await readFile(path.join(repoRoot, "apps", "web", "public", "version.json"), "utf8"),

@@ -195,7 +195,7 @@
         items: [
           ["📋", "18 Exam Syllabi", "/exams/"],
           ["📰", "CA 2026", "/current-affairs/"],
-          ["📖", "72 Textbooks", "/library/"],
+          ["📖", "84 Textbooks", "/library/"],
           ["📚", "56 Lessons", "/lessons/"],
           ["🏛", "Govt Dossiers", "/dossiers/"],
         ],
