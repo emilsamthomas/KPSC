@@ -70,6 +70,46 @@ interface Props {
 
 const PAPER_BATCH_SIZE = 8;
 const FETCH_CONCURRENCY = 4;
+const PAPER_ANSWERS_KEY = "kpsc_paper_practice_answers_v1";
+const PAPER_ANSWERS_CAP = 1500;
+
+function loadSavedPaperAnswers(): Record<string, "A" | "B" | "C" | "D"> {
+  if (typeof window === "undefined") return {};
+  try {
+    const raw = window.localStorage.getItem(PAPER_ANSWERS_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as Record<string, unknown>;
+    const clean: Record<string, "A" | "B" | "C" | "D"> = {};
+    for (const [k, v] of Object.entries(parsed)) {
+      if (v === "A" || v === "B" || v === "C" || v === "D") clean[k] = v;
+    }
+    return clean;
+  } catch {
+    return {};
+  }
+}
+
+function savePaperAnswers(next: Record<string, "A" | "B" | "C" | "D">): void {
+  if (typeof window === "undefined") return;
+  try {
+    const entries = Object.entries(next);
+    const trimmed = entries.length > PAPER_ANSWERS_CAP ? Object.fromEntries(entries.slice(-PAPER_ANSWERS_CAP)) : next;
+    if (entries.length === 0) window.localStorage.removeItem(PAPER_ANSWERS_KEY);
+    else window.localStorage.setItem(PAPER_ANSWERS_KEY, JSON.stringify(trimmed));
+  } catch {
+    // ignore quota errors
+  }
+}
+
+function normPaperSearch(raw: string): string {
+  return raw.normalize("NFC").toLowerCase().replace(/[\/\-_]+/g, " ");
+}
+
+function paperSearchHaystack(p: PublicPaperSummary): string {
+  return normPaperSearch(
+    `${p.paper_id} ${p.question_paper_code} ${p.year} ${p.exam_ids.join(" ")} ${(p.category_numbers ?? []).join(" ")}`,
+  );
+}
 
 function renderOptText(val: OptionalBilingual): string {
   return val.ml ?? val.en ?? "";
@@ -78,6 +118,7 @@ function renderOptText(val: OptionalBilingual): string {
 export default function PastPaperPracticeIsland({ papers: initialPapers = [], labels }: Props) {
   const [papers, setPapers] = useState<PublicPaperSummary[]>(initialPapers);
   const [loadingShell, setLoadingShell] = useState<boolean>(initialPapers.length === 0);
+  const [paperSearch, setPaperSearch] = useState<string>("");
   const [selectedYear, setSelectedYear] = useState<string>("all");
   const [selectedPaperId, setSelectedPaperId] = useState<string>(initialPapers[0]?.paper_id ?? "all");
   const [statusFilter, setStatusFilter] = useState<
@@ -100,6 +141,7 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
   const [loadingPapers, setLoadingPapers] = useState<boolean>(false);
 
   useEffect(() => {
+    setAnswers(loadSavedPaperAnswers());
     const map: Record<string, boolean> = {};
     for (const b of loadStudyState().bookmarks) map[b.question_id] = true;
     setBookmarked(map);
@@ -158,13 +200,21 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
   }, [papers]);
 
   const papersInYear = useMemo(() => {
-    if (selectedYear === "all") return papers;
-    const yNum = Number(selectedYear);
-    return papers.filter((p) => p.year === yNum);
-  }, [papers, selectedYear]);
+    const q = normPaperSearch(paperSearch).trim();
+    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+    const yNum = selectedYear === "all" ? null : Number(selectedYear);
+    return papers.filter((p) => {
+      if (yNum !== null && p.year !== yNum) return false;
+      if (tokens.length === 0) return true;
+      const hay = paperSearchHaystack(p);
+      return tokens.every((t) => hay.includes(t));
+    });
+  }, [papers, selectedYear, paperSearch]);
 
   const targetPaperIds = useMemo(() => {
-    if (selectedPaperId !== "all") return [selectedPaperId];
+    if (selectedPaperId !== "all" && papersInYear.some((p) => p.paper_id === selectedPaperId)) {
+      return [selectedPaperId];
+    }
     return papersInYear.slice(0, loadedBatchLimit).map((p) => p.paper_id);
   }, [papersInYear, selectedPaperId, loadedBatchLimit]);
 
@@ -315,6 +365,48 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
   return (
     <section>
       <div class="card">
+        <div class="controls" style="margin-bottom:0.55rem;">
+          <input
+            type="search"
+            aria-label="Search past papers by exam, post, or QP code"
+            data-paper-practice-search="true"
+            value={paperSearch}
+            placeholder={`Search ${papers.length} papers by post, exam, or QP code (e.g. LDC, 054/2026, SI)…`}
+            style="flex:1 1 260px; min-width:0; padding:0.45rem 0.7rem; border:1px solid var(--border-subtle); border-radius:8px; background:var(--surface); color:var(--text);"
+            onInput={(e) => {
+              const nextQ = (e.target as HTMLInputElement).value;
+              setPaperSearch(nextQ);
+              setPageSlice(25);
+              const toks = normPaperSearch(nextQ).trim().split(/\s+/).filter(Boolean);
+              if (toks.length > 0) {
+                const yNum = selectedYear === "all" ? null : Number(selectedYear);
+                const matches = papers.filter((p) => {
+                  if (yNum !== null && p.year !== yNum) return false;
+                  const hay = paperSearchHaystack(p);
+                  return toks.every((t) => hay.includes(t));
+                });
+                if (matches.length === 1) {
+                  setSelectedPaperId(matches[0].paper_id);
+                } else if (selectedPaperId !== "all" && !matches.some((m) => m.paper_id === selectedPaperId)) {
+                  setSelectedPaperId("all");
+                }
+              }
+            }}
+          />
+          {paperSearch && (
+            <button
+              type="button"
+              class="btn"
+              style="font-size:0.82rem; padding:0.35rem 0.65rem;"
+              onClick={() => {
+                setPaperSearch("");
+                setPageSlice(25);
+              }}
+            >
+              Clear
+            </button>
+          )}
+        </div>
         <div class="controls">
           <select
             aria-label="Filter by exam year"
@@ -426,6 +518,23 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
               <span class="badge badge-accent">Net: {practiceSummary.net} / {practiceSummary.attempted}</span>
               <span class="badge">Accuracy: {practiceSummary.accuracy}%</span>
               <a href="/mistakes/" class="badge badge-cite" style="text-decoration:none;">Mistake Vault →</a>
+              <button
+                type="button"
+                class="btn"
+                data-reset-paper-answers="true"
+                style="font-size:0.78rem; padding:0.22rem 0.55rem; margin-left:auto;"
+                onClick={() => {
+                  const visibleIds = new Set(filteredQuestions.map((x) => x.q.question_id));
+                  const remaining: Record<string, "A" | "B" | "C" | "D"> = {};
+                  for (const [qid, val] of Object.entries(answers)) {
+                    if (!visibleIds.has(qid)) remaining[qid] = val;
+                  }
+                  setAnswers(remaining);
+                  savePaperAnswers(remaining);
+                }}
+              >
+                ↺ Reset Answers
+              </button>
             </div>
             <ScorecardShareBar
               compact
@@ -541,11 +650,14 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
                     type="button"
                     class="btn"
                     key={opt}
-                    style={`text-align: left; border: ${borderStyle}; background: ${bgStyle};`}
+                    disabled={Boolean(picked)}
+                    style={`text-align: left; border: ${borderStyle}; background: ${bgStyle}; opacity: 1;`}
                     onClick={() => {
-                      const firstTime = !answers[q.question_id];
-                      setAnswers((prev) => ({ ...prev, [q.question_id]: opt }));
-                      if (firstTime && q.final_answer !== "CANCELLED") {
+                      if (answers[q.question_id]) return;
+                      const nextAnswers = { ...answers, [q.question_id]: opt };
+                      setAnswers(nextAnswers);
+                      savePaperAnswers(nextAnswers);
+                      if (q.final_answer !== "CANCELLED") {
                         const cor = q.options[q.final_answer];
                         recordQuestionAttempt({
                           question_id: q.question_id,

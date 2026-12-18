@@ -377,21 +377,30 @@ export default function MistakeVaultIsland() {
           <button
             type="button"
             class={`btn ${tab === "active" ? "btn-primary" : ""}`}
-            onClick={() => setTab("active")}
+            onClick={() => {
+              setTab("active");
+              setFeedbackBanner(null);
+            }}
           >
             🎯 Active Mistake Re-Drill ({activeMistakes.length})
           </button>
           <button
             type="button"
             class={`btn ${tab === "bookmarks" ? "btn-primary" : ""}`}
-            onClick={() => setTab("bookmarks")}
+            onClick={() => {
+              setTab("bookmarks");
+              setFeedbackBanner(null);
+            }}
           >
             🔖 Bookmarks &amp; Graduated ({state.bookmarks.length + graduatedMistakes.length})
           </button>
           <button
             type="button"
             class={`btn ${tab === "backup" ? "btn-primary" : ""}`}
-            onClick={() => setTab("backup")}
+            onClick={() => {
+              setTab("backup");
+              setFeedbackBanner(null);
+            }}
           >
             💾 Backup &amp; Restore JSON
           </button>
@@ -437,8 +446,8 @@ export default function MistakeVaultIsland() {
         )}
       </div>
 
-      {feedbackBanner && (
-        <div class="card" role="status" style="background:var(--surface-tint-ok); border-color:var(--ok-border); font-weight:600; font-size:0.9rem;">
+      {tab === "active" && feedbackBanner && (
+        <div class="card" role="status" data-mistake-feedback="true" style="background:var(--surface-tint-ok); border-color:var(--ok-border); font-weight:600; font-size:0.9rem;">
           {feedbackBanner}
         </div>
       )}
@@ -649,6 +658,20 @@ export default function MistakeVaultIsland() {
             Save or transfer your entire study record across devices with zero account needed: study profile, streaks, daily logs, topic accuracy, active &amp; graduated mistakes, personal bookmarks, SM-2 flashcard schedules, selected exams, and Mains rubrics.
           </p>
 
+          {backupStatus && (
+            <div
+              role={backupStatus.startsWith("❌") ? "alert" : "status"}
+              data-backup-status="true"
+              style={
+                backupStatus.startsWith("❌")
+                  ? "margin:0 0 0.75rem; padding:0.6rem 0.75rem; border-radius:8px; border:1px solid var(--err-border); background:var(--err-bg); color:var(--err-text); font-size:0.88rem; font-weight:600;"
+                  : "margin:0 0 0.75rem; padding:0.6rem 0.75rem; border-radius:8px; border:1px solid var(--ok-border); background:var(--ok-bg); color:var(--ok-text); font-size:0.88rem; font-weight:600;"
+              }
+            >
+              {backupStatus}
+            </div>
+          )}
+
           <div class="controls">
             <button type="button" class="btn btn-primary" onClick={() => void handleExportFullBackup()}>
               ⬇ Download Full Progress Backup (.json)
@@ -686,12 +709,6 @@ export default function MistakeVaultIsland() {
               </button>
             </div>
           </div>
-
-          {backupStatus && (
-            <p role="status" style="margin:0.75rem 0 0; font-size:0.9rem; font-weight:600; color:var(--accent-dark);">
-              {backupStatus}
-            </p>
-          )}
         </section>
       )}
     </section>

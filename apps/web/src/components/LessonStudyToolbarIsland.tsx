@@ -55,6 +55,8 @@ function collectAudioFromDom(): AudioItem[] {
   return items;
 }
 
+const LESSON_STUDY_MODE_KEY = "kpsc_lesson_study_mode_v1";
+
 export default function LessonStudyToolbarIsland({ lessonTitleEn, lessonId }: Props) {
   const [mode, setMode] = useState<"deep" | "cram">("deep");
   const [showAudio, setShowAudio] = useState(false);
@@ -63,7 +65,24 @@ export default function LessonStudyToolbarIsland({ lessonTitleEn, lessonId }: Pr
 
   useEffect(() => {
     if (lessonId) setCompleted(isLessonCompleted(lessonId));
+    try {
+      const saved = window.localStorage.getItem(LESSON_STUDY_MODE_KEY);
+      if (saved === "cram" || saved === "deep") {
+        setMode(saved);
+      }
+    } catch {
+      // ignore storage errors
+    }
   }, [lessonId]);
+
+  function selectMode(next: "deep" | "cram") {
+    setMode(next);
+    try {
+      window.localStorage.setItem(LESSON_STUDY_MODE_KEY, next);
+    } catch {
+      // ignore storage errors
+    }
+  }
 
   useEffect(() => {
     const root = document.getElementById("lesson-study-root");
@@ -91,7 +110,7 @@ export default function LessonStudyToolbarIsland({ lessonTitleEn, lessonId }: Pr
           type="button"
           class={`btn ${mode === "deep" ? "btn-primary" : ""}`}
           style="padding:0.32rem 0.65rem; font-size:0.83rem; justify-content:center;"
-          onClick={() => setMode("deep")}
+          onClick={() => selectMode("deep")}
         >
           📘 Deep Study
         </button>
@@ -99,7 +118,7 @@ export default function LessonStudyToolbarIsland({ lessonTitleEn, lessonId }: Pr
           type="button"
           class={`btn ${mode === "cram" ? "btn-primary" : ""}`}
           style="padding:0.32rem 0.65rem; font-size:0.83rem; justify-content:center;"
-          onClick={() => setMode("cram")}
+          onClick={() => selectMode("cram")}
         >
           ⚡ 5-Min Cram
         </button>

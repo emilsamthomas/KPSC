@@ -12,6 +12,24 @@ for (const p of catalog.papers) {
 }
 
 const totalSyllabusLines = exams.reduce((s, e) => s + e.summary.total_lines, 0);
+
+function examLevelBucket(level: string): "10th" | "plus_two" | "degree" | "teaching" | "technical_dept" {
+  if (level === "sslc" || level === "secretariat_ldc_lgs") return "10th";
+  if (level === "plus_two" || level === "police_excise_fire") return "plus_two";
+  if (level === "teaching") return "teaching";
+  if (level === "technical" || level === "departmental") return "technical_dept";
+  return "degree";
+}
+
+const levelPills = [
+  { id: "all", label: `All (${exams.length})` },
+  { id: "10th", label: `10th / SSLC (${exams.filter((e) => examLevelBucket(e.level) === "10th").length})` },
+  { id: "plus_two", label: `Plus Two & Uniformed (${exams.filter((e) => examLevelBucket(e.level) === "plus_two").length})` },
+  { id: "degree", label: `Degree & KAS (${exams.filter((e) => examLevelBucket(e.level) === "degree").length})` },
+  { id: "teaching", label: `Teaching (${exams.filter((e) => examLevelBucket(e.level) === "teaching").length})` },
+  { id: "technical_dept", label: `Technical & Dept (${exams.filter((e) => examLevelBucket(e.level) === "technical_dept").length})` },
+];
+
 const breadcrumbJsonLd = buildBreadcrumbJsonLd([
   { name: "Home", url: SITE_BASE_URL },
   { name: "Exam Syllabi", url: `${SITE_BASE_URL}/exams/` },
@@ -119,14 +137,51 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
       <a class="btn" href="/coverage/" style="font-size:0.84rem;">Syllabus Coverage Matrix →</a>
     </div>
 
+    <div data-exams-filter-bar="true" style="display:grid; gap:0.55rem; margin-bottom:0.85rem; padding:0.65rem 0.75rem; border:1px solid var(--border); border-radius:10px; background:var(--surface-alt);">
+      <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+        <input
+          id="exam-filter-search"
+          type="search"
+          aria-label="Search KPSC exams by title, level, or category"
+          placeholder="Search exams (e.g. LDC, Degree, Police, Excise, Teacher, എൽ.ഡി.സി)…"
+          style="flex:1 1 240px; min-width:0; padding:0.42rem 0.7rem; border:1px solid var(--border-subtle); border-radius:8px; background:var(--surface); color:var(--text);"
+        />
+        <span id="exam-filter-count" class="badge badge-accent">Showing {exams.length} of {exams.length}</span>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:0.35rem;" role="group" aria-label="Filter exams by qualification level">
+        {levelPills.map((pill, idx) => (
+          <button
+            type="button"
+            data-level-pill={pill.id}
+            class={idx === 0 ? "btn btn-primary" : "btn"}
+            style="font-size:0.8rem; padding:0.28rem 0.62rem;"
+          >
+            {pill.label}
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <p id="exam-filter-empty" style="display:none; margin:0 0 0.75rem; font-size:0.9rem; color:var(--muted);">
+      No exams match your search/level filter. Try switching back to All or clearing the search box.
+    </p>
+
     <div class="grid-2">
       {exams.map((exam) => {
         const paperCount = papersByExam.get(exam.exam_id) ?? 0;
         const durationMins = exam.scoring_rule?.duration_minutes ?? 75;
         const negLabel = exam.scoring_rule?.penalty_label ?? "−1/3";
+        const bucket = examLevelBucket(exam.level);
         return (
-          <article class="subtopic-card" style="margin-bottom:0; display:flex; flex-direction:column; gap:0.45rem;">
-            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.35rem;">
+          <article
+            class="subtopic-card"
+            data-exam-card="true"
+            data-exam-id={exam.exam_id}
+            data-level-bucket={bucket}
+            data-search={`${exam.exam_id} ${exam.title.en} ${exam.title.ml} ${exam.level} ${exam.category_numbers.join(" ")}`.toLowerCase()}
+            style="margin-bottom:0; display:flex; flex-direction:column; gap:0.45rem;"
+          >
+            <div data-exam-badges="true" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.35rem;">
               <span class="badge badge-accent">{exam.level}</span>
               <span class="badge badge-ok">{exam.summary.content_ready_pct}% Ready</span>
             </div>
@@ -157,4 +212,70 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
       })}
     </div>
   </section>
+
+  <script is:inline>
+    (function () {
+      try {
+        var searchEl = document.getElementById("exam-filter-search");
+        var countEl = document.getElementById("exam-filter-count");
+        var emptyEl = document.getElementById("exam-filter-empty");
+        var pills = Array.from(document.querySelectorAll("button[data-level-pill]"));
+        var cards = Array.from(document.querySelectorAll('article[data-exam-card="true"]'));
+        var activeBucket = "all";
+
+        // Highlight the user's current Target Exam
+        var targetId = localStorage.getItem("kpsc_pulse_target_exam_v1");
+        if (!targetId) {
+          var st = JSON.parse(localStorage.getItem("kpsc_study_engine_v1") || "{}");
+          targetId = st && st.profile && st.profile.exam_id;
+        }
+        if (targetId) {
+          cards.forEach(function (c) {
+            if (c.getAttribute("data-exam-id") === targetId) {
+              c.style.borderLeft = "4px solid var(--accent)";
+              var row = c.querySelector('[data-exam-badges="true"]');
+              if (row && !row.querySelector('[data-target-badge="true"]')) {
+                var b = document.createElement("span");
+                b.className = "badge badge-gold";
+                b.setAttribute("data-target-badge", "true");
+                b.textContent = "🎯 Your Target";
+                row.insertBefore(b, row.firstChild);
+              }
+            }
+          });
+        }
+
+        function apply() {
+          var q = ((searchEl && searchEl.value) || "").normalize("NFC").trim().toLowerCase();
+          var tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+          var shown = 0;
+          cards.forEach(function (c) {
+            var bucket = c.getAttribute("data-level-bucket") || "";
+            var hay = (c.getAttribute("data-search") || "").normalize("NFC");
+            var ok = activeBucket === "all" || bucket === activeBucket;
+            if (ok && tokens.length > 0) {
+              for (var i = 0; i < tokens.length; i++) {
+                if (hay.indexOf(tokens[i]) === -1) { ok = false; break; }
+              }
+            }
+            c.style.display = ok ? "flex" : "none";
+            if (ok) shown++;
+          });
+          if (countEl) countEl.textContent = "Showing " + shown + " of " + cards.length;
+          if (emptyEl) emptyEl.style.display = shown === 0 ? "" : "none";
+        }
+
+        pills.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            activeBucket = btn.getAttribute("data-level-pill") || "all";
+            pills.forEach(function (p) {
+              p.className = p === btn ? "btn btn-primary" : "btn";
+            });
+            apply();
+          });
+        });
+        if (searchEl) searchEl.addEventListener("input", apply);
+      } catch (_) {}
+    })();
+  </script>
 </BaseLayout>

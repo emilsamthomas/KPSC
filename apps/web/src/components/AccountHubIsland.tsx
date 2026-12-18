@@ -39,6 +39,10 @@ import {
   loadUnifiedProgress,
   restoreUnifiedBackupJson,
 } from "../lib/unifiedProgress.ts";
+import {
+  TARGET_EXAM_EVENT,
+  readPreferredTargetExamId,
+} from "../lib/targetExamBus.ts";
 
 interface Props {
   exams: ExamReadinessTargetMeta[];
@@ -83,10 +87,51 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
     ...createDefaultAlertPreferences(),
     ...(loadStudyState().alert_preferences ?? {}),
   }));
-  const [selectedExamId, setSelectedExamId] = useState<string>(
-    () => loadStudyState().candidate_profile?.target_exams?.[0] ?? exams[0]?.exam_id ?? "degree-prelims",
-  );
+  const [selectedExamId, setSelectedExamId] = useState<string>(() => {
+    const validIds = exams.map((e) => e.exam_id);
+    const preferred = readPreferredTargetExamId(validIds);
+    if (preferred) return preferred;
+    const fromProfile = loadStudyState().candidate_profile?.target_exams?.[0];
+    if (fromProfile && validIds.includes(fromProfile)) return fromProfile;
+    if (validIds.includes("degree-prelims")) return "degree-prelims";
+    return exams[0]?.exam_id ?? "degree-prelims";
+  });
   const [saveNotice, setSaveNotice] = useState<string | null>(null);
+  const [dobError, setDobError] = useState<string | null>(null);
+
+  function validateDobInput(dob: string | null): string | null {
+    if (!dob || !dob.trim()) return null;
+    const trimmed = dob.trim();
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(trimmed)) {
+      return "Enter a valid Date of Birth (YYYY-MM-DD).";
+    }
+    const [yStr, mStr, dStr] = trimmed.split("-");
+    const y = Number(yStr);
+    const m = Number(mStr);
+    const d = Number(dStr);
+    const parsed = new Date(Date.UTC(y, m - 1, d));
+    if (
+      Number.isNaN(parsed.getTime()) ||
+      parsed.getUTCFullYear() !== y ||
+      parsed.getUTCMonth() !== m - 1 ||
+      parsed.getUTCDate() !== d
+    ) {
+      return "Date of Birth is not a valid calendar date.";
+    }
+    const now = new Date();
+    const todayUtc = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+    if (parsed.getTime() > todayUtc) {
+      return "Date of Birth cannot be in the future.";
+    }
+    const refAge = computeKpscAgeOnJan1(trimmed, now.getUTCFullYear());
+    if (refAge !== null && refAge < 14) {
+      return "Please enter a realistic Date of Birth (KPSC candidates must be at least 14+ years old).";
+    }
+    if (refAge !== null && refAge > 80) {
+      return "Date of Birth appears too far in the past (over 80 years). Please verify the year.";
+    }
+    return null;
+  }
 
   // Cloud auth state
   const [authUser, setAuthUser] = useState<AuthSessionUser | null>(null);
@@ -103,10 +148,26 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
 
   useEffect(() => {
     let active = true;
+    const validIds = exams.map((e) => e.exam_id);
+    const syncPreferredExam = () => {
+      const preferred = readPreferredTargetExamId(validIds);
+      if (preferred) setSelectedExamId(preferred);
+    };
+    syncPreferredExam();
+    if (typeof window !== "undefined") {
+      window.addEventListener("storage", syncPreferredExam);
+      window.addEventListener(TARGET_EXAM_EVENT, syncPreferredExam);
+    }
     loadUnifiedProgress().then((bundle) => {
       if (!active) return;
       const loaded = bundle.studyState;
       setStudyState(loaded);
+      const preferred =
+        readPreferredTargetExamId(validIds) ??
+        (loaded.profile?.exam_id && validIds.includes(loaded.profile.exam_id) ? loaded.profile.exam_id : null);
+      if (preferred) {
+        setSelectedExamId(preferred);
+      }
       if (loaded.candidate_profile) {
         setProfile(
           syncProfileTargetExams(
@@ -161,6 +222,10 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
       .catch(() => {});
     return () => {
       active = false;
+      if (typeof window !== "undefined") {
+        window.removeEventListener("storage", syncPreferredExam);
+        window.removeEventListener(TARGET_EXAM_EVENT, syncPreferredExam);
+      }
     };
   }, [effectiveApiBase]);
 
@@ -215,6 +280,13 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
 
   function handleSaveProfile(ev: Event) {
     ev.preventDefault();
+    const validationErr = validateDobInput(profile.date_of_birth ?? null);
+    if (validationErr) {
+      setDobError(validationErr);
+      setSaveNotice(null);
+      return;
+    }
+    setDobError(null);
     const synced = syncProfileTargetExams(profile, exams, calendar);
     const updatedProfile: CandidateProfile = {
       ...synced,
@@ -541,7 +613,7 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
           <span class="badge badge-accent">
             Quota: {profile.quota_category === "general" ? "General / Direct" : profile.quota_category.toUpperCase()}
           </span>
-          {age2026 !== null && (
+          {age2026 !== null && !validateDobInput(profile.date_of_birth ?? null) && (
             <span class="badge">KPSC Age (Jan 1, 2026): {age2026} yrs</span>
           )}
           <span class={activeAlerts.some((a) => a.severity === "urgent") ? "badge badge-pending" : "badge"}>
@@ -741,7 +813,7 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
       {/* TAB 2: QUALIFICATIONS & ELIGIBILITY PROFILE */}
       {activeTab === "profile" && (
         <div data-profile-panel="true" style="display:flex;flex-direction:column;gap:0.85rem">
-          <form class="card" onSubmit={handleSaveProfile} style="display:flex;flex-direction:column;gap:0.85rem">
+          <form class="card" noValidate onSubmit={handleSaveProfile} style="display:flex;flex-direction:column;gap:0.85rem">
             <div>
               <h2 style="margin:0;font-size:1.12rem">My Qualifications, Quota &amp; Eligibility Profile</h2>
               <p style="margin:0.2rem 0 0;font-size:0.86rem;color:var(--muted)">
@@ -749,24 +821,40 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
               </p>
             </div>
 
+            {dobError && (
+              <div
+                role="alert"
+                data-dob-error="true"
+                style="padding:0.55rem 0.75rem;border-radius:8px;border:1px solid var(--err-border);background:var(--err-bg);color:var(--err-text);font-size:0.86rem;font-weight:600"
+              >
+                ⚠️ {dobError}
+              </div>
+            )}
+
             <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(210px, 1fr));gap:0.75rem">
               <label style="display:flex;flex-direction:column;gap:0.25rem;font-size:0.88rem">
                 <strong>Date of Birth (KPSC Jan 1 Age Rule)</strong>
                 <input
                   type="date"
                   data-profile-dob="true"
+                  min="1946-01-01"
+                  max={new Date().toISOString().slice(0, 10)}
                   value={profile.date_of_birth ?? ""}
-                  onInput={(ev) =>
-                    updateEligibilityCriteria({
-                      date_of_birth: (ev.target as HTMLInputElement).value || null,
-                    })
-                  }
+                  onInput={(ev) => {
+                    const nextDob = (ev.target as HTMLInputElement).value || null;
+                    setDobError(validateDobInput(nextDob));
+                    updateEligibilityCriteria({ date_of_birth: nextDob });
+                  }}
                 />
-                {age2026 !== null && (
+                {age2026 !== null && !validateDobInput(profile.date_of_birth ?? null) ? (
                   <span style="font-size:0.78rem;color:var(--muted)">
                     Age on Jan 1, 2026: <strong>{age2026}</strong> · Jan 1, 2027: <strong>{age2027}</strong>
                   </span>
-                )}
+                ) : profile.date_of_birth ? (
+                  <span style="font-size:0.78rem;color:var(--err-text);font-weight:600">
+                    {validateDobInput(profile.date_of_birth)}
+                  </span>
+                ) : null}
               </label>
 
               <label style="display:flex;flex-direction:column;gap:0.25rem;font-size:0.88rem">

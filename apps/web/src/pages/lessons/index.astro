@@ -24,6 +24,20 @@ function groupByModule(list: LessonItem[]) {
 
 const coreGroups = groupByModule(coreLessons);
 
+const allModules = Array.from(
+  new Map(
+    lessons.map((l) => [l.module_id, modulesById.get(l.module_id)?.title.en ?? l.module_id]),
+  ).entries(),
+).sort((a, b) => a[1].localeCompare(b[1]));
+
+const examModulesMap: Record<string, { title: string; modules: string[] }> = {};
+for (const ex of catalog.coverage.exams) {
+  examModulesMap[ex.exam_id] = {
+    title: ex.title.en,
+    modules: ex.referenced_module_ids,
+  };
+}
+
 const totalFacts = lessons.reduce((s, l) => s + l.key_facts_table.length, 0);
 const totalMcqs = lessons.reduce((s, l) => s + l.practice_mcqs.length, 0);
 const totalCitations = lessons.reduce((s, l) => s + l.citations.length, 0);
@@ -56,7 +70,50 @@ const totalCitations = lessons.reduce((s, l) => s + l.citations.length, 0);
     </p>
   </section>
 
-  <section class="card special-spotlight">
+  <section class="card" aria-label="Filter lessons" data-lessons-filter-bar="true">
+    <div style="display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center;">
+      <input
+        id="lesson-filter-search"
+        type="search"
+        aria-label="Search lessons in English or Malayalam"
+        placeholder="Search 56 lessons (e.g. Constitution, Renaissance, ഭരണഘടന)…"
+        style="flex:1 1 240px; min-width:0; padding:0.45rem 0.7rem; border:1px solid var(--border-subtle); border-radius:8px; background:var(--surface); color:var(--text);"
+      />
+      <select
+        id="lesson-filter-module"
+        aria-label="Filter lessons by subject module"
+        style="flex:0 1 240px; min-width:170px;"
+      >
+        <option value="all">All Modules ({allModules.length})</option>
+        {allModules.map(([mid, label]) => (
+          <option value={mid}>{label}</option>
+        ))}
+      </select>
+      <button id="lesson-filter-reset" type="button" class="btn" style="display:none; font-size:0.82rem; padding:0.35rem 0.65rem;">
+        Reset Filters
+      </button>
+    </div>
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.55rem; margin-top:0.6rem;">
+      <div style="display:flex; flex-wrap:wrap; gap:0.85rem; align-items:center; font-size:0.86rem;">
+        <label style="display:inline-flex; align-items:center; gap:0.35rem; cursor:pointer; font-weight:600;">
+          <input id="lesson-filter-target" type="checkbox" />
+          <span id="lesson-filter-target-label">🎯 My Target Exam Only</span>
+        </label>
+        <label style="display:inline-flex; align-items:center; gap:0.35rem; cursor:pointer; font-weight:600;">
+          <input id="lesson-filter-hide-done" type="checkbox" />
+          <span>Hide Completed</span>
+        </label>
+      </div>
+      <span id="lesson-filter-status" class="badge badge-accent">
+        Showing {lessons.length} of {lessons.length} lessons
+      </span>
+    </div>
+    <p id="lesson-filter-empty" style="display:none; margin:0.65rem 0 0; font-size:0.9rem; color:var(--muted);">
+      No lessons match your current filters. Clear search or uncheck a filter above to see all {lessons.length} lessons.
+    </p>
+  </section>
+
+  <section id="special-lessons-section" class="card special-spotlight">
     <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.55rem;">
       <div>
         <span class="badge badge-gold">High-Scoring Focus</span>
@@ -69,27 +126,37 @@ const totalCitations = lessons.reduce((s, l) => s + l.citations.length, 0);
     </div>
 
     <div class="grid">
-      {specialLessons.map((lesson) => (
-        <article class="card" style="margin-bottom:0; background:var(--surface);">
-          <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.35rem;">
-            <span class="badge badge-gold">{modulesById.get(lesson.module_id)?.title.en ?? lesson.module_id}</span>
-            <span class="badge badge-cite">{lesson.citations.length} Citations</span>
-          </div>
-          <h3 style="margin:0.2rem 0; font-size:1rem;">
-            <a href={`/lessons/${lesson.lesson_id}/`}>{lesson.title.en}</a>
-          </h3>
-          <p lang="ml" style="margin:0.15rem 0 0.45rem; color:var(--muted); font-size:0.9rem;">
-            {lesson.title.ml}
-          </p>
-          <div style="font-size:0.82rem; color:var(--muted);">
-            {lesson.key_facts_table.length} Specifics · {lesson.practice_mcqs.length} MCQs · {lesson.estimated_read_minutes} min
-          </div>
-        </article>
-      ))}
+      {specialLessons.map((lesson) => {
+        const modTitle = modulesById.get(lesson.module_id)?.title.en ?? lesson.module_id;
+        return (
+          <article
+            class="card"
+            data-lesson-card="true"
+            data-lesson-id={lesson.lesson_id}
+            data-module-id={lesson.module_id}
+            data-search={`${lesson.title.en} ${lesson.title.ml} ${modTitle} ${lesson.module_id} ${lesson.topic_id}`.toLowerCase()}
+            style="margin-bottom:0; background:var(--surface);"
+          >
+            <div data-card-badges="true" style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.35rem;">
+              <span class="badge badge-gold">{modTitle}</span>
+              <span class="badge badge-cite">{lesson.citations.length} Citations</span>
+            </div>
+            <h3 style="margin:0.2rem 0; font-size:1rem;">
+              <a href={`/lessons/${lesson.lesson_id}/`}>{lesson.title.en}</a>
+            </h3>
+            <p lang="ml" style="margin:0.15rem 0 0.45rem; color:var(--muted); font-size:0.9rem;">
+              {lesson.title.ml}
+            </p>
+            <div style="font-size:0.82rem; color:var(--muted);">
+              {lesson.key_facts_table.length} Specifics · {lesson.practice_mcqs.length} MCQs · {lesson.estimated_read_minutes} min
+            </div>
+          </article>
+        );
+      })}
     </div>
   </section>
 
-  <section class="card">
+  <section id="core-lessons-section" class="card">
     <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.75rem;">
       <div>
         <h2 style="margin:0;">Core Syllabus Tree — Consolidated → Expanded ({coreLessons.length} Lessons)</h2>
@@ -100,7 +167,7 @@ const totalCitations = lessons.reduce((s, l) => s + l.citations.length, 0);
     </div>
 
     {coreGroups.map((group, idx) => (
-      <details class="drill" open={idx < 2}>
+      <details class="drill" data-lesson-group={group.moduleId} data-default-open={idx < 2 ? "true" : "false"} open={idx < 2}>
         <summary>
           <span>
             <span>{group.mod?.title.en ?? group.moduleId}</span>{" "}
@@ -117,34 +184,169 @@ const totalCitations = lessons.reduce((s, l) => s + l.citations.length, 0);
         </summary>
         <div class="drill-body">
           <div class="grid">
-            {group.items.map((lesson) => (
-              <article class="subtopic-card" style="margin-bottom:0; background:var(--surface);">
-                <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.35rem;">
-                  <span class="badge badge-ok">{lesson.key_facts_table.length} PSC Specifics</span>
-                  <span class="badge badge-cite">{lesson.citations.length} Citations</span>
-                  <span class="badge">{lesson.estimated_read_minutes} min</span>
-                </div>
-                <h3 style="margin:0.15rem 0; font-size:1rem;">
-                  <a href={`/lessons/${lesson.lesson_id}/`}>{lesson.title.en}</a>
-                </h3>
-                <p lang="ml" style="margin:0.15rem 0 0.45rem; color:var(--muted); font-size:0.9rem;">
-                  {lesson.title.ml}
-                </p>
-                {lesson.must_know_summary?.en?.[0] && (
-                  <p style="margin:0 0 0.5rem; font-size:0.84rem; color:var(--muted);">
-                    {lesson.must_know_summary.en[0]}
+            {group.items.map((lesson) => {
+              const modTitle = group.mod?.title.en ?? group.moduleId;
+              return (
+                <article
+                  class="subtopic-card"
+                  data-lesson-card="true"
+                  data-lesson-id={lesson.lesson_id}
+                  data-module-id={lesson.module_id}
+                  data-search={`${lesson.title.en} ${lesson.title.ml} ${modTitle} ${lesson.module_id} ${lesson.topic_id} ${lesson.must_know_summary?.en?.[0] ?? ""}`.toLowerCase()}
+                  style="margin-bottom:0; background:var(--surface);"
+                >
+                  <div data-card-badges="true" style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.35rem;">
+                    <span class="badge badge-ok">{lesson.key_facts_table.length} PSC Specifics</span>
+                    <span class="badge badge-cite">{lesson.citations.length} Citations</span>
+                    <span class="badge">{lesson.estimated_read_minutes} min</span>
+                  </div>
+                  <h3 style="margin:0.15rem 0; font-size:1rem;">
+                    <a href={`/lessons/${lesson.lesson_id}/`}>{lesson.title.en}</a>
+                  </h3>
+                  <p lang="ml" style="margin:0.15rem 0 0.45rem; color:var(--muted); font-size:0.9rem;">
+                    {lesson.title.ml}
                   </p>
-                )}
-                <a class="btn" href={`/lessons/${lesson.lesson_id}`} style="font-size:0.84rem; padding:0.3rem 0.6rem;">
-                  Open Expanded Lesson →
-                </a>
-              </article>
-            ))}
+                  {lesson.must_know_summary?.en?.[0] && (
+                    <p style="margin:0 0 0.5rem; font-size:0.84rem; color:var(--muted);">
+                      {lesson.must_know_summary.en[0]}
+                    </p>
+                  )}
+                  <a class="btn" href={`/lessons/${lesson.lesson_id}/`} style="font-size:0.84rem; padding:0.3rem 0.6rem;">
+                    Open Expanded Lesson →
+                  </a>
+                </article>
+              );
+            })}
           </div>
         </div>
       </details>
     ))}
   </section>
+
+  <script is:inline define:vars={{ examModulesMap }}>
+    (function () {
+      try {
+        var searchEl = document.getElementById("lesson-filter-search");
+        var modEl = document.getElementById("lesson-filter-module");
+        var targetEl = document.getElementById("lesson-filter-target");
+        var targetLabel = document.getElementById("lesson-filter-target-label");
+        var hideDoneEl = document.getElementById("lesson-filter-hide-done");
+        var resetBtn = document.getElementById("lesson-filter-reset");
+        var statusEl = document.getElementById("lesson-filter-status");
+        var emptyEl = document.getElementById("lesson-filter-empty");
+        var specialSec = document.getElementById("special-lessons-section");
+        var coreSec = document.getElementById("core-lessons-section");
+        var cards = Array.from(document.querySelectorAll('[data-lesson-card="true"]'));
+        var groups = Array.from(document.querySelectorAll("details[data-lesson-group]"));
+
+        var doneIds = new Set();
+        try {
+          JSON.parse(localStorage.getItem("kpsc_completed_lessons_v1") || "[]").forEach(function (id) {
+            if (typeof id === "string") doneIds.add(id);
+          });
+        } catch (_) {}
+
+        var targetExamId = null;
+        try {
+          var manual = localStorage.getItem("kpsc_pulse_target_exam_v1");
+          if (manual && examModulesMap[manual]) targetExamId = manual;
+          if (!targetExamId) {
+            var st = JSON.parse(localStorage.getItem("kpsc_study_engine_v1") || "{}");
+            var pid = st && st.profile && st.profile.exam_id;
+            if (pid && examModulesMap[pid]) targetExamId = pid;
+          }
+        } catch (_) {}
+        if (!targetExamId && examModulesMap["degree-prelims"]) targetExamId = "degree-prelims";
+
+        var targetMeta = targetExamId ? examModulesMap[targetExamId] : null;
+        var targetModSet = targetMeta ? new Set(targetMeta.modules) : null;
+        if (targetMeta && targetLabel) {
+          targetLabel.textContent = "🎯 My Target Exam Only (" + targetMeta.title + ")";
+        }
+
+        cards.forEach(function (card) {
+          var lid = card.getAttribute("data-lesson-id") || "";
+          if (doneIds.has(lid)) {
+            card.setAttribute("data-completed", "true");
+            var badgeRow = card.querySelector('[data-card-badges="true"]');
+            if (badgeRow && !badgeRow.querySelector('[data-done-badge="true"]')) {
+              var b = document.createElement("span");
+              b.className = "badge badge-ok";
+              b.setAttribute("data-done-badge", "true");
+              b.textContent = "✓ Done";
+              badgeRow.insertBefore(b, badgeRow.firstChild);
+            }
+          }
+        });
+
+        function applyFilters() {
+          var q = ((searchEl && searchEl.value) || "").normalize("NFC").trim().toLowerCase();
+          var tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+          var modVal = (modEl && modEl.value) || "all";
+          var onlyTarget = Boolean(targetEl && targetEl.checked && targetModSet);
+          var hideDone = Boolean(hideDoneEl && hideDoneEl.checked);
+          var hasActiveFilter = tokens.length > 0 || modVal !== "all" || onlyTarget || hideDone;
+
+          var shown = 0;
+          cards.forEach(function (card) {
+            var mid = card.getAttribute("data-module-id") || "";
+            var hay = (card.getAttribute("data-search") || "").normalize("NFC");
+            var isDone = card.getAttribute("data-completed") === "true";
+            var ok = true;
+            if (modVal !== "all" && mid !== modVal) ok = false;
+            if (ok && onlyTarget && targetModSet && !targetModSet.has(mid)) ok = false;
+            if (ok && hideDone && isDone) ok = false;
+            if (ok && tokens.length > 0) {
+              for (var i = 0; i < tokens.length; i++) {
+                if (hay.indexOf(tokens[i]) === -1) { ok = false; break; }
+              }
+            }
+            card.style.display = ok ? "" : "none";
+            if (ok) shown++;
+          });
+
+          if (specialSec) {
+            var visSpecial = specialSec.querySelectorAll('[data-lesson-card="true"]:not([style*="display: none"])').length;
+            specialSec.style.display = visSpecial > 0 ? "" : "none";
+          }
+
+          var visCoreGroups = 0;
+          groups.forEach(function (g) {
+            var visInGroup = g.querySelectorAll('[data-lesson-card="true"]:not([style*="display: none"])').length;
+            g.style.display = visInGroup > 0 ? "" : "none";
+            if (visInGroup > 0) {
+              visCoreGroups++;
+              if (hasActiveFilter) g.open = true;
+              else g.open = g.getAttribute("data-default-open") === "true";
+            }
+          });
+          if (coreSec) coreSec.style.display = visCoreGroups > 0 ? "" : "none";
+
+          if (statusEl) {
+            var doneSuffix = doneIds.size > 0 ? " · " + doneIds.size + " completed" : "";
+            statusEl.textContent = "Showing " + shown + " of " + cards.length + " lessons" + doneSuffix;
+          }
+          if (emptyEl) emptyEl.style.display = shown === 0 ? "" : "none";
+          if (resetBtn) resetBtn.style.display = hasActiveFilter ? "" : "none";
+        }
+
+        if (searchEl) searchEl.addEventListener("input", applyFilters);
+        if (modEl) modEl.addEventListener("change", applyFilters);
+        if (targetEl) targetEl.addEventListener("change", applyFilters);
+        if (hideDoneEl) hideDoneEl.addEventListener("change", applyFilters);
+        if (resetBtn) {
+          resetBtn.addEventListener("click", function () {
+            if (searchEl) searchEl.value = "";
+            if (modEl) modEl.value = "all";
+            if (targetEl) targetEl.checked = false;
+            if (hideDoneEl) hideDoneEl.checked = false;
+            applyFilters();
+          });
+        }
+        applyFilters();
+      } catch (_) {}
+    })();
+  </script>
 
   <section class="citation-bar">
     <div class="citation-bar-title">

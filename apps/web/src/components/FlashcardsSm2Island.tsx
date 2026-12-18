@@ -6,9 +6,10 @@ import {
   type Flashcard,
   type Sm2Quality,
 } from "@kpsc/core/sm2";
-import { useCallback, useEffect, useMemo, useState } from "preact/hooks";
+import { useCallback, useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { loadLocalProgress, saveLocalProgress } from "../lib/idb-progress.ts";
 import { loadStudyState, recordFlashcardReview } from "../lib/studyEngine.ts";
+import { readPreferredTargetExamId } from "../lib/targetExamBus.ts";
 import { pickBestOfflineVoice } from "./AudioBriefingPlayer.tsx";
 
 interface ExamShellSummary {
@@ -18,7 +19,11 @@ interface ExamShellSummary {
 }
 
 function formatInterval(days: number): string {
-  if (days <= 1) return "1d";
+  if (days < 1) {
+    const hrs = Math.max(1, Math.round(days * 24));
+    return `${hrs}h`;
+  }
+  if (days === 1) return "1d";
   if (days < 30) return `${days}d`;
   const months = Math.round(days / 30);
   return `${months}mo`;
@@ -32,6 +37,8 @@ export default function FlashcardsSm2Island() {
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState("");
   const [moduleFilter, setModuleFilter] = useState("all");
+  const userPickedFilterRef = useRef(false);
+  const [relearnIds, setRelearnIds] = useState<string[]>([]);
   const [flipped, setFlipped] = useState(false);
   const [snapshot, setSnapshot] = useState<UserProgressSnapshot>(() => createEmptyProgressSnapshot());
   const [nowIso, setNowIso] = useState(() => new Date().toISOString());
@@ -81,7 +88,7 @@ export default function FlashcardsSm2Island() {
     }));
     setAutoCardIds(new Set(autoCards.map((c) => c.card_id)));
 
-    const activeExamId = engineState.profile.exam_id;
+    const activeExamId = readPreferredTargetExamId() ?? "degree-prelims";
     fetch("/data/index-shell.json")
       .then((r) => (r.ok ? r.json() : null))
       .then((shell: { coverage?: { exams?: ExamShellSummary[] } } | null) => {
@@ -90,6 +97,9 @@ export default function FlashcardsSm2Island() {
         if (match && Array.isArray(match.referenced_module_ids) && match.referenced_module_ids.length > 0) {
           setTargetExamTitle(match.title.en);
           setTargetExamModules(new Set(match.referenced_module_ids));
+          if (!userPickedFilterRef.current) {
+            setModuleFilter("__target_exam__");
+          }
         }
       })
       .catch(() => {
@@ -126,10 +136,15 @@ export default function FlashcardsSm2Island() {
     return cards.filter((c) => c.module_id === moduleFilter);
   }, [cards, moduleFilter, autoCardIds, targetExamModules]);
 
-  const dueQueue = useMemo(
-    () => getDueFlashcards(filteredCards, snapshot.sm2_states, nowIso),
-    [filteredCards, snapshot.sm2_states, nowIso],
-  );
+  const dueQueue = useMemo(() => {
+    const base = getDueFlashcards(filteredCards, snapshot.sm2_states, nowIso);
+    if (relearnIds.length === 0) return base;
+    const byId = new Map(filteredCards.map((c) => [c.card_id, c]));
+    const relearnSet = new Set(relearnIds);
+    const fresh = base.filter((c) => !relearnSet.has(c.card_id));
+    const queued = relearnIds.map((id) => byId.get(id)).filter((c): c is Flashcard => Boolean(c));
+    return [...fresh, ...queued];
+  }, [filteredCards, snapshot.sm2_states, nowIso, relearnIds]);
 
   const currentCard = dueQueue[0];
 
@@ -175,11 +190,11 @@ export default function FlashcardsSm2Island() {
   }, [autoRead, currentCard?.card_id, flipped, speechSupported]);
 
   const intervalPreviews = useMemo(() => {
-    if (!currentCard) return { again: "1d", hard: "1d", good: "6d", easy: "15d" };
+    if (!currentCard) return { again: "This session", hard: "12h", good: "1d", easy: "4d" };
     const prevState =
       snapshot.sm2_states[currentCard.card_id] ?? createInitialSm2State(currentCard.card_id, nowIso);
     return {
-      again: formatInterval(scheduleSm2Review(prevState, 1, nowIso).interval_days),
+      again: "This session",
       hard: formatInterval(scheduleSm2Review(prevState, 3, nowIso).interval_days),
       good: formatInterval(scheduleSm2Review(prevState, 4, nowIso).interval_days),
       easy: formatInterval(scheduleSm2Review(prevState, 5, nowIso).interval_days),
@@ -193,6 +208,12 @@ export default function FlashcardsSm2Island() {
       const prevState =
         snapshot.sm2_states[currentCard.card_id] ?? createInitialSm2State(currentCard.card_id, reviewNow);
       const nextState = scheduleSm2Review(prevState, quality, reviewNow);
+      if (quality < 3) {
+        // Re-queue lapsed cards inside the current session so the aspirant retests them right away
+        setRelearnIds((prev) => [...prev.filter((id) => id !== currentCard.card_id), currentCard.card_id]);
+      } else {
+        setRelearnIds((prev) => prev.filter((id) => id !== currentCard.card_id));
+      }
       const nextSnapshot: UserProgressSnapshot = {
         ...snapshot,
         updated_at: reviewNow,
@@ -268,6 +289,7 @@ export default function FlashcardsSm2Island() {
             aria-label="Filter flashcards by module"
             value={moduleFilter}
             onChange={(e) => {
+              userPickedFilterRef.current = true;
               setModuleFilter((e.target as HTMLSelectElement).value);
               setFlipped(false);
             }}

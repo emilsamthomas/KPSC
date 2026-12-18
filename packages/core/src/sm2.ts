@@ -64,9 +64,10 @@ export function scheduleSm2Review(
   } else {
     nextReps = prev.repetitions + 1;
     if (nextReps === 1) {
-      nextInterval = 1;
+      // Differentiate first-review intervals while keeping classic SM-2 Good(4) = 1 day
+      nextInterval = q === 5 ? 4 : q === 3 ? 0.5 : 1;
     } else if (nextReps === 2) {
-      nextInterval = 6;
+      nextInterval = q === 3 ? 3 : q === 5 ? 8 : 6;
     } else {
       nextInterval = Math.max(1, Math.round(prev.interval_days * nextEase));
     }

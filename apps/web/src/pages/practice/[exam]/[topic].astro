@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PracticeQuizModeBarIsland from "../../../components/PracticeQuizModeBarIsland.tsx";
 import catalog from "../../../generated/catalog.json";
 import {
   SITE_BASE_URL,
@@ -218,7 +219,7 @@ const faqJsonLd = buildFaqJsonLd([
         📖 Study Full Lesson &amp; Notes
       </a>
       <a
-        href="/mocks/"
+        href={`/mocks/?exam=${encodeURIComponent(exam.exam_id)}`}
         class="btn"
         style="background:rgba(255,255,255,0.14); color:#fff; border:1px solid rgba(255,255,255,0.45); text-decoration:none;"
       >
@@ -252,53 +253,69 @@ const faqJsonLd = buildFaqJsonLd([
     <h2 style="margin-top:0;">
       20 Verified {exam.short_en} Practice Questions — {lesson.title.en}
     </h2>
-    <div style="display:grid; gap:1rem;">
+    <PracticeQuizModeBarIsland
+      client:load
+      examSlug={exam.slug}
+      examShort={exam.short_en}
+      lessonId={lesson.lesson_id}
+      moduleId={lesson.module_id}
+      topicId={lesson.topic_id}
+      totalCount={curatedMcqs.length}
+    />
+    <div id="practice-sheet-root" data-sheet-mode="study" data-revealed-all="false" style="display:grid; gap:1rem;">
       {curatedMcqs.map((m, idx) => (
         <article
           id={`mcq-${idx + 1}`}
+          class="practice-mcq-card"
+          data-mcq-id={m.id}
+          data-qnum={String(idx + 1)}
+          data-correct={m.correct_option}
           style="border:1px solid var(--border); border-radius:10px; padding:0.95rem 1rem; background:var(--surface);"
         >
           <div style="display:flex; flex-wrap:wrap; gap:0.4rem; align-items:center; margin-bottom:0.45rem;">
             <strong style="color:var(--accent);">Q.{idx + 1}</strong>
-            <span class="badge badge-ok">Answer: {m.correct_option}</span>
+            <span class="badge badge-ok practice-ans-badge">Answer: {m.correct_option}</span>
             <span class="badge">{m.difficulty}</span>
             {m.last_appeared_year && (
               <span class="badge badge-cite">Asked in {m.last_appeared_year}</span>
             )}
           </div>
 
-          <p style="margin:0.2rem 0 0.25rem; font-weight:600; line-height:1.5;">{m.stem_en}</p>
-          <p lang="ml" style="margin:0.15rem 0 0.55rem; color:var(--muted); line-height:1.6;">{m.stem_ml}</p>
+          <p data-stem-en="true" style="margin:0.2rem 0 0.25rem; font-weight:600; line-height:1.5;">{m.stem_en}</p>
+          <p data-stem-ml="true" lang="ml" style="margin:0.15rem 0 0.55rem; color:var(--muted); line-height:1.6;">{m.stem_ml}</p>
 
           <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.45rem; margin:0.45rem 0 0.65rem;">
             {(["A", "B", "C", "D"] as const).map((key) => {
               const opt = m.options[key];
               const isAns = m.correct_option === key;
               return (
-                <div
-                  style={
-                    isAns
-                      ? "border:1.5px solid #15803d; background:#f0fdf4; border-radius:8px; padding:0.45rem 0.6rem;"
-                      : "border:1px solid var(--border); border-radius:8px; padding:0.45rem 0.6rem;"
-                  }
+                <button
+                  type="button"
+                  disabled
+                  data-opt-key={key}
+                  class={isAns ? "practice-opt practice-opt-correct" : "practice-opt"}
                 >
                   <div style="font-size:0.9rem;">
-                    <strong>({key})</strong> {opt.en}
-                    {isAns && <span style="color:#15803d; font-weight:700; margin-left:0.3rem;">✓</span>}
+                    <strong>({key})</strong> <span data-opt-en="true">{opt.en}</span>
+                    {isAns && <span class="practice-ans-check" style="font-weight:700; margin-left:0.3rem;">✓</span>}
                   </div>
                   {opt.ml && opt.ml !== opt.en && (
-                    <div lang="ml" style="font-size:0.85rem; color:var(--muted); margin-top:0.12rem;">
+                    <div
+                      data-opt-ml="true"
+                      lang="ml"
+                      class="practice-opt-ml"
+                    >
                       {opt.ml}
                     </div>
                   )}
-                </div>
+                </button>
               );
             })}
           </div>
 
-          <div style="font-size:0.88rem; background:var(--bg); border-radius:8px; padding:0.55rem 0.7rem;">
+          <div class="practice-explanation" style="font-size:0.88rem; background:var(--bg); border-radius:8px; padding:0.55rem 0.7rem;">
             <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem; align-items:center;">
-              <span><strong>Explanation:</strong> {m.explanation_en}</span>
+              <span><strong>Explanation:</strong> <span data-exp-en="true">{m.explanation_en}</span></span>
               {m.library_href && m.source_label && (
                 <a href={m.library_href} class="badge badge-cite" style="text-decoration:none; white-space:nowrap;">
                   📖 {m.source_label}
@@ -306,7 +323,7 @@ const faqJsonLd = buildFaqJsonLd([
               )}
             </div>
             {m.explanation_ml && (
-              <div lang="ml" style="color:var(--muted); margin-top:0.25rem;">
+              <div data-exp-ml="true" lang="ml" style="color:var(--muted); margin-top:0.25rem;">
                 {m.explanation_ml}
               </div>
             )}

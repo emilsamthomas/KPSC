@@ -32,14 +32,14 @@ const STATIC_STUDIO_HITS: SearchHit[] = [
   },
   {
     kind: "Studio",
-    title: "SCERT & NCERT Textbook Reader (72 Books)",
-    subtitle: "Full-text search across 9,855 SCERT Kerala & NCERT pages (Malayalam + English)",
+    title: "SCERT & NCERT Textbook Reader",
+    subtitle: "Full-text search across SCERT Kerala & NCERT pages (Malayalam + English)",
     href: "/library/",
     haystack: "textbook library scert ncert std 5 6 7 8 9 10 plus one two reader പാഠപുസ്തകം",
   },
   {
     kind: "Studio",
-    title: "Past KPSC Question Papers (154 Papers · 2014–2026)",
+    title: "Past KPSC Question Papers (2016–2026)",
     subtitle: "Official question archive with Provisional vs Final Answer Key diff & explanations",
     href: "/papers/",
     haystack: "past papers previous question paper archive final key diff ചോദ്യപേപ്പർ",
@@ -185,13 +185,25 @@ export default function GlobalSearchIsland() {
         setLoadError(`Could not load full catalog (HTTP ${shellRes.status}). Showing studio shortcuts.`);
         return;
       }
-      const built: SearchHit[] = [...STATIC_STUDIO_HITS];
+      const built: SearchHit[] = STATIC_STUDIO_HITS.map((h) => ({ ...h }));
       const shell = (await shellRes.json()) as {
         lessons?: Array<{ lesson_id: string; module_id: string; topic_id: string; title: { en?: string; ml?: string } }>;
         papers?: Array<{ paper_id: string; year: number; question_paper_code: string; exam_ids: string[] }>;
         coverage?: { exams?: Array<{ exam_id: string; level: string; title: { en?: string; ml?: string } }> };
         current_affairs?: { daily?: { items?: Array<{ title_en?: string; title_ml?: string; category?: string }> } };
       };
+      const liveLessonCount = shell.lessons?.length ?? 0;
+      const livePaperCount = shell.papers?.length ?? 0;
+      if (liveLessonCount > 0) {
+        const lh = built.find((h) => h.href === "/lessons/");
+        if (lh) lh.title = `All ${liveLessonCount} KPSC Study Lessons`;
+      }
+      if (livePaperCount > 0) {
+        const ph = built.find((h) => h.href === "/papers/");
+        const yrs = (shell.papers ?? []).map((p) => p.year).filter((y) => Number.isFinite(y));
+        const span = yrs.length > 0 ? `${Math.min(...yrs)}–${Math.max(...yrs)}` : "2016–2026";
+        if (ph) ph.title = `Past KPSC Question Papers (${livePaperCount} Papers · ${span})`;
+      }
       for (const l of shell.lessons ?? []) {
         const en = l.title.en ?? l.lesson_id;
         const ml = l.title.ml ?? "";
@@ -237,8 +249,21 @@ export default function GlobalSearchIsland() {
       }
       if (tbRes && tbRes.ok) {
         const tbJson = (await tbRes.json()) as {
+          total?: number;
+          indexed_pages?: number;
           textbooks?: Array<{ textbook_id: string; board?: string; class_level: number | string; subject: { en?: string; ml?: string }; medium: string; indexed_pages: number }>;
         };
+        const tbTotal = tbJson.total ?? tbJson.textbooks?.length ?? 0;
+        const tbPages = tbJson.indexed_pages ?? 0;
+        if (tbTotal > 0) {
+          const libHit = built.find((h) => h.href === "/library/");
+          if (libHit) {
+            libHit.title = `SCERT & NCERT Textbook Reader (${tbTotal} Books)`;
+            if (tbPages > 0) {
+              libHit.subtitle = `Cross-book search across ${tbPages.toLocaleString()} SCERT Kerala & NCERT pages (Malayalam + English)`;
+            }
+          }
+        }
         for (const tb of tbJson.textbooks ?? []) {
           const bTag = tb.board === "ncert" ? "NCERT" : "SCERT";
           const title = `${bTag} Std ${tb.class_level} ${tb.subject.en ?? tb.textbook_id} (${tb.medium.toUpperCase()})`;
@@ -315,7 +340,10 @@ export default function GlobalSearchIsland() {
             </div>
           )}
           {!loading && results.length === 0 && (
-            <p style="margin:0.5rem 0; color:var(--muted); font-size:0.9rem;">
+            <p
+              data-search-empty="true"
+              style="margin:0.5rem 0; color:var(--muted); font-size:0.9rem; overflow-wrap:anywhere; word-break:break-word;"
+            >
               No instant matches for “{query}”. Try searching inside{" "}
               <a href={`/library/?q=${encodeURIComponent(query)}`}>SCERT Textbook Reader →</a>
             </p>

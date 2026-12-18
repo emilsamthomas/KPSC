@@ -65,7 +65,12 @@ const APP_CORE_URLS = [
   "/data/dossiers.json",
 ];
 
-export default function AppInstallHubIsland() {
+interface AppInstallHubProps {
+  papersCount?: number;
+  textbooksCount?: number;
+}
+
+export default function AppInstallHubIsland({ papersCount = 167, textbooksCount = 84 }: AppInstallHubProps) {
   const [canPrompt, setCanPrompt] = useState(false);
   const [isStandalone, setIsStandalone] = useState(false);
   const [isNativeAndroid, setIsNativeAndroid] = useState(false);
@@ -308,7 +313,7 @@ export default function AppInstallHubIsland() {
 
           <h2 style="margin:0.15rem 0 0.3rem;">Download KPSC Self-Study Android App (Direct APK)</h2>
           <p style="margin:0 0 0.7rem; font-size:0.92rem; color:var(--muted);">
-            Official signed Capacitor Android app (~5 MB, Android 7.0+) — includes native hardware Back navigation, emerald full-screen experience, built-in auto-update alerts, and instant live sync for 154 past papers, 72 SCERT/NCERT books, Daily CA, and Mistake Vault. Zero Play Store account or ads.
+            Official signed Capacitor Android app (~5 MB, Android 7.0+) — includes native hardware Back navigation, emerald full-screen experience, built-in auto-update alerts, and instant live sync for {papersCount} past papers, {textbooksCount} SCERT/NCERT books, Daily CA, and Mistake Vault. Zero Play Store account or ads.
           </p>
 
           <div class="controls" style="margin-bottom:0;">

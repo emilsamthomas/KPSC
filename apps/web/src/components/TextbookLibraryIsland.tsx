@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "preact/hooks";
+import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 
 interface TextbookSummary {
   textbook_id: string;
@@ -60,6 +60,38 @@ interface TextbookDetail {
   pages: TextbookPage[];
 }
 
+interface ChapterSearchEntry {
+  tb: string;
+  n: number;
+  p: number;
+  e: number;
+  en: string;
+  ml?: string;
+  k: string;
+}
+
+interface CrossBookChapterHit {
+  tb: string;
+  bookLabel: string;
+  board: string;
+  class_level: number;
+  medium: string;
+  chapter_no: number;
+  page_start: number;
+  page_end: number;
+  title_en: string;
+  title_ml?: string;
+  score: number;
+}
+
+interface DeepScanPageHit {
+  tb: string;
+  bookLabel: string;
+  page_no: number;
+  score: number;
+  snippet: string;
+}
+
 const STOPWORDS = new Set([
   "the", "and", "for", "with", "that", "this", "from", "which", "what", "who", "was", "were",
   "are", "has", "have", "into", "about", "following", "correct", "statement", "statements",
@@ -74,6 +106,85 @@ function extractTokens(q: string): string[] {
     .split(/\s+/)
     .filter((w) => w.length >= 3 && !STOPWORDS.has(w))
     .slice(0, 14);
+}
+
+function formatBookShortLabel(b: TextbookSummary): string {
+  const tag = b.board === "ncert" ? "NCERT" : "SCERT";
+  return `${tag} Std ${b.class_level} · ${b.subject.en ?? b.subject.ml} (${b.medium.toUpperCase()})`;
+}
+
+function rankCrossBookChapters(
+  rawQuery: string,
+  entries: ChapterSearchEntry[],
+  bookMap: Map<string, TextbookSummary>,
+  allowedBookIds?: Set<string>,
+): CrossBookChapterHit[] {
+  const qNorm = rawQuery.normalize("NFC").trim().toLowerCase();
+  if (!qNorm) return [];
+  const rawTokens = qNorm
+    .replace(/[^\p{L}\p{M}\p{N}\s]/gu, " ")
+    .split(/\s+/)
+    .filter((w) => w.length >= 2)
+    .slice(0, 12);
+  if (rawTokens.length === 0) return [];
+  const contentTokens = extractTokens(qNorm);
+  const queryTokens = contentTokens.length > 0 ? contentTokens : rawTokens;
+  const queryHasMl = /[\u0D00-\u0D7F]/.test(qNorm);
+
+  const hits: CrossBookChapterHit[] = [];
+  for (const ch of entries) {
+    if (allowedBookIds && !allowedBookIds.has(ch.tb)) continue;
+    const book = bookMap.get(ch.tb);
+    if (!book) continue;
+    const titleHay = `${ch.en} ${ch.ml ?? ""}`.normalize("NFC").toLowerCase();
+    const bookHay = `${book.subject.en ?? ""} ${book.subject.ml ?? ""} ${book.textbook_id}`.normalize("NFC").toLowerCase();
+    const keyHay = ch.k;
+
+    let score = 0;
+    let matchedToks = 0;
+    if (titleHay.includes(qNorm)) score += 12;
+    else if (bookHay.includes(qNorm)) score += 6;
+
+    for (const tok of queryTokens) {
+      let tokHit = false;
+      if (titleHay.includes(tok)) {
+        score += 6;
+        tokHit = true;
+      }
+      if (bookHay.includes(tok)) {
+        score += 3;
+        tokHit = true;
+      }
+      if (keyHay.includes(tok)) {
+        score += tok.length >= 5 ? 4 : 2;
+        tokHit = true;
+      }
+      if (tokHit) matchedToks++;
+    }
+
+    if (score === 0) continue;
+    if (matchedToks === queryTokens.length) score += 8;
+    if (queryHasMl && book.medium === "ml") score += 2;
+    if (!queryHasMl && book.medium === "en") score += 1;
+
+    hits.push({
+      tb: ch.tb,
+      bookLabel: formatBookShortLabel(book),
+      board: book.board,
+      class_level: book.class_level,
+      medium: book.medium,
+      chapter_no: ch.n,
+      page_start: ch.p,
+      page_end: ch.e,
+      title_en: ch.en,
+      title_ml: ch.ml,
+      score,
+    });
+  }
+
+  return hits
+    .sort((a, b) => b.score - a.score || a.class_level - b.class_level || a.chapter_no - b.chapter_no)
+    .slice(0, 12);
 }
 
 function splitParagraphs(text: string): string[] {
@@ -116,6 +227,90 @@ export default function TextbookLibraryIsland() {
   const [viewMode, setViewMode] = useState<"reader" | "capsule">("reader");
   const [capsuleAnswers, setCapsuleAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
 
+  // Offline cross-book chapter index + progressive deep-scan state (Proposal 4A)
+  const [chapterIndex, setChapterIndex] = useState<ChapterSearchEntry[]>([]);
+  const [loadingCrossBook, setLoadingCrossBook] = useState(false);
+  const [crossBookQuery, setCrossBookQuery] = useState<string>("");
+  const [deepScanning, setDeepScanning] = useState(false);
+  const [deepScanHits, setDeepScanHits] = useState<DeepScanPageHit[]>([]);
+  const [deepScanDone, setDeepScanDone] = useState(false);
+
+  const chapterIndexPromiseRef = useRef<Promise<ChapterSearchEntry[]> | null>(null);
+  const bookShardCacheRef = useRef<Map<string, TextbookDetail>>(new Map());
+  const pendingBestPageRef = useRef<{
+    query: string;
+    pageStart?: number;
+    pageEnd?: number;
+  } | null>(null);
+
+  function ensureChapterIndex(): Promise<ChapterSearchEntry[]> {
+    if (chapterIndex.length > 0) return Promise.resolve(chapterIndex);
+    if (!chapterIndexPromiseRef.current) {
+      setLoadingCrossBook(true);
+      chapterIndexPromiseRef.current = fetch("/data/textbooks/search-index.json")
+        .then((r) => (r.ok ? r.json() : { chapters: [] }))
+        .then((json: { chapters?: ChapterSearchEntry[] }) => {
+          const list = Array.isArray(json.chapters) ? json.chapters : [];
+          setChapterIndex(list);
+          return list;
+        })
+        .catch(() => [])
+        .finally(() => {
+          setLoadingCrossBook(false);
+        });
+    }
+    return chapterIndexPromiseRef.current;
+  }
+
+  async function fetchBookShard(bookId: string): Promise<TextbookDetail | null> {
+    const cached = bookShardCacheRef.current.get(bookId);
+    if (cached) return cached;
+    const res = await fetch(`/data/textbooks/${encodeURIComponent(bookId)}.json`);
+    if (!res.ok) return null;
+    const detail = (await res.json()) as TextbookDetail;
+    bookShardCacheRef.current.set(bookId, detail);
+    return detail;
+  }
+
+  function findBestMatchingPage(
+    detail: TextbookDetail,
+    query: string,
+    pageStart?: number,
+    pageEnd?: number,
+  ): number | null {
+    const toks = extractTokens(query);
+    const fallbackToks =
+      toks.length > 0
+        ? toks
+        : query
+            .normalize("NFC")
+            .toLowerCase()
+            .replace(/[^\p{L}\p{M}\p{N}\s]/gu, " ")
+            .split(/\s+/)
+            .filter((w) => w.length >= 2);
+    if (fallbackToks.length === 0) return null;
+
+    const scanRange = (pages: TextbookPage[]) => {
+      let bestPage: number | null = null;
+      let bestScore = 0;
+      for (const p of pages) {
+        const s = scoreParagraph(p.text_nfc, fallbackToks);
+        if (s > bestScore) {
+          bestScore = s;
+          bestPage = p.page_no;
+        }
+      }
+      return bestPage;
+    };
+
+    if (pageStart && pageEnd) {
+      const inChapter = detail.pages.filter((p) => p.page_no >= pageStart && p.page_no <= pageEnd);
+      const chapterBest = scanRange(inChapter);
+      if (chapterBest !== null) return chapterBest;
+    }
+    return scanRange(detail.pages);
+  }
+
   // Load index & read deep-link query params (?book=...&page=...&q=...&from=...)
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -127,6 +322,7 @@ export default function TextbookLibraryIsland() {
     if (paramQ) {
       setHighlightQuery(paramQ);
       setSearchInput(paramQ);
+      setCrossBookQuery(paramQ);
     }
     if (paramFrom) setFromLabel(paramFrom);
 
@@ -138,11 +334,30 @@ export default function TextbookLibraryIsland() {
         const data = (await res.json()) as { textbooks: TextbookSummary[] };
         const list = data.textbooks ?? [];
         setBooks(list);
-        const initialBook =
-          list.find((b) => b.textbook_id === paramBook)?.textbook_id ??
-          list.find((b) => b.indexed_pages > 0)?.textbook_id ??
-          list[0]?.textbook_id ??
-          "";
+
+        let initialBook =
+          list.find((b) => b.textbook_id === paramBook)?.textbook_id ?? "";
+
+        if (!initialBook && paramQ.trim()) {
+          const entries = await ensureChapterIndex();
+          const bMap = new Map(list.map((b) => [b.textbook_id, b]));
+          const hits = rankCrossBookChapters(paramQ, entries, bMap);
+          if (hits.length > 0) {
+            initialBook = hits[0].tb;
+            pendingBestPageRef.current = {
+              query: paramQ,
+              pageStart: hits[0].page_start,
+              pageEnd: hits[0].page_end,
+            };
+          }
+        }
+
+        if (!initialBook) {
+          initialBook =
+            list.find((b) => b.indexed_pages > 0)?.textbook_id ??
+            list[0]?.textbook_id ??
+            "";
+        }
         if (initialBook) {
           setSelectedBookId(initialBook);
           if (paramPage > 0) setActivePageNo(paramPage);
@@ -158,15 +373,32 @@ export default function TextbookLibraryIsland() {
   // Load selected textbook shard
   useEffect(() => {
     if (!selectedBookId) return;
+    let active = true;
     setLoadingBook(true);
     setLoadError("");
     void (async () => {
       try {
-        const res = await fetch(`/data/textbooks/${encodeURIComponent(selectedBookId)}.json`);
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const detail = (await res.json()) as TextbookDetail;
+        const detail = await fetchBookShard(selectedBookId);
+        if (!active) return;
+        if (!detail) throw new Error("Could not fetch textbook shard");
         setBookData(detail);
         if (detail.pages.length > 0) {
+          const pending = pendingBestPageRef.current;
+          pendingBestPageRef.current = null;
+          if (pending) {
+            const best = findBestMatchingPage(detail, pending.query, pending.pageStart, pending.pageEnd);
+            if (best !== null) {
+              setActivePageNo(best);
+              return;
+            }
+            if (pending.pageStart) {
+              const nearestToStart = detail.pages.find((p) => p.page_no >= pending.pageStart!);
+              if (nearestToStart) {
+                setActivePageNo(nearestToStart.page_no);
+                return;
+              }
+            }
+          }
           setActivePageNo((prev) => {
             const exact = detail.pages.find((p) => p.page_no === prev);
             if (exact) return exact.page_no;
@@ -184,12 +416,16 @@ export default function TextbookLibraryIsland() {
           });
         }
       } catch (err) {
+        if (!active) return;
         setLoadError(err instanceof Error ? err.message : "Failed to load textbook pages.");
         setBookData(null);
       } finally {
-        setLoadingBook(false);
+        if (active) setLoadingBook(false);
       }
     })();
+    return () => {
+      active = false;
+    };
   }, [selectedBookId]);
 
   const tokens = useMemo(() => extractTokens(highlightQuery), [highlightQuery]);
@@ -288,6 +524,8 @@ export default function TextbookLibraryIsland() {
     return { attempted: right + wrong, right, wrong, net };
   }, [activeChapterPyqs, capsuleAnswers]);
 
+  const bookMap = useMemo(() => new Map(books.map((b) => [b.textbook_id, b])), [books]);
+
   const filteredBooks = useMemo(() => {
     return books.filter((b) => {
       if (boardFilter !== "all" && b.board !== boardFilter) return false;
@@ -298,22 +536,160 @@ export default function TextbookLibraryIsland() {
     });
   }, [books, boardFilter, bandFilter]);
 
-  function onSearchSubmit(e: Event) {
-    e.preventDefault();
-    const q = searchInput.trim();
-    setHighlightQuery(q);
-    if (bookData && q) {
-      const toks = extractTokens(q);
-      let bestPage = activePageNo;
-      let bestScore = 0;
-      for (const p of bookData.pages) {
-        const s = scoreParagraph(p.text_nfc, toks);
-        if (s > bestScore) {
-          bestScore = s;
-          bestPage = p.page_no;
+  const filteredBookIds = useMemo(
+    () => (boardFilter === "all" && bandFilter === "all" ? undefined : new Set(filteredBooks.map((b) => b.textbook_id))),
+    [filteredBooks, boardFilter, bandFilter],
+  );
+
+  const crossBookHits = useMemo(() => {
+    if (!crossBookQuery.trim() || chapterIndex.length === 0) return [];
+    return rankCrossBookChapters(crossBookQuery, chapterIndex, bookMap, filteredBookIds);
+  }, [crossBookQuery, chapterIndex, bookMap, filteredBookIds]);
+
+  function openCrossBookChapter(hit: CrossBookChapterHit) {
+    setViewMode("reader");
+    setHighlightQuery(crossBookQuery || searchInput.trim());
+    if (hit.tb === selectedBookId && bookData) {
+      const best = findBestMatchingPage(bookData, crossBookQuery || searchInput, hit.page_start, hit.page_end);
+      setActivePageNo(best ?? hit.page_start);
+      return;
+    }
+    pendingBestPageRef.current = {
+      query: crossBookQuery || searchInput.trim(),
+      pageStart: hit.page_start,
+      pageEnd: hit.page_end,
+    };
+    setSelectedBookId(hit.tb);
+  }
+
+  function openDeepScanHit(hit: DeepScanPageHit) {
+    setViewMode("reader");
+    setHighlightQuery(crossBookQuery || searchInput.trim());
+    if (hit.tb === selectedBookId) {
+      setActivePageNo(hit.page_no);
+      return;
+    }
+    pendingBestPageRef.current = null;
+    setActivePageNo(hit.page_no);
+    setSelectedBookId(hit.tb);
+  }
+
+  async function handleDeepScan() {
+    const q = (crossBookQuery || searchInput).trim();
+    if (!q || deepScanning) return;
+    setDeepScanning(true);
+    setDeepScanDone(false);
+    try {
+      const entries = await ensureChapterIndex();
+      const hits = rankCrossBookChapters(q, entries, bookMap, filteredBookIds);
+      const candidateBookIds: string[] = [];
+      const seen = new Set<string>();
+      for (const h of hits) {
+        if (!seen.has(h.tb)) {
+          seen.add(h.tb);
+          candidateBookIds.push(h.tb);
+          if (candidateBookIds.length >= 5) break;
         }
       }
-      if (bestScore > 0) setActivePageNo(bestPage);
+      if (candidateBookIds.length < 5) {
+        const queryHasMl = /[\u0D00-\u0D7F]/.test(q);
+        const fallback = [...filteredBooks]
+          .sort((a, b) => {
+            const aMed = (queryHasMl ? a.medium === "ml" : a.medium === "en") ? 1 : 0;
+            const bMed = (queryHasMl ? b.medium === "ml" : b.medium === "en") ? 1 : 0;
+            return bMed - aMed || (b.linked_pyq_count ?? 0) - (a.linked_pyq_count ?? 0);
+          });
+        for (const b of fallback) {
+          if (!seen.has(b.textbook_id)) {
+            seen.add(b.textbook_id);
+            candidateBookIds.push(b.textbook_id);
+            if (candidateBookIds.length >= 5) break;
+          }
+        }
+      }
+
+      const toks = extractTokens(q);
+      const effectiveToks =
+        toks.length > 0
+          ? toks
+          : q
+              .normalize("NFC")
+              .toLowerCase()
+              .replace(/[^\p{L}\p{M}\p{N}\s]/gu, " ")
+              .split(/\s+/)
+              .filter((w) => w.length >= 2);
+
+      const shards = await Promise.all(candidateBookIds.map((id) => fetchBookShard(id)));
+      const pageHits: DeepScanPageHit[] = [];
+      for (const detail of shards) {
+        if (!detail) continue;
+        const meta = bookMap.get(detail.textbook_id);
+        const label = meta ? formatBookShortLabel(meta) : detail.textbook_id;
+        let bookBest = 0;
+        const perBook: DeepScanPageHit[] = [];
+        for (const pg of detail.pages) {
+          const s = scoreParagraph(pg.text_nfc, effectiveToks);
+          if (s <= 0) continue;
+          const paras = splitParagraphs(pg.text_nfc);
+          const bestPara = paras
+            .map((p) => ({ p, sc: scoreParagraph(p, effectiveToks) }))
+            .sort((a, b) => b.sc - a.sc)[0]?.p ?? pg.text_nfc;
+          perBook.push({
+            tb: detail.textbook_id,
+            bookLabel: label,
+            page_no: pg.page_no,
+            score: s,
+            snippet: bestPara.replace(/\s+/g, " ").trim().slice(0, 180),
+          });
+          if (s > bookBest) bookBest = s;
+        }
+        perBook.sort((a, b) => b.score - a.score);
+        pageHits.push(...perBook.slice(0, 2));
+      }
+
+      pageHits.sort((a, b) => b.score - a.score);
+      setDeepScanHits(pageHits.slice(0, 8));
+      setDeepScanDone(true);
+    } finally {
+      setDeepScanning(false);
+    }
+  }
+
+  async function onSearchSubmit(e: Event) {
+    e.preventDefault();
+    const formEl = e.currentTarget as HTMLFormElement | null;
+    const domInput = formEl?.querySelector<HTMLInputElement>('[data-library-search-input="true"]');
+    const q = (domInput ? domInput.value : searchInput).trim();
+    if (domInput && domInput.value !== searchInput) setSearchInput(domInput.value);
+    setHighlightQuery(q);
+    setCrossBookQuery(q);
+    setDeepScanHits([]);
+    setDeepScanDone(false);
+    if (!q) return;
+
+    const entries = await ensureChapterIndex();
+    const hits = rankCrossBookChapters(q, entries, bookMap, filteredBookIds);
+
+    const currentBookInTopHits = hits.slice(0, 3).some((h) => h.tb === selectedBookId);
+    if (bookData && (currentBookInTopHits || hits.length === 0)) {
+      const currentBookBest = findBestMatchingPage(bookData, q);
+      if (currentBookBest !== null) {
+        setActivePageNo(currentBookBest);
+        return;
+      }
+    }
+
+    if (hits.length > 0 && hits[0].tb !== selectedBookId) {
+      pendingBestPageRef.current = {
+        query: q,
+        pageStart: hits[0].page_start,
+        pageEnd: hits[0].page_end,
+      };
+      setSelectedBookId(hits[0].tb);
+      setViewMode("reader");
+    } else if (bookData) {
+      const fallbackBest = findBestMatchingPage(bookData, q);
+      if (fallbackBest !== null) setActivePageNo(fallbackBest);
     }
   }
 
@@ -406,17 +782,128 @@ export default function TextbookLibraryIsland() {
             </select>
           </label>
 
-          <form onSubmit={onSearchSubmit} style="display:flex; gap:0.45rem; flex:1; min-width:250px;">
+          <form onSubmit={(e) => void onSearchSubmit(e)} style="display:flex; gap:0.45rem; flex:1; min-width:min(250px, 100%);">
             <input
               type="search"
+              data-library-search-input="true"
               value={searchInput}
               onInput={(e) => setSearchInput((e.target as HTMLInputElement).value)}
-              placeholder="Highlight / search phrase in book (EN / മലയാളം)..."
-              style="flex:1;"
+              placeholder={`Search across all ${books.length} books & highlight (EN / മലയാളം)...`}
+              style="flex:1; min-width:0;"
             />
-            <button type="submit" class="btn btn-primary">Find &amp; Highlight</button>
+            <button type="submit" class="btn btn-primary" style="flex-shrink:0;">Find Across Books</button>
           </form>
         </div>
+
+        {crossBookQuery.trim() && (
+          <div
+            data-cross-book-results="true"
+            style="margin-top:0.65rem; padding:0.7rem 0.85rem; border:1px solid var(--border); border-left:4px solid var(--accent); border-radius:9px; background:var(--surface-alt);"
+          >
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.45rem; margin-bottom:0.45rem;">
+              <div style="font-size:0.86rem; font-weight:700; overflow-wrap:anywhere;">
+                {loadingCrossBook
+                  ? `Searching across all ${books.length} textbooks for “${crossBookQuery}”…`
+                  : crossBookHits.length > 0
+                    ? `Matched ${crossBookHits.length} chapter${crossBookHits.length === 1 ? "" : "s"} across ${books.length} SCERT/NCERT books for “${crossBookQuery}”`
+                    : `No chapter-index matches for “${crossBookQuery}” across ${books.length} books`}
+              </div>
+              <div style="display:flex; flex-wrap:wrap; gap:0.35rem;">
+                <button
+                  type="button"
+                  data-deep-scan-btn="true"
+                  class="btn"
+                  disabled={deepScanning}
+                  style="font-size:0.78rem; padding:0.25rem 0.58rem;"
+                  onClick={() => void handleDeepScan()}
+                >
+                  {deepScanning ? "Scanning 5 Books…" : "🔍 Deep-Scan Top 5 Books"}
+                </button>
+                <button
+                  type="button"
+                  class="btn"
+                  style="font-size:0.78rem; padding:0.25rem 0.55rem;"
+                  onClick={() => {
+                    setCrossBookQuery("");
+                    setHighlightQuery("");
+                    setSearchInput("");
+                    setDeepScanHits([]);
+                    setDeepScanDone(false);
+                  }}
+                >
+                  Clear
+                </button>
+              </div>
+            </div>
+
+            {crossBookHits.length > 0 && (
+              <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap:0.45rem;">
+                {crossBookHits.slice(0, 6).map((hit) => {
+                  const isCurrent = hit.tb === selectedBookId;
+                  return (
+                    <button
+                      type="button"
+                      key={`${hit.tb}-${hit.chapter_no}`}
+                      data-cross-book-hit={hit.tb}
+                      class="btn"
+                      style={`display:flex; flex-direction:column; align-items:flex-start; text-align:left; gap:0.18rem; padding:0.5rem 0.65rem; background:var(--surface); border:${isCurrent ? "1.5px solid var(--accent)" : "1px solid var(--border)"};`}
+                      onClick={() => openCrossBookChapter(hit)}
+                    >
+                      <div style="display:flex; flex-wrap:wrap; gap:0.3rem; align-items:center; width:100%;">
+                        <span class="badge badge-cite" style="font-size:0.72rem;">{hit.bookLabel}</span>
+                        {isCurrent && <span class="badge badge-ok" style="font-size:0.7rem;">Viewing</span>}
+                      </div>
+                      <div style="font-weight:700; font-size:0.84rem; color:var(--text);">
+                        Ch.{hit.chapter_no}: {hit.title_en}
+                      </div>
+                      {hit.title_ml && (
+                        <div lang="ml" style="font-size:0.78rem; color:var(--muted);">
+                          {hit.title_ml}
+                        </div>
+                      )}
+                      <div style="font-size:0.76rem; color:var(--accent-dark); font-weight:600;">
+                        Pages {hit.page_start}–{hit.page_end} · Open &amp; Highlight →
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            )}
+
+            {deepScanHits.length > 0 && (
+              <div data-deep-scan-results="true" style="margin-top:0.6rem; padding-top:0.55rem; border-top:1px solid var(--border);">
+                <div style="font-size:0.8rem; font-weight:700; color:var(--muted); margin-bottom:0.35rem;">
+                  Deep-Scan Exact Page Hits ({deepScanHits.length}):
+                </div>
+                <div style="display:grid; gap:0.35rem;">
+                  {deepScanHits.map((dh, i) => (
+                    <button
+                      type="button"
+                      key={`${dh.tb}-${dh.page_no}-${i}`}
+                      class="btn"
+                      style="display:flex; flex-direction:column; align-items:flex-start; text-align:left; gap:0.15rem; padding:0.42rem 0.6rem; background:var(--surface); border:1px solid var(--border);"
+                      onClick={() => openDeepScanHit(dh)}
+                    >
+                      <div style="display:flex; flex-wrap:wrap; gap:0.35rem; align-items:center;">
+                        <span class="badge badge-accent" style="font-size:0.72rem;">{dh.bookLabel}</span>
+                        <span class="badge badge-gold" style="font-size:0.72rem;">Page {dh.page_no}</span>
+                      </div>
+                      <div style="font-size:0.8rem; color:var(--muted); font-weight:400; overflow-wrap:anywhere;">
+                        {dh.snippet}…
+                      </div>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {deepScanDone && deepScanHits.length === 0 && (
+              <p style="margin:0.45rem 0 0; font-size:0.82rem; color:var(--muted);">
+                No exact page text matched “{crossBookQuery}” in the top 5 candidate books. Try a shorter root keyword or switch Board/Class filters above.
+              </p>
+            )}
+          </div>
+        )}
 
         {fromLabel && (
           <div class="citation-bar" style="margin-bottom:0.5rem;">
@@ -616,8 +1103,12 @@ export default function TextbookLibraryIsland() {
                           type="button"
                           key={opt}
                           class="btn"
-                          style={`text-align:left; background:${bg}; border:${brd};`}
-                          onClick={() => setCapsuleAnswers((prev) => ({ ...prev, [pq.question_id]: opt }))}
+                          disabled={Boolean(picked)}
+                          style={`text-align:left; background:${bg}; border:${brd}; opacity:1;`}
+                          onClick={() => {
+                            if (capsuleAnswers[pq.question_id]) return;
+                            setCapsuleAnswers((prev) => ({ ...prev, [pq.question_id]: opt }));
+                          }}
                         >
                           <strong>({opt})</strong> <span>{val.ml ?? val.en ?? ""}</span>
                         </button>

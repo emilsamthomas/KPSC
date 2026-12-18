@@ -1,10 +1,14 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import AppInstallHubIsland from "../components/AppInstallHubIsland.tsx";
+import catalog from "../generated/catalog.json";
+
+const papersCount = catalog.papers.length;
+const textbooksCount = catalog.library_summary.textbooks_ingested;
 ---
 <BaseLayout
   title="Download KPSC Self-Study Android APK & App (iOS / Desktop)"
-  description="Download the official free, ad-free KPSC Self-Study Android APK (~5 MB, Android 7.0+) or install on iOS and Desktop with shortcuts to Mistake Vault, Timed Mocks, 154 Past Papers, and 72 SCERT Books."
+  description={`Download the official free, ad-free KPSC Self-Study Android APK (~5 MB, Android 7.0+) or install on iOS and Desktop with shortcuts to Mistake Vault, Timed Mocks, ${papersCount} Past Papers, and ${textbooksCount} SCERT/NCERT Books.`}
   canonicalPath="/app/"
 >
   <section class="card card-hero">
@@ -21,9 +25,9 @@ import AppInstallHubIsland from "../components/AppInstallHubIsland.tsx";
     </div>
     <h1 style="margin:0 0 0.3rem;">Get the KPSC Self-Study Android App</h1>
     <p lang="ml" class="hero-sub" style="margin:0 0 0.45rem;">
-      പരസ്യങ്ങളോ ഫീസോ ഇല്ലാതെ നിങ്ങളുടെ Android ഫോണിൽ ഔദ്യോഗിക KPSC Self-Study APK ഡൗൺലോഡ് ചെയ്ത് ഇൻസ്റ്റാൾ ചെയ്യാം — 154 മുൻവർഷ ചോദ്യപേപ്പറുകളും 72 പാഠപുസ്തകങ്ങളും Mistake Vault-ഉം ഒരൊറ്റ ആപ്പിൽ.
+      പരസ്യങ്ങളോ ഫീസോ ഇല്ലാതെ നിങ്ങളുടെ Android ഫോണിൽ ഔദ്യോഗിക KPSC Self-Study APK ഡൗൺലോഡ് ചെയ്ത് ഇൻസ്റ്റാൾ ചെയ്യാം — {papersCount} മുൻവർഷ ചോദ്യപേപ്പറുകളും {textbooksCount} പാഠപുസ്തകങ്ങളും Mistake Vault-ഉം ഒരൊറ്റ ആപ്പിൽ.
     </p>
   </section>
 
-  <AppInstallHubIsland client:load />
+  <AppInstallHubIsland client:load papersCount={papersCount} textbooksCount={textbooksCount} />
 </BaseLayout>

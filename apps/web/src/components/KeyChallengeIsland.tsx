@@ -67,6 +67,7 @@ export default function KeyChallengeIsland() {
   const [proofUrl, setProofUrl] = useState("https://samagra.kite.kerala.gov.in/");
   const [reasoning, setReasoning] = useState("");
   const [copied, setCopied] = useState(false);
+  const [copyNote, setCopyNote] = useState("");
   const [loadError, setLoadError] = useState("");
 
   // Load textbook index + prefill from ?paper=...&qno=...
@@ -234,11 +235,37 @@ export default function KeyChallengeIsland() {
     proofChapter, proofPageNo, proofExcerpt, proofUrl, reasoning,
   ]);
 
-  function handleCopy() {
-    navigator.clipboard?.writeText(formattedPacket).then(() => {
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
-    });
+  async function handleCopy() {
+    setCopyNote("");
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(formattedPacket);
+        setCopied(true);
+        setTimeout(() => setCopied(false), 2000);
+        return;
+      }
+    } catch {
+      // Fallback below when Clipboard API rejects (e.g. unfocused tab or restricted WebView)
+    }
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = formattedPacket;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      if (ok) {
+        setCopied(true);
+        setTimeout(() => setCopied(false), 2000);
+        return;
+      }
+    } catch {
+      // Fall through to gentle manual-copy hint
+    }
+    setCopyNote("Clipboard access was blocked by the browser. Use Download .txt or copy directly from the preview box below.");
   }
 
   function handleDownloadTxt() {
@@ -382,13 +409,18 @@ export default function KeyChallengeIsland() {
         <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.65rem;">
           <h2 style="margin:0;">3. Ready-to-Submit KPSC Thulasi Complaint Packet</h2>
           <div class="controls" style="margin-bottom:0;">
-            <button type="button" class="btn btn-primary" onClick={handleCopy}>
+            <button type="button" class="btn btn-primary" onClick={() => void handleCopy()}>
               {copied ? "✅ Copied!" : "📋 Copy Packet"}
             </button>
             <button type="button" class="btn" onClick={handleDownloadTxt}>⬇ Download .txt</button>
             <button type="button" class="btn" onClick={() => window.print()}>🖨 Print / Save PDF</button>
           </div>
         </div>
+        {copyNote && (
+          <p role="status" style="margin:0 0 0.65rem; font-size:0.84rem; color:var(--warn-text); background:var(--warn-bg); border:1px solid var(--warn-border); border-radius:6px; padding:0.45rem 0.65rem;">
+            {copyNote}
+          </p>
+        )}
         <pre style="white-space:pre-wrap; overflow-wrap:anywhere; word-break:break-word; max-width:100%; overflow-x:auto; background:var(--surface-subtle); border:1px solid var(--border); border-radius:8px; padding:1rem; font-size:0.86rem; line-height:1.55; margin:0;">
           {formattedPacket}
         </pre>

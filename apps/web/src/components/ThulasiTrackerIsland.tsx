@@ -926,19 +926,19 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
           <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.65rem;">
             <div>
               <strong style="font-size:0.96rem;">
-                {isLocalHost ? "?? Private Local Thulasi Snapshot" : "?? Synced Thulasi Snapshot (Cloud Account)"}
+                {isLocalHost ? "🔒 Private Local Thulasi Snapshot" : "☁️ Synced Thulasi Snapshot (Cloud Account)"}
               </strong>
               <div style="font-size:0.78rem; color:var(--muted);">
-                Years: {(localExtras.years_synced ?? []).join(", ") || "?"} ? Marks: {(localExtras.marks ?? []).length} ? Qualifications: {(localExtras.profile?.education ?? []).length} ? Experience: {(localExtras.profile?.experience ?? []).length}
+                Years: {(localExtras.years_synced ?? []).join(", ") || "—"} · Marks: {(localExtras.marks ?? []).length} · Qualifications: {(localExtras.profile?.education ?? []).length} · Experience: {(localExtras.profile?.experience ?? []).length}
               </div>
             </div>
             <div style="display:flex; flex-wrap:wrap; gap:0.35rem;">
               {(
                 [
-                  ["marks", `?? Marks (${(localExtras.marks ?? []).length})`],
-                  ["education", `?? Education (${(localExtras.profile?.education ?? []).length})`],
-                  ["experience", `?? Experience (${(localExtras.profile?.experience ?? []).length})`],
-                  ["profile", "?? Physique & District"],
+                  ["marks", `📊 Marks (${(localExtras.marks ?? []).length})`],
+                  ["education", `🎓 Education (${(localExtras.profile?.education ?? []).length})`],
+                  ["experience", `💼 Experience (${(localExtras.profile?.experience ?? []).length})`],
+                  ["profile", "🧍 Physique & District"],
                 ] as const
               ).map(([key, label]) => (
                 <button
@@ -970,12 +970,12 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
                         <strong style="font-size:0.88rem;">{mk.post_name}</strong>
                       </div>
                       <div style="font-size:0.78rem; color:var(--muted); margin-top:0.2rem;">
-                        Exam: {mk.exam_date ?? "?"} ? Reg. No: {mk.register_no ?? "?"}
+                        Exam: {mk.exam_date ?? "—"} · Reg. No: {mk.register_no ?? "—"}
                       </div>
                     </div>
                     <div style="text-align:right;">
                       <div style="font-size:1.1rem; font-weight:800; color:#0f766e;">
-                        {mk.marks_scored ?? "?"}
+                        {mk.marks_scored ?? "—"}
                       </div>
                       <div style="font-size:0.72rem; color:var(--muted);">OMR Mark</div>
                     </div>
@@ -993,13 +993,13 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
                   style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; padding:0.55rem 0.75rem; border:1px solid var(--border); border-radius:8px; background:var(--surface);"
                 >
                   <div>
-                    <strong style="font-size:0.88rem;">{ed.qualification}{ed.subject ? ` ? ${ed.subject}` : ""}</strong>
+                    <strong style="font-size:0.88rem;">{ed.qualification}{ed.subject ? ` — ${ed.subject}` : ""}</strong>
                     <div style="font-size:0.78rem; color:var(--muted); margin-top:0.15rem;">
-                      {ed.issuing_authority ?? "?"} ? Passed: {ed.passed_on ?? "?"}
+                      {ed.issuing_authority ?? "—"} · Passed: {ed.passed_on ?? "—"}
                     </div>
                   </div>
                   <div style="text-align:right;">
-                    <span class="badge badge-accent">{ed.percentage ? `${ed.percentage}%` : "?"}</span>
+                    <span class="badge badge-accent">{ed.percentage ? `${ed.percentage}%` : "—"}</span>
                     {ed.classification && (
                       <div style="font-size:0.74rem; color:var(--muted); margin-top:0.15rem;">{ed.classification}</div>
                     )}
@@ -1021,7 +1021,7 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
                   >
                     <strong style="font-size:0.88rem;">{ex.institution}</strong>
                     <div style="font-size:0.78rem; color:var(--muted); margin-top:0.15rem;">
-                      {ex.from ?? "?"} ? {ex.to ?? "?"} ? {ex.details ?? "?"}
+                      {ex.from ?? "—"} → {ex.to ?? "—"} · {ex.details ?? "—"}
                     </div>
                   </div>
                 ))

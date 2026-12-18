@@ -75,6 +75,7 @@ interface MainsStudioData {
 }
 
 const STORAGE_KEY = "kpsc_mains_rubric_v1";
+const DRAFTS_STORAGE_KEY = "kpsc_mains_drafts_v1";
 
 function countWords(text: string): number {
   const cleaned = text.trim();
@@ -112,6 +113,15 @@ export default function MainsStudioIsland() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) setRubricChecks(JSON.parse(raw) as Record<string, boolean[]>);
+      const rawDrafts = localStorage.getItem(DRAFTS_STORAGE_KEY);
+      if (rawDrafts) {
+        const parsed = JSON.parse(rawDrafts) as Record<string, unknown>;
+        const clean: Record<string, string> = {};
+        for (const [k, v] of Object.entries(parsed)) {
+          if (typeof v === "string") clean[k] = v;
+        }
+        setDrafts(clean);
+      }
     } catch {
       // Ignore storage errors
     }
@@ -122,6 +132,20 @@ export default function MainsStudioIsland() {
       }
     })();
   }, []);
+
+  function updateDraft(itemId: string, value: string) {
+    setDrafts((prev) => {
+      const next = { ...prev, [itemId]: value };
+      if (!value) delete next[itemId];
+      try {
+        if (Object.keys(next).length === 0) localStorage.removeItem(DRAFTS_STORAGE_KEY);
+        else localStorage.setItem(DRAFTS_STORAGE_KEY, JSON.stringify(next));
+      } catch {
+        // Ignore quota errors
+      }
+      return next;
+    });
+  }
 
   useEffect(() => {
     if (!timerRunning) return;
@@ -269,9 +293,7 @@ export default function MainsStudioIsland() {
                 <textarea
                   rows={4}
                   value={draft}
-                  onInput={(e) =>
-                    setDrafts((prev) => ({ ...prev, [ans.id]: (e.target as HTMLTextAreaElement).value }))
-                  }
+                  onInput={(e) => updateDraft(ans.id, (e.target as HTMLTextAreaElement).value)}
                   placeholder={`Write your ${ans.word_limit}-word structured answer (Intro → Core Facts → Conclusion) in English or Malayalam...`}
                   style="width:100%; padding:0.55rem 0.7rem; border:1px solid var(--border-subtle); border-radius:8px; font:inherit; line-height:1.55;"
                 />
@@ -374,9 +396,7 @@ export default function MainsStudioIsland() {
                 <textarea
                   rows={4}
                   value={draft}
-                  onInput={(e) =>
-                    setDrafts((prev) => ({ ...prev, [cs.id]: (e.target as HTMLTextAreaElement).value }))
-                  }
+                  onInput={(e) => updateDraft(cs.id, (e.target as HTMLTextAreaElement).value)}
                   placeholder="Structure: 1) Immediate Triage → 2) Legal/Statutory Procedure → 3) Stakeholder Dialogue → 4) Long-Term Systemic Reform..."
                   style="width:100%; padding:0.55rem 0.7rem; border:1px solid var(--border-subtle); border-radius:8px; font:inherit; line-height:1.55;"
                 />
@@ -457,9 +477,7 @@ export default function MainsStudioIsland() {
                 <textarea
                   rows={3}
                   value={draft}
-                  onInput={(e) =>
-                    setDrafts((prev) => ({ ...prev, [tr.id]: (e.target as HTMLTextAreaElement).value }))
-                  }
+                  onInput={(e) => updateDraft(tr.id, (e.target as HTMLTextAreaElement).value)}
                   placeholder="Write your administrative translation or précis here..."
                   style="width:100%; padding:0.5rem 0.7rem; border:1px solid var(--border-subtle); border-radius:8px; font:inherit;"
                 />

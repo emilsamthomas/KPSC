@@ -8,6 +8,7 @@ const analytics = catalog.paper_analytics;
 const totals = analytics.totals;
 const sortedPapers = [...catalog.papers].sort((a, b) => b.year - a.year || a.paper_id.localeCompare(b.paper_id));
 const years = sortedPapers.map((p) => p.year);
+const uniqueYears = Array.from(new Set(years)).sort((a, b) => b - a);
 const yearSpan = years.length > 0 ? `${Math.min(...years)}–${Math.max(...years)}` : "2016–2026";
 ---
 <BaseLayout
@@ -39,12 +40,29 @@ const yearSpan = years.length > 0 ? `${Math.min(...years)}–${Math.max(...years
     <p style="margin-top:0; font-size:0.92rem; color:var(--muted);">
       Open any paper for full question-by-question HTML with inline final keys, provisional-vs-final diffs, and SCERT page deep-links — or launch it directly as a 75-minute timed mock.
     </p>
-    <div class="paper-grid">
+    <div style="display:flex; flex-wrap:wrap; gap:0.45rem; align-items:center; margin-bottom:0.75rem;">
+      <input
+        id="paper-grid-search"
+        type="search"
+        aria-label="Filter solved papers by title, post, or code"
+        placeholder={`Filter ${sortedPapers.length} solved papers (e.g. LDC, Degree, Police, 054/2026)…`}
+        style="flex:1 1 240px; min-width:0; padding:0.42rem 0.7rem; border:1px solid var(--border-subtle); border-radius:8px; background:var(--surface); color:var(--text);"
+      />
+      <select id="paper-grid-year" aria-label="Filter solved papers by year">
+        <option value="all">All Years</option>
+        {uniqueYears.map((y) => <option value={String(y)}>{y}</option>)}
+      </select>
+      <span id="paper-grid-count" class="badge badge-accent">{sortedPapers.length} papers</span>
+    </div>
+    <p id="paper-grid-empty" style="display:none; margin:0 0 0.65rem; font-size:0.9rem; color:var(--muted);">
+      No solved papers match your search. Clear the filter to browse all {sortedPapers.length} papers.
+    </p>
+    <div id="paper-grid-list" class="paper-grid">
       {sortedPapers.map((p) => {
         const pt = getPaperTitle(p.paper_id, p.year, p.question_paper_code);
         const diffs = p.summary.changed_count + p.summary.cancelled_count;
         return (
-          <div class="paper-card">
+          <div class="paper-card" data-y={String(p.year)}>
             <div class="paper-card-meta">
               <span class="badge badge-accent">{p.year} · {p.question_paper_code}{diffs > 0 ? ` · ${diffs} diffs` : ""}</span>
             </div>
@@ -59,6 +77,38 @@ const yearSpan = years.length > 0 ? `${Math.min(...years)}–${Math.max(...years
       })}
     </div>
   </section>
+
+  <script is:inline>
+    (function () {
+      var qEl = document.getElementById("paper-grid-search");
+      var yEl = document.getElementById("paper-grid-year");
+      var cEl = document.getElementById("paper-grid-count");
+      var eEl = document.getElementById("paper-grid-empty");
+      var cards = Array.from(document.querySelectorAll("#paper-grid-list .paper-card"));
+      var norm = function (s) { return s.normalize("NFC").toLowerCase().replace(/[\/\-_]+/g, " "); };
+      var hay = cards.map(function (c) { return norm(c.textContent || ""); });
+      function run() {
+        var q = norm((qEl && qEl.value) || "").trim();
+        var toks = q ? q.split(/\s+/).filter(Boolean) : [];
+        var yr = (yEl && yEl.value) || "all";
+        var n = 0;
+        for (var i = 0; i < cards.length; i++) {
+          var ok = (yr === "all" || cards[i].getAttribute("data-y") === yr);
+          if (ok && toks.length) {
+            for (var j = 0; j < toks.length; j++) {
+              if (hay[i].indexOf(toks[j]) === -1) { ok = false; break; }
+            }
+          }
+          cards[i].style.display = ok ? "" : "none";
+          if (ok) n++;
+        }
+        if (cEl) cEl.textContent = n + " of " + cards.length + " papers";
+        if (eEl) eEl.style.display = n === 0 ? "" : "none";
+      }
+      if (qEl) qEl.addEventListener("input", run);
+      if (yEl) yEl.addEventListener("change", run);
+    })();
+  </script>
 
   {analytics.topic_weightage.length > 0 && (
     <section class="card">

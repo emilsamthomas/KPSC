@@ -3,12 +3,17 @@ import type { ExamCalendarDocument } from "@kpsc/core/calendar-ics";
 import {
   generateUserAlerts,
   prioritizeTargetExams,
-  type PrioritizedTargetExamOption,
 } from "@kpsc/core/alerts";
 import { computeHonestReadiness, type ExamReadinessTargetMeta } from "@kpsc/core/readiness";
 import { computeStudyStreak } from "@kpsc/core/study-state";
-import type { ThulasiApplication, ThulasiTrackerStore } from "@kpsc/core/thulasi-tracker";
-import { loadStudyState, saveStudyState } from "../lib/studyEngine.ts";
+import type { ThulasiApplication } from "@kpsc/core/thulasi-tracker";
+import { loadStudyState } from "../lib/studyEngine.ts";
+import {
+  TARGET_EXAM_EVENT,
+  publishPrioritizedTargetExams,
+  readManualTargetExam,
+  readThulasiApplications,
+} from "../lib/targetExamBus.ts";
 
 interface Props {
   exams: ExamReadinessTargetMeta[];
@@ -40,8 +45,6 @@ interface NextBestAction {
 
 const ACTIVE_MOCK_STORAGE_KEY = "kpsc_active_mock_v1";
 const ACTIVE_MOCK_MAX_AGE_MS = 6 * 60 * 60 * 1000;
-const THULASI_STORAGE_KEY = "kpsc_thulasi_applications_v1";
-const MANUAL_TARGET_STORAGE_KEY = "kpsc_pulse_target_exam_v1";
 
 function formatRemainingClock(seconds: number): string {
   const safe = Math.max(0, Math.floor(seconds));
@@ -52,40 +55,6 @@ function formatRemainingClock(seconds: number): string {
 
 function stripTrailingArrow(label: string): string {
   return label.replace(/\s*→\s*$/, "").trim();
-}
-
-function readThulasiApplications(): ThulasiApplication[] {
-  if (typeof window === "undefined") return [];
-  try {
-    const raw = window.localStorage.getItem(THULASI_STORAGE_KEY);
-    if (!raw) return [];
-    const parsed = JSON.parse(raw) as Partial<ThulasiTrackerStore>;
-    return Array.isArray(parsed?.applications) ? parsed.applications : [];
-  } catch {
-    return [];
-  }
-}
-
-function readManualTargetExam(): string | null {
-  if (typeof window === "undefined") return null;
-  try {
-    const val = window.localStorage.getItem(MANUAL_TARGET_STORAGE_KEY);
-    return val && val.trim() ? val.trim() : null;
-  } catch {
-    return null;
-  }
-}
-
-function formatAppliedOptionLabel(opt: PrioritizedTargetExamOption): string {
-  if (opt.days_until !== null) {
-    const kindLabel = opt.next_date_kind === "confirmation" ? "Confirm" : "Exam";
-    const dayLabel = opt.days_until === 0 ? "today" : `in ${opt.days_until}d`;
-    return `${opt.exam.title_en} — ${kindLabel} ${dayLabel}`;
-  }
-  if (opt.category_numbers.length > 0) {
-    return `${opt.exam.title_en} — Applied (Cat. ${opt.category_numbers[0]})`;
-  }
-  return `${opt.exam.title_en} — Applied`;
 }
 
 export default function TodayPulseStripIsland({ exams, calendar }: Props) {
@@ -145,34 +114,24 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
       // ignore storage errors
     }
 
-    const handleStorage = () => {
+    const handleSync = () => {
       setThulasiApps(readThulasiApplications());
       setManualExamId(readManualTargetExam());
       setStateTick((t) => t + 1);
     };
-    window.addEventListener("storage", handleStorage);
-    return () => window.removeEventListener("storage", handleStorage);
+    window.addEventListener("storage", handleSync);
+    window.addEventListener(TARGET_EXAM_EVENT, handleSync);
+    return () => {
+      window.removeEventListener("storage", handleSync);
+      window.removeEventListener(TARGET_EXAM_EVENT, handleSync);
+    };
   }, []);
 
-  const handleSelectTargetExam = (nextExamId: string) => {
-    setManualExamId(nextExamId);
-    try {
-      window.localStorage.setItem(MANUAL_TARGET_STORAGE_KEY, nextExamId);
-    } catch {
-      // ignore storage errors
-    }
-    try {
-      const st = loadStudyState();
-      st.profile = {
-        ...st.profile,
-        exam_id: nextExamId,
-        updated_at: new Date().toISOString(),
-      };
-      saveStudyState(st);
-    } catch {
-      // ignore storage errors
-    }
-    setStateTick((t) => t + 1);
+  const focusHeroTargetPicker = () => {
+    const el = document.getElementById("home-target-exam-select") as HTMLSelectElement | null;
+    if (!el) return;
+    el.scrollIntoView({ behavior: "smooth", block: "center" });
+    setTimeout(() => el.focus(), 180);
   };
 
   const summary = useMemo(() => {
@@ -307,6 +266,10 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
     };
   }, [exams, calendar, thulasiApps, manualExamId, stateTick, interruptedMock]);
 
+  useEffect(() => {
+    publishPrioritizedTargetExams(summary.prioritized);
+  }, [summary.prioritized]);
+
   const activeBadgeText =
     summary.activeOption?.group === "applied"
       ? summary.activeOption.days_until !== null
@@ -324,37 +287,20 @@ export default function TodayPulseStripIsland({ exams, calendar }: Props) {
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
         <div style="display:flex; align-items:center; flex-wrap:wrap; gap:0.45rem;">
           <strong style="font-size:0.98rem;">Today&apos;s Study Pulse</strong>
-          <label
-            style="display:inline-flex; align-items:center; gap:0.35rem; font-size:0.82rem; color:var(--muted); max-width:100%;"
+          <span
+            data-pulse-target-exam={summary.readiness.exam_id}
+            style="display:inline-flex; align-items:center; gap:0.35rem; font-size:0.82rem; padding:0.18rem 0.55rem; border-radius:999px; border:1px solid var(--border); background:var(--surface-alt); color:var(--text);"
           >
-            <span>Target:</span>
-            <select
-              aria-label="Target Exam"
-              data-target-exam-select="true"
-              value={summary.readiness.exam_id}
-              onChange={(e) => handleSelectTargetExam((e.currentTarget as HTMLSelectElement).value)}
-              style="font-size:0.82rem; font-weight:600; padding:0.2rem 0.45rem; border-radius:6px; border:1px solid var(--border); background:var(--surface-alt); color:var(--ink); max-width:min(320px, 68vw);"
+            <span style="color:var(--muted);">Target:</span>
+            <strong>{summary.readiness.exam_title}</strong>
+            <button
+              type="button"
+              onClick={focusHeroTargetPicker}
+              style="border:none; background:transparent; color:var(--accent); font-weight:700; font-size:0.78rem; padding:0 0.15rem; cursor:pointer; text-decoration:underline; min-height:auto;"
             >
-              {summary.prioritized.applied.length > 0 && (
-                <optgroup label={`Applied (${summary.prioritized.applied.length}) — Nearest First`}>
-                  {summary.prioritized.applied.map((opt) => (
-                    <option key={opt.exam.exam_id} value={opt.exam.exam_id}>
-                      {formatAppliedOptionLabel(opt)}
-                    </option>
-                  ))}
-                </optgroup>
-              )}
-              {summary.prioritized.eligible.length > 0 && (
-                <optgroup label={`Eligible Exams (${summary.prioritized.eligible.length})`}>
-                  {summary.prioritized.eligible.map((opt) => (
-                    <option key={opt.exam.exam_id} value={opt.exam.exam_id}>
-                      {opt.exam.title_en}
-                    </option>
-                  ))}
-                </optgroup>
-              )}
-            </select>
-          </label>
+              Change ↓
+            </button>
+          </span>
           <span
             class={summary.activeOption?.group === "applied" ? "badge badge-ok" : "badge"}
             data-target-exam-status="true"

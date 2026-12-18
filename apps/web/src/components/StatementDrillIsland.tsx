@@ -43,6 +43,36 @@ function fnv1a32(str: string, seed: number): number {
   return h;
 }
 
+const DRILL_ANSWERS_KEY = "kpsc_statement_drills_answers_v1";
+
+function loadSavedDrillAnswers(): Record<string, "A" | "B" | "C" | "D"> {
+  if (typeof window === "undefined") return {};
+  try {
+    const raw = window.localStorage.getItem(DRILL_ANSWERS_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as Record<string, unknown>;
+    const clean: Record<string, "A" | "B" | "C" | "D"> = {};
+    for (const [k, v] of Object.entries(parsed)) {
+      if (v === "A" || v === "B" || v === "C" || v === "D") clean[k] = v;
+    }
+    return clean;
+  } catch {
+    return {};
+  }
+}
+
+function saveDrillAnswers(next: Record<string, "A" | "B" | "C" | "D">): void {
+  if (typeof window === "undefined") return;
+  try {
+    const entries = Object.entries(next);
+    const trimmed = entries.length > 1000 ? Object.fromEntries(entries.slice(-1000)) : next;
+    if (entries.length === 0) window.localStorage.removeItem(DRILL_ANSWERS_KEY);
+    else window.localStorage.setItem(DRILL_ANSWERS_KEY, JSON.stringify(trimmed));
+  } catch {
+    // ignore quota errors
+  }
+}
+
 export default function StatementDrillIsland() {
   const [drills, setDrills] = useState<DrillQuestion[]>([]);
   const [counts, setCounts] = useState<Record<string, number>>({});
@@ -55,6 +85,7 @@ export default function StatementDrillIsland() {
   const [shuffleSeed, setShuffleSeed] = useState<number>(0);
 
   useEffect(() => {
+    setAnswers(loadSavedDrillAnswers());
     const map: Record<string, boolean> = {};
     for (const b of loadStudyState().bookmarks) map[b.question_id] = true;
     setBookmarked(map);
@@ -107,27 +138,27 @@ export default function StatementDrillIsland() {
   }, [drills, answers]);
 
   function onPick(q: DrillQuestion, opt: "A" | "B" | "C" | "D") {
-    const firstTime = !answers[q.question_id];
-    setAnswers((prev) => ({ ...prev, [q.question_id]: opt }));
-    if (firstTime) {
-      const cOpt = q.options[q.correct_option];
-      recordQuestionAttempt({
-        question_id: `drill:${q.question_id}`,
-        lesson_id: q.lesson_id,
-        topic_id: q.topic_id,
-        module_id: q.module_id,
-        source_label: q.source_label,
-        stem_en: q.stem.en ?? q.stem.ml ?? "",
-        stem_ml: q.stem.ml ?? q.stem.en ?? "",
-        options: q.options,
-        chosen_option: opt,
-        correct_option: q.correct_option,
-        correct_text_en: cOpt?.en ?? cOpt?.ml ?? "",
-        correct_text_ml: cOpt?.ml ?? cOpt?.en ?? "",
-        explanation_en: q.explanation?.en ?? "",
-        explanation_ml: q.explanation?.ml ?? q.explanation?.en ?? "",
-      });
-    }
+    if (answers[q.question_id]) return;
+    const next = { ...answers, [q.question_id]: opt };
+    setAnswers(next);
+    saveDrillAnswers(next);
+    const cOpt = q.options[q.correct_option];
+    recordQuestionAttempt({
+      question_id: `drill:${q.question_id}`,
+      lesson_id: q.lesson_id,
+      topic_id: q.topic_id,
+      module_id: q.module_id,
+      source_label: q.source_label,
+      stem_en: q.stem.en ?? q.stem.ml ?? "",
+      stem_ml: q.stem.ml ?? q.stem.en ?? "",
+      options: q.options,
+      chosen_option: opt,
+      correct_option: q.correct_option,
+      correct_text_en: cOpt?.en ?? cOpt?.ml ?? "",
+      correct_text_ml: cOpt?.ml ?? cOpt?.en ?? "",
+      explanation_en: q.explanation?.en ?? "",
+      explanation_ml: q.explanation?.ml ?? q.explanation?.en ?? "",
+    });
   }
 
   if (loading) {
@@ -185,6 +216,19 @@ export default function StatementDrillIsland() {
           <button type="button" class="btn" onClick={() => setShuffleSeed((s) => s + 1)}>
             🔀 Shuffle Queue
           </button>
+          {(score.correct + score.wrong) > 0 && (
+            <button
+              type="button"
+              class="btn"
+              data-reset-drills="true"
+              onClick={() => {
+                setAnswers({});
+                saveDrillAnswers({});
+              }}
+            >
+              ↺ Reset Answers
+            </button>
+          )}
         </div>
         <p style="margin:0; font-size:0.86rem; color:var(--muted);">
           Every wrong answer automatically enters your <a href="/mistakes/">Personal Mistake Vault</a> &amp; <a href="/planner/">Study Planner</a>.
@@ -257,7 +301,8 @@ export default function StatementDrillIsland() {
                     key={opt}
                     type="button"
                     class="btn"
-                    style={`text-align:left; background:${bg}; border:${border};`}
+                    disabled={Boolean(picked)}
+                    style={`text-align:left; background:${bg}; border:${border}; opacity:1;`}
                     onClick={() => onPick(q, opt)}
                   >
                     <strong>({opt})</strong> {val?.ml || val?.en || ""}

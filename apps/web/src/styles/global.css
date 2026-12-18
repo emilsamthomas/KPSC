@@ -754,7 +754,15 @@ footer.site-footer {
   body { padding-bottom: 4.5rem; }
   .search-kbd, .search-label, .display-label, .brand-ml, .nav-primary-link { display: none; }
   .brand { font-size: 0.94rem; }
-  .header-row { gap: 0.3rem; }
+  .header-row { gap: 0.3rem; position: relative; }
+  .nav-more { position: static; }
+  .nav-more-menu {
+    left: 0;
+    right: 0;
+    top: calc(100% + 0.3rem);
+    min-width: 0;
+    max-height: calc(100vh - 9.5rem);
+  }
   .header-icon-btn, .search-trigger, .nav-more-btn { padding: 0.28rem 0.45rem; font-size: 0.78rem; min-height: 34px; }
   main button, main a.btn, main select, main input:not([type="checkbox"]):not([type="radio"]) { min-height: 40px; }
   .mobile-bottom-nav {
@@ -847,6 +855,77 @@ footer.site-footer {
 .pyq-card {
   content-visibility: auto;
   contain-intrinsic-size: auto 260px;
+}
+
+/* Programmatic Topic Practice Sheets (/practice/[exam]/[topic]/) — Study Sheet vs. Test Yourself Quiz Mode */
+.practice-opt {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.45rem 0.6rem;
+  cursor: default;
+  opacity: 1;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.practice-opt:disabled {
+  opacity: 1;
+  color: var(--text);
+  background: var(--surface);
+}
+.practice-opt-ml {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 0.12rem;
+}
+.practice-opt-correct,
+.practice-opt-correct:disabled {
+  border: 1.5px solid var(--ok-border);
+  background: var(--ok-bg);
+  color: var(--ok-text);
+}
+.practice-opt-correct .practice-ans-check {
+  color: var(--ok-text);
+}
+.practice-opt-correct .practice-opt-ml {
+  color: var(--ok-text);
+  opacity: 0.9;
+}
+#practice-sheet-root[data-sheet-mode="quiz"][data-revealed-all="false"] article.practice-mcq-card:not([data-picked]) .practice-ans-badge,
+#practice-sheet-root[data-sheet-mode="quiz"][data-revealed-all="false"] article.practice-mcq-card:not([data-picked]) .practice-ans-check,
+#practice-sheet-root[data-sheet-mode="quiz"][data-revealed-all="false"] article.practice-mcq-card:not([data-picked]) .practice-explanation {
+  display: none;
+}
+#practice-sheet-root[data-sheet-mode="quiz"][data-revealed-all="false"] article.practice-mcq-card:not([data-picked]) .practice-opt-correct {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+#practice-sheet-root[data-sheet-mode="quiz"][data-revealed-all="false"] article.practice-mcq-card:not([data-picked]) .practice-opt-correct .practice-opt-ml {
+  color: var(--muted);
+  opacity: 1;
+}
+#practice-sheet-root[data-sheet-mode="quiz"][data-revealed-all="false"] article.practice-mcq-card:not([data-picked]) .practice-opt {
+  cursor: pointer;
+}
+#practice-sheet-root[data-sheet-mode="quiz"][data-revealed-all="false"] article.practice-mcq-card:not([data-picked]) .practice-opt:hover,
+#practice-sheet-root[data-sheet-mode="quiz"][data-revealed-all="false"] article.practice-mcq-card:not([data-picked]) .practice-opt:focus-visible {
+  border-color: var(--accent);
+  background: var(--surface-alt);
+}
+#practice-sheet-root[data-sheet-mode="quiz"] .practice-opt[data-wrong-pick="true"],
+#practice-sheet-root[data-sheet-mode="quiz"] .practice-opt[data-wrong-pick="true"]:disabled {
+  border: 1.5px solid var(--err-border);
+  background: var(--err-bg);
+  color: var(--err-text);
+}
+#practice-sheet-root[data-sheet-mode="quiz"] .practice-opt[data-wrong-pick="true"] .practice-opt-ml {
+  color: var(--err-text);
+  opacity: 0.9;
 }
 
 @media print {

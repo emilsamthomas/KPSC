@@ -232,6 +232,113 @@ for (const paper of papers) {
   }
 }
 
+const TEXTBOOK_SEARCH_STOPWORDS = new Set([
+  "the", "and", "for", "with", "that", "this", "from", "which", "what", "who", "was", "were",
+  "are", "has", "have", "into", "about", "not", "but", "can", "all", "their", "there", "they",
+  "them", "you", "your", "our", "its", "his", "her", "one", "two", "also", "may", "such",
+  "these", "those", "other", "some", "more", "most", "than", "when", "where", "how", "why",
+  "been", "being", "would", "could", "should", "will", "shall", "each", "between", "through",
+  "under", "over", "after", "before", "during", "many", "much", "only", "very", "used", "using",
+  "make", "made", "like", "well", "part", "form", "called", "known", "given", "different",
+  "important", "following", "figure", "table", "chapter", "activity", "questions", "answer",
+  "find", "discuss", "write", "study", "example", "class", "standard", "page", "textbook",
+  "unit", "section", "exercise", "note", "notes", "read", "look", "list", "show", "shown",
+]);
+
+function extractSearchTerms(text: string): string[] {
+  return text
+    .normalize("NFC")
+    .toLowerCase()
+    .replace(/[^\p{L}\p{M}\p{N}\s]/gu, " ")
+    .split(/\s+/)
+    .filter((w) => {
+      if (!w || /^\d+$/.test(w) || TEXTBOOK_SEARCH_STOPWORDS.has(w)) return false;
+      const isMl = /[\u0D00-\u0D7F]/.test(w);
+      return isMl ? w.length >= 3 : w.length >= 4;
+    });
+}
+
+const rawChapterIndexDocs: Array<{
+  tb: string;
+  n: number;
+  p: number;
+  e: number;
+  en: string;
+  ml: string;
+  tf: Map<string, number>;
+}> = [];
+const chapterDocFreq = new Map<string, number>();
+
+for (const tb of textbooks) {
+  const chList =
+    Array.isArray(tb.chapters) && tb.chapters.length > 0
+      ? tb.chapters
+      : [{ chapter_no: 1, title: tb.subject, page_start: 1, page_end: tb.total_pages || 999 }];
+  const pyqMap = textbookChapterPyqs.get(tb.textbook_id);
+  for (const ch of chList) {
+    const tf = new Map<string, number>();
+    const chPages = (tb.pages ?? []).filter(
+      (pg) => pg.page_no >= ch.page_start && pg.page_no <= ch.page_end && pg.text_nfc.trim().length > 0,
+    );
+    for (const pg of chPages) {
+      for (const tok of extractSearchTerms(pg.text_nfc)) {
+        tf.set(tok, (tf.get(tok) ?? 0) + 1);
+      }
+    }
+    const chPyqs = pyqMap?.get(String(ch.chapter_no)) ?? [];
+    for (const pq of chPyqs) {
+      const stem = (pq.stem as { en?: string; ml?: string } | undefined);
+      const combined = `${stem?.en ?? ""} ${stem?.ml ?? ""}`;
+      for (const tok of extractSearchTerms(combined)) {
+        tf.set(tok, (tf.get(tok) ?? 0) + 2);
+      }
+    }
+    for (const tok of tf.keys()) {
+      chapterDocFreq.set(tok, (chapterDocFreq.get(tok) ?? 0) + 1);
+    }
+    rawChapterIndexDocs.push({
+      tb: tb.textbook_id,
+      n: ch.chapter_no,
+      p: ch.page_start,
+      e: ch.page_end,
+      en: ch.title?.en ?? ch.title?.ml ?? `Chapter ${ch.chapter_no}`,
+      ml: ch.title?.ml && ch.title.ml !== ch.title.en ? ch.title.ml : "",
+      tf,
+    });
+  }
+}
+
+const totalIndexedChapters = Math.max(1, rawChapterIndexDocs.length);
+const textbookSearchIndex = {
+  version: 1,
+  total_chapters: rawChapterIndexDocs.length,
+  chapters: rawChapterIndexDocs.map((doc) => {
+    const entries = Array.from(doc.tf.entries());
+    const byTfIdf = entries
+      .map(([w, count]) => {
+        const idf = Math.log((totalIndexedChapters + 1) / ((chapterDocFreq.get(w) ?? 1) + 1));
+        return [w, (1 + Math.log(count)) * idf] as const;
+      })
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 45)
+      .map(([w]) => w);
+    const byFreq = entries
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 15)
+      .map(([w]) => w);
+    const keywords = Array.from(new Set([...byTfIdf, ...byFreq])).join(" ");
+    return {
+      tb: doc.tb,
+      n: doc.n,
+      p: doc.p,
+      e: doc.e,
+      en: doc.en,
+      ...(doc.ml ? { ml: doc.ml } : {}),
+      k: keywords,
+    };
+  }),
+};
+
 const textbookIndex = textbooks
   .map((tb) => {
     const nonEmptyPages = (tb.pages ?? []).filter((p) => p.text_nfc.trim().length > 0);
@@ -490,7 +597,7 @@ await Promise.all([
   pruneStaleShards(publicPapersDir, new Set(papers.map((p) => `${p.paper_id}.json`))),
   pruneStaleShards(
     publicTextbooksDir,
-    new Set(["index.json", ...textbooks.map((tb) => `${tb.textbook_id}.json`)]),
+    new Set(["index.json", "search-index.json", ...textbooks.map((tb) => `${tb.textbook_id}.json`)]),
   ),
   pruneStaleShards(publicLessonsDir, new Set(publishedLessons.map((l) => `${l.lesson_id}.json`))),
   rm(path.join(publicDataDir, "catalog.json"), { force: true }),
@@ -554,6 +661,11 @@ const writeTasks: Array<() => Promise<void>> = [
   () => writeFile(
     path.join(publicTextbooksDir, "index.json"),
     `${JSON.stringify({ total: textbookIndex.length, indexed_pages: indexedTextbookPages, textbooks: textbookIndex })}\n`,
+    "utf8",
+  ),
+  () => writeFile(
+    path.join(publicTextbooksDir, "search-index.json"),
+    `${JSON.stringify(textbookSearchIndex)}\n`,
     "utf8",
   ),
   ...textbooks.map((tb) => () =>

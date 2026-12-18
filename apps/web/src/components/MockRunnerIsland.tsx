@@ -3,6 +3,7 @@ import { computeHonestReadiness, type HonestReadinessReport } from "@kpsc/core/r
 import type { ReadinessMockAttempt } from "@kpsc/core/study-state";
 import { getSafeTargetForExam } from "../lib/examTargets.ts";
 import { loadStudyState, recordQuestionAttemptsBatch, saveStudyState, toggleBookmark } from "../lib/studyEngine.ts";
+import { readPreferredTargetExamId } from "../lib/targetExamBus.ts";
 import ScorecardShareBar from "./ScorecardShareBar.tsx";
 
 interface ExamProp {
@@ -485,6 +486,7 @@ export default function MockRunnerIsland({ exams }: Props) {
   const [showAllReview, setShowAllReview] = useState(false);
   const [reviewFilter, setReviewFilter] = useState<"all" | "wrong_or_skipped">("all");
   const [focusedIdx, setFocusedIdx] = useState(0);
+  const [confirmEmptySubmit, setConfirmEmptySubmit] = useState(false);
   const activeSectionRef = useRef(activeSectionId);
   activeSectionRef.current = activeSectionId;
 
@@ -725,6 +727,14 @@ export default function MockRunnerIsland({ exams }: Props) {
         const examParam = params.get("exam");
         if (examParam && exams.some((e) => e.exam_id === examParam)) {
           setSelectedExamId(examParam);
+        } else {
+          const validIds = exams.map((e) => e.exam_id);
+          const preferred = readPreferredTargetExamId(validIds);
+          if (preferred) {
+            setSelectedExamId(preferred);
+          } else if (validIds.includes("degree-prelims")) {
+            setSelectedExamId("degree-prelims");
+          }
         }
         const paperParam = params.get("paper");
         if (paperParam) {
@@ -1461,11 +1471,57 @@ export default function MockRunnerIsland({ exams }: Props) {
               >
                 {showOmrPalette ? "Hide OMR Grid" : `OMR Grid (${questions.length})`}
               </button>
-              <button type="button" class="btn btn-primary" onClick={() => setPhase("results")}>
+              <button
+                type="button"
+                class="btn btn-primary"
+                data-submit-mock-btn="true"
+                onClick={() => {
+                  if (answeredCount === 0) {
+                    setConfirmEmptySubmit(true);
+                    return;
+                  }
+                  setConfirmEmptySubmit(false);
+                  setPhase("results");
+                }}
+              >
                 Submit Mock
               </button>
             </div>
           </div>
+
+          {confirmEmptySubmit && answeredCount === 0 && (
+            <div
+              role="alert"
+              data-empty-submit-guard="true"
+              style="margin-top:0.65rem; padding:0.6rem 0.8rem; border-radius:8px; border:1px solid var(--warn-border); background:var(--warn-bg); color:var(--warn-text); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.55rem;"
+            >
+              <span style="font-size:0.86rem; font-weight:600;">
+                ⚠️ You haven&apos;t answered any questions yet (0 / {questions.length}). Are you sure you want to submit an empty mock?
+              </span>
+              <div style="display:flex; gap:0.4rem; flex-wrap:wrap;">
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  style="font-size:0.82rem; padding:0.28rem 0.65rem;"
+                  onClick={() => setConfirmEmptySubmit(false)}
+                >
+                  Keep Taking Mock
+                </button>
+                <button
+                  type="button"
+                  class="btn"
+                  data-confirm-empty-submit-btn="true"
+                  style="font-size:0.82rem; padding:0.28rem 0.65rem;"
+                  onClick={() => {
+                    setConfirmEmptySubmit(false);
+                    setPhase("results");
+                  }}
+                >
+                  Submit Empty Mock Anyway
+                </button>
+              </div>
+            </div>
+          )}
 
           {showOmrPalette && (
             <div class="omr-grid" role="navigation" aria-label="OMR Question Palette">

@@ -38,6 +38,7 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
   const [examDate, setExamDate] = useState(state.profile.exam_date);
   const [hoursPerDay, setHoursPerDay] = useState(2);
   const [language, setLanguage] = useState<StudyLanguage>("bilingual");
+  const [profileError, setProfileError] = useState<string | null>(null);
 
   // Backup import/export feedback
   const [backupMsg, setBackupMsg] = useState<string | null>(null);
@@ -189,12 +190,31 @@ function readLsJson<T>(key: string): T | undefined {
 
   function handleSaveProfile(e: Event) {
     e.preventDefault();
+    const formEl = e.currentTarget as HTMLFormElement | null;
+    const domDate = formEl?.querySelector<HTMLInputElement>('input[type="date"]')?.value;
+    const domHours = formEl?.querySelector<HTMLInputElement>('input[type="number"]')?.value;
+    const todayIso = todayDateStr();
+    const cleanedDate = (domDate !== undefined ? domDate : examDate || "").trim();
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(cleanedDate) || Number.isNaN(Date.parse(`${cleanedDate}T00:00:00`))) {
+      setProfileError("Please choose a valid target exam date.");
+      return;
+    }
+    if (cleanedDate < todayIso) {
+      setProfileError(`Target exam date (${cleanedDate}) cannot be in the past. Please pick today (${todayIso}) or a future date.`);
+      return;
+    }
+    const parsedHours = Number(domHours !== undefined && domHours !== "" ? domHours : hoursPerDay);
+    if (!Number.isFinite(parsedHours) || parsedHours < 0.5 || parsedHours > 12) {
+      setProfileError("Daily study hours must be between 0.5 and 12 hours.");
+      return;
+    }
+    setProfileError(null);
     const next: StudyEngineState = {
       ...state,
       profile: {
         exam_id: examId,
-        exam_date: examDate || state.profile.exam_date,
-        hours_per_day: Math.max(0.5, Math.min(12, Number(hoursPerDay) || 2)),
+        exam_date: cleanedDate,
+        hours_per_day: Math.round(parsedHours * 2) / 2,
         language,
         onboarded: true,
         updated_at: new Date().toISOString(),
@@ -390,11 +410,21 @@ function readLsJson<T>(key: string): T | undefined {
     <section style="display:grid; gap:1rem;">
       {/* 1. Onboarding / Study Profile Setup */}
       {editingProfile ? (
-        <form class="card" onSubmit={handleSaveProfile} style="border-left:4px solid var(--accent);">
+        <form class="card" noValidate onSubmit={handleSaveProfile} style="border-left:4px solid var(--accent);">
           <h2 style="margin-top:0;">Set Up Your Decision-Free Study System (30 seconds)</h2>
           <p style="margin-top:0; font-size:0.92rem; color:var(--muted);">
             Answer 4 quick questions. We will decide what you study every day based on your actual accuracy and mistakes.
           </p>
+
+          {profileError && (
+            <div
+              role="alert"
+              data-planner-error="true"
+              style="margin-bottom:0.75rem; padding:0.55rem 0.75rem; border-radius:8px; border:1px solid var(--err-border); background:var(--err-bg); color:var(--err-text); font-size:0.86rem; font-weight:600;"
+            >
+              ⚠️ {profileError}
+            </div>
+          )}
 
           <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.75rem; margin-bottom:0.85rem;">
             <label style="display:flex; flex-direction:column; gap:0.25rem; font-weight:600; font-size:0.9rem;">
@@ -412,8 +442,12 @@ function readLsJson<T>(key: string): T | undefined {
               2. Target Exam Date
               <input
                 type="date"
+                min={todayDateStr()}
                 value={examDate}
-                onInput={(e) => setExamDate((e.target as HTMLInputElement).value)}
+                onInput={(e) => {
+                  setExamDate((e.target as HTMLInputElement).value);
+                  if (profileError) setProfileError(null);
+                }}
                 required
               />
             </label>
@@ -426,7 +460,10 @@ function readLsJson<T>(key: string): T | undefined {
                 max="12"
                 step="0.5"
                 value={hoursPerDay}
-                onInput={(e) => setHoursPerDay(Number((e.target as HTMLInputElement).value))}
+                onInput={(e) => {
+                  setHoursPerDay(Number((e.target as HTMLInputElement).value));
+                  if (profileError) setProfileError(null);
+                }}
                 required
               />
             </label>

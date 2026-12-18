@@ -1,12 +1,20 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
+import type { PrioritizedTargetExamsResult } from "@kpsc/core/alerts";
 import {
   computeStreak,
   createDefaultStudyState,
   loadStudyState,
-  saveStudyState,
   todayDateStr,
   type StudyEngineState,
 } from "../lib/studyEngine.ts";
+import {
+  PRIORITIZED_EXAMS_EVENT,
+  TARGET_EXAM_EVENT,
+  formatAppliedExamOptionLabel,
+  getPublishedPrioritizedTargetExams,
+  readManualTargetExam,
+  setGlobalTargetExamId,
+} from "../lib/targetExamBus.ts";
 
 export interface HomeExamSummary {
   exam_id: string;
@@ -52,20 +60,49 @@ interface Props {
   };
 }
 
-export default function ExamHomeWorkspaceIsland({ exams, initialLessons, initialPapers, totals }: Props) {
+export default function ExamHomeWorkspaceIsland({
+  exams,
+  initialLessons,
+  initialPapers,
+  totals,
+}: Props) {
   const [state, setState] = useState<StudyEngineState>(() => createDefaultStudyState());
-  const [selectedExamId, setSelectedExamId] = useState<string>(exams[0]?.exam_id ?? "sslc-prelims-ldc");
+  const [prioritized, setPrioritized] = useState<PrioritizedTargetExamsResult | null>(null);
+  const [manualExamId, setManualExamId] = useState<string | null>(null);
   const [lessons, setLessons] = useState<HomeLessonSummary[]>(initialLessons);
   const [papers, setPapers] = useState<HomePaperRef[]>(initialPapers);
   const [hydrated, setHydrated] = useState(false);
 
-  useEffect(() => {
-    const loaded = loadStudyState();
-    setState(loaded);
-    if (exams.some((e) => e.exam_id === loaded.profile.exam_id)) {
-      setSelectedExamId(loaded.profile.exam_id);
+  const selectedExamId = useMemo(() => {
+    if (manualExamId && exams.some((e) => e.exam_id === manualExamId)) {
+      return manualExamId;
     }
+    if (prioritized && exams.some((e) => e.exam_id === prioritized.default_exam_id)) {
+      return prioritized.default_exam_id;
+    }
+    if (exams.some((e) => e.exam_id === "degree-prelims")) {
+      return "degree-prelims";
+    }
+    if (exams.some((e) => e.exam_id === state.profile.exam_id)) {
+      return state.profile.exam_id;
+    }
+    return exams[0]?.exam_id ?? "degree-prelims";
+  }, [prioritized, manualExamId, state.profile.exam_id, exams]);
+
+  useEffect(() => {
+    const syncLocal = () => {
+      setState(loadStudyState());
+      setManualExamId(readManualTargetExam());
+      setPrioritized(getPublishedPrioritizedTargetExams());
+    };
+    const syncPrioritized = () => {
+      setPrioritized(getPublishedPrioritizedTargetExams());
+    };
+    syncLocal();
     setHydrated(true);
+    window.addEventListener("storage", syncLocal);
+    window.addEventListener(TARGET_EXAM_EVENT, syncLocal);
+    window.addEventListener(PRIORITIZED_EXAMS_EVENT, syncPrioritized);
 
     void fetch("/data/index-shell.json")
       .then((r) => (r.ok ? r.json() : null))
@@ -115,22 +152,21 @@ export default function ExamHomeWorkspaceIsland({ exams, initialLessons, initial
         },
       )
       .catch(() => undefined);
+
+    return () => {
+      window.removeEventListener("storage", syncLocal);
+      window.removeEventListener(TARGET_EXAM_EVENT, syncLocal);
+      window.removeEventListener(PRIORITIZED_EXAMS_EVENT, syncPrioritized);
+    };
   }, [exams]);
 
   function handleSelectExam(nextId: string) {
-    setSelectedExamId(nextId);
-    const current = loadStudyState();
-    const updated: StudyEngineState = {
-      ...current,
-      profile: {
-        ...current.profile,
-        exam_id: nextId,
-        updated_at: new Date().toISOString(),
-      },
-    };
-    saveStudyState(updated);
+    setManualExamId(nextId);
+    const updated = setGlobalTargetExamId(nextId);
     setState(updated);
   }
+
+  const examById = useMemo(() => new Map(exams.map((ex) => [ex.exam_id, ex])), [exams]);
 
   const activeExam = useMemo(
     () => exams.find((e) => e.exam_id === selectedExamId) ?? exams[0],
@@ -196,16 +232,44 @@ export default function ExamHomeWorkspaceIsland({ exams, initialLessons, initial
             <label style="flex:1; min-width:min(240px, 100%); display:flex; flex-direction:column; gap:0.25rem; font-size:0.84rem; font-weight:700; color:#ccfbf1;">
               🎯 Target KPSC Exam ({exams.length} Official Syllabi):
               <select
+                id="home-target-exam-select"
+                data-target-exam-select="true"
                 aria-label="Select Target KPSC Exam"
                 value={selectedExamId}
                 onChange={(e) => handleSelectExam((e.target as HTMLSelectElement).value)}
                 style="background:#ffffff; color:#0f172a; font-weight:700; border:none;"
               >
-                {exams.map((ex) => (
-                  <option key={ex.exam_id} value={ex.exam_id}>
-                    {ex.title_en} {ex.title_ml ? `(${ex.title_ml})` : ""}
-                  </option>
-                ))}
+                {prioritized ? (
+                  <>
+                    {prioritized.applied.length > 0 && (
+                      <optgroup label={`Applied (${prioritized.applied.length}) — Nearest First`}>
+                        {prioritized.applied.map((opt) => (
+                          <option key={opt.exam.exam_id} value={opt.exam.exam_id}>
+                            {formatAppliedExamOptionLabel(opt)}
+                          </option>
+                        ))}
+                      </optgroup>
+                    )}
+                    {prioritized.eligible.length > 0 && (
+                      <optgroup label={`Eligible Exams (${prioritized.eligible.length})`}>
+                        {prioritized.eligible.map((opt) => {
+                          const meta = examById.get(opt.exam.exam_id);
+                          return (
+                            <option key={opt.exam.exam_id} value={opt.exam.exam_id}>
+                              {opt.exam.title_en} {meta?.title_ml ? `(${meta.title_ml})` : ""}
+                            </option>
+                          );
+                        })}
+                      </optgroup>
+                    )}
+                  </>
+                ) : (
+                  exams.map((ex) => (
+                    <option key={ex.exam_id} value={ex.exam_id}>
+                      {ex.title_en} {ex.title_ml ? `(${ex.title_ml})` : ""}
+                    </option>
+                  ))
+                )}
               </select>
             </label>
 

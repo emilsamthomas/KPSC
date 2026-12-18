@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import catalog from "../../generated/catalog.json";
-import { SITE_BASE_URL, buildBreadcrumbJsonLd, buildCourseJsonLd, buildFaqJsonLd, buildQuizJsonLd, getPaperTitle } from "../../lib/seo";
+import { PROGRAMMATIC_EXAMS, SITE_BASE_URL, buildBreadcrumbJsonLd, buildCourseJsonLd, buildFaqJsonLd, buildQuizJsonLd, getPaperTitle } from "../../lib/seo";
 
 export function getStaticPaths() {
   return catalog.coverage.exams.map((exam) => ({
@@ -13,6 +13,12 @@ export function getStaticPaths() {
 const { exam } = Astro.props;
 const examPath = `/exams/${exam.exam_id}/`;
 const examUrl = `${SITE_BASE_URL}${examPath}`;
+const progExamSlug = PROGRAMMATIC_EXAMS.find((pe) => pe.exam_id === exam.exam_id)?.slug ?? null;
+function practiceHrefForTopic(topicId: string): string {
+  return progExamSlug
+    ? `/practice/${progExamSlug}/${topicId}/`
+    : `/practice/?topic=${encodeURIComponent(topicId)}`;
+}
 
 const lessonByTopic = new Map(catalog.lessons.map((l) => [l.topic_id, l]));
 const uniqueTopicIds = Array.from(new Set(exam.lines.flatMap((ln) => ln.topic_ids)));
@@ -220,8 +226,11 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
                             <a href={`/lessons/${lesson.lesson_id}/`} data-lesson-id={lesson.lesson_id} data-topic-id={lesson.topic_id} class="badge badge-cite" style="text-decoration:none;">
                               📖 {lesson.title.en} →
                             </a>
+                            <a href={practiceHrefForTopic(lesson.topic_id)} class="badge badge-accent" style="text-decoration:none;">
+                              ⚡ Practice Topic →
+                            </a>
                             <a href={`/papers/?topic=${encodeURIComponent(lesson.topic_id)}`} class="badge" style="text-decoration:none;">
-                              🎯 Practice PYQs →
+                              🎯 PYQs →
                             </a>
                           </>
                         ))}
@@ -241,8 +250,8 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
     <h2 style="margin-top:0;">2. All Mapped Bilingual Lessons ({linkedLessons.length})</h2>
     <div class="grid-2">
       {linkedLessons.map((lesson) => (
-        <article class="subtopic-card" style="margin-bottom:0;">
-          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.4rem; margin-bottom:0.25rem;">
+        <article class="subtopic-card" data-syllabus-lesson-card={lesson.lesson_id} style="margin-bottom:0;">
+          <div data-card-badges="true" style="display:flex; justify-content:space-between; align-items:center; gap:0.4rem; margin-bottom:0.25rem; flex-wrap:wrap;">
             <span class="badge badge-accent">{lesson.module_id}</span>
             <span class="badge badge-ok">{lesson.practice_mcqs.length} MCQs</span>
           </div>
@@ -251,8 +260,9 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
           </h3>
           <div lang="ml" style="font-size:0.88rem; color:var(--muted); margin-bottom:0.45rem;">{lesson.title.ml}</div>
           <div style="display:flex; flex-wrap:wrap; gap:0.35rem;">
-            <a href={`/lessons/${lesson.lesson_id}/`} class="badge badge-cite" style="text-decoration:none;">Read Lesson →</a>
-            <a href={`/papers/?topic=${encodeURIComponent(lesson.topic_id)}`} class="badge" style="text-decoration:none;">🎯 Practice PYQs →</a>
+            <a href={`/lessons/${lesson.lesson_id}/`} class="badge badge-cite" style="text-decoration:none;">📖 Read Lesson →</a>
+            <a href={practiceHrefForTopic(lesson.topic_id)} class="badge badge-accent" style="text-decoration:none;">⚡ Practice Topic →</a>
+            <a href={`/papers/?topic=${encodeURIComponent(lesson.topic_id)}`} class="badge" style="text-decoration:none;">🎯 PYQs →</a>
           </div>
         </article>
       ))}
@@ -311,6 +321,19 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd([
         var bar = document.getElementById("exam-progress-bar");
         if (txt) txt.textContent = completed + " / " + total + " lessons completed (" + pct + "%) · " + Math.max(0, total - completed) + " remaining";
         if (bar) bar.style.width = pct + "%";
+        document.querySelectorAll("#syllabus-lessons article[data-syllabus-lesson-card]").forEach(function (card) {
+          var lid = card.getAttribute("data-syllabus-lesson-card");
+          if (lid && done.has(lid)) {
+            var row = card.querySelector('[data-card-badges="true"]');
+            if (row && !row.querySelector('[data-done-badge="true"]')) {
+              var b = document.createElement("span");
+              b.className = "badge badge-ok";
+              b.setAttribute("data-done-badge", "true");
+              b.textContent = "✓ Done";
+              row.insertBefore(b, row.firstChild);
+            }
+          }
+        });
       } catch (_) {}
     })();
   </script>

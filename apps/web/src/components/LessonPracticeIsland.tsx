@@ -33,6 +33,7 @@ interface Props {
 }
 
 export default function LessonPracticeIsland({ lessonId, moduleId, topicId, mcqsUrl, initialCount, labels }: Props) {
+  const storageKey = `kpsc_lesson_quiz_v1:${lessonId}`;
   const [mcqs, setMcqs] = useState<PracticeMcq[]>([]);
   const [loading, setLoading] = useState(true);
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
@@ -42,6 +43,19 @@ export default function LessonPracticeIsland({ lessonId, moduleId, topicId, mcqs
   const [reportStatus, setReportStatus] = useState<string | null>(null);
 
   useEffect(() => {
+    try {
+      const raw = window.localStorage.getItem(storageKey);
+      if (raw) {
+        const parsed = JSON.parse(raw) as Record<string, unknown>;
+        const clean: Record<string, "A" | "B" | "C" | "D"> = {};
+        for (const [k, v] of Object.entries(parsed)) {
+          if (v === "A" || v === "B" || v === "C" || v === "D") clean[k] = v;
+        }
+        setAnswers(clean);
+      }
+    } catch {
+      // ignore storage errors
+    }
     const map: Record<string, boolean> = {};
     for (const b of loadStudyState().bookmarks) map[b.question_id] = true;
     setBookmarked(map);
@@ -60,7 +74,17 @@ export default function LessonPracticeIsland({ lessonId, moduleId, topicId, mcqs
     return () => {
       active = false;
     };
-  }, [mcqsUrl]);
+  }, [mcqsUrl, storageKey]);
+
+  function saveAnswers(next: Record<string, "A" | "B" | "C" | "D">) {
+    setAnswers(next);
+    try {
+      if (Object.keys(next).length === 0) window.localStorage.removeItem(storageKey);
+      else window.localStorage.setItem(storageKey, JSON.stringify(next));
+    } catch {
+      // ignore quota errors
+    }
+  }
 
   const attempted = Object.keys(answers).length;
   const totalCount = mcqs.length || initialCount;
@@ -98,9 +122,22 @@ export default function LessonPracticeIsland({ lessonId, moduleId, topicId, mcqs
     <section class="card">
       <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem;">
         <h2 style="margin: 0;">5. {labels.practice_heading}</h2>
-        <span class="badge badge-accent">
-          Score: {correctCount} / {totalCount} ({attempted} attempted)
-        </span>
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.45rem;">
+          <span class="badge badge-accent">
+            Score: {correctCount} / {totalCount} ({attempted} attempted)
+          </span>
+          {attempted > 0 && (
+            <button
+              type="button"
+              class="btn"
+              data-reset-lesson-quiz="true"
+              style="font-size:0.78rem; padding:0.25rem 0.55rem;"
+              onClick={() => saveAnswers({})}
+            >
+              ↺ Reset Quiz
+            </button>
+          )}
+        </div>
       </div>
 
       {loading && <p style="color: var(--muted);">Loading {initialCount} practice questions...</p>}
@@ -169,10 +206,9 @@ export default function LessonPracticeIsland({ lessonId, moduleId, topicId, mcqs
                     disabled={Boolean(picked)}
                     style={`text-align: left; border: ${border}; background: ${bg};`}
                     onClick={() => {
-                      const already = Boolean(answers[q.mcq_id]);
-                      setAnswers((prev) => ({ ...prev, [q.mcq_id]: opt }));
-                      if (!already) {
-                        recordQuestionAttempt({
+                      if (answers[q.mcq_id]) return;
+                      saveAnswers({ ...answers, [q.mcq_id]: opt });
+                      recordQuestionAttempt({
                           question_id: `${lessonId}:${q.mcq_id}`,
                           lesson_id: lessonId,
                           topic_id: topicId || lessonId,
@@ -189,7 +225,6 @@ export default function LessonPracticeIsland({ lessonId, moduleId, topicId, mcqs
                           explanation_ml: q.explanation.ml,
                           citation_ids: q.citation_ids,
                         });
-                      }
                     }}
                   >
                     <strong style="margin-right: 0.45rem;">({opt})</strong>
