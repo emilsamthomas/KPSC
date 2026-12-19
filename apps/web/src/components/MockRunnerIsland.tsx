@@ -1,7 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { computeHonestReadiness, type HonestReadinessReport } from "@kpsc/core/readiness";
 import type { ReadinessMockAttempt } from "@kpsc/core/study-state";
-import { getSafeTargetForExam } from "../lib/examTargets.ts";
+import { getSafeTargetMetaForExam } from "../lib/examTargets.ts";
+import {
+  loadQuestionLang,
+  resolveQuestionText,
+  saveQuestionLang,
+  type QuestionLangMode,
+} from "../lib/questionLang.ts";
 import { loadStudyState, recordQuestionAttemptsBatch, saveStudyState, toggleBookmark } from "../lib/studyEngine.ts";
 import { readPreferredTargetExamId } from "../lib/targetExamBus.ts";
 import ScorecardShareBar from "./ScorecardShareBar.tsx";
@@ -25,6 +31,8 @@ interface BankQuestion {
   options: Record<"A" | "B" | "C" | "D", { en?: string; ml?: string }>;
   correct_option: "A" | "B" | "C" | "D";
   explanation: { en?: string; ml?: string };
+  distractor_notes?: Record<string, { en?: string; ml?: string }>;
+  textbook_refs?: Array<{ textbook_id: string; chapter_no?: number; page_from?: number; page_to?: number }>;
   citation_ids?: string[];
 }
 
@@ -52,6 +60,7 @@ interface AssignedQuestion extends BankQuestion {
   section_id: string;
   section_title: string;
   exam_qno: number;
+  is_filler?: boolean;
 }
 
 interface Props {
@@ -69,35 +78,54 @@ const OFFICIAL_TIER1_PATTERNS: OfficialPattern[] = [
     duration_minutes: 75,
     sections: [
       {
-        section_id: "gk-ca-renaissance",
-        title_en: "GK, Current Affairs & Renaissance",
-        title_ml: "പൊതുവിജ്ഞാനം, ആനുകാലികം, നവോത്ഥാനം",
-        question_count: 60,
-        target_minutes: 45,
+        section_id: "gk-science",
+        title_en: "GK, Renaissance & General Science",
+        title_ml: "പൊതുവിജ്ഞാനം, നവോത്ഥാനം & ജനറൽ സയൻസ്",
+        question_count: 50,
+        target_minutes: 34,
         module_ids: [
-          "current-affairs",
           "indian-geography",
           "indian-history",
           "constitution-and-acts",
           "kerala-history-geography",
           "kerala-renaissance",
+          "economy-india-kerala",
+          "general-science",
+          "environment-disaster",
+          "general-gk-civics",
         ],
       },
       {
-        section_id: "general-science",
-        title_en: "General Science & Environment",
-        title_ml: "ജനറൽ സയൻസ് & പരിസ്ഥിതി",
+        section_id: "current-affairs",
+        title_en: "Current Affairs",
+        title_ml: "ആനുകാലിക സംഭവങ്ങൾ",
         question_count: 20,
-        target_minutes: 15,
-        module_ids: ["general-science", "environment-disaster"],
+        target_minutes: 11,
+        module_ids: ["current-affairs"],
       },
       {
         section_id: "arithmetic-mental-ability",
         title_en: "Simple Arithmetic & Mental Ability",
         title_ml: "ലഘുഗണിതവും മാനസികശേഷിയും",
-        question_count: 20,
-        target_minutes: 15,
+        question_count: 10,
+        target_minutes: 14,
         module_ids: ["quantitative-aptitude", "mental-ability-reasoning"],
+      },
+      {
+        section_id: "english-language",
+        title_en: "General English",
+        title_ml: "ജനറൽ ഇംഗ്ലീഷ്",
+        question_count: 10,
+        target_minutes: 8,
+        module_ids: ["english-language"],
+      },
+      {
+        section_id: "malayalam-language",
+        title_en: "Malayalam",
+        title_ml: "മലയാളം",
+        question_count: 10,
+        target_minutes: 8,
+        module_ids: ["malayalam-language"],
       },
     ],
   },
@@ -160,35 +188,54 @@ const OFFICIAL_TIER1_PATTERNS: OfficialPattern[] = [
     duration_minutes: 75,
     sections: [
       {
-        section_id: "vill-ass-gk-ca-renaissance",
-        title_en: "GK, Current Affairs & Renaissance",
-        title_ml: "പൊതുവിജ്ഞാനം, ആനുകാലികം, നവോത്ഥാനം",
-        question_count: 60,
-        target_minutes: 45,
+        section_id: "vfa-gk-science",
+        title_en: "GK, Renaissance & General Science",
+        title_ml: "പൊതുവിജ്ഞാനം, നവോത്ഥാനം & ജനറൽ സയൻസ്",
+        question_count: 50,
+        target_minutes: 34,
         module_ids: [
-          "current-affairs",
           "indian-geography",
           "indian-history",
           "constitution-and-acts",
           "kerala-history-geography",
           "kerala-renaissance",
+          "economy-india-kerala",
+          "general-science",
+          "environment-disaster",
+          "general-gk-civics",
         ],
       },
       {
-        section_id: "vill-ass-general-science",
-        title_en: "General Science & Environment",
-        title_ml: "ജനറൽ സയൻസ് & പരിസ്ഥിതി",
+        section_id: "vfa-current-affairs",
+        title_en: "Current Affairs",
+        title_ml: "ആനുകാലിക സംഭവങ്ങൾ",
         question_count: 20,
-        target_minutes: 15,
-        module_ids: ["general-science", "environment-disaster"],
+        target_minutes: 11,
+        module_ids: ["current-affairs"],
       },
       {
-        section_id: "vill-ass-arithmetic-mental-ability",
+        section_id: "vfa-arithmetic-mental-ability",
         title_en: "Simple Arithmetic & Mental Ability",
         title_ml: "ലഘുഗണിതവും മാനസികശേഷിയും",
-        question_count: 20,
-        target_minutes: 15,
+        question_count: 10,
+        target_minutes: 14,
         module_ids: ["quantitative-aptitude", "mental-ability-reasoning"],
+      },
+      {
+        section_id: "vfa-english",
+        title_en: "General English",
+        title_ml: "ജനറൽ ഇംഗ്ലീഷ്",
+        question_count: 10,
+        target_minutes: 8,
+        module_ids: ["english-language"],
+      },
+      {
+        section_id: "vfa-malayalam",
+        title_en: "Malayalam",
+        title_ml: "മലയാളം",
+        question_count: 10,
+        target_minutes: 8,
+        module_ids: ["malayalam-language"],
       },
     ],
   },
@@ -396,6 +443,14 @@ function fmtClock(totalSec: number): string {
   return `${m}:${s}`;
 }
 
+function fmtDurationMs(ms: number): string {
+  const sec = Math.max(0, Math.round(ms / 1000));
+  if (sec < 60) return `${sec}s`;
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return `${m}m ${s}s`;
+}
+
 const MOCK_DRAFT_KEY = "kpsc_active_mock_v1";
 const MOCK_DRAFT_MAX_AGE_MS = 6 * 60 * 60 * 1000;
 
@@ -405,6 +460,7 @@ interface MockDraftPayload {
   activeSections: PatternSection[];
   activeSectionId: string;
   sectionElapsed: Record<string, number>;
+  questionMs?: Record<string, number>;
   questions: AssignedQuestion[];
   answers: Record<string, "A" | "B" | "C" | "D">;
   markedReview: Record<string, boolean>;
@@ -440,6 +496,7 @@ function readMockDraft(): MockDraftPayload | null {
       activeSections: Array.isArray(parsed.activeSections) ? parsed.activeSections : [],
       activeSectionId: parsed.activeSectionId || "all",
       sectionElapsed: parsed.sectionElapsed ?? {},
+      questionMs: parsed.questionMs ?? {},
       questions: parsed.questions,
       answers: parsed.answers ?? {},
       markedReview: parsed.markedReview ?? {},
@@ -474,6 +531,7 @@ export default function MockRunnerIsland({ exams }: Props) {
   const [activeSections, setActiveSections] = useState<PatternSection[]>([]);
   const [activeSectionId, setActiveSectionId] = useState<string>("all");
   const [sectionElapsed, setSectionElapsed] = useState<Record<string, number>>({});
+  const [questionMs, setQuestionMs] = useState<Record<string, number>>({});
   const [questions, setQuestions] = useState<AssignedQuestion[]>([]);
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
   const [markedReview, setMarkedReview] = useState<Record<string, boolean>>({});
@@ -488,10 +546,35 @@ export default function MockRunnerIsland({ exams }: Props) {
   const [reviewFilter, setReviewFilter] = useState<"all" | "wrong_or_skipped">("all");
   const [focusedIdx, setFocusedIdx] = useState(0);
   const [confirmEmptySubmit, setConfirmEmptySubmit] = useState(false);
+  const [questionLang, setQuestionLang] = useState<QuestionLangMode>("ml");
   const activeSectionRef = useRef(activeSectionId);
   activeSectionRef.current = activeSectionId;
+  const activeQuestionIdRef = useRef<string | null>(null);
+  const lastQuestionTickRef = useRef<number>(Date.now());
+
+  function flushActiveQuestionMs(nextQuestionId?: string | null) {
+    const now = Date.now();
+    const prevId = activeQuestionIdRef.current;
+    const delta = Math.max(0, Math.min(120_000, now - lastQuestionTickRef.current));
+    lastQuestionTickRef.current = now;
+    if (prevId && delta > 0) {
+      setQuestionMs((prev) => ({
+        ...prev,
+        [prevId]: (prev[prevId] ?? 0) + delta,
+      }));
+    }
+    if (nextQuestionId !== undefined) {
+      activeQuestionIdRef.current = nextQuestionId;
+    }
+  }
+
+  function changeQuestionLang(next: QuestionLangMode) {
+    setQuestionLang(next);
+    saveQuestionLang(next);
+  }
 
   useEffect(() => {
+    setQuestionLang(loadQuestionLang("ml"));
     const map: Record<string, boolean> = {};
     for (const b of loadStudyState().bookmarks) map[b.question_id] = true;
     setBookmarked(map);
@@ -511,6 +594,7 @@ export default function MockRunnerIsland({ exams }: Props) {
       activeSections,
       activeSectionId,
       sectionElapsed,
+      questionMs,
       questions,
       answers,
       markedReview,
@@ -527,6 +611,7 @@ export default function MockRunnerIsland({ exams }: Props) {
     activeSections,
     activeSectionId,
     sectionElapsed,
+    questionMs,
     questions,
     answers,
     markedReview,
@@ -644,6 +729,7 @@ export default function MockRunnerIsland({ exams }: Props) {
     ]);
     setActiveSectionId("daily-capsule");
     setSectionElapsed({});
+    setQuestionMs({});
     setQuestions(picked);
     setAnswers({});
     setMarkedReview({});
@@ -697,6 +783,7 @@ export default function MockRunnerIsland({ exams }: Props) {
     ]);
     setActiveSectionId("topic-drill");
     setSectionElapsed({});
+    setQuestionMs({});
     setQuestions(picked);
     setAnswers({});
     setMarkedReview({});
@@ -761,6 +848,9 @@ export default function MockRunnerIsland({ exams }: Props) {
                 correct_option: string;
                 key_status?: string;
                 key_change_note?: string | null;
+                explanation?: { en?: string; ml?: string } | null;
+                distractor_notes?: Record<string, { en?: string; ml?: string }> | null;
+                textbook_refs?: Array<{ textbook_id: string; chapter_no?: number; page_from?: number; page_to?: number }>;
               }>;
             };
             const validQs = (pData.questions ?? []).filter(
@@ -776,6 +866,11 @@ export default function MockRunnerIsland({ exams }: Props) {
               const assigned: AssignedQuestion[] = validQs.map((q, idx) => {
                 const secIdx = Math.min(3, Math.floor(idx / 25));
                 const sec = secDefs[secIdx];
+                const rawExpEn = q.explanation?.en?.trim() || "";
+                const rawExpMl = q.explanation?.ml?.trim() || "";
+                const keyPrefixEn = q.key_change_note ? `${q.key_change_note} ` : "";
+                const fallbackEn = `Official KPSC Final Answer Key: Option ${q.correct_option}.`;
+                const fallbackMl = `ഔദ്യോഗിക അന്തിമ ഉത്തരസൂചിക: ഓപ്ഷൻ ${q.correct_option}.`;
                 return {
                   question_id: q.question_id,
                   lesson_id: q.lesson_id,
@@ -790,9 +885,15 @@ export default function MockRunnerIsland({ exams }: Props) {
                   },
                   correct_option: q.correct_option as "A" | "B" | "C" | "D",
                   explanation: {
-                    en: q.key_change_note || `Official KPSC Final Answer Key: Option ${q.correct_option}.`,
-                    ml: `ഔദ്യോഗിക അന്തിമ ഉത്തരസൂചിക: ഓപ്ഷൻ ${q.correct_option}.`,
+                    en: rawExpEn || `${keyPrefixEn}${fallbackEn}`.trim(),
+                    ml: rawExpMl || fallbackMl,
                   },
+                  ...(q.distractor_notes && Object.keys(q.distractor_notes).length > 0
+                    ? { distractor_notes: q.distractor_notes }
+                    : {}),
+                  ...(Array.isArray(q.textbook_refs) && q.textbook_refs.length > 0
+                    ? { textbook_refs: q.textbook_refs }
+                    : {}),
                   citation_ids: [],
                   section_id: sec.section_id,
                   section_title: sec.title_en,
@@ -804,12 +905,14 @@ export default function MockRunnerIsland({ exams }: Props) {
               setActiveSections(activeSecs);
               setActiveSectionId(activeSecs[0]?.section_id ?? "p-q1-25");
               setSectionElapsed({});
+              setQuestionMs({});
               setQuestions(assigned);
               setAnswers({});
               setMarkedReview({});
               setRiskyGuesses({});
               setShowOmrPalette(false);
               setAutoSubmitted(false);
+              setTotalDurationSec(75 * 60);
               setSecondsLeft(75 * 60);
               setPhase("running");
             }
@@ -977,6 +1080,7 @@ export default function MockRunnerIsland({ exams }: Props) {
   // Auto-submit at 00:00
   useEffect(() => {
     if (phase === "running" && secondsLeft <= 0) {
+      flushActiveQuestionMs(null);
       setAutoSubmitted(true);
       setPhase("results");
     }
@@ -995,15 +1099,30 @@ export default function MockRunnerIsland({ exams }: Props) {
     for (const sec of pattern.sections) {
       const modSet = new Set(sec.module_ids);
       const candidates = shuffle(pool.filter((q) => modSet.has(q.module_id) && !usedIds.has(q.question_id)));
-      const fallback = shuffle(pool.filter((q) => !usedIds.has(q.question_id)));
-      const picked = [...candidates, ...fallback].slice(0, sec.question_count);
-      for (const q of picked) {
+      const primaryPicked = candidates.slice(0, sec.question_count);
+      const deficit = Math.max(0, sec.question_count - primaryPicked.length);
+      const fallbackPicked =
+        deficit > 0
+          ? shuffle(pool.filter((q) => !modSet.has(q.module_id) && !usedIds.has(q.question_id))).slice(0, deficit)
+          : [];
+      for (const q of primaryPicked) {
         usedIds.add(q.question_id);
         assigned.push({
           ...q,
           section_id: sec.section_id,
           section_title: sec.title_en,
           exam_qno: qno++,
+          is_filler: false,
+        });
+      }
+      for (const q of fallbackPicked) {
+        usedIds.add(q.question_id);
+        assigned.push({
+          ...q,
+          section_id: sec.section_id,
+          section_title: sec.title_en,
+          exam_qno: qno++,
+          is_filler: true,
         });
       }
     }
@@ -1013,6 +1132,7 @@ export default function MockRunnerIsland({ exams }: Props) {
     setActiveSections(pattern.sections);
     setActiveSectionId(pattern.sections[0]?.section_id ?? "all");
     setSectionElapsed({});
+    setQuestionMs({});
     setQuestions(assigned);
     setAnswers({});
     setMarkedReview({});
@@ -1052,6 +1172,7 @@ export default function MockRunnerIsland({ exams }: Props) {
     ]);
     setActiveSectionId("quick");
     setSectionElapsed({});
+    setQuestionMs({});
     setQuestions(picked);
     setAnswers({});
     setMarkedReview({});
@@ -1072,6 +1193,16 @@ export default function MockRunnerIsland({ exams }: Props) {
   useEffect(() => {
     setFocusedIdx(0);
   }, [activeSectionId, phase]);
+
+  // Track active question dwell time (ms_spent) across focus changes and phase transitions
+  useEffect(() => {
+    if (phase !== "running") {
+      flushActiveQuestionMs(null);
+      return;
+    }
+    const activeQ = visibleQuestions[focusedIdx] ?? visibleQuestions[0] ?? null;
+    flushActiveQuestionMs(activeQ?.question_id ?? null);
+  }, [phase, activeSectionId, focusedIdx, visibleQuestions]);
 
   useEffect(() => {
     if (phase !== "running" || visibleQuestions.length === 0) return;
@@ -1165,7 +1296,7 @@ export default function MockRunnerIsland({ exams }: Props) {
     >();
     const bySection = new Map<
       string,
-      { section_id: string; title: string; correct: number; wrong: number; total: number }
+      { section_id: string; title: string; correct: number; wrong: number; total: number; fillerCount: number }
     >();
 
     for (const q of questions) {
@@ -1187,8 +1318,10 @@ export default function MockRunnerIsland({ exams }: Props) {
         correct: 0,
         wrong: 0,
         total: 0,
+        fillerCount: 0,
       };
       sEntry.total += 1;
+      if (q.is_filler) sEntry.fillerCount += 1;
 
       if (!picked) {
         skipped += 1;
@@ -1212,7 +1345,9 @@ export default function MockRunnerIsland({ exams }: Props) {
     const riskyNet = Number((riskyCorrect - riskyWrong / 3).toFixed(2));
     const normalized100 = questions.length > 0 ? Number(((net / questions.length) * 100).toFixed(2)) : 0;
     const accuracy = correct + wrong > 0 ? Math.round((correct / (correct + wrong)) * 100) : 0;
-    const safeTarget100 = getSafeTargetForExam(selectedExamId, 62);
+    const safeTargetMeta = getSafeTargetMetaForExam(selectedExamId);
+    const safeTarget100 = safeTargetMeta.target;
+    const safeTargetBasis = safeTargetMeta.basis;
     const weakTopics = Array.from(byTopic.values())
       .map((st) => ({
         ...st,
@@ -1227,6 +1362,36 @@ export default function MockRunnerIsland({ exams }: Props) {
       pct: Math.round((st.correct / st.total) * 100),
       elapsedSec: sectionElapsed[st.section_id] ?? 0,
     }));
+    const totalFillers = sectionStats.reduce((sum, s) => sum + s.fillerCount, 0);
+
+    let timedAnsweredCount = 0;
+    let totalTrackedMs = 0;
+    let slowRightCount = 0;
+    let fastWrongCount = 0;
+    let sunkWrongCount = 0;
+    let slowestQ: { exam_qno: number; ms: number; status: "correct" | "wrong" | "skipped" } | null = null;
+
+    for (const q of questions) {
+      const ms = questionMs[q.question_id] ?? 0;
+      const picked = answers[q.question_id];
+      const status: "correct" | "wrong" | "skipped" = !picked
+        ? "skipped"
+        : picked === q.correct_option
+          ? "correct"
+          : "wrong";
+      if (ms > 0) {
+        totalTrackedMs += ms;
+        if (picked) timedAnsweredCount += 1;
+        if (!slowestQ || ms > slowestQ.ms) {
+          slowestQ = { exam_qno: q.exam_qno, ms, status };
+        }
+        if (status === "correct" && ms >= 60_000) slowRightCount += 1;
+        if (status === "wrong" && ms <= 15_000) fastWrongCount += 1;
+        if (status === "wrong" && ms >= 60_000) sunkWrongCount += 1;
+      }
+    }
+    const avgMsPerAnswered =
+      timedAnsweredCount > 0 ? Math.round(totalTrackedMs / timedAnsweredCount) : 0;
 
     return {
       correct,
@@ -1236,14 +1401,24 @@ export default function MockRunnerIsland({ exams }: Props) {
       net,
       normalized100,
       safeTarget100,
+      safeTargetBasis,
+      totalFillers,
       riskyCorrect,
       riskyWrong,
       riskyNet,
       accuracy,
       weakTopics,
       sectionStats,
+      pacing: {
+        timedAnsweredCount,
+        avgMsPerAnswered,
+        slowRightCount,
+        fastWrongCount,
+        sunkWrongCount,
+        slowestQ,
+      },
     };
-  }, [questions, answers, riskyGuesses, selectedExamId, sectionElapsed]);
+  }, [questions, answers, riskyGuesses, selectedExamId, sectionElapsed, questionMs]);
 
   if (loading) {
     return (
@@ -1268,6 +1443,7 @@ export default function MockRunnerIsland({ exams }: Props) {
     setActiveSections(savedDraft.activeSections);
     setActiveSectionId(savedDraft.activeSectionId);
     setSectionElapsed(savedDraft.sectionElapsed);
+    setQuestionMs(savedDraft.questionMs ?? {});
     setQuestions(savedDraft.questions);
     setAnswers(savedDraft.answers);
     setMarkedReview(savedDraft.markedReview);
@@ -1338,13 +1514,33 @@ export default function MockRunnerIsland({ exams }: Props) {
         </div>
 
         <div class="card">
-          <span class="badge badge-ok">
-            Phase 1 Tier-1 Full-Length Mocks · {pool.length.toLocaleString()} Verified Questions Ready
-          </span>
-          <h2 style="margin:0.4rem 0 0.3rem;">Official Pattern Full-Length Mocks (100 Q · 75 min)</h2>
-          <p style="margin:0 0 0.85rem; color:var(--muted); font-size:0.9rem;">
-            Real KPSC section split, sectional pace timer, auto-submit at 75:00, +1 / −1/3 negative marking, and weak-topic diagnosis linked straight to lessons.
-          </p>
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.65rem; margin-bottom:0.6rem;">
+            <div>
+              <span class="badge badge-ok">
+                Phase 1 Tier-1 Full-Length Mocks · {pool.length.toLocaleString()} Verified Questions Ready
+              </span>
+              <h2 style="margin:0.4rem 0 0.3rem;">Official Pattern Full-Length Mocks (100 Q · 75 min)</h2>
+              <p style="margin:0; color:var(--muted); font-size:0.9rem;">
+                Real KPSC section split, single 75-min clock (pace guide only — KPSC has no sectional cutoff/lock), auto-submit at 0:00, +1 / −1/3 marking, and weak-topic remediation.
+              </p>
+            </div>
+            <div style="display:flex; align-items:center; gap:0.35rem; flex-wrap:wrap;" role="group" aria-label="Mock question language mode">
+              <span style="font-size:0.82rem; font-weight:600; color:var(--muted);">Exam Script:</span>
+              {(["ml", "en", "both"] as const).map((mode) => (
+                <button
+                  key={mode}
+                  type="button"
+                  class={`btn ${questionLang === mode ? "btn-primary" : "btn-secondary"}`}
+                  data-lang-mode={mode}
+                  aria-pressed={questionLang === mode}
+                  style="font-size:0.78rem; padding:0.22rem 0.55rem;"
+                  onClick={() => changeQuestionLang(mode)}
+                >
+                  {mode === "ml" ? "ML (Exam)" : mode === "en" ? "EN" : "Both"}
+                </button>
+              ))}
+            </div>
+          </div>
           <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));">
             {OFFICIAL_TIER1_PATTERNS.map((pat) => (
               <div
@@ -1360,7 +1556,7 @@ export default function MockRunnerIsland({ exams }: Props) {
                   <ul style="margin:0; padding-left:1.1rem; font-size:0.83rem; color:var(--text);">
                     {pat.sections.map((s) => (
                       <li key={s.section_id} style="margin-bottom:0.2rem;">
-                        <strong>{s.question_count} Q</strong> — {s.title_en} ({s.target_minutes} min pace)
+                        <strong>{s.question_count} Q</strong> — {s.title_en} ({s.target_minutes} min guide)
                       </li>
                     ))}
                   </ul>
@@ -1448,14 +1644,29 @@ export default function MockRunnerIsland({ exams }: Props) {
                 <span>Auto-submit at 0:00 · Keys: <kbd>A–D</kbd>/<kbd>1–4</kbd>, <kbd>←/→</kbd>, <kbd>F</kbd> flag, <kbd>O</kbd> OMR</span>
               </div>
             </div>
-            <div style="display:flex; align-items:center; gap:0.65rem; flex-wrap:wrap;">
+            <div style="display:flex; align-items:center; gap:0.55rem; flex-wrap:wrap;">
+              <div style="display:inline-flex; gap:0.2rem;" role="group" aria-label="Question language">
+                {(["ml", "en", "both"] as const).map((mode) => (
+                  <button
+                    key={mode}
+                    type="button"
+                    class={`btn ${questionLang === mode ? "btn-primary" : "btn-secondary"}`}
+                    data-lang-mode={mode}
+                    aria-pressed={questionLang === mode}
+                    style="font-size:0.74rem; padding:0.2rem 0.45rem;"
+                    onClick={() => changeQuestionLang(mode)}
+                  >
+                    {mode.toUpperCase()}
+                  </button>
+                ))}
+              </div>
               {activeSectionMeta && (
                 <span
                   class={`badge ${overPace ? "badge-warn" : ""}`}
-                  style="font-size:0.84rem;"
-                  title="Time spent in active section vs recommended sectional pace"
+                  style="font-size:0.82rem;"
+                  title="Suggested pace guide only — real KPSC exams have no sectional timer or lock"
                 >
-                  Section Pace: {fmtClock(secElapsed)} / {activeSectionMeta.target_minutes}:00
+                  Pace Guide (no lock): {fmtClock(secElapsed)} / {activeSectionMeta.target_minutes}:00
                 </span>
               )}
               <span
@@ -1482,6 +1693,7 @@ export default function MockRunnerIsland({ exams }: Props) {
                     return;
                   }
                   setConfirmEmptySubmit(false);
+                  flushActiveQuestionMs(null);
                   setPhase("results");
                 }}
               >
@@ -1576,6 +1788,7 @@ export default function MockRunnerIsland({ exams }: Props) {
         {visibleQuestions.map((q, vIdx) => {
           const picked = answers[q.question_id];
           const isFocused = vIdx === focusedIdx;
+          const resolvedStem = resolveQuestionText(q.stem, questionLang, q.module_id);
           return (
             <article
               id={`mock-q-${q.exam_qno}`}
@@ -1589,40 +1802,53 @@ export default function MockRunnerIsland({ exams }: Props) {
                   Q{q.exam_qno} · {q.section_title}
                 </span>
                 <div style="display:flex; gap:0.35rem; flex-wrap:wrap;">
+                  {q.is_filler && (
+                    <span class="badge badge-pending" title="Padded from general bank because this section ran dry">
+                      Mixed Filler ({q.module_id})
+                    </span>
+                  )}
                   {q.difficulty && <span class="badge">{q.difficulty.toUpperCase()}</span>}
                   {q.last_appeared_year && (
                     <span class="badge badge-primary">KPSC {q.last_appeared_year}</span>
                   )}
                 </div>
               </div>
-              {q.stem.ml && (
-                <p lang="ml" style="font-weight:700; margin:0 0 0.25rem; font-size:1rem;">
-                  {q.stem.ml}
+              <p
+                lang={resolvedStem.primaryLang}
+                style="font-weight:700; margin:0 0 0.25rem; font-size:1rem;"
+              >
+                {resolvedStem.primary}
+              </p>
+              {resolvedStem.secondary && (
+                <p
+                  lang={resolvedStem.primaryLang === "ml" ? "en" : "ml"}
+                  style="margin:0 0 0.6rem; color:var(--muted); font-size:0.9rem;"
+                >
+                  {resolvedStem.secondary}
                 </p>
               )}
-              {q.stem.en && q.stem.en !== q.stem.ml && (
-                <p style="margin:0 0 0.6rem; color:var(--muted); font-size:0.9rem;">{q.stem.en}</p>
-              )}
-              <div style="display:grid; gap:0.4rem;">
+              <div style="display:grid; gap:0.4rem; margin-top:0.35rem;">
                 {(["A", "B", "C", "D"] as const).map((k) => {
                   const isSel = picked === k;
+                  const resolvedOpt = resolveQuestionText(q.options[k], questionLang, q.module_id);
                   return (
                     <button
                       key={k}
                       type="button"
-                      class={`btn ${isSel ? "btn-primary" : "btn-secondary"}`}
+                      class={`btn mcq-opt ${isSel ? "btn-primary" : "btn-secondary"}`}
                       style="justify-content:flex-start; text-align:left; font-weight:500;"
-                      onClick={() =>
+                      onClick={() => {
+                        flushActiveQuestionMs(q.question_id);
+                        setFocusedIdx(vIdx);
                         setAnswers((prev) => ({
                           ...prev,
                           [q.question_id]: k,
-                        }))
-                      }
+                        }));
+                      }}
                     >
-                      <strong>({k})</strong>&nbsp;{q.options[k].ml || q.options[k].en}
-                      {q.options[k].en && q.options[k].ml && q.options[k].en !== q.options[k].ml
-                        ? ` — ${q.options[k].en}`
-                        : ""}
+                      <strong>({k})</strong>&nbsp;
+                      <span lang={resolvedOpt.primaryLang}>{resolvedOpt.primary}</span>
+                      {resolvedOpt.secondary ? ` — ${resolvedOpt.secondary}` : ""}
                     </button>
                   );
                 })}
@@ -1701,13 +1927,21 @@ export default function MockRunnerIsland({ exams }: Props) {
         </div>
 
         <div style="margin-top:0.75rem; padding:0.75rem 0.9rem; border-radius:8px; background:var(--surface-alt); border:1px solid var(--border); font-size:0.9rem;">
-          <div>
+          <div aria-live="polite">
             <strong>Cutoff &amp; Guessing-Risk Audit:</strong> Scaled score{" "}
             <strong>{scoreSummary.normalized100}/100</strong> vs Safe Target{" "}
             <span class={`badge ${scoreSummary.normalized100 >= scoreSummary.safeTarget100 ? "badge-ok" : "badge-pending"}`}>
               {scoreSummary.safeTarget100}+ ({scoreSummary.normalized100 >= scoreSummary.safeTarget100 ? "Safe Zone" : `${(scoreSummary.safeTarget100 - scoreSummary.normalized100).toFixed(1)} marks to Safe Target`})
             </span>
           </div>
+          <div data-safe-target-basis="true" style="margin-top:0.25rem; color:var(--muted); font-size:0.82rem;">
+            <strong>Target basis:</strong> {scoreSummary.safeTargetBasis}
+          </div>
+          {scoreSummary.totalFillers > 0 && (
+            <div style="margin-top:0.35rem; color:var(--warn-text); font-size:0.84rem;">
+              <strong>Note:</strong> {scoreSummary.totalFillers} question(s) in this mock were padded as mixed filler because a section ran short in the local bank.
+            </div>
+          )}
           <div style="margin-top:0.35rem; color:var(--muted); font-size:0.86rem;">
             Penalty lost to wrong answers: <strong>−{scoreSummary.penaltyLost} marks</strong>.
             {scoreSummary.riskyCorrect + scoreSummary.riskyWrong > 0
@@ -1788,6 +2022,41 @@ export default function MockRunnerIsland({ exams }: Props) {
         />
       </div>
 
+      {scoreSummary.pacing.timedAnsweredCount > 0 && (
+        <div class="card" data-pacing-diagnosis="true">
+          <h3 style="margin:0 0 0.45rem;">Pacing &amp; Throughput Diagnosis (Target: 45s / Q)</h3>
+          <div class="kpi-row">
+            <div class="kpi-box">
+              <strong>{fmtDurationMs(scoreSummary.pacing.avgMsPerAnswered)}</strong>
+              <span>Avg / Answered Q</span>
+            </div>
+            <div class="kpi-box">
+              <strong>{scoreSummary.pacing.slowRightCount}</strong>
+              <span>Slow-but-Right (≥60s)</span>
+            </div>
+            <div class="kpi-box">
+              <strong>{scoreSummary.pacing.fastWrongCount}</strong>
+              <span>Fast-Wrong (≤15s)</span>
+            </div>
+            <div class="kpi-box">
+              <strong>{scoreSummary.pacing.sunkWrongCount}</strong>
+              <span>Sunk-Cost Wrong (≥60s)</span>
+            </div>
+          </div>
+          <p style="margin:0.55rem 0 0; font-size:0.86rem; color:var(--muted);">
+            {scoreSummary.pacing.slowestQ
+              ? `Longest dwell: Q${scoreSummary.pacing.slowestQ.exam_qno} (${fmtDurationMs(scoreSummary.pacing.slowestQ.ms)} · ${scoreSummary.pacing.slowestQ.status}). `
+              : ""}
+            {scoreSummary.pacing.fastWrongCount > 0
+              ? "Fast-wrong answers (≤15s) usually signal impulsive traps — pause 5s on statement/negative stems. "
+              : ""}
+            {scoreSummary.pacing.sunkWrongCount > 0
+              ? "Sunk-cost wrongs (≥60s) hurt both clock and −1/3 score — flag & skip after 45s."
+              : "Keep arithmetic/reasoning drills under 45s per question to protect GK review buffer."}
+          </p>
+        </div>
+      )}
+
       {scoreSummary.sectionStats.length > 1 && (
         <div class="card">
           <h3 style="margin:0 0 0.55rem;">Section-Wise Score &amp; Pace Breakdown</h3>
@@ -1805,7 +2074,14 @@ export default function MockRunnerIsland({ exams }: Props) {
               <tbody>
                 {scoreSummary.sectionStats.map((s) => (
                   <tr key={s.section_id} style="border-bottom:1px solid var(--border);">
-                    <td style="padding:0.45rem;"><strong>{s.title}</strong></td>
+                    <td style="padding:0.45rem;">
+                      <strong>{s.title}</strong>
+                      {s.fillerCount > 0 && (
+                        <span class="badge badge-pending" style="margin-left:0.4rem; font-size:0.72rem;">
+                          {s.total - s.fillerCount}/{s.total} on-syllabus · {s.fillerCount} filler
+                        </span>
+                      )}
+                    </td>
                     <td style="padding:0.45rem;">{s.correct} / {s.total}</td>
                     <td style="padding:0.45rem;">{s.wrong}</td>
                     <td style="padding:0.45rem;"><strong>{s.net}</strong></td>
@@ -1891,12 +2167,25 @@ export default function MockRunnerIsland({ exams }: Props) {
               {visibleReview.map((q) => {
                 const picked = answers[q.question_id];
                 const ok = picked === q.correct_option;
+                const spentMs = questionMs[q.question_id] ?? 0;
+                const distractorEntries = q.distractor_notes
+                  ? Object.entries(q.distractor_notes).filter(([, note]) => Boolean(note?.en || note?.ml))
+                  : [];
                 return (
                   <div key={q.question_id} style="border-bottom:1px solid var(--border); padding:0.65rem 0;">
                     <div style="display:flex; gap:0.4rem; flex-wrap:wrap; align-items:center; margin-bottom:0.25rem;">
                       <span class={`badge ${ok ? "badge-ok" : picked ? "badge-warn" : ""}`}>
                         Q{q.exam_qno}: {ok ? "Correct" : picked ? `Wrong (${picked})` : "Skipped"} · Key: {q.correct_option}
                       </span>
+                      {spentMs > 0 && (
+                        <span
+                          class={`badge ${spentMs >= 60_000 ? "badge-pending" : ""}`}
+                          data-q-time-badge="true"
+                          title="Time spent on this question"
+                        >
+                          ⏱ {fmtDurationMs(spentMs)}
+                        </span>
+                      )}
                       {q.last_appeared_year && <span class="badge badge-primary">KPSC {q.last_appeared_year}</span>}
                       <button
                         type="button"
@@ -1927,9 +2216,31 @@ export default function MockRunnerIsland({ exams }: Props) {
                       </button>
                     </div>
                     <p style="margin:0.2rem 0; font-weight:600; font-size:0.92rem;">{q.stem.ml || q.stem.en}</p>
+                    {q.stem.en && q.stem.ml && q.stem.en !== q.stem.ml && (
+                      <p style="margin:0.1rem 0 0.25rem; font-size:0.84rem; color:var(--muted);">{q.stem.en}</p>
+                    )}
                     <p style="margin:0.2rem 0 0; font-size:0.84rem; color:var(--muted);">
                       {q.explanation.en || q.explanation.ml}
                     </p>
+                    {q.explanation.ml && q.explanation.en && q.explanation.ml !== q.explanation.en && (
+                      <p lang="ml" style="margin:0.15rem 0 0; font-size:0.82rem; color:var(--muted);">
+                        {q.explanation.ml}
+                      </p>
+                    )}
+                    {distractorEntries.length > 0 && (
+                      <details data-distractor-notes="true" style="margin-top:0.4rem; font-size:0.82rem;">
+                        <summary style="cursor:pointer; color:var(--accent); font-weight:600;">
+                          Why other options are wrong ({distractorEntries.length} note{distractorEntries.length > 1 ? "s" : ""})
+                        </summary>
+                        <ul style="margin:0.35rem 0 0; padding-left:1.15rem; color:var(--muted);">
+                          {distractorEntries.map(([optKey, note]) => (
+                            <li key={optKey} style="margin-bottom:0.2rem;">
+                              <strong>({optKey}):</strong> {note.en || note.ml}
+                            </li>
+                          ))}
+                        </ul>
+                      </details>
+                    )}
                   </div>
                 );
               })}

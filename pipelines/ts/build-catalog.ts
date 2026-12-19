@@ -444,7 +444,31 @@ const sitemapXml =
 const robotsTxt = `User-agent: *\nAllow: /\n\nSitemap: ${siteBaseUrl}/sitemap.xml\n`;
 const publicDir = path.join(repoRoot, "apps", "web", "public");
 const publicPapersDir = path.join(publicDataDir, "papers");
-await mkdir(publicPapersDir, { recursive: true });
+const publicBankDir = path.join(publicDataDir, "bank");
+await Promise.all([
+  mkdir(publicPapersDir, { recursive: true }),
+  mkdir(publicBankDir, { recursive: true }),
+]);
+
+const practiceBankByModule = new Map<string, typeof practiceBank>();
+for (const q of practiceBank) {
+  const list = practiceBankByModule.get(q.module_id) ?? [];
+  list.push(q);
+  practiceBankByModule.set(q.module_id, list);
+}
+const practiceBankIndex = {
+  total: practiceBank.length,
+  verified_total: verifiedPracticeTotal,
+  modules: Array.from(practiceBankByModule.entries())
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([moduleId, qs]) => ({
+      module_id: moduleId,
+      total: qs.length,
+      verified: qs.filter((q) => q.confidence === "verified").length,
+      topics: Array.from(new Set(qs.map((q) => q.topic_id))).sort(),
+      shard: `/data/bank/${moduleId}.json`,
+    })),
+};
 
 const lessonByTopicId = new Map(publishedLessons.map((l) => [l.topic_id, l]));
 
@@ -605,6 +629,10 @@ await Promise.all([
     new Set(["index.json", "search-index.json", ...textbooks.map((tb) => `${tb.textbook_id}.json`)]),
   ),
   pruneStaleShards(publicLessonsDir, new Set(publishedLessons.map((l) => `${l.lesson_id}.json`))),
+  pruneStaleShards(
+    publicBankDir,
+    new Set(["index.json", ...Array.from(practiceBankByModule.keys()).map((m) => `${m}.json`)]),
+  ),
   rm(path.join(publicDataDir, "catalog.json"), { force: true }),
 ]);
 
@@ -704,6 +732,23 @@ const writeTasks: Array<() => Promise<void>> = [
     path.join(publicDataDir, "practice-bank.json"),
     `${JSON.stringify({ total: practiceBank.length, verified_total: verifiedPracticeTotal, questions: practiceBank })}\n`,
     "utf8",
+  ),
+  () => writeFile(
+    path.join(publicBankDir, "index.json"),
+    `${JSON.stringify(practiceBankIndex)}\n`,
+    "utf8",
+  ),
+  ...Array.from(practiceBankByModule.entries()).map(([moduleId, qs]) => () =>
+    writeFile(
+      path.join(publicBankDir, `${moduleId}.json`),
+      `${JSON.stringify({
+        module_id: moduleId,
+        total: qs.length,
+        verified_total: qs.filter((q) => q.confidence === "verified").length,
+        questions: qs,
+      })}\n`,
+      "utf8",
+    ),
   ),
   () => writeFile(
     path.join(publicDataDir, "statement-drills.json"),

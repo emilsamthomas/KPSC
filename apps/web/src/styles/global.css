@@ -928,9 +928,19 @@ footer.site-footer {
   opacity: 0.9;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 @media print {
-  .site-header, .disclaimer-bar, .mobile-bottom-nav, .site-footer, .controls, .no-print, .lesson-read-progress, .apk-topbar, .apk-bottom-nav, button, .btn { display: none !important; }
-  body { background: #fff !important; padding-bottom: 0 !important; font-size: 11pt; }
+  .site-header, .disclaimer-bar, .mobile-bottom-nav, .site-footer, .controls:not(.mcq-options), .no-print, .lesson-read-progress, .apk-topbar, .apk-bottom-nav, button:not(.mcq-opt):not(.print-keep), .btn:not(.mcq-opt):not(.print-keep) { display: none !important; }
+  body { background: #fff !important; color: #0f172a !important; padding-bottom: 0 !important; font-size: 11pt; }
   .card { box-shadow: none !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+  .mcq-opt { display: block !important; width: 100% !important; text-align: left !important; background: #fff !important; color: #0f172a !important; border: 1px solid #94a3b8 !important; padding: 0.35rem 0.55rem !important; margin: 0.25rem 0 !important; box-shadow: none !important; }
   .pyq-card { content-visibility: visible !important; }
 }
