@@ -606,8 +606,10 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
           <span class="badge badge-accent">
             Quota: {profile.quota_category === "general" ? "General / Direct" : profile.quota_category.toUpperCase()}
           </span>
-          {age2026 !== null && !validateDobInput(profile.date_of_birth ?? null) && (
-            <span class="badge">KPSC Age (Jan 1, 2026): {age2026} yrs</span>
+          {age2027 !== null && !validateDobInput(profile.date_of_birth ?? null) && (
+            <span class="badge" data-kpsc-age-2027="true">
+              KPSC Age (Jan 1, 2027): {age2027} yrs{age2026 !== null ? ` · 2026: ${age2026}` : ""}
+            </span>
           )}
           <span class={activeAlerts.some((a) => a.severity === "urgent") ? "badge badge-pending" : "badge"}>
             🔔 {activeAlerts.length} Active Alert{activeAlerts.length === 1 ? "" : "s"}

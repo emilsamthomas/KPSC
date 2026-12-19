@@ -1,5 +1,5 @@
-const CACHE_VERSION = "kpsc-shell-v48";
-const RUNTIME_CACHE = "kpsc-runtime-v47";
+const CACHE_VERSION = "kpsc-shell-v49";
+const RUNTIME_CACHE = "kpsc-runtime-v48";
 
 const PRECACHE_URLS = [
   "/",

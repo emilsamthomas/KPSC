@@ -46,20 +46,20 @@ export interface ExamReadinessTargetMeta {
   general_cutoff_benchmark?: number;
 }
 
-const DEFAULT_GENERAL_CUTOFFS: Record<string, number> = {
-  "degree-prelims": 64,
-  "secretariat-assistant-mains": 72,
-  "sslc-prelims-ldc": 74,
-  "sslc-lgs": 76,
-  "kas-prelims-mains": 62,
-  "university-board-assistant": 71,
-  "company-corporation-board-assistant": 70,
+export const DEFAULT_GENERAL_CUTOFFS: Record<string, number> = {
+  "degree-prelims": 58,
+  "secretariat-assistant-mains": 74,
+  "sslc-prelims-ldc": 75,
+  "sslc-lgs": 75,
+  "kas-prelims-mains": 54,
+  "university-board-assistant": 72,
+  "company-corporation-board-assistant": 72,
   "sub-inspector-police": 66,
-  "police-cpo-fire-excise": 62,
-  "civil-excise-officer": 64,
-  "beat-forest-officer": 63,
-  "plus-two-prelims": 65,
-  "village-field-assistant": 72,
+  "police-cpo-fire-excise": 66,
+  "civil-excise-officer": 68,
+  "beat-forest-officer": 68,
+  "plus-two-prelims": 58,
+  "village-field-assistant": 74,
   "lp-up-school-teacher": 68,
   "junior-cooperative-inspector": 66,
   "technical-overseer-civil": 60,
@@ -142,7 +142,7 @@ export function computeHonestReadiness(
   let staminaScore = 0;
   let avgMockNet100: number | null = null;
   if (timedMocksCompleted > 0) {
-    const recentMocks = examMocks.slice(0, 5);
+    const recentMocks = examMocks.slice(-5);
     const normScores = recentMocks.map((m) =>
       m.max_score > 0 ? clamp((m.net_score / m.max_score) * 100, 0, 100) : 0,
     );

@@ -1,25 +1,29 @@
-import { useEffect, useMemo, useState } from "preact/hooks";
-import { exportTextFile } from "../lib/exportFile.ts";
-import { loadLocalProgress, saveLocalProgress } from "../lib/idb-progress.ts";
 import {
-  clearStoredSessionToken,
+  computeHonestReadiness as computeCoreHonestReadiness,
+} from "@kpsc/core/readiness";
+import { useEffect, useMemo, useState } from "preact/hooks";
+import {
+  saveQuestionLang,
+  type QuestionLangMode,
+} from "../lib/questionLang.ts";
+import {
   computeDailyTargets,
-  computeHonestReadiness,
+  computeHonestReadiness as computeTopicMasteryReadiness,
   computeStreak,
   createDefaultStudyState,
-  exportFullBackupJson,
-  getAuthHeaders,
   loadStudyState,
   markLessonRevisitCleared,
-  parseFullBackupJson,
-  resolveApiBase,
   saveStudyState,
-  setStoredSessionToken,
   todayDateStr,
   type PlannerLessonRef,
   type StudyEngineState,
   type StudyLanguage,
 } from "../lib/studyEngine.ts";
+import {
+  TARGET_EXAM_EVENT,
+  readPreferredTargetExamId,
+  setGlobalTargetExamId,
+} from "../lib/targetExamBus.ts";
 
 interface ExamProp {
   exam_id: string;
@@ -33,17 +37,13 @@ interface Props {
   lessons: PlannerLessonRef[];
 }
 
-function readLsJson<T>(key: string): T | undefined {
-  try {
-    const raw = localStorage.getItem(key);
-    return raw ? (JSON.parse(raw) as T) : undefined;
-  } catch {
-    return undefined;
-  }
+function toQuestionLang(lang: StudyLanguage): QuestionLangMode {
+  if (lang === "ml") return "ml";
+  if (lang === "en") return "en";
+  return "both";
 }
 
 export default function StudyPlannerIsland({ exams, lessons }: Props) {
-  const apiBase = useMemo(() => resolveApiBase(), []);
   const [state, setState] = useState<StudyEngineState>(() => createDefaultStudyState());
   const [hydrated, setHydrated] = useState(false);
   const [editingProfile, setEditingProfile] = useState(false);
@@ -54,56 +54,54 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
   const [hoursPerDay, setHoursPerDay] = useState(2);
   const [language, setLanguage] = useState<StudyLanguage>("bilingual");
   const [profileError, setProfileError] = useState<string | null>(null);
-
-  // Backup import/export feedback
-  const [backupMsg, setBackupMsg] = useState<string | null>(null);
   const [isOnline, setIsOnline] = useState(true);
 
-  // Optional Cloud Run account sync state
-  const [cloudUser, setCloudUser] = useState<{ user_id: string; handle: string; role: string } | null>(null);
-  const [authMode, setAuthMode] = useState<"login" | "register">("register");
-  const [authHandle, setAuthHandle] = useState("");
-  const [authPassphrase, setAuthPassphrase] = useState("");
-  const [recoveryCode, setRecoveryCode] = useState<string | null>(null);
-  const [syncStatus, setSyncStatus] = useState<string | null>(null);
-  const [syncBusy, setSyncBusy] = useState(false);
-
   useEffect(() => {
+    const validIds = exams.map((e) => e.exam_id);
     const loaded = loadStudyState();
-    setState(loaded);
-    setExamId(loaded.profile.exam_id);
-    setExamDate(loaded.profile.exam_date);
-    setHoursPerDay(loaded.profile.hours_per_day);
-    setLanguage(loaded.profile.language);
-    setEditingProfile(!loaded.profile.onboarded);
+    const preferred = readPreferredTargetExamId(validIds);
+    const resolvedExamId = preferred ?? loaded.profile.exam_id;
+    const syncedLoaded =
+      resolvedExamId !== loaded.profile.exam_id
+        ? {
+            ...loaded,
+            profile: { ...loaded.profile, exam_id: resolvedExamId },
+          }
+        : loaded;
+
+    setState(syncedLoaded);
+    setExamId(resolvedExamId);
+    setExamDate(syncedLoaded.profile.exam_date);
+    setHoursPerDay(syncedLoaded.profile.hours_per_day);
+    setLanguage(syncedLoaded.profile.language);
+    setEditingProfile(!syncedLoaded.profile.onboarded);
     setHydrated(true);
 
     setIsOnline(typeof navigator !== "undefined" ? navigator.onLine : true);
     const onOnline = () => setIsOnline(true);
     const onOffline = () => setIsOnline(false);
+    const onTargetChanged = () => {
+      const nextPreferred = readPreferredTargetExamId(validIds);
+      if (!nextPreferred) return;
+      setExamId(nextPreferred);
+      setState((prev) => ({
+        ...prev,
+        profile: { ...prev.profile, exam_id: nextPreferred },
+      }));
+    };
+
     window.addEventListener("online", onOnline);
     window.addEventListener("offline", onOffline);
-
-    // Silently check optional Cloud Run session if online
-    if (typeof navigator === "undefined" || navigator.onLine) {
-      fetch(`${apiBase}/api/auth/me`, {
-        credentials: "include",
-        headers: getAuthHeaders(),
-      })
-        .then((r) => (r.ok ? r.json() : null))
-        .then((data: { authenticated?: boolean; user?: { user_id: string; handle: string; role: string } | null } | null) => {
-          if (data?.authenticated && data.user) {
-            setCloudUser(data.user);
-          }
-        })
-        .catch(() => {});
-    }
+    window.addEventListener(TARGET_EXAM_EVENT, onTargetChanged);
+    window.addEventListener("storage", onTargetChanged);
 
     return () => {
       window.removeEventListener("online", onOnline);
       window.removeEventListener("offline", onOffline);
+      window.removeEventListener(TARGET_EXAM_EVENT, onTargetChanged);
+      window.removeEventListener("storage", onTargetChanged);
     };
-  }, [apiBase]);
+  }, [exams]);
 
   const activeExam = useMemo(
     () => exams.find((e) => e.exam_id === state.profile.exam_id) ?? exams[0],
@@ -118,9 +116,19 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
 
   const lessonById = useMemo(() => new Map(lessons.map((l) => [l.lesson_id, l])), [lessons]);
 
-  const readiness = useMemo(
-    () => computeHonestReadiness(examLessons, state),
+  const topicMastery = useMemo(
+    () => computeTopicMasteryReadiness(examLessons, state),
     [examLessons, state],
+  );
+
+  const coreReadiness = useMemo(
+    () =>
+      computeCoreHonestReadiness(state, {
+        exam_id: activeExam?.exam_id ?? state.profile.exam_id,
+        title_en: activeExam?.title_en ?? state.profile.exam_id,
+        topic_ids: Array.from(new Set(examLessons.map((l) => l.topic_id))),
+      }),
+    [state, activeExam, examLessons],
   );
 
   const streak = useMemo(() => computeStreak(state.daily_log), [state.daily_log]);
@@ -142,11 +150,6 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
     return Math.max(1, Math.ceil((targetMs - Date.now()) / 86400_000));
   }, [state.profile.exam_date]);
 
-  // Build tomorrow's / next-session queue automatically:
-  // 1. Weak topics & pending lesson revisits first
-  // 2. New untested material
-  // 3. Flashcard reviews (auto-created error cards + SM-2 due)
-  // 4. One sectional drill
   const nextQueue = useMemo(() => {
     const pendingRevisits = Object.values(state.lesson_revisits)
       .filter((r) => !r.cleared)
@@ -165,7 +168,7 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
         const acc = st && st.attempts > 0 ? Math.round((st.correct / st.attempts) * 100) : 0;
         return { lesson: x.lesson, accuracyPct: acc, wrongCount: x.wrongCount, reason: x.reason };
       }),
-      ...readiness.weakTopics
+      ...topicMastery.weakTopics
         .filter((w) => !weakIds.has(w.lesson.lesson_id))
         .map((w) => ({
           lesson: w.lesson,
@@ -195,7 +198,7 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
       drillModule,
       drillCount,
     };
-  }, [state, lessonById, readiness.weakTopics, examLessons, targets.lessonsTarget, activeExam]);
+  }, [state, lessonById, topicMastery.weakTopics, examLessons, targets.lessonsTarget, activeExam]);
 
   function handleSaveProfile(e: Event) {
     e.preventDefault();
@@ -230,6 +233,8 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
       },
     };
     saveStudyState(next);
+    setGlobalTargetExamId(examId);
+    saveQuestionLang(toQuestionLang(language));
     setState(next);
     setEditingProfile(false);
   }
@@ -237,183 +242,6 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
   function handleClearRevisit(lessonId: string) {
     const next = markLessonRevisitCleared(lessonId);
     setState(next);
-  }
-
-  async function handleExportJson() {
-    const sm2Snap = await loadLocalProgress().catch(() => undefined);
-    const selectedExams = readLsJson<string[]>("kpsc_selected_exam_ids");
-    const mainsRubric = readLsJson<Record<string, unknown>>("kpsc_mains_rubric_v1");
-    const json = exportFullBackupJson(state, {
-      sm2_snapshot: sm2Snap,
-      selected_exams: selectedExams,
-      mains_rubric: mainsRubric,
-    });
-    const mode = await exportTextFile(
-      `kpsc-study-backup-${todayDateStr()}.json`,
-      json,
-      "application/json",
-      "Save or Share KPSC Study Backup",
-    );
-    setBackupMsg(
-      mode === "native"
-        ? "Full backup JSON ready to save or share (includes streaks, mistakes, bookmarks, SM-2 cards & mains rubric)."
-        : "Full backup JSON downloaded (includes streaks, mistakes, bookmarks, SM-2 cards & mains rubric).",
-    );
-  }
-
-  function handleImportJson(e: Event) {
-    const input = e.target as HTMLInputElement;
-    const file = input.files?.[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => {
-      void (async () => {
-        const res = parseFullBackupJson(String(reader.result ?? ""));
-        if (res.ok) {
-          if (res.extras.sm2_snapshot) {
-            await saveLocalProgress(res.extras.sm2_snapshot as Parameters<typeof saveLocalProgress>[0]);
-          }
-          if (res.extras.selected_exams) {
-            try {
-              localStorage.setItem("kpsc_selected_exam_ids", JSON.stringify(res.extras.selected_exams));
-            } catch {}
-          }
-          if (res.extras.mains_rubric) {
-            try {
-              localStorage.setItem("kpsc_mains_rubric_v1", JSON.stringify(res.extras.mains_rubric));
-            } catch {}
-          }
-          setState(res.state);
-          setExamId(res.state.profile.exam_id);
-          setExamDate(res.state.profile.exam_date);
-          setHoursPerDay(res.state.profile.hours_per_day);
-          setLanguage(res.state.profile.language);
-          setEditingProfile(!res.state.profile.onboarded);
-          setBackupMsg("Progress restored from backup JSON!");
-        } else {
-          setBackupMsg(`Import failed: ${res.error}`);
-        }
-      })();
-    };
-    reader.readAsText(file);
-  }
-
-  async function handleCloudAuth(e: Event) {
-    e.preventDefault();
-    setSyncBusy(true);
-    setSyncStatus(null);
-    setRecoveryCode(null);
-    try {
-      const endpoint = authMode === "register" ? "/api/auth/register" : "/api/auth/login";
-      const resp = await fetch(`${apiBase}${endpoint}`, {
-        method: "POST",
-        credentials: "include",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ handle: authHandle.trim(), passphrase: authPassphrase }),
-      });
-      const data = (await resp.json()) as {
-        ok?: boolean;
-        user?: { user_id: string; handle: string; role: string };
-        session_token?: string;
-        recovery_code?: string;
-        reason?: string;
-        error?: string;
-      };
-      if (!resp.ok || !data.user) {
-        setSyncStatus(data.reason || data.error || "Authentication failed.");
-        return;
-      }
-      if (data.session_token) {
-        setStoredSessionToken(data.session_token);
-      }
-      setCloudUser(data.user);
-      setAuthPassphrase("");
-      if (data.recovery_code) setRecoveryCode(data.recovery_code);
-      setSyncStatus(`Signed in as @${data.user.handle}. Syncing progress...`);
-      await handleCloudSyncNow();
-    } catch {
-      setSyncStatus("Could not reach Cloud Run sync server (offline or network error).");
-    } finally {
-      setSyncBusy(false);
-    }
-  }
-
-  async function handleCloudSyncNow() {
-    setSyncBusy(true);
-    try {
-      const current = loadStudyState();
-      const sm2Snap = await loadLocalProgress().catch(() => undefined);
-      const selectedExams = readLsJson<string[]>("kpsc_selected_exam_ids");
-      const mainsRubric = readLsJson<Record<string, unknown>>("kpsc_mains_rubric_v1");
-      const syncPayload = {
-        ...current,
-        ...(sm2Snap ? { sm2_snapshot: { version: 1, sm2_states: sm2Snap.sm2_states, updated_at: sm2Snap.updated_at } } : {}),
-        ...(selectedExams ? { selected_exams: selectedExams } : {}),
-        ...(mainsRubric ? { mains_rubric: mainsRubric } : {}),
-      };
-      const resp = await fetch(`${apiBase}/api/sync/study-state`, {
-        method: "POST",
-        credentials: "include",
-        headers: getAuthHeaders({ "Content-Type": "application/json" }),
-        body: JSON.stringify({ state: syncPayload }),
-      });
-      const data = (await resp.json()) as {
-        ok?: boolean;
-        synced_at?: string;
-        state?: StudyEngineState & {
-          sm2_snapshot?: Parameters<typeof saveLocalProgress>[0];
-          selected_exams?: string[];
-          mains_rubric?: Record<string, unknown>;
-        };
-        reason?: string;
-        error?: string;
-      };
-      if (!resp.ok || !data.state) {
-        setSyncStatus(data.reason || data.error || "Sync failed.");
-        return;
-      }
-      if (data.state.sm2_snapshot && typeof data.state.sm2_snapshot === "object") {
-        await saveLocalProgress({
-          ...(sm2Snap ?? { version: 1, user_id: "local-anonymous", updated_at: new Date().toISOString(), completed_lesson_ids: [], sm2_states: {}, topic_stats: {}, mock_attempts: [], selected_exam_ids: [] }),
-          sm2_states: data.state.sm2_snapshot.sm2_states ?? {},
-          updated_at: data.state.sm2_snapshot.updated_at ?? new Date().toISOString(),
-        }).catch(() => undefined);
-      }
-      if (Array.isArray(data.state.selected_exams)) {
-        try { localStorage.setItem("kpsc_selected_exam_ids", JSON.stringify(data.state.selected_exams)); } catch {}
-      }
-      if (data.state.mains_rubric) {
-        try { localStorage.setItem("kpsc_mains_rubric_v1", JSON.stringify(data.state.mains_rubric)); } catch {}
-      }
-      saveStudyState(data.state);
-      setState(data.state);
-      setExamId(data.state.profile.exam_id);
-      setExamDate(data.state.profile.exam_date);
-      setHoursPerDay(data.state.profile.hours_per_day);
-      setLanguage(data.state.profile.language);
-      setSyncStatus(`Synced with Cloud Run at ${new Date(data.synced_at ?? Date.now()).toLocaleTimeString()}.`);
-    } catch {
-      setSyncStatus("Offline — local progress is safe and will sync once you reconnect.");
-    } finally {
-      setSyncBusy(false);
-    }
-  }
-
-  async function handleCloudLogout() {
-    setSyncBusy(true);
-    try {
-      await fetch(`${apiBase}/api/auth/logout`, {
-        method: "POST",
-        credentials: "include",
-        headers: getAuthHeaders(),
-      });
-    } finally {
-      clearStoredSessionToken();
-      setCloudUser(null);
-      setRecoveryCode(null);
-      setSyncStatus("Signed out. Your local study progress remains stored on this device.");
-      setSyncBusy(false);
-    }
   }
 
   const showMl = state.profile.language !== "en";
@@ -490,14 +318,14 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
             </label>
 
             <label style="display:flex; flex-direction:column; gap:0.25rem; font-weight:600; font-size:0.9rem;">
-              4. Language Preference
+              4. Question Script Preference
               <select
                 value={language}
                 onChange={(e) => setLanguage((e.target as HTMLSelectElement).value as StudyLanguage)}
               >
+                <option value="ml">Malayalam Exam Mode (മലയാളം)</option>
+                <option value="en">English Exam Mode</option>
                 <option value="bilingual">Bilingual (Malayalam + English)</option>
-                <option value="ml">Malayalam Priority (മലയാളം)</option>
-                <option value="en">English Priority</option>
               </select>
             </label>
           </div>
@@ -535,23 +363,36 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
         </div>
       )}
 
-      {/* 2. Honest Readiness Score, Streak & Daily Target */}
+      {/* 2. Unified Honest Readiness Score, Streak & Daily Target */}
       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:0.85rem;">
-        <div class="card" style="margin:0; border-top:4px solid var(--accent);">
+        <div class="card" data-planner-readiness="true" style="margin:0; border-top:4px solid var(--accent);">
           <div style="font-size:0.82rem; color:var(--muted); font-weight:600; text-transform:uppercase;">
             Honest Readiness Score
           </div>
-          <div style="font-size:2rem; font-weight:800; color:var(--accent); line-height:1.2; margin:0.2rem 0;">
-            {readiness.readinessPct}%
+          <div style="display:flex; align-items:baseline; gap:0.5rem; margin:0.2rem 0;">
+            <span style="font-size:2rem; font-weight:800; color:var(--accent); line-height:1.2;">
+              {coreReadiness.score}/100
+            </span>
+            <span class="badge">{coreReadiness.band_label}</span>
           </div>
           <div style="font-size:0.84rem; color:var(--muted);">
-            <strong>{readiness.masteredCount} / {readiness.totalTopics}</strong> syllabus topics at &ge;70% accuracy (min 3 Qs).
-            Never counts lessons merely opened.
+            Est. Net <strong>{coreReadiness.estimated_net_score_100}/100</strong> vs Safe Cutoff{" "}
+            <strong>{coreReadiness.general_cutoff_benchmark}</strong> (
+            {coreReadiness.cutoff_gap_marks >= 0
+              ? `+${coreReadiness.cutoff_gap_marks}`
+              : coreReadiness.cutoff_gap_marks}{" "}
+            marks) · <strong>{topicMastery.masteredCount}/{topicMastery.totalTopics}</strong> topics ≥70%.
           </div>
+          {coreReadiness.confidence_cap_applied && coreReadiness.confidence_cap_reason && (
+            <div style="font-size:0.78rem; color:var(--warn-text); margin-top:0.35rem;">
+              🔒 {coreReadiness.confidence_cap_reason}
+            </div>
+          )}
           <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-top:0.5rem;">
-            <span class="badge badge-ok">Mastered: {readiness.masteredCount}</span>
-            <span class="badge badge-pending">Weak: {readiness.weakCount}</span>
-            <span class="badge">Untested: {readiness.untestedCount}</span>
+            <span class="badge badge-ok">Mastered: {topicMastery.masteredCount}</span>
+            <span class="badge badge-pending">Weak: {topicMastery.weakCount}</span>
+            <span class="badge">Mocks: {coreReadiness.timed_mocks_completed}</span>
+            <a href="/account/" class="badge badge-cite" style="text-decoration:none;">Full Breakdown →</a>
           </div>
         </div>
 
@@ -725,149 +566,23 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
         </section>
       )}
 
-      {/* 5. Installable App & LocalStorage Export/Import */}
-      <section class="card">
-        <h2 style="margin-top:0;">KPSC Self-Study App &amp; Full Progress Backup</h2>
-        <p style="margin-top:0; font-size:0.9rem; color:var(--muted);">
-          Your study progress, streaks, SM-2 cards, bookmarks, and Mistake Vault live locally on your device with zero login required. Install KPSC Self-Study as a standalone app or export a 1-tap JSON backup.
+      {/* 5. Unified Sync, Backup & App Hub (links to single source of truth) */}
+      <section class="card" data-planner-hub-links="true">
+        <h2 style="margin-top:0; font-size:1.05rem;">Sync, Full Backup &amp; Offline App</h2>
+        <p style="margin-top:0; font-size:0.88rem; color:var(--muted);">
+          Your study progress lives locally on this device. Manage multi-device Cloud Sync, unified JSON backups, or Android APK install in one place:
         </p>
-
-        <div style="display:flex; flex-wrap:wrap; gap:0.6rem; align-items:center;">
-          <a href="/app/" class="btn btn-primary">
-            📲 Install KPSC Self-Study App
+        <div style="display:flex; flex-wrap:wrap; gap:0.55rem; align-items:center;">
+          <a href="/account/#auth" class="btn btn-primary" style="text-decoration:none; font-size:0.86rem;">
+            ☁ Cloud Sync &amp; Readiness →
           </a>
-
-          <a href="/mistakes/" class="btn">
-            🎯 Mistake Vault &amp; Bookmarks
+          <a href="/mistakes/#backup" class="btn" style="text-decoration:none; font-size:0.86rem;">
+            💾 Unified Backup &amp; Restore →
           </a>
-
-          <button type="button" class="btn" onClick={() => void handleExportJson()}>
-            Export Progress JSON
-          </button>
-
-          <label class="btn" style="cursor:pointer;">
-            Import Progress JSON
-            <input
-              type="file"
-              accept="application/json,.json"
-              style="display:none;"
-              onChange={handleImportJson}
-            />
-          </label>
+          <a href="/app/" class="btn" style="text-decoration:none; font-size:0.86rem;">
+            📲 Install App →
+          </a>
         </div>
-
-        {backupMsg && (
-          <p style="margin:0.55rem 0 0; font-size:0.88rem; color:var(--ok-text); font-weight:600;">
-            {backupMsg}
-          </p>
-        )}
-      </section>
-
-      {/* 6. Optional Cloud Run Account Sync */}
-      <section class="card" style="border-left:4px solid var(--accent);">
-        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.4rem; align-items:center; margin-bottom:0.35rem;">
-          <h2 style="margin:0;">Optional Cloud Account Sync (Multi-Device)</h2>
-          <span class="badge">{cloudUser ? `Signed in: @${cloudUser.handle}` : "Optional · Local-First"}</span>
-        </div>
-        <p style="margin-top:0; font-size:0.9rem; color:var(--muted);">
-          Completely optional. Keep studying offline with localStorage &amp; JSON backups, or create a free sync handle to merge your error log, review cards, and readiness score across phone and laptop via Cloud Run.
-        </p>
-
-        {!isOnline ? (
-          <p style="margin:0; font-size:0.88rem; color:var(--warn-text); font-weight:600;">
-            You are offline. Keep studying locally &mdash; cloud sync will be ready whenever you reconnect.
-          </p>
-        ) : cloudUser ? (
-          <div style="display:grid; gap:0.6rem;">
-            <div style="display:flex; flex-wrap:wrap; gap:0.55rem; align-items:center;">
-              <button
-                type="button"
-                class="btn btn-primary"
-                disabled={syncBusy}
-                onClick={handleCloudSyncNow}
-              >
-                {syncBusy ? "Syncing..." : "☁ Sync Now (Push & Pull)"}
-              </button>
-              <button
-                type="button"
-                class="btn"
-                disabled={syncBusy}
-                onClick={handleCloudLogout}
-              >
-                Sign Out
-              </button>
-            </div>
-            {recoveryCode && (
-              <div style="background:var(--warn-bg); color:var(--warn-text); border:1px solid var(--warn-border); border-radius:8px; padding:0.6rem 0.75rem; font-size:0.88rem;">
-                <strong>Save your one-time recovery code:</strong> <code>{recoveryCode}</code> (shown once — needed if you ever forget your passphrase).
-              </div>
-            )}
-          </div>
-        ) : (
-          <form onSubmit={handleCloudAuth} style="display:grid; gap:0.65rem;">
-            <div style="display:flex; gap:0.45rem;">
-              <button
-                type="button"
-                class={authMode === "register" ? "btn btn-primary" : "btn"}
-                style="font-size:0.84rem;"
-                onClick={() => setAuthMode("register")}
-              >
-                Create Free Sync Account
-              </button>
-              <button
-                type="button"
-                class={authMode === "login" ? "btn btn-primary" : "btn"}
-                style="font-size:0.84rem;"
-                onClick={() => setAuthMode("login")}
-              >
-                Sign In
-              </button>
-            </div>
-
-            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.6rem;">
-              <label style="display:flex; flex-direction:column; gap:0.2rem; font-size:0.88rem; font-weight:600;">
-                Handle (3+ chars, e.g. emil.kpsc)
-                <input
-                  type="text"
-                  value={authHandle}
-                  onInput={(e) => setAuthHandle((e.target as HTMLInputElement).value)}
-                  placeholder="your.handle"
-                  minLength={3}
-                  maxLength={64}
-                  required
-                />
-              </label>
-              <label style="display:flex; flex-direction:column; gap:0.2rem; font-size:0.88rem; font-weight:600;">
-                Passphrase (8+ characters)
-                <input
-                  type="password"
-                  value={authPassphrase}
-                  onInput={(e) => setAuthPassphrase((e.target as HTMLInputElement).value)}
-                  placeholder="••••••••"
-                  minLength={8}
-                  maxLength={256}
-                  required
-                />
-              </label>
-            </div>
-
-            <div>
-              <button type="submit" class="btn btn-primary" disabled={syncBusy}>
-                {syncBusy
-                  ? "Connecting..."
-                  : authMode === "register"
-                    ? "Create Sync Account & Sync Progress"
-                    : "Sign In & Sync Progress"}
-              </button>
-            </div>
-          </form>
-        )}
-
-        {syncStatus && (
-          <p style="margin:0.55rem 0 0; font-size:0.88rem; color:var(--accent); font-weight:600;">
-            {syncStatus}
-          </p>
-        )}
       </section>
     </section>
   );

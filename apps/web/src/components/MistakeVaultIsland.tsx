@@ -2,6 +2,12 @@ import type { UserProgressSnapshot } from "@kpsc/core/progress-sync";
 import { useEffect, useMemo, useState } from "preact/hooks";
 import { exportTextFile } from "../lib/exportFile.ts";
 import {
+  loadQuestionLang,
+  resolveQuestionText,
+  saveQuestionLang,
+  type QuestionLangMode,
+} from "../lib/questionLang.ts";
+import {
   exportUnifiedBackupJson,
   loadUnifiedProgress,
   restoreUnifiedBackupJson,
@@ -37,6 +43,7 @@ export default function MistakeVaultIsland() {
   const [tab, setTab] = useState<VaultTab>("active");
   const [subTab, setSubTab] = useState<"bookmarks" | "graduated">("bookmarks");
   const [moduleFilter, setModuleFilter] = useState("all");
+  const [questionLang, setQuestionLang] = useState<QuestionLangMode>("ml");
   const [drillMode, setDrillMode] = useState<"guided" | "list">("guided");
   const [drillIndex, setDrillIndex] = useState(0);
   const [pickedById, setPickedById] = useState<Record<string, string>>({});
@@ -49,7 +56,13 @@ export default function MistakeVaultIsland() {
   const [pasteJson, setPasteJson] = useState("");
   const [backupStatus, setBackupStatus] = useState<string | null>(null);
 
+  function changeQuestionLang(next: QuestionLangMode) {
+    setQuestionLang(next);
+    saveQuestionLang(next);
+  }
+
   useEffect(() => {
+    setQuestionLang(loadQuestionLang("ml"));
     void loadUnifiedProgress().then((bundle) => {
       setState(bundle.studyState);
       setSm2Snap(bundle.sm2Snapshot);
@@ -213,6 +226,12 @@ export default function MistakeVaultIsland() {
     const hasOptions = Boolean(entry.options && entry.options.A && entry.options.B);
     const isSaved = bookmarkedIds.has(entry.question_id);
     const flashRevealed = Boolean(revealedFlash[entry.question_id]);
+    const stemMode: QuestionLangMode = picked || flashRevealed ? "both" : questionLang;
+    const resolvedStem = resolveQuestionText(
+      { en: entry.stem_en, ml: entry.stem_ml },
+      stemMode,
+      entry.module_id,
+    );
 
     return (
       <article class="card" key={entry.question_id} style="border-left:4px solid var(--accent);">
@@ -248,15 +267,20 @@ export default function MistakeVaultIsland() {
           </div>
         </div>
 
-        <p style="margin:0 0 0.25rem; font-weight:600;">{entry.stem_en}</p>
-        {entry.stem_ml && entry.stem_ml !== entry.stem_en && (
-          <p lang="ml" style="margin:0 0 0.7rem; color:var(--muted);">
-            {entry.stem_ml}
+        <p lang={resolvedStem.primaryLang} style="margin:0 0 0.25rem; font-weight:600;">
+          {resolvedStem.primary}
+        </p>
+        {resolvedStem.secondary && (
+          <p
+            lang={resolvedStem.primaryLang === "ml" ? "en" : "ml"}
+            style="margin:0 0 0.7rem; color:var(--muted);"
+          >
+            {resolvedStem.secondary}
           </p>
         )}
 
         {hasOptions && entry.options ? (
-          <div class="controls" style="flex-direction:column; align-items:stretch;">
+          <div class="controls mcq-options" style="flex-direction:column; align-items:stretch;">
             {(["A", "B", "C", "D"] as const).map((opt) => {
               const isPicked = picked === opt;
               const isCorrect = entry.correct_option === opt;
@@ -271,16 +295,19 @@ export default function MistakeVaultIsland() {
                   border = "1px solid var(--err-border)";
                 }
               }
+              const resolvedOpt = resolveQuestionText(entry.options![opt], stemMode, entry.module_id);
               return (
                 <button
                   type="button"
-                  class="btn"
+                  class="btn mcq-opt"
                   key={opt}
-                  disabled={Boolean(picked)}
-                  style={`text-align:left; background:${bg}; border:${border}; opacity:1;`}
+                  aria-disabled={picked ? "true" : undefined}
+                  style={`text-align:left; background:${bg}; border:${border}; opacity:1; ${picked ? "cursor:default;" : ""}`}
                   onClick={() => handleDrillAnswer(entry, opt)}
                 >
-                  <strong>({opt})</strong> {optLabel(entry.options![opt])}
+                  <strong>({opt})</strong>{" "}
+                  <span lang={resolvedOpt.primaryLang}>{resolvedOpt.primary}</span>
+                  {resolvedOpt.secondary ? ` · ${resolvedOpt.secondary}` : ""}
                 </button>
               );
             })}
@@ -342,7 +369,7 @@ export default function MistakeVaultIsland() {
   return (
     <section>
       {/* KPI Overview */}
-      <section class="card">
+      <section class="card" aria-live="polite">
         <div class="grid" style="grid-template-columns:repeat(auto-fit, minmax(150px, 1fr));">
           <div style="border:1px solid var(--border); border-radius:8px; padding:0.7rem;">
             <div style="font-size:0.8rem; color:var(--muted);">Active Mistakes</div>
@@ -406,21 +433,40 @@ export default function MistakeVaultIsland() {
           </button>
         </div>
 
-        {tab !== "backup" && modules.length > 0 && (
+        {tab !== "backup" && (
           <div class="controls" style="margin-bottom:0; justify-content:space-between; align-items:center;">
-            <select
-              aria-label="Filter mistakes or bookmarks by subject module"
-              value={moduleFilter}
-              onChange={(e) => {
-                setModuleFilter((e.target as HTMLSelectElement).value);
-                setDrillIndex(0);
-              }}
-            >
-              <option value="all">All Subjects ({modules.length})</option>
-              {modules.map((m) => (
-                <option key={m} value={m}>{m}</option>
+            {modules.length > 0 && (
+              <select
+                aria-label="Filter mistakes or bookmarks by subject module"
+                value={moduleFilter}
+                onChange={(e) => {
+                  setModuleFilter((e.target as HTMLSelectElement).value);
+                  setDrillIndex(0);
+                }}
+              >
+                <option value="all">All Subjects ({modules.length})</option>
+                {modules.map((m) => (
+                  <option key={m} value={m}>{m}</option>
+                ))}
+              </select>
+            )}
+
+            <div style="display:flex; align-items:center; gap:0.35rem; flex-wrap:wrap;" role="group" aria-label="Question script mode">
+              <span style="font-size:0.8rem; font-weight:600; color:var(--muted);">Script:</span>
+              {(["ml", "en", "both"] as const).map((mode) => (
+                <button
+                  key={mode}
+                  type="button"
+                  class={`btn ${questionLang === mode ? "btn-primary" : ""}`}
+                  data-lang-mode={mode}
+                  aria-pressed={questionLang === mode}
+                  style="font-size:0.76rem; padding:0.2rem 0.5rem;"
+                  onClick={() => changeQuestionLang(mode)}
+                >
+                  {mode === "ml" ? "ML" : mode === "en" ? "EN" : "Both"}
+                </button>
               ))}
-            </select>
+            </div>
 
             {tab === "active" && activeMistakes.length > 0 && (
               <div style="display:flex; gap:0.4rem;">

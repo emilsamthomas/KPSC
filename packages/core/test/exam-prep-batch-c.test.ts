@@ -87,6 +87,6 @@ test("Batch C islands wire questionLang, calibrated safeTarget100, scoped scores
   assert.ok(papersAstro.includes("idx >= 12"));
 
   const sw = await readFile(path.join(repoRoot, "apps", "web", "public", "sw.js"), "utf8");
-  assert.ok(sw.includes('const CACHE_VERSION = "kpsc-shell-v48"'));
+  assert.match(sw, /const CACHE_VERSION = "kpsc-shell-v\d+"/);
   assert.ok(sw.includes('"/data/drills/index.json"'));
 });
