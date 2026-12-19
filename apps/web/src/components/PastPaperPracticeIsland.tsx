@@ -1,4 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
+import { getSafeTargetForExam } from "../lib/examTargets.ts";
+import {
+  loadQuestionLang,
+  resolveQuestionText,
+  saveQuestionLang,
+  type QuestionLangMode,
+} from "../lib/questionLang.ts";
 import { loadStudyState, recordQuestionAttempt, toggleBookmark } from "../lib/studyEngine.ts";
 import ScorecardShareBar from "./ScorecardShareBar.tsx";
 
@@ -125,6 +132,7 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
     "all" | "changed" | "cancelled" | "direct_from_textbook" | "repeated"
   >("all");
   const [topicFilter, setTopicFilter] = useState<string>("all");
+  const [questionLang, setQuestionLang] = useState<QuestionLangMode>("ml");
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
   const [bookmarked, setBookmarked] = useState<Record<string, boolean>>({});
   const [pageSlice, setPageSlice] = useState<number>(25);
@@ -140,7 +148,13 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
   loadedQuestionsRef.current = loadedQuestions;
   const [loadingPapers, setLoadingPapers] = useState<boolean>(false);
 
+  function changeQuestionLang(next: QuestionLangMode) {
+    setQuestionLang(next);
+    saveQuestionLang(next);
+  }
+
   useEffect(() => {
+    setQuestionLang(loadQuestionLang("ml"));
     setAnswers(loadSavedPaperAnswers());
     const map: Record<string, boolean> = {};
     for (const b of loadStudyState().bookmarks) map[b.question_id] = true;
@@ -336,12 +350,14 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
       .sort((a, b) => a.pct - b.pct)
       .slice(0, 3);
     const activePaper = selectedPaperId !== "all" ? papers.find((p) => p.paper_id === selectedPaperId) : null;
+    const primaryExamId = activePaper?.exam_ids?.[0] ?? "sslc-prelims-ldc";
+    const safeTarget100 = getSafeTargetForExam(primaryExamId);
     const title = activePaper
       ? `KPSC ${activePaper.question_paper_code} (${activePaper.year})`
       : selectedYear !== "all"
         ? `KPSC ${selectedYear} Past Papers`
         : "KPSC Past Paper Practice";
-    return { attempted, correct, wrong, cancelled, skipped, penaltyLost, net, accuracy, scaled100, totalActive, weakTopics, title };
+    return { attempted, correct, wrong, cancelled, skipped, penaltyLost, net, accuracy, scaled100, safeTarget100, totalActive, weakTopics, title };
   }, [filteredQuestions, answers, selectedPaperId, selectedYear, papers]);
 
   if (loadingShell) {
@@ -484,19 +500,37 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
           </select>
         </div>
 
-        <p style="margin: 0; color: var(--muted);">
-          {loadingPapers ? (
-            <>Loading paper questions…</>
-          ) : (
-            <>
-              Showing <strong>{visible.length}</strong> of <strong>{filteredQuestions.length}</strong> matching question(s)
-              {selectedPaperId === "all" && papersInYear.length > loadedBatchLimit
-                ? ` (from newest ${loadedBatchLimit} of ${papersInYear.length} papers)`
-                : ""}.
-              {" "}All grading uses <strong>{labels.final_key}</strong> strictly.
-            </>
-          )}
-        </p>
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem; margin:0.5rem 0;">
+          <p style="margin: 0; color: var(--muted); font-size:0.88rem;">
+            {loadingPapers ? (
+              <>Loading paper questions…</>
+            ) : (
+              <>
+                Showing <strong>{visible.length}</strong> of <strong>{filteredQuestions.length}</strong> matching question(s)
+                {selectedPaperId === "all" && papersInYear.length > loadedBatchLimit
+                  ? ` (from newest ${loadedBatchLimit} of ${papersInYear.length} papers)`
+                  : ""}.
+                {" "}All grading uses <strong>{labels.final_key}</strong> strictly.
+              </>
+            )}
+          </p>
+          <div style="display:flex; align-items:center; gap:0.3rem; flex-wrap:wrap;" role="group" aria-label="Question script mode">
+            <span style="font-size:0.8rem; font-weight:600; color:var(--muted);">Script:</span>
+            {(["ml", "en", "both"] as const).map((mode) => (
+              <button
+                key={mode}
+                type="button"
+                class={`btn ${questionLang === mode ? "btn-primary" : ""}`}
+                data-lang-mode={mode}
+                aria-pressed={questionLang === mode}
+                style="font-size:0.76rem; padding:0.2rem 0.5rem;"
+                onClick={() => changeQuestionLang(mode)}
+              >
+                {mode === "ml" ? "ML" : mode === "en" ? "EN" : "Both"}
+              </button>
+            ))}
+          </div>
+        </div>
         {selectedPaperId === "all" && papersInYear.length > loadedBatchLimit && !loadingPapers && (
           <div style="margin-top:0.55rem;">
             <button
@@ -511,7 +545,10 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
         )}
 
         {practiceSummary.attempted > 0 && (
-          <div style="margin-top:0.75rem; padding:0.7rem 0.85rem; border-radius:8px; background:var(--surface-alt); border:1px solid var(--border);">
+          <div
+            aria-live="polite"
+            style="margin-top:0.75rem; padding:0.7rem 0.85rem; border-radius:8px; background:var(--surface-alt); border:1px solid var(--border);"
+          >
             <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.45rem; font-size:0.88rem;">
               <span class="badge badge-ok">Right: {practiceSummary.correct}</span>
               <span class="badge badge-warn">Wrong: {practiceSummary.wrong} (−{practiceSummary.penaltyLost})</span>
@@ -549,7 +586,7 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
                 skipped: practiceSummary.skipped,
                 penaltyLost: practiceSummary.penaltyLost,
                 accuracy: practiceSummary.accuracy,
-                safeTarget100: 62,
+                safeTarget100: practiceSummary.safeTarget100,
                 weakTopics: practiceSummary.weakTopics,
               }}
             />
@@ -561,7 +598,9 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
         const picked = answers[q.question_id];
         const fallbackQno = Object.values(q.number_by_series ?? {})[0];
         const qno = q.number_by_series["A"] ?? (typeof fallbackQno === "number" ? fallbackQno : qIdx + 1);
-        const isMl = Boolean(q.stem.ml);
+        const modId = (q as { module_id?: string }).module_id;
+        const stemMode: QuestionLangMode = picked ? "both" : questionLang;
+        const resolvedStem = resolveQuestionText(q.stem, stemMode, modId);
         return (
           <article class="card" key={q.question_id}>
             <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem;">
@@ -622,11 +661,19 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
               </button>
             </div>
 
-            <p lang={isMl ? "ml" : "en"} style="margin-top: 0.25rem; font-weight: 600;">
-              {qno}. {renderOptText(q.stem)}
+            <p lang={resolvedStem.primaryLang} style="margin-top: 0.25rem; margin-bottom: 0.25rem; font-weight: 600;">
+              {qno}. {resolvedStem.primary}
             </p>
+            {resolvedStem.secondary && (
+              <p
+                lang={resolvedStem.primaryLang === "ml" ? "en" : "ml"}
+                style="margin: 0 0 0.5rem; font-size: 0.9rem; color: var(--muted);"
+              >
+                {resolvedStem.secondary}
+              </p>
+            )}
 
-            <div class="controls" style="flex-direction: column; align-items: stretch;">
+            <div class="controls mcq-options" style="flex-direction: column; align-items: stretch;">
               {(["A", "B", "C", "D"] as const).map((opt) => {
                 const isSelected = picked === opt;
                 const isFinal = q.final_answer === opt;
@@ -644,14 +691,14 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
                     borderStyle = "1px solid var(--err-border)";
                   }
                 }
-                const optVal = q.options[opt];
+                const resolvedOpt = resolveQuestionText(q.options[opt], stemMode, modId);
                 return (
                   <button
                     type="button"
-                    class="btn"
+                    class="btn mcq-opt"
                     key={opt}
-                    disabled={Boolean(picked)}
-                    style={`text-align: left; border: ${borderStyle}; background: ${bgStyle}; opacity: 1;`}
+                    aria-disabled={picked ? "true" : undefined}
+                    style={`text-align: left; border: ${borderStyle}; background: ${bgStyle}; opacity: 1; ${picked ? "cursor: default;" : ""}`}
                     onClick={() => {
                       if (answers[q.question_id]) return;
                       const nextAnswers = { ...answers, [q.question_id]: opt };
@@ -679,7 +726,8 @@ export default function PastPaperPracticeIsland({ papers: initialPapers = [], la
                     }}
                   >
                     <strong style="margin-right: 0.5rem;">({opt})</strong>
-                    <span lang={optVal.ml ? "ml" : "en"}>{renderOptText(optVal)}</span>
+                    <span lang={resolvedOpt.primaryLang}>{resolvedOpt.primary}</span>
+                    {resolvedOpt.secondary ? ` — ${resolvedOpt.secondary}` : ""}
                   </button>
                 );
               })}

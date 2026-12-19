@@ -4,13 +4,29 @@ import {
   getDueFlashcards,
   scheduleSm2Review,
   type Flashcard,
+  type Sm2CardState,
   type Sm2Quality,
 } from "@kpsc/core/sm2";
 import { useCallback, useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { loadLocalProgress, saveLocalProgress } from "../lib/idb-progress.ts";
+import {
+  loadQuestionLang,
+  resolveQuestionText,
+  saveQuestionLang,
+  type QuestionLangMode,
+} from "../lib/questionLang.ts";
 import { loadStudyState, recordFlashcardReview } from "../lib/studyEngine.ts";
 import { readPreferredTargetExamId } from "../lib/targetExamBus.ts";
 import { pickBestOfflineVoice } from "./AudioBriefingPlayer.tsx";
+
+const DAILY_NEW_CARD_CAP = 20;
+
+interface LastRatingUndo {
+  cardId: string;
+  prevState: Sm2CardState | undefined;
+  prevRelearnIds: string[];
+  wasNew: boolean;
+}
 
 interface ExamShellSummary {
   exam_id: string;
@@ -40,14 +56,26 @@ export default function FlashcardsSm2Island() {
   const userPickedFilterRef = useRef(false);
   const [relearnIds, setRelearnIds] = useState<string[]>([]);
   const [flipped, setFlipped] = useState(false);
+  const [questionLang, setQuestionLang] = useState<QuestionLangMode>("ml");
+  const [studyAllMode, setStudyAllMode] = useState(false);
+  const [sessionNewDone, setSessionNewDone] = useState(0);
+  const [lastUndo, setLastUndo] = useState<LastRatingUndo | null>(null);
   const [snapshot, setSnapshot] = useState<UserProgressSnapshot>(() => createEmptyProgressSnapshot());
   const [nowIso, setNowIso] = useState(() => new Date().toISOString());
   const [speechSupported, setSpeechSupported] = useState(true);
   const [speaking, setSpeaking] = useState(false);
-  const [speechLang, setSpeechLang] = useState<"en" | "ml">("en");
+  const [speechLang, setSpeechLang] = useState<"en" | "ml">("ml");
   const [speechRate, setSpeechRate] = useState(1.0);
   const [autoRead, setAutoRead] = useState(false);
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
+
+  function changeQuestionLang(next: QuestionLangMode) {
+    setQuestionLang(next);
+    saveQuestionLang(next);
+    if (next === "en" || next === "ml") {
+      setSpeechLang(next);
+    }
+  }
 
   useEffect(() => {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) {
@@ -74,6 +102,9 @@ export default function FlashcardsSm2Island() {
   }, []);
 
   useEffect(() => {
+    const savedLang = loadQuestionLang("ml");
+    setQuestionLang(savedLang);
+    setSpeechLang(savedLang === "en" ? "en" : "ml");
     void loadLocalProgress().then(setSnapshot);
     const engineState = loadStudyState();
     const autoCards: Flashcard[] = engineState.auto_cards.map((c) => ({
@@ -136,15 +167,28 @@ export default function FlashcardsSm2Island() {
     return cards.filter((c) => c.module_id === moduleFilter);
   }, [cards, moduleFilter, autoCardIds, targetExamModules]);
 
-  const dueQueue = useMemo(() => {
+  const filteredReviewedCount = useMemo(
+    () => filteredCards.filter((c) => Boolean(snapshot.sm2_states[c.card_id])).length,
+    [filteredCards, snapshot.sm2_states],
+  );
+
+  const { dueQueue, totalUnfilteredDue, remainingNewBudget } = useMemo(() => {
     const base = getDueFlashcards(filteredCards, snapshot.sm2_states, nowIso);
-    if (relearnIds.length === 0) return base;
     const byId = new Map(filteredCards.map((c) => [c.card_id, c]));
     const relearnSet = new Set(relearnIds);
-    const fresh = base.filter((c) => !relearnSet.has(c.card_id));
-    const queued = relearnIds.map((id) => byId.get(id)).filter((c): c is Flashcard => Boolean(c));
-    return [...fresh, ...queued];
-  }, [filteredCards, snapshot.sm2_states, nowIso, relearnIds]);
+    const freshBase = base.filter((c) => !relearnSet.has(c.card_id));
+    const reviewedDue = freshBase.filter((c) => Boolean(snapshot.sm2_states[c.card_id]));
+    const newDue = freshBase.filter((c) => !snapshot.sm2_states[c.card_id]);
+    const queuedRelearn = relearnIds.map((id) => byId.get(id)).filter((c): c is Flashcard => Boolean(c));
+    const totalAllDue = reviewedDue.length + newDue.length + queuedRelearn.length;
+    const budget = Math.max(0, DAILY_NEW_CARD_CAP - sessionNewDone);
+    const cappedNew = studyAllMode ? newDue : newDue.slice(0, budget);
+    return {
+      dueQueue: [...reviewedDue, ...cappedNew, ...queuedRelearn],
+      totalUnfilteredDue: totalAllDue,
+      remainingNewBudget: budget,
+    };
+  }, [filteredCards, snapshot.sm2_states, nowIso, relearnIds, studyAllMode, sessionNewDone]);
 
   const currentCard = dueQueue[0];
 
@@ -205,9 +249,19 @@ export default function FlashcardsSm2Island() {
     (quality: Sm2Quality) => {
       if (!currentCard) return;
       const reviewNow = new Date().toISOString();
-      const prevState =
-        snapshot.sm2_states[currentCard.card_id] ?? createInitialSm2State(currentCard.card_id, reviewNow);
+      const existingSm2 = snapshot.sm2_states[currentCard.card_id];
+      const wasNew = !existingSm2;
+      const prevState = existingSm2 ?? createInitialSm2State(currentCard.card_id, reviewNow);
       const nextState = scheduleSm2Review(prevState, quality, reviewNow);
+      setLastUndo({
+        cardId: currentCard.card_id,
+        prevState: existingSm2,
+        prevRelearnIds: relearnIds,
+        wasNew,
+      });
+      if (wasNew) {
+        setSessionNewDone((n) => n + 1);
+      }
       if (quality < 3) {
         // Re-queue lapsed cards inside the current session so the aspirant retests them right away
         setRelearnIds((prev) => [...prev.filter((id) => id !== currentCard.card_id), currentCard.card_id]);
@@ -229,8 +283,32 @@ export default function FlashcardsSm2Island() {
       void saveLocalProgress(nextSnapshot);
       recordFlashcardReview();
     },
-    [currentCard, snapshot, stopSpeech],
+    [currentCard, snapshot, relearnIds, stopSpeech],
   );
+
+  const handleUndoLastRating = useCallback(() => {
+    if (!lastUndo) return;
+    const nextSm2 = { ...snapshot.sm2_states };
+    if (lastUndo.prevState) {
+      nextSm2[lastUndo.cardId] = lastUndo.prevState;
+    } else {
+      delete nextSm2[lastUndo.cardId];
+    }
+    const nextSnapshot: UserProgressSnapshot = {
+      ...snapshot,
+      updated_at: new Date().toISOString(),
+      sm2_states: nextSm2,
+    };
+    setSnapshot(nextSnapshot);
+    setRelearnIds(lastUndo.prevRelearnIds);
+    if (lastUndo.wasNew) {
+      setSessionNewDone((n) => Math.max(0, n - 1));
+    }
+    setLastUndo(null);
+    setFlipped(true);
+    stopSpeech();
+    void saveLocalProgress(nextSnapshot);
+  }, [lastUndo, snapshot, stopSpeech]);
 
   useEffect(() => {
     function onKeyDown(e: KeyboardEvent) {
@@ -311,13 +389,19 @@ export default function FlashcardsSm2Island() {
             ))}
           </select>
 
-          <div style="display: flex; flex-wrap: wrap; gap: 0.4rem;">
+          <div
+            aria-live="polite"
+            aria-atomic="true"
+            style="display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center;"
+          >
             {autoCardCount > 0 && (
               <span class="badge badge-pending">From Error Log: {autoCardCount}</span>
             )}
-            <span class="badge badge-accent">Due Now: {dueQueue.length}</span>
-            <span class="badge badge-ok">
-              Reviewed: {Object.keys(snapshot.sm2_states).length} / {cards.length}
+            <span class="badge badge-accent" data-fc-due="true">
+              Session Queue: {dueQueue.length}{!studyAllMode && totalUnfilteredDue > dueQueue.length ? ` of ${totalUnfilteredDue}` : ""}
+            </span>
+            <span class="badge badge-ok" data-fc-reviewed="true">
+              Reviewed: {filteredReviewedCount} / {filteredCards.length}
             </span>
           </div>
           {loadError && (
@@ -325,6 +409,52 @@ export default function FlashcardsSm2Island() {
               Unable to load shared flashcard bank ({loadError}). Showing your saved Mistake Vault auto-cards only.
             </p>
           )}
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem; margin-top:0.55rem; padding-top:0.5rem; border-top:1px solid var(--border-subtle);">
+          <div style="display:flex; align-items:center; gap:0.35rem; flex-wrap:wrap;" role="group" aria-label="Flashcard front script mode">
+            <span style="font-size:0.82rem; font-weight:600; color:var(--muted);">Front Script:</span>
+            {(["ml", "en", "both"] as const).map((mode) => (
+              <button
+                key={mode}
+                type="button"
+                class={`btn ${questionLang === mode ? "btn-primary" : ""}`}
+                data-lang-mode={mode}
+                aria-pressed={questionLang === mode}
+                style="font-size:0.76rem; padding:0.2rem 0.5rem;"
+                onClick={() => changeQuestionLang(mode)}
+              >
+                {mode === "ml" ? "ML" : mode === "en" ? "EN" : "Both"}
+              </button>
+            ))}
+          </div>
+
+          <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
+            {totalUnfilteredDue > DAILY_NEW_CARD_CAP && (
+              <button
+                type="button"
+                class="btn"
+                data-study-all-toggle="true"
+                style="font-size:0.78rem; padding:0.22rem 0.55rem;"
+                onClick={() => setStudyAllMode((v) => !v)}
+              >
+                {studyAllMode
+                  ? `Cap to ${DAILY_NEW_CARD_CAP} New / Session`
+                  : `Study All (${totalUnfilteredDue} Due)`}
+              </button>
+            )}
+            {lastUndo && (
+              <button
+                type="button"
+                class="btn"
+                data-undo-rating-btn="true"
+                style="font-size:0.78rem; padding:0.22rem 0.55rem;"
+                onClick={handleUndoLastRating}
+              >
+                ↺ Undo Last Rating
+              </button>
+            )}
+          </div>
         </div>
       </div>
 
@@ -334,12 +464,29 @@ export default function FlashcardsSm2Island() {
         </section>
       ) : !currentCard ? (
         <section class="card">
-          <h2 style="margin-top: 0;">All Due Cards Completed!</h2>
-          <p style="margin: 0;">
-            Every card in this filter is scheduled for future SM-2 spaced recall. Pick another module above or return tomorrow.
+          <h2 style="margin-top: 0;">
+            {!studyAllMode && totalUnfilteredDue > 0
+              ? `Daily ${DAILY_NEW_CARD_CAP}-Card Session Complete!`
+              : "All Due Cards Completed!"}
+          </h2>
+          <p style="margin: 0 0 0.65rem;">
+            {!studyAllMode && totalUnfilteredDue > 0
+              ? `You finished your daily cap of ${DAILY_NEW_CARD_CAP} new cards (${remainingNewBudget} remaining). ${totalUnfilteredDue} more unreviewed cards are waiting whenever you want extra practice.`
+              : "Every card in this filter is scheduled for future SM-2 spaced recall. Pick another module above or return tomorrow."}
           </p>
+          {!studyAllMode && totalUnfilteredDue > 0 && (
+            <button
+              type="button"
+              class="btn btn-primary"
+              onClick={() => setStudyAllMode(true)}
+            >
+              Continue Studying All ({totalUnfilteredDue} remaining)
+            </button>
+          )}
         </section>
-      ) : (
+      ) : (() => {
+        const resolvedFront = resolveQuestionText(currentCard.front, questionLang, currentCard.module_id);
+        return (
         <article class="card">
           <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.6rem;">
             {autoCardIds.has(currentCard.card_id) && (
@@ -353,10 +500,15 @@ export default function FlashcardsSm2Island() {
             </a>
           </div>
 
-          <h2 style="margin: 0.25rem 0;">{currentCard.front.en}</h2>
-          <p lang="ml" style="margin: 0 0 0.85rem; color: var(--muted); font-size: 1.05rem;">
-            {currentCard.front.ml}
-          </p>
+          <h2 lang={resolvedFront.primaryLang} style="margin: 0.25rem 0 0.35rem;">{resolvedFront.primary}</h2>
+          {resolvedFront.secondary && (
+            <p
+              lang={resolvedFront.primaryLang === "ml" ? "en" : "ml"}
+              style="margin: 0 0 0.85rem; color: var(--muted); font-size: 1.02rem;"
+            >
+              {resolvedFront.secondary}
+            </p>
+          )}
 
           {speechSupported && (
             <div
@@ -455,7 +607,8 @@ export default function FlashcardsSm2Island() {
             </div>
           )}
         </article>
-      )}
+        );
+      })()}
     </section>
   );
 }

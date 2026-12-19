@@ -58,11 +58,17 @@ const yearSpan = years.length > 0 ? `${Math.min(...years)}–${Math.max(...years
       No solved papers match your search. Clear the filter to browse all {sortedPapers.length} papers.
     </p>
     <div id="paper-grid-list" class="paper-grid">
-      {sortedPapers.map((p) => {
+      {sortedPapers.map((p, idx) => {
         const pt = getPaperTitle(p.paper_id, p.year, p.question_paper_code);
         const diffs = p.summary.changed_count + p.summary.cancelled_count;
+        const collapsedByDefault = idx >= 12;
         return (
-          <div class="paper-card" data-y={String(p.year)}>
+          <div
+            class="paper-card"
+            data-y={String(p.year)}
+            data-default-collapsed={collapsedByDefault ? "1" : "0"}
+            style={collapsedByDefault ? "display:none;" : undefined}
+          >
             <div class="paper-card-meta">
               <span class="badge badge-accent">{p.year} · {p.question_paper_code}{diffs > 0 ? ` · ${diffs} diffs` : ""}</span>
             </div>
@@ -76,6 +82,18 @@ const yearSpan = years.length > 0 ? `${Math.min(...years)}–${Math.max(...years
         );
       })}
     </div>
+    {sortedPapers.length > 12 && (
+      <div style="margin-top:0.75rem; text-align:center;">
+        <button
+          id="paper-grid-expand"
+          type="button"
+          class="btn btn-secondary"
+          data-expanded="false"
+        >
+          Show all {sortedPapers.length} solved papers ({sortedPapers.length - 12} more)
+        </button>
+      </div>
+    )}
   </section>
 
   <script is:inline>
@@ -84,14 +102,18 @@ const yearSpan = years.length > 0 ? `${Math.min(...years)}–${Math.max(...years
       var yEl = document.getElementById("paper-grid-year");
       var cEl = document.getElementById("paper-grid-count");
       var eEl = document.getElementById("paper-grid-empty");
+      var expBtn = document.getElementById("paper-grid-expand");
       var cards = Array.from(document.querySelectorAll("#paper-grid-list .paper-card"));
       var norm = function (s) { return s.normalize("NFC").toLowerCase().replace(/[\/\-_]+/g, " "); };
       var hay = cards.map(function (c) { return norm(c.textContent || ""); });
+      var expanded = false;
       function run() {
         var q = norm((qEl && qEl.value) || "").trim();
         var toks = q ? q.split(/\s+/).filter(Boolean) : [];
         var yr = (yEl && yEl.value) || "all";
-        var n = 0;
+        var filtering = toks.length > 0 || yr !== "all";
+        var matched = 0;
+        var shown = 0;
         for (var i = 0; i < cards.length; i++) {
           var ok = (yr === "all" || cards[i].getAttribute("data-y") === yr);
           if (ok && toks.length) {
@@ -99,14 +121,34 @@ const yearSpan = years.length > 0 ? `${Math.min(...years)}–${Math.max(...years
               if (hay[i].indexOf(toks[j]) === -1) { ok = false; break; }
             }
           }
-          cards[i].style.display = ok ? "" : "none";
-          if (ok) n++;
+          if (ok) matched++;
+          var visible = ok && (filtering || expanded || i < 12);
+          cards[i].style.display = visible ? "" : "none";
+          if (visible) shown++;
         }
-        if (cEl) cEl.textContent = n + " of " + cards.length + " papers";
-        if (eEl) eEl.style.display = n === 0 ? "" : "none";
+        if (cEl) {
+          cEl.textContent = filtering
+            ? matched + " of " + cards.length + " papers"
+            : (expanded ? cards.length + " papers" : "Showing " + shown + " of " + cards.length + " papers");
+        }
+        if (eEl) eEl.style.display = matched === 0 ? "" : "none";
+        if (expBtn) {
+          expBtn.style.display = filtering ? "none" : "";
+          expBtn.setAttribute("data-expanded", expanded ? "true" : "false");
+          expBtn.textContent = expanded
+            ? "Collapse to newest 12 papers"
+            : "Show all " + cards.length + " solved papers (" + Math.max(0, cards.length - 12) + " more)";
+        }
       }
       if (qEl) qEl.addEventListener("input", run);
       if (yEl) yEl.addEventListener("change", run);
+      if (expBtn) {
+        expBtn.addEventListener("click", function () {
+          expanded = !expanded;
+          run();
+        });
+      }
+      run();
     })();
   </script>
 

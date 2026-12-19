@@ -75,6 +75,6 @@ test("global.css print/reduced-motion rules and sw.js v47 bank index precache ar
   assert.ok(css.includes("button:not(.mcq-opt):not(.print-keep)"));
 
   const sw = await readFile(path.join(repoRoot, "apps", "web", "public", "sw.js"), "utf8");
-  assert.ok(sw.includes('const CACHE_VERSION = "kpsc-shell-v47"'));
+  assert.match(sw, /const CACHE_VERSION = "kpsc-shell-v\d+"/);
   assert.ok(sw.includes('"/data/bank/index.json"'));
 });

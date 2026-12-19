@@ -1,4 +1,10 @@
-import { useEffect, useMemo, useState } from "preact/hooks";
+import { useEffect, useMemo, useRef, useState } from "preact/hooks";
+import {
+  loadQuestionLang,
+  resolveQuestionText,
+  saveQuestionLang,
+  type QuestionLangMode,
+} from "../lib/questionLang.ts";
 import { loadStudyState, recordQuestionAttempt, toggleBookmark } from "../lib/studyEngine.ts";
 
 interface OptText {
@@ -21,6 +27,20 @@ interface DrillQuestion {
   repeat_count?: number;
 }
 
+interface DrillTrapMeta {
+  trap_type: string;
+  total: number;
+  modules: string[];
+  shard: string;
+}
+
+interface DrillsIndexPayload {
+  total: number;
+  counts_by_trap: Record<string, number>;
+  modules: string[];
+  traps: DrillTrapMeta[];
+}
+
 const TRAP_LABELS: Record<string, string> = {
   all: "All Trap Formats",
   multi_statement: "Multi-Statement (i)-(iv)",
@@ -30,9 +50,7 @@ const TRAP_LABELS: Record<string, string> = {
   key_changed: "Provisional → Final Key Changed",
 };
 
-function txt(v?: OptText): string {
-  return (v?.ml && v.en && v.ml !== v.en) ? `${v.ml}\n${v.en}` : (v?.ml ?? v?.en ?? "");
-}
+const INITIAL_TRAPS_FOR_ALL = ["assertion_reason", "key_changed"];
 
 function fnv1a32(str: string, seed: number): number {
   let h = (2166136261 ^ seed) >>> 0;
@@ -74,42 +92,142 @@ function saveDrillAnswers(next: Record<string, "A" | "B" | "C" | "D">): void {
 }
 
 export default function StatementDrillIsland() {
-  const [drills, setDrills] = useState<DrillQuestion[]>([]);
-  const [counts, setCounts] = useState<Record<string, number>>({});
+  const [drillsIndex, setDrillsIndex] = useState<DrillsIndexPayload | null>(null);
+  const [drillsById, setDrillsById] = useState<Record<string, DrillQuestion>>({});
+  const [loadedTraps, setLoadedTraps] = useState<string[]>([]);
+  const [loadingShard, setLoadingShard] = useState(false);
   const [loading, setLoading] = useState(true);
   const [trapFilter, setTrapFilter] = useState<string>("all");
   const [moduleFilter, setModuleFilter] = useState<string>("all");
+  const [questionLang, setQuestionLang] = useState<QuestionLangMode>("ml");
   const [answers, setAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
   const [bookmarked, setBookmarked] = useState<Record<string, boolean>>({});
   const [limit, setLimit] = useState<number>(20);
   const [shuffleSeed, setShuffleSeed] = useState<number>(0);
+  const [lastUndoId, setLastUndoId] = useState<string | null>(null);
+  const undoTimerRef = useRef<number | null>(null);
+  const loadedTrapsRef = useRef<Set<string>>(new Set());
+
+  const drills = useMemo(() => Object.values(drillsById), [drillsById]);
+
+  function changeQuestionLang(next: QuestionLangMode) {
+    setQuestionLang(next);
+    saveQuestionLang(next);
+  }
+
+  async function loadTrapShards(trapTypes: string[]): Promise<void> {
+    const toFetch = Array.from(new Set(trapTypes)).filter((t) => t && !loadedTrapsRef.current.has(t));
+    if (toFetch.length === 0) return;
+    setLoadingShard(true);
+    try {
+      const results = await Promise.all(
+        toFetch.map(async (trap) => {
+          const r = await fetch(`/data/drills/${encodeURIComponent(trap)}.json`);
+          if (!r.ok) return { trap, qs: [] as DrillQuestion[] };
+          const d = (await r.json()) as { questions?: DrillQuestion[] };
+          return { trap, qs: Array.isArray(d.questions) ? d.questions : [] };
+        }),
+      );
+      setDrillsById((prev) => {
+        const next = { ...prev };
+        for (const { trap, qs } of results) {
+          loadedTrapsRef.current.add(trap);
+          for (const q of qs) {
+            if (!next[q.question_id]) next[q.question_id] = q;
+          }
+        }
+        return next;
+      });
+      setLoadedTraps(Array.from(loadedTrapsRef.current).sort());
+    } finally {
+      setLoadingShard(false);
+    }
+  }
 
   useEffect(() => {
+    setQuestionLang(loadQuestionLang("ml"));
     setAnswers(loadSavedDrillAnswers());
     const map: Record<string, boolean> = {};
     for (const b of loadStudyState().bookmarks) map[b.question_id] = true;
     setBookmarked(map);
+
     void (async () => {
+      try {
+        const idxRes = await fetch("/data/drills/index.json");
+        if (idxRes.ok) {
+          const idx = (await idxRes.json()) as DrillsIndexPayload;
+          setDrillsIndex(idx);
+          const available = (idx.traps ?? []).map((t) => t.trap_type);
+          const initial = INITIAL_TRAPS_FOR_ALL.filter((t) => available.includes(t));
+          await loadTrapShards(initial.length > 0 ? initial : available.slice(0, 2));
+          setLoading(false);
+          return;
+        }
+      } catch {
+        // fallback to monolithic statement-drills.json below
+      }
+
       try {
         const res = await fetch("/data/statement-drills.json");
         if (!res.ok) return;
         const json = (await res.json()) as {
+          total?: number;
           questions?: DrillQuestion[];
           counts_by_trap?: Record<string, number>;
         };
-        setDrills(json.questions ?? []);
-        setCounts(json.counts_by_trap ?? {});
+        const list = json.questions ?? [];
+        const byId: Record<string, DrillQuestion> = {};
+        const modSet = new Set<string>();
+        for (const q of list) {
+          byId[q.question_id] = q;
+          modSet.add(q.module_id);
+        }
+        setDrillsById(byId);
+        const allTraps = Object.keys(json.counts_by_trap ?? {});
+        for (const t of allTraps) loadedTrapsRef.current.add(t);
+        setLoadedTraps(allTraps.sort());
+        setDrillsIndex({
+          total: json.total ?? list.length,
+          counts_by_trap: json.counts_by_trap ?? {},
+          modules: Array.from(modSet).sort(),
+          traps: allTraps.map((t) => ({
+            trap_type: t,
+            total: json.counts_by_trap?.[t] ?? 0,
+            modules: Array.from(modSet).sort(),
+            shard: `/data/drills/${t}.json`,
+          })),
+        });
       } finally {
         setLoading(false);
       }
     })();
+
+    return () => {
+      if (undoTimerRef.current !== null) {
+        window.clearTimeout(undoTimerRef.current);
+      }
+    };
   }, []);
 
+  const counts = drillsIndex?.counts_by_trap ?? {};
+  const totalBankCount = drillsIndex?.total ?? drills.length;
+  const allTrapTypes = useMemo(
+    () => (drillsIndex?.traps ?? []).map((t) => t.trap_type),
+    [drillsIndex],
+  );
+
   const modules = useMemo(() => {
+    if (drillsIndex) {
+      if (trapFilter !== "all") {
+        const meta = drillsIndex.traps.find((t) => t.trap_type === trapFilter);
+        if (meta) return meta.modules;
+      }
+      return drillsIndex.modules;
+    }
     const s = new Set<string>();
     for (const d of drills) s.add(d.module_id);
     return Array.from(s).sort();
-  }, [drills]);
+  }, [drillsIndex, drills, trapFilter]);
 
   const filtered = useMemo(() => {
     let list = drills.filter((d) => {
@@ -125,17 +243,18 @@ export default function StatementDrillIsland() {
     return list;
   }, [drills, trapFilter, moduleFilter, shuffleSeed]);
 
+  // Scoped to the active filtered view so changing trap/subject never leaks old scores
   const score = useMemo(() => {
     let correct = 0;
     let wrong = 0;
-    for (const d of drills) {
+    for (const d of filtered) {
       const a = answers[d.question_id];
       if (!a) continue;
       if (a === d.correct_option) correct++;
       else wrong++;
     }
     return { correct, wrong, net: Number((correct - wrong / 3).toFixed(2)) };
-  }, [drills, answers]);
+  }, [filtered, answers]);
 
   function onPick(q: DrillQuestion, opt: "A" | "B" | "C" | "D") {
     if (answers[q.question_id]) return;
@@ -159,26 +278,63 @@ export default function StatementDrillIsland() {
       explanation_en: q.explanation?.en ?? "",
       explanation_ml: q.explanation?.ml ?? q.explanation?.en ?? "",
     });
+
+    if (undoTimerRef.current !== null) {
+      window.clearTimeout(undoTimerRef.current);
+    }
+    setLastUndoId(q.question_id);
+    undoTimerRef.current = window.setTimeout(() => {
+      setLastUndoId((cur) => (cur === q.question_id ? null : cur));
+    }, 6000);
+  }
+
+  function undoPick(qid: string) {
+    const next = { ...answers };
+    delete next[qid];
+    setAnswers(next);
+    saveDrillAnswers(next);
+    if (undoTimerRef.current !== null) {
+      window.clearTimeout(undoTimerRef.current);
+      undoTimerRef.current = null;
+    }
+    setLastUndoId(null);
+  }
+
+  function resetScopedAnswers() {
+    const scopedIds = new Set(filtered.map((d) => d.question_id));
+    const remaining: Record<string, "A" | "B" | "C" | "D"> = {};
+    for (const [qid, val] of Object.entries(answers)) {
+      if (!scopedIds.has(qid)) remaining[qid] = val;
+    }
+    setAnswers(remaining);
+    saveDrillAnswers(remaining);
+    setLastUndoId(null);
   }
 
   if (loading) {
     return (
       <section class="card">
-        <p style="margin:0; color:var(--muted);">Loading post-2023 statement &amp; trap drill bank…</p>
+        <p style="margin:0; color:var(--muted);">Loading post-2023 statement &amp; trap drill shards…</p>
       </section>
     );
   }
 
   const visible = filtered.slice(0, limit);
+  const unloadedTraps = allTrapTypes.filter((t) => !loadedTraps.includes(t));
+  const scopeLabel = trapFilter === "all" ? "Active View" : (TRAP_LABELS[trapFilter] ?? trapFilter);
 
   return (
     <section>
       <div class="card">
-        <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.75rem;">
-          <span class="badge badge-accent">Total Trap Bank: {drills.length}</span>
+        <div
+          aria-live="polite"
+          aria-atomic="true"
+          style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.75rem;"
+        >
+          <span class="badge badge-accent">Total Trap Bank: {totalBankCount}</span>
           <span class="badge badge-ok">Correct (+1): {score.correct}</span>
           <span class="badge badge-pending">Wrong (−1/3): {score.wrong}</span>
-          <span class="badge badge-gold">Net Session Score: {score.net}</span>
+          <span class="badge badge-gold" data-drill-net="true">Net ({scopeLabel}): {score.net}</span>
         </div>
 
         <div class="controls">
@@ -186,13 +342,17 @@ export default function StatementDrillIsland() {
             aria-label="Filter by trap format"
             value={trapFilter}
             onChange={(e) => {
-              setTrapFilter((e.target as HTMLSelectElement).value);
+              const nextTrap = (e.target as HTMLSelectElement).value;
+              setTrapFilter(nextTrap);
               setLimit(20);
+              if (nextTrap !== "all") {
+                void loadTrapShards([nextTrap]);
+              }
             }}
           >
             {Object.entries(TRAP_LABELS).map(([k, lbl]) => (
               <option key={k} value={k}>
-                {lbl} {k !== "all" ? `(${counts[k] ?? 0})` : `(${drills.length})`}
+                {lbl} {k !== "all" ? `(${counts[k] ?? 0})` : `(${totalBankCount})`}
               </option>
             ))}
           </select>
@@ -201,8 +361,12 @@ export default function StatementDrillIsland() {
             aria-label="Filter by subject module"
             value={moduleFilter}
             onChange={(e) => {
-              setModuleFilter((e.target as HTMLSelectElement).value);
+              const nextMod = (e.target as HTMLSelectElement).value;
+              setModuleFilter(nextMod);
               setLimit(20);
+              if (nextMod !== "all" && trapFilter === "all" && unloadedTraps.length > 0) {
+                void loadTrapShards(unloadedTraps);
+              }
             }}
           >
             <option value="all">All Subjects ({modules.length})</option>
@@ -221,22 +385,64 @@ export default function StatementDrillIsland() {
               type="button"
               class="btn"
               data-reset-drills="true"
-              onClick={() => {
-                setAnswers({});
-                saveDrillAnswers({});
-              }}
+              onClick={resetScopedAnswers}
             >
-              ↺ Reset Answers
+              ↺ Reset This Filter
             </button>
           )}
         </div>
+
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem; margin:0.55rem 0;">
+          <div style="display:flex; align-items:center; gap:0.35rem; flex-wrap:wrap;" role="group" aria-label="Question script mode">
+            <span style="font-size:0.84rem; font-weight:600; color:var(--muted);">Question Script:</span>
+            {(["ml", "en", "both"] as const).map((mode) => (
+              <button
+                key={mode}
+                type="button"
+                class={`btn ${questionLang === mode ? "btn-primary" : ""}`}
+                data-lang-mode={mode}
+                aria-pressed={questionLang === mode}
+                style="font-size:0.78rem; padding:0.22rem 0.55rem;"
+                onClick={() => changeQuestionLang(mode)}
+              >
+                {mode === "ml" ? "ML (Exam)" : mode === "en" ? "EN" : "Both"}
+              </button>
+            ))}
+          </div>
+          {trapFilter === "all" && unloadedTraps.length > 0 && (
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-load-all-drills="true"
+              style="font-size:0.8rem; padding:0.25rem 0.6rem;"
+              disabled={loadingShard}
+              onClick={() => void loadTrapShards(unloadedTraps)}
+            >
+              {loadingShard
+                ? "Loading trap shards…"
+                : `Load remaining ${unloadedTraps.length} format shard(s) (${totalBankCount - drills.length}+ Qs)`}
+            </button>
+          )}
+        </div>
+
         <p style="margin:0; font-size:0.86rem; color:var(--muted);">
-          Every wrong answer automatically enters your <a href="/mistakes/">Personal Mistake Vault</a> &amp; <a href="/planner/">Study Planner</a>.
+          {loadingShard
+            ? "Loading selected trap format shard…"
+            : `Showing ${visible.length} of ${filtered.length} loaded trap Qs (${loadedTraps.length}/${Math.max(1, allTrapTypes.length)} trap shards loaded · ${totalBankCount} total). Every wrong answer enters your `}
+          {!loadingShard && (
+            <>
+              <a href="/mistakes/">Personal Mistake Vault</a> &amp; <a href="/planner/">Study Planner</a>.
+            </>
+          )}
         </p>
       </div>
 
       {visible.map((q, idx) => {
         const picked = answers[q.question_id];
+        const stemMode: QuestionLangMode = picked ? "both" : questionLang;
+        const resolvedStem = resolveQuestionText(q.stem, stemMode, q.module_id);
+        const canUndo = lastUndoId === q.question_id;
+
         return (
           <article class="card" key={q.question_id}>
             <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.5rem;">
@@ -276,11 +482,19 @@ export default function StatementDrillIsland() {
               </button>
             </div>
 
-            <p style="margin:0.25rem 0 0.7rem; font-weight:600; white-space:pre-line;">
-              {txt(q.stem)}
+            <p lang={resolvedStem.primaryLang} style="margin:0.25rem 0 0.35rem; font-weight:600; white-space:pre-line;">
+              {resolvedStem.primary}
             </p>
+            {resolvedStem.secondary && (
+              <p
+                lang={resolvedStem.primaryLang === "ml" ? "en" : "ml"}
+                style="margin:0 0 0.65rem; font-size:0.9rem; color:var(--muted); white-space:pre-line;"
+              >
+                {resolvedStem.secondary}
+              </p>
+            )}
 
-            <div class="controls" style="flex-direction:column; align-items:stretch;">
+            <div class="controls mcq-options" style="flex-direction:column; align-items:stretch;">
               {(["A", "B", "C", "D"] as const).map((opt) => {
                 const isSel = picked === opt;
                 const isCor = q.correct_option === opt;
@@ -295,28 +509,45 @@ export default function StatementDrillIsland() {
                     border = "1px solid var(--err-border)";
                   }
                 }
-                const val = q.options[opt];
+                const resolvedOpt = resolveQuestionText(q.options[opt], stemMode, q.module_id);
                 return (
                   <button
                     key={opt}
                     type="button"
-                    class="btn"
-                    disabled={Boolean(picked)}
-                    style={`text-align:left; background:${bg}; border:${border}; opacity:1;`}
+                    class="btn mcq-opt"
+                    aria-disabled={picked ? "true" : undefined}
+                    style={`text-align:left; background:${bg}; border:${border}; opacity:1; ${picked ? "cursor:default;" : ""}`}
                     onClick={() => onPick(q, opt)}
                   >
-                    <strong>({opt})</strong> {val?.ml || val?.en || ""}
-                    {val?.en && val?.ml && val.en !== val.ml ? ` — ${val.en}` : ""}
+                    <strong>({opt})</strong>{" "}
+                    <span lang={resolvedOpt.primaryLang}>{resolvedOpt.primary}</span>
+                    {resolvedOpt.secondary ? ` — ${resolvedOpt.secondary}` : ""}
                   </button>
                 );
               })}
             </div>
 
             {picked && (
-              <div style="margin-top:0.6rem; padding:0.65rem 0.8rem; border-left:3px solid var(--accent); background:var(--surface-subtle); border-radius:6px;">
-                <div style="font-size:0.86rem;">
-                  <strong>Verified Answer: Option {q.correct_option}.</strong>{" "}
-                  {q.explanation?.en || ""}
+              <div
+                aria-live="polite"
+                style="margin-top:0.6rem; padding:0.65rem 0.8rem; border-left:3px solid var(--accent); background:var(--surface-subtle); border-radius:6px;"
+              >
+                <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem; font-size:0.86rem;">
+                  <div>
+                    <strong>Verified Answer: Option {q.correct_option}.</strong>{" "}
+                    {q.explanation?.en || ""}
+                  </div>
+                  {canUndo && (
+                    <button
+                      type="button"
+                      class="btn"
+                      data-undo-btn="true"
+                      style="font-size:0.76rem; padding:0.18rem 0.5rem; flex-shrink:0;"
+                      onClick={() => undoPick(q.question_id)}
+                    >
+                      Undo
+                    </button>
+                  )}
                 </div>
                 {q.explanation?.ml && q.explanation.ml !== q.explanation.en && (
                   <div lang="ml" style="font-size:0.84rem; color:var(--muted); margin-top:0.25rem;">

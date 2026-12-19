@@ -445,9 +445,11 @@ const robotsTxt = `User-agent: *\nAllow: /\n\nSitemap: ${siteBaseUrl}/sitemap.xm
 const publicDir = path.join(repoRoot, "apps", "web", "public");
 const publicPapersDir = path.join(publicDataDir, "papers");
 const publicBankDir = path.join(publicDataDir, "bank");
+const publicDrillsDir = path.join(publicDataDir, "drills");
 await Promise.all([
   mkdir(publicPapersDir, { recursive: true }),
   mkdir(publicBankDir, { recursive: true }),
+  mkdir(publicDrillsDir, { recursive: true }),
 ]);
 
 const practiceBankByModule = new Map<string, typeof practiceBank>();
@@ -548,11 +550,30 @@ for (const pq of practiceBank) {
   });
 }
 const countsByTrap: Record<string, number> = {};
+const drillsByTrap = new Map<string, Array<Record<string, unknown>>>();
+const drillModulesSet = new Set<string>();
 for (const d of statementDrills) {
+  if (typeof d.module_id === "string" && d.module_id) drillModulesSet.add(d.module_id);
   for (const t of d.trap_types as string[]) {
     countsByTrap[t] = (countsByTrap[t] ?? 0) + 1;
+    const list = drillsByTrap.get(t) ?? [];
+    list.push(d);
+    drillsByTrap.set(t, list);
   }
 }
+const statementDrillsIndex = {
+  total: statementDrills.length,
+  counts_by_trap: countsByTrap,
+  modules: Array.from(drillModulesSet).sort(),
+  traps: Array.from(drillsByTrap.entries())
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([trapType, qs]) => ({
+      trap_type: trapType,
+      total: qs.length,
+      modules: Array.from(new Set(qs.map((q) => String(q.module_id ?? "")).filter(Boolean))).sort(),
+      shard: `/data/drills/${trapType}.json`,
+    })),
+};
 const cutoffsRaw = await readFile(path.join(repoRoot, "content", "cutoffs", "kpsc-cutoffs.json"), "utf8").catch(() => null);
 const dossiersRaw = await readFile(path.join(repoRoot, "content", "dossiers", "govt-dossiers.json"), "utf8").catch(() => null);
 const mainsRaw = await readFile(path.join(repoRoot, "content", "mains", "mains-studio.json"), "utf8").catch(() => null);
@@ -632,6 +653,10 @@ await Promise.all([
   pruneStaleShards(
     publicBankDir,
     new Set(["index.json", ...Array.from(practiceBankByModule.keys()).map((m) => `${m}.json`)]),
+  ),
+  pruneStaleShards(
+    publicDrillsDir,
+    new Set(["index.json", ...Array.from(drillsByTrap.keys()).map((t) => `${t}.json`)]),
   ),
   rm(path.join(publicDataDir, "catalog.json"), { force: true }),
 ]);
@@ -754,6 +779,18 @@ const writeTasks: Array<() => Promise<void>> = [
     path.join(publicDataDir, "statement-drills.json"),
     `${JSON.stringify({ total: statementDrills.length, counts_by_trap: countsByTrap, questions: statementDrills })}\n`,
     "utf8",
+  ),
+  () => writeFile(
+    path.join(publicDrillsDir, "index.json"),
+    `${JSON.stringify(statementDrillsIndex)}\n`,
+    "utf8",
+  ),
+  ...Array.from(drillsByTrap.entries()).map(([trapType, qs]) => () =>
+    writeFile(
+      path.join(publicDrillsDir, `${trapType}.json`),
+      `${JSON.stringify({ trap_type: trapType, total: qs.length, questions: qs })}\n`,
+      "utf8",
+    ),
   ),
   ...(cutoffsRaw
     ? [() => writeFile(path.join(publicDataDir, "cutoffs.json"), `${cutoffsRaw.trim()}\n`, "utf8")]
