@@ -1,5 +1,6 @@
 import type { UserProgressSnapshot } from "@kpsc/core/progress-sync";
 import { useEffect, useMemo, useState } from "preact/hooks";
+import { exportTextFile } from "../lib/exportFile.ts";
 import {
   exportUnifiedBackupJson,
   loadUnifiedProgress,
@@ -167,16 +168,15 @@ export default function MistakeVaultIsland() {
 
   async function handleExportFullBackup() {
     const { json, bundle } = await exportUnifiedBackupJson();
-    const blob = new Blob([json], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = `kpsc-full-progress-backup-${todayDateStr()}.json`;
-    a.click();
-    URL.revokeObjectURL(url);
+    const mode = await exportTextFile(
+      `kpsc-full-progress-backup-${todayDateStr()}.json`,
+      json,
+      "application/json",
+      "Save or Share KPSC Progress Backup",
+    );
     const sm2Count = bundle.sm2Snapshot ? Object.keys(bundle.sm2Snapshot.sm2_states).length : sm2ReviewedCount;
     setBackupStatus(
-      `✅ Downloaded complete backup (${activeMistakes.length} active mistakes, ${graduatedMistakes.length} graduated, ${state.bookmarks.length} bookmarks, ${sm2Count} SM-2 cards).`,
+      `✅ ${mode === "native" ? "Ready to save/share" : "Downloaded"} complete backup (${activeMistakes.length} active mistakes, ${graduatedMistakes.length} graduated, ${state.bookmarks.length} bookmarks, ${sm2Count} SM-2 cards).`,
     );
   }
 

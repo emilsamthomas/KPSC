@@ -63,6 +63,9 @@ test("Capacitor Android workspace, signing config, mipmaps, native-bridge, CI wo
 
   const errorHtml = await readFile(path.join(androidRoot, "web-fallback", "error.html"), "utf8");
   assert.ok(errorHtml.includes("Retry Connection"));
+  assert.ok(errorHtml.includes("prefers-color-scheme: dark"));
+  assert.ok(errorHtml.includes('addEventListener("online"'));
+  assert.ok(errorHtml.includes("history.back"));
 
   const varsGradle = await readFile(path.join(androidRoot, "android", "variables.gradle"), "utf8");
   assert.ok(varsGradle.includes("minSdkVersion = 24"));
@@ -100,7 +103,7 @@ test("Capacitor Android workspace, signing config, mipmaps, native-bridge, CI wo
   assert.ok(bridge.includes(".search-backdrop") && bridge.includes("Press Back again to leave mock"));
   assert.ok(bridge.includes("speechSynthesis") && bridge.includes("TEXTAREA"));
 
-  // Native Java ApkUpdaterPlugin & MainActivity registration
+  // Native Java ApkUpdaterPlugin, FileExportPlugin & MainActivity registration
   const updaterJava = await readFile(
     path.join(androidRoot, "android", "app", "src", "main", "java", "com", "emilsamthomas", "kpscselfstudy", "ApkUpdaterPlugin.java"),
     "utf8",
@@ -110,20 +113,33 @@ test("Capacitor Android workspace, signing config, mipmaps, native-bridge, CI wo
   assert.ok(updaterJava.includes("FileProvider"));
   assert.ok(updaterJava.includes("downloadAndInstall"));
   assert.ok(updaterJava.includes("MessageDigest") && updaterJava.includes("SHA-256"));
+  assert.ok(updaterJava.includes("Missing required SHA-256 checksum URL"));
+  assert.ok(updaterJava.includes("long actualSize = outFile.length()"));
+  assert.ok(updaterJava.includes("cleanupStaleCachedApk") && updaterJava.includes("ACTION_SECURITY_SETTINGS"));
+  assert.ok(updaterJava.includes("isInterrupted") && updaterJava.includes("CHUNKED_PROGRESS_STEP_BYTES"));
   assert.ok(updaterJava.includes("handleOnDestroy") && updaterJava.includes("AtomicBoolean"));
   assert.ok(updaterJava.includes("apk-updates"));
+
+  const exportJava = await readFile(
+    path.join(androidRoot, "android", "app", "src", "main", "java", "com", "emilsamthomas", "kpscselfstudy", "FileExportPlugin.java"),
+    "utf8",
+  );
+  assert.ok(exportJava.includes('@CapacitorPlugin(name = "FileExport")'));
+  assert.ok(exportJava.includes("saveAndShare") && exportJava.includes("FileProvider") && exportJava.includes("ClipData"));
 
   const filePathsXml = await readFile(
     path.join(androidRoot, "android", "app", "src", "main", "res", "xml", "file_paths.xml"),
     "utf8",
   );
-  assert.ok(filePathsXml.includes("apk-updates/") && !filePathsXml.includes("external-path"));
+  assert.ok(filePathsXml.includes("apk-updates/") && filePathsXml.includes("exports/") && !filePathsXml.includes("external-path"));
 
   const mainActivity = await readFile(
     path.join(androidRoot, "android", "app", "src", "main", "java", "com", "emilsamthomas", "kpscselfstudy", "MainActivity.java"),
     "utf8",
   );
   assert.ok(mainActivity.includes("registerPlugin(ApkUpdaterPlugin.class)"));
+  assert.ok(mainActivity.includes("registerPlugin(FileExportPlugin.class)"));
+  assert.ok(mainActivity.includes("CookieManager.getInstance().flush()"));
   assert.equal(mainActivity.includes("EdgeToEdge"), false);
 
   const capSettings = await readFile(path.join(androidRoot, "android", "capacitor.settings.gradle"), "utf8");

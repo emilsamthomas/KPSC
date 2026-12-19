@@ -4,8 +4,38 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0f5132" />
+    <meta name="color-scheme" content="light dark" />
     <title>KPSC Self-Study — Connect Once to Sync</title>
     <style>
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --border: #cbd5e1;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #0f5132;
+        --btn-bg: #0f5132;
+        --btn-fg: #ffffff;
+        --btn-sec-bg: #f1f5f9;
+        --btn-sec-fg: #0f172a;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b1220;
+          --card: #0f172a;
+          --border: #334155;
+          --text: #f1f5f9;
+          --muted: #94a3b8;
+          --accent: #10b981;
+          --btn-bg: #0f5132;
+          --btn-fg: #ffffff;
+          --btn-sec-bg: #1e293b;
+          --btn-sec-fg: #f1f5f9;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
       body {
         margin: 0;
         min-height: 100vh;
@@ -13,23 +43,24 @@
         align-items: center;
         justify-content: center;
         font-family: system-ui, -apple-system, sans-serif;
-        background: #f8fafc;
-        color: #0f172a;
+        background: var(--bg);
+        color: var(--text);
         padding: 1.25rem;
       }
       .card {
+        width: 100%;
         max-width: 420px;
-        background: #ffffff;
-        border: 1px solid #cbd5e1;
-        border-top: 6px solid #0f5132;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-top: 6px solid var(--accent);
         border-radius: 16px;
         padding: 1.5rem;
-        box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+        box-shadow: 0 10px 25px rgba(15, 23, 42, 0.14);
       }
       h1 {
         margin: 0 0 0.45rem;
         font-size: 1.25rem;
-        color: #0f5132;
+        color: var(--accent);
       }
       p {
         margin: 0 0 0.7rem;
@@ -37,18 +68,45 @@
         font-size: 0.95rem;
       }
       .ml {
-        color: #475569;
+        color: var(--muted);
+      }
+      .status {
+        min-height: 1.25rem;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--accent);
+        margin: 0.25rem 0 0.75rem;
+      }
+      .actions {
+        display: flex;
+        flex-direction: column;
+        gap: 0.55rem;
       }
       .btn {
         width: 100%;
+        min-height: 46px;
         padding: 0.8rem 1rem;
         border-radius: 10px;
-        background: #0f5132;
-        color: #ffffff;
+        background: var(--btn-bg);
+        color: var(--btn-fg);
         font-weight: 700;
         font-size: 1rem;
         border: none;
         cursor: pointer;
+      }
+      .btn:disabled {
+        opacity: 0.68;
+        cursor: wait;
+      }
+      .btn-sec {
+        background: var(--btn-sec-bg);
+        color: var(--btn-sec-fg);
+        border: 1px solid var(--border);
+        font-weight: 600;
+        font-size: 0.94rem;
+      }
+      .hidden {
+        display: none;
       }
     </style>
   </head>
@@ -61,13 +119,55 @@
       <p lang="ml" class="ml">
         ആദ്യത്തെ സിങ്കിനായി ഇന്റർനെറ്റ് കണക്ഷൻ ആവശ്യമാണ്. മൊബൈൽ ഡാറ്റയോ വൈഫൈയോ ഓൺ ചെയ്ത് വീണ്ടും ശ്രമിക്കുക.
       </p>
-      <button
-        type="button"
-        class="btn"
-        onclick="window.location.href='https://kpsc-self-study.web.app/?source=android-apk'"
-      >
-        🔄 Retry Connection
-      </button>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+      <div class="actions">
+        <button id="retry-btn" type="button" class="btn">
+          🔄 Retry Connection
+        </button>
+        <button id="back-btn" type="button" class="btn btn-sec hidden">
+          ← Go Back
+        </button>
+      </div>
     </main>
+    <script>
+      (function () {
+        var TARGET_URL = "https://kpsc-self-study.web.app/?source=android-apk";
+        var retryBtn = document.getElementById("retry-btn");
+        var backBtn = document.getElementById("back-btn");
+        var statusEl = document.getElementById("status");
+        var connecting = false;
+
+        function reconnect(reason) {
+          if (connecting) return;
+          connecting = true;
+          retryBtn.disabled = true;
+          retryBtn.textContent = "⏳ Connecting…";
+          if (statusEl) {
+            statusEl.textContent = reason || "Reconnecting to KPSC Self-Study…";
+          }
+          window.location.href = TARGET_URL;
+          setTimeout(function () {
+            connecting = false;
+            retryBtn.disabled = false;
+            retryBtn.textContent = "🔄 Retry Connection";
+          }, 6000);
+        }
+
+        retryBtn.addEventListener("click", function () {
+          reconnect("Connecting to KPSC Self-Study…");
+        });
+
+        if (window.history.length > 1) {
+          backBtn.classList.remove("hidden");
+          backBtn.addEventListener("click", function () {
+            window.history.back();
+          });
+        }
+
+        window.addEventListener("online", function () {
+          reconnect("Connection detected — reconnecting…");
+        });
+      })();
+    </script>
   </body>
 </html>

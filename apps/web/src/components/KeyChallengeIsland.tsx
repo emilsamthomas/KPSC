@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
+import { exportTextFile } from "../lib/exportFile.ts";
 
 interface TextbookSummary {
   textbook_id: string;
@@ -269,13 +270,12 @@ export default function KeyChallengeIsland() {
   }
 
   function handleDownloadTxt() {
-    const blob = new Blob([formattedPacket], { type: "text/plain;charset=utf-8" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = `kpsc-key-objection-q${qno || "1"}.txt`;
-    a.click();
-    URL.revokeObjectURL(url);
+    void exportTextFile(
+      `kpsc-key-objection-q${qno || "1"}.txt`,
+      formattedPacket,
+      "text/plain;charset=utf-8",
+      "Save or Share Key Objection Packet",
+    );
   }
 
   return (

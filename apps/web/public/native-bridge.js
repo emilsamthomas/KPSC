@@ -168,7 +168,7 @@
 
     var runNativeUpdate = async function () {
       var updater = plugins.ApkUpdater;
-      if (updater && typeof updater.downloadAndInstall === "function") {
+      if (updater && typeof updater.downloadAndInstall === "function" && sha256Url) {
         pendingPermissionResume = null;
         updateBtn.disabled = true;
         updateBtn.textContent = "Preparing Update...";
@@ -177,13 +177,18 @@
         try {
           if (typeof updater.addListener === "function" && !progHandle) {
             progHandle = await updater.addListener("downloadProgress", function (ev) {
-              var pct = ev && typeof ev.percent === "number" ? ev.percent : 0;
-              progFill.style.width = pct + "%";
-              progText.textContent = "Downloading " + latestTag + "… " + pct + "%";
+              var pct = ev && typeof ev.percent === "number" ? ev.percent : -1;
+              if (pct >= 0) {
+                progFill.style.width = pct + "%";
+                progText.textContent = "Downloading " + latestTag + "… " + pct + "%";
+              } else {
+                var dlBytes = ev && typeof ev.downloadedBytes === "number" ? ev.downloadedBytes : 0;
+                progFill.style.width = "65%";
+                progText.textContent = "Downloading " + latestTag + "… " + fmtSize(dlBytes);
+              }
             });
           }
-          var opts = sha256Url ? { url: apkUrl, sha256Url: sha256Url } : { url: apkUrl };
-          var res = await updater.downloadAndInstall(opts);
+          var res = await updater.downloadAndInstall({ url: apkUrl, sha256Url: sha256Url });
           if (res && res.status === "permission_required") {
             cleanupProgListener();
             updateBtn.disabled = false;

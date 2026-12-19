@@ -1,4 +1,5 @@
 import { useState } from "preact/hooks";
+import { exportBlobFile } from "../lib/exportFile.ts";
 import { buildScorecardShareText, type ScorecardPayload } from "../lib/scorecardCanvas.ts";
 
 interface Props {
@@ -213,15 +214,12 @@ export default function ScorecardShareBar({ payload, compact = false }: Props) {
     setStatus("");
     try {
       const blob = await renderScorecardPngBlob(payload);
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = `kpsc-scorecard-${safeSlug}.png`;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      setTimeout(() => URL.revokeObjectURL(url), 4000);
-      setStatus("Scorecard PNG saved!");
+      const mode = await exportBlobFile(
+        `kpsc-scorecard-${safeSlug}.png`,
+        blob,
+        "Save or Share KPSC Scorecard",
+      );
+      setStatus(mode === "native" ? "Scorecard PNG ready to save/share!" : "Scorecard PNG saved!");
     } catch {
       setStatus("Could not render PNG in this browser.");
     } finally {

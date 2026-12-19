@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
+import { exportTextFile } from "../lib/exportFile.ts";
 import { loadLocalProgress, saveLocalProgress } from "../lib/idb-progress.ts";
 import {
   computeDailyTargets,
@@ -239,14 +240,17 @@ function readLsJson<T>(key: string): T | undefined {
       selected_exams: selectedExams,
       mains_rubric: mainsRubric,
     });
-    const blob = new Blob([json], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = `kpsc-study-backup-${todayDateStr()}.json`;
-    a.click();
-    URL.revokeObjectURL(url);
-    setBackupMsg("Full backup JSON downloaded (includes streaks, mistakes, bookmarks, SM-2 cards & mains rubric).");
+    const mode = await exportTextFile(
+      `kpsc-study-backup-${todayDateStr()}.json`,
+      json,
+      "application/json",
+      "Save or Share KPSC Study Backup",
+    );
+    setBackupMsg(
+      mode === "native"
+        ? "Full backup JSON ready to save or share (includes streaks, mistakes, bookmarks, SM-2 cards & mains rubric)."
+        : "Full backup JSON downloaded (includes streaks, mistakes, bookmarks, SM-2 cards & mains rubric).",
+    );
   }
 
   function handleImportJson(e: Event) {

@@ -1,7 +1,10 @@
 package com.emilsamthomas.kpscselfstudy;
 
 import android.app.Activity;
+import android.content.ActivityNotFoundException;
 import android.content.Intent;
+import android.content.pm.PackageInfo;
+import android.content.pm.PackageManager;
 import android.net.Uri;
 import android.os.Build;
 import android.provider.Settings;
@@ -34,8 +37,16 @@ public class ApkUpdaterPlugin extends Plugin {
     private static final String ALLOWED_URL_PREFIX =
         "https://github.com/emilsamthomas/KPSC/releases/download/";
     private static final Pattern SHA256_PATTERN = Pattern.compile("\\b([0-9a-fA-F]{64})\\b");
+    private static final long STALE_APK_AGE_MS = 24L * 60L * 60L * 1000L;
+    private static final long CHUNKED_PROGRESS_STEP_BYTES = 256L * 1024L;
     private final ExecutorService executor = Executors.newSingleThreadExecutor();
     private final AtomicBoolean downloading = new AtomicBoolean(false);
+
+    @Override
+    public void load() {
+        super.load();
+        executor.execute(this::cleanupStaleCachedApk);
+    }
 
     @Override
     protected void handleOnDestroy() {
@@ -43,11 +54,68 @@ public class ApkUpdaterPlugin extends Plugin {
         super.handleOnDestroy();
     }
 
+    @SuppressWarnings("deprecation")
+    private static long getVersionCodeCompat(PackageInfo info) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+            return info.getLongVersionCode();
+        }
+        return info.versionCode;
+    }
+
+    @SuppressWarnings("deprecation")
+    private void cleanupStaleCachedApk() {
+        try {
+            File cachedApk = new File(new File(getContext().getCacheDir(), "apk-updates"), "kpsc-update.apk");
+            if (!cachedApk.isFile()) {
+                return;
+            }
+            boolean isOld = (System.currentTimeMillis() - cachedApk.lastModified()) > STALE_APK_AGE_MS;
+            if (isOld) {
+                //noinspection ResultOfMethodCallIgnored
+                cachedApk.delete();
+                return;
+            }
+            PackageManager pm = getContext().getPackageManager();
+            PackageInfo installed = pm.getPackageInfo(getContext().getPackageName(), 0);
+            PackageInfo archive = pm.getPackageArchiveInfo(cachedApk.getAbsolutePath(), 0);
+            if (archive == null || getVersionCodeCompat(archive) <= getVersionCodeCompat(installed)) {
+                //noinspection ResultOfMethodCallIgnored
+                cachedApk.delete();
+            }
+        } catch (Exception ignored) {
+            // Best-effort cache cleanup
+        }
+    }
+
     private boolean canRequestInstallsCompat() {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) {
             return true;
         }
         return getContext().getPackageManager().canRequestPackageInstalls();
+    }
+
+    private boolean launchUnknownSourcesSettings() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) {
+            return true;
+        }
+        Intent[] candidates = new Intent[] {
+            new Intent(
+                Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
+                Uri.parse("package:" + getContext().getPackageName())
+            ),
+            new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES),
+            new Intent(Settings.ACTION_SECURITY_SETTINGS),
+        };
+        for (Intent intent : candidates) {
+            try {
+                intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                getContext().startActivity(intent);
+                return true;
+            } catch (ActivityNotFoundException | SecurityException ignored) {
+                // Try next OEM-compatible settings intent
+            }
+        }
+        return false;
     }
 
     private static boolean isAllowedHost(String host) {
@@ -141,6 +209,9 @@ public class ApkUpdaterPlugin extends Plugin {
             int total = 0;
             int n;
             while (total < 4096 && (n = in.read(buf, 0, Math.min(buf.length, 4096 - total))) != -1) {
+                if (Thread.currentThread().isInterrupted()) {
+                    throw new InterruptedException("Checksum download cancelled.");
+                }
                 baos.write(buf, 0, n);
                 total += n;
             }
@@ -173,13 +244,10 @@ public class ApkUpdaterPlugin extends Plugin {
 
     @PluginMethod
     public void openInstallPermissionSettings(PluginCall call) {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            Intent intent = new Intent(
-                Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
-                Uri.parse("package:" + getContext().getPackageName())
-            );
-            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-            getContext().startActivity(intent);
+        boolean opened = launchUnknownSourcesSettings();
+        if (!opened) {
+            call.reject("Unable to open Install Unknown Apps settings on this device.");
+            return;
         }
         JSObject ret = new JSObject();
         ret.put("opened", true);
@@ -189,26 +257,24 @@ public class ApkUpdaterPlugin extends Plugin {
     @PluginMethod
     public void downloadAndInstall(PluginCall call) {
         String safeUrl;
-        String safeShaUrl = null;
+        String safeShaUrl;
         try {
             safeUrl = validateReleaseUrl(call.getString("url", ""));
             String rawSha = call.getString("sha256Url", null);
-            if (rawSha != null && !rawSha.trim().isEmpty()) {
-                safeShaUrl = validateReleaseUrl(rawSha);
+            if (rawSha == null || rawSha.trim().isEmpty()) {
+                throw new SecurityException("Missing required SHA-256 checksum URL for APK verification.");
             }
+            safeShaUrl = validateReleaseUrl(rawSha);
         } catch (SecurityException ex) {
             call.reject(ex.getMessage());
             return;
         }
 
         if (!canRequestInstallsCompat()) {
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                Intent settingsIntent = new Intent(
-                    Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
-                    Uri.parse("package:" + getContext().getPackageName())
-                );
-                settingsIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-                getContext().startActivity(settingsIntent);
+            boolean opened = launchUnknownSourcesSettings();
+            if (!opened) {
+                call.reject("Please enable 'Install unknown apps' for KPSC Self-Study in Android Settings.");
+                return;
             }
             JSObject ret = new JSObject();
             ret.put("status", "permission_required");
@@ -241,6 +307,7 @@ public class ApkUpdaterPlugin extends Plugin {
                 long totalBytes = conn.getContentLengthLong();
                 long downloaded = 0;
                 int lastReportedPct = -1;
+                long lastReportedBytes = 0;
                 byte[] buf = new byte[16384];
                 MessageDigest md = MessageDigest.getInstance("SHA-256");
 
@@ -250,6 +317,9 @@ public class ApkUpdaterPlugin extends Plugin {
                 ) {
                     int n;
                     while ((n = in.read(buf)) != -1) {
+                        if (Thread.currentThread().isInterrupted()) {
+                            throw new InterruptedException("APK download cancelled.");
+                        }
                         fos.write(buf, 0, n);
                         md.update(buf, 0, n);
                         downloaded += n;
@@ -263,6 +333,13 @@ public class ApkUpdaterPlugin extends Plugin {
                                 prog.put("totalBytes", totalBytes);
                                 notifyListeners("downloadProgress", prog);
                             }
+                        } else if (downloaded - lastReportedBytes >= CHUNKED_PROGRESS_STEP_BYTES) {
+                            lastReportedBytes = downloaded;
+                            JSObject prog = new JSObject();
+                            prog.put("percent", -1);
+                            prog.put("downloadedBytes", downloaded);
+                            prog.put("totalBytes", -1);
+                            notifyListeners("downloadProgress", prog);
                         }
                     }
                 } finally {
@@ -270,10 +347,11 @@ public class ApkUpdaterPlugin extends Plugin {
                     conn = null;
                 }
 
-                if (outFile.length() < 500_000L) {
+                long actualSize = outFile.length();
+                if (actualSize < 500_000L) {
                     //noinspection ResultOfMethodCallIgnored
                     outFile.delete();
-                    throw new RuntimeException("Downloaded APK appears incomplete (" + outFile.length() + " bytes).");
+                    throw new RuntimeException("Downloaded APK appears incomplete (" + actualSize + " bytes).");
                 }
                 byte[] header = new byte[2];
                 try (FileInputStream fis = new FileInputStream(outFile)) {
@@ -285,13 +363,11 @@ public class ApkUpdaterPlugin extends Plugin {
                 }
 
                 String actualHex = toHex(md.digest());
-                if (finalShaUrl != null) {
-                    String expectedHex = fetchExpectedSha256(finalShaUrl);
-                    if (!expectedHex.equals(actualHex)) {
-                        //noinspection ResultOfMethodCallIgnored
-                        outFile.delete();
-                        throw new SecurityException("APK SHA-256 checksum verification failed.");
-                    }
+                String expectedHex = fetchExpectedSha256(finalShaUrl);
+                if (!expectedHex.equals(actualHex)) {
+                    //noinspection ResultOfMethodCallIgnored
+                    outFile.delete();
+                    throw new SecurityException("APK SHA-256 checksum verification failed.");
                 }
 
                 Uri apkUri = FileProvider.getUriForFile(
@@ -306,7 +382,7 @@ public class ApkUpdaterPlugin extends Plugin {
                     return;
                 }
 
-                final long finalBytes = outFile.length();
+                final long finalBytes = actualSize;
                 act.runOnUiThread(() -> {
                     try {
                         Intent installIntent = new Intent(Intent.ACTION_VIEW);

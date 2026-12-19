@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
+import { exportTextFile } from "../lib/exportFile.ts";
 import {
   buildExamCalendarIcs,
   type ExamCalendarEntry,
@@ -93,15 +94,7 @@ function formatCountdown(
 
 function downloadEntryIcs(entry: ExamCalendarEntry) {
   const ics = buildExamCalendarIcs([entry]);
-  const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = `${entry.entry_id}.ics`;
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  URL.revokeObjectURL(url);
+  void exportTextFile(`${entry.entry_id}.ics`, ics, "text/calendar;charset=utf-8", "Add KPSC Exam to Calendar");
 }
 
 export default function ExamCalendarIsland({

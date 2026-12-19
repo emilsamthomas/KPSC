@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
+import { exportTextFile } from "../lib/exportFile.ts";
 import type { ExamCalendarDocument } from "@kpsc/core/calendar-ics";
 import {
   buildPersonalEligibleIcs,
@@ -58,15 +59,7 @@ interface AuthSessionUser {
 }
 
 function downloadTextFile(filename: string, content: string, mime: string) {
-  const blob = new Blob([content], { type: mime });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = filename;
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  URL.revokeObjectURL(url);
+  void exportTextFile(filename, content, mime);
 }
 
 export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Props) {
