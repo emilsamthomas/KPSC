@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
+import { pullAndMergeCloudStudyState } from "../lib/studyEngine.ts";
 import {
   canonicalCategoryKey,
   createEmptyThulasiStore,
@@ -303,24 +304,15 @@ export default function ThulasiTrackerIsland({ calendarLookup, initialFeed }: Pr
     } catch {
       // ignore
     }
-    // 2. Also fetch fresh state from Cloud Run API if signed in
+    // 2. Also fetch fresh state from Cloud Run API only when signed in (same-origin on web, Bearer token on APK)
     try {
-      const apiBase = (window as unknown as { __KPSC_API_BASE__?: string }).__KPSC_API_BASE__
-        || "https://kpsc-5aroq6nuza-el.a.run.app";
-      const token = window.localStorage.getItem("kpsc_auth_token_v1") || "";
-      const headers: Record<string, string> = {};
-      if (token) headers["Authorization"] = `Bearer ${token}`;
-      const res = await fetch(`${apiBase}/api/sync/study-state`, {
-        credentials: "include",
-        headers,
-        cache: "no-store",
-      });
-      if (!res.ok) return;
-      const data = (await res.json()) as {
-        state?: { thulasi_sync_bundle?: Parameters<typeof applyBundleExtras>[0] } | null;
+      const overrideBase = (window as unknown as { __KPSC_API_BASE__?: string }).__KPSC_API_BASE__;
+      const res = await pullAndMergeCloudStudyState(overrideBase || undefined);
+      const syncedState = res.state as {
+        thulasi_sync_bundle?: Parameters<typeof applyBundleExtras>[0];
       };
-      if (data?.state?.thulasi_sync_bundle) {
-        applyBundleExtras(data.state.thulasi_sync_bundle);
+      if (res.synced && syncedState?.thulasi_sync_bundle) {
+        applyBundleExtras(syncedState.thulasi_sync_bundle);
       }
     } catch {
       // Not signed in or offline

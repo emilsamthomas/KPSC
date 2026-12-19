@@ -1,5 +1,5 @@
-const CACHE_VERSION = "kpsc-shell-v45";
-const RUNTIME_CACHE = "kpsc-runtime-v44";
+const CACHE_VERSION = "kpsc-shell-v46";
+const RUNTIME_CACHE = "kpsc-runtime-v45";
 
 const PRECACHE_URLS = [
   "/",
@@ -38,6 +38,7 @@ const PRECACHE_URLS = [
   "/data/dossiers.json",
   "/data/mains-studio.json",
   "/data/kpsc-results-feed.json",
+  "/data/textbooks/index.json",
 ];
 
 self.addEventListener("install", (event) => {
@@ -73,6 +74,37 @@ self.addEventListener("message", (event) => {
   }
 });
 
+async function matchOfflineNavigationFallback(req, pathname) {
+  const exact = await caches.match(req);
+  if (exact) return exact;
+  const ignoreQuery = await caches.match(req, { ignoreSearch: true });
+  if (ignoreQuery) return ignoreQuery;
+
+  const sectionFallbacks = [
+    ["/lessons/", "/lessons/"],
+    ["/topics/", "/lessons/"],
+    ["/papers/", "/papers/"],
+    ["/exams/", "/exams/"],
+    ["/practice/", "/practice/"],
+    ["/library/", "/library/"],
+  ];
+  for (const [prefix, target] of sectionFallbacks) {
+    if (pathname.startsWith(prefix)) {
+      const hit = await caches.match(target);
+      if (hit) return hit;
+    }
+  }
+
+  return (
+    (await caches.match("/")) ||
+    (await caches.match("/planner/")) ||
+    new Response("Offline — open a cached lesson, textbook, or flashcard deck.", {
+      status: 503,
+      headers: { "Content-Type": "text/plain" },
+    })
+  );
+}
+
 self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET") return;
@@ -100,13 +132,15 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(
       caches.match(req).then((cached) => {
         if (cached) return cached;
-        return fetch(req).then((resp) => {
-          if (resp.ok) {
-            const copy = resp.clone();
-            caches.open(RUNTIME_CACHE).then((c) => c.put(req, copy));
-          }
-          return resp;
-        });
+        return fetch(req)
+          .then((resp) => {
+            if (resp.ok) {
+              const copy = resp.clone();
+              caches.open(RUNTIME_CACHE).then((c) => c.put(req, copy));
+            }
+            return resp;
+          })
+          .catch(() => new Response("Offline", { status: 503 }));
       }),
     );
     return;
@@ -123,18 +157,7 @@ self.addEventListener("fetch", (event) => {
           }
           return resp;
         })
-        .catch(async () => {
-          return (
-            (await caches.match(req)) ||
-            (await caches.match("/app/")) ||
-            (await caches.match("/planner/")) ||
-            (await caches.match("/")) ||
-            new Response("Offline — open a cached lesson or flashcard deck.", {
-              status: 503,
-              headers: { "Content-Type": "text/plain" },
-            })
-          );
-        }),
+        .catch(() => matchOfflineNavigationFallback(req, url.pathname)),
     );
     return;
   }

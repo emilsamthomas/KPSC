@@ -37,40 +37,42 @@ jobs:
       - name: Install pypdf
         run: pip install --quiet pypdf
 
-      - name: Run self-test, check keralapsc.gov.in PDFs, and ingest Gazette notifications + ViewEQ equivalencies
+      - name: Run self-test, check keralapsc.gov.in PDFs, ingest Gazette notifications + ViewEQ, and poll results feed
         run: |
           node pipelines/ts/check-kpsc-updates.mjs --self-test
           node pipelines/ts/check-kpsc-updates.mjs --emit-pr-body watcher-pr-body.md | tee watcher-report.json
           python pipelines/py/ingest_kpsc_gazette.py --self-test
           python pipelines/py/ingest_kpsc_gazette.py --max-gazettes 2 --merge | tee gazette-ingest-report.json
+          node pipelines/ts/poll-kpsc-results.mjs --self-test
+          node pipelines/ts/poll-kpsc-results.mjs | tee results-poll-report.json
 
-      - name: Publish summary & open ingestion PR when new KPSC PDFs or Gazette notifications appear
+      - name: Publish summary & open ingestion PR when new KPSC PDFs, Gazette notifications, or results appear
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          echo "### Weekly KPSC Official Release & Gazette Check" >> "$GITHUB_STEP_SUMMARY"
+          echo "### Weekly KPSC Official Release, Gazette & Results Check" >> "$GITHUB_STEP_SUMMARY"
           echo '```json' >> "$GITHUB_STEP_SUMMARY"
           cat watcher-report.json >> "$GITHUB_STEP_SUMMARY"
           cat gazette-ingest-report.json >> "$GITHUB_STEP_SUMMARY"
+          cat results-poll-report.json >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
           NEW_COUNT="$(node -e 'const r=require("./watcher-report.json"); console.log(r.new_official_links_count||0)')"
           ADDED_CAL="$(node -e 'const r=require("./gazette-ingest-report.json"); console.log(r.added_to_calendar||0)')"
-          rm -f watcher-report.json gazette-ingest-report.json
-          if ! git diff --quiet config/kpsc-watcher-state.json content/calendar/exam-calendar.json content/calendar/equivalency-orders.json; then
+          NEW_RESULTS="$(node -e 'const r=require("./results-poll-report.json"); console.log(r.discovered_new||0)')"
+          rm -f watcher-report.json gazette-ingest-report.json results-poll-report.json
+          if ! git diff --quiet config/kpsc-watcher-state.json content/calendar/exam-calendar.json content/calendar/equivalency-orders.json content/calendar/kpsc-results-feed.json; then
             git config user.name "kpsc-watcher-bot"
             git config user.email "actions@users.noreply.github.com"
             git checkout -B bot/kpsc-watcher-weekly
-            git add config/kpsc-watcher-state.json content/calendar/exam-calendar.json content/calendar/equivalency-orders.json
-            git commit -m "chore(watcher): $NEW_COUNT new links & $ADDED_CAL new Gazette notifications ($(date -u +%Y-%m-%d))"
+            git add config/kpsc-watcher-state.json content/calendar/exam-calendar.json content/calendar/equivalency-orders.json content/calendar/kpsc-results-feed.json
+            git commit -m "chore(watcher): $NEW_COUNT new links, $ADDED_CAL Gazette notifications & $NEW_RESULTS results ($(date -u +%Y-%m-%d))"
             git push -f origin bot/kpsc-watcher-weekly
             if gh pr list --head bot/kpsc-watcher-weekly --state open --json number --jq '.[0].number' | grep -q .; then
-              gh pr edit bot/kpsc-watcher-weekly --title "chore(watcher): $NEW_COUNT new KPSC releases & $ADDED_CAL Gazette notifications" --body-file watcher-pr-body.md
+              gh pr edit bot/kpsc-watcher-weekly --title "chore(watcher): $NEW_COUNT new KPSC releases, $ADDED_CAL Gazette & $NEW_RESULTS results" --body-file watcher-pr-body.md
             else
-              gh pr create --base master --head bot/kpsc-watcher-weekly --title "chore(watcher): $NEW_COUNT new KPSC releases & $ADDED_CAL Gazette notifications" --body-file watcher-pr-body.md
+              gh pr create --base master --head bot/kpsc-watcher-weekly --title "chore(watcher): $NEW_COUNT new KPSC releases, $ADDED_CAL Gazette & $NEW_RESULTS results" --body-file watcher-pr-body.md
             fi
           else
-            echo "No new watcher or Gazette calendar changes."
+            echo "No new watcher, Gazette calendar, or results feed changes."
           fi
           rm -f watcher-pr-body.md
-          node pipelines/ts/poll-kpsc-results.mjs --self-test
-          node pipelines/ts/poll-kpsc-results.mjs

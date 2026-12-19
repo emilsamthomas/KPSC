@@ -1,30 +1,90 @@
 {
   "version": 1,
-  "polled_at": "2026-12-17T06:00:00.000Z",
+  "polled_at": "2026-12-19T07:45:53.139Z",
   "source": "keralapsc.gov.in (public result & answer key feeds)",
   "items": [
     {
+      "feed_id": "kpsc-exam-calendar-cal-authorised-signatory-1-pdf",
+      "item_type": "exam_calendar",
+      "category_numbers": [],
+      "title": "Authorised Signatory",
+      "published_at": "2026-12-19",
+      "url": "https://www.keralapsc.gov.in/sites/default/files/inline-files/authorised-signatory-1.pdf",
+      "source_endpoint": "kpsc_exam_calendar"
+    },
+    {
+      "feed_id": "kpsc-exam-calendar-cal-epgm-after-confirmation-february-2027-pdf",
+      "item_type": "exam_calendar",
+      "category_numbers": [],
+      "title": "EXAMINATION PROGRAMME FOR THE MONTH OF FEBRUARY 2027 (FINALIZED AFTER DATE OF CONFIRMATION)",
+      "published_at": "2026-12-19",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2026-12/epgm-after-confirmation-february-2027.pdf",
+      "source_endpoint": "kpsc_exam_calendar"
+    },
+    {
+      "feed_id": "kpsc-exam-calendar-cal-after-confirmation-january-0-pdf",
+      "item_type": "exam_calendar",
+      "category_numbers": [],
+      "title": "MODIFIED EXAMINATION PROGRAMME FOR THE MONTH OF JANUARY 2027 (FINALIZED AFTER DATE OF CONFIRMATION)",
+      "published_at": "2026-12-19",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2026-12/after_confirmation_january_0.pdf",
+      "source_endpoint": "kpsc_exam_calendar"
+    },
+    {
+      "feed_id": "kpsc-exam-calendar-cal-expg-after-confirmation-january-pdf",
+      "item_type": "exam_calendar",
+      "category_numbers": [],
+      "title": "EXAMINATION PROGRAMME FOR THE MONTH OF JANUARY 2027 (FINALIZED AFTER DATE OF CONFIRMATION)",
+      "published_at": "2026-12-19",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2026-11/expg-after-confirmation-january.pdf",
+      "source_endpoint": "kpsc_exam_calendar"
+    },
+    {
+      "feed_id": "kpsc-exam-calendar-cal-for-confirmation-february-pdf",
+      "item_type": "exam_calendar",
+      "category_numbers": [],
+      "title": "EXAMINATION PROGRAMME FOR THE MONTH OF FEBRUARY 2027 (FOR SUBMITTING CONFIRMATION)",
+      "published_at": "2026-12-19",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2026-11/for_confirmation_february.pdf",
+      "source_endpoint": "kpsc_exam_calendar"
+    },
+    {
+      "feed_id": "kpsc-exam-calendar-cal-for-confirmation-january-2027-pdf",
+      "item_type": "exam_calendar",
+      "category_numbers": [],
+      "title": "EXAMINATION PROGRAMME FOR THE MONTH OF JANUARY 2027 (FOR SUBMITTING CONFIRMATION)",
+      "published_at": "2026-12-19",
+      "url": "http://www.keralapsc.gov.in/sites/default/files/2026-10/for-confirmation-january-2027.pdf",
+      "source_endpoint": "kpsc_exam_calendar"
+    },
+    {
       "feed_id": "kpsc-shortlist-227-2026",
       "item_type": "shortlist",
-      "category_numbers": ["227/2026"],
+      "category_numbers": [
+        "227/2026"
+      ],
       "title": "Shortlist — Police Constable (Trainee) Armed Police Battalion (Cat. No. 227/2026)",
       "published_at": "2026-12-15",
       "url": "https://www.keralapsc.gov.in/short-list",
       "source_endpoint": "kpsc_shortlist"
     },
     {
-      "feed_id": "kpsc-final-key-227-2026",
-      "item_type": "final_key",
-      "category_numbers": ["227/2026"],
-      "title": "Final Answer Key — Police Constable (Trainee) OMR Exam (Cat. No. 227/2026)",
-      "published_at": "2026-12-10",
+      "feed_id": "kpsc-provisional-key-041-2026",
+      "item_type": "provisional_key",
+      "category_numbers": [
+        "041/2026"
+      ],
+      "title": "Provisional Answer Key — Accountant / Accounts Clerk (Cat. No. 041/2026)",
+      "published_at": "2026-12-14",
       "url": "https://www.keralapsc.gov.in/answerkey_omrexams",
       "source_endpoint": "kpsc_omr_key"
     },
     {
       "feed_id": "kpsc-ranked-list-503-2023",
       "item_type": "ranked_list",
-      "category_numbers": ["503/2023"],
+      "category_numbers": [
+        "503/2023"
+      ],
       "title": "Ranked List — Lower Division Clerk (LDC) Various Departments (Cat. No. 503/2023)",
       "published_at": "2026-12-12",
       "url": "https://www.keralapsc.gov.in/ranked-list",
@@ -33,25 +93,21 @@
     {
       "feed_id": "kpsc-probability-list-145-2024",
       "item_type": "probability_list",
-      "category_numbers": ["145/2024"],
+      "category_numbers": [
+        "145/2024"
+      ],
       "title": "Probability List — Last Grade Servants (LGS) Various Departments (Cat. No. 145/2024)",
       "published_at": "2026-12-08",
       "url": "https://www.keralapsc.gov.in/probability-list",
       "source_endpoint": "kpsc_probability_list"
     },
     {
-      "feed_id": "kpsc-provisional-key-041-2026",
-      "item_type": "provisional_key",
-      "category_numbers": ["041/2026"],
-      "title": "Provisional Answer Key — Accountant / Accounts Clerk (Cat. No. 041/2026)",
-      "published_at": "2026-12-14",
-      "url": "https://www.keralapsc.gov.in/answerkey_omrexams",
-      "source_endpoint": "kpsc_omr_key"
-    },
-    {
       "feed_id": "kpsc-exam-calendar-2026-q4",
       "item_type": "exam_calendar",
-      "category_numbers": ["227/2026", "041/2026"],
+      "category_numbers": [
+        "227/2026",
+        "041/2026"
+      ],
       "title": "Kerala PSC Official Examination Programme & Confirmation Schedule (2026)",
       "published_at": "2026-12-01",
       "url": "https://www.keralapsc.gov.in/exam-calendar",

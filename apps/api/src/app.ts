@@ -468,7 +468,7 @@ async function dispatchAuthorizedRequest(
     if (!req.authUser) {
       return { status: 403, body: { error: "authentication_required" } };
     }
-    const cleanUser = req.authUser.user_id;
+    const cleanUser = req.authUser.user_id.replace(/[^a-zA-Z0-9_-]/g, "_");
     const syncDir = path.join(repoRoot, "storage", "sync");
     const syncFile = path.join(syncDir, `study-state-${cleanUser}.json`);
     const useCloud = isFirestoreEnabled();
@@ -539,7 +539,8 @@ async function dispatchAuthorizedRequest(
     }
     const cleanUser = req.authUser.user_id.replace(/[^a-zA-Z0-9_-]/g, "_");
     const useCloud = isFirestoreEnabled();
-    const syncFile = path.join(repoRoot, ".kpsc-local", "study-states", `${cleanUser}.json`);
+    const syncFile = path.join(repoRoot, "storage", "sync", `study-state-${cleanUser}.json`);
+    const legacySyncFile = path.join(repoRoot, ".kpsc-local", "study-states", `${cleanUser}.json`);
     let existingRaw: unknown = useCloud
       ? await getFirestoreDoc("kpsc_study_states", cleanUser)
       : null;
@@ -547,7 +548,11 @@ async function dispatchAuthorizedRequest(
       try {
         existingRaw = JSON.parse(await readFile(syncFile, "utf8")) as unknown;
       } catch {
-        existingRaw = null;
+        try {
+          existingRaw = JSON.parse(await readFile(legacySyncFile, "utf8")) as unknown;
+        } catch {
+          existingRaw = null;
+        }
       }
     }
     const state = sanitizeStudyEngineState(existingRaw) ?? sanitizeStudyEngineState({ version: 1 })!;

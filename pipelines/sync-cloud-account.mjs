@@ -63,6 +63,48 @@ function deriveGender(raw) {
   return "prefer_not_to_say";
 }
 
+async function promptHidden(question) {
+  if (!input.isTTY) {
+    const rl = readline.createInterface({ input, output });
+    try {
+      return (await rl.question(question)).trim();
+    } finally {
+      rl.close();
+    }
+  }
+  return new Promise((resolve) => {
+    output.write(question);
+    const wasRaw = input.isRaw;
+    let buf = "";
+    input.setRawMode(true);
+    input.resume();
+    const onData = (chunk) => {
+      const str = chunk.toString("utf8");
+      for (const ch of str) {
+        if (ch === "\r" || ch === "\n") {
+          input.removeListener("data", onData);
+          input.setRawMode(Boolean(wasRaw));
+          input.pause();
+          output.write("\n");
+          resolve(buf.trim());
+          return;
+        }
+        if (ch === "\u0003") {
+          input.setRawMode(Boolean(wasRaw));
+          output.write("\n");
+          process.exit(130);
+        }
+        if (ch === "\u007f" || ch === "\b") {
+          buf = buf.slice(0, -1);
+        } else {
+          buf += ch;
+        }
+      }
+    };
+    input.on("data", onData);
+  });
+}
+
 async function main() {
   const env = await loadEnvLocal();
   const snap = JSON.parse(await readFile(SNAPSHOT_FILE, "utf8"));
@@ -73,14 +115,16 @@ async function main() {
   let handle = (process.env.KPSC_CLOUD_HANDLE ?? env.KPSC_CLOUD_HANDLE ?? "").trim();
   let passphrase = (process.env.KPSC_CLOUD_PASSPHRASE ?? env.KPSC_CLOUD_PASSPHRASE ?? "").trim();
 
-  if (!handle || !passphrase) {
+  if (!handle) {
     const rl = readline.createInterface({ input, output });
     try {
-      if (!handle) handle = (await rl.question("KPSC Self-Study Cloud Handle: ")).trim();
-      if (!passphrase) passphrase = (await rl.question("KPSC Self-Study Cloud Passphrase: ")).trim();
+      handle = (await rl.question("KPSC Self-Study Cloud Handle: ")).trim();
     } finally {
       rl.close();
     }
+  }
+  if (!passphrase) {
+    passphrase = await promptHidden("KPSC Self-Study Cloud Passphrase (hidden): ");
   }
   if (!handle || !passphrase) {
     throw new Error("Both handle and passphrase are required to sync to your Cloud Account.");

@@ -13,6 +13,7 @@ import com.getcapacitor.PluginMethod;
 import com.getcapacitor.annotation.CapacitorPlugin;
 import java.io.File;
 import java.io.FileOutputStream;
+import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.util.Locale;
 import java.util.concurrent.ExecutorService;
@@ -21,8 +22,8 @@ import java.util.concurrent.Executors;
 @CapacitorPlugin(name = "FileExport")
 public class FileExportPlugin extends Plugin {
 
-    private static final int MAX_EXPORT_BYTES = 10 * 1024 * 1024;
-    private static final long STALE_EXPORT_AGE_MS = 24L * 60L * 60L * 1000L;
+    static final int MAX_EXPORT_BYTES = 10 * 1024 * 1024;
+    static final long STALE_EXPORT_AGE_MS = 24L * 60L * 60L * 1000L;
     private final ExecutorService executor = Executors.newSingleThreadExecutor();
 
     @Override
@@ -39,27 +40,37 @@ public class FileExportPlugin extends Plugin {
 
     private void pruneStaleExports() {
         try {
-            File dir = new File(getContext().getCacheDir(), "exports");
-            if (!dir.isDirectory()) {
-                return;
-            }
-            File[] files = dir.listFiles();
-            if (files == null) {
-                return;
-            }
-            long cutoff = System.currentTimeMillis() - STALE_EXPORT_AGE_MS;
-            for (File f : files) {
-                if (f.isFile() && f.lastModified() < cutoff) {
-                    //noinspection ResultOfMethodCallIgnored
-                    f.delete();
-                }
-            }
+            pruneStaleExportsInDir(getContext().getCacheDir(), System.currentTimeMillis());
         } catch (Exception ignored) {
             // Best-effort cache cleanup
         }
     }
 
-    private static String sanitizeFilename(String raw) {
+    static int pruneStaleExportsInDir(File cacheDir, long nowMs) {
+        if (cacheDir == null) {
+            return 0;
+        }
+        File dir = new File(cacheDir, "exports");
+        if (!dir.isDirectory()) {
+            return 0;
+        }
+        File[] files = dir.listFiles();
+        if (files == null) {
+            return 0;
+        }
+        long cutoff = nowMs - STALE_EXPORT_AGE_MS;
+        int deleted = 0;
+        for (File f : files) {
+            if (f.isFile() && f.lastModified() < cutoff) {
+                if (f.delete()) {
+                    deleted++;
+                }
+            }
+        }
+        return deleted;
+    }
+
+    static String sanitizeFilename(String raw) {
         if (raw == null || raw.trim().isEmpty()) {
             return "kpsc-export.txt";
         }
@@ -81,7 +92,7 @@ public class FileExportPlugin extends Plugin {
         return safe;
     }
 
-    private static String sanitizeMimeType(String rawMime) {
+    static String sanitizeMimeType(String rawMime) {
         if (rawMime == null || rawMime.trim().isEmpty()) {
             return "text/plain";
         }
@@ -94,6 +105,35 @@ public class FileExportPlugin extends Plugin {
             return "application/octet-stream";
         }
         return base;
+    }
+
+    static File writeExportBytes(File cacheDir, String rawFilename, byte[] data) throws IOException {
+        if (data == null) {
+            throw new IllegalArgumentException("Missing export file content.");
+        }
+        if (data.length > MAX_EXPORT_BYTES) {
+            throw new IllegalArgumentException("Export file exceeds maximum allowed size (10 MB).");
+        }
+        File exportsDir = new File(cacheDir, "exports");
+        if (!exportsDir.exists() && !exportsDir.mkdirs()) {
+            throw new IOException("Unable to create exports cache directory.");
+        }
+        File outFile = new File(exportsDir, sanitizeFilename(rawFilename));
+        try (FileOutputStream fos = new FileOutputStream(outFile)) {
+            fos.write(data);
+            fos.flush();
+        }
+        return outFile;
+    }
+
+    static Intent buildShareIntent(Uri contentUri, String safeName, String mimeType) {
+        Intent shareIntent = new Intent(Intent.ACTION_SEND);
+        shareIntent.setType(sanitizeMimeType(mimeType));
+        shareIntent.putExtra(Intent.EXTRA_STREAM, contentUri);
+        shareIntent.putExtra(Intent.EXTRA_SUBJECT, safeName);
+        shareIntent.setClipData(ClipData.newRawUri(safeName, contentUri));
+        shareIntent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+        return shareIntent;
     }
 
     @PluginMethod
@@ -123,15 +163,7 @@ public class FileExportPlugin extends Plugin {
                     return;
                 }
 
-                File exportsDir = new File(getContext().getCacheDir(), "exports");
-                if (!exportsDir.exists() && !exportsDir.mkdirs()) {
-                    throw new RuntimeException("Unable to create exports cache directory.");
-                }
-                File outFile = new File(exportsDir, safeName);
-                try (FileOutputStream fos = new FileOutputStream(outFile)) {
-                    fos.write(data);
-                    fos.flush();
-                }
+                File outFile = writeExportBytes(getContext().getCacheDir(), safeName, data);
 
                 Uri contentUri = FileProvider.getUriForFile(
                     getContext(),
@@ -148,13 +180,7 @@ public class FileExportPlugin extends Plugin {
                 final int byteCount = data.length;
                 act.runOnUiThread(() -> {
                     try {
-                        Intent shareIntent = new Intent(Intent.ACTION_SEND);
-                        shareIntent.setType(mimeType);
-                        shareIntent.putExtra(Intent.EXTRA_STREAM, contentUri);
-                        shareIntent.putExtra(Intent.EXTRA_SUBJECT, safeName);
-                        shareIntent.setClipData(ClipData.newRawUri(safeName, contentUri));
-                        shareIntent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
-
+                        Intent shareIntent = buildShareIntent(contentUri, safeName, mimeType);
                         Intent chooser = Intent.createChooser(shareIntent, chooserTitle);
                         chooser.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
                         act.startActivity(chooser);

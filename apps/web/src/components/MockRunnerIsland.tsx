@@ -25,6 +25,7 @@ interface BankQuestion {
   options: Record<"A" | "B" | "C" | "D", { en?: string; ml?: string }>;
   correct_option: "A" | "B" | "C" | "D";
   explanation: { en?: string; ml?: string };
+  citation_ids?: string[];
 }
 
 interface PatternSection {

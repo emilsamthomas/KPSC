@@ -9,7 +9,7 @@
     "apps/*"
   ],
   "scripts": {
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && tsc -p apps/web/tsconfig.json --noEmit",
     "validate": "node --experimental-strip-types packages/core/src/cli/validate.ts",
     "verify": "node --experimental-strip-types packages/core/src/cli/verify-lesson.ts",
     "coverage": "node --experimental-strip-types packages/core/src/cli/coverage.ts",

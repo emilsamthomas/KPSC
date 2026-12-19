@@ -223,8 +223,16 @@ export async function ensureCloudSessionSecret(repoRoot: string): Promise<void> 
 }
 
 export function invalidateUserHydrationCache(userId?: string): void {
-  if (userId) userHydratedAtMs.delete(userId);
-  else userHydratedAtMs.clear();
+  if (!userId) {
+    userHydratedAtMs.clear();
+    return;
+  }
+  const suffix = `:${userId}`;
+  for (const key of userHydratedAtMs.keys()) {
+    if (key === userId || key.endsWith(suffix)) {
+      userHydratedAtMs.delete(key);
+    }
+  }
 }
 
 export async function hydrateUserByIdFromCloud(repoRoot: string, userId: string): Promise<void> {

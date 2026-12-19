@@ -315,7 +315,7 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
       fetch(`${effectiveApiBase}/api/alerts/subscribe`, {
         method: "POST",
         credentials: "include",
-        headers: { "Content-Type": "application/json" },
+        headers: getAuthHeaders({ "Content-Type": "application/json" }),
         body: JSON.stringify({
           browser_notifications: updated.browser_notifications,
           email_digest: Boolean(updated.email_digest),

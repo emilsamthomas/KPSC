@@ -2,15 +2,19 @@ import { useEffect, useMemo, useState } from "preact/hooks";
 import { exportTextFile } from "../lib/exportFile.ts";
 import { loadLocalProgress, saveLocalProgress } from "../lib/idb-progress.ts";
 import {
+  clearStoredSessionToken,
   computeDailyTargets,
   computeHonestReadiness,
   computeStreak,
   createDefaultStudyState,
   exportFullBackupJson,
+  getAuthHeaders,
   loadStudyState,
   markLessonRevisitCleared,
   parseFullBackupJson,
+  resolveApiBase,
   saveStudyState,
+  setStoredSessionToken,
   todayDateStr,
   type PlannerLessonRef,
   type StudyEngineState,
@@ -29,7 +33,17 @@ interface Props {
   lessons: PlannerLessonRef[];
 }
 
+function readLsJson<T>(key: string): T | undefined {
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? (JSON.parse(raw) as T) : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 export default function StudyPlannerIsland({ exams, lessons }: Props) {
+  const apiBase = useMemo(() => resolveApiBase(), []);
   const [state, setState] = useState<StudyEngineState>(() => createDefaultStudyState());
   const [hydrated, setHydrated] = useState(false);
   const [editingProfile, setEditingProfile] = useState(false);
@@ -72,7 +86,10 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
 
     // Silently check optional Cloud Run session if online
     if (typeof navigator === "undefined" || navigator.onLine) {
-      fetch("/api/auth/me", { credentials: "include" })
+      fetch(`${apiBase}/api/auth/me`, {
+        credentials: "include",
+        headers: getAuthHeaders(),
+      })
         .then((r) => (r.ok ? r.json() : null))
         .then((data: { authenticated?: boolean; user?: { user_id: string; handle: string; role: string } | null } | null) => {
           if (data?.authenticated && data.user) {
@@ -86,7 +103,7 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
       window.removeEventListener("online", onOnline);
       window.removeEventListener("offline", onOffline);
     };
-  }, []);
+  }, [apiBase]);
 
   const activeExam = useMemo(
     () => exams.find((e) => e.exam_id === state.profile.exam_id) ?? exams[0],
@@ -162,15 +179,6 @@ export default function StudyPlannerIsland({ exams, lessons }: Props) {
     const newMaterial = examLessons
       .filter((l) => !usedIds.has(l.lesson_id) && !(state.topic_stats[l.topic_id]?.attempts > 0))
       .slice(0, targets.lessonsTarget);
-
-function readLsJson<T>(key: string): T | undefined {
-  try {
-    const raw = localStorage.getItem(key);
-    return raw ? (JSON.parse(raw) as T) : undefined;
-  } catch {
-    return undefined;
-  }
-}
 
     const drillModule =
       weakList[0]?.lesson.module_id ??
@@ -297,7 +305,7 @@ function readLsJson<T>(key: string): T | undefined {
     setRecoveryCode(null);
     try {
       const endpoint = authMode === "register" ? "/api/auth/register" : "/api/auth/login";
-      const resp = await fetch(endpoint, {
+      const resp = await fetch(`${apiBase}${endpoint}`, {
         method: "POST",
         credentials: "include",
         headers: { "Content-Type": "application/json" },
@@ -306,6 +314,7 @@ function readLsJson<T>(key: string): T | undefined {
       const data = (await resp.json()) as {
         ok?: boolean;
         user?: { user_id: string; handle: string; role: string };
+        session_token?: string;
         recovery_code?: string;
         reason?: string;
         error?: string;
@@ -313,6 +322,9 @@ function readLsJson<T>(key: string): T | undefined {
       if (!resp.ok || !data.user) {
         setSyncStatus(data.reason || data.error || "Authentication failed.");
         return;
+      }
+      if (data.session_token) {
+        setStoredSessionToken(data.session_token);
       }
       setCloudUser(data.user);
       setAuthPassphrase("");
@@ -339,10 +351,10 @@ function readLsJson<T>(key: string): T | undefined {
         ...(selectedExams ? { selected_exams: selectedExams } : {}),
         ...(mainsRubric ? { mains_rubric: mainsRubric } : {}),
       };
-      const resp = await fetch("/api/sync/study-state", {
+      const resp = await fetch(`${apiBase}/api/sync/study-state`, {
         method: "POST",
         credentials: "include",
-        headers: { "Content-Type": "application/json" },
+        headers: getAuthHeaders({ "Content-Type": "application/json" }),
         body: JSON.stringify({ state: syncPayload }),
       });
       const data = (await resp.json()) as {
@@ -390,8 +402,13 @@ function readLsJson<T>(key: string): T | undefined {
   async function handleCloudLogout() {
     setSyncBusy(true);
     try {
-      await fetch("/api/auth/logout", { method: "POST", credentials: "include" });
+      await fetch(`${apiBase}/api/auth/logout`, {
+        method: "POST",
+        credentials: "include",
+        headers: getAuthHeaders(),
+      });
     } finally {
+      clearStoredSessionToken();
       setCloudUser(null);
       setRecoveryCode(null);
       setSyncStatus("Signed out. Your local study progress remains stored on this device.");

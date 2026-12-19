@@ -17,11 +17,11 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const RESULT_ENDPOINTS = [
-  { id: "kpsc_shortlist", default_type: "shortlist", url: "https://www.keralapsc.gov.in/short-list" },
-  { id: "kpsc_probability_list", default_type: "probability_list", url: "https://www.keralapsc.gov.in/probability-list" },
-  { id: "kpsc_ranked_list", default_type: "ranked_list", url: "https://www.keralapsc.gov.in/ranked-list" },
+  { id: "kpsc_shortlist", default_type: "shortlist", url: "https://www.keralapsc.gov.in/shortlists" },
+  { id: "kpsc_ranked_list", default_type: "ranked_list", url: "https://www.keralapsc.gov.in/rankedlist" },
   { id: "kpsc_omr_key", default_type: "final_key", url: "https://www.keralapsc.gov.in/answerkey_omrexams" },
-  { id: "kpsc_exam_calendar", default_type: "exam_calendar", url: "https://www.keralapsc.gov.in/exam-calendar" },
+  { id: "kpsc_online_key", default_type: "final_key", url: "https://www.keralapsc.gov.in/answerkey_onlineexams" },
+  { id: "kpsc_exam_calendar", default_type: "exam_calendar", url: "https://www.keralapsc.gov.in/examinations" },
 ];
 
 export function extractCategoryNos(text) {
@@ -129,8 +129,10 @@ async function fetchHtml(url) {
     const res = await fetch(url, {
       signal: controller.signal,
       headers: {
-        "User-Agent": "KPSC-Self-Study-Results-Poller/1.0 (+https://kpsc-self-study.web.app)",
-        Accept: "text/html,application/xhtml+xml",
+        "User-Agent":
+          "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-IN,en;q=0.9",
       },
     });
     if (!res.ok) return { ok: false, status: res.status, html: "" };
@@ -194,7 +196,7 @@ async function main() {
     items: mergedItems,
   };
 
-  if (!dryRun) {
+  if (!dryRun && discoveredCount > 0) {
     fs.mkdirSync(path.dirname(feedPath), { recursive: true });
     fs.writeFileSync(feedPath, `${JSON.stringify(payload, null, 2)}\n`, "utf8");
   }

@@ -10,7 +10,7 @@ import {
   evaluateCycleEligibility,
   evaluateEntryEligibility,
   SPECIAL_CREDENTIAL_OPTIONS,
-  type EligibilityEvaluation,
+  type EligibilityResult,
 } from "@kpsc/core/eligibility";
 import {
   createDefaultCandidateProfile,
@@ -264,7 +264,7 @@ export default function ExamCalendarIsland({
   }
 
   const entryEligibilityMap = useMemo(() => {
-    const map = new Map<string, EligibilityEvaluation>();
+    const map = new Map<string, EligibilityResult>();
     for (const entry of entries) {
       map.set(entry.entry_id, evaluateEntryEligibility(entry, candidateProfile));
     }
@@ -272,7 +272,7 @@ export default function ExamCalendarIsland({
   }, [entries, candidateProfile]);
 
   const cycleEligibilityMap = useMemo(() => {
-    const map = new Map<string, EligibilityEvaluation>();
+    const map = new Map<string, EligibilityResult>();
     for (const cycle of expectedCycles) {
       map.set(cycle.cycle_id, evaluateCycleEligibility(cycle, candidateProfile));
     }

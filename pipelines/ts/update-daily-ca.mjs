@@ -93,18 +93,24 @@ function toIsoDate(pubDate) {
 
 async function fetchFeed(feed) {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 12000);
+  const timer = setTimeout(() => controller.abort(), 15000);
   try {
     const res = await fetch(feed.url, {
       signal: controller.signal,
-      headers: { "User-Agent": "KPSC-Self-Study-DailyCA/1.0 (+https://kpsc-self-study.web.app)" },
+      headers: {
+        "User-Agent":
+          "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        Accept: "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+        "Accept-Language": "en-IN,en;q=0.9",
+      },
     });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const xml = await res.text();
-    return parseRssItems(xml).map((it) => ({ ...it, feed }));
+    const items = parseRssItems(xml);
+    return { ok: true, items: items.map((it) => ({ ...it, feed })) };
   } catch (err) {
     console.warn(`[daily-ca] Skipping ${feed.name}: ${err.message}`);
-    return [];
+    return { ok: false, items: [] };
   } finally {
     clearTimeout(timer);
   }
@@ -116,9 +122,16 @@ async function main() {
   const existingIds = new Set(existing.items.map((it) => it.id));
 
   const fetched = [];
+  let succeededFeeds = 0;
   for (const feed of FEEDS) {
-    const items = await fetchFeed(feed);
-    fetched.push(...items);
+    const result = await fetchFeed(feed);
+    if (result.ok) succeededFeeds++;
+    fetched.push(...result.items);
+  }
+
+  if (succeededFeeds === 0) {
+    console.warn("[daily-ca] WARNING: All official RSS feeds failed or timed out; leaving daily.json untouched.");
+    return;
   }
 
   let added = 0;
@@ -153,6 +166,13 @@ async function main() {
     existingUrls.add(raw.link);
     existingIds.add(id);
     added++;
+  }
+
+  if (added === 0) {
+    console.log(
+      `[daily-ca] Checked ${succeededFeeds}/${FEEDS.length} feed(s) (${fetched.length} headlines); 0 new PSC-relevant items — skipping no-op write.`,
+    );
+    return;
   }
 
   const today = new Date().toISOString().slice(0, 10);

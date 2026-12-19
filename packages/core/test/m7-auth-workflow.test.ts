@@ -17,6 +17,7 @@ import {
   submitWaitlistApplication,
   updateUserAccess,
   verifySessionToken,
+  verifySessionTokenSignatureAndPeekUid,
 } from "../src/auth.ts";
 import type { LessonDocument } from "../src/types.ts";
 import { validateRepository } from "../src/validator.ts";
@@ -123,6 +124,18 @@ test("M7 invite issuance, scrypt hashing, single-use guard, and recovery rotatio
     assert.equal(verifySessionToken(tmpDir, redeemed.session_token), null);
     assert.ok(verifySessionToken(tmpDir, recovered.session_token));
 
+    // verifySessionTokenSignatureAndPeekUid must accept valid signed token and reject forged/expired tokens
+    assert.equal(
+      verifySessionTokenSignatureAndPeekUid(tmpDir, recovered.session_token),
+      recovered.user.user_id,
+    );
+    const forgedPayload = Buffer.from(
+      JSON.stringify({ uid: "usr-forged-1234", role: "member", ver: 1, exp: Math.floor(Date.now() / 1000) + 3600 }),
+      "utf8",
+    ).toString("base64url");
+    assert.equal(verifySessionTokenSignatureAndPeekUid(tmpDir, `${forgedPayload}.invalidsignature`), null);
+    assert.equal(verifySessionTokenSignatureAndPeekUid(tmpDir, `${recovered.session_token}tampered`), null);
+
     // Single-use 15-min admin reset code works once and fails on replay
     const reset = issueSingleUseResetCode(tmpDir, { userId: redeemed.user.user_id, ttlMinutes: 15 });
     const recovered2 = await recoverUserAccount(tmpDir, {
@@ -150,6 +163,9 @@ test("Lean Cloud Sync HTTP server enforces auth, __session cookies, IDOR, body c
   const tmpDir = await mkdtemp(path.join(os.tmpdir(), "kpsc-m7-http-"));
   await cp(path.join(repoRoot, "config"), path.join(tmpDir, "config"), { recursive: true });
   await cp(path.join(repoRoot, "content", "exams"), path.join(tmpDir, "content", "exams"), {
+    recursive: true,
+  });
+  await cp(path.join(repoRoot, "content", "calendar"), path.join(tmpDir, "content", "calendar"), {
     recursive: true,
   });
 
@@ -226,6 +242,17 @@ test("Lean Cloud Sync HTTP server enforces auth, __session cookies, IDOR, body c
     });
     assert.equal(syncA.status, 200);
 
+    // /api/alerts/feed reads synced local study state from storage/sync/study-state-<uid>.json
+    const alertsFeedRes = await fetch(`${baseUrl}/api/alerts/feed`, {
+      headers: { Cookie: fbCookieA },
+    });
+    assert.equal(alertsFeedRes.status, 200);
+    assert.equal(alertsFeedRes.headers.get("x-frame-options"), "SAMEORIGIN");
+    assert.equal(alertsFeedRes.headers.get("referrer-policy"), "strict-origin-when-cross-origin");
+    const alertsFeedJson = (await alertsFeedRes.json()) as { ok: boolean; alerts: unknown[] };
+    assert.equal(alertsFeedJson.ok, true);
+    assert.ok(Array.isArray(alertsFeedJson.alerts));
+
     const recARes = await fetch(`${baseUrl}/api/auth/recover`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -277,14 +304,15 @@ test("Lean Cloud Sync HTTP server enforces auth, __session cookies, IDOR, body c
 
     const errBadJson = await fetch(`${baseUrl}/api/error-reports`, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", Origin: "https://kpsc-self-study.web.app" },
       body: "{not-valid-json",
     });
     assert.equal(errBadJson.status, 400);
+    assert.equal(errBadJson.headers.get("access-control-allow-origin"), "https://kpsc-self-study.web.app");
 
     const errHuge = await fetch(`${baseUrl}/api/error-reports`, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", Origin: "https://kpsc-self-study.web.app" },
       body: JSON.stringify({
         entity_type: "lesson",
         entity_id: "lesson-kerala-renaissance-foundations",
@@ -292,25 +320,41 @@ test("Lean Cloud Sync HTTP server enforces auth, __session cookies, IDOR, body c
       }),
     });
     assert.equal(errHuge.status, 413);
+    assert.equal(errHuge.headers.get("access-control-allow-origin"), "https://kpsc-self-study.web.app");
 
-    // 6) Rate limiter reads rightmost X-Forwarded-For IP (ignoring changing leftmost spoofs)
+    // 6) Rate limiter reads rightmost X-Forwarded-For IP (ignoring changing leftmost spoofs) & includes CORS header on 429
     let got429 = false;
     for (let i = 0; i < 12; i++) {
       const loginFail = await fetch(`${baseUrl}/api/auth/login`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
+          Origin: "https://kpsc-self-study.web.app",
           "X-Forwarded-For": `198.51.100.${i + 1}, 203.0.113.55`,
         },
         body: JSON.stringify({ handle: "member.alpha", passphrase: "wrong-password-123" }),
       });
       if (loginFail.status === 429) {
+        assert.equal(loginFail.headers.get("access-control-allow-origin"), "https://kpsc-self-study.web.app");
         got429 = true;
         break;
       }
       assert.equal(loginFail.status, 401);
     }
     assert.equal(got429, true, "Expected 429 after repeated failures sharing rightmost X-Forwarded-For IP");
+
+    // Disallowed origin must never receive Access-Control-Allow-Origin on 429
+    const evil429 = await fetch(`${baseUrl}/api/auth/login`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Origin: "https://evil.example",
+        "X-Forwarded-For": "203.0.113.55",
+      },
+      body: JSON.stringify({ handle: "member.alpha", passphrase: "wrong-password-123" }),
+    });
+    assert.equal(evil429.status, 429);
+    assert.equal(evil429.headers.get("access-control-allow-origin"), null);
   } finally {
     await new Promise<void>((resolve) => server.close(() => resolve()));
     closeAuthDbForTests(tmpDir);

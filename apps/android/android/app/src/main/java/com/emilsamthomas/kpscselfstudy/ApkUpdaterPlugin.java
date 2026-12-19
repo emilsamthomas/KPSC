@@ -118,7 +118,7 @@ public class ApkUpdaterPlugin extends Plugin {
         return false;
     }
 
-    private static boolean isAllowedHost(String host) {
+    static boolean isAllowedHost(String host) {
         if (host == null) {
             return false;
         }
@@ -130,13 +130,17 @@ public class ApkUpdaterPlugin extends Plugin {
         );
     }
 
-    private static String validateReleaseUrl(String rawUrl) {
+    static String validateReleaseUrl(String rawUrl) {
         if (rawUrl == null || rawUrl.trim().isEmpty()) {
             throw new SecurityException("Missing release URL.");
         }
+        String trimmed = rawUrl.trim();
+        if (trimmed.toLowerCase(Locale.ROOT).contains("%2e%2e")) {
+            throw new SecurityException("Path traversal blocked in release URL.");
+        }
         URI uri;
         try {
-            uri = new URI(rawUrl.trim()).normalize();
+            uri = new URI(trimmed).normalize();
         } catch (Exception ex) {
             throw new SecurityException("Malformed release URL.");
         }
@@ -201,6 +205,35 @@ public class ApkUpdaterPlugin extends Plugin {
         throw new RuntimeException("Too many HTTP redirects");
     }
 
+    static String parseExpectedSha256(String manifestBody) {
+        if (manifestBody == null || manifestBody.trim().isEmpty()) {
+            throw new SecurityException("Checksum manifest does not contain a valid SHA-256 digest.");
+        }
+        Matcher m = SHA256_PATTERN.matcher(manifestBody);
+        if (!m.find()) {
+            throw new SecurityException("Checksum manifest does not contain a valid SHA-256 digest.");
+        }
+        return m.group(1).toLowerCase(Locale.ROOT);
+    }
+
+    static long validateDownloadedApkFile(File outFile) throws Exception {
+        long actualSize = outFile.length();
+        if (actualSize < 500_000L) {
+            //noinspection ResultOfMethodCallIgnored
+            outFile.delete();
+            throw new RuntimeException("Downloaded APK appears incomplete (" + actualSize + " bytes).");
+        }
+        byte[] header = new byte[2];
+        try (FileInputStream fis = new FileInputStream(outFile)) {
+            if (fis.read(header) != 2 || header[0] != 0x50 || header[1] != 0x4B) {
+                //noinspection ResultOfMethodCallIgnored
+                outFile.delete();
+                throw new RuntimeException("Downloaded file is not a valid APK/ZIP archive.");
+            }
+        }
+        return actualSize;
+    }
+
     private static String fetchExpectedSha256(String shaUrl) throws Exception {
         HttpURLConnection conn = openSafeHttpsConnection(shaUrl);
         try (InputStream in = new BufferedInputStream(conn.getInputStream())) {
@@ -216,17 +249,13 @@ public class ApkUpdaterPlugin extends Plugin {
                 total += n;
             }
             String body = baos.toString(StandardCharsets.UTF_8.name());
-            Matcher m = SHA256_PATTERN.matcher(body);
-            if (!m.find()) {
-                throw new SecurityException("Checksum manifest does not contain a valid SHA-256 digest.");
-            }
-            return m.group(1).toLowerCase(Locale.ROOT);
+            return parseExpectedSha256(body);
         } finally {
             conn.disconnect();
         }
     }
 
-    private static String toHex(byte[] bytes) {
+    static String toHex(byte[] bytes) {
         StringBuilder sb = new StringBuilder(bytes.length * 2);
         for (byte b : bytes) {
             sb.append(Character.forDigit((b >> 4) & 0xF, 16));
@@ -347,20 +376,7 @@ public class ApkUpdaterPlugin extends Plugin {
                     conn = null;
                 }
 
-                long actualSize = outFile.length();
-                if (actualSize < 500_000L) {
-                    //noinspection ResultOfMethodCallIgnored
-                    outFile.delete();
-                    throw new RuntimeException("Downloaded APK appears incomplete (" + actualSize + " bytes).");
-                }
-                byte[] header = new byte[2];
-                try (FileInputStream fis = new FileInputStream(outFile)) {
-                    if (fis.read(header) != 2 || header[0] != 0x50 || header[1] != 0x4B) {
-                        //noinspection ResultOfMethodCallIgnored
-                        outFile.delete();
-                        throw new RuntimeException("Downloaded file is not a valid APK/ZIP archive.");
-                    }
-                }
+                long actualSize = validateDownloadedApkFile(outFile);
 
                 String actualHex = toHex(md.digest());
                 String expectedHex = fetchExpectedSha256(finalShaUrl);

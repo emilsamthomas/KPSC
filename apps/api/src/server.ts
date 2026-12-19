@@ -5,8 +5,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   extractSessionTokenFromHeaders,
-  peekSessionTokenUid,
   verifySessionToken,
+  verifySessionTokenSignatureAndPeekUid,
   type AccessRulesConfig,
   type RoleName,
 } from "../../../packages/core/src/index.ts";
@@ -158,6 +158,8 @@ function sendJson(res: http.ServerResponse, status: number, body: Record<string,
     "Content-Type": "application/json; charset=utf-8",
     "Cache-Control": "private, no-store",
     "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
     ...extraHeaders,
   });
   res.end(JSON.stringify(body));
@@ -252,7 +254,7 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
             sendJson(res, 429, {
               error: "too_many_attempts",
               reason: "Too many failed authentication attempts. Please wait 15 minutes and retry.",
-            });
+            }, corsHeaders);
             return;
           }
         }
@@ -266,7 +268,7 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
             sendJson(res, 429, {
               error: "too_many_reports",
               reason: "Too many error reports submitted recently. Please wait 15 minutes and retry.",
-            });
+            }, corsHeaders);
             return;
           }
           recent.push(nowMs);
@@ -279,16 +281,16 @@ export function createKpscHttpServer(targetRepoRoot = repoRoot): http.Server {
             : DEFAULT_BODY_LIMIT_BYTES;
         const parsedBody = await readJsonBodyWithLimit(req, bodyLimit);
         if (!parsedBody.ok) {
-          sendJson(res, parsedBody.status, { error: parsedBody.error });
+          sendJson(res, parsedBody.status, { error: parsedBody.error }, corsHeaders);
           return;
         }
 
         const token = extractSessionTokenFromHeaders(req.headers, cookieName);
         if (token) {
           await ensureCloudSessionSecret(targetRepoRoot);
-          const maybeUid = peekSessionTokenUid(token);
-          if (maybeUid) {
-            await hydrateUserByIdFromCloud(targetRepoRoot, maybeUid);
+          const verifiedUid = verifySessionTokenSignatureAndPeekUid(targetRepoRoot, token);
+          if (verifiedUid) {
+            await hydrateUserByIdFromCloud(targetRepoRoot, verifiedUid);
           }
         }
         const authUser = verifySessionToken(targetRepoRoot, token) ?? undefined;

@@ -245,14 +245,19 @@ const TEXTBOOK_SEARCH_STOPWORDS = new Set([
   "unit", "section", "exercise", "note", "notes", "read", "look", "list", "show", "shown",
 ]);
 
+const OCR_DROPCAP_FRAGMENTS = new Set([
+  "nderstanding", "conomic", "evelopment", "ectors", "ndian", "conomy", "oney", "redit",
+  "emocracy", "onstitution", "ndia", "erala", "istory", "eography", "cience", "esources",
+  "griculture", "inistry", "lobalisation", "onsumer", "ights", "ederalism", "olitical",
+  "arties", "utcomes", "hallenges", "ower", "haring",
+]);
+
 function extractSearchTerms(text: string): string[] {
-  return text
-    .normalize("NFC")
-    .toLowerCase()
+  return normalizeForSearchIndex(text)
     .replace(/[^\p{L}\p{M}\p{N}\s]/gu, " ")
     .split(/\s+/)
     .filter((w) => {
-      if (!w || /^\d+$/.test(w) || TEXTBOOK_SEARCH_STOPWORDS.has(w)) return false;
+      if (!w || /^\d+$/.test(w) || TEXTBOOK_SEARCH_STOPWORDS.has(w) || OCR_DROPCAP_FRAGMENTS.has(w)) return false;
       const isMl = /[\u0D00-\u0D7F]/.test(w);
       return isMl ? w.length >= 3 : w.length >= 4;
     });

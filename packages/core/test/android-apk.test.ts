@@ -90,6 +90,10 @@ test("Capacitor Android workspace, signing config, mipmaps, native-bridge, CI wo
   assert.ok(wf.includes("ANDROID_KEYSTORE_BASE64"));
   assert.ok(wf.includes("assembleRelease"));
   assert.ok(wf.includes("softprops/action-gh-release"));
+  assert.ok(wf.includes("testDebugUnitTest"));
+  assert.ok(wf.includes("connectedDebugAndroidTest"));
+  assert.ok(wf.includes("reactivecircus/android-emulator-runner@v2"));
+  assert.ok(wf.includes("needs: android-tests"));
 
   // Native bridge + firebase no-cache rule + built /app & /index pages
   const bridge = await readFile(path.join(repoRoot, "apps", "web", "public", "native-bridge.js"), "utf8");
@@ -150,8 +154,29 @@ test("Capacitor Android workspace, signing config, mipmaps, native-bridge, CI wo
   assert.equal(rootGradle.includes("google-services"), false);
   assert.equal(appGradle.includes("google-services"), false);
 
-  await stat(path.join(androidRoot, "android", "app", "src", "test", "java", "com", "emilsamthomas", "kpscselfstudy", "ExampleUnitTest.java"));
-  await stat(path.join(androidRoot, "android", "app", "src", "androidTest", "java", "com", "emilsamthomas", "kpscselfstudy", "ExampleInstrumentedTest.java"));
+  const unitTestJava = await readFile(
+    path.join(androidRoot, "android", "app", "src", "test", "java", "com", "emilsamthomas", "kpscselfstudy", "NativePluginsUnitTest.java"),
+    "utf8",
+  );
+  assert.ok(unitTestJava.includes("ApkUpdaterPlugin.validateReleaseUrl"));
+  assert.ok(unitTestJava.includes("FileExportPlugin.sanitizeFilename"));
+  assert.ok(unitTestJava.includes("FileExportPlugin.pruneStaleExportsInDir"));
+
+  const instrTestJava = await readFile(
+    path.join(androidRoot, "android", "app", "src", "androidTest", "java", "com", "emilsamthomas", "kpscselfstudy", "MainActivitySmokeInstrumentedTest.java"),
+    "utf8",
+  );
+  assert.ok(instrTestJava.includes("ActivityScenario.launch(MainActivity.class)"));
+  assert.ok(instrTestJava.includes("CookieManager.getInstance()"));
+  assert.ok(instrTestJava.includes("FileExportPlugin.buildShareIntent"));
+  assert.ok(instrTestJava.includes("public/error.html"));
+
+  await assert.rejects(() =>
+    stat(path.join(androidRoot, "android", "app", "src", "test", "java", "com", "emilsamthomas", "kpscselfstudy", "ExampleUnitTest.java")),
+  );
+  await assert.rejects(() =>
+    stat(path.join(androidRoot, "android", "app", "src", "androidTest", "java", "com", "emilsamthomas", "kpscselfstudy", "ExampleInstrumentedTest.java")),
+  );
   await assert.rejects(() => stat(path.join(androidRoot, "android", "app", "src", "test", "java", "com", "getcapacitor")));
 
   // Splash drawables size check (< 350 KB total)

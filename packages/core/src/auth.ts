@@ -1283,6 +1283,56 @@ export function peekSessionTokenUid(token: string | null | undefined): string | 
   }
 }
 
+/**
+ * Verifies the HMAC-SHA256 signature and expiration of a session token BEFORE
+ * returning its `uid`, preventing forged or expired tokens from triggering
+ * upstream Firestore user lookups.
+ */
+export function verifySessionTokenSignatureAndPeekUid(
+  repoRoot: string,
+  token: string | null | undefined,
+): string | null {
+  if (!token || typeof token !== "string") return null;
+  const dotIdx = token.indexOf(".");
+  if (dotIdx <= 0 || dotIdx === token.length - 1) return null;
+  const encoded = token.slice(0, dotIdx);
+  const providedSig = token.slice(dotIdx + 1);
+
+  return withAuthDb(repoRoot, (db) => {
+    const secret = getOrCreateHmacSecret(db);
+    const expectedSig = crypto
+      .createHmac("sha256", secret)
+      .update(encoded, "utf8")
+      .digest("base64url");
+    const aBuf = Buffer.from(providedSig, "utf8");
+    const bBuf = Buffer.from(expectedSig, "utf8");
+    if (aBuf.length !== bBuf.length || !crypto.timingSafeEqual(aBuf, bBuf)) {
+      return null;
+    }
+
+    let parsed: SessionPayload;
+    try {
+      parsed = JSON.parse(Buffer.from(encoded, "base64url").toString("utf8")) as SessionPayload;
+    } catch {
+      return null;
+    }
+
+    if (
+      !parsed ||
+      typeof parsed.uid !== "string" ||
+      parsed.uid.length === 0 ||
+      typeof parsed.exp !== "number" ||
+      typeof parsed.ver !== "number"
+    ) {
+      return null;
+    }
+    if (parsed.exp <= Math.floor(Date.now() / 1000)) {
+      return null;
+    }
+    return parsed.uid;
+  });
+}
+
 export function getOrSetSessionHmacSecret(repoRoot: string, overrideSecret?: string): string {
   return withAuthDb(repoRoot, (db) => {
     if (overrideSecret && overrideSecret.trim().length >= 32) {
