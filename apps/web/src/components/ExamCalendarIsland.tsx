@@ -51,8 +51,8 @@ interface Props {
   curatedAt: string;
   officialPortalUrl: string;
   officialNotificationsUrl: string;
-  entries: ExamCalendarEntry[];
-  expectedCycles: ExpectedExamCycle[];
+  entries?: ExamCalendarEntry[];
+  expectedCycles?: ExpectedExamCycle[];
   equivalencyOrders?: EquivalencyOrdersDocument;
 }
 
@@ -101,10 +101,16 @@ export default function ExamCalendarIsland({
   curatedAt,
   officialPortalUrl,
   officialNotificationsUrl,
-  entries,
-  expectedCycles,
-  equivalencyOrders,
+  entries: initialEntries = [],
+  expectedCycles: initialExpectedCycles = [],
+  equivalencyOrders: initialEquivalencyOrders,
 }: Props) {
+  const [entries, setEntries] = useState<ExamCalendarEntry[]>(initialEntries);
+  const [expectedCycles, setExpectedCycles] = useState<ExpectedExamCycle[]>(initialExpectedCycles);
+  const [equivalencyOrders, setEquivalencyOrders] = useState<EquivalencyOrdersDocument | undefined>(
+    initialEquivalencyOrders,
+  );
+  const [loadingCalendar, setLoadingCalendar] = useState<boolean>(initialEntries.length === 0);
   const [activeTab, setActiveTab] = useState<"active" | "expected" | "equivalencies">("active");
   const [query, setQuery] = useState("");
   const [eqQuery, setEqQuery] = useState("");
@@ -148,6 +154,29 @@ export default function ExamCalendarIsland({
     } catch {
       // Ignore storage failures in restricted contexts
     }
+    // Fetch externalized calendar & equivalency shards when not inlined in Astro HTML
+    if (initialEntries.length === 0) {
+      fetch("/data/exam-calendar.json")
+        .then((r) => (r.ok ? r.json() : null))
+        .then((doc: { entries?: ExamCalendarEntry[]; expected_cycles?: ExpectedExamCycle[] } | null) => {
+          if (!active || !doc) return;
+          if (Array.isArray(doc.entries)) setEntries(doc.entries);
+          if (Array.isArray(doc.expected_cycles)) setExpectedCycles(doc.expected_cycles);
+        })
+        .catch(() => {})
+        .finally(() => {
+          if (active) setLoadingCalendar(false);
+        });
+    }
+    if (!initialEquivalencyOrders) {
+      fetch("/data/equivalency-orders.json")
+        .then((r) => (r.ok ? r.json() : null))
+        .then((doc: EquivalencyOrdersDocument | null) => {
+          if (active && doc) setEquivalencyOrders(doc);
+        })
+        .catch(() => {});
+    }
+
     // Pull latest cloud state quietly if the student is signed in (e.g. fresh session / new device)
     pullAndMergeCloudStudyState().then((res) => {
       if (!active || !res.synced) return;
@@ -380,6 +409,11 @@ export default function ExamCalendarIsland({
       </div>
 
       {/* Primary View Tabs */}
+      {loadingCalendar && (
+        <div class="card" role="status" style="color:var(--muted); font-size:0.9rem;">
+          Loading KPSC exam calendar &amp; equivalency data…
+        </div>
+      )}
       <div
         role="tablist"
         aria-label="Calendar sections"

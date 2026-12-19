@@ -2,10 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import AccountHubIsland from "../components/AccountHubIsland.tsx";
 import catalog from "../generated/catalog.json";
-import type { ExamCalendarDocument } from "../../../../packages/core/src/calendar-ics.ts";
 import type { ExamReadinessTargetMeta } from "../../../../packages/core/src/readiness.ts";
-
-const cal = catalog.exam_calendar as ExamCalendarDocument;
 
 const allTopicIds = Array.from(new Set(catalog.lessons.map((l) => l.topic_id)));
 
@@ -42,7 +39,6 @@ const exams: ExamReadinessTargetMeta[] = catalog.coverage.exams.map((ex) => {
   <AccountHubIsland
     client:load
     exams={exams}
-    calendar={cal}
     apiBase="https://kpsc-5aroq6nuza-el.a.run.app"
   />
 </BaseLayout>

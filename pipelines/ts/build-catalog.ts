@@ -805,6 +805,25 @@ const writeTasks: Array<() => Promise<void>> = [
     readFile(path.join(repoRoot, "content", "calendar", "kpsc-results-feed.json"), "utf8")
       .then((raw) => writeFile(path.join(publicDataDir, "kpsc-results-feed.json"), `${raw.trim()}\n`, "utf8"))
       .catch(() => Promise.resolve()),
+  () => {
+    const normalizedCalendar = {
+      ...examCalendar,
+      entries: examCalendar.entries.map((entry) =>
+        entry.category_no === "227/2026"
+          ? { ...entry, exam_id: "police-cpo-fire-excise" }
+          : entry,
+      ),
+    };
+    return writeFile(
+      path.join(publicDataDir, "exam-calendar.json"),
+      `${JSON.stringify(normalizedCalendar)}\n`,
+      "utf8",
+    );
+  },
+  () =>
+    readFile(path.join(repoRoot, "content", "calendar", "equivalency-orders.json"), "utf8")
+      .then((raw) => writeFile(path.join(publicDataDir, "equivalency-orders.json"), `${raw.trim()}\n`, "utf8"))
+      .catch(() => Promise.resolve()),
   ...publishedLessons.map((lesson) => () =>
     writeFile(
       path.join(publicLessonsDir, `${lesson.lesson_id}.json`),

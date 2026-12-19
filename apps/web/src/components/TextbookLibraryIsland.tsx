@@ -1,4 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
+import {
+  loadQuestionLang,
+  resolveQuestionText,
+  saveQuestionLang,
+  type QuestionLangMode,
+} from "../lib/questionLang.ts";
+import { recordQuestionAttempt } from "../lib/studyEngine.ts";
 
 interface TextbookSummary {
   textbook_id: string;
@@ -225,7 +232,13 @@ export default function TextbookLibraryIsland() {
   const [loadingBook, setLoadingBook] = useState(false);
   const [loadError, setLoadError] = useState("");
   const [viewMode, setViewMode] = useState<"reader" | "capsule">("reader");
+  const [questionLang, setQuestionLang] = useState<QuestionLangMode>("ml");
   const [capsuleAnswers, setCapsuleAnswers] = useState<Record<string, "A" | "B" | "C" | "D">>({});
+
+  function changeQuestionLang(next: QuestionLangMode) {
+    setQuestionLang(next);
+    saveQuestionLang(next);
+  }
 
   // Offline cross-book chapter index + progressive deep-scan state (Proposal 4A)
   const [chapterIndex, setChapterIndex] = useState<ChapterSearchEntry[]>([]);
@@ -313,6 +326,7 @@ export default function TextbookLibraryIsland() {
 
   // Load index & read deep-link query params (?book=...&page=...&q=...&from=...)
   useEffect(() => {
+    setQuestionLang(loadQuestionLang("ml"));
     const params = new URLSearchParams(window.location.search);
     const paramBook = params.get("book") ?? "";
     const paramPage = Number(params.get("page") ?? "0");
@@ -354,6 +368,8 @@ export default function TextbookLibraryIsland() {
 
         if (!initialBook) {
           initialBook =
+            list.find((b) => b.textbook_id === "scert-kl-std10-social1-part1-ml" && b.indexed_pages > 0)?.textbook_id ??
+            list.find((b) => b.board === "scert_kerala" && b.class_level === 10 && b.indexed_pages > 0)?.textbook_id ??
             list.find((b) => b.indexed_pages > 0)?.textbook_id ??
             list[0]?.textbook_id ??
             "";
@@ -1045,11 +1061,30 @@ export default function TextbookLibraryIsland() {
 
             <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.45rem;">
               <h3 style="margin:0;">Asked in KPSC from This Chapter ({activeChapterPyqs.length} PYQs)</h3>
-              {capsuleStats.attempted > 0 && (
-                <span class="badge badge-ok">
-                  +1 / −1/3 Net Score: {capsuleStats.net} ({capsuleStats.right} ✓ / {capsuleStats.wrong} ✕)
-                </span>
-              )}
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.4rem;">
+                <div aria-live="polite" aria-atomic="true">
+                  {capsuleStats.attempted > 0 && (
+                    <span class="badge badge-ok" data-capsule-net="true">
+                      +1 / −⅓ Net Score: {capsuleStats.net} ({capsuleStats.right} ✓ / {capsuleStats.wrong} ✕)
+                    </span>
+                  )}
+                </div>
+                <div style="display:flex; align-items:center; gap:0.25rem;" role="group" aria-label="Capsule script mode">
+                  {(["ml", "en", "both"] as const).map((mode) => (
+                    <button
+                      key={mode}
+                      type="button"
+                      class={`btn ${questionLang === mode ? "btn-primary" : ""}`}
+                      data-lang-mode={mode}
+                      aria-pressed={questionLang === mode}
+                      style="font-size:0.74rem; padding:0.18rem 0.45rem;"
+                      onClick={() => changeQuestionLang(mode)}
+                    >
+                      {mode.toUpperCase()}
+                    </button>
+                  ))}
+                </div>
+              </div>
             </div>
           </div>
 
@@ -1069,6 +1104,8 @@ export default function TextbookLibraryIsland() {
             activeChapterPyqs.map((pq) => {
               const picked = capsuleAnswers[pq.question_id];
               const stemTxt = pq.stem.ml ?? pq.stem.en ?? "";
+              const stemMode: QuestionLangMode = picked ? "both" : questionLang;
+              const resolvedStem = resolveQuestionText(pq.stem, stemMode);
               return (
                 <article class="card" key={pq.question_id}>
                   <div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-bottom:0.4rem;">
@@ -1078,13 +1115,19 @@ export default function TextbookLibraryIsland() {
                       <span class="badge badge-accent">🔥 Repeated {pq.repeat_count}x</span>
                     )}
                   </div>
-                  <p style="margin:0 0 0.55rem; font-weight:600;">{pq.stem.en ?? pq.stem.ml}</p>
-                  {pq.stem.ml && pq.stem.ml !== pq.stem.en && (
-                    <p lang="ml" style="margin:0 0 0.6rem; color:var(--muted); font-size:0.93rem;">{pq.stem.ml}</p>
+                  <p lang={resolvedStem.primaryLang} style="margin:0 0 0.35rem; font-weight:600;">
+                    {resolvedStem.primary}
+                  </p>
+                  {resolvedStem.secondary && (
+                    <p
+                      lang={resolvedStem.primaryLang === "ml" ? "en" : "ml"}
+                      style="margin:0 0 0.6rem; color:var(--muted); font-size:0.93rem;"
+                    >
+                      {resolvedStem.secondary}
+                    </p>
                   )}
-                  <div class="controls" style="flex-direction:column; align-items:stretch; margin-bottom:0.55rem;">
+                  <div class="controls mcq-options" style="flex-direction:column; align-items:stretch; margin-bottom:0.55rem;">
                     {(["A", "B", "C", "D"] as const).map((opt) => {
-                      const val = pq.options[opt];
                       const isSel = picked === opt;
                       const isAns = pq.final_answer === opt;
                       let bg = "var(--surface)";
@@ -1098,19 +1141,46 @@ export default function TextbookLibraryIsland() {
                           brd = "1px solid var(--err-border)";
                         }
                       }
+                      const resolvedOpt = resolveQuestionText(pq.options[opt], stemMode);
                       return (
                         <button
                           type="button"
                           key={opt}
-                          class="btn"
-                          disabled={Boolean(picked)}
-                          style={`text-align:left; background:${bg}; border:${brd}; opacity:1;`}
+                          class="btn mcq-opt"
+                          aria-disabled={picked ? "true" : undefined}
+                          style={`text-align:left; background:${bg}; border:${brd}; opacity:1; ${picked ? "cursor:default;" : ""}`}
                           onClick={() => {
                             if (capsuleAnswers[pq.question_id]) return;
                             setCapsuleAnswers((prev) => ({ ...prev, [pq.question_id]: opt }));
+                            if (
+                              pq.final_answer === "A" ||
+                              pq.final_answer === "B" ||
+                              pq.final_answer === "C" ||
+                              pq.final_answer === "D"
+                            ) {
+                              const cor = pq.options[pq.final_answer];
+                              recordQuestionAttempt({
+                                question_id: pq.question_id,
+                                lesson_id: "lesson-kerala-renaissance-foundations",
+                                topic_id: "general-gk-world-history",
+                                module_id: "general-gk-civics",
+                                source_label: `${pq.question_paper_code} Q.${pq.qno} (${bookData.textbook_id} p.${pq.page_from})`,
+                                stem_en: pq.stem.en ?? pq.stem.ml ?? "",
+                                stem_ml: pq.stem.ml ?? pq.stem.en ?? "",
+                                options: pq.options,
+                                chosen_option: opt,
+                                correct_option: pq.final_answer,
+                                correct_text_en: cor?.en ?? cor?.ml ?? "",
+                                correct_text_ml: cor?.ml ?? cor?.en ?? "",
+                                explanation_en: pq.explanation?.en ?? "",
+                                explanation_ml: pq.explanation?.ml ?? pq.explanation?.en ?? "",
+                              });
+                            }
                           }}
                         >
-                          <strong>({opt})</strong> <span>{val.ml ?? val.en ?? ""}</span>
+                          <strong>({opt})</strong>{" "}
+                          <span lang={resolvedOpt.primaryLang}>{resolvedOpt.primary}</span>
+                          {resolvedOpt.secondary ? ` · ${resolvedOpt.secondary}` : ""}
                         </button>
                       );
                     })}

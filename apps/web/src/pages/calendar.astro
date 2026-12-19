@@ -2,16 +2,9 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ExamCalendarIsland from "../components/ExamCalendarIsland.tsx";
 import catalog from "../generated/catalog.json";
-import equivalencyOrders from "../../../../content/calendar/equivalency-orders.json";
 import type { ExamCalendarDocument } from "../../../../packages/core/src/calendar-ics.ts";
 
 const cal = catalog.exam_calendar as ExamCalendarDocument;
-// Ensure Police Constable (Trainee) Cat. 227/2026 links directly to the Police CPO Syllabus & PYQs
-const normalizedEntries = cal.entries.map((entry) =>
-  entry.category_no === "227/2026"
-    ? { ...entry, exam_id: "police-cpo-fire-excise" }
-    : entry,
-);
 ---
 
 <BaseLayout title="KPSC Exam Calendar">
@@ -82,9 +75,6 @@ const normalizedEntries = cal.entries.map((entry) =>
     curatedAt={cal.curated_at}
     officialPortalUrl={cal.official_portal_url}
     officialNotificationsUrl={cal.official_notifications_url}
-    entries={normalizedEntries}
-    expectedCycles={cal.expected_cycles ?? []}
-    equivalencyOrders={equivalencyOrders}
   />
 
   <script is:inline>

@@ -1,5 +1,5 @@
-const CACHE_VERSION = "kpsc-shell-v49";
-const RUNTIME_CACHE = "kpsc-runtime-v48";
+const CACHE_VERSION = "kpsc-shell-v50";
+const RUNTIME_CACHE = "kpsc-runtime-v49";
 
 const PRECACHE_URLS = [
   "/",
@@ -41,6 +41,8 @@ const PRECACHE_URLS = [
   "/data/textbooks/index.json",
   "/data/bank/index.json",
   "/data/drills/index.json",
+  "/data/exam-calendar.json",
+  "/data/equivalency-orders.json",
 ];
 
 self.addEventListener("install", (event) => {

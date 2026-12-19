@@ -47,9 +47,17 @@ import {
 
 interface Props {
   exams: ExamReadinessTargetMeta[];
-  calendar: ExamCalendarDocument;
+  calendar?: ExamCalendarDocument;
   apiBase?: string;
 }
+
+const EMPTY_CALENDAR: ExamCalendarDocument = {
+  curated_at: "",
+  official_portal_url: "https://www.keralapsc.gov.in/examinations",
+  official_notifications_url: "https://www.keralapsc.gov.in/notifications",
+  entries: [],
+  expected_cycles: [],
+};
 
 interface AuthSessionUser {
   user_id: string;
@@ -62,8 +70,9 @@ function downloadTextFile(filename: string, content: string, mime: string) {
   void exportTextFile(filename, content, mime);
 }
 
-export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Props) {
+export default function AccountHubIsland({ exams, calendar: initialCalendar, apiBase = "" }: Props) {
   const effectiveApiBase = useMemo(() => resolveApiBase(apiBase || undefined), [apiBase]);
+  const [calendar, setCalendar] = useState<ExamCalendarDocument>(initialCalendar ?? EMPTY_CALENDAR);
   const [activeTab, setActiveTab] = useState<"readiness" | "profile" | "alerts" | "auth">("readiness");
   const [studyState, setStudyState] = useState<StudyEngineState>(() => loadStudyState());
   const [profile, setProfile] = useState<CandidateProfile>(() =>
@@ -141,6 +150,16 @@ export default function AccountHubIsland({ exams, calendar, apiBase = "" }: Prop
 
   useEffect(() => {
     let active = true;
+    if (!initialCalendar) {
+      fetch("/data/exam-calendar.json")
+        .then((r) => (r.ok ? r.json() : null))
+        .then((doc: ExamCalendarDocument | null) => {
+          if (!active || !doc) return;
+          setCalendar(doc);
+          setProfile((prev) => syncProfileTargetExams(prev, exams, doc));
+        })
+        .catch(() => {});
+    }
     const validIds = exams.map((e) => e.exam_id);
     const syncPreferredExam = () => {
       const preferred = readPreferredTargetExamId(validIds);

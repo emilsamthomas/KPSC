@@ -1,5 +1,11 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
 import { MATH_CATEGORIES, generateMathQuestion, type GeneratedMathQuestion, type MathCategory } from "../lib/mathGenerator.ts";
+import {
+  loadQuestionLang,
+  resolveQuestionText,
+  saveQuestionLang,
+  type QuestionLangMode,
+} from "../lib/questionLang.ts";
 import { recordQuestionAttempt } from "../lib/studyEngine.ts";
 
 interface BankMcq {
@@ -12,6 +18,15 @@ interface BankMcq {
   correct_option: "A" | "B" | "C" | "D";
   explanation: { en?: string; ml?: string };
   citation_ids?: string[];
+}
+
+function fnv1a32(str: string, seed: number): number {
+  let h = (2166136261 ^ seed) >>> 0;
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619) >>> 0;
+  }
+  return h;
 }
 
 const KERALA_DISTRICTS = [
@@ -61,38 +76,55 @@ const KERALA_REFORMERS = [
 
 export default function SkillTrainersIsland() {
   const [tab, setTab] = useState<"maths" | "ml" | "en" | "atlas">("maths");
+  const [questionLang, setQuestionLang] = useState<QuestionLangMode>("ml");
   const [mathCat, setMathCat] = useState<MathCategory | "mixed">("mixed");
   const [mathQ, setMathQ] = useState<GeneratedMathQuestion>(() => generateMathQuestion(undefined, 101));
   const [mathPicked, setMathPicked] = useState<string | null>(null);
   const [mathStats, setMathStats] = useState({ correct: 0, wrong: 0 });
 
-  const [bank, setBank] = useState<BankMcq[]>([]);
+  const [shardsByMod, setShardsByMod] = useState<Record<string, BankMcq[]>>({});
   const [bankLoading, setBankLoading] = useState(false);
   const [bankError, setBankError] = useState("");
   const [langPicked, setLangPicked] = useState<Record<string, "A" | "B" | "C" | "D">>({});
+  const [langCap, setLangCap] = useState(20);
+  const [shuffleSeed, setShuffleSeed] = useState(0);
   const [atlasFilter, setAtlasFilter] = useState("");
 
+  function changeQuestionLang(next: QuestionLangMode) {
+    setQuestionLang(next);
+    saveQuestionLang(next);
+  }
+
   useEffect(() => {
-    if ((tab !== "ml" && tab !== "en") || bank.length > 0 || bankLoading) return;
+    setQuestionLang(loadQuestionLang("ml"));
+  }, []);
+
+  useEffect(() => {
+    if (tab !== "ml" && tab !== "en") return;
+    const modId = tab === "ml" ? "malayalam-language" : "english-language";
+    if (shardsByMod[modId]) return;
     setBankLoading(true);
     setBankError("");
     void (async () => {
       try {
-        const res = await fetch("/data/practice-bank.json");
+        const res = await fetch(`/data/bank/${modId}.json`);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const json = (await res.json()) as { questions?: BankMcq[] };
-        setBank(json.questions ?? []);
+        setShardsByMod((prev) => ({ ...prev, [modId]: json.questions ?? [] }));
       } catch (err) {
-        setBankError(err instanceof Error ? err.message : "Could not load question bank.");
+        setBankError(err instanceof Error ? err.message : "Could not load language shard.");
       } finally {
         setBankLoading(false);
       }
     })();
-  }, [tab, bank.length, bankLoading]);
+  }, [tab, shardsByMod]);
 
   function nextMath(catOverride?: MathCategory | "mixed") {
     const activeCat = catOverride ?? mathCat;
-    const next = generateMathQuestion(activeCat === "mixed" ? undefined : activeCat, Date.now() + Math.floor(Math.random() * 99999));
+    const next = generateMathQuestion(
+      activeCat === "mixed" ? undefined : activeCat,
+      Date.now() + Math.floor(Math.random() * 99999),
+    );
     setMathQ(next);
     setMathPicked(null);
   }
@@ -106,38 +138,101 @@ export default function SkillTrainersIsland() {
     }));
   }
 
+  const mathNet = Number((mathStats.correct - mathStats.wrong / 3).toFixed(2));
+  const resolvedMathStem = resolveQuestionText(
+    { en: mathQ.stem_en, ml: mathQ.stem_ml },
+    mathPicked ? "both" : questionLang,
+    "quantitative-aptitude",
+  );
+
   const langQuestions = useMemo(() => {
     const targetMod = tab === "ml" ? "malayalam-language" : "english-language";
-    return bank.filter((q) => q.module_id === targetMod);
-  }, [bank, tab]);
+    const list = shardsByMod[targetMod] ?? [];
+    if (shuffleSeed === 0) return list;
+    return [...list].sort(
+      (a, b) => fnv1a32(a.question_id, shuffleSeed) - fnv1a32(b.question_id, shuffleSeed),
+    );
+  }, [shardsByMod, tab, shuffleSeed]);
+
+  const langScore = useMemo(() => {
+    let correct = 0;
+    let wrong = 0;
+    for (const q of langQuestions) {
+      const p = langPicked[q.question_id];
+      if (!p) continue;
+      if (p === q.correct_option) correct += 1;
+      else wrong += 1;
+    }
+    return {
+      attempted: correct + wrong,
+      correct,
+      wrong,
+      net: Number((correct - wrong / 3).toFixed(2)),
+    };
+  }, [langQuestions, langPicked]);
 
   const qAtlas = atlasFilter.trim().toLowerCase();
 
   return (
     <section>
       <div class="card">
-        <div class="controls">
-          <button type="button" class={`btn ${tab === "maths" ? "btn-primary" : ""}`} onClick={() => setTab("maths")}>
-            🧮 Maths &amp; Reasoning Generator
-          </button>
-          <button type="button" class={`btn ${tab === "ml" ? "btn-primary" : ""}`} onClick={() => setTab("ml")}>
-            ✍️ Malayalam Grammar &amp; Lit
-          </button>
-          <button type="button" class={`btn ${tab === "en" ? "btn-primary" : ""}`} onClick={() => setTab("en")}>
-            🔤 English Grammar &amp; Vocab
-          </button>
-          <button type="button" class={`btn ${tab === "atlas" ? "btn-primary" : ""}`} onClick={() => setTab("atlas")}>
-            🗺️ Kerala Quick-Atlas (Printable)
-          </button>
+        <div class="controls" style="justify-content:space-between; align-items:center;">
+          <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
+            <button type="button" class={`btn ${tab === "maths" ? "btn-primary" : ""}`} onClick={() => setTab("maths")}>
+              🧮 Maths &amp; Reasoning Generator
+            </button>
+            <button
+              type="button"
+              class={`btn ${tab === "ml" ? "btn-primary" : ""}`}
+              onClick={() => {
+                setTab("ml");
+                setLangCap(20);
+              }}
+            >
+              ✍️ Malayalam Grammar &amp; Lit
+            </button>
+            <button
+              type="button"
+              class={`btn ${tab === "en" ? "btn-primary" : ""}`}
+              onClick={() => {
+                setTab("en");
+                setLangCap(20);
+              }}
+            >
+              🔤 English Grammar &amp; Vocab
+            </button>
+            <button type="button" class={`btn ${tab === "atlas" ? "btn-primary" : ""}`} onClick={() => setTab("atlas")}>
+              🗺️ Kerala Quick-Atlas (Printable)
+            </button>
+          </div>
+          {tab !== "atlas" && (
+            <div style="display:flex; align-items:center; gap:0.3rem; flex-wrap:wrap;" role="group" aria-label="Question script mode">
+              <span style="font-size:0.8rem; font-weight:600; color:var(--muted);">Script:</span>
+              {(["ml", "en", "both"] as const).map((mode) => (
+                <button
+                  key={mode}
+                  type="button"
+                  class={`btn ${questionLang === mode ? "btn-primary" : ""}`}
+                  data-lang-mode={mode}
+                  aria-pressed={questionLang === mode}
+                  style="font-size:0.76rem; padding:0.2rem 0.5rem;"
+                  onClick={() => changeQuestionLang(mode)}
+                >
+                  {mode === "ml" ? "ML" : mode === "en" ? "EN" : "Both"}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
       </div>
 
       {tab === "maths" && (
         <div class="card">
           <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.75rem;">
-            <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
+            <div aria-live="polite" aria-atomic="true" style="display:flex; flex-wrap:wrap; gap:0.4rem;">
               <span class="badge badge-accent">{mathQ.category_label}</span>
-              <span class="badge badge-ok">Solved Right: {mathStats.correct}</span>
+              <span class="badge badge-gold" data-trainer-math-net="true">Net (+1/−⅓): {mathNet}</span>
+              <span class="badge badge-ok">Right: {mathStats.correct}</span>
               <span class="badge badge-pending">Wrong: {mathStats.wrong}</span>
             </div>
             <div class="controls" style="margin-bottom:0;">
@@ -163,10 +258,16 @@ export default function SkillTrainersIsland() {
             </div>
           </div>
 
-          <p style="font-weight:700; font-size:1.05rem; margin:0.25rem 0;">{mathQ.stem_en}</p>
-          <p lang="ml" style="color:var(--muted); margin:0 0 0.75rem;">{mathQ.stem_ml}</p>
+          <p lang={resolvedMathStem.primaryLang} style="font-weight:700; font-size:1.05rem; margin:0.25rem 0;">
+            {resolvedMathStem.primary}
+          </p>
+          {resolvedMathStem.secondary && (
+            <p lang={resolvedMathStem.primaryLang === "ml" ? "en" : "ml"} style="color:var(--muted); margin:0 0 0.75rem;">
+              {resolvedMathStem.secondary}
+            </p>
+          )}
 
-          <div class="controls" style="flex-direction:column; align-items:stretch;">
+          <div class="controls mcq-options" style="flex-direction:column; align-items:stretch;">
             {(["A", "B", "C", "D"] as const).map((k) => {
               const isSel = mathPicked === k;
               const isCor = mathQ.correct_option === k;
@@ -185,8 +286,9 @@ export default function SkillTrainersIsland() {
                 <button
                   key={k}
                   type="button"
-                  class="btn"
-                  style={`text-align:left; background:${bg}; border:${border};`}
+                  class="btn mcq-opt"
+                  aria-disabled={mathPicked ? "true" : undefined}
+                  style={`text-align:left; background:${bg}; border:${border}; ${mathPicked ? "cursor:default;" : ""}`}
                   onClick={() => pickMathOption(k)}
                 >
                   <strong>({k})</strong> {mathQ.options[k]}
@@ -196,7 +298,10 @@ export default function SkillTrainersIsland() {
           </div>
 
           {mathPicked && (
-            <div style="margin-top:0.75rem; padding:0.75rem 0.9rem; border-left:4px solid var(--accent); background:var(--surface-alt); border-radius:8px;">
+            <div
+              aria-live="polite"
+              style="margin-top:0.75rem; padding:0.75rem 0.9rem; border-left:4px solid var(--accent); background:var(--surface-alt); border-radius:8px;"
+            >
               <div><strong>Shortcut Formula:</strong> <code>{mathQ.formula}</code></div>
               <ol style="margin:0.4rem 0 0; padding-left:1.25rem; font-size:0.9rem;">
                 {mathQ.steps.map((st, idx) => (
@@ -211,33 +316,57 @@ export default function SkillTrainersIsland() {
       {(tab === "ml" || tab === "en") && (
         <section>
           <div class="card">
-            <h2 style="margin-top:0;">
-              {tab === "ml"
-                ? `Malayalam Grammar, Vocabulary & Literature (${langQuestions.length} Verified Questions)`
-                : `English Grammar, Vocabulary & Comprehension (${langQuestions.length} Verified Questions)`}
-            </h2>
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.45rem;">
+              <h2 style="margin:0;">
+                {tab === "ml"
+                  ? `Malayalam Grammar, Vocabulary & Literature (${langQuestions.length} Verified Qs)`
+                  : `English Grammar, Vocabulary & Comprehension (${langQuestions.length} Verified Qs)`}
+              </h2>
+              <div aria-live="polite" aria-atomic="true" style="display:flex; flex-wrap:wrap; gap:0.4rem; align-items:center;">
+                <span class="badge badge-gold" data-trainer-lang-net="true">Net (+1/−⅓): {langScore.net}</span>
+                <span class="badge badge-ok">Right: {langScore.correct}</span>
+                <span class="badge badge-pending">Wrong: {langScore.wrong}</span>
+                <button
+                  type="button"
+                  class="btn"
+                  style="font-size:0.78rem; padding:0.22rem 0.55rem;"
+                  onClick={() => setShuffleSeed((s) => s + 1)}
+                >
+                  🔀 Shuffle
+                </button>
+              </div>
+            </div>
             <p style="margin:0; font-size:0.88rem; color:var(--muted);">
-              Every wrong attempt automatically enters your <a href="/mistakes/">Mistake Vault &amp; SM-2 Flashcards</a>.
+              Loaded from lightweight module shard (<code>/data/bank/{tab === "ml" ? "malayalam-language" : "english-language"}.json</code>). Every wrong attempt automatically enters your <a href="/mistakes/">Mistake Vault &amp; SM-2 Flashcards</a> with full A–D options.
             </p>
           </div>
-          {bankLoading && <div class="card">Loading question bank…</div>}
+          {bankLoading && <div class="card">Loading language shard…</div>}
           {bankError && (
             <div class="card" style="background:var(--err-bg); color:var(--err-text); border-color:var(--err-border);">
-              Failed to load question bank ({bankError}). Check your connection and switch tabs to retry.
+              Failed to load language shard ({bankError}). Check your connection and switch tabs to retry.
             </div>
           )}
-          {langQuestions.slice(0, 30).map((q, idx) => {
+          {langQuestions.slice(0, langCap).map((q, idx) => {
             const picked = langPicked[q.question_id];
+            const stemMode: QuestionLangMode = picked ? "both" : questionLang;
+            const resolvedStem = resolveQuestionText(q.stem, stemMode, q.module_id);
             return (
               <article class="card" key={q.question_id}>
                 <div style="display:flex; gap:0.4rem; margin-bottom:0.4rem;">
                   <span class="badge badge-accent">#{idx + 1} · {q.topic_id}</span>
                 </div>
-                <p style="font-weight:600; margin:0.2rem 0 0.55rem;">{q.stem.ml || q.stem.en}</p>
-                {q.stem.en && q.stem.ml && q.stem.en !== q.stem.ml && (
-                  <p style="margin:0 0 0.55rem; color:var(--muted); font-size:0.88rem;">{q.stem.en}</p>
+                <p lang={resolvedStem.primaryLang} style="font-weight:600; margin:0.2rem 0 0.35rem;">
+                  {resolvedStem.primary}
+                </p>
+                {resolvedStem.secondary && (
+                  <p
+                    lang={resolvedStem.primaryLang === "ml" ? "en" : "ml"}
+                    style="margin:0 0 0.55rem; color:var(--muted); font-size:0.88rem;"
+                  >
+                    {resolvedStem.secondary}
+                  </p>
                 )}
-                <div class="controls" style="flex-direction:column; align-items:stretch;">
+                <div class="controls mcq-options" style="flex-direction:column; align-items:stretch;">
                   {(["A", "B", "C", "D"] as const).map((opt) => {
                     const isSel = picked === opt;
                     const isCor = q.correct_option === opt;
@@ -252,50 +381,60 @@ export default function SkillTrainersIsland() {
                         border = "1px solid var(--err-border)";
                       }
                     }
-                    const val = q.options[opt];
+                    const resolvedOpt = resolveQuestionText(q.options[opt], stemMode, q.module_id);
                     return (
                       <button
                         key={opt}
                         type="button"
-                        class="btn"
-                        disabled={Boolean(picked)}
-                        style={`text-align:left; background:${bg}; border:${border};`}
+                        class="btn mcq-opt"
+                        aria-disabled={picked ? "true" : undefined}
+                        style={`text-align:left; background:${bg}; border:${border}; ${picked ? "cursor:default;" : ""}`}
                         onClick={() => {
-                          const first = !langPicked[q.question_id];
+                          if (langPicked[q.question_id]) return;
                           setLangPicked((p) => ({ ...p, [q.question_id]: opt }));
-                          if (first) {
-                            const cOpt = q.options[q.correct_option];
-                            recordQuestionAttempt({
-                              question_id: q.question_id,
-                              lesson_id: q.lesson_id,
-                              topic_id: q.topic_id,
-                              module_id: q.module_id,
-                              stem_en: q.stem.en ?? q.stem.ml ?? "",
-                              stem_ml: q.stem.ml ?? q.stem.en ?? "",
-                              chosen_option: opt,
-                              correct_option: q.correct_option,
-                              correct_text_en: cOpt?.en ?? cOpt?.ml ?? "",
-                              correct_text_ml: cOpt?.ml ?? cOpt?.en ?? "",
-                              explanation_en: q.explanation?.en ?? "",
-                              explanation_ml: q.explanation?.ml ?? "",
-                              citation_ids: q.citation_ids,
-                            });
-                          }
+                          const cOpt = q.options[q.correct_option];
+                          recordQuestionAttempt({
+                            question_id: q.question_id,
+                            lesson_id: q.lesson_id,
+                            topic_id: q.topic_id,
+                            module_id: q.module_id,
+                            source_label: `Skill Trainer (${tab === "ml" ? "Malayalam" : "English"})`,
+                            stem_en: q.stem.en ?? q.stem.ml ?? "",
+                            stem_ml: q.stem.ml ?? q.stem.en ?? "",
+                            options: q.options,
+                            chosen_option: opt,
+                            correct_option: q.correct_option,
+                            correct_text_en: cOpt?.en ?? cOpt?.ml ?? "",
+                            correct_text_ml: cOpt?.ml ?? cOpt?.en ?? "",
+                            explanation_en: q.explanation?.en ?? "",
+                            explanation_ml: q.explanation?.ml ?? "",
+                            citation_ids: q.citation_ids,
+                          });
                         }}
                       >
-                        <strong>({opt})</strong> {val?.ml || val?.en}
+                        <strong>({opt})</strong>{" "}
+                        <span lang={resolvedOpt.primaryLang}>{resolvedOpt.primary}</span>
+                        {resolvedOpt.secondary ? ` · ${resolvedOpt.secondary}` : ""}
                       </button>
                     );
                   })}
                 </div>
                 {picked && (
-                  <div style="margin-top:0.5rem; font-size:0.88rem; color:var(--muted);">
-                    <strong>Rule:</strong> {q.explanation?.en || q.explanation?.ml}
+                  <div aria-live="polite" style="margin-top:0.5rem; font-size:0.88rem; color:var(--muted);">
+                    <strong>{picked === q.correct_option ? "Correct (+1)" : "Wrong (−⅓)"} · Rule:</strong>{" "}
+                    {q.explanation?.en || q.explanation?.ml}
                   </div>
                 )}
               </article>
             );
           })}
+          {langQuestions.length > langCap && (
+            <div class="card" style="text-align:center;">
+              <button type="button" class="btn btn-primary" onClick={() => setLangCap((n) => n + 20)}>
+                Load 20 More Questions ({langQuestions.length - langCap} remaining)
+              </button>
+            </div>
+          )}
         </section>
       )}
 

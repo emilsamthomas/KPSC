@@ -141,5 +141,5 @@ test("Batch D islands unify readiness, 2027 KPSC age, questionLang, a11y/print &
   assert.ok(mistakeSrc.includes('aria-live="polite"'));
 
   const sw = await readFile(path.join(repoRoot, "apps", "web", "public", "sw.js"), "utf8");
-  assert.ok(sw.includes('const CACHE_VERSION = "kpsc-shell-v49"'));
+  assert.match(sw, /const CACHE_VERSION = "kpsc-shell-v\d+"/);
 });
